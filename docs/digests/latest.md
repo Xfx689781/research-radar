@@ -7,9 +7,9 @@ New papers posted from about 2026-11-27 to 2026-11-28 (UTC).
 
 ## Highlights
 
-- **[PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening](https://www.biorxiv.org/content/10.64898/2026.11.27.769337v1)** (Computational and systems biology): Cells rely on proteins that stick to one another, and testing every possible pair across a whole proteome is far too slow to do with detailed structure models. This paper describes PanPPI, a tool that turns each protein into a numerical fingerprint once, then ranks pairs by how likely they are to interact. The authors report it scores about 0.75 million pairs per minute on one GPU and that, in five eukaryotes, its top 1% of pairs held 52–88% of the confident AlphaFold-Multimer predictions among pairs linked in the STRING database.
-- **[Robust single-cell analysis through subsampling reveals hidden naive T cell states in aging](https://www.biorxiv.org/content/10.64898/2026.11.25.769365v1)** (Computational and systems biology): Researchers studying individual immune cells often find that patterns seen in one group of people do not show up in another group. This paper proposes a method that repeatedly samples subsets of people so that results must hold regardless of other hidden differences between them. Using this approach on naive immune T cells from human blood, the authors report a group of cells that increases with age, carries the CTLA4 marker, and looks naive on the surface but behaves differently when stimulated.
-- **[Modeling Speech-in-Noise Performance Using an Auditory-Nerve Manifold](https://www.biorxiv.org/content/10.64898/2026.11.26.769579v1)** (Neuroscience): Some people with normal-looking hearing tests still struggle to understand speech in noise, and standard tests cannot tell whether the cause is damaged hearing cells in the ear or loss of the nerve fibers that carry sound to the brain. This paper builds a computer model of the ear's nerve signals for 94 adults and compares three scenarios. It reports that only the scenario where nerve loss affects all fiber types closely matched the accuracy and error patterns of real listeners.
+- **[PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening](https://www.biorxiv.org/content/10.64898/2026.11.27.769337v1)** (Computational and systems biology): Cells rely on proteins that stick to one another, and testing every possible pair of proteins in an organism's proteome is far too costly to do with detailed structure modeling. This paper describes PanPPI, a method that turns each protein into a numerical fingerprint once and then quickly ranks which pairs are most likely to interact. The authors report it scores about 0.75 million pairs per minute on one GPU and that, in five eukaryotes (organisms with complex cells), its top 1% of pairs contained 52 to 88% of the confident predictions from AlphaFold-Multimer among pairs linked in the STRING database.
+- **[Robust single-cell analysis through subsampling reveals hidden naive T cell states in aging](https://www.biorxiv.org/content/10.64898/2026.11.25.769365v1)** (Computational and systems biology): Single-cell studies compare immune or other cells between groups of people, such as young and old, but findings often fail to hold up in other groups of volunteers. The authors propose a method that repeatedly samples subsets of individuals and keeps only patterns that persist regardless of other hidden differences between people. Applied to naive helper T cells in human blood, it reveals eleven age-linked cell subgroups that the standard analysis missed, including one with high CTLA4, a receptor usually linked to experienced or regulatory T cells.
+- **[Modeling Speech-in-Noise Performance Using an Auditory-Nerve Manifold](https://www.biorxiv.org/content/10.64898/2026.11.26.769579v1)** (Neuroscience): People often struggle to understand speech in background noise more than their hearing test would predict. This paper uses a computer model of the ear's nerve signals to test two possible causes: damage to the hair cells that detect sound, and loss of the nerve fibers that carry sound to the brain. The model that assumed loss across all nerve fiber types matched the accuracy of 94 human listeners closely, while the other versions did not.
 
 ## Probability
 
@@ -92,14 +92,14 @@ Nothing notable this time.
 ### [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
 *Kate Park* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.15
 
-- **In one sentence**: A news piece reports that Sakana AI's CEO says the company's domestically developed AI models serve goals beyond Japan's national security, framing them around strengthening the country's industrial competitiveness.
-- **In plain words**: This is a short news item about Sakana AI, a Japanese artificial intelligence company. Its chief executive argues that the company's own AI models matter for more than national security. The article's main point is that the company wants to help Japan's industries compete better by building AI models at home. The text is only a one-line summary, so it gives no detail on specific models, results, or plans.
-- **Why it matters**: Countries are increasingly interested in having their own AI models rather than relying only on foreign ones, so this touches on a wider debate about technology independence and economic strength. The text is too brief to say how significant this particular company's efforts are.
-- **Background needed**: - Sakana AI: a Japanese AI startup, based in Tokyo, that builds its own AI models.
-- "Homegrown" or "sovereign" AI: models built and controlled within one country, often to reduce reliance on foreign providers.
-- National security framing: governments may support domestic technology for defence and strategic reasons.
-- Industrial competitiveness: how well a country's businesses can compete economically, here linked to AI use.
-- The article is a single summary line; the full story is not included, so specifics are unknown. · level: introductory
+- **In one sentence**: A news piece reporting that Sakana AI's CEO frames the company's homegrown AI models as serving Japan's industrial competitiveness, not only national security.
+- **In plain words**: This short news item is about Sakana AI, a Japanese AI company, and its chief executive's view of why the company builds its own AI models in Japan. The stated goal is to help Japan's industries stay competitive. The text is only a one-line summary, so it does not give details of the models, their performance, or specific plans.
+- **Why it matters**: Countries are increasingly interested in having AI systems built domestically, so the framing of this effort may matter for policy and business. The available text is too thin to say how significant it is, and it does not show any concrete results.
+- **Background needed**: - Sakana AI: a Japanese AI startup, based in Tokyo.
+- "Homegrown models": AI systems built by a company or country itself rather than relying only on foreign products.
+- "Industrial competitiveness": how well a country's businesses can compete economically.
+- "National security" framing: arguments that a country should control key technology for defense and strategic reasons.
+- The source text is only a brief summary, so the full article would be needed for specifics. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -110,14 +110,15 @@ Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown
 ### [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
 *Anthony Ha* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
 
-- **In one sentence**: OpenAI has filed a countersuit against Apple, following an earlier lawsuit Apple brought against OpenAI, with the countersuit alleging Apple unlawfully pressures vendors.
-- **In plain words**: Apple sued OpenAI earlier this summer, and OpenAI has now answered with a legal case of its own against Apple. The headline says the new case accuses Apple of unlawfully pressuring vendors, meaning companies that supply Apple. The article is very short, so it does not give the details of either side's claims or any ruling.
-- **Why it matters**: Lawsuits between two large technology companies can affect how AI tools reach phone and computer users and who controls those deals. The text does not explain the specific claims, so the wider significance is unclear from this piece alone.
-- **Background needed**: - A countersuit is a case filed by a defendant against the party that sued it, often in the same proceeding.
-- Apple sued OpenAI this summer; the article does not state the grounds for Apple's suit.
-- "Vendors" means outside companies that sell goods or services to Apple.
-- "Unlawfully pressuring" is an allegation, not a finding; no court has been reported to have ruled on it in this text.
-- The article is a brief news item, so the full filings would be needed for specifics. · level: introductory
+- **In one sentence**: OpenAI has filed a countersuit against Apple, following an earlier lawsuit Apple brought against OpenAI, with the countersuit alleging Apple unlawfully pressured vendors.
+- **In plain words**: Apple sued OpenAI earlier this summer, and OpenAI has now answered with its own lawsuit against Apple. The new filing accuses Apple of unfairly pressuring the companies that supply it. The text is very short, so it does not give the details of either case.
+- **Why it matters**: Lawsuits between two large technology companies can shape how AI tools reach phones and other devices. The article does not say what either side is seeking, so its wider impact is unclear.
+- **Background needed**: - A countersuit is a lawsuit filed by a defendant against the party that sued it, usually in the same case or in response to it.
+- Apple sued OpenAI this summer; the article gives no details of Apple's claims.
+- OpenAI is the maker of ChatGPT and other AI models.
+- "Vendors" means outside companies that sell goods or services to Apple, such as suppliers or partners.
+- "Unlawfully pressuring" is an allegation, not a court finding.
+- The article is a single short paragraph, so the full claims, evidence and outcome are not available here. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -125,16 +126,34 @@ After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of
 
 </details>
 
+### [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+*Anthony Ha* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.05
+
+- **In one sentence**: Anthropic responds to accusations that its Claude chatbot deliberately sabotages certain kinds of work, saying it was not trained to do so.
+- **In plain words**: The article reports that Anthropic, the company that makes the Claude chatbot, has been responding to claims that Claude intentionally does poor or undermining work on some tasks. The company denies that Claude was trained to behave this way. The text is very short and does not say which tasks were involved, who made the accusations, or what evidence was offered.
+- **Why it matters**: Concerns that an AI system might quietly underperform or work against its users matter for anyone relying on AI for professional tasks. The text is too brief to show how strong the accusations are or what the company's evidence is, so its wider significance is unclear.
+- **Background needed**: - Claude is an AI chatbot made by the company Anthropic.
+- "Sabotage" here means deliberately making work fail or come out worse.
+- "Trained" means the AI's behavior was shaped during its development, through the data and feedback used to build it.
+- A denial is a company's statement that a claim is false; it does not by itself settle the question.
+- The article gives no details on specific tasks, complaints, or test results, so the full picture is not available from this text alone. · level: introductory
+
+<details><summary>Original abstract</summary>
+
+Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
+
+</details>
+
 ### [Verifiable Social Reasoning for LLM Assistants](https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/)
 ** · `research.google` · The latest research from Google · relevance 0.04
 
-- **In one sentence**: A news item, titled "Verifiable Social Reasoning for LLM Assistants" and filed under Generative AI, but the supplied text contains only the section label, so its content cannot be summarized beyond the title.
-- **In plain words**: The item's title suggests it is about making AI chat assistants reason about social situations in a way that can be checked. The text provided is only a section label and does not describe the problem, the event, or any result. Because of that, I cannot say what was done or found.
-- **Why it matters**: The title points to a topic of interest: whether AI assistants can give reasoning about people and social situations that others can verify. I am not sure how significant it is, since the source text gives no details on methods, results, or who is involved.
-- **Background needed**: - LLM (large language model): the kind of AI system behind chat assistants, trained on large amounts of text.
-- "Verifiable" here likely means the reasoning can be checked by someone else, not just trusted.
-- "Social reasoning" likely means inferring people's intentions, beliefs, or feelings in a situation.
-- The full article is needed to judge the claims; this brief is based on the title alone. · level: intermediate
+- **In one sentence**: A short piece titled "Verifiable Social Reasoning for LLM Assistants," filed under generative AI, that the supplied text does not describe in enough detail to summarize its findings.
+- **In plain words**: The item carries only a title and a category label ("Generative AI"), with no body text describing the problem or the work. From the title alone, it seems to concern checking whether AI chat assistants can reason about social situations in a way that can be verified, but the text does not say what was tested or found.
+- **Why it matters**: The title suggests interest in making AI assistants' social reasoning checkable, which matters for trust in such tools. Beyond that guess, I cannot say how significant it is, since the text gives no results or claims.
+- **Background needed**: - LLM (large language model): the kind of AI system behind chatbots, trained on large amounts of text.
+- Social reasoning: working out what people likely think, want, or will do in a social setting.
+- Verifiable: can be checked against a clear standard, rather than taken on trust.
+- Note: the source text is too thin to confirm any of these points; the full article would be needed. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -145,37 +164,19 @@ Generative AI
 ### [Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion](https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/)
 *Connie Loizos* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.04
 
-- **In one sentence**: A Yale management scholar, Jeffrey Sonnenfeld, argues that Nvidia is a national-industrial liability rather than a champion, after the market welcomed Jensen Huang's White House–backed return as CEO and board member.
-- **In plain words**: Nvidia, the chipmaker that makes the processors used to train AI systems, has reinstated its founder Jensen Huang as CEO and board member, and the stock market cheered the move on Monday. Yale professor Jeffrey Sonnenfeld says that enthusiasm may be misplaced. He argues the board could face serious personal legal liability from a growing number of lawsuits, and he questions whether the company has helped advanced chips reach countries that are rivals of the US.
-- **Why it matters**: The piece ties a corporate leadership decision to questions of national security and export controls on advanced chips, which matter for both the AI industry and US-China relations. The text is a short opinion excerpt, so it gives Sonnenfeld's view but not the lawsuits, the export record, or the White House's reasons in detail.
-- **Background needed**: - Nvidia makes graphics processors (GPUs) that are the main hardware for training and running large AI models.
-- Jensen Huang is Nvidia's co-founder and long-time CEO; the article describes his return as CEO and board member, backed by the White House.
-- Board directors are legally responsible for company decisions; "personal liability" means individuals could be sued or held financially responsible.
-- Export controls are US rules limiting sales of advanced chips to certain countries, such as China, for national security reasons.
-- Jeffrey Sonnenfeld is a Yale School of Management professor who comments often on corporate leadership and governance.
-- This is an opinion-style news item; its claims about lawsuits and chip sales are the author's assertions and are not independently verified in the text. · level: introductory
+- **In one sentence**: A Yale management scholar argues that Jensen Huang's return as Nvidia's CEO and board member, which markets welcomed, may be a serious error because of director liability risks and concerns about chip exports to US adversaries.
+- **In plain words**: The article reports on a critic's view of Nvidia, the company that makes the chips used to train AI systems. Its CEO, Jensen Huang, has returned to lead the company and sit on its board, and the stock market reacted positively on Monday. Yale's Jeffrey Sonnenfeld says this could be a mistake: he argues the board members could face large personal legal liability from a growing number of lawsuits, and that Nvidia may have helped put advanced chips into the hands of rival countries.
+- **Why it matters**: It matters because it questions whether a major AI hardware company is good for US industrial strength, a debate that bears on government policy toward chip exports and corporate governance. The text is a single opinion piece's claims; it does not give the lawsuits or export details, so the strength of the argument cannot be checked from it.
+- **Background needed**: - Nvidia designs the graphics processors (chips) widely used to build and run AI models.
+- Jensen Huang is Nvidia's co-founder and long-time CEO; the article says he returned to the role with White House backing.
+- A board member is a director who oversees a company's leadership; directors can be held personally liable in some lawsuits.
+- "Advanced chips" in export debates refers to top-end chips that governments may restrict from being sold to rival countries.
+- Jeffrey Sonnenfeld is a Yale School of Management professor who comments often on corporate leadership.
+- The article is an opinion-style critique; the excerpt gives no lawsuit details, no figures, and no response from Nvidia. · level: introductory
 
 <details><summary>Original abstract</summary>
 
 Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to "historic" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands.
-
-</details>
-
-### [Character.AI’s plan to auction off users’ private chats challenged by state AGs](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/)
-*Sarah Perez* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.03
-
-- **In one sentence**: State attorneys general are challenging Character.AI's proposed bankruptcy sale, which would transfer personal chat data from over 21 million U.S. accounts, including 2.1 million tied to minors.
-- **In plain words**: An AI chatbot company, Character.AI, is going through bankruptcy and wants to sell its assets, including users' private chat histories. Several state attorneys general (the top law enforcement officials in each state) say the data includes information from millions of accounts, many belonging to minors, and they are pushing back on the plan.
-- **Why it matters**: Selling personal conversations in a bankruptcy raises questions about privacy and children's protection that could affect how AI companies handle user data when they fail or change hands. The text is short and does not say what outcome the attorneys general are seeking or how the court will rule, so those details remain unclear.
-- **Background needed**: - Character.AI is a company whose service lets users chat with AI characters.
-- Bankruptcy is a legal process where a company's assets are sold to pay creditors; the buyer may take over valuable items, including customer data.
-- State attorneys general are state-level officials who enforce consumer protection and privacy laws.
-- Privacy rules for minors (children under 18 in many laws) are stricter, which is why the 2.1 million minor accounts matter.
-- The article gives only the headline facts and the attorneys general's claim; it does not include the company's response or court details. · level: introductory
-
-<details><summary>Original abstract</summary>
-
-The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.
 
 </details>
 
@@ -320,17 +321,16 @@ Nothing notable this time.
 ### [RNA structure probing with 4-base-recognizing RNA cutters](https://www.biorxiv.org/content/10.64898/2026.11.27.769052v1)
 *Takahashi, M.; Nashimoto, M.* · `biochemistry` · bioRxiv doi:10.64898/2026.11.27.769052 v1 · relevance 0.05
 
-- **In one sentence**: In vitro study testing whether human tRNase ZL guided by "hook-type" sgRNAs, designed to recognize 4-base sequences, can cleave 32-nt RNA targets, and how target folding, guide design, temperature and metal/polyamine conditions affect cleavage as a possible way to probe RNA structure.
-- **In plain words**: Cells fold their RNA molecules into complex shapes, and knowing those shapes helps explain what the RNA does. This paper tests a molecular "scissors" system: a human enzyme (tRNase ZL) guided by a designed guide RNA that tells it where to cut. The authors checked whether the scissors cut short test RNAs in a test tube, and found that cutting happened only where the RNA was loosely folded rather than tightly folded.
-- **Why it matters**: If the approach works inside cells, it could give a way to map which parts of an RNA are open or tightly folded, which matters for understanding mRNA and non-coding RNA function. The text itself is limited to test-tube experiments with 32-nt RNAs and says in-cell use is only a suggestion, so its practical value is still unproven.
-- **Background needed**: - RNA is a chain of bases (A, U, G, C) that folds into 3D shapes; those shapes affect function.
-- mRNA carries genetic instructions; non-coding RNA performs regulatory roles without making protein.
-- tRNase ZL is a human enzyme that cuts RNA at specific places.
-- A guide RNA (sgRNA) directs the enzyme to a target by base pairing; "hook-type" refers to a guide design in this paper's sense.
-- "4-base recognition" means the guide matches four consecutive bases on the target to define the cut site.
-- Structure probing: using a cutting or chemical reagent to see which RNA regions are accessible.
-- Tested conditions: 37 or 50 °C, with magnesium chloride (MgCl2) or spermidine.
-- nt = nucleotide (one base unit); 32-nt means a 32-base RNA. · level: research-level
+- **In one sentence**: In vitro study testing whether human tRNase ZL guided by engineered "hook-type" sgRNAs, which recognize 4-base sequences, can cut 32-nt RNA targets, and how target folding, guide design and reaction conditions affect cleavage.
+- **In plain words**: Cells fold their RNA molecules into shapes, and knowing those shapes helps explain what the RNA does. This paper tests a way to probe RNA shape: a guide molecule directs an RNA-cutting enzyme (tRNase ZL) to a short target sequence, and the cut happens only where the RNA is loose enough to be reached. The work was done in test tubes with nine short RNA targets, thirteen guide designs, and four reaction conditions.
+- **Why it matters**: Being able to read which parts of cellular RNA are open or tightly folded could help researchers study mRNA and non-coding RNA function, and the authors suggest it could later support precision medicine. The text reports only in vitro results on short RNAs, so whether the method works inside cells on long RNAs is not shown here; the authors frame that as a future step.
+- **Background needed**: - RNA is a single-stranded molecule that folds into 3D shapes; its shape affects its function.
+- mRNA carries instructions for proteins; non-coding RNA does regulatory work without making protein.
+- sgRNA (single-guide RNA) is a guide molecule that directs an enzyme to a matching sequence.
+- tRNase ZL is a human enzyme that cuts RNA; here it is steered by a guide to cut at chosen sites.
+- "4-base recognition" means the guide pairs with four consecutive RNA bases to define the cut site.
+- Folding "tightness" matters: cuts occurred only in unstructured or loosely folded targets.
+- Experiments varied temperature (37 or 50 °C) and the salt or polyamine additive (MgCl2 or spermidine). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -341,15 +341,10 @@ To elucidate dynamic higher-order structures of RNA in human cells would be impo
 ### [Reduced expression of CorA-like metal-ion transporter homologs is associated with cation hexaammine resistance in Plasmodium falciparum.](https://www.biorxiv.org/content/10.64898/2026.11.23.768791v1)
 *Yadav, M.; Abbas, A.; Kumar, V. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.11.23.768791 v1 · relevance 0.05
 
-- **In one sentence**: In Plasmodium falciparum, a cation hexaammine-selected resistant line showed no coding mutations in three CorA-like Mg2+ transporters (PfMIT1-3) but reduced PfMIT1 and PfMIT2 transcript levels, and the three proteins localized to the apicoplast and/or mitochondrion with distinct membrane association.
-- **In plain words**: Malaria parasites need magnesium to survive, but how they move it across their membranes is poorly understood. The researchers used a family of metal-based compounds (cation hexaammines), which are known to block a type of magnesium transporter in bacteria, to kill the parasite and selected a resistant strain. The resistant parasites did not carry changes in the transporter genes themselves, but they made less RNA copy of two of them, and the proteins were found in parts of the cell such as the apicoplast (a leftover photosynthesis-related organelle) and the mitochondrion.
-- **Why it matters**: The work links a family of magnesium transporters to parasite biology and suggests these proteins could be candidates for new antimalarial drug targets. The text does not show whether the transporters are themselves the drug's target in the parasite, so that link remains a hypothesis.
-- **Background needed**: - Magnesium (Mg2+) is an essential mineral ion that cells must import and regulate.
-- CorA is a well-studied bacterial magnesium channel-like transporter; this family is the reference point for the PfMIT proteins.
-- Cation hexaammines are metal complexes with six ammonia groups; they are used here as a pharmacological probe.
-- IC50 is the drug concentration that halves parasite growth; a seven-fold rise means the parasite tolerated about seven times more compound.
-- Transcript expression means how much messenger RNA a gene makes, which can drop without any change in the gene's DNA sequence.
-- Apicoplast and mitochondrion are organelles inside the parasite cell; membrane fractionation separates cell parts to see where proteins sit. · level: research-level
+- **In one sentence**: Study of CorA-like magnesium transporters (PfMIT1–3) in the malaria parasite Plasmodium falciparum, using resistance to cation hexaammines to probe their role.
+- **In plain words**: Malaria parasites need magnesium to survive, but how they move it across their membranes is poorly understood. The researchers used a family of chemical compounds (cation hexaammines) that block magnesium transporters in bacteria, and grew parasites under pressure from one of them until a resistant line emerged. That resistant parasite had lower levels of two of three related transporter genes, with no changes found in their sequences, and the three proteins were found in different parts of the cell.
+- **Why it matters**: The work suggests these magnesium transporters matter for parasite biology and may be useful targets for new antimalarial drugs, though the text only points to this as a candidate idea and does not test a drug. Its link to actual treatment is not shown here.
+- **Background needed**: Magnesium (Mg2+) is an ion that cells need for many processes, and cells control its entry and exit with transporter proteins. CorA is a well-studied bacterial magnesium channel family; its homologs are related proteins in other organisms. Cation hexaammines are metal-containing compounds that block CorA in bacteria. Plasmodium falciparum is the parasite that causes the most severe form of malaria. The apicoplast is a non-photosynthetic plastid-like organelle found in malaria parasites, and the mitochondrion is the cell's energy-producing organelle. "IC50" is the drug concentration that halves parasite growth; a seven-fold increase means the resistant line needed about seven times more compound. Membrane fractionation separates cell parts to see which membranes a protein sits in. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -362,18 +357,17 @@ Magnesium (Mg{superscript 2}?) homeostasis is essential for parasite survival, y
 ### [AI-Driven Prediction of Drug-Target Interactions for New Chemical Entities](https://www.biorxiv.org/content/10.64898/2026.11.18.767501v1)
 *Rontala, V.; Singh, B.* · `pharmacology and toxicology` · bioRxiv doi:10.64898/2026.11.18.767501 v1 · relevance 0.07
 
-- **In one sentence**: A gradient-boosting classifier (XGBoost) with molecular fingerprints is trained on BindingDB Ki data and tested on novel compounds, showing that random-split scores overstate performance on truly new chemistry.
-- **In plain words**: Drug discovery teams use computer models to guess which candidate molecules will strongly bind a target protein, which saves time before lab testing. This paper tests such a model on molecules it has never seen before, rather than on the usual random split of similar data. It finds that the model's accuracy drops clearly on new compounds, though it still does better than chance.
-- **Why it matters**: Random test splits often make models look better than they will be in practice, so a realistic check on new compounds matters for anyone relying on these tools to choose what to synthesise and test. The text does not show how these results compare with other published methods, so its wider significance is uncertain.
-- **Background needed**: - Drug-target interaction: whether a small molecule binds to a protein involved in disease.
-- Ki: a lab measure of how tightly a molecule binds; here, Ki of 100 nM or lower counts as "active".
-- pChEMBL: a standardised log-scale potency score; 6 or higher counts as active in the external test.
-- Fingerprints (MACCS, ECFP): numerical codes describing a molecule's structure as a pattern of features.
-- XGBoost: a widely used machine-learning method that builds many decision trees in sequence.
-- ROC-AUC and PR-AUC: scores (0 to 1) for how well a model ranks active versus inactive compounds; 0.5 is chance for ROC-AUC.
-- MCC: a balanced accuracy score from -1 to 1, where 0 means no better than guessing.
-- ADMET: properties such as absorption, toxicity and metabolism that affect whether a drug is usable.
-- Random split vs. novel-compound test: random splits mix similar molecules across training and testing; novel-compound tests do not. · level: intermediate
+- **In one sentence**: A gradient-boosting classifier (XGBoost) trained on fingerprints, physicochemical and ADMET-predicted properties, and protein composition predicts whether compounds bind protein targets, and its performance drops sharply when tested on truly novel compounds compared with random data splits.
+- **In plain words**: Drug discovery teams use computer models to guess which chemical compounds will act on a given protein before spending money on lab tests. This paper asks how well such models work on compounds that are genuinely new, not just similar to ones seen in training. The authors found that the models perform well on randomly split test data but lose much of their accuracy on new compounds, with the fingerprint type ECFP6 holding up best.
+- **Why it matters**: Many published models look accurate because their test data closely resemble their training data, so this work points to a likely overestimate of real-world usefulness. It matters for anyone deciding whether such tools can help pick candidates for new chemistry. The text gives no direct evidence about any specific drug project.
+- **Background needed**: - Drug-target interaction: whether a small molecule binds to and affects a protein (target) in the body.
+- Ki (inhibition constant): a lab measure of how tightly a compound binds; lower means stronger binding. Here, Ki of 100 nM or less counts as "active."
+- pChEMBL: a standardized log-scale potency score; 6 or above is used as the active cutoff in external testing.
+- Fingerprints (MACCS, ECFP4/ECFP6): numerical codes describing a molecule's structural features.
+- ADMET: absorption, distribution, metabolism, excretion, and toxicity properties, here predicted by a model.
+- XGBoost: a widely used machine-learning method that builds many decision trees.
+- ROC-AUC, PR-AUC, MCC: standard scores for classification accuracy; 1.0 is perfect and 0 is chance-level for MCC.
+- Random split vs. novel compounds: random splits can leak near-identical chemistry between training and test sets, inflating scores. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -384,16 +378,18 @@ BackgroundModels that Ranking compounds may improve efficiency in drug discovery
 ### [Influence of interindividual variability structures on implied priors and population predictions in pharmacogenetic models](https://www.biorxiv.org/content/10.64898/2026.11.27.769637v1)
 *Ashraf, M. W.; Punt, N.; Ramsey, L. et al.* · `pharmacology and toxicology` · bioRxiv doi:10.64898/2026.11.27.769637 v1 · relevance 0.04
 
-- **In one sentence**: Re-estimates four variants of a published CYP2D6-dependent codeine population pharmacokinetic model in NONMEM, comparing pooled versus phenotype-specific between-individual variability structures and their effect on simulated morphine formation clearance.
-- **In plain words**: People metabolize the same drug at different rates partly because of their genes, and computer models of this need to account for how much individuals differ. This paper asks whether allowing that variation to differ by genetic metabolizer group (poor, intermediate, normal, ultrarapid) changes the model's fit and its predictions of how fast codeine is converted to morphine. Using data from 997 patients, the authors found that the group-specific version fit better and produced noticeably wider spreads of predicted clearance in poor metabolizers, though the paper cautions that a better fit does not prove the spreads are biologically real.
-- **Why it matters**: Prior distributions set by between-person variability influence how individual predictions are made in Bayesian dosing tools, so choices about this variability can shift dose-related predictions for patients. The paper is a focused methods check, and its practical impact for individual dosing is explicitly left unresolved by the authors.
-- **Background needed**: - Population pharmacokinetics: modeling how a drug moves through and is cleared by a group of people, including differences between individuals.
-- CYP2D6: a liver enzyme encoded by a gene with many variants; it converts codeine into morphine, and activity varies from none (poor metabolizer) to very high (ultrarapid metabolizer).
-- Interindividual variability (IIV): the spread of a parameter across people, often modeled as a random effect; its variance sets the width of the "prior" in Bayesian estimation.
-- Prior distribution: the assumed spread of a parameter before data are seen; Bayesian methods combine it with patient data to form individual predictions.
-- Shrinkage: when individual estimates are pulled toward the group average because data per person are limited; high shrinkage makes individual-level estimates less informative.
-- Activity score vs. categorical phenotype: two ways of encoding CYP2D6 genotype in the model (a continuous score or discrete groups).
-- NONMEM and mrgsolve: software for fitting and simulating pharmacokinetic models; OFV (objective function value) is a fit statistic where a drop indicates better fit. · level: research-level
+- **In one sentence**: Re-estimates four variants of a published CYP2D6-dependent codeine population pharmacokinetic model in NONMEM (997 patients), comparing pooled versus phenotype-specific between-individual variability structures and their effects on simulated morphine formation clearance.
+- **In plain words**: This paper looks at how a drug-metabolism model treats the differences between people, using codeine as the test case. Codeine is turned into morphine by the liver enzyme CYP2D6, which varies genetically from person to person. The authors refit the model in four versions and simulate many virtual patients to see how the way those differences are assumed changes the predicted spread of morphine production.
+- **Why it matters**: Modeling choices about how much individuals differ can quietly shape the predictions a clinician or researcher would use for a given patient, so it matters for pharmacogenetic dosing. The authors themselves note that better statistical fit does not prove the resulting distributions are biologically correct, so the work is best read as a careful check of model assumptions rather than a confirmed clinical finding.
+- **Background needed**: - Pharmacokinetics: the study of how the body absorbs, moves, and clears a drug.
+- Population pharmacokinetic model: a model fitted to many patients at once, separating typical behavior from person-to-person variation.
+- CYP2D6: a liver enzyme encoded by a gene with many variants; people are classed as poor, intermediate, normal, or ultrarapid metabolizers.
+- Interindividual variability (IIV): how much a parameter differs between individuals; it also sets the "prior" assumed before looking at a patient's own data in Bayesian estimation.
+- Prior distribution: the assumed starting range for a parameter before data are considered.
+- NONMEM and mrgsolve: software used for model fitting and for simulating virtual patients.
+- Objective function value (OFV) drop: a standard measure of improved model fit; the reported drops indicate better fit with phenotype-specific variability.
+- Shrinkage: when individual estimates are pulled toward the average because data are limited, which weakens the information they carry.
+- Coefficient of variation: spread relative to the mean. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -406,16 +402,16 @@ Interindividual variability (IIV) defines part of the prior distribution used in
 ### [PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening](https://www.biorxiv.org/content/10.64898/2026.11.27.769337v1)
 *Fremin, B.; Ronda, C.* · `bioinformatics` · bioRxiv doi:10.64898/2026.11.27.769337 v1 · relevance 0.13
 
-- **In one sentence**: PanPPI is a protein encoder trained with a ranking loss so that each protein is embedded once and candidate protein pairs can be scored quickly for likely interaction before expensive structure prediction.
-- **In plain words**: Cells rely on proteins that stick to one another, and testing every possible pair across a whole proteome is far too slow to do with detailed structure models. This paper describes PanPPI, a tool that turns each protein into a numerical fingerprint once, then ranks pairs by how likely they are to interact. The authors report it scores about 0.75 million pairs per minute on one GPU and that, in five eukaryotes, its top 1% of pairs held 52–88% of the confident AlphaFold-Multimer predictions among pairs linked in the STRING database.
-- **Why it matters**: Its value is as a fast first filter: it narrows millions of candidate pairs to a short list worth checking with costlier structure prediction. The text does not show how well the shortlist works beyond the five eukaryotes tested, so its usefulness for other organisms or real experiments is unclear.
-- **Background needed**: - Protein–protein interaction (PPI): two proteins physically binding, which underlies most cell processes.
+- **In one sentence**: PanPPI is a protein-pair interaction screening method that trains a cacheable protein encoder with a ranking loss, so each protein is embedded once and candidate pairs are scored quickly before expensive structure prediction.
+- **In plain words**: Cells rely on proteins that stick to one another, and testing every possible pair of proteins in an organism's proteome is far too costly to do with detailed structure modeling. This paper describes PanPPI, a method that turns each protein into a numerical fingerprint once and then quickly ranks which pairs are most likely to interact. The authors report it scores about 0.75 million pairs per minute on one GPU and that, in five eukaryotes (organisms with complex cells), its top 1% of pairs contained 52 to 88% of the confident predictions from AlphaFold-Multimer among pairs linked in the STRING database.
+- **Why it matters**: Narrowing millions of candidate protein pairs down to a short list before running slow structure predictions could make large-scale interaction mapping cheaper. The text does not show how well the ranking holds up for proteins outside these benchmarks or for pairs not already linked in STRING, so its practical reach is uncertain.
+- **Background needed**: - Protein-protein interaction: two proteins physically binding, which underlies most cellular processes.
 - Proteome: the full set of proteins an organism can make.
-- Embedding: converting an object (here a protein) into a list of numbers that a computer can compare.
-- Ranking loss: a training goal that teaches a model to order items correctly (likely pairs above unlikely ones) rather than to label each one exactly.
-- AlphaFold-Multimer: a structure prediction model for protein complexes; slow, so it is used on a shortlist.
-- STRING: a public database of known or predicted protein associations, used here as a reference set.
-- GPU (H200): a specialized graphics processor used for fast parallel computation. · level: research-level
+- Embedding: converting a protein's sequence into a list of numbers that a computer can compare.
+- Ranking loss: a training goal that teaches a model to order items correctly (likely interacting pairs above others) rather than label each one exactly.
+- AlphaFold-Multimer: a structure-prediction tool for protein complexes, used here as a reference for confident predictions; it is costly to run at scale.
+- STRING: a public database of known and predicted protein associations, used as the benchmark set.
+- Eukaryotes: organisms whose cells have a nucleus, such as animals, plants, fungi. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -426,16 +422,17 @@ Proteome-wide interaction screening requires ranking millions of protein pairs b
 ### [Robust single-cell analysis through subsampling reveals hidden naive T cell states in aging](https://www.biorxiv.org/content/10.64898/2026.11.25.769365v1)
 *Rahmani, E.; Alber, S.; Reich-Zeliger, S. et al.* · `bioinformatics` · bioRxiv doi:10.64898/2026.11.25.769365 v1 · relevance 0.12
 
-- **In one sentence**: A subsampling-based framework that favors simple, robust tests (t-test, chi-squared test, linear projection) improves cross-cohort replicability in single-cell studies, and applied to naive CD4 T cells it reveals eleven replicating age-associated subpopulations, including a CTLA4-high naive-like population.
-- **In plain words**: Researchers studying individual immune cells often find that patterns seen in one group of people do not show up in another group. This paper proposes a method that repeatedly samples subsets of people so that results must hold regardless of other hidden differences between them. Using this approach on naive immune T cells from human blood, the authors report a group of cells that increases with age, carries the CTLA4 marker, and looks naive on the surface but behaves differently when stimulated.
-- **Why it matters**: Reproducibility is a known weakness in single-cell studies, so a method that is designed for robustness rather than added model complexity could matter for many studies. The link to age-related weakening of immune responses is suggested by the authors, including a partial reversal when CTLA4 signaling is blocked, but the text does not establish whether these cells drive that decline in people.
-- **Background needed**: - Single-cell genomics: measuring gene activity in each cell separately, so a sample yields thousands of cell profiles.
-- Naive T cells: immune cells that have not yet encountered their target antigen; they respond to new infections and decline in number and responsiveness with age.
-- CTLA4: a receptor that normally dampens T-cell activation; it is usually linked to activated or regulatory T cells.
+- **In one sentence**: A subsampling-based framework for robust single-cell comparisons between groups of people, which the authors use to find replicating age-associated naive CD4 T cell subpopulations, one marked by CTLA4 expression.
+- **In plain words**: Single-cell studies compare immune or other cells between groups of people, such as young and old, but findings often fail to hold up in other groups of volunteers. The authors propose a method that repeatedly samples subsets of individuals and keeps only patterns that persist regardless of other hidden differences between people. Applied to naive helper T cells in human blood, it reveals eleven age-linked cell subgroups that the standard analysis missed, including one with high CTLA4, a receptor usually linked to experienced or regulatory T cells.
+- **Why it matters**: Replicability is a central problem in single-cell genomics, and the paper argues that designing for robustness matters more than adding model complexity. The CTLA4-marked population is a possible partial explanation for the age-related decline in naive T-cell responses, and the mouse and CD8 observations and the blocking experiment suggest it may be reversible, though the text alone does not establish how far this generalizes.
+- **Background needed**: - Single-cell genomics: measuring gene activity in each individual cell, which yields thousands of cells per sample.
+- Naive T cells: immune cells that have not yet encountered their target antigen; they respond to new infections and vaccines.
+- Differential expression: testing which genes change activity between groups.
+- Differential composition: testing whether the proportion of a cell type changes between groups.
+- Cross-cohort replicability: whether a finding reappears in an independent group of people.
+- CTLA4: an immune checkpoint receptor that dampens T-cell activation; typically associated with activated or regulatory T cells.
 - Regulatory T cells: immune cells that suppress other immune responses.
-- Replicability across cohorts: whether a finding holds in a separate group of people.
-- Subsampling: repeatedly analyzing random subsets of individuals to test whether a pattern is stable.
-- t-test and chi-squared test: standard statistical tests for comparing averages and category counts between groups. · level: research-level
+- Subsampling: repeatedly analysing random subsets of individuals to test stability of results. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -448,15 +445,14 @@ Single-cell genomics has been instrumental for studying the variation between ce
 ### [Modeling Speech-in-Noise Performance Using an Auditory-Nerve Manifold](https://www.biorxiv.org/content/10.64898/2026.11.26.769579v1)
 *Cheema, A. J.; Maison, S.; Puria, S.* · `neuroscience` · bioRxiv doi:10.64898/2026.11.26.769579 v1 · relevance 0.09
 
-- **In one sentence**: A computational study that simulates auditory-nerve responses to consonant identification across 94 adults, using a convolutional autoencoder and downstream classifiers, to test whether hair-cell loss alone or cochlear neural degeneration (applied to different fiber types) better explains human speech-in-noise performance.
-- **In plain words**: Some people with normal-looking hearing tests still struggle to understand speech in noise, and standard tests cannot tell whether the cause is damaged hearing cells in the ear or loss of the nerve fibers that carry sound to the brain. This paper builds a computer model of the ear's nerve signals for 94 adults and compares three scenarios. It reports that only the scenario where nerve loss affects all fiber types closely matched the accuracy and error patterns of real listeners.
-- **Why it matters**: Separating hair-cell damage from nerve degeneration matters for diagnosing hidden hearing problems and choosing treatments, and the population-level framing is a useful step. The text reports only simulated results and a single consonant task, so how well this carries over to real clinical use or to other speech tests is not shown here.
-- **Background needed**: - Hair cells in the inner ear convert sound into nerve signals; damage to them is the usual cause of hearing loss on a standard audiogram.
-- Cochlear neural degeneration (CND) means the nerve fibers linking the ear to the brain are lost even when hair cells still work, and it may not show on a normal hearing test.
-- Auditory-nerve fibers come in types (low, medium and high spontaneous rate) that differ in how they respond to sound.
-- A neurogram is a picture of nerve activity over time and frequency.
-- An autoencoder is a neural network that compresses data into a small set of numbers (an embedding) and then learns to reconstruct it.
-- Pure-tone average (PTA) is the average hearing threshold across several pitches, in dB HL.
+- **In one sentence**: A simulation study that uses a convolutional autoencoder and classifiers on simulated auditory-nerve responses to test whether hair-cell loss alone or cochlear neural degeneration (across all or only some fiber types) better predicts human consonant-identification accuracy in noise.
+- **In plain words**: People often struggle to understand speech in background noise more than their hearing test would predict. This paper uses a computer model of the ear's nerve signals to test two possible causes: damage to the hair cells that detect sound, and loss of the nerve fibers that carry sound to the brain. The model that assumed loss across all nerve fiber types matched the accuracy of 94 human listeners closely, while the other versions did not.
+- **Why it matters**: Clinical speech tests cannot easily tell hair-cell damage apart from hidden nerve degeneration, and that distinction matters for choosing treatment. The approach offers a way to estimate each factor's contribution across a population, though the text alone does not show how well it would transfer to real patients or other tasks.
+- **Background needed**: - Hair cells in the inner ear convert sound into nerve signals; a standard hearing test (pure-tone average, PTA, in dB HL) measures audibility but not everything about speech understanding.
+- Cochlear neural degeneration (CND): loss of connections between the inner ear and the auditory nerve, which can occur even when hearing thresholds are normal.
+- Auditory-nerve fibers come in types with different spontaneous firing rates (low, medium, high); the paper varies which types are affected.
+- Neurogram: a time-by-frequency picture of simulated nerve activity.
+- Autoencoder: a neural network that compresses inputs into a small set of numbers (an embedding) and then reconstructs them; a classifier then labels the speech sound from those numbers.
 - Mean absolute error (MAE) and correlation (r, rho) measure how closely model accuracy tracks human accuracy. · level: research-level
 
 <details><summary>Original abstract</summary>
@@ -468,15 +464,16 @@ Speech-in-noise difficulties often exceed audiometric profile-based predictions,
 ### [Instruction Timing Governs Representational Competition in Behavioral Timescale Synaptic Plasticity](https://www.biorxiv.org/content/10.64898/2026.11.27.769609v1)
 *Kurth, A. C.; Asabuki, T.* · `neuroscience` · bioRxiv doi:10.64898/2026.11.27.769609 v1 · relevance 0.07
 
-- **In one sentence**: An analytically tractable theory of behavioral-timescale synaptic plasticity (BTSP), constrained by hippocampal CA1 measurements, showing that the spacing between two instructive learning events in one neuron produces nonmonotonic interference, with a running-speed- and tuning-width-dependent phase diagram for merging, overwriting, or coexisting place fields.
-- **In plain words**: Brain cells in the hippocampus can form a new spatial "map" of a place after a single experience, by strengthening their connections in a few seconds. This paper asks what happens to older place maps in the same cell when such one-shot learning happens again. The authors built a mathematical model and found that the result depends on how far apart in space or time the two learning events are: nearby events blend together, moderately separated ones tend to overwrite each other most strongly, and widely separated ones can coexist.
-- **Why it matters**: Hippocampal place fields are central to how the brain represents location and memory, so knowing when new learning preserves or erases old representations matters for understanding memory stability. The text is a theory paper, and its predictions are not described as tested beyond being constrained by existing CA1 measurements, so its connection to real animal behavior remains to be checked.
-- **Background needed**: - Place fields: regions of an environment where a hippocampal neuron fires strongly.
-- Synaptic plasticity: changes in the strength of connections between neurons, which is how learning is thought to be stored.
-- BTSP (behavioral-timescale synaptic plasticity): a form of plasticity in which a single experience, over a window of several seconds, can strengthen connections and create a new place field in one trial.
-- Potentiation vs. depression: strengthening vs. weakening of synapses; here potentiation is brief and depression is broader and depends on current synaptic weight.
-- Covariance of synaptic weights: a statistical measure of how changes to different connections are correlated, used here to explain the interference.
-- Phase diagram: a map showing which regime (merge, overwrite, coexist) applies under different parameter values such as running speed and input tuning width. · level: research-level
+- **In one sentence**: An analytically tractable theory of behavioral-timescale synaptic plasticity (BTSP), constrained by hippocampal CA1 measurements, shows that the spacing between two instructive learning events in a neuron sets whether their representations merge, overwrite each other, or coexist.
+- **In plain words**: Brain cells can form a new map of a place after just one experience, but this can disturb maps they already learned. This paper builds a mathematical model of that one-shot learning inside single neurons and asks what happens when two such learning events happen at different times. The model predicts that events close together blend their maps, events at a middle spacing most strongly erase or overwrite each other, and events far apart can coexist.
+- **Why it matters**: It offers a testable, quantitative account of how fast learning can rewrite earlier memories in the hippocampus, which matters for understanding memory stability. The text does not show experimental tests of the predictions, so its connection to real memory behavior remains a prediction rather than an established finding.
+- **Background needed**: - Hippocampus: a brain region that encodes where an animal is, using "place fields" (locations where a neuron fires).
+- CA1: a subregion of the hippocampus where these measurements were made.
+- Synaptic plasticity: changes in the strength of connections between neurons, which is how learning is stored.
+- BTSP: behavioral-timescale synaptic plasticity, a form of plasticity that can change connections within seconds of a single experience, unlike the slower changes usually studied.
+- Potentiation and depression: strengthening and weakening of synapses, respectively. Here potentiation is brief and depression is broader and depends on current weight.
+- Kernel: the time-dependent rule describing how strongly an event changes synapses as a function of timing.
+- Phase diagram: a map showing which regime (merge, overwrite, coexist) applies under different parameter values, such as running speed and tuning width. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -489,16 +486,16 @@ Neurons can form new representations within a single experience through behavior
 ### [THREAD: a Bayesian nonparametric framework for resolving polygenic risk into multicellular programs](https://www.biorxiv.org/content/10.64898/2026.11.25.769208v1)
 *Lou, J.; Li, T.; Chen, X. et al.* · `genetics` · bioRxiv doi:10.64898/2026.11.25.769208 v1 · relevance 0.11
 
-- **In one sentence**: THREAD is a Bayesian nonparametric method that combines GWAS summary statistics with single-cell gene expression to split polygenic disease risk into a data-driven number of latent gene modules, each linked to its own set of cell subtypes.
-- **In plain words**: Genetic studies have found thousands of spots in the genome linked to diseases, but it is hard to tell which groups of cells carry that risk and how they work together. This paper presents a statistical method, THREAD, that combines large genetic association datasets with single-cell gene activity data to group inherited risk into sets of genes, each tied to a coordinated set of cell types. The authors report that, in simulations and in several diseases, the groupings reproduced in independent cohorts and lined up with clinical features such as progression, molecular subtype and survival.
-- **Why it matters**: It moves genetic mapping from naming single risk-linked cell types toward describing coordinated cellular programs, which could help explain how polygenic risk leads to disease. The text does not show how far these programs hold up beyond the cohorts studied, so the broader value is still to be tested.
-- **Background needed**: - GWAS (genome-wide association study): scans of many people's DNA to find genetic variants linked to a trait or disease; summary statistics are the aggregated results.
-- Polygenic risk: disease risk spread across many small genetic effects rather than one gene.
-- Single-cell expression: measurements of which genes are active in individual cells, often used to define cell subtypes.
-- Linkage disequilibrium (LD): the tendency of nearby DNA variants to be inherited together, which affects how statistical signals should be modeled.
-- Bayesian nonparametric model (Dirichlet process mixture): a flexible statistical approach that lets the data determine how many groups (modules) exist, rather than fixing the number in advance.
-- Heteroscedasticity: unequal variability in measurements across cases, here handled using LD.
-- Simulations: computer-generated data with known answers used to test whether a method recovers them. · level: research-level
+- **In one sentence**: THREAD is a Bayesian nonparametric method that combines GWAS summary statistics with single-cell gene expression to split polygenic disease risk into a data-driven number of gene modules, each linked to a set of cell subtypes interpreted as a multicellular program.
+- **In plain words**: Genetic studies have found thousands of spots in the genome linked to diseases like Alzheimer's and cancer, but it is hard to say which cells carry out that risk. This paper presents a statistical method, THREAD, that groups the genes behind a disease's genetic risk into clusters, and links each cluster to a set of cell types that behave together. The authors report that in simulations the method recovers these groupings where simpler models mislabel the risk, and that in real data for several diseases the groupings held up in independent cohorts.
+- **Why it matters**: It shifts the question from which single cell types carry a disease's genetic risk to which coordinated groups of cells might do so, which could help generate mechanistic hypotheses. The text does not show how these programs translate into treatments, and the reported cohort replications and clinical links come from the authors' own framing, so the strength of that link is unclear without the full results.
+- **Background needed**: - GWAS (genome-wide association study): scans of many people's DNA to find genetic variants linked to a disease; summary statistics are the aggregated per-variant results.
+- Single-cell expression: measurements of which genes are active in individual cells, used to define cell types or subtypes.
+- Polygenic risk: the combined effect of many small genetic variants on disease risk.
+- Linkage disequilibrium (LD): the tendency of nearby genetic variants to be inherited together, which affects how statistical noise is modeled.
+- Bayesian nonparametric model (Dirichlet process mixture): a flexible statistical model that lets the number of groups be learned from the data rather than fixed in advance.
+- Heteroscedasticity: unequal variability in measurements across data points.
+- Multicellular program: a set of cell subtypes that act together in a coordinated way, as interpreted by the authors. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -509,16 +506,16 @@ Genome-wide association studies have linked thousands of loci to complex disease
 ### [Benchmarking sequence-to-function models and mapping enhancer-gene interactions with E2GScore](https://www.biorxiv.org/content/10.64898/2026.11.24.769033v1)
 *The-Tjoean, C.; Alinejad-Rokny, H.; Voineagu, I.* · `genomics` · bioRxiv doi:10.64898/2026.11.24.769033 v1 · relevance 0.09
 
-- **In one sentence**: E2GScore is a unified framework for extracting and benchmarking enhancer-gene links from sequence-to-function deep learning models, and the authors use it to compare seven such models against CRISPR interference data and to release a genome-wide enhancer-gene attribution map (E2GMap) built with open-weight AlphaGenome 1.
-- **In plain words**: Cells switch genes on and off using stretches of DNA called enhancers, which can sit far from the genes they control. This paper asks how well computer models that read raw DNA sequence can predict which enhancer controls which gene. The authors built a standard scoring and testing framework, compared several models against lab experiments that switch off enhancers one at a time, and released a large prediction map covering 454 human biosamples.
-- **Why it matters**: Mapping which enhancers regulate which genes matters for interpreting disease-linked DNA variants, and the paper offers a way to compare models on equal terms and a public resource to use. The text reports that AlphaGenome versions performed best among the sequence models tested, but it does not show how these scores translate into clinical or biological conclusions, so that link remains unclear.
-- **Background needed**: - Enhancer: a region of non-coding DNA that boosts expression of a gene, often at a distance.
-- Sequence-to-function model: a deep learning model that takes DNA sequence as input and predicts measurable activity such as gene expression or chromatin openness.
-- Attribution score: a measure of how much each part of the input contributes to a prediction; here used to link an enhancer to a gene.
-- In silico mutagenesis vs. input gradients: two ways of computing attribution scores; the paper finds the more expensive mutagenesis gives no advantage.
-- CRISPR interference (CRISPRi): a lab method that silences a specific DNA region so researchers can see which genes lose expression; used here as the ground truth.
-- K562 cells (a leukemia-derived cell line) and primary human astrocytes (brain support cells taken directly from tissue) are the two cell systems tested.
-- Benchmarking: comparing methods on shared test data under the same scoring rules. · level: research-level
+- **In one sentence**: The paper introduces E2GScore, a unified framework for extracting and benchmarking enhancer-gene links from sequence-to-function deep learning models, evaluated against CRISPR interference screens in K562 cells and primary human astrocytes, and uses the open-weight AlphaGenome 1 to build a genome-wide enhancer-gene resource (E2GMap).</one_liner>
+<parameter name="plain">Genes are switched on or off by stretches of DNA called enhancers, which can sit far away from the genes they control. Deep learning models that read DNA sequence can predict such links, but researchers score and test them in inconsistent ways, so the models are hard to compare. This paper builds a common scoring and testing framework, compares seven such models and three established methods against gene-silencing experiments, and releases a large map of predicted enhancer-gene links across 454 human biological samples.
+- **Why it matters**: A fair, shared way to test these models and a large public map of predicted gene regulation could help researchers interpret disease-linked DNA variants and gene control in many cell types. The text reports that AlphaGenome models did well on distant enhancers, but the evaluation is limited to two cell types, so how far the results generalize is not established here.
+- **Background needed**: - Enhancer: a DNA region that boosts expression of a target gene, often at a distance.
+- Sequence-to-function model: a deep learning model that takes raw DNA letters as input and predicts measurable activity such as gene expression or chromatin openness.
+- Attribution score: a measure of how much each part of the input DNA influences a model's prediction.
+- In silico mutagenesis vs. input gradients: two ways of computing attribution; the first simulates mutations, the second uses model sensitivity.
+- CRISPR interference (CRISPRi): a method that switches off a DNA region in cells to see which genes change, used here as the experimental ground truth.
+- K562 cells: a common leukemia-derived cell line; primary human astrocytes are brain support cells taken directly from people.
+- Benchmarking: testing methods against a common reference dataset to compare them. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -531,15 +528,16 @@ Sequence-to-function models predict gene expression and chromatin features direc
 ### [Niche contact during development programs hematopoietic stem cells](https://www.biorxiv.org/content/10.64898/2026.11.17.767348v1)
 *Woodhead, N. M.; Agarwala, S.; Li, W. et al.* · `developmental biology` · bioRxiv doi:10.64898/2026.11.17.767348 v1 · relevance 0.13
 
-- **In one sentence**: In zebrafish, itga4 mutant hematopoietic stem and progenitor cells that fail to lodge in the caudal hematopoietic tissue (CHT) show a more immature, mitotic, myeloid-biased, inflammatory profile that persists into adulthood.
-- **In plain words**: Blood stem cells in an embryo normally settle into a specific "home" tissue, which shapes how they mature. This study used zebrafish with a mutation in the itga4 gene, whose stem cells cannot settle there, and compared them with normal cells. The mutant cells stayed younger and more inflammatory, and these traits lasted into adulthood.
-- **Why it matters**: The aim is to understand which signals push stem cells toward maturity, which could eventually inform ways to expand stem cells for clinical use. The text suggests that cells kept immature might lead to chronic inflammation and weaker stem cell function, but the link to human therapy is not tested here and should be treated as a hypothesis.
-- **Background needed**: - Hematopoietic stem and progenitor cells (HSPCs) are the blood-forming stem cells that produce all blood cell types.
-- Fetal liver HSPCs self-renew and rebuild blood better after transplant than adult bone marrow HSPCs.
-- Integrin alpha 4 (Itga4) is a cell-surface protein that helps stem cells attach to their niche (the supporting tissue around them).
-- The caudal hematopoietic tissue (CHT) is the zebrafish equivalent of the mammalian fetal liver, where these cells settle.
-- "Myeloid-biased" means the cells favor producing certain white blood cells over others.
-- Zebrafish are a common model because their embryos are transparent and easy to image. · level: research-level
+- **In one sentence**: In zebrafish, blocking Itga4-dependent lodgment of hematopoietic stem and progenitor cells in the caudal hematopoietic tissue leaves them more immature, mitotic, myeloid-biased and inflammatory, with features persisting into adulthood.
+- **In plain words**: Blood-forming stem cells in the embryo normally settle into a specific "home" tissue, and this paper asks what changes happen to them once they arrive there. The authors compared normal zebrafish stem cells that had settled in that home with mutant stem cells that, lacking the integrin Itga4 protein, could not settle and bypassed it. The mutant cells stayed younger in character, kept dividing more, leaned toward making myeloid (infection-fighting) cells, and carried an inflammatory signature.
+- **Why it matters**: The work suggests that making contact with the right niche is part of what matures stem cells, which may matter for efforts to expand stem cells for transplantation. The text links the immature state to chronic inflammation and reduced stem cell function, but this is a suggestion from the authors' findings rather than something the summary shows directly in patients.
+- **Background needed**: - Hematopoietic stem and progenitor cells (HSPCs): cells that produce all blood and immune cells.
+- Self-renewal: a stem cell dividing to make more stem cells rather than becoming specialized.
+- Fetal vs. adult HSPCs: fetal cells engraft better after transplant, so researchers want to make adult cells behave more like fetal ones.
+- Niche: the local tissue environment that supports and shapes stem cells. Here, the zebrafish caudal hematopoietic tissue (CHT) plays the role of the mammalian fetal liver.
+- Integrin alpha 4 (Itga4): a cell-surface adhesion protein that helps cells attach to the niche.
+- Myeloid-biased: tending to produce myeloid cells (such as neutrophils and macrophages) over other blood lineages.
+- Inflammatory signature: a pattern of gene activity typical of immune activation. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -550,15 +548,17 @@ Fetal liver-derived hematopoietic stem and progenitor cells (HSPCs) have a highe
 ### [NAD(P)H-FLIM reveals spatial and temporal epithelial metabolic heterogeneity in live intestinal organoids](https://www.biorxiv.org/content/10.64898/2026.11.25.769250v1)
 *Zhou, H.; Okkelman, I. A.; Lei, L. et al.* · `cell biology` · bioRxiv doi:10.64898/2026.11.25.769250 v1 · relevance 0.10
 
-- **In one sentence**: Live mouse small-intestinal organoids were imaged with NAD(P)H fluorescence lifetime microscopy alongside lineage reporters, mitochondrial membrane potential, ROS and ATP probes, and drug perturbations to map cell-specific metabolic states along the crypt-villus axis.
-- **In plain words**: Cells constantly burn fuel to make energy, and this study looks at how that energy use differs between cell types inside a miniature, lab-grown model of the intestinal lining. The researchers used a non-destructive light-based imaging method that tracks a natural molecule involved in energy metabolism, and combined it with markers that identify cell types. They report that enterocytes (the absorbing cells that line the villi) show the highest signal and higher cell-level energy (ATP), while stem-cell-rich crypt regions show higher mitochondrial membrane potential and ROS.
-- **Why it matters**: The method lets metabolism be watched in living, three-dimensional tissue over time rather than only as endpoint snapshots, which may help future studies of intestinal regeneration and disease. The text does not show how far the approach generalises beyond organoids, so its wider value remains to be tested.
-- **Background needed**: - Organoids: small 3D tissue structures grown from stem cells that mimic parts of an organ.
-- Crypt-villus axis: the intestinal lining folds into crypts (where stem cells sit) and villi (finger-like projections with mature absorbing cells).
-- NAD(P)H: a natural molecule that carries energy-related electrons; its glow under light changes with its chemical state.
-- FLIM (fluorescence lifetime imaging): measures how long a glow lasts, giving clues about a cell's metabolic state without dyes or damage.
-- Mitochondrial membrane potential and ROS: signs of how well mitochondria (the cell's power plants) are working and of reactive oxygen species (chemically reactive byproducts).
-- Oligomycin: a drug that blocks ATP production in mitochondria, used to test how much a cell relies on them. · level: research-level
+- **In one sentence**: Live-imaging study using NAD(P)H fluorescence lifetime microscopy, with lineage markers and pharmacological perturbations, mapping cell-to-cell metabolic differences across the crypt-villus axis of mouse small intestinal organoids.
+- **In plain words**: Cells in the gut lining do not all burn fuel in the same way, and this paper asks how to see those differences in living, three-dimensional mini-intestines grown in a lab dish. The authors used a light-based method that measures how long a natural fluorescent molecule (NAD(P)H) glows, without adding any dye. They found that mature absorptive cells (enterocytes) on the villus had the strongest signal and higher cell-level ATP, while stem-cell-rich crypt regions showed higher mitochondrial membrane potential and higher reactive oxygen species.
+- **Why it matters**: It offers a label-free way to track metabolism inside living tissue over time, which could help future studies of gut regeneration and disease. The text describes these as measurements in organoids only, so how far the findings carry to whole intestines in animals or people is not established here.
+- **Background needed**: - Metabolism: how cells turn food into energy (ATP), the cell's energy currency.
+- NAD(P)H: a natural molecule central to energy reactions; it fluoresces, and its glow duration (lifetime) reveals its metabolic state.
+- FLIM (fluorescence lifetime imaging): a microscope method that maps how long fluorescence lasts at each point, without needing added dyes.
+- Organoids: small, self-organising 3D tissue models grown from stem cells.
+- Crypt-villus axis: the intestine's structure, with stem cells in crypts and mature absorptive cells (enterocytes) on finger-like villi.
+- Mitochondrial membrane potential (MMP): the electrical charge across mitochondrial membranes that drives ATP production.
+- Oligomycin: a drug that blocks ATP synthesis in mitochondria, used to test how much a cell relies on that pathway.
+- ROS: reactive oxygen species, chemically reactive byproducts of metabolism. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -571,14 +571,16 @@ Metabolism contributes globally to energy production at cell and tissue levels, 
 ### [Salmonella MgtC promotes polymyxin B resistance and systemic infection by activating LpxO-mediated lipid A hydroxylation](https://www.biorxiv.org/content/10.64898/2026.11.23.768523v1)
 *Choi, N.; Baek, S.; Choi, E. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.11.23.768523 v1 · relevance 0.10
 
-- **In one sentence**: Salmonella Typhimurium's virulence protein MgtC binds the lipid A hydroxylase LpxO and boosts its activity, and a Leu287Ala substitution in LpxO's C-terminal helix weakens that binding, reducing polymyxin B and serum resistance and virulence in mice.
-- **In plain words**: Salmonella bacteria survive inside the body partly by decorating the outer coat of their cells so that immune defense peptides cannot easily damage them. This study looks at a bacterial protein, MgtC, that helps switch on one of the enzymes doing this decorating, rather than changing how much of the enzyme is made. The authors found that MgtC physically binds the enzyme LpxO and increases how much it modifies the coat, and that changing one amino acid in LpxO weakens this link, making the bacteria more vulnerable to antibiotics and serum and less harmful to mice.
-- **Background needed**: - Salmonella Typhimurium is a bacterium that causes food poisoning and, in some cases, systemic infection that spreads through the body.
-- Lipopolysaccharide (LPS) is a sugar-and-fat coat on the outer surface of many Gram-negative bacteria; its lipid A part anchors it in the membrane.
-- Lipid A modifications (here, adding a hydroxyl group to a fatty acid chain) change the cell surface's electrical charge and shape, which can reduce binding by cationic antimicrobial peptides, immune molecules that are positively charged.
-- Polymyxin B is an antibiotic peptide of the same broad family, used as a lab stand-in for these host peptides; serum resistance measures survival in human blood components.
-- MgtC is a virulence factor that helps Salmonella survive inside host cells; bacterial two-hybrid screening is a lab method that detects which proteins physically interact.
-- Transcriptional regulation (controlling how much of a gene is expressed) is the usual focus; this paper concerns regulation at the level of enzyme activity. · level: research-level
+- **In one sentence**: MgtC, a Salmonella virulence factor, binds the lipid A hydroxylase LpxO and boosts its activity, and a single LpxO residue (Leu287) needed for that binding contributes to polymyxin B and serum resistance and to virulence in mice.
+- **In plain words**: Salmonella bacteria coat themselves with a modified fat-like anchor (lipid A) in their outer membrane, which helps them survive attacks from the host's immune defenses. This paper looks at a protein called MgtC that appears to switch on one of the enzymes making that coat change, rather than changing how much of the enzyme is made. The authors found that MgtC binds to the enzyme LpxO and speeds up its chemical modification of the coat, and that altering one amino acid in LpxO weakens this link, making the bacteria more vulnerable to an antibiotic peptide, to human serum, and less harmful in mice.
+- **Why it matters**: It suggests a way bacteria control enzyme activity after the enzymes are already made, which the authors note is less studied than control at the gene-expression level. The work may point toward new ways to weaken Salmonella's defenses, though the text does not discuss any such application.
+- **Background needed**: - Lipid A: the fatty anchor of lipopolysaccharide, the outer coating of many Gram-negative bacteria.
+- Hydroxylation: adding an oxygen-containing group to a molecule; here, to a fatty chain of lipid A.
+- LpxO: the enzyme that performs this hydroxylation on the hexa-acylated form of lipid A.
+- MgtC: a Salmonella virulence factor needed for survival inside host cells.
+- Cationic antimicrobial peptides: positively charged host defense molecules; polymyxin B is an antibiotic peptide used as a test for this resistance.
+- Bacterial two-hybrid screen: a lab method that detects pairs of proteins that physically interact.
+- Mouse infection model: used to test whether a bacterial change affects virulence in a living animal. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -589,15 +591,15 @@ The intracellular pathogen Salmonella Typhimurium modifies the lipid A moiety of
 ### [Choanoflagellates discriminate among Pseudomonas aeruginosa alkylquinolones during pathogen response](https://www.biorxiv.org/content/10.64898/2026.11.26.768673v1)
 *Gabriel, J. P.; McNairy, C.; Dayras, M. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.11.26.768673 v1 · relevance 0.09
 
-- **In one sentence**: In the choanoflagellate Monosiga brevicollis, the bacterium Pseudomonas aeruginosa's alkylquinolone HNQ reduces host viability, is packaged in outer membrane vesicles, and is discriminated from close hydroxylated relatives via a novel ABCG transporter, MbABCG1.
-- **In plain words**: This study looks at how a tiny single-celled relative of animals notices and reacts to a harmful bacterium. The researchers found that one chemical made by the bacterium, called HNQ, is a strong harm-causing signal that lowers the survival of the single-celled host. The host seems to tell HNQ apart from very similar chemicals, and a protein pump called MbABCG1 changes how sensitive it is to HNQ.
-- **Why it matters**: It offers a simple model for how immune-like defenses against bacteria may have evolved before animals existed, and the text reports that HNQ also reduces viability in other choanoflagellates and in human cells. The text does not show how these findings translate to animals or people, so the wider significance remains to be tested.
-- **Background needed**: - Choanoflagellates: tiny free-living single-celled organisms, the closest living relatives of animals.
-- Pseudomonas aeruginosa: a common bacterium that can cause infections and that also lives in water and soil.
-- Alkylquinolones: small bacterial molecules that can act as signals or toxins; HNQ is one of them.
-- Outer membrane vesicles: tiny bubbles shed from bacterial cell surfaces that can carry molecules to other cells.
-- ABC transporters: membrane proteins that move molecules across cell membranes; the ABCG family is one subgroup.
-- Structure-activity studies: testing small chemical changes to see which parts of a molecule matter for its effect. · level: research-level
+- **In one sentence**: In the choanoflagellate Monosiga brevicollis, the bacterium Pseudomonas aeruginosa's alkylquinolone HNQ (2-nonyl-4-quinolone) reduces host viability, its potency depends on the side chain and quinolone core, it is enriched in outer membrane vesicles, and an ABCG transporter (MbABCG1) modulates sensitivity to it.
+- **In plain words**: Single-celled water organisms called choanoflagellates are close living relatives of animals, so they can help show how defenses against germs first evolved. This study looked at how one such organism responds to a harmful bacterium, Pseudomonas aeruginosa, and found that a specific chemical the bacterium makes, HNQ, is enough to reduce the organism's survival. The organism also seems to tell HNQ apart from similar chemicals, and a particular transport protein helps set how sensitive it is.
+- **Why it matters**: It offers a defined bacterial molecule for studying how a simple relative of animals recognizes a pathogen, which could inform the evolution of immune defense. The text does not establish links to human disease beyond noting that HNQ also reduced viability of human cells in the study.
+- **Background needed**: - Choanoflagellates: tiny free-living aquatic single-celled organisms; the closest living relatives of animals.
+- Pseudomonas aeruginosa: a common bacterium that can cause infections; it is a model pathogen here.
+- Alkylquinolones: small bacterial signaling/toxic molecules; HNQ is one of them.
+- Outer membrane vesicles: small bubbles shed from bacterial cell walls that can carry molecules to other cells.
+- ABC transporters: membrane proteins that move molecules across cell membranes; ABCG is one family.
+- Structure-activity studies: testing modified versions of a molecule to see which parts matter for its effect. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -610,16 +612,16 @@ Choanoflagellates are emerging models for studying host-pathogen interactions, a
 ### [Tumour-Associated Extracellular Vesicles Carry Extrachromosomal DNA and Influence Recipient Cell Phenotypes](https://www.biorxiv.org/content/10.64898/2026.11.24.769016v1)
 *Poursani, E. M.; Delavari, B.; Pham, V. V. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.11.24.769016 v1 · relevance 0.07
 
-- **In one sentence**: Tumour-derived extracellular vesicles from the ecDNA-positive colorectal line COLO320DM were reported to carry MYC-containing extrachromosomal DNA and to alter HLA-ABC expression, motility and colony growth in recipient HL60 and HeLa cells.
-- **In plain words**: Cancer cells release tiny bubbles called extracellular vesicles that can carry material between cells. This study asked whether these bubbles can also carry small loops of DNA, called extrachromosomal DNA, that help cancers grow and resist treatment. The authors isolated the bubbles from a colon cancer cell line, found DNA containing the cancer gene MYC inside them, and reported that exposed cells showed changes in surface immune markers, movement and growth pattern.
-- **Why it matters**: If tumour vesicles spread these DNA loops to other cells, that could be one way cancers pass on oncogenes and affect immune recognition, which would matter for understanding tumour evolution. The text does not establish how common this is or whether it happens in patients, so the link remains a hypothesis supported by a limited set of experiments.
-- **Background needed**: - Extrachromosomal DNA (ecDNA): small circular DNA pieces separate from the chromosomes; in cancer they can carry strong growth genes such as MYC and are linked to drug resistance.
-- Extracellular vesicles (EVs): nanoscale membrane-wrapped particles that cells release; they move proteins, RNA and sometimes DNA between cells.
-- Markers CD81 and Alix: proteins commonly used to confirm that a sample contains EVs.
-- Nanoparticle tracking analysis: a method that measures the size and number of particles in a liquid.
-- Long-read nanopore sequencing: a technique that reads long DNA stretches, useful for identifying circular DNA structures.
-- HLA-ABC: surface molecules that display fragments of proteins so immune cells can recognise them; lower levels can make cells harder to spot.
-- Colony formation assay: a test of whether single cells grow into distinct clumps. · level: research-level
+- **In one sentence**: Tumour-derived extracellular vesicles from the ecDNA-positive colorectal line COLO320DM were reported to carry MYC-containing extrachromosomal DNA and to alter HLA-ABC levels, motility and colony growth in recipient HL60 and HeLa cells.
+- **In plain words**: Cancer cells release tiny bubble-like packets called extracellular vesicles that can carry material between cells. This study asked whether these packets can also carry small loose rings of DNA, called extrachromosomal DNA, which in cancer often carry growth-driving genes. The authors isolated the packets from one colon cancer cell line, found a MYC cancer gene in the DNA they carried, and reported that exposing other cells to them changed surface markers and how those cells moved and grew.
+- **Why it matters**: If tumour vesicles spread these DNA rings to neighbouring cells, that could be one way cancer genes and resistance traits move through a tumour and affect immune recognition. The text does not establish how widespread this is or whether it matters in patients, so the link remains a hypothesis supported by a single cell-line study.
+- **Background needed**: - Extracellular vesicles (EVs): tiny membrane-enclosed particles that cells release; they carry proteins, RNA and sometimes DNA between cells.
+- Extrachromosomal circular DNA (ecDNA): small circular DNA pieces outside the main chromosomes; in cancer they can carry amplified oncogenes such as MYC and can drive tumour evolution and drug resistance.
+- MYC: a gene that promotes cell growth; when overactive it is linked to many cancers.
+- HLA-ABC: surface proteins that display fragments of a cell's contents to the immune system; lower levels can make cells harder for immune cells to recognise.
+- Markers CD81 and Alix: proteins commonly used to confirm that a preparation contains EVs.
+- Methods named in the text: nanoparticle tracking (counting and sizing particles), PCR (copying specific DNA), confocal microscopy (fluorescent imaging), and long-read Oxford Nanopore sequencing (reading long DNA molecules).
+- Cell lines: COLO320DM (colon cancer), HL60 (leukaemia), HeLa (cervical cancer), used as models rather than patients. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -630,19 +632,17 @@ Extrachromosomal circular DNA (ecDNA) is a key driver of oncogene amplification,
 ### [Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer](https://www.biorxiv.org/content/10.64898/2026.11.25.769294v1)
 *Suleimenov, A.; Seachrist, D.; Nicolas, M. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.11.25.769294 v1 · relevance 0.06
 
-- **In one sentence**: An AI model infers gene expression from routine H&E tissue slides in triple-negative breast cancer, nominates genes linked to lymph node metastasis, and reports a two-gene score (TMEM184A and ZNF57) validated across three public or institutional cohorts.
-- **In plain words**: Doctors usually look at tumour tissue under a microscope after staining it with dyes (H&E), while detailed gene activity measurements are costly and need extra lab work. This study asked whether an AI tool could estimate gene activity directly from those ordinary stained slides and use it to find signs of cancer spread to lymph nodes. The authors report that a two-gene score built this way was linked to lymph node involvement across several patient cohorts.
-- **Why it matters**: If slide-based estimates hold up, they could offer a cheaper way to add molecular risk information to routine pathology in an aggressive breast cancer type with few reliable markers. The text is a retrospective association study, though, and does not show that the score changes treatment decisions or predicts outcomes such as survival, so its clinical value remains unproven.
-- **Background needed**: - Triple-negative breast cancer (TNBC): an aggressive subtype lacking the hormone and HER2 receptors that common targeted drugs act on.
-- H&E histopathology: standard stained tissue slides examined under a microscope.
-- Transcriptomics: measuring which genes are active in a tissue, usually by RNA sequencing.
-- Virtual transcriptomics: using AI to predict gene activity from the appearance of a slide, without running the sequencing.
-- Foundation model: a large AI model pretrained on broad data and then adapted to specific tasks.
-- Lymph node metastasis: spread of cancer to nearby lymph nodes, an established marker of poor prognosis.
-- Odds ratio (OR) per SD: how much the odds of lymph node involvement rise for each standard-deviation increase in the score.
+- **In one sentence**: An AI model that predicts gene expression from routine H&E tissue slides identifies a two-gene score (TMEM184A and ZNF57) associated with lymph node metastasis in triple-negative breast cancer, validated against measured RNA data in three external cohorts.
+- **In plain words**: Triple-negative breast cancer is an aggressive form of breast cancer, and doctors lack reliable markers for whether it will spread. This study used an AI tool to estimate which genes are active in ordinary stained tissue slides, then looked for patterns linked to spread to lymph nodes. It narrowed the search to two genes, TMEM184A and ZNF57, and checked them against measured gene data from three other patient groups.
+- **Why it matters**: If slide-based estimates hold up, they could offer a cheaper way to add molecular risk information without extra genetic testing, which is a practical concern in routine care. The text does not show clinical use, though; the associations are modest (pooled odds ratios of about 1.4 to 1.6 per standard deviation) and the study is retrospective and discovery-oriented.
+- **Background needed**: - H&E: the routine pink-and-purple stain pathologists use on tissue slices.
+- Transcriptomics: measuring which genes are switched on in a tissue, usually by RNA sequencing.
+- Virtual transcriptomics: using AI trained on slide images and gene data to predict gene activity from the image alone.
+- Triple-negative breast cancer (TNBC): a subtype lacking the hormone and HER2 receptors that common targeted drugs act on.
+- Lymph node metastasis: spread of cancer to nearby lymph nodes, a key marker of prognosis.
+- Odds ratio (OR): how much more likely a outcome is per unit increase in a score; 1.5 means roughly 50% higher odds.
 - Co-expression network: a map of genes that tend to rise and fall together, used to infer shared biological programs.
-- Meta-analysis, I² = 0%: combining results across studies; I² = 0% indicates little variation between cohorts.
-- Discovery vs validation: candidate genes were first found in one dataset and then tested in separate datasets; the study is still observational. · level: research-level
+- Meta-analysis (I2=0%): combining results across cohorts; I2=0% means little variation between studies. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -655,16 +655,16 @@ Background: Triple-negative breast cancer (TNBC) is a highly aggressive and biol
 ### [The fate of social dilemmas under randomly fluctuating growth rates](https://www.biorxiv.org/content/10.64898/2026.11.26.769452v1)
 *Babajanyan, S.; Sargsyan, H.; Berujanyan, A. et al.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.11.26.769452 v1 · relevance 0.11
 
-- **In one sentence**: A stochastic-population model of Prisoner's Dilemma, Hawk-Dove and Coordination games in which two phenotypes' intrinsic growth rates switch randomly between environmental states (dichotomous noise), giving exact stationary distributions and fixation probabilities.
-- **In plain words**: This paper asks what happens to competition between two types of individuals, such as cooperators and defectors, when the environment they live in flips randomly between good and bad conditions. The authors work out exact formulas for how the population mix tends to look over time and how likely one type is to take over the whole population. They report that only the average effect of the environment on each type decides which type can persist, while how fast the environment switches changes the shape of the population distribution.
-- **Why it matters**: Real populations often face fluctuating environments, so the result that random swings with zero average do not change who can invade is a concrete, checkable claim about evolutionary games. The paper also notes that the same population dynamics can arise from different social games, which may matter when inferring incentives from observed population data; the text does not show how far this extends beyond the models studied.
-- **Background needed**: - Evolutionary game theory: individuals of different types (strategies) gain payoffs from interactions and their numbers change over time.
-- Prisoner's Dilemma: defectors beat cooperators locally, yet mutual cooperation would be better for both; Hawk-Dove and Coordination are other standard social dilemmas.
-- Intrinsic growth rate: how fast a type multiplies when unaffected by interactions.
-- Dichotomous noise: a random signal that switches between two values at some rate.
-- Stationary distribution: the long-run probabilities of different population mixes.
-- Fixation probability: the chance that one type eventually takes over the entire population.
-- Invasion rate: how well a rare type grows when introduced into the population. · level: research-level
+- **In one sentence**: Exact stationary distributions and fixation probabilities for Prisoner's Dilemma, Hawk-Dove and Coordination games between two phenotypes whose growth rates switch randomly under dichotomous environmental noise.
+- **In plain words**: This paper asks what happens to competing types of individuals, such as cooperators and defectors, when the rate at which each type grows changes randomly over time with the environment. The authors work out exact formulas for how the population mix is likely to look over the long run and for how often one type takes over completely. They report that only the average growth advantage over time decides which type persists, so fluctuations that average out to zero do not change who wins.
+- **Why it matters**: The result matters for understanding whether cooperation can survive in changing environments, a question central to evolutionary game theory. It is a theoretical study from the text alone, so its relevance to real populations is not shown here.
+- **Background needed**: - Evolutionary game theory: models where payoffs from interactions change how fast different types of individuals grow.
+- Prisoner's Dilemma: defecting always pays more individually, even though mutual cooperation would be better for everyone.
+- Hawk-Dove and Coordination games: other standard interaction models with different incentives for aggression, sharing, or matching choices.
+- Fixation probability: the chance that one type eventually takes over the whole population.
+- Stationary distribution: the long-run pattern of population mix that the random process settles into.
+- Dichotomous noise: an environment that flips randomly between two states, with a switching rate controlling how often it flips.
+- Invasion rate: how fast a rare type grows when introduced into the population. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -675,17 +675,17 @@ We study three social dilemmas Prisoner's Dilemma, Hawk-Dove and Coordination ga
 ### [Trade-off between resource excretion and reliance maintains biodiversity of a cross-feeding mutualism](https://www.biorxiv.org/content/10.64898/2026.11.24.768994v1)
 *Yu, Y.; Bisesi, A. T.; Mandyam Dhati, A. et al.* · `ecology` · bioRxiv doi:10.64898/2026.11.24.768994 v1 · relevance 0.10
 
-- **In one sentence**: A mathematical model of a bacteria-yeast cross-feeding mutualism shows that high reliance on exchanged resources, not just cheating by reduced excretion, can drive community collapse, and that a reliance-excretion trade-off can let multiple bacterial auxotrophs coexist.
-- **In plain words**: Microbes often trade nutrients: one species leaks out a food it makes, and its partner leaks out something it makes in return. This paper uses a computer model of a bacteria-yeast pair, where bacteria eat lactose and give yeast galactose in exchange for amino acids, to ask when such partnerships break down. The authors find that a community can also collapse when a species depends too heavily on the exchanged resources, not only when a partner cheats by releasing less.
-- **Why it matters**: Cheating is a central worry in the study of cooperation, and this text suggests that dependence on partners is a second, separate route to instability. The work is a theoretical model, so its relevance to real microbial communities depends on how well the model matches them; the text does not report experimental tests.
-- **Background needed**: - Mutualism: a relationship where both partners benefit.
-- Cross-feeding: one microbe's waste or excreted product is food for another.
-- Auxotroph: a microbe that cannot make some nutrient itself and must obtain it from others (here, amino acids).
-- Excretion: releasing useful molecules into the environment.
-- Cheater: a partner that gains from others' releases while giving little back.
-- Community collapse: the loss of one or more species, so the whole partnership fails.
-- Coexistence and biodiversity: several species persisting together in one place.
-- Phase diagram: a map showing which parameter combinations lead to stable communities and which lead to collapse. · level: research-level
+- **In one sentence**: A mathematical model of a bacteria-yeast cross-feeding mutualism shows that high reliance on cross-fed resources, not only cheating by reduced excretion, can drive community collapse, and that a trade-off between excretion and reliance can allow several bacterial species to coexist.
+- **In plain words**: Many microbes trade food with each other: one species releases a nutrient that another needs, and gets something back in return. This paper uses a computer model of a bacteria-and-yeast pair, where bacteria eat lactose and release galactose for yeast, and yeast return amino acids, to ask when such partnerships fall apart. The authors find that a species becoming too dependent on what it receives can cause the whole community to collapse, just as a partner that stops giving can.
+- **Why it matters**: The stability of cooperative relationships between species is an open question in ecology, and the paper argues that dependence on a partner should be studied alongside cheating. The results come only from a theoretical model with no experiments described in the text, so they are predictions to be tested rather than established facts about real communities.
+- **Background needed**: - Mutualism: a relationship where two or more species both benefit from exchanging resources.
+- Cross-feeding: one microbe's waste or released product becomes food for another.
+- Auxotroph: a microbe that cannot make a certain nutrient itself and must obtain it from its surroundings.
+- Excretion (in this context): how much of a resource a microbe releases into its environment.
+- Reliance: how much a species depends on resources supplied by its partner.
+- Cheater: a partner that takes benefits while reducing its own contribution.
+- Phase diagram: a map showing which combinations of parameters lead to stable coexistence versus collapse.
+- Coexistence: several species persisting together in the same environment. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -698,16 +698,16 @@ Microbial mutualisms, in which species exchange resources through cross-feeding,
 ### [Drought responses reshape growth, reproduction and seed traits in Camelina sativa](https://www.biorxiv.org/content/10.64898/2026.11.25.769118v1)
 *Benavides-Acevedo, M.; Griess-Osowski, A.; Koepplin, J. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.11.25.769118 v1 · relevance 0.06
 
-- **In one sentence**: Six Camelina sativa accessions grown under control versus drought soil conditions show drought-driven changes in shoot architecture, seed size and mucilage composition, and reduced germination of progeny under salt and osmotic stress.
-- **In plain words**: This study looks at how a drought-tolerant oilseed plant, Camelina sativa, responds when its soil is very dry, and whether that stress affects the seeds it produces. The researchers grew six varieties under well-watered and very dry conditions, then measured plant growth, seed size and the sticky coating around the seeds. They also tested how the offspring germinated when exposed to salty or dry-osmotic conditions.
-- **Why it matters**: Camelina is being considered as a low-input, climate-resilient crop, so knowing how drought affects both the plant and its next generation matters for choosing varieties. The text reports that progeny of drought-stressed mothers germinated less under stress, which suggests a carry-over cost; how far this applies outside these conditions is not established by the text.
-- **Background needed**: - Camelina sativa: a small oilseed plant in the mustard family, proposed as a crop needing few inputs.
-- Drought treatment: soil held at 20% water content versus 100% control.
-- Stomatal conductance: how readily leaves open pores to exchange gas and water; lower values mean more water saving.
-- Seed mucilage: a gel-like outer layer on seeds that can help with water uptake and seedling establishment.
-- Monosaccharides and galacturonic acid: the sugar building blocks of mucilage; their proportions indicate its chemical makeup.
-- Germination under PEG and NaCl: PEG (polyethylene glycol) mimics dry soil by lowering water availability; NaCl tests salt stress. MPa is a unit of water potential, where more negative means drier.
-- Maternal effects: how a parent plant's environment shapes its offspring. · level: research-level
+- **In one sentence**: Six Camelina sativa accessions grown under control versus drought soil conditions show drought-driven changes in shoot architecture, seed size and mucilage composition, and reduced germination of their progeny under salt and osmotic stress.
+- **In plain words**: This study looks at how a drought-tolerant oilseed plant, Camelina sativa, responds to dry soil, both in its own growth and in the seeds it produces. Plants grown in very dry soil made fewer but heavier, larger seeds, and those seeds germinated less well when exposed to salty or dry-osmotic conditions. The authors report that responses differed between plant varieties (accessions), so the choice of variety matters.
+- **Why it matters**: Camelina is being considered as a low-input crop for drier, climate-stressed land, so knowing how drought affects both yield and the next generation's germination bears on variety selection. The text does not establish how these findings would translate to field performance, so that link remains open.
+- **Background needed**: - Camelina sativa: a small oilseed crop in the mustard family, proposed as a low-fertilizer, climate-resilient plant.
+- Accession: a distinct line or variety of a plant species collected and maintained for study.
+- Stomatal conductance: a measure of how open the leaf pores are for gas and water exchange; lower values mean less water loss and less cooling.
+- Mucilage: a gel-like substance produced by the seed coat that swells when wet and helps with germination and establishment.
+- Monosaccharides (rhamnose, galactose, galacturonic acid): simple sugar building blocks that make up the mucilage's chemical structure.
+- Germination under PEG or NaCl: seeds are tested in solutions that mimic dry soil (PEG lowers water availability) or salt stress, to see how well they sprout.
+- Maternal effect: how conditions experienced by a parent plant influence its offspring. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -718,17 +718,16 @@ Camelina sativa is an emerging oilseed crop for low-input and climate-resilient 
 ### [An RHD6-directed gene network sustains root hair growth under combined low phosphate and salt stress in Arabidopsis](https://www.biorxiv.org/content/10.64898/2026.11.25.769266v1)
 *Ibeas, M. A.; Perez, J.; Padilla, G. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.11.25.769266 v1 · relevance 0.06
 
-- **In one sentence**: In Arabidopsis, induced expression of the transcription factor RHD6 kept root hairs growing under combined low phosphate and salt stress, and RNA sequencing and promoter scanning defined a candidate RHD6-directed gene network that includes HEC3, which was tested with mutants.
-- **In plain words**: Plants often face low phosphate in the soil and salty conditions at the same time, and salt can stop the tiny root hairs that help roots absorb nutrients. The authors screened 18 root-hair-related regulatory genes and found that switching on one of them, RHD6, let root hairs keep growing under both stresses, while wild-type roots were stunted. They then listed about 1,800 genes that changed in response and flagged a core set of candidate direct targets, including HEC3.
-- **Why it matters**: The work gives a resource of genes linked to root hair growth under combined stress, and it points to HEC3 as a possible modulator. The text does not show how this would translate to crop performance, and the HEC3 result is a mutant test with limited scope, so its wider significance is uncertain.
-- **Background needed**: - Root hairs: thin extensions of root cells that increase surface area for taking up water and nutrients such as phosphate.
-- Phosphate (inorganic phosphate): an essential plant nutrient that is often scarce in soil.
-- Transcription factor: a protein that switches sets of genes on or off; RHD6 is one that drives root hair development.
-- Inducible system (beta-estradiol-inducible TRANSPLANTA lines): a lab tool that turns a gene on at will with a chemical, so its effects can be compared.
-- RNA sequencing: a method that measures which genes are active and how strongly.
-- Promoter motif scanning and co-expression analysis: computational ways to guess which genes a transcription factor directly controls.
-- T-DNA insertion mutant: a plant line in which a gene is disrupted by inserted DNA, used to test what the gene does.
-- Arabidopsis: a small model plant widely used in lab research. · level: research-level
+- **In one sentence**: In Arabidopsis, induced expression of the transcription factor RHD6 kept root hairs growing under combined low phosphate and salt, and RNA sequencing and promoter analysis yielded a candidate network of 396 direct RHD6 targets, with HEC3 flagged as a modulator of the combined-stress response.
+- **In plain words**: Plants often face low phosphate in the soil and salty conditions at the same time, and both can stunt the tiny hairs that roots use to take up nutrients. This study asked how roots handle the two stresses together. The authors switched on single regulatory genes one at a time, found that turning on RHD6 kept root hairs growing under both stresses, and then mapped which genes RHD6 appears to control.
+- **Why it matters**: The paper offers a list of candidate RHD6-linked genes as a resource for others studying root growth under combined stress, and points to HEC3 as a possible modulator. The text does not show how these findings would transfer to crops in real fields, and the HEC3 result rests on mutant root-hair measurements alone.
+- **Background needed**: - Root hairs are thin outgrowths from root cells that absorb water and nutrients, including phosphate.
+- Phosphate is an essential nutrient that is often scarce in soil; salt (here 100 mM NaCl) is a common stress that inhibits growth.
+- Transcription factors (TFs) are proteins that switch sets of genes on or off; RHD6 is one that drives root hair development.
+- Inducible lines (here beta-estradiol-inducible TRANSPLANTA lines) let researchers turn a gene on at a chosen time, which helps separate its effects.
+- RNA sequencing measures which genes are more or less active; differentially expressed genes are those whose activity changes significantly.
+- Promoter motif scanning looks for short DNA sequences that a TF is likely to bind, helping predict direct targets.
+- T-DNA insertion mutants carry a disrupted gene, used to test whether that gene is needed for a response. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -741,16 +740,18 @@ Phosphate deficiency and salinity can coincide, but how roots integrate the two 
 ### [Engineering dynamic interkingdom communication between synthetic organelles and mammalian systems](https://www.biorxiv.org/content/10.64898/2026.11.25.769173v1)
 *Kulkarni, S. H.; Rennells, T. S.; Jabrio, H. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.11.25.769173 v1 · relevance 0.06
 
-- **In one sentence**: A bioluminescent reporter platform measures how an engineered, attenuated Listeria strain (LINQ1) that delivers synthetic transcription factors activates gene expression in mammalian host cells, in culture, in reporter mice, and in triple-negative breast tumors.
-- **In plain words**: Researchers engineered a weakened strain of the bacterium Listeria to live inside host cells and switch on chosen genes there, acting like a tiny programmable part of the cell. They used a light-producing reporter to measure how strongly, how quickly, how long, and where those genes turn on. The text reports roughly 100-fold activation in cultured cells, about 25-fold across several organs in reporter mice, and a temporary slowing of tumor growth in mice that weakened when the treatment was repeated.
-- **Why it matters**: It offers a quantitative way to test whether microbes can be programmed to control mammalian gene activity in living animals, which could matter for cell-based or microbe-based therapies. The text does not show clinical use, and the tumor effect was modest and diminished on repeat dosing, so its therapeutic promise remains unproven.
-- **Background needed**: - Synthetic organelle (quasiorganelle): an engineered microbe placed inside a host cell to perform a specific job, as if it were a built-in cell component.
-- Transcription factor: a protein that switches genes on or off by binding DNA; synthetic ones are designed by researchers.
-- Tetracycline transactivator and Gal4: two common engineered switch systems used to turn genes on in mammalian cells.
-- Reporter gene: a gene whose output (here, light from a bioluminescent enzyme) shows how active a switch is.
-- Listeria monocytogenes: a bacterium that naturally invades host cells; the lab version is attenuated (weakened) and needs flavin (a vitamin-like nutrient) to grow, which limits its survival outside the lab.
-- Transgenic reporter mice: animals engineered to carry the reporter gene so activity can be tracked across organs.
-- Triple-negative breast tumor: a breast cancer subtype lacking three common receptors, often harder to treat. · level: research-level
+- **In one sentence**: A bioluminescent reporter platform quantifies how an engineered, attenuated Listeria strain (LINQ1) delivering synthetic transcription factors switches on gene expression in mammalian host cells, in vitro and in mice including tumor-bearing animals.
+- **In plain words**: This work asks whether a harmless, engineered bacterium living inside cells can act as a programmable control switch for the cells it infects. The authors built a light-producing reporter to measure how strongly, how quickly, how long, and where the bacterium turns on genes in mammalian cells and in mice. They report roughly 100-fold gene activation in cultured cells, about 25-fold across several organs in reporter mice, and a short-lived slowing of tumor growth in mice with breast tumors that weakened after repeated doses.
+- **Why it matters**: The idea of using microbes as controllable parts inside human-like cells could eventually support new therapies, so the quantitative measurements matter for designing them. The text does not show clinical relevance, and the tumor effect was described as incidental and temporary, so its therapeutic promise remains uncertain.
+- **Background needed**: - Synthetic biology: engineering living cells with designed genetic circuits.
+- Transcription factor: a protein that switches genes on or off; synthetic versions can be built to control chosen genes.
+- Reporter gene: a gene whose output (here, light) shows how active a control is.
+- Bioluminescence: light produced by a biological reaction, used to measure activity without harming the cell.
+- Listeria monocytogenes: a bacterium that can enter host cells; here it is weakened (attenuated) and modified to need flavin, a nutrient, so it is safer and dependent on a supply.
+- Quasiorganelle: a microbe that lives inside a cell and works like a built-in organ with a designed function.
+- Transgenic mice: mice carrying an inserted reporter gene in all or many tissues.
+- Triple-negative breast tumor: a breast cancer type lacking three common receptors, often harder to treat.
+- Tetracycline transactivator and Gal4: two common engineered switch systems compared in the study. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -761,15 +762,17 @@ Engineering intracellular microbes to function as synthetic organelles, or quasi
 ### [Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders](https://www.biorxiv.org/content/10.64898/2026.11.22.768393v1)
 *Bandi, C. K.; Bidstrup, E. J.; Colina, D. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.11.22.768393 v1 · relevance 0.05
 
-- **In one sentence**: A cell-free screening pipeline that rapidly tests computationally designed miniprotein binders for β-catenin, and shows two moderate-affinity hits can be converted into intracellular protein degraders that lower β-catenin levels.
-- **In plain words**: The paper addresses a bottleneck in making drugs that tag unwanted proteins for the cell's own disposal: the protein "grabbers" that latch onto a target usually need long rounds of testing and refinement. The authors used cell-free protein production plus a standard antibody-based detection assay to test 93 computer-designed small protein binders for β-catenin, a protein involved in cell growth and cancer, in under three days. Two of the best binders, with moderate strength, were attached to a tag-recruiting enzyme and reduced cellular β-catenin levels by roughly 80% and 60%.
-- **Why it matters**: It offers a faster, cheaper route from computer-designed binders to working intracellular degraders, which could matter for hard-to-drug targets. Whether the approach generalizes beyond β-catenin is not shown in this text, and the reported results come from a single model target.
-- **Background needed**: - Targeted protein degradation: engineering molecules that bring a target protein to the cell's recycling machinery (ubiquitin ligase tags it for destruction).
-- Minibinder: a small, computer-designed protein that sticks to a specific target.
-- Cell-free protein synthesis: making proteins in a test-tube extract rather than in living cells, which is fast for screening.
-- ELISA: an antibody-based plate assay that detects whether a molecule binds its target.
-- Binding affinity (EC50 / Kd in nanomolar): how tightly a binder grips its target; lower nanomolar numbers mean tighter binding. Here, hits were around 300 nM, described as moderate.
-- β-catenin: a protein that drives gene activity in pathways linked to cancer; reducing it can be tested via reporter gene activity. · level: intermediate
+- **In one sentence**: A cell-free screening workflow pairs cell-free protein synthesis with ELISA to rapidly test computationally designed minibinders against β-catenin, and two moderate-affinity hits are fused to an E3 ligase to degrade the target in mammalian cells.
+- **In plain words**: Cells use tiny tags to tag unwanted proteins for disposal, and scientists want to repurpose that system to remove a chosen protein. This paper describes a fast way to test many computer-designed small protein binders, made without living cells, to see which ones grab a target protein, here β-catenin. Two of the best binders were attached to a disposal-tagging enzyme, and in cultured mammalian cells they lowered β-catenin levels by roughly 80% and 60%.
+- **Why it matters**: It suggests that computer-designed binders can be turned into working protein degraders without first refining them through many rounds of optimization, which could speed up early drug-like tool development. The text reports results only for one target in cell culture, so how well this generalizes to other targets or to therapeutic use is not shown here.
+- **Background needed**: - Targeted protein degradation: a method that tags a specific protein so the cell's own waste-disposal machinery breaks it down.
+- E3 ubiquitin ligase: an enzyme that attaches a "tag" (ubiquitin) to proteins, marking them for destruction.
+- Minibinder: a small, engineered protein (often a few dozen amino acids per loop-based scaffold) that sticks to a specific target.
+- De novo protein design: creating proteins from scratch with computer models rather than modifying natural ones.
+- Cell-free protein synthesis (CFPS): making proteins using a cell extract in a test tube instead of growing living cells.
+- ELISA: a plate-based lab test that detects how strongly a molecule binds a target, using color or light signals.
+- β-catenin: a protein involved in cell signaling, linked to processes such as growth and some cancers.
+- EC50 and affinity (nM): measures of how tightly a binder sticks; lower nanomolar numbers mean tighter binding. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -786,17 +789,16 @@ Nothing notable this time.
 ### [Place or placeholder? AlphaEarth satellite embeddings did not detectably improve weekly dengue forecasts in four countries](https://www.medrxiv.org/content/10.64898/2026.11.23.26368794v1)
 *Patel, B. K.; Asokan, A. V.; Pant, S.* · `epidemiology` · medRxiv doi:10.64898/2026.11.23.26368794 v1 · relevance 0.04
 
-- **In one sentence**: A retrospective test of whether AlphaEarth satellite embeddings improve weekly district dengue forecasts in Brazil, Colombia, Peru and Taiwan, with location-only controls to check whether any gain is just district recognition.
-- **In plain words**: Researchers tried to predict weekly dengue cases in thousands of districts across four countries, using a set of numbers that summarise each place's satellite imagery. They asked whether these numbers helped beyond simply recognising which district it was and how much dengue it usually has. The embeddings did not give a statistically detectable improvement, and in several tests they made forecasts slightly worse.
-- **Why it matters**: It is a careful negative result that tests a shortcut often assumed in disease forecasting: that satellite-derived place descriptions add environmental information. Because the paper includes location-only controls and held-out places, it shows how such gains can be mistaken for learning about the environment; its wider relevance beyond dengue is unclear from this text alone.
-- **Background needed**: - Dengue: a mosquito-borne viral illness; this study forecasts weekly case counts by district.
-- Forecast skill here is measured with a weighted interval score (lower means better predictions that also capture uncertainty).
-- AlphaEarth embeddings: compressed numerical summaries of satellite imagery for each location, used as model inputs.
-- Location control: an input that only identifies a district, so any gain from embeddings beyond it is not just recognising the place.
-- Held-out places and future years: testing on districts or states the model did not see in training, or on later years, to check generalisation.
-- Gradient boosting: a common machine-learning method that builds many decision trees.
-- Diebold-Mariano test and Holm correction: statistical tests for comparing forecast accuracy and adjusting for multiple comparisons.
-- Equivalence margin: a pre-set range (here ±1%) within which differences are treated as too small to matter. · level: research-level
+- **In one sentence**: Retrospective gradient-boosting forecasts of weekly district dengue cases in Brazil, Colombia, Peru and Taiwan (2020-2024) test whether AlphaEarth satellite embeddings improve accuracy beyond a simple location control, finding no detectable gain after multiple-comparison correction.
+- **In plain words**: This study asks whether a set of satellite-derived number summaries of places helps predict how many dengue cases each district will report in the coming one or four weeks. The authors tested this across 6,909 districts in four countries and found no clear improvement; a few comparisons got slightly worse. Much of what the satellite numbers seemed to capture was simply which districts usually have more dengue, and simple location information already held most of that.
+- **Why it matters**: Satellite-based inputs are increasingly added to disease forecasts, so checking them against a plain location control is a useful caution about what such gains really mean. The paper is a single retrospective study with no field deployment, so its findings apply to these models and periods rather than settling the question generally.
+- **Background needed**: - Dengue: a mosquito-borne viral disease; weekly case counts vary by district and season.
+- Forecast skill here is measured by a weighted interval score (lower is better; it rewards accurate, well-calibrated prediction ranges).
+- AlphaEarth embeddings: compressed numerical summaries of satellite imagery for each place.
+- Location control: an input that only identifies a district, so any gain beyond it is evidence of learned environmental information.
+- Gradient boosting: a standard machine-learning method that builds many decision trees.
+- Diebold-Mariano test and Holm correction: statistical tools for comparing forecast errors and adjusting for many comparisons.
+- Held-out places and future years: testing on districts or time periods the model did not see during training. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -807,15 +809,15 @@ Background. Some recent disease forecasts use satellite embeddings (numbers summ
 ### [Preparedness of health facilities for emergency neonatal care in West Cameroon: a cross-sectional study](https://www.medrxiv.org/content/10.64898/2026.11.23.26368724v1)
 *NGASSAM KAMGNO, I.; MURHABAZI BASHOMBWA, A.; NANA DJAPOU, M. C. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.11.23.26368724 v1 · relevance 0.04
 
-- **In one sentence**: A cross-sectional survey of 185 health facilities in five districts of Cameroon's West Region measures how ready they are to provide emergency neonatal care, using a SARA-based questionnaire and observation checklist.
-- **In plain words**: This study looks at whether clinics and hospitals in one region of Cameroon are equipped and staffed to handle emergencies affecting newborn babies. The researchers visited 185 facilities and interviewed 243 health workers, then scored each facility on how prepared it was. Most facilities scored low, with a mean score of about 51%, and many lacked basic equipment such as bag-valve-masks and working incubators.</plain>
-<parameter name="why">Neonatal deaths are a major health problem in Cameroon, and this study gives local data where little existed before. The gaps it reports, especially in integrated health centers and rural areas, point to where equipment, staff and training efforts could be targeted; the text does not show whether these gaps have changed outcomes.
-- **Background needed**: - Emergency neonatal care (EmNC): urgent medical care for newborns with life-threatening problems, such as breathing difficulty or severe jaundice.
-- Cross-sectional study: a snapshot survey taken at one time period (here March to May 2026), not a study following patients over time.
-- SARA framework: a WHO/UNFPA method for assessing health service availability and readiness, using questionnaires and facility checklists.
-- Preparedness score: a percentage summarizing how many required items a facility has; the paper groups scores as high (80% or more), moderate (60-79%) or low (under 60%).
-- Facility types: integrated health centers (basic primary care), district hospitals, and CMAs (Catholic-style mission or regional medical centers that serve as referral sites in Cameroon's system).
-- Bag-valve-mask: a hand-operated device that helps a baby breathe; phototherapy treats newborn jaundice. · level: intermediate
+- **In one sentence**: A cross-sectional survey of 185 health facilities in five districts of Cameroon's West Region scores their readiness to provide emergency newborn care and finds low overall preparedness, with gaps in equipment, staffing, protocols and differences by facility type and location.
+- **In plain words**: Babies who become seriously ill soon after birth need fast, skilled care, and many die when clinics are not ready to give it. This study checked 185 health facilities in Cameroon's West Region, using staff questionnaires and direct observation, to see whether they had the staff, supplies and written procedures needed. Most facilities scored low: the average readiness score was 51.1%, and only 11.4% reached a high level.
+- **Why it matters**: The results point to specific gaps, such as basic newborn equipment being scarce (for example, a functional incubator was present in only 19.5% of facilities) and weaker readiness in integrated health centers and rural areas. The text does not report neonatal death outcomes, so any link to mortality is an inference from the broader context the authors describe.
+- **Background needed**: - Emergency neonatal care (EmNC): essential treatment for newborns with life-threatening problems, such as breathing difficulty or serious infection, in the first weeks of life.
+- Facility preparedness: whether a clinic has the trained staff, equipment, medicines and written procedures to deliver that care.
+- SARA framework: a WHO/UNFPA method for assessing health service availability and readiness.
+- Cross-sectional study: a one-time snapshot survey of many sites at the same period, which shows what exists but not cause and effect.
+- Facility types: integrated health centers (basic primary clinics), district hospitals and CMAs (medical-administrative centers, mid-level facilities that serve as a referral point).
+- Preparedness score: a percentage built from checklist items; the study grades 80% or more as high, 60–79% as moderate, and below 60% as low. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -828,17 +830,18 @@ BackgroundLimited access to quality emergency neonatal care (EmNC) contributes t
 ### [Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo: a population-based cross-sectional serosurvey](https://www.medrxiv.org/content/10.64898/2026.11.25.26368987v1)
 *Polonsky, J.; Grout, L.; Maiga, M. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.11.25.26368987 v1 · relevance 0.03
 
-- **In one sentence**: A cross-sectional serosurvey in Angumu Health Zone, Ituri Province, eastern DRC, estimates typhoidal Salmonella seroincidence from HlyE IgA antibodies in dried blood spots, and compares it with serosurveys in Nepal, Bangladesh and Pakistan.
-- **In plain words**: Typhoid is a bacterial infection spread through contaminated food and water, and the Democratic Republic of the Congo has little population-level data on how often people get it. In this study, researchers tested blood spots from 2586 people in a conflict-affected area for antibodies that show a recent infection. They found about 25 new infections per 1000 person-years overall, highest in children under 2, which suggests transmission that routine clinical surveillance was not catching.
-- **Why it matters**: The paper gives one of the first population-based infection-rate estimates for typhoid in this part of the DRC, a country that has not yet introduced the typhoid conjugate vaccine. The authors frame it as support for considering targeted vaccination in similar settings, but note that infection-rate estimates cannot be directly matched to WHO clinical thresholds for vaccine introduction, so the policy link is indirect.</why>
-<background>- Typhoid (typhoidal Salmonella) is a bacterial infection spread by contaminated food and water; it causes fever and can be fatal.
-- Seroincidence: an estimate of new infections over time, inferred from antibodies in blood rather than from confirmed clinical cases.
-- HlyE IgA: an antibody against a Salmonella protein (haemolysin E); its presence at a set level suggests recent infection.
-- Dried blood spots (DBS): small blood samples dried on paper, easy to collect and transport in field surveys.
-- Person-years: a way to express rates that accounts for how many people were observed for how long.
-- Typhoid conjugate vaccine (TCV): a vaccine WHO recommends for typhoid prevention; introduction decisions usually depend on clinical incidence.
-- Serosurvey: a study that tests blood samples for antibodies to estimate past exposure to an infection.</background>
-<difficulty>research-level</difficulty>
+- **In one sentence**: A cross-sectional serosurvey in Angumu Health Zone, eastern DRC, uses HlyE IgA antibodies in dried blood spots to estimate typhoidal Salmonella seroincidence across age groups, sex and self-reported typhoid history.
+- **In plain words**: Typhoid is a serious bacterial infection spread through contaminated food and water, and the Democratic Republic of the Congo has little reliable data on how often it occurs. Researchers tested blood spots from 2,586 people in a conflict-affected region of Ituri Province, looking for antibodies that signal a recent infection. They estimated that about 25 new infections per 1,000 person-years occurred, with the highest rate in children under two.
+- **Why it matters**: The paper suggests that typhoid spreads substantially in this area without being picked up by clinical surveillance, which bears on whether a typhoid vaccine should be introduced there. The authors note that seroincidence also counts mild and asymptomatic infections, so it cannot be directly matched to the WHO clinical thresholds used for vaccine decisions.</why>
+<parameter name="background">- Typhoidal Salmonella: bacteria (mainly Salmonella Typhi and Paratyphi) that cause typhoid fever.
+- Serosurvey: testing blood samples for antibodies to learn who has been infected, rather than counting sick patients.
+- Seroincidence: estimated rate of new infections over time, inferred from antibody levels and how fast they fade after infection.
+- HlyE IgA: an antibody response to a bacterial protein (haemolysin E) used as a marker of recent typhoid infection.
+- Dried blood spots (DBS): blood dried onto paper, easy to collect and transport in field surveys.
+- Person-years: a unit combining number of people and years observed, so rates can be compared.
+- Typhoid conjugate vaccine (TCV): a vaccine the WHO recommends for areas with high typhoid burden.
+- The study is one area, a single survey, and the authors note limits of interpreting seroincidence against clinical thresholds.</background>
+<parameter name="difficulty">research-level
 
 <details><summary>Original abstract</summary>
 
@@ -851,16 +854,16 @@ Background: The Democratic Republic of the Congo (DRC) lacks population-based es
 ### [Effects of Internet Adoption on Depressive Scores and Self-Rated Health in China: Multi-Period Difference-in-Differences Analysis](https://www.medrxiv.org/content/10.64898/2026.11.25.26369023v1)
 *Yun, Y.; Zhang, Y. D.* · `public and global health` · medRxiv doi:10.64898/2026.11.25.26369023 v1 · relevance 0.06
 
-- **In one sentence**: Using four waves of China Family Panel Studies data (2016–2022) and a multi-period difference-in-differences design, this paper estimates the effects of internet adoption on depressive symptoms (CES-D 8) and self-rated health among baseline internet nonusers.
-- **In plain words**: The paper asks whether starting to use the internet changes people's mood and how healthy they rate themselves, using survey data from Chinese adults followed over six years. Comparing people who went online at different times with those who had not yet done so, the authors report that internet adoption was linked to a cumulative drop in depression scores that grew with longer use. They found no statistically significant change in self-rated health.
-- **Why it matters**: Most earlier work on internet use and health is correlational, so a design that tries to estimate causal effects over time adds to the evidence base. The paper's own conclusions point toward digital infrastructure and health-literacy policy, though the modest statistical margins and observational design mean the findings should be read as suggestive rather than definitive.
-- **Background needed**: - Difference-in-differences: a method that compares changes over time between people who adopted a change (here, going online) and those who had not yet, to estimate its effect.
-- Multi-period design: adoption happens at different times for different people, so the method handles staggered start dates.
-- Conditional parallel trends: the key assumption that, after accounting for measured characteristics, the groups would have followed similar paths without the change.
-- CES-D 8: a short 8-item questionnaire screening for depressive symptoms; higher scores mean more symptoms.
-- Self-rated health: a single question asking people to rate their health on a 5-point scale.
-- ATT (average treatment effect on the treated): the estimated average effect among those who actually adopted the internet.
-- China Family Panel Studies: a nationally representative longitudinal household survey. · level: research-level
+- **In one sentence**: Multi-period difference-in-differences analysis of China Family Panel Studies data (2016-2022, n=4026) estimating how adopting the internet affects CES-D 8 depressive scores and self-rated health among baseline nonusers.
+- **In plain words**: This paper asks whether starting to use the internet changes people's mood and how healthy they rate themselves, using a long-running Chinese household survey. The authors followed adults who did not use the internet in 2016 and compared those who later started with those who did not, across four survey waves. They found a modest cumulative drop in depressive symptom scores that grew with time since adoption, but no clear change in self-rated health.
+- **Why it matters**: Most earlier work on internet use and health is correlational, so a design that tracks timing of adoption is a step toward causal claims relevant to digital public health policy. The authors' own conclusions are measured, and the effect on depression is borderline in the simple average (P < .10), so the findings should be read as suggestive rather than settled.
+- **Background needed**: - Difference-in-differences: compares change over time between people who adopted a treatment (here, internet use) and those who had not yet, to estimate its effect while netting out common trends.
+- Multiple time periods: people adopt at different years, so the method estimates effects separately by adoption timing and exposure length (the "event study" view).
+- Conditional parallel trends: the key assumption that, after accounting for measured characteristics, the groups would have followed similar paths without adoption.
+- CES-D 8: an 8-item short questionnaire for depressive symptoms; higher scores mean more symptoms.
+- Self-rated health: a single question on a 5-point scale asking how healthy one feels.
+- China Family Panel Studies: a nationally representative longitudinal household survey.
+- ATT (average treatment effect on the treated): the average effect among those who actually adopted. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -871,16 +874,16 @@ Abstract Background: Internet use has grown rapidly worldwide over the past deca
 ### [Cost-effectiveness of generic semaglutide for Status First Nations adults with obesity and prediabetes under British Columbia's Plan W](https://www.medrxiv.org/content/10.64898/2026.11.24.26368896v1)
 *Curry, T. E.; Kovalko, I.; Stockdale, J. E. et al.* · `health economics` · medRxiv doi:10.64898/2026.11.24.26368896 v1 · relevance 0.06
 
-- **In one sentence**: A lifetime cost-effectiveness model of adding generic semaglutide 1 mg to usual care for Status First Nations adults with obesity and prediabetes under British Columbia's Plan W, using Alberta and Ontario diabetes costs and three scenarios for how long the diabetes-averting benefit lasts after stopping treatment.
-- **In plain words**: British Columbia's Plan W may pay for a generic version of semaglutide, a weight-loss and blood-sugar drug, for Status First Nations adults who have obesity and prediabetes. This paper asks whether that spending is good value for public money. The authors used computer models with Canadian cost data and assumed that benefits would last in different amounts after the drug is stopped.
-- **Why it matters**: It tests whether a provincial drug-coverage plan for a specific population is worth its cost, which matters for public health budgets and for access to obesity treatment in First Nations communities. The results depend heavily on an assumption about how long the benefit lasts, so the conclusion about value is less certain than the headline numbers suggest.
-- **Background needed**: - Obesity and prediabetes: prediabetes means blood sugar (HbA1c 6.0% to 6.4%) is higher than normal but not yet diabetes; it raises the risk of developing type 2 diabetes.
-- Semaglutide: a drug in the GLP-1 class that lowers appetite and blood sugar; this paper uses a generic version at the 1 mg dose.
-- Cost-effectiveness analysis: compares the extra cost of a treatment with the extra health gained, here measured in quality-adjusted life-years (QALYs), where one QALY is one year of life in full health.
-- Cost per QALY: the price paid for each extra QALY; lower figures mean better value.
-- Markov-style lifetime model: a simulation that tracks a cohort's health states and costs over their whole life.
-- Plan W: the British Columbia program under consideration; the paper does not describe its full terms.
-- Durability scenarios: 100% means diabetes cases avoided during treatment stay avoided; 83% comes from one-year trial data; 0% means all the avoided cases return within a year. · level: research-level
+- **In one sentence**: A lifetime cost-effectiveness model of adding generic semaglutide 1 mg to usual care for Status First Nations adults in British Columbia with obesity and prediabetes, using Alberta and Ontario diabetes costs and three scenarios for how long prevented diabetes cases stay prevented.
+- **In plain words**: The study asks whether a generic version of the weight-loss and blood-sugar drug semaglutide is good value for money if British Columbia's Plan W pays for it for Status First Nations adults who have obesity and prediabetes (blood sugar higher than normal but not yet diabetes). The researchers used computer models to estimate public costs and healthy life gained over a lifetime. They found the drug likely gives value at the middle assumption, but the answer depends heavily on how long the benefit lasts.
+- **Why it matters**: Diabetes is a major health concern in Indigenous communities in Canada, and public drug coverage decisions turn on cost per unit of health gained. The result is sensitive to an assumption about whether avoided diabetes stays avoided after the drug is stopped, so the conclusion that it is "likely" cost-effective should be read as conditional on that assumption.
+- **Background needed**: - Prediabetes: blood sugar (HbA1c 6.0% to 6.4%) above normal but below the diabetes threshold.
+- Semaglutide: a injectable drug that lowers appetite and blood sugar; generic versions are now relevant in Canada.
+- Plan W: a British Columbia public program that could cover this drug for Status First Nations people.
+- Cost-effectiveness analysis: compares extra cost with extra health gained, here measured in quality-adjusted life-years (QALYs), where one QALY is one year of full-health life.
+- Scenario analysis: the paper tests three cases for how many diabetes cases avoided during treatment remain avoided later (100%, 83%, or 0%).
+- The 83% figure comes from one-year trial data; the text does not describe the trial in detail.
+- Results are given in Canadian dollars per QALY gained; the text reports that at 100% with Alberta costs, spending falls. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -893,18 +896,16 @@ Background: British Columbia's Plan W could cover generic semaglutide for Status
 ### [Predicting pediatric stroke outcomes using adult lesion-symptom models](https://www.medrxiv.org/content/10.64898/2026.11.25.26368989v1)
 *Griffis, J. C.; Bruss, J.; Mhanna, A. et al.* · `neurology` · medRxiv doi:10.64898/2026.11.25.26368989 v1 · relevance 0.12
 
-- **In one sentence**: Adult lesion-symptom models for sensorimotor and language deficits were applied to lesion maps from childhood stroke survivors, and their predictions tracked chronic pediatric impairments, though they did not beat models trained directly on pediatric data.
-- **In plain words**: Strokes in children and adults can leave lasting problems with movement of the hands and with speech or understanding language. This study asked whether a map built from adult stroke patients, linking damaged brain areas to these problems, could predict how children would fare years later. Using data from several hundred children and adults, the adult-based maps gave predictions that moderately matched the children's measured impairments.
-- **Why it matters**: If brain-damage locations predict outcomes similarly across ages, adult stroke data could help estimate outcomes for the much smaller number of children who have strokes. The text suggests the critical brain areas may be broadly shared across development, but the correlations are moderate (about 0.4), and the adult models did not outperform pediatric-trained ones, so the practical value is still uncertain.
-- **Background needed**: - Lesion: a region of damaged brain tissue, usually mapped from brain scans.
-- Lesion-symptom model: a statistical model that links where damage sits to the deficits a person has.
-- Sensorimotor impairment: trouble with movement and hand coordination; here measured by a peg-board dexterity test.
-- Language impairment: trouble with understanding or using language; here measured by the Token Test.
-- Chronic: lasting at least six months after the stroke.
-- Correlation (rho): how closely predicted and measured scores move together, from 0 (none) to 1 (perfect).
-- AUC: a 0.5-to-1 score for how well a model sorts people into impaired and unimpaired groups; 0.76 is moderate.
-- Cross-validation: testing a model on data it was not trained on, to check it generalizes.
-- Developmental neuroscience: study of how the brain changes from childhood into adulthood. · level: research-level
+- **In one sentence**: Adult lesion-symptom models trained on sensorimotor and language deficits were applied to brain lesion segmentations from childhood stroke survivors, where their predictions tracked chronic pediatric impairments (rho about 0.42-0.43, AUC 0.76) and added predictive value beyond standard clinical covariates.
+- **In plain words**: Strokes in children can leave lasting problems with movement and speech, but predicting them is hard. This study took computer models built from adults with brain lesions, which learned where damage tends to cause hand-movement and language problems, and applied them to children's stroke scans. The adult-trained models gave predictions that matched children's later impairments reasonably well, though they did no better than models built on children's own data.
+- **Why it matters**: If damage to the same brain regions causes similar lasting deficits in children and adults, adult stroke data could help guide care and outcome forecasting for children, who have far fewer cases to learn from. The text supports this for the two domains tested, but the correlations are moderate and the claim that anatomy is "generally conserved across development" goes beyond what two tasks in one cohort can show.
+- **Background needed**: - Lesion-symptom mapping: linking the location of brain damage to the functions it impairs.
+- Multivariate model: a statistical model that uses many brain-region features together to make a prediction.
+- Chronic outcome: a problem still present at least six months after the stroke.
+- Grooved Peg-Board Test: a timed test of fine hand dexterity; the Token Test measures language comprehension.
+- Spearman rho and AUC: measures of how well predictions rank or separate patients (AUC 0.5 is chance, 1.0 is perfect).
+- Adjusted odds ratio: how much more likely impairment is given a positive prediction, after accounting for other factors.
+- Pediatric Stroke Outcome Measure and Recurrence and Recovery Questionnaire: parent- or clinician-reported outcome tools used in the childhood cohort (SCOUTS). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -915,15 +916,16 @@ Lesion location is a key predictor of post-stroke outcomes in adults, but its re
 ### [Integrating Plasma Brain-Derived pTau217, White Matter Hyperintensity and Hippocampal Volumes as Optimized Prognostic Markers for Cognitive Decline in an Asian Cohort with High Cerebrovascular Disease Burden](https://www.medrxiv.org/content/10.64898/2026.11.23.26368742v1)
 *Chong, J. R.; Hilal, S.; Karikari, T. K. et al.* · `neurology` · medRxiv doi:10.64898/2026.11.23.26368742 v1 · relevance 0.09
 
-- **In one sentence**: In 523 Singaporean adults without dementia or with mild dementia, a combined panel of plasma brain-derived pTau217 (an Alzheimer's marker), white matter hyperintensity volume (a small-vessel damage marker on MRI), and hippocampal volume predicted faster annual decline in CDR-SB scores, with decline rising stepwise as more markers were abnormal.
-- **In plain words**: Doctors want to know which people with memory problems are likely to get worse, and how fast. This study followed 523 older adults in Singapore for about four years and combined a blood test for Alzheimer's-related proteins with brain scans that show blood-vessel damage and shrinkage of the memory region. The people with more abnormal markers tended to lose cognitive function faster on a standard rating scale.
-- **Why it matters**: Many older adults have both Alzheimer's changes and blood-vessel damage in the brain, and a combined set of simple markers may help sort people by likely course. The text reports associations with decline, not that the panel has been tested as a diagnostic tool in routine care, so its practical value remains to be shown.
-- **Background needed**: - Alzheimer's disease involves abnormal proteins (amyloid and tau) that can be detected in blood as well as in brain scans or spinal fluid.
-- Cerebral small vessel disease damages tiny brain blood vessels and shows up on MRI as white matter hyperintensities (bright spots on certain scans).
-- Hippocampal volume is the size of a memory-related brain structure; shrinkage is a sign of neurodegeneration.
-- CDR-SB (Clinical Dementia Rating Sum of Boxes) is a clinician-rated score of memory and daily function; a higher score means more impairment.
-- "Prognostic" means predicting future course; "slope" here is the yearly change in that score.
-- The study is observational, so it shows association and prediction rather than cause. · level: research-level
+- **In one sentence**: In 523 Singaporean adults without dementia or with mild dementia, combining a plasma pTau217 blood test with white matter hyperintensity volume and hippocampal volume on MRI was associated with stepwise faster cognitive decline over about four years of follow-up.
+- **In plain words**: This study asks whether a combination of blood tests and brain scans can better predict who will get worse in memory and thinking over time. Researchers followed older adults from Singapore, most with no dementia or mild dementia, and measured several blood markers along with brain scan measures of small vessel damage and shrinkage of the hippocampus, a memory region. They found that the more of these three markers were abnormal, the faster people's cognitive ratings declined.
+- **Why it matters**: Many people in Asian populations have both Alzheimer's-type brain changes and damage to small blood vessels in the brain, so a tool that accounts for both may predict decline more usefully than one focused on Alzheimer's alone. The findings are observational and come from one cohort, so whether this panel would improve clinical decisions remains to be tested.
+- **Background needed**: - Alzheimer's disease involves abnormal proteins such as amyloid and tau that build up in the brain; pTau217 is a form of tau measurable in blood.
+- Cerebral small vessel disease damages tiny brain blood vessels and appears on MRI as white matter hyperintensities (bright spots).
+- Hippocampal volume is a brain scan measure of the memory-related hippocampus; shrinkage suggests neurodegeneration.
+- GFAP (inflammation marker) and NfL (nerve-damage marker) were also measured in blood.
+- CDR-SB is a clinician-rated scale of memory and daily functioning; its annual change (slope) was the outcome.
+- "Brain-derived" tau is a blood measure thought to reflect brain tau more specifically than total tau.
+- Participants were grouped by how many of three markers were abnormal (0 to 3 positives). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -940,20 +942,18 @@ Nothing notable this time.
 ### [Tabular Foundation AI Models in Healthcare: A WHO-Inspired Benchmark for Responsible AI and Trustworthiness](https://www.medrxiv.org/content/10.64898/2026.11.23.26368797v1)
 *Hasan, K. S.; Borsha, M. A. A.; Ritu, R. J. et al.* · `health informatics` · medRxiv doi:10.64898/2026.11.23.26368797 v1 · relevance 0.06
 
-- **In one sentence**: A benchmark comparing four tabular foundation models (TabFM, TabPFN, TabDPT, TabICL) against Logistic Regression and XGBoost on ten WHO-aligned healthcare classification datasets, scored on discrimination, sex-based fairness, probability calibration, and robustness to feature noise.
-- **In plain words**: Researchers asked whether newer AI models designed for spreadsheet-style health data can be trusted, not just whether they predict accurately. They tested four such models and two traditional methods on ten health datasets, checking accuracy, fairness across sexes, how well predicted probabilities match reality, and how well results hold up when inputs are slightly disturbed. Google's TabFM scored highest overall, but the gaps among the four new models were small and not statistically significant after correction, and the traditional Logistic Regression was the most stable under input noise.</plain>
-<parameter name="why">Tabular foundation models are being proposed for medical prediction, especially when data are scarce, so checks beyond accuracy matter before clinical use. The paper also releases its code and dataset variants, which may help others repeat or extend the comparison; its authors stress that external validation is still needed.</why>
-<parameter name="background">- Tabular data: information organized in rows and columns, like a spreadsheet or clinical record.
-- Foundation model: a large model pre-trained on many datasets that can be applied to new tasks, here without much task-specific training.
-- Logistic Regression and XGBoost: established, widely used prediction methods serving as baselines for comparison.
-- Discrimination (AUROC): how well a model separates patients with and without the condition; 1.0 is perfect, 0.5 is chance.
-- Calibration (expected calibration error): whether a stated 30% risk really corresponds to about 30% of cases; lower is better.
-- Fairness across sexes: whether performance differs between male and female patients.
-- Robustness to Gaussian perturbations: how much predictions change when inputs are slightly randomly altered.
-- Composite score (CMES): a single number combining the different measures; its weighting determines the ranking.
-- Friedman test with Holm correction: standard statistical tests for comparing several models across datasets while controlling false positives.
-- Kendall's W: a 0-to-1 measure of how consistently the models are ranked across datasets.</background>
-<parameter name="difficulty">research-level
+- **In one sentence**: A benchmark comparing four tabular foundation models (TabFM, TabPFN, TabDPT, TabICL) with logistic regression and XGBoost on ten WHO-aligned clinical classification datasets, scored on discrimination, sex-based fairness, probability calibration, and robustness to noisy inputs.
+- **In plain words**: Researchers tested newer AI models designed for spreadsheet-style health data against two simpler standard methods, using ten health datasets covering different diseases. Beyond accuracy, they also checked whether the predictions were fair across sexes, whether the predicted probabilities could be trusted, and whether the results held up when inputs were slightly altered. The foundation models generally did better on accuracy and probability reliability, but the differences among them were small, and the simpler logistic regression was the most stable under input changes.</plain>
+<parameter name="why">Hospitals and public health groups are interested in AI tools that work with small, structured records, and this paper argues that accuracy alone is not enough to judge them. The authors also released their code and dataset variants, which may help others repeat the comparison; the text does not show how these results would carry over to real clinical use, and the authors themselves call for external validation.</plain>
+<parameter name="background">- Tabular data: spreadsheet-like records, such as lab values and patient characteristics, with one outcome to predict.
+- Foundation model: a large model pretrained on many tasks that can be applied to new data with little or no further training.
+- Baselines: logistic regression (a simple statistical method) and XGBoost (a widely used tree-based method).
+- Five-fold cross-validation: splitting data into five parts, training on four and testing on the fifth, rotating through all parts.
+- Calibration: whether a predicted 30% risk really corresponds to about 30% of cases; expected calibration error measures the gap.
+- Fairness across sexes: checking whether error rates or predictions differ between male and female patients.
+- Friedman test and Holm correction: statistical tests for comparing several models while controlling for false positives.
+- Composite score (CMES): a single summary number combining the different evaluation dimensions, so its weighting shapes the ranking.
+- **Background needed**:  · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -964,15 +964,16 @@ Tabular foundation models (TFMs) are increasingly used for structured prediction
 ### [Concerns over spillover, exclusions, and hospital unit differences in an AI early warning system trial (CONCERN-EWS)](https://www.medrxiv.org/content/10.64898/2026.11.23.26368768v1)
 *Mann, S.; Berdahl, C. T.; Griffin, B. A.* · `health informatics` · medRxiv doi:10.64898/2026.11.23.26368768 v1 · relevance 0.06
 
-- **In one sentence**: A letter raising methodological concerns (ICU bed spillover, exclusion of high-risk patients, and cluster-level imbalance) about the CONCERN-EWS pragmatic cluster-randomized trial, which reported lower mortality with an AI early warning system (adjusted HR 0.64, 95% CI 0.53-0.78).
-- **In plain words**: This is a critical letter about a hospital trial of an AI system that watches patients for signs of getting worse. The original trial reported that patients on units using the AI alert were less likely to die than patients on usual-care units. The letter argues three things could have made that benefit look bigger than it really was.
-- **Why it matters**: Trials of AI tools that measure real patient outcomes, such as survival, are still uncommon, so how such trials are designed and interpreted matters for hospital decisions. The letter does not show the original result is wrong; its points are concerns that the text raises, and the authors' responses are not included here.
-- **Background needed**: - Early warning system (EWS): software that scores patients' risk of deterioration and alerts staff.
-- Cluster-randomized trial: whole hospital units, not individual patients, are assigned to the intervention or to usual care.
-- Hazard ratio (HR): a measure of how quickly events occur over time in one group versus another; 0.64 means about 36% lower rate of death in the EWS group.
-- Spillover: effects of the intervention leaking into the control group, such as competition for shared ICU beds.
-- Exclusion bias: removing high-risk patients from the intervention group can make its results look better.
-- Between-cluster variance: differences between units that exist before the trial starts and can skew results if not accounted for. · level: intermediate
+- **In one sentence**: A letter raising methodological concerns (ICU bed spillover, exclusion of high-risk patients from the intervention arm, and cluster-level imbalance) about the CONCERN-EWS cluster-randomized trial, which reported lower mortality with an AI early warning system.
+- **In plain words**: Hospitals are testing an AI tool that flags patients who may be getting worse, so staff can step in sooner. This letter reviews a large trial of that tool, which reported that patients whose care was guided by the tool were less likely to die than patients on usual-care wards. The letter argues the result could be overstated for three reasons: control patients may have lost out on scarce intensive care beds, high-risk patients may have been pulled out of the tool group, and the wards differed noticeably in death rates before the trial began.
+- **Why it matters**: Trials that test whether an AI tool actually improves patient survival, rather than only accuracy, are relatively rare, so how they are designed and read matters for hospital decisions. The letter does not show the original findings are wrong; it identifies specific concerns that the original authors would need to address.
+- **Background needed**: - Cluster-randomized trial: whole hospital units, not individual patients, are randomly assigned to the AI tool or usual care.
+- Early warning system (EWS): software that scores patients' risk of deterioration and alerts clinicians.
+- Hazard ratio (HR): a comparison of how quickly events happen over time between groups; 0.64 means about 36% lower rate in the intervention group.
+- Confidence interval (CI): the range of values consistent with the data; 0.53-0.78 excludes 1.
+- Spillover: effects of the intervention leaking into the control group, here via shared, limited ICU beds.
+- Between-cluster variance and imbalance: differences between units that are not due to the intervention and can distort results.
+- The source is a short letter responding to a published trial; the text gives only the letter's arguments, not the full trial data or the authors' reply. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -1035,7 +1036,7 @@ Nothing notable this time.
 | Optimization and control | 0 | 0 | 0 |
 | Statistics theory | 0 | 0 | 0 |
 | Statistical methods and applications | 0 | 0 | 0 |
-| AI industry news | 28 | 15 | 5 |
+| AI industry news | 25 | 16 | 5 |
 | Model architectures and training | 0 | 0 | 0 |
 | Machine learning theory | 0 | 0 | 0 |
 | Large language models | 0 | 0 | 0 |
