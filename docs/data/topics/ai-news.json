@@ -3,6 +3,48 @@
  "updated": "2026-11-28",
  "papers": [
   {
+   "uid": "news:765ab0a36bed52be",
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "authors": [
+    "Kate Park"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-11-28",
+   "summary": {
+    "one_liner": "A news piece reports that Sakana AI's CEO says the company's domestically developed AI models serve goals beyond Japan's national security, framing them around strengthening the country's industrial competitiveness.",
+    "plain": "This is a short news item about Sakana AI, a Japanese artificial intelligence company. Its chief executive argues that the company's own AI models matter for more than national security. The article's main point is that the company wants to help Japan's industries compete better by building AI models at home. The text is only a one-line summary, so it gives no detail on specific models, results, or plans.",
+    "why": "Countries are increasingly interested in having their own AI models rather than relying only on foreign ones, so this touches on a wider debate about technology independence and economic strength. The text is too brief to say how significant this particular company's efforts are.",
+    "background": "- Sakana AI: a Japanese AI startup, based in Tokyo, that builds its own AI models.\n- \"Homegrown\" or \"sovereign\" AI: models built and controlled within one country, often to reduce reliance on foreign providers.\n- National security framing: governments may support domestic technology for defence and strategic reasons.\n- Industrial competitiveness: how well a country's businesses can compete economically, here linked to AI use.\n- The article is a single summary line; the full story is not included, so specifics are unknown.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:5abb7c7837008dae",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "authors": [
+    "Anthony Ha"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-11-28",
+   "summary": {
+    "one_liner": "OpenAI has filed a countersuit against Apple, following an earlier lawsuit Apple brought against OpenAI, with the countersuit alleging Apple unlawfully pressures vendors.",
+    "plain": "Apple sued OpenAI earlier this summer, and OpenAI has now answered with a legal case of its own against Apple. The headline says the new case accuses Apple of unlawfully pressuring vendors, meaning companies that supply Apple. The article is very short, so it does not give the details of either side's claims or any ruling.",
+    "why": "Lawsuits between two large technology companies can affect how AI tools reach phone and computer users and who controls those deals. The text does not explain the specific claims, so the wider significance is unclear from this piece alone.",
+    "background": "- A countersuit is a case filed by a defendant against the party that sued it, often in the same proceeding.\n- Apple sued OpenAI this summer; the article does not state the grounds for Apple's suit.\n- \"Vendors\" means outside companies that sell goods or services to Apple.\n- \"Unlawfully pressuring\" is an allegation, not a finding; no court has been reported to have ruled on it in this text.\n- The article is a brief news item, so the full filings would be needed for specifics.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "source": "rss"
+  },
+  {
    "uid": "news:040b9138c7904e7b",
    "title": "Verifiable Social Reasoning for LLM Assistants",
    "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
@@ -11,11 +53,11 @@
    "primary_category": "research.google",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "A short piece titled \"Verifiable Social Reasoning for LLM Assistants,\" filed under generative AI, that appears to concern checking the social reasoning of large language model assistants, though the supplied text is only a section label and gives no details.",
-    "plain": "The item is about how to tell whether an AI chatbot's reasoning about people and social situations can be checked and trusted. The text provided is too thin to say what was tested or found: it contains only the title and the label \"Generative AI,\" with no body describing methods or results.",
-    "why": "Trust in AI assistants that reason about social situations, such as what someone intends or how a group will react, matters for any use where people rely on the advice. I cannot say more about its significance because the source gives no findings or claims.",
-    "background": "- LLM (large language model): the kind of AI system behind chatbots, trained on large amounts of text.\n- Social reasoning: inferring people's beliefs, intentions, or likely reactions from context.\n- Verifiable: able to be checked, for example by tracing steps or confirming answers against a standard.\n- Assistant: a chatbot or AI tool that answers questions or carries out tasks for a user.\n- Source limitation: only the title and category were supplied, so the summary relies on the title alone.",
-    "difficulty": "research-level",
+    "one_liner": "A news item, titled \"Verifiable Social Reasoning for LLM Assistants\" and filed under Generative AI, but the supplied text contains only the section label, so its content cannot be summarized beyond the title.",
+    "plain": "The item's title suggests it is about making AI chat assistants reason about social situations in a way that can be checked. The text provided is only a section label and does not describe the problem, the event, or any result. Because of that, I cannot say what was done or found.",
+    "why": "The title points to a topic of interest: whether AI assistants can give reasoning about people and social situations that others can verify. I am not sure how significant it is, since the source text gives no details on methods, results, or who is involved.",
+    "background": "- LLM (large language model): the kind of AI system behind chat assistants, trained on large amounts of text.\n- \"Verifiable\" here likely means the reasoning can be checked by someone else, not just trusted.\n- \"Social reasoning\" likely means inferring people's intentions, beliefs, or feelings in a situation.\n- The full article is needed to judge the claims; this brief is based on the title alone.",
+    "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "Generative AI",
@@ -32,10 +74,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "A Yale management scholar argues that Jensen Huang's White House–backed return as Nvidia's CEO and board member may be a serious mistake, citing director liability from lawsuits and Nvidia's chip sales to US adversaries.",
-    "plain": "The article reports on a commentary by Yale's Jeffrey Sonnenfeld. Markets reacted well on Monday to news that Jensen Huang, Nvidia's chief executive, is returning as CEO and board member with backing from the White House. Sonnenfeld says this could be a costly error, and questions whether the country should celebrate a company that has helped get advanced chips into the hands of rival nations.",
-    "why": "It matters because it links a major AI chip company's leadership to questions about national security, export controls and corporate legal risk. The text is a single expert's opinion, and it gives no detail on the lawsuits or the specific chip transfers it mentions, so the claims should be checked against other sources.",
-    "background": "- Nvidia makes the graphics processors (chips) widely used to train and run AI systems.\n- Jensen Huang is Nvidia's CEO and a co-founder; the article describes his return to the CEO role and board seat as backed by the White House.\n- \"Adversaries\" means countries the US sees as geopolitical rivals, such as China.\n- Export controls are government rules limiting which advanced chips can be sold or shipped to certain countries.\n- Directors' personal liability means board members can be held legally responsible, personally, for company failures, for example in lawsuits.\n- The article is an opinion piece by one commentator and reports no new data or court findings.",
+    "one_liner": "A Yale management scholar, Jeffrey Sonnenfeld, argues that Nvidia is a national-industrial liability rather than a champion, after the market welcomed Jensen Huang's White House–backed return as CEO and board member.",
+    "plain": "Nvidia, the chipmaker that makes the processors used to train AI systems, has reinstated its founder Jensen Huang as CEO and board member, and the stock market cheered the move on Monday. Yale professor Jeffrey Sonnenfeld says that enthusiasm may be misplaced. He argues the board could face serious personal legal liability from a growing number of lawsuits, and he questions whether the company has helped advanced chips reach countries that are rivals of the US.",
+    "why": "The piece ties a corporate leadership decision to questions of national security and export controls on advanced chips, which matter for both the AI industry and US-China relations. The text is a short opinion excerpt, so it gives Sonnenfeld's view but not the lawsuits, the export record, or the White House's reasons in detail.",
+    "background": "- Nvidia makes graphics processors (GPUs) that are the main hardware for training and running large AI models.\n- Jensen Huang is Nvidia's co-founder and long-time CEO; the article describes his return as CEO and board member, backed by the White House.\n- Board directors are legally responsible for company decisions; \"personal liability\" means individuals could be sued or held financially responsible.\n- Export controls are US rules limiting sales of advanced chips to certain countries, such as China, for national security reasons.\n- Jeffrey Sonnenfeld is a Yale School of Management professor who comments often on corporate leadership and governance.\n- This is an opinion-style news item; its claims about lawsuits and chip sales are the author's assertions and are not independently verified in the text.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -53,10 +95,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "State attorneys general are challenging Character.AI's proposed bankruptcy sale, which would include personal chat data from over 21 million U.S. accounts, including 2.1 million tied to minors.",
-    "plain": "Character.AI, a company whose chatbots let people hold conversations with AI characters, is going through bankruptcy and wants to sell its assets, and that sale would include users' private data. A group of state attorneys general (the top lawyers for U.S. states) says the data covers more than 21 million American accounts, about 2.1 million of them belonging to minors, and they are objecting to the plan.",
-    "why": "It raises questions about what happens to sensitive personal conversations when an AI company fails or is sold, and about protecting children's data. The text is brief and does not give the court's response or the details of the objection, so the outcome is unclear.",
-    "background": "- Character.AI is a company offering chatbots that role-play as characters, with many users talking to them.\n- Bankruptcy: a legal process where a company that cannot pay its debts sells its assets, often under court supervision, to pay creditors.\n- Attorneys general (AGs): elected or appointed state-level lawyers who enforce consumer protection and privacy laws.\n- Private chat logs can be sensitive, and data about minors raises extra legal protections in the U.S.\n- The article is short and reports only the AGs' statement; it does not include the company's response or the court's ruling.",
+    "one_liner": "State attorneys general are challenging Character.AI's proposed bankruptcy sale, which would transfer personal chat data from over 21 million U.S. accounts, including 2.1 million tied to minors.",
+    "plain": "An AI chatbot company, Character.AI, is going through bankruptcy and wants to sell its assets, including users' private chat histories. Several state attorneys general (the top law enforcement officials in each state) say the data includes information from millions of accounts, many belonging to minors, and they are pushing back on the plan.",
+    "why": "Selling personal conversations in a bankruptcy raises questions about privacy and children's protection that could affect how AI companies handle user data when they fail or change hands. The text is short and does not say what outcome the attorneys general are seeking or how the court will rule, so those details remain unclear.",
+    "background": "- Character.AI is a company whose service lets users chat with AI characters.\n- Bankruptcy is a legal process where a company's assets are sold to pay creditors; the buyer may take over valuable items, including customer data.\n- State attorneys general are state-level officials who enforce consumer protection and privacy laws.\n- Privacy rules for minors (children under 18 in many laws) are stricter, which is why the 2.1 million minor accounts matter.\n- The article gives only the headline facts and the attorneys general's claim; it does not include the company's response or court details.",
     "difficulty": "introductory",
     "ai": true
    },

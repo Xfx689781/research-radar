@@ -3,6 +3,32 @@
  "updated": "2026-11-28",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.11.25.769208",
+   "title": "THREAD: a Bayesian nonparametric framework for resolving polygenic risk into multicellular programs",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769208v1",
+   "authors": [
+    "Lou, J.",
+    "Li, T.",
+    "Chen, X.",
+    "Zhou, R.",
+    "Wang, H.",
+    "Zhang, Y. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769208 v1",
+   "primary_category": "genetics",
+   "date": "2026-11-28",
+   "summary": {
+    "one_liner": "THREAD is a Bayesian nonparametric method that combines GWAS summary statistics with single-cell gene expression to split polygenic disease risk into a data-driven number of latent gene modules, each linked to its own set of cell subtypes.",
+    "plain": "Genetic studies have found thousands of spots in the genome linked to diseases, but it is hard to tell which groups of cells carry that risk and how they work together. This paper presents a statistical method, THREAD, that combines large genetic association datasets with single-cell gene activity data to group inherited risk into sets of genes, each tied to a coordinated set of cell types. The authors report that, in simulations and in several diseases, the groupings reproduced in independent cohorts and lined up with clinical features such as progression, molecular subtype and survival.",
+    "why": "It moves genetic mapping from naming single risk-linked cell types toward describing coordinated cellular programs, which could help explain how polygenic risk leads to disease. The text does not show how far these programs hold up beyond the cohorts studied, so the broader value is still to be tested.",
+    "background": "- GWAS (genome-wide association study): scans of many people's DNA to find genetic variants linked to a trait or disease; summary statistics are the aggregated results.\n- Polygenic risk: disease risk spread across many small genetic effects rather than one gene.\n- Single-cell expression: measurements of which genes are active in individual cells, often used to define cell subtypes.\n- Linkage disequilibrium (LD): the tendency of nearby DNA variants to be inherited together, which affects how statistical signals should be modeled.\n- Bayesian nonparametric model (Dirichlet process mixture): a flexible statistical approach that lets the data determine how many groups (modules) exist, rather than fixing the number in advance.\n- Heteroscedasticity: unequal variability in measurements across cases, here handled using LD.\n- Simulations: computer-generated data with known answers used to test whether a method recovers them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Genome-wide association studies have linked thousands of loci to complex disease, yet translating these associations into the cellular mechanisms that generate risk remains difficult. Existing methods relate genetic risk to individual cell types or, at single-cell resolution, to individual cells, yet how that risk is organized across coordinated cellular programs remains less explored. We present THREAD, a Bayesian nonparametric framework that integrates GWAS summary statistics with single-cell expression: a Dirichlet process mixture over genes partitions heritable risk into a data-driven number of latent modules, each with its own cell-subtype coefficients and a likelihood whose heteroscedasticity is fixed by local linkage disequilibrium. Modules consistently prioritized coordinated sets of cell subtypes, which we interpret as multicellular programs. In simulations, single-coefficient models misattribute heterogeneous risk rather than merely losing power, whereas THREAD recovers the underlying programs across a broad range of heterogeneous architectures. Across Alzheimer's disease, schizophrenia and bipolar disorder, colorectal cancer and breast cancer, THREAD resolves disease-specific multicellular programs that reproduce in independent cohorts and align with clinical progression, molecular subtype and survival, shifting genetic mapping from identifying individual risk-associated cell subtypes to resolving the multicellular programs through which polygenic risk is organized.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.11.24.769033",
    "title": "Benchmarking sequence-to-function models and mapping enhancer-gene interactions with E2GScore",
    "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769033v1",
@@ -15,40 +41,14 @@
    "primary_category": "genomics",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "The paper introduces E2GScore, a unified framework for extracting and benchmarking enhancer-gene links from sequence-to-function models, benchmarks seven such models against CRISPR interference screens in K562 cells and primary astrocytes, and releases E2GMap, a genome-wide enhancer-gene attribution resource across 454 biosamples.",
-    "plain": "Genes are switched on or off by stretches of DNA called enhancers that can sit far away from the genes they control. Computer models that read raw DNA sequence can now guess which enhancer affects which gene, but the models were scored in inconsistent ways. This paper builds a common scoring and testing framework, compares several models against lab experiments that switch enhancers off one at a time, and publishes a large map of predicted enhancer-gene links across many human cell types and tissues.",
-    "why": "Mapping which enhancers control which genes matters for interpreting disease-linked DNA variants, and a standard benchmark makes it possible to compare models fairly. The text reports that AlphaGenome versions performed best among the models tested, but the work is evaluated only on two cell types, so how far these results generalize is not established from the text alone.",
-    "background": "- Enhancer: a DNA region that boosts expression of a nearby or distant gene.\n- Enhancer-gene link: a prediction of which enhancer regulates which gene.\n- Sequence-to-function model: a machine-learning model that takes DNA sequence as input and predicts measurable activity such as gene expression or chromatin openness.\n- Attribution / in silico mutagenesis: methods that estimate how much each DNA base contributes to a model's prediction, or how predictions change when bases are altered on the computer.\n- CRISPR interference (CRISPRi): a lab method that silences a DNA region to see whether a gene's expression drops, used here as the reference truth.\n- K562 cells: a common leukemia-derived cell line; primary human astrocytes are cells taken directly from human brain tissue.\n- Multiple-testing correction: a statistical adjustment for running many comparisons at once.",
+    "one_liner": "E2GScore is a unified framework for extracting and benchmarking enhancer-gene links from sequence-to-function deep learning models, and the authors use it to compare seven such models against CRISPR interference data and to release a genome-wide enhancer-gene attribution map (E2GMap) built with open-weight AlphaGenome 1.",
+    "plain": "Cells switch genes on and off using stretches of DNA called enhancers, which can sit far from the genes they control. This paper asks how well computer models that read raw DNA sequence can predict which enhancer controls which gene. The authors built a standard scoring and testing framework, compared several models against lab experiments that switch off enhancers one at a time, and released a large prediction map covering 454 human biosamples.",
+    "why": "Mapping which enhancers regulate which genes matters for interpreting disease-linked DNA variants, and the paper offers a way to compare models on equal terms and a public resource to use. The text reports that AlphaGenome versions performed best among the sequence models tested, but it does not show how these scores translate into clinical or biological conclusions, so that link remains unclear.",
+    "background": "- Enhancer: a region of non-coding DNA that boosts expression of a gene, often at a distance.\n- Sequence-to-function model: a deep learning model that takes DNA sequence as input and predicts measurable activity such as gene expression or chromatin openness.\n- Attribution score: a measure of how much each part of the input contributes to a prediction; here used to link an enhancer to a gene.\n- In silico mutagenesis vs. input gradients: two ways of computing attribution scores; the paper finds the more expensive mutagenesis gives no advantage.\n- CRISPR interference (CRISPRi): a lab method that silences a specific DNA region so researchers can see which genes lose expression; used here as the ground truth.\n- K562 cells (a leukemia-derived cell line) and primary human astrocytes (brain support cells taken directly from tissue) are the two cell systems tested.\n- Benchmarking: comparing methods on shared test data under the same scoring rules.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Sequence-to-function models predict gene expression and chromatin features directly from DNA sequence and are increasingly used to infer enhancer-gene regulatory interactions. However, differences in attribution procedures and benchmarking datasets complicate comparisons between models, while the biological information captured by their enhancer-gene scores remains poorly understood. Here we introduce E2GScore, a unified framework for extracting and benchmarking enhancer-gene predictions from sequence-to-function models. By systematically varying scoring protocols, we identify gene-readout normalization and cell-type-matched expression tracks as important determinants of performance, whereas in silico mutagenesis offers no advantage over less computationally demanding input gradients. We compare seven sequence-to-function models and three established enhancer-gene predictors against CRISPR interference screens in K562 cells and primary human astrocytes. AlphaGenome 1 and 2 outperformed all other sequence-to-function models, and matched or outperformed experimentally informed predictors, particularly for distal enhancers, without a statistically significant difference between AlphaGenome versions after multiple-testing correction. We further show that the apparent reduction in predictive performance in astrocytes relative to K562 cells observed across models results primarily from differences in benchmarking dataset composition, particularly enhancer-TSS distance and target-gene expression. Using the open-weight AlphaGenome 1, we then generated E2GMap, a genome-wide resource of enhancer-gene regulation comprising 14.7 billion enhancer-gene attribution scores across 454 human biosamples, 45% of which are absent from existing enhancer-gene maps such as those from ENCODE-rE2G and AlphaGenome 2. E2GMap is available at e2gscore.com. Together, E2GScore and E2GMap establish a framework for rigorous evaluation of sequence-based enhancer-gene predictions and provide an extensible resource for studying gene regulation across human cell types and tissues.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769437",
-   "title": "AHCY inhibition reshapes DNA methylation and transcriptional regulation in colorectal cancer cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769437v1",
-   "authors": [
-    "Tikkakoski, I.",
-    "Karttunen, K.",
-    "Patel, D.",
-    "Datta, S.",
-    "Sahu, B.",
-    "Pihlajamaa, P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769437 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-28",
-   "summary": {
-    "one_liner": "Pharmacological inhibition of AHCY in GP5d colorectal cancer cells raised SAH, caused genome-wide DNA hypomethylation with localized hypermethylation, slowed proliferation, and linked promoter hypomethylation to upregulation of cell cycle genes such as CDKN1A.",
-    "plain": "Cells have chemical tags on their DNA, called methyl groups, that help control which genes are switched on. This study blocked an enzyme called AHCY, which helps clear a byproduct that interferes with those tags, in colorectal cancer cells. The authors found that the cells lost DNA methyl tags widely, grew more slowly, and switched on a cell-cycle brake gene (CDKN1A), with the switch-on most associated with tags being lost near the gene's start.",
-    "why": "It offers a concrete link between cellular methyl-group metabolism, DNA methylation and gene activity in a cancer type, which may inform how metabolic drugs could affect tumour cells. The text is an abstract only, so the strength and generality of the findings, which come from a single cell line, cannot be judged from it.",
-    "background": "- DNA methylation: adding small methyl chemical tags to DNA, often reducing gene activity when at gene start regions (promoters).\n- Methionine cycle: a set of cellular chemical reactions that supply methyl groups for tagging DNA and proteins.\n- SAH (S-adenosylhomocysteine): a byproduct of methyl transfers that, when it builds up, blocks the enzymes that add methyl tags.\n- AHCY: the enzyme that breaks down SAH; inhibiting it causes SAH to accumulate.\n- Hypomethylation / hypermethylation: losing or gaining methyl tags at DNA regions.\n- CDKN1A: a gene producing a protein that slows cell division.\n- Nanopore sequencing: a DNA-reading method that detects methyl tags directly from DNA strands.\n- Cell line (GP5d): cells grown in a lab dish, used as a model for colorectal cancer.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "DNA methylation is an important epigenetic mechanism regulating gene expression, and its maintenance depends on cellular methyl group metabolism. Adenosylhomocysteinase (AHCY) is a key enzyme in the methionine cycle that hydrolyzes S-adenosylhomocysteine (SAH), thereby preventing its accumulation and inhibition of methyltransferase activity. Although AHCY has been implicated in cancer cell proliferation and transcriptional regulation, the effects of its inhibition on genome-wide DNA methylation and their relationship to gene expression remain poorly understood in colorectal cancer (CRC). Here, we investigated the consequences of pharmacological AHCY inhibition in GP5d colorectal cancer cells by integrating metabolomic profiling, nanopore sequencing-based DNA methylation analysis and RNA sequencing. AHCY inhibition resulted in SAH accumulation, widespread DNA hypomethylation and reduced cell proliferation, accompanied by changes in purine metabolism and gene expression. Despite the overall loss of DNA methylation, localized hypermethylation was also observed, particularly at CpG-rich regulatory regions. Transcriptomic analysis revealed changes in proliferation-associated and cell cycle checkpoint pathways, including strong upregulation of the cell cycle regulator CDKN1A. Importantly, promoter hypomethylation was significantly enriched among upregulated genes, including genes involved in cell cycle regulation, whereas gene body hypomethylation showed no comparable association with differential gene expression. Together, these findings demonstrate that AHCY inhibition induces extensive metabolic, epigenetic and transcriptional changes in CRC cells and suggest that promoter hypomethylation may contribute to the transcriptional responses associated with reduced cell proliferation.",
    "source": "biorxiv"
   },
   {

@@ -3,6 +3,28 @@
  "updated": "2026-11-28",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.11.27.769337",
+   "title": "PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769337v1",
+   "authors": [
+    "Fremin, B.",
+    "Ronda, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769337 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-11-28",
+   "summary": {
+    "one_liner": "PanPPI is a protein encoder trained with a ranking loss so that each protein is embedded once and candidate protein pairs can be scored quickly for likely interaction before expensive structure prediction.",
+    "plain": "Cells rely on proteins that stick to one another, and testing every possible pair across a whole proteome is far too slow to do with detailed structure models. This paper describes PanPPI, a tool that turns each protein into a numerical fingerprint once, then ranks pairs by how likely they are to interact. The authors report it scores about 0.75 million pairs per minute on one GPU and that, in five eukaryotes, its top 1% of pairs held 52–88% of the confident AlphaFold-Multimer predictions among pairs linked in the STRING database.",
+    "why": "Its value is as a fast first filter: it narrows millions of candidate pairs to a short list worth checking with costlier structure prediction. The text does not show how well the shortlist works beyond the five eukaryotes tested, so its usefulness for other organisms or real experiments is unclear.",
+    "background": "- Protein–protein interaction (PPI): two proteins physically binding, which underlies most cell processes.\n- Proteome: the full set of proteins an organism can make.\n- Embedding: converting an object (here a protein) into a list of numbers that a computer can compare.\n- Ranking loss: a training goal that teaches a model to order items correctly (likely pairs above unlikely ones) rather than to label each one exactly.\n- AlphaFold-Multimer: a structure prediction model for protein complexes; slow, so it is used on a shortlist.\n- STRING: a public database of known or predicted protein associations, used here as a reference set.\n- GPU (H200): a specialized graphics processor used for fast parallel computation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Proteome-wide interaction screening requires ranking millions of protein pairs before costly structure prediction. PanPPI trains a cacheable protein encoder with a ranking loss, so each protein is embedded once and pairs are scored at 0.75 million per minute on one H200 GPU. PanPPI matched or outperformed published models on benchmarks, and in five eukaryotes its top 1% of pairs contained 52-88% of AlphaFold-Multimer's confident predictions among STRING-linked pairs.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.11.25.769365",
    "title": "Robust single-cell analysis through subsampling reveals hidden naive T cell states in aging",
    "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769365v1",
@@ -28,39 +50,14 @@
    "primary_category": "bioinformatics",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "A subsampling-based framework that favors robust statistical tests (a t-test, a chi-squared test, and a linear projection) over richer models improves cross-cohort replicability in single-cell studies and, applied to aging naive CD4 T cells, reveals replicating subpopulations including a CTLA4-high naive-like group.",
-    "plain": "Single-cell studies measure gene activity in individual immune cells, but results comparing groups of people (such as young versus old) often fail to hold up in other sample sets. The authors propose resampling individuals so that findings must hold regardless of hidden personal differences, and they use this to find several groups of naive T cells that change with age. One group carries the CTLA4 marker, which is usually linked to experienced or regulatory T cells, yet looks naive; in lab tests on cells, blocking CTLA4 partly restored their normal response to stimulation.",
-    "why": "Reproducibility is a known problem in single-cell research, and the paper argues that study design, not model complexity, drives it. The age-related finding about T cells may bear on why immune responses weaken in older people, though the text only describes lab and mouse experiments and the link to aging-related decline remains a suggestion, not established.",
-    "background": "- Single-cell genomics: measuring which genes are active in each individual cell, producing thousands of cells per sample.\n- Naive T cells: immune cells that have not yet encountered their target antigen; they respond to new infections.\n- CTLA4: an immune \"brake\" receptor, usually associated with activated or regulatory T cells.\n- Regulatory T cells: immune cells that suppress other immune responses.\n- Cross-cohort replicability: whether a finding appears again in a separate group of people.\n- Subsampling: repeatedly drawing subsets of individuals to test whether a pattern is stable.\n- Contrastive representation learning: a method that learns a summary of cell data that separates two conditions.",
+    "one_liner": "A subsampling-based framework that favors simple, robust tests (t-test, chi-squared test, linear projection) improves cross-cohort replicability in single-cell studies, and applied to naive CD4 T cells it reveals eleven replicating age-associated subpopulations, including a CTLA4-high naive-like population.",
+    "plain": "Researchers studying individual immune cells often find that patterns seen in one group of people do not show up in another group. This paper proposes a method that repeatedly samples subsets of people so that results must hold regardless of other hidden differences between them. Using this approach on naive immune T cells from human blood, the authors report a group of cells that increases with age, carries the CTLA4 marker, and looks naive on the surface but behaves differently when stimulated.",
+    "why": "Reproducibility is a known weakness in single-cell studies, so a method that is designed for robustness rather than added model complexity could matter for many studies. The link to age-related weakening of immune responses is suggested by the authors, including a partial reversal when CTLA4 signaling is blocked, but the text does not establish whether these cells drive that decline in people.",
+    "background": "- Single-cell genomics: measuring gene activity in each cell separately, so a sample yields thousands of cell profiles.\n- Naive T cells: immune cells that have not yet encountered their target antigen; they respond to new infections and decline in number and responsiveness with age.\n- CTLA4: a receptor that normally dampens T-cell activation; it is usually linked to activated or regulatory T cells.\n- Regulatory T cells: immune cells that suppress other immune responses.\n- Replicability across cohorts: whether a finding holds in a separate group of people.\n- Subsampling: repeatedly analyzing random subsets of individuals to test whether a pattern is stable.\n- t-test and chi-squared test: standard statistical tests for comparing averages and category counts between groups.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Single-cell genomics has been instrumental for studying the variation between cell states. Yet, the use of single-cell technologies to study variation between sample groups remains challenging, with findings often failing to replicate across cohorts. Here, we introduce a general framework for robust single-cell analysis that uses subsampling of individuals to identify statistical patterns that hold regardless of which unmeasured characteristics of those individuals covary with the condition of interest. Within this framework, a t-test for differential expression, a chi-squared test for differential composition, and a linear projection for contrastive representation learning outperform state-of-the-art alternatives in cross-cohort replicability. This identifies robustness by design, rather than refined distributional assumptions and model expressiveness, as a principal driver of reproducible discovery in single-cell studies. Applying robust contrastive learning to naive CD4 T cells from human blood, we uncover eleven replicating age-associated subpopulations, largely uncharacterized, that express programs of other states and go undetected by standard analysis. One of them is most strongly defined by CTLA4, a checkpoint receptor considered a hallmark of antigen-experienced and regulatory T cells, yet carries a naive surface phenotype and is distinct from regulatory T cells. This population is conserved in mice and increases in frequency with age in both the CD4 and CD8 compartments. Upon stimulation, these cells exhibit attenuated proliferation compared with conventional naive T cells and enrichment of regulatory phenotypes. Blocking CTLA4 signaling largely restores the downstream activation program to that of conventional naive cells, suggesting these cells may be a reversible contributor to the age-associated decline in naive T-cell responsiveness. By prioritizing robustness over richer models, our framework enables discovery of previously hidden cellular heterogeneity and offers a general strategy for improving resolution and replicability in single-cell genomics. Code is available at github.com/robust-precision-medicine.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769154",
-   "title": "Argonomics Explorer: an interactive database for dissecting Argonaute-RNA regulatory networks",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769154v1",
-   "authors": [
-    "Wu, W.-S.",
-    "Bhandari, M.",
-    "Tai, C.-Y.",
-    "Huang, S.-W.",
-    "Lee, H.-C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769154 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-28",
-   "summary": {
-    "one_liner": "Argonomics Explorer is a free, searchable web database that integrates public small-RNA sequencing data from Argonaute-IP and mutant experiments in worm, fly, and human cells to compare AGO-sRNA and AGO-target interactions.",
-    "plain": "Cells use tiny RNA molecules as guides to switch off specific messenger RNAs, and the Argonaute proteins carry those guides. Many research groups have measured which guides sit in which Argonaute proteins, but the data are scattered and hard to compare. This paper presents a free website that gathers these public datasets so users can search by protein, RNA, or guide and compare results across proteins.",
-    "why": "The tool makes it easier to see where Argonaute proteins overlap or differ in their roles, which bears on how gene regulation is organized. The authors report a few example findings, such as certain microRNA star strands loading onto AGO-2 but not AGO-1 in flies, and mir-35 family members favoring the worm protein ALG-2. The text does not show how broadly these examples will hold up, so the value of the database for new discoveries is still to be tested by users.",
-    "background": "- Argonaute (AGO) proteins: the core of RNA-silencing complexes that bind small RNAs.\n- Small RNAs (sRNAs): short RNA molecules, such as microRNAs (miRNAs), that guide Argonaute to matching target RNAs.\n- AGO-IP: a lab method that pulls out one Argonaute protein with its bound small RNAs to see which ones it carries.\n- Star strand: the less-abundant partner strand of a microRNA duplex, usually discarded but sometimes loaded.\n- Mutant-derived profiles: small-RNA measurements from animals or cells lacking a given Argonaute, used as a control.\n- Model organisms: C. elegans (worm), D. melanogaster (fruit fly), and human cell lines.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Argonaute (AGO) family proteins associate with small RNAs (sRNAs) to form complexes that direct sequence-specific regulation of target RNAs. Recent studies in Caenorhabditis elegans, Drosophila melanogaster, and human cell lines have systematically characterized the repertoire of sRNA associations and targets for individual AGOs in these organisms; however, the lack of an accessible, searchable platform limits efficient comparison of the specificity and redundancy of Argonaute functions. Here, we present Argonomics Explorer (AE), an interactive database suite that integrates publicly available sRNA sequencing datasets to enable systematic interrogation of AGO-sRNA and AGO-target interactions across common model systems. AE combines independent AGO-IP datasets, AGO mutant-derived sRNA profiles, and systematic analyses to provide a cross-validated framework for examining AGO-RNA interactions. This database empowers users to query specific AGOs, transcripts, or sRNAs, and to compare associated sRNAs or targets across AGOs. Specifically, we recapitulate findings that certain microRNA (miRNA) star strands are uniquely loaded onto AGO-2 but not AGO-1 in flies. In addition, we report a preferential association of most members of the mir-35 family with the worm Argonaute ALG-2 and the association of the oncogenic oncomiR-1 miRNA superfamily with human AGO2. Such applications illustrate how the AE framework facilitates investigations into AGO specificity, redundancy, and the broader regulatory networks that shape gene expression. The Argonomics Explorer suite is freely available at https://cosbi10.ee.ncku.edu.tw/AE/.",
    "source": "biorxiv"
   },
   {

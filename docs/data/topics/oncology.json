@@ -3,37 +3,6 @@
  "updated": "2026-11-28",
  "papers": [
   {
-   "uid": "medrxiv:10.64898/2026.11.26.26368351",
-   "title": "Volumetric Responses in Long-term Responders to Ivosidenib in IDH Mutant Gliomas",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368351v1",
-   "authors": [
-    "Puri, S.",
-    "Greenlund, L.",
-    "Ross, D.",
-    "Huang, P.",
-    "Pokala, S.",
-    "Agyekum, R.",
-    "Kamson, D. O.",
-    "Hope-Lucas, C.",
-    "Redmond, K.",
-    "Sair, H.",
-    "Kleinberg, L. R."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.26.26368351 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-28",
-   "summary": {
-    "one_liner": "A retrospective review of 13 patients with progressive IDH-mutant low-grade glioma who stayed on ivosidenib for more than 36 months, tracking MRI-based tumor volume over time, reporting an early volume decline followed by prolonged stabilization.",
-    "plain": "This study looks at brain tumors that carry a specific gene change (an IDH mutation) and that kept growing despite treatment. Researchers looked back at MRI scans from patients who took the drug ivosidenib for over three years and measured how big the tumors were on each scan. They found the tumors shrank during the first year of treatment and then stayed roughly the same size afterward.",
-    "why": "Most earlier studies followed patients for shorter periods, so this offers a look at how these tumors respond over several years on a targeted drug. The authors suggest the main benefit may be long-lasting stable disease rather than continued shrinkage, which could help set expectations for long-term treatment; the small group and single-center, retrospective design limit how far this can be generalized.",
-    "background": "- IDH mutation: a change in a gene (isocitrate dehydrogenase) found in many lower-grade gliomas, a type of slow-growing brain tumor.\n- Ivosidenib: an oral targeted drug that blocks the mutated IDH protein; FDA-approved for these gliomas.\n- Glioma types: astrocytoma and oligodendroglioma are the two subtypes in this study.\n- MRI volumetry: measuring tumor size by outlining it on T2/FLAIR scan images and calculating volume in cubic centimeters (cc).\n- Retrospective study: looks back at existing medical records rather than enrolling patients prospectively.\n- Stable disease: the tumor neither clearly grows nor shrinks on scans.\n- Slope/p-value: the rate of change per year and a measure of how likely that change is due to chance.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Purpose/Objectives: IDH inhibitor therapy is now FDA-approved for low-grade IDH-mutated (mIDH) gliomas. Early studies with short follow-up periods have reported variable tumor volume reduction. We describe radiographic responses in long-term responders. Materials/Methods: MRIs in patients with progressive mIDH[LK1.1] gliomas treated with targeted therapy for >36 months from 2019-2024 were retrospectively reviewed. Contouring of T2/FLAIR sequences were performed to calculate tumor volumes. Results: From total 49 consecutive patients started on targeted therapy, 13 were included (11 astrocytoma, 2 oligodendroglioma). Total 157 MRI were analyzed. All were on treatment with ivosidenib. Median duration of treatment was 59.5 months (range 37.4-79.3) with 1/13 offered chemoradiation due to radiographic progression. Pretreatment tumor volume increased at the rate of 12.6 cc/year (p = 0.0007) but declined during the first year of therapy at the rate of -9.73 cc/year (p < 0.001). Afterwards, the slope was no longer significantly different from zero (p = 0.36). Conclusions: Our real-world data demonstrates a reduction in tumor volume during the first year of treatment of progressive mIDH glioma with ivosidenib followed by prolonged stabilization. The principal benefit of mutant IDH inhibition may not be prolonged tumor volume reduction but durable stable disease. Our findings can inform clinical practice using targeted therapy over an extended period which is currently unreported.",
-   "source": "medrxiv"
-  },
-  {
    "uid": "medrxiv:10.64898/2026.11.24.26368897",
    "title": "Unmet Needs in NSCLC Care: Insights from Temporal Routes to Treatment",
    "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368897v1",

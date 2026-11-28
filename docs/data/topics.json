@@ -240,7 +240,7 @@
    "description": "New AI models and releases, AI companies and labs, model launches, large language models, open-weight models, AI products and agents, research announcements, funding and partnerships, AI chips and compute, AI policy and regulation.",
    "source": "rss",
    "categories": [],
-   "new_today": 3
+   "new_today": 5
   },
   {
    "slug": "model-architectures",
@@ -671,7 +671,7 @@
    "categories": [
     "pharmacology and toxicology"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "biology",
@@ -857,7 +857,7 @@
    "categories": [
     "oncology"
    ],
-   "new_today": 1
+   "new_today": 0
   },
   {
    "slug": "health-informatics",

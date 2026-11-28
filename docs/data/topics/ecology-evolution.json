@@ -3,6 +3,30 @@
  "updated": "2026-11-28",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.11.26.769452",
+   "title": "The fate of social dilemmas under randomly fluctuating growth rates",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769452v1",
+   "authors": [
+    "Babajanyan, S.",
+    "Sargsyan, H.",
+    "Berujanyan, A.",
+    "Cheong, K. H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.26.769452 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-11-28",
+   "summary": {
+    "one_liner": "A stochastic-population model of Prisoner's Dilemma, Hawk-Dove and Coordination games in which two phenotypes' intrinsic growth rates switch randomly between environmental states (dichotomous noise), giving exact stationary distributions and fixation probabilities.",
+    "plain": "This paper asks what happens to competition between two types of individuals, such as cooperators and defectors, when the environment they live in flips randomly between good and bad conditions. The authors work out exact formulas for how the population mix tends to look over time and how likely one type is to take over the whole population. They report that only the average effect of the environment on each type decides which type can persist, while how fast the environment switches changes the shape of the population distribution.",
+    "why": "Real populations often face fluctuating environments, so the result that random swings with zero average do not change who can invade is a concrete, checkable claim about evolutionary games. The paper also notes that the same population dynamics can arise from different social games, which may matter when inferring incentives from observed population data; the text does not show how far this extends beyond the models studied.",
+    "background": "- Evolutionary game theory: individuals of different types (strategies) gain payoffs from interactions and their numbers change over time.\n- Prisoner's Dilemma: defectors beat cooperators locally, yet mutual cooperation would be better for both; Hawk-Dove and Coordination are other standard social dilemmas.\n- Intrinsic growth rate: how fast a type multiplies when unaffected by interactions.\n- Dichotomous noise: a random signal that switches between two values at some rate.\n- Stationary distribution: the long-run probabilities of different population mixes.\n- Fixation probability: the chance that one type eventually takes over the entire population.\n- Invasion rate: how well a rare type grows when introduced into the population.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study three social dilemmas Prisoner's Dilemma, Hawk-Dove and Coordination games between two phenotypes whose intrinsic growth rates switch randomly with the environment, modeled as dichotomous noise. We derive the exact stationary distributions of the population composition and the fixation probabilities. The persistence of each phenotype is set by its invasion rate, which depend only on the time-averaged environment, hence, zero-mean fluctuations do not alter the invasion abilities. Consequently, in the Prisoner's Dilemma the takeover of defectors cannot be prevented unless the fluctuations of the intrinsic growth rates favor cooperators on average more than defectors. The switching rate of the environment, instead, shapes the distribution of the population composition, from bell-shaped to M-shaped and bimodal, and the fixation statistics of the Coordination game. Finally, since the growth rates and the payoffs enter the dynamics only in combination, different social dilemmas can be dynamically equivalent under different statistics of the fluctuations, so the underlying social dilemma can not be inferred from the population dynamics alone.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.11.24.768994",
    "title": "Trade-off between resource excretion and reliance maintains biodiversity of a cross-feeding mutualism",
    "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768994v1",
@@ -19,40 +43,14 @@
    "primary_category": "ecology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "A mathematical model of a bacteria-yeast cross-feeding mutualism shows that high reliance on exchanged resources, not just reduced sharing by cheaters, can collapse the community, and that a trade-off between excretion and reliance can let multiple bacterial species coexist.",
-    "plain": "Some microbes trade food with each other: one species releases sugar-derived nutrients that its partner uses, and the partner releases amino acids in return. This paper uses a computer model to ask when such partnerships fall apart, and finds that a species depending heavily on the trade can cause collapse even without cheating. It also suggests that a balance between how much a microbe gives away and how much it depends on others lets several similar bacterial species share the same space.",
-    "why": "Cross-feeding partnerships are common in nature and in industrial fermentations, so understanding what makes them stable matters. The paper argues that dependence on partners, not only cheating, should be studied when judging stability, though the findings come from a model and have not been tested experimentally in this text.",
-    "background": "- Mutualism: a relationship where both partners benefit.\n- Cross-feeding: one species releases substances (excretions) that another species consumes.\n- Auxotroph: an organism that cannot make a particular nutrient itself and must obtain it from outside.\n- Cheater: a partner that takes benefits from others while giving little back.\n- Phase diagram: a map showing which parameter combinations lead to stable coexistence versus collapse.\n- Model parameters here include how much each species excretes and how much it relies on what it receives.\n- Coexistence: several species persisting together in the same community.",
+    "one_liner": "A mathematical model of a bacteria-yeast cross-feeding mutualism shows that high reliance on exchanged resources, not just cheating by reduced excretion, can drive community collapse, and that a reliance-excretion trade-off can let multiple bacterial auxotrophs coexist.",
+    "plain": "Microbes often trade nutrients: one species leaks out a food it makes, and its partner leaks out something it makes in return. This paper uses a computer model of a bacteria-yeast pair, where bacteria eat lactose and give yeast galactose in exchange for amino acids, to ask when such partnerships break down. The authors find that a community can also collapse when a species depends too heavily on the exchanged resources, not only when a partner cheats by releasing less.",
+    "why": "Cheating is a central worry in the study of cooperation, and this text suggests that dependence on partners is a second, separate route to instability. The work is a theoretical model, so its relevance to real microbial communities depends on how well the model matches them; the text does not report experimental tests.",
+    "background": "- Mutualism: a relationship where both partners benefit.\n- Cross-feeding: one microbe's waste or excreted product is food for another.\n- Auxotroph: a microbe that cannot make some nutrient itself and must obtain it from others (here, amino acids).\n- Excretion: releasing useful molecules into the environment.\n- Cheater: a partner that gains from others' releases while giving little back.\n- Community collapse: the loss of one or more species, so the whole partnership fails.\n- Coexistence and biodiversity: several species persisting together in one place.\n- Phase diagram: a map showing which parameter combinations lead to stable communities and which lead to collapse.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Microbial mutualisms, in which species exchange resources through cross-feeding, are common in nature. Yet the stability of mutualistic interactions is debated, and cross-feeding communities are vulnerable to cheaters that benefit from the excretions of others but reduce or cease their own excretion of resources, which can lead to community collapse. Here, we demonstrate with a mathematical model that in addition to decreased excretion, increased reliance on cross-fed resources can also lead to community collapse. In a two-species model of bacteria that metabolizes lactose and provides yeast with galactose, in exchange for amino acids from yeast, we show that the set of excretion and reliance parameters that maximizes biomass is adjacent to a region of community collapse in the phase diagram. By expanding the model to include multiple bacterial auxotrophs competing for lactose and either separate or overlapping amino acids, we also demonstrate that a trade-off between reliance and excretion can enable coexistence within the bacterial mutualist guild. Finally, we show that intraguild coexistence of bacteria favors yeast, increasing biodiversity but decreasing total community biomass. Our results argue that the question of cheaters should be paired with analysis of reliance on mutualistic exchange, and that both of these parameters modulate biodiversity and the stability of mutualisms to collapse.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769224",
-   "title": "Contrasting taxonomic and functional diversity of tropical anuran communities across crude oil-contaminated and reference streams in a biodiversity hotspot",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769224v1",
-   "authors": [
-    "Betancourth-Cundar, M.",
-    "Toro-Gomez, M. P.",
-    "Rios-Orjuela, J. C.",
-    "Florez Pai, C.",
-    "Posada-Vera, M. V.",
-    "O Connell, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769224 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-28",
-   "summary": {
-    "one_liner": "Compares taxonomic and functional diversity of frog and toad communities in three crude-oil-contaminated and three reference streams in the Narino coastal piedmont of the Colombian Choco, using Hill-number, beta diversity and multidimensional trait metrics.",
-    "plain": "Oil spills from a pipeline in a rainforest region of Colombia can keep leaking into streams for years. This study asked whether frog and toad communities in oil-affected streams have fewer species and also lose the varied roles those species play, compared with clean streams. The researchers surveyed six streams at night and found reference streams had more species and individuals overall, but the differences in ecological roles were small and the groups largely overlapped.",
-    "why": "Amphibians are among the most threatened vertebrates, so they are useful indicators of long-term damage. The result suggests that counting species alone may miss or overstate ecological effects, which matters for how impact assessments are designed; the small sample (six streams, 169 frogs) limits how far this can be generalized.",
-    "background": "- Taxonomic diversity: how many species are present and how evenly individuals are spread among them.\n- Functional diversity: how much variety there is in the traits species carry (body size, habitat use, breeding, etc.), which reflects the roles they play in the ecosystem.\n- Functional redundancy: when several species perform similar roles, so losing one does not remove a role.\n- Hill numbers and beta diversity: standard ways to measure diversity within a site and differences between sites.\n- Chronic disturbance: long-lasting, low-level stress rather than a single event.\n- Amphibians: frogs, toads and similar animals whose skin and aquatic life stages make them sensitive to pollution.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Conservation assessments of chronic anthropogenic disturbance increasingly ask whether changes in species composition translate into comparable changes in ecological function. This distinction is central to anticipating the long-term consequences of disturbance for ecosystem processes. Crude oil spills are a recurrent but understudied source of chronic disturbance in tropical freshwater ecosystems. We evaluated whether chronic oil contamination is associated with changes in taxonomic and functional diversity of anuran communities in six streams of the Narino coastal piedmont (Colombian Choco), within the area of influence of the Trans-Andean Pipeline. Amphibians are the most threatened vertebrate group worldwide and are particularly sensitive to both aquatic and terrestrial habitat degradation, making them sensitive indicators of chronic disturbance. We compared three oil-contaminated and three reference streams using standardized nocturnal surveys, Hill-number diversity, beta diversity, and multidimensional functional traits. We recorded 169 individuals from 24 species. Reference streams collectively contained more species and individuals than oil-contaminated streams, although coverage-standardized diversity varied substantially among individual streams and confidence intervals broadly overlapped. In contrast, functional diversity metrics, including functional richness, evenness, divergence, and trait composition, showed broad overlap between stream types. Overall, taxonomic patterns tended to favor reference streams, but these differences were not accompanied by a clear functional simplification, revealing a partial decoupling between taxonomic and functional responses consistent with high functional redundancy in one of the world's most biodiverse and chronically oil-exposed tropical regions. This decoupling underscores the need to incorporate functional, not only taxonomic, metrics into biodiversity impact assessments of chronic contamination in biodiversity hotspots.",
    "source": "biorxiv"
   },
   {

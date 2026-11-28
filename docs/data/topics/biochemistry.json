@@ -3,32 +3,6 @@
  "updated": "2026-11-28",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.11.24.768040",
-   "title": "Antifungal and Antibiofilm Activity of a Thermostable Lipid Transfer Protein-Enriched Fraction from Capsicum annuum L. Seeds against Candidozyma auris",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768040v1",
-   "authors": [
-    "Vera Gonzalez, S. M.",
-    "Larrondo, C.",
-    "Claver, S.",
-    "Moreno-Romero, J.",
-    "Garcia-Pardo, J.",
-    "Obregon, W. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768040 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-28",
-   "summary": {
-    "one_liner": "A heat-stable, lipid-transfer-protein-enriched fraction from pepper (Capsicum annuum) seeds showed antifungal and antibiofilm activity against multidrug-resistant Candidozyma auris and related Candida species in laboratory tests.",
-    "plain": "Candidozyma auris is a yeast that can cause hard-to-treat hospital infections and often resists common antifungal drugs. The researchers heated a crude extract from chili pepper seeds, which kept a small group of proteins that stayed active after heating. In laboratory tests, this protein-rich fraction slowed or killed several strains of these yeasts, including strains that did not respond to fluconazole, and it also interfered with the early stages of biofilm (sticky film) formation and reduced cells within established biofilms.",
-    "why": "Few antifungal options exist for C. auris, and this study reports a new plant-derived source with a different structure, which may matter for drug development. The text describes only in-vitro work on one representative isolate for the killing concentrations, so it is an early step and says nothing yet about safety or use in patients.",
-    "background": "- Candidozyma auris (formerly Candida auris) is a multidrug-resistant yeast that causes serious hospital-acquired infections.\n- Fluconazole is a common antifungal drug; some isolates do not respond to it.\n- Biofilms are communities of microbes stuck to a surface and encased in a protective film, which makes them harder to kill.\n- Non-specific lipid-transfer proteins (nsLTPs) are small plant proteins that bind fat-like molecules; here they are the main components of the active fraction.\n- MIC (minimum inhibitory concentration) is the lowest dose that stops growth; MFC (minimum fungicidal concentration) is the lowest dose that kills the organism.\n- Trypsin inhibition is a measure of a protein's ability to block the digestive enzyme trypsin, reported here as a property of the fraction.\n- LC-MS/MS is a laboratory method for identifying proteins by their mass and fragments.\n- Results are from lab cultures, not animals or people.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "The emergence of multidrug-resistant Candidozyma auris (C. auris) has intensified the search for antifungal molecules with alternative structures and mechanisms of action. Here, we investigated Capsicum annuum L. seeds as a source of thermostable antifungal peptides. Thermal fractionation of a crude aqueous seed extract (RBPCE) yielded a heat-treated fraction (RBPHT) enriched in low-molecular-weight proteins. LC-MS/MS identified the type I and type II non-specific lipid-transfer proteins Ca-nsLTP1 and Ca-nsLTP2 as its predominant constituents. Compared with RBPCE, RBPHT displayed increased trypsin-inhibitory potency. RBPHT inhibited C. albicans, C. krusei, and C. auris isolates from clades I, III, and IV, including isolates showing no detectable response to fluconazole under the conditions tested. Against a representative South American clade IV isolate, the nsLTP-enriched fraction exhibited minimum inhibitory and fungicidal concentrations of 180 and 360 g/mL, respectively. RBPHT also suppressed early biofilm establishment by C. albicans and C. auris and markedly reduced viable biofilm-associated populations when applied after initial cell adhesion. These findings provide the first evidence of antifungal and antibiofilm activity by a Capsicum seed-derived nsLTP-enriched fraction against C. auris and position Ca-nsLTP1 and Ca-nsLTP2 as promising plant-derived candidates for further antifungal development.",
-   "source": "biorxiv"
-  },
-  {
    "uid": "biorxiv:10.64898/2026.11.27.769052",
    "title": "RNA structure probing with 4-base-recognizing RNA cutters",
    "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769052v1",
@@ -40,14 +14,39 @@
    "primary_category": "biochemistry",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "In vitro tests of whether human tRNase ZL guided by engineered \"hook-type\" sgRNAs can cut 32-nt RNA targets, mapping how sequence length, base composition, folding and reaction conditions affect cutting, as a possible way to probe RNA structure.",
-    "plain": "Cells contain RNA molecules that fold into shapes, and those shapes affect what the RNA does. This paper asks whether a set of guide molecules can direct an RNA-cutting enzyme to specific short sequences, so that the cuts reveal which parts of an RNA are open and which are tightly folded. The authors tested nine short RNA targets with thirteen guide designs under four conditions and found that cutting happened only in the more open or loosely folded parts of the target.",
-    "why": "If the approach works in living cells, it could give researchers a way to read the three-dimensional shapes of cellular RNA, which the authors link to understanding mRNA and non-coding RNA function and to precision medicine. The text is limited to test-tube experiments on short targets, so its usefulness in cells is a hypothesis the paper itself states but does not test.",
-    "background": "- RNA is a chain of four bases (A, U, G, C) that folds into shapes; folding controls function.\n- mRNA carries instructions for making proteins; non-coding RNA performs other cellular roles.\n- tRNase ZL is a human enzyme that cuts RNA; a guide RNA can direct it to a chosen site.\n- A \"hook-type\" sgRNA is a designed guide that pairs with the target to set where the enzyme cuts; \"4-base-recognizing\" means it targets four-base sequences.\n- \"Structure probing\" means using a chemical or enzymatic reaction to learn which RNA regions are folded.\n- The study is in vitro (in test tubes), not in cells; spermidine is a small positively charged molecule used as an alternative to magnesium ions in the buffer.",
+    "one_liner": "In vitro study testing whether human tRNase ZL guided by \"hook-type\" sgRNAs, designed to recognize 4-base sequences, can cleave 32-nt RNA targets, and how target folding, guide design, temperature and metal/polyamine conditions affect cleavage as a possible way to probe RNA structure.",
+    "plain": "Cells fold their RNA molecules into complex shapes, and knowing those shapes helps explain what the RNA does. This paper tests a molecular \"scissors\" system: a human enzyme (tRNase ZL) guided by a designed guide RNA that tells it where to cut. The authors checked whether the scissors cut short test RNAs in a test tube, and found that cutting happened only where the RNA was loosely folded rather than tightly folded.",
+    "why": "If the approach works inside cells, it could give a way to map which parts of an RNA are open or tightly folded, which matters for understanding mRNA and non-coding RNA function. The text itself is limited to test-tube experiments with 32-nt RNAs and says in-cell use is only a suggestion, so its practical value is still unproven.",
+    "background": "- RNA is a chain of bases (A, U, G, C) that folds into 3D shapes; those shapes affect function.\n- mRNA carries genetic instructions; non-coding RNA performs regulatory roles without making protein.\n- tRNase ZL is a human enzyme that cuts RNA at specific places.\n- A guide RNA (sgRNA) directs the enzyme to a target by base pairing; \"hook-type\" refers to a guide design in this paper's sense.\n- \"4-base recognition\" means the guide matches four consecutive bases on the target to define the cut site.\n- Structure probing: using a cutting or chemical reagent to see which RNA regions are accessible.\n- Tested conditions: 37 or 50 °C, with magnesium chloride (MgCl2) or spermidine.\n- nt = nucleotide (one base unit); 32-nt means a 32-base RNA.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "To elucidate dynamic higher-order structures of RNA in human cells would be important not only to deeply understand the physiological functions of mRNA and non-coding RNA but also to establish precision medicine. tRNase ZL together with hook-type sgRNA works as a 4-base-recognizing RNA cutter. We thought that RNA structure probing using the RNA cutters with hook-type sgRNAs of various 4-base recognition sequences would provide valuable information on the higher-order structures of cellular RNA. In this study, we investigated the feasibility of this method in vitro. We examined nine 32-nt RNA targets of various degrees of folding for cleavability by human tRNase ZL guided by each of thirteen hook-type sgRNAs. The assays were carried out under four different conditions: at 37 or 50{degrees}C with MgCl2 or spermidine. From these assays, we identified four main findings: At least two consecutive G or C nt in the target RNA recognition sequence are needed for hook-type sgRNA to work as a guide for tRNase ZL. A longer target RNA recognition sequence of hook-type sgRNA provides better guiding ability, and the hook-type sgRNA that can form with target RNA a hairpin structure without bulged nucleotides shows a better guiding ability. tRNase ZL with hook-type sgRNA, which was designed to work as a 4-base-recognizing RNA cutter, can also work efficiently as a 3-base-recognizing RNA cutter in some cases. Cleavage of target RNA by tRNase ZL guided by hook-type sgRNA occurs only in unstructured or loosely-folded target RNA, suggesting that sgRNA-guided tRNase ZL can discriminate less folded regions from tightly folded ones in long cellular mRNA or non-coding RNA. Structure probing of cellular RNA by introducing into the cells the hook-type sgRNA designed based on the findings of this study would provide valuable information on the higher-order structures of the cellular RNA.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.23.768791",
+   "title": "Reduced expression of CorA-like metal-ion transporter homologs is associated with cation hexaammine resistance in Plasmodium falciparum.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768791v1",
+   "authors": [
+    "Yadav, M.",
+    "Abbas, A.",
+    "Kumar, V.",
+    "Bankar, M.",
+    "Gupta, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.23.768791 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-11-28",
+   "summary": {
+    "one_liner": "In Plasmodium falciparum, a cation hexaammine-selected resistant line showed no coding mutations in three CorA-like Mg2+ transporters (PfMIT1-3) but reduced PfMIT1 and PfMIT2 transcript levels, and the three proteins localized to the apicoplast and/or mitochondrion with distinct membrane association.",
+    "plain": "Malaria parasites need magnesium to survive, but how they move it across their membranes is poorly understood. The researchers used a family of metal-based compounds (cation hexaammines), which are known to block a type of magnesium transporter in bacteria, to kill the parasite and selected a resistant strain. The resistant parasites did not carry changes in the transporter genes themselves, but they made less RNA copy of two of them, and the proteins were found in parts of the cell such as the apicoplast (a leftover photosynthesis-related organelle) and the mitochondrion.",
+    "why": "The work links a family of magnesium transporters to parasite biology and suggests these proteins could be candidates for new antimalarial drug targets. The text does not show whether the transporters are themselves the drug's target in the parasite, so that link remains a hypothesis.",
+    "background": "- Magnesium (Mg2+) is an essential mineral ion that cells must import and regulate.\n- CorA is a well-studied bacterial magnesium channel-like transporter; this family is the reference point for the PfMIT proteins.\n- Cation hexaammines are metal complexes with six ammonia groups; they are used here as a pharmacological probe.\n- IC50 is the drug concentration that halves parasite growth; a seven-fold rise means the parasite tolerated about seven times more compound.\n- Transcript expression means how much messenger RNA a gene makes, which can drop without any change in the gene's DNA sequence.\n- Apicoplast and mitochondrion are organelles inside the parasite cell; membrane fractionation separates cell parts to see where proteins sit.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Magnesium (Mg{superscript 2}?) homeostasis is essential for parasite survival, yet its transport mechanisms in Plasmodium falciparum remain poorly defined. CorA-family Mg2+ transporters are established targets of cation hexaammines in bacteria, providing a pharmacological approach to investigate CorA-like proteins in malaria parasites. Cation hexaammines exhibited parasiticidal activities, and Co(III)Hex selection yielded a resistant parasite line with an approximately seven-fold increase in IC50 and a substantial growth defect. No coding mutations were detected in PfMIT1, PfMIT2, or PfMIT3; instead, resistance was associated with reduced PfMIT1 and PfMIT2 transcript expression levels. Structural analyses revealed conserved CorA features, including the GMN motif and two C-terminal transmembrane helices. PfMIT1 localized to both the apicoplast and mitochondrion, whereas PfMIT2 and PfMIT3 localized predominantly to the apicoplast. Membrane fractionation further demonstrated distinct membrane-associated states among the three proteins. Collectively, these findings implicate CorA-like Mg{superscript 2}? transporters in parasite biology and identify PfMIT proteins as candidates for antimalarial target development.",
    "source": "biorxiv"
   },
   {
