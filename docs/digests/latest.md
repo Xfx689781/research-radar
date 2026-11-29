@@ -7,9 +7,9 @@ New papers posted from about 2026-11-28 to 2026-11-29 (UTC).
 
 ## Highlights
 
-- **[Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)](https://www.biorxiv.org/content/10.64898/2026.11.16.767195v1)** (Computational and systems biology): Cells switch genes on and off through a web of regulatory links, and computer tools try to map that web from single-cell activity measurements. Different tools disagree and each misses some real links. This paper combines the maps from nine such tools into one, treating the combined map as a network, and reports that it recovers up to 26.55% of true links that individual tools missed across 14 datasets.
-- **[Cross-Stream Self-Supervised Learning Inspired by Feature-Biased Visual Processing in the Brain](https://www.biorxiv.org/content/10.64898/2026.11.09.765087v1)** (Neuroscience): The authors ask how a learning system can build useful visual understanding without being told the names of objects. They add two extra networks, one tuned to color and one to edge orientation, to a standard method that learns by recognizing that two altered versions of the same picture are the same image. In their tests, the combined model did better than the standard method in frozen-feature evaluation across all datasets and helped on a handwritten-character dataset where the standard method struggled.
-- **[Argonomics Explorer: an interactive database for dissecting Argonaute-RNA regulatory networks](https://www.biorxiv.org/content/10.64898/2026.11.25.769154v1)** (Computational and systems biology): Cells use small RNA molecules to guide Argonaute proteins to switch off particular messenger RNAs. Several studies have mapped which small RNAs and targets each Argonaute carries, but the data sit in separate places and are hard to compare. This paper presents a web tool that gathers these public datasets so researchers can look up and compare Argonautes, transcripts, and small RNAs across worms, flies, and human cells.
+- **[Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)](https://www.biorxiv.org/content/10.64898/2026.11.16.767195v1)** (Computational and systems biology): Cells switch genes on and off through a web of gene-to-gene influences, called a gene regulatory network, and computer tools that guess this web from single-cell activity data often miss real links. This paper proposes MuxGRN, which combines the guesses from nine such tools into one network, treating the network's structure as a whole rather than judging each link separately. On 14 real datasets, the authors report it recovers up to 26.55% of true links that individual tools miss, while keeping accuracy (AUPRC) comparable to the best single tool.
+- **[Cross-Stream Self-Supervised Learning Inspired by Feature-Biased Visual Processing in the Brain](https://www.biorxiv.org/content/10.64898/2026.11.09.765087v1)** (Neuroscience): The paper asks whether an AI system can learn to see well from unlabelled pictures if it is guided by the way the brain separates visual features like colour and edge orientation into different processing streams. The authors build such a hybrid model, train it on a subset of ImageNet, and test it on five datasets, including one of handwritten characters. They report that it generally beats a standard method (SimCLR), and that orientation guidance helps more than colour guidance on these datasets.
+- **[Argonomics Explorer: an interactive database for dissecting Argonaute-RNA regulatory networks](https://www.biorxiv.org/content/10.64898/2026.11.25.769154v1)** (Computational and systems biology): Cells use small RNA molecules and Argonaute proteins as a targeting system that switches off specific messenger RNAs. Researchers have measured which small RNAs each Argonaute protein carries, but the data sit in separate studies that are hard to compare. This paper presents an online tool that gathers those public datasets so users can look up and compare Argonaute proteins, transcripts, and small RNAs across worms, flies, and human cells.
 
 ## Probability
 
@@ -92,18 +92,35 @@ Nothing notable this time.
 ### [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
 *Jagmeet Singh* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.07
 
-- **In one sentence**: Rocket, an Indian startup in the AI app-building market that competed with Lovable and Replit, is shutting down after investors canceled a planned funding round, according to a news article backed by Accel and Salesforce Ventures.
-- **In plain words**: An Indian company called Rocket, which made tools that let people build software apps by describing them in plain language with AI, says it is closing. The article says it was left with only a few months of cash after investors pulled out of a fundraising round they had planned to join. The text is short and does not give details beyond that.
-- **Why it matters**: It is a concrete example of an AI startup failing when its funding dries up, which is worth watching in a crowded market of similar tools. The article does not say whether the wider sector is under strain, so any larger conclusion would be speculative.
-- **Background needed**: - Rocket is described as a rival to Lovable and Replit, which are companies that sell AI tools for building apps or websites from prompts.
-- "Runway" means how long a company can keep operating on the cash it has left.
-- A "funding round" is a planned raise of money from investors, often needed to keep a young startup running.
-- Accel and Salesforce Ventures are investment firms that were backers of Rocket.
-- The article is brief; it gives no figures on Rocket's size, revenue, or the reasons investors withdrew. · level: introductory
+- **In one sentence**: Rocket, an Indian startup in the AI app-building space that competed with Lovable and Replit, is shutting down after investors cancelled a planned funding round, according to a short news item backed by Accel and Salesforce Ventures.
+- **In plain words**: An Indian company called Rocket, which made tools that use AI to help people build software apps, says it is closing. It says that after investors called off a funding round it had planned, it had only a few months of cash left to keep running. The article is brief and gives no further detail on the company's finances or what happens to its users.
+- **Why it matters**: It is a small example of how hard it can be for startups in the crowded AI app-building market to keep raising money, and it may hint at pressure on rivals such as Lovable and Replit. The text does not say whether this reflects a wider trend, so that link is uncertain.
+- **Background needed**: - Rocket: an Indian startup that competed with Lovable and Replit.
+- Lovable and Replit: companies whose AI tools let users build software by describing what they want in plain language ("vibe coding").
+- Accel and Salesforce Ventures: venture investors that backed Rocket.
+- Runway: how many months a company can keep operating before its cash runs out.
+- Funding round: a fundraising event in which investors buy shares in a startup. · level: introductory
 
 <details><summary>Original abstract</summary>
 
 Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.
+
+</details>
+
+### [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+*Anthony Ha* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.03
+
+- **In one sentence**: A short news item reports that a hedge fund manager used AI-related tools to covertly record his dates, with the article's text limited to a single sentence describing the case.
+- **In plain words**: This article is about a man who worked as a hedge fund manager (someone who manages investment funds) and who wanted to do better in dating. According to the text, he went so far as to secretly record the people he dated. The provided text is only one sentence, so it does not say what tools he used, what happened next, or what anyone else said about it.
+- **Why it matters**: It is a small example of how AI tools can be used to intrude on other people's privacy, which is a live concern as such tools become easier to use. The text is too thin to say more about its wider significance.
+- **Background needed**: - Hedge fund: a private investment fund that manages money for wealthy or institutional clients.
+- Covert recording: capturing audio or video of someone without their knowledge or consent, which is illegal in many places depending on the setting and local law.
+- Consent and privacy: the general expectation that people agree before being recorded, especially in private conversations.
+- AI tools: software that can process speech, images or text; the article's title links them to the recording, but the body does not explain how. · level: introductory
+
+<details><summary>Original abstract</summary>
+
+A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
 
 </details>
 
@@ -248,17 +265,16 @@ Nothing notable this time.
 ### [Antifungal and Antibiofilm Activity of a Thermostable Lipid Transfer Protein-Enriched Fraction from Capsicum annuum L. Seeds against Candidozyma auris](https://www.biorxiv.org/content/10.64898/2026.11.24.768040v1)
 *Vera Gonzalez, S. M.; Larrondo, C.; Claver, S. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.11.24.768040 v1 · relevance 0.05
 
-- **In one sentence**: A heat-stable, low-molecular-weight protein fraction from Capsicum annuum (pepper) seeds, dominated by two non-specific lipid-transfer proteins (Ca-nsLTP1 and Ca-nsLTP2), shows antifungal and antibiofilm activity against several Candidozyma auris isolates and other Candida species in vitro.
-- **In plain words**: Candidozyma auris is a drug-resistant yeast that can cause hard-to-treat infections, so new antifungal options are needed. The researchers extracted proteins from pepper seeds, heated the extract to keep only the heat-stable part, and found that this fraction is mostly two small lipid-transfer proteins. In laboratory tests, the fraction killed or stopped the growth of several C. auris isolates, including some that did not respond to fluconazole, and it also interfered with the sticky film-like communities (biofilms) these yeasts form.
-- **Why it matters**: Biofilms and drug resistance make Candida-type infections difficult to clear, so a plant-derived molecule that works against both is of interest for future drug development. The text reports laboratory results only; it does not show safety, effectiveness in animals or people, or how the proteins act, so its practical value is still unknown.
-- **Background needed**: - Candidozyma auris (formerly Candida auris) is a multidrug-resistant yeast; "clades" are its genetic lineages.
-- Fluconazole is a common antifungal drug; resistance means it no longer works well.
-- Biofilms are layers of cells stuck to a surface and embedded in a protective matrix, which makes them harder to kill.
-- Non-specific lipid-transfer proteins (nsLTPs) are small plant proteins that bind fatty molecules; many are heat-stable.
-- MIC (minimum inhibitory concentration) is the lowest dose that stops growth; MFC (minimum fungicidal concentration) is the lowest dose that kills the fungus.
-- LC-MS/MS is a lab method that identifies proteins by their mass fragments.
-- Trypsin inhibition is a measure of how well a sample blocks the digestive enzyme trypsin, used here as a biochemical activity marker.
-- All results are from laboratory cultures; no animal or human data are described. · level: research-level
+- **In one sentence**: A heat-treated fraction of crude Capsicum annuum (pepper) seed extract, enriched in the lipid-transfer proteins Ca-nsLTP1 and Ca-nsLTP2, shows antifungal and antibiofilm activity against multidrug-resistant Candidozyma auris and other Candida species in laboratory tests.
+- **In plain words**: Candidozyma auris is a hospital-linked yeast that is increasingly resistant to standard antifungal drugs. The researchers pulled a group of small, heat-stable proteins out of pepper seeds and tested them against several Candida and C. auris isolates, including some that did not respond to fluconazole. The fraction slowed or stopped yeast growth, killed the yeast at higher doses, and weakened the sticky biofilm layers the yeast form on surfaces.
+- **Why it matters**: Drug-resistant fungi are a growing clinical concern, so a plant-derived molecule with a different mode of action is of interest for future antifungal development. The text reports laboratory results only, so it does not show safety, effectiveness in patients, or that these proteins are the sole active agents.
+- **Background needed**: - Candidozyma auris (formerly Candida auris): a drug-resistant yeast that causes serious hospital infections.
+- Biofilm: a film of microbes stuck to a surface and encased in a protective matrix, which makes them harder to kill.
+- Minimum inhibitory concentration (MIC): the lowest dose that stops visible growth; minimum fungicidal concentration (MFC): the lowest dose that kills the organism.
+- Lipid transfer proteins (nsLTPs): small plant proteins that move fat-like molecules between membranes; some have antimicrobial activity.
+- Thermostable: stays active after heating, which here was used to separate the proteins from other material.
+- Fluconazole: a common antifungal drug to which some C. auris isolates are resistant.
+- LC-MS/MS: a lab method that identifies proteins by their mass and fragment patterns. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -269,15 +285,15 @@ The emergence of multidrug-resistant Candidozyma auris (C. auris) has intensifie
 ### [Chia Oil-Derived α-Linolenic Acid Supports Brain Docosahexaenoic Acid Concentrations with Turnover Approaching That of Preformed DHA in Mice](https://www.biorxiv.org/content/10.64898/2026.11.25.769228v1)
 *Klievik, B. J.; Tyrrell, A. D.; Chen, C. T. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.11.25.769228 v1 · relevance 0.03
 
-- **In one sentence**: In male mice fed graded doses of chia-oil alpha-linolenic acid (ALA), carbon-13 tracer kinetics show brain DHA concentrations and turnover that approach those seen with preformed fish-oil DHA, though plasma-based conversion estimates stay below 0.5%.
-- **In plain words**: Omega-3 fats are needed for healthy brains, and the brain's DHA supply can come from preformed DHA in fish or from DHA the body makes out of a plant fat called ALA. This study fed mice different amounts of chia-oil ALA, then tracked a labelled version of the fat over up to 168 days to see how fast DHA in the brain was replaced. At the highest ALA dose, brain DHA levels matched those of mice given fish-oil DHA, and brain DHA turned over at a rate closer to the fish-oil group than plasma-based estimates would suggest.
-- **Why it matters**: It challenges the common practice of judging how much plant ALA becomes brain DHA from blood levels alone, which may underestimate the contribution to the brain. Whether the findings apply to humans is not shown by this mouse study.
-- **Background needed**: - DHA (docosahexaenoic acid): a long-chain omega-3 fat that is abundant in brain and retina.
-- ALA (alpha-linolenic acid): a shorter omega-3 fat from plants such as chia and flaxseed; the body can convert a small part of it into DHA.
-- Turnover / half-life: how quickly a molecule in tissue is replaced; the time for half of a labelled pool to be replaced.
-- Carbon-13 labelling: using a heavier, non-radioactive form of carbon as a tracer to follow where a fat goes in the body.
-- Plasma vs. brain: blood measurements are easier to take than brain measurements, so they are often used as a proxy.
-- Results are from male mice only; the study does not test humans. · level: research-level
+- **In one sentence**: In mice fed graded doses of chia-oil alpha-linolenic acid (ALA), carbon-13 labelling shows brain and tissue DHA turnover approaching that of preformed fish-oil DHA at the highest ALA dose, with plasma-based conversion estimates below 0.5%.
+- **In plain words**: The body can turn a plant fat called ALA into DHA, an omega-3 fat the brain relies on, but how much this happens is hard to measure. This study fed mice different amounts of chia-oil ALA, then tracked a labelled version of the fat through blood, liver and brain over up to 168 days. At the highest ALA dose, brain DHA levels matched those of mice given DHA directly from fish oil, and the brain's DHA turnover came closer to that of the preformed DHA than the blood-based estimates would suggest.
+- **Why it matters**: It challenges the common practice of judging ALA-to-DHA conversion from blood levels alone, and suggests ALA may help maintain brain DHA when direct DHA intake is low. The text reports only mouse results, so whether this applies to people is unknown.
+- **Background needed**: - ALA (alpha-linolenic acid): an omega-3 fat found in plants such as chia and flax.
+- DHA (docosahexaenoic acid): a long omega-3 fat that is a major building block of brain and retina; it is often obtained directly from fish oil.
+- Conversion: the body can lengthen and modify ALA into DHA, but this process is generally thought to be inefficient.
+- Half-life: the time for half of a substance to be replaced or cleared from a tissue; a longer half-life means slower turnover.
+- Isotope labelling: using a heavier, non-radioactive form of carbon (carbon-13) as a traceable tag to follow where a fat goes and how fast it is replaced.
+- Study design: male mice on diets with 0.2% to 9% ALA (as share of dietary fat), compared with a reference group on 1.8% ALA plus 0.9% DHA. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -294,17 +310,18 @@ Nothing notable this time.
 ### [Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)](https://www.biorxiv.org/content/10.64898/2026.11.16.767195v1)
 *Tong, T. P.; Pang, J.* · `bioinformatics` · bioRxiv doi:10.64898/2026.11.16.767195 v1 · relevance 0.11
 
-- **In one sentence**: MuxGRN aggregates gene regulatory networks predicted by nine models from single-cell RNA data, using self-supervised multiplex link prediction (CompGCN plus a variational graph autoencoder) rather than edge-level voting or ground-truth labels.
-- **In plain words**: Cells switch genes on and off through a web of regulatory links, and computer tools try to map that web from single-cell activity measurements. Different tools disagree and each misses some real links. This paper combines the maps from nine such tools into one, treating the combined map as a network, and reports that it recovers up to 26.55% of true links that individual tools missed across 14 datasets.
-- **Why it matters**: Better gene network maps could help researchers pick candidate regulators to test in the lab, but the text only reports benchmark results on 14 datasets and does not show downstream biological use. The gain is framed as recovering missed edges while keeping precision (AUPRC) comparable to the best single model, not as a clear across-the-board improvement.
-- **Background needed**: - Gene regulatory network (GRN): a map of which genes influence which other genes, drawn as nodes (genes) and edges (links).
-- Single-cell RNA sequencing: a method that measures how active each gene is in individual cells.
-- Unsupervised setting: inference without a known answer key of true links to learn from.
-- Aggregation/ensembling: combining several imperfect predictors so their joint result is better than any one alone.
+- **In one sentence**: MuxGRN aggregates gene regulatory networks inferred by nine models from single-cell RNA data, using self-supervised multiplex link prediction with CompGCN and a variational graph autoencoder rather than edge-level voting.
+- **In plain words**: Cells switch genes on and off through a web of gene-to-gene influences, called a gene regulatory network, and computer tools that guess this web from single-cell activity data often miss real links. This paper proposes MuxGRN, which combines the guesses from nine such tools into one network, treating the network's structure as a whole rather than judging each link separately. On 14 real datasets, the authors report it recovers up to 26.55% of true links that individual tools miss, while keeping accuracy (AUPRC) comparable to the best single tool.
+- **Why it matters**: Better reconstruction of gene networks could help researchers find which genes drive a cell's behavior, which matters for understanding disease and development. The text does not show how the method performs beyond the reported datasets, so its practical value remains to be tested.
+- **Background needed**: - Gene regulatory network (GRN): a map of which genes influence which other genes, drawn as nodes (genes) and edges (influences).
+- Single-cell RNA sequencing: a measurement of how active each gene is inside individual cells.
+- Unsupervised setting: the tools are not trained on known correct links, because those are scarce.
+- Aggregation / ensemble: combining several imperfect predictions into one, in the hope the combination is more reliable.
 - Link prediction: a graph task of guessing which missing connections should exist between nodes.
-- Graph neural networks (CompGCN, variational graph autoencoder): models that learn from network structure, with the autoencoder learning by reconstructing the graph itself.
-- AUPRC: a score for how well predicted links rank true links above false ones, especially useful when true links are rare.
-- Multiplex graph: a network with several layers of different link types, here one layer per GRN model. · level: research-level
+- Multiplex network: a network with several types of links (layers) among the same nodes.
+- Graph neural networks (CompGCN, variational graph autoencoder): machine learning models that learn from network structure.
+- AUPRC: a score for how well predicted links rank true links above false ones; higher is better.
+- True-positive edge: a predicted or recovered link that is actually correct. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -315,15 +332,16 @@ Gene regulatory networks (GRNs) capture the complex gene interactions underlying
 ### [Argonomics Explorer: an interactive database for dissecting Argonaute-RNA regulatory networks](https://www.biorxiv.org/content/10.64898/2026.11.25.769154v1)
 *Wu, W.-S.; Bhandari, M.; Tai, C.-Y. et al.* · `bioinformatics` · bioRxiv doi:10.64898/2026.11.25.769154 v1 · relevance 0.10
 
-- **In one sentence**: Argonomics Explorer is a free, searchable web database that integrates public small-RNA sequencing data from AGO-IP and AGO-mutant experiments in worms, flies, and human cells to compare Argonaute-small RNA and Argonaute-target interactions.
-- **In plain words**: Cells use small RNA molecules to guide Argonaute proteins to switch off particular messenger RNAs. Several studies have mapped which small RNAs and targets each Argonaute carries, but the data sit in separate places and are hard to compare. This paper presents a web tool that gathers these public datasets so researchers can look up and compare Argonautes, transcripts, and small RNAs across worms, flies, and human cells.
-- **Why it matters**: It makes existing gene-regulation data easier to reuse, which can help researchers judge how specific or redundant each Argonaute's job is. The text presents a few example findings (such as miRNA star strands loaded onto AGO-2 in flies, and mir-35 family members favouring worm ALG-2), but it does not give broader impact claims, so its wider significance is best judged by users.
-- **Background needed**: - Argonaute (AGO) proteins are the effector units that use short RNA guides to find and regulate matching RNA targets.
-- Small RNAs include microRNAs (miRNAs), short regulatory RNAs that often dampen gene expression.
-- "AGO-IP" means pulling down an Argonaute protein with an antibody to see which small RNAs and targets it carries.
-- miRNA "star strands" are the less abundant partner strand of a miRNA duplex, usually discarded but sometimes loaded into Argonaute.
-- Model organisms named: C. elegans (worm), D. melanogaster (fruit fly), and human cell lines.
-- A "mutant-derived" profile comes from organisms or cells lacking a specific Argonaute, showing what changes when it is removed. · level: research-level
+- **In one sentence**: Argonomics Explorer is a free, searchable web database that integrates public small-RNA sequencing data from Argonaute-IP and mutant experiments in C. elegans, Drosophila, and human cells to compare AGO-sRNA and AGO-target interactions.
+- **In plain words**: Cells use small RNA molecules and Argonaute proteins as a targeting system that switches off specific messenger RNAs. Researchers have measured which small RNAs each Argonaute protein carries, but the data sit in separate studies that are hard to compare. This paper presents an online tool that gathers those public datasets so users can look up and compare Argonaute proteins, transcripts, and small RNAs across worms, flies, and human cells.
+- **Why it matters**: It makes existing datasets easier to compare, which helps judge how specific or overlapping the roles of different Argonaute proteins are. The text reports a few example applications (fly miRNA star strands on AGO-2, a mir-35 family preference for worm ALG-2, and oncomiR-1 with human AGO2), but it does not show broader impact beyond these examples.</why>
+<parameter name="background">- Argonaute (AGO) proteins: carriers that load small RNAs and guide them to matching target RNAs.
+- Small RNAs (sRNAs): short RNA molecules, including microRNAs (miRNAs), that regulate gene expression.
+- miRNA star strand: the less abundant partner strand of a miRNA duplex, normally discarded but sometimes loaded into an Argonaute.
+- AGO-IP: immunoprecipitation, a lab method that pulls out one Argonaute protein and the RNAs bound to it for sequencing.
+- Mutant-derived profiles: small RNA measurements from organisms lacking a specific Argonaute, used to test which small RNAs depend on it.
+- Specificity vs. redundancy: whether each Argonaute has unique roles or can be replaced by others.
+- **Background needed**:  · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -336,16 +354,15 @@ Argonaute (AGO) family proteins associate with small RNAs (sRNAs) to form comple
 ### [Cross-Stream Self-Supervised Learning Inspired by Feature-Biased Visual Processing in the Brain](https://www.biorxiv.org/content/10.64898/2026.11.09.765087v1)
 *Han, Z.; Li, Y.-F.; Edwards, E. M. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.11.09.765087 v1 · relevance 0.07
 
-- **In one sentence**: The paper proposes BioCLR, a self-supervised visual learning method that adds color- and orientation-biased networks, inspired by feature-specific streams in the visual brain, to the contrastive SimCLR framework, and tests it on ImageNet-100 and four transfer datasets.
-- **In plain words**: The authors ask how a learning system can build useful visual understanding without being told the names of objects. They add two extra networks, one tuned to color and one to edge orientation, to a standard method that learns by recognizing that two altered versions of the same picture are the same image. In their tests, the combined model did better than the standard method in frozen-feature evaluation across all datasets and helped on a handwritten-character dataset where the standard method struggled.
-- **Why it matters**: It tests a specific idea from neuroscience, that separate brain pathways for color and shape might guide learning, inside a working machine learning system. The text does not show that this has been established beyond these benchmarks, so its broader relevance to how the brain learns remains a hypothesis.
-- **Background needed**: - Self-supervised learning: training a model on images without human labels, by creating its own learning task.
-- Contrastive learning (e.g., SimCLR): the model learns to treat two randomly altered views of one image as the same and different images as different.
+- **In one sentence**: BioCLR adds colour- and orientation-biased network branches to the contrastive self-supervised model SimCLR, and reports gains in frozen linear evaluation and limited-label fine-tuning on ImageNet-100 and four transfer datasets.
+- **In plain words**: The paper asks whether an AI system can learn to see well from unlabelled pictures if it is guided by the way the brain separates visual features like colour and edge orientation into different processing streams. The authors build such a hybrid model, train it on a subset of ImageNet, and test it on five datasets, including one of handwritten characters. They report that it generally beats a standard method (SimCLR), and that orientation guidance helps more than colour guidance on these datasets.
+- **Why it matters**: It is a concrete test of whether a idea from neuroscience, feature-specific visual streams, can improve how machines learn representations without labels. The text does not establish how strongly the brain analogy holds, so the link to real neural mechanisms should be read as a suggestion rather than a demonstrated finding.
+- **Background needed**: - Self-supervised learning: training on unlabelled images by making the model recognise different augmented views of the same image.
+- Contrastive learning (SimCLR): a method that pulls views of one image together and pushes other images apart in the model's internal representation.
 - Frozen linear evaluation: freezing the learned features and training only a simple classifier on top, to measure feature quality.
-- Fine-tuning with limited labels: adjusting the whole model using only a small number of labeled examples.
-- Negative transfer: when pretraining hurts performance on a new task compared with not pretraining.
-- Visual streams: in the brain, separate pathways process different features such as color and orientation.
-- ImageNet-100: a 100-class subset of the ImageNet photo dataset. · level: research-level
+- Fine-tuning with limited labels: adjusting the whole model using only a small number of labelled examples.
+- Negative transfer: when pretraining makes performance worse on a new task.
+- Visual streams: the brain is thought to process features such as colour and orientation in partly separate pathways; the paper draws on this idea. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -356,17 +373,17 @@ Humans and other animals develop rich visual representations without explicit ob
 ### [Human iPSC-derived Olfactory Sensory Organoids model olfactory function and drug response](https://www.biorxiv.org/content/10.64898/2026.11.24.769047v1)
 *Singh, V.; Pantula, A.; Joshi, K. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.11.24.769047 v1 · relevance 0.07
 
-- **In one sentence**: Human iPSC-derived olfactory sensory organoids are characterized by single-nuclei RNA sequencing, fetal nasal atlas comparison, and electrophysiology, and are used to test how three glioma-relevant kinase inhibitors alter neuronal network activity.
-- **In plain words**: Some brain drugs are sprayed into the nose, so they may reach nerve tissue there before the brain. This paper grew a small three-dimensional model of human smell tissue from stem cells and checked whether it behaves like developing olfactory tissue. The authors then tested three cancer drugs on it and saw distinct changes in the electrical activity of its nerve cell networks.
-- **Why it matters**: Intranasal delivery is being explored as a way past the blood-brain barrier, but little is known about how drugs affect human smell tissue, so a human model could help assess that exposure. The text does not report clinical outcomes or how well the model predicts human responses, so its translational value remains to be shown.
-- **Background needed**: - Induced pluripotent stem cells (iPSCs): adult cells reprogrammed to an embryo-like state, which can then be coaxed into many cell types.
-- Organoid: a small, lab-grown 3D tissue culture that mimics some features of a real organ.
-- Olfactory sensory neurons: nerve cells in the nose that detect smells and send signals to the brain.
-- Blood-brain barrier: a protective layer of cells that limits which substances pass from blood into the brain.
-- Intranasal delivery: giving a drug through the nose, which may allow some of it to reach the brain by a different route.
+- **In one sentence**: Human iPSC-derived olfactory sensory organoids, grown for three months, show olfactory-like neuronal and glial cell types, developmental transcriptional programs compared with a fetal nasal atlas, spontaneous network bursting, and altered network activity after three kinase inhibitors.
+- **In plain words**: Researchers grew small three-dimensional balls of tissue from human stem cells that resemble the developing smell system in the nose. They tracked how the cells changed over three months, and found the tissue produced nerve-like and support-like cells and began firing electrical signals in coordinated bursts. When three cancer-related drugs were added, the tissue's electrical activity changed in different ways, suggesting the model could be used to test how drugs might affect nasal tissue.
+- **Why it matters**: The paper addresses a practical question: intranasal drug delivery is being explored to bypass the blood-brain barrier, yet little is known about how drugs given this way affect human olfactory tissue. A human model that can be tested for drug effects may offer a way to study that safety question, though the text does not establish how well the organoids predict effects in people.
+- **Background needed**: - Organoids: small lab-grown 3D tissue clusters made from stem cells, used as simplified models of organs.
+- Induced pluripotent stem cells (iPSCs): adult cells reprogrammed to an early stem-cell-like state, which can become many cell types.
+- Olfactory sensory neurons: nerve cells in the nose that detect smells.
 - Single-nuclei RNA sequencing: a method that reads which genes are active in individual cell nuclei, used to identify cell types.
-- Kinase inhibitors: drugs that block certain enzymes (kinases) involved in cell growth signalling; here, Dasatinib, Trametinib and Selumetinib, which are relevant to glioma (a brain tumour).
-- Network bursting: synchronized bursts of electrical firing across a group of connected cells. · level: research-level
+- Fetal nasal atlas: a reference map of cell types in human fetal nasal tissue, used for comparison.
+- Blood-brain barrier: a protective layer that limits what passes from the blood into the brain.
+- Kinase inhibitors: drugs that block enzymes (kinases) involved in cell signalling; here used in glioma (brain tumour) research.
+- Network bursting: synchronized bursts of electrical firing across many cells, measured on electrode arrays. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -379,16 +396,16 @@ Intranasal drug delivery is being explored as an alternative approach to overcom
 ### [A Mediator subunit regulates genome stability via direct and indirect transcriptional targets in Candida albicans](https://www.biorxiv.org/content/10.64898/2026.11.19.767865v1)
 *Shahina, Z.; Hendricks, P. S.; Carriel, C. C. et al.* · `genetics` · bioRxiv doi:10.64898/2026.11.19.767865 v1 · relevance 0.09
 
-- **In one sentence**: In the fungus Candida albicans, deleting the TLO gene family (the 14-copy MED2 Mediator-subunit paralogs) allowed growth on the normally toxic sugars sorbose and 2-deoxygalactose, traced to direct transcriptional control and to genome instability (loss of heterozygosity, aneuploidy, telomere dysregulation).
-- **In plain words**: Gene switches inside cells decide which genes are turned on, and this study looks at a family of related switch-parts in a yeast-like fungus that can cause infections. When researchers removed these copies, the fungus unexpectedly survived on two sugars that usually poison it. The authors report this survival came partly from changes in which genes are switched on and partly from scrambled or extra chromosome copies in the genome.
-- **Why it matters**: It suggests this gene family does more than regulate gene activity: it may also help keep the fungal genome stable, which matters for how the fungus adapts and resists drugs or host defenses. The text does not show how far these findings extend beyond these sugars or to clinical infection, so that link remains open.
-- **Background needed**: - Mediator: a large protein complex that helps switch genes on or off by bridging transcription factors and the cell's gene-reading machinery.
-- MED2 / TLO family: MED2 is one Mediator subunit; in C. albicans it exists in 14 near-identical copies called TLO genes.
-- Candida albicans: a common fungus that lives harmlessly on people but can cause opportunistic infections.
-- Toxic sugars sorbose and 2-deoxygalactose (2-DOG): wild-type cells die on them, so survival signals an altered cell.
-- Loss of heterozygosity and aneuploidy: genome changes where a chromosome pair loses one version or where extra or missing chromosomes appear.
+- **In one sentence**: In the fungus Candida albicans, deleting the TLO gene family (the MED2 paralogs of the Mediator transcription complex) lets mutants grow on the normally toxic sugars sorbose and 2-deoxygalactose, with survival linked to direct transcriptional changes and to genome instability such as loss of heterozygosity, aneuploidy, and telomere dysregulation.
+- **In plain words**: Cells switch genes on and off using a large protein assembly called Mediator, and the common fungus Candida albicans has an unusually large family of 14 near-copies of one Mediator part. When researchers removed these copies, the fungus could grow on two sugars that normally poison it. The authors report that this survival came partly from changes in which genes are switched on and partly from scrambled or extra chromosome copies in the genome, with the chromosome ends (telomeres) also less well controlled.
+- **Why it matters**: It suggests that this gene family does more than regulate gene activity: it may also help keep the fungal genome stable, which could matter for how the organism adapts and survives in a host. The text is a summary of findings only, so the wider significance for infection or treatment is not established here.
+- **Background needed**: - Mediator: a large protein complex that helps turn genes on or off, acting as a bridge between transcription factors and the cell's gene-copying machinery.
+- MED2 / TLO family: MED2 is one Mediator part; C. albicans has 14 copies (TLO genes), unlike the single copy of most Mediator subunits.
+- Candida albicans: a fungus that lives harmlessly in many people but can cause infections when the immune system is weakened.
+- Toxic sugar tests: sorbose and 2-deoxygalactose (2-DOG) kill wildtype cells, so growth on them signals a change in the cell's genetic or regulatory state.
+- Loss of heterozygosity and aneuploidy: genome-level changes where one copy of a chromosome region is lost or chromosomes are present in abnormal numbers.
 - Telomeres: protective caps at chromosome ends; their dysregulation signals genome instability.
-- Complementation: putting a gene back into a mutant to test whether it restores the original trait. · level: research-level
+- Complementation: putting a working gene back into a mutant to check that it restores the original trait. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -399,16 +416,17 @@ Gene families often arise for effector proteins that serve critical functions in
 ### [AHCY inhibition reshapes DNA methylation and transcriptional regulation in colorectal cancer cells](https://www.biorxiv.org/content/10.64898/2026.11.26.769437v1)
 *Tikkakoski, I.; Karttunen, K.; Patel, D. et al.* · `genomics` · bioRxiv doi:10.64898/2026.11.26.769437 v1 · relevance 0.08
 
-- **In one sentence**: Pharmacological inhibition of AHCY in GP5d colorectal cancer cells raises SAH, causes genome-wide DNA hypomethylation with localized hypermethylation, slows proliferation, and links promoter hypomethylation to upregulation of cell-cycle genes including CDKN1A.
-- **In plain words**: Cells rely on a chemical "methyl tag" system to switch genes on and off, and an enzyme called AHCY helps keep that system running by clearing a byproduct that would otherwise block it. The authors blocked this enzyme with a drug in colon cancer cells and measured metabolites, DNA methylation across the genome, and gene activity. They found that the cells lost methyl tags widely, grew more slowly, and turned on some cell-cycle brake genes, especially where the tags were removed near the start of a gene.
-- **Why it matters**: It connects cell metabolism directly to the epigenetic control of genes that stop cell division, which may matter for understanding how cancer cells respond to metabolic drugs. The text reports a single cell line, so how far these findings extend to tumours or other cells is not shown here.
-- **Background needed**: - DNA methylation: adding a small chemical tag to DNA, usually at CpG sites, that often silences nearby genes.
-- Methionine cycle: a metabolic pathway that produces the methyl donor SAM; it creates SAH as a byproduct.
-- SAH (S-adenosylhomocysteine): a byproduct that inhibits methyltransferase enzymes, which add methyl tags; AHCY breaks it down.
+- **In one sentence**: Pharmacological inhibition of AHCY in GP5d colorectal cancer cells causes SAH accumulation, genome-wide DNA hypomethylation, reduced proliferation, and gene expression changes, with promoter hypomethylation linked to upregulated cell-cycle genes such as CDKN1A.
+- **In plain words**: Cells rely on chemical tags, called methyl groups, that switch genes on or off without changing the DNA sequence itself. This study blocked an enzyme called AHCY in colon cancer cells, which caused a waste product to build up and removed many of these tags across the genome. The researchers found that cells grew more slowly, and that losing tags near the start of genes was linked to genes becoming more active, including a cell-cycle brake gene called CDKN1A.
+- **Why it matters**: It connects cellular methyl-group metabolism to gene switching and cancer cell growth, which could matter for understanding how metabolic drugs might act on tumours. The text reports a single cell line and does not show whether these effects would hold in patients or in other cancers, so its wider relevance is uncertain.
+- **Background needed**: - DNA methylation: adding a small chemical tag to DNA, usually reducing how active nearby genes are.
+- Methyl groups: small carbon-hydrogen units that cells pass around in a metabolic cycle (the methionine cycle) to build and tag molecules.
+- AHCY (adenosylhomocysteinase): an enzyme that clears S-adenosylhomocysteine (SAH), a by-product that blocks the enzymes which add methyl tags.
+- Hypomethylation / hypermethylation: losing or gaining these tags across DNA.
 - Promoter vs gene body: the promoter is the switch region just before a gene; the gene body is the coding stretch itself.
-- CDKN1A: a gene encoding a protein that halts the cell cycle.
-- Nanopore sequencing: a DNA reading method that can detect methyl tags directly.
-- Hypomethylation / hypermethylation: loss or gain of methyl tags. · level: research-level
+- CDKN1A: a protein that slows cell division, acting as a brake on the cell cycle.
+- Nanopore sequencing: a method that reads DNA strands directly, able to detect methyl tags.
+- Colorectal cancer (CRC) cell line GP5d: cancer cells grown in a lab dish, used as a model. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -421,15 +439,16 @@ DNA methylation is an important epigenetic mechanism regulating gene expression,
 ### [Hepatocyte NMD restrains inflammation and is impaired in alcohol-associated hepatitis](https://www.biorxiv.org/content/10.64898/2026.11.25.769153v1)
 *Jaso-Vera, M. E.; Takaoka, S.; Peiffer, B. et al.* · `molecular biology` · bioRxiv doi:10.64898/2026.11.25.769153 v1 · relevance 0.09
 
-- **In one sentence**: In mouse and human liver, reduced nonsense-mediated mRNA decay (NMD) capacity, via loss of UPF1/UPF2 or hepatocyte Upf2 deletion, is linked to inflammatory gene induction, with alcohol-associated hepatitis showing lower UPF1/UPF2 protein.
-- **In plain words**: Cells have a quality-control system that clears out faulty messenger RNA copies, the instructions cells use to make proteins. This study looked at whether weakening that system in liver cells, which happens in alcohol-associated hepatitis, helps drive inflammation. The authors found that the key proteins were less abundant in patient livers, and that switching off one of them in mouse liver cells caused injury and immune-gene activity.
-- **Why it matters**: Liver inflammation is a central feature of severe alcohol-related liver disease, and this paper proposes a possible internal cause, reduced RNA quality control in hepatocytes. The text supports a link between reduced NMD and inflammatory genes in mice and an association in patient samples, but it does not show that NMD loss causes the disease in people, so the connection remains a hypothesis.
-- **Background needed**: - Messenger RNA (mRNA) carries genetic instructions from DNA to the protein-making machinery of the cell.
-- Nonsense-mediated mRNA decay (NMD) is a cellular process that destroys mRNAs containing premature stop signals, and it also adjusts levels of some normal mRNAs.
-- UPF1 and UPF2 are core proteins required for NMD; lowering them reduces the process.
-- Hepatocytes are the main liver cells; alcohol-associated hepatitis is a severe inflammatory liver condition caused by heavy alcohol use.
-- Alternative splicing produces different mRNA isoforms from one gene; some isoforms contain premature stop codons and are typical NMD targets.
-- Knockdown or deletion means reducing or removing a gene's activity, here in mice or cultured cells. · level: research-level
+- **In one sentence**: In mouse and human liver, reduced nonsense-mediated mRNA decay (NMD) in hepatocytes, via loss of UPF1/UPF2 or Upf2 deletion, is linked to inflammatory gene induction and liver injury in alcohol-associated hepatitis, with canonical PTC-containing substrates responding only modestly.
+- **In plain words**: The paper looks at a cellular quality-control system that cleans up faulty messenger RNA copies, the instructions cells use to make proteins. In human livers from people with alcohol-associated hepatitis, two key parts of this system were markedly less abundant. When the researchers removed one of these parts from liver cells in mice, the livers showed injury, cell death, immune cell buildup, and rising inflammatory genes.
+- **Why it matters**: It suggests that a loss of this mRNA clean-up system in liver cells could feed the inflammation seen in alcohol-related liver disease, a link that is worth testing further. The authors also note that the usual test transcripts may not fully capture the system's effects, so the picture of how it works may need broadening; the text does not show whether blocking it would help patients.
+- **Background needed**: - mRNA is a temporary copy of a gene's instructions used to build proteins.
+- Nonsense-mediated mRNA decay (NMD) is a cell process that destroys mRNAs carrying premature stop signals (PTCs), and also regulates some normal mRNAs.
+- UPF1 and UPF2 are core proteins needed for NMD to work.
+- Alcohol-associated hepatitis is a serious, inflammatory form of alcohol-related liver disease.
+- Hepatocytes are the main liver cells; macrophages are immune cells that accumulate during inflammation.
+- Conditional gene deletion in mice removes a gene only in chosen tissue, here the liver cells.
+- RNA-seq measures the amount of RNA across the genome; intron-exon analysis looks at unspliced and spliced forms. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -440,14 +459,15 @@ Nonsense-mediated mRNA decay (NMD) limits the abundance of transcripts containin
 ### [Functional Right Ventricular and Atrial Cardiomyocytes Generated from Human Pluripotent Stem Cell-derived Second Heart Field Progenitors](https://www.biorxiv.org/content/10.64898/2026.11.25.769301v1)
 *Zhang, J.; Kim, G. C.; Leonov, V. et al.* · `developmental biology` · bioRxiv doi:10.64898/2026.11.25.769301 v1 · relevance 0.09
 
-- **In one sentence**: Human pluripotent stem cells were differentiated into second heart field progenitors and then into right ventricular and atrial cardiomyocytes, which were compared with first-heart-field-derived left ventricular cells by single-cell transcriptomics and electrophysiology.
-- **In plain words**: Heart muscle cells come in chamber-specific types, such as those in the right ventricle, the upper chambers (atria), and the left ventricle. This paper describes a way to grow human stem cells into right-ventricle-like and atrial-like heart muscle cells, and to compare them with left-ventricle-like cells. The authors used gene-activity profiling and electrical measurements, and report that the right-ventricle-like cells show a more pronounced early phase of electrical recovery after each beat, and respond differently to drugs.
-- **Why it matters**: Lab-grown heart cells of the correct chamber type could make disease models and drug tests more realistic, since most current stem-cell heart cells resemble only one chamber. The text does not show how far these cells match adult human chambers, so the practical value is still to be tested.
-- **Background needed**: - Pluripotent stem cells can be guided to become many cell types, including heart muscle cells (cardiomyocytes).
-- The embryonic heart forms from distinct progenitor groups: the first heart field (mainly left ventricle) and the second heart field (right ventricle and atria).
-- Single-cell RNA sequencing measures which genes each individual cell is switching on, which is used to assign cell identity.
-- Action potential: the electrical signal of one heartbeat in a cell; its shape (e.g., early "phase 1" repolarization) and drug responses help define cell type and maturity.
-- Markers mentioned: NPPA (trabecular, i.e., inner muscular layer of the ventricle), HEY2 (compact outer wall marker). · level: research-level
+- **In one sentence**: Human pluripotent stem cells were directed into second heart field progenitors, yielding right ventricular and atrial cardiomyocytes that were compared by single-cell transcriptomics and electrophysiology with left ventricular cells from the first heart field lineage.
+- **In plain words**: Heart muscle cells come in chamber-specific types, such as those in the right lower chamber, the upper chambers, and the left lower chamber. This paper describes a way to grow human stem cells into right-ventricle-type and atrial-type heart muscle cells, and compares them with left-ventricle-type cells. The authors report that the cells' gene activity resembles human fetal heart tissue and that their electrical signals and drug responses differ by chamber.
+- **Why it matters**: Lab-grown heart cells that match specific chambers could help model chamber-linked heart diseases and test drugs more precisely than mixed heart cell populations. The text does not describe clinical use, so any therapeutic relevance remains potential.
+- **Background needed**: - Pluripotent stem cells can, in principle, become any cell type, including heart muscle cells (cardiomyocytes).
+- The embryonic heart forms from two progenitor groups: the first heart field, which gives rise to the left ventricle, and the second heart field, which gives rise to the right ventricle and atria.
+- Single-cell RNA sequencing measures which genes each individual cell is switching on, which helps identify cell identity.
+- Action potential: the electrical pulse that makes a heart cell contract; its shape (for example, the early "phase 1" dip) varies by chamber.
+- Trabecular and compact myocardium are the spongy inner and dense outer layers of the ventricular wall; NPPA and HEY2 are marker genes for these.
+- Maturity here means how closely lab-grown cells resemble adult or fetal heart cells. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -460,17 +480,17 @@ Second heart field (SHF) progenitors give rise to distinct populations of cardio
 ### [Beyond antigen delivery: tailoring the Coated Bacterial Vaccine platform with a Lentilactobacillus kefiri S-layer protein to modulate vaccine-induced immunity](https://www.biorxiv.org/content/10.64898/2026.11.24.768567v1)
 *Harguindeguy, I.; Assandri, M. H.; Homse, M. A. et al.* · `immunology` · bioRxiv doi:10.64898/2026.11.24.768567 v1 · relevance 0.09
 
-- **In one sentence**: Adding a Lentilactobacillus kefiri S-layer protein (SLP 83111) to the surface of chemically inactivated Bacillus subtilis carriers shifts the antibody profile induced by a tetanus toxin fragment vaccine from strongly Th2-biased toward a more balanced response in mice.
-- **In plain words**: Vaccines often work by showing the immune system a harmless piece of a germ, and this study tests a way to stick that piece onto the surface of dead bacteria that act as a carrier. The researchers added a protein from a gut-associated bacterium to that carrier surface alongside a tetanus toxin fragment. In mice, the combined version produced a more even mix of antibody types than the version without the extra protein, and it protected mice somewhat better, though the survival improvement was described only as a trend.
-- **Why it matters**: The work suggests that the carrier design can be adjusted on purpose to steer the type of immune response, which matters for building vaccines that need different kinds of protection. It is a single study in mice with a modest survival difference, so its wider value for human vaccines is not yet clear.
-- **Background needed**: - Antigen: the part of a germ or toxin that the immune system learns to recognize.
-- Adjuvant/carrier: material that boosts or shapes the immune response to an antigen.
-- Th2 response: an immune pattern that leans toward antibody production (linked to IgG1 in mice) rather than the IgG2a pattern linked to a different arm of immunity.
-- IgG1 and IgG2a: two antibody subtypes in mice; their ratio is used as a rough gauge of which immune pattern dominates.
-- S-layer protein: a protein sheet that forms the outer surface of many bacteria.
-- Tetanus toxin fragment (TTFC): a non-toxic piece of tetanus toxin used as the vaccine antigen.
-- Binding measures (KD, Bmax, SPR): lab measures of how tightly the protein sticks to the carrier and how much can attach.
-- Cytokines (IL-1β, IL-6, IL-10): chemical messengers that immune cells release; macrophages are immune cells tested in a lab dish. · level: research-level
+- **In one sentence**: Adding an S-layer protein from Lentilactobacillus kefiri to a coated, chemically inactivated Bacillus subtilis vaccine carrier shifts the antibody response toward a more balanced IgG1/IgG2a profile in mice immunized against tetanus toxin fragment TTFC.
+- **In plain words**: Vaccines often need a carrier to show the immune system a target, and this study tests whether a protein from a common gut-associated bacterium can be attached to a dead bacterial carrier to change the type of immune response. The researchers coated inactivated Bacillus subtilis cells with a tetanus toxin fragment, with or without the added protein, and immunized mice. The version with the added protein gave a more even mix of antibody types and a trend toward better survival after a lethal toxin challenge, though the survival difference was not clearly significant in the text.
+- **Why it matters**: It suggests that the coated bacterial vaccine platform can be deliberately tuned, not just used to deliver antigens, which may matter for designing vaccines that need a specific immune profile. Because the work is in mice and reports only a trend on survival, its relevance to human vaccines is uncertain.
+- **Background needed**: - Vaccines work by training the immune system to recognize a target (antigen); carriers help present that target effectively.
+- Bacillus subtilis is a harmless soil bacterium; here its cells are chemically killed and used as a scaffold.
+- S-layer proteins are protein sheets that cover the surface of many bacteria and can bind to other materials.
+- Antibody subclasses IgG1 and IgG2a are markers of different immune "arms" in mice: IgG1 is typical of a Th2 response, IgG2a of a Th1-type response.
+- Th2-biased responses are one pattern; a more balanced ratio is often sought depending on the disease.
+- Tetanus toxin fragment C (TTFC) is a non-toxic piece of the tetanus toxin used as the antigen.
+- Macrophages are immune cells; IL-1β, IL-6 and IL-10 are signalling molecules (cytokines) that they release.
+- MP-SPR and adsorption isotherms are lab methods for measuring how strongly and how much a molecule binds to a surface. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -481,16 +501,16 @@ Coated Bacterial Vaccines (CBVs) are a versatile antigen display platform based 
 ### [Calcium Signaling and Glycerol-3-Phosphate Metabolism Coordinate Extracellular Vesicle Biogenesis in Cryptococcus neoformans](https://www.biorxiv.org/content/10.64898/2026.11.25.769125v1)
 *Piffer, A. C.; Coppee, J.-Y.; Commere, P.-H. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.11.25.769125 v1 · relevance 0.08
 
-- **In one sentence**: Using time-course RNA sequencing and a genome-wide genetic screen, this paper maps a calcium-calcineurin-Had1 pathway that links glycerol-3-phosphate metabolism and phospholipid homeostasis to extracellular vesicle production in the fungus Cryptococcus neoformans.
-- **In plain words**: Cryptococcus is a fungus that can cause serious infections in people, and like many cells it releases tiny membrane-wrapped bubbles called extracellular vesicles. The researchers asked what controls how much of this bubble-making happens. They found that a calcium-driven signalling switch (calcineurin) turns on a protein called Had1, which breaks down a fat-related molecule named glycerol-3-phosphate; without Had1, that molecule builds up, the cell's fats are reshuffled, and far fewer vesicles are made.
-- **Why it matters**: Fungal vesicles are thought to carry molecules that affect how fungi interact with their hosts, so understanding what drives their production may matter for infection biology. The text does not show whether this pathway affects infection or could be a treatment target, so those links remain open.
-- **Background needed**: - Extracellular vesicles: small, membrane-enclosed particles that cells release into their surroundings, carrying proteins, lipids and other molecules.
-- Cryptococcus neoformans: a fungus that can cause serious disease, especially in people with weakened immune systems.
-- Calcineurin: a calcium-activated enzyme that switches other proteins on or off in cells.
-- Glycerol-3-phosphate: a small fat-related metabolite used in building cell membranes; a phosphatase such as Had1 removes a phosphate group from it.
-- Phospholipids: fats that form the main structure of cell membranes.
-- RNA sequencing: a method for measuring which genes a cell is actively using at different times.
-- Genome-wide genetic screen: testing many gene deletions at once to see which ones change a trait, here vesicle output. · level: research-level
+- **In one sentence**: Using time-course RNA sequencing and a genome-wide genetic screen in Cryptococcus neoformans, this study maps a calcium-calcineurin-Had1 pathway that links intracellular signalling and glycerol-3-phosphate/phospholipid homeostasis to extracellular vesicle biogenesis.
+- **In plain words**: Many fungi, including the disease-causing yeast Cryptococcus neoformans, pack small membrane bubbles called extracellular vesicles and release them outside the cell. This paper asks how the yeast controls making those bubbles. The authors combined gene-activity measurements over time with a large screen of gene knockouts, and found that a calcium-driven signalling switch (calcineurin) turns on a protein called Had1; removing Had1 builds up a lipid building block and cuts vesicle output.
+- **Why it matters**: Fungal vesicles are thought to carry molecules that affect how fungi interact with their hosts, so knowing how they are made may matter for understanding infection. The text does not show whether this pathway affects virulence or could be a drug target, so those links remain open.
+- **Background needed**: - Extracellular vesicles: tiny membrane-enclosed sacs that cells release into their surroundings, carrying molecules between cells.
+- Cryptococcus neoformans: a yeast that can cause serious infections, mainly in people with weakened immune systems.
+- Calcium signalling and calcineurin: calcium ions act as messengers inside cells; calcineurin is an enzyme that responds to calcium and switches other proteins on or off.
+- Glycerol-3-phosphate: a small molecule used as a building block for fats (phospholipids) that form cell membranes.
+- Phosphatase: an enzyme that removes a phosphate group from a molecule; Had1 is one such enzyme.
+- RNA sequencing: a way of measuring which genes a cell is switching on at a given time.
+- Genome-wide genetic screen: testing many gene knockouts one by one to see which ones change a trait. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -503,15 +523,16 @@ Extracellular vesicles (EVs) are increasingly recognized as important mediators 
 ### [Bacteroides ovatus administration enhanced α-mPD-1 immunotherapy in a mouse colorectal cancer model](https://www.biorxiv.org/content/10.64898/2026.11.24.769059v1)
 *Zhang, H.; Zhang, S.; Chen, H.-Y. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.11.24.769059 v1 · relevance 0.06
 
-- **In one sentence**: In an MC38 syngeneic mouse colorectal cancer model, co-administration of Bacteroides ovatus with anti-mouse PD-1 blockade gave the strongest tumor reduction (53% versus PBS controls), with accompanying microbiome and multi-compartment metabolomic changes.
-- **In plain words**: Researchers tested whether giving mice a common gut bacterium, Bacteroides ovatus, could make a standard cancer immunotherapy work better against colon tumors. The combination shrank tumors more than the control treatment, and it was linked to shifts in gut bacteria and in chemicals measured in tumors, blood, and stool. The text describes these links as associations, so it does not show the bacterium caused the effect.
-- **Why it matters**: Gut bacteria are known to influence how patients respond to checkpoint immunotherapy, so a specific bacterial strain that improves response in a mouse model is of interest for future work. The text does not say whether the findings would carry over to humans, and it is a single mouse study.
-- **Background needed**: - Immune checkpoint blockade (here, anti-PD-1 antibody) is a cancer treatment that releases the immune system's brakes so it can attack tumors.
-- The gut microbiome is the community of microbes living in the intestine; these microbes can affect immune responses, including to cancer drugs.
-- Bacteroides is a common genus of gut bacteria; B. ovatus is one species.
-- MC38 is a standard mouse colon cancer cell line used in experiments; "syngeneic" means the mice and tumor cells are genetically matched.
-- Metabolomics measures the small molecules (metabolites) in a sample; 16S rRNA profiling identifies which bacteria are present by reading a marker gene; qPCR quantifies a specific bacterium's DNA.
-- Cross-omics analysis links microbe data with metabolite data to find correlations, which do not prove cause and effect. · level: research-level
+- **In one sentence**: In an MC38 mouse colorectal tumor model, adding Bacteroides ovatus to anti-mouse PD-1 immunotherapy gave the strongest tumor reduction (53% versus PBS controls), with accompanying shifts in gut bacteria and tumor, blood and fecal metabolites.
+- **In plain words**: Immunotherapy drugs that release the immune system's brakes work for some cancer patients but not all, and gut bacteria appear to influence how well they work. This study tested whether giving mice a specific gut bacterium, Bacteroides ovatus, alongside an anti-PD-1 antibody shrinks colon tumors more than the antibody alone. The combination produced the largest tumor reduction, and the researchers tracked bacteria and chemical byproducts (metabolites) in tumors, blood and stool to describe the changes.
+- **Why it matters**: It adds to the evidence that particular gut microbes can modify cancer immunotherapy in animals, and it maps the chemical changes that go with it. The text reports associations rather than proof of cause, and it is an animal study, so whether this carries over to people is unknown.
+- **Background needed**: - PD-1 is a receptor on immune cells; blocking it (immune checkpoint blockade) can let immune cells attack tumors.
+- The gut microbiota is the community of microbes in the intestine; Bacteroides is a common genus of gut bacteria.
+- MC38 is a mouse colorectal cancer cell line used in standard laboratory experiments.
+- 16S rRNA profiling identifies which bacteria are present by reading a marker gene; qPCR measures how much of a specific organism's DNA is present.
+- Metabolomics measures small molecules (metabolites) such as lipids and sugar derivatives; "oxidized lipids" are fats damaged by oxygen reactions.
+- Flow cytometry counts and characterizes immune cells; here it was described as exploratory.
+- The paper is a mouse study; the abstract gives no details on sample sizes, statistics or mechanism. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -522,18 +543,17 @@ The gut microbiota modulates responses to immune checkpoint blockade, yet the me
 ### [A BMP-to-GREM1 cancer-associated fibroblast switch at the colorectal cancer invasive front, revealed by histology-anchored spatial transcriptomics](https://www.biorxiv.org/content/10.64898/2026.11.25.769142v1)
 *Niwase, S.; Pardo Romero, J.; Fujiyama, A. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.11.25.769142 v1 · relevance 0.05
 
-- **In one sentence**: A histology-anchored spatial transcriptomics framework maps colorectal cancer fibroblast states across the invasive front, reporting a BMP-to-GREM1 switch in cancer-associated fibroblasts and proposing GREM1 and IL-1 as front-targeted hypotheses.
-- **In plain words**: This paper asks which support cells near the edge of a colon tumour send signals to the cancer cells, and how far that influence reaches. The authors built a method that uses ordinary stained tissue slide images to find individual cells and the tumour border, then assigns gene activity measurements back to the cell that produced them. In three patients' tumours they found that fibroblasts (connective-tissue cells) change from one type deeper in the tumour to a GREM1-producing type at the leading edge.
-- **Why it matters**: Understanding which signals act at the invasive edge of a tumour matters because that is where spread begins, and the paper suggests GREM1 and IL-1 as possible drug targets. These are hypotheses from a small set of patients and a mix of mouse and bulk data, so they need experimental and clinical testing before any therapeutic relevance is established.
+- **In one sentence**: Using histology-anchored spatial transcriptomics on human colorectal cancer, the authors report a BMP-to-GREM1 switch in cancer-associated fibroblasts across the invasive front, with adjacent tumour cells losing a BMP target gene, and nominate GREM1 and IL-1 as candidate therapeutic targets.
+- **In plain words**: Tumours spread into surrounding tissue at their edge, and this paper asks which support cells (fibroblasts) there send signals to the cancer cells, and over what distance. The team built a computational pipeline that uses ordinary stained tissue images to outline cells and tumour regions, then assigns gene-activity readings to the cells that actually produced them. In three patients' tumours they found that fibroblasts change from one signalling type deeper in the tumour to a GREM1-producing type at the front.
+- **Why it matters**: Knowing which cells signal at the invasive edge of a tumour, and how far that signal reaches, bears on where treatments might act; the paper frames GREM1 neutralisation and IL-1 blockade as hypotheses to test, not as established treatments. The small number of patients (three profiled in detail) and the mostly associative survival data mean the findings need independent confirmation.
 - **Background needed**: - Spatial transcriptomics: measuring which genes are active at specific locations in a tissue slice.
-- H&E: standard hematoxylin and eosin stain used on tissue slides in pathology.
-- Cancer-associated fibroblasts: supportive connective-tissue cells that tumours recruit and reprogram.
-- BMP, TGF-beta/SMAD signalling: chemical messaging pathways that control cell behaviour; GREM1 is a protein that blocks BMP signals.
-- Invasive front: the advancing border where a tumour grows into surrounding tissue.
-- Epithelial-mesenchymal transition (EMT): a change that makes cells more mobile and invasive.
+- H&E: standard hematoxylin and eosin stain used to look at tissue under a microscope.
+- Cancer-associated fibroblasts: support cells in the tumour's surrounding tissue that can promote cancer growth.
+- BMP and TGF-beta/SMAD signalling: chemical messaging pathways that control cell identity and behaviour; GREM1 is a protein that blocks BMP signals.
+- EMT (epithelial-mesenchymal transition): a process where cells lose their tight attachments and become more mobile, linked to invasion.
 - Ligand-receptor pair: a signal molecule and the receptor it binds to on another cell.
-- Hazard ratio: a survival comparison; 1.23 means higher risk in the group with the score.
-- Preprint-style claims: the text reports pre-registered tests, but the full methods and data are not included in the summary provided. · level: research-level
+- Hazard ratio: a measure of relative risk over time; 1.23 means about 23% higher risk in the group, as reported.
+- Organoid: a small lab-grown tissue model. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -546,16 +566,17 @@ Which fibroblast state signals to tumour cells at the colorectal cancer invasive
 ### [Predicting antibiotic resistance evolution by mapping the local fitness landscape](https://www.biorxiv.org/content/10.64898/2026.11.25.769263v1)
 *Fink, T.; Aufdermauer, J.; Bollenbach, T.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.11.25.769263 v1 · relevance 0.09
 
-- **In one sentence**: Mapping the fitness effects of over 500 spontaneous first-step chloramphenicol-resistance mutants in E. coli across antibiotic doses, and using that map to predict later resistance evolution in simulations.
-- **In plain words**: Bacteria can become resistant to antibiotics through random mutations, and it is hard to predict which mutations will win out. This paper collected hundreds of resistant E. coli mutants that arose from a single first step, measured how well each one grows at different drug levels, and sequenced their genomes to see which genes were changed. The authors report that a simple scaling rule, using two numbers per mutant, predicts each mutant's growth at any drug dose, and that simulations built on these measurements predicted outcomes of longer lab evolution experiments.
-- **Why it matters**: Predicting how resistance evolves matters for managing antibiotic treatment, and the approach of measuring the whole spread of mutant effects rather than a few mutants is a useful design. The text does not show how broadly the approach would transfer to other drugs or bacteria, so that remains to be tested.
-- **Background needed**: - Fitness: how well an organism survives and reproduces in a given condition; here, growth in the presence of the drug.
-- Distribution of fitness effects (DFE): the spread of how much a range of mutations helps or harms fitness; its tails are the rare very good or very bad mutants.
-- Chloramphenicol: an antibiotic that blocks bacterial protein production.
-- Dose-response: how an organism's growth changes as drug concentration rises.
-- Barcoding and whole-genome sequencing: tagging each mutant with a DNA barcode to track it, and reading its full genome to find the mutation.
-- Efflux pumps: proteins that push drugs out of the cell; loss-of-function means a gene's activity is lost or reduced.
-- Population-genetic simulation: a computer model of how mutant populations change over generations. · level: research-level
+- **In one sentence**: Using barcoded E. coli mutants, the authors map the fitness effects of first-step chloramphenicol resistance mutations across antibiotic doses and show that a dose-response scaling rule plus population-genetic simulations can predict later resistance evolution.
+- **In plain words**: Bacteria can become resistant to antibiotics through random mutations, and it is hard to know in advance which mutations will help and by how much. The researchers collected more than 500 spontaneous resistant E. coli mutants, measured how fit each one was at different drug levels, and traced many of them to their genetic changes. They report that a simple scaling rule, using two numbers per mutant, predicts each mutant's fitness at any drug dose, and that simulations built on this map predicted outcomes of longer lab evolution experiments.
+- **Why it matters**: Forecasting which resistance routes bacteria will take matters for how antibiotics are used and dosed, and the approach of mapping a local fitness landscape could in principle carry over to other evolving systems. The text does not show how well this generalises beyond chloramphenicol and E. coli, so that remains an open question.
+- **Background needed**: - Fitness: how much more (or less) a mutant reproduces than the original strain, here measured under drug.
+- Distribution of fitness effects (DFE): the spread of fitness changes produced by new random mutations; its shape determines which mutants can be favoured by selection.
+- Chloramphenicol: an antibiotic that blocks bacterial protein synthesis.
+- Dose-response: how the effect of a drug changes with its concentration.
+- Barcoding: tagging each mutant lineage with a unique DNA sequence so many can be tracked in one pooled experiment.
+- Whole-genome sequencing: reading the full DNA of a strain to find its mutations.
+- Efflux: pumping a drug out of the cell; amplifications are extra copies of a gene region.
+- Population-genetic simulation: computer models of how mutations spread through a population over time. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -566,15 +587,16 @@ Antibiotic resistance evolution is shaped by the distribution of fitness effects
 ### [Contrasting taxonomic and functional diversity of tropical anuran communities across crude oil-contaminated and reference streams in a biodiversity hotspot](https://www.biorxiv.org/content/10.64898/2026.11.25.769224v1)
 *Betancourth-Cundar, M.; Toro-Gomez, M. P.; Rios-Orjuela, J. C. et al.* · `ecology` · bioRxiv doi:10.64898/2026.11.25.769224 v1 · relevance 0.09
 
-- **In one sentence**: Six Colombian Choco streams (three crude-oil-contaminated, three reference) were compared for taxonomic and functional diversity of frog and toad communities, finding fewer species in contaminated streams but broadly overlapping functional diversity.
-- **In plain words**: Crude oil spills from a regional pipeline are a repeated, long-lasting source of pollution in tropical streams, and it is unclear how they affect the living communities there. The researchers compared three oil-affected streams with three unaffected streams in Colombia, counting frogs and toads by night and measuring their traits. Reference streams held more species and individuals overall, but the functional roles of the animals looked similar between the two stream types.
-- **Why it matters**: It suggests that counting species alone can show a different picture from measuring what the species do, which matters for judging the impact of chronic pollution in biodiversity hotspots. Because the study covers only six streams and 169 animals, the findings are preliminary and should not be taken as general rules.
+- **In one sentence**: Six Colombian Chocó streams (three oil-contaminated, three reference) were compared for taxonomic and functional diversity of frog and toad communities, finding fewer species in contaminated streams but broadly overlapping functional diversity.
+- **In plain words**: Crude oil leaks from a regional pipeline can repeatedly contaminate nearby streams, and frogs and toads are sensitive to such damage. The researchers surveyed frogs and toads at night in three oil-affected streams and three unaffected streams in a biodiversity-rich part of Colombia. They found fewer species and individuals in the oil-affected streams, but the range of roles those species play in the ecosystem looked much the same.
+- **Why it matters**: It suggests that counting species alone may miss or overstate the ecological effects of chronic pollution, which matters for how impact assessments are done in biodiversity hotspots. The text does not show whether the apparent functional redundancy would hold over longer periods or for other groups, and the sample is small (169 individuals from 24 species across six streams).
 - **Background needed**: - Taxonomic diversity: how many species are present and how common each is.
-- Functional diversity: how much variety there is in the traits animals carry (for example body size, diet, or habitat use), which relates to the roles they play in an ecosystem.
+- Functional diversity: how much range there is in the traits species carry (such as body size, body shape, or habitat use), which relates to the roles they play.
 - Functional redundancy: when several species do similar jobs, so losing one may not change the overall function.
-- Hill numbers and beta diversity: standard ways to measure how many effective species a community has and how much communities differ from one another.
-- Amphibians are among the most threatened vertebrates and are sensitive to water and land habitat damage, so they are often used as indicators.
-- Chronic contamination: long-term, ongoing exposure rather than a single event. · level: intermediate
+- Hill numbers and coverage standardization: ways of measuring diversity that allow fair comparison between samples of different sizes.
+- Beta diversity: how much the species composition differs from one site to another.
+- Amphibians are considered sensitive indicators because they breathe and absorb water through their skin and live in both water and land habitats.
+- Trans-Andean Pipeline: a major oil pipeline in Colombia, the source of the contamination context. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -587,11 +609,15 @@ Conservation assessments of chronic anthropogenic disturbance increasingly ask w
 ### [Mechanical Induced Stress Enhances Arabidopsis Susceptibility to Fusarium oxysporum in a Jasmonic Acid-Dependent Manner](https://www.biorxiv.org/content/10.64898/2026.11.24.769068v1)
 *Brenya, E.; Pervin, M.; Biswas, A. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.11.24.769068 v1 · relevance 0.06
 
-- **In one sentence**: Prolonged touch-induced stress in Arabidopsis increased susceptibility to the hemibiotrophic fungus Fusarium oxysporum f. sp. conglutinans through a jasmonic acid-dependent pathway, with the jar1-11 biosynthesis mutant showing greater resistance.
-- **In plain words**: Plants that are repeatedly touched or shaken, a stress that can make them sturdier, turned out to be more open to a harmful soil fungus. The researchers found that these touched plants produced more of a defense hormone, jasmonic acid, and its related genes stayed switched on longer after infection. A mutant that cannot make enough of that hormone resisted the fungus better than normal plants.</plain>
-<parameter name="why">The result suggests a possible trade-off: touch treatments that toughen plants against one class of pathogens (necrotrophs) or change their shape for farming gains might leave them weaker against another class. The text does not show how far this applies to crops in the field.</plain>
-<parameter name="background">["Arabidopsis: a small model plant widely used in lab research.","Mechanical-induced stress (MIS): repeated physical touch or bending that changes plant growth and defense.","Jasmonic acid (JA): a plant hormone that drives defense against many attackers and is also involved in wound and stress responses.","Necrotrophic vs hemibiotrophic pathogens: necrotrophs kill tissue as they feed; hemibiotrophs feed on living tissue first and then kill it. Some hemibiotrophs exploit the JA pathway to infect.","Fusarium oxysporum: a soil fungus that causes wilt disease in plants.","Gene markers such as PDF1.2, VSP1 and LOX1 are used as readouts of JA pathway activity.","jar1-11: a mutant with reduced ability to make the active form of JA."]
-- **Background needed**:  · level: research-level
+- **In one sentence**: Prolonged mechanical stress (touch) in Arabidopsis increased susceptibility to the hemibiotrophic fungus Fusarium oxysporum f. sp. conglutinans through hyper-induced jasmonic acid signalling, and the jar1-11 biosynthesis mutant was more resistant.
+- **In plain words**: Plants that are repeatedly touched, as happens with wind or brushing, are often made tougher against some attackers. This study asked whether that touch-driven toughening also helps them against a fungus that uses the plant's own defence hormone to infect it. The authors found the opposite: touched plants got sicker, and a mutant that cannot make the hormone resisted the fungus better.
+- **Why it matters**: The text suggests a possible trade-off: touch treatments used to boost defence against one class of pathogens, or to change plant shape for farming, could make plants more vulnerable to another class. How far this applies beyond Arabidopsis and this one fungus is not established by the text provided.
+- **Background needed**: - Arabidopsis thaliana: a small model plant widely used in laboratory research.
+- Mechanical-induced stress (MIS): repeated gentle touching or bending of plants, which can change their growth and defences.
+- Jasmonic acid (JA): a plant hormone that switches on defence genes. Its levels and the expression of JA-linked genes (such as PDF1.2, VSP1, LOX1) were measured.
+- Necrotrophic vs hemibiotrophic pathogens: necrotrophs kill plant tissue to feed; hemibiotrophs live on plant tissue for a while before killing it. The fungus here is hemibiotrophic and is said to exploit the JA pathway.
+- jar1-11: a mutant line that cannot make the active form of JA, used to test whether JA is needed for the effect.
+- Priming: a prior stimulus that changes how a plant responds to a later challenge. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -602,16 +628,15 @@ Prolonged mechanical-induced stress (MIS) primes juvenile Arabidopsis plants for
 ### [Time-resolved multi-omics reveals constitutive defense preparedness and early responses to soybean cyst nematode in wild soybean](https://www.biorxiv.org/content/10.64898/2026.11.25.769241v1)
 *Yates, P.; Tan, Z.; Maharjan, S. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.11.25.769241 v1 · relevance 0.06
 
-- **In one sentence**: A comparative transcriptomic, metabolomic and proteomic study of two wild soybean (Glycine soja) genotypes, one resistant and one susceptible to soybean cyst nematode, at early and late infection stages, identifying constitutive differences and candidate defense genes, metabolites and pathways.
-- **In plain words**: Soybean cyst nematode is a tiny worm that attacks soybean roots and is the most costly pest of the crop worldwide. The authors compared a resistant and a susceptible wild relative of soybean, measuring genes, proteins and small chemical molecules before and after infection. They report that the resistant plant already differed in its baseline molecular profile and responded more quickly to the worm early on.</plain>
-<parameter name="why">Existing resistance in commercial soybean is being weakened by changing worm populations, so new sources of resistance are useful. The paper points to candidate genes and metabolites that could be tested later, but the text does not show that these candidates work in breeding or in the field.</plain>
-<parameter name="background">Background needed:
-- Soybean cyst nematode (SCN): a microscopic roundworm that feeds on soybean roots and reduces yield.
+- **In one sentence**: A comparative transcriptomic, metabolomic and proteomic study of two wild soybean genotypes (resistant S54, susceptible S67) at early and late stages of soybean cyst nematode infection, identifying constitutive differences, early defense-signaling responses, and candidate genes and metabolites for future testing.
+- **In plain words**: Soybean cyst nematode is a tiny worm that attacks soybean roots and is the most costly pest of the crop worldwide, and the resistance bred into current varieties is wearing out. This study looked at wild soybean plants, which are relatives of cultivated soybean, comparing one plant line that resists the worm with one that does not. The researchers measured genes, proteins and small chemicals at early and late stages of infection to see how the two lines differ.
+- **Why it matters**: Finding new sources of resistance matters because worm populations are adapting to existing resistant varieties. The paper reports candidate genes and metabolites for later testing, but the text does not show that any of them causally confer resistance, so its practical value remains to be tested.
+- **Background needed**: - Soybean cyst nematode (SCN): a microscopic roundworm that infects soybean roots and reduces yield.
 - Wild soybean (Glycine soja): the wild ancestor-type relative of cultivated soybean, often a source of useful genetic diversity.
-- Multi-omics: measuring many molecule types at once (transcripts = gene activity, proteins, metabolites = small chemicals).
-- Constitutive vs. induced defense: defenses present before attack versus those switched on after attack.
-- Co-expression network: a map of genes that rise and fall together, suggesting they work in the same process.
-- **Background needed**:  · level: intermediate
+- Resistance vs. susceptibility: a resistant plant limits the worm's ability to feed and reproduce; a susceptible one does not.
+- Multi-omics: measuring many molecule types at once. Transcriptomics tracks gene activity (RNA), proteomics tracks proteins, and metabolomics tracks small chemical products of metabolism.
+- Constitutive vs. induced: "constitutive" means present before any attack; "induced" means switched on in response to it.
+- Co-expression network: a map of genes whose activity rises and falls together, suggesting they work in the same process. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -624,16 +649,15 @@ Soybean (Glycine max), a versatile cash crop, is the largest global source of pl
 ### [Advancing bronchial tissue engineering: 3D Bioprinting of a Human Bronchial Model Integrating Stromal and Airway Epithelial Compartments](https://www.biorxiv.org/content/10.64898/2026.11.27.768368v1)
 *carre, a.; houmera, n.; Essayan, L. et al.* · `bioengineering` · bioRxiv doi:10.64898/2026.11.27.768368 v1 · relevance 0.08
 
-- **In one sentence**: The paper reports a 3D-bioprinted human bronchial (airway) model in which a printed stromal layer of lung fibroblasts and endothelial cells in a custom hydrogel supports epithelial layers from Calu-3 cells or primary human airway epithelial cells grown at the air-liquid interface.
-- **In plain words**: Researchers wanted a more realistic lab model of the human airway, the tube-like passage that carries air into the lungs, to replace flat cell cultures and animal tests. They used a printer to lay down a supporting layer of lung and blood-vessel cells in a gel, then grew airway lining cells on top. The lining developed into a multi-layered tissue with mucus-producing and hair-like (ciliated) cells, similar to native airway tissue.
-- **Why it matters**: Realistic airway models could make respiratory research, disease studies and toxicity testing less dependent on animals, though the text itself does not show how well the model predicts responses in people. The authors suggest possible uses in personalized medicine and environmental toxicology, but these remain prospects rather than demonstrated results.
-- **Background needed**: - Bronchi are the large airways branching from the windpipe into the lungs; their lining is an epithelium with several cell types.
-- 2D cultures are flat cell layers on plastic; they miss the 3D structure and cell-to-cell signalling of real tissue.
-- 3D bioprinting builds tissue layer by layer, here by micro-extrusion, which pushes cell-laden gel through a fine nozzle.
-- Fibroblasts are connective-tissue cells that make the extracellular matrix (the structural scaffolding around cells).
-- Air-liquid interface culture exposes the top of the cell layer to air, prompting it to mature into a tissue resembling the airway lining.
-- Calu-3 is a commonly used airway cell line; primary human airway epithelial cells come directly from donor tissue.
-- Mucus secretion and cell-type composition are standard markers of how realistic the lining is. · level: research-level
+- **In one sentence**: The paper reports a 3D-bioprinted human bronchial (airway) tissue model in which a printed stromal layer of lung fibroblasts and endothelial cells supports airway epithelial cells from either a cell line (Calu-3) or primary human airway cells, which mature into a pseudostratified epithelium at the air-liquid interface.
+- **In plain words**: Researchers wanted a more realistic lab model of the human airway, the tube-shaped passage that carries air into the lungs, because flat cell cultures and animal tests often miss how the tissue really works. They used a 3D printer to lay down a supporting layer of connective-tissue cells in a custom gel, then grew airway lining cells on top. The printed model kept cells alive, produced mucus, and contained several of the cell types found in native airway lining.
+- **Why it matters**: Better airway models could reduce reliance on animal testing and help study respiratory disease and how inhaled substances act on the airway. The text does not show how the model performs against established alternatives or in actual disease studies, so its practical value remains to be tested.
+- **Background needed**: - Bronchi are the large airways of the lungs, lined by epithelial cells that make mucus and have hair-like cilia.
+- Stroma is the supporting tissue beneath the lining, here made of lung fibroblasts and endothelial (blood-vessel) cells.
+- 3D bioprinting builds tissue layer by layer by extruding cell-laden gel, similar to a precision 3D printer.
+- Air-liquid interface culture exposes the top of the cells to air, which encourages them to form a realistic lining.
+- Calu-3 is a standard lab cell line; primary human airway epithelial cells come directly from donor tissue and are more representative but harder to obtain.
+- Extracellular matrix (ECM) is the protein scaffolding that surrounds cells in tissue. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -645,15 +669,14 @@ Advancing in vitro bronchial models is essential to overcome the limitations of 
 *Madhanagopal, B. R.; Gallagher, G.; Kabbara, N. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.11.24.768944 v1 · relevance 0.06
 
 - **In one sentence**: The paper tests three natural and two synthetic polyamines as positive counterions for assembling three DNA nanostructures that differ in crossover number and topology, and shows hierarchical assembly of DX tiles into 2D lattices.
-- **In plain words**: DNA nanostructures are small self-assembled shapes built from strands of DNA, and their negative charges normally need metal ions such as magnesium to hold them together. This study tests a family of small positively charged organic molecules, called polyamines, as an alternative to those metal ions. The authors built three differently designed DNA shapes with each polyamine and found that assembly success depended on the polyamine type, its concentration, and the shape's design.
-- **Why it matters**: Polyamines occur naturally in cells, so they may allow DNA nanostructures to form inside living cells, which metal-ion conditions do not easily allow. The text reports slightly lower thermal stability than magnesium-assembled versions, and the work is laboratory-scale, so its relevance to biological applications is still a prospect rather than a demonstrated result.
-- **Background needed**: - DNA nanostructures: engineered shapes made by pairing short DNA strands into a designed pattern.
-- Counterions: small charged particles that neutralize the negative charge on DNA's backbone so strands can come together.
-- Polyamines: organic molecules carrying several positive charges; some occur naturally in cells, others are synthetic.
-- Crossovers: points where two DNA helices connect; antiparallel and parallel refer to how the strands run relative to each other.
-- DX tile: a common building block made of two helices joined by two crossovers.
-- Thermal stability: how much heat a structure can take before its strands separate.
-- Mg2+: magnesium ion, the standard counterion used for DNA assembly in the lab. · level: research-level
+- **In plain words**: DNA nanostructures are small, programmed shapes built from strands of DNA, and their strands only hold together if positive charges neutralize the repulsion between them. Usually magnesium ions do this job, but the authors asked whether polyamines, organic molecules with several positive charges, could work instead. They built three DNA shapes of the same size with different link patterns and found that all assembled, with yields depending on the polyamine type, its concentration, and the shape.
+- **Why it matters**: Magnesium is not a good fit inside living cells, and polyamines occur naturally in cells, so they could support building DNA structures in a biological setting. The text reports only slightly lower thermal stability than magnesium-assembled versions, and it does not test cells, so the link to intracellular use remains a possibility the authors suggest rather than a demonstrated result.
+- **Background needed**: - DNA nanostructures: shapes folded or assembled from short single strands of DNA that pair up at designed positions.
+- Counterions: charged particles (here positive) that cancel out the negative charge of the DNA backbone so strands can stick together.
+- Polyamines: small organic molecules carrying several positive charges; some occur naturally in cells, others are synthetic.
+- Crossovers: points where two DNA helices are linked within a structure; antiparallel and parallel crossovers differ in how the strands run relative to each other.
+- DX tile: a flat building block built from two linked DNA double helices, which can join into larger lattices.
+- Assembly yield and thermal stability: the fraction of correctly formed structures, and how much heat they withstand before coming apart. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -670,16 +693,15 @@ Nothing notable this time.
 ### [Are time series foundation models the new frontier for operational epidemic forecasting?](https://www.medrxiv.org/content/10.64898/2026.11.24.26368762v1)
 *Fiandrino, S.; Parovic, A.; Urbinati, A. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.11.24.26368762 v1 · relevance 0.04
 
-- **In one sentence**: A prospective and retrospective evaluation of six time series foundation models (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, TimesFM) for short-term influenza and COVID-19 hospital admission forecasts, benchmarked against CDC FluSight and CovidHub individual and ensemble models.
-- **In plain words**: Researchers tested whether a new kind of general-purpose forecasting AI, trained on many kinds of time series and used without retraining, can predict weekly flu and COVID-19 hospital admissions in real time. They compared six such models against the forecasts that public health research teams submitted to U.S. CDC forecasting hubs during the 2025/26 winter, and checked the findings against the 2024/25 season. The models varied widely: a few were competitive, but none was consistently as good as the combined ensemble of all submitted forecasts.
-- **Why it matters**: Public health agencies rely on forecasts to plan hospital capacity, so whether cheaper general-purpose AI models can match established methods matters for practice. The paper's finding that the multi-model ensemble stayed the most reliable suggests these models are not yet a replacement, though the text covers only two seasons and two diseases.
-- **Background needed**: - Time series: data recorded over regular intervals, such as weekly case counts.
-- Foundation model: a large model pretrained on broad data that can be applied to new tasks.
-- Zero-shot forecasting: making predictions on new data without task-specific training.
-- Ensemble: a forecast formed by combining several models' predictions.
-- Calibration: whether stated uncertainty ranges cover outcomes about as often as they claim.
-- FluSight and CovidHub: U.S. CDC-coordinated collaborative forecasting hubs.
-- Prospective evaluation: forecasts made in real time before outcomes are known, which is harder to game than retrospective testing. · level: intermediate
+- **In one sentence**: A prospective and retrospective evaluation of six time series foundation models (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, TimesFM) for short-term U.S. influenza and COVID-19 hospital admission forecasts, benchmarked against CDC FluSight and CovidHub individual and ensemble models.
+- **In plain words**: Public health agencies need short-term forecasts of how many people will be admitted to hospital with flu or COVID-19 each week. This paper tests whether general-purpose AI forecasting models, which are trained on many kinds of time series and can predict without being specifically trained on flu or COVID data, can do this job. The authors ran six such models in real time during the 2025/26 winter and compared them with forecasts submitted to CDC-coordinated hubs. They found the results varied a lot by disease, place, and season, and that the combined ensemble of many models remained the most reliable.
+- **Why it matters**: It is a careful check of a fashionable idea (reusing large pretrained forecasting models) in a setting where errors matter for real decisions. The text supports a measured conclusion: these models are competitive at times but not consistently better than existing ensembles, so they are not a ready replacement.
+- **Background needed**: - Time series: data recorded over time, such as weekly case or admission counts.
+- Foundation model: a large model pretrained on broad data that can be applied to new tasks, here without task-specific training (zero-shot).
+- Forecast hubs (FluSight, CovidHub): U.S. CDC-coordinated collections of forecasts from many research teams.
+- Ensemble: a combined forecast made by averaging several models, often more reliable than any single one.
+- Point forecast vs. calibration: point accuracy is how close the central prediction is; calibration is whether stated uncertainty ranges cover outcomes about as often as claimed.
+- Prospective evaluation: forecasts were made in real time before outcomes were known, which is harder to game than retrospective tests. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -696,16 +718,16 @@ Nothing notable this time.
 ### [Electronic Nicotine Delivery Systems Use and Reduced Days of Cigarette Smoking: A Causal Bayesian Additive Regression Tree Analysis of Population Assessment of Tobacco and Health Study Waves 4 to 6](https://www.medrxiv.org/content/10.64898/2026.11.23.26368803v1)
 *Xu, S.; Hill, J.; Cui, L. et al.* · `public and global health` · medRxiv doi:10.64898/2026.11.23.26368803 v1 · relevance 0.06
 
-- **In one sentence**: Observational analysis of PATH Study waves 4 to 6 using Bayesian additive regression trees for causal inference, estimating how current e-cigarette (ENDS) use at wave 5 relates to cigarette smoking days at wave 6 among 4,909 established adult smokers.
-- **In plain words**: This paper asks whether adult smokers who use electronic nicotine products, such as vaping devices, end up smoking fewer cigarettes later on. The researchers followed a large national US survey of tobacco use across three waves, from about 2016 to 2021, and compared people who did not vape with those who vaped some days or every day. They found that daily vapers smoked about 6 fewer days per month two years later, while some-day vapers smoked about 1 fewer day.
-- **Why it matters**: The question of whether vaping can help smokers cut down is actively debated in public health, so these estimates bear on harm reduction policy. Because the study is observational, the results show an association adjusted for measured factors rather than proof that vaping causes less smoking, and the text itself calls for better study of long-term health effects.
-- **Background needed**: - ENDS (electronic nicotine delivery systems): e-cigarettes and similar vaping devices.
-- Harm reduction: a strategy of lowering the health harm from a behavior (here, smoking) without requiring full quitting.
-- PATH Study: a long-running national US survey that tracks tobacco use in the same people over repeated "waves" (rounds).
-- Observational data: people chose their own behavior, so unmeasured differences between groups could affect results; the authors adjusted for 26 measured covariates (background traits).
-- Average treatment effect (ATE): the average difference in outcome if everyone had one exposure level versus another.
-- Bayesian additive regression trees (BART): a flexible statistical machine-learning method used here to model outcomes and estimate causal effects.
-- Confidence interval (CI): a range of values consistent with the data; the reported intervals exclude zero for all main comparisons. · level: research-level
+- **In one sentence**: Observational analysis of PATH Study Waves 4–6 using Bayesian Additive Regression Trees for causal inference to estimate how current e-cigarette (ENDS) use at Wave 5 relates to cigarette smoking days at Wave 6 among 4,909 established adult smokers.
+- **In plain words**: This paper asks whether using electronic cigarettes (vaping devices) helps adult smokers cut back on regular cigarettes. The authors followed about 4,900 long-term adult smokers in a large US national survey over several years and compared those who vaped daily, vaped some days, or did not vape. They found that daily vaping was linked to about six fewer smoking days per month two years later, and some-day vaping to about one fewer day.
+- **Why it matters**: The debate over whether e-cigarettes reduce harm for smokers who cannot quit is a live public health question, so a large longitudinal dataset is relevant to it. The study is observational, so the estimates reflect associations adjusted for measured factors rather than proof of cause, and the text does not address unmeasured differences between groups.
+- **Background needed**: - ENDS (electronic nicotine delivery systems) include e-cigarettes and vaping devices.
+- PATH Study: a long-running US national survey tracking tobacco use across waves (yearly or multi-year rounds).
+- Average treatment effect (ATE): the average difference in outcome between groups that were exposed and not exposed to something, here ENDS use.
+- Causal inference from observational data: statistical methods that try to estimate cause-and-effect from non-randomized data by adjusting for other variables; results still depend on which variables were measured.
+- Bayesian Additive Regression Trees (BART): a flexible machine-learning method for modeling outcomes and treatment effects.
+- Harm reduction: strategies that lower health risks for people who continue a risky behavior, rather than requiring them to stop entirely.
+- 95% confidence interval: a range that the true average effect is likely to fall within, given the data and model. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -716,16 +738,16 @@ Background. Debate persists regarding the potential harm reduction role of Elect
 ### [Do Electronic Nicotine Delivery Systems (ENDS) Help Smokers Quit? A Causal Bayesian Additive Regression Tree Analysis of PATH Study Waves 4 to 6](https://www.medrxiv.org/content/10.64898/2026.11.23.26368804v1)
 *Xu, S.; Hill, J.; Cui, L. et al.* · `public and global health` · medRxiv doi:10.64898/2026.11.23.26368804 v1 · relevance 0.03
 
-- **In one sentence**: A causal analysis using Bayesian Additive Regression Trees on PATH Study Waves 4–6 estimates that daily electronic nicotine delivery system (ENDS, e-cigarette) use is associated with a lower two-year probability of current cigarette smoking among established adult smokers.
-- **In plain words**: This paper asks whether vaping helps adults who smoke cigarettes stop smoking. Researchers followed about 4,800 US adults who smoked at the start, tracking their e-cigarette use and whether they still smoked two years later. They adjusted for 25 other factors that could muddy the comparison, and found that daily vapers were considerably less likely to still be smoking than non-vapers or occasional vapers.
-- **Why it matters**: Evidence on whether e-cigarettes help people quit smoking has been mixed, and this study tries to address confounding (where other differences between people explain the result) with a more flexible statistical method. It bears on public health debates about e-cigarettes as a harm-reduction tool, though the study is observational, so it cannot by itself prove cause and effect.
-- **Background needed**: - PATH Study: a long-running US national survey of tobacco use, with repeated interviews of the same people (waves).
-- Observational study: people chose their own vaping behavior; nobody was randomly assigned, so differences between groups may have other causes.
-- Confounding: when a third factor (such as motivation to quit) affects both vaping and quitting.
-- Causal inference: statistical methods that try to estimate what would happen if exposure changed, using measured covariates.
-- Bayesian Additive Regression Trees (BART): a flexible machine-learning method that models outcomes with many small decision trees and gives uncertainty estimates.
-- Sensitivity analysis: checking how strong an unmeasured confounder would need to be to overturn the result.
-- Percentage-point effects: the reported numbers (e.g., -15.7%) describe changes in the share of people still smoking. · level: research-level
+- **In one sentence**: A causal analysis using Bayesian Additive Regression Trees on PATH Study Waves 4 to 6 estimates how daily versus occasional or no electronic nicotine delivery system (ENDS, e.g., e-cigarette) use affects whether established adult smokers still smoke two years later.
+- **In plain words**: This study asks whether adults who smoke cigarettes and also use e-cigarettes (vaping devices) are more likely to quit smoking over time. Using survey data from about 4,800 US adults followed for two years, the researchers found that daily e-cigarette use was linked to a substantially lower share still smoking, while occasional use was linked to only a very small change.
+- **Why it matters**: Whether vaping helps smokers quit is a contested public health question, and the paper tries to address confounding (people who vape may differ from those who don't) with a more careful statistical design. The reported findings are observational, so they show association-style estimates under assumptions, not proof of cause, and the text does not establish how they compare with trial evidence.
+- **Background needed**: - PATH Study: a long-running, nationally representative US survey of tobacco use, repeated in waves over time.
+- ENDS: electronic nicotine delivery systems, such as e-cigarettes and vape pens.
+- Current smoking: smoked on at least some of the past 30 days.
+- Confounding: when other traits (age, income, mental health) affect both vaping and quitting, making a simple comparison misleading.
+- Causal inference from observational data: statistical methods that try to estimate what would happen under different exposures, relying on assumptions such as no unmeasured confounding.
+- Bayesian Additive Regression Trees (BART): a flexible machine-learning method that models outcomes with many small decision trees and yields uncertainty estimates.
+- Sensitivity analysis: testing how strongly unmeasured confounding would have to be to overturn the result. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -738,10 +760,15 @@ ObjectiveObservational evidence on the effects of ENDS use on cigarette smoking 
 ### [Putative Causal Effects of Amyloid-β on GFAP: a Mendelian Randomization Study](https://www.medrxiv.org/content/10.64898/2026.11.25.26368912v1)
 *Danziger, R.; Webb, P. K.; Teng, L. et al.* · `neurology` · medRxiv doi:10.64898/2026.11.25.26368912 v1 · relevance 0.07
 
-- **In one sentence**: One-sample Mendelian randomization in two aging cohorts (HABS and ROSMAP) using APOE ε4 as an instrument suggests amyloid-β drives elevated GFAP, with GFAP's links to tau and cognition largely explained by amyloid and tau.
-- **In plain words**: Researchers asked whether the sticky protein amyloid-β causes a rise in GFAP, a marker released by star-shaped support cells in the brain (astrocytes) that shows up in blood. They used a genetic variant (APOE ε4, a known risk gene for Alzheimer's) as a natural experiment, in two groups of older adults, and found results consistent with amyloid-β pushing GFAP up.
-- **Why it matters**: Blood GFAP is being studied as a low-cost test for Alzheimer's, so knowing whether it sits downstream of amyloid helps interpret a high reading. The text does not establish how far these findings generalize beyond the two cohorts.
-- **Background needed**: Alzheimer's disease is marked by amyloid-β plaques and tau tangles. GFAP is a support-cell protein that rises with brain inflammation or activation. Mendelian randomization uses a gene variant that is fixed at birth as a stand-in for an exposure, to probe cause and effect while reducing confounding. APOE ε4 is the instrument here. Amyloid was measured by PET imaging in HABS and by tissue staining in ROSMAP; GFAP was measured in plasma (HABS) and as brain gene expression (ROSMAP). Samples are small-to-moderate (329 and 835 people), and the ROSMAP participants were deceased. · level: research-level
+- **In one sentence**: One-sample Mendelian randomization in two aging cohorts (HABS and ROSMAP), using APOE ε4 as the instrument, suggests amyloid-β drives GFAP elevation, with GFAP's association to tau and cognition weakening after amyloid adjustment.
+- **In plain words**: This study asks whether a protein called GFAP, which rises in the blood and brain of people with Alzheimer disease, is caused by the amyloid protein build-up that defines the disease, or whether it is a separate process. Researchers used a gene variant (APOE ε4, a known risk gene for Alzheimer disease) as a natural experiment to estimate that amyloid build-up appears to push GFAP up in two groups of older adults. After accounting for amyloid, GFAP showed little independent link to thinking ability in one cohort.
+- **Why it matters**: Plasma GFAP is being studied as a cheap blood test for Alzheimer disease, so knowing whether it reflects amyloid itself or a downstream response matters for how it is read. The text does not establish clinical use, and the design relies on assumptions about the gene variant that are not tested here.
+- **Background needed**: - Amyloid-β: a sticky protein fragment that clumps into plaques in the brain; a core marker of Alzheimer disease.
+- Tau: a protein that forms tangles inside neurons; the other core Alzheimer marker.
+- GFAP: glial fibrillary acidic protein, produced by astrocytes (support cells in the brain); rises when these cells are activated, and can be measured in blood.
+- Mendelian randomization: uses a gene variant that is fixed at birth as a stand-in for an exposure, to probe cause and effect while reducing confounding from lifestyle or other factors.
+- APOE ε4: the strongest common genetic risk factor for late-onset Alzheimer disease; here used as the instrument.
+- Cohorts: HABS (329 cognitively healthy living adults, with PET brain scans) and ROSMAP (835 people who died, with brain tissue analysis, spanning healthy to dementia). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -752,17 +779,18 @@ INTRODUCTION: Glial fibrillary acidic protein (GFAP) is a marker of astrocytic a
 ### [The Non-Linear Metabolic Architecture of Depression Risk: A Cross-Phenotypic Hybrid Modelling Analysis in Genes and Health Cohort.](https://www.medrxiv.org/content/10.64898/2026.11.24.26368843v1)
 *Thareja, G.; Bass, N.; Breen, G.* · `psychiatry and clinical psychology` · medRxiv doi:10.64898/2026.11.24.26368843 v1 · relevance 0.05
 
-- **In one sentence**: A retrospective EHR-based study testing whether linear or non-linear (spline and hybrid) models of five cardiometabolic blood and body measures better predict electronic-health-record depression in British Bangladeshi and Pakistani adults, with temporal external validation.
-- **In plain words**: This study asks whether links between body and blood-test measures (such as body weight index, blood sugar marker HbA1c, and cholesterol) and a depression diagnosis in patients' health records are simple straight lines or curved. Researchers in the Genes & Health cohort, which focuses on British Bangladeshi and Pakistani adults, compared simple models with curved ones. Curved models fit the development data better, but their advantage was clearer in a holdout set measured shortly before diagnosis than in one measured more than a year before.
-- **Why it matters**: Most risk models assume straight-line relationships, and South Asian groups are often underrepresented in such research, so testing non-linear shapes in this population is a relevant question. The gains in predictive accuracy are modest (C-index about 0.62 to 0.65, and the external AUC falls to about 0.53 at the longer lead time), so the work is best read as an early methodological signal rather than a tool ready for clinical use.
-- **Background needed**: - Depression here is identified from electronic health records (EHR), i.e. diagnosis codes in routine medical notes, not from structured interviews.
-- Cardiometabolic biomarkers: measures linked to heart and metabolic health, such as BMI, HbA1c (average blood sugar over about three months), HDL and LDL cholesterol, and triglycerides.
-- Linear model: assumes risk changes at a constant rate with a measure. Spline model: allows the curve to bend, for example J- or U-shaped. Hybrid model: uses curves only for measures where they help.
-- Principal component analysis: a way to compress correlated measures into a few summary components.
-- Discrimination (C-index / AUC): how well a model ranks people who will have the outcome above those who will not; 0.5 is chance.
-- Calibration and Nagelkerke R2: how well predicted risks match observed risks and how much variance the model explains; the R2 values here are small.
-- Case-control design: cases were matched 1:3 to controls, so the study reports associations, not absolute risks.
-- Temporal holdout: validation on later or separately timed data to test whether the model generalises. · level: research-level
+- **In one sentence**: A cross-phenotypic hybrid modelling study of whether cardiometabolic blood and body measures (BMI, HbA1c, HDL, LDL, triglycerides) relate non-linearly to electronic-health-record-derived depression in British Bangladeshi and Pakistani adults, with temporal external validation.
+- **In plain words**: This study asks whether common health measures such as body mass index, blood sugar marker HbA1c, and cholesterol and fat levels relate to depression in a simple straight-line way or in more curved ways. It uses routine clinic records from British Bangladeshi and British Pakistani adults in the Genes & Health cohort. The authors found curved patterns for some markers, such as a J-shape for HbA1c and a U-shape for LDL cholesterol, and models that allowed these shapes predicted depression somewhat better than straight-line models, though the gains were modest and weaker in the later holdout group.
+- **Why it matters**: Most risk models assume straight-line links between biomarkers and disease, so testing curved relationships in a South Asian population that is often under-studied is a useful check on that assumption. The improvements are small in absolute terms (for example, external AUC of about 0.53 in one holdout set), so the practical value for diagnosis or prevention is unclear from this text alone.</why>
+<parameter name="background">- Cohort study: Genes & Health recruits British South Asian volunteers and links genetic data to routine electronic health records (EHR).
+- Depression here is identified from EHR diagnoses, not from structured clinical interviews.
+- Biomarkers: BMI (weight relative to height), HbA1c (average blood sugar over months), HDL and LDL (often called "good" and "bad" cholesterol), triglycerides (blood fats).
+- Linear model: assumes risk changes at a constant rate with a measure. Restricted cubic spline: a flexible curve fitted in segments, so it can bend.
+- Hybrid model: uses straight-line terms for some markers and curves for others.
+- Metrics: C-index and AUC measure how well a model ranks cases above non-cases (0.5 is chance); Nagelkerke R2 is a rough share of variation explained (here about 0.06 to 0.08).
+- Case-control design with 1:3 matching; "holdout" sets test the model on later or separate data.
+- Association does not establish cause.
+- **Background needed**:  · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -779,18 +807,16 @@ Nothing notable this time.
 ### [An Explainable Analytics Framework for Identifying Process Deviations in Emergency Care for Patients with Multiple Long-Term Conditions](https://www.medrxiv.org/content/10.64898/2026.11.24.26368861v1)
 *Ding, Y.; Dong, Y.; Anand, A. et al.* · `health informatics` · medRxiv doi:10.64898/2026.11.24.26368861 v1 · relevance 0.05
 
-- **In one sentence**: A process-mining and explainable machine learning framework that scores how far emergency department pathways for patients with multiple long-term conditions deviate from an empirical benchmark, using Scottish ED data from 2017–2023.
-- **In plain words**: This study looks at people with several long-term health conditions at the same time (multimorbidity) who visit hospital emergency departments, and how their care steps differ from the usual expected sequence. The researchers built a benchmark of typical care steps from routine Scottish records, created a "deviation score" that combines structural departures from that sequence with missing the four-hour waiting-time target, and used an explainable machine learning method to see which factors were linked to larger deviations. Compared with other patients, these patients had longer, more complex pathways and higher deviation scores.
-- **Why it matters**: Patients with several long-term conditions are a growing share of emergency demand, so understanding where their care departs from expected workflows could inform process review and targeted improvement. The text does not show how the framework performed against outcomes or was used in practice, so its practical value remains a possibility rather than a demonstrated result.
-- **Background needed**: - Multimorbidity (MLTC): having two or more long-term conditions at once.
-- Emergency department (ED): hospital unit for urgent, unplanned care.
-- Four-hour standard: a national target that ED care be completed within four hours of arrival.
-- Process mining / conformance checking: comparing recorded real-world care sequences against an expected or model pathway to measure how well they match.
-- Benchmark pathway: a reference sequence of care steps derived from data, here built empirically from the records.
-- Triage acuity: the urgency level assigned when a patient first arrives.
-- SHAP: a method that explains how much each input variable pushes a machine learning model's prediction up or down.
-- Threshold effect: a point beyond which a factor's effect on the outcome rises sharply.
-- Associations, not causes: the factors identified are linked to deviation severity; the text does not establish that they cause it. · level: research-level
+- **In one sentence**: A process-mining and explainable machine learning framework that measures how emergency department (ED) care for patients with multiple long-term conditions deviates from an empirical benchmark pathway, using routinely collected Scottish ED data from 2017–2023.
+- **In plain words**: This study looks at how patients with several long-term health conditions move through hospital emergency departments, and whether their care follows the usual steps. The authors built a scoring method, the "deviation score," that combines how far a patient's path departs from a typical path with whether care took longer than the four-hour target. They then used a machine learning tool that explains which factors drove the scores.
+- **Why it matters**: Patients with multiple long-term conditions are a growing share of emergency demand, and the paper links their deviations to triage urgency, crowding and referral source, which are things hospitals can act on. The text does not show how the framework performs against other methods or how the findings would translate into practice, so its practical value is still an open question.
+- **Background needed**: - Multimorbidity (MLTCs): having several long-term conditions at once, such as diabetes plus heart disease.
+- Emergency department (ED) pathway: the sequence of steps a patient goes through, from arrival and triage to treatment and discharge.
+- Process mining and conformance checking: methods that compare recorded hospital event logs with an expected or benchmark workflow to find where they differ.
+- Four-hour standard: a national Scottish target that ED care be completed within four hours of arrival.
+- SHAP: a technique that estimates how much each input variable pushes a machine learning model's prediction up or down, making the model easier to interpret.
+- Threshold effect: a point beyond which a factor's influence on an outcome rises sharply, such as queue length above a certain level.
+- Observational data: routinely recorded records, so findings show associations rather than proven causes. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -801,17 +827,17 @@ Patients with Multiple Long-Term Conditions (MLTCs), also known as multimorbidit
 ### [MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement](https://www.medrxiv.org/content/10.64898/2026.11.25.26368618v1)
 *Wang, H.; Chen, Y.; Arif, M. et al.* · `health informatics` · medRxiv doi:10.64898/2026.11.25.26368618 v1 · relevance 0.05
 
-- **In one sentence**: MedDx, a training-free, open-weight language model, is evaluated for phenotyping alcohol use disorder from clinical notes in patients with cirrhosis, using chart review as the reference standard.
-- **In plain words**: Alcohol use disorder is often not written into the medical records of people with liver cirrhosis, which can delay their treatment. The authors built MedDx, an AI language model that reads clinical notes and identifies likely alcohol use disorder without being specially trained on this task. On a 485-patient cohort checked against expert chart review, it agreed with the reference far more closely than the standard diagnosis code did.
-- **Why it matters**: Diagnosis codes miss many patients with alcohol use disorder, and manual chart review does not scale, so an automated and openly available tool could help find people who need care. The text reports that about 61% of an estimated 6,223 patients with the disorder had no matching diagnosis at their first cirrhosis diagnosis, though the real-world impact of finding them is not shown here.
-- **Background needed**: - Cirrhosis: scarring of the liver, often caused by long-term alcohol use or other conditions.
-- Alcohol use disorder (AUD): a medical condition of problem drinking; under-documentation means it is not recorded in the chart.
-- Diagnosis code: a standard billing or record label (like ICD codes) that marks a diagnosis.
-- Chart review: experts reading clinical notes by hand; used here as the reference standard.
-- Language model: AI that reads and interprets text; "training-free" means it was used without task-specific training data.
-- Cohen's kappa: a measure of agreement between two raters beyond chance (1 is perfect, 0 is chance level).
-- Sensitivity and specificity: the share of true cases caught, and the share of non-cases correctly ruled out.
-- Hepatologist: a liver specialist, used here as additional raters. · level: intermediate
+- **In one sentence**: MedDx, a training-free, open-weight language model, classifies alcohol use disorder from clinical notes in cirrhosis patients and is benchmarked against chart review and two hepatologists on a 485-patient cohort from the Indiana Cirrhosis Registry.
+- **In plain words**: Alcohol use disorder is often not written down in the medical records of people with liver cirrhosis, which can delay their treatment. The researchers built MedDx, an AI language model that reads clinical notes and labels whether a patient has alcohol use disorder, without any extra training on labeled examples. On 485 patients, its labels agreed closely with expert chart review, much more than the existing diagnosis billing code did.
+- **Why it matters**: Reading notes by hand does not scale, and billing codes miss many cases, so an openly available tool that finds these patients could help identify people who need treatment. The text reports that the tool was tested against chart review and two hepatologists, but it is a single-cohort study, and it does not show that finding these patients improves their care.
+- **Background needed**: - Cirrhosis: scarring of the liver, often caused by long-term heavy drinking, among other causes.
+- Alcohol use disorder (AUD): a medical condition of problem drinking; under-documented means it is often absent from the chart.
+- Diagnosis code: a standardized billing code used in records; known to undercount conditions.
+- Language model: an AI system that reads and writes text; "training-free" here means it is used without being further trained on labeled examples.
+- Cohen's kappa: a score of agreement between raters beyond chance; 1 is perfect, 0 is chance level.
+- Sensitivity: share of true cases correctly found; specificity: share of non-cases correctly ruled out.
+- Hepatologist: a liver specialist, used here as the expert reference.
+- Registry: a database tracking a defined population of patients over time. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -874,7 +900,7 @@ Nothing notable this time.
 | Optimization and control | 0 | 0 | 0 |
 | Statistics theory | 0 | 0 | 0 |
 | Statistical methods and applications | 0 | 0 | 0 |
-| AI industry news | 11 | 6 | 1 |
+| AI industry news | 13 | 8 | 2 |
 | Model architectures and training | 0 | 0 | 0 |
 | Machine learning theory | 0 | 0 | 0 |
 | Large language models | 0 | 0 | 0 |
