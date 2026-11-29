@@ -1,7 +1,65 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769153",
+   "title": "Hepatocyte NMD restrains inflammation and is impaired in alcohol-associated hepatitis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769153v1",
+   "authors": [
+    "Jaso-Vera, M. E.",
+    "Takaoka, S.",
+    "Peiffer, B.",
+    "Sun, Z.",
+    "Ruan, X."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769153 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "In mouse and human liver, reduced nonsense-mediated mRNA decay (NMD) in hepatocytes, via loss of UPF1/UPF2 or Upf2 deletion, is linked to inflammatory gene induction in alcohol-associated hepatitis, with canonical PTC-containing substrates showing only partial or variable changes.",
+    "plain": "The liver's main cells, hepatocytes, have a quality-control system that clears faulty messenger RNA copies, the instructions cells use to make proteins. This study asks what happens to that system in severe alcohol-related liver inflammation. The authors found less of two key NMD proteins in patient livers, and deleting one of them (Upf2) in mouse liver caused injury, cell death, immune cell buildup, and inflammatory gene activation.",
+    "why": "It suggests that a basic RNA quality-control pathway in liver cells may help hold back inflammation, and that its weakening could contribute to alcohol-associated hepatitis. The text reports that common test transcripts did not fully track NMD loss, so the authors caution that these markers may not show the full picture; the link to human disease is supported by associations and mouse experiments, not proof of cause.",
+    "background": "- Messenger RNA (mRNA): a temporary copy of a gene that carries instructions for making a protein.\n- Nonsense-mediated mRNA decay (NMD): a cellular cleanup process that destroys mRNAs with premature stop signals (PTCs), and also some normal mRNAs.\n- UPF1 and UPF2: proteins required for NMD; lower levels mean weaker cleanup.\n- Hepatocytes: the main functional cells of the liver.\n- Alcohol-associated hepatitis: severe inflammation of the liver caused by heavy alcohol use.\n- Innate immune/inflammatory genes (e.g., Ccl2, Icam1, Ifit2): genes that recruit and activate immune cells during inflammation.\n- RNA-seq: a method for measuring which genes are active and how much RNA they make.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Nonsense-mediated mRNA decay (NMD) limits the abundance of transcripts containing premature termination codons (PTCs) and regulates other endogenous mRNAs. How distinct transcripts respond to reduced NMD capacity in liver disease remains poorly understood. Here, we found that hepatic UPF1 and UPF2 protein abundance was markedly reduced in human alcohol-associated hepatitis. Hepatocyte-specific Upf2 deletion in mice caused liver injury, cell death, and macrophage accumulation, with innate immune gene induction evident by day 11. Integrated intron-exon RNA-seq analysis identified 259 protein-coding candidate NMD-regulated genes, including genes involved in inflammation, stress responses, and metabolism. Canonical NMD substrates, including the PTC-containing isoforms of Tra2b, Hnrnpl, and Ptbp2, accumulated markedly following hepatocyte-specific Upf2 deletion. In contrast, partial Upf2 knockdown in primary mouse hepatocytes induced NMD-targeted inflammatory genes, including Ccl2, Ccl7, Icam1, and Ifit2 while producing only modest changes in the examined PTC-containing isoforms. Human alcohol-associated hepatitis livers likewise exhibited increased CCL2, ICAM1, and IFIT2 expression, accompanied by modest and variable changes in these canonical NMD substrates. These findings support differential transcript responsiveness to reduced NMD capacity and indicate that selected PTC-containing substrates may incompletely reflect its effects on endogenous gene regulation. Together, our results identify hepatocyte NMD as a restraint on inflammatory gene expression and suggest that its suppression may contribute to hepatic inflammation in alcohol-associated hepatitis.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769301",
+   "title": "Functional Right Ventricular and Atrial Cardiomyocytes Generated from Human Pluripotent Stem Cell-derived Second Heart Field Progenitors",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769301v1",
+   "authors": [
+    "Zhang, J.",
+    "Kim, G. C.",
+    "Leonov, V.",
+    "Jang, H. J.",
+    "Hsieh, J.",
+    "Zheng, E.",
+    "Feng, X.",
+    "Fink, H.",
+    "Van Aartsen, A.",
+    "Glukhov, A. V.",
+    "Eckhardt, L. L.",
+    "Palecek, S. V.",
+    "Kamp, T. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769301 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "Human pluripotent stem cells were directed into second heart field progenitors, which then yielded right ventricular, atrial, and (for comparison) left ventricular cardiomyocytes, characterized by single-cell RNA sequencing, electrophysiology, and drug responses.",
+    "plain": "Heart muscle cells come in chamber-specific types, such as those in the right ventricle, the atria, and the left ventricle, but it has been hard to make these types reliably from human stem cells. This paper describes a way to guide human stem cells through an intermediate stage called second heart field progenitors to produce right ventricular and atrial heart muscle cells. The authors compared them with left ventricular cells and reported differences in gene activity, electrical signaling, and drug responses.</plain>\n<parameter name=\"why\">Lab-grown heart cells that match a specific chamber could make disease models and drug tests more realistic, since different chambers respond differently to drugs and disease. The text does not show clinical use, and the claimed greater maturity of the right ventricular cells is a suggestion based on gene and functional patterns rather than a proven result.</plain>\n<parameter name=\"background\">Stem cells: cells that can become many cell types; pluripotent stem cells can form nearly any cell in the body. Cardiomyocytes: heart muscle cells that contract and generate the heartbeat. Heart chambers: the atria (upper chambers) and ventricles (lower chambers) have different cell types. Second heart field (SHF) and first heart field (FHF): two groups of embryonic progenitor cells that build different parts of the heart; the SHF contributes to the right ventricle and atria, the FHF to the left ventricle. Single-cell RNA sequencing: a method that measures which genes each individual cell is using, used here to classify cells. Action potential: the brief electrical pulse that makes heart cells beat; its shape differs by chamber. Repolarization: the phase in which the cell's electrical charge resets after a pulse. Trabecular and compact myocardium: inner spongy and outer dense layers of the ventricle wall. Maturity: how closely lab cells resemble adult cells.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Second heart field (SHF) progenitors give rise to distinct populations of cardiomyocytes (CMs) in developing heart including right ventricular (rv) and atrial (a) CMs, but robust methods to generate these CM types from human pluripotent stem cells (hPSCs) are lacking. Here we differentiated hPSCs to SHF progenitors, rvCMs and aCMs identified by scRNA-seq transcriptome analysis in comparison to FHF-derived left ventricular (lv) CMs. The hPSC-CM single cell transcriptomes overlapped human fetal heart transcriptomes supporting the chamber-specific identity. The rvCMs strongly express the trabecular myocardium marker, NPPA, in contrast to the lvCMs which express HEY2, a compact myocardium marker. Functional studies demonstrated subtly different cardiac action potentials with a more prominent phase 1 repolarization in rvCMs and chamber-specific pharmacological responses. The gene expression pattern and functional properties suggest greater maturity of rvCMs relative to lvCMs. Overall, this study enables scalable access to chamber-specific hPSC-CMs for disease modeling and potential therapeutic applications.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.17.767348",
    "title": "Niche contact during development programs hematopoietic stem cells",
@@ -21,12 +79,12 @@
    "primary_category": "developmental biology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "In zebrafish, blocking Itga4-dependent lodgment of hematopoietic stem and progenitor cells in the caudal hematopoietic tissue leaves them more immature, mitotic, myeloid-biased and inflammatory, with features persisting into adulthood.",
-    "plain": "Blood-forming stem cells in the embryo normally settle into a specific \"home\" tissue, and this paper asks what changes happen to them once they arrive there. The authors compared normal zebrafish stem cells that had settled in that home with mutant stem cells that, lacking the integrin Itga4 protein, could not settle and bypassed it. The mutant cells stayed younger in character, kept dividing more, leaned toward making myeloid (infection-fighting) cells, and carried an inflammatory signature.",
-    "why": "The work suggests that making contact with the right niche is part of what matures stem cells, which may matter for efforts to expand stem cells for transplantation. The text links the immature state to chronic inflammation and reduced stem cell function, but this is a suggestion from the authors' findings rather than something the summary shows directly in patients.",
+    "ai": true,
     "background": "- Hematopoietic stem and progenitor cells (HSPCs): cells that produce all blood and immune cells.\n- Self-renewal: a stem cell dividing to make more stem cells rather than becoming specialized.\n- Fetal vs. adult HSPCs: fetal cells engraft better after transplant, so researchers want to make adult cells behave more like fetal ones.\n- Niche: the local tissue environment that supports and shapes stem cells. Here, the zebrafish caudal hematopoietic tissue (CHT) plays the role of the mammalian fetal liver.\n- Integrin alpha 4 (Itga4): a cell-surface adhesion protein that helps cells attach to the niche.\n- Myeloid-biased: tending to produce myeloid cells (such as neutrophils and macrophages) over other blood lineages.\n- Inflammatory signature: a pattern of gene activity typical of immune activation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In zebrafish, blocking Itga4-dependent lodgment of hematopoietic stem and progenitor cells in the caudal hematopoietic tissue leaves them more immature, mitotic, myeloid-biased and inflammatory, with features persisting into adulthood.",
+    "plain": "Blood-forming stem cells in the embryo normally settle into a specific \"home\" tissue, and this paper asks what changes happen to them once they arrive there. The authors compared normal zebrafish stem cells that had settled in that home with mutant stem cells that, lacking the integrin Itga4 protein, could not settle and bypassed it. The mutant cells stayed younger in character, kept dividing more, leaned toward making myeloid (infection-fighting) cells, and carried an inflammatory signature.",
+    "why": "The work suggests that making contact with the right niche is part of what matures stem cells, which may matter for efforts to expand stem cells for transplantation. The text links the immature state to chronic inflammation and reduced stem cell function, but this is a suggestion from the authors' findings rather than something the summary shows directly in patients."
    },
    "abstract": "Fetal liver-derived hematopoietic stem and progenitor cells (HSPCs) have a higher capacity for self-renewal and reconstitution than bone marrow-derived HSPCs when transplanted into recipients. Therefore, stimulating self-renewal by reverting adult quiescent HSPCs to a fetal-like state could enable HSPC expansion for clinical applications. However, the gene regulatory networks and extrinsic signals involved in HSPC maturation that would need to be reversed are not well understood. Integrin alpha 4 (Itga4) has a conserved role for lodgment of HSPCs in the mammalian fetal liver, and the equivalent caudal hematopoietic tissue (CHT) in zebrafish. We hypothesized that comparison of wild-type HSPCs after lodgment in the CHT, and itga4 mutant HSPCs that had bypassed the CHT, would reveal programming changes that occur during niche contact and maturation. We found itga4 mutant HSPCs that did not lodge in the CHT are more immature, mitotic, myeloid-biased, and have an inflammatory signature. These features persisted into adulthood, suggesting that HSPCs kept in an immature state could result in chronic inflammation and reduced stem cell function.",
    "source": "biorxiv"
@@ -49,12 +107,12 @@
    "primary_category": "cell biology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "Live-imaging study using NAD(P)H fluorescence lifetime microscopy, with lineage markers and pharmacological perturbations, mapping cell-to-cell metabolic differences across the crypt-villus axis of mouse small intestinal organoids.",
-    "plain": "Cells in the gut lining do not all burn fuel in the same way, and this paper asks how to see those differences in living, three-dimensional mini-intestines grown in a lab dish. The authors used a light-based method that measures how long a natural fluorescent molecule (NAD(P)H) glows, without adding any dye. They found that mature absorptive cells (enterocytes) on the villus had the strongest signal and higher cell-level ATP, while stem-cell-rich crypt regions showed higher mitochondrial membrane potential and higher reactive oxygen species.",
-    "why": "It offers a label-free way to track metabolism inside living tissue over time, which could help future studies of gut regeneration and disease. The text describes these as measurements in organoids only, so how far the findings carry to whole intestines in animals or people is not established here.",
+    "ai": true,
     "background": "- Metabolism: how cells turn food into energy (ATP), the cell's energy currency.\n- NAD(P)H: a natural molecule central to energy reactions; it fluoresces, and its glow duration (lifetime) reveals its metabolic state.\n- FLIM (fluorescence lifetime imaging): a microscope method that maps how long fluorescence lasts at each point, without needing added dyes.\n- Organoids: small, self-organising 3D tissue models grown from stem cells.\n- Crypt-villus axis: the intestine's structure, with stem cells in crypts and mature absorptive cells (enterocytes) on finger-like villi.\n- Mitochondrial membrane potential (MMP): the electrical charge across mitochondrial membranes that drives ATP production.\n- Oligomycin: a drug that blocks ATP synthesis in mitochondria, used to test how much a cell relies on that pathway.\n- ROS: reactive oxygen species, chemically reactive byproducts of metabolism.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Live-imaging study using NAD(P)H fluorescence lifetime microscopy, with lineage markers and pharmacological perturbations, mapping cell-to-cell metabolic differences across the crypt-villus axis of mouse small intestinal organoids.",
+    "plain": "Cells in the gut lining do not all burn fuel in the same way, and this paper asks how to see those differences in living, three-dimensional mini-intestines grown in a lab dish. The authors used a light-based method that measures how long a natural fluorescent molecule (NAD(P)H) glows, without adding any dye. They found that mature absorptive cells (enterocytes) on the villus had the strongest signal and higher cell-level ATP, while stem-cell-rich crypt regions showed higher mitochondrial membrane potential and higher reactive oxygen species.",
+    "why": "It offers a label-free way to track metabolism inside living tissue over time, which could help future studies of gut regeneration and disease. The text describes these as measurements in organoids only, so how far the findings carry to whole intestines in animals or people is not established here."
    },
    "abstract": "Metabolism contributes globally to energy production at cell and tissue levels, but its cell-specific metabolic states also support tissue function and architecture. Conventionally used bulk metabolic flux assays however provide only the average readouts across cell populations, while fixed-sample and destructive spatial analysis methods result in endpoint. NAD(P)H fluorescence lifetime imaging microscopy (FLIM) enables label-free, spatially resolved imaging of the individual cells and their responses to metabolic perturbations, directly probing dynamics of catabolic and anabolic metabolic pathways. The application of FLIM methodology to the intact living three-dimensional tissues such as stem cell-derived organoids, linking the cellular NAD(P)H dynamics to cell identity and mitochondrial function remains challenging. Here, we combined NAD(P)H-FLIM with lineage reporters, fluorescent probes and pharmacological perturbations in live mouse small intestinal organoids. Optimised acquisition and guided differentiation revealed drastic effects of the culture growth medium and crypt-villus axis on the intercellular gradient of NAD(P)H and mitochondrial polarisation. Further, guided organoids differentiation and marker-based analyses identified enterocytes as the principal population with highest NAD(P)H intensity and long lifetimes. Enterocyte-confined high NAD(P)H correlated with higher cell-specific ATP, contrasting with higher crypt/stem cell niche-associated mitochondrial membrane potential (MMP) that persisted after apical efflux inhibition. Compared to the crypt-based cells, NAD(P)H in villus mitochondria-specific and high ATP enterocyte regions was also more sensitive to oligomycin, suggesting OxPhos as their main energy production mechanism. These findings indicate greater proton-gradient utilisation for ATP synthesis potentially contributing to the lower MMP in enterocytes, whereas higher ROS levels were revealed in crypt. Altogether, integrating epithelial lineage assignment with complementary detection of MMP, ROS and ATP provide better insight in interpretation of NAD(P)H-FLIM applied in a broader context of regional cell metabolic heterogeneity, supporting future epithelial dynamic metabolic studies visualizing intestinal regeneration and disease progression.",
    "source": "biorxiv"

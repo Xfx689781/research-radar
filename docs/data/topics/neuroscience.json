@@ -1,7 +1,61 @@
 {
  "slug": "neuroscience",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.09.765087",
+   "title": "Cross-Stream Self-Supervised Learning Inspired by Feature-Biased Visual Processing in the Brain",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.09.765087v1",
+   "authors": [
+    "Han, Z.",
+    "Li, Y.-F.",
+    "Edwards, E. M.",
+    "Sereno, A. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.09.765087 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "BioCLR adds color- and orientation-biased network branches to the contrastive self-supervised learner SimCLR, and a hybrid of the two is pretrained on ImageNet-100 and tested on frozen-feature linear evaluation and limited-label fine-tuning across four transfer datasets.",
+    "plain": "The paper asks whether a computer vision system can learn useful visual representations without labels, if it is guided by the idea that the brain processes features like color and orientation in separate streams. The authors add such feature-specific networks to an existing label-free learning method and test the combined model on ImageNet-100 and four other image datasets. They report that it beats the baseline SimCLR in frozen linear evaluation on all datasets and in most limited-label fine-tuning conditions, with orientation guidance mattering more than color on these datasets.",
+    "why": "It tests a specific brain-inspired idea, that specialized visual streams could supply learning signals, inside a working machine learning system, which is a concrete way to link visual neuroscience and self-supervised learning. The text does not establish how far the gains generalize beyond these datasets, so the scope of the claim is still open.",
+    "background": "- Self-supervised learning (SSL): training on images without human-provided category labels, by making the model find structure in the images themselves.\n- Contrastive learning (e.g., SimCLR): the model learns to treat two augmented crops of the same image as similar and different images as dissimilar.\n- Augmentation: random changes such as cropping or color shifts used to create varied views of an image.\n- Frozen linear evaluation: freezing the learned features and training only a simple classifier on top, to measure feature quality.\n- Limited-label fine-tuning: adjusting the whole network using only a small fraction of labeled examples.\n- Negative transfer: when pretraining makes performance worse on a new task than not pretraining.\n- Visual cortex streams: the brain's visual pathways are thought to specialize in different features, such as color and orientation; the paper takes this as inspiration.\n- ImageNet-100: a 100-category subset of the ImageNet photo collection.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Humans and other animals develop rich visual representations without explicit object-category labels. Self-supervised learning (SSL) offers a computational framework for studying how such representations emerge from visual experience. Many contrastive SSL models, such as SimCLR, learn by being robust to augmented views of the same image, which may fail to preserve visual attributes such as color and orientation. Inspired by feature-specific visual processing streams in the brain, we propose BioCLR, an SSL framework that uses color- and orientation-biased networks to guide representation learning. We combine Bio-CLR with SimCLR into a BioCLR hybrid model, pretrain it on ImageNet-100, and evaluate it on this dataset and four transfer datasets. In frozen linear evaluation, the BioCLR hybrid outperforms SimCLR across all datasets and mitigates negative transfer on a handwritten-character dataset. In limited-label fine-tuning, it outperforms SimCLR in most transfer conditions. Compared with the AugSelf and RotNet hybrids, which incorporate color and orientation information into SimCLR in other ways, the BioCLR hybrid shows the best overall performance, particularly in limited-label fine-tuning. Ablation analyses suggest that orientation guidance helps more than color guidance on these datasets, and that combining both generally improves frozen linear evaluation performance. Together, these findings suggest that incorporating feature-specific information into SSL can improve representation quality and model adaptability, and that the learning mechanism used to incorporate this information matters. For neuroscience, these results suggest that specialized visual streams in the brain may provide learning signals that guide visual representation learning without explicit supervision. For machine learning, they imply that principles of feature-biased processing in visual cortex may improve SSL.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.769047",
+   "title": "Human iPSC-derived Olfactory Sensory Organoids model olfactory function and drug response",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769047v1",
+   "authors": [
+    "Singh, V.",
+    "Pantula, A.",
+    "Joshi, K.",
+    "Sadul, O.",
+    "Lagadapati, N.",
+    "Srikumar, A. K.",
+    "Li, N.",
+    "Zhu, X.",
+    "Mahairaki, V.",
+    "Kathuria, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.769047 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "Human iPSC-derived olfactory sensory organoids are characterized by single-nuclei RNA sequencing, comparison with a fetal nasal atlas, and electrical recordings, and are used to test how three glioma-relevant kinase inhibitors alter neuronal network activity.",
+    "plain": "Some drugs for brain diseases may be delivered through the nose, which raises the question of how those drugs affect the smell tissue they pass over. The researchers grew small three-dimensional clusters of human tissue, called organoids, from stem cells to mimic the developing smell system. They found the clusters developed a range of nerve and support cell types, spontaneous electrical activity, and coordinated bursts of firing, and that three cancer-related drugs changed that activity in different ways.",
+    "why": "Intranasal delivery is an active route for getting drugs to the brain, so a human lab model of olfactory tissue could help screen for unwanted effects on smell-related nerves before testing in people. The text reports the model's features and drug responses but does not show clinical relevance, so its usefulness for predicting effects in patients is still unclear.",
+    "background": "- Organoids: small lab-grown tissue clusters built from stem cells that partly mimic a real organ.\n- Induced pluripotent stem cells (iPSCs): adult cells reprogrammed back into an early, flexible state so they can form many cell types.\n- Olfactory sensory neurons: nerve cells in the nose that detect smells and send signals to the brain.\n- Intranasal drug delivery: putting medicine in the nose so it can reach the brain while partly bypassing the blood-brain barrier, a shield that limits what enters brain tissue from the blood.\n- Single-nuclei RNA sequencing: a method that reads which genes are active in individual cell nuclei, used to identify cell types.\n- Kinase inhibitors: drugs that block enzymes (kinases) involved in cell signaling; Dasatinib, Trametinib and Selumetinib are such drugs, studied here in the context of glioma (a brain tumor).\n- Network bursting: synchronized bursts of electrical firing across a group of cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Intranasal drug delivery is being explored as an alternative approach to overcome the blood-brain barrier in the treatment of central nervous system diseases. However, little is known about how therapeutics administered through this route affect human olfactory tissue. Here, we develop human induced pluripotent stem cell-derived olfactory sensory organoids that reproduce key cellular and functional features of the developing olfactory system. Over three months of differentiation, the organoids acquire diverse neuronal and glial-associated populations, including cells expressing markers of olfactory sensory neurons and interneurons. Single-nuclei RNA sequencing shows changes in cellular composition and lineage-associated transcriptional programs during maturation, while comparison with a human fetal nasal atlas identifies shared neural populations and developmental signatures. Alongside these molecular changes, the organoids develop spontaneous electrical activity and coordinated network bursting. Exposure to the glioma-relevant kinase inhibitors Dasatinib, Trametinib, and Selumetinib produces distinct changes in neuronal network activity, demonstrating the ability of the model to capture compound-associated functional responses. Together, these findings establish a human Olfactory Sensory Organoid system for investigating olfactory development and evaluating how therapeutics may affect olfactory neural tissue during intranasal drug administration.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.26.769579",
    "title": "Modeling Speech-in-Noise Performance Using an Auditory-Nerve Manifold",
@@ -15,12 +69,12 @@
    "primary_category": "neuroscience",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "A simulation study that uses a convolutional autoencoder and classifiers on simulated auditory-nerve responses to test whether hair-cell loss alone or cochlear neural degeneration (across all or only some fiber types) better predicts human consonant-identification accuracy in noise.",
-    "plain": "People often struggle to understand speech in background noise more than their hearing test would predict. This paper uses a computer model of the ear's nerve signals to test two possible causes: damage to the hair cells that detect sound, and loss of the nerve fibers that carry sound to the brain. The model that assumed loss across all nerve fiber types matched the accuracy of 94 human listeners closely, while the other versions did not.",
-    "why": "Clinical speech tests cannot easily tell hair-cell damage apart from hidden nerve degeneration, and that distinction matters for choosing treatment. The approach offers a way to estimate each factor's contribution across a population, though the text alone does not show how well it would transfer to real patients or other tasks.",
+    "ai": true,
     "background": "- Hair cells in the inner ear convert sound into nerve signals; a standard hearing test (pure-tone average, PTA, in dB HL) measures audibility but not everything about speech understanding.\n- Cochlear neural degeneration (CND): loss of connections between the inner ear and the auditory nerve, which can occur even when hearing thresholds are normal.\n- Auditory-nerve fibers come in types with different spontaneous firing rates (low, medium, high); the paper varies which types are affected.\n- Neurogram: a time-by-frequency picture of simulated nerve activity.\n- Autoencoder: a neural network that compresses inputs into a small set of numbers (an embedding) and then reconstructs them; a classifier then labels the speech sound from those numbers.\n- Mean absolute error (MAE) and correlation (r, rho) measure how closely model accuracy tracks human accuracy.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A simulation study that uses a convolutional autoencoder and classifiers on simulated auditory-nerve responses to test whether hair-cell loss alone or cochlear neural degeneration (across all or only some fiber types) better predicts human consonant-identification accuracy in noise.",
+    "plain": "People often struggle to understand speech in background noise more than their hearing test would predict. This paper uses a computer model of the ear's nerve signals to test two possible causes: damage to the hair cells that detect sound, and loss of the nerve fibers that carry sound to the brain. The model that assumed loss across all nerve fiber types matched the accuracy of 94 human listeners closely, while the other versions did not.",
+    "why": "Clinical speech tests cannot easily tell hair-cell damage apart from hidden nerve degeneration, and that distinction matters for choosing treatment. The approach offers a way to estimate each factor's contribution across a population, though the text alone does not show how well it would transfer to real patients or other tasks."
    },
    "abstract": "Speech-in-noise difficulties often exceed audiometric profile-based predictions, suggesting suprathreshold neural coding deficits limit understanding even when audibility is preserved. A major limitation of clinical speech tests is that reduced performance can reflect either hair-cell loss or cochlear neural degeneration (CND). We propose a computational framework estimating each factor relative contribution at a population level. We simulated auditory-nerve responses to a consonant-identification task for 94 adults (19-83 years; pure-tone average (PTA) 0-55 dB HL) under three conditions: audiometric loss alone, CND affecting low- and medium-spontaneous-rate (LS and MS) fibers, and CND affecting all fiber types. A convolutional autoencoder was used to learn low-dimensional embeddings from neurograms, and downstream classifiers were used to perform consonant identification from the embeddings. We found that audiometric loss alone, and CND of LS and MS fibers consistently produced mismatch between model and human accuracies, whereas CND affecting all fiber types predicted human accuracy closely (mean absolute error (MAE) = 0.089, r = 0.81, rho = 0.83) on an individual level, while capturing the broad structure of human confusions.",
    "source": "biorxiv"
@@ -37,12 +91,12 @@
    "primary_category": "neuroscience",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "An analytically tractable theory of behavioral-timescale synaptic plasticity (BTSP), constrained by hippocampal CA1 measurements, shows that the spacing between two instructive learning events in a neuron sets whether their representations merge, overwrite each other, or coexist.",
-    "plain": "Brain cells can form a new map of a place after just one experience, but this can disturb maps they already learned. This paper builds a mathematical model of that one-shot learning inside single neurons and asks what happens when two such learning events happen at different times. The model predicts that events close together blend their maps, events at a middle spacing most strongly erase or overwrite each other, and events far apart can coexist.",
-    "why": "It offers a testable, quantitative account of how fast learning can rewrite earlier memories in the hippocampus, which matters for understanding memory stability. The text does not show experimental tests of the predictions, so its connection to real memory behavior remains a prediction rather than an established finding.",
+    "ai": true,
     "background": "- Hippocampus: a brain region that encodes where an animal is, using \"place fields\" (locations where a neuron fires).\n- CA1: a subregion of the hippocampus where these measurements were made.\n- Synaptic plasticity: changes in the strength of connections between neurons, which is how learning is stored.\n- BTSP: behavioral-timescale synaptic plasticity, a form of plasticity that can change connections within seconds of a single experience, unlike the slower changes usually studied.\n- Potentiation and depression: strengthening and weakening of synapses, respectively. Here potentiation is brief and depression is broader and depends on current weight.\n- Kernel: the time-dependent rule describing how strongly an event changes synapses as a function of timing.\n- Phase diagram: a map showing which regime (merge, overwrite, coexist) applies under different parameter values, such as running speed and tuning width.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An analytically tractable theory of behavioral-timescale synaptic plasticity (BTSP), constrained by hippocampal CA1 measurements, shows that the spacing between two instructive learning events in a neuron sets whether their representations merge, overwrite each other, or coexist.",
+    "plain": "Brain cells can form a new map of a place after just one experience, but this can disturb maps they already learned. This paper builds a mathematical model of that one-shot learning inside single neurons and asks what happens when two such learning events happen at different times. The model predicts that events close together blend their maps, events at a middle spacing most strongly erase or overwrite each other, and events far apart can coexist.",
+    "why": "It offers a testable, quantitative account of how fast learning can rewrite earlier memories in the hippocampus, which matters for understanding memory stability. The text does not show experimental tests of the predictions, so its connection to real memory behavior remains a prediction rather than an established finding."
    },
    "abstract": "Neurons can form new representations within a single experience through behavioral-timescale synaptic plasticity (BTSP), yet how such rapid learning affects previously established representations remains unclear. We present an analytically tractable theory of BTSP, constrained by experimental measurements in hippocampal CA1, to examine how successive learning events interact within individual neurons. Competition between temporally narrow potentiation and broader, weight-dependent depression generates nonmonotonic interference as a function of the separation between instructive events. Nearby events merge representations, intermediate separations produce the strongest suppression and overwriting, and distant events allow coexistence. This interference arises from the distinct timescales of potentiation and depression rather than the precise functional form of the plasticity kernel. Analytically derived synaptic-weight covariances identify the origin of this constructive-destructive interaction, and a quantitative phase diagram predicts how the transitions between regimes depend on running speed and the spatial tuning of presynaptic inputs. The theory further identifies a velocity-dependent exclusion zone in which the coexistence of distinct representations is strongly suppressed. The effects of new learning therefore depend not only on the animal's current running speed but also on the pre-existing tuning width of presynaptic inputs. Our theory thus predicts the conditions under which new hippocampal place fields merge with, overwrite, or preserve existing representations.",
    "source": "biorxiv"

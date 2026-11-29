@@ -1,7 +1,61 @@
 {
  "slug": "bioengineering",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.768944",
+   "title": "Natural and synthetic polyamines as organic counterions for multi-crossover DNA nanostructures",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768944v1",
+   "authors": [
+    "Madhanagopal, B. R.",
+    "Gallagher, G.",
+    "Kabbara, N.",
+    "Morya, V.",
+    "Zheng, M.",
+    "Halvorsen, K.",
+    "Chandrasekaran, A. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.768944 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "The paper tests three natural and two synthetic polyamines as organic positive counterions for assembling three DNA nanostructures that differ in crossover number and topology (DX-A, DX-P, PX), and extends the approach to periodic 2D DX-tile lattices.",
+    "plain": "DNA nanostructures are small, programmable shapes built from strands of DNA, and they only hold together when positively charged particles neutralize the repulsion between the negatively charged strands. This study tries molecules called polyamines, which are carried naturally inside cells, as a replacement for the metal ions usually used. The authors report that all three test structures assembled, with yields that depended on the polyamine, its concentration, and the structure's design.",
+    "why": "Polyamines may allow DNA nanostructures to form inside living cells, where the usual magnesium-based conditions are less suitable, which could matter for biological uses. The text reports only modest differences (slightly lower thermal stability than magnesium-assembled versions), so the practical significance for cell applications remains untested here.",
+    "background": "- DNA nanostructures: engineered shapes made by pairing short and long DNA strands, designed like molecular building blocks.\n- Counterions: charged particles that offset the negative charge of DNA's backbone so strands can stay together.\n- Polyamines: small molecules with several positive charges, found naturally in cells (e.g., spermidine, spermine, putrescine).\n- Crossovers: points where two DNA helices exchange strands to hold a structure together; antiparallel and parallel refer to the strand direction at those points.\n- Double crossover (DX) tile: a two-helix building block; paranemic crossover (PX) is a denser, six-crossover design.\n- Thermal stability: how much heat a structure tolerates before its strands separate.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Assembly of DNA nanostructures requires positive counterions to shield the negative charge repulsion between the strands in the assembly. While several counterions have been explored for DNA nanostructure assembly, polyamines are particularly attractive candidates because they could support intracellular assembly of DNA nanostructures. However, a systematic analysis of natural and synthetic polyamines for DNA nanostructure assembly is currently lacking. In this study, we demonstrate the assembly of three model DNA nanostructures of the same size but with different number and topology of crossovers using three naturally occurring and two synthetic polyamines. The model DNA nanostructures are a double crossover motif with two antiparallel crossovers (DX-A), a double crossover motif with two parallel crossovers (DX-P), and a paranemic crossover with six parallel crossovers (PX). We successfully assembled all nanostructures, and relative assembly yields depended on the concentration and the type of polyamine and the type of DNA nanostructure. The structures exhibited comparable conformations but displayed slightly lower thermal stabilities compared to their Mg2+ assembled counterparts. We also demonstrate hierarchical assembly of DX tiles into periodic 2D lattices using the polyamines. Our results shed light on how polyamines differentially impact DNA nanostructures with distinct topological features and different crossover densities. Polyamines can serve as organic biocompatible counterions for the assembly of simple DNA motifs as well as larger arrays with implications for intracellular assembly and biological applications of DNA nanostructures.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.768970",
+   "title": "Engineering acidophilic non-conventional yeasts as low-pH cell factories for organic acid production",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768970v1",
+   "authors": [
+    "Swidah, R.",
+    "Visinoni, F.",
+    "Timouma, S.",
+    "Nelson, A.",
+    "Hernandez-Guzman, M.",
+    "Valle, F.",
+    "Delneri, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.768970 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "The paper develops transformation protocols, Pan/ARS expression vectors compatible with YeastFab, and a CREEPY-derived CRISPR-Cas9 system in acidophilic non-conventional yeasts, then uses them to produce lactic acid in several species and tests an ARO10 deletion in Starmerella bombicola.",
+    "plain": "Some yeasts that tolerate very acidic conditions could be useful factories for making organic acids such as lactic acid, but scientists have had few tools for editing their genes. This study adapts standard DNA-delivery and gene-editing methods to six of these yeasts and uses them to make lactic acid. The best result was about 6.4 g/L in one species, and removing one gene in another species raised output to as much as 6 g/L.",
+    "why": "Making acids in low-pH conditions can simplify processing and reduce contamination, which matters for sustainable bio-based manufacturing. The work is a proof of concept with modest titres, so its practical value for industry is not yet shown, but it may give other researchers the toolkit they need for these hosts.",
+    "background": "- Yeasts are single-celled fungi; \"non-conventional\" means species other than the lab standard Saccharomyces cerevisiae (baker's yeast).\n- \"Low pH\" means acidic conditions; growing in acid can reduce the need for costly pH control and limit contamination.\n- Organic acids such as lactic acid are used in food, plastics and chemicals and can be made by fermentation.\n- Episomal vectors are circular DNA pieces that replicate separately from the chromosome, carrying added genes.\n- CRISPR-Cas9 is a gene-editing system that cuts DNA at a chosen site so a gene can be deleted or changed.\n- Titre is the concentration of product made in the culture (grams per litre).\n- ARO10 encodes an enzyme that can divert pyruvate (a sugar breakdown product) away from lactic acid.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Acidophilic non-conventional yeasts (NCYs) thrive at low pH and are promising hosts for organic acid production, but their use is limited by the availability of genetic engineering tools. Here, we optimised a chemical transformation protocol for efficient DNA delivery into six NCYs, including M. bulderi, S. bombicola, S. batistae, K. aerobia, K. naganishii and Y. lipolytica. We also developed Pan/ARS-containing expression vectors compatible with YeastFab for one-pot assembly of standardised promoters, open reading frames and terminators. As a proof of concept, we engineered M. bulderi, S. bombicola and S. batistae to produce lactic acid. We combined codon-optimised ldh genes from B. megaterium and L. helveticus with regulatory elements from S. cerevisiae or M. bulderi and introduced the resulting constructs into the hosts on episomal vectors. Lactic acid titres varied substantially across hosts and constructs. The highest titre, approximately 6.4 g/L, was achieved in S. batistae expressing the B. megaterium ldh gene under the control of S. cerevisiae regulatory elements. For targeted genome engineering, we developed a CREEPY-derived CRISPR-Cas9 system that supports multiplex gRNA assembly and achieved over 94% gene deletion efficiency in S. bombicola. In Starmerella species, Aro10p contributes to the conversion of pyruvate to acetaldehyde, potentially diverting carbon away from lactic acid production. Deleting ARO10 in S. bombicola increased lactic acid production through both endogenous and exogenous ldh pathways, with titres reaching up to 6 g/L. S. bombicola was unable to grow on lactate as the sole carbon source, whereas S. batistae utilised both D-lactate and L-lactate. This suggests that S. bombicola may offer a production advantage by limiting lactate reassimilation. Together, these genetic tools and metabolic engineering strategies expand the engineering capabilities of acidophilic NCYs and lay the groundwork for developing these yeasts as low-pH cell factories for the sustainable production of organic acids and other bio-based chemicals.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.25.769173",
    "title": "Engineering dynamic interkingdom communication between synthetic organelles and mammalian systems",
@@ -22,12 +76,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "A bioluminescent reporter platform quantifies how an engineered, attenuated Listeria strain (LINQ1) delivering synthetic transcription factors switches on gene expression in mammalian host cells, in vitro and in mice including tumor-bearing animals.",
-    "plain": "This work asks whether a harmless, engineered bacterium living inside cells can act as a programmable control switch for the cells it infects. The authors built a light-producing reporter to measure how strongly, how quickly, how long, and where the bacterium turns on genes in mammalian cells and in mice. They report roughly 100-fold gene activation in cultured cells, about 25-fold across several organs in reporter mice, and a short-lived slowing of tumor growth in mice with breast tumors that weakened after repeated doses.",
-    "why": "The idea of using microbes as controllable parts inside human-like cells could eventually support new therapies, so the quantitative measurements matter for designing them. The text does not show clinical relevance, and the tumor effect was described as incidental and temporary, so its therapeutic promise remains uncertain.",
+    "ai": true,
     "background": "- Synthetic biology: engineering living cells with designed genetic circuits.\n- Transcription factor: a protein that switches genes on or off; synthetic versions can be built to control chosen genes.\n- Reporter gene: a gene whose output (here, light) shows how active a control is.\n- Bioluminescence: light produced by a biological reaction, used to measure activity without harming the cell.\n- Listeria monocytogenes: a bacterium that can enter host cells; here it is weakened (attenuated) and modified to need flavin, a nutrient, so it is safer and dependent on a supply.\n- Quasiorganelle: a microbe that lives inside a cell and works like a built-in organ with a designed function.\n- Transgenic mice: mice carrying an inserted reporter gene in all or many tissues.\n- Triple-negative breast tumor: a breast cancer type lacking three common receptors, often harder to treat.\n- Tetracycline transactivator and Gal4: two common engineered switch systems compared in the study.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A bioluminescent reporter platform quantifies how an engineered, attenuated Listeria strain (LINQ1) delivering synthetic transcription factors switches on gene expression in mammalian host cells, in vitro and in mice including tumor-bearing animals.",
+    "plain": "This work asks whether a harmless, engineered bacterium living inside cells can act as a programmable control switch for the cells it infects. The authors built a light-producing reporter to measure how strongly, how quickly, how long, and where the bacterium turns on genes in mammalian cells and in mice. They report roughly 100-fold gene activation in cultured cells, about 25-fold across several organs in reporter mice, and a short-lived slowing of tumor growth in mice with breast tumors that weakened after repeated doses.",
+    "why": "The idea of using microbes as controllable parts inside human-like cells could eventually support new therapies, so the quantitative measurements matter for designing them. The text does not show clinical relevance, and the tumor effect was described as incidental and temporary, so its therapeutic promise remains uncertain."
    },
    "abstract": "Engineering intracellular microbes to function as synthetic organelles, or quasiorganelles, opens new avenues for controlling mammalian cell fates and function through programmable and quantitative interkingdom communication. Here, we develop a bioluminescent reporter platform to quantify the magnitude, kinetics, persistence, and spatial distribution of transcriptional regulation in mammalian host cells directed by quasiorganelles. Using an attenuated, flavin-auxotrophic Listeria monocytogenes chassis (LINQ1) engineered to deliver synthetic transcription factors, we demonstrate approximately 100-fold activation of mammalian reporter genes, with distinct kinetics and dynamics for the tetracycline transactivator and Gal4 systems. In transgenic reporter mice, LINQ1 induced approximately 25-fold reporter activation across multiple organs, with activity persisting beyond three weeks in some animals. In mice bearing triple-negative breast tumors, LINQ1 activated intratumoral transcription and, incidentally, transiently suppressed tumor growth, although responses diminished with repeated administration. These findings establish a quantitative foundation for engineering interkingdom communication in vivo to advance a new paradigm in which programmable microbial systems function as synthetic organelles to direct mammalian cell fates and function for therapeutic benefit.",
    "source": "biorxiv"
@@ -50,12 +104,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "A cell-free screening workflow pairs cell-free protein synthesis with ELISA to rapidly test computationally designed minibinders against β-catenin, and two moderate-affinity hits are fused to an E3 ligase to degrade the target in mammalian cells.",
-    "plain": "Cells use tiny tags to tag unwanted proteins for disposal, and scientists want to repurpose that system to remove a chosen protein. This paper describes a fast way to test many computer-designed small protein binders, made without living cells, to see which ones grab a target protein, here β-catenin. Two of the best binders were attached to a disposal-tagging enzyme, and in cultured mammalian cells they lowered β-catenin levels by roughly 80% and 60%.",
-    "why": "It suggests that computer-designed binders can be turned into working protein degraders without first refining them through many rounds of optimization, which could speed up early drug-like tool development. The text reports results only for one target in cell culture, so how well this generalizes to other targets or to therapeutic use is not shown here.",
+    "ai": true,
     "background": "- Targeted protein degradation: a method that tags a specific protein so the cell's own waste-disposal machinery breaks it down.\n- E3 ubiquitin ligase: an enzyme that attaches a \"tag\" (ubiquitin) to proteins, marking them for destruction.\n- Minibinder: a small, engineered protein (often a few dozen amino acids per loop-based scaffold) that sticks to a specific target.\n- De novo protein design: creating proteins from scratch with computer models rather than modifying natural ones.\n- Cell-free protein synthesis (CFPS): making proteins using a cell extract in a test tube instead of growing living cells.\n- ELISA: a plate-based lab test that detects how strongly a molecule binds a target, using color or light signals.\n- β-catenin: a protein involved in cell signaling, linked to processes such as growth and some cancers.\n- EC50 and affinity (nM): measures of how tightly a binder sticks; lower nanomolar numbers mean tighter binding.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A cell-free screening workflow pairs cell-free protein synthesis with ELISA to rapidly test computationally designed minibinders against β-catenin, and two moderate-affinity hits are fused to an E3 ligase to degrade the target in mammalian cells.",
+    "plain": "Cells use tiny tags to tag unwanted proteins for disposal, and scientists want to repurpose that system to remove a chosen protein. This paper describes a fast way to test many computer-designed small protein binders, made without living cells, to see which ones grab a target protein, here β-catenin. Two of the best binders were attached to a disposal-tagging enzyme, and in cultured mammalian cells they lowered β-catenin levels by roughly 80% and 60%.",
+    "why": "It suggests that computer-designed binders can be turned into working protein degraders without first refining them through many rounds of optimization, which could speed up early drug-like tool development. The text reports results only for one target in cell culture, so how well this generalizes to other targets or to therapeutic use is not shown here."
    },
    "abstract": "Targeted protein degradation is a powerful strategy for manipulating protein abundance and function, but developing protein-based degraders typically requires laborious screening and optimization of target-specific binders. Recent advances in de novo protein design offer a promising route to accelerate degrader development, although computationally designed binders often exhibit variable binding activity and require extensive experimental validation. Here, we developed a rapid screening platform that couples cell-free protein synthesis (CFPS) with enzyme-linked immunosorbent assays (ELISA) to identify functional miniprotein binders directly from computational designs. Using {beta}-catenin as a model target, we screened 93 de novo designed minibinders for expression and binding activity in less than three days, identifying six candidates with half-maximal effective concentrations below 500 nM. Two lead minibinders exhibited binding affinities of 299 and 335 nM and, without further affinity maturation, were fused to an engineered E3 ubiquitin ligase to generate functional protein degraders. These constructs reduced cytosolic {beta}-catenin levels by approximately 80% and 60%, respectively, and suppressed {beta}-catenin-dependent transcriptional activity in mammalian cells. These findings demonstrate that moderate-affinity, computationally designed minibinders can support effective targeted protein degradation without iterative binder optimization. More broadly, our integrated design and screening workflow provides a rapid and accessible approach for converting de novo protein binders into functional intracellular degraders.",
    "source": "biorxiv"

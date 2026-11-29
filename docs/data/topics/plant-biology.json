@@ -1,7 +1,63 @@
 {
  "slug": "plant-biology",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.769068",
+   "title": "Mechanical Induced Stress Enhances Arabidopsis Susceptibility to Fusarium oxysporum in a Jasmonic Acid-Dependent Manner",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769068v1",
+   "authors": [
+    "Brenya, E.",
+    "Pervin, M.",
+    "Biswas, A.",
+    "Paudel, L.",
+    "Chen, Z.-H.",
+    "Tissue, D. T.",
+    "Johnson, S. N.",
+    "Cazzonelli, C. I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.769068 v1",
+   "primary_category": "plant biology",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "Prolonged mechanical touch stress in juvenile Arabidopsis increased jasmonic acid-dependent susceptibility to the hemibiotrophic fungus-like pathogen Fusarium oxysporum f. sp. conglutinans, and the JA biosynthesis mutant jar1-11 was more resistant.",
+    "plain": "Plants that are repeatedly touched or bent, as happens in some farming practices, are known to become better at fighting certain germs. This study asked whether that same touch-induced stress could backfire against a different kind of pathogen. The authors found that touched plants were more easily infected by a soil fungus, and that the effect depended on a plant hormone called jasmonic acid, which the pathogen can exploit.",
+    "why": "The result suggests a possible trade-off: touch-based treatments aimed at boosting immunity or changing plant shape could make crops more vulnerable to some pathogens. The text supports this only for one plant species and one pathogen, so wider relevance to crops is not established here.",
+    "background": "- Mechanical-induced stress (MIS): repeated physical touch or bending of plants, which can change their growth and defenses.\n- Arabidopsis: a small model plant widely used in plant research.\n- Jasmonic acid (JA): a plant hormone that switches on defense genes, especially against some types of pathogens.\n- Necrotrophic vs hemibiotrophic pathogens: necrotrophs kill plant tissue to feed; hemibiotrophs first live on living tissue and then kill it, and some hijack the JA pathway.\n- Fusarium oxysporum: a soil fungus that causes wilt disease in plants.\n- jar1-11: a mutant plant that cannot make enough JA, used to test whether JA is responsible.\n- Gene markers (PDF1.2, VSP1, LOX1): genes whose activity reflects JA defense signalling.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Prolonged mechanical-induced stress (MIS) primes juvenile Arabidopsis plants for enhanced resistance against necrotrophic pathogens through the activation of jasmonate-mediated defense pathways. We hypothesised that MIS would weaken defense against hemibiotrophic pathogens that exploit jasmonate pathways to promote infection. We show that touch-acclimated wild-type plants were more susceptible to Fusarium oxysporum f. sp. conglutinans (Foc) infection than un-touched control plants. Jasmonic acid (JA) levels as well as JA defense-related gene expression were hyper-induced for up to 5 days post-inoculation in the MIS plants. In contrast, the MIS- and control- JA biosynthesis-deficient mutant jasmonate resistance 1 (jar1-11) was more resistant to Foc infection compared to the WT. The jar1-11 mutant showed significant attenuation in the induction of JA defense-responsive gene expression. In the absence of Foc infection, a single event of MIS similarly induced JA biosynthesis and stress-associated marker genes, but not JA signalling genes, in naive and touch-acclimated plant tissues. Touch-acclimated plants had higher basal levels of JA and JA defense-related genes expression, including PDF1.2, VSP1, and LOX1. Our findings highlight that prolonged MIS of Arabidopsis cross-primes JA-dependent susceptibility to a hemibiotrophic pathogen that can hijack the JA pathway to promote infection, revealing a potential trade-off when utilising MIS to promote immunity against necrotrophic pathogens or alter morphological traits for agronomical gains.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769241",
+   "title": "Time-resolved multi-omics reveals constitutive defense preparedness and early responses to soybean cyst nematode in wild soybean",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769241v1",
+   "authors": [
+    "Yates, P.",
+    "Tan, Z.",
+    "Maharjan, S.",
+    "Singh, Y.",
+    "Wang, Y.",
+    "Mukhtar, S. M.",
+    "Chen, S.",
+    "Song, B.-H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769241 v1",
+   "primary_category": "plant biology",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "A comparative transcriptomic, metabolomic and proteomic study of two wild soybean (Glycine soja) genotypes, one resistant and one susceptible to soybean cyst nematode, at early and late infection stages, identifying co-expression networks and candidate genes and metabolites linked to resistance.",
+    "plain": "Soybean cyst nematode is a worm that attacks soybean roots and causes large yield losses worldwide, and the resistance bred into current crop varieties is becoming less effective as the worms adapt. This study looked at wild relatives of soybean, comparing a resistant and a susceptible wild plant over time after infection. The authors measured genes, chemicals, and proteins together and found that the resistant plant already differed from the susceptible one before infection and reacted faster with defense-related signals.",
+    "why": "Wild relatives may carry resistance that is not present in modern cultivars, so the candidate genes and pathways identified could guide future breeding. The text presents these as candidates for later functional testing rather than confirmed mechanisms, so practical value is still unproven.",
+    "background": "- Soybean cyst nematode (SCN): a microscopic root-infecting worm, the most damaging soybean pest globally.\n- Wild soybean (Glycine soja): the ancestor of cultivated soybean, a source of genetic diversity.\n- Multi-omics: measuring many molecule types at once. Transcriptomics tracks gene activity (RNA), metabolomics tracks small chemicals, proteomics tracks proteins.\n- Co-expression network: a grouping of genes whose activity rises and falls together, suggesting they work in the same process.\n- Constitutive vs. induced defense: defenses present before attack versus those switched on after attack.\n- Resistant vs. susceptible genotype: a resistant plant limits the pest's success; a susceptible one does not.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Soybean (Glycine max), a versatile cash crop, is the largest global source of plant-based protein and second-largest source of vegetable oil. However, soybean cyst nematode (SCN; Heterodera glycines) is the most economically damaging pest of soybean worldwide, causing substantial yield losses annually. Currently, the effectiveness of widely deployed genetic resistance in soybean cultivars is increasingly challenged by evolving SCN populations; therefore, identifying new sources and mechanisms of SCN resistance is critical. Crop wild relatives, the ancestral or closely related wild species of domesticated crops, are rich sources of genetic diversity encompassing various beneficial traits, including pathogen resistance. In this study, we applied a comparative, multi-omics approach to examine the molecular mechanisms underlying SCN resistance in wild soybean (Glycine soja). We integrated transcriptomic, metabolomic, and proteomic data from two wild soybean genotypes representing contrasting responses to SCN (S54, resistant; S67, susceptible) at early- and late-stage infection. Our results reveal distinct constitutive molecular profiles and contrasting genotype-specific responses to SCN infection. The resistant genotype S54 exhibited a stronger early transcriptional response, particularly involving defense signaling and stress-responsive processes, whereas the susceptible genotype S67 showed a delayed response. Gene co-expression and integrative multi-omics analyses identified coordinated molecular networks associated with resistance, including defense-related genes and metabolic features. Together, these findings suggest that SCN resistance in wild soybean involves both pre-existing molecular differences and early activation of defense-associated responses. Our work identifies candidate genes, metabolites, and pathways for future functional testing. Ultimately, these findings provide an integrated multi-omics view of SCN resistance mechanisms in wild soybean, extending our understanding beyond commonly studied cultivar-based resistance and offering potential targets for soybean improvement.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.25.769118",
    "title": "Drought responses reshape growth, reproduction and seed traits in Camelina sativa",
@@ -18,12 +74,12 @@
    "primary_category": "plant biology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "Six Camelina sativa accessions grown under control versus drought soil conditions show drought-driven changes in shoot architecture, seed size and mucilage composition, and reduced germination of their progeny under salt and osmotic stress.",
-    "plain": "This study looks at how a drought-tolerant oilseed plant, Camelina sativa, responds to dry soil, both in its own growth and in the seeds it produces. Plants grown in very dry soil made fewer but heavier, larger seeds, and those seeds germinated less well when exposed to salty or dry-osmotic conditions. The authors report that responses differed between plant varieties (accessions), so the choice of variety matters.",
-    "why": "Camelina is being considered as a low-input crop for drier, climate-stressed land, so knowing how drought affects both yield and the next generation's germination bears on variety selection. The text does not establish how these findings would translate to field performance, so that link remains open.",
+    "ai": true,
     "background": "- Camelina sativa: a small oilseed crop in the mustard family, proposed as a low-fertilizer, climate-resilient plant.\n- Accession: a distinct line or variety of a plant species collected and maintained for study.\n- Stomatal conductance: a measure of how open the leaf pores are for gas and water exchange; lower values mean less water loss and less cooling.\n- Mucilage: a gel-like substance produced by the seed coat that swells when wet and helps with germination and establishment.\n- Monosaccharides (rhamnose, galactose, galacturonic acid): simple sugar building blocks that make up the mucilage's chemical structure.\n- Germination under PEG or NaCl: seeds are tested in solutions that mimic dry soil (PEG lowers water availability) or salt stress, to see how well they sprout.\n- Maternal effect: how conditions experienced by a parent plant influence its offspring.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Six Camelina sativa accessions grown under control versus drought soil conditions show drought-driven changes in shoot architecture, seed size and mucilage composition, and reduced germination of their progeny under salt and osmotic stress.",
+    "plain": "This study looks at how a drought-tolerant oilseed plant, Camelina sativa, responds to dry soil, both in its own growth and in the seeds it produces. Plants grown in very dry soil made fewer but heavier, larger seeds, and those seeds germinated less well when exposed to salty or dry-osmotic conditions. The authors report that responses differed between plant varieties (accessions), so the choice of variety matters.",
+    "why": "Camelina is being considered as a low-input crop for drier, climate-stressed land, so knowing how drought affects both yield and the next generation's germination bears on variety selection. The text does not establish how these findings would translate to field performance, so that link remains open."
    },
    "abstract": "Camelina sativa is an emerging oilseed crop for low-input and climate-resilient agriculture, valued for its agronomic versatility and tolerance to abiotic stress. However, how drought affects its seeds, and whether these effects carry over to the next generation, remains poorly understood. We grew six Camelina accessions at 100% (control) and 20% (drought) soil water content and followed their responses from vegetative growth to seed mucilage content and germination. Drought reduced stomatal conductance and increased leaf temperature in all accessions, whereas its effect on shoot growth changed over time and differed among accessions. Drought-stressed plants developed a more compact shoot, with shorter secondary stems, inflorescences and internodes and 43% higher secondary stem density. Seed yield per plant fell by 47%, but seeds were 38% heavier and 28% larger in all accessions, consistent with plants prioritizing the provisioning of individual seeds over seed number. These larger seeds had a 27% smaller mucilage area relative to their size, suggesting that drought shifts maternal allocation away from the seed coat, which could affect seedling establishment. Drought also shifted the monosaccharide composition of seed mucilage, mainly in the non-adherent fraction, where rhamnose increased and galactose decreased in only one accession (CAM230), whereas in the adherent fraction it lowered the proportion of galacturonic acid. Despite their larger size, progeny of drought-stressed plants germinated less under salt (NaCl) and osmotic (PEG) stress, and under PEG (-0.6 MPa) germination fell by up to 26 percentage points in half of the accessions. These results reflect differences among accessions in how shoot growth responds to drought over time and a cost of maternal drought for the progeny. Both should be considered when selecting Camelina for drought-prone, low-input systems.",
    "source": "biorxiv"
@@ -47,12 +103,12 @@
    "primary_category": "plant biology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "In Arabidopsis, induced expression of the transcription factor RHD6 kept root hairs growing under combined low phosphate and salt, and RNA sequencing and promoter analysis yielded a candidate network of 396 direct RHD6 targets, with HEC3 flagged as a modulator of the combined-stress response.",
-    "plain": "Plants often face low phosphate in the soil and salty conditions at the same time, and both can stunt the tiny hairs that roots use to take up nutrients. This study asked how roots handle the two stresses together. The authors switched on single regulatory genes one at a time, found that turning on RHD6 kept root hairs growing under both stresses, and then mapped which genes RHD6 appears to control.",
-    "why": "The paper offers a list of candidate RHD6-linked genes as a resource for others studying root growth under combined stress, and points to HEC3 as a possible modulator. The text does not show how these findings would transfer to crops in real fields, and the HEC3 result rests on mutant root-hair measurements alone.",
+    "ai": true,
     "background": "- Root hairs are thin outgrowths from root cells that absorb water and nutrients, including phosphate.\n- Phosphate is an essential nutrient that is often scarce in soil; salt (here 100 mM NaCl) is a common stress that inhibits growth.\n- Transcription factors (TFs) are proteins that switch sets of genes on or off; RHD6 is one that drives root hair development.\n- Inducible lines (here beta-estradiol-inducible TRANSPLANTA lines) let researchers turn a gene on at a chosen time, which helps separate its effects.\n- RNA sequencing measures which genes are more or less active; differentially expressed genes are those whose activity changes significantly.\n- Promoter motif scanning looks for short DNA sequences that a TF is likely to bind, helping predict direct targets.\n- T-DNA insertion mutants carry a disrupted gene, used to test whether that gene is needed for a response.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In Arabidopsis, induced expression of the transcription factor RHD6 kept root hairs growing under combined low phosphate and salt, and RNA sequencing and promoter analysis yielded a candidate network of 396 direct RHD6 targets, with HEC3 flagged as a modulator of the combined-stress response.",
+    "plain": "Plants often face low phosphate in the soil and salty conditions at the same time, and both can stunt the tiny hairs that roots use to take up nutrients. This study asked how roots handle the two stresses together. The authors switched on single regulatory genes one at a time, found that turning on RHD6 kept root hairs growing under both stresses, and then mapped which genes RHD6 appears to control.",
+    "why": "The paper offers a list of candidate RHD6-linked genes as a resource for others studying root growth under combined stress, and points to HEC3 as a possible modulator. The text does not show how these findings would transfer to crops in real fields, and the HEC3 result rests on mutant root-hair measurements alone."
    },
    "abstract": "Phosphate deficiency and salinity can coincide, but how roots integrate the two stresses is poorly understood. Root hairs (RHs) elongate under low inorganic phosphate and are inhibited by salt. Screening {beta}-estradiol-inducible TRANSPLANTA lines for 18 RH-expressed transcription factors (TFs) in Arabidopsis (Arabidopsis thaliana), we found that induction of ROOT HAIR DEFECTIVE 6 (RHD6) maintained RH growth under combined low phosphate (5 {micro}M) and salt (100 mM NaCl), which inhibited wild-type RH growth. RNA sequencing of RHD6-induced roots under dual stress identified 1,811 differentially expressed genes. Up-regulated genes were enriched for RH differentiation, tip growth and cell wall organization; down-regulated genes were enriched for phenylpropanoid and suberin metabolism, hydrogen peroxide catabolism, photosynthesis and responses to wounding and jasmonic acid. Promoter motif scanning combined with ensemble co-expression analysis defined a core network of 396 candidate direct RHD6 targets, including 31 TFs. The TFs with the largest expression changes were HEC3, HEC1 and EIL4. In T-DNA insertion mutants, dual stress did not shorten hec3 RHs; eil4 and hec1 had shorter RHs on the control medium but no significant change in relative inhibition. These data provide a resource of RHD6-dependent genes and identify HEC3 as a modulator of the RH response to combined stress.",
    "source": "biorxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "biology",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.16.767195",
+   "title": "Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767195v1",
+   "authors": [
+    "Tong, T. P.",
+    "Pang, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.16.767195 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "MuxGRN aggregates gene regulatory networks inferred by nine models from single-cell RNA data, using self-supervised multiplex link prediction (CompGCN plus a variational graph autoencoder) rather than ground-truth labels.",
+    "plain": "Cells switch genes on and off through a web of gene-to-gene influences, called a gene regulatory network. Computer models that try to map this web from single-cell activity data often disagree and miss real links. This paper combines the predictions of nine such models into one network, and reports that it recovers up to 26.55% of true links that individual models miss, across 14 datasets.",
+    "why": "Better maps of gene regulation could help researchers understand cell behaviour and disease, though the text reports results only on benchmark datasets and does not show downstream biological use. The main idea, treating the combined result as a network rather than a list of separate edges, is the paper's stated point of novelty.",
+    "background": "- Gene regulatory network (GRN): a map where genes are nodes and an arrow means one gene influences another.\n- Single-cell RNA sequencing: a method that measures how active each gene is in individual cells.\n- Unsupervised setting: no known correct answers are available for training, so the method must learn without them.\n- Aggregation (ensemble): merging the outputs of several models so that their combined answer is better than any one alone.\n- Link prediction: a machine-learning task of guessing which connections in a network are real.\n- Multiplex network: a network with several types of links or layers stacked together.\n- AUPRC (area under the precision-recall curve): a score for how well predicted links match true links, where higher is better.\n- Graph neural networks (CompGCN, variational graph autoencoder): models that learn from the structure of networks.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gene regulatory networks (GRNs) capture the complex gene interactions underlying biological systems. However, existing GRN inference models face technical challenges in recovering faithful GRNs from single-cell RNA sequencing data in an unsupervised setting. GRN aggregation has been proposed to leverage the wisdom of different GRN models and improve overall performance, but aggregation methods either train on ground-truth edges, overlook the network nature of GRNs, or are computationally expensive. To bridge this gap, we propose MuxGRN, a novel GRN aggregation method that leverages multiplex link prediction to aggregate GRNs inferred from various state-of-the-art models and extract the information propagated within different layers of GRNs. We use CompGCN for representation learning and the variational graph autoencoder framework for self-supervised link prediction, which does not require ground-truth labels and can capture GRN network structure efficiently. Under this formulation, MuxGRN aggregates GRNs inferred by 9 GRN models and is evaluated on 14 real single-cell RNA sequencing datasets against the individual models and two edge-level aggregation baselines. Our evaluation shows that MuxGRN recovers up to 26.55% of previously missed true-positive edges that individual GRN models miss, substantially exceeding edge-level baselines while maintaining AUPRC comparable to the best individual GRN models. This supports the importance of the network structure in GRN and the potential for link prediction in GRN aggregation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769154",
+   "title": "Argonomics Explorer: an interactive database for dissecting Argonaute-RNA regulatory networks",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769154v1",
+   "authors": [
+    "Wu, W.-S.",
+    "Bhandari, M.",
+    "Tai, C.-Y.",
+    "Huang, S.-W.",
+    "Lee, H.-C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769154 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "Argonomics Explorer is a free, searchable web database that integrates public small-RNA sequencing data to compare Argonaute-small RNA and Argonaute-target interactions across C. elegans, Drosophila, and human cell lines.",
+    "plain": "Cells use small RNA molecules and a family of proteins called Argonautes to switch off specific genes. Researchers have measured which small RNAs and target messages each Argonaute binds, but those results sit in scattered datasets that are hard to compare. This paper presents an online tool that pulls many of these public datasets together so users can look up a protein, a gene, or a small RNA and compare results across Argonautes.",
+    "why": "It makes existing large datasets easier to check and compare, which helps researchers ask how much individual Argonautes differ or overlap in function. The examples given (a microRNA star strand loaded onto one fly Argonaute, a worm mir-35 family preference, and oncomiR-1 family members with human AGO2) are reported as illustrations of the tool's use; the text does not show how these findings will hold up or affect treatment.",
+    "background": "- Argonaute (AGO) proteins bind small RNAs, such as microRNAs, and guide them to matching RNA molecules to regulate gene activity.\n- Small RNA sequencing reads out which small RNAs are present; AGO immunoprecipitation (AGO-IP) pulls down an Argonaute together with its bound RNAs.\n- A \"star strand\" is the less-abundant partner strand of a microRNA duplex that is sometimes also loaded into an Argonaute.\n- Model organisms named: C. elegans (worm), Drosophila melanogaster (fruit fly), and human cell lines.\n- A database here means a searchable collection of data; the paper is a resource description, not a new experiment.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Argonaute (AGO) family proteins associate with small RNAs (sRNAs) to form complexes that direct sequence-specific regulation of target RNAs. Recent studies in Caenorhabditis elegans, Drosophila melanogaster, and human cell lines have systematically characterized the repertoire of sRNA associations and targets for individual AGOs in these organisms; however, the lack of an accessible, searchable platform limits efficient comparison of the specificity and redundancy of Argonaute functions. Here, we present Argonomics Explorer (AE), an interactive database suite that integrates publicly available sRNA sequencing datasets to enable systematic interrogation of AGO-sRNA and AGO-target interactions across common model systems. AE combines independent AGO-IP datasets, AGO mutant-derived sRNA profiles, and systematic analyses to provide a cross-validated framework for examining AGO-RNA interactions. This database empowers users to query specific AGOs, transcripts, or sRNAs, and to compare associated sRNAs or targets across AGOs. Specifically, we recapitulate findings that certain microRNA (miRNA) star strands are uniquely loaded onto AGO-2 but not AGO-1 in flies. In addition, we report a preferential association of most members of the mir-35 family with the worm Argonaute ALG-2 and the association of the oncogenic oncomiR-1 miRNA superfamily with human AGO2. Such applications illustrate how the AE framework facilitates investigations into AGO specificity, redundancy, and the broader regulatory networks that shape gene expression. The Argonomics Explorer suite is freely available at https://cosbi10.ee.ncku.edu.tw/AE/.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.27.769337",
    "title": "PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening",
@@ -14,12 +61,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "PanPPI is a protein-pair interaction screening method that trains a cacheable protein encoder with a ranking loss, so each protein is embedded once and candidate pairs are scored quickly before expensive structure prediction.",
-    "plain": "Cells rely on proteins that stick to one another, and testing every possible pair of proteins in an organism's proteome is far too costly to do with detailed structure modeling. This paper describes PanPPI, a method that turns each protein into a numerical fingerprint once and then quickly ranks which pairs are most likely to interact. The authors report it scores about 0.75 million pairs per minute on one GPU and that, in five eukaryotes (organisms with complex cells), its top 1% of pairs contained 52 to 88% of the confident predictions from AlphaFold-Multimer among pairs linked in the STRING database.",
-    "why": "Narrowing millions of candidate protein pairs down to a short list before running slow structure predictions could make large-scale interaction mapping cheaper. The text does not show how well the ranking holds up for proteins outside these benchmarks or for pairs not already linked in STRING, so its practical reach is uncertain.",
+    "ai": true,
     "background": "- Protein-protein interaction: two proteins physically binding, which underlies most cellular processes.\n- Proteome: the full set of proteins an organism can make.\n- Embedding: converting a protein's sequence into a list of numbers that a computer can compare.\n- Ranking loss: a training goal that teaches a model to order items correctly (likely interacting pairs above others) rather than label each one exactly.\n- AlphaFold-Multimer: a structure-prediction tool for protein complexes, used here as a reference for confident predictions; it is costly to run at scale.\n- STRING: a public database of known and predicted protein associations, used as the benchmark set.\n- Eukaryotes: organisms whose cells have a nucleus, such as animals, plants, fungi.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PanPPI is a protein-pair interaction screening method that trains a cacheable protein encoder with a ranking loss, so each protein is embedded once and candidate pairs are scored quickly before expensive structure prediction.",
+    "plain": "Cells rely on proteins that stick to one another, and testing every possible pair of proteins in an organism's proteome is far too costly to do with detailed structure modeling. This paper describes PanPPI, a method that turns each protein into a numerical fingerprint once and then quickly ranks which pairs are most likely to interact. The authors report it scores about 0.75 million pairs per minute on one GPU and that, in five eukaryotes (organisms with complex cells), its top 1% of pairs contained 52 to 88% of the confident predictions from AlphaFold-Multimer among pairs linked in the STRING database.",
+    "why": "Narrowing millions of candidate protein pairs down to a short list before running slow structure predictions could make large-scale interaction mapping cheaper. The text does not show how well the ranking holds up for proteins outside these benchmarks or for pairs not already linked in STRING, so its practical reach is uncertain."
    },
    "abstract": "Proteome-wide interaction screening requires ranking millions of protein pairs before costly structure prediction. PanPPI trains a cacheable protein encoder with a ranking loss, so each protein is embedded once and pairs are scored at 0.75 million per minute on one H200 GPU. PanPPI matched or outperformed published models on benchmarks, and in five eukaryotes its top 1% of pairs contained 52-88% of AlphaFold-Multimer's confident predictions among STRING-linked pairs.",
    "source": "biorxiv"
@@ -50,12 +97,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "A subsampling-based framework for robust single-cell comparisons between groups of people, which the authors use to find replicating age-associated naive CD4 T cell subpopulations, one marked by CTLA4 expression.",
-    "plain": "Single-cell studies compare immune or other cells between groups of people, such as young and old, but findings often fail to hold up in other groups of volunteers. The authors propose a method that repeatedly samples subsets of individuals and keeps only patterns that persist regardless of other hidden differences between people. Applied to naive helper T cells in human blood, it reveals eleven age-linked cell subgroups that the standard analysis missed, including one with high CTLA4, a receptor usually linked to experienced or regulatory T cells.",
-    "why": "Replicability is a central problem in single-cell genomics, and the paper argues that designing for robustness matters more than adding model complexity. The CTLA4-marked population is a possible partial explanation for the age-related decline in naive T-cell responses, and the mouse and CD8 observations and the blocking experiment suggest it may be reversible, though the text alone does not establish how far this generalizes.",
+    "ai": true,
     "background": "- Single-cell genomics: measuring gene activity in each individual cell, which yields thousands of cells per sample.\n- Naive T cells: immune cells that have not yet encountered their target antigen; they respond to new infections and vaccines.\n- Differential expression: testing which genes change activity between groups.\n- Differential composition: testing whether the proportion of a cell type changes between groups.\n- Cross-cohort replicability: whether a finding reappears in an independent group of people.\n- CTLA4: an immune checkpoint receptor that dampens T-cell activation; typically associated with activated or regulatory T cells.\n- Regulatory T cells: immune cells that suppress other immune responses.\n- Subsampling: repeatedly analysing random subsets of individuals to test stability of results.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A subsampling-based framework for robust single-cell comparisons between groups of people, which the authors use to find replicating age-associated naive CD4 T cell subpopulations, one marked by CTLA4 expression.",
+    "plain": "Single-cell studies compare immune or other cells between groups of people, such as young and old, but findings often fail to hold up in other groups of volunteers. The authors propose a method that repeatedly samples subsets of individuals and keeps only patterns that persist regardless of other hidden differences between people. Applied to naive helper T cells in human blood, it reveals eleven age-linked cell subgroups that the standard analysis missed, including one with high CTLA4, a receptor usually linked to experienced or regulatory T cells.",
+    "why": "Replicability is a central problem in single-cell genomics, and the paper argues that designing for robustness matters more than adding model complexity. The CTLA4-marked population is a possible partial explanation for the age-related decline in naive T-cell responses, and the mouse and CD8 observations and the blocking experiment suggest it may be reversible, though the text alone does not establish how far this generalizes."
    },
    "abstract": "Single-cell genomics has been instrumental for studying the variation between cell states. Yet, the use of single-cell technologies to study variation between sample groups remains challenging, with findings often failing to replicate across cohorts. Here, we introduce a general framework for robust single-cell analysis that uses subsampling of individuals to identify statistical patterns that hold regardless of which unmeasured characteristics of those individuals covary with the condition of interest. Within this framework, a t-test for differential expression, a chi-squared test for differential composition, and a linear projection for contrastive representation learning outperform state-of-the-art alternatives in cross-cohort replicability. This identifies robustness by design, rather than refined distributional assumptions and model expressiveness, as a principal driver of reproducible discovery in single-cell studies. Applying robust contrastive learning to naive CD4 T cells from human blood, we uncover eleven replicating age-associated subpopulations, largely uncharacterized, that express programs of other states and go undetected by standard analysis. One of them is most strongly defined by CTLA4, a checkpoint receptor considered a hallmark of antigen-experienced and regulatory T cells, yet carries a naive surface phenotype and is distinct from regulatory T cells. This population is conserved in mice and increases in frequency with age in both the CD4 and CD8 compartments. Upon stimulation, these cells exhibit attenuated proliferation compared with conventional naive T cells and enrichment of regulatory phenotypes. Blocking CTLA4 signaling largely restores the downstream activation program to that of conventional naive cells, suggesting these cells may be a reversible contributor to the age-associated decline in naive T-cell responsiveness. By prioritizing robustness over richer models, our framework enables discovery of previously hidden cellular heterogeneity and offers a general strategy for improving resolution and replicability in single-cell genomics. Code is available at github.com/robust-precision-medicine.",
    "source": "biorxiv"

@@ -1,7 +1,60 @@
 {
  "slug": "biochemistry",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.768040",
+   "title": "Antifungal and Antibiofilm Activity of a Thermostable Lipid Transfer Protein-Enriched Fraction from Capsicum annuum L. Seeds against Candidozyma auris",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768040v1",
+   "authors": [
+    "Vera Gonzalez, S. M.",
+    "Larrondo, C.",
+    "Claver, S.",
+    "Moreno-Romero, J.",
+    "Garcia-Pardo, J.",
+    "Obregon, W. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.768040 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "A heat-treated fraction of crude aqueous Capsicum annuum seed extract, enriched in type I and II non-specific lipid-transfer proteins (Ca-nsLTP1 and Ca-nsLTP2), showed antifungal and antibiofilm activity against multidrug-resistant Candidozyma auris and Candida species in vitro.",
+    "plain": "A drug-resistant yeast called Candidozyma auris (formerly known as Candida auris) is hard to treat, so researchers are looking for new antifungal agents. This study took a water extract of chili pepper seeds, heated it to separate out heat-stable components, and found that the remaining fraction was rich in two small plant proteins. That fraction slowed or killed several Candida and C. auris isolates in laboratory tests, including some that did not respond to fluconazole, and it also interfered with the sticky biofilms these yeasts form.",
+    "why": "Drug-resistant fungal infections are a growing clinical concern, and this work suggests a plant-derived protein family as a possible new starting point. The text reports only laboratory tests on a few isolates, so it says nothing yet about safety, effectiveness in animals or people, or whether these proteins could become drugs.",
+    "background": "- Candidozyma auris (C. auris): a yeast that causes hospital-acquired infections and often resists common antifungal drugs. It is grouped into several genetic clades (lineages).\n- Fluconazole: a widely used antifungal drug; some isolates show no detectable response to it.\n- Minimum inhibitory concentration (MIC): the lowest amount of a substance that stops visible fungal growth. Minimum fungicidal concentration (MFC): the lowest amount that kills the fungus.\n- Biofilm: a film of microbes stuck to a surface, wrapped in a protective matrix, which is harder to kill than free-floating cells.\n- Non-specific lipid-transfer proteins (nsLTPs): small plant proteins that bind fatty molecules; they are often involved in plant defense.\n- Thermostable: able to withstand heating without losing activity.\n- LC-MS/MS: a lab method that identifies proteins by their mass and fragment patterns.\n- Trypsin inhibition: blocking the activity of the digestive enzyme trypsin, a measure of protein activity in the fraction.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The emergence of multidrug-resistant Candidozyma auris (C. auris) has intensified the search for antifungal molecules with alternative structures and mechanisms of action. Here, we investigated Capsicum annuum L. seeds as a source of thermostable antifungal peptides. Thermal fractionation of a crude aqueous seed extract (RBPCE) yielded a heat-treated fraction (RBPHT) enriched in low-molecular-weight proteins. LC-MS/MS identified the type I and type II non-specific lipid-transfer proteins Ca-nsLTP1 and Ca-nsLTP2 as its predominant constituents. Compared with RBPCE, RBPHT displayed increased trypsin-inhibitory potency. RBPHT inhibited C. albicans, C. krusei, and C. auris isolates from clades I, III, and IV, including isolates showing no detectable response to fluconazole under the conditions tested. Against a representative South American clade IV isolate, the nsLTP-enriched fraction exhibited minimum inhibitory and fungicidal concentrations of 180 and 360 g/mL, respectively. RBPHT also suppressed early biofilm establishment by C. albicans and C. auris and markedly reduced viable biofilm-associated populations when applied after initial cell adhesion. These findings provide the first evidence of antifungal and antibiofilm activity by a Capsicum seed-derived nsLTP-enriched fraction against C. auris and position Ca-nsLTP1 and Ca-nsLTP2 as promising plant-derived candidates for further antifungal development.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769228",
+   "title": "Chia Oil-Derived α-Linolenic Acid Supports Brain Docosahexaenoic Acid Concentrations with Turnover Approaching That of Preformed DHA in Mice",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769228v1",
+   "authors": [
+    "Klievik, B. J.",
+    "Tyrrell, A. D.",
+    "Chen, C. T.",
+    "Gillot, S.",
+    "Chica Castaneda, C.",
+    "Metherel, A. H.",
+    "Bazinet, R. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769228 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "In mice fed graded doses of chia-oil alpha-linolenic acid (ALA), carbon-13 labelling shows that brain DHA concentrations and turnover at high ALA intake approach those seen with preformed fish-oil DHA, though plasma-based conversion estimates stay below 0.5%.",
+    "plain": "Omega-3 fats are needed for healthy brain function, and the brain's supply of one of them, DHA, comes from fish oil or from a plant fat called ALA that the body can partly turn into DHA. This study fed mice different amounts of chia-oil ALA, then switched them to a labelled version of the fat so researchers could track how fast the brain replaced its DHA. At the higher ALA doses, brain DHA levels matched those of mice given DHA directly from fish oil, and replacement was closer to the DHA group than blood-based estimates would suggest.",
+    "why": "Most estimates of how much plant omega-3 becomes DHA rely on blood measurements, which may understate what actually reaches the brain. If ALA-derived DHA helps maintain brain levels when fish-based DHA is scarce, this could bear on diet advice for people who eat little fish; the text alone does not show whether this applies to humans.",
+    "background": "- DHA (docosahexaenoic acid): a long-chain omega-3 fat that is a major structural component of brain and retina cells.\n- ALA (alpha-linolenic acid): a short-chain omega-3 fat found in plant oils such as chia and flax; the body can convert a small share of it into DHA.\n- Turnover / half-life: how quickly a substance in the body is replaced; a longer half-life means it is kept and replaced more slowly.\n- Stable isotope labelling: using a heavier, non-radioactive form of carbon (carbon-13) as a tracer to follow where a molecule goes and how fast it is swapped out.\n- Mouse study: results come from animals on controlled diets; extrapolating to people requires further work.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "-Linolenic acid (ALA) is a dietary precursor of docosahexaenoic acid (DHA) but estimates of its conversion to DHA generally rely on circulating measurements rather than brain DHA turnover. We investigated whether increasing dietary chia oil-derived ALA supports brain DHA concentrations and turnover compared with preformed DHA from fish oil. Male C57BL/6J mice received diets containing 0.2%, 0.9%, 1.8%, 4.5%, or 9% ALA, or a reference diet containing 1.8% ALA and 0.9% DHA, expressed as percentages of total dietary fat. After six weeks, mice were switched to corresponding diets enriched with uniformly carbon-13-labelled ALA or, for the reference group, labelled DHA. Mice were euthanized over 168 days; DHA concentrations and carbon isotope signatures were measured in plasma, liver, and brain to estimate DHA turnover. Brain DHA concentrations in the 1.8%, 4.5%, and 9% ALA groups were not significantly different from the reference group at any time point. At 9% ALA, DHA half-lives were 15.7, 11.7, and 70.6 days in plasma, liver, and brain, respectively, versus 15.1, 7.2, and 55.4 days in the reference group. Estimated DHA loss rates reached 78%, 51%, and 76% of reference values, respectively, despite estimated dietary ALA conversion to plasma DHA remaining below 0.5%. Higher dietary ALA intakes supported brain DHA concentrations and turnover, suggesting that ALA-derived DHA may contribute to brain DHA maintenance when preformed DHA intake is limited.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.27.769052",
    "title": "RNA structure probing with 4-base-recognizing RNA cutters",
@@ -14,12 +67,12 @@
    "primary_category": "biochemistry",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "In vitro study testing whether human tRNase ZL guided by engineered \"hook-type\" sgRNAs, which recognize 4-base sequences, can cut 32-nt RNA targets, and how target folding, guide design and reaction conditions affect cleavage.",
-    "plain": "Cells fold their RNA molecules into shapes, and knowing those shapes helps explain what the RNA does. This paper tests a way to probe RNA shape: a guide molecule directs an RNA-cutting enzyme (tRNase ZL) to a short target sequence, and the cut happens only where the RNA is loose enough to be reached. The work was done in test tubes with nine short RNA targets, thirteen guide designs, and four reaction conditions.",
-    "why": "Being able to read which parts of cellular RNA are open or tightly folded could help researchers study mRNA and non-coding RNA function, and the authors suggest it could later support precision medicine. The text reports only in vitro results on short RNAs, so whether the method works inside cells on long RNAs is not shown here; the authors frame that as a future step.",
+    "ai": true,
     "background": "- RNA is a single-stranded molecule that folds into 3D shapes; its shape affects its function.\n- mRNA carries instructions for proteins; non-coding RNA does regulatory work without making protein.\n- sgRNA (single-guide RNA) is a guide molecule that directs an enzyme to a matching sequence.\n- tRNase ZL is a human enzyme that cuts RNA; here it is steered by a guide to cut at chosen sites.\n- \"4-base recognition\" means the guide pairs with four consecutive RNA bases to define the cut site.\n- Folding \"tightness\" matters: cuts occurred only in unstructured or loosely folded targets.\n- Experiments varied temperature (37 or 50 °C) and the salt or polyamine additive (MgCl2 or spermidine).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In vitro study testing whether human tRNase ZL guided by engineered \"hook-type\" sgRNAs, which recognize 4-base sequences, can cut 32-nt RNA targets, and how target folding, guide design and reaction conditions affect cleavage.",
+    "plain": "Cells fold their RNA molecules into shapes, and knowing those shapes helps explain what the RNA does. This paper tests a way to probe RNA shape: a guide molecule directs an RNA-cutting enzyme (tRNase ZL) to a short target sequence, and the cut happens only where the RNA is loose enough to be reached. The work was done in test tubes with nine short RNA targets, thirteen guide designs, and four reaction conditions.",
+    "why": "Being able to read which parts of cellular RNA are open or tightly folded could help researchers study mRNA and non-coding RNA function, and the authors suggest it could later support precision medicine. The text reports only in vitro results on short RNAs, so whether the method works inside cells on long RNAs is not shown here; the authors frame that as a future step."
    },
    "abstract": "To elucidate dynamic higher-order structures of RNA in human cells would be important not only to deeply understand the physiological functions of mRNA and non-coding RNA but also to establish precision medicine. tRNase ZL together with hook-type sgRNA works as a 4-base-recognizing RNA cutter. We thought that RNA structure probing using the RNA cutters with hook-type sgRNAs of various 4-base recognition sequences would provide valuable information on the higher-order structures of cellular RNA. In this study, we investigated the feasibility of this method in vitro. We examined nine 32-nt RNA targets of various degrees of folding for cleavability by human tRNase ZL guided by each of thirteen hook-type sgRNAs. The assays were carried out under four different conditions: at 37 or 50{degrees}C with MgCl2 or spermidine. From these assays, we identified four main findings: At least two consecutive G or C nt in the target RNA recognition sequence are needed for hook-type sgRNA to work as a guide for tRNase ZL. A longer target RNA recognition sequence of hook-type sgRNA provides better guiding ability, and the hook-type sgRNA that can form with target RNA a hairpin structure without bulged nucleotides shows a better guiding ability. tRNase ZL with hook-type sgRNA, which was designed to work as a 4-base-recognizing RNA cutter, can also work efficiently as a 3-base-recognizing RNA cutter in some cases. Cleavage of target RNA by tRNase ZL guided by hook-type sgRNA occurs only in unstructured or loosely-folded target RNA, suggesting that sgRNA-guided tRNase ZL can discriminate less folded regions from tightly folded ones in long cellular mRNA or non-coding RNA. Structure probing of cellular RNA by introducing into the cells the hook-type sgRNA designed based on the findings of this study would provide valuable information on the higher-order structures of the cellular RNA.",
    "source": "biorxiv"
@@ -39,12 +92,12 @@
    "primary_category": "biochemistry",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "Study of CorA-like magnesium transporters (PfMIT1–3) in the malaria parasite Plasmodium falciparum, using resistance to cation hexaammines to probe their role.",
-    "plain": "Malaria parasites need magnesium to survive, but how they move it across their membranes is poorly understood. The researchers used a family of chemical compounds (cation hexaammines) that block magnesium transporters in bacteria, and grew parasites under pressure from one of them until a resistant line emerged. That resistant parasite had lower levels of two of three related transporter genes, with no changes found in their sequences, and the three proteins were found in different parts of the cell.",
-    "why": "The work suggests these magnesium transporters matter for parasite biology and may be useful targets for new antimalarial drugs, though the text only points to this as a candidate idea and does not test a drug. Its link to actual treatment is not shown here.",
+    "ai": true,
     "background": "Magnesium (Mg2+) is an ion that cells need for many processes, and cells control its entry and exit with transporter proteins. CorA is a well-studied bacterial magnesium channel family; its homologs are related proteins in other organisms. Cation hexaammines are metal-containing compounds that block CorA in bacteria. Plasmodium falciparum is the parasite that causes the most severe form of malaria. The apicoplast is a non-photosynthetic plastid-like organelle found in malaria parasites, and the mitochondrion is the cell's energy-producing organelle. \"IC50\" is the drug concentration that halves parasite growth; a seven-fold increase means the resistant line needed about seven times more compound. Membrane fractionation separates cell parts to see which membranes a protein sits in.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Study of CorA-like magnesium transporters (PfMIT1–3) in the malaria parasite Plasmodium falciparum, using resistance to cation hexaammines to probe their role.",
+    "plain": "Malaria parasites need magnesium to survive, but how they move it across their membranes is poorly understood. The researchers used a family of chemical compounds (cation hexaammines) that block magnesium transporters in bacteria, and grew parasites under pressure from one of them until a resistant line emerged. That resistant parasite had lower levels of two of three related transporter genes, with no changes found in their sequences, and the three proteins were found in different parts of the cell.",
+    "why": "The work suggests these magnesium transporters matter for parasite biology and may be useful targets for new antimalarial drugs, though the text only points to this as a candidate idea and does not test a drug. Its link to actual treatment is not shown here."
    },
    "abstract": "Magnesium (Mg{superscript 2}?) homeostasis is essential for parasite survival, yet its transport mechanisms in Plasmodium falciparum remain poorly defined. CorA-family Mg2+ transporters are established targets of cation hexaammines in bacteria, providing a pharmacological approach to investigate CorA-like proteins in malaria parasites. Cation hexaammines exhibited parasiticidal activities, and Co(III)Hex selection yielded a resistant parasite line with an approximately seven-fold increase in IC50 and a substantial growth defect. No coding mutations were detected in PfMIT1, PfMIT2, or PfMIT3; instead, resistance was associated with reduced PfMIT1 and PfMIT2 transcript expression levels. Structural analyses revealed conserved CorA features, including the GMN motif and two C-terminal transmembrane helices. PfMIT1 localized to both the apicoplast and mitochondrion, whereas PfMIT2 and PfMIT3 localized predominantly to the apicoplast. Membrane fractionation further demonstrated distinct membrane-associated states among the three proteins. Collectively, these findings implicate CorA-like Mg{superscript 2}? transporters in parasite biology and identify PfMIT proteins as candidates for antimalarial target development.",
    "source": "biorxiv"

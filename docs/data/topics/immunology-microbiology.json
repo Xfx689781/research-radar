@@ -1,7 +1,61 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.768567",
+   "title": "Beyond antigen delivery: tailoring the Coated Bacterial Vaccine platform with a Lentilactobacillus kefiri S-layer protein to modulate vaccine-induced immunity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768567v1",
+   "authors": [
+    "Harguindeguy, I.",
+    "Assandri, M. H.",
+    "Homse, M. A.",
+    "Daza Millone, M. A.",
+    "Serradell, M. d. l. A.",
+    "Ortiz, G. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.768567 v1",
+   "primary_category": "immunology",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "Adding a Lentilactobacillus kefiri S-layer protein to tetanus-antigen-coated, chemically inactivated Bacillus subtilis vaccines shifts the antibody profile toward a more balanced Th1/Th2 pattern and modestly changes survival and macrophage IL-1β output in mice.",
+    "plain": "Researchers tested whether a protein from a bacterium's outer surface layer, added alongside a tetanus antigen, could change the type of immune response a bacteria-based vaccine produces. The vaccine uses dead Bacillus subtilis cells as a carrier. In mice, the version with the added protein gave a more balanced antibody pattern and a trend toward better survival against a lethal tetanus toxin challenge, though the survival difference was not described as significant compared with the standard version.",
+    "why": "It shows the carrier vaccine platform might be tuned on purpose, not just used to deliver antigens, which could matter for designing vaccines that need a different type of immune response. The text reports only a single antigen and mouse model, so how far this generalizes is unclear.",
+    "background": "- Vaccines work partly by training the immune system to make antibodies against a specific target (here, tetanus toxin fragment TTFC).\n- Antibody subtypes IgG1 and IgG2a are used as markers of two broad immune directions: Th2 (IgG1-leaning) and Th1 (IgG2a-leaning).\n- S-layer proteins form the crystalline outer coating of many bacteria; here one is used as an added molecule that sticks to the carrier cells.\n- Coated Bacterial Vaccines (CBVs) are dead B. subtilis cells with antigens attached to their surface.\n- Macrophages are immune cells; cytokines such as IL-1β, IL-6 and IL-10 are signaling molecules that guide inflammation.\n- Surface plasmon resonance (MP-SPR) measures how strongly molecules bind to a surface; KD is a binding-strength value, where smaller means tighter binding.\n- Mice challenged with a lethal dose are used to test whether immunization protects.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Coated Bacterial Vaccines (CBVs) are a versatile antigen display platform based on chemically inactivated Bacillus subtilis. We previously showed that CBVs induce protective immune responses with a predominant Th2 profile and are effective with both strongly and weakly immunogenic antigens. Here, we explored whether the S-layer protein SLP 83111 from Lentilactobacillus kefiri can be co-immobilized on CBVs to modulate this response. Native SLP 83111 was co-immobilized with the C-terminal fragment of tetanus toxin (TTFC-dSLPA) on inactivated B. subtilis, and binding was characterized by MP-SPR and adsorption isotherms. BALB/c mice were immunized with CBVs-TTFC, CBVs-TTFC-SLP, or soluble TTFC, and anti-TTFC IgG, IgG1 and IgG2a levels, protection against lethal tetanus toxin challenge and cytokine expression in RAW 264.7 macrophages were evaluated. SLP 83111 bound to the carrier with high affinity (KD {approx} 10-8 M; Bmax 25 {micro}g/OD), and its co-incorporation with TTFC was confirmed by SDS-PAGE and Western blot. CBVs-TTFC induced a strongly Th2-biased response (IgG1/IgG2a ratio 30:1), whereas CBVs-TTFC-SLP displayed a more balanced ratio (5:1), mainly due to lower IgG1 titers. CBVs-TTFC-SLP showed a trend toward improved survival compared with CBVs-TTFC and significantly outperformed soluble TTFC. In macrophages, SLP 83111 reduced IL-1{beta} expression without affecting IL-6 or IL-10. These results demonstrate that the CBVs platform can be rationally modulated, extending its scope beyond antigen delivery and supporting the design of tailored bacterial vaccines.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769125",
+   "title": "Calcium Signaling and Glycerol-3-Phosphate Metabolism Coordinate Extracellular Vesicle Biogenesis in Cryptococcus neoformans",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769125v1",
+   "authors": [
+    "Piffer, A. C.",
+    "Coppee, J.-Y.",
+    "Commere, P.-H.",
+    "Maufrais, C.",
+    "Moyrand, F.",
+    "Rizzo, J.",
+    "Saveanu, C.",
+    "Janbon, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769125 v1",
+   "primary_category": "microbiology",
+   "date": "2026-11-29",
+   "summary": {
+    "one_liner": "Using time-course RNA sequencing and a genome-wide genetic screen, this study maps a calcium-calcineurin-Had1 pathway that controls extracellular vesicle production in the fungal pathogen Cryptococcus neoformans, linking it to glycerol-3-phosphate metabolism and phospholipid homeostasis.",
+    "plain": "Cryptococcus is a fungus that can cause serious infections in people, and like many cells it releases tiny membrane-wrapped packets called extracellular vesicles. This paper asks how the fungus controls making these packets. The authors combined gene activity measurements over time with a large screen of gene knockouts, and found that a calcium-driven signalling switch (calcineurin) acts through a gene called HAD1 to boost vesicle production.",
+    "why": "Fungal vesicles are thought to carry molecules that affect how the fungus interacts with its host, so knowing how they are made could matter for understanding infection. The text reports that losing HAD1 both raised a fat-related chemical (glycerol-3-phosphate) and sharply cut vesicle output, tying vesicle making to lipid balance; whether this matters for disease in animals or people is not addressed in the text.",
+    "background": "- Extracellular vesicles: small bubbles of membrane that cells release into their surroundings, carrying molecules from inside the cell.\n- Cryptococcus neoformans: a fungus that can infect the lungs and brain, especially in people with weakened immune systems.\n- Calcium signalling and calcineurin: calcium ions act as messengers inside cells; calcineurin is an enzyme that responds to calcium and switches other proteins on or off.\n- Phosphatase: an enzyme that removes a phosphate group from a molecule.\n- Glycerol-3-phosphate: a small building-block molecule involved in making fats (lipids) that form cell membranes.\n- Phospholipids: fat-like molecules that are the main structural part of cell membranes.\n- RNA sequencing: a method for measuring which genes are active at a given time.\n- Genome-wide genetic screen: testing many gene knockouts at once to see which ones change a trait.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Extracellular vesicles (EVs) are increasingly recognized as important mediators of fungal physiology and host-pathogen interactions, but the mechanisms governing their biogenesis remain poorly understood. Here, we combined time-course RNA sequencing with genome-wide genetic screening to define the regulatory network controlling EV production in the human fungal pathogen Cryptococcus neoformans. Transcriptomic analysis identified an EV-associated regulon enriched in genes involved in vesicular trafficking, cell wall remodeling, lipid metabolism, mitochondrial function and ion homeostasis. Our screen further identified diverse regulators of EV production, highlighting endosomal trafficking, mitochondrial metabolism and calcium homeostasis. Cell viability was only weakly associated with EV production, arguing against cell lysis as the primary mechanism of EV release. Genetic and pharmacological analyses established calcium-dependent calcineurin signalling as a major regulator of EV production. We identified the calcineurin target Had1 as a positive regulator of EV production and demonstrate that Had1 functions as a glycerol-3-phosphate phosphatase. Loss of HAD1 caused glycerol-3-phosphate accumulation and extensive remodeling of cellular phospholipids, accompanied by a marked reduction in EV production. Together, these findings identify a calcium-calcineurin-Had1 pathway linking intracellular signalling and lipid homeostasis to fungal EV biogenesis.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.23.768523",
    "title": "Salmonella MgtC promotes polymyxin B resistance and systemic infection by activating LpxO-mediated lipid A hydroxylation",
@@ -16,12 +70,12 @@
    "primary_category": "microbiology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "MgtC, a Salmonella virulence factor, binds the lipid A hydroxylase LpxO and boosts its activity, and a single LpxO residue (Leu287) needed for that binding contributes to polymyxin B and serum resistance and to virulence in mice.",
-    "plain": "Salmonella bacteria coat themselves with a modified fat-like anchor (lipid A) in their outer membrane, which helps them survive attacks from the host's immune defenses. This paper looks at a protein called MgtC that appears to switch on one of the enzymes making that coat change, rather than changing how much of the enzyme is made. The authors found that MgtC binds to the enzyme LpxO and speeds up its chemical modification of the coat, and that altering one amino acid in LpxO weakens this link, making the bacteria more vulnerable to an antibiotic peptide, to human serum, and less harmful in mice.",
-    "why": "It suggests a way bacteria control enzyme activity after the enzymes are already made, which the authors note is less studied than control at the gene-expression level. The work may point toward new ways to weaken Salmonella's defenses, though the text does not discuss any such application.",
+    "ai": true,
     "background": "- Lipid A: the fatty anchor of lipopolysaccharide, the outer coating of many Gram-negative bacteria.\n- Hydroxylation: adding an oxygen-containing group to a molecule; here, to a fatty chain of lipid A.\n- LpxO: the enzyme that performs this hydroxylation on the hexa-acylated form of lipid A.\n- MgtC: a Salmonella virulence factor needed for survival inside host cells.\n- Cationic antimicrobial peptides: positively charged host defense molecules; polymyxin B is an antibiotic peptide used as a test for this resistance.\n- Bacterial two-hybrid screen: a lab method that detects pairs of proteins that physically interact.\n- Mouse infection model: used to test whether a bacterial change affects virulence in a living animal.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MgtC, a Salmonella virulence factor, binds the lipid A hydroxylase LpxO and boosts its activity, and a single LpxO residue (Leu287) needed for that binding contributes to polymyxin B and serum resistance and to virulence in mice.",
+    "plain": "Salmonella bacteria coat themselves with a modified fat-like anchor (lipid A) in their outer membrane, which helps them survive attacks from the host's immune defenses. This paper looks at a protein called MgtC that appears to switch on one of the enzymes making that coat change, rather than changing how much of the enzyme is made. The authors found that MgtC binds to the enzyme LpxO and speeds up its chemical modification of the coat, and that altering one amino acid in LpxO weakens this link, making the bacteria more vulnerable to an antibiotic peptide, to human serum, and less harmful in mice.",
+    "why": "It suggests a way bacteria control enzyme activity after the enzymes are already made, which the authors note is less studied than control at the gene-expression level. The work may point toward new ways to weaken Salmonella's defenses, though the text does not discuss any such application."
    },
    "abstract": "The intracellular pathogen Salmonella Typhimurium modifies the lipid A moiety of lipopolysaccharide through various lipid A-modifying enzymes, thereby acquiring resistance to host cationic antimicrobial peptides during infection. While regulation of these enzymes at the transcription level has been extensively studied, however, regulation at the activity level remains poorly understood. Here, we show that the Salmonella virulence factor MgtC interacts with LpxO, an enzyme that hydroxylates the 3'-myristoyl chain of hexa-acylated lipid A, identified through bacterial two-hybrid screening for potential MgtC interaction partners. MgtC binding to LpxO promotes lipid A hydroxylation in a concentration-dependent manner, and the Leu287 residue in the C-terminal helix of LpxO is required for this interaction. Substitution of Leu287 with Ala reduces MgtC binding without affecting intrinsic hydroxylase activity, consequently impairing MgtC-enhanced lipid A hydroxylation. This substitution decreases resistance to both the antimicrobial peptide polymyxin B and human serum, and attenuates virulence in a mouse infection model. These findings suggest that Salmonella exploits MgtC to promote LpxO hydroxylation activity, thereby enhancing survival inside the host.",
    "source": "biorxiv"
@@ -44,12 +98,12 @@
    "primary_category": "microbiology",
    "date": "2026-11-28",
    "summary": {
-    "one_liner": "In the choanoflagellate Monosiga brevicollis, the bacterium Pseudomonas aeruginosa's alkylquinolone HNQ (2-nonyl-4-quinolone) reduces host viability, its potency depends on the side chain and quinolone core, it is enriched in outer membrane vesicles, and an ABCG transporter (MbABCG1) modulates sensitivity to it.",
-    "plain": "Single-celled water organisms called choanoflagellates are close living relatives of animals, so they can help show how defenses against germs first evolved. This study looked at how one such organism responds to a harmful bacterium, Pseudomonas aeruginosa, and found that a specific chemical the bacterium makes, HNQ, is enough to reduce the organism's survival. The organism also seems to tell HNQ apart from similar chemicals, and a particular transport protein helps set how sensitive it is.",
-    "why": "It offers a defined bacterial molecule for studying how a simple relative of animals recognizes a pathogen, which could inform the evolution of immune defense. The text does not establish links to human disease beyond noting that HNQ also reduced viability of human cells in the study.",
+    "ai": true,
     "background": "- Choanoflagellates: tiny free-living aquatic single-celled organisms; the closest living relatives of animals.\n- Pseudomonas aeruginosa: a common bacterium that can cause infections; it is a model pathogen here.\n- Alkylquinolones: small bacterial signaling/toxic molecules; HNQ is one of them.\n- Outer membrane vesicles: small bubbles shed from bacterial cell walls that can carry molecules to other cells.\n- ABC transporters: membrane proteins that move molecules across cell membranes; ABCG is one family.\n- Structure-activity studies: testing modified versions of a molecule to see which parts matter for its effect.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In the choanoflagellate Monosiga brevicollis, the bacterium Pseudomonas aeruginosa's alkylquinolone HNQ (2-nonyl-4-quinolone) reduces host viability, its potency depends on the side chain and quinolone core, it is enriched in outer membrane vesicles, and an ABCG transporter (MbABCG1) modulates sensitivity to it.",
+    "plain": "Single-celled water organisms called choanoflagellates are close living relatives of animals, so they can help show how defenses against germs first evolved. This study looked at how one such organism responds to a harmful bacterium, Pseudomonas aeruginosa, and found that a specific chemical the bacterium makes, HNQ, is enough to reduce the organism's survival. The organism also seems to tell HNQ apart from similar chemicals, and a particular transport protein helps set how sensitive it is.",
+    "why": "It offers a defined bacterial molecule for studying how a simple relative of animals recognizes a pathogen, which could inform the evolution of immune defense. The text does not establish links to human disease beyond noting that HNQ also reduced viability of human cells in the study."
    },
    "abstract": "Choanoflagellates are emerging models for studying host-pathogen interactions, and as the closest living relatives of animals, offer a window into the evolution of immune defense against bacteria. However, investigating mechanisms of pathogen recognition and response in choanoflagellates remains challenging in the absence of defined bacterial effectors. By studying the interaction between the pathogen Pseudomonas aeruginosa and the choanoflagellate Monosiga brevicollis, we identify alkylquinolone HNQ (2-nonyl-4-quinolone) as a potent effector that reduces host viability. Structure-activity studies reveal that both the nine-carbon side chain and the unmodified 4-quinolone core contribute to HNQ's potency. HNQ is enriched in outer membrane vesicles, suggesting a route for its delivery in aquatic environments. In addition, HNQ reduces the viability of diverse choanoflagellate species and human cells, indicating that its effector activity may extend across evolutionarily distant hosts. Notably, M. brevicollis distinguishes HNQ, a molecule produced primarily by P. aeruginosa, from closely related hydroxylated compounds and mounts a selective response involving MbABCG1, a novel ABCG transporter that modulates sensitivity to HNQ. Together, these findings identify HNQ as a broadly active P. aeruginosa effector and show that choanoflagellates distinguish among closely related metabolites produced by a pathogen, providing a foundation for understanding the molecular basis of pathogen recognition and response.",
    "source": "biorxiv"
