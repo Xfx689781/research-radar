@@ -1,7 +1,68 @@
 {
  "slug": "biochemistry",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.768426",
+   "title": "Sugar Matters: How Protein Glycosylation Shapes Ligand Binding",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768426v1",
+   "authors": [
+    "Huang, J.",
+    "D'Andrea, S.",
+    "Arnold, S.",
+    "Han, L.",
+    "Bui, D. T.",
+    "Kitova, E. N.",
+    "Singh, O.",
+    "Mahal, L. K.",
+    "Fadda, E.",
+    "Klassen, J. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.768426 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-11-30",
+   "summary": {
+    "one_liner": "Using composition-resolved variable-temperature native mass spectrometry and molecular modelling, this study measures how specific sugar (glycan) features on the two variants of human alpha-1-acid glycoprotein (AGP) alter warfarin binding affinity and its enthalpic and entropic driving forces.",
+    "plain": "Many proteins in the body carry sugar chains, and these sugars can change how well a drug sticks to the protein. This paper looks at warfarin, a blood-thinning drug, binding to two versions of a sugar-coated blood protein, and uses enzymes to trim or alter the sugars to see which parts matter. The authors report that adding certain sugar parts (such as core fucose) tended to help binding, while others (such as bisecting GlcNAc) appeared to prevent detectable binding, with effects differing between the two protein versions.",
+    "why": "Changes in protein sugar coatings are linked to many diseases and may affect how drugs are carried and bound, so the findings could matter for drug-binding studies. The text does not show clinical consequences, and the link to patient outcomes is unclear from this abstract alone.",
+    "background": "- Glycoprotein: a protein with sugar chains (glycans) attached.\n- Glycan features: details such as fucose (a sugar branch), antennae (outer arms of the sugar chain), and bisecting GlcNAc (an extra sugar sitting across the chain).\n- Binding affinity: how strongly a drug sticks to a protein; the paper reports it spans more than tenfold across samples.\n- Thermodynamics: enthalpy is the heat-related part of binding energy and entropy is the disorder-related part; together they set binding strength.\n- Native mass spectrometry: a method that weighs intact proteins and their complexes while keeping them in near-natural form.\n- Molecular modelling: computer simulations of how molecules move and interact.\n- Warfarin: an anticoagulant drug that binds to plasma proteins such as AGP.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Altered protein glycosylation accompanies many diseases and can influence drug binding, yet the contributions of specific glycan features remain difficult to resolve within heterogeneous glycoprotein populations. Here, we combined sequential enzymatic glycan remodeling, composition-resolved variable-temperature native mass spectrometry (vT-nMS), complementary glycosylation analyses, and molecular modelling to investigate warfarin binding to the F1 and S variants of human 1-acid glycoprotein (AGP). Measured affinities spanned more than an order of magnitude across the glycan compositions and remodeled samples examined. Core 1-6 fucosylation favored binding by both variants and shifted the thermodynamics toward less favorable enthalpy and more favorable entropy. Antennary fucosylation generally weakened binding in F1 and had more variable effects in S. Weaker binding was associated with a less favorable entropic contribution despite more favorable enthalpy. Outer-arm trimming produced variant-dependent effects, including changes in enthalpic and entropic contributions that were partly obscured by comparatively small changes in affinity. Endo F3-mediated truncation also produced distinct responses in the two variants. Within the F1 truncation series, the three-core population exhibited the strongest binding and greatest enthalpic stabilization, whereas the corresponding S population exhibited a more favorable entropic contribution than F1 without a comparable affinity enhancement. No warfarin complexes were detected for compositions assigned as containing bisecting GlcNAc. Molecular simulations and reconstructed glycan ensembles suggested that changes in glycan orientation and glycan-protein interactions near the binding-funnel entrance may contribute to the observed binding effects. Together, these findings reveal how glycan structure and protein sequence jointly determine the affinity and thermodynamic balance of ligand recognition and demonstrate the value of composition-resolved vT-nMS for dissecting functional heterogeneity in glycoprotein populations.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.23.768786",
+   "title": "First in, first folded: evolution of vectorial substrate folding by metazoan Hsp60/10",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768786v1",
+   "authors": [
+    "Kochar, M.",
+    "Rao, S.",
+    "Bhattacharjee, S.",
+    "Goel, P.",
+    "Timsina, H.",
+    "Azhar, M. K.",
+    "Bharti, V.",
+    "Ray, A.",
+    "Kumar, D.",
+    "Mapa, K.",
+    "Chakraborty, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.23.768786 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-11-30",
+   "summary": {
+    "one_liner": "Human mitochondrial Hsp60/10 folds large multidomain proteins without the size limit seen for bacterial GroEL/ES, by preferentially folding a substrate's N-terminal domain during synthesis, a vectorial mode the authors trace to metazoans.",
+    "plain": "Cells use molecular machines called chaperonins to help newly made proteins fold into their correct shapes. The bacterial version works like a closed chamber that can only hold proteins of limited size, so this paper asks whether the human mitochondrial version, which serves a larger set of proteins, has the same limit. The authors report that the human version handles large proteins without the drop in folding success seen with the bacterial one, and that it tends to fold the front (N-terminal) part of a protein first.",
+    "why": "It suggests that a basic cellular machine was modified during animal evolution to cope with bigger, multi-part proteins, which matters for understanding how mitochondria maintain their proteins. The text does not show how broadly this applies beyond the systems studied, so its wider significance remains to be tested.",
+    "background": "- Proteins are chains of amino acids that must fold into specific 3D shapes to work.\n- Chaperonins are barrel-shaped molecular machines that help proteins fold, often by enclosing them in a chamber.\n- GroEL/GroES is the bacterial chaperonin; human Hsp60/10 is its mitochondrial relative (mitochondria are the cell's energy-producing compartments).\n- Multidomain proteins are made of several folding units (domains) joined together.\n- Vectorial folding means folding that proceeds in a set direction, here from the N-terminus (the start of the chain) as the protein is being made.\n- Metazoans are multicellular animals.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Group-I chaperonins such as GroEL/GroES fold proteins by encapsulating a complete non-native chain within a central chamber. This limits its substrates to proteins that can be accommodated within the cavity. Whether human mitochondrial Hsp60/10, a descendant of bacterial GroEL/ES, serving a larger proteome, retains the size constraint or bypasses it has remained unknown. Here, we show that human Hsp60/10 assists the folding of large multidomain proteins without the size-dependent decline in folding efficiency as observed with bacterial GroEL/ES. The human Hsp60/10 chaperonin assists the folding of large substrates not by expanding its cavity, but by preferentially folding the N-terminal domain of a substrate. This positional preference is absent during the refolding of fully synthesised proteins but observed only when folding is coupled to synthesis. This preference is maintained in vivo within the mitochondrial matrix, where the N-termini of precursor proteins are imported first. Comparative analysis of a wide array of chaperonin homologues further reveals that this mode of size-independent, N-terminally directed folding is confined to the metazoan lineage. Our findings identify vectorial folding as an evolutionary adaptation of the ancestral chaperonin system, enabling metazoan Hsp60/10s to assist the folding of larger, multidomain proteins.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.24.768040",
    "title": "Antifungal and Antibiofilm Activity of a Thermostable Lipid Transfer Protein-Enriched Fraction from Capsicum annuum L. Seeds against Candidozyma auris",
@@ -18,12 +79,12 @@
    "primary_category": "biochemistry",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "A heat-treated fraction of crude Capsicum annuum (pepper) seed extract, enriched in the lipid-transfer proteins Ca-nsLTP1 and Ca-nsLTP2, shows antifungal and antibiofilm activity against multidrug-resistant Candidozyma auris and other Candida species in laboratory tests.",
-    "plain": "Candidozyma auris is a hospital-linked yeast that is increasingly resistant to standard antifungal drugs. The researchers pulled a group of small, heat-stable proteins out of pepper seeds and tested them against several Candida and C. auris isolates, including some that did not respond to fluconazole. The fraction slowed or stopped yeast growth, killed the yeast at higher doses, and weakened the sticky biofilm layers the yeast form on surfaces.",
-    "why": "Drug-resistant fungi are a growing clinical concern, so a plant-derived molecule with a different mode of action is of interest for future antifungal development. The text reports laboratory results only, so it does not show safety, effectiveness in patients, or that these proteins are the sole active agents.",
+    "ai": true,
     "background": "- Candidozyma auris (formerly Candida auris): a drug-resistant yeast that causes serious hospital infections.\n- Biofilm: a film of microbes stuck to a surface and encased in a protective matrix, which makes them harder to kill.\n- Minimum inhibitory concentration (MIC): the lowest dose that stops visible growth; minimum fungicidal concentration (MFC): the lowest dose that kills the organism.\n- Lipid transfer proteins (nsLTPs): small plant proteins that move fat-like molecules between membranes; some have antimicrobial activity.\n- Thermostable: stays active after heating, which here was used to separate the proteins from other material.\n- Fluconazole: a common antifungal drug to which some C. auris isolates are resistant.\n- LC-MS/MS: a lab method that identifies proteins by their mass and fragment patterns.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A heat-treated fraction of crude Capsicum annuum (pepper) seed extract, enriched in the lipid-transfer proteins Ca-nsLTP1 and Ca-nsLTP2, shows antifungal and antibiofilm activity against multidrug-resistant Candidozyma auris and other Candida species in laboratory tests.",
+    "plain": "Candidozyma auris is a hospital-linked yeast that is increasingly resistant to standard antifungal drugs. The researchers pulled a group of small, heat-stable proteins out of pepper seeds and tested them against several Candida and C. auris isolates, including some that did not respond to fluconazole. The fraction slowed or stopped yeast growth, killed the yeast at higher doses, and weakened the sticky biofilm layers the yeast form on surfaces.",
+    "why": "Drug-resistant fungi are a growing clinical concern, so a plant-derived molecule with a different mode of action is of interest for future antifungal development. The text reports laboratory results only, so it does not show safety, effectiveness in patients, or that these proteins are the sole active agents."
    },
    "abstract": "The emergence of multidrug-resistant Candidozyma auris (C. auris) has intensified the search for antifungal molecules with alternative structures and mechanisms of action. Here, we investigated Capsicum annuum L. seeds as a source of thermostable antifungal peptides. Thermal fractionation of a crude aqueous seed extract (RBPCE) yielded a heat-treated fraction (RBPHT) enriched in low-molecular-weight proteins. LC-MS/MS identified the type I and type II non-specific lipid-transfer proteins Ca-nsLTP1 and Ca-nsLTP2 as its predominant constituents. Compared with RBPCE, RBPHT displayed increased trypsin-inhibitory potency. RBPHT inhibited C. albicans, C. krusei, and C. auris isolates from clades I, III, and IV, including isolates showing no detectable response to fluconazole under the conditions tested. Against a representative South American clade IV isolate, the nsLTP-enriched fraction exhibited minimum inhibitory and fungicidal concentrations of 180 and 360 g/mL, respectively. RBPHT also suppressed early biofilm establishment by C. albicans and C. auris and markedly reduced viable biofilm-associated populations when applied after initial cell adhesion. These findings provide the first evidence of antifungal and antibiofilm activity by a Capsicum seed-derived nsLTP-enriched fraction against C. auris and position Ca-nsLTP1 and Ca-nsLTP2 as promising plant-derived candidates for further antifungal development.",
    "source": "biorxiv"
@@ -45,12 +106,12 @@
    "primary_category": "biochemistry",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "In mice fed graded doses of chia-oil alpha-linolenic acid (ALA), carbon-13 labelling shows brain and tissue DHA turnover approaching that of preformed fish-oil DHA at the highest ALA dose, with plasma-based conversion estimates below 0.5%.",
-    "plain": "The body can turn a plant fat called ALA into DHA, an omega-3 fat the brain relies on, but how much this happens is hard to measure. This study fed mice different amounts of chia-oil ALA, then tracked a labelled version of the fat through blood, liver and brain over up to 168 days. At the highest ALA dose, brain DHA levels matched those of mice given DHA directly from fish oil, and the brain's DHA turnover came closer to that of the preformed DHA than the blood-based estimates would suggest.",
-    "why": "It challenges the common practice of judging ALA-to-DHA conversion from blood levels alone, and suggests ALA may help maintain brain DHA when direct DHA intake is low. The text reports only mouse results, so whether this applies to people is unknown.",
+    "ai": true,
     "background": "- ALA (alpha-linolenic acid): an omega-3 fat found in plants such as chia and flax.\n- DHA (docosahexaenoic acid): a long omega-3 fat that is a major building block of brain and retina; it is often obtained directly from fish oil.\n- Conversion: the body can lengthen and modify ALA into DHA, but this process is generally thought to be inefficient.\n- Half-life: the time for half of a substance to be replaced or cleared from a tissue; a longer half-life means slower turnover.\n- Isotope labelling: using a heavier, non-radioactive form of carbon (carbon-13) as a traceable tag to follow where a fat goes and how fast it is replaced.\n- Study design: male mice on diets with 0.2% to 9% ALA (as share of dietary fat), compared with a reference group on 1.8% ALA plus 0.9% DHA.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mice fed graded doses of chia-oil alpha-linolenic acid (ALA), carbon-13 labelling shows brain and tissue DHA turnover approaching that of preformed fish-oil DHA at the highest ALA dose, with plasma-based conversion estimates below 0.5%.",
+    "plain": "The body can turn a plant fat called ALA into DHA, an omega-3 fat the brain relies on, but how much this happens is hard to measure. This study fed mice different amounts of chia-oil ALA, then tracked a labelled version of the fat through blood, liver and brain over up to 168 days. At the highest ALA dose, brain DHA levels matched those of mice given DHA directly from fish oil, and the brain's DHA turnover came closer to that of the preformed DHA than the blood-based estimates would suggest.",
+    "why": "It challenges the common practice of judging ALA-to-DHA conversion from blood levels alone, and suggests ALA may help maintain brain DHA when direct DHA intake is low. The text reports only mouse results, so whether this applies to people is unknown."
    },
    "abstract": "-Linolenic acid (ALA) is a dietary precursor of docosahexaenoic acid (DHA) but estimates of its conversion to DHA generally rely on circulating measurements rather than brain DHA turnover. We investigated whether increasing dietary chia oil-derived ALA supports brain DHA concentrations and turnover compared with preformed DHA from fish oil. Male C57BL/6J mice received diets containing 0.2%, 0.9%, 1.8%, 4.5%, or 9% ALA, or a reference diet containing 1.8% ALA and 0.9% DHA, expressed as percentages of total dietary fat. After six weeks, mice were switched to corresponding diets enriched with uniformly carbon-13-labelled ALA or, for the reference group, labelled DHA. Mice were euthanized over 168 days; DHA concentrations and carbon isotope signatures were measured in plasma, liver, and brain to estimate DHA turnover. Brain DHA concentrations in the 1.8%, 4.5%, and 9% ALA groups were not significantly different from the reference group at any time point. At 9% ALA, DHA half-lives were 15.7, 11.7, and 70.6 days in plasma, liver, and brain, respectively, versus 15.1, 7.2, and 55.4 days in the reference group. Estimated DHA loss rates reached 78%, 51%, and 76% of reference values, respectively, despite estimated dietary ALA conversion to plasma DHA remaining below 0.5%. Higher dietary ALA intakes supported brain DHA concentrations and turnover, suggesting that ALA-derived DHA may contribute to brain DHA maintenance when preformed DHA intake is limited.",
    "source": "biorxiv"

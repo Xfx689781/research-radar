@@ -1,7 +1,60 @@
 {
  "slug": "epidemiology",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.11.25.26368960",
+   "title": "ViDAS: Timely and Granular Estimation of Respiratory Virus Distributions in SARI Surveillance in Brazil",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368960v1",
+   "authors": [
+    "Silva, J. F. A.",
+    "Soares, G. P.",
+    "Bastos, L. S.",
+    "Gomes, M. F. C.",
+    "Izbicki, R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.25.26368960 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-11-30",
+   "summary": {
+    "one_liner": "The paper proposes SViDAS, a semi-parametric, GBDT-based estimator that models the age, place and time distribution of respiratory viruses among hospitalized SARI patients in Brazil (2022–2024 SIVEP-Gripe data), reporting Brier Score error reductions of about 40% for SARS-CoV-2 and 36% for RSV versus an empirical aggregation benchmark.",
+    "plain": "Hospital surveillance data in Brazil often arrives late, lacks results for negative tests, and is thin for some regions and age groups. This paper builds a statistical model that estimates which respiratory viruses are circulating among hospitalized patients with severe respiratory illness, for any age range, place and time, even where data are sparse. The authors report that their models give more accurate estimates than simply tallying the raw data, and that estimates become reasonably stable after about 3 to 5 weeks of reporting delay.",
+    "why": "Timely, fine-grained estimates of which viruses are spreading could help health authorities respond earlier, especially in municipalities with little immediate data. The text does not show how the method performs in real public-health decisions, and the benchmark comparison is the only evidence of accuracy given in the summary.",
+    "background": "- SARI (Severe Acute Respiratory Infection): a serious respiratory illness severe enough to require hospital admission, tracked as a public-health signal.\n- SIVEP-Gripe: Brazil's national hospital surveillance database for SARI cases.\n- Reporting delay: time between a patient's hospitalization and when their test result enters the database; recent weeks are often incomplete.\n- Gradient Boosting Decision Trees (GBDT): a machine-learning method that combines many simple decision rules to predict an outcome.\n- Semi-parametric estimator: a model that combines a flexible learned part with some assumed mathematical form (here, lognormal age distributions).\n- Brier Score: a measure of how far predicted probabilities are from what actually happened; lower is better.\n- Embedding space / interpretability: the model's internal representation, used to find past training cases that resemble and explain a given prediction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Effective monitoring of Severe Acute Respiratory Infections (SARI) is critical for public health but faces challenges such as reporting delays, incomplete information on negative test results, and data sparsity in specific regions and age groups. This study proposes a novel statistical framework to estimate the granular distribution of respiratory viruses among hospitalized SARI patients in Brazil. We employ Gradient Boosting Decision Trees (GBDT) to model viral proportions as conditional probabilities based on patient age, location, and time. A key methodological contribution is the development of SViDAS, a semi-parametric estimator that integrates viral probabilities over continuous lognormal age distributions, enabling estimation for arbitrary age intervals. Additionally, to address the black box limitations of machine learning, we introduce an interpretability strategy based on the estimator's internal embedding space, which identifies relevant training instances to explain individual predictions. Using data from the Brazilian SIVEP-Gripe system (2022-2024), results demonstrate that our models reduce the Brier Score estimation error by approximately 40% for SARS-CoV-2 and 36% for RSV compared with the empirical aggregation benchmark. Furthermore, the reporting-delay analysis indicates that estimation error decreases sharply during the first few weeks and tends to stabilize after approximately 3 to 5 weeks for the main viruses, although the stabilization point varies by virus and geographical region. This approach provides a computationally efficient, high-resolution framework for timely surveillance of respiratory-virus distributions, including in municipalities with limited immediate data availability.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.11.24.26368867",
+   "title": "Estimating the prevalence of undiagnosed Long COVID using health insurance claims data",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368867v1",
+   "authors": [
+    "Grover, E. N.",
+    "Hill, A.",
+    "Gunn, E. J.",
+    "DeVoss, R.",
+    "Liang, R.",
+    "Jolley, S. E.",
+    "Perraillon, M. C.",
+    "Carlton, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.24.26368867 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-11-30",
+   "summary": {
+    "one_liner": "A machine-learning study using Colorado insurance claims (XGBoost trained on 38,064 adults with and without the Long COVID code U09.9) estimates undiagnosed Long COVID prevalence at 8% of adults and compares diagnosis patterns across sociodemographic and geographic groups.",
+    "plain": "Long COVID is a condition with lingering symptoms after a COVID-19 infection, and many people who have it are never given a formal diagnosis, so its true size is unclear. The researchers used de-identified health insurance records from Colorado to train a computer model that flags people whose records look like Long COVID even without the diagnosis code. They then used the model to estimate how many adults likely have it but were not diagnosed.",
+    "why": "Knowing how many people are missed by diagnosis helps show how large the problem is and which groups may be left without care. The approach is a way to estimate hidden cases quickly from existing records, though the estimates depend on how well a model trained on coded cases matches people who were never coded, which the summary does not fully establish.",
+    "background": "- Long COVID (LC): ongoing symptoms or health problems that persist after COVID-19 infection.\n- ICD-10 code U09.9: the diagnostic billing code for Long COVID; people without it are not counted as diagnosed.\n- Insurance claims data: records that insurers and providers generate for billed care (visits, prescriptions, diagnoses).\n- All-Payer Claims Database (APCD): a state-level collection of claims from many insurers; the Colorado one covers about 70% of insured residents.\n- Machine learning / XGBoost: a method that learns patterns from labeled examples to predict an outcome; here, predicting undiagnosed LC.\n- Matched comparators: people without the code chosen to resemble coded patients by age, sex and insurer.\n- Predicted undiagnosed-to-diagnosed ratio: the paper's main comparison of hidden versus recorded cases across groups.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Long COVID (LC) is a complex, multisystemic condition whose prevalence is poorly understood due, in part, to underdiagnosis. Methods: We used the Colorado All Payer Claims Database (CO APCD), which covers approximately 70% of insured Coloradans, to train a machine learning eXtreme Gradient Boosting model to predict undiagnosed LC. The 243 candidate predictors included clinical symptoms, comorbid conditions, healthcare utilization, pharmaceutical prescriptions, and individual- and neighborhood-level socioeconomic conditions. Models were trained on a dataset of 38,064 adults (18+), including individuals with the LC diagnostic code (U09.9), and a set of comparators without the code, matched by age, sex and payer. The trained model was used to estimate the prevalence of undiagnosed LC within a larger CO APCD extract comprising 2.1 million adults. We compared diagnostic patterns across sociodemographic and geographic characteristics by calculating the ratio of predicted undiagnosed to diagnosed prevalence. Results: The prevalence of undiagnosed adult LC in Colorado was estimated to be 8%, corresponding with an estimated 7 undiagnosed cases for every 1 diagnosed case. High levels of healthcare utilization and respiratory-related symptoms were top predictors of LC. Conditions that helped to rule out LC (e.g., musculoskeletal pain) were also important to model performance. Groups with higher proportions of probable, undiagnosed LC relative to diagnosed LC include younger adults, males, and urban populations. Conclusions: Leveraging medical claims, neighborhood socioeconomic and geographic data in advanced machine learning algorithms can facilitate rapid estimation of the hidden burden of undiagnosed LC and identify populations less likely to receive a diagnosis.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.11.24.26368762",
    "title": "Are time series foundation models the new frontier for operational epidemic forecasting?",
@@ -20,12 +73,12 @@
    "primary_category": "epidemiology",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "A prospective and retrospective evaluation of six time series foundation models (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, TimesFM) for short-term U.S. influenza and COVID-19 hospital admission forecasts, benchmarked against CDC FluSight and CovidHub individual and ensemble models.",
-    "plain": "Public health agencies need short-term forecasts of how many people will be admitted to hospital with flu or COVID-19 each week. This paper tests whether general-purpose AI forecasting models, which are trained on many kinds of time series and can predict without being specifically trained on flu or COVID data, can do this job. The authors ran six such models in real time during the 2025/26 winter and compared them with forecasts submitted to CDC-coordinated hubs. They found the results varied a lot by disease, place, and season, and that the combined ensemble of many models remained the most reliable.",
-    "why": "It is a careful check of a fashionable idea (reusing large pretrained forecasting models) in a setting where errors matter for real decisions. The text supports a measured conclusion: these models are competitive at times but not consistently better than existing ensembles, so they are not a ready replacement.",
+    "ai": true,
     "background": "- Time series: data recorded over time, such as weekly case or admission counts.\n- Foundation model: a large model pretrained on broad data that can be applied to new tasks, here without task-specific training (zero-shot).\n- Forecast hubs (FluSight, CovidHub): U.S. CDC-coordinated collections of forecasts from many research teams.\n- Ensemble: a combined forecast made by averaging several models, often more reliable than any single one.\n- Point forecast vs. calibration: point accuracy is how close the central prediction is; calibration is whether stated uncertainty ranges cover outcomes about as often as claimed.\n- Prospective evaluation: forecasts were made in real time before outcomes were known, which is harder to game than retrospective tests.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A prospective and retrospective evaluation of six time series foundation models (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, TimesFM) for short-term U.S. influenza and COVID-19 hospital admission forecasts, benchmarked against CDC FluSight and CovidHub individual and ensemble models.",
+    "plain": "Public health agencies need short-term forecasts of how many people will be admitted to hospital with flu or COVID-19 each week. This paper tests whether general-purpose AI forecasting models, which are trained on many kinds of time series and can predict without being specifically trained on flu or COVID data, can do this job. The authors ran six such models in real time during the 2025/26 winter and compared them with forecasts submitted to CDC-coordinated hubs. They found the results varied a lot by disease, place, and season, and that the combined ensemble of many models remained the most reliable.",
+    "why": "It is a careful check of a fashionable idea (reusing large pretrained forecasting models) in a setting where errors matter for real decisions. The text supports a measured conclusion: these models are competitive at times but not consistently better than existing ensembles, so they are not a ready replacement."
    },
    "abstract": "Time series foundation models (TSFMs) have emerged as a promising frontier in forecasting, particularly for their strong zero-shot performance (i.e., the ability to forecast without task-specific training) and domain generalization. Despite a few early studies, their potential for operational epidemic forecasting remains an open question. Here, we prospectively evaluate six state-of-the-art TSFMs (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, and TimesFM) for real-time short-term epidemic forecasting, providing each model with recent surveillance data. We benchmark their performance against that of individual and ensemble models submitted to FluSight and CovidHub, two U.S. CDC-coordinated collaborative hubs covering the U.S. national level and 52 U.S. jurisdictions. Forecasts were generated prospectively during the 2025/26 winter season for weekly laboratory-confirmed influenza or COVID-19 hospital admissions. Additionally, we conducted a retrospective evaluation of the 2024/25 season to assess the robustness of our findings. Our results show that TSFMs' performance is highly heterogeneous across diseases, locations, epidemic phases, and seasons. Among the TSFMs considered, Chronos-2, TimesFM, and TabPFN-TS are the most competitive; TimeGPT exhibits strong point-forecast accuracy but limited calibration; Moirai-2 shows context-dependent performance; and Lag-Llama consistently underperforms across all settings. Although the best-performing TSFMs achieve performance comparable to the multi-model ensemble in some forecasting instances, none does so consistently across diseases, locations, forecasting rounds, and evaluation metrics. The multi-model ensemble remains the most reliable strategy for communicating forecasts up to 3-weeks ahead to public health agencies and to the public. These findings highlight that TSFMs, despite promising performance, are not a single solution for epidemic forecasting, and that rigorous evaluation remains a prerequisite for their integration into operational forecasting efforts.",
    "source": "medrxiv"

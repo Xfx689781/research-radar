@@ -1,6 +1,6 @@
 {
  "slug": "ai-news",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "papers": [
   {
    "uid": "news:ab5e1d380a43a759",
@@ -13,12 +13,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "Rocket, an Indian startup in the AI app-building space that competed with Lovable and Replit, is shutting down after investors cancelled a planned funding round, according to a short news item backed by Accel and Salesforce Ventures.",
-    "plain": "An Indian company called Rocket, which made tools that use AI to help people build software apps, says it is closing. It says that after investors called off a funding round it had planned, it had only a few months of cash left to keep running. The article is brief and gives no further detail on the company's finances or what happens to its users.",
-    "why": "It is a small example of how hard it can be for startups in the crowded AI app-building market to keep raising money, and it may hint at pressure on rivals such as Lovable and Replit. The text does not say whether this reflects a wider trend, so that link is uncertain.",
+    "ai": true,
     "background": "- Rocket: an Indian startup that competed with Lovable and Replit.\n- Lovable and Replit: companies whose AI tools let users build software by describing what they want in plain language (\"vibe coding\").\n- Accel and Salesforce Ventures: venture investors that backed Rocket.\n- Runway: how many months a company can keep operating before its cash runs out.\n- Funding round: a fundraising event in which investors buy shares in a startup.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Rocket, an Indian startup in the AI app-building space that competed with Lovable and Replit, is shutting down after investors cancelled a planned funding round, according to a short news item backed by Accel and Salesforce Ventures.",
+    "plain": "An Indian company called Rocket, which made tools that use AI to help people build software apps, says it is closing. It says that after investors called off a funding round it had planned, it had only a few months of cash left to keep running. The article is brief and gives no further detail on the company's finances or what happens to its users.",
+    "why": "It is a small example of how hard it can be for startups in the crowded AI app-building market to keep raising money, and it may hint at pressure on rivals such as Lovable and Replit. The text does not say whether this reflects a wider trend, so that link is uncertain."
    },
    "abstract": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
    "source": "rss"
@@ -34,12 +34,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "A short news item reports that a hedge fund manager used AI-related tools to covertly record his dates, with the article's text limited to a single sentence describing the case.",
-    "plain": "This article is about a man who worked as a hedge fund manager (someone who manages investment funds) and who wanted to do better in dating. According to the text, he went so far as to secretly record the people he dated. The provided text is only one sentence, so it does not say what tools he used, what happened next, or what anyone else said about it.",
-    "why": "It is a small example of how AI tools can be used to intrude on other people's privacy, which is a live concern as such tools become easier to use. The text is too thin to say more about its wider significance.",
+    "ai": true,
     "background": "- Hedge fund: a private investment fund that manages money for wealthy or institutional clients.\n- Covert recording: capturing audio or video of someone without their knowledge or consent, which is illegal in many places depending on the setting and local law.\n- Consent and privacy: the general expectation that people agree before being recorded, especially in private conversations.\n- AI tools: software that can process speech, images or text; the article's title links them to the recording, but the body does not explain how.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short news item reports that a hedge fund manager used AI-related tools to covertly record his dates, with the article's text limited to a single sentence describing the case.",
+    "plain": "This article is about a man who worked as a hedge fund manager (someone who manages investment funds) and who wanted to do better in dating. According to the text, he went so far as to secretly record the people he dated. The provided text is only one sentence, so it does not say what tools he used, what happened next, or what anyone else said about it.",
+    "why": "It is a small example of how AI tools can be used to intrude on other people's privacy, which is a live concern as such tools become easier to use. The text is too thin to say more about its wider significance."
    },
    "abstract": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
    "source": "rss"

@@ -1,7 +1,78 @@
 {
  "slug": "biology",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.768918",
+   "title": "A spatiotemporal perturbational atlas of the post-pneumonectomy lung",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.768918v1",
+   "authors": [
+    "Obata, T.",
+    "Aracena, D. P.",
+    "Tomas Gracia, M.",
+    "Edelstein, S. E.",
+    "Mizoguchi, S.",
+    "Wang, N.",
+    "Mensah Sowah, N.-E.",
+    "Danelski, C.",
+    "Haynes, C.",
+    "Porcaro, O.",
+    "Kitamura, N.",
+    "Lile, K.",
+    "Dorst, W.",
+    "Greaney, A. M.",
+    "Adams, T. S.",
+    "Rivero, R.",
+    "Kim, H.",
+    "Lee, V.",
+    "Yang, J.",
+    "Yuan, Y.",
+    "Schupp, J. C.",
+    "Levchenko, A.",
+    "Osgood-Zimmerman, A.",
+    "Stitelman, D.",
+    "Tsuchiya, T.",
+    "Kyriakides, T.",
+    "Kaminski, N.",
+    "Niklason, L. E.",
+    "Raredon, M. S. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.768918 v1",
+   "primary_category": "systems biology",
+   "date": "2026-11-30",
+   "summary": {
+    "one_liner": "A multi-method atlas (single-cell RNA sequencing, Xenium spatial transcriptomics, and NICHES-based spatial connectomics) mapping cell composition and cell-to-cell signaling across days 3, 7 and 14 after pneumonectomy in rat lung.",
+    "plain": "When one lung is surgically removed, the remaining lung has to grow and reorganize. This paper follows that regrowth in rats at several time points, measuring which cell types are present, where they sit in the tissue, and how they appear to signal to each other. The authors report three different tissue patterns at successive times: an inflammatory and mechanical-signaling layer of macrophages under the lung's outer lining at day 3, a temporary fibrosis-like signaling community at day 7 that is mostly gone later, and a pattern at day 14 in the deep lung tissue that looks consistent with new air sacs forming.</plain>\n<parameter name=\"why\">Mapping regeneration in place, over time and in space, is a harder task than studying cells in a dish, and the text presents a method for inferring spatial cell-to-cell signaling that could apply to other tissues. The text does not show that these patterns cause regeneration or carry over to humans, and the signaling inferences are computational predictions that would need experimental confirmation.</plain>\n<parameter name=\"background\">- Pneumonectomy: surgical removal of one whole lung; the remaining lung grows and remodels, used as a model of regeneration.\n- Single-cell RNA sequencing: measures which genes are active in each individual cell, used to identify cell types.\n- Spatial transcriptomics (Xenium): measures gene activity in tissue slices while keeping each cell's location.\n- Cell-cell signaling: cells release molecules that other nearby cells detect; inferred here from gene activity patterns.\n- NICHES: a computational method that estimates signaling between neighboring cells in tissue, as used here to build a \"connectome\" of tissue neighborhoods.\n- Mechanotransduction: how cells sense and respond to physical forces such as stretch.\n- Fibrosis-like signaling: signals resembling those that drive scar tissue formation; the text describes this as \"mimetic,\" meaning similar in pattern, not confirmed fibrosis.\n- Mesothelium: the thin protective membrane covering the lung surface.\n- Alveologenic: relating to formation of alveoli, the tiny air sacs where gas exchange happens.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Perturbational spatial atlases have begun to map regenerative dynamics in a variety of tissues, yet lung remodeling has not been characterized at comparable spatial and temporal resolution. Post-pneumonectomy lung regeneration (PPLR) provides a tractable mammalian model for tissue regeneration that can be studied in situ. Here, we present a spatiotemporal perturbational atlas of PPLR in Rattus norvegicus, combining single-cell RNA sequencing (scRNAseq), high-resolution spatial transcriptomics (10x Genomics Xenium), and NICHES-based spatial tissue connectomics. We observe three distinct tissue architectures at successive timepoints after pneumonectomy, each characterized by coordinated shifts in local cellular composition and intercellular signaling. At Day 3 (D3), a line of interstitial macrophages colocalizes directly beneath an intact mesothelium among active mechanotransductive and inflammatory signaling. We also observe the unexpected appearance of a transitional remodeling cellular community at D7 which appears largely absent at later timepoints, marked by fibrosis- mimetic signaling. At D14, an alveologenic architecture at distal lung tissue displays a connectivity signature consistent with active de novo growth, distinct from baseline homeostasis. Our findings establish a spatiotemporal map of multicellular architecture during regenerative lung remodeling and introduce a generalizable framework for spatial connectomic analysis to be used in perturbational tissue systems biology.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.26.769488",
+   "title": "A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769488v1",
+   "authors": [
+    "Oluwafemi, I. A.",
+    "Yentumi, J. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.26.769488 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-11-30",
+   "summary": {
+    "one_liner": "A reproducible machine learning pipeline for predicting antimicrobial peptide activity that uses 40% sequence-identity clustering to enforce cluster-disjoint splits, reports modestly lower performance than random splitting, and tests whether ESMFold-predicted structural features help.",
+    "plain": "Antimicrobial peptides are short protein fragments that may someday serve as alternatives to antibiotics. The authors argue that earlier computer models for spotting them may have looked better than they really are, because very similar sequences ended up in both the training and test data. They built a more careful pipeline, grouping similar sequences together before splitting the data, and found that a Random Forest model still performed well, though slightly less so.",
+    "why": "Overly optimistic test scores can mislead researchers choosing which models to trust, so a leakage-aware, open-source workflow may help make such comparisons fairer. Its practical value for finding new drugs is not established by the text, which reports computational results only.</why>\n<parameter name=\"background\">- Antimicrobial peptides (AMPs): short chains of amino acids that can kill or disable microbes, studied as possible antibiotic alternatives.\n- Machine learning classifier: a program that learns from labelled examples to predict a category, here active or inactive.\n- Random Forest: a method that combines many decision trees to make predictions.\n- Data leakage: when information from test examples sneaks into training, inflating measured performance.\n- Sequence identity clustering (CD-HIT at 40%): grouping peptides that share many amino acids, so similar sequences are kept on the same side of a train/test split.\n- AUC-ROC and MCC: standard scores for how well a classifier separates classes; higher is better, with 1 the maximum for AUC and 1 the maximum for MCC.\n- ESMFold: a tool that predicts a 3D protein shape from its sequence.\n- SHAP: a method for showing which input features most drive a model's predictions.\n- Net cationic charge: the overall positive electrical charge of a peptide, which relates to how it interacts with bacterial membranes.",
+    "background": "",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Antimicrobial peptides (AMPs) are key alternatives to conventional antibiotics, but published machine learning models may overestimate predictive performance because of positive-class sequence redundancy and data leakage. We developed a leakage-aware pipeline using 13,469 peptides from DRAMP v5.0 and UniProt, clustered at 40% sequence identity with CD-HIT to enforce cluster-level splitting. A Random Forest trained on sequence and physicochemical features achieved an AUC-ROC of 0.939 and a Matthews correlation coefficient (MCC) of 0.671 on a cluster-disjoint test set (mean AUC-ROC 0.923 {+/-} 0.012 across 20 repeated cluster-disjoint splits, versus 0.945 {+/-} 0.004 under random splitting). Adding ESMFold-derived structural features did not improve aggregate metrics; a diagnostic analysis that separated directly folded from propagated sequences, and examined a length confound, showed a small positive difference (+0.010 AUC, not tested for significance) on directly folded sequences and a small negative difference (-0.007) on sequences with propagated features. SHAP analysis identified net cationic charge as the primary driver of predictions, consistent with known membrane-disruption mechanisms. Secondary classifiers of activity spectrum achieved AUC-ROCs of 0.871 (Gram-positive) and 0.851 (Gram-negative). Among 22 clinical-stage peptides with no exact-sequence match in the training or test sets, the mean predicted probability was 0.73; a high score for the non-antibacterial amphipathic peptide enfuvirtide suggests that the features capture broad membrane-interaction traits rather than antibacterial specificity. The pipeline is implemented as an open-source, 29-rule Snakemake workflow.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.16.767195",
    "title": "Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)",
@@ -14,12 +85,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "MuxGRN aggregates gene regulatory networks inferred by nine models from single-cell RNA data, using self-supervised multiplex link prediction with CompGCN and a variational graph autoencoder rather than edge-level voting.",
-    "plain": "Cells switch genes on and off through a web of gene-to-gene influences, called a gene regulatory network, and computer tools that guess this web from single-cell activity data often miss real links. This paper proposes MuxGRN, which combines the guesses from nine such tools into one network, treating the network's structure as a whole rather than judging each link separately. On 14 real datasets, the authors report it recovers up to 26.55% of true links that individual tools miss, while keeping accuracy (AUPRC) comparable to the best single tool.",
-    "why": "Better reconstruction of gene networks could help researchers find which genes drive a cell's behavior, which matters for understanding disease and development. The text does not show how the method performs beyond the reported datasets, so its practical value remains to be tested.",
+    "ai": true,
     "background": "- Gene regulatory network (GRN): a map of which genes influence which other genes, drawn as nodes (genes) and edges (influences).\n- Single-cell RNA sequencing: a measurement of how active each gene is inside individual cells.\n- Unsupervised setting: the tools are not trained on known correct links, because those are scarce.\n- Aggregation / ensemble: combining several imperfect predictions into one, in the hope the combination is more reliable.\n- Link prediction: a graph task of guessing which missing connections should exist between nodes.\n- Multiplex network: a network with several types of links (layers) among the same nodes.\n- Graph neural networks (CompGCN, variational graph autoencoder): machine learning models that learn from network structure.\n- AUPRC: a score for how well predicted links rank true links above false ones; higher is better.\n- True-positive edge: a predicted or recovered link that is actually correct.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MuxGRN aggregates gene regulatory networks inferred by nine models from single-cell RNA data, using self-supervised multiplex link prediction with CompGCN and a variational graph autoencoder rather than edge-level voting.",
+    "plain": "Cells switch genes on and off through a web of gene-to-gene influences, called a gene regulatory network, and computer tools that guess this web from single-cell activity data often miss real links. This paper proposes MuxGRN, which combines the guesses from nine such tools into one network, treating the network's structure as a whole rather than judging each link separately. On 14 real datasets, the authors report it recovers up to 26.55% of true links that individual tools miss, while keeping accuracy (AUPRC) comparable to the best single tool.",
+    "why": "Better reconstruction of gene networks could help researchers find which genes drive a cell's behavior, which matters for understanding disease and development. The text does not show how the method performs beyond the reported datasets, so its practical value remains to be tested."
    },
    "abstract": "Gene regulatory networks (GRNs) capture the complex gene interactions underlying biological systems. However, existing GRN inference models face technical challenges in recovering faithful GRNs from single-cell RNA sequencing data in an unsupervised setting. GRN aggregation has been proposed to leverage the wisdom of different GRN models and improve overall performance, but aggregation methods either train on ground-truth edges, overlook the network nature of GRNs, or are computationally expensive. To bridge this gap, we propose MuxGRN, a novel GRN aggregation method that leverages multiplex link prediction to aggregate GRNs inferred from various state-of-the-art models and extract the information propagated within different layers of GRNs. We use CompGCN for representation learning and the variational graph autoencoder framework for self-supervised link prediction, which does not require ground-truth labels and can capture GRN network structure efficiently. Under this formulation, MuxGRN aggregates GRNs inferred by 9 GRN models and is evaluated on 14 real single-cell RNA sequencing datasets against the individual models and two edge-level aggregation baselines. Our evaluation shows that MuxGRN recovers up to 26.55% of previously missed true-positive edges that individual GRN models miss, substantially exceeding edge-level baselines while maintaining AUPRC comparable to the best individual GRN models. This supports the importance of the network structure in GRN and the potential for link prediction in GRN aggregation.",
    "source": "biorxiv"
@@ -39,12 +110,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "Argonomics Explorer is a free, searchable web database that integrates public small-RNA sequencing data from Argonaute-IP and mutant experiments in C. elegans, Drosophila, and human cells to compare AGO-sRNA and AGO-target interactions.",
-    "plain": "Cells use small RNA molecules and Argonaute proteins as a targeting system that switches off specific messenger RNAs. Researchers have measured which small RNAs each Argonaute protein carries, but the data sit in separate studies that are hard to compare. This paper presents an online tool that gathers those public datasets so users can look up and compare Argonaute proteins, transcripts, and small RNAs across worms, flies, and human cells.",
-    "why": "It makes existing datasets easier to compare, which helps judge how specific or overlapping the roles of different Argonaute proteins are. The text reports a few example applications (fly miRNA star strands on AGO-2, a mir-35 family preference for worm ALG-2, and oncomiR-1 with human AGO2), but it does not show broader impact beyond these examples.</why>\n<parameter name=\"background\">- Argonaute (AGO) proteins: carriers that load small RNAs and guide them to matching target RNAs.\n- Small RNAs (sRNAs): short RNA molecules, including microRNAs (miRNAs), that regulate gene expression.\n- miRNA star strand: the less abundant partner strand of a miRNA duplex, normally discarded but sometimes loaded into an Argonaute.\n- AGO-IP: immunoprecipitation, a lab method that pulls out one Argonaute protein and the RNAs bound to it for sequencing.\n- Mutant-derived profiles: small RNA measurements from organisms lacking a specific Argonaute, used to test which small RNAs depend on it.\n- Specificity vs. redundancy: whether each Argonaute has unique roles or can be replaced by others.",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Argonomics Explorer is a free, searchable web database that integrates public small-RNA sequencing data from Argonaute-IP and mutant experiments in C. elegans, Drosophila, and human cells to compare AGO-sRNA and AGO-target interactions.",
+    "plain": "Cells use small RNA molecules and Argonaute proteins as a targeting system that switches off specific messenger RNAs. Researchers have measured which small RNAs each Argonaute protein carries, but the data sit in separate studies that are hard to compare. This paper presents an online tool that gathers those public datasets so users can look up and compare Argonaute proteins, transcripts, and small RNAs across worms, flies, and human cells.",
+    "why": "It makes existing datasets easier to compare, which helps judge how specific or overlapping the roles of different Argonaute proteins are. The text reports a few example applications (fly miRNA star strands on AGO-2, a mir-35 family preference for worm ALG-2, and oncomiR-1 with human AGO2), but it does not show broader impact beyond these examples.</why>\n<parameter name=\"background\">- Argonaute (AGO) proteins: carriers that load small RNAs and guide them to matching target RNAs.\n- Small RNAs (sRNAs): short RNA molecules, including microRNAs (miRNAs), that regulate gene expression.\n- miRNA star strand: the less abundant partner strand of a miRNA duplex, normally discarded but sometimes loaded into an Argonaute.\n- AGO-IP: immunoprecipitation, a lab method that pulls out one Argonaute protein and the RNAs bound to it for sequencing.\n- Mutant-derived profiles: small RNA measurements from organisms lacking a specific Argonaute, used to test which small RNAs depend on it.\n- Specificity vs. redundancy: whether each Argonaute has unique roles or can be replaced by others."
    },
    "abstract": "Argonaute (AGO) family proteins associate with small RNAs (sRNAs) to form complexes that direct sequence-specific regulation of target RNAs. Recent studies in Caenorhabditis elegans, Drosophila melanogaster, and human cell lines have systematically characterized the repertoire of sRNA associations and targets for individual AGOs in these organisms; however, the lack of an accessible, searchable platform limits efficient comparison of the specificity and redundancy of Argonaute functions. Here, we present Argonomics Explorer (AE), an interactive database suite that integrates publicly available sRNA sequencing datasets to enable systematic interrogation of AGO-sRNA and AGO-target interactions across common model systems. AE combines independent AGO-IP datasets, AGO mutant-derived sRNA profiles, and systematic analyses to provide a cross-validated framework for examining AGO-RNA interactions. This database empowers users to query specific AGOs, transcripts, or sRNAs, and to compare associated sRNAs or targets across AGOs. Specifically, we recapitulate findings that certain microRNA (miRNA) star strands are uniquely loaded onto AGO-2 but not AGO-1 in flies. In addition, we report a preferential association of most members of the mir-35 family with the worm Argonaute ALG-2 and the association of the oncogenic oncomiR-1 miRNA superfamily with human AGO2. Such applications illustrate how the AE framework facilitates investigations into AGO specificity, redundancy, and the broader regulatory networks that shape gene expression. The Argonomics Explorer suite is freely available at https://cosbi10.ee.ncku.edu.tw/AE/.",
    "source": "biorxiv"

@@ -1,7 +1,71 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769288",
+   "title": "DERM-Array: An Open-Source Platform for Spatially Resolved Tumor Immunology",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769288v1",
+   "authors": [
+    "Meyer, M.",
+    "Hall, S.",
+    "Furiya, K.",
+    "Dixit, R.",
+    "Mattam, A.",
+    "McBane, J.",
+    "Ruff, R.",
+    "Sarcot, S.",
+    "Price, J. P.",
+    "Carbone, C. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769288 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-11-30",
+   "summary": {
+    "one_liner": "DERM-Array is an open-source method that uses laser implantation to place many small tumors in the skin of a mouse ear, enabling repeated in vivo imaging of tumor growth, immune cell organization, and immunotherapy response.",
+    "plain": "Researchers often want to see how the surroundings of a tumor shape its growth and how the immune system responds to it. This paper describes a way to grow dozens of separate small tumors in the skin of a single mouse's ear, using a laser to place them. Because the ear is easy to image over time, the team could track each tumor as it grew and watch how immune cells arranged themselves around it, including during treatment with immunotherapy.",
+    "why": "Putting many tumors in one animal lets scientists compare tumors under the same conditions and follow them over time, which can reduce the number of mice needed. The text does not say how well the findings transfer to human cancers, so its broader value remains to be tested.",
+    "background": "- Tumor: a mass of abnormal cells that grows in the body; immunotherapy: treatments that help the immune system attack cancer.\n- Mouse models: mice used in lab studies to stand in for human disease.\n- In vivo imaging: taking pictures of living animals over time rather than only at the end of an experiment.\n- Tumor microenvironment: the surrounding cells and tissue that influence how a tumor grows.\n- Open-source: the methods and designs are publicly shared so other labs can use and adapt them.\n- The abstract is brief; specific results, numbers, and comparisons are not given in the provided text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Tumor arrays allow researchers to study dozens of tumors within a single mouse to investigate how local microenvironments influence tumor growth. Here we describe dermal engraftment of regional microtumors-array (DERM-Array), an open-source method that uses laser implantation to generate tumor arrays in the skin of a mouse ear. With DERM-Array, we demonstrate longitudinal in vivo imaging across multiple tumor models to characterize tumor growth, spatial immune organization, and immunotherapy response.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.768807",
+   "title": "A cholesterol addiction creates an Achilles' heel in APC-truncated colorectal cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768807v1",
+   "authors": [
+    "Boukich, I.",
+    "Bartolome, R. A.",
+    "Cuerda-Lopez, M.",
+    "Pintado-Perninches, L.",
+    "Calvo, T.",
+    "Estaras, M.",
+    "Garay, I.",
+    "Kousteridou, P.",
+    "Bertrand, P.",
+    "Perne, P.",
+    "Debayle, D.",
+    "Guillaumond, F.",
+    "Imbaud, J. I.",
+    "Casal, J. I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.768807 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-11-30",
+   "summary": {
+    "one_liner": "In APC-truncated colorectal cancer cell lines that depend on outside cholesterol, knocking down the lysosomal cholesterol carrier NPC2 disrupts membrane lipid rafts, stemness, xenograft growth and metastasis, whereas CTNNB1-mutant lines compensate and keep growing.",
+    "plain": "Some colorectal cancers carry a mutation in a gene called APC, and these tumor cells appear to need cholesterol from outside the cell to survive. The authors found that blocking NPC2, a protein that moves cholesterol out of the cell's recycling compartments (lysosomes) to the cell membrane, cut cholesterol in the outer membrane and reduced tumor growth and spread in their experiments. Cancer cells with a different mutation (CTNNB1) were able to adapt and kept growing.",
+    "why": "The paper suggests a possible way to target a specific molecular subgroup of colorectal cancer by exploiting its cholesterol dependence, which is a \"synthetic lethal\" idea (blocking one pathway kills only cells already relying on another). The text reports cell-line and xenograft work only, so whether this applies to patients is not established here.",
+    "background": "- APC and CTNNB1 are genes in the Wnt signaling pathway; APC mutations are common in colorectal cancer, and CTNNB1 mutations define a different subgroup.\n- Cholesterol is a fat-like molecule that builds cell membranes; cells can make it themselves or take it in from outside.\n- Lysosomes are the cell's internal recycling compartments; NPC1 and NPC2 are proteins that move cholesterol out of them. Mutations in these cause Niemann-Pick type C disease.\n- Lipid rafts are cholesterol-rich islands in the membrane that organize signaling.\n- Xenografts are human tumor cells grown in mice; knockdown means temporarily reducing a gene's activity.\n- Lipidomics is the large-scale measurement of fats and lipids in cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cholesterol auxotrophy, dependence on exogenous cholesterol, is an emerging metabolic vulnerability of cancer that remains poorly understood. Here, we show that APC-truncated CRC cell lines displayed cholesterol auxotrophy, whereas CTNNB1-mutant cells were cholesterol-independent. The endolysosomal Niemann Pick type C2 (NPC2) protein is a key transporter of cholesterol from lysosomes to cellular membranes. NPC2 knockdown (KD) in auxotrophic APC-mutant cells depleted plasma-membrane cholesterol, disorganized lipid-raft scaffolding and signaling, and inhibited stemness, xenograft growth and metastasis. In contrast, NPC2 KD CTNNB1-mutant cells retained tumorigenic and metastatic capacity. Genome-wide transcriptional responses to NPC2 loss were nearly uncorrelated between APC and CTNNB1 mutant cell lines revealing genotype-dependent adaptation and opposite cell signaling pathways alterations. NPC2 KD auxotrophs showed abortive compensatory cholesterol synthesis with no alternative egress route, whereas CTNNB1-mutant cells restored lysosomal cholesterol egress by inducing NPC1 and sustaining Wnt/stemness identity, AP-1/YAP/TAZ signaling and a pro-invasive secretome. Lipidomics confirmed the signaling divergences: sphingomyelin collapse, membrane-fluidity remodeling exclusive to the auxotrophs, and opposite-direction diacylglycerol signaling in CTNNB1 mutants. Notably, APC-truncated cells phenocopied selected Niemann Pick type C hallmarks, linking lysosomal cholesterol export to tumor fitness. Thus, NPC2 constitutes a synthetic-lethal vulnerability specific to cholesterol-auxotrophic APC-mutant CRCs, providing a mechanistic rationale for targeting the secreted and recaptured NPC2 pool in this molecular subset of patients.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.24.769059",
    "title": "Bacteroides ovatus administration enhanced α-mPD-1 immunotherapy in a mouse colorectal cancer model",
@@ -27,12 +91,12 @@
    "primary_category": "cancer biology",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "In an MC38 mouse colorectal tumor model, adding Bacteroides ovatus to anti-mouse PD-1 immunotherapy gave the strongest tumor reduction (53% versus PBS controls), with accompanying shifts in gut bacteria and tumor, blood and fecal metabolites.",
-    "plain": "Immunotherapy drugs that release the immune system's brakes work for some cancer patients but not all, and gut bacteria appear to influence how well they work. This study tested whether giving mice a specific gut bacterium, Bacteroides ovatus, alongside an anti-PD-1 antibody shrinks colon tumors more than the antibody alone. The combination produced the largest tumor reduction, and the researchers tracked bacteria and chemical byproducts (metabolites) in tumors, blood and stool to describe the changes.",
-    "why": "It adds to the evidence that particular gut microbes can modify cancer immunotherapy in animals, and it maps the chemical changes that go with it. The text reports associations rather than proof of cause, and it is an animal study, so whether this carries over to people is unknown.",
+    "ai": true,
     "background": "- PD-1 is a receptor on immune cells; blocking it (immune checkpoint blockade) can let immune cells attack tumors.\n- The gut microbiota is the community of microbes in the intestine; Bacteroides is a common genus of gut bacteria.\n- MC38 is a mouse colorectal cancer cell line used in standard laboratory experiments.\n- 16S rRNA profiling identifies which bacteria are present by reading a marker gene; qPCR measures how much of a specific organism's DNA is present.\n- Metabolomics measures small molecules (metabolites) such as lipids and sugar derivatives; \"oxidized lipids\" are fats damaged by oxygen reactions.\n- Flow cytometry counts and characterizes immune cells; here it was described as exploratory.\n- The paper is a mouse study; the abstract gives no details on sample sizes, statistics or mechanism.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In an MC38 mouse colorectal tumor model, adding Bacteroides ovatus to anti-mouse PD-1 immunotherapy gave the strongest tumor reduction (53% versus PBS controls), with accompanying shifts in gut bacteria and tumor, blood and fecal metabolites.",
+    "plain": "Immunotherapy drugs that release the immune system's brakes work for some cancer patients but not all, and gut bacteria appear to influence how well they work. This study tested whether giving mice a specific gut bacterium, Bacteroides ovatus, alongside an anti-PD-1 antibody shrinks colon tumors more than the antibody alone. The combination produced the largest tumor reduction, and the researchers tracked bacteria and chemical byproducts (metabolites) in tumors, blood and stool to describe the changes.",
+    "why": "It adds to the evidence that particular gut microbes can modify cancer immunotherapy in animals, and it maps the chemical changes that go with it. The text reports associations rather than proof of cause, and it is an animal study, so whether this carries over to people is unknown."
    },
    "abstract": "The gut microbiota modulates responses to immune checkpoint blockade, yet the metabolic remodeling associated with microbiome-based combination therapies remains poorly understood, limiting insights into the host microbiome interactions underlying therapeutic responses. Here, we investigated whether Bacteroides ovatus (BO) enhances the antitumor efficacy of programmed cell death protein 1 (PD 1) blockade in an MC38 syngeneic colorectal cancer mouse model. BO combined with anti-mouse PD 1 produced the strongest antitumor response, reducing average tumor burden by 53% compared with PBS controls. BO-specific qPCR detected higher BO-associated signals in tumors from BO-exposed groups, while exploratory flow cytometry evaluated treatment-associated immune changes. Paired 16S rRNA profiling revealed Bacteroides enrichment in BO-treated groups and treatment-associated shifts in microbial community composition. Tumor metabolomics identified alterations in glycan turnover, activated-donor metabolism, oxidized lipids, and fatty-acid trafficking associated with combination treatment. Serum metabolomics revealed treatment-associated metabolic profiles, while fecal metabolomics further characterized intestinal metabolic changes. Integrated cross-omics analysis identified notable associations linking microbial taxa with metabolites across biological compartments. Together, these findings suggest that BO enhances the antitumor activity of PD 1 blockade and is associated with microbial and metabolic remodeling, providing a foundation for investigating host microbiome interactions underlying combination immunotherapy.",
    "source": "biorxiv"
@@ -51,12 +115,12 @@
    "primary_category": "cancer biology",
    "date": "2026-11-29",
    "summary": {
-    "one_liner": "Using histology-anchored spatial transcriptomics on human colorectal cancer, the authors report a BMP-to-GREM1 switch in cancer-associated fibroblasts across the invasive front, with adjacent tumour cells losing a BMP target gene, and nominate GREM1 and IL-1 as candidate therapeutic targets.",
-    "plain": "Tumours spread into surrounding tissue at their edge, and this paper asks which support cells (fibroblasts) there send signals to the cancer cells, and over what distance. The team built a computational pipeline that uses ordinary stained tissue images to outline cells and tumour regions, then assigns gene-activity readings to the cells that actually produced them. In three patients' tumours they found that fibroblasts change from one signalling type deeper in the tumour to a GREM1-producing type at the front.",
-    "why": "Knowing which cells signal at the invasive edge of a tumour, and how far that signal reaches, bears on where treatments might act; the paper frames GREM1 neutralisation and IL-1 blockade as hypotheses to test, not as established treatments. The small number of patients (three profiled in detail) and the mostly associative survival data mean the findings need independent confirmation.",
+    "ai": true,
     "background": "- Spatial transcriptomics: measuring which genes are active at specific locations in a tissue slice.\n- H&E: standard hematoxylin and eosin stain used to look at tissue under a microscope.\n- Cancer-associated fibroblasts: support cells in the tumour's surrounding tissue that can promote cancer growth.\n- BMP and TGF-beta/SMAD signalling: chemical messaging pathways that control cell identity and behaviour; GREM1 is a protein that blocks BMP signals.\n- EMT (epithelial-mesenchymal transition): a process where cells lose their tight attachments and become more mobile, linked to invasion.\n- Ligand-receptor pair: a signal molecule and the receptor it binds to on another cell.\n- Hazard ratio: a measure of relative risk over time; 1.23 means about 23% higher risk in the group, as reported.\n- Organoid: a small lab-grown tissue model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using histology-anchored spatial transcriptomics on human colorectal cancer, the authors report a BMP-to-GREM1 switch in cancer-associated fibroblasts across the invasive front, with adjacent tumour cells losing a BMP target gene, and nominate GREM1 and IL-1 as candidate therapeutic targets.",
+    "plain": "Tumours spread into surrounding tissue at their edge, and this paper asks which support cells (fibroblasts) there send signals to the cancer cells, and over what distance. The team built a computational pipeline that uses ordinary stained tissue images to outline cells and tumour regions, then assigns gene-activity readings to the cells that actually produced them. In three patients' tumours they found that fibroblasts change from one signalling type deeper in the tumour to a GREM1-producing type at the front.",
+    "why": "Knowing which cells signal at the invasive edge of a tumour, and how far that signal reaches, bears on where treatments might act; the paper frames GREM1 neutralisation and IL-1 blockade as hypotheses to test, not as established treatments. The small number of patients (three profiled in detail) and the mostly associative survival data mean the findings need independent confirmation."
    },
    "abstract": "Which fibroblast state signals to tumour cells at the colorectal cancer invasive front, and from what distance, has not been resolved in human tissue, and spatial transcriptomics obscures the answer whenever tumour regions are defined from the expression being analysed and RNA is assigned to the wrong, neighbouring cell. We introduce a histology-anchored framework that segments cells from H&E (OmiCoreSeg), maps the tumour from H&E alone (OmiCoreTumorDetector; area under the ROC curve 0.91 against pathologist annotation) and returns RNA to the cell that made it (OmiCoreCloud). In three untreated stage II-IV colorectal adenocarcinomas profiled by Visium HD, Xenium and single-cell RNA-seq, with pre-registered tests carried to held-out patients, platforms and four bulk cohorts (1,319 patients), RNA spill reached only adjacent cells (8-12 um), stromal programmes varied over 400 um, and expression-defined tumour regions overstated immune exclusion three- to fivefold. Across the H&E border, cancer-associated fibroblasts switch from a BMP4/5-producing, telocyte-like state in the tumour bed to a GREM1-producing palisade with TGF-beta/SMAD3 and epithelial-mesenchymal transition (EMT) activity at the front (6/6 validation sections); adjacent tumour cells lose the BMP target ID1 (held-out odds ratio 0.47) and SMAD5 activity. No ligand-receptor pair was enriched at cell contact (0 of 1,233), whereas myeloid IL-1 and lymphoid LT coupled to fibroblast programmes at niche scale. A GREM1-fibroblast score was associated with shorter survival (hazard ratio 1.23), and unlike the mouse and organoid GREM1-ISLR model the human axis is one-sided. These maps nominate GREM1 neutralisation and IL-1 blockade as front-targeted therapeutic hypotheses and provide a spatial reference of the human colorectal cancer front.",
    "source": "biorxiv"
