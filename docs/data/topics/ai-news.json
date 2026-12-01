@@ -3,6 +3,27 @@
  "updated": "2026-12-01",
  "papers": [
   {
+   "uid": "news:ed7669a97ff74302",
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "authors": [
+    "Jagmeet Singh"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A news report says Indian AI startup Soket AI closed a roughly $27 million funding round led by India-based investors after other venture capital firms reportedly declined, and that it is now in talks to raise more than $200 million to build a trillion-parameter model by 2027.",
+    "plain": "This is a news story about Soket AI, an Indian startup that is trying to build a very large artificial intelligence model. According to the article's headline and summary, it raised about $27 million with India as the lead source of money, after some venture capital investors reportedly held back. It is now reportedly seeking more than $200 million more to pursue its goal of a trillion-parameter model in 2027.",
+    "why": "It shows how funding for large AI model development is being pursued outside the usual U.S. and Chinese centers, and how investors weigh the cost of such projects. The text is very short, so it does not explain the reasons investors held back or how realistic the 2027 timeline is.",
+    "background": "- A startup is a young company, often funded by venture capital (investment firms that buy shares in risky new companies).\n- A funding round is a stage where a company raises money from investors; a \"lead\" investor puts in the most money and sets terms.\n- An AI model is a software system trained on large amounts of data to perform tasks such as understanding or generating text.\n- Parameters are the adjustable numbers inside an AI model; a trillion-parameter model is one with about a thousand billion such numbers, which generally requires very large computing budgets.\n- The article is brief, so details such as investor names, valuations, and the exact reasons for the reluctance are not available from this text.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+   "source": "rss"
+  },
+  {
    "uid": "news:5f7e63feb7925c04",
    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
@@ -13,10 +34,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Apple is reportedly making content partnerships with major and local news publishers to supply material for its Siri AI assistant, as rival AI firms face lawsuits over their use of news content.",
-    "plain": "Apple is making deals with news organizations, from large national media brands to smaller local outlets. The goal, as the article frames it, is to make Siri's AI answers more useful. The article contrasts this with other AI companies that are being sued over using news articles without such arrangements.",
-    "why": "Licensing news content may be a way for AI companies to avoid legal disputes while improving their products. The text is short and does not give deal terms, payment details, or outcomes, so its wider significance is uncertain.",
-    "background": "- Siri is Apple's voice assistant, which Apple is adding AI features to.\n- AI systems are often trained on or draw from large amounts of text, including news articles.\n- Some publishers have sued AI companies, claiming their copyrighted articles were used without permission or payment.\n- A licensing partnership is a formal agreement where one party pays or otherwise agrees to let another use its content.\n- The article is brief and gives no specifics on the deals, so details should be checked against other reporting.",
+    "one_liner": "Apple is reportedly signing content partnerships with major and local news publishers to supply news material for its Siri AI assistant, as rival AI companies face lawsuits over their use of news content.",
+    "plain": "Apple is making deals with news organizations, from large national media brands to local outlets, so that its Siri voice assistant can use their news content. The article frames this as a contrast with other AI companies that are being sued over using news articles without such arrangements. The text is short and does not give the financial terms or the specific publishers involved.",
+    "why": "Licensing deals like this are one way AI companies may try to avoid legal disputes over the copyrighted news they rely on, which matters for publishers and for how AI assistants answer news questions. The article does not say how the deals work in detail, so its wider significance is uncertain.",
+    "background": "- Siri is Apple's built-in voice assistant on iPhones and other devices.\n- Many AI companies train or draw on large amounts of online text, including news articles, which can be copyrighted.\n- Some news publishers have sued AI companies, arguing that using their articles without permission or payment infringes their rights.\n- A licensing deal is a contract in which a publisher allows content to be used in exchange for payment or other terms.\n- Local outlets are smaller regional newspapers, sites, or broadcasters serving a specific area.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -34,10 +55,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Anthropic reportedly delayed the pretraining of its next model by six weeks, and critics question how this fits with the company's lobbying and a leaked draft bill that Dario Amodei's calls for laws to slow frontier AI development.",
-    "plain": "The article reports that Anthropic, an AI company, has pushed back the early training stage of its next AI model by six weeks. Critics say the company's political lobbying and a leaked draft bill suggest a different motive than the one its public statements may imply. The text is only a short summary, so it gives few details on the reasons for the delay or the contents of the draft bill.",
-    "why": "It touches on a live debate about whether AI companies should be regulated and whether they really want to slow down their own work. Because the text is brief and mostly reports critics' views, it is hard to judge how much weight the claims deserve.",
-    "background": "- Pretraining: the large first stage of building an AI model, where it learns patterns from huge amounts of text and data; it is costly and takes months.\n- Frontier AI: the most capable and newest AI systems being built at the leading labs.\n- Lobbying: paid efforts to influence lawmakers and government policy.\n- Draft bill: an early version of a proposed law, here said to have leaked to the press.\n- Dario Amodei: the chief executive of Anthropic, who has publicly argued for AI regulation.\n- The article is a news summary with limited detail; the full report would be needed for specifics.",
+    "one_liner": "Anthropic reportedly delayed the pretraining of its next model by six weeks, and critics question whether its lobbying and a leaked draft bill match its public calls for slower frontier AI development.",
+    "plain": "The article reports that Anthropic, an AI company, has pushed back the start of training its next large AI model by six weeks. It also says critics think the company's lobbying efforts and a leaked draft of a proposed law send a different message than its public call, from CEO Dario Amodei, for rules that slow the most advanced AI. The text is only a short summary, so the reasons for the delay and the details of the draft bill are not given.",
+    "why": "It touches on a live debate about whether AI companies should slow down and how they lobby for rules, which matters for policy and for how the industry is governed. The text is too brief to show the full evidence, so how much weight to give the critics' claims is unclear.",
+    "background": "- Pretraining: the first and most expensive stage of building an AI model, where it learns from huge amounts of text or data. Delaying it delays the whole project.\n- Frontier AI: the most capable and newest AI systems, which are the focus of safety concerns and regulation.\n- Lobbying: paid efforts to influence lawmakers and government policy.\n- Draft bill: a proposed law that has not been passed; a leaked one is a version that became public without official release.\n- Critics' argument: the claim is that public statements about safety and slowing down may not match the company's political actions. This is a claim by critics, not an established finding.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -55,10 +76,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A short news item reporting that Google reversed a controversial AI training policy after criticism from consumer advocates and a law firm's investigation into its AI training practices.",
-    "plain": "Google has changed course on a policy about how it trains its AI systems, which drew complaints. The reversal came after consumer advocacy groups criticized the policy and a law firm opened an investigation into Google's AI training practices. The text does not say what the original policy was or what exactly Google changed.",
-    "why": "Companies that build AI models often use data from users or the public to train them, and disputes over that data are a live issue for regulators and courts. The text is too thin to say how large the change is or whether it will affect other companies, so its wider importance is unclear.",
-    "background": "- AI training: building an AI system by feeding it large amounts of data so it learns patterns.\n- Training policy: a company's rules about what data it may use for this and whether users can opt out.\n- Consumer advocates: groups that represent the interests of ordinary users and customers, often pressing for privacy and fair terms.\n- Law firm investigation: a legal team looking into whether a company's practices raise legal or compliance problems, often on behalf of clients or a class of people.\n- Reversal: the company decided to undo or withdraw a decision it had announced.",
+    "one_liner": "A news item reporting that Google has reversed a controversial AI training policy after criticism from consumer advocates and a law firm's investigation into its AI training practices.",
+    "plain": "Google has changed course on a policy about how it trains its AI systems. The change came after consumer advocacy groups criticized the policy and a law firm began looking into Google's AI training practices. The text is a short summary and does not say exactly what the original policy was or what the new one is.",
+    "why": "It shows that public pressure and legal scrutiny can lead large AI companies to revise how they use data for training. Because the article gives few details, its wider significance is unclear from this text alone.",
+    "background": "- AI training: building AI models requires large amounts of data, and companies decide what data they may use.\n- Consumer advocates: groups that press for consumer rights and privacy protections.\n- Law firm investigation: a legal team looking into possible wrongdoing, often on behalf of affected people or clients; it can lead to lawsuits or regulatory complaints.\n- Policy reversal: a company undoing a decision it had announced.\n- Note: the source text is only a two-sentence summary, so specifics of the policy are not available here.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -76,35 +97,14 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Amazon Web Services (AWS) has launched AI-native Docs, Sheets, and Slides tools, with embedded AI agents called Quick, positioned as competitors to Microsoft and Google's office software.",
-    "plain": "Amazon is releasing a set of office tools for documents, spreadsheets, and presentations that come with built-in AI helpers. According to the article, these helpers, called Quick, can take an active part in the work inside those tools. The text is very short, so it does not describe how the tools work in detail or how well they perform.",
-    "why": "It shows a major cloud provider moving directly into the office-software market that Microsoft and Google dominate, with AI as the selling point. The source gives no details on pricing, adoption, or capabilities, so its wider significance is uncertain.",
-    "background": "- \"AI-native\" means the software was built around AI from the start, rather than having AI added later.\n- \"AI agents\" are programs that can carry out multi-step tasks on a user's behalf, not just answer one question.\n- Docs, Sheets, and Slides are the word processor, spreadsheet, and presentation apps typically used in office suites.\n- Microsoft (Office/365) and Google (Workspace) are the main existing providers of these tools.\n- AWS is Amazon's cloud computing division, which sells computing services to businesses.\n- The article is a brief news item; the full report would be needed for specifics.",
+    "one_liner": "Amazon's AWS has launched AI-native Docs, Sheets, and Slides apps, with built-in AI agents called Quick, positioned as a challenge to Microsoft and Google's office software.",
+    "plain": "Amazon's cloud division, AWS, has launched a set of office tools for writing documents, building spreadsheets, and making presentations. The main selling point is that AI helper programs, called agents, are built into these tools and can take an active role in the work. The text is very short, so it does not say how the tools work in detail or how well they perform.",
+    "why": "This is a new entrant in the competition over office software, where Microsoft and Google already dominate, so it may signal how large software companies plan to put AI at the center of everyday tools. The article is thin, though, so it is unclear how much this will change how people actually work.",
+    "background": "- AWS (Amazon Web Services) is Amazon's cloud computing business, which sells computing services to companies.\n- Docs, Sheets, and Slides are the word processing, spreadsheet, and presentation apps that Microsoft (Word, Excel, PowerPoint) and Google (Google Docs, Sheets, Slides) offer.\n- \"AI-native\" means the tools were designed around AI from the start, rather than having AI added later.\n- An \"AI agent\" is a program that can carry out multi-step tasks on its own for a user, not just answer a single question.\n- \"Quick\" is the name the article gives to these built-in agents.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:3eadcaf1eff861a8",
-   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-   "authors": [
-    "Tim Fernholz"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A news piece reporting that an OpenAI model identified the French nobleman behind an anonymous 1808 sketchbook, framed as an early signal of what such AI systems may do in the future.",
-    "plain": "An anonymous sketchbook from 1808 had no known owner, and a new AI model from OpenAI was used to work out which obscure French nobleman it belonged to. The article presents this as a case where the model solved a historical puzzle that people had not cracked. The text is very short, so it does not describe the method, the evidence, or how confident experts are in the answer.",
-    "why": "It is a concrete example of AI being used for research-style detective work on historical records, which may matter for archives and museums. The headline's claim that this is a \"warning\" is not explained in the text, so the wider significance is unclear from this piece alone.",
-    "background": "- OpenAI is an AI company that builds large language models, the systems behind chatbots.\n- The 1808 sketchbook is an anonymous artwork whose creator or owner was not known.\n- A French nobleman is a member of the French aristocracy from the period.\n- Attributing an unsigned work usually means matching clues such as handwriting, family records, dates, and provenance (the item's ownership history).\n- The article is short and gives no technical details, so claims about the model's abilities should be checked against fuller reporting or the original research.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
    "source": "rss"
   },
   {
