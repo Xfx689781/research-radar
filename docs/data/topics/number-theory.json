@@ -3,49 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.37466",
-   "title": "On $\\mathbb{Z}_{p^2}/(p^n)$-actions on the torsion of elliptic curves over local fields",
-   "url": "https://arxiv.org/abs/2611.37466",
-   "authors": [
-    "Elie Studnia"
-   ],
-   "label": "arXiv:2611.37466v1",
-   "primary_category": "math.NT",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "For an elliptic curve with good reduction over a finite extension of Q_p, the finite flat group scheme E[p^n] admits a Z_{p^2}-action (up to a small unramified extension) exactly when E mod p^n matches that of a CM elliptic curve, answering a question of Bisatt, Furio and Lombardo for potentially good supersingular reduction, and improving lower bounds on an ideal controlling when E[p^n] determines E modulo that ideal.",
-    "plain": "The paper studies elliptic curves, which are smooth curves used in number theory and cryptography, looked at through their p-power torsion points over local number fields (fields built from the p-adic numbers). The author asks when the group of these torsion points has an extra symmetry by the ring Z_{p^2}, and finds this happens exactly when the curve, reduced modulo p^n, looks like one with complex multiplication (a special extra structure). The work uses earlier curves introduced with collaborators to settle a question posed by other researchers.",
-    "why": "It gives a precise criterion, in the supersingular case, linking an arithmetic symmetry of torsion to complex multiplication, and it answers an open question on Galois images. It also improves known bounds on a related ideal, but the text does not indicate wider applications beyond this area.",
-    "background": "- Elliptic curve: a smooth cubic curve with a group law; its torsion points form a finite group.\n- p-adic numbers Q_p and local fields: number systems completed at a prime p; K is a finite extension of them.\n- Good reduction: the curve's equation can be reduced mod p without becoming singular.\n- Finite flat group scheme E[p^n]: an algebro-geometric object encoding the p^n-torsion points over the local ring.\n- Z_{p^2}-action: the action of the ring of integers of the unramified quadratic extension of Q_p on that group scheme.\n- Complex multiplication (CM): elliptic curves with extra endomorphisms, usually special among all curves.\n- Supersingular reduction: a special type of reduction mod p with unusually small torsion behaviour.\n- Galois representation: a way the absolute Galois group acts on torsion points.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Let $E$ be an elliptic curve with good reduction over a finite extension $K$ of $\\mathbb{Q}_p$. Using the smooth affine non-split Cartan curves introduced in previous joint work with Jan Vonk and Jonathan Love, we show (up to an unramified extension of small degree) that the finite flat $\\mathcal{O}_K$-group scheme $E[p^n]$ admits an action of $\\mathbb{Z}_{p^2}$ if and only if the reduction modulo $p^n$ of $E$ agrees with the reduction modulo $p^n$ of a CM elliptic curve. This lets us answer in the affirmative a question asked by Bisatt, Furio and Lombardo on the image of the $p$-adic Galois representation attached to an elliptic curve over $\\mathbb{Q}_p$ with potentially good supersingular reduction. We also show how this question relates (when $E$ has supersingular reduction) to the determination of the largest ideal $I \\subset p^n\\mathcal{O}_K$ such that, for any elliptic curve $F$ over $\\mathcal{O}_K$ and congruent to $E$ modulo $I$, $E[p^n]$ and $F[p^n]$ are isomorphic group schemes, for which we improve on existing lower bounds.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.36525",
-   "title": "Automorphic Form Twisted Shintani Zeta Functions over Number Fields II: Eisenstein Series",
-   "url": "https://arxiv.org/abs/2611.36525",
-   "authors": [
-    "Eun Hye Lee",
-    "Ramin Takloo-Bighash"
-   ],
-   "label": "arXiv:2611.36525v1",
-   "primary_category": "math.NT",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "Defines and studies Shintani zeta integrals twisted by Eisenstein series over an arbitrary number field, continuing an earlier paper in the series that treated the general automorphic-form case.",
-    "plain": "This paper is about a family of mathematical functions built from counting objects in a structured space, where the counting is weighted by a special kind of symmetric function called an Eisenstein series. The author works over general number fields, which are the basic algebraic settings for number theory. The abstract only states that these weighted integrals are studied; the text provided gives no specific results.",
-    "why": "Zeta functions of this kind link counting problems in number theory to analytic properties of symmetric functions, a central theme of the Langlands program. The abstract does not say what was proved, so its significance cannot be judged from the text alone.",
-    "background": "- Zeta function: an analytic function encoding counting information about integers or algebraic objects.\n- Number field: a finite extension of the rational numbers, the standard setting for algebraic number theory.\n- Automorphic form: a highly symmetric function on a group, central to modern number theory.\n- Eisenstein series: a specific, well-studied family of automorphic forms built by summing over a group.\n- Shintani zeta function: a zeta function attached to prehomogeneous vector spaces, a classical tool for studying counting problems.\n- Twisting: weighting an integral by another function to produce a new object with richer structure.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study Shintani zeta integrals twisted by Eisenstein series over an arbitrary number field.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33781",
    "title": "Murmurations in Short Intervals for Elliptic Curves Ordered by Height",
    "url": "https://arxiv.org/abs/2611.33781",

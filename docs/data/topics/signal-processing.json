@@ -3,53 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.37394",
-   "title": "Off-Grid Sparse Target Sensing in OTFS-Based mmWave MIMO Radar With Bayesian Learning",
-   "url": "https://arxiv.org/abs/2611.37394",
-   "authors": [
-    "Meesam Jafri",
-    "Suraj Srivastava",
-    "Aditya K. Jagannatham",
-    "Marina Petrova",
-    "Emil Bj\\\"ornson"
-   ],
-   "label": "arXiv:2611.37394v1",
-   "primary_category": "eess.SP",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "An off-grid sparse Bayesian learning method for joint delay, Doppler, and angle estimation of sparse targets in OTFS-based mmWave MIMO radar, using a coarse initial grid refined by damped Gauss-Newton updates and Armijo backtracking.",
-    "plain": "This paper is about using radar to locate objects by how far away they are, how fast they move, and what direction they lie in. The authors use a radar signal format called OTFS together with a statistical learning method that refines the estimated positions so they do not have to stay on a fixed, pre-set grid. According to the paper's summary, the approach improves on the benchmark methods it was compared against in simulations.",
-    "why": "Radar systems that combine sensing with communication, such as those for future wireless networks and vehicles, need accurate target location without huge computing cost. The paper's claim is that avoiding a densely sampled three-dimensional dictionary keeps computation lower, though the text does not give the size of that saving or real-world tests.",
-    "background": "- Radar estimates where targets are from reflected signals; \"delay\" relates to range, \"Doppler\" to speed, and \"angle\" to direction.\n- MIMO means multiple transmit and receive antennas.\n- mmWave refers to millimeter-wave radio frequencies.\n- OTFS (orthogonal time-frequency-space) is a modulation scheme that represents signals in a grid suited to moving targets.\n- Sparse means only a few targets are present among many possible locations.\n- Sparse Bayesian learning is a statistical method that estimates which locations hold signal, along with uncertainty.\n- Off-grid means true target parameters fall between the grid points used in the estimator; this paper corrects for that.\n- Expectation-maximization and Gauss-Newton are standard iterative optimization/estimation procedures.\n- RCS (radar cross-section) is a measure of how strongly a target reflects radar.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "This paper proposes an off-grid sparse Bayesian learning framework for joint delay, Doppler, and angle (DDA) estimation in orthogonal time-frequency-space based millimeter-wave multiple-input multiple-output radar system. Initially, a sparse target DDA parameter estimation model is formulated, which incorporates fractional delay and Doppler shift. Next, an expectation-maximization-based procedure is developed to estimate the radar cross-section (RCS) coefficients and noise variance while refining the DDA grid points. Subsequently, a joint damped Gauss-Newton update is obtained from a first-order dictionary expansion, retaining posterior RCS uncertainty and coupling among the DDA parameters. The grid point updates are accepted using Armijo backtracking with the exact continuous dictionary. The resulting framework accounts for off-grid DDA values using a coarse initial grid without constructing a densely sampled three-dimensional dictionary. Finally, our simulation results demonstrate the effectiveness of the proposed framework and significantly improved performance over the benchmark schemes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.36959",
-   "title": "Fire and Forget OFDM Pilots: Transformer-Based Dynamic Wireless Channel Tracking for 5G NR",
-   "url": "https://arxiv.org/abs/2611.36959",
-   "authors": [
-    "Vignesh Natarajkumar",
-    "Lakshmi Narasimhan Theagarajan"
-   ],
-   "label": "arXiv:2611.36959v1",
-   "primary_category": "cs.IT",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A transformer-based receiver for 5G NR PUSCH uplink that sends pilot symbols only in an initial burst, predicts the channel afterward, and refines estimates using forward error correction, evaluated for single- and multi-subcarrier links at mobilities up to 400 km/h.",
-    "plain": "Phones and other devices must send known reference signals, called pilots, so the base station can learn how the wireless channel is distorting the signal. When the device moves fast, these pilots must be sent often, which wastes capacity. This paper proposes sending pilots only once at the start and using a learned model to predict the channel afterward, then correcting those predictions using the error-correction step that the data already goes through.",
-    "why": "Reducing pilot overhead could raise throughput for fast-moving wireless users, which matters for high-speed rail or vehicle links. The text reports gains over standard pilot schemes and other learned predictors, but the abstract gives no detailed numbers, so the size of the benefit and its practical robustness remain unclear from this text alone.</ref>\n<parameter name=\"background\">- Wireless channel: the radio path between transmitter and receiver, which changes over time and distance.\n- Channel State Information (CSI): the receiver's estimate of that channel, needed to decode signals correctly.\n- Pilot symbols: known signals sent to help estimate the channel; they take up time and frequency that could carry data.\n- Coherence interval: the time over which the channel stays roughly constant; fast motion shortens it.\n- 5G NR PUSCH: the 5G uplink channel from phone to base station.\n- OFDM and subcarriers: a method that splits a signal across many narrow frequency slices.\n- Forward Error Correction (FEC): coding that adds redundancy so errors in received data can be detected and fixed.\n- Transformer: a neural network architecture that learns patterns across sequences, used here to predict channel evolution.",
-    "background": "",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The availability of accurate Channel State Information (CSI) supports reliable information transfer in wireless communication systems. In time-varying fading channels, channel coefficients are estimated using pilot symbols that are transmitted every coherence interval. High-mobility wireless channels vary rapidly and require frequent pilot transmissions to maintain accurate CSI estimates. This pilot overhead significantly reduces the link throughput. To tackle this, we propose a data-driven receiver for the 5G New Radio (NR) Physical Uplink Shared CHannel (PUSCH), in which the User Equipment (UE) transmits pilots only in an initial pilot burst to the Base Station (BS). This is achieved by combining a novel channel prediction architecture with Forward Error Correction (FEC)-based refinement of channel estimates. We first consider the problem of a single-subcarrier transmission link, and then extend the design principles to a multi-subcarrier setting. We demonstrate the reduction in pilot overhead for mobilities up to 400 km/h, and the improvement in throughput compared to both standard pilot transmission schemes and learned channel prediction baselines.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34677",
    "title": "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator",
    "url": "https://arxiv.org/abs/2611.34677",

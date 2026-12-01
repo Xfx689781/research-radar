@@ -3,51 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.36598",
-   "title": "Restricted forms of Fekete's lemma and reflexivity in Banach spaces",
-   "url": "https://arxiv.org/abs/2611.36598",
-   "authors": [
-    "Vjosa Blakaj",
-    "Sigrid Grepstad",
-    "Mihail N. Kolountzakis",
-    "Lukas Liehr"
-   ],
-   "label": "arXiv:2611.36598v1",
-   "primary_category": "math.FA",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper studies restricted versions of Fekete's subadditivity lemma for vector-valued sequences, where the inequality is required only on a chosen set of index pairs, and characterizes when such a lemma holds via graph distances and reflexivity of Banach spaces.",
-    "plain": "Fekete's lemma is a classic fact saying that if a sequence of numbers satisfies a certain \"adding up\" inequality for every pair of positions, then its average growth rate is well behaved. This paper asks what happens when the inequality is required only for some pairs of positions, and for sequences of vectors rather than single numbers. The authors find a condition on distances in a weighted graph that is necessary and sufficient in the flat two-dimensional plane, and sufficient in any Hilbert space.",
-    "why": "The text states a full characterization: a separable Banach space of real dimension at least two has an equivalent norm with this restricted property exactly when it is reflexive and the chosen set meets the graph distance condition. It also says one norm works for all such sets at once. The connection to wider applications is not stated in the text, so its relevance beyond this area is unclear.",
-    "background": "- Fekete's lemma: a classic result on subadditive sequences, relating inequalities between terms to the long-run growth rate.\n- Vector-valued sequences: sequences whose terms are vectors (points in a space), not just numbers.\n- Banach space: a complete normed vector space, i.e. a space with a notion of length in which limits behave well.\n- Norm and renorming: a norm measures length; renorming means replacing it with a different but equivalent norm with new properties.\n- Reflexivity: a technical property of Banach spaces, roughly saying the space is 'the same' as its double dual; it holds for Hilbert spaces.\n- Hilbert space: a space with an inner product, giving familiar Euclidean-style geometry.\n- Weighted graph distance: shortest-path length between nodes of a graph whose edges carry weights; here it encodes which index pairs are constrained.\n- Odell–Schlumprecht renorming theorem: a cited result about changing the norm of certain Banach spaces; the text does not describe its statement.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In this work, we study restricted forms of Fekete's lemma for vector-valued sequences, in which the defining inequalities are imposed only on a prescribed set of index pairs. We identify a condition on weighted graph distances that is necessary and sufficient for the lemma to hold in the Euclidean plane and sufficient in every Hilbert space. Using a renorming theorem of Odell and Schlumprecht, we show that a separable Banach space of real dimension at least two admits an equivalent norm with the restricted Fekete property if and only if it is reflexive and the prescribed set satisfies the graph distance condition. Moreover, a single norm can be chosen for all such sets.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.37155",
-   "title": "Representing families of reproducing kernels in Hardy spaces",
-   "url": "https://arxiv.org/abs/2611.37155",
-   "authors": [
-    "Bernhard H. Haak"
-   ],
-   "label": "arXiv:2611.37155v1",
-   "primary_category": "math.FA",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper studies when families of Cauchy reproducing kernels represent every function in the Hardy spaces H^p of the unit disc (1<p<∞), using a shadow-based coefficient space, non-tangential maximal functions, and linear sampling operators whose Cesàro averages converge to the identity along a single subsequence.",
-    "plain": "The paper concerns how a collection of simple building-block functions, each tied to a specific point inside a circle, can be combined to reconstruct any function in a given family of well-behaved functions. The authors give a criterion for when such a collection can do this, and they allow collections that are sparse in a specific sense, which earlier methods did not handle. They also study randomly placed point sets and build sampling operators whose averages converge to the identity along one carefully chosen subsequence.",
-    "why": "The work answers a question posed by Baranov and Batenev about systems with vanishing upper density, which extends what representation results can cover. Its link to sampling and reconstruction problems in function spaces suggests relevance to analysis of signals and operators, though the text does not specify further applications.",
-    "background": "- Hardy space H^p of the unit disc: a space of analytic functions on the disc with controlled growth near the boundary circle, indexed by exponent p.\n- Reproducing kernel (Cauchy kernel): a function attached to a point in the disc that extracts the value of a function at that point.\n- Representing system: a family of such kernels whose combinations can reproduce every function in the space.\n- Synthesis operator: the map that builds a function from a list of coefficients, here required to be surjective (hit every function).\n- Non-tangential maximal function: a way of measuring a function's boundary behaviour by taking sup values in cone-shaped regions approaching the circle.\n- Upper density: a measure of how many points lie in a region on average, used to say a point set is sparse.\n- Cesàro average: the running average of a sequence of operators; strong convergence means it converges in norm for each function.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study representing systems of Cauchy kernels in the Hardy spaces $H^p({\\mathbb D})$, $1<p<\\infty$. Using an abstract quotient-space principle and non-tangential maximal functions, we introduce a coefficient space based on the shadows of kernel points and characterize when its synthesis operator is surjective. In contrast to earlier constructions based on radial blockings, our approach allows representing systems with vanishing upper density, answering a question raised by Baranov and Batenev. We also investigate representations arising from randomly rotated configurations and Poisson point processes. Finally, we construct uniformly bounded linear sampling operators and show that, after passing to a single inductively selected subsequence, their Ces\\`aro averages converge strongly to the identity on every $H^p$, $1<p<\\infty$. The subsequence is independent of both the function and the exponent $p$.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33556",
    "title": "The Kalton--Peck space disproves Rubio de Francia's conjecture",
    "url": "https://arxiv.org/abs/2611.33556",

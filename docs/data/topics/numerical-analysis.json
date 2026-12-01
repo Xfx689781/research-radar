@@ -3,51 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.37411",
-   "title": "Mitigating surrogate model error in inverse problems via generalised Bayesian inference",
-   "url": "https://arxiv.org/abs/2611.37411",
-   "authors": [
-    "Hans Reimann",
-    "Simon Urbainczyk",
-    "Jonas Latz",
-    "Aretha L. Teckentrup"
-   ],
-   "label": "arXiv:2611.37411v1",
-   "primary_category": "math.ST",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper applies generalised Bayesian inference with a weighted cross-entropy loss to Bayesian inverse problems that use Gaussian process surrogate models, providing theoretical bias-robustness and posterior-accuracy results plus closed-form gradients and a learning-rate tuning strategy for sampling.",
-    "plain": "Scientists often replace a slow, exact mathematical model with a faster stand-in (a \"surrogate\") when working backwards from measurements to hidden causes, but the stand-in introduces errors that can make the uncertainty estimates unreliable. This paper proposes a way to adjust the Bayesian calculation so that these errors are down-weighted, and tests it on a partial differential equation problem in simulations. The text reports theoretical guarantees and simulation studies, but its details of the results are not given in the summary.",
-    "why": "Fast surrogate models are widely used when exact simulations are expensive, so a principled way to keep their uncertainty estimates honest is practically relevant. The work connects to the wider literature on robust and generalised Bayesian methods, though the text alone does not show how far the approach generalises beyond the tested problem.",
-    "background": "- Inverse problem: inferring unknown causes (parameters) from indirect, noisy measurements of a system.\n- Forward operator: the model that maps causes to predicted measurements; a surrogate is a cheaper approximation to it.\n- Bayesian inference: combining prior beliefs with data to get a posterior distribution expressing uncertainty.\n- Generalised (loss-based) Bayesian posterior: a variant that replaces the usual likelihood with a loss function and a learning rate, which can be tuned to control how strongly data influence the result.\n- Gaussian process: a flexible statistical model for unknown functions that also reports its own uncertainty.\n- Partial differential equation (PDE): an equation describing how physical quantities change across space and time.\n- Cross-entropy: a measure of mismatch between predicted and observed distributions, used here as the basis of the loss.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Employing surrogate forward operators in place of the true mathematical model in inverse problems significantly improves computational efficiency, yet induces approximation error causing potentially unreliable inference. We explore generalised Bayesian inference with weighted cross-entropy to adjust uncertainty quantification in inverse problems, with a focus on Gaussian process surrogate models. The proposed modular approach provides theoretical guarantees in global bias robustness and establishes posterior accuracy via decomposition of surrogate approximation and noisy observation errors. For the considered class of Gaussian process surrogate models, we obtain efficient sampling methods for the generalised posteriors via closed form gradients and a novel tuning strategy for the learning rate. The proposed approaches are evaluated in simulation studies on an inverse problem in partial differential equations, investigating uncertainty quantification and degree of misspecification. Our results contribute to theoretical understanding of generalised posteriors in Bayesian inverse problems as well as implications for algorithmic practice.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35298",
-   "title": "Learning Sparse Finite Element Operators on Graphs",
-   "url": "https://arxiv.org/abs/2611.35298",
-   "authors": [
-    "Stefanos Bakirtzis"
-   ],
-   "label": "arXiv:2611.35298v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper recasts finite element method (FEM) operations as message passing on a mesh-induced graph and uses this graph-native framework (GranFEM) for both classical simulation and hybrid neural correction of time-dependent PDE dynamics.",
-    "plain": "Engineers often simulate physical things like heat, stress, or waves by splitting a shape into a mesh of small pieces and solving equations on it. This paper observes that the mesh already works like a network of connected nodes, so the same steps used in classical simulation can be run as passing messages between neighbouring points, which is also how modern neural networks on graphs operate. The authors use this to build a model that matches standard simulation for static problems and, for time-changing problems, learns only small corrections on top of a physics-based baseline.",
-    "why": "It offers a way to combine trusted numerical solvers with machine learning so that learned models stay tied to the underlying physics, which matters for fast surrogate simulation. The text reports speedups and transfer across mesh resolutions for the wave equation, but the broader significance depends on results not shown in the brief.",
-    "background": "- Partial differential equations (PDEs): equations describing how quantities like heat, stress, or waves change in space and time.\n- Finite element method (FEM): a standard technique that cuts a domain into small mesh elements and solves for approximate values at mesh points.\n- Mesh and graph: a mesh is a set of points joined to neighbours; viewed as a graph, points are nodes and connections are edges.\n- Sparse matrix: a large matrix that is mostly zeros, so each point only interacts with its few neighbours.\n- Message passing: a computation where each node updates its value using information from connected nodes; used in graph neural networks.\n- Assembly: combining local element contributions into one global system of equations.\n- Neural operator learning: training a neural network to map inputs such as initial conditions to solutions of a PDE.\n- Rollout and out-of-distribution: repeatedly predicting forward in time, and testing on conditions unlike the training data.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Finite element methods (FEM) inherently induce graph structures that provide a natural interface to message passing. We show that the principal operations of FEM admit a common graph interpretation: local element interactions define messages, assembly becomes routing and aggregation, and sparse operator application and iterative solution can be realized through message passing on a mesh-induced graph. Building on this observation, we introduce GranFEM, a graph-native framework that supports both classical numerical FEM simulations and physics-consistent neural operator learning within the same representation. For static PDEs, we demonstrate that GranFEM is numerically equivalent to conventional FEM while reducing parts of the solution pipeline cost. More importantly, this graph-native representation enables a hybrid operator-learning formulation for time-dependent problems, in which FEM-derived discrete operators define the graph connectivity and physics-consistent baseline dynamics, while learning is restricted to local corrections of their edge interactions. In these settings, GranFEM achieves accurate long-horizon rollouts and strong in- and out-of-distribution accuracy across three time-dependent PDE benchmarks, whilst, as shown for the wave equation, the learned operator transfers without fine-tuning across fine mesh resolutions and domain transformations, attaining substantial inference speedups over numerical simulation at large scale.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34410",
    "title": "Structure-preserving finite element method for the 2D MHD-$\\alpha$ turbulence system",
    "url": "https://arxiv.org/abs/2611.34410",

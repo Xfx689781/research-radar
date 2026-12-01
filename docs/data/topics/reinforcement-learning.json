@@ -3,53 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.36404",
-   "title": "G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2611.36404",
-   "authors": [
-    "Massimiliano Pronesti",
-    "Angelo Miculescu",
-    "Mohsin Kapdi",
-    "Anya Belz",
-    "Yufang Hou"
-   ],
-   "label": "arXiv:2611.36404v1",
-   "primary_category": "cs.AI",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "G3PO is a lexicographic policy optimisation method that ranks LLM completions first by verifiable correctness and then by process reward model (PRM) preference, evaluated on medical risk-of-bias assessment, medical reasoning, and mathematics.",
-    "plain": "Training AI language models to reason well often uses two kinds of feedback: automatic checks for whether an answer is right, and scores learned from human preferences about how good a step or answer is. This paper proposes combining them in a strict order: first favour answers that are verifiably correct, then use the preference score to rank the rest, instead of simply adding the two scores together. The authors report that this approach outperformed standard baselines and domain-specific alternatives on three tasks.",
-    "why": "Combining automatic correctness signals with human-preference scores is a common open design choice when training reasoning models, so a clearer way to merge them could matter for training stability. The text does not show how large or how reliable the gains are, so its significance beyond these three tasks is unclear.",
-    "background": "- Large language models (LLMs) are AI systems that generate text; they can be further trained with reinforcement learning, where good outputs are rewarded.\n- Reinforcement Learning with Verifiable Rewards (RLVR): rewards come from automatic checks, such as whether a maths answer matches the known result.\n- Reinforcement Learning from Human Feedback (RLHF): rewards come from scores learned from human preference judgements, useful for subjective tasks.\n- Process Reward Model (PRM): a learned model that scores intermediate reasoning steps or completions, usually trained on human preference data.\n- Lexicographic ranking: sorting by one criterion first and using a second criterion only to break ties, like sorting by surname before first name.\n- Weighted sum: combining two scores into one by multiplying each by a weight and adding them.\n- Baseline: a standard method used as a point of comparison.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has shown strong performance in eliciting reasoning in LLMs on tasks with deterministic outcomes, while Reinforcement Learning from Human Feedback (RLHF) has remained a viable option for more subjective, reasoning-based tasks. This is especially true when paired with Process Reward Models (PRMs), which are generally trained on human preference data and are increasingly used to shape policy optimisation. However, the two signals are rarely combined beyond a weighted sum, and little work has investigated whether doing so would lead to more stable training signals. To address this gap, we introduce Group verifiability-Prioritised Preference Policy Optimisation (G3PO), a lexicographic policy optimisation strategy that ranks completions first by verifiable correctness and then by PRM preference. We evaluate G3PO on three tasks: Medical Risk of Bias Assessment, Medical Reasoning, and Mathematics. Across these domains, our hybrid strategy is shown to consistently improve on standard baselines as well as domain-specific alternatives, demonstrating that prioritising correctness while preserving preference order yields stronger and more effective training signals.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35248",
-   "title": "Post-Hoc Critic Comparison and Adaptive Routing via Split-Point Analysis for Offline Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2611.35248",
-   "authors": [
-    "Zhizhong Zhao",
-    "Ke Chen"
-   ],
-   "label": "arXiv:2611.35248v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper proposes split-point analysis, a lightweight diagnostic module that sits on top of pretrained critics (value estimators) in IQL-style offline RL, to compare and rank critics and to route between them state by state, and reports that a multi-critic aggregation built on it improves downstream policy performance.",
-    "plain": "Offline reinforcement learning trains a decision-making agent from a fixed log of past experience, without new trial and error. A key component is a \"critic\" that judges how good each action is, and these judgments can be unreliable. This paper describes a way to inspect a set of already-trained critics, scoring how selective and how structurally trustworthy their judgments are, and then combining them. The authors report that their score tracks critic quality and that combining critics this way helps the resulting policy in their tests.",
-    "why": "Choosing or combining critics without extra online testing is a practical problem in offline RL, so a cheap post-hoc comparison signal could be useful. The text gives only the abstract-level claims, so how broadly the gains hold is unclear from this summary alone.",
-    "background": "- Offline RL: learning a policy from a fixed dataset of logged interactions, with no live environment access.\n- Critic: a learned function that estimates the value or advantage of actions; its errors shape the policy.\n- IQL (Implicit Q-Learning): a popular offline RL method that extracts a policy from a critic without querying out-of-data actions.\n- Advantage field: how much better or worse each action is than average in each state, as the critic sees it.\n- Ensembles/aggregation: combining several critics to reduce individual errors.\n- Routing: choosing which critic to trust depending on the current state.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Critics are central to policy extraction in offline reinforcement learning, especially in IQL-style methods, whose performance is sensitive to the implicit maximization behavior induced by the critic. In this work, we investigate the post-hoc diagnosis of a bank of pretrained critics. Building on the generalized IQL perspective that policy extraction is governed by the critic-induced advantage field, we introduce split-point analysis (SPA) to characterize critic residual structures in terms of selectivity and structural credibility. Using a lightweight neural module built on top of each critic, SPA provides diagnostic signals for critic comparison, ranking, and adaptive state-dependent routing. We further develop a multi-critic aggregation strategy based on this proxy, which integrates seamlessly with existing IQL-style pipelines. Experiments across diverse offline RL tasks show that the proposed proxy provides an effective critic-comparison signal and the aggregation improves downstream policy performance for IQL-style instantiations under a unified protocol.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34840",
    "title": "Provably Efficient Offline Discounted Reinforcement Learning under Recursive Entropic Risk",
    "url": "https://arxiv.org/abs/2611.34840",

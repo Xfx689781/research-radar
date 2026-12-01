@@ -3,57 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35542",
-   "title": "Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry",
-   "url": "https://arxiv.org/abs/2611.35542",
-   "authors": [
-    "Chikashi Shinagawa",
-    "Kohei Shinohara",
-    "Jun Oshiki",
-    "Tomoya Shiota",
-    "So Takamoto",
-    "Ju Li"
-   ],
-   "label": "arXiv:2611.35542v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper infers a Hubbard U parameter and an empirical energy correction for each of twelve 3d, 4d and 5d metals within r2SCAN+U density functional theory, using Bayesian fits to experimental oxide enthalpies and cathode voltages.",
-    "plain": "Computer simulations of materials often predict energies less accurately than lab measurements, so researchers add tuning terms to fix the errors. This paper treats those tuning terms as unknowns and estimates them from real experimental data for oxides of many metals, with a stated range of uncertainty for each. The authors report that the corrected calculations match 145 measured oxide formation enthalpies much more closely and cut the error in seven battery cathode voltages that were not used in the fit by about fourfold.",
-    "why": "Battery and catalyst materials are often screened by running thousands of these calculations, so systematically smaller errors could make such screening more reliable. The text reports error reductions on the fitted and held-out data but does not discuss wider impact or test the scheme on other materials, so its general usefulness is not yet established.",
-    "background": "- Density functional theory (DFT): a quantum-mechanical computer method that estimates the energy of a material from its atoms.\n- Functional (r2SCAN): a specific approximation within DFT that defines how electron interactions are modeled.\n- Hubbard U: an added correction term that improves how DFT treats electrons in transition-metal d orbitals, usually set by hand beforehand.\n- Formation enthalpy: the energy released or absorbed when a compound forms from its elements; a basic measure of stability.\n- Empirical energy correction: a fitted per-element offset that aligns calculated energies with experiment.\n- Cathode voltage: the electrical voltage a battery electrode produces, which depends on the energy difference between reaction states.\n- Bayesian inference: a statistical method that combines prior assumptions with data to give a probability distribution for each unknown, here U and the correction.\n- Mean absolute error (eV/atom, V): the average size of the gap between predicted and measured values, in energy per atom or in volts.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Density functional theory guides materials discovery by predicting reaction energies, including battery voltages. High-throughput calculations now use the r$^2$SCAN functional, to which a Hubbard $U$ can be added for transition metals. Accurate formation and reaction enthalpies of their oxides further require empirical energy corrections. However, such corrections are fitted at a $U$ chosen beforehand, and existing r$^2$SCAN+$U$ fits omit them or cover only 3d metals. Here we infer $U$ and an energy correction for each metal by Bayesian inference from experimental enthalpies and cathode voltages. The data determine $U$ for twelve 3d, 4d and 5d metals, each with its posterior distribution. The correction scheme lowers the mean absolute error of 145 fitted enthalpies from 0.084 to 0.027 eV/atom. For seven cathode voltages outside the fit, it cuts the error fourfold, from 0.48 to 0.11 V. The scheme can thus make high-throughput r$^2$SCAN+$U$ materials discovery more reliable for oxides of these metals.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35209",
-   "title": "Coherent control of optically addressable gallium-vacancy centers in diamond",
-   "url": "https://arxiv.org/abs/2611.35209",
-   "authors": [
-    "Anran Li",
-    "Sounak Mukherjee",
-    "Rajesh L. Patel",
-    "Matthew L. Markham",
-    "Nathalie P. de Leon"
-   ],
-   "label": "arXiv:2611.35209v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper reports a gallium-vacancy color center in diamond (assigned as negatively charged GaV⁻) with optically detected spin-1 magnetic resonance, zero-field splitting and hyperfine constants, three zero-phonon lines, and coherent spin control from cryogenic to room temperature.",
-    "plain": "Researchers studied a tiny light-emitting flaw in diamond, where a gallium atom sits next to an empty spot in the crystal lattice. Its electron spin, a small built-in magnetic orientation, can be read out with light and manipulated with microwaves. The team measured how long the spin keeps its state, reporting 51 milliseconds at 4 kelvin and 123 microseconds under a special pulse sequence at 20 kelvin.",
-    "why": "Diamond defects that can be both addressed with light and kept in a quantum state for a long time are candidate building blocks for quantum networks and sensors. The text reports these coherence times but does not compare them with other defects or describe any device, so its wider significance is uncertain beyond this defect's properties.",
-    "background": "- Color center: a lattice defect in a crystal that absorbs and emits light, such as a missing carbon atom paired with an impurity.\n- Spin: a quantum property of electrons that acts like a tiny magnet; a spin-1 system has three possible states.\n- Optically detected magnetic resonance: reading spin states through changes in the light the defect emits while microwaves drive the spin.\n- Zero-field splitting: an energy gap between spin states present even without an external magnetic field.\n- Hyperfine constants: strengths of the magnetic coupling between the electron spin and nearby atomic nuclei.\n- Zero-phonon line: a sharp optical emission line with no energy lost to lattice vibrations, used to identify defects.\n- T1 (relaxation time) and T2 (coherence time): how long a spin keeps its state, and how long it keeps its quantum phase; dynamical decoupling is a pulse technique that extends T2.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Spin-1 defects with optical addressability and long spin coherence offer attractive platforms for quantum networks and sensing applications. In this work, we report a novel color center containing gallium in diamond that we assign as the negatively charged gallium-vacancy (GaV$^-$) center. We observe optically detected magnetic resonance from an $S=1$ electronic ground state and extract the defect symmetry, zero-field splitting, and nuclear hyperfine constants. We identify three optical zero-phonon lines associated with the defect and propose a tentative electronic level structure from excited-state spectroscopy. Furthermore, we demonstrate coherent control of the spins with favorable coherence properties from cryogenic to room temperature. The defect exhibits microsecond-scale spin relaxation ($T_1$) and spin coherence ($T_2$) times at room temperature. We observe a $T_1$ of 51 ms at 4 K and a $T_2$ of 123 $\\mu$s under dynamical decoupling at 20 K.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33544",
    "title": "Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe",
    "url": "https://arxiv.org/abs/2611.33544",

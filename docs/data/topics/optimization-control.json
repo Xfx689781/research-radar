@@ -3,53 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.36800",
-   "title": "A Non-ergodic Convergence Rate of ADMM for Cosparse Signal Reconstruction",
-   "url": "https://arxiv.org/abs/2611.36800",
-   "authors": [
-    "Ting Zhang",
-    "Zisheng Liu",
-    "Yuan Liu",
-    "Yonglong Ma"
-   ],
-   "label": "arXiv:2611.36800v1",
-   "primary_category": "math.OC",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper proves a worst-case O(1/t) convergence rate for the current iterate (non-ergodic sense) of ADMM applied to cosparse signal reconstruction in a uniformly tight frame, complementing the previously known ergodic O(1/t) rate.",
-    "plain": "The paper studies a standard computer method, ADMM, used to rebuild a signal (such as an image or sound) from incomplete or noisy measurements when the signal is expected to have few nonzero values after a special transform. Earlier work showed how quickly an averaged version of the method's steps approaches the right answer. This paper shows that the method's actual current step also approaches the best answer at a comparable rate, and it checks this with numerical experiments.",
-    "why": "Averaged guarantees can hide how the method behaves step by step, so a guarantee on the current iterate is more directly useful for people running the algorithm in practice. The text does not indicate impact beyond this specific problem class, so its wider significance is uncertain.",
-    "background": "- Signal reconstruction: recovering a clean signal from limited or noisy data.\n- Cosparse model: the signal becomes mostly zero after applying a analysis transform (a frame).\n- Uniformly tight frame: a set of transform vectors with a well-behaved, evenly spread structure, making the math cleaner.\n- ADMM (alternating direction method of multipliers): an iterative method that splits a hard problem into simpler pieces solved in turn.\n- Convergence rate O(1/t): the error shrinks roughly in proportion to 1/(number of steps); smaller is faster.\n- Ergodic vs non-ergodic: ergodic rates apply to an average of past iterates; non-ergodic rates apply to the current iterate itself.\n- Variational inequality and strict contraction: standard tools from optimization theory used to write and analyze the problem.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "This paper investigates the non-ergodic convergence rate of the alternating direction method of multipliers (ADMM) for cosparse signal reconstruction in a uniformly tight frame. While the ergodic $O(1/t)$ convergence rate of ADMM for the cosparse optimization problem has been established in previous work, the non-ergodic convergence behavior remains unexplored. In this paper, we first introduce auxiliary variables and formulate the cosparse optimization problem as a variational inequality. Then, based on the strict contraction property of the ADMM iterative sequence, we prove that the sequence is monotonically non-increasing with respect to a weighted norm. Using this monotonicity property together with the strict contraction theorem, we establish a worst-case $O(1/t)$ convergence rate in the non-ergodic sense, which guarantees that the current iterate itself converges to the optimal solution set at this rate. This result complements the existing ergodic convergence analysis and provides a stronger theoretical guarantee for practical ADMM implementations. Finally, numerical experiments verify the effectiveness of the ADMM method and the correctness of the non-ergodic convergence theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35854",
-   "title": "Mirror-Space Constrained Optimal Control",
-   "url": "https://arxiv.org/abs/2611.35854",
-   "authors": [
-    "Casian Iacob",
-    "Hany Abdulsamad",
-    "Simo S\\\"arkk\\\"a"
-   ],
-   "label": "arXiv:2611.35854v1",
-   "primary_category": "math.OC",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A method for nonlinear optimal control with convex control constraints that maps controls into an unconstrained \"mirror space\" via the gradient of a Legendre-type function, then solves the problem with iterative LQR, using convex conjugacy to get explicit derivatives.",
-    "plain": "This paper is about planning the best sequence of actions for a system whose actions are limited, such as a robot motor with a maximum force. The authors transform the actions into an unrestricted space where a standard iterative solver can be applied, so every candidate solution automatically respects the limits. They report in numerical experiments that their method needs fewer iterations than interior-point methods, a common alternative.",
-    "why": "Handling action limits without extra tuning parameters is a practical concern in robotics and control, so the approach may be useful there. The text reports only an iteration-count comparison, so its broader advantages are not established from this abstract alone.",
-    "background": "- Optimal control: choosing inputs over time to minimize a cost while following system dynamics.\n- Convex constraint: a limit on actions whose allowed region has no \"holes\" (e.g., a box of maximum and minimum values).\n- Iterative LQR (iLQR): a method that repeatedly approximates a nonlinear problem with a simpler quadratic one and refines the solution.\n- Interior-point method: a standard solver that handles constraints by keeping iterates strictly inside the feasible region.\n- Legendre-type function and convex conjugacy: a mathematical transform that pairs a convex function with a dual function, used here to build the mapping to the unconstrained space.\n- Mirror space: an unconstrained coordinate system in which the constrained problem is rewritten.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We present a method for nonlinear optimal control problems with convex control constraints. In the proposed approach, we use the gradient of a Legendre-type function to map the controls to an unconstrained mirror space, where the problem is solved with the iterative linear quadratic regulator. Using convex conjugacy, we express all derivatives explicitly and avoid differentiation through the inverse map. Feasibility holds by construction without additional hyperparameters. We demonstrate in numerical experiments that this method requires fewer iterations than interior-point methods.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33923",
    "title": "Wasserstein-Fisher-Rao Reconstruction of Discrete space Population Dynamics",
    "url": "https://arxiv.org/abs/2611.33923",

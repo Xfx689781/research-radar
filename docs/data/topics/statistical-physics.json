@@ -3,53 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.36995",
-   "title": "Statistical mechanics of episodic memory in LLMs",
-   "url": "https://arxiv.org/abs/2611.36995",
-   "authors": [
-    "Huck Stepanyants",
-    "Xu Pan",
-    "Daniel Lee",
-    "Haim Sompolinsky"
-   ],
-   "label": "arXiv:2611.36995v1",
-   "primary_category": "cond-mat.dis-nn",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A statistical-mechanics theory of how a pretrained language model can store many ordered episodes, each as its own gated low-rank (LoRA) adapter on the penultimate weight matrix, with capacity scaling, replica symmetry breaking, and a pretrained-bias effect that yields prediction-error-like coding.",
-    "plain": "The paper asks how a large language model can remember sequences of events, one episode at a time, without overwriting what it already knows. The authors build a mathematical model of storing each episode as a small add-on module, then solve it with geometric arguments and tools from statistical physics. They report that the storage cost per association stays constant rather than growing with sequence length, and that the model's pretrained knowledge makes retrieval more robust.",
-    "why": "It offers a formal account of why per-episode add-on modules are an efficient way to store memories, and it draws an explicit parallel to the brain's hippocampus-and-cortex division of labour. Its link to real brains and to practical LLM systems is a hypothesis suggested by the model rather than something the text tests directly.",
-    "background": "- Associative memory: a network stores patterns so that a partial cue recalls the full pattern; classical theories (Hopfield-type models) store them in shared connection weights.\n- Complementary learning systems: the brain's idea that fast hippocampal storage of single episodes sits on top of slow cortical knowledge.\n- LoRA (low-rank adaptation): a cheap way to fine-tune a large model by adding small low-rank weight matrices, here gated so each episode gets its own module.\n- Penultimate weight matrix: the layer just before the model's output, which maps internal representations to word choices.\n- Replica symmetry breaking: a statistical-physics term for a complex, many-solution structure in disordered systems; here it arises from nonconvex storage constraints.\n- Retrieval margin: how strongly the correct answer beats alternatives; the paper says pretrained biases keep this margin from vanishing.\n- Prediction-error coding: representing an input by how surprising it is under prior expectations.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Episodic memories unfold as ordered sequences of correlated events that must be stored in a network which already embodies extensive knowledge of the world, a setting that classical associative memory theories do not address. The brain is thought to employ complementary learning systems for this task: each new episode is stored rapidly in the hippocampus as its own engram, on top of slowly accumulated cortical knowledge. In such a system, the synaptic cost of storing each episode limits how many can be stored over a lifetime, making efficient storage essential. Recently, it was demonstrated that large language models (LLMs) can efficiently store episodic memories in a continual manner by assigning each episode its own gated low-rank adaptation (LoRA) module. Yet why this method is so efficient, and how the storage cost depends on network size, representation dimension, and the number of possible events, remain unclear. We develop a theory of episodic memory storage by LoRA fine-tuning of an LLM's penultimate weight matrix and solve it using geometric arguments and statistical mechanics. We show that the nonconvexity of the storage constraints leads to replica symmetry breaking in the space of connection weights, and that the one-step solution agrees closely with simulations. We further show that LoRA can store sequences of length P with O(1) parameters per association rather than the O(P) of classical recurrent models, and that it naturally supports a large output vocabulary, with capacity decreasing only logarithmically in the vocabulary size. Finally, the pretrained LLM weights convert a retrieval margin that would otherwise vanish into a finite one. A solvable model of pretrained relative biases explains this effect and reveals an emergent form of prediction-error coding wherein each association's representation strength grows with its surprise under the pretrained network.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35879",
-   "title": "Steering toward $\\mathbb{Z}_2$-symmetric states in monitored Clifford circuits with two-qubit feedback",
-   "url": "https://arxiv.org/abs/2611.35879",
-   "authors": [
-    "Yunsu Kim",
-    "Su-Chan Park",
-    "Dong-Hee Kim"
-   ],
-   "label": "arXiv:2611.35879v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "Monitored random Clifford circuits with measurement-conditioned two-qubit feedback toward two symmetric absorbing states, plus probabilistic finite-range reset of feedback flags, show an entanglement transition followed by an absorbing-state transition whose exponents match the directed Ising class of parity-conserved branching-annihilating random walks in 1D.",
-    "plain": "This paper studies a simulated quantum computer whose qubits are repeatedly measured and then steered by corrective operations that depend on the measurement results. As the measurement rate rises, the system changes behavior in two steps: first its entanglement (quantum correlations spread across qubits) changes character, and at a higher rate it settles into one of two mirror-image \"absorbing\" states. The authors locate both transitions with finite-size scaling, a standard way of extracting critical behavior from simulations of different sizes.",
-    "why": "It offers a controllable quantum-circuit setting in which a nonequilibrium phase transition can be studied, and its measured exponents are reported to match a known universality class. The text does not indicate applications beyond this, so the broader significance is uncertain.",
-    "background": "- Random quantum circuits: sequences of random gates acting on qubits, often simulated efficiently when restricted to Clifford gates.\n- Measurement-induced transitions: as measurements become more frequent, entanglement can shift from highly spread to limited.\n- Absorbing states: configurations the system can enter but not leave; the transition is between an active and a frozen regime.\n- Z2 symmetry: a two-fold mirror symmetry between the two absorbing states.\n- Directed Ising / parity-conserved branching-annihilating random walks: a known universality class of nonequilibrium critical behavior, defined by critical exponents.\n- Finite-size scaling: extracting critical points and exponents by comparing systems of different sizes.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Intermittent measurements and feedback controls on random quantum circuits can provide an alternative platform for studying nonequilibrium phase transitions. We present two-qubit gate controls conditioned on measurement outcomes, combining feedback toward two symmetric absorbing states with probabilistic finite-range reset of feedback flags to facilitate scrambling. By demonstrating this protocol on random Clifford circuits, we find that the system undergoes an entanglement transition at a lower critical measurement rate when the finite-range reset is turned on, followed by an absorbing-state transition at a higher critical measurement rate. We characterize critical behavior along the phase boundaries using finite-size scaling analysis with various initial states, showing that critical exponents at the absorbing-state transition are consistent with those in the directed Ising universality class of parity-conserved branching-annihilating random walks in one dimension.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34004",
    "title": "Discrete truncated Wigner approximation of the quantum phase transition in the transverse-field Ising model",
    "url": "https://arxiv.org/abs/2611.34004",

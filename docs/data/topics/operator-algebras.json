@@ -3,49 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35053",
-   "title": "Dynamical Ideals in groupoid C*-algebras",
-   "url": "https://arxiv.org/abs/2611.35053",
-   "authors": [
-    "Daniel W. van Wyk",
-    "Dana P. Williams"
-   ],
-   "label": "arXiv:2611.35053v1",
-   "primary_category": "math.OA",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper studies when ideals of groupoid C*-algebras are \"dynamical\" (determined by the underlying groupoid action) and uses this to characterize ideals such as the largest GCR and CCR ideals in dynamical groupoid C*-algebras.",
-    "plain": "This is a pure-mathematics paper about algebras of operators, which are collections of mathematical objects built from a symmetry-like structure called a groupoid. The authors ask when the special sub-collections inside such an algebra, called ideals, can be described directly through the underlying dynamics. They use the answer to pin down a few specific ideals, namely the largest ones of two particular well-behaved types.",
-    "why": "The text is only an abstract, so the full scope is unclear. Results of this kind help classify operator algebras by their structure, which matters to specialists in noncommutative geometry and the theory of dynamical systems, though its wider reach is uncertain from the text alone.",
-    "background": "- C*-algebra: a algebra of bounded operators on a Hilbert space, closed under adjoints and norm limits.\n- Ideal: a subset of an algebra closed under addition and multiplication by any element of the algebra; a way of finding smaller pieces of the structure.\n- Groupoid: a generalization of a group in which not every pair of elements can be combined; it encodes symmetries and dynamics.\n- Groupoid C*-algebra: an operator algebra built from a groupoid.\n- Dynamical ideal: an ideal determined by the groupoid's dynamics (in the sense of which open sets are invariant under the action).\n- GCR and CCR: classes of C*-algebras with tame representation behaviour (GCR is \"postliminal\"; CCR has compact-operator-like quotients).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We investigate when ideals of groupoid C*-algebras are dynamical and use our results to characterize a number of interesting ideals---such as the largest GCR and CCR ideals---of dynamical groupoid C*-algebras.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.36501",
-   "title": "Automatic continuity of linear maps preserving zero products or range orthogonality in both directions",
-   "url": "https://arxiv.org/abs/2611.36501",
-   "authors": [
-    "Ngai-Ching Wong"
-   ],
-   "label": "arXiv:2611.36501v1",
-   "primary_category": "math.OA",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "Shows that complex-linear surjections between C*-algebra and Banach algebra that preserve zero products in both directions (or range orthogonality in both directions, for C*-algebras) are automatically bounded and have an explicit structure: an isomorphism composed with a multiplier.",
-    "plain": "The paper studies maps between two kinds of algebras, which are systems of numbers or operators that can be multiplied. The maps considered are ones that keep track of when a product is zero, in both directions. The authors show that such a map must be continuous (small inputs give small outputs) without assuming it in advance, and that it has a fairly rigid form: a structure-preserving map followed by a multiplication by a suitable invertible factor.",
-    "why": "Automatic continuity results say that a property of an algebraic map forces analytic regularity, which removes an assumption that would otherwise have to be checked. The text does not indicate specific applications beyond the theory of these algebras, so its wider relevance is unclear from the abstract alone.",
-    "background": "- C*-algebra: a collection of bounded operators on a Hilbert space (or abstract version) closed under addition, multiplication, scalar multiplication and taking adjoints.\n- Banach algebra: a complete normed space that is also closed under a multiplication with compatible size bounds.\n- Surjection: a map that reaches every element of the target.\n- Bounded (continuous) linear map: a map whose outputs are controlled in size by its inputs.\n- Zero-product preserver: a map T with ab = 0 exactly when T(a)T(b) = 0.\n- Range orthogonality: a condition relating the ranges of products, a weaker-looking version of zero-product preservation.\n- Semisimple: an algebra with no nonzero \"trapped\" part that would otherwise hide structure.\n- *-isomorphism: a one-to-one map that preserves multiplication and the adjoint operation.\n- Multiplier (central / right): an element that multiplies the algebra in a controlled way, so that composing with it keeps the algebraic structure essentially intact.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Let $T$ be a complex-linear surjection from a $C^*$-algebra onto a Banach algebra $B$. If $T$ preserves zero products in both directions, then $B$ is semisimple and $T$ is automatically bounded. When $B$ is a $C^*$-algebra, $T$ is an algebra isomorphism multiplied by an invertible central multiplier. For a complex-linear surjection between $C^*$-algebras preserving range orthogonality in both directions, we also obtain automatic boundedness; in this case the map is a $*$-isomorphism followed by multiplication on the right by an invertible right multiplier. Neither algebra need be unital.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33960",
    "title": "On Shepp's property in free probability",
    "url": "https://arxiv.org/abs/2611.33960",

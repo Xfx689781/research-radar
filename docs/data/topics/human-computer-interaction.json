@@ -3,53 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35634",
-   "title": "Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode",
-   "url": "https://arxiv.org/abs/2611.35634",
-   "authors": [
-    "Yuki Ueno",
-    "Zhuojun Jiang",
-    "Chris Bryan"
-   ],
-   "label": "arXiv:2611.35634v1",
-   "primary_category": "cs.HC",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "Augmented Algorithm is a web-based LLM-plus-computer-vision tool that turns pseudocode printed in scanned textbook pages into synchronized, step-by-step algorithm animations embedded in those pages, evaluated via a technical test, a student usability study (N=15), and instructor interviews (N=6).",
-    "plain": "Students often find data structures and algorithms hard to picture because they change over time. This paper presents a tool that takes the step-by-step instructions (pseudocode) printed in a textbook page, scanned as an image, and automatically builds an interactive animation of them placed right on that page. The authors report that, in their evaluation, the tool reduced the effort needed to create and access such visualizations, though the text gives only the high-level summary of these results.",
-    "why": "Algorithm visualizations have known teaching benefits but are rarely used because they are costly to make and hard to integrate into courses; this work targets that gap directly. It may matter to educators and to researchers in computing education and interactive learning tools, though the text gives limited detail on the size or scope of the studies.",
-    "background": "- Algorithm: a fixed set of steps for solving a problem, such as sorting a list.\n- Data structure: a way of organizing data in a computer, such as a list, tree, or queue.\n- Pseudocode: a plain-language, code-like description of an algorithm used in textbooks.\n- Algorithm visualization: an animation showing how an algorithm's data changes step by step.\n- LLM (large language model): an AI system that understands and generates text, used here to interpret pseudocode.\n- Computer vision: techniques that let software read content from images, such as scanned pages.\n- Usability study: a test where people use a tool and researchers observe how well it works for them.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Learning data structures and algorithms is a fundamental activity in computer science education, but this is challenging due to their abstract and dynamic nature. While algorithm visualization tools have shown pedagogical benefits, they remain underutilized in educational settings due to creation or integration difficulties. We introduce Augmented Algorithm, a novel LLM-powered algorithm visualization tool that transforms static textbook pseudocode into embedded, interactive algorithm visualizations. Our web-based system combines computer vision with LLMs to automatically generate synchronized, step-by-step algorithm animations from pseudocode directly within scanned textbook pages. We evaluated \\sys through technical evaluation, a usability study with students (N=15), and expert interviews with instructors (N=6). Results show that our system significantly reduces algorithm visualization development and access effort while enabling more interactive and tailored learning experiences for algorithmic concepts. All supplemental materials required to reproduce the study are available on https://osf.io/5xrmy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35624",
-   "title": "Do Visualization Literacy Assessment Tests Account for High-Level Visualization Comprehension?",
-   "url": "https://arxiv.org/abs/2611.35624",
-   "authors": [
-    "Tapendra Pandey",
-    "Aaryani Chowdary Ambati",
-    "Arran Zeyu Wang",
-    "Ghulam Jilani Quadri"
-   ],
-   "label": "arXiv:2611.35624v1",
-   "primary_category": "cs.HC",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "This paper tests whether Mini-VLAT, a short visualization literacy test of low-level chart-reading skills, predicts how well viewers grasp a chart's intended message without guidance, using 80 participants and 16 real-world charts.",
-    "plain": "Charts are meant to get a point across, and literacy tests like VLAT and Mini-VLAT check whether people can read specific values from them. This study asked whether a high score on those tests also means someone understands the chart's main message when no hints are given. Among 80 participants who took the Mini-VLAT and then interpreted 16 real-world charts, the authors found no significant link between test scores and how well viewers' interpretations matched the designers' intent.",
-    "why": "Literacy tests are widely used to judge whether people can read charts, so if they miss the broader understanding that matters in everyday use, that affects how such tests should be designed and interpreted. The text does not show how far these findings generalize beyond this sample and this test.",
-    "background": "- Visualization literacy: the ability to read and interpret charts and graphs.\n- VLAT and Mini-VLAT: standardized multiple-choice tests of chart-reading tasks; the Mini-VLAT is a shorter version.\n- Low-level tasks: reading or estimating specific values, such as averages or differences.\n- High-level comprehension: the overall takeaway a viewer forms from a chart without being prompted, here measured as agreement with the designer's intended message.\n- Uncued settings: viewers get no hints or guiding questions.\n- Mixed methods: the study combined qualitative (open-ended, interpretive) and quantitative (statistical) analysis.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Visualization literacy assessment tests such as VLAT and Mini-VLAT measure people's ability to perform isolated, low-level visual analytics tasks, such as estimating statistical quantities. However, it remains unclear whether these assessments also account for the overall understanding viewers intuitively gain about the data without explicit cuing or guidance, often referred to as high-level comprehension. In this work, we examine whether Mini-VLAT scores predict high-level comprehension, characterized as alignment between viewers' uncued interpretations and designer intent. We conducted a study with 80 participants, in which each participant completed the Mini-VLAT test and interpreted 16 charts selected from a set of 40 real-world visualizations. Our qualitative and quantitative analyses show no significant relationship between participants' Mini-VLAT scores and high-level comprehension. Our findings suggest that while visualization literacy tests like Mini-VLAT capture viewers' ability to perform directed, low-level tasks, they do not assess high-level comprehension in natural, uncued settings. Future work should develop VLAT that accounts for high-level comprehension beyond estimating prespecified statistical quantities.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34945",
    "title": "MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects",
    "url": "https://arxiv.org/abs/2611.34945",

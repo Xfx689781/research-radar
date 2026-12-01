@@ -3,49 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.37713",
-   "title": "Minimax rates for estimating optimal transport distances with vanishing separation",
-   "url": "https://arxiv.org/abs/2611.37713",
-   "authors": [
-    "Kengo Kato",
-    "Boyu Wang"
-   ],
-   "label": "arXiv:2611.37713v1",
-   "primary_category": "math.ST",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "Sharp minimax rates for estimating the p-Wasserstein and quadratic Gromov–Wasserstein distances when the true distance is known to be at least a small, possibly shrinking, separation level, with the empirical estimator shown to attain the upper bounds.",
-    "plain": "The paper studies how accurately one can estimate the \"distance\" between two probability distributions (a measure of how costly it is to reshape one into the other) from samples, when the true distance is assumed not to be too small. The authors determine how the best achievable error depends jointly on the sample size and on that lower bound, which is allowed to shrink toward zero. They find that the simple plug-in estimator, computed directly from the samples, already reaches these limits, and that for some dimension and exponent settings it improves when the separation is larger.",
-    "why": "Optimal transport distances are widely used in statistics and machine learning, so knowing the best possible accuracy under realistic separation assumptions clarifies when simple estimators are good enough. The text reports a new phase-transition behaviour in the dependence on the separation level, but its practical consequences beyond this theory are not discussed in the excerpt.",
-    "background": "- Probability distribution: a rule describing how likely different outcomes are; samples are drawn from it.\n- Optimal transport: the cheapest way to move mass from one distribution to another; its cost defines the Wasserstein distance.\n- Gromov–Wasserstein distance: a version that compares shapes of spaces without requiring them to be embedded in the same space, so the two sets can have different dimensions.\n- Minimax rate: the best worst-case error any estimator can guarantee as the sample size grows; \"sharp\" means matching upper and lower bounds.\n- Empirical estimator: the plug-in estimate obtained by replacing the unknown distributions with their observed samples.\n- Separation constraint: an assumption that the true distance is at least some positive value, here allowed to go to zero with sample size.\n- Logarithmic factors: slowly growing terms ignored when stating rates.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study minimax rates of convergence for estimating the $p$-Wasserstein distance $\\mathsf{W}_p$ for $p \\ge 1$ and the quadratic Gromov--Wasserstein distance $\\mathsf{GW}_{2,2}$ under a separation constraint where the population distance is at least $\\underline{\\delta} > 0$. For $\\mathsf{W}_p$, we consider compactly supported marginals on a common Euclidean space, $\\mathbb{R}^d$, and for $\\mathsf{GW}_{2,2}$, we consider compactly supported marginals on Euclidean spaces with possibly different dimensions. Previous work has shown that when $\\underline{\\delta}$ is bounded away from zero, the empirical estimator, based on $n$ independent observations from each of the marginals, may enjoy faster convergence rates than under the unrestricted case. In this paper, we establish sharp joint dependence of the minimax rate on $(n,\\underline{\\delta})$, up to logarithmic factors, where $\\underline{\\delta} = \\underline{\\delta}_n \\downarrow 0$ is allowed. For $\\mathsf{W}_p$, our results reveal new phase transition phenomena in the dependence on $\\underline{\\delta}$. For both problems, the empirical estimator attains the upper bounds. For several configurations of $(p,d)$ under $\\mathsf{W}_p$ (e.g., $d > 2p > 4$), we establish improved error bounds in $\\underline{\\delta}$ for the empirical estimator. The improved dependence follows from novel error bounds for the empirical transport cost that involve the size of the population distance, which may be of independent interest.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.36146",
-   "title": "Sharp Dimension-Dependent Rates for Gaussian Mixtures with an Unknown Common Covariance",
-   "url": "https://arxiv.org/abs/2611.36146",
-   "authors": [
-    "Quan D. Bui"
-   ],
-   "label": "arXiv:2611.36146v1",
-   "primary_category": "math.ST",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper gives matching minimax upper and lower bounds for estimating the mixing measure and a shared unknown covariance in finite Gaussian location mixtures, showing a dimension-dependent rate cost absent under known or isotropic covariance.",
-    "plain": "The paper studies how hard it is to recover a hidden mixture of bell-shaped clusters when the spread of those clusters is unknown and shared, and the data are noisy samples from them. The authors state exact best-possible error rates, which depend on sample size and dimension, for both the cluster locations and the shared spread. They also show an estimator that reaches these rates, and a lower-bound argument showing no method can do better.",
-    "why": "It quantifies a specific statistical price: letting the noise covariance be unknown in higher dimensions makes estimation harder in a way that the known or isotropic cases do not show. Its relevance to applied work on clustering or latent-variable models is not addressed in the text, so beyond the theory its broader reach is unclear.",
-    "background": "- Gaussian mixture: data drawn from several bell-shaped clusters, each with its own center, combined with weights.\n- Mixing measure: the list of cluster centers and their weights, which is what is being estimated.\n- Covariance: a matrix describing the shape and spread of the noise around each center; the operator norm measures its worst-direction error.\n- Minimax rate: the best worst-case error any estimator can guarantee, as a function of sample size n and dimension d.\n- Wasserstein loss: a distance between two mixing measures, measuring how far apart their clusters are after optimal matching.\n- Moment matching: comparing statistical moments (averages of powers) of the data to identify the mixture.\n- Gaussian quadrature: a method for approximating integrals by weighted sums at specific points, used here in the lower-bound construction.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We determine the statistical cost of an arbitrary unknown covariance shared by the components of a finite Gaussian location mixture. For fixed $k\\ge2$, we consider mixing measures with at most $k$ atoms in a fixed Euclidean ball and noise covariances whose eigenvalues lie in a fixed positive interval. Uniformly over all sample sizes $n$ and dimensions $d$, the minimax expected Wasserstein loss for the mixing measure is of order $1\\wedge(d/n)^{1/(4k)}$, and the minimax expected operator-norm loss for the covariance is of order $1\\wedge(d/n)^{1/(2k)}$. The constants are independent of $n,d$, and one jointly feasible measurable estimator attains both rates without logarithmic loss. No separation or minimum mixing weight is required. The upper bound uses established scalar moment comparison and finite-support projection inequalities, together with robust directional moments and a fit over the joint parameter class. For the lower bound, Gaussian quadrature and rank-one covariance compensation produce an exponentially large directional family with identical observation covariance and information of order $t^{4k}$. This identifies a dimension-dependent obstruction that is absent under known or isotropic covariance restrictions. We also give the minimal identifying moment degree and sharp inverse powers. The estimator is computationally unrestricted.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33892",
    "title": "Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control",
    "url": "https://arxiv.org/abs/2611.33892",

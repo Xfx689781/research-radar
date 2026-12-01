@@ -3,49 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.36268",
-   "title": "Innovation, Liquidity and Banks",
-   "url": "https://arxiv.org/abs/2611.36268",
-   "authors": [
-    "Gerasimos Lianos",
-    "Igor Sloev"
-   ],
-   "label": "arXiv:2611.36268v1",
-   "primary_category": "econ.TH",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "An infinite-horizon general equilibrium model in which banks split funds between illiquid innovation and liquid storage, with overlapping generations hit by idiosyncratic liquidity shocks, showing how leverage causes debt overhang and how equilibrium stability depends on the storage return relative to the pledgeable innovation return.",
-    "plain": "This paper studies how banks decide between putting money into long-term, hard-to-withdraw projects (innovation) and keeping money in easy-to-access storage. Households may suddenly need cash early, and banks offer them insurance against that. The authors build a model of this and find that debt makes innovation harder, but that a higher chance of early cash needs can actually encourage innovation.",
-    "why": "It links banking liquidity insurance to long-run innovation, a connection that matters for how financial systems shape growth. The text gives only the abstract, so the strength of the results and how well they hold under other assumptions cannot be judged from it.",
-    "background": "- Liquidity: how easily an asset can be turned into cash without losing value.\n- Liquidity shock: an unexpected need for cash before an investment matures.\n- Liquidity insurance: a bank promise to pay early withdrawers, pooling risk across depositors.\n- Overlapping generations model: an economy where people of different ages live and trade at the same time, each period.\n- Debt overhang: when existing debt is so large that firms skip good new projects, because gains go mainly to creditors.\n- Financial accelerator: shocks to net worth get amplified through borrowing, since lending depends on collateral value.\n- Pledgeable return: the part of a project's return that lenders can count on being repaid from.\n- Equilibrium stability: whether the economy returns to a steady state after a small disturbance or drifts away.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We present an infinite-horizon equilibrium model for the allocation of investment between illiquid innovation and liquid storage. There are overlapping generations of individuals subject to an idiosyncratic liquidity shock. Banks transform offer liquidity insurance to households and decide on the allocation of funds into innovation and storage. There is a liquidity constraint on the part of banks, binding under the assumptions on returns. There is a financial accelerator of net worth for the composition of investment. Financial leverage hampers innovation due to a debt overhang effect. Due to optimal liquidity insurance and the overlapping generations nature of the economy, however, a higher probability of early liquidity shock fosters innovation, due to lower interest rates on debt relieving debt overhang. In the case of low return o storage compared to pledgeable return on innovation, the equilibrium is stable. In the case of high storage return compared to innovation pledgeable return, however, the equilibrium is unstable, giving rise to exploding investment in innovation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.37517",
-   "title": "Delegation and Oversight: The Design of AI Products",
-   "url": "https://arxiv.org/abs/2611.37517",
-   "authors": [
-    "Johann Caro-Burnett"
-   ],
-   "label": "arXiv:2611.37517v1",
-   "primary_category": "econ.TH",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A mechanism-design model of how an AI provider should design and price a menu of AI products, with users who differ in readiness to delegate and an AI whose reliability is privately known, characterizing optimal menus under monotone-hazard and density conditions.",
-    "plain": "This paper asks how a company selling AI tools should set up its product line when customers differ in how willing they are to hand tasks over to an AI. Each customer knows how ready they are to delegate, and the AI itself knows how reliable it is, but the company does not see either directly. The author shows that, under certain conditions on how customers and reliability are distributed, the best menu offers richer interfaces and more autonomy to readier users, and that users only share a product at the top of the range.",
-    "why": "It applies standard pricing-under-private-information tools to a current question: how much autonomy and oversight AI products should give users. The text provided does not show how the results compare with practice or with other empirical work, so its practical reach is unclear.",
-    "background": "- Mechanism design: choosing a menu of options (products and prices) when buyers and sellers hold private information.\n- Adverse selection and screening: a seller infers hidden types from the choices they make.\n- Readiness to delegate: how willing a user is to let an AI act without checking each step.\n- Reliability hazard rate: a measure of how quickly the chance of failure or reliability changes; the monotone (non-decreasing) condition is a regularity assumption on distributions.\n- Deterministic menu: a fixed set of product-price options, not randomized offers.\n- Pooling: several user types choosing the same product.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "AI products combine richer interfaces with higher autonomy. I study how an AI provider designs and prices a product line for users who differ in their readiness to delegate. Each user privately observes her readiness, selects a product, and interacts with an AI that privately observes its reliability. When the readiness density and reliability hazard rate are non-decreasing, I characterize a globally optimal deterministic menu at every readiness. Interface richness and available autonomy increase weakly with readiness. Active users can share a product only at the top, where the product permits full autonomy and every AI type accepts delegation.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34271",
    "title": "AI Misalignment and the Limits of Market Discipline",
    "url": "https://arxiv.org/abs/2611.34271",

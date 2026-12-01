@@ -3,56 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35517",
-   "title": "Universal scaling law",
-   "url": "https://arxiv.org/abs/2611.35517",
-   "authors": [
-    "Zhiqi Bu",
-    "Junlin Han",
-    "Zeyuan Allen-Zhu",
-    "Ashok Cutkosky",
-    "Aaron Defazio",
-    "Mike Lewis",
-    "Lin Xiao"
-   ],
-   "label": "arXiv:2611.35517v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper proposes a framework for \"any-time, any-scale\" scaling laws that model the full training trajectories of losses, evaluation metrics, and parameter norms for LLMs and multimodal models, not just final-checkpoint cross-entropy loss.",
-    "plain": "Researchers who train large AI models often use scaling laws, which are rules that predict how a model performs as you make it bigger or train it longer. Most such rules only predict the final loss at the end of training. This paper tries to predict how many different measurements change over the whole course of training, for models of different sizes, across language and image-plus-text models.",
-    "why": "Being able to predict the whole training curve, rather than only the endpoint, could help teams plan training runs and spot problems early. The text does not show how well this works in practice beyond saying it was validated across several settings, so its real-world value is unclear from this excerpt alone.",
-    "background": "- Scaling law: an empirical formula relating model size, data, or compute to performance.\n- Cross-entropy loss: a standard score for how well a language model predicts the next token; lower is better.\n- Checkpoint: a saved snapshot of a model during training.\n- Parameter norm: a single number summarizing the size of a model's weights.\n- Convex optimization: a branch of math about minimizing well-behaved functions; used here as one building block.\n- Collapse transformation: a rescaling of curves so that runs of different sizes line up on one shared curve (the excerpt does not give details).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Scaling laws are the bedrock for foundation model training, yet standard scaling laws are largely restricted to evaluating cross-entropy loss at terminal checkpoints -- leaving the continuous dynamics of general observables under-explored. In this work, we establish universal scaling laws across large language models (LLM) and multi-modal language models (MMLM) that accurately characterize the any-time-any-scale trajectories of losses, evaluation metrics, and parameter norms. To establish this unified framework, we integrate three key pillars: conventional end-point scaling laws, convex optimization theory, and an enhanced collapse transformation. We systematically validate this framework across diverse model architectures, optimizers, training hyperparameters, compute regimes, and modalities, providing a principled recipe for universal scaling.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.36740",
-   "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
-   "url": "https://arxiv.org/abs/2611.36740",
-   "authors": [
-    "Abdulkadir Gokce",
-    "Yingtian Tang",
-    "Martin Schrimpf"
-   ],
-   "label": "arXiv:2611.36740v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A systematic study of how model-to-brain alignment scales with pretraining compute and data, neural-data fine-tuning, and the number of neural samples used to fit mappings, across 8 datasets and over 600 vision models.",
-    "plain": "Researchers use artificial neural networks trained on images as stand-ins for the visual cortex, the part of the brain that processes sight. This paper asks how much these models become more brain-like as they get bigger, see more data, or are tuned on recordings of real brain activity. It reports that gains level off with more pretraining, improve when models are also tuned on neural data, and grow steadily with more neural samples used to fit the mapping.",
-    "why": "If these trends hold, they offer rough guidance on where to spend compute and recording effort when building brain models, which matters for neuroscience and for AI systems meant to mirror biological vision. The text does not show how well the trends transfer beyond the datasets tested, so the scope of the claim should be read with care.",
-    "background": "- \"Model-to-brain alignment\": how closely a network's internal responses match recorded brain responses to the same stimuli.\n- \"Scaling laws\": empirical rules describing how performance changes predictably as model size, data, or compute grows.\n- \"Pretraining\": training a network on a large general dataset before any task-specific or brain-specific tuning.\n- \"Neural datasets\": recordings from brains (electrophysiology from single cells, fMRI and EEG/MEG from whole-brain signals) measured while subjects view images.\n- \"Mapping\" or \"readout\": the fitted step that translates network activity into predicted brain responses; a cross-attention mapping is one way to learn this link.\n- \"Log-linear\": a straight-line relationship when the amount of data is plotted on a logarithmic scale.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI work is fragmented across datasets and modalities, making it difficult to determine robust scaling trends. Here, we systematically investigate the scaling laws of model-to-brain alignment across 8 neural datasets (spanning electrophysiology, fMRI, EEG, and MEG) and over 600 models with diverse architectures and pretraining configurations. We report three scaling trends: (1) Pretraining saturation: Alignment improves with pretraining compute and data scale but saturates across all recording modalities. (2) Complementary fine-tuning: Hybrid task & neural data optimization yields consistent improvements in alignment that generalize across datasets and modalities. (3) Mapping scaling: Increasing the number of neural samples to fit model-to-brain mappings yields log-linear gains with the largest impact on alignment. Finally, we propose a novel subject-shared cross-attention mapping which drastically reduces parameter count and improves alignment. Taken together, these results establish multimodal scaling laws that guide resource allocation for next-generation brain models.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33257",
    "title": "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks",
    "url": "https://arxiv.org/abs/2611.33257",

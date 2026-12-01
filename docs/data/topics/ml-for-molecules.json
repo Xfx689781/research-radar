@@ -3,60 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.36489",
-   "title": "Bayesian reconstruction of quantum free energies from path-integral molecular dynamics",
-   "url": "https://arxiv.org/abs/2611.36489",
-   "authors": [
-    "Alexander V. Shapeev",
-    "Ivan S. Novikov",
-    "Ekaterina Spirande",
-    "Andrei Kolmakov",
-    "Nikita Rybin"
-   ],
-   "label": "arXiv:2611.36489v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A Gaussian-process method that combines path-integral molecular dynamics, phonon calculations and physical constraints to reconstruct quantum-corrected Gibbs free-energy differences between molecular crystal phases, demonstrated on two benzene phases with a machine-learned interatomic potential.",
-    "plain": "This paper looks at how to work out which form of a solid crystal is more stable when the atoms' quantum jiggling and the non-simple way the molecules vibrate are both taken into account. The authors use a statistical curve-fitting approach (Gaussian processes) on top of computer simulations to estimate the energy difference between two crystal forms of benzene, and to report how uncertain that estimate is. The reported energy advantage of one benzene form shrinks from about 18.18 meV per molecule at absolute zero to about 15.32 meV at 200 K.",
-    "why": "Predicting which crystal form a molecule adopts matters for drug and materials design, and the paper argues that simpler approximations (harmonic and quantum-corrected classical) underestimate the gap, so the coupling between quantum motion and anharmonicity matters. The text reports only one test system, so how far the method generalises is not shown here.",
-    "background": "- Free energy: the quantity that decides which phase a substance prefers at a given temperature; differences between phases are often tiny.\n- Molecular crystal: a solid made of whole molecules packed in a repeating pattern; different packings are called polymorphs.\n- Path-integral molecular dynamics: a simulation technique that treats atomic nuclei as quantum \"smeared out\" objects rather than fixed points.\n- Anharmonicity: departures from simple spring-like vibrations, which become important at higher temperatures.\n- Harmonic approximation: a simplified model that treats vibrations as ideal springs; it is cheap but less accurate.\n- Gaussian process: a flexible statistical method for fitting curves to data and attaching uncertainty to the fit.\n- Machine-learned interatomic potential: a fast, learned stand-in for expensive quantum calculations of the forces between atoms.\n- Active learning: choosing the next simulation to run where it will most reduce uncertainty.\n- meV (millielectronvolt): a small unit of energy used for atomic-scale comparisons.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Predicting the relative stability of molecular crystals requires free energies that account for nuclear quantum motion and anharmonicity. We present a Gaussian-process method that combines path-integral molecular dynamics, phonon calculations, and physical constraints to reconstruct Gibbs free-energy differences. The method enables extrapolation to the quantum and thermodynamic limits and to zero integration time step, quantifies uncertainty, and guides further simulations through active learning. We demonstrate the method for two benzene phases using a machine-learned interatomic potential. The reconstructed free-energy advantage of the orthorhombic phase decreases from $18.18\\pm0.60$ meV per molecule at zero temperature to $15.32\\pm0.67$ meV per molecule at 200 K ($1\\sigma$ uncertainties). Harmonic and quantum-corrected classical approximations underestimate the reconstructed gap, demonstrating the importance of treating anharmonicity and quantum motion together, including their coupling.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35133",
-   "title": "Hit Expansion via Localized Exploration of Synthesizable Chemical Space",
-   "url": "https://arxiv.org/abs/2611.35133",
-   "authors": [
-    "Walter Virany",
-    "Yidong Jin",
-    "Andrew Lian",
-    "Dmytro Shevchuk",
-    "Amir Mehdi Soufi Enayati",
-    "Mike Tyers",
-    "Robert A. Batey",
-    "Piotr Gai\\'nski",
-    "Micha{\\l} Koziarski"
-   ],
-   "label": "arXiv:2611.35133v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "HELiX is a template-based GFlowNet that starts from a known binder, partially decomposes its synthesis route, and regrows synthetically accessible analogs, using a greedy Bayesian-optimization acquisition strategy for sample efficiency and robustness to noisy binding oracles.",
-    "plain": "Drug discovery often starts with a molecule that already binds a target and asks for close relatives that might bind better. This paper presents HELiX, a method that takes a known binder, breaks its planned chemical synthesis back to an intermediate step, and rebuilds nearby variants along chemically feasible routes. The authors report that this local search gives diverse, high-scoring analogs and holds up when the scoring signal is noisy.",
-    "why": "Making molecules that can actually be synthesized in a lab is a central bottleneck in drug design, and starting from known binders is a common practical route. The text reports the method's behavior only at a high level, so the size of any practical gain is not established from this summary alone.",
-    "background": "- Generative models: algorithms that propose new molecules.\n- GFlowNet (generative flow network): a model trained to sample diverse, high-reward objects in proportion to their reward, rather than just the single best one.\n- Synthesis route / synthetic accessibility: the step-by-step chemical reactions needed to make a molecule, and whether it can realistically be made.\n- Template-based generation: building molecules by applying known, reliable reaction rules.\n- Bayesian optimization: a strategy for choosing which experiments or evaluations to run next, to get good results with few evaluations.\n- Binding affinity: how strongly a molecule attaches to its biological target; computational proxies for it are often noisy.\n- Reward shaping: adjusting the scoring signal to guide training; the paper says its method avoids this.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Generative models for drug discovery which directly produce synthesis routes have gained significant popularity due to their ability to constrain the search space to synthetically accessible molecules. However, existing methods have focused primarily on de novo molecular design, and rarely start the generation process from known binders. In this paper, we present HELiX: a template-based GFlowNet for localized exploration of chemical space. HELiX learns to partially decompose a given synthetic trajectory to an intermediate state, and then perform forward synthesis in a manner that preserves synthetic accessibility, leading to diverse, high-reward analog generation. Moreover, we prioritize sample efficiency by incorporating Bayesian optimization into the training procedure. We diagnose problems inherent to training GFlowNets with Bayesian optimization and introduce a greedy acquisition strategy which effectively balances between exploration and exploitation without the need for reward shaping. Finally, we show that local exploration is inherently robust to noisy oracle evaluations, a common problem in drug development when using unreliable proxies for binding affinity.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33408",
    "title": "Computing hydration free energies and crystalline solubility of drug-like molecules with MACE",
    "url": "https://arxiv.org/abs/2611.33408",

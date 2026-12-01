@@ -3,49 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.37199",
-   "title": "$\\Pi$-shape Trees Are Determined by Their 2-Adjacency Spectra",
-   "url": "https://arxiv.org/abs/2611.37199",
-   "authors": [
-    "Yunjae Nam",
-    "Mary Yoon"
-   ],
-   "label": "arXiv:2611.37199v1",
-   "primary_category": "math.CO",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper shows that every Π-shape tree is determined by its 2-adjacency spectrum among connected triangle-free graphs, a spectral characterization for a tree family not determined by the Laplacian spectrum.",
-    "plain": "The question is whether a graph can be identified just by a list of numbers (its spectrum) computed from how its points are linked. The authors study a newer version of this list, built from pairs of points that are two steps apart, and show that Π-shaped tree-like graphs can be told apart from all other connected graphs without triangles this way.",
-    "why": "Many tree families are hard to pin down by standard spectra, so a new invariant that works for a specific family is a useful data point. The text does not establish how broadly the method extends beyond this family, so its wider significance is uncertain.",
-    "background": "- Graph: a set of points (vertices) joined by lines (edges); a tree is a graph with no cycles.\n- Adjacency matrix: a table recording which vertices are directly joined; its eigenvalues form the adjacency spectrum.\n- Spectrum-determined graph: a graph that is the only graph (up to relabeling) with its particular list of eigenvalues.\n- 2-adjacency matrix: a related table that records pairs of vertices connected by a path of length two, used as a new spectral invariant.\n- Laplacian spectrum: another eigenvalue list, built from vertex degrees and adjacencies.\n- Triangle-free: contains no three mutually joined vertices; this is the class of graphs in which the result holds.\n- Π-shape tree: a specific tree shape named after the Greek letter, as defined in the paper.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Determining graphs by their spectra is a central problem in spectral graph theory, yet many tree families remain difficult to characterize using the classical adjacency or Laplacian spectra. Recently, the $2$-adjacency matrix was introduced, providing a new spectral invariant. In this paper, we prove that every $\\Pi$-shape graph is determined by its $2$-adjacency spectrum among triangle-free connected graphs, providing a spectral characterization for a graph family that is not determined by the Laplacian spectrum. These results demonstrate the effectiveness of the $2$-adjacency spectrum in distinguishing non-isomorphic trees.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.36811",
-   "title": "Erd\\H{o}s-Szekeres bound for induced Ramsey numbers",
-   "url": "https://arxiv.org/abs/2611.36811",
-   "authors": [
-    "Rajko Nenadov"
-   ],
-   "label": "arXiv:2611.36811v1",
-   "primary_category": "math.CO",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper extends the 1935 Erdős–Szekeres bound on two-colour Ramsey numbers of graphs, log r(F,H) = O(s log(2t/s)), to induced Ramsey numbers, and shows the dependence on s and t is optimal up to a constant factor.",
-    "plain": "This paper is about Ramsey theory, which asks how big a network must be before some pattern is forced to appear no matter how its connections are coloured. The authors take a known upper limit from 1935 on how large such a network must be for two small patterns, and show that the same limit still holds for a stricter version of the question, where the pattern must appear exactly as an induced piece. They also show the limit's dependence on the pattern sizes cannot be improved in general, beyond a constant factor.",
-    "why": "It settles that a classic bound carries over to a more restrictive setting, and the optimality claim tells us the bound is essentially the right size. The text does not say more about wider applications, so any connection beyond combinatorics is uncertain.",
-    "background": "- A graph is a set of vertices joined by edges (dots and lines).\n- Ramsey number r(F,H): the smallest n such that any red/blue colouring of the edges of an n-vertex complete graph contains a red copy of F or a blue copy of H.\n- Induced copy: a sub-pattern that matches exactly, including which pairs are NOT joined, not just a subset of edges.\n- Big-O notation: O(...) means \"up to a constant multiple, for large sizes\".\n- s and t are the vertex counts of the two patterns, with s at most t.\n- The Erdős–Szekeres bound (1935) is a classic upper bound on Ramsey numbers.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The Erd\\H{o}s-Szekeres bound from 1935 gives $\\log r(F,H)=O(s\\log(2t/s))$ for all graphs $F$ and $H$ on $s$ and $t$ vertices, respectively, where $2\\le s\\le t$. We prove that this bound extends to induced Ramsey numbers. The dependence on $s$ and $t$ is optimal in general, up to an absolute constant factor.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33423",
    "title": "From random intersection to spatial graphs: a unified asymptotic framework",
    "url": "https://arxiv.org/abs/2611.33423",

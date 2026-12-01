@@ -3,51 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.36996",
-   "title": "Two-Stage Randomization with a Learned Balancing Score: Efficiency and Robust Inference",
-   "url": "https://arxiv.org/abs/2611.36996",
-   "authors": [
-    "Siyu Zhang",
-    "Wei Ma",
-    "Jiahui Xin"
-   ],
-   "label": "arXiv:2611.36996v1",
-   "primary_category": "stat.ME",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A two-stage randomization design that learns a scalar balancing score (ACCEPO) from first-stage data and uses it to guide sequential biased-coin allocation in the second stage, with claimed oracle-variance efficiency under L2-consistent learning and robust inference without requiring learning consistency.",
-    "plain": "In a comparative study such as a clinical trial, the groups receiving each treatment should look alike on the factors that affect outcomes. This paper proposes a way to assign people to treatment in two stages: it first learns a single summary score that captures what needs balancing, then uses that score to steer how later participants are assigned. The authors report that, under certain conditions, the simple comparison of group averages reaches the best achievable precision, and that valid inference holds even if the learned score is imperfect.",
-    "why": "Better-balanced trials can give more precise treatment effect estimates with the same number of participants, which matters when recruitment is costly. The use of tabular foundation models as learners is a practical link to current machine learning, though the text gives only the general claim and no detailed evidence here.",
-    "background": "- Randomized trial: participants are randomly assigned to treatment or control to estimate a treatment effect.\n- Covariates: measured baseline characteristics (e.g., age, severity) that may affect outcomes.\n- Covariate balance: how similar the treatment and control groups are on those characteristics.\n- Biased-coin allocation: a randomization scheme where the assignment probability shifts to favor whichever group is currently under-represented on a target.\n- Difference-in-means: subtracting the average outcome of the control group from that of the treated group.\n- Oracle variance: the smallest variance an estimator could achieve if the ideal balancing score were known in advance.\n- Consistency (of a learner): as data grows, the learned quantity converges to the true one; L2-consistency is a specific mathematical form of this.\n- Tabular foundation models: large pretrained machine learning models for structured, spreadsheet-style data.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In clinical trials and other comparative studies, covariate balance is central to credible and efficient treatment effect estimation. We consider the two-arm randomization and focus on a scalar balancing target, which is the Average of the two Centered Conditional Expectations of Potential Outcomes (ACCEPO). When the imbalance of ACCEPO is reduced to $o_p(\\sqrt{n})$, where $n$ is the sample size, the difference-in-means estimator achieves the optimal precision ``by design.'' However, ACCEPO is often unknown before the trial. We therefore propose a two-stage design that learns it from the first stage data and uses the learned balancing score to guide sequential biased-coin allocation in the second stage. Under $L_2$-consistent learning in the first stage, the second stage difference-in-means estimator achieves the oracle variance. We further establish robust inference without requiring learning consistency, which supports our empirical use of tabular foundation models as learners. Simulation studies and two clinical trial applications illustrate the performance of the proposed method.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.36478",
-   "title": "Automatic calibration of the number of particles in the conditional backward sampling particle filter",
-   "url": "https://arxiv.org/abs/2611.36478",
-   "authors": [
-    "Pietari Laitinen",
-    "Matti Vihola"
-   ],
-   "label": "arXiv:2611.36478v1",
-   "primary_category": "stat.CO",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper proposes an adaptive conditional backward sampling particle filter (CBPF) that chooses the number of particles separately for each time step in a hidden Markov model, proves a law of large numbers for it, and reports empirical performance on long data records.",
-    "plain": "The paper is about a statistical tool for estimating hidden states in a sequence of noisy measurements, such as tracking an unseen quantity over time from indirect observations. Standard versions of this tool need the user to pick a fixed number of random \"guesses\" (particles) at every time step, which must be large enough to work well but no larger than needed. The authors present a version that sets this number automatically and lets it differ from one time point to the next, and they report that it works well in tests.",
-    "why": "Choosing the particle count by hand is a practical burden, and the text notes that some time points need far more particles than others, so a fixed count wastes effort or loses accuracy. The authors support the method with a theoretical convergence result and experiments on long data records, but the text does not give details of how it compares with other methods.",
-    "background": "- Hidden Markov model: a system with unobserved states that evolve over time, seen only through noisy measurements.\n- Smoothing distribution: the probability of the hidden states at each time, given all the data.\n- Particle filter: an approximation method that tracks many weighted random samples (\"particles\") to estimate hidden states.\n- Markov chain Monte Carlo (MCMC): a way of drawing samples from a complicated distribution by building a chain of dependent draws.\n- Particle Gibbs / conditional particle filters: MCMC schemes that use a particle filter as a step inside the sampler.\n- Law of large numbers: a guarantee that averages of samples converge to the true value as the number of samples grows.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The conditional backward sampling particle filter (CBPF) and the closely related particle Gibbs with ancestor sampling (PGAS) define Markov chain Monte Carlo updates targeting the smoothing distribution of a hidden Markov model (HMM). Once the appropriate proposal distributions are defined, the methods require the user to specify the number of particles $N$, which should be large enough to allow for efficient mixing, but as small as possible to minimise per-iteration cost. We present an adaptive CBPF which finds automatically an appropriate number of particles. The method allows the number of particles to vary over time indices, that is, we use $N_t$ particles for the time-$t$ marginal of the smoothing distribution. Varying number of particles is useful in a common scenario where the smoothing distribution has `bottlenecks,' that is, some time indices $t$ which require much larger number of particles than others. We present a law of large numbers for the adaptive CBPF and illustrate empirically that the method works well in practice and scales well for long data records.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34057",
    "title": "Design-based causal inference for ROC curves",
    "url": "https://arxiv.org/abs/2611.34057",

@@ -3,50 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35572",
-   "title": "Modular vertex algebras associated with the centrally extended planar Galilean conformal algebra and their representations",
-   "url": "https://arxiv.org/abs/2611.35572",
-   "authors": [
-    "Jinxin Hu",
-    "Hongju Zhao"
-   ],
-   "label": "arXiv:2611.35572v1",
-   "primary_category": "math.RT",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper builds and classifies vertex algebras (algebraic structures behind chiral conformal symmetry) attached to a modular, characteristic-p analogue of the centrally extended planar Galilean conformal algebra, and studies their graded representations and invariant bilinear forms.",
-    "plain": "Mathematicians study symmetry structures that govern certain idealised two-dimensional physical models. This paper works in a setting where arithmetic is done modulo a prime p, rather than with ordinary real or complex numbers, and looks at a version of a known symmetry structure there. The authors list all the basic ways this structure can act on graded spaces and identify the simplest resulting algebraic objects with known ones.",
-    "why": "The text reports concrete classifications: the quotient has exactly p^2 irreducible graded modules, and the simple quotient is identified with a Virasoro vertex algebra (or a tensor product with a Heisenberg one) depending on the parameters. These results link a less-studied modular version of the planar Galilean algebra to well-understood building blocks; the wider significance beyond this specialist setting is not stated in the text.",
-    "background": "- Lie algebra: a algebraic structure of symmetries, with brackets describing how symmetries combine.\n- Central extension: adding a central element that modifies the brackets, here parametrised by constants c1, c2, c3.\n- Vertex algebra: an algebraic framework that encodes chiral (one-direction) conformal symmetry in two-dimensional physics.\n- Virasoro algebra: the central symmetry algebra of two-dimensional conformal field theory, labelled by a central charge.\n- Heisenberg algebra: a simple algebra of commuting-like oscillator modes, here with level c3.\n- Characteristic p: arithmetic modulo a prime p, where ordinary number facts change.\n- Graded module: a representation that splits into pieces indexed by non-negative integers; irreducible means it has no proper nontrivial sub-representation.\n- Invariant bilinear form: a pairing compatible with the symmetry action; its radical is the set of elements it pairs to zero.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study the vertex algebra $V_{\\mathcal{G}}(c,0)$ associated with $\\mathcal{G}$ over an algebraically closed field $\\mathbb{F}$ of characteristic $p>2$, where $\\mathcal{G}$ is a modular analogue of the universal central extension of the planar Galilean conformal algebra over $\\mathbb{C}$ and $c=(c_1,c_2,c_3)\\in\\mathbb{F}^3$. We first classify the irreducible $\\mathbb{N}$-graded modules of $V_{\\mathcal{G}}(c,0)$ and of its graded quotient $V_{\\mathcal{G}}^0(c,0)$; in particular, $V_{\\mathcal{G}}^0(c,0)$ has exactly $p^2$ irreducible $\\mathbb{N}$-graded modules up to equivalence. We then show that the space of invariant bilinear forms on $V_{\\mathcal{G}}(c,0)$ is one-dimensional when $c_2=0$ and zero otherwise. For $c_2=0$, the quotient by the radical of a nonzero invariant bilinear form is the simple graded quotient, which is isomorphic to the simple Virasoro vertex algebra of central charge $c_1$ when $c_3=0$, and to the tensor product of the simple graded quotient of the rank-one Heisenberg vertex algebra at level $c_3$ and the simple Virasoro vertex algebra of central charge $c_1-1$ when $c_3\\ne0$. Finally, using these identifications, we classify the irreducible $\\mathbb{N}$-graded modules of the simple graded quotient when the corresponding Virasoro vertex algebra has central charge $\\frac{1}{2}$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35477",
-   "title": "Depth two and fiber functors",
-   "url": "https://arxiv.org/abs/2611.35477",
-   "authors": [
-    "Mainak Ghosh",
-    "Sebastien Palcoux"
-   ],
-   "label": "arXiv:2611.35477v1",
-   "primary_category": "math.QA",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper extends the depth-two Hopf reconstruction theorem of Ocneanu and Szymański to finite tensor categories over arbitrary fields, characterizing when such a category has a fiber functor via a connected depth-two algebra object, without assuming semisimplicity.",
-    "plain": "The paper studies when a certain abstract family of mathematical structures (finite tensor categories, which generalize categories of representations of symmetry groups) can be \"unpacked\" into the more familiar setting of finite-dimensional Hopf algebras, which are algebraic objects that encode symmetry. The authors show this is possible exactly when the category is generated by one special kind of algebra object, one that has a \"depth at most two\" property. They also note that for a particular class of categories, this gives an equivalent test for whether a symmetry can act on a chain of quantum spins site by site.",
-    "why": "The result gives a checkable criterion for a structural question (existence of a fiber functor) that previously was tied to specific settings, and the abstract indicates it applies over arbitrary fields and without semisimplicity. Its connection to on-site symmetries of spin chains is a stated application for unitary fusion categories; the broader significance beyond this is not assessed in the text.",
-    "background": "- Tensor category: a collection of objects (like representations) that can be combined by a tensor product, with a consistent notion of associativity.\n- Fiber functor: a way of mapping the category to plain vector spaces that respects the tensor product; its existence means the category comes from a Hopf algebra.\n- Hopf algebra: an algebraic structure with multiplication and comultiplication, generalizing symmetry groups.\n- Depth: a measure of how an algebra object sits inside a tensor category; depth two is a specific condition.\n- Frobenius algebra: an algebra with a nondegenerate pairing compatible with multiplication.\n- Semisimplicity: the property that every representation splits into irreducible pieces; the paper does not assume it.\n- Field: the base number system (e.g., rationals, complex numbers, or finite fields) over which the algebra is defined.\n- Fusion category and spin chain: unitary, semisimple tensor categories used to describe symmetries of quantum many-body systems arranged in a line.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We generalize the depth-two Hopf reconstruction principle of the Ocneanu--Szymanski theorem to finite tensor categories over arbitrary fields. Such a category admits a fiber functor if and only if it is tensor-generated by a connected algebra object of depth at most two. Every such algebra is automatically Frobenius and becomes the regular comodule algebra of a finite-dimensional Hopf algebra. The main argument derives the absorbing family for all objects from one depth-two identity, without assuming semisimplicity. For unitary fusion categories, the characterization gives an equivalent criterion for on-site symmetry realizations on tensor-product spin chains.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34187",
    "title": "Tensor ideals of oligomorphic permutation categories",
    "url": "https://arxiv.org/abs/2611.34187",

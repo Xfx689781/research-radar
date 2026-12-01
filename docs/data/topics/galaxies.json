@@ -3,57 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35107",
-   "title": "Precession resonances in the strong-gravity environment of a Kerr black hole",
-   "url": "https://arxiv.org/abs/2611.35107",
-   "authors": [
-    "Davide Panella",
-    "Francesco Marzocco",
-    "Marta Cocco",
-    "Gianluca Grignani",
-    "Troels Harmark",
-    "Marta Orselli"
-   ],
-   "label": "arXiv:2611.35107v1",
-   "primary_category": "gr-qc",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper derives an analytic spectrum of precession resonances for a compact binary orbiting a spinning (Kerr) supermassive black hole, covering equatorial and inclined outer orbits with electric and magnetic tidal effects, and checks these predictions by numerical orbit integration.",
-    "plain": "The paper studies a small double-star-like pair of compact objects orbiting a giant spinning black hole at the center of a galaxy. When the pair's wobbling and orbital rhythms line up in certain ways, the motion becomes resonant, which can leave a distinctive imprint. The authors work out which resonances appear when the black hole's gravity is strong and when it spins, and check their predictions with computer simulations.",
-    "why": "The text says the resonances are absent in the weaker Newtonian picture, and that some configurations produce effects while the system emits gravitational waves in the LISA band, which is a planned space detector. The text does not show observational rates or detection prospects, so the practical significance is not established here.",
-    "background": "- Black hole spin (Kerr metric): a rotating black hole's gravity is described by a more general solution than the non-spinning case, which changes how orbits precess.\n- Precession: the slow turning of an orbit's orientation over time.\n- Resonance: when two periodic motions have frequencies in a simple ratio, so their effects build up coherently.\n- Extreme mass-ratio inspiral (EMRI): a small object spiraling into a massive black hole, emitting gravitational waves.\n- Binary EMRI (b-EMRI): here, a compact binary rather than a single small object orbiting the black hole.\n- Tidal interactions: the stretching of each body by the other's gravity; electric and magnetic types describe two families of this response.\n- LISA: a planned space-based gravitational-wave detector sensitive to a mid-frequency band.\n- Quasi-circular / quasi-equatorial: orbits that are nearly circular and nearly in the black hole's equatorial plane, used to simplify the analysis.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Precession resonances in b-EMRI systems provide characteristic signatures of the interaction between a compact binary and the supermassive black hole it orbits. In strong gravity, relativistic orbital frequencies allow additional resonances that are absent in the Newtonian regime. In this work, we investigate these resonances for a compact binary orbiting a rotating supermassive black hole described by the Kerr metric. This is an astrophysically relevant scenario, since supermassive black holes are expected to carry angular momentum. We consider both equatorial and inclined outer orbits and include both electric and magnetic tidal interactions. For inclined orbits, the additional polar degree of freedom gives rise to new resonant combinations that are absent in the spherically symmetric case. We derive the corresponding resonance spectrum analytically in the quasi-circular and quasi-equatorial regime, study its dependence on the black hole spin, and test these predictions through numerical integration of the equations of motion. Finally, we identify configurations in which the resonant effects occur while the binary system emits gravitational waves in the LISA frequency band.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.37513",
-   "title": "A Systematic Search for Broad Absorption Line Outflows in Changing-Look Active Galactic Nuclei",
-   "url": "https://arxiv.org/abs/2611.37513",
-   "authors": [
-    "Bin Duan",
-    "Zhicheng He",
-    "Guilin Liu",
-    "Yu Rong",
-    "Zhenyi Cai"
-   ],
-   "label": "arXiv:2611.37513v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A systematic search of 370 optically selected changing-look AGNs finds one low-ionization broad absorption line (LoBAL) outflow source, SDSS J160139.10+412529.3, giving an observed fraction of 0.27% with large uncertainties, and it tracks the source's long-term fading.",
-    "plain": "Some supermassive black holes at the centres of galaxies suddenly brighten or dim over years, and these are called changing-look AGNs. This study checked 370 of them for signs of fast gas winds that show up as dark absorption troughs in their light spectra. It found only one clear case, which faded by about 2 magnitudes (roughly a factor of six in brightness) over two decades, and its absorption weakened along with its emission lines.",
-    "why": "It connects changes in how a black hole feeds with whether it launches outflows, a link that is still poorly understood. The result is tentative: one detection is a small number, the authors say selection effects may matter, and the difference from ordinary AGNs is not statistically significant.",
-    "background": "- Active galactic nucleus (AGN): a black hole at a galaxy's centre that is actively pulling in gas and shining brightly.\n- Changing-look AGN: an AGN whose brightness and broad emission lines change dramatically over months to years.\n- Broad absorption line (BAL) outflow: a fast wind of gas flowing away from the black hole, seen as dark, wide dips in the light spectrum at specific wavelengths.\n- Low-ionization BAL (LoBAL): a BAL type where the absorbing gas is only lightly ionized; the dips come from ions such as magnesium or iron, which the text could not firmly identify.\n- Eddington ratio: how fast a black hole is consuming gas compared with the maximum rate its brightness allows.\n- Observed fraction: the share of sources in a sample that show the feature; here 1 out of 370, with wide error bars.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Changing-look active galactic nuclei (CLAGNs) provide a probe of the relationship between accretion-state transitions and AGN outflows. We systematically searched for broad absorption line (BAL) signatures in a well-defined sample of 370 optically selected CLAGNs and identified one LoBAL source, SDSS J160139.10+412529.3, corresponding to an observed LoBAL fraction of $0.27\\%_{-0.17\\%}^{+0.44\\%}$. The available spectra do not permit an unambiguous ionic identification of the low-ionization absorption trough, which may arise from \\ion{Mg}{2} or \\ion{Fe}{2}. Multi-epoch spectroscopy from SDSS and DESI, together with long-term photometric monitoring, shows a $\\sim$2 mag decline in the $g$ band over two decades, accompanied by substantial weakening of both the \\ion{Mg}{2}/\\ion{Fe}{2} BAL feature and the broad emission lines. The single LoBAL detection in this sample suggests that detectable low-ionization BAL outflows may be uncommon among optically selected CLAGNs, although observational selection effects may also contribute. The observed LoBAL fraction is about a factor of two lower than that in ordinary AGNs with similar Eddington ratios, but the difference is not statistically significant. Larger samples and ultraviolet spectroscopy are required to establish the incidence of BAL outflows among CLAGNs and to determine the ionic origin of the absorption in SDSS J160139.10+412529.3.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34625",
    "title": "The tangled warp of the Milky Way II: The red clump",
    "url": "https://arxiv.org/abs/2611.34625",

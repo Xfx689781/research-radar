@@ -3,59 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.36570",
-   "title": "A Walk on the Retrograde Side (WRS) project: III. High-resolution chemical makeup of the disrupted metal-poor stellar cluster ED-2",
-   "url": "https://arxiv.org/abs/2611.36570",
-   "authors": [
-    "Sara Covella",
-    "Alessio Mucciarelli",
-    "Davide Massari",
-    "Edoardo Ceccarelli",
-    "Michele Bellazzini",
-    "Emma Dodd"
-   ],
-   "label": "arXiv:2611.36570v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "High-resolution spectroscopy of 23 stars in the disrupted, metal-poor substructure ED-2 tests whether it was a star cluster or a dwarf galaxy, finding a chemically uniform population consistent with a star cluster origin.",
-    "plain": "ED-2 is a stream-like group of old stars in the Milky Way's outer halo, left over from a smaller system that the galaxy pulled apart and absorbed. Astronomers want to know whether it was once a dense star cluster or a small dwarf galaxy. The team measured the chemical makeup of 23 of its stars in fine detail and found they are very similar in iron content, with little spread, and show no clear chemical variation in light elements.",
-    "why": "Telling clusters from dwarf galaxies helps reconstruct how the Milky Way built up its halo from smaller pieces. The text suggests the lack of light-element variation points to a low original mass, but this is an inference from the authors' reasoning rather than a settled result.",
-    "background": "- Metallicity: astronomers' term for how much of the star's material is elements heavier than hydrogen and helium; here measured through iron ([Fe/H]), where -2.29 means roughly 200 times less iron than the Sun.\n- Metallicity distribution function (MDF): the spread of metallicity values across a group of stars. A narrow spread suggests a cluster; a wide spread suggests a galaxy that formed stars over a long time.\n- Intrinsic dispersion: real spread in composition beyond measurement error.\n- Light-element variations (Mg, Na, Ca): chemical differences among stars that are typical of globular clusters.\n- Spectral resolution (R~40000) and signal-to-noise (S/N>30): measures of how finely and cleanly the starlight was split into colours; higher values give more reliable chemistry.\n- Bayesian analysis with Markov Chain Monte Carlo: a statistical method that estimates parameter values and their uncertainties by repeated sampling.\n- Halo and accretion: the diffuse outer region of the galaxy, built partly by absorbing smaller systems.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In the context of the Milky Way's assembly history, ED-2 represents a particularly intriguing substructure, as the nature of its progenitor, whether a star cluster or a dwarf galaxy, remains uncertain. Previous studies have addressed this question by investigating the spread of the metallicity distribution function (MDF), one of the main chemical differences between these two types of systems. These studies found a narrow MDF consistent with a star cluster origin, although their conclusions were limited by the spectral resolution and sample size of the available data. In this project, we aim to constrain the nature of ED-2 by analysing high-resolution (R~40000) and high signal-to-noise ratio (S/N>30) spectra for a sample of 23 stars. We perform a Bayesian analysis of the MDF using a Markov Chain Monte Carlo approach to infer the intrinsic metallicity dispersion, and investigate the abundance patterns of light elements to search for the variations typically observed in globular clusters. We find a mean metallicity of [Fe/H] = -2.29^{+0.03}_{-0.02} dex and an intrinsic metallicity dispersion consistent with zero within the uncertainties. Similarly, the abundances of Mg, Na, and Ca show no significant intrinsic dispersion. The chemical homogeneity of ED-2 supports a stellar cluster origin and is consistent with a metal-poor system accreted into the Milky Way halo. The lack of significant light-element abundance variations suggests a low original mass, insufficient to retain the gas ejected by low-energy stellar sources, pointing to ED-2 being an old, metal-poor, and particularly low-mass star cluster.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35678",
-   "title": "Orbital Bias of Baroclinic Double-Cell Circulation in Binary Stars",
-   "url": "https://arxiv.org/abs/2611.35678",
-   "authors": [
-    "Nobutoshi Yasutake",
-    "Shoichi Kitagawa",
-    "Masaki Iwasawa",
-    "Kotaro Fujisawa",
-    "Hirotada Okawa",
-    "Miasa Ogata",
-    "Shoichi Yamada"
-   ],
-   "label": "arXiv:2611.35678v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A smoothed-particle hydrodynamics study of equal-mass binary stars finds that baroclinicity-driven double-cell circulation inside each star is skewed within the orbital plane by orbital motion, with a linear model matching the skew only for wide orbits.",
-    "plain": "This paper looks at how the gas inside two stars orbiting each other moves in slow, large loops. The authors simulated each star with a computer method that tracks the gas as particles, starting from a set entropy (heat-content) profile, until the flow settled into a steady pattern. They found the familiar two-loop flow stays put, but its layout inside the orbital plane is tilted by the stars' orbit, and a simple model captures this tilt only when the stars are far apart.",
-    "why": "Internal flows in stars shape how heat and material are mixed, which matters for stellar evolution. The text does not say what observable effects follow, so the broader significance is uncertain from this summary alone.",
-    "background": "- Baroclinicity: a fluid effect where surfaces of equal pressure and equal density do not line up, which can drive circulation without any external push.\n- Double-cell circulation: a pattern of two large, opposite-turning loops of flow inside a body.\n- Entropy profile: how heat content varies with depth inside a star; used here as the imposed starting condition.\n- Smoothed particle hydrodynamics (SPH): a simulation method that represents a fluid as moving particles rather than a fixed grid.\n- Reflection symmetry: a pattern that looks the same when mirrored; here the flow is mirror-symmetric across the orbital plane but not within it.\n- Perturbative regime: the case where the effect is small enough that a linear, first-order approximation holds.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study baroclinicity-driven double-cell circulation in self-gravitating equal-mass binaries and examine how orbital rotation biases this circulation. Using smoothed particle hydrodynamics, we obtain quasi-steady states for an imposed entropy profile in each star. The baroclinicity develops persistent large-scale two-cell circulation in the stellar interiors. The circulation pattern is nearly symmetric with respect to reflection across the orbital plane. Within the orbital plane, however, the circulation pattern lacks reflection symmetry, although the double-cell circulation persists. This asymmetry arises from the orbital motion of the binary stars. A minimal linear model reproduces the direction of the skew in the perturbative regime. For closer binaries, the orbital-plane asymmetry is no longer captured by the linear picture.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33598",
    "title": "Transport of High Energy Protons from CME-Shock to the Sun and its Connection to Extended Gamma-rays Observed by FERMI",
    "url": "https://arxiv.org/abs/2611.33598",

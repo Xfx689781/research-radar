@@ -3,54 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35056",
-   "title": "Capturing Design Intent Before The Code",
-   "url": "https://arxiv.org/abs/2611.35056",
-   "authors": [
-    "Jens Krijgsman",
-    "Gideon Maillette de Buy Wenniger",
-    "Clara Maathuis"
-   ],
-   "label": "arXiv:2611.35056v1",
-   "primary_category": "cs.SE",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "Sdlicit is a knowledge-grounded multi-agent framework, integrated with VS Code and exposed via MCP, that turns unstructured client briefs into SOWs, SRSs, architecture decision records, and parser-valid Gherkin scenarios while maintaining traceability between artifacts.",
-    "plain": "Software projects often start with a vague client request, and the design documents written from it can drift away from what is eventually built. This paper describes a tool that uses several cooperating AI agents to turn a rough client brief into structured project documents and test-style scenarios, keeping links between them. The authors report that its retrieval of engineering standards was highly faithful (a score of 0.974), and that its linked documents were denser than those from conventional workflows, with 85.6 links versus 15.8.",
-    "why": "It addresses a real gap: the early design phase of software work has seen little AI support, and documentation drift is a common cost. The evidence is limited to the authors' own evaluation, including an LLM-as-a-judge comparison whose reliability the text does not establish, so the practical benefit for real teams is unproven.",
-    "background": "- Requirements documents (SOW, SRS) describe what a software project must do; architecture decision records explain why key technical choices were made.\n- Gherkin is a plain-English format (Given/When/Then) for writing test scenarios that tools can parse.\n- RAG (retrieval-augmented generation) means an AI looks up reference material before writing; LightRAG is one such method and RAGAS is a score for how well answers stick to retrieved sources.\n- MCP (Model Context Protocol) is a standard for connecting AI tools to software environments like code editors.\n- LLM-as-a-judge means another language model is used to grade outputs, which is a convenient but imperfect form of evaluation.\n- Traceability means being able to follow links between requirements, decisions, and tests.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Generative AI is transforming software development, but its impact on early stage engineering practices remains limited. This contributes to a growing disconnect between architectural intent and implementation. To this end, this research introduces Sdlicit as a knowledge-grounded multi-agent framework designed to enforce traceability across software engineering artifacts throughout the design phase. Integrated with Visual Studio Code and exposed through the Model Context Protocol (MCP), the system supports the transformation of unstructured client briefs into structured Statements of Work, Software Requirements Specifications, architecture decisions, and parser valid Gherkin scenarios. The evaluation shows that LightRAG-based grounding over engineering standards achieves high retrieval reliability, yielding a RAGAS faithfulness score of 0.974. Moreover, by maintaining artifact relationships by construction, Sdlicit produces dependency networks 5.4 times denser than conventional workflows (85.6 versus 15.8 links). Additionally, replay comparison of generated architectural decision records based on an input brief showed a fair amount of matching against ground-truth values; as assessed by a LLM-as-a-judge based evaluation. These findings reflect that knowledge-grounded and traceability-centric AI systems have the potential to strengthen pre-implementation software engineering processes and mitigate documentation drift.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35064",
-   "title": "Interactive Compiler Scheduling by Navigation",
-   "url": "https://arxiv.org/abs/2611.35064",
-   "authors": [
-    "Evan Williams",
-    "Justin Lubin",
-    "Rubens Lacouture",
-    "Sarah E. Chasins",
-    "Olivia Hsu"
-   ],
-   "label": "arXiv:2611.35064v1",
-   "primary_category": "cs.PL",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "Voya is an interactive synthesis tool that lets programmers build compiler schedules one decision at a time, mixing handwritten choices with autoscheduler hints, with stated validity and reachability guarantees, demonstrated in Halide (CPUs) and FuseFlow (sparse deep-learning on dataflow accelerators).",
-    "plain": "Compilers turn a program into fast machine code, and a \"schedule\" is the set of choices about how the work is arranged, such as the order of loops or how data is split up. Today programmers either write these choices by hand, which is powerful but hard, or let an automatic tool pick them, which is easy but often misses the best option. This paper presents Voya, a tool that lets a person make these choices step by step, using existing hand-written or automatically generated schedules as suggestions.",
-    "why": "The text reports that Voya-built schedules beat the fastest expert or autoscheduler schedules by up to 1.8x in Halide and 7.7x in FuseFlow, and that LLM agents using it matched direct FuseFlow scheduling with 2.3x fewer output tokens on average. These are the paper's own measurements; the broader claim that any compiler with a scheduling language could adopt this approach is a suggestion the authors make, not something tested here.",
-    "background": "- Compiler scheduling languages: separate what a program computes from how it is executed (the \"schedule\").\n- Halide: a domain-specific language for image-processing and array code on CPUs.\n- Autoscheduler: a tool that searches for a good schedule automatically.\n- FuseFlow: a compiler for sparse deep-learning models on dataflow accelerator hardware.\n- Validity and reachability guarantees: the tool ensures every intermediate and final schedule is legal and that the desired schedules can actually be reached.\n- LLM agents: language-model programs that write code; output tokens are the text they generate, a rough cost measure.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Compiler scheduling languages enable productive programming by separating high-level algorithms from schedules that determine how they are optimized. In current domain-specific compilers, programmers mainly choose between manual scheduling, which can reach any schedule but demands complex reasoning, and autoscheduling, which often restricts the scheduling space and falls short of expert performance. These approaches impose a tradeoff between performance and productivity, whereas programmers ideally want the benefits of both. We present Voya, an interactive synthesis tool that enables programmers to compose manual and autoscheduling approaches, with strong validity and reachability guarantees for both final schedules and the interactive process. Voya lets programmers build schedules one decision at a time, using existing handwritten and autoscheduler-generated schedules as sources of hints. We instantiate Voya for two domain-specific compilers: Halide on CPUs and FuseFlow for sparse deep-learning models on dataflow accelerators. Schedules authored with Voya can outperform the fastest existing expert-written or autoscheduler-generated schedules by up to 1.8x in Halide and 7.7x in FuseFlow. LLM agents using Voya match the performance of agents writing FuseFlow schedules directly with 2.3x fewer output tokens on average. Our results suggest that any compiler with a scheduling language can support interactive scheduling with strong guarantees.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34210",
    "title": "Direct cognition problem: a semantic skeleton of mathematics and its growth",
    "url": "https://arxiv.org/abs/2611.34210",

@@ -3,52 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.37878",
-   "title": "Multimessenger probes of the galactic to extragalactic cosmic-ray transition",
-   "url": "https://arxiv.org/abs/2611.37878",
-   "authors": [
-    "Cl\\'ement Pr\\'evotat",
-    "Rafael Alves Batista",
-    "Dmitri Semikoz",
-    "Sergey Koldobskiy"
-   ],
-   "label": "arXiv:2611.37878v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper models how extragalactic cosmic rays that enter the Milky Way propagate and produce secondary gamma rays and neutrinos, to estimate their share of the diffuse signal measured at PeV energies, and compares this with LHAASO gamma-ray data.",
-    "plain": "Cosmic rays are fast-moving charged particles that reach Earth from space, and scientists still do not know at what energy the source shifts from particles made inside our galaxy to particles arriving from outside it. This paper asks how much of the gamma-ray and neutrino glow seen at very high energies could come from outside-galaxy cosmic rays that travel through the Milky Way and collide with gas, light, and magnetic fields along the way. The authors' main conclusion is that the diffuse gamma-ray flux measured by LHAASO at PeV energies is dominated by Galactic sources, even though extragalactic cosmic rays may dominate the proton flux above about 10^17 eV.",
-    "why": "The transition between Galactic and extragalactic cosmic rays is a long-standing open question about where the most energetic particles come from. Combining cosmic-ray, gamma-ray and neutrino measurements from new detectors such as LHAASO, IceCube, KM3NeT and HAWC is one way to test models of their origin, though the abstract alone does not show how strongly the conclusion depends on the assumptions used.",
-    "background": "- Cosmic rays: high-energy particles (mostly protons) arriving from space; PeV means 10^15 electron-volts and 10^17 eV is much higher still.\n- Galactic vs. extragalactic cosmic rays: particles made inside the Milky Way versus those coming from other galaxies; the transition energy between them is unknown.\n- Secondary particles: gamma rays and neutrinos produced when fast cosmic rays collide with interstellar gas, photons, or magnetic fields during travel.\n- Diffuse flux: a glow averaged over the sky, not from one point source.\n- Detectors: LHAASO and HAWC (gamma rays), IceCube, KM3NeT and GVD (neutrinos).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The transition energy between Galactic and extragalactic cosmic rays remains an open question.Thanks to the new generation of experiments, observational windows are opening in PeV energies in neutrinos (IceCube, GVD and KM3NeT) and gamma rays (HAWC, LHAASO), complementing CR measurements in this energy range. This expanded dataset provides a more comprehensive framework for investigating the origins of CRs. This study seeks to estimate the contribution of extragalactic cosmic rays interacting in the Milky Way to the intensity of secondary particles such as gamma rays and neutrinos. Cosmic rays are injected from the border of the Galaxy, interacting with magnetic fields, photon fields and gas, producing secondaries during their propagation, which we use to reconstruct the intensity at Earth. We conclude that diffuse gamma-ray flux measured by LHAASO at PeV energies is dominated by Galactic sources, despite extragalactic cosmic rays can dominate the measured cosmic-ray proton flux above $10^{17}$ eV.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35903",
-   "title": "On the neutron star cooling in transient X-ray sources as probes of the neutron $^{3}\\mathrm{P}_{2}$ pairing",
-   "url": "https://arxiv.org/abs/2611.35903",
-   "authors": [
-    "M. Nava-Callejas",
-    "N. Chamel"
-   ],
-   "label": "arXiv:2611.35903v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "Simulates how transiently accreting neutron stars cool after outbursts to test whether neutron 3P2 superfluid pairing in the core is detectable in four X-ray sources, using seven pairing gap models.",
-    "plain": "Neutron stars are extremely dense stellar remnants. Some of them periodically pull gas from a companion star, heat up in bursts, and then cool back down, and the way they cool depends on what is happening inside them. This paper simulates that cooling for four such X-ray sources and compares the results with observed surface temperatures to see whether a particular kind of internal superfluidity (paired neutrons in a specific angular-momentum state) is needed.",
-    "why": "Rapid cooling of the Cassiopeia A neutron star has been taken as a hint of this superfluidity, so a test using different objects checks that idea independently. The authors find the data cannot yet confirm or rule it out, so the result is a constraint-in-progress rather than a settled answer.",
-    "background": "- Neutron star: a collapsed star roughly the mass of the Sun packed into a city-sized sphere.\n- Low-mass X-ray binary: a neutron star pulling matter from a companion star, which heats the surface and emits X-rays.\n- Transient source: one that has outbursts and then goes quiet, letting the star cool.\n- Superfluidity/pairing: neutrons in the core form pairs that flow without friction; the pairing gap sets the energy needed to break a pair and affects how fast the core cools by emitting neutrinos.\n- 3P2 pairing: a specific paired state of neutrons with orbital angular momentum 1 and total spin 2.\n- Cassiopeia A: a young supernova remnant whose central neutron star has been observed to cool unusually fast.\n- Effective surface temperature and chi-squared: the observed heat of the star's surface, and a standard measure of how well a model fits data (lower is better).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The observed rapid cooling of the isolated neutron star in Cassiopeia A is generally explained by the existence of neutron $^{3}\\mathrm{P}_{2}$ superfluidity in its core. However, the implications of neutron $^{3}\\mathrm{P}_{2}$ superfluidity for the cooling of neutron stars after an episode of mass accretion from a stellar companion in a low-mass X-ray binary has received little attention. We investigate the role of neutron $^{3}\\mathrm{P}_{2}$ superfluidity on the cooling of transiently accreting neutron stars after an outburst and compare the evolution of the effective surface temperature with observations of four different sources: MXB 165929, KS 1731260, IGR J17480-2446 (Ter5 X-2) and XTE J1701-462. Fully general relativistic simulations of neutron star cooling are performed using the code \\nscool. We consider seven neutron $^{3}\\mathrm{P}_{2}$ pairing gaps, six of them based on microscopic calculations with three different realistic nucleon-nucleon potentials and different many-body approximations, and one directly inferred from the rapid cooling of Cassiopeia A. We find that the presence of neutron $^{3}\\mathrm{P}_{2}$ superfluidity provides a very modest improvement to the fit of the cooling data. The $\\chi^2$ values with and without this neutron pairing channel differ by less than $10\\%$. With the four sources studied, no neutron $^{3}\\mathrm{P}_{2}$ pairing gap can be singled out. We find modest evidence in favor of gaps corresponding to $T_{c,n,\\mathrm{max}} \\approx 0.4-0.6$ GK, compatible with the constraints from the cooling of Cassiopeia A. The presence or absence of neutron $^{3}\\mathrm{P}_{2}$ superfluidity in neutron stars cannot be ruled out from current cooling data of transient X-ray sources. However, we raise the possibility that the $^{3}\\mathrm{P}_{2}$ pairing gap could be more tightly constrained by further observations of IGR or XTE.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33906",
    "title": "Fast radio bursts track cosmic star formation history with time delay: the effect of burst fluence",
    "url": "https://arxiv.org/abs/2611.33906",

@@ -3,49 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35192",
-   "title": "Landau constants for algebroid multifunctions",
-   "url": "https://arxiv.org/abs/2611.35192",
-   "authors": [
-    "Thomas Ransford"
-   ],
-   "label": "arXiv:2611.35192v1",
-   "primary_category": "math.CV",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper gives explicit quantitative bounds on the Landau constant L_n, the guaranteed disk radius in the image of algebroid multifunctions on the unit disk, extending Bloch's theorem from the n-valued setting.",
-    "plain": "The paper studies functions that return several values at each input point, described as roots of a polynomial whose coefficients depend on a complex variable. A classical result says that certain holomorphic functions always cover a disk of some size; an earlier paper extended this to these multi-valued cases. Here the authors put a concrete number on that guaranteed disk size, showing it is at least 1/(2^{15n} n^{6n}) and that the best possible size shrinks no slower than a specific formula of order n^{-3/2} as n grows.</plain>\n<parameter name=\"why\">Landau-type constants are sharp numerical quantities that show how much a function must cover, so explicit bounds are the kind of result that tests how far a theorem can be made precise. The text does not say what applications or further connections the authors expect, so beyond the complex analysis community its wider significance is unclear.</why>\n<parameter name=\"background\">- Holomorphic function: a complex-valued function that is differentiable in the complex sense on an open region, here the unit disk (points of modulus less than 1).\n- Bloch's theorem: a classical result saying a holomorphic function with nonzero derivative at 0 (normalized so the derivative is 1) maps some disk onto a region containing a disk of a guaranteed radius.\n- Landau constant: the best (largest) guaranteed radius of such a disk; finding its exact value is generally hard, so bounds are studied.\n- Multifunction / algebroid function: a rule assigning several complex values to each point, given as all roots w of a degree-n polynomial whose coefficients are holomorphic functions.\n- Asymptotic notation: O(n^{-2}) means a term that goes to zero at least as fast as a constant times n^{-2} as n grows.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": true
-   },
-   "abstract": "In an earlier paper, Bloch's theorem was extended to multifunctions on the unit disk of the form $$ F(z)=\\{w\\in\\mathbb{C}: w^n+a_1(z)w^{n-1}+\\dots+a_{n-1}(z)w+a_n(z)=0\\}, $$ where $n$ is an integer with $n\\ge1$ and $a_1,\\dots,a_n$ are holomorphic functions on the unit disk and $a_1'(0)=1$. In this paper, we quantify this result by showing that the image of $F$ always contains a disk of radius $1/(2^{15n}n^{6n})$. Denoting by $L_n$ the supremum of all radii with this property (the Landau constant of degree $n$), we further show that $L_n\\le (3\\pi\\sqrt{3}/2)^{1/2}n^{-3/2}+O(n^{-2})$ as $n\\to\\infty$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.37427",
-   "title": "On the value distribution theory of $J$-holomorphic Brody curves",
-   "url": "https://arxiv.org/abs/2611.37427",
-   "authors": [
-    "Dinh Tuan Huynh",
-    "Yunling Chen"
-   ],
-   "label": "arXiv:2611.37427v1",
-   "primary_category": "math.CV",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper proves a Second Main Theorem-type inequality for Brody curves (entire curves of bounded derivative) that are J-holomorphic for a tamed almost complex structure on CP^2, extending a Da Costa–Duval result and yielding a linear area growth bound for curves omitting two J-lines.",
-    "plain": "The paper studies smooth \"curves\" that stretch across a generalized version of the complex projective plane, where the usual complex structure is replaced by a more flexible one. It shows that, for such curves that avoid enough special lines, a counting inequality holds in the same spirit as classical Nevanlinna theory, which limits how often a curve can hit a set of lines. A consequence is that if the curve misses two of these lines, the area it covers grows at most linearly with the radius.",
-    "why": "It extends a known result from the standard complex setting to the more general almost complex setting, and it answers a question raised by Gaussier and Tsukamoto. The text does not say more about wider impact, so the broader significance is best judged by specialists.",
-    "background": "- Complex analysis: holomorphic maps are smooth maps compatible with a complex structure; entire curves are such maps defined on the whole complex plane.\n- Almost complex structure J: a rule that turns each tangent space into a complex space without requiring the usual integrability; \"tamed\" by the Fubini–Study form means J keeps it compatible with area.\n- CP^2 and J-lines: the complex projective plane, and the analogues of straight lines for J.\n- Brody curve: an entire curve whose derivative is bounded, so it cannot blow up in a simple way.\n- Nevanlinna theory / Second Main Theorem: classical results bounding how a function's growth is shared among a set of values or lines.\n- Growth notation: T_f(r) and N_f(r, L) measure how the curve's size and its intersections with lines grow as the radius r increases; o(r^2) is an error term negligible at large r.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Let $J$ be a smooth almost complex structure on $\\mathbb{CP}^2$ tamed by the Fubini--Study form. For a $J$-holomorphic Brody curve $f:\\mathbb{C}\\to (\\mathbb{CP}^2,J)$ and a family of $q\\ge2$ $J$-lines $\\{L_i\\}_{1\\le i\\le q}$ in general position, we prove the following Second Main Theorem type estimate \\[ (q-1)T_f(r)\\le \\sum_{i=1}^q N_f(r,L_i)+o(r^2). \\] This extends a result of Da Costa-Duval \\cite{Dacosta-Duval2013} to almost complex setting. As an application, we show that if a Brody $J$-holomorphic curve \\(f\\) omits two $J$-lines, then its area has linear energy growth \\[ \\int_{\\D_r}f^*\\omega_{\\FS}=O(r), \\] which answers a question posted by Gaussier--Tsukamoto \\cite{Gaussier-Tsukamoto}.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33697",
    "title": "Singularities in global pluripotential theory",
    "url": "https://arxiv.org/abs/2611.33697",

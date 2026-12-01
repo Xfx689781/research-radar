@@ -3,50 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.34968",
-   "title": "Hasse Refinement and Message-Passing Depth for Sheaf-Inspired Learning",
-   "url": "https://arxiv.org/abs/2611.34968",
-   "authors": [
-    "Neria Baris"
-   ],
-   "label": "arXiv:2611.34968v1",
-   "primary_category": "math.AT",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper compares color refinement on the Hasse graph of a simplicial complex with a four-channel refinement, showing equal final distinguishing power but a two-fold speedup, and builds a Hasse-graph simulation of four-channel message-passing networks with depth bounds for Hodge Laplacian and polynomial filters.",
-    "plain": "The paper studies how well local message-passing rules can tell apart shapes made of points, edges, triangles and their higher-dimensional analogues (simplicial complexes), which are a standard way to represent structured data. The authors show that a richer rule, which listens to four kinds of neighbors, can reach the same final distinctions as a simpler rule on the Hasse graph but in half as many rounds, and that this factor is tight. They also show how to simulate the richer network using only the simpler communication pattern, with explicit bounds on rounds and memory.",
-    "why": "It gives precise limits on how many communication rounds higher-order neural-style models need, which matters for designing efficient topological and sheaf-based learning methods. The connection to practical learning performance is not established in the text, which focuses on theory and small validation experiments.",
-    "background": "- Simplicial complex: a collection of vertices, edges, triangles and higher analogues glued together, used to model higher-order relations in data.\n- Hasse graph: a graph whose nodes are the cells of the complex, linked when one is a face of another.\n- Color refinement: an iterative procedure where each node updates a label from its neighbors' labels; it is a standard yardstick for what message-passing networks can distinguish.\n- Stabilization: the point where further rounds of refinement no longer split any classes.\n- Cellular sheaf and Hodge Laplacian: a way of attaching data vectors to cells and a matrix operator that generalizes the graph Laplacian to higher dimensions.\n- Polynomial filter of degree p: a learned operator built from p applications of the Laplacian-type matrix, which corresponds to p rounds of local propagation.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Simplicial complexes are a central tool in Topological Data Analysis (TDA). We compare color refinement on the Hasse graph of a simplicial complex with a richer refinement procedure employing four neighborhood channels: faces, cofaces, and adjacencies mediated by shared faces or cofaces. We prove that both procedures attain the same distinguishing power upon stabilization, but that the richer procedure can achieve distinction in half as many rounds. We show that this bound is tight, even for connected one-dimensional simplicial complexes. Under suitable assumptions, we construct an exact simulation of four-channel message-passing networks using only communication along the Hasse graph, and establish explicit bounds on computational depth and memory requirements. In particular, we prove that applying the Hodge Laplacian of a constant cellular sheaf can be implemented in two communication rounds, while a polynomial filter of degree \\(p\\) can be implemented in \\(2p\\) rounds; this bound is tight in the worst case. Computational experiments validate the simulation up to numerical precision and investigate the time and memory costs of the different implementations. These results clarify the relationship between the combinatorial-topological structure of data, the distinguishing power of local learning mechanisms, and the computational resources required to exploit higher-order relations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.37808",
-   "title": "Exotic diffeomorphisms and psc metrics on the 4-sphere",
-   "url": "https://arxiv.org/abs/2611.37808",
-   "authors": [
-    "Sungkyung Kang",
-    "JungHwan Park",
-    "Masaki Taniguchi"
-   ],
-   "label": "arXiv:2611.37808v1",
-   "primary_category": "math.GT",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper shows that all homotopy 4-spheres and homotopy K3 surfaces admit exotic diffeomorphisms detected by family Seiberg–Witten theory, and uses the same proof to show the space of positive scalar curvature metrics on the standard 4-sphere is disconnected, with nontrivial fundamental group in each component and nontrivial homotopy groups in infinitely many degrees for the component containing the round metric.",
-    "plain": "This is a research result in geometric topology, the study of shapes and their deformations. It asks whether certain smooth \"relabelings\" of a four-dimensional sphere, which are not simply stretchings or twistings you can undo, really exist, and how many different ways a sphere can be given a curved shape with positive curvature everywhere. The authors answer yes to both, using a tool from physics-inspired gauge theory (Seiberg–Witten theory) applied to families of shapes.",
-    "why": "Four-dimensional space is the one dimension where smooth structures behave strangely, so results about exotic maps and curvature spaces there are of interest to specialists in topology and geometry. The text does not say what broader applications it might have, and I have no basis in the text to claim any.",
-    "background": "- Diffeomorphism: a smooth, reversible change of shape that can be stretched or bent but not torn.\n- Exotic: a map or smooth structure that is topologically the same as a standard one but not smoothly equivalent to it.\n- Homotopy 4-sphere: a space that has the same basic topology as the 4-dimensional sphere but may differ smoothly.\n- K3 surface: a specific well-studied four-dimensional complex geometric shape.\n- Positive scalar curvature (psc) metric: a way of measuring distances so that the space bends positively overall at every point.\n- Connected components and fundamental group: whether a family of metrics splits into separate pieces, and whether loops within a piece can be contracted.\n- Homotopy groups: finer invariants recording higher-dimensional spheres mapped into a space, up to deformation.\n- Seiberg–Witten theory: a gauge-theory invariant from mathematical physics used to distinguish smooth structures; \"family\" version applies it to parametrized families.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We show that all homotopy 4-spheres and homotopy K3 surfaces admit exotic diffeomorphisms detected by family Seiberg--Witten theory. Using its proof, we also show that the space of positive scalar curvature metrics on the standard 4-sphere is disconnected, each of its connected components has nontrivial fundamental group, and its component that contains the standard round metric has nontrivial homotopy groups in infinitely many degrees.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.33663",
    "title": "Graded Monoidal Categories and Internalization",
    "url": "https://arxiv.org/abs/2611.33663",

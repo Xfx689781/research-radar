@@ -3,48 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.37572",
-   "title": "On the Finiteness of Reflections in Minkowski Billiards in a Polyhedral Angle",
-   "url": "https://arxiv.org/abs/2611.37572",
-   "authors": [
-    "Roman Barinov"
-   ],
-   "label": "arXiv:2611.37572v1",
-   "primary_category": "math.DS",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "For billiards in a polyhedral cone with a smooth, strictly convex Minkowski norm, the paper proves every trajectory has finitely many wall reflections, and gives an example where a trajectory can reflect arbitrarily many times.",
-    "plain": "This paper studies a billiard-ball problem: a point moves in a straight line inside a corner-shaped region with flat walls and bounces off the walls. The authors ask whether such a path can bounce forever in a finite stretch, but here the geometry uses a different way of measuring distance (a Minkowski norm) instead of ordinary Euclidean distance. They prove that every path bounces off the walls only finitely many times.",
-    "why": "Finiteness results like this tell us when a billiard system is well behaved, which matters for dynamical systems and related questions about how trajectories can behave. The paper also shows that the count of bounces need not be bounded in general, which marks a limit on what can be guaranteed. I am not certain of wider connections beyond this topic from the text alone.",
-    "background": "- A billiard: a point moving in straight lines inside a region, reflecting off its boundary, like a ball on a pool table.\n- A polyhedral cone: a corner-shaped region bounded by flat faces (walls), as in the inside of a sharp-edged corner in several dimensions.\n- A normed space: a space where length is measured by a rule (a norm) other than the usual straight-line distance.\n- Minkowski norm: a norm defined by a convex shape; \"smooth strictly convex\" means the unit ball has no corners and no flat edges, so it is round-like.\n- Reflection finiteness: whether a trajectory can hit walls infinitely often in finite time or only a finite number of times.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We prove that in a Minkowski billiard in a polyhedral cone, that is a billiard in a polyhedral cone in a normed space with a smooth strictly convex norm, any billiard trajectory has only finitely many reflections off the walls. We also give an example of a billiard that admits a trajectory with arbitrarily many reflections.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.36712",
-   "title": "The Local H\\\"older Exponent of Core Entropy",
-   "url": "https://arxiv.org/abs/2611.36712",
-   "authors": [
-    "Jacob Kewarth"
-   ],
-   "label": "arXiv:2611.36712v1",
-   "primary_category": "math.DS",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper computes the local Hölder exponent of core entropy h(M) for primitive unicritical majors, showing it equals h(M)/log d when h(M) > 0, and gives an explicit multicritical counterexample to the same relationship.",
-    "plain": "This paper studies how smoothly a number called \"core entropy\" changes as you vary a parameter. Core entropy is a measure of complexity attached to certain shapes that come from iterating polynomial maps. The authors find an exact formula for the smoothness rate in one main family of cases, and show that the same formula fails for a broader family.",
-    "why": "The text only gives the main claims and a counterexample, so its wider significance is not shown here. It plausibly connects to the study of how complexity of polynomial dynamics varies across parameter families, but the text does not say so explicitly.",
-    "background": "- Core entropy: a complexity measure (like a growth rate of possible symbolic behaviours) attached to a polynomial's dynamics.\n- Hölder exponent: a number describing how tightly a function is bounded near a point, measuring how smooth or rough it is there (a rate of \"continuity\").\n- Unicritical polynomial: a polynomial with only one critical point, such as z^d + c, where d is the degree.\n- Primitive major: a particular kind of combinatorial object (an admissible kinneading-type invariant) encoding the dynamics; the text does not define it further.\n- Multicritical: having more than one critical point, the setting where the formula is shown to fail.\n- Logarithm of the degree (log d): the normalising factor in the formula.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Here we study the local H\\\"older exponent of core entropy $h(M)$. For degree $d$ unicritical primitive majors $M$ we show the H\\\"older exponent equals $h(M) / \\log d$ whenever $h(M) > 0$. For multicritical majors we give an explicit counterexample to the relationship.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34165",
    "title": "Entropic continuity of Lyapunov exponents in arbitrary dimension",
    "url": "https://arxiv.org/abs/2611.34165",

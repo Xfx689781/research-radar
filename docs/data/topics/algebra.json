@@ -3,49 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35546",
-   "title": "Graph Lie algebras and their central extensions",
-   "url": "https://arxiv.org/abs/2611.35546",
-   "authors": [
-    "Ivan Sechin",
-    "Nicolai Reshetikhin"
-   ],
-   "label": "arXiv:2611.35546v1",
-   "primary_category": "math.RT",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper introduces a new family of infinite-dimensional Lie algebras built as central extensions of graph Lie algebras that satisfy special isotropy conditions, presented as a generalization of affine Kac-Moody algebras.",
-    "plain": "This paper is about a new kind of mathematical structure called a Lie algebra, which is a set of abstract \"symmetry generators\" that can be combined with one another. The authors propose a broad new class of these structures, built from graphs (dot-and-line diagrams) with extra conditions, and show that it includes the well-known affine Kac-Moody algebras as a special case. The abstract gives only this high-level description, so the details of the construction and any results beyond it are not visible here.",
-    "why": "Kac-Moody algebras are a central family in representation theory and mathematical physics, so a framework that extends them may be of interest to specialists. The text does not say what new theorems or applications follow, so its wider significance is uncertain.",
-    "background": "- Lie algebra: an algebraic structure describing continuous symmetries, with a bracket operation that combines two elements.\n- Infinite-dimensional: the algebra has infinitely many independent generators, unlike the familiar finite-dimensional cases.\n- Affine Kac-Moody algebra: a well-studied infinite-dimensional Lie algebra arising from a finite one, important in physics and representation theory.\n- Graph Lie algebra: a Lie algebra whose generators and relations are encoded by a graph (vertices and edges).\n- Central extension: a larger algebra obtained by adding a central element that commutes with everything, modifying the bracket.\n- Isotropy condition: a constraint of the form used to keep a bilinear form or structure consistent; the text does not specify it.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We propose a new class of infinite-dimensional Lie algebras which naturally generalizes affine Kac--Moody algebras. They are extensions of graph Lie algebras with special isotropy conditions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35883",
-   "title": "Finite $p$-groups of class two with a small multiple holomorph II",
-   "url": "https://arxiv.org/abs/2611.35883",
-   "authors": [
-    "A. Caranti"
-   ],
-   "label": "arXiv:2611.35883v1",
-   "primary_category": "math.GR",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper constructs families of finite p-groups of class two and exponent p^2, of arbitrarily large rank, whose multiple holomorph exceeds the holomorph by the minimal possible factor p-1, using adjoint modules of simple Lie algebras and their invariant trilinear forms.",
-    "plain": "This is about a family of finite symmetric-type structures built from groups of prime-power size, studied through how many ways their elements can be shuffled while preserving the group's structure. An earlier paper gave examples of this kind only for small sizes; this paper extends the construction to families whose size can be made arbitrarily large. The method uses known algebraic objects (adjoint modules of simple Lie algebras) and a classification of certain trilinear forms on them.</plain>\n<parameter name=\"why\">The text shows a concrete extension: constructions that were limited to small rank are now given for arbitrarily large rank, for suitable primes. Its wider connections are not discussed in the given text, so I cannot say more about its significance beyond this specialist setting.",
-    "why": "",
-    "background": "- Finite p-group: a group whose number of elements is a power of a prime p.\n- Class two: the group is \"nearly abelian\"; commutators are central.\n- Exponent p^2: every element raised to the power p^2 gives the identity.\n- Holomorph: the group together with its automorphisms (structure-preserving relabelings), forming a larger group.\n- Multiple holomorph: a larger object that also includes maps between the group and its regular-permutation copies; the paper studies how much bigger it is than the holomorph.\n- Minimal order p-1: the smallest possible size of the quotient in question.\n- Adjoint module: the Lie algebra viewed as a representation of itself.\n- Invariant trilinear form: a symmetric-style three-input function preserved by the symmetry group of the object.\n- Rank: the number of generators needed in a minimal generating set (informally, the dimension of the underlying structure).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In a previous paper, Cindy Tsang and the author constructed finite $p$-groups of class two and exponent $p^{2}$, for primes $p > 2$, with a multiple holomorph as small as possible, in the sense that the quotient of the multiple holomorph by the holomorph has the minimal possible order $p - 1$. Those groups had small rank, and the methods were direct. In this paper we construct families of finite $p$-groups of class two and exponent $p^{2}$, for suitable primes $p$, of arbitrarily large rank and with a multiple holomorph as small as possible. The construction is based on the adjoint modules of simple Lie algebras and simple groups of Lie type, and relies on the classification of their invariant trilinear forms.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34409",
    "title": "Galois scalar extension of simple Lie algebras",
    "url": "https://arxiv.org/abs/2611.34409",

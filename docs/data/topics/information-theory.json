@@ -3,51 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35654",
-   "title": "The covering radii of a class of antiprimitive BCH codes",
-   "url": "https://arxiv.org/abs/2611.35654",
-   "authors": [
-    "Ketong Ren",
-    "Haode Yan",
-    "Cuiling Fan"
-   ],
-   "label": "arXiv:2611.35654v1",
-   "primary_category": "cs.IT",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper determines the covering radius of the antiprimitive BCH code C_(q,q^m+1,3,0) for all prime powers q and positive integers m, using analysis of systems of equations over finite fields, and notes a subfamily that is both MDS and quasi-perfect.",
-    "plain": "The paper studies error-correcting codes, which are ways of adding structured redundancy to data so that mistakes can be detected and fixed. It focuses on the covering radius, a measure of the worst-case distance from any possible received message to the nearest valid codeword. The authors work out this value for one specific family of these codes, covering all prime-power field sizes and all positive integer parameters m.",
-    "why": "The covering radius governs how hard maximum-likelihood decoding is in the worst case, and the text says antiprimitive BCH codes have been much less studied than primitive ones. The text also reports a side result: a subfamily that is both MDS and quasi-perfect, which are special optimal-type properties of codes; the wider implications beyond this are not stated in the text.",
-    "background": "- Linear code: a set of codewords forming a vector subspace over a finite field, used to protect data from noise.\n- Finite field (Galois field) GF(q): a finite number system with q elements, where q is a prime power.\n- BCH code: a family of linear codes built from roots of polynomials over finite fields, valued for error correction and efficient decoding.\n- Primitive vs. antiprimitive BCH code: a classification by how the code length relates to the field size; antiprimitive codes have length one more than a power of q (here q^m+1).\n- Covering radius: the largest distance from any vector in the space to the nearest codeword; smaller means more complete coverage.\n- Maximum-likelihood decoding: decoding by picking the codeword closest to what was received.\n- MDS code: a code meeting the maximum possible minimum distance for its size; quasi-perfect: a code whose covering radius is only slightly larger than its error-correcting radius.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The covering radius is a fundamental parameter of linear error-correcting codes and plays a central role in maximum likelihood decoding. BCH codes form an important class of linear codes, owing to their strong error-correcting capability and efficient encoding and decoding algorithms. However, compared with primitive BCH codes, the covering radii of antiprimitive BCH codes remain much less studied. In this paper, we study the covering radius of a specific family of antiprimitive BCH codes, namely \\(\\C_{(q,q^m+1,3,0)}\\), for all prime powers \\(q\\) and positive integers \\(m\\). Our approach is based on the analysis of several systems of equations over finite fields. As a byproduct, we identify a subfamily within this family that is simultaneously MDS and quasi-perfect.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.35348",
-   "title": "Asymptotically good construction of EAQECC with controlled amount of entanglement",
-   "url": "https://arxiv.org/abs/2611.35348",
-   "authors": [
-    "Ryutaroh Matsumoto",
-    "Ferruh \\\"Ozbudak"
-   ],
-   "label": "arXiv:2611.35348v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "The paper builds asymptotically good linear codes with controlled Euclidean hull dimensions and uses Steane's enlargement to obtain asymptotically good entanglement-assisted quantum error-correcting codes whose entanglement amount can be tuned, with explicit rate and distance bounds compared to the entanglement-assisted quantum Gilbert–Varshamov bound.",
-    "plain": "The paper is about protecting quantum information from noise by using codes whose error-correcting power comes with a chosen amount of shared entanglement. Earlier long-code constructions of this kind always used the maximum possible entanglement, while the authors' method lets the amount be set, which matters because less entanglement is usually easier to supply. The text reports asymptotic rate and distance formulas and says they beat a known benchmark bound on some intervals for large field sizes, and they extend the result to all finite fields, including binary.",
-    "why": "Entanglement is costly in quantum communication, so codes whose entanglement can be dialed down may be more practical. The work extends asymptotic code theory to a setting where it was previously limited to maximal entanglement; its practical reach depends on details the summary does not give.",
-    "background": "- Linear error-correcting codes: sets of vectors over a finite field, judged by rate (information per symbol) and relative distance (fraction of errors correctable).\n- Asymptotically good: rate and distance both stay positive as code length grows.\n- Quantum error correction: protecting quantum states from noise; entanglement-assisted codes let sender and receiver share entangled pairs to boost performance.\n- Euclidean hull: the intersection of a code with its dual, whose dimension controls how the code can be used in quantum constructions.\n- Entanglement ratio: the fraction of the maximum entanglement actually used.\n- Gilbert–Varshamov bound: a standard benchmark guaranteeing codes of a given rate and distance exist.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We show a construction of asymptotically good linear codes with controlled dimensions of Euclidean hulls. By using it and Steane's enlargement construction for EAQECCs (entanglement-assisted quantum error-correcting codes), we propose a construction of asymptotically good EAQECCs with a controllable amount of entanglement, in contrast to the previous asymptotic constructions of EAQECCs whose amounts of entanglement were fixed to the maximal, while a smaller amount of entanglement is generally preferred in quantum error correction. We also determine the asymptotic parameters of the proposed EAQECCs. For every square $q > 9$, the information rate is at least $1+\\theta-2/(\\sqrt{q}-1)-(2q+1)\\delta/(q+1)$ on a large interval, where $\\delta$ is the relative distance and $\\theta$ is the entanglement ratio, and for every square $q \\geq 361$ this exceeds the entanglement-assisted quantum Gilbert--Varshamov bound on an explicit interval. By field expansion and concatenation, we also obtain asymptotically good EAQECCs with a controllable amount of entanglement over every finite field, including the binary field.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34468",
    "title": "Exponential Analysis for Trace-Distance Errors in Quantum Information Theory",
    "url": "https://arxiv.org/abs/2611.34468",

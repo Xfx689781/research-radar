@@ -3,52 +3,6 @@
  "updated": "2026-12-01",
  "papers": [
   {
-   "uid": "arxiv:2611.35102",
-   "title": "Constraining the Nature of Dark Matter Subhalos with Lensed Gravitational Waves",
-   "url": "https://arxiv.org/abs/2611.35102",
-   "authors": [
-    "Luka Vujeva",
-    "Maddalena Reggio",
-    "Jose Mar\\'ia Ezquiaga",
-    "Maya Silverman",
-    "Sarah Pearson"
-   ],
-   "label": "arXiv:2611.35102v1",
-   "primary_category": "gr-qc",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "This paper proposes that strongly lensed gravitational waves, which would appear as extra copies of a signal with wave-optics distortions, can constrain how dark matter clumps into subhalos at small scales, including core-collapsed subhalos and self-interacting versus cold or warm dark matter models.",
-    "plain": "Dark matter is invisible, so scientists try to infer how it is clustered on small scales. This paper looks at ripples in spacetime (gravitational waves) from distant merging black holes or neutron stars that can be bent by a foreground clump of dark matter, creating extra, delayed copies of the same signal. The authors argue that counting and studying these copies could tell different dark matter models apart.",
-    "why": "The small-scale clumping of dark matter is an open question, and the paper suggests gravitational waves as a new way to test it. The text reports projected sensitivities (for example, distinguishing self-interacting from cold or warm dark matter at roughly 3 to 5 sigma within 3 years of next-generation detectors), but these are forecasts from the authors, not measured results, and their dependence on assumed event rates is noted in the abstract.",
-    "background": "- Dark matter: unseen matter that makes up most of the matter in the universe; its small-scale clumping (subhalos) is not well known.\n- Subhalo: a smaller dark matter clump inside a larger halo around a galaxy.\n- Core collapse: a process in self-interacting dark matter where a subhalo's centre becomes very dense.\n- Cold, warm, and self-interacting dark matter: competing models that differ in how particles move and interact, which changes how much small clumps form.\n- Gravitational lensing: bending of light or gravitational waves by mass along the line of sight, which can split one signal into multiple images.\n- Wave-optics effects: interference-like distortions that appear when the wavelength of a gravitational wave is comparable to the size of the lensing object.\n- Sigma: a measure of statistical confidence; higher means a result is less likely to be chance.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The nature of dark matter remains elusive. A key open question is how much it clumps at small scales, with recent observations finding high concentrations consistent with core-collapsed subhalos. In this Letter, we show that strongly lensed gravitational waves can discover or constrain such substructures, which would produce additional copies of the original signal and wave-optics features. We find that within 3 years of next-generation ground-based detectors, one could distinguish self-interacting scenarios from cold and warm dark matter at $\\sim$ 3-5$\\sigma$. Even with conservative rates, a single additional copy detected during 10 years of current observatories would disfavor cold dark matter at $>2\\sigma$. Finally, we report that those collapsed low mass subhalos produce a median of $\\sim5$ times greater wave-optics effects in future space-based detector's signals. This further motivates the use of gravitational waves as a premier probe of the nature of dark matter at small scales.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.37391",
-   "title": "A precise test of the $\\Lambda$CDM cosmology with baryon acoustic oscillations and supernovae",
-   "url": "https://arxiv.org/abs/2611.37391",
-   "authors": [
-    "George Efstathiou"
-   ],
-   "label": "arXiv:2611.37391v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-12-01",
-   "summary": {
-    "one_liner": "A test of the standard LCDM cosmological model that combines DESI baryon acoustic oscillation distances with two new supernova compilations (Unite and DES-Dovekie), rotated into components aligned with CMB degeneracy lines, and compares them against Planck-ACT predictions.",
-    "plain": "Cosmologists use measured distances across the universe to check whether the standard model of cosmic expansion still holds. This paper compares new galaxy-survey distance measurements from DESI with two updated supernova datasets and with predictions from the cosmic microwave background, the afterglow of the early universe. The distances match the predictions very closely over most of the range studied, but the nearest measurement and a matter-density comparison show small tensions of about 2 sigma (statistical standard deviations).",
-    "why": "The paper argues that the apparent hints of evolving dark energy could come from small supernova-sample differences or from systematic issues in the CMB data, rather than from new physics. Whether those tensions are real or artifacts is still open, so the authors' conclusion that neither rejecting nor confirming the standard model is justified at present is the key point to watch.",
-    "background": "- LCDM: the standard model of cosmology, with cold dark matter and a cosmological constant (dark energy that does not change over time).\n- Baryon acoustic oscillations (BAO): a ripple pattern from the early universe imprinted on galaxy distributions, used as a 'standard ruler' to measure cosmic distances.\n- Cosmic microwave background (CMB): the leftover radiation from about 380,000 years after the Big Bang; Planck and ACT are telescopes that measured it.\n- Supernovae (SN): exploding stars used as 'standard candles' to measure distances; Unite and DES-Dovekie are two compilations of them.\n- Equation of state w(z): a number describing how dark energy's pressure relates to its energy density, possibly changing with redshift (look-back time).\n- Sigma: a measure of how unlikely a difference is due to chance alone; about 2 sigma is modest and not usually considered decisive.\n- Matter density omega_m: the fraction of the universe's energy contained in matter, a key parameter in cosmology.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We test the LCDM cosmology inferred from Planck and the Atacama Cosmology Telescope (ACT) using updated baryon acoustic oscillation (BAO) measurements from the Dark Energy Spectroscopic Instrument (DESI) combined with the new Unite and Dark Energy Survey (DES) Dovekie supernova compilations. We rotate the BAO distances into components perpendicular and parallel to the cosmic microwave background (CMB) degeneracy lines, which isolate a geometric test of LCDM from a measurement of the matter density $\\omega_m$ at each BAO redshift. The perpendicular distances agree with the Planck-ACT+SN LCDM predictions over the redshift range 0.51-2.33 to extremely high precision. For the lowest DESI redshift, z = 0.295, the consistency of the perpendicular distance with the Planck-ACT+SN prediction is dependent on the SN sample. The Unite sample differs from the CMB prediction by ~2.2$\\sigma$, while the results for DESI-Dovekie depend on the fidelity of a small number of SN at redshifts z < 0.1 which were not observed by DES. Small differences between the SN samples can be absorbed by the extra degrees of freedom associated with parameterizations of the equation of state $p/\\rho c^2 = w(z)$ leading to apparent evidence for evolving dark energy. From both SN samples, the parallel distances prefer a lower $\\omega_m$ than the Planck-ACT LCDM value by about 2$\\sigma$. Although this is not a serious discrepancy, we argue that the CMB results may also be affected by small systematics, including the reionization optical depth, possible deviations from a power-law curvature fluctuation spectrum on large scales, and differences between CMB likelihoods. Each of these potential systematics can mimic evolving dark energy. Until such systematics are better understood, we contend that there is no compelling case at this time either to reject LCDM or to conclude that dark energy evolves.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2611.34172",
    "title": "Black hole accretion flows as dark matter bolometers",
    "url": "https://arxiv.org/abs/2611.34172",
