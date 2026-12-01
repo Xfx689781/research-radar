@@ -1,7 +1,75 @@
 {
  "slug": "neuroscience",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.23.768676",
+   "title": "Nanofabricated ultraflexible electrodes for chronic, high-density neural recording and stimulation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768676v1",
+   "authors": [
+    "Wang, W.",
+    "Ma, Y.",
+    "Zolotavin, P.",
+    "Sun, L.",
+    "Wang, H.",
+    "Lee, K. H.",
+    "Katlowitz, K. A.",
+    "Kelly, C. A.",
+    "Zhu, H.",
+    "Yin, R.",
+    "Sun, Y.",
+    "Kim, R.",
+    "De La Palma Piedras, L.",
+    "Zhang, J.",
+    "Liu, Y.",
+    "Zhang, X.",
+    "Mickiewicz, E. A.",
+    "Adenekan, P.",
+    "Provenza, N. R.",
+    "Rao, G.",
+    "Karpova, A. Y.",
+    "Hayden, B. Y.",
+    "Sheth, S. A.",
+    "Frank, L. M.",
+    "Luan, L.",
+    "Xie, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.23.768676 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper reports an electron-beam lithography method for ultraflexible polymer neural probes with up to 512 channels in a 240 µm² cross-section, tested in chronic animal recordings, intracortical stimulation, and intraoperative human temporal cortex recordings.",
+    "plain": "Brain implants that record or stimulate nerve activity are limited by how many tiny electrodes can fit on a thin, soft probe. This work uses a very precise nanofabrication technique to pack many more electrode channels onto ultrathin flexible polymer probes, reporting up to 512 channels in a very small footprint. The authors describe using these probes to track the same neurons for months in animals, to stimulate and record locally, and to record speech-related activity during brain surgery in people.",
+    "why": "Higher channel density on soft, long-lasting probes could make it possible to follow the same neurons over time and to combine recording with targeted stimulation, which matters for research and brain-computer interfaces. The text reports these capabilities but the summary alone does not show how the results compare with existing probes in detail, so the scale of the advance should be checked against the full paper.",
+    "background": "- Neural probe: a thin device placed in the brain that picks up electrical signals from neurons (recording) or sends small currents to them (stimulation).\n- Channel / electrode: a single contact point on the probe; more channels means more neurons can be monitored at once.\n- Flexible/ultraflexible polymer: soft, thin plastic-like material that moves with brain tissue and may reduce scarring over time.\n- Electron-beam lithography (EBL): a nanoscale patterning method that uses a focused electron beam to draw very fine circuit features.\n- Single-unit isolation: separating the signal of one individual neuron from its neighbours.\n- Functional connectivity: which brain regions or neurons influence each other's activity.\n- Brain-computer interface (BCI): a system linking brain activity to external devices or to stimulation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Flexible neural probes enable stable, long-term recording and stimulation with minimal tissue disruption, but their electrode density and channel count remain limited. Here, we report an electron-beam lithography (EBL) manufacturing strategy for ultraflexible polymer probes that increases channel density by over tenfold, accommodating up to 512 channels within a cross-sectional area of 240 {micro}m2. These high-density probes improve single-unit isolation, resolve functional connectivity, and enable months-long tracking of neuronal ensembles. Combined intracortical microstimulation and simultaneous recordings further enable spatially selective modulation and mapping of local microcircuits. We demonstrate these capabilities across diverse chronic animal models and establish translational feasibility through stable intraoperative recordings of lexical-semantic representations in human temporal cortex. Together, nanofabricated ultraflexible probes provide a versatile platform for longitudinal circuit investigations and high-density bidirectional brain-computer interfaces integrating neural recording with spatially selective stimulation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.28.769925",
+   "title": "Firing Rate Homeostasis Supports Spike-based Learning Through Irregular Spiking",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769925v1",
+   "authors": [
+    "Li, H.",
+    "Levenstein, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.28.769925 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Trained spiking neural networks on reinforcement learning tasks and show that a weak homeostatic pull toward a non-zero target firing rate, rather than strict silence or unregularized activity, supports learning, irregular spiking, and balanced excitation-inhibition, with inhibitory plasticity matching gradient-based regularization under Dale's law.",
+    "plain": "Brain cells keep their firing rates in a stable, low range through slow self-adjusting processes called homeostatic plasticity. This study asks whether that stabilizing process also helps networks of spiking neurons learn tasks, much as a regularization penalty helps ordinary machine-learning models generalize. The authors trained simulated spiking networks on reinforcement learning tasks and report that a \"loose\" target, which gently nudges neurons toward a modest non-zero rate, worked best.",
+    "why": "It links a known feature of cortex, irregular spiking at low rates, to how learning signals reach neurons, which could inform both neuroscience models and training methods for spiking networks. The text is only an abstract, so the strength of the evidence and the scope of the tasks cannot be judged from it alone.",
+    "background": "- Spiking neural networks: models where neurons communicate with discrete electrical pulses (spikes) rather than continuous values.\n- Homeostatic plasticity: slow feedback that keeps a neuron's activity within a stable range.\n- Regularization: a penalty added during machine-learning training to prevent overfitting and improve generalization.\n- Firing rate: how many spikes a neuron fires per second.\n- Irregular spiking / Poisson-like firing: spike timing that looks random; \"super-Poisson\" means more variable than random.\n- Dale's law: a neuron releases either excitatory or inhibitory signals, not both.\n- Inhibitory synaptic plasticity: adjustment of the strength of connections from inhibitory neurons, which helps balance excitation and inhibition.\n- Reinforcement learning: learning from reward or failure signals.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Neuronal activity in the mammalian forebrain is characterized by irregular spiking at low baseline rates, which are maintained by \"homeostatic\" plasticity of synapses and excitability. This homeostatic plasticity is similar to regularization in machine learning, where auxiliary losses that minimize neural networks' activity improve their performance and generalization abilities. Whether homeostatic plasticity serves a similar function in networks of neurons that communicate with spikes, rather than scalar rates, remains unknown. To investigate the interplay between homeostatic plasticity, spiking statistics, and learning, we trained spiking neural networks to perform reinforcement learning tasks. We found that networks were most effective with \"loose\" target rate homeostasis, in which a weak homeostatic loss brought neurons toward a non-zero firing rate. As a result, firing rates were broadly distributed around the target, with fewer silent or high firing rate neurons than their activity-minimizing or unregularized counterparts, and neurons developed super-Poisson irregular spiking that alternated between high rate regular spiking and a \"ground state\" mode of irregular low rate activity. These brain-like properties maintained neurons' eligibility for spike-based learning signals against a tendency for task learning to drive neurons toward excessively high-rate spiking or inactivity. Finally, we found that inhibitory synaptic plasticity was sufficient to match the performance of gradient-based regularization in networks constrained by Dale's law, producing task-trained networks that computed with loosely-balanced excitation and inhibition. These results suggest a close relationship between firing rate homeostasis, irregular spiking, and spike-based learning.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.24.768799",
    "title": "Cognitive functions relate to the decision-dependent component of football skill in youth academy players",
@@ -19,12 +87,12 @@
    "primary_category": "neuroscience",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "In 79 male youth academy footballers aged 12–18, a computerized cognitive battery was compared with a football simulator that scored decision-making, accuracy, ball control and athletic performance separately, finding cognitive scores linked to accuracy (the decision-dependent part) but not to athletic performance.",
-    "plain": "Football clubs increasingly use tests to spot promising young players, but most tests measure running and fitness better than how well a player reads the game and chooses what to do. This study asked whether general thinking abilities, measured on a computer, relate to smart decision-making on the pitch, using a football simulator that scored decision-making and skills separately. The authors report that thinking scores were linked to passing and accuracy, but not to physical performance.</plain>\n<parameter name=\"why\">It suggests that some thinking-skill tests may add information to youth talent assessment beyond physical tests, which is relevant to how clubs choose players. The text does not show whether these links predict later success, and the exploratory analyses are a weaker form of evidence.</plain>\n<parameter name=\"background\">- Academy: a professional club's youth development program for young players.\n- Cognitive functions: mental abilities such as processing speed, working memory, and attention control.\n- Executive control: the mind's ability to plan, switch tasks, and suppress impulses.\n- Working memory: holding and using information briefly while doing something else.\n- Variance explained: the share of differences between players that a set of measures accounts for.\n- Exploratory analysis: a follow-up look at the data that was not the main planned test, so its findings are more tentative.\n- Cross-sectional design: data collected at one point in time, so it shows association, not cause.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "In 79 male youth academy footballers aged 12–18, a computerized cognitive battery was compared with a football simulator that scored decision-making, accuracy, ball control and athletic performance separately, finding cognitive scores linked to accuracy (the decision-dependent part) but not to athletic performance.",
+    "plain": "Football clubs increasingly use tests to spot promising young players, but most tests measure running and fitness better than how well a player reads the game and chooses what to do. This study asked whether general thinking abilities, measured on a computer, relate to smart decision-making on the pitch, using a football simulator that scored decision-making and skills separately. The authors report that thinking scores were linked to passing and accuracy, but not to physical performance.</plain>\n<parameter name=\"why\">It suggests that some thinking-skill tests may add information to youth talent assessment beyond physical tests, which is relevant to how clubs choose players. The text does not show whether these links predict later success, and the exploratory analyses are a weaker form of evidence.</plain>\n<parameter name=\"background\">- Academy: a professional club's youth development program for young players.\n- Cognitive functions: mental abilities such as processing speed, working memory, and attention control.\n- Executive control: the mind's ability to plan, switch tasks, and suppress impulses.\n- Working memory: holding and using information briefly while doing something else.\n- Variance explained: the share of differences between players that a set of measures accounts for.\n- Exploratory analysis: a follow-up look at the data that was not the main planned test, so its findings are more tentative.\n- Cross-sectional design: data collected at one point in time, so it shows association, not cause.",
+    "why": ""
    },
    "abstract": "Talent identification in football relies increasingly on objective tests. However, these tests capture physical performance better than decision-making, that is, perceiving a game situation and choosing an action. It also remains unclear whether general cognitive functions relate to decision-making on the pitch, partly because studies usually judge skill by playing level or coach ratings, which do not separate decision-making from athletic ability. To address this gap, we tested 79 male academy players aged 12-18 years with a computerized cognitive battery and a football simulator that scores football-specific cognition (decision-making), accuracy, ball control and athletic performance separately. The computerized battery yielded six domain scores: processing speed, executive control, attentional stability, dynamic attention, working memory and cognitive resilience. Processing speed and cognitive resilience correlated with the simulators cognition score, whereas executive control and working memory did not. An overall cognitive score correlated with accuracy, the decision-dependent component, but not with athletic performance. Exploratory analyses located this association mainly in passing accuracy. The six cognitive domains explained an additional 22% of the variance in accuracy beyond age, and athletic performance. Therefore, cognitive functions were associated with the decision-dependent component of objectively measured skill, not with its athletic component, which supports adding targeted cognitive tests to academy assessment batteries.",
    "source": "biorxiv"
@@ -44,12 +112,12 @@
    "primary_category": "neuroscience",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "An fMRI study (N=51) with matched recurrent neural network simulations tests whether feedback on some items induces structured, non-local changes in orbitofrontal cortex representations of other items during a partially observable reinforcement learning task, as predicted by deep credit assignment.",
-    "plain": "The paper asks whether the human brain learns the way deep artificial neural networks do, where one piece of feedback can adjust how the system represents related situations that were never directly experienced. Participants did a learning task in an fMRI scanner, and the authors compared their brain activity with simulated networks trained on the same sequence of trials. They report that, after enough learning, feedback on a few trials quickly shifts orbitofrontal cortex patterns for other, unrewarded items, and these shifts track better generalization in behaviour.",
-    "why": "It offers a neural-level test of whether a core idea from machine learning, deep credit assignment, has a counterpart in human brains, which bears on how people generalize from little experience. The link is supported only by the paper's own fMRI and simulation results as described here, so its broader significance for theories of learning is still open.",
+    "ai": true,
     "background": "- Credit assignment: working out which internal parts of a system deserve blame or credit for an outcome, and adjusting them.\n- Deep learning: training multi-layered artificial neural networks by adjusting their connection strengths with gradient descent.\n- Non-local change: an update that affects items beyond the one that was directly experienced.\n- Representation: the internal pattern of activity that stands for a situation or item.\n- Orbitofrontal cortex: a region at the front-underside of the brain involved in value and task structure.\n- fMRI: a brain-imaging method that measures blood-flow changes as a proxy for neural activity.\n- Partially observable task: one where the current state is not fully visible, so it must be inferred from history.\n- Generalization: applying what was learned from some cases to new, similar cases.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An fMRI study (N=51) with matched recurrent neural network simulations tests whether feedback on some items induces structured, non-local changes in orbitofrontal cortex representations of other items during a partially observable reinforcement learning task, as predicted by deep credit assignment.",
+    "plain": "The paper asks whether the human brain learns the way deep artificial neural networks do, where one piece of feedback can adjust how the system represents related situations that were never directly experienced. Participants did a learning task in an fMRI scanner, and the authors compared their brain activity with simulated networks trained on the same sequence of trials. They report that, after enough learning, feedback on a few trials quickly shifts orbitofrontal cortex patterns for other, unrewarded items, and these shifts track better generalization in behaviour.",
+    "why": "It offers a neural-level test of whether a core idea from machine learning, deep credit assignment, has a counterpart in human brains, which bears on how people generalize from little experience. The link is supported only by the paper's own fMRI and simulation results as described here, so its broader significance for theories of learning is still open."
    },
    "abstract": "Humans are remarkably efficient at learning from limited experience because they can generalize quickly. Doing so, however, requires first learning about the latent structures that govern outcomes. The dominant theoretical framework to understand this interactive cycle between learning task representations and generalisation is deep learning, which updates parameters throughout multi-layered neural networks using deep credit assignment. Yet, whether the brain uses a similar \"deep\" approach to learning is unclear. Here, we derive and test a prediction that uniquely characterizes deep credit assignment, namely, that a single learning experience should trigger immediate, structured representation changes that are non-local (i.e. generalize beyond the observed experience), and adapt as learning proceeds. Using fMRI (N=51) and neural network simulations, we tested whether feedback on a limited set of items induces structured changes in the representations of other, non-feedbacked items during a partially-observable reinforcement learning task. We find that with sufficient learning, feedback on a small set of trials begins to induce rapid, context-dependent shifts in non-local orbitofrontal cortex representations that extend beyond experienced items and predict concurrent improvements in behavioral generalization. The neural findings and their link to behaviour were mirrored by representation learning dynamics in performance-matched recurrent neural networks, trained using gradient descent on the same curricula as participants. These findings reveal fast, non-local dynamics of representation learning that support generalization and are shared across humans and distributed deep networks.",
    "source": "biorxiv"

@@ -1,7 +1,112 @@
 {
  "slug": "ai-news",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "news:5f7e63feb7925c04",
+   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "authors": [
+    "Sarah Perez"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Apple is reportedly making content partnerships with major and local news publishers, as rival AI companies face lawsuits over their use of news articles.",
+    "plain": "Apple is signing deals with news organizations, from large national media brands to local outlets. The article frames this as a way to make Siri, Apple's voice assistant, more useful with AI. The text is brief and does not give deal terms or details of how the content would be used.",
+    "why": "It shows one way a large tech company may try to get news content legally, at a time when other AI firms are being sued over using it. The article does not say how the deals will play out, so the wider effect is uncertain.",
+    "background": "- Siri is Apple's built-in voice assistant on iPhones and other devices.\n- AI chatbots and assistants are often trained on or draw from large amounts of online text, including news articles.\n- Publishers have sued some AI companies, claiming their content was used without permission or payment.\n- Licensing deals are agreements where a company pays or otherwise gets approval to use copyrighted material.\n- The article is short and gives no deal values, partner names, or contract details.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:f835f19ea21a5b88",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Anthropic reportedly delayed pretraining its next model by six weeks, and critics question whether the company's lobbying and a leaked draft bill match its public call for laws to slow frontier AI development.",
+    "plain": "The article covers a decision by the AI company Anthropic to hold back the early training stage of its next AI model for six weeks. It also reports criticism that the company's lobbying efforts and a leaked draft of a proposed law do not fit with CEO Dario Amodei's public call for rules that would slow the most advanced AI work. The text is brief, so it gives only the headline claims and not the company's full reasoning.",
+    "why": "It bears on the ongoing debate over whether AI companies will support regulation that limits their own progress, and whether their stated safety goals match their political actions. The text does not give enough detail to say how much weight the criticism deserves.",
+    "background": "- Pretraining: the first, very costly stage where a model learns patterns from huge amounts of text; delaying it delays the whole release schedule.\n- Frontier AI: the most capable, newest AI systems, usually from a few large labs.\n- Lobbying: paid efforts to influence lawmakers and government policy.\n- Draft bill: an early version of proposed legislation; a leaked one is not yet law and may not reflect final positions.\n- Dario Amodei: co-founder and CEO of Anthropic, a company that markets itself with an emphasis on AI safety.\n- The article is short and reports critics' views; treat its claims as reported, not verified.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:92f5c5934749bd98",
+   "title": "Google backtracks on controversial AI training policy",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "authors": [
+    "Sarah Perez"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A news item reports that Google reversed a controversial AI training policy after criticism from consumer advocates and a law firm's investigation into its AI training practices.",
+    "plain": "Google has changed course on a policy about how it trains its AI systems. The article says the reversal came after consumer advocates criticized the policy and a law firm investigated Google's AI training practices. The text does not say what the original policy was or what exactly Google changed.",
+    "why": "Decisions about what data companies may use to train AI can affect many users' privacy and consent. The text is brief, so it is unclear how large the change is or whether it will lead to further legal or regulatory action.",
+    "background": "- AI training: building AI systems by feeding them large amounts of data so they learn patterns.\n- Consumer advocates: groups that push for protection of ordinary users' rights, often including privacy.\n- Law firm investigation: a legal team looking into whether a company's practices raise legal or compliance concerns, which can prompt public pressure.\n- Policy reversal: a company undoing a decision after public or legal pushback.\n- Limits: the article is short and gives no details on the policy, the timing, or Google's stated reasons.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:d65e012765b475f4",
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "authors": [
+    "Lauren Forristal"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Amazon Web Services has launched AI-focused Docs, Sheets, and Slides tools, with built-in AI agents called Quick, positioned as competitors to Microsoft and Google's office software.",
+    "plain": "Amazon has released a set of online document, spreadsheet, and presentation tools that come with built-in AI helpers. The article says these helpers, called Quick, can take an active part in the work inside those files. The text is very short, so it gives little detail on what the helpers actually do or how well they work.",
+    "why": "It is a new entrant in the competition to supply everyday office software, where Microsoft and Google already have large user bases. Whether AI helpers become a standard feature of office tools is a question this launch touches on, but the article alone does not show how customers will respond.",
+    "background": "- AI agent: a program that can carry out multi-step tasks on a user's behalf, not just answer a single question.\n- Office suite: a bundle of word-processing, spreadsheet, and slideshow software, such as Microsoft Office or Google Workspace.\n- AWS (Amazon Web Services): Amazon's cloud computing division, which sells computing services to businesses.\n- AI-native: designed around AI from the start, rather than having AI added later to older software.\n- Note: the source text is a single sentence, so claims about features, pricing, and availability cannot be checked from it.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:3eadcaf1eff861a8",
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A news piece reporting that OpenAI's latest model identified the previously unknown French nobleman who created an anonymous 1808 sketchbook, framed as a warning about AI's future.",
+    "plain": "An anonymous sketchbook from 1808 had a creator nobody had identified. According to this article, OpenAI's newest AI model was able to work out that the artist was an obscure French nobleman. The text is very short, so it gives no details on how the model reached this answer or how the claim was checked.",
+    "why": "The article suggests AI may be useful for historical research, and its title presents this as a warning about the future, but the text does not explain what that warning is. Because the source is a single sentence, the claim should be read as reported rather than confirmed.",
+    "background": "- OpenAI is an AI company that builds large language models, the systems behind chatbots.\n- A \"model\" here means a version of that AI system; \"latest model\" means its newest release.\n- Archival research means tracing who made or owned historical documents, often by checking records, handwriting, and sources.\n- A \"nobleman\" is a member of the hereditary upper class, here from France around 1808.\n- The article is a news piece, not a peer-reviewed study, so it does not include methods or data.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "source": "rss"
+  },
   {
    "uid": "news:ab5e1d380a43a759",
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",

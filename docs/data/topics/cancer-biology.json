@@ -1,7 +1,59 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769801",
+   "title": "Circulating exosomal PD-L1-targeting chimera for enhanced adoptive T cell transfer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769801v1",
+   "authors": [
+    "Kim, S. H.",
+    "Kim, C. H.",
+    "Kang, H.",
+    "Lee, C.",
+    "Lee, C. H.",
+    "Ha, M.",
+    "Chang, J.",
+    "Kong, S. J.",
+    "PARK, J. H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769801 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A bifunctional chimeric molecule (CELTAC) that binds exosomal PD-L1 and destabilizes tumour-derived extracellular vesicle membranes in the blood, reported in a mouse breast cancer model to improve adoptive T cell transfer.",
+    "plain": "Tumours release tiny bubble-like particles, called extracellular vesicles, into the blood. These particles can carry a \"off switch\" protein (PD-L1) that calms immune cells and helps build niches where cancer spreads. The researchers designed a molecule that grabs these particles and breaks open their outer membranes. In mice with breast cancer, it cleared the particles, reduced spread to the lungs, and helped transferred immune cells reach the tumour.",
+    "why": "It proposes removing immune-blocking signals from the bloodstream rather than inside the tumour, which may matter for cell-based cancer therapies. The text reports only a mouse orthotopic breast cancer model, so how well this carries over to patients is unknown.",
+    "background": "- Adoptive T cell transfer (ACT): collecting a patient's immune T cells, boosting them, and returning them to fight cancer.\n- Extracellular vesicles (exosomes): small membrane-wrapped particles that cells release; tumour-derived ones can suppress immunity.\n- PD-L1: a surface protein that signals immune cells to stand down; it can sit on vesicles as well as cells.\n- Pre-metastatic niche (PMN): a prepared tissue environment, often in distant organs such as the lung, where tumour cells can settle and grow.\n- Cancer-associated fibroblasts: support cells in the tumour that can form physical barriers keeping immune cells out.\n- Amphipathic helix: a protein segment with one water-loving and one water-avoiding side, which can insert into and disturb membranes.\n- Orthotopic model: tumour cells implanted in the organ where the cancer naturally arises (here, mammary tissue of mice).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Tumour-derived extracellular vesicles (TDEs) drive cancer progression by establishing immunosuppressive tumour microenvironments and pre-metastatic niches (PMNs), creating formidable barriers to adoptive T cell transfer (ACT) therapies. To address this, we developed CELTAC, a bifunctional \"capture-and-disrupt\" chimera designed to structurally ablate circulating PD-L1 TDEs in the bloodstream. CELTAC selectively binds exosomal PD-L1 and destabilizes the vesicle membrane via a curvature-sensitive amphipathic helix. Its systemic administration effectively cleared circulating TDEs, dismantled physical barriers mediated by cancer-associated fibroblasts, and completely abrogated PMN-driven lung metastasis in orthotopic mouse model of breast cancer. By eradicating these systemic obstacles, CELTAC dramatically amplified the tumour infiltration and therapeutic efficacy of ACT. This direct structural ablation approach successfully overcomes immune exclusion, establishing CELTAC as a highly translatable modular platform for extracellular vesicle-mediated diseases.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769696",
+   "title": "Age, Renewal and Visibility in metastatic spread",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769696v1",
+   "authors": [
+    "Gavriliadis, P.",
+    "LOLAS, G.",
+    "Matsoukas, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769696 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A reformulation of the Iwata-Kawasaki-Shigesada metastasis model in terms of tumor age, which turns the governing equation into a simple advection equation and yields analytic long-time growth rates, stable age distributions, a reproduction number, moment equations, and an exact detection-delay identity for Gompertz growth.",
+    "plain": "The paper studies how a population of secondary tumors grows and spreads over time after cells break off from a primary tumor and seed new sites. The authors rewrite the standard mathematical model so that each secondary tumor is tracked by its age, meaning the time since it started as a single cell. In this form the model becomes simple enough to analyze mathematically, and the text reports closed-form results for long-run growth and for when tumors become detectable.",
+    "why": "The text offers a mathematical framework rather than clinical data, so its value lies in giving exact analytic results that could be checked against models or measurements of metastatic spread. Its link to real patients is not shown in the text, and the numerical results suggest the long-run formulas are only accurate after several years, which limits how directly they apply to shorter timescales.",
+    "background": "- Metastasis: spread of cancer from a primary tumor to new sites in the body, where cells that detach seed new tumors.\n- Primary tumor versus secondary (metastatic) tumors: the original growth and the tumors it seeds.\n- Mathematical model: an equation describing how a population changes over time, here the number and size of tumors.\n- Age-structured model: a model that tracks individuals by how long they have existed, a classic method from population biology (McKendrick-von Foerster equation).\n- Advection equation: a simple equation in which a quantity is carried along at a fixed speed, here tumor age increasing at unit rate.\n- Euler-Lotka equation: a standard tool from population science linking birth rates and age to long-run growth rate.\n- Stable age distribution: the long-run mix of ages in a growing population.\n- Gompertz growth: a growth law in which tumor growth slows as the tumor gets larger.\n- Detection size: the tumor size at which a metastasis can be seen.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The mathematical model of Iwata, Kawasaki and Shigesada (IKS; Iwata et al. 2000) describes the dynamic evolution of the distribution of tumors produced through continuous metastasis and growth of tumors emitted from a primary tumor. We recast the IKS model in terms of the age of the tumor, the time since the metastasis first appeared as a single cell. In this transformed space, transport advances with unit speed and the McKendrick-von Foerster equation reduces to a simple advection partial differential equation, which permits full mathematical analysis. For general growth and seeding laws, we derive the long-time growth rate from an Euler-Lotka equation, together with the stable age distribution and the reproduction number of a metastasis. A closed hierarchy of moments gives the number, mean age and total size of the metastases from one scalar equation. For Gompertz growth, the Euler Lotka equation is explicit and yields the seeding coefficient from the growth rate. For a fixed detection size, we obtain an exact delay identity: the metastases detectable at any time are those that existed earlier by the time needed to reach that size. Numerical solutions show that the long-time formulas become accurate only after several years.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.25.769288",
    "title": "DERM-Array: An Open-Source Platform for Spatially Resolved Tumor Immunology",
@@ -22,12 +74,12 @@
    "primary_category": "cancer biology",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "DERM-Array is an open-source method that uses laser implantation to place many small tumors in the skin of a mouse ear, enabling repeated in vivo imaging of tumor growth, immune cell organization, and immunotherapy response.",
-    "plain": "Researchers often want to see how the surroundings of a tumor shape its growth and how the immune system responds to it. This paper describes a way to grow dozens of separate small tumors in the skin of a single mouse's ear, using a laser to place them. Because the ear is easy to image over time, the team could track each tumor as it grew and watch how immune cells arranged themselves around it, including during treatment with immunotherapy.",
-    "why": "Putting many tumors in one animal lets scientists compare tumors under the same conditions and follow them over time, which can reduce the number of mice needed. The text does not say how well the findings transfer to human cancers, so its broader value remains to be tested.",
+    "ai": true,
     "background": "- Tumor: a mass of abnormal cells that grows in the body; immunotherapy: treatments that help the immune system attack cancer.\n- Mouse models: mice used in lab studies to stand in for human disease.\n- In vivo imaging: taking pictures of living animals over time rather than only at the end of an experiment.\n- Tumor microenvironment: the surrounding cells and tissue that influence how a tumor grows.\n- Open-source: the methods and designs are publicly shared so other labs can use and adapt them.\n- The abstract is brief; specific results, numbers, and comparisons are not given in the provided text.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "DERM-Array is an open-source method that uses laser implantation to place many small tumors in the skin of a mouse ear, enabling repeated in vivo imaging of tumor growth, immune cell organization, and immunotherapy response.",
+    "plain": "Researchers often want to see how the surroundings of a tumor shape its growth and how the immune system responds to it. This paper describes a way to grow dozens of separate small tumors in the skin of a single mouse's ear, using a laser to place them. Because the ear is easy to image over time, the team could track each tumor as it grew and watch how immune cells arranged themselves around it, including during treatment with immunotherapy.",
+    "why": "Putting many tumors in one animal lets scientists compare tumors under the same conditions and follow them over time, which can reduce the number of mice needed. The text does not say how well the findings transfer to human cancers, so its broader value remains to be tested."
    },
    "abstract": "Tumor arrays allow researchers to study dozens of tumors within a single mouse to investigate how local microenvironments influence tumor growth. Here we describe dermal engraftment of regional microtumors-array (DERM-Array), an open-source method that uses laser implantation to generate tumor arrays in the skin of a mouse ear. With DERM-Array, we demonstrate longitudinal in vivo imaging across multiple tumor models to characterize tumor growth, spatial immune organization, and immunotherapy response.",
    "source": "biorxiv"
@@ -56,12 +108,12 @@
    "primary_category": "cancer biology",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "In APC-truncated colorectal cancer cell lines that depend on outside cholesterol, knocking down the lysosomal cholesterol carrier NPC2 disrupts membrane lipid rafts, stemness, xenograft growth and metastasis, whereas CTNNB1-mutant lines compensate and keep growing.",
-    "plain": "Some colorectal cancers carry a mutation in a gene called APC, and these tumor cells appear to need cholesterol from outside the cell to survive. The authors found that blocking NPC2, a protein that moves cholesterol out of the cell's recycling compartments (lysosomes) to the cell membrane, cut cholesterol in the outer membrane and reduced tumor growth and spread in their experiments. Cancer cells with a different mutation (CTNNB1) were able to adapt and kept growing.",
-    "why": "The paper suggests a possible way to target a specific molecular subgroup of colorectal cancer by exploiting its cholesterol dependence, which is a \"synthetic lethal\" idea (blocking one pathway kills only cells already relying on another). The text reports cell-line and xenograft work only, so whether this applies to patients is not established here.",
+    "ai": true,
     "background": "- APC and CTNNB1 are genes in the Wnt signaling pathway; APC mutations are common in colorectal cancer, and CTNNB1 mutations define a different subgroup.\n- Cholesterol is a fat-like molecule that builds cell membranes; cells can make it themselves or take it in from outside.\n- Lysosomes are the cell's internal recycling compartments; NPC1 and NPC2 are proteins that move cholesterol out of them. Mutations in these cause Niemann-Pick type C disease.\n- Lipid rafts are cholesterol-rich islands in the membrane that organize signaling.\n- Xenografts are human tumor cells grown in mice; knockdown means temporarily reducing a gene's activity.\n- Lipidomics is the large-scale measurement of fats and lipids in cells.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In APC-truncated colorectal cancer cell lines that depend on outside cholesterol, knocking down the lysosomal cholesterol carrier NPC2 disrupts membrane lipid rafts, stemness, xenograft growth and metastasis, whereas CTNNB1-mutant lines compensate and keep growing.",
+    "plain": "Some colorectal cancers carry a mutation in a gene called APC, and these tumor cells appear to need cholesterol from outside the cell to survive. The authors found that blocking NPC2, a protein that moves cholesterol out of the cell's recycling compartments (lysosomes) to the cell membrane, cut cholesterol in the outer membrane and reduced tumor growth and spread in their experiments. Cancer cells with a different mutation (CTNNB1) were able to adapt and kept growing.",
+    "why": "The paper suggests a possible way to target a specific molecular subgroup of colorectal cancer by exploiting its cholesterol dependence, which is a \"synthetic lethal\" idea (blocking one pathway kills only cells already relying on another). The text reports cell-line and xenograft work only, so whether this applies to patients is not established here."
    },
    "abstract": "Cholesterol auxotrophy, dependence on exogenous cholesterol, is an emerging metabolic vulnerability of cancer that remains poorly understood. Here, we show that APC-truncated CRC cell lines displayed cholesterol auxotrophy, whereas CTNNB1-mutant cells were cholesterol-independent. The endolysosomal Niemann Pick type C2 (NPC2) protein is a key transporter of cholesterol from lysosomes to cellular membranes. NPC2 knockdown (KD) in auxotrophic APC-mutant cells depleted plasma-membrane cholesterol, disorganized lipid-raft scaffolding and signaling, and inhibited stemness, xenograft growth and metastasis. In contrast, NPC2 KD CTNNB1-mutant cells retained tumorigenic and metastatic capacity. Genome-wide transcriptional responses to NPC2 loss were nearly uncorrelated between APC and CTNNB1 mutant cell lines revealing genotype-dependent adaptation and opposite cell signaling pathways alterations. NPC2 KD auxotrophs showed abortive compensatory cholesterol synthesis with no alternative egress route, whereas CTNNB1-mutant cells restored lysosomal cholesterol egress by inducing NPC1 and sustaining Wnt/stemness identity, AP-1/YAP/TAZ signaling and a pro-invasive secretome. Lipidomics confirmed the signaling divergences: sphingomyelin collapse, membrane-fluidity remodeling exclusive to the auxotrophs, and opposite-direction diacylglycerol signaling in CTNNB1 mutants. Notably, APC-truncated cells phenocopied selected Niemann Pick type C hallmarks, linking lysosomal cholesterol export to tumor fitness. Thus, NPC2 constitutes a synthetic-lethal vulnerability specific to cholesterol-auxotrophic APC-mutant CRCs, providing a mechanistic rationale for targeting the secreted and recaptured NPC2 pool in this molecular subset of patients.",
    "source": "biorxiv"

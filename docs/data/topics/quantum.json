@@ -1,7 +1,56 @@
 {
  "slug": "quantum",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.37121",
+   "title": "End-to-End Quantum Machine Learning for Thermoelectric Materials: Projected Features, Anchored Classifiers, and Real-Hardware Demonstration",
+   "url": "https://arxiv.org/abs/2611.37121",
+   "authors": [
+    "Pietro Asinari",
+    "Matteo Maria Piredda",
+    "Giulio Barletta",
+    "Matteo Fasano",
+    "Nikolaos Prasianakis",
+    "Eliodoro Chiavazzo"
+   ],
+   "label": "arXiv:2611.37121v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper compares two hybrid quantum-classical classifiers (Projected Quantum Features and a logistic-regression-anchored variational quantum classifier) against classical baselines for identifying thermoelectric materials, and reports a run on the five-qubit IQM Lagrange processor.",
+    "plain": "The study asks whether quantum computers can help sort materials into those that are good or not good at turning heat into electricity, using a database of about 10,800 materials described by 145 measurable properties. The authors test two new hybrid methods that use a quantum circuit to transform the data and then a classical model to make the final call. They report that one method performs best among the quantum models, but XGBoost, a standard classical method, remains highly competitive.",
+    "why": "The work is a careful, honest test of whether quantum machine learning gives any practical edge on real scientific data, and its conclusion is that the advantage is not yet clear. The claim of running both training and prediction on real quantum hardware for this task is the main novelty, and it may matter for future hardware-based materials studies, though the text alone does not show that it changes what is practical.",
+    "background": "- Thermoelectric materials: materials that convert a temperature difference into an electric voltage, and the reverse.\n- Classification: a machine learning task that assigns each item to a category (here, promising or not).\n- Quantum machine learning: using quantum circuits as part of a learning model; a variational quantum classifier has tunable circuit settings that are trained like neural network weights.\n- Logistic regression and XGBoost: standard classical methods; XGBoost is a strong, widely used tree-based baseline.\n- Qubit: the basic unit of quantum information; a five-qubit processor is small and noisy, so results are limited in scale.\n- Finite-shot measurement: quantum outputs are estimated from a fixed number of repeated runs, which adds statistical noise.\n- Feature selection: reducing 145 descriptors to a 10-feature set.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantum machine learning offers potentially rich feature spaces and nonlinear transformations, but its practical value for scientific classification remains application dependent. This work investigates the identification of thermoelectric materials from a database containing 10,797 samples and 145 descriptors, together with a 10-feature representation obtained through feature selection. Beyond the standard variational quantum classifier, we introduce two hybrid strategies. Projected Quantum Features directly use quantum expectation values as transformed inputs to a classical classifier, whereas the original Logistic-Regression-Anchored Variational Quantum Classifier trains a quantum correction around a logistic-regression baseline, thereby exploiting quantum nonlinearities without discarding an effective classical decision boundary. We place all three models within a unified formalism based on assigning trainable parameters to the quantum state, the observable, or both. End-to-end numerical experiments compare the proposed models with classical baselines under identical material-wise training, validation, and held-out testing partitions. Projected Quantum Features provide the strongest overall quantum performance, while the anchored classifier frequently outperforms the unconstrained variational classifier; nevertheless, XGBoost remains highly competitive, highlighting the challenge of establishing a practical quantum advantage on classical materials data. Finally, selected models are trained and tested on the five-qubit IQM Lagrange quantum processor using finite-shot measurements. To the best of our knowledge, this is the first thermoelectric-materials classification study in which both quantum-model training and prediction on unseen samples are performed entirely on real quantum hardware.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35116",
+   "title": "Learning quantum functions using tensor cross interpolation",
+   "url": "https://arxiv.org/abs/2611.35116",
+   "authors": [
+    "Seongwook Shin",
+    "Ryan Sweke",
+    "Jens Eisert"
+   ],
+   "label": "arXiv:2611.35116v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper extends tensor cross interpolation, a method for compressing high-dimensional functions, to \"function dictionaries\" so that it can learn classical surrogates of quantum functions such as Hamiltonian simulators and trained variational quantum machine learning models.",
+    "plain": "Some quantum computations can be viewed as a function: you feed in settings (such as circuit angles or Hamiltonian parameters) and get back a number, such as an expectation value. This paper shows that many such functions can be written in a compact tensor-network form built from the parameter-dependent gates, and it introduces an algorithm that learns an efficient classical stand-in for them. The authors test it on synthetic data, Hamiltonian simulators, and quantum machine learning models.",
+    "why": "Being able to replace a costly quantum computation with a cheap classical approximation could reduce how often a quantum device must be run, which matters for tuning variational quantum models and simulations. The text presents numerical examples but does not quantify costs or compare against other methods, so the practical gain is not established from this text alone.",
+    "background": "- Expectation value: the average outcome of measuring a quantum state, a single number per run of a circuit.\n- Variational quantum machine learning: training a parameterized quantum circuit by adjusting its angles to optimize an output.\n- Hamiltonian simulation: computing how a quantum system evolves over time under an energy operator (Hamiltonian).\n- Tensor network: a way of factoring a large array of numbers into a chain or grid of smaller arrays, which can be far cheaper to store and evaluate.\n- Tensor cross interpolation: a technique that rebuilds a high-dimensional function from a modest number of sampled values.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the problem of learning efficient classical representations of quantum functions, which provide an abstract representation of a wide variety of classically controlled quantum processes. Relevant examples include Hamiltonian simulators, which can be thought of as functions from Hamiltonian parameters to expectation values of a time-evolved state, or trained variational QML models, which are functions from circuit parameters to expectation values with respect to the output state of the circuit. We show that in many practically relevant cases, such quantum functions admit a tensor network representation, in terms of local function dictionaries that can be inferred from the parameter-dependent quantum gates. We then introduce and analyze an algorithm for learning efficient classical representations of such functions that we call function tensor cross interpolation. This algorithm builds on the recently developed technique of tensor cross interpolation, by lifting it to the setting of function dictionaries. To showcase the effectiveness of this learning algorithm, we provide a wide variety of numerical examples covering synthetic data, Hamiltonian simulators and quantum machine learning models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33806",
    "title": "QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference",

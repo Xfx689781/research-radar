@@ -1,7 +1,53 @@
 {
  "slug": "control-systems",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36200",
+   "title": "Fuel-Efficient Control Barrier Function-Embedded Model Predictive Control for Autonomous Spacecraft Rendezvous and Docking",
+   "url": "https://arxiv.org/abs/2611.36200",
+   "authors": [
+    "Sabire Betul Cinar",
+    "Ege C. Altunkaya",
+    "Abdulbaki Sanlan",
+    "Emre Koyuncu",
+    "Ibrahim Ozkol"
+   ],
+   "label": "arXiv:2611.36200v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A robust control-barrier-function-embedded model predictive controller is proposed for planar rendezvous and docking of a chaser spacecraft with a rotating target, where the safe line-of-sight corridor is tightened to account for uncertainty in the target's orientation.",
+    "plain": "This work looks at how one spacecraft can catch up to and dock with another that is tumbling or spinning, so the docking port keeps moving. The authors designed a control method that keeps the approaching craft inside a safe viewing corridor toward the docking port, stays within thrust limits, and still moves toward docking even when the target's orientation is not known precisely. The results come from computer simulations of nonlinear motion, not from flight tests.",
+    "why": "Safe automated docking with uncertain, moving targets is a practical problem for satellite servicing and debris handling, so the approach is relevant to that area. The text does not report comparisons with other methods or real hardware tests, so its practical reach beyond the simulated case is not established.",
+    "background": "- Rendezvous and docking: one spacecraft (the chaser) maneuvers to meet and connect with another (the target).\n- LVLH frame: a coordinate frame centered on the target that moves with its orbit, used to describe relative motion.\n- Line-of-sight (LoS) corridor: a cone-like safe zone pointing toward the docking port that the chaser must stay within.\n- Model predictive control (MPC): a controller that repeatedly plans a short future trajectory under constraints and applies the first step.\n- Control barrier function (CBF): a mathematical safety condition that keeps the system state inside a permitted region; \"relative-degree-two\" means the constraint depends on acceleration-level inputs, which requires a second-order version.\n- Backstepping: a stepwise design method for building controllers for multi-stage dynamics.\n- Robustness here means the safety margin is shrunk by a bound on how much the target's orientation could be off.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Autonomous spacecraft rendezvous and docking with a rotating target requires the chaser to track a moving docking port while satisfying time-varying safety and actuator constraints. The problem is further complicated by uncertainty in the target attitude and angular rate, which directly affects the line-of-sight (LoS) corridor. This work proposes a robust control barrier function-embedded model predictive control framework for planar rendezvous and docking. Relative motion is modeled in the LVLH frame, while a backstepping-based tracking objective regulates position and velocity with respect to the moving docking port. The rotating LoS corridor is enforced over the MPC prediction horizon using relative-degree-two exponential control barrier functions. Target-orientation uncertainty is handled by contracting the admissible LoS corridor according to the propagated uncertainty bound, without altering the nominal prediction model. Closed-loop simulations with nonlinear relative dynamics show that the controller maintains LoS safety, respects thrust limits, and drives the chaser toward the desired docking condition despite increasing orientation uncertainty.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37540",
+   "title": "A Categorical Approach to Four Problems in Control Theory",
+   "url": "https://arxiv.org/abs/2611.37540",
+   "authors": [
+    "Alex Borisevich"
+   ],
+   "label": "arXiv:2611.37540v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A categorical, diagrammatic treatment of four open problems from the Blondel-Megretski collection in control theory, identifying failure modes (non-fullness of a behaviour functor, failed smooth lift, nonzero cokernel, failed exactness of an associated graded module) and using them to address a behavioural Farkas conjecture, smooth observers, feedback linearization, and regular-feedback implementability.",
+    "plain": "This paper looks at four unsolved questions about control systems, the mathematics behind steering machines and devices to a desired behaviour. The author recasts them in a general abstract language that tracks how descriptions of a system's behaviour relate to its underlying equations and controllers. The text reports a counterexample to one conjecture, a smooth observer result without a certain finite-order output relation, an exact description of an obstruction to arbitrary-order feedback linearization, and a criterion for partial interconnection, with some core steps checked in the Lean 4 proof assistant.",
+    "why": "Open problems from a well-known collection are a useful benchmark, so results that settle or sharpen them matter to specialists. The link between control questions and algebraic tools such as modules and cokernels is the paper's main claim; I cannot judge from the summary alone how far this approach will generalize beyond these four problems.",
+    "background": "- Control theory: designing feedback so a system (a robot, circuit, or plant) behaves as wanted.\n- Behaviour (behavioural systems theory): describing a system by the set of trajectories it allows, not by a specific set of equations.\n- Observer: a device that estimates hidden internal states from measured outputs.\n- Feedback linearization: transforming a nonlinear system into a linear one via a clever change of inputs and coordinates.\n- Category theory and modules: abstract algebra for relating objects and maps; a cokernel measures what a map fails to cover.\n- Farkas conjecture: a duality-type statement from optimization, here in a behavioural setting.\n- Lean 4: a computer proof assistant used to check formal proofs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This work develops a diagrammatic and categorical approach to four problems from the Blondel-Megretski collection of open problems in control theory. Its organizing principle is that many control-theoretic questions ask whether a property visible at the level of behaviours or trajectories has a corresponding witness at the level of equations, certificates, jets, or controllers. Such witnesses exist routinely on the regular part of a problem; the essential difficulty lies on the degenerate set, where inversion fails. The four problems exhibit four characteristic failure modes: non-fullness of a behaviour functor, failure of a smooth lift, a nonzero cokernel, and failure of exactness under passage to an associated graded module. This viewpoint leads to a counterexample to a behavioural Farkas conjecture, a global smooth observer without any finite-order Lipschitz output relation, and an exact computation of the obstruction to arbitrary-order feedback linearization. For regular-feedback implementability, it recovers the full-interconnection result of Vinjamoor and Belur in a structural graded-module form and supplies a necessary-and-sufficient criterion for partial interconnection by identifying the obstruction created by elimination. Central algebraic and dynamical arguments are formalized in Lean 4.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33514",
    "title": "Model Predictive Control of a Multirotor UAV with a Cable-Suspended Payload: A Comparison of Shifted and Transformer-Based Warm Starts",

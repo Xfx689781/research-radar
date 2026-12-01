@@ -1,7 +1,62 @@
 {
  "slug": "soft-matter",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.37482",
+   "title": "Network Formation in Dairy Gels Revealed with Time-Resolved Very Small-Angle Neutron Scattering",
+   "url": "https://arxiv.org/abs/2611.37482",
+   "authors": [
+    "Tianhao Ge",
+    "Wendeng Li",
+    "Chun Lei",
+    "Qing Chen",
+    "He Cheng",
+    "Fran\\c{c}ois Bou\\'e",
+    "Christopher J. Garvey",
+    "Guang Wang"
+   ],
+   "label": "arXiv:2611.37482v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Time-resolved very small-angle neutron scattering is used to follow how casein micelles in acid- and enzyme-set skimmed-milk gels form networks, reporting a cluster-growth fractal dimension consistent with diffusion-limited aggregation.",
+    "plain": "This study looks at how milk turns from a runny liquid into a solid gel, as happens in yogurt and cheese making. The researchers made gels from skimmed milk powder in heavy water using two common setting agents, a mild acid and an enzyme, and used a neutron scattering instrument to watch the tiny protein particles in the milk clump together over time. They report that the way the clusters grow matches a known physical model in which particles join as they randomly bump into one another.",
+    "why": "Understanding the early structure of food gels could help control texture in dairy products, and the method of collecting scattering data at varied time resolution may be useful for studying other gel-forming systems. The text does not state any application outcomes, so the practical payoff is unclear from this summary alone.",
+    "background": "- Casein micelles: roughly spherical clusters of milk proteins that act as the building blocks of the gel.\n- Gel formation: milk sets when the particles are destabilised (here by acid, GDL, or the enzyme chymosin) and link into a network.\n- Neutron scattering: a method that sends neutrons through a sample and reads the pattern of deflection to infer structure at different size scales; heavy water (D2O) is used to make the sample's background signal easier to read.\n- Q (scattering vector): a measure of the length scale probed; small Q means large structures.\n- Fractal dimension: a number describing how a branched, irregular structure fills space; it hints at how the clusters were built.\n- Diffusion-limited reaction: a growth process in which particles move randomly and stick on contact.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two milk gelators, glucono-delta-lactone (GDL), a food grade acidulant, and a commercial chymosin, endopeptidase, have been used to produce milk gels from skimmed milk powder dispersed in D2O. The very small angle neutron scattering, VSANS, instrument at the Chinese Spallation Neutron Source (Dongguan, Guangdong, Peoples Republic of China) has provided access to slit smeared scattering cross-sections for a range of scattering vectors, (Q=(2.pi/lambda)sin (theta/2), where lambda is the wavelength of the scattered radiation and theta is the scattering angle, 5.3x10^(-4)<Q<0.007 Angstrom^2, and length-scales suitable for understanding the fractal dimension of the network formed by casein micelles (CM) and early stages of CM cluster growth in gels. The multi-slit collimation system of the time-of-flight VSANS instrument in conjunction with event mode acquisition enables variable temporal resolution of the early stages of gel formation from a sol indicating the growth of clusters. The fractal dimension of cluster growth is consistent with diffusion limited reaction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36416",
+   "title": "Unsupervised autoencoder resolves crystal like order and structure dynamics correlations in Kob Andersen mixtures across compositions",
+   "url": "https://arxiv.org/abs/2611.36416",
+   "authors": [
+    "Sanket Kumawat",
+    "Dibyendu Maity",
+    "Mohit Sharma",
+    "Krishna Rijal",
+    "Ujjwal Kumar Nandi",
+    "Suman Chakrabarty",
+    "Sarika Maitra Bhattacharyya"
+   ],
+   "label": "arXiv:2611.36416v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "An unsupervised autoencoder trained on averaged SOAP local-structure descriptors yields a two-dimensional latent order parameter for Kob-Andersen binary Lennard-Jones mixtures that separates crystallising from frustrated compositions and correlates with isoconfigurational mobility.",
+    "plain": "Glass-forming liquids slow down dramatically when cooled, and this paper asks whether the local arrangement of atoms can predict that slowing down. The authors feed atomic-environment fingerprints from simulated binary mixtures into neural-network autoencoders, which compress them into two coordinates without being told about motion or crystal types. They report that one architecture separates crystallising mixtures from frustrated, non-crystallising ones, and that its coordinates track how mobile atoms are in independent simulations better than a standard crystal-order measure does.",
+    "why": "Predicting which liquids will become sluggish is a long-standing problem in glass physics and soft matter, and a learned order parameter that works without labels could be a useful tool. The text reports correlations and comparisons within simulations of one model system only, so how far the approach generalises to other materials is not shown here.",
+    "background": "- Supercooled liquid: a liquid cooled below its normal freezing point without crystallising; it becomes very viscous.\n- Kob-Andersen mixture: a standard computer model of two particle types (A and B) interacting via Lennard-Jones forces, widely used to study glass formation.\n- Crystallisation basins: regions in the learned space where crystal-like structures (fcc, hcp, CsCl) group together.\n- SOAP (smooth overlap of atomic positions): a mathematical fingerprint describing the environment around each atom.\n- Autoencoder: a neural network that squeezes data into a few numbers and then tries to reconstruct it; the squeezed numbers serve as learned coordinates.\n- Isoconfigurational mobility: how much particles move, averaged over several simulations that start from the same atomic arrangement with different random velocities.\n- Bond orientational order: a conventional geometric measure of crystal-like local order used as a comparison.\n- Coarse graining: averaging a quantity over neighbouring regions to smooth out local noise.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding how local structure encodes slow dynamics in supercooled liquids, and how it relates to competing crystalline order, remains a central challenge. We study Kob Andersen binary Lennard Jones mixtures with B particle fractions $\\chi_B=0$-$0.5$, whose frustration towards crystallisation varies with composition. Averaged smooth overlap of atomic positions (SOAP) descriptors are compressed into a two dimensional latent space by autoencoders trained without dynamical information or crystal labels. When cooling trajectories are projected onto this space, the Residual autoencoder places the crystallising compositions in the fcc/hcp and CsCl basins and keeps the frustrated compositions $\\chi_B=0.2$-$0.4$ in the liquid region. Unlike bond orientational order, it also separates liquid states at different temperatures and compositions, which we attribute mainly to the radial information in SOAP. The learned coordinates correlate with isoconfigurational mobility in independently simulated liquids, whereas the bond orientational order does not. Among the architectures tested, the Residual autoencoder and the Graph variational autoencoder give the strongest correlations. The learned coordinate closely tracks the microscopic mean field caging potential, with which it correlates at $0.49$ for bare values and $0.89$ after coarse graining. Spatial coarse graining of the machine learned order parameter further enhances its correlation with dynamics at low temperatures, with a maximum at a finite length scale that increases on cooling.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34194",
    "title": "Length-scales and fractal scaling in dairy gels: comparisons of the insights from ultra-small angle neutron scattering and rheology",

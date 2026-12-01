@@ -1,7 +1,66 @@
 {
  "slug": "bioengineering",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.22.768418",
+   "title": "Mucin methacryloyl (MuMA) based hydrogels: tunable features for tissue engineering and drug release control",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768418v1",
+   "authors": [
+    "Khalil, E.",
+    "Alkhafaji, E.",
+    "Umemura, C.",
+    "Haghniaz, R.",
+    "Modi, U.",
+    "Kawakita, S.",
+    "Sallam, A.",
+    "Zethabi, F.",
+    "Farhadi, N.",
+    "Jaber, M.",
+    "Mir, B.",
+    "Sarkar, A.",
+    "Zweiri, M. A.",
+    "Mondal, S.",
+    "Vasita, R.",
+    "Mandal, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.22.768418 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper describes hybrid hydrogels made from methacrylated mucin (MuMA) combined with gelatin methacryloyl (GelMA) and glycerin, reporting tunable mechanics, pore size, slower drug release, and cell compatibility for tissue engineering and drug delivery.",
+    "plain": "Researchers built soft, water-rich gel materials from mucin, the slippery protein found in saliva and mucus, mixed with a gelatin-based gel and a simple plasticizer called glycerin. They report that the mixed gels could be tuned to be softer or firmer, had larger pores, held more water, and released a drug more slowly than mucin-only gels. The text also reports that cells attached and grew well on them and that the gels were biocompatible.",
+    "why": "Scaffolds that balance stiffness, pore structure, and slow drug release are a recurring goal in tissue engineering and wound or implant design, so a more adjustable mucin-based option may be of interest. The abstract gives only qualitative findings, and it is unclear from the text how these results compare with existing gelatin or other hydrogels.",
+    "background": "- Hydrogel: a water-swollen, network-like gel used as a scaffold for growing cells or as a slow-release carrier for drugs.\n- Mucin: a large, sugar-coated protein that makes mucus slippery; here it is chemically modified (\"methacryloyl\") so it can be hardened into a gel using light.\n- GelMA: gelatin with the same kind of light-curable chemical group, a widely used scaffold material.\n- Glycerin: a common, simple alcohol used here as a plasticizer to make films more flexible.\n- Storage/loss modulus (G'/G'') and phase shift: rheology measures of how elastic versus liquid-like a gel behaves.\n- Biocompatibility: whether a material is tolerated by living cells without harming them.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Biopolymer-based hydrogels are widely used in tissue engineering and controlled drug delivery; however, simultaneously achieving tunable mechanical properties, favorable pore architecture, and controlled release characteristics remains challenging. In this study, we developed hybrid hydrogels based on mucin methacryloyl (MuMA), a methacrylated derivative of the naturally abundant glycoprotein mucin, combined with gelatin methacryloyl (GelMA) and glycerin to create materials with tailored physicochemical and biological properties. Compared with MuMA-only hydrogels, MuMA-GelMA hybrid hydrogels exhibited tunable mechanical behavior, larger pore sizes, and lower phase shift values (G/G'), indicating enhanced elastic characteristics. These structural and rheological properties supported improved cell adhesion and proliferation while facilitating nutrient transport within softer matrices. The hybrid hydrogels also demonstrated slower drug release kinetics, excellent biocompatibility, and enhanced water retention, highlighting their potential for cell-laden tissue constructs and sustained drug delivery applications. Furthermore, incorporation of glycerin as a plasticizing agent produced flexible and resilient hydrogel films with improved handling characteristics. This added functionality expands the utility of MuMA-based materials for the development of advanced biomedical devices. Owing to the unique chemical structure of mucin, MuMA readily participates in both physical and chemical interactions with polymers and therapeutic agents, providing a versatile platform for engineering hydrogels with tunable properties for tissue regeneration and controlled drug delivery.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.26.769166",
+   "title": "Integration with a toehold switch expands the dynamic range of a transcription factor-based whole-cell pyruvate biosensor",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769166v1",
+   "authors": [
+    "Gao, Z.",
+    "Suarez-Diez, M.",
+    "Candry, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.26.769166 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper couples a transcription-factor pyruvate sensor to a toehold-switch RNA regulator in engineered cells, improving the signal range and timing control of the resulting whole-cell biosensor.",
+    "plain": "Researchers built a sensor inside living bacteria that lights up when the cell detects pyruvate, a small molecule central to metabolism. Their earlier version of this sensor switched on too weakly and leaked signal when it was supposed to be off. They added a second control layer, an RNA switch called a toehold, and tuned it over two rounds of design and testing, which reduced the background signal and widened the gap between off and on.",
+    "why": "Biosensors that report metabolite levels can be useful for monitoring and controlling engineered microbes, and a wider on/off range makes them easier to read reliably. The text reports specific gains against the conventional PdhR-based sensor, but it does not show applications beyond the lab, so its practical reach is unclear.",
+    "background": "- Whole-cell biosensor: engineered living cells that produce a measurable signal (here, a reporter) in response to a target chemical.\n- Transcription factor (TF): a protein that switches genes on or off by binding DNA; PdhR is the pyruvate-responsive one used here.\n- Dynamic range / ON/OFF ratio: how much stronger the signal is when the target is present versus absent; higher is better.\n- Basal expression: the background signal produced when the target is absent (leakiness).\n- RNA regulation and toehold switch: a designed piece of messenger RNA that only allows protein production to start when a matching trigger RNA is present, adding a second layer of control.\n- Plasmid copy number and ribosome binding site (RBS): genetic design features that set how many copies of a DNA circle exist in the cell and how strongly its messages are translated into protein.\n- Design-Build-Test-Learn (DBTL) and Design of Experiments: iterative engineering cycles and statistical planning used to tune the design efficiently.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Whole-cell biosensors based on transcription factors (TFs) provide a powerful approach for metabolite sensing, but their dynamic range can be constrained by the coupling of ligand recognition and reporter expression within a single transcriptional regulatory layer. Here, we developed a modular transcription factor-toehold switch (TF-TS) biosensor architecture. This architecture couples TF-mediated metabolite recognition to downstream translational activation with a toehold switch as an additional RNA regulatory layer. Using two rounds of Design-Build-Test-Learn cycles guided by Design of Experiments, we systematically optimized the toehold switch module by tuning plasmid copy number, ribosome binding site (RBS) strength, and inducer-controlled RNA expression. A medium-copy-number construct with a strong RBS achieved the highest ON/OFF ratio of 33.70 {+/-} 2.36. This optimized module was coupled to the pyruvate-responsive transcription factor PdhR. The resulting Pyr-toehold biosensor showed a 44.7-fold higher dynamic range and a 210-fold lower basal expression compared with the conventional PdhR-based biosensor. Temporal induction experiments further demonstrated that the two regulatory layers could be activated independently, enabling modulation of the timing and magnitude of reporter activation. Together, these results demonstrate that coupling TF-mediated metabolite recognition with programmable RNA-level translational control can improve both the dynamic range and temporal controllability of whole-cell biosensors. This modular architecture provides a potential framework for engineering biosensors with independently tunable signal output and regulatory dynamics.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.24.768970",
    "title": "Engineering acidophilic non-conventional yeasts as low-pH cell factories for organic acid production",
@@ -19,12 +78,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "The paper develops transformation protocols, episomal expression vectors, and a CREEPY-derived CRISPR-Cas9 system for acidophilic non-conventional yeasts, then uses them to engineer lactic acid production (up to about 6.4 g/L) and to test ARO10 deletion and lactate utilisation in Starmerella species.",
-    "plain": "Most yeasts used in industry are well-studied, but some yeast species tolerate very acidic conditions and could make useful chemicals such as lactic acid without needing to neutralise the broth. The researchers first worked out how to get DNA into six of these less-studied yeasts, then built plasmid vectors and a gene-editing system to modify them. They used these tools to make three of the yeasts produce lactic acid, with the best reaching about 6.4 g/L.",
-    "why": "Acid-tolerant hosts could lower costs and waste in producing organic acids, but such hosts have lacked genetic tools, so this work is a useful step toward making them practical. The text reports only lab-scale titres in specific strains, so it is too early to judge industrial relevance.",
+    "ai": true,
     "background": "- Organic acids (such as lactic acid) are building blocks for plastics, food and other products; they are often made by microbes.\n- Low-pH (acidic) production can avoid adding chemicals to neutralise the broth, which may simplify downstream processing.\n- Non-conventional yeasts are species beyond the standard lab yeast Saccharomyces cerevisiae, so genetic tools are often missing.\n- Episomal vectors are circular DNA pieces that replicate outside the chromosome, letting genes be expressed without permanent genome changes.\n- CRISPR-Cas9 is a gene-editing system that cuts DNA at a chosen site so a gene can be deleted or changed; \"gene deletion efficiency\" is the share of attempts that succeed.\n- Titre means the concentration of product in the culture, here in grams per litre.\n- Lactate reassimilation is when the microbe eats back the lactic acid it made, which lowers the final yield.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops transformation protocols, episomal expression vectors, and a CREEPY-derived CRISPR-Cas9 system for acidophilic non-conventional yeasts, then uses them to engineer lactic acid production (up to about 6.4 g/L) and to test ARO10 deletion and lactate utilisation in Starmerella species.",
+    "plain": "Most yeasts used in industry are well-studied, but some yeast species tolerate very acidic conditions and could make useful chemicals such as lactic acid without needing to neutralise the broth. The researchers first worked out how to get DNA into six of these less-studied yeasts, then built plasmid vectors and a gene-editing system to modify them. They used these tools to make three of the yeasts produce lactic acid, with the best reaching about 6.4 g/L.",
+    "why": "Acid-tolerant hosts could lower costs and waste in producing organic acids, but such hosts have lacked genetic tools, so this work is a useful step toward making them practical. The text reports only lab-scale titres in specific strains, so it is too early to judge industrial relevance."
    },
    "abstract": "Acidophilic non-conventional yeasts (NCYs) thrive at low pH and are promising hosts for organic acid production, but their use is limited by the availability of genetic engineering tools. Here, we optimised a chemical transformation protocol for efficient DNA delivery into six NCYs, including M. bulderi, S. bombicola, S. batistae, K. aerobia, K. naganishii and Y. lipolytica. We also developed Pan/ARS-containing expression vectors compatible with YeastFab for one-pot assembly of standardised promoters, open reading frames and terminators. As a proof of concept, we engineered M. bulderi, S. bombicola and S. batistae to produce lactic acid. We combined codon-optimised ldh genes from B. megaterium and L. helveticus with regulatory elements from S. cerevisiae or M. bulderi and introduced the resulting constructs into the hosts on episomal vectors. Lactic acid titres varied substantially across hosts and constructs. The highest titre, approximately 6.4 g/L, was achieved in S. batistae expressing the B. megaterium ldh gene under the control of S. cerevisiae regulatory elements. For targeted genome engineering, we developed a CREEPY-derived CRISPR-Cas9 system that supports multiplex gRNA assembly and achieved over 94% gene deletion efficiency in S. bombicola. In Starmerella species, Aro10p contributes to the conversion of pyruvate to acetaldehyde, potentially diverting carbon away from lactic acid production. Deleting ARO10 in S. bombicola increased lactic acid production through both endogenous and exogenous ldh pathways, with titres reaching up to 6 g/L. S. bombicola was unable to grow on lactate as the sole carbon source, whereas S. batistae utilised both D-lactate and L-lactate. This suggests that S. bombicola may offer a production advantage by limiting lactate reassimilation. Together, these genetic tools and metabolic engineering strategies expand the engineering capabilities of acidophilic NCYs and lay the groundwork for developing these yeasts as low-pH cell factories for the sustainable production of organic acids and other bio-based chemicals.",
    "source": "biorxiv"
@@ -49,12 +108,12 @@
    "primary_category": "bioengineering",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "A one-pot sample preparation workflow for laser-microdissected tissue (de-crosslinking and digestion in the collection well, then direct LC-MS injection), plus ShapeX, a QuPath extension for planning plate layouts and mapping proteomic results back onto tissue annotations.",
-    "plain": "Researchers want to know which proteins are present in specific small spots of a tissue slice, not just in the tissue as a whole. This paper describes a way to cut out tiny tissue pieces with a laser, process them in the same well without moving them between tubes (which loses material), and then measure the proteins. They also built a software add-on, ShapeX, that links the tissue map to the cutting and plate-loading steps and later places the measurements back onto the original picture.",
-    "why": "Losing material during sample transfer is a real limit when tissue regions are very small, so a workflow that avoids extra transfer steps is practically useful. The text reports that the approach was used on two intestinal experiments and recovered opposing gradients in epithelial proteins, but it is a methods paper and its broader significance for research or medicine is not established by the text.",
+    "ai": true,
     "background": "- Proteomics: measuring the many proteins in a sample, usually by liquid chromatography coupled to mass spectrometry (LC-MS), which separates molecules and weighs them.\n- Spatial proteomics: proteomics that keeps track of where in a tissue each sample came from.\n- Laser microdissection: using a focused laser to cut out a chosen piece of tissue from a microscope slide.\n- Crosslinking: chemical bonds formed during tissue fixation that must be reversed (de-crosslinked) before proteins can be broken into peptides for measurement.\n- Digestion: using an enzyme to chop proteins into smaller peptides that the instrument can identify.\n- Protein groups: the mass spectrometry term for identified sets of proteins; \"match-between-runs\" is a software feature that transfers identifications across samples, which the authors did not use here.\n- Well plates: trays with many small wells (here 1,536 per plate) used to hold samples in parallel.\n- QuPath: open-source software for analysing microscope images of tissue; ShapeX extends it.\n- Epithelium and stroma: the cell lining of a gland versus the surrounding supporting tissue.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A one-pot sample preparation workflow for laser-microdissected tissue (de-crosslinking and digestion in the collection well, then direct LC-MS injection), plus ShapeX, a QuPath extension for planning plate layouts and mapping proteomic results back onto tissue annotations.",
+    "plain": "Researchers want to know which proteins are present in specific small spots of a tissue slice, not just in the tissue as a whole. This paper describes a way to cut out tiny tissue pieces with a laser, process them in the same well without moving them between tubes (which loses material), and then measure the proteins. They also built a software add-on, ShapeX, that links the tissue map to the cutting and plate-loading steps and later places the measurements back onto the original picture.",
+    "why": "Losing material during sample transfer is a real limit when tissue regions are very small, so a workflow that avoids extra transfer steps is practically useful. The text reports that the approach was used on two intestinal experiments and recovered opposing gradients in epithelial proteins, but it is a methods paper and its broader significance for research or medicine is not established by the text."
    },
    "abstract": "The rapid growth in instrumental sensitivity has enabled deep proteomic profiling of small tissue regions, increasing the availability and interest in spatial proteomics. However, sample preparation remains a practical bottleneck, as any additional clean-up and transfer steps increase losses of already limited material. Here, we developed a onepot workflow in which laser-microdissected tissue is collected, de-crosslinked, and digested in the same well, followed by direct injection for liquid chromatography-mass spectrometry. We first evaluated the de-crosslinking and digestion across different tissue inputs. Heating at 95 {degrees}C for 15 minutes provided a practical balance between proteome coverage and processing time, reducing the heating period by 75% relative to a 60-minute incubation. Using this condition, we quantified a mean of 2,751, 3,237, 3,786, and 5,046 protein groups from 1,000, 2,000, 5,000, and 10,000 m2 regions, respectively, without match-between-runs. We next evaluated 1,536-well plates for higher-throughput tissue collection and sample preparation. Following transfer for LC-MS analysis, the strongest proteomic signals generally coincided with the intended collection wells, indicating that tissue collection in this format is feasible. In parallel, we developed ShapeX, a QuPath extension that links tissue annotation to laser microdissection and plate-based sample preparation through customizable plate layouts, annotation tessellation, and coordinated export of sampling and dispensing files. We used ShapeX to map proteomic measurements back to the original tissue regions in two intestinal experiments. Spatial reconstruction recovered opposing gradients in proteins associated with epithelial differentiation and replication and distinguished the sampled glandular epithelium from adjacent stroma. Together, the one-pot preparation and ShapeX provide a practical workflow for image-guided spatial proteomics, from tissue annotation and sample collection to spatial mapping of protein abundance.",
    "source": "biorxiv"

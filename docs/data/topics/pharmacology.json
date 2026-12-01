@@ -1,7 +1,56 @@
 {
  "slug": "pharmacology",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.28.769914",
+   "title": "Automated Extraction of Pharmacokinetic Data from Published Concentration-Time Curve Graphs",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769914v1",
+   "authors": [
+    "Xu, X.",
+    "Engel, N.",
+    "Kapeljushnik, O.",
+    "Li, O.",
+    "Dumond, J.",
+    "Tropsha, A.",
+    "Cottrell, M.",
+    "DeLuca, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.28.769914 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "PEAK is an open-source pipeline that uses large language models to find figures in pharmacokinetic papers, digitizes concentration-time curves from them, and stores the values with provenance in a database, tested on 153 open-access tenofovir studies.",
+    "plain": "Drug levels in the blood over time are often published only as graphs in journal articles, which makes them hard for computers to use. This paper describes PEAK, a software tool that finds those graphs, reads the numbers off the curves, and saves them in a structured table that records which study they came from. The authors tested it on 153 open-access studies of tenofovir, an antiviral drug, and got 217 curve-level records.",
+    "why": "Pharmacokinetic data are costly to produce, and much of the existing record is locked in figures, so a tool that recovers it could feed machine learning models used early in drug development. The reported digitization accuracy (about 95% for linear-scale and 87% for log-scale curves) and agreement with reported half-life, AUC and Cmax values (Pearson r above 0.93) are the main evidence; the test was a small pilot on a single drug class, so how well it generalizes is not yet shown.",
+    "background": "- Pharmacokinetics (PK): how a drug is absorbed, distributed, and cleared by the body, usually tracked as drug concentration in blood over time.\n- Concentration-time curve: a graph of drug level against time after a dose.\n- Half-life, AUC (area under the curve, total drug exposure), and Cmax (peak concentration): standard summary numbers taken from such curves.\n- Digitization: converting a plotted line on an image back into numeric values.\n- Linear vs. log scale: whether the vertical axis is evenly spaced or spaced by powers of ten; log-scale plots are harder to read accurately.\n- Machine learning readiness: data that is structured, labeled, and consistent enough for training models.\n- Tenofovir: an antiviral drug used in HIV and hepatitis B treatment.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Pharmacokinetic (PK) and pharmacodynamic (PD) data are highly valuable in the development of new pharmacotherapies but expensive to measure. Accurate prediction of these properties using machine learning models can significantly expedite the earlier phases of drug development. Building such models requires high-quality pharmacokinetic data but much of this data is historically archived in graphical form, with no trivial path to collection, harmonization and machine learning readiness of this data. Here we present PEAK (Pharmacokinetic Extraction from Articles to Knowledgebase), a data science and feature engineering software tool that extracts, contextualizes, categorizes, and harmonizes PK data from graphs and stores it in tabular format in a database. PEAK collects respective figures from PK/PD papers and automatically categorizes them with large language models according to their contents using both captions and main texts of these publications. PEAK establishes species, drug, route of administration, dosage, then extracts tabulated data from relevant curves, and registers both units and values. The resulting structured data is stored in a database with provenance back to the original study, which greatly facilitates the downstream machine learning modeling. We have demonstrated the effectiveness of the PEAK platform on a pilot corpus of 153 open access published studies on tenofovir-containing regimens. Processing these sources with PEAK yielded 217 curve-level PK records, with a mean digitization accuracy of 95.1% for linear-scale and 87.3% for log-scale concentration-time curves (85.7% across all figure types). Our automated extraction results show strong agreement with literature-reported values for half-life, AUC, and Cmax (Pearson r > 0.93). PEAK software is open source, FAIR compliant, and CC0-licensed, enabling scientists to immediately use the acquired data for downstream ML applications with no licensing or access concerns.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769345",
+   "title": "TenQSP: verified, differentiable, structured-population PDE models for pharmacometrics and quantitative systems pharmacology",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769345v1",
+   "authors": [
+    "Chae, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769345 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "TenQSP is an open-source Python library that lets pharmacometric and quantitative systems pharmacology models be written directly as partial differential equations, discretized with conservative finite volumes and differentiated by automatic differentiation, with a companion tool (TenQSP-fit) for fitting to NONMEM-formatted data.",
+    "plain": "Drug models often track quantities that depend on more than time, such as how long ago a dose was given, where a cell sits in a tissue, or what type of cell it is. Standard modeling software cannot solve these equations directly, so modelers approximate them with chains of simple compartments or hand-built grids. This paper presents a library that lets such models be written as the underlying equations, checks them against known solutions and mass balance, and reports examples where fixed compartment chains gave biased delays and where the detail of the distribution changed a predicted virus growth rate.",
+    "why": "It addresses a practical constraint on how drug-effect models are built, and its validation tests and stated numerical assumptions make it checkable. Its broader usefulness for real drug development is not established by the text, which reports only reference models and case studies.",
+    "background": "- Pharmacometrics: mathematical modeling of how drugs move through and act on the body, using patient data.\n- Quantitative systems pharmacology (QSP): models that describe biological pathways and organs in mechanistic detail.\n- ODE vs PDE: ordinary differential equations change over time only; partial differential equations also change across another axis (e.g., time since dose, depth in tissue).\n- Transit-compartment chain: a series of boxes used to imitate a delay; more boxes means a more spread-out delay.\n- Finite volume method: a numerical technique that splits a continuous quantity into cells and tracks how much moves between them, conserving total mass.\n- Automatic differentiation: a way for software to compute exact sensitivities of results to parameters, used for fitting.\n- NONMEM: a widely used software format and tool for population pharmacokinetic data.\n- PBPK: physiologically based pharmacokinetic modeling, which represents body organs as linked compartments.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Many pharmacometric and quantitative systems pharmacology (QSP) models contain quantities distributed over one or more attributes, such as time since an event, tissue position or phenotype, rather than held in a well-mixed compartment. Because established population-modeling software does not solve partial differential equations (PDEs) directly, such structure is approximated by transit-compartment chains or discretized by hand. We present TenQSP, an open-source Python library in which these models are written directly as PDEs. Each population is a tensor with one continuous or categorical dimension per axis, coupled to compartments and dosing events. TenQSP discretizes it by conservative finite volumes, states the numerical assumption behind each term, tracks mass balance, and computes derivatives with respect to parameters, dose amounts and times by automatic differentiation. Its companion, TenQSP-fit, fits individual and population models to NONMEM-formatted data. In 12 reference models, TenQSP passed all 78 checks against closed forms, published ODE models and mass balance. A chain of N transit compartments is exactly a first-order upwind discretization of transport, so N fixes the delay's dispersion; in simulated absorption data, fixed chains overestimated the total delay by up to 39%, whereas estimating the dispersion recovered it. At fixed parameters, the eclipse-duration distribution changed an influenza model's early viral growth rate up to 1.39-fold. Case studies represent whole-body PBPK as one organ x tissue-space tensor and a tumor spheroid over depth x resistance. By making PDEs as easy to write as ODEs, TenQSP removes a constraint that software has placed on how pharmacometric models are formulated.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.18.767501",
    "title": "AI-Driven Prediction of Drug-Target Interactions for New Chemical Entities",

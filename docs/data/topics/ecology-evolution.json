@@ -1,7 +1,80 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.26.769457",
+   "title": "Rapid topsoil responses to experimental climate change",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769457v1",
+   "authors": [
+    "Wasner, D.",
+    "Walker, T. W. N.",
+    "Chisholm, C.",
+    "Althuizen, I. H. J.",
+    "Bektas, B.",
+    "Brodie, E.",
+    "Dijkstra, P.",
+    "Dommanget, F.",
+    "Enquist, B.",
+    "Haider, S.",
+    "Hausmann, B.",
+    "Hungate, B.",
+    "Koch, B.",
+    "Lachmuth, S.",
+    "Muenkemueller, T.",
+    "Niedrist, G.",
+    "Nomoto, H.",
+    "Pjevac, P.",
+    "Rew, L. J.",
+    "Richter, A.",
+    "Rubin, R.",
+    "Schmidt, H.",
+    "Seipel, T.",
+    "Seltzer, L.",
+    "Sorensen, P.",
+    "Vandvik, V.",
+    "Alexander, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.26.769457 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A multi-region transplant experiment moving soils and vegetation along elevation gradients finds that soil organic matter and physicochemical properties shifted about a third of the amount expected from natural elevation differences, while microbial communities and organic matter characteristics changed less (11 to 23 percent).",
+    "plain": "Scientists asked how quickly soils change when the climate warms. They dug up intact blocks of soil with their plants, moved them from high to low elevations (where it is warmer), and tracked them across eleven regions for about six years on average. Soil carbon and chemistry changed fairly quickly, while the communities of tiny soil organisms and the make-up of organic matter changed more slowly.",
+    "why": "Soils store large amounts of carbon, so how fast they respond to warming affects whether they release or hold carbon in the future. The text does not show how the results would translate to real landscapes beyond these sites, and it notes that responses varied strongly from one system to another.",
+    "background": "- Soil organic matter: decomposing plant and animal material that stores carbon and nutrients.\n- Soil physicochemistry: the physical and chemical properties of soil, such as pH, moisture and nutrient content.\n- Soil microbial communities: the mix of bacteria, fungi and other microbes living in soil.\n- Elevation as a climate proxy: higher sites are generally colder, so moving soil downhill approximates warming.\n- Transplant experiment: soil and plants are moved intact to a new site to simulate a changed environment.\n- \"Percent of expected change\": the observed shift is compared with the difference seen between natural high and low elevation sites.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Climate change alters the biological and physicochemical processes that determine soil properties and functioning. However, the capacity of soils to respond rapidly to climate change remains largely unknown. By transplanting soils and their associated vegetation in eleven regions from high to low elevation, we quantified the pace and extent of soil responses to experimental climate change within the context of natural variation across elevation. Regions varied in their geographic context, magnitude of experimental climate change, and experiment duration (6 years on average). Soil organic matter dynamics and soil physicochemistry experienced on average 33 and 32 % of the changes that were expected based on the natural variation across elevation. In contrast, soil microbial communities and organic matter characteristics responded more slowly (23 and 11 % of the change expected based on elevational differences). While there was a clear and strong overall trend, regional trajectories could be nonlinear and the magnitude and direction of responses remained strongly system-specific. Contrasting soil responsiveness among regions further suggests that climate and soil composition influence the capacity of soils to track climate change. This study underscores the capacity for rapid soil responses to climate change, with implications for soil-mediated ecosystem processes under future climate change.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.26.768821",
+   "title": "Linking species coexistence mechanisms to biodiversity effects on productivity in multispecies communities under environmental variation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.768821v1",
+   "authors": [
+    "Liu, X.",
+    "Godoy, O.",
+    "Daniel, C.",
+    "Pichon, N.",
+    "Cappelli, S.",
+    "Allan, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.26.768821 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Field-parameterized models of 18 perennial plant species, combined with a biodiversity experiment varying richness, nitrogen and fast-slow trait composition, test how coexistence mechanisms (niche differences, competitive ability differences, indirect interactions) relate to complementarity and selection effects on productivity, with and without facilitation.",
+    "plain": "Scientists studied why having more plant species in a grassland can change how much plant material the community produces. They used computer models, built from measurements on 18 perennial plant species, alongside data from a field experiment that varied how many species were present, how much nitrogen was added, and which fast- or slow-growing types were included. They found that some links between species' ways of coexisting and productivity held when facilitation (plants helping one another) was left out, but including facilitation weakened those links.",
+    "why": "The paper tries to connect two existing ideas: why species can live together, and how biodiversity changes ecosystem output. Its finding that facilitation can create coexistence without raising complementarity is a specific, testable point, though the text alone does not show how far it generalizes beyond this experiment.",
+    "background": "- Coexistence mechanisms: reasons species can persist together, such as niche differences (using resources differently) and competitive ability differences.\n- Complementarity: extra productivity in mixtures because species use resources in non-overlapping ways.\n- Selection effects: productivity gains or losses driven by one dominant species (interspecific) or by a species performing unusually well or poorly within its own mix (intraspecific).\n- Facilitation: one species improving conditions for another, for example by shading or sharing resources.\n- Fast-slow traits: a plant economics axis from quick-growing, short-lived species to slow-growing, long-lived ones.\n- Biodiversity-functioning experiments: field plots where species number and composition are manipulated to measure effects on biomass.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Linking coexistence mechanisms and biodiversity effects on ecosystem functioning could provide mechanistic understanding of biodiversity change. However, this framework remains poorly integrated with functional traits and rarely applied to multispecies communities under varying environmental conditions. Here, we coupled field-parameterized models of interactions between 18 perennial plant species, with data from a biodiversity-functioning experiment manipulating species richness, nitrogen, and functional composition based on fast-slow traits. We connected coexistence mechanisms (niche differences, competitive ability differences and the contribution of indirect interactions to coexistence) to biodiversity effects on productivity (complementarity, intra- and interspecific selection effects) within each community. When facilitation was excluded, complementarity was higher in slow-growing, niche differentiated communities and interspecific selection (dominance) effects were higher in communities with large competitive ability differences. Coexistence mechanisms explained part of the relationships between traits and biodiversity effects but direct trait effects were stronger and varied with nitrogen and season. Importantly, including facilitation disrupted these links by promoting the coexistence of low-biomass, fast-growing species that contributed least to complementarity. Our results show when independently estimated coexistence mechanisms explain biodiversity effects on productivity, and why greater opportunities for coexistence created by facilitation need not translate into higher complementarity.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.26.769415",
    "title": "How Reliable Are Reconstructions of Complex Polyploid Histories? A Benchmark of Phylogenetic Inference Methods",
@@ -17,12 +90,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "A benchmark comparing five polyploid phylogenetic network inference methods (plus an automated GRAMPA extension, GRAMPAIter) on empirical and simulated datasets, introducing two measures of network disagreement.",
-    "plain": "Many plant lineages have gained whole extra sets of chromosomes through hybridization or doubling, and scientists use computer tools to reconstruct when and where these events happened. This paper tests five such tools and a new automated version of one of them on real datasets and on simulated evolution of dozens of species. The authors found that the tools often disagree on the same data, and that the best-performing tool depended heavily on how much genes were shuffled or lost during evolution.",
-    "why": "Polyploidy is a major route of evolution in plants, so the reliability of the methods used to reconstruct it matters for many evolutionary conclusions. The finding that results are uncertain and depend on evolutionary processes is a useful caution, though its broader impact beyond this field is not established by the text.",
+    "ai": true,
     "background": "- Polyploidy: an organism carrying more than two complete sets of chromosomes, common in plants, arising by doubling within one species (autopolyploidy) or by hybridization between species (allopolyploidy).\n- Phylogenetic network: a branching family tree that also includes junctions where lineages merged through hybridization.\n- Reticulation: a point in such a network where two lineages combined.\n- Incomplete lineage sorting: when gene versions from ancestors are not yet sorted into species, so gene trees differ from species trees.\n- Gene duplication and loss, and fractionation: genes copied or lost over time, with fractionation being the gradual loss of duplicated genes after polyploidy.\n- Benchmark: a standardized test comparing methods on data where the true answer is known (here, simulations).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A benchmark comparing five polyploid phylogenetic network inference methods (plus an automated GRAMPA extension, GRAMPAIter) on empirical and simulated datasets, introducing two measures of network disagreement.",
+    "plain": "Many plant lineages have gained whole extra sets of chromosomes through hybridization or doubling, and scientists use computer tools to reconstruct when and where these events happened. This paper tests five such tools and a new automated version of one of them on real datasets and on simulated evolution of dozens of species. The authors found that the tools often disagree on the same data, and that the best-performing tool depended heavily on how much genes were shuffled or lost during evolution.",
+    "why": "Polyploidy is a major route of evolution in plants, so the reliability of the methods used to reconstruct it matters for many evolutionary conclusions. The finding that results are uncertain and depend on evolutionary processes is a useful caution, though its broader impact beyond this field is not established by the text."
    },
    "abstract": "Polyploid phylogenetic inference methods are regularly applied to reconstruct allo- and autopolyploidization events in clades with complex evolutionary histories. To date, however, they have been evaluated mainly on small, simulated networks containing a handful of species and very few polyploidization events. Moreover, the extent to which different methods recover the same evolutionary history from the same data is largely unexplored. Here, we benchmark five existing methods, PADRE, AlloppNET, GRAMPA, MPAllopp and Polyphest, together with GRAMPAIter, an automated extension of GRAMPA developed here that enables its application to histories involving more than a single polyploidization event. We evaluated their agreement on 12 empirical datasets and their accuracy on simulations based on 21 published phylogenetic networks encompassing dozens of species. Simulations varied incomplete lineage sorting, rates of gene duplication and loss, and extent of fractionation. To compare inferred networks, we introduce two measures that separately quantify disagreement in the descendant taxa and parental lineages associated with reticulation events. Only Polyphest, GRAMPA and GRAMPAIter consistently completed analyses within practical runtimes. On empirical data, the methods differed substantially in which species they inferred to be polyploid and in the number and placement of reticulations. Polyphest was the most accurate method in all 12 simulated configurations without fractionation. Under strong fractionation, however, its accuracy declined sharply, whereas GRAMPAIter, which does not require ploidy, was considerably more robust. Our results reveal substantial uncertainty in reconstructing complex polyploid histories, with performance depending strongly on the evolutionary processes shaping the data.",
    "source": "biorxiv"
@@ -42,12 +115,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "PhyloRender is an open-source package that draws four types of phylogenetic (evolutionary tree) figures in one rendering engine, with a browser workbench, a built-in Model Context Protocol (MCP) server for AI agents, and a domain Agent Skill, and automates label placement and other figure cleanup.",
-    "plain": "Scientists who study how species are related often draw family-tree diagrams of organisms, and making these diagrams publication-ready usually takes hours of hand-editing across several programs. This paper describes PhyloRender, a free software package that draws the main kinds of these diagrams in one place, automatically spaces out crowded labels, and can be driven by AI assistants. The authors report it was tested on published plant datasets (Sapindaceae, up to 176 species and 86 gene trees) and produced figures with no overlapping labels.",
-    "why": "It addresses a practical bottleneck in evolutionary biology publishing and is one of the few tools described as designed for AI agents to edit figures in a checkable way. Its real-world value depends on how widely researchers adopt it and how the label-placement results hold up beyond the authors' own demonstration, which the text alone does not establish.",
+    "ai": true,
     "background": "- A phylogenetic tree is a diagram showing how species or genes branched from common ancestors; branch lengths can represent genetic change or time.\n- \"Phylogram\" and \"chronogram\" are tree styles: branch lengths shown as change versus as time.\n- A \"tanglegram\" compares two trees side by side (for example, nuclear vs. chloroplast genomes); a \"cloudogram\" shows many gene trees together.\n- Support values are statistics showing how confident the analysis is in each branch; they often crowd the figure.\n- ICS timescale: the International Commission on Stratigraphy's standard geologic time chart, used to label periods on a tree.\n- Model Context Protocol (MCP): a standard way for AI assistants to call software tools; an Agent Skill is a packaged set of instructions teaching an AI agent a specific task.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "PhyloRender is an open-source package that draws four types of phylogenetic (evolutionary tree) figures in one rendering engine, with a browser workbench, a built-in Model Context Protocol (MCP) server for AI agents, and a domain Agent Skill, and automates label placement and other figure cleanup.",
+    "plain": "Scientists who study how species are related often draw family-tree diagrams of organisms, and making these diagrams publication-ready usually takes hours of hand-editing across several programs. This paper describes PhyloRender, a free software package that draws the main kinds of these diagrams in one place, automatically spaces out crowded labels, and can be driven by AI assistants. The authors report it was tested on published plant datasets (Sapindaceae, up to 176 species and 86 gene trees) and produced figures with no overlapping labels.",
+    "why": "It addresses a practical bottleneck in evolutionary biology publishing and is one of the few tools described as designed for AI agents to edit figures in a checkable way. Its real-world value depends on how widely researchers adopt it and how the label-placement results hold up beyond the authors' own demonstration, which the text alone does not establish."
    },
    "abstract": "Publication-quality phylogenetic figures are central to evolutionary biology and phylogenomics. Scientific workflows are now entering the AI agent era, where AI agents already automate many routine analytical and plotting tasks. Preparing phylogenetic figures, however, still requires heavy manual work due to three bottlenecks. First, existing tree viewers and plotting packages were not built for AI agents and lack both a Model Context Protocol (MCP) server and a domain agent skill for structured, verifiable editing. Second, the standard figures of a phylogenomic paper (multi-support phylograms, fossil-calibrated chronograms, cytonuclear tanglegrams, and gene-tree cloudograms with discordance pies) cannot be made in one program, forcing files across a dozen separate tools. Third, raw plots suffer from a \"last-mile\" problem: support values overlap short branches, while clade grouping, nested labels, branch coloring, and geologic backgrounds take hours of manual cleanup in vector editors. We present PhyloRender, an open-source package that addresses all three bottlenecks by combining a browser workbench, a built-in MCP server, and a domain Agent Skill on one rendering engine across all four figure types. It places crowded node labels with leader lines, thickens full-support branches, aligns multi-tier clade brackets, draws International Commission on Stratigraphy (ICS) timescales, and splits tall trees into two panels without altering input topologies, branch lengths, supports, ages, or taxon names. Demonstrated on published Sapindaceae phylogenomic datasets (up to 176 taxa and 86 gene trees), PhyloRender generated publication-ready figures across all four modes with zero label overlaps (https://github.com/Jhe1004/PhyloRender).",
    "source": "biorxiv"

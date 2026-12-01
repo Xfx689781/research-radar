@@ -1,7 +1,49 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36543",
+   "title": "There exist no embedded index six minimal surfaces in the round three-sphere",
+   "url": "https://arxiv.org/abs/2611.36543",
+   "authors": [
+    "Alessandro Carlotto"
+   ],
+   "label": "arXiv:2611.36543v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper strengthens Savo's lower bound on the Morse index of closed orientable minimal surfaces immersed in the round three-sphere, in terms of genus and nullity, and uses it to rule out embedded minimal surfaces of index six.",
+    "plain": "The paper studies special curved surfaces, called minimal surfaces, that sit inside a round three-dimensional sphere, the way a soap film spans a wire frame. It asks how many independent ways such a surface can be \"unstable\" (its Morse index) given its shape class (genus) and its degenerate directions (nullity). The authors show that no closed embedded surface of this kind can have exactly six unstable directions.",
+    "why": "Classifying which index values are possible for minimal surfaces is a basic question in the field, and this result closes off one specific value. The text does not say how far the method extends beyond index six, so its wider reach is unclear from the abstract alone.",
+    "background": "- Minimal surface: a surface whose mean curvature is zero everywhere, like a soap film with no pressure difference.\n- Round three-sphere: the three-dimensional analogue of a sphere, the natural \"space\" these surfaces live in.\n- Closed: compact with no boundary. Orientable: has a consistent inside and outside. Embedded: does not cross itself. Immersed: may self-intersect.\n- Genus: the number of holes in the surface (a sphere has 0, a torus has 1).\n- Morse index: the number of independent directions in which the surface's area can be reduced by small wiggles, a measure of instability.\n- Nullity: the number of directions where small wiggles change area to first order, i.e. a degeneracy count.\n- Lower bound: a guaranteed minimum value of the index in terms of genus and nullity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We improve Savo's lower bound for the Morse index of closed orientable minimal immersions in the round three-sphere, in terms of the genus and nullity. As a consequence, we are able to show that no closed embedded minimal surface has Morse index equal to six.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37233",
+   "title": "A sharp local maximum principle for Ricci flow",
+   "url": "https://arxiv.org/abs/2611.37233",
+   "authors": [
+    "Laura Flower"
+   ],
+   "label": "arXiv:2611.37233v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper proves a sharper localised maximum principle for Ricci flow on noncompact manifolds, improving a previous result of Lee and Tam.",
+    "plain": "This paper is about a tool for studying how the shape of a curved space changes over time under a process called Ricci flow, in cases where the space extends without bound. A maximum principle is a rule saying that a quantity cannot grow beyond certain limits, and a \"localised\" version applies it only to a region. The authors state that they obtain a sharper version of such a rule, improving on an earlier result by Lee and Tam.",
+    "why": "Maximum principles of this localised kind are described in the text as essential tools for Ricci flow on noncompact spaces, a field with applications going back to Perelman's work. The abstract gives only the headline claim, so the exact strength of the improvement and its applications are not shown here.",
+    "background": "- Ricci flow: a process that evolves the geometry of a curved space over time, smoothing it out, introduced by Hamilton and central to Perelman's work on the Poincaré conjecture.\n- Manifold: a curved space that locally looks like flat Euclidean space.\n- Noncompact manifold: a space that is unbounded, with no finite edge-to-edge closure.\n- Maximum principle: a result saying a solution of an evolution equation cannot exceed certain bounds, reached on its boundary or at its start.\n- \"Localised\" means the rule is applied within a bounded region rather than to the whole space.\n- \"Sharp\" means the bound is the best possible in its form.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Localised maximum principles are essential to the study of Ricci flow on noncompact manifolds, with results and applications going back to the work of Perelman. In this work, we obtain a sharp localised maximum principle, improving on a result of Lee--Tam.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33476",
    "title": "Nonlocal approximation of stable minimal surfaces with prescribed number of connected components",

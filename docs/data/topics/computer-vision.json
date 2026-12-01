@@ -1,7 +1,68 @@
 {
  "slug": "computer-vision",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.37458",
+   "title": "Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging",
+   "url": "https://arxiv.org/abs/2611.37458",
+   "authors": [
+    "Luu Le",
+    "Thanh-Huy Nguyen",
+    "Zhixiang Wang",
+    "Tien-Dat Chung",
+    "Zhen Zhang",
+    "Md Mostafijur Rahman",
+    "Mohsen Ali",
+    "Waqas Sultani",
+    "Aggelos Katsaggelos",
+    "Syed M. Anwar",
+    "Shantanu Ghosh",
+    "Kayhan Batmanghelich",
+    "Pedro R. A. S. Bassi",
+    "Bo Zhou",
+    "Zongwei Zhou",
+    "Ulas Bagci"
+   ],
+   "label": "arXiv:2611.37458v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A PRISMA-guided survey that organizes prototype-based deep learning for medical imaging into a Representation, Learning Strategy, and Utilization (R-L-U) taxonomy and critically reviews 101 core papers across several clinical tasks.",
+    "plain": "This is a review of a family of AI methods that make medical image analysis models easier to inspect by comparing new scans against stored reference examples, called prototypes. The authors sorted 486 studies down to 101 core papers and grouped them by how they represent prototypes, how they learn them, and how they use them. A key finding is that only 26 of the 101 papers give explicit part- or case-based explanations, and only four of those test whether the explanations are faithful.",
+    "why": "Doctors and regulators often need to understand why an AI system reached a result, and this review shows that the explanation claims in this area are often not checked. It is useful for anyone deciding whether prototype-based medical AI can be trusted in clinical use.",
+    "background": "- Deep learning: AI models that learn patterns from large amounts of data, here applied to medical images such as scans.\n- Prototype learning: the model compares an input with a set of representative examples or learned \"typical\" features, somewhat like case-based reasoning in medicine.\n- Interpretability and faithfulness: an explanation is faithful only if it truly reflects what the model used to decide, not just a plausible story.\n- Segmentation: outlining regions of interest in an image, such as an organ or tumor.\n- PRISMA 2020: a standard checklist for conducting and reporting systematic literature reviews.\n- Domain shift: a model performing worse when data come from different hospitals or scanners than it was trained on.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Deep learning has fundamentally transformed medical image analysis, yet its deployment in high-stakes clinical workflows remains severely hindered by black-box opacity, massive annotation requirements, and vulnerability to domain shifts. Prototype learning has emerged as a compelling paradigm to overcome these bottlenecks by introducing explicit reference structures, ranging from interpretable visual parts that mirror clinical case-based reasoning to data-efficient semantic anchors. Despite its rapid adoption, the literature remains highly fragmented across different computational formulations and clinical domains. In this paper, we provide a comprehensive survey of prototype learning in medical imaging. We present a general organizing formulation and propose a Representation, Learning Strategy, and Utilization (R-L-U) taxonomy to deconstruct the architectural evolution of prototype-based models. Utilizing this taxonomy, we critically and quantitatively analyze 101 core papers using prototypes in medical imaging, selected from 486 studies included following the PRISMA 2020 guidelines, across diverse clinical tasks, including disease classification and diagnosis, medical image segmentation, survival and prognosis prediction, anomaly detection, cross-modal radiology report generation, and other clinical and anatomical tasks. Notably, only 26 of the 101 core papers provide explicit part- or case-based explanations, and only four of them test whether these explanations are faithful. Finally, we highlight some fundamental challenges and discuss further research directions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35833",
+   "title": "StreamWeave: Curating Multi-Timescale Visual Evidence for Streaming Video Understanding",
+   "url": "https://arxiv.org/abs/2611.35833",
+   "authors": [
+    "Hewen Pan",
+    "Chao Yuan",
+    "Jiyang Qi",
+    "Daoxin Zhang",
+    "Cheng Chen"
+   ],
+   "label": "arXiv:2611.35833v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "StreamWeave is a training-free agent that, for each question on a streaming video, builds a coverage-aware visual history linked to source frames and combines a self-curated glance with a wider look-back so a frozen multimodal LLM can answer from the most relevant frames.",
+    "plain": "Streaming video systems have to answer questions about a live video using only what has already been seen when the question is asked. As the video gets longer than the model can hold in its working memory, the useful frames change from question to question. StreamWeave keeps a structured record of past events tied back to the original frames, and for each question it picks a mix of recent and older frames for the model to answer from, or asks for more older frames when needed.",
+    "why": "The paper addresses a practical limit of video AI: fixed frame sampling may miss evidence that a later question needs. The text reports competitive results against published streaming methods across three benchmarks and five frozen models, but the summary does not give the size of those gains, so its real significance is not yet clear.",
+    "background": "- Multimodal large language models (MLLMs): AI models that read both images/video and text.\n- Streaming video: video that arrives continuously, so the system only knows the past, not the future.\n- Finite visual context: the limited amount of image input a model can process at once.\n- Frame selection: choosing which video frames to show the model.\n- Training-free: the method uses existing frozen models without any new training.\n- Mixture-of-experts: a model design that activates only part of its parameters for each input.\n- Ablation study: tests that remove parts of a system to see which design choices matter.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Multimodal large language models have advanced offline video understanding, but streaming video systems must answer questions using only observations available when each question arrives. As the observed prefix grows beyond the model's finite visual context, different questions make different observations relevant. A fixed frame selection cannot reliably preserve all such evidence. Even when past frames are retained, event descriptions written before a question arrives may not reveal which frames contain the visual evidence it seeks. We introduce StreamWeave, a training-free agent that curates multi-timescale visual evidence for each question. It builds a coverage-aware visual history linked to source frames and combines a self-curated glance with a broader look-back. The MLLM answers from this context or requests historical frames as needed. Across three streaming video understanding benchmarks and five frozen MLLMs ranging from an 8B dense model to a 397B mixture-of-experts model, StreamWeave achieves competitive results against published streaming methods. Extensive ablation studies validate the design choices, while budget and latency analyses assess the accuracy-cost trade-off.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34025",
    "title": "Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability",

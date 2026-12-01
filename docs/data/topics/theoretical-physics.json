@@ -1,7 +1,60 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.35086",
+   "title": "The low energy limit of black holes coupled to a conformal field theory",
+   "url": "https://arxiv.org/abs/2611.35086",
+   "authors": [
+    "Ahmed Almheiri",
+    "Bingxin Lao",
+    "Juan Maldacena"
+   ],
+   "label": "arXiv:2611.35086v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper conjectures that the low-energy limit of near-extremal black holes coupled to a conformal field theory is described by a boundary CFT whose Affleck-Ludwig boundary entropy equals the black hole entropy S_0, and tests this in a JT gravity toy model at low orders in the topological expansion.",
+    "plain": "The paper looks at very cold, nearly \"extremal\" black holes that interact with a field theory of massless particles. The authors propose that, at the lowest energies, the black hole plus this field can be described by a simpler boundary theory whose \"boundary entropy\" matches the black hole's entropy. They support the idea with calculations in a simplified toy model and argue that near-extremal magnetic black holes in the Standard Model might be small enough to test quantum gravity on a lab table.",
+    "why": "It connects black hole thermodynamics with boundary conformal field theory, a framework used in many areas of physics, and proposes a possible laboratory route to testing quantum gravity. The text presents this as a conjecture with partial evidence from a toy model, so its wider significance is not yet established.",
+    "background": "- Extremal black hole: the lowest-energy (coldest) black hole for given charge; near-extremal means slightly above that.\n- Black hole entropy S_0: the logarithm of the number of microscopic states, a measure of disorder tied to the horizon.\n- Conformal field theory (CFT): a quantum field theory with no preferred scale, invariant under rescaling; widely used in physics.\n- Boundary CFT (BCFT): a CFT living on a space with an edge or boundary; the Affleck-Ludwig boundary entropy is a number characterizing that boundary.\n- JT gravity: a simplified two-dimensional model of gravity, often used as a testbed for black hole physics.\n- Topological expansion: an expansion of quantum gravity calculations organized by the topology of the surfaces involved, here evaluated at the lowest orders.\n- Magnetic black hole in the Standard Model: a black hole carrying magnetic charge, discussed here as a possible laboratory-scale system.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the low energy limit of near extremal black holes interacting with a CFT. We conjecture that the low energy limit can be described in terms of a boundary CFT, or BCFT, whose Affleck-Ludwig boundary entropy is set by the black hole entropy $S_0$. We present some evidence for this picture by considering a toy model of JT gravity coupled to a CFT and performing several explicit computations at the lowest orders in the topological expansion. We also explain how this toy model applies to the description of near extremal magnetic black holes in the Standard Model, in a regime where they could lead to a tabletop test of quantum gravity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35343",
+   "title": "A Multi-Wavelength Search for Nearby Black Holes Accreting from the Interstellar Medium",
+   "url": "https://arxiv.org/abs/2611.35343",
+   "authors": [
+    "Abdurakhmon Nosirov",
+    "Cosimo Bambi",
+    "Andrea Santangelo",
+    "Yi Fan",
+    "Leda Gao",
+    "Jos de Bruijne",
+    "Ningyue Fan",
+    "Jiachen Jiang",
+    "Federico Marocco",
+    "Fu-Guo Xie"
+   ],
+   "label": "arXiv:2611.35343v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A catalog-based search for nearby isolated stellar-mass black holes accreting interstellar gas, using high proper motion selection across IR, optical, and radio surveys, yielding 13 gold, 188 silver, and 2,186 bronze candidates pending follow-up.",
+    "plain": "Models suggest our Galaxy holds many dead stars that collapsed into black holes, most of them drifting alone without a companion star. This paper looks for the closest of these in existing sky surveys, searching for objects that move quickly across the sky and show signs of feeding on the thin gas between stars. The authors narrowed the sky data down to 13 strong candidates, 188 medium ones, and 2,186 weaker ones, but say only follow-up observations can confirm what these objects really are.",
+    "why": "Isolated black holes are hard to detect because they emit little light, so a nearby catalog of candidates would be a concrete starting point for testing population models. The text does not show that any candidate has been confirmed, so its significance depends on the follow-up results.",
+    "background": "- Stellar-mass black hole: the remnant of a massive star, a few times to tens of times the Sun's mass.\n- Accretion: pulling in surrounding gas, which heats up and can emit X-rays or radio waves.\n- Interstellar medium: the thin gas and dust between stars.\n- Proper motion: the apparent drift of a star across the sky over time; nearby objects tend to show larger drift.\n- Surveys and catalogs: CatWISE2020, AllWISE, VHS, UHS (infrared), NSC DR2 (optical), and VLASS, RACS (radio) are large sky catalogs that are compared to find matching sources.\n- Gold, silver, bronze: the paper's labels for candidates ranked by how strongly they meet the criteria, not confirmed detections.\n- Within 15 pc: within about 49 light-years of the Sun.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Theoretical models suggest that the Galaxy hosts a large population of stellar-mass black holes, and most of these objects are isolated, without any companion. Within 15 pc of the Solar System, there may be a few black holes. Here we report our attempt to find nearby black hole candidates accreting from the interstellar medium in existing catalogs. We start by selecting high proper motion sources in the IR catalog CatWISE2020, and then we use the optical catalog NSC DR2, the IR catalogs AllWISE, VHS, and UHS, and the radio catalogs VLASS QL1, RACS-mid, and RACS-high. Eventually, we find 13 \"gold\" candidates, 188 \"silver\" candidates, and 2,186 \"bronze\" candidates. The nature of these sources can be confirmed only by follow-up observations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34026",
    "title": "Kiselev black hole from semiclassical gravity with conformal anomaly",

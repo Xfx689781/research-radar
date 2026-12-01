@@ -1,7 +1,58 @@
 {
  "slug": "audio-speech",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36094",
+   "title": "Codec training with implicit bandwidth extension for high fidelity speech synthesis",
+   "url": "https://arxiv.org/abs/2611.36094",
+   "authors": [
+    "Thomas Merritt",
+    "Rasmus Dall",
+    "Felipe Espic",
+    "Vivian Hu",
+    "Felix Vaughan",
+    "Ger Carney",
+    "Marco Marchini",
+    "Erik Henriksson",
+    "Moritz Haller"
+   ],
+   "label": "arXiv:2611.36094v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A proposed neural audio codec is trained on low-fidelity speech input but reconstructs high-fidelity output, so it learns bandwidth extension implicitly, which the authors report improves speech synthesis built on top of it.",
+    "plain": "Modern speech generators work in two stages: a codec compresses audio into a short sequence of codes, and a language-model-style system predicts those codes from text. This paper changes how the codec is trained: it takes in lower-quality speech and is asked to output full-quality speech. The authors report that this beats the usual training setup for speech synthesis and also does well at filling in the missing high-frequency detail of audio.",
+    "why": "High-fidelity speech synthesis is a practical goal for voice assistants, dubbing and audiobooks, and this shows a training change rather than an added module. The text gives only the abstract-level claims, so how large the gains are and how far they hold beyond the tested setup cannot be judged from it.",
+    "background": "- Neural codec: a learned model that squeezes audio into compact discrete codes and rebuilds it from them.\n- Speech synthesis (text-to-speech): generating spoken audio from text.\n- LLM-like model: a sequence predictor, similar in style to chatbot language models, that here predicts codec codes.\n- Bandwidth extension (BWE): reconstructing the high-frequency part of audio that is missing from a low-quality recording.\n- Fidelity: how closely the output sounds like the original, high-quality audio.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Many modern state-of-the-art speech synthesis systems are based on two independently-trained components: 1) a neural codec, 2) an LLM-like model which predicts codec codes given the text to be generated. Whilst effective on lower fidelity speech, to achieve highly natural high fidelity speech we need to scale the approach to output high fidelity waveforms. The standard approach is to provide the target waveform at the input to the codec model during training, relying on the model to learn codes that reconstruct speech well and are predictable by downstream models. Instead, we propose a codec approach which trains on lower fidelity speech at the input and outputs high fidelity speech. This requires the model to implicitly learn the task of bandwidth extension (BWE). The proposed approach is demonstrated to outperform the standard approach for speech synthesis and achieves state-of-the-art BWE performance without requiring additional components.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36734",
+   "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+   "url": "https://arxiv.org/abs/2611.36734",
+   "authors": [
+    "Yu-Xiang Lin",
+    "Hung-yi Lee"
+   ],
+   "label": "arXiv:2611.36734v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Crossfeed is a self-training method for unified audio models that generates its own captions, transcripts, and dialogue scripts, synthesizes audio from them, and builds labeled data and preference pairs from its own outputs, with self-merging of fine-tuning updates, evaluated on UNISON and Audex-2B.",
+    "plain": "Many AI systems that handle sound need outside help, such as real recordings or stronger models, to get better at hearing and describing audio. This paper asks whether a model that can both write text and create sound can make its own practice material and learn from it. The authors report that their method, called Crossfeed, does improve performance on most of the benchmarks they tested, covering understanding, judging, and generating audio.",
+    "why": "It suggests a way to improve audio AI without collecting new recordings or relying on larger teacher models, which could lower the cost of training. The text reports gains on most benchmarks rather than all, and the evidence comes from only two models, so how broadly it applies is still open.",
+    "background": "- Large audio language models: AI systems that take sound as input and produce text (or sound) as output.\n- Post-training: extra training done after a model is first built, often to sharpen specific skills.\n- Unified audio model: a single model that can both understand and generate audio and text.\n- Synthetic data: training examples created by a model or program rather than collected from the real world.\n- Preference pairs: two model outputs for the same prompt, one marked better than the other, used to teach which answers are preferred.\n- Self-merging: combining a model with a partial version of its own update, here keeping half of each fine-tuning change.\n- Benchmark: a standard test set used to compare models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthesizers, teachers, and judges. The ability of unified audio models to generate both text and audio raises a natural question: can these models generate their own training data and use it to improve themselves? We introduce Crossfeed, a post-training framework that improves the understanding, judging, and generation capabilities of a unified audio model with zero external data and no teacher models. In this framework, the model synthesizes non-speech sound and speech from self-generated captions, transcripts, and dialogue scripts. By constructing labeled data and preference pairs from its own outputs, the model trains itself to improve all three capabilities. We also find that self-merging, which retains half of each fine-tuning update, leads to more consistent improvements across model capabilities. Experiments on UNISON and Audex-2B show that Crossfeed improves performance on most benchmarks spanning understanding, judging, and generation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34626",
    "title": "Investigation of generalization to unseen audio generation models in audio--text semantic-alignment score prediction",

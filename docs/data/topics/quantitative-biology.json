@@ -1,7 +1,50 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36326",
+   "title": "Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?",
+   "url": "https://arxiv.org/abs/2611.36326",
+   "authors": [
+    "Xuanrui Huang"
+   ],
+   "label": "arXiv:2611.36326v1",
+   "primary_category": "q-bio.QM",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper shows that a direction-blind random walk on a cell-similarity graph matches or beats 18 published dynamics-inference methods on clonal-fate agreement, and proposes scoring methods by their gain over that walk with paired intervals and a simulation-calibrated detectability threshold.",
+    "plain": "Some computer methods try to reconstruct how individual cells change over time from single snapshots taken at one moment. A common check is whether predicted cell fates match the fates of sister cells that share a heritable barcode. This paper asks whether that check really measures cell dynamics, and finds that a simple random walk that ignores direction does about as well or better than the methods in most tests.",
+    "why": "It challenges a validation test that many recent dynamics methods rely on, and proposes a baseline-relative score that could make comparisons fairer. The authors' claims rest on their own benchmarks and simulations, so the broader implications for the field are still to be tested by others.",
+    "background": "- Single-cell snapshot data: measurements of many cells at one time point, with no direct tracking of any single cell over time.\n- Cell dynamics: how cells move through gene-expression space and become specific cell types (fates).\n- Lineage barcodes: heritable genetic tags that mark cells descended from a common ancestor (clones), so sister cells can be linked.\n- Random walk on a neighbour graph: a process that hops between similar cells at random, with no preferred direction.\n- Pearson r and AUROC: standard measures of agreement and of how well a score separates two classes.\n- Optimal transport, flow matching, neural differential equations: families of mathematical models that try to learn how cells flow over time.\n- Baseline and paired interval: comparing a method against a reference model on the same data, with a confidence range over clones.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Methods that infer cell dynamics from single-cell snapshots, from RNA velocity to optimal transport, flow matching and neural differential equations, often support their dynamics with one test: predict the fate of early cells and compare it with the fate their sister cells reach, as recorded by heritable barcodes. We ask whether this test measures dynamics. As an opponent we use a random walk that ignores direction, on the same neighbour graph and towards the same terminal states. Of 48 method-data set pairs (18 methods, three lineage-traced data sets), none beats it: 36 score below it and 12 cannot be separated from it. On the 335 test cells of the published LARRY benchmark, the walk reaches Pearson r = 0.33-0.42 across graph settings, the range of the best published dynamical model (0.40-0.41) and above the three methods the benchmark was introduced with (0.15-0.23). The score comes from how close an early cell already is to each mature population, in its own expression and through later cells on the shared graph; the walk reads both. We therefore score each method by its gain over the walk, with a paired interval over clones and a minimum detectable difference. A simulation with known dynamics calibrates this score: at the level of the real data sets, dynamics that carry fate would add 0.05-0.10 AUROC, large enough for the test to detect. Scored this way, one method rises above the walk, by a small margin and mostly through one rare fate (StationaryOT over six fates on LARRY, +0.012). What the learned models do learn shows at the level of populations: on a held-out time point, four of them beat a control without dynamics. Code: https://github.com/xuanruihuang/fatescore.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.34995",
+   "title": "A scale-balanced variational physics-informed neural network for the inverse SEIR reaction-diffusion problem",
+   "url": "https://arxiv.org/abs/2611.34995",
+   "authors": [
+    "Soumyajit Saha",
+    "Aniket Banerjee"
+   ],
+   "label": "arXiv:2611.34995v1",
+   "primary_category": "q-bio.QM",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper proposes a scale-balanced variational physics-informed neural network (sb-VPINN) that uses a weak-form formulation and per-compartment rescaling to recover the diffusivity and reaction rates of a spatial SEIR reaction-diffusion model from noisy space-time data.",
+    "plain": "The paper looks at how to work backward from noisy maps of an outbreak over time and space to the numbers that govern it, such as how fast the disease spreads across a region and how quickly people become infectious and recover. The authors find that the spread rate is much harder to estimate than the other rates, and they give two reasons: the population groups differ hugely in size, and the spread rate depends on how the case counts curve across space rather than on their raw levels. Their method rescales each group and rewrites the equations in a form that avoids taking second derivatives, and on their tests this cuts the spread-rate error sharply on clean data.",
+    "why": "Estimating how fast an outbreak spreads in space is central to planning responses, so a method that handles this parameter better is useful. The reported gains come from simulated data in one and two dimensions, and the text does not show how the method performs on real surveillance data.",
+    "background": "- SEIR model: a standard compartment model that splits a population into susceptible, exposed, infectious and recovered groups.\n- Reaction-diffusion equation: adds a term for spreading across space; the diffusivity sets how fast this spreading happens.\n- Inverse problem: estimating the model's hidden parameters from observed data rather than simulating forward.\n- Physics-informed neural network: a neural network trained to fit data while also obeying the model's equations.\n- Weak form: rewriting an equation by moving derivatives onto smooth test functions, so the network needs fewer derivatives and boundary terms drop out.\n- Relative error percentages reported here are measured against known true parameter values in simulations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Spatial epidemic models add a diffusion term to the SEIR equations to describe how an outbreak spreads across a region, where its coefficient, the diffusivity $\\lambda$, sets the speed of that spread. We ask how well $\\lambda$ and the transmission, progression and recovery rates can be recovered from noisy space-time data. The answer is uneven: the reaction rates are recovered correctly for clean data but $\\lambda$ is stubbornly hard, for two reasons we make precise. The compartments differ in size by orders of magnitude for a typical disease dynamics model, so an ordinary least-squares fit spends 99.94% of its effort on the susceptible population, and $\\lambda$ multiplies the Laplacian, so it is fixed by the curvature of the fields rather than their values, and any data fitting method can match the data closely while still getting that curvature wrong. The proposed scale-balanced variational physics-informed neural network (sb-VPINN) for the SEIR reaction-diffusion problem removes the first obstacle by rescaling each compartment, and the second by writing the dynamics in weak form, that is, integrating the diffusion term by parts against smooth test functions, so that only first derivatives are ever taken and the boundary terms vanish. Across five seeds, the weak formulation reduces the mean clean-data diffusion error from 50.35% to 13.72% in one dimension. Across all six noise levels, its mean reaction-parameter errors remain below 1.3%. Improved diffusion recovery relative to the scale-balanced strong form also persists on the two-dimensional square.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33634",
    "title": "The evolution of extreme spatial heterochiasmy in amphibians: interactions between sex-specific meiotic program and chromosome architecture",

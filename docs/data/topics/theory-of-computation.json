@@ -1,7 +1,51 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.37642",
+   "title": "Randomized versus deterministic optimization for convex and symmetric input classes",
+   "url": "https://arxiv.org/abs/2611.37642",
+   "authors": [
+    "David Krieg"
+   ],
+   "label": "arXiv:2611.37642v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "For convex, symmetric classes of bounded functions, the paper bounds how much worse deterministic zeroth-order algorithms are than randomized ones for computing a supremum, finding a maximizer or minimizer, and finding an almost-maximizing point.",
+    "plain": "The paper studies how to find the highest value of an unknown function when the only allowed step is to ask for its value at chosen points. It compares algorithms that always make the same choices with algorithms that use random choices, measured by worst-case error over a family of functions. The main findings are that deterministic methods lose at most a polynomial factor (about n squared, with n the number of queries) against randomized ones, and that for some function families the gap can be as large as roughly n to the power 1.5.",
+    "why": "Whether randomness helps in worst-case optimization is a basic question in algorithm theory, and the paper gives both an upper and a lower bound on the gap, with a conjectured sharper exponent. The text does not say what practical applications these results have, so their wider relevance is unclear.",
+    "background": "- Zeroth-order oracle: a black box that returns a function's value at a point you pick, but reveals nothing else (no formula or derivative).\n- Worst-case error: the largest error the algorithm can make over every function in the chosen family.\n- Convex and symmetric class: a family of functions closed under averaging and under sign flip; this structure is what the results rely on.\n- Supremum: the least upper bound of a function's values (its highest value, if attained).\n- Deterministic vs randomized algorithm: a fixed rule for choosing queries versus one that uses coin flips.\n- Widths (Bernstein widths): measures of how well a function family can be approximated by simpler objects; used here as a tool for proving lower bounds.\n- Polynomial factor: a gap that grows as a fixed power of n, such as n squared or n to the 3/2.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study global optimization with function evaluations only: we want to compute the supremum of a function from a convex and symmetric class $F$ of bounded functions, using $n$ function values, that is, $n$ queries to a zeroth-order oracle. We compare deterministic algorithms with randomized algorithms in the worst case over $F$. We show that for every such class the error of the best deterministic algorithm with $8n-1$ queries is at most $Cn^2$ times the error of the best randomized algorithm with $n$ queries, where $C$ is a universal constant. The same holds, up to one function value, for the problems of finding a maximizer or minimizer. On the other hand, for all $m$ and $n$ there is a class for which deterministic algorithms with $m$ function values are worse than randomized algorithms with $n$ function values by a factor of order $n^{3/2}$, up to a logarithmic factor, for the computation of the supremum. The upper bound is obtained from a lower bound for randomized algorithms in terms of Bernstein widths. We conjecture that this bound can be improved by a factor $\\sqrt{n}$, which would make the exponent $3/2$ sharp. We also show that, for randomized algorithms, finding a point at which the supremum is almost attained can be harder than computing the supremum by a factor of order $n/\\log n$, while the two problems are known to be equivalent for deterministic algorithms and convex and symmetric input classes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37552",
+   "title": "Efficient adversaries",
+   "url": "https://arxiv.org/abs/2611.37552",
+   "authors": [
+    "Erfan Khaniki",
+    "Jan Pich",
+    "Dmitry Sokolov"
+   ],
+   "label": "arXiv:2611.37552v1",
+   "primary_category": "cs.CC",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper generalizes Pudlák's and Buss's prover-adversary games for measuring proof size to many standard proof systems, and shows that several known proof-complexity lower bounds yield efficient algorithms for winning adversary strategies, while a conditional result suggests that a constructive lower bound for Extended Frege would make separating its canonical pair easy.",
+    "plain": "The paper studies how hard it is to prove mathematical statements within formal rule systems, using a two-player game in which a prover tries to convince a sceptical adversary. The authors extend this game to many standard proof systems and check that several well-known proof-size lower bounds (proofs that certain statements need very long proofs) come with an efficient method for the adversary to win. They also give a conditional result: if a certain kind of lower bound existed for a strong proof system, then a related pair of statements would be easy to separate.</plain>\n<parameter name=\"why\">Lower bounds on proof size are central to computational complexity, since separating proof systems is closely tied to open questions such as whether NP equals coNP. The text only supports a claim about these games and their constructive character, so its broader connections are uncertain and not stated in the text.</why>\n<parameter name=\"background\">- Proof system: a set of formal rules for deriving true statements; Frege and Extended Frege are strong, widely studied systems.\n- Lower bound: a proof that every proof of some statement in a system must be large.\n- Prover-adversary game: a game where a prover builds a proof and an adversary picks which part to challenge; the game's length tracks proof size.\n- Pigeonhole principle: the fact that n+1 pigeons cannot fit in n holes; a standard hard example for proofs.\n- Resolution and Res(k): simple proof systems (k relates to how many variables a line may mention).\n- Constructive lower bound: one that also gives an algorithm for finding the adversary's winning strategy, not just an existence proof.\n- Canonical pair: a pair of disjoint sets of statements tied to a proof system; separating it means showing the system cannot prove certain statements short.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "The size of Frege proofs can be characterized in terms of prover-adversary games of Pudlak and Buss. We consider a generalization of prover-adversary games to many standard proof systems and show that some of the major proof complexity lower bounds such as the constant-depth Frege lower bound for the pigeonhole principle based on the method of $k$-evaluations, the Resolution lower bound for the weak pigeonhole principle based on the method of pseudo-width and Razborov's $Res(k)$ lower bound for Nisan-Wigderson generators based on expansion and a width lower bound (which is used to derive the $Res(k)$-hardness of formulas expressing circuit lower bounds) are constructive in the sense that they yield efficient algorithms computing winning strategies of adversaries in the generalized games. This is in contrast with our second result saying that if (a) such a constructive lower bound exists for Extended Frege system EF for formulas expressing succinct circuit lower bounds for SAT and (b) EF is strong enough to prove efficiently the existence of anticheckers for SAT, then it is easy to separate the canonical pair of EF.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33738",
    "title": "Toggle Tree: A New Data Structure for Efficient Parallel Graph Processing",

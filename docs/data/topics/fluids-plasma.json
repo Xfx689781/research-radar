@@ -1,7 +1,53 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.37127",
+   "title": "Angular momentum eigenmodes of a cold magnetized plasma",
+   "url": "https://arxiv.org/abs/2611.37127",
+   "authors": [
+    "Jean-Marcel Rax",
+    "Julien Langlois",
+    "Renaud Gueroult"
+   ],
+   "label": "arXiv:2611.37127v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper derives total angular momentum eigenmodes of waves in a cold magnetized plasma and shows they are a nontrivial mix of spin and orbital angular momentum components, rather than cleanly separable parts.",
+    "plain": "Waves can spin and also swirl around a central axis, and both kinds of rotation carry angular momentum. This paper looks at waves moving through a magnetized plasma (a hot, electrically charged gas held by magnetic fields) and asks how these two kinds of rotation combine. The authors find that the natural total-rotation modes of such waves are a mix of the two, not separate pieces.",
+    "why": "Being able to transfer angular momentum to a plasma could help drive plasma rotation, which the text says is relevant to magnetic confinement fusion. The text does not show a fusion result, so this link is a stated motivation rather than something demonstrated here.",
+    "background": "- Angular momentum: the \"amount of rotation\" a system carries; for waves it comes as spin (polarization, like a rotating field vector) and orbital (a twisted wavefront).\n- Plasma: an ionized gas whose charged particles respond strongly to magnetic fields.\n- \"Cold\" plasma: a simplified model that ignores particle temperature and thermal motion.\n- Eigenmode: a special wave pattern that keeps its shape as it propagates in a given system.\n- Circular polarization: a wave whose field vector rotates in a circle as the wave passes.\n- Magnetic confinement fusion: an approach to fusion energy that holds hot plasma in place with magnetic fields.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Waves can carry angular momentum, in both the form of spin (SAM) and orbital angular momentum (OAM). In magnetized plasmas, spin eigenmodes described by circularly polarized waves have long been studied, while orbital angular momentum modes have more recently gained interest. However, a potential issue in considering these modes separately and independently is that it is also well known that the total angular momentum (AM) of a wave cannot, in general, be split into SAM and OAM components. Recognizing this problem, we derive here the AM eigenmodes of a magnetized plasma, and show that they indeed are a nontrivial combination of SAM and OAM components. In clarifying the form of AM eigenmodes, this work is a stepping stone to model angular momentum coupling with a plasma, as contemplated for instance to drive plasma rotation for a number of applications including magnetic confinement fusion.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35663",
+   "title": "Model-resilient multivariable tokamak feedback control using reinforcement learning",
+   "url": "https://arxiv.org/abs/2611.35663",
+   "authors": [
+    "JangWoo Choi",
+    "Hyungkeun Nam",
+    "Jaemin Seo"
+   ],
+   "label": "arXiv:2611.35663v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A single reinforcement-learning policy is trained in an integrated tokamak simulator to jointly regulate stored energy and safety factor by coordinating plasma current, heating power, and elongation, and is tested for robustness to measurement biases and changes in the physics model.",
+    "plain": "Fusion reactors called tokamaks must keep their hot plasma steady, but adjusting one control knob often disturbs several plasma measures at once. This paper trains one AI controller, using trial-and-error learning in a computer simulation, to adjust several knobs together so that two key plasma measures reach their target values. The authors report that the controller still responds correctly when its sensor readings are deliberately skewed and when the simulated physics is altered.",
+    "why": "Coordinated control of several plasma properties is a practical requirement for running future fusion devices such as ITER. The authors suggest a controller trained only in simulation could later transfer to real machines, but the text presents this as a possibility, not a demonstrated result.",
+    "background": "- Tokamak: a doughnut-shaped magnetic device that confines hot plasma for nuclear fusion.\n- Stored energy: the total heat content of the plasma.\n- Safety factor: a measure of how the magnetic field twists around the plasma; it affects stability.\n- Plasma current, heating power, elongation: the adjustable knobs; elongation is how stretched the plasma cross-section is.\n- Reinforcement learning: an AI method where a policy learns by trying actions and receiving rewards.\n- Feedback control: adjusting actions based on current measurements.\n- Measurement bias: a systematic error in sensor readings.\n- Robustness/model resilience: keeping performance when the simulated physics differs from the one used in training.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sustaining high-performance plasmas in nuclear fusion reactors requires simultaneous feedback control of multiple plasma parameters to their desired values. However, adjusting individual actuators in tokamaks induces coupled responses in multiple plasma parameters, necessitating coordinated feedback control. To enable intelligent coordination of these shared actuators, we employ reinforcement learning. In this work, we develop a single reinforcement-learning policy that jointly controls the stored energy and safety factor of a plasma in an integrated tokamak simulation environment. The policy coordinates plasma current, heating power, and elongation in response to plasma observations and target values. In particular, the trained policy still responds appropriately to artificially introduced measurement biases and maintains robust control under changes in the underlying physics model. These results indicate that the policy has learned to flexibly regulate the plasma state through observation-based feedback at each control step, rather than simply memorising control trajectories associated with given targets. This suggests that a controller trained entirely in simulation could potentially be transferred to real tokamaks, where measurement noise, biases, and uncertainties in the underlying physics are present. This simulation-based approach offers a route towards developing controllers for future devices such as ITER and for devices with limited experimental data.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33412",
    "title": "Point vortex dynamics influenced by the surface motion",

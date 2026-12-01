@@ -1,7 +1,50 @@
 {
  "slug": "economics",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36154",
+   "title": "Quantifying Human-AI Synergy",
+   "url": "https://arxiv.org/abs/2611.36154",
+   "authors": [
+    "Christoph Riedl",
+    "Ben Weidmann"
+   ],
+   "label": "arXiv:2611.36154v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A latent-trait framework that separately estimates people's solo and collaborative ability (adjusting for question difficulty) to measure human-AI synergy across two datasets of AI-assisted question answering.",
+    "plain": "The paper asks who actually benefits when people work with AI, instead of only measuring whether AI helps on average. The authors gather answers from hundreds of people working alone and with large language models, then model each person's solo skill and their skill at collaborating with the AI separately. They report that people who do well alone are not necessarily the ones who do well with AI, and that the two skills can be measured as distinct traits.",
+    "why": "Most studies report only the net effect of AI on performance, which hides who gains and who loses. Separating solo skill from collaborative skill may help explain why AI sometimes narrows and sometimes widens differences between people, though the text alone does not show how far these findings generalize beyond the tasks studied.",
+    "background": "- Synergy here means the team does better than a model predicting from people's solo answers or simply copying the AI's answers.\n- Latent trait: an unobserved ability inferred statistically from patterns in many answers, similar to how test-score models estimate ability.\n- Task difficulty is modeled alongside ability so that hard questions do not get blamed on people.\n- The first dataset: 667 people, 396 questions, two large language models, 11,008 answers.\n- The second dataset: one-way AI advice with explanations, 1,621 people, 65,840 answers; the framework shows gains only when the AI is right and losses when it is wrong.\n- \"Perspective-taking\" refers to inferring what the AI knows; the paper links it to response quality, as described in the abstract.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Humans increasingly collaborate with AI, yet most research focuses on AI's net impact without modeling human-AI performance as a collaborative process. This limits our ability to understand who benefits from AI, and why. We develop a framework to explore the joint contributions of humans and AI. We separately estimate each person's individual and collaborative ability, while accounting for task difficulty. Using data from 667 people answering 396 questions alone and with one of two large language models ($11{,}008$ total answers), we find substantial synergy that cannot be explained by people simply adopting the AI's answers. Applied to a second dataset of one-way AI advice with explanations ($1{,}621$ individuals; $65{,}840$ answers), the same framework finds gains only where the AI is right and losses wherever it errs, showing that it distinguishes collaboration mechanisms rather than finding synergy by construction. We show that collaborative ability is a latent, measurable trait, distinct from individual problem-solving ability: people who perform best alone are not necessarily those who perform best with AI. Distinguishing these two dimensions reconciles whether AI equalizes or amplifies skill: AI acts simultaneously as a substitute for solo ability and a complement to collaborative ability. We find that people who are better at inferring what the AI knows collaborate more effectively with it---but are no better at solving problems when working alone---and that moment-to-moment shifts in perspective-taking predict the quality of the AI's responses.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37645",
+   "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
+   "url": "https://arxiv.org/abs/2611.37645",
+   "authors": [
+    "Meng Liu"
+   ],
+   "label": "arXiv:2611.37645v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "An early difference-in-differences and descriptive study of whether websites used Google's new no-penalty opt-out from AI Overviews in the first eleven weeks, finding little or no withdrawal.",
+    "plain": "Google now lets website owners remove their content from its AI-generated summaries at the top of search results without losing ordinary search rankings, following a UK competition order. This paper asks whether sites actually used that option in the first eleven weeks. Using two data sets on Google results pages, the authors find that almost no sites dropped out, including sites that already block AI crawlers.",
+    "why": "It is an early test of whether a platform's offered choice changes behaviour when the cost of opting out is removed, which bears on how competition rules shape online publishing. The text reports only short-run evidence, so longer-term effects remain open.",
+    "background": "- AI Overviews: AI-written summaries Google shows above regular search links, which cite source websites.\n- Opt-out: a setting that removes a site from these summaries.\n- The \"tie\": before 2026, blocking AI Overviews also meant losing ordinary search traffic, so publishers could not separate the two.\n- AI crawlers: automated programs that collect web pages for AI systems; sites can block them with a standard file.\n- Difference-in-differences: a method that compares the change over time for a treated group (sites that block AI crawlers) with a comparison group (sites that block none).\n- Citation rate: how often a site's pages are cited in AI Overviews.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Until 2026, a website could keep its content out of Google's AI Overviews only by giving up search traffic. Publishers and regulators called this a tie. After a UK competition order, Google added a setting, open to every site by August 31, 2026, that removes a site from AI Overviews with no penalty in ordinary search. We provide some of the earliest evidence on whether websites opted out in the first eleven weeks. Combining two data sets on Google search results pages and the AI Overviews on them, we report three pieces of evidence that very few sites did. First, at the end of the first week, more than 99.5 percent of sites, including those that block AI crawlers, were still being cited in Google AI Overview. Second, by mid-November the share of sites that go uncited in AI Overviews had not risen, across website types and sizes. Third, a difference-in-differences design compares sites that block AI crawlers, which have more reason to use the opt-out, with sites that block none, and finds that the blockers' citation rate did not fall relative to the comparison group after the change. Overall, removing the search penalty led to almost no detectable withdrawal from AI Overviews in the short run. These findings suggest that leaving AI Overviews is costly for most individual websites, and that the tie did not bind most of them to begin with.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34722",
    "title": "How Large are Monetary Policy Effects? dentifying the Shocks in a VAR also Identifies the Constants",

@@ -1,7 +1,61 @@
 {
  "slug": "chemistry",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.35224",
+   "title": "Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations",
+   "url": "https://arxiv.org/abs/2611.35224",
+   "authors": [
+    "Christian Venturella",
+    "Daniel S. King",
+    "Ke Liao",
+    "Jiachen Li",
+    "Tianyu Zhu"
+   ],
+   "label": "arXiv:2611.35224v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Neural adaptive response functions (NARF) learn compact, atom-centred bases for electron-hole interactions, predicted from local atomic environments, to speed up excited-state calculations such as range-separated hybrid TDDFT, with transfer to larger systems, other functionals, transition-metal complexes, and GW/Bethe-Salpeter calculations.",
+    "plain": "Computing how molecules absorb light is expensive, because the interaction between an excited electron and the \"hole\" it leaves behind gets costlier very quickly as the molecule grows. The authors trained a machine-learning model on 706 small molecules to predict a compact set of building blocks for this interaction, using only the local neighbourhood around each atom. The reported result is that the model reproduces low-lying excitation energies to within about 16 to 35 meV and speeds up one common calculation method by up to 100 times.",
+    "why": "Faster excited-state calculations would make it practical to model light absorption in large systems such as biological pigments and materials, and the paper reports transfer to larger systems and other methods without retraining. The text does not show how broadly these transfer results hold beyond the cases tested, so the scope should be judged from the full paper.",
+    "background": "- Excited state: a molecule whose electron has been lifted to a higher energy level, usually by absorbing light.\n- Electron-hole interaction: the attraction between the excited electron and the empty spot it leaves; it controls absorption energies.\n- Time-dependent density functional theory (TDDFT): a standard, widely used quantum-chemistry method for computing excitation energies; range-separated hybrids are a common variant.\n- GW and Bethe-Salpeter (BSE): more expensive many-body methods that give more accurate excitations for solids and nanoclusters.\n- Root-mean-square error (RMSE): a typical size of prediction error, here in meV (thousandths of an electron-volt).\n- Transfer learning and fine-tuning: reusing a trained model on new kinds of systems, with or without a little extra training.\n- Machine-learning model: a function fitted to data that predicts quantities without solving the full quantum equations each time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Predicting electronic excitations in molecules and materials requires an accurate description of electron-hole interactions, whose computational cost grows steeply with system size. Here we present neural adaptive response functions (NARF), a machine learning framework that learns compact, atom-centered bases for electron-hole interactions, enabling excited-state calculations at much lower cost. By predicting these bases from local atomic environments, a model trained on only 706 small molecules reproduces the lowest singlet and triplet excitation energies with root-mean-square errors of 16-35 meV, while accelerating range-separated hybrid time-dependent density functional theory calculations by up to 100-fold. The same model transfers to larger systems and different density functionals without retraining, and to transition-metal complexes with fine-tuning. Furthermore, a model trained on mean-field data for small nanoclusters remains accurate in many-body $GW$ and Bethe-Salpeter calculations of unseen nanoclusters and periodic solids. This work opens up opportunities for efficient large-scale excited-state simulations, as illustrated by the absorption spectrum of a 2,520-atom pigment ring of a bacterial light-harvesting complex.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37847",
+   "title": "Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes",
+   "url": "https://arxiv.org/abs/2611.37847",
+   "authors": [
+    "Abibat Adekoya-Olowofela",
+    "Sukriti Manna",
+    "Shola Folarin",
+    "Mikhail Trought",
+    "Benjamin Emley",
+    "Ann Straccia",
+    "Avinesh Ojha",
+    "Subramanian K. R. S. Sankaranarayanan",
+    "Xueping Qin"
+   ],
+   "label": "arXiv:2611.37847v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A charge-aware machine-learned potential (MTP-LES) trained only on DFT energies and forces learns latent electrostatic variables that separate contact from solvent-separated Li+/PF6- ion pairs in a LiPF6/EC/EMC battery electrolyte.",
+    "plain": "Battery electrolytes are liquids whose behavior depends on long-range electric forces between charged particles, and the computer models used to simulate them often hide what those forces look like internally. This paper examines a model that learns its own internal \"electrostatic\" variables, trained only on energies and forces from quantum calculations, and checks what those variables represent. The authors report that the learned values differ clearly between ion pairs that are in direct contact and ion pairs that are separated by solvent, and that the long-range and short-range energy parts partly offset each other.",
+    "why": "Understanding what the learned electrostatic terms mean matters for trusting simulations of battery electrolytes, where ion pairing affects how lithium ions move. The text does not show how well this carries over to other electrolytes or to experiments, so its wider usefulness is still an open question.",
+    "background": "- Electrolyte: a liquid that carries ions (charged atoms) between battery electrodes; here LiPF6 salt dissolved in EC and EMC solvents.\n- Ion pair: a lithium ion and a hexafluorophosphate ion that stay close together (contact) or are separated by solvent molecules.\n- Machine-learned interatomic potential (MLIP): a fitted model that predicts atomic energies and forces faster than quantum calculations.\n- DFT (density functional theory): a quantum-mechanical method used to generate the training reference data.\n- Long-range electrostatics: how charges influence each other across distances, beyond immediate neighbors.\n- Effect size |d|: a standardized measure of how far apart two groups are; |d| above 1 is considered large.\n- Bootstrap confidence interval: a resampling method for estimating the uncertainty of a measured difference.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Long-range electrostatic interactions strongly influence the structure, dynamics, and transport of liquid electrolytes. Although charge-aware machine-learned interatomic potentials (MLIPs) enable a more explicit treatment of these interactions, the physical meaning of their learned electrostatic variables remains unclear. Here, we develop and analyze the latent electrostatic representation learned by a Moment Tensor Potential with Latent Electrostatics (MTP-LES) for a LiPF$_6$/EC/EMC electrolyte. The model is trained exclusively on density functional theory (DFT) energies and forces, without supervision on atomic charges, dipole moments, Born effective charges, or ion-pair labels. We find statistically robust, practically large, and structure-resolved differences between contact ion-pair and solvent-separated ion-pair environments in the latent Li charge, the coordinating-oxygen response, and the long-range LES energy, with effect sizes exceeding $|d| = 1$ and 95% bootstrap confidence intervals that exclude zero. Within the model's energy partition, the associated ensemble has an LES contribution approximately 0.5 eV lower and a short-range contribution approximately 0.9 eV higher than the dissociated ensemble, revealing compensating long- and short-range contributions that are obscured in the total energy alone. The coordinating-oxygen response remains distinct after accounting for O-Li distance, indicating sensitivity to the broader ion-pairing and solvation environment rather than to nearest-neighbor geometry alone. These findings establish that latent electrostatic variables learned solely from energies and forces can distinguish ion-pairing and solvation environments in a liquid electrolyte, providing a basis for evaluating the learned electrostatic representation of charge-aware MLIPs against independent structural observables.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33377",
    "title": "Dressed Time-Dependent Density Functional Theory: Opening and Closing a Pandora's box",

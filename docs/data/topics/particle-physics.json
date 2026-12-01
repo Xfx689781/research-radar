@@ -1,7 +1,54 @@
 {
  "slug": "particle-physics",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36241",
+   "title": "How do cold primordial black holes reshape particle dark matter constraints?",
+   "url": "https://arxiv.org/abs/2611.36241",
+   "authors": [
+    "Jens Boos",
+    "Christoph Borschensky",
+    "Tim Krause"
+   ],
+   "label": "arXiv:2611.36241v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper argues that near-extremal (cold) primordial black holes below about 10^18 g evade evaporation limits, so they could make up all of dark matter, and it combines black-hole and particle-physics calculations in a joint analysis of an extended scalar dark matter model with direct-detection constraints.",
+    "plain": "Some hypothetical black holes formed in the early universe, very small ones, were thought to be ruled out as the main dark matter because they would have evaporated by now. This paper proposes that if these black holes are \"cold\" (close to a special extremal state), they evaporate much more slowly, which loosens that limit. The authors then combine calculations for the black holes with calculations for a particle dark matter model, and check the results against direct-detection experiments.",
+    "why": "If small black holes can plausibly supply all of dark matter, that changes which dark matter candidates are still open. The text does not show how robust the extremality assumption is, so its practical weight is uncertain; it mainly argues that gravity and particle physics should be analyzed together.",
+    "background": "- Dark matter: unseen matter that makes up most of the mass in galaxies; its identity is unknown.\n- Primordial black holes: black holes that may have formed in the very early universe, not from dying stars.\n- Hawking evaporation: black holes slowly lose mass by emitting radiation; very small ones would have evaporated by now unless they were initially heavy enough.\n- Extremality parameter: a measure of how close a black hole is to its maximum-charge or maximum-spin limit; a \"cold\" black hole is near that limit and has a much lower temperature.\n- Thermal relic: a particle that was produced in the hot early universe and left over as dark matter.\n- Direct detection: experiments that look for dark matter particles hitting atoms in a detector.\n- Scalar sector: an extra set of hypothetical scalar (spin-zero) particles added to the standard model of particle physics.\n- Codes: RelExt, ScannerS, MicrOMEGAs and BlackHawk are software tools for these calculations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Primordial black holes of masses below $10^{18}\\,\\text{g}$ are largely ruled out as a viable dark matter candidate due to evaporation constraints. However, such small-mass black holes feature large spacetime curvatures in their vicinity, making them susceptible to deviations from general relativity. We model a possible deviation as an extremality parameter, and demonstrate how such cold black holes soften evaporation constraints, allowing essentially all of dark matter to consist of primordial black holes in that mass region, $f_\\text{PBH} \\rightarrow 1$. At the same time, increasing tensions between thermal relic dark matter and null results in direct detection experiments have resulted in diversified dark matter models. By utilizing the codes RelExt, ScannerS, MicrOMEGAs and BlackHawk we perform a hybrid black hole-particle thermal relic analysis of a dark matter model with an extended scalar sector and obtain self-consistent, $f_\\text{PBH}$-adjusted parameter and direct detection constraints. We thereby highlight the necessity for a unified analysis framework between the gravitational and particle sector.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35101",
+   "title": "How Effective are Effective Constraints on Sub-GeV Dark Matter?",
+   "url": "https://arxiv.org/abs/2611.35101",
+   "authors": [
+    "Neal P. Avis Kozar",
+    "Christopher Cappiello",
+    "Melissa D. Diamond",
+    "Aaron C. Vincent"
+   ],
+   "label": "arXiv:2611.35101v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper argues that loop-level and meson-mixing interactions of nucleophilic sub-GeV dark matter open new thermally produced viable parameter space, while also adding new constraints, and provides dark matter-photon cross sections and meson decay rates for model builders.",
+    "plain": "This paper asks how strongly experiments can rule out a hypothetical kind of dark matter that is lighter than a proton and interacts mainly with atomic nuclei. The authors find that the side effects of that nucleus interaction, such as indirect couplings to photons, electrons and mesons, can create new ways for this dark matter to be produced in the early universe. As a result, some regions that looked excluded may still be allowed, although other regions become more tightly constrained.",
+    "why": "Dark matter lighter than about a GeV is a area where direct detection experiments are weak, so how these indirect couplings change the allowed region matters for choosing search targets. The text does not show how these results compare with experimental data beyond the authors' own derived limits, so its practical impact is not established from this text alone.",
+    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies; here assumed to be a particle.\n- Sub-GeV: a mass below about one proton mass (GeV is a unit of particle mass).\n- Nucleophilic: a dark matter particle that couples directly to atomic nuclei.\n- Effective interaction: a simplified description of a coupling that is produced by heavier particles or quantum loops.\n- Mesons (e.g., pions): short-lived particles made of quarks; neutral ones can mix with mediator particles.\n- Thermal production: the dark matter was made in the hot early universe and its abundance set by how it interacts.\n- Freeze-in: production that is weak enough that the dark matter never fully reaches equilibrium with the hot plasma.\n- Reheat temperature: the temperature of the universe after inflation ended; a low value changes how production works.\n- Cross section: a measure of how likely two particles are to interact.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Dark matter that couples directly to nuclei will inevitably pick up effective interactions with mesons, photons and electrons. While these interactions naively lead to more constraints, we show here that they in fact open a new, large parameter space of viable thermally-produced sub-GeV dark matter models. These effective interactions can arise at the loop level, or via mixing of pseudoscalar or axial vector mediators with the neutral mesons. This dramatically alters the phenomenology of purportedly nucleophilic dark matter models, resulting in a new thermal dark matter production channel via photon and meson-sourced freeze-in, and leading to many new constraints and observables for these models. We calculate the dark matter-photon interaction cross sections and the new meson decay rates that emerge from these nucleophilic models, and make them available to the reader to apply to specific models of their choosing. We derive novel constraints on the dark matter-nucleon cross section in the keV--GeV mass range. When we apply these new constraints to models with specific choices of mediator mass and ratios between the quark couplings, we find that the limits from effective interactions constrain vast regions of sub-GeV dark matter parameter space. However, if the reheat temperature is low enough, free parameter scans of the $m_{\\chi}-\\sigma_{\\chi N}$ plane reveal large regions of viable sub-GeV parameter space and useful benchmarks for experimental searches.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34808",
    "title": "Probing Ultralight Dark Matter at the Electroweak Scale",

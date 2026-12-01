@@ -1,7 +1,51 @@
 {
  "slug": "pde",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.37117",
+   "title": "Entropic gradient flow structure of the Dirichlet-to-Neumann evolution via multidimensional boundary cell problems",
+   "url": "https://arxiv.org/abs/2611.37117",
+   "authors": [
+    "Georg Heinze",
+    "Mark Peletier",
+    "Andr\\'e Schlichting"
+   ],
+   "label": "arXiv:2611.37117v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper derives the Dirichlet-to-Neumann evolution on the boundary of a smooth bounded domain as a multiscale limit of diffusion with fast interior diffusion, and shows the limit is a generalized gradient flow of boundary entropy via an R-R* splitting of a multidimensional cell formula.",
+    "plain": "The paper studies how heat-like spreading inside a region, coupled to its surface, can be simplified into a rule that lives only on the boundary. The authors start with diffusion on the region plus its edge, make diffusion inside very fast, and take the limit. They show that the limiting boundary process still follows a \"downhill\" flow that decreases an entropy-like quantity, built from a cell problem that links concentrations on the edge to the flows across it.",
+    "why": "The result connects boundary operators from PDE theory with the gradient-flow and entropy framework used for diffusion and reaction systems, which is a useful way to understand such limits. The text does not state applications beyond this structural picture, so broader impact is unclear from the abstract alone.",
+    "background": "- Diffusion equation: a rule describing how a substance spreads out over time.\n- Boundary of a domain: the edge or surface of a region; here the region is a bounded smooth set in d-dimensional space.\n- Dirichlet-to-Neumann map: an operator that takes prescribed values on the boundary to the resulting flux (rate of flow) across it.\n- Multiscale limit: a mathematical limit where fast and slow processes are separated, here by making interior diffusion very fast.\n- Relative entropy and gradient flow: a measure of distance from equilibrium, and an evolution that always moves downhill in it, with dissipation potentials controlling the speed.\n- Cell problem: an auxiliary local problem solved to find effective behavior after a limit.\n- R-R* splitting: a way of writing a dissipation structure as a combination of a rate function and its convex dual, used in generalized gradient flows.\n- The abstract restricts to densities bounded away from zero and infinity, which keeps the analysis simpler.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We derive the Dirichlet-to-Neumann evolution on the boundary $\\Gamma=\\partial\\Omega$ of a bounded smooth domain $\\Omega\\subset\\mathbb{R}^d$ as a multiscale limit of diffusion equations on $\\Omega\\cup\\Gamma$ with accelerated interior diffusion. The prelimit systems are gradient flows of the relative entropy with respect to a combination of Otto- and $\\cosh$-type dissipation potentials. The limiting gradient structure is governed by a multidimensional cell problem relating boundary concentrations to boundary fluxes, which generalizes a cell problem from diffusion-to-reaction limits. We show that this cell formula admits an $R$-$R^*$ splitting, exhibiting the Dirichlet-to-Neumann evolution as a generalized gradient flow driven by the boundary entropy. Throughout we work with densities that are bounded away from zero and infinity; this keeps every function space classical and every argument short, and in this regime all structural features of the limit are already visible.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35274",
+   "title": "On the Existence of Nonclassical Solutions for Curvature Quotient Equations",
+   "url": "https://arxiv.org/abs/2611.35274",
+   "authors": [
+    "Jianxiang Liu"
+   ],
+   "label": "arXiv:2611.35274v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper constructs convex, Lipschitz viscosity solutions to the prescribed curvature quotient equation σ_k(κ)/σ_l(κ)=f(x) with smooth positive right-hand side, for all 0≤l<k≤n with k−l≥3, showing they lack interior C^{1,β} regularity at the origin when 1−2/(k−l)<β≤1.</one_liner>\n<parameter name=\"plain\">The paper studies a family of geometric equations that describe surfaces whose curvature is constrained in a specific way. The authors build solutions that are continuous and have a bounded slope but are not smooth at one point, the origin. They show that, for a range of exponents, these solutions are not as smooth as one might hope in any neighborhood of that point.",
+    "plain": "",
+    "why": "It shows that even when the equation has a smooth positive right-hand side, its weak (viscosity) solutions can be quite rough at a point, which bears on regularity theory for fully nonlinear elliptic equations. The text does not say how these results connect to specific applications, so the wider significance is uncertain from this abstract alone.",
+    "background": "- A PDE is an equation relating a function to its rates of change (derivatives); \"elliptic\" equations describe steady or balanced states.\n- Curvature quotient: σ_k(κ) denotes the k-th elementary symmetric function of the principal curvatures κ (eigenvalues of the curvature matrix), and the quotient σ_k/σ_l compares two such averages.\n- Viscosity solution: a generalized notion of solution that works when classical derivatives may not exist.\n- Lipschitz: the function's slope is bounded, so it cannot jump, but it may have sharp corners.\n- Interior C^{1,β} regularity: the function is continuously differentiable with a derivative that is Hölder continuous with exponent β, meaning it is smooth in a controlled way; failure means the slope is less regular than this.\n- The origin is a single interior point where the singularity occurs; the exponent threshold 1−2/(k−l) depends on k and l.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For each $0\\le l<k\\le n$ with $k-l\\ge3$, we construct a convex Lipschitz viscosity solution of the prescribed curvature quotient equation $\\sigma_k(\\kappa)/\\sigma_l(\\kappa)=f(x)$ with a smooth positive right-hand side. The solution fails to have interior \\(C^{1,\\beta}\\) regularity at the origin whenever \\(1-\\frac{2}{k-l}<\\beta\\le1\\).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34456",
    "title": "Existence of odd-frequency free boundary points in the Signorini problem",

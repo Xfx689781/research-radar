@@ -1,7 +1,54 @@
 {
  "slug": "exoplanets",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36573",
+   "title": "Planet formation around intermediate-mass stars. II. From dust growth and pebble accretion to giant planet populations",
+   "url": "https://arxiv.org/abs/2611.36573",
+   "authors": [
+    "Mar\\'ia Paula Ronco",
+    "Matthias R. Schreiber",
+    "Octavio M. Guilera",
+    "Matias Jones",
+    "Eva Villaver"
+   ],
+   "label": "arXiv:2611.36573v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A systematic simulation study (5400 runs with the 1D+1D PLANETALP code) of how pre-main-sequence X-ray/FUV photoevaporation shapes giant planet formation around 1–4 solar-mass stars, compared against radial-velocity occurrence trends.",
+    "plain": "Stars of different masses seem to host giant planets at different rates, and radial-velocity surveys find this rate peaks near 1.7 times the Sun's mass. This paper uses computer simulations of planet-forming disks around stars from 1 to 4 solar masses to test whether the way young stars blow away their surrounding gas explains that pattern. The authors report that their models reproduce a rise and then steep decline in giant planets with stellar mass, but the peak falls near 3 solar masses rather than the observed 1.7.",
+    "why": "It offers a physical explanation, based on how young stars' radiation drives disk gas loss, for why giant planet occurrence depends on stellar mass. The authors say the model peak does not match the observed peak, so the match is only qualitative and the work is a step toward, not a final answer, for population comparisons.",
+    "background": "- Protoplanetary disk: the rotating gas and dust disk around a young star where planets form.\n- Pre-main-sequence (PMS) star: a young star still contracting toward its stable adult phase; its high X-ray and ultraviolet output strips gas from the disk (photoevaporation).\n- Pebble accretion: planet cores grow by capturing small dust grains and pebbles drifting through the disk.\n- Gas giant: a planet made mostly of hydrogen and helium, like Jupiter.\n- Radial-velocity (RV) surveys: detect planets by the wobble they induce in their star's motion; they favor close-in planets.\n- Direct imaging: photographing planets directly; it tends to find wider orbits, which is why the paper points to it for comparison.\n- Metallicity: the fraction of elements heavier than helium in a star, linked to planet-forming material.\n- Solar mass: the unit used to compare stellar masses to the Sun.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Planet formation models mainly focus on solar and low-mass stars, leaving intermediate-mass stars less explored. Radial-velocity (RV) surveys show giant planet occurrence peaking around 1.7 $M_\\odot$ before declining, potentially reflecting changes in protoplanetary disk lifetimes and evolutionary pathways driven by evolving X-ray and far-ultraviolet (FUV) photoevaporation from pre-main-sequence (PMS) stars. We investigate how PMS-driven disk evolution shapes giant planet properties around 1-4 $M_\\odot$ stars, characterizing the resulting theoretical gas giant population via a systematic parameter study and comparing it with observations. Using the 1D+1D PLANETALP code, we model gas disk evolution (via viscous accretion and time-dependent X-ray/FUV photoevaporation), dust growth, pebble and gas accretion, and planet migration including thermal torques. We analyze 5400 simulations spanning 1-4 $M_\\odot$, varying metallicity, initial disk mass, viscosity, and planet formation onset. Giant planet occurrence rises from 1 to 3 $M_\\odot$, peaking near 3 $M_\\odot$, above the $\\sim$1.7 $M_\\odot$ RV peak. Although stronger X-ray/FUV emission shortens disk lifetimes with stellar mass, giant planet formation is only effectively suppressed beyond 3 $M_\\odot$, a threshold sensitive to photoevaporation prescriptions. Occurrence also increases with metallicity, matching observations. Due to thermal torques and disk evolution, most simulated giants reside beyond 5 au, limiting RV overlap and motivating direct-imaging comparisons. PMS-dependent photoevaporation centrally shapes the stellar-mass dependence of giant planet formation. Our models qualitatively reproduce the rise toward intermediate masses and subsequent steep decline; however, the peak occurs at higher masses than observed, and quantitative comparisons require population synthesis studies.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35734",
+   "title": "Cosmic Ray Transport in Protoplanetary Disk Winds: A Theoretical Framework",
+   "url": "https://arxiv.org/abs/2611.35734",
+   "authors": [
+    "Zisen Dai",
+    "Xue-Ning Bai"
+   ],
+   "label": "arXiv:2611.35734v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A theoretical study tracing how interstellar cosmic-ray protons are transported along magnetized protoplanetary-disk wind field lines, quantifying the fraction Φ that reaches the disk in laminar and turbulent wind regimes.",
+    "plain": "Young star systems are surrounded by disks of gas where planets form, and high-energy particles from outside the solar neighborhood (cosmic rays) help ionize that gas, which affects how it moves. This paper asks how many of these incoming particles actually make it down to the disk, given that they must cross a magnetized wind blowing away from the disk. The authors model protons on one representative magnetic field line and find that the wind can reduce the flux, especially for lower-energy particles.",
+    "why": "Cosmic-ray ionization sets how well disk gas couples to magnetic fields, which influences how gas loses angular momentum and how planet-forming material evolves. The text does not establish how large this effect is in real disks, since it uses a single field line and a prescribed, unknown turbulence model.",
+    "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star where planets form.\n- Cosmic rays: fast charged particles from outside the solar system; they ionize gas, making it electrically conductive.\n- Magnetized disk wind: gas flowing outward along magnetic field lines from a disk.\n- Guiding-center approximation: a simplification that tracks a charged particle's motion along the field line it spirals around.\n- Pitch-angle scattering and cross-field diffusion: random changes in a particle's direction and drift across field lines, caused by turbulence.\n- Flux ratio Φ: the fraction of interstellar cosmic-ray flux that reaches the disk.\n- Solar-wind analogy: the Sun's outflowing wind partly keeps low-energy cosmic rays out of the inner solar system.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cosmic rays (CRs) are among the most important ionization sources in protoplanetary disks (PPDs), which set the coupling between gas and magnetic fields, with profound consequences for gas dynamics and angular momentum transport. However, how much of the interstellar CR flux reaches PPDs remains poorly known, especially because CRs must travel through a magnetized PPD wind. We follow test CR protons from an injection radius $R_{\\mathrm{inj}}$ along one representative field line anchored at $R_0=1$ AU in a magneto-thermal disk wind under the guiding-center approximation, and compute $\\Phi$, the ratio of CR flux reaching the disk to the interstellar flux. We further incorporate pitch-angle scattering and cross-field diffusion, representing the unknown effect of turbulence with amplitude $\\eta=(\\delta B/B)^2$ under a prescribed spectrum. In a laminar wind, while magnetic focusing and mirroring largely cancel, the CR flux can still be reduced by $\\sim R_{\\mathrm{inj}}/R_{\\mathrm{LC}}$ due to energy loss through the wind, where $R_{\\mathrm{LC}}$ is the field line's light cylinder radius. In a turbulent wind, the CR flux is approximately set by the balance between wind advection and turbulent diffusion, with $\\Phi\\lesssim e^{-M_R}$, where $M_R=\\int|u_R|\\mathrm{d}R/\\kappa_{RR}$ is the radial modulation depth given the radial wind speed $u_R$ and projected radial diffusion coefficient $\\kappa_{RR}$. Toward strong turbulence, cross-field diffusion dominates and may retain the CR flux by reducing the CR path length (and $M_R$) in the tightly wound helical field. In all regimes, the flux of lower-energy CRs is preferentially reduced/suppressed by the PPD wind, analogous to CR exclusion by the solar wind.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34613",
    "title": "Discovery of Trailing Spiral Dust Alignment in the Dust Polarization of HL Tau at $\\lambda = 2.1$ mm",

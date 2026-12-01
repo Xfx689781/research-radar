@@ -1,7 +1,58 @@
 {
  "slug": "biological-physics",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.35255",
+   "title": "Stealthy Hyperuniform Collagen Arrays Impart Structural Color to Bird Skin",
+   "url": "https://arxiv.org/abs/2611.35255",
+   "authors": [
+    "Allison Culbert",
+    "Halona Dantes",
+    "Mahathi Narayanaswamy",
+    "Amanda L. Holt",
+    "Haina Wang",
+    "Alison M. Sweeney"
+   ],
+   "label": "arXiv:2611.35255v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper reports that collagen fibril arrays in brightly colored bird skin show disordered stealthy hyperuniformity, which produces structural color, and that simulations using effective two-dimensional potentials extracted from micrographs can reproduce bright, disordered reflectors.",
+    "plain": "The paper asks how bird skin gets its vivid colors without the regular, crystal-like arrangement usually needed for structural color. The authors examined micrographs of collagen fibrils (the protein fibers in skin) and found a special kind of disordered but evenly spread packing, which they say can reflect bright light. Computer simulations based on that packing suggest such disordered arrangements could in principle reflect light across the whole human-visible range.",
+    "why": "It proposes a new way that disordered natural structures could produce vivid color, which may inform the design of optical materials. The text also suggests most native systems reflect strongly in the ultraviolet, a claim that deserves independent checking; the link to practical applications is not established in the text.",
+    "background": "- Structural color: color produced by how a material's nanoscale structure reflects light, not by pigment.\n- Collagen fibrils: thin protein fibers that make up much of skin and connective tissue.\n- Hyperuniformity: a state where a material is disordered like a liquid or glass, yet density fluctuations at large scales are suppressed, so it behaves more like a crystal in that respect.\n- Effective potential: a simplified rule for how particles push or pull on each other, inferred from observed arrangements.\n- Band gap: a range of wavelengths a structure strongly reflects or blocks.\n- Molecular dynamics: computer simulation of how many particles move under those rules.\n- Micrographs: microscope images used as the data source.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We find that the collagen arrays in brightly colored bird skin exhibit disordered stealthy hyperuniformity of the constituent collagen fibrils. These disordered hyperuniform structures in turn impart bright structural color, in some cases generating clean band gaps. Inverse thermodynamic analysis of micrographs of these systems shows the collagen fibrils exhibit a local soft repulsive potential coupled to an effective decaying oscillatory potential, as predicted by hyperuniformity theory. A larger exploration of parameter space using these effective potentials in molecular dynamics simulations reveals a complex phase space involving liquid re-entrance and the ability to make disordered materials with bright reflectance across the entire human-visible spectrum. Surprisingly, we found that most of the native living systems likely have an intense reflectance peak in the ultraviolet, where birds have sensitive color vision, while humans perceive the long-wavelength shoulder of this peak >400 nm as blue. Un-jammed soft disks in real systems such as colloids likely cannot realize the long-range features of the effective two-dimensional potentials required to achieve these optical effects. However, we observe that the three-dimensional nature of the living systems, which are constituted of rod-like fibrils packed with a soft local repulsion and small chiral pitch, could generate the effective long-range features of the extracted two-dimensional potentials that generate bright reflectance in these disordered system. To our knowledge, this is the first demonstrated example of disordered hyperuniform order in natural materials producing vivid optical phenomena.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36801",
+   "title": "Monte Carlo Analysis of Topological Unfolding Pathways in Complex Knotted Proteins",
+   "url": "https://arxiv.org/abs/2611.36801",
+   "authors": [
+    "Aleksandr Begun",
+    "Sergey Liubimov",
+    "Nikolai Gerasimeniuk",
+    "Anastasiia Zorina",
+    "Iurii Baldin"
+   ],
+   "label": "arXiv:2611.36801v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Computer simulations (Glauber Monte Carlo on a Landau–Ginzburg–Wilson soliton model) of how two complexly knotted proteins, 3IRT (5₂ knot) and 4N2X (6₁ knot), lose their structure with heat, and how their knots change along the way.",
+    "plain": "Some proteins have their chain tied into a knot, and the question is what happens to that knot when the protein is heated and comes apart. The authors simulated heating of two such proteins on a computer using a simplified model of the chain. They report that one protein's knot tends to vanish in a single direct step, while the other passes through intermediate knot types before becoming unknotted.",
+    "why": "Knots in proteins can affect stability and folding, so knowing how a knot is lost during unfolding is a question of basic interest in biological physics. The abstract reports qualitatively different pathways for the two proteins, but the text is a short abstract, so the broader significance and how well the simplified model matches real proteins are not established here.",
+    "background": "- Protein: a chain of amino acids that folds into a 3D shape, which determines its function.\n- Knot (topology): a loop in a chain that cannot be undone without cutting it; notation like 5₂ or 6₁ is a standard label for knot type.\n- Unfolding: the process by which a folded protein loses its shape, here driven by heat.\n- Monte Carlo simulation: a computer method that samples random configurations, with moves accepted or rejected by probability, to model thermal behaviour.\n- Glauber dynamics: a specific rule set for those random moves.\n- Landau–Ginzburg–Wilson model: a simplified field-theory description of how a system changes phase; here used as a coarse model of the protein backbone.\n- Transition temperature (T∞): the temperature at which unfolding happens, estimated here by extrapolation from simulations of different heating durations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the thermal unfolding of two proteins containing complex knots: the ($5_2$)-knotted UCH-L1 (3IRT) and the ($6_1$)-knotted DL-2-haloacid dehalogenase (4N2X). Their backbones are described by an effective Landau--Ginzburg--Wilson soliton model, and unfolding is simulated using Glauber Monte Carlo dynamics. The limiting transition temperature ($T_{\\infty}$) is estimated by extrapolating simulations with increasing heating duration. The ($5_2$) knot of 3IRT unfolds predominantly through a direct transition to the unknotted state, whereas 4N2X exhibits intermediate ($3_1\\#4_1$) and ($4_1$) topologies. The results demonstrate qualitatively different topological unfolding mechanisms for the two complex protein knots.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34610",
    "title": "Stochastic Failure Dynamics in a Model Peptidoglycan Mesh under Hydrolysis and Mechanical Loading",

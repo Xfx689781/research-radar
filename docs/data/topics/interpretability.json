@@ -1,7 +1,54 @@
 {
  "slug": "interpretability",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.35253",
+   "title": "Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs",
+   "url": "https://arxiv.org/abs/2611.35253",
+   "authors": [
+    "Amartya Hatua",
+    "Filip Cano",
+    "Badri Narayan Subudhi"
+   ],
+   "label": "arXiv:2611.35253v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Empirical study of how sparse autoencoder dictionary size and layer placement affect feature-suppression unlearning on TOFU across GPT-2 and Llama 3.2 1B models, paired with feature-overlap interpretability measurements.",
+    "plain": "Language models sometimes need to \"forget\" specific information, such as details about a particular person, without losing their general abilities. This paper tests a method that uses a tool called a sparse autoencoder, which splits a model's internal signals into a large set of more readable building blocks, and then switches off the blocks most tied to the content to be forgotten. The authors varied how many building blocks the tool has and which layer of the model it reads from, and found that more building blocks helped noticeably in larger models but barely helped in smaller ones.",
+    "why": "Unlearning that removes targeted knowledge without damaging other abilities is a practical concern for privacy and model editing. The text suggests that the size of the feature dictionary matters differently depending on model scale, which may guide how such tools are configured, though the text does not establish how far these results generalize beyond the models and benchmark tested.",
+    "background": "- Machine unlearning: removing specific learned information from a trained model after training.\n- TOFU: a benchmark of fictional author profiles used to test whether a model forgets targeted content.\n- Sparse autoencoder (SAE): a secondary model trained to re-express a network's internal activations as a larger set of mostly-inactive features, often read as more interpretable units.\n- Dictionary size: the number of features an SAE learns; here 4K to 64K.\n- Forget/retain selectivity: how much the method removes forget-set behaviour while keeping performance on other data.\n- Feature overlap: how often different concepts share the same internal feature, which can make them harder to separate.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Machine unlearning aims to remove targeted knowledge from language models while preserving retained capabilities. This paper studies how sparse autoencoder (SAE) design choices of dictionary size and layer placement affect SAE-guided unlearning and mechanistic interpretability. With task of ficticious unlearning for LLMs (TOFU) as our benchmark, we train SAEs across layers and dictionary sizes from 4K to 64K for GPT-2 Small, Medium, Large, and Llama 3.2 1B, then suppress features most specific to forget examples during inference. Results show that dictionary size has a scale-dependent effect: larger dictionaries substantially improve forget-retain selectivity in larger models, but provide little or no benefit for smaller models. This pattern aligns with interpretability measurements, where larger dictionaries reduce feature overlap in large models. Layer choice also affects unlearning, but no consistent cross-model pattern arises.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.34986",
+   "title": "How to track your tangent space: the geometry of the linear representation hypothesis",
+   "url": "https://arxiv.org/abs/2611.34986",
+   "authors": [
+    "Wyatt Mackey",
+    "B. Christopher Rinderspacher",
+    "Piotr Franaszczuk",
+    "David L. Boothe"
+   ],
+   "label": "arXiv:2611.34986v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Decomposes language-model hidden states into linear and multidimensional parts using the tangent space of the activation manifold, and analyzes a \"J-lens\" tool, showing its readouts can depend heavily on off-manifold behaviour of the network.",
+    "plain": "This paper looks at the shape of the space where a language model's internal states live, and asks whether the simple \"linear\" picture of how models store concepts holds up. The authors split each internal state into a flat, straight-line part and a curved part, and find the flat part carries most of the interpretable signal. They also show that a recently proposed probing tool, the J-lens, can be shifted by parts of the network that lie off the main data region, which could hide a misaligned model, and that a simple correction does not fix this.",
+    "why": "Interpretability tools are used to check what models represent, so if a readout can be changed by behaviour the tool cannot see, that matters for safety auditing. The text reports empirical evidence, but I cannot judge from the abstract alone how broadly the findings generalize beyond the models studied.",
+    "background": "- Hidden states: the vectors of numbers a language model holds at each layer while processing text.\n- Linear representation hypothesis: the idea that concepts correspond to directions in this vector space.\n- Manifold and tangent space: the activations may lie on a curved surface; the tangent space is the flat plane that just touches that surface at one point, a local linear approximation.\n- Jacobian: a matrix describing how small changes in the input change the output; here its on-surface part is studied.\n- On-manifold vs off-manifold: directions that stay on the data surface versus directions that leave it.\n- Interpretability lens: a method that reads out what a model is \"thinking\" at an intermediate layer.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We examine how local geometry shapes interpretability by studying the tangent structure of the activation manifold of language models: we show that hidden states can be decomposed into linear and multidimensional components by projection onto the tangent space. Using this decomposition, we then show that linear components dominate the interpretable signature of the network. We then perform a similar decomposition of the recently proposed $J$-lens, to concentrate its on-manifold versus off-manifold data. We give a full analytic description of a tangent-native $J$-lens, and show that the normal contribution to the $J$-lens depends on the off-manifold extension of the network: in particular, the workspace readout can be changed arbitrarily subject to mild technical constraints, which could prevent a misaligned network from being detected. Empirically, we show that there is not a simple fix for this: the on-manifold Jacobian shows substantial cancellation in mid-to-late layers, and the $J$-lens outputs materially rely on their off-manifold projection.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34930",
    "title": "A gene informed benchmark for BioScoring of pathology foundation models",

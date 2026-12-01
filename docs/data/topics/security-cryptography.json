@@ -1,7 +1,51 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36609",
+   "title": "Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools",
+   "url": "https://arxiv.org/abs/2611.36609",
+   "authors": [
+    "Md Nazrul Huda Shanto",
+    "Paritosh Ramanan"
+   ],
+   "label": "arXiv:2611.36609v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper proposes a natural-language interface to zero-knowledge verifiable computation built on the Model Context Protocol (MCP), using \"skeptical\" tools that check model-supplied parameters against server-side state rather than trusting them, and evaluates it on 6000 queries across three open-weight model families.",
+    "plain": "Zero-knowledge proofs let someone show that a computation was done correctly without revealing the private data behind it. This paper looks at letting AI language models act as a friendly front end for these proof systems, so non-experts can ask questions in plain English. The authors found that when the AI passes its own parameters to tools without checking them, errors and made-up answers can occur, and their checking approach raised the rate of completed tasks by up to 23 percentage points, reaching 93% for the Qwen models.",
+    "why": "As AI agents are connected to tools that handle sensitive data and cryptographic checks, a wrong parameter can silently produce a wrong or privacy-exposing result, so measuring these failures matters. The text reports quantified failure modes (correctness errors, fabrication, privacy exposure), but it is unclear from the summary how well the results generalize beyond the tested models and tasks.",
+    "background": "- Zero-knowledge proof: a way to prove a statement is true without revealing the underlying data.\n- Verifiable computation: proving that a computation was carried out correctly by someone else.\n- Large language model (LLM): an AI system that generates and interprets text; \"open-weight\" means its model parameters are publicly released.\n- Model Context Protocol (MCP): a standard that lets an AI model call external tools and data sources.\n- Task completion rate: the share of user requests the system handles correctly from start to finish.\n- Fabrication: when a model produces plausible but unsupported output instead of real results.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Zero-knowledge proofs enable verifying computation without revealing the underlying datasets. Recent studies have demonstrated the practicality of such frameworks for critical application domains such as healthcare. However, analyzing large scale chained proof artifacts introduces challenges in interpretability and usability barriers for non-expert stakeholders which can potentially be resolved using LLM based tools. On the other hand, using MCP tools with LLM integrations introduces a new risk pertaining to correctness of parameters supplied during the proof generation and verification lifecycle. In this paper, we present a natural-language interface to zero-knowledge verifiable computation that is based on the Model Context Protocol (MCP). We introduce a skeptical tools approach that does not place implicit trust in model inputs, but leverages server-side state estimates for checks, validations and completions pertaining to user queries. Using large-scale experimental evaluations across three open-weight model families involving 6000 queries, we demonstrate that our skeptical approach raises task completion rates by up to 23% over conventional methods settling at 93% across for Qwen family of models. Our results ultimately yield concrete, quantified insights into the occurrence of correctness failures, fabrication, and privacy exposures at the interface between LLM agents and zero-knowledge proof systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35549",
+   "title": "Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs",
+   "url": "https://arxiv.org/abs/2611.35549",
+   "authors": [
+    "Sabrina Tabassum",
+    "Hassan Jameel Asghar"
+   ],
+   "label": "arXiv:2611.35549v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A zero-knowledge-proof protocol, built on polynomial commitments, that lets a third-party validator check a client's sensitive web-service inputs for public formatting rules and private-database membership in a single client message, with a proof-of-concept taking about 2 seconds.",
+    "plain": "Many web services cannot afford to check incoming data for malicious or malformed content, so they hand that job to an outside company. This paper addresses the case where the data is private, such as personal information, and should not be shown to that outside checker. The authors describe a method that lets the checker confirm the data is well formed and appears in a private list, without learning what the data actually says. They built a prototype and report that it runs in about 2 seconds, which they describe as only a slight overhead compared with checking unprotected data.",
+    "why": "Outsourced input checking is common, and it creates a privacy problem that this work tries to remove without adding much delay. The text reports only a single proof-of-concept timing, so its practical value in real deployments is not yet shown.",
+    "background": "- Input validation: checking that data sent to a server is in the expected format and safe before the server uses it.\n- Outsourcing: paying a third party to perform a task, here the security check.\n- Zero-knowledge proof: a way to prove a statement is true (e.g., data is valid) without revealing the underlying data.\n- Polynomial commitment scheme: a cryptographic tool for committing to a set of values, often used inside such proofs; it lets a party later prove facts about the committed values.\n- Membership in a private database: proving a value is on a list without disclosing the list or the value.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Input validation is a fundamental component of the security of web services to ensure that the system remains protected against malformed inputs. Many real-world web service providers lack the technical resources to implement such security checks, and therefore outsource security enforcement to a third party. In this paper, we focus on the scenario when the client inputs to be validated by the outsourced third party are potentially sensitive. Handing over inputs in the clear to the third party is thus undesirable from a privacy point-of-view. We develop a protocol using zero-knowledge proofs and polynomial commitment schemes which allows the third party to check the inputs for both conformity to public formatting rules and whether they satisfy system constraints, such as membership in a private database, without revealing their content. A key innovation in our protocol is to combine the two disparate checks in one protocol which requires a single message from the user to the third party, and the service provider itself has minimal involvement. We implement a proof-of-concept of our protocol and show that proof generation and verification can be done in around 2 seconds, thus incurring only slight overhead compared to the non-private setting.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34229",
    "title": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",

@@ -1,7 +1,53 @@
 {
  "slug": "logic",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36682",
+   "title": "Vector fields on spheres and Euler classes",
+   "url": "https://arxiv.org/abs/2611.36682",
+   "authors": [
+    "Ulrik Buchholtz",
+    "J. Daniel Christensen",
+    "David Jaz Myers"
+   ],
+   "label": "arXiv:2611.36682v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper develops sphere bundles, Euler classes, Thom isomorphisms and the hairy ball theorem inside homotopy type theory, using a new construction of orthogonal complements in join powers.",
+    "plain": "This paper redoes some classical topology, the study of shapes and how they can be stretched without tearing, inside a formal language for mathematics called homotopy type theory. Its central subject is the hairy ball theorem, which says you cannot comb every hair on an even-dimensional sphere (like a ball) flat without leaving a cowlick, meaning a vector field on the sphere must vanish somewhere. The authors build the needed tools from scratch and recover that result, along with a known formula for the Euler class of the tangent bundle.",
+    "why": "It shows that a classical geometric theorem can be proved and computed within a proof assistant-friendly foundation, which is a test of how far that framework reaches. The text does not claim wider consequences, and its significance beyond this demonstration is unclear from the abstract alone.",
+    "background": "- Hairy ball theorem: an even-dimensional sphere has no nowhere-zero continuous tangent vector field (you can't comb it smooth).\n- Sphere bundle: a family of spheres attached continuously over a base space, such as the tangent spheres at each point of a surface.\n- Euler class: a number-like invariant of a bundle that measures how twisted it is; for tangent bundles it detects whether a nonvanishing section exists.\n- Thom isomorphism: a standard tool relating the topology of a bundle to that of its base space.\n- Homotopy type theory: a foundation of mathematics where types behave like spaces and equality is treated as paths; it is used for computer-checked proofs.\n- Eilenberg–MacLane space K(Z,n): a space whose only nontrivial invariant is an integer class in dimension n.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Motivated by the hairy ball theorem, we develop the theory of sphere bundles in homotopy type theory. We begin with a definition of the Euler class of an oriented sphere bundle by making use of a non-standard but convenient model of $\\operatorname{K}(\\mathbb{Z},n)$ as the type of types with a $\\operatorname{K}(\\mathbb{Z},n-1)$-orientation. We then give a new approach to proving the Thom isomorphism for oriented sphere bundles that proceeds without a Thom class, deducing its existence as a consequence. The heart of the paper is a construction of \"orthogonal complements\" to points inside certain join powers thought of as affine spaces. This abstract construction specializes to giving the tangent sphere bundles of spheres, real projective spaces, and complex projective spaces. We then prove the hairy ball theorem, saying that the tangent sphere bundle of an even-dimensional sphere has no section, and also construct sections for odd-dimensional spheres. We end with a computation of the Euler classes of these tangent bundles, reproducing the well-known classical result and giving another proof of the hairy ball theorem.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37205",
+   "title": "HOD-supercompactness and the optimality of Woodin's HOD dichotomy",
+   "url": "https://arxiv.org/abs/2611.37205",
+   "authors": [
+    "Hannes Jakob",
+    "Eyal Kaplan",
+    "Alejandro Poveda"
+   ],
+   "label": "arXiv:2611.37205v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper shows that the HOD hypothesis is consistent with the first HOD-supercompact cardinal carrying a club of cardinals regular in HOD, uses this to separate HOD-supercompactness from extendibility in covering properties, builds a new homogeneous Radin-like forcing, and addresses a Woodin conjecture on successors of singular cardinals in HOD.</one_liner>\n<parameter name=\"plain\">This is research in set theory, the branch of logic that studies the infinite sizes of sets and the overall universe in which mathematics is done. The authors answer a question posed by two other researchers about a large-cardinal property (a kind of very large infinity) and show that a particular configuration is possible. They do this by building a new forcing construction, a technique for extending a mathematical universe with new sets while controlling what is true in it.",
+    "plain": "",
+    "why": "The work sharpens the picture behind Woodin's HOD dichotomy, a central result about how the inner model HOD (the sets that are \"definable from ordinals\") relates to the full universe. The claimed sharp contrast between HOD-supercompactness and extendibility concerns how well HOD covers the larger universe, which is a precise question of current interest; the text does not indicate wider consequences beyond set theory.",
+    "background": "- Set-theoretic universe V and inner model HOD (hereditarily ordinal definable sets).\n- Large cardinals: extendibility and supercompactness, graded strengths of \"very large infinity\" axioms.\n- Covering properties: how well an inner model approximates the whole universe.\n- Forcing: a method for enlarging a universe of sets to obtain a model with prescribed properties.\n- Radin forcing: a specific kind of forcing that adds a club (unbounded closed set) of cardinals while preserving others; the paper uses a homogeneous variant.\n- Regular cardinals in HOD and singular cardinals, with successor cardinals as the next size up.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We answer a question of Goldberg--Poveda by showing that the HOD hypothesis is consistent with $\\kappa$ being the first HOD-supercompact cardinal carrying a club of cardinals that are regular in HOD. This configuration yields a sharp distinction between HOD-supercompactness and extendibility when it comes to covering properties between HOD and the set-theoretic universe. To obtain it, we develop a new forcing construction: a homogeneous Radin-like poset. Finally, we also address a conjecture of Woodin concerning successors of singular cardinals in HOD.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34109",
    "title": "A family of forcings with hyperfinite equivalence of generics",

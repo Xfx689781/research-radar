@@ -1,7 +1,67 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36901",
+   "title": "KTaO$_3$-based Double Quantum Dots in the single-electron limit",
+   "url": "https://arxiv.org/abs/2611.36901",
+   "authors": [
+    "Sayanwita Biswas",
+    "Jiangfeng Yang",
+    "Prithwijit Mandal",
+    "Miles Klingman",
+    "Sakshi Takale",
+    "Ranjani Ramachandran",
+    "Aria Hajikhani",
+    "Patrick Irvin",
+    "Chang-Beom Eom",
+    "Jeremy Levy"
+   ],
+   "label": "arXiv:2611.36901v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper reports single-electron double quantum dots written by conductive-AFM lithography at a CaZrO3/KTaO3(100) oxide interface, showing single-dot and double-dot regimes and electron occupancies (1,1), (2,0) and (0,2) relevant to singlet-triplet qubits.",
+    "plain": "Researchers built tiny traps that hold single electrons inside a complex oxide material, rather than the silicon or gallium arsenide used in most spin-qubit work. They used a conductive atomic force microscope tip to draw the device structure and electrical gates to control how many electrons sit in each trap. The text reports that they could move between single-dot and double-dot behavior and set the electron counts that a certain type of spin qubit needs.",
+    "why": "Spin qubits need double quantum dots with controllable electron numbers, and this work extends that platform to an oxide with strong spin-orbit coupling and high dielectric constant. It is a proof-of-concept demonstration; the text does not report qubit operation, coherence times, or gate fidelities, so its practical impact is still unclear.",
+    "background": "- Quantum dot: a nanoscale region that can hold a controlled number of electrons, often one at a time.\n- Double quantum dot: two coupled dots; electron spins in neighboring dots can interact to make two-qubit gates.\n- Single-electron limit: the regime where each dot holds only one electron, so its spin can serve as a qubit.\n- Coulomb diamonds: charge-stability plots showing how many electrons a dot holds as voltages change.\n- Pauli spin blockade: a spin-dependent current blocking effect used to read out spin states.\n- Singlet-triplet qubit: a qubit encoded in the combined spin state of two electrons in two dots.\n- Complex oxide: a crystalline material with multiple metal and oxygen atoms, such as KTaO3, with properties like superconductivity.\n- Conductive AFM lithography: using a charged scanning-probe tip to write conducting patterns on a surface.\n- Side gates / back gate: electrodes that tune the electron energy in the dots.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reaching the single-electron limit was a turning point for spin-based quantum computation as it moved semiconductor quantum dots from mesoscopic physics to devices in which individual electron spins carry quantum information. Double quantum dots are the basic unit of such devices, since exchange between spins in neighboring dots provides two-qubit gates and Pauli spin blockade provides spin readout. Complex oxides offer a rich set of building blocks, including superconductivity, strong spin-orbit coupling and a high dielectric constant. Here we demonstrate single-electron devices at the CaZrO$_3$/KTaO$_3$(100) interface, written by conductive atomic force microscope lithography. A single quantum dot shows well-resolved Coulomb diamonds, and sketched side gates act locally on the dot. In a double quantum dot, a combination of side-gate and back-gate tuning reveals a crossover from single-dot to double-dot behavior. Gating is able to tune through electron occupancies ($N_L$,$N_R$) that include (1,1), (2,0), and (0,2) in a second double quantum dot device which is relevant for singlet-triplet qubits. These results herald, in a complex oxide, the same transition from mesoscopic physics to quantum information.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36015",
+   "title": "Magnetic phase evolution and Hall effect modulation in Cr-doped stoichiometric Mn$_{3}$Sn",
+   "url": "https://arxiv.org/abs/2611.36015",
+   "authors": [
+    "Padraig Maderson",
+    "Zhiyuan Cheng",
+    "Iris Serra",
+    "Romain Sibille",
+    "Jiacheng Zhang",
+    "Yangfeng Guo",
+    "Navid Qureshi",
+    "Semonti Bhattacharyya",
+    "Henrik Jacobsen",
+    "Machteld E. Kamminga"
+   ],
+   "label": "arXiv:2611.36015v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Cr-doping of stoichiometric Mn3Sn tunes its anomalous Hall effect and magnetic phase diagram, with neutron diffraction identifying a symmetry-lowering transition near 170 K in the x≈0.08 compound.",
+    "plain": "Researchers studied a metal compound, manganese tin, which can carry an electrical \"sideways\" signal (the anomalous Hall effect) even without an ordinary external magnet. They swapped some manganese atoms for chromium, keeping the metal-to-tin ratio exact, and measured how the magnetism and electrical response changed. Small amounts of chromium removed one magnetic phase of the parent material and made the magnetic switching needed to flip the signal much easier.</plain>\n<parameter name=\"why\">Making a magnetic material's electrical signal easier to switch is relevant to spintronics, a field aiming at electronic devices that use electron spin as well as charge. The text describes the reduced switching field as a record for this compound family, but the wider practical significance is not established in the text.</why>\n<parameter name=\"background\">- Antiferromagnet: a magnetic material whose neighbouring atomic spins point in opposing directions, so there is little net magnetism.\n- Anomalous Hall effect: a voltage that appears across a material at right angles to the current, arising from its internal magnetic and electronic structure rather than an applied field alone.\n- Coercive field: the magnetic field strength needed to reverse a material's magnetisation; lower means easier switching.\n- Weyl semimetal: a material whose electrons behave like massless particles with special topological properties.\n- Doping: replacing a small fraction of atoms with a different element to alter properties.\n- Neutron diffraction: scattering neutrons off a crystal to map the positions and orientations of atomic magnetic moments.\n- Phase transition and symmetry reduction: a change in the material's ordered structure at a set temperature, here lowering its crystal and magnetic symmetry.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The antiferromagnet Mn$_{3}$Sn is a well-established candidate for spintronics, showing a very large anomalous Hall effect at room temperature. The origin of this effect stems from its topological nature, which in turn originates from the underlying 120{\\deg} inverse-triangular antiferromagnetic structure. Here, we present Cr-doping as a direct tool to tune the anomalous Hall effect, via distortions in the magnetic structure. By synthesising a series of (Cr$_{x}$Mn$_{1-x}$)$_{3}$Sn with varying $x$ and perfect 3:1 stoichiometry of the transition metals to Sn, and performing SQUID magnetometry and electrical transport measurements, we find that Cr-doped Mn$_{3}$Sn exhibits a rich phase diagram. Small doping levels of $x \\approx 0.04$ completely suppress the incommensurate magnetic phase of the undoped parent compound, and greatly reduce the coercive field for switching the anomalous Hall effect by an order of magnitude, to a record value for this family of compounds. Higher doping levels, on the other hand, give rise to ferromagnetic behaviour. Supported by single-crystal neutron diffraction, we show that (Cr$_{0.08}$Mn$_{0.92}$)$_{3}$Sn has a magnetic phase transition near 170 K with a reduction in symmetry from $Cmc'm'$ to $C2'/c'$, allowing for the magnetometry-observed ferromagnetic canting of the spins out of the $ab$-plane. Moreover, this concentration yields strong temperature-dependent transport behaviour. Our results highlight the complex coupling between doping and anomalous Hall response, allowing for vastly tunable spintronic properties of this topological Weyl semimetal through Cr doping, while maintaining stoichiometry.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34145",
    "title": "Nontrivial criticality and weakly first-order transitions in the frustrated spin-1 chain with single-ion anisotropy",

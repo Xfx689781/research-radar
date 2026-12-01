@@ -1,7 +1,54 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36780",
+   "title": "Heavy-quark dynamics in QGP using effective field theory",
+   "url": "https://arxiv.org/abs/2611.36780",
+   "authors": [
+    "Andreas Kirchner",
+    "Berndt M\\\"uller",
+    "Jyotirmoy Roy",
+    "Chathuranga Sirimanna"
+   ],
+   "label": "arXiv:2611.36780v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper builds an effective field theory in which the quark-gluon plasma is modeled as three scalar \"fluid-label\" fields whose fluctuations are phonons, coupled to a heavy quark and gluons, and uses it to compute the heavy quark's quasiparticle width and its scattering cross section with phonons.",
+    "plain": "Heavy quarks moving through the hot, dense soup of quarks and gluons created in particle collisions lose energy and momentum to it, but the soft part of that exchange is hard to calculate with standard methods. This paper proposes a simpler stand-in: the plasma is treated as a fluid described by three fields that label its fluid elements, whose ripples act like sound waves (phonons). Using this model, the authors calculate how quickly a heavy quark's identity blurs and how strongly it scatters off these phonons.",
+    "why": "Heavy quarks are used as probes of the plasma's bulk properties, so a controlled way to handle their soft interactions could make those probe calculations more reliable. The text reports specific features, such as the width growing once the quark outruns sound and a resonance at the Mach condition, but it does not say how these compare with experiment or other approaches, so its wider impact is unclear.",
+    "background": "- Quark-gluon plasma (QGP): an extremely hot state of matter made of freed quarks and gluons, produced briefly in high-energy nuclear collisions.\n- Heavy quark: a much more massive type of quark (charm or bottom) that serves as a probe moving through the plasma.\n- Effective field theory: a simplified theory that captures the relevant physics at a given energy scale while ignoring details that do not matter there.\n- Hydrodynamics: the large-scale fluid description of the plasma, with sound waves as its collective excitations.\n- Phonon: a quantized sound wave, i.e. a weakly interacting collective excitation of the fluid.\n- Quasiparticle width: how much a particle's energy is smeared out, related to how quickly it decays or scatters.\n- Mach condition: the condition, as for a supersonic object, that the moving object's speed matches the angle needed for sound emission.\n- Perturbation theory: an expansion in a small coupling; the text says it fails for this soft exchange.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Heavy quarks are sensitive to the bulk properties of the quark-gluon plasma, yet the soft exchange of energy and momentum between a heavy quark and the plasma cannot be computed reliably in perturbation theory. We formulate an effective field theory in which the plasma is represented by three scalar fields that label its fluid elements, carry no color and interact only through their derivatives, and we couple these fields to a heavy quark and to gluons. Symmetries and a derivative expansion fix the form of the interactions, and power counting in the hydrodynamic UV scale organizes them systematically. The fluctuations of the fluid are phonons, the weakly coupled collective excitations of the medium. Within this framework we compute the quasiparticle width of the heavy quark, which grows rapidly once the quark moves faster than sound because phonon emission becomes kinematically allowed, and the heavy quark--phonon scattering cross section, which is resonantly enhanced when the Mach condition is satisfied.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36909",
+   "title": "Factorization of diffractive photoproduction",
+   "url": "https://arxiv.org/abs/2611.36909",
+   "authors": [
+    "Anna Ferdinand",
+    "Stella T. Schindler",
+    "Iain W. Stewart"
+   ],
+   "label": "arXiv:2611.36909v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper uses effective field theory to factorize forward scattering in diffractive photoproduction (on-shell photon, Q²=0), showing the forward hadronic matrix element is the same universal beam function found in diffractive deep inelastic scattering and diffractive proton-proton scattering, so these share rapidity evolution at the amplitude level.",
+    "plain": "The paper looks at collisions where a photon (a particle of light) hits a proton or nucleus and the target emerges nearly intact, with only a small scattering kick. The authors split the calculation into a part that depends on the hard photon and a part that depends only on the target's internal structure. They report that the target-dependent part matches the one already known from related high-energy processes, which means these different processes can be described with the same underlying ingredient.</plain>\n<parameter name=\"why\">The result is a theoretical consistency link between several processes, and the text says it is relevant to ongoing LHC studies of ultraperipheral heavy-ion collisions and to planned Electron-Ion Collider measurements. Its practical impact depends on those experiments, which the text does not evaluate.",
+    "why": "",
+    "background": "- Diffractive scattering: a high-energy collision in which the target stays intact and little energy is lost, leaving a characteristic forward pattern.\n- Photoproduction: a process where a nearly real photon (virtuality Q²=0) produces a particle; contrast with deep inelastic scattering, where a far more virtual photon (Q² much larger than the QCD scale) probes the target.\n- Effective field theory factorization: splitting a complicated calculation into separate pieces, each governed by a simpler theory, so each piece can be computed or measured on its own.\n- Beam function: a universal quantity describing the hadronic target's structure as seen along the beam direction.\n- Rapidity evolution: how the result changes with the energy (rapidity) of the collision, which is governed by quantum chromodynamics (QCD), the theory of the strong force.\n- Ultraperipheral collisions: heavy-ion collisions where the nuclei pass so far apart that they interact mainly through photons.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We use effective field theory techniques to factorize the forward scattering dynamics in diffractive photoproduction. Here the photon is on-shell with invariant mass $Q^2=0$, unlike diffractive deep inelastic scattering (dDIS) where $Q^2\\gg \\Lambda_{\\rm QCD}^2$. We show that the forward hadronic matrix element (beam function) in inclusive diffractive photoproduction is the same universal function appearing in dDIS and diffractive proton-proton scattering. This implies that these processes have identical rapidity evolution, which occurs at the amplitude level. This factorization is applicable to ongoing studies at the LHC, such as in ultraperipheral heavy-ion collisions, as well as for planned measurements at the upcoming Electron-Ion Collider.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34503",
    "title": "Nuclear Modification of $\\pi^0$ Production in pO and OO Collisions with ALICE",

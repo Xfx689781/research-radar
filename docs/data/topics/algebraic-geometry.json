@@ -1,7 +1,51 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36544",
+   "title": "Monodromy of divisors in moduli spaces of curves in positive characteristic",
+   "url": "https://arxiv.org/abs/2611.36544",
+   "authors": [
+    "Ma Luo",
+    "Tatsunari Watanabe"
+   ],
+   "label": "arXiv:2611.36544v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper proves Zariski density of the geometric monodromy of the universal curve on ℓ-adic cohomology over divisors in the moduli stack of genus ≥3 curves in positive characteristic, and deduces simplicity and integrality of endomorphisms of the generic Jacobian.",
+    "plain": "The paper studies families of smooth curves (like shapes of smooth surfaces with holes) that are parametrized by points of a moduli space, a space whose points are the curves themselves. It asks how the pieces of the curves' internal structure get mixed up as you move around inside a special kind of subfamily, called an irreducible divisor, over a field where arithmetic works mod a prime p. The authors show that this mixing is as large as possible in the symplectic group, and they use that to conclude that the Jacobians (the abelian varieties attached to the curves) are simple and have only integer multiplications.",
+    "why": "The text states that this extends Hain's complex-number result on finite-index monodromy to positive characteristic, which is a meaningful step for understanding these moduli spaces in a setting where classical tools fail. The text does not say what further applications it may have, so its wider significance is unclear from this excerpt alone.",
+    "background": "- Moduli space of curves: the space whose points parametrize smooth curves of a fixed genus g.\n- Genus: roughly the number of holes in a surface; genus at least three is the stated range.\n- Divisor: a codimension-one subfamily inside the moduli space.\n- Monodromy: how the cohomology (a algebraic analogue of the homology of a surface) gets permuted or transformed as you loop around the parameter space.\n- ℓ-adic cohomology: a cohomology theory for varieties over fields of positive characteristic, with a prime ℓ different from p.\n- Symplectic group: the group of transformations preserving a certain antisymmetric pairing; it is the natural symmetry group here.\n- Zariski density: a subgroup is dense if no nontrivial polynomial equation cuts it out; it is nearly the whole group.\n- Jacobian: the abelian variety attached to a curve; simplicity means it has no nontrivial sub-abelian varieties.\n- Endomorphism: a self-map of the Jacobian that respects its group structure; integer ones are the trivial kind.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $D$ be an irreducible divisor in the moduli stack of smooth curves of genus at least three over an algebraically closed field of characteristic $p>0$. We prove that, after pullback to any smooth integral variety dominating $D$, the geometric monodromy of the universal curve on first $\\ell$-adic cohomology is Zariski dense in the symplectic group for every prime $\\ell\\ne p$. The result holds with any number of marked points and extends to fine moduli spaces with prime-to-$p$ level structure and their connected finite \\'etale covers. Over the complex numbers, Hain proved that the closure of the monodromy image has finite index in the profinite symplectic group. Our theorem extends the resulting Zariski density to positive characteristic. For every divisor in the unpointed moduli space, we prove that the geometric generic Jacobian is simple. After a finite extension of the function field of the divisor, we construct a degeneration in which the Jacobian has semistable reduction of toric rank one. This degeneration supplies a rank-one inertia operator and, together with simplicity, implies that every geometric endomorphism of the generic Jacobian is multiplication by an integer.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36806",
+   "title": "On the Hodge theory of fibers of complex polynomial maps",
+   "url": "https://arxiv.org/abs/2611.36806",
+   "authors": [
+    "Laurentiu Maxim",
+    "John Messina"
+   ],
+   "label": "arXiv:2611.36806v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper gives Hodge-theoretic versions and refinements of earlier topological results on fibers of complex polynomial maps, bounding Hodge numbers of vanishing cohomology, atypical fibers, limit mixed Hodge structures, and local and infinity monodromy ranks.",
+    "plain": "The paper studies the shapes of the level sets of polynomial functions with complex coefficients, meaning the solution sets you get when the function is set equal to a fixed value. The authors add a finer layer of bookkeeping to their earlier topological results, using Hodge theory, which splits the shape's cohomology into labeled pieces. They report upper bounds on the sizes of these labeled pieces and on the rank of certain monodromy operators, which describe how the fibers change as the value moves around special points.",
+    "why": "Bounds on these invariants constrain which fiber shapes are possible for polynomial maps, which is of interest to specialists in singularity theory and algebraic geometry. The text provided is only an abstract, so the strength of the bounds and their range of applicability cannot be judged from it.",
+    "background": "- Polynomial map: a function given by polynomials, here with complex numbers as values.\n- Fiber: the set of inputs that map to one fixed output value.\n- Cohomology: a way of assigning counting invariants (Betti numbers) to a shape that record its holes and loops.\n- Hodge theory: an enrichment of cohomology that splits these invariants into labeled pieces (Hodge numbers) tracking complex structure.\n- Monodromy: the change in a shape's invariants as the parameter loops around a special value.\n- Vanishing cohomology, Milnor cohomology: invariants measuring what is lost or created at singular fibers.\n- Limit mixed Hodge structure: the Hodge data of a fiber as the parameter approaches a singular value.\n- Bifurcation value: a parameter value where the general fiber shape changes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give Hodge-theoretic counterparts and refinements of our results on the topology of fibers of complex polynomial maps. We derive upper bounds for the Hodge numbers of vanishing cohomology and atypical fibers in their first possibly nonvanishing degrees, in terms of transversal Milnor cohomology and monodromy along singular strata. We also bound the Hodge numbers of the non-unipotent part of the limit mixed Hodge structure on general fiber cohomology and of the image of nilpotent monodromy on its unipotent part. Finally, we obtain rank bounds for local monodromy at a bifurcation value and monodromy at infinity, and a Hodge-filtered refinement of lower semicontinuity of the top Betti number of a general fiber.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33771",
    "title": "Semiorthogonal decompositions of limit categories for symmetric stacks",

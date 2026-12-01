@@ -1,7 +1,51 @@
 {
  "slug": "game-theory",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36179",
+   "title": "Two Fish with One Net: Temporal Fair Division and Reconfiguration",
+   "url": "https://arxiv.org/abs/2611.36179",
+   "authors": [
+    "Pasin Manurangsi",
+    "Warut Suksompong"
+   ],
+   "label": "arXiv:2611.36179v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper studies fair allocation of indivisible goods in two dynamic settings, temporal fair division (goods arrive one by one and fairness must hold after each arrival) and reconfiguration (moving between two fair allocations via exchanges), and proves existence of low-envy allocations using discrepancy-theory tools with envy bounds that depend only on the number of agents.</one_liner>\n<parameter name=\"plain\">This paper looks at how to split up items among several people fairly when the situation keeps changing. In one setting, items arrive over time and the split must stay fair after each new item; in the other, you start from one fair split and must move to another fair split by swapping items, never becoming unfair along the way. The authors show that allocations with only small envy (one person feeling they got less than another) always exist, and that the size of this envy depends on the number of people rather than the number of items.",
+    "plain": "",
+    "why": "Fair division is a core topic in algorithmic economics, and results whose guarantees do not grow with the number of goods are a useful kind of statement for settings where items keep arriving. The text does not show how these bounds compare with prior work or what practical applications they have, so the wider significance is unclear from the abstract alone.</ridmark>\n<parameter name=\"background\">- Fair division: splitting indivisible goods (items that cannot be cut) among agents.\n- Envy: an agent envies another if they prefer the other's bundle; low envy means the split is nearly fair.\n- Discrepancy theory: a branch of combinatorics about how evenly one can split or colour objects; used here as a tool to get the existence results.\n- Temporal fair division: an online version where items arrive one at a time.\n- Reconfiguration: moving step by step from one solution to another while keeping each step valid.\n- Consensus division and allocation among groups: extensions where the goal is agreement on splits, including for groups of agents.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study two dynamic models for the fair allocation of indivisible goods: temporal fair division and reconfiguration. In temporal fair division, the goods arrive sequentially, and the goal is to guarantee fairness after each arrival. In reconfiguration, two fair allocations are given, and the goal is to transform one into the other through a sequence of exchanges while preserving fairness at every step. Using related tools from discrepancy theory, we establish the existence of allocations with low envy in both settings. Notably, our envy bounds depend only on the number of agents and are independent of the number of goods. Our results can also be extended to approximate consensus division and allocation among groups.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2603.12532",
+   "title": "Stable Mechanisms",
+   "url": "https://arxiv.org/abs/2603.12532",
+   "authors": [
+    "Zhiming Feng",
+    "Qingmin Liu"
+   ],
+   "label": "arXiv:2603.12532v2",
+   "primary_category": "econ.TH",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper defines \"stable\" and \"robustly stable\" mechanisms for a designer who does not know the distribution of agents' private information and must learn from the behavior the mechanism itself induces, proves a fictitious revelation principle, and applies it to monopoly pricing.",
+    "plain": "This paper looks at how a seller or organizer should set up rules, such as prices or auctions, when they do not know what buyers privately want and can only learn from how people respond to those rules. The authors define a rule as \"stable\" if it is best under some belief about buyers that matches what the rule itself reveals. They find that, for ordinary well-behaved buyer distributions, the stable rules that survive small changes in information match the best rules a seller would pick if they knew the true distribution, but in general a posted price can be stable even when it is only a local, not global, revenue peak.",
+    "why": "It gives a precise way to think about mechanism design when the designer must learn the environment from behavior, rather than assuming the distribution is known. The text does not discuss applications beyond monopoly pricing, so its wider reach is unclear from this summary alone.",
+    "background": "- Mechanism design: choosing rules (prices, auctions, contracts) so that self-interested agents reveal useful information or act in the designer's interest.\n- Incentive compatibility: a rule where truthful or intended behavior is each agent's best response.\n- Private information and types: each buyer knows something (such as willingness to pay) that the designer does not.\n- Monopoly pricing and revenue maximization: a single seller choosing a price or menu to maximize expected revenue.\n- Regularity: a technical condition on the buyer distribution that makes the standard optimal solution well behaved.\n- Revelation principle: the standard result that any outcome achievable by some rule can be achieved by a truthful direct mechanism; the paper's \"fictitious\" version adds an information filter.\n- Local versus global optimum: a point that is best only among nearby alternatives, not the best overall.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study mechanism design environments in which the designer does not know the distribution of agents' private information and draws inferences from the behavior induced by the mechanism itself. A mechanism is stable if it is optimal under some belief consistent with the information it generates, and robustly stable if this property survives small informational perturbations. We establish a fictitious revelation principle: any incentive-compatible mechanism admits a representation as a direct mechanism paired with an information filter, preserving both outcomes and informational content. Applying the framework to the classic monopoly problem, we show that, under regularity of the true type distribution, robustly stable mechanisms coincide with optimal mechanisms under that distribution, as if it were known to the designer. In general, however, posted-price mechanisms can remain robustly stable at local revenue maxima, so globally suboptimal prices can persist.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33193",
    "title": "Formalization, Transparency, and Collusion in Open-Source Game Theory",

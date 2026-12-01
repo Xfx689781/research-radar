@@ -1,7 +1,58 @@
 {
  "slug": "math-physics",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36222",
+   "title": "The symplectic analysis for Barbero-Husain-Kucha\\v{r} gravity",
+   "url": "https://arxiv.org/abs/2611.36222",
+   "authors": [
+    "Diana Vanessa Castro-Luna (Puebla U.",
+    "Inst. Fis.)",
+    "Alberto Escalante (Puebla U.",
+    "Inst. Fis.)",
+    "Jos\\'e Gustavo Kuri Ric\\'ardez (Puebla U.",
+    "Mexico)"
+   ],
+   "label": "arXiv:2611.36222v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A Faddeev-Jackiw symplectic analysis of the Barbero-Husain-Kuchař formulation of gravity, showing that imposing the auxiliary triad conditions by hand is inconsistent and proposing a modified action with a clock scalar field that recovers the two physical degrees of freedom of General Relativity.",
+    "plain": "This paper looks at a particular mathematical way of writing Einstein's theory of gravity, in which the basic variables are a set of frame-like quantities. The authors check the internal bookkeeping of that formulation and argue that a set of conditions the literature had simply imposed by hand is actually inconsistent. They then propose a modified version, with an extra clock field and an extra tensor field, in which those conditions arise naturally from the equations.",
+    "why": "Getting the constraint structure of gravity right matters for any approach that turns it into a quantum theory, since the count of physical degrees of freedom must come out correctly. The text does not show how the proposed modification compares with other approaches or whether it has been tested beyond the stated claims, so its wider significance is uncertain.",
+    "background": "- Lagrangian and Hamiltonian mechanics: a theory is described by an action, and its equations come from varying it.\n- Canonical momenta: quantities conjugate to coordinates, which define the phase space.\n- Constraints and gauge symmetries: relations among variables that remove redundant directions; the number of physical degrees of freedom is what remains.\n- Symplectic analysis (Faddeev-Jackiw): a method that reads constraints off the null directions (zero modes) of a matrix built from the action.\n- Triads and Lagrange multipliers: frame-like variables and auxiliary fields that enforce constraints.\n- General Relativity has two physical degrees of freedom (the two polarisations of gravitational waves).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A comprehensive Faddeev-Jackiw symplectic analysis of the Barbero-Husain-Kucha\\v{r} $[BHK]$ gravitational action is performed. By isolating the algebraic structure of the canonical momenta $\\Pi^a_i$, we demonstrate that the spatial components of the auxiliary vector field $v_\\alpha$ are not free Lagrange multipliers ; rather, they encode the three antisymmetric components of the momenta within the triad frame. Through computing the zero modes of the symplectic matrix, we prove that the auxiliary triad sector has only two algebraic gauge symmetries. Consequently, imposing the three conditions $v_a = 0$ by hand as a gauge choice, as previously assumed in the literature to recover General Relativity, is mathematically inconsistent and over-constrains the phase space. To address this problem, we propose a modified action that couples the vector field $v_\\alpha$ to a clock scalar field $\\phi$ through an antisymmetric tensor field $\\Lambda^{\\alpha\\beta}$. We show that, in the relational clock gauge, the condition $v_a = 0$ emerges dynamically as a genuine constraint derived from the variational principle. This promotes the so-called scalar constraint to a true phase-space constraint, and successfully recovers the two physical degrees of freedom of Einstein's General Relativity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36360",
+   "title": "Three-dimensional spiked quiver theory and the tetrahedron Pandharipande--Thomas vertex",
+   "url": "https://arxiv.org/abs/2611.36360",
+   "authors": [
+    "Jiaqun Jiang",
+    "Taro Kimura",
+    "Satoshi Nawata",
+    "Go Noshita",
+    "Jiahao Zheng"
+   ],
+   "label": "arXiv:2611.36360v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper proposes that vortex contributions to the half-index of a 3d N=2 spiked quiver gauge theory (with D6-branes) give higher-rank and tetrahedron-type one-leg K-theoretic Pandharipande–Thomas vertices, and relates twisted indices on S^1×S^2 to gluing these vertices along P^1.",
+    "plain": "This paper is about a family of physics models (3d gauge theories built from branes in string theory) and how their calculated quantities match counting problems from algebraic geometry, the Pandharipande–Thomas vertices. The authors propose that the physics quantities give these counting objects for several brane setups, including intersecting branes. They check the proposal with explicit calculations for several local curves and compare with known formulas where those exist.",
+    "why": "It links a physics partition-function calculation to enumerative geometry of curves in Calabi–Yau-type spaces, suggesting a dictionary between gluing rules in each field. The text reports explicit checks but I cannot judge from the abstract alone how far the proposal generalizes beyond the cases tested.",
+    "background": "- 3d N=2 gauge theory: a quantum field theory in three spacetime dimensions with supersymmetry, here arising from branes in string theory.\n- D-branes: higher-dimensional objects in string theory; D2-branes and D6-branes here play the roles of gauge degrees of freedom and background geometry.\n- Quiver gauge theory: a theory encoded by a directed graph of nodes (gauge groups) and arrows (matter fields); a \"spiked\" quiver is a specific shape of this graph.\n- Half-index and twisted index: partition-function-type quantities counting protected states, computed as power series or sums.\n- K-theory: a refinement of cohomology that tracks vector bundles; K-theoretic invariants are generating functions with a parameter.\n- Pandharipande–Thomas (PT) vertex: a generating function counting certain stable sheaves/curves in a local geometry (here C^3), used as a building block for counting curves.\n- Tetrahedron vertex: a PT vertex for a geometry obtained from intersecting branes, a more intricate gluing object.\n- Plethystic formula: a compact exponential-type expression encoding a generating function.\n- Local curve: a curve P^1 with normal bundle data, around which the geometry is built; R-charges here fix these bundle degrees.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the half-index of the spiked quiver, a 3d $\\mathcal{N}=2$ gauge theory on D2-branes coupled to D6-branes. For a single D6-brane, the normalized vortex contribution reproduces the one-leg K-theoretic Pandharipande--Thomas (PT) vertex for $\\mathbb{C}^{3}$. We propose that the vortex contributions give higher-rank one-leg PT vertices for parallel D6-branes and one-leg tetrahedron PT vertices for intersecting D6-branes, and verified these identifications. We also relate the factorization of the twisted index on $\\mathbb{S}^{1}\\times\\mathbb{S}^{2}$ to the gluing of these vertices along $\\mathbb{P}^1$, with the adjoint $R$-charges fixing the degrees of the normal line bundles. We test the resulting relation between twisted-index and PT generating functions in explicit calculations for several local curves and brane configurations, and compare with known plethystic formulas where they are available.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2610.15905",
    "title": "Quantum limit cycles from phase coupling: A framework for NISQ thermodynamic devices",

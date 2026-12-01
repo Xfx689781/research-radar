@@ -1,7 +1,49 @@
 {
  "slug": "ai4math",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.37697",
+   "title": "LeanSafeHRC: Verified Executable Runtime Safety Monitoring for Human-Robot Collaboration",
+   "url": "https://arxiv.org/abs/2611.37697",
+   "authors": [
+    "Adnan Rashid"
+   ],
+   "label": "arXiv:2611.37697v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "LeanSafeHRC implements a runtime safety monitor for human-robot collaboration as an executable pipeline in Lean 4 and uses machine-checked proofs to establish properties such as policy soundness, risk-responsive behaviour, prevention of unsafe continuation, and minimal intervention.",
+    "plain": "Robots that work alongside people need software that decides when to slow down or stop. This paper builds such a decision monitor inside a proof-checking language, so that its key safety properties are checked by a computer rather than only tested. The authors show the monitor running on a collaborative assembly example covering proximity, speed, force, and emergency cases.",
+    "why": "Safety monitors are usually validated by testing and simulation, which cannot rule out every failure, so formal proof of their logic is a meaningful direction. The text does not report how the approach performs against existing monitors or in a physical robot setting, so its practical impact is not yet established.",
+    "background": "- Runtime safety monitor: software that watches sensor data and decides whether a robot may keep moving.\n- Human-robot collaboration: robots and people sharing a workspace, such as on an assembly line.\n- Lean 4: a programming language and interactive theorem prover in which programs can also be formally proved correct.\n- Machine-checked proof: a mathematical argument whose validity is verified by software.\n- Policy soundness and minimal intervention: formal properties saying the rules give correct outcomes and act no more than needed.\n- Testing versus proof: tests check selected cases; proofs aim to cover all inputs the model describes.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Runtime safety monitors make safety-critical decisions during human-robot collaboration, yet their decision logic is typically implemented as conventional software and validated primarily through testing and simulation. We present LeanSafeHRC, a modular Lean 4 framework that formalizes runtime monitoring as an executable pipeline from runtime observations and safety configurations to qualitative risk assessment, verified policy evaluation, canonical action selection, and monitor execution. Machine-checked proofs establish policy soundness, deterministic and risk-responsive behaviour, prevention of unsafe continuation, and minimal intervention. A representative collaborative assembly case study demonstrates direct execution of the verified monitor across proximity, velocity, force, and emergency scenarios. The results show that executable runtime monitoring and interactive theorem proving can be integrated within a single Lean 4 development, providing rigorous correctness guarantees for safety-critical human-robot collaboration.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37492",
+   "title": "Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alp\\\"oge Lean Archive for the Riemann Hypothesis",
+   "url": "https://arxiv.org/abs/2611.37492",
+   "authors": [
+    "Eryk Schiller"
+   ],
+   "label": "arXiv:2611.37492v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "An independent source build and dependency audit of a Lean 4 archive claiming a formal proof of the Riemann Hypothesis, testing whether a trivially true predicate on the dependency route invalidates the kernel-checked result.",
+    "plain": "A mathematician released a large computer-checked file archive (about 175,000 source files) that claims to formally prove the Riemann Hypothesis, a famous unsolved problem about prime numbers. A critic argued the archive's geometric pieces are trivial or degenerate, so the proof should not count. This paper rebuilt the archive independently and traced which underlying facts the final theorem relies on, finding that the statement matches Mathlib's standard Riemann Hypothesis and uses only the three standard logical axioms.",
+    "why": "It separates two questions the critique merged: whether intermediate constructions are meaningful, and whether the final formal derivation is valid. The authors say this addresses only that specific logical objection and does not certify the claimed proof, so it is a narrow check rather than a verdict on the archive.",
+    "background": "- Riemann Hypothesis: a long-standing unsolved conjecture about where the zeros of the zeta function lie, tied to the distribution of prime numbers.\n- Lean 4 and Mathlib: a proof assistant and its large community library of formalized mathematics; a \"kernel\" is the small trusted core that checks each proof step.\n- Axioms: basic logical assumptions (here propext, Classical.choice, Quot.sound); a proof's reliance on them is checked by listing which ones it uses.\n- Trivial predicate: a condition that is always true, so it carries no mathematical content; a definitional equality holds automatically by how terms are defined.\n- Dependency traversal: following every named result a theorem relies on, transitively, to see what the final proof actually uses.\n- Recursor: the internal mechanism by which the kernel eliminates or unpacks a data type; the paper checks whether certain recursors are reached.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "On 20 November 2026 L. Alp\\\"oge released a Lean 4 archive of 175,187 source files whose headline theorem has type RiemannHypothesis. A critique by Nielsen argues that the formalization fails because its geometric witnesses are trivial or degenerate and several associated equalities hold by definition. The geometry predicate on the theorem's dependency route is the constant predicate True. We report an independent source build of the archive with its pinned Lean toolchain and the prebuilt Mathlib cache for the pinned commit. The build completed without error. The statement is Mathlib's Riemann Hypothesis, and the reported axiom dependencies are exactly propext, Classical.choice and Quot.sound. We then examine the compiled environment with two transitive dependency traversals whose result sets agree exactly and contain 1,478,219 constants. We confirm that anyGeometry is reached and that the non-trivial predicate geoOf is not. The geometric certificate is constructed and transported, but we detect no explicit elimination of it: the recursors of the two types that hold it are not reached. The audit detects primitive projections and was validated on a synthetic development. These findings separate two questions the critique merges: what the intermediate constructions mean, and whether the closed formal derivation is valid. Trivially inhabited predicates, definitional equalities and explicitly assigned intermediate quantities do not, by themselves, invalidate a theorem accepted by a sound verification chain. We do not establish that the geometric certificate is removable, we do not identify the mathematical mechanism of the archive, and we have not traced the other constructions the critique reports. Others have reported independent kernel verification; we have not reproduced it. Our result addresses the specific logical objection; it is not a certification of the claimed proof.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33165",
    "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",

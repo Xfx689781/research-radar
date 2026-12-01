@@ -1,7 +1,55 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.35557",
+   "title": "Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models",
+   "url": "https://arxiv.org/abs/2611.35557",
+   "authors": [
+    "Shunyi Wang",
+    "Junyi Zhou",
+    "Qiang Niu",
+    "Yi Hong"
+   ],
+   "label": "arXiv:2611.35557v1",
+   "primary_category": "q-fin.CP",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A Fourier-block continuous-time Markov chain scheme prices Bermudan/American futures puts under stochastic volatility and jumps by exactly decoupling a joint price-variance grid into independent per-frequency variance problems, with stated convergence to the continuous American put value.",
+    "plain": "This paper is about how to compute the fair price of an option that lets its holder exercise early, on a futures contract whose price and volatility both move randomly and can jump. The standard computation requires updating values over a very large two-dimensional grid of price and volatility levels. The authors reorganize this grid using a Fourier transform, which turns one large problem into many smaller independent ones, and they report that results match direct computation to machine precision and cost less than several comparison methods in the configurations tested.",
+    "why": "Pricing early-exercise options under jumps and stochastic volatility is computationally heavy, so a faster method with stated convergence conditions is of practical interest to derivatives practitioners and numerical analysts. The empirical part uses Shanghai Futures Exchange gold options, though the text gives little detail on the size of the improvement beyond the tested setups.",
+    "background": "- Futures option: a contract giving the right to buy or sell a futures contract at a set price; an American-style option can be exercised at any time before expiry, a Bermudan-style only on fixed dates.\n- Stochastic volatility: the assumption that the size of price swings itself changes randomly over time.\n- Jump-diffusion: price models combining smooth random movement with sudden jumps.\n- Continuous-time Markov chain (CTMC): a discretized model where the state hops between grid points with specified rates; propagating values means applying a matrix exponential.\n- Discrete Fourier transform: a change of basis that splits a periodic problem into independent frequency components.\n- Convergence: the approximation approaches the true continuous-model price as the grid is refined.\n- PROJ and operator splitting: other numerical pricing methods used here as comparisons.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "American futures-option pricing under stochastic volatility and jumps requires repeated propagation of option values over a large joint price--variance grid. We develop a Fourier-block continuous-time Markov chain (CTMC) framework that exploits conditional translation invariance in the transformed price coordinate. For the constructed periodic CTMC, a discrete Fourier transform exactly reduces the $(N_xN_v)\\times(N_xN_v)$ matrix-exponential problem to $N_x$ independent $N_v\\times N_v$ problems, retaining the full discrete variance coupling without directional splitting. The conservative generator provides a structural basis for positivity, contractivity, and stability of the Bermudan stopping recursion. Cached block propagators and strike-normalized value surfaces further enable computational reuse across exercise dates and compatible strikes. We establish sequential convergence to the continuous-model American put value under the stated Feller, mesh, expanding-domain, jump-winding, and exercise-mesh conditions. Numerical experiments verify the Fourier-block representation against direct matrix-exponential propagation of the identical periodic generator to machine precision and demonstrate favorable cost--discrepancy performance relative to endpoint-CTMC, operator-splitting, and PROJ implementations under the tested configurations. Spatial refinement, exercise-mesh refinement, and domain-expansion experiments further assess the numerical robustness of the proposed method. Empirical calibration and cross-date pricing evaluations using Shanghai Futures Exchange gold options provide complementary evidence of its practical applicability.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.35922",
+   "title": "Characterization of BSDE-induced dynamic risk measures via acceptance sets",
+   "url": "https://arxiv.org/abs/2611.35922",
+   "authors": [
+    "Matteo Ferrari",
+    "Roger J. A. Laeven",
+    "Emanuela Rosazza Gianin",
+    "Marco Zullino"
+   ],
+   "label": "arXiv:2611.35922v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper characterizes dynamic risk measures induced by Lipschitz and quadratic-growth BSDEs in a Brownian filtration directly through leveled acceptance families, giving a set-based criterion for time-consistency and a set-valued domination condition.",
+    "plain": "The paper asks how to describe a rule for judging whether a financial position is too risky over time, using only the collection of positions the rule accepts rather than a numerical risk score. It shows that such a rule comes from a backward stochastic differential equation (a type of equation that runs backward in time from a future payoff) exactly when the accepted sets satisfy a consistency condition across dates and a set-based version of a known domination condition. The driver of that equation is then unique and can be read off the acceptance sets.",
+    "why": "It gives a way to build and check risk rules from the sets of acceptable positions, which is how many practitioners think about them, and it links these rules to a precise equation framework. The text does not show practical uses beyond the stated applications (penalty cocycle property, resilience rate, law-invariance, dynamic Value-at-Risk), so its wider impact is uncertain.",
+    "background": "- Risk measure: a rule that assigns a capital requirement to a random future financial position; here its time-dependent version is studied.\n- Acceptance set: the collection of positions judged acceptable under a rule; a leveled version allows a threshold other than zero.\n- Backward stochastic differential equation (BSDE): an equation solved backward from a terminal payoff, with a \"driver\" term describing how the value changes over time; Brownian filtration means randomness comes from Brownian motion.\n- Time-consistency: the requirement that today's judgment agrees with later judgments when they are made on the same information.\n- Cash-additive: adding a sure amount of cash to a position changes its risk by exactly that amount.\n- Peng's domination condition: a comparison condition between BSDE drivers that yields ordering of solutions.\n- Value-at-Risk and law-invariance: standard risk-measure concepts; the latter means risk depends only on the distribution of a position.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We characterize dynamic risk measures induced by backward stochastic differential equations (BSDEs), in a Brownian filtration, directly through their acceptance sets. To include risk measures that are not cash-additive, we work with leveled acceptance families, which collect the positions whose risk does not exceed a given level. We show that time-consistency is equivalent to a decomposition of these families across intermediate dates, without requiring conditional constancy. Our main result shows that a leveled acceptance family is induced by a BSDE with a Lipschitz driver if and only if it satisfies this decomposition and a set-valued counterpart of Peng's domination condition, together with a few standard axioms. The driver is then unique, and its properties can be read off the acceptance sets. In the cash-additive case, we also characterize, on $L^\\infty$, the families induced by convex drivers with quadratic growth, where the growth condition amounts to a single inclusion of the entropic acceptance set over the whole time horizon. Applications include the infimal cocycle property of the penalty, the resilience rate, law-invariance, and the dynamic Value-at-Risk, whose only normalized, time-consistent, cash-additive majorant is the worst-case risk measure. Two examples show how an acceptance rule, given without a risk measure, is turned into a BSDE.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34567",
    "title": "Large deviations for integrated exponentials of Gaussian Volterra processes - application to variance options",

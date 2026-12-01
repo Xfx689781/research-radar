@@ -1,7 +1,49 @@
 {
  "slug": "probability",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.37551",
+   "title": "Measurable Universality and Selection in Optimal Transport",
+   "url": "https://arxiv.org/abs/2611.37551",
+   "authors": [
+    "Daniel Toneian"
+   ],
+   "label": "arXiv:2611.37551v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper studies how the optimal transport value and optimal plans depend measurably on the marginals, showing universal measurability for Borel costs, failure of Borel measurability on uncountable Polish spaces, and measurable selection of optimal plans for lower semicontinuous costs.",
+    "plain": "The paper is about the \"cheapest way to move one pile of stuff into another\" problem, and how that cheapest cost changes as the starting and target piles change smoothly. The authors show that, for nice cost rules, the cost is well-behaved in a weak technical sense, but can become badly behaved in a stronger sense even in simple cases. They also show that one can pick cheapest plans in a consistent, measurable way for a broad class of costs.",
+    "why": "Measurability questions decide whether optimization results can be used reliably when parameters vary, so the findings clarify what can and cannot be guaranteed. The text also mentions applications to Wasserstein barycenters and optimal Skorokhod embeddings, though the text does not say how far these extend.",
+    "background": "- Optimal transport: finding the cheapest way to rearrange one probability distribution into another, given a cost for moving each point.\n- Marginals: the two probability distributions (source and target) that a transport plan must match.\n- Kantorovich value: the minimal total cost over all transport plans.\n- Polish space: a complete, separable metric space, a standard setting for probability on infinite sets.\n- Borel and universally measurable sets: families of sets that can be assigned a \"size\" or probability; universal measurability is a weaker requirement than Borel measurability.\n- Lower semicontinuous cost: a cost that cannot suddenly drop at a limit point, a regularity condition.\n- Measurable selection: choosing one optimal object for each parameter in a way that itself is measurable.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the dependence of optimal transport problems on their marginals. We show that parametrized Borel minimization over an uncountable Polish space can be represented by a fixed Borel transport cost and continuously varying equal marginals. The Kantorovich value is universally measurable for Borel costs, but on every uncountable Polish space it can fail to be Borel measurable even for costs taking only the values zero and one and equal marginals. For lower semicontinuous costs, we show how to select optimal plans measurably and, when Kantorovich-optimal maps exist, how to choose them jointly measurably. We also obtain measurable selection results for Wasserstein barycenters and optimal Skorokhod embeddings.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36954",
+   "title": "Complex Product Random Matrices with Conjugate Mixing: From Quartic to Sextic Spectral Laws",
+   "url": "https://arxiv.org/abs/2611.36954",
+   "authors": [
+    "Takuya Kanazawa"
+   ],
+   "label": "arXiv:2611.36954v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper derives self-consistent equations and a sextic scalar equation for the asymptotic eigenvalue spectrum of a widely linear complex random matrix model Q = (c1 XW + c2 conj(XW))/sqrt(d) + Z, extending the known product-plus-noise (quartic) case.",
+    "plain": "The paper studies a random grid of numbers built by multiplying two random matrices, adding a conjugate (mirror-image) copy of the product, and adding some noise. It asks what the typical spread of the grid's eigenvalues looks like when the matrices are very large. The authors use a leave-one-out calculation, under a stated self-averaging assumption, to get equations for that spread, and check them with numerical experiments.",
+    "why": "Random matrices of this product-plus-noise type are used to model shallow neural networks, so a version that allows complex numbers and conjugate terms widens the family of models with known behaviour. The text states that the known Marchenko–Pastur, product-Wishart and Pennington–Worah distributions are recovered as special cases, but it does not claim any applications beyond that, so the practical reach is unclear.",
+    "background": "- Random matrix: a matrix whose entries are random numbers; its eigenvalues (or singular values) form a spread that can be predicted when matrices are large.\n- Proportional limit: sizes n, d, p all grow together at fixed ratios.\n- Stieltjes transform: a standard tool that encodes the eigenvalue distribution as a function; self-consistent equations are equations it must satisfy.\n- Complex conjugate and pseudo-variance: the conjugate flips the sign of imaginary parts; pseudo-variance measures how entries correlate with their own conjugates.\n- Widely linear: a model that combines a quantity with its conjugate, not just the quantity itself.\n- Marchenko–Pastur law: the classic limiting eigenvalue distribution for large random sample covariance matrices.\n- Product-plus-noise model: a product of two random matrices plus an independent noise matrix, used as a simple model of a shallow neural network.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the complex random matrix ensemble $Q = \\frac{1}{\\sqrt{d}}\\bigl(c_1XW+c_2\\overline{XW}\\bigr)+Z$, where $c_1,c_2\\in\\mathbb{C}$ are constants and $X\\in\\mathbb{C}^{n\\times d}$, $W\\in\\mathbb{C}^{d\\times p}$ and $Z\\in\\mathbb{C}^{n\\times p}$ are mutually independent random matrices, each with i.i.d.~complex Gaussian entries. The entries may have nonzero pseudo-variances, encoding the second-order couplings between the matrices and their complex conjugates. When $c_2=0$ and all matrices are real, this ensemble reduces to the well-studied product-plus-noise model, which arises in the analysis of shallow neural networks. Our ensemble is a widely linear extension of this single-channel model, incorporating the conjugate channel $\\overline{XW}$. Under a standard self-averaging assumption for the resolvents, we perform a leave-one-out analysis to derive self-consistent equations for the asymptotic Stieltjes transform of $Q^*Q/n$ in the proportional limit $n,d,p\\to\\infty$. Their scalar reduction yields a sextic equation, in contrast to the quartic equation governing the single-channel model. We clarify how this equation reduces to lower-degree equations and recover the Marchenko--Pastur, product-Wishart and Pennington--Worah distributions as special cases. Numerical experiments confirm the theoretical predictions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34304",
    "title": "Converse comparison of $g$-expectations and uniqueness of generators of BSDEs: a novel approach and some sharp results",

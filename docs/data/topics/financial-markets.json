@@ -1,7 +1,54 @@
 {
  "slug": "financial-markets",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36589",
+   "title": "Robust Nash Equilibria in Competitive Investment and Consumption Games with Relative Performance",
+   "url": "https://arxiv.org/abs/2611.36589",
+   "authors": [
+    "Kai Du",
+    "Gechun Liang",
+    "Zhen Wu"
+   ],
+   "label": "arXiv:2611.36589v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A robust investment-consumption game in which investors are judged relative to population averages, establishing robust Nash and mean-field equilibria under explicit sufficient conditions, with a worst-case analysis of common volatility in multi-asset markets.",
+    "plain": "This paper studies many investors who each decide how much to spend and how to invest, while caring about how their wealth and spending compare with the average of everyone else. The market's key parameters are uncertain, and all investors trading the same asset face the same uncertainty. The authors show that, under stated conditions, a stable set of strategies exists in which each investor plays a safe choice against the worst-case market, and they also find that competition can make the lowest admissible volatility the worst case.",
+    "why": "It extends robust portfolio theory to settings where investors compete, which matters for understanding how market-wide behavior shapes individual risk decisions. The text does not show practical applications or empirical tests, so its relevance beyond the theory is unclear from this summary alone.",
+    "background": "- Nash equilibrium: a set of strategies where no single player gains by changing their own strategy alone.\n- Mean-field game: an approximation for very large numbers of players, where each player responds to the average behavior of the population.\n- Robust control: planning for the worst case within a range of possible market parameters, rather than one assumed model.\n- Volatility: how much an asset's price fluctuates over time.\n- Investment-consumption problem: choosing how to split wealth between spending now and investing for later.\n- epsilon-Nash equilibrium: a near-equilibrium where no player can gain more than a small amount epsilon by deviating.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a robust investment--consumption game in which investors care about their wealth and consumption relative to the population averages. Investors trading the same asset face the same uncertain market coefficients. Under explicit sufficient conditions, we construct a robust Nash equilibrium with a deterministic and compatible worst-case parameter profile. We show that competition can affect the worst-case common volatility: in a multi-asset market, the lowest admissible volatility can be worst-case because common volatility affects both an investor's wealth and the population average. We also construct a robust mean-field equilibrium and establish the convergence of the finite-player robust Nash equilibria and the asymptotic robust $\\epsilon$-Nash equilibrium property of the mean-field strategies.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37691",
+   "title": "Disentangling the Impact of Contracts for Difference on Sequential Electricity Markets: An Iberian Case Study",
+   "url": "https://arxiv.org/abs/2611.37691",
+   "authors": [
+    "Silke Johanndeiter",
+    "Ricardo Faia",
+    "Fernando Lezama",
+    "Zita Vale"
+   ],
+   "label": "arXiv:2611.37691v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A simulation study of how production-based two-way Contracts for Difference (CfDs) for wind generators distort sequential day-ahead and intraday electricity markets, calibrated to Iberian market bids.",
+    "plain": "Governments in the EU often pay renewable power producers through contracts that pay the gap between a fixed \"strike\" price and a market reference price. This paper asks how such contracts, when payments depend on how much power a wind farm actually produces, bend the short-term electricity markets where power is traded a day ahead and within the day. The authors derive best bidding strategies for wind generators under these contracts and run them in a market simulator based on past Iberian bids.",
+    "why": "Renewable support is shifting toward this contract design across the EU, so its side effects on short-term prices and wind curtailment (wind output deliberately cut back) matter for energy policy. The paper's finding that changing the reference price period moves distortions between markets rather than removing them is relevant to how such schemes are designed.",
+    "background": "- Contract for Difference (CfD): a two-way contract that pays a producer the difference between a set strike price and a market reference price, so the producer gets a stable revenue.\n- Production-based CfD: payments depend on the energy actually generated, which can make producers want to sell differently than they otherwise would.\n- Day-ahead market: electricity is bought and sold for each hour of the next day.\n- Intraday market: trading is continued closer to delivery to correct forecasts and imbalances.\n- Wind curtailment: deliberately reducing wind output below what the wind could produce.\n- Bidding strategy and market simulator: rules a seller uses to submit offers, and a computer model used to test how markets respond.\n- Iberian market: the Spanish and Portuguese electricity market.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two-way Contracts for Difference (CfDs) are now the mandatory design for governmental renewable support schemes in the European Union. They specify payments based on the difference between a strike and a reference price. While they mitigate market risks, production-based CfDs are known to distort short-term markets. We quantify these distortions for CfD designs that vary in strike and reference price in a sequential electricity market. We theoretically derive optimal day-ahead and intraday bidding strategies for CfD-supported wind generators. To disentangle the effects of day-ahead and intraday strategies on aggregate market outcomes, we implement them in a sequential market simulator calibrated to historical bids from the Iberian electricity market. Across all considered CfD designs, we find that wind curtailment is driven primarily by day-ahead market incentives, whereas prices change in up to 45% of hours in both the intraday and day-ahead markets. Although CfDs systematically alter wind offer and bid prices in intraday markets, price changes mainly result from horizontal shifts of intraday supply and demand curves caused by preceding distortions of day-ahead market sales. Compared to a baseline without a production-based CfD, these shifts raise the frequency of negative intraday prices, while increasing intraday prices by up to 93 Euro/MWh in other hours. Balancing providers are particularly sensitive to these intraday price changes. Changing the reference price period redistributes rather than eliminates operational distortions across sequential markets. Where preserving short-term market signals is a policy objective, the findings support settlement structures that decouple CfD payments from realised generation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34171",
    "title": "Rank-size analysis of optimal portfolio weights with a reverse-engineering application",

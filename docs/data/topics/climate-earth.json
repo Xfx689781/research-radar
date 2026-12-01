@@ -1,7 +1,55 @@
 {
  "slug": "climate-earth",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.34963",
+   "title": "Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300",
+   "url": "https://arxiv.org/abs/2611.34963",
+   "authors": [
+    "Katsumasa Tanaka",
+    "Weiwei Xiong",
+    "Leon Merfort",
+    "Nico Bauer"
+   ],
+   "label": "arXiv:2611.34963v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper builds a reduced-form emulator (emIAM) of the REMIND-MAgPIE integrated assessment model, coupled to the ACC2 climate model, to generate internally consistent emission and carbon dioxide removal scenarios extending to 2300.",
+    "plain": "Climate policy models usually stop projecting emissions at 2100, but some researchers want to study what happens over centuries. This paper describes a simplified stand-in (\"emulator\") for a large economic-climate model that can run much further into the future. Using it, the authors produced a set of scenarios to 2300 that aim for different temperature levels, including some that overshoot and then come back down.",
+    "why": "Long-range scenarios are an input for Earth system models studying centuries-long effects of cutting emissions and removing carbon dioxide from the air. The emulator's modular design may also let other simple climate models be linked to it, though the text does not show how well it performs against the full model beyond what is described.",
+    "background": "- Integrated Assessment Model (IAM): a model combining economics, energy and land use to project emission pathways under policy choices.\n- Emulator: a faster, simplified model trained to mimic the behavior of a bigger, slower one.\n- Marginal abatement cost (MAC) curve: a chart of how much it costs to cut each additional tonne of a greenhouse gas.\n- Carbon dioxide removal (CDR): methods that pull CO2 out of the atmosphere, such as bioenergy with carbon capture or direct air capture.\n- Reduced-complexity climate model: a simplified climate model that runs quickly while approximating full climate physics.\n- Overshoot: temperature rising above a target level before falling back.\n- Earth System Model (ESM): a detailed climate model including carbon cycle and ecosystem processes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Integrated Assessment Models (IAMs) are essential tools for exploring climate change mitigation pathways, but they typically generate emission scenarios only until 2100. To address the growing need for longer-term scenarios beyond 2100, we developed an emulator of the IAM REMIND-MAgPIE. This emulator, emIAM, captures the behavior of the IAM by using marginal abatement cost (MAC) curves for three major greenhouse gases (GHGs), two sectors, and five carbon dioxide removal (CDR) techniques. We coupled emIAM with the reduced-complexity climate model ACC2 to generate a suite of internally consistent scenarios extending to 2300, targeting a range of temperature stabilization levels with varying overshoot profiles. These scenarios go beyond previously employed idealized approaches by incorporating the emulated dynamic response of the IAM and by explicitly characterizing CDR deployment pathways. Our scenarios serve as input to Earth System Models (ESMs) investigating the long-term consequences of climate change mitigation strategies, particularly the implications of CDR deployment and associated Earth system dynamics over centennial timescales. Furthermore, the modular design of the IAM emulator facilitates coupling with other reduced-complexity climate models, broadening its applicability for exploring climate-economic interactions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37369",
+   "title": "Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions",
+   "url": "https://arxiv.org/abs/2611.37369",
+   "authors": [
+    "Lewis Blunn",
+    "Alfie Bull Green",
+    "Tomas Wetherell",
+    "Ben Booth"
+   ],
+   "label": "arXiv:2611.37369v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "A deep-learning downscaling model trained on a few small patches of the Paris region is tested for whether it transfers to unseen locations with different land-surface and terrain conditions when converting 2.2 km near-surface air temperature to 300 m.",
+    "plain": "Weather models often run at coarse grid sizes, which blurs local details such as city heat or hills. This paper asks whether a machine-learning tool trained on only a few small areas can sharpen air-temperature maps for other parts of the Paris region. The authors report that it can, improving on the 2.2 km input by 5.6%, with performance levelling off after about five training patches.",
+    "why": "Producing high-resolution weather is costly, so a cheap learned shortcut that works in new places would be useful for urban heat and local hazard work. The text does not indicate how well the results would hold outside the Paris region or for other variables, so its wider reach is uncertain.",
+    "background": "- Downscaling: estimating fine-resolution detail (here 300 m) from coarser model output (2.2 km).\n- Machine learning / deep learning: a model that learns input-output relationships from example data rather than from explicit physics equations.\n- Transferability: whether a model trained in some places still works in places it has not seen.\n- Land-surface and orographic information: details about urban cover, water, and terrain elevation and slope that shape local temperature.\n- Warm bias: a systematic tendency to overestimate temperature, reported here for areas trained only on low ground.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "High-resolution weather information is needed to understand local variations in hazards and impacts, but producing it with conventional numerical models is computationally expensive. Machine-learning downscaling offers a faster alternative by learning to reconstruct fine-scale weather patterns from coarser model output. However, potential training datasets are available for only limited spatial domains, especially as we move to higher-resolution, urban-scale predictions, and it remains unclear whether the relationships they learn can be transferred reliably to locations with different land-surface and topographic characteristics. Here we show that a deep-learning model trained on only a few small areas can downscale near-surface air temperature from 2.2 km to 300 m resolution across previously unseen locations within the Paris region. Fine-scale temperature patterns associated with urban surfaces, water and terrain generalise rapidly, while overall performance stabilises after training on approximately five spatial patches and improves on the 2.2 km model by 5.6%. Successful transfer requires explicit high-resolution information about the land surface and the differences between coarse- and fine-resolution topography. The model generalises well to slopes outside its training range, but training solely on low-lying areas produces a warm bias over higher terrain, showing that representative elevation regimes remain necessary. These results identify the physical information and modest spatial diversity needed for transferable machine-learning downscaling, supporting its use to extend high-resolution weather information across regions where local training simulations are limited.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33383",
    "title": "Basin-Scale Nonlinear Dynamics of Thermohaline Ocean Circulation. Part I: Theory",

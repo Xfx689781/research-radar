@@ -1,7 +1,59 @@
 {
  "slug": "plant-biology",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769666",
+   "title": "Presence of Root Microbiota Dampens Metabolic Responses to Elicitors",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769666v1",
+   "authors": [
+    "Joller, C.",
+    "Waelchli, J.",
+    "Zamboni, N.",
+    "Defossez, E.",
+    "Glauser, G.",
+    "Schlaeppi, K.",
+    "Schlaepfer, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769666 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "In Arabidopsis, root commensal bacteria dampen the metabolic and root-exudate responses triggered by immune elicitors, shift which defence compounds are exuded, and reduce the growth penalty of immune activation.",
+    "plain": "Plants have an immune system that can be switched on by harmless microbes living on their roots, and by chemical elicitors that mimic such triggers. This study grew Arabidopsis (a common lab plant) in a setup that let researchers measure both the plant's exudates (substances released from roots) and its root microbes at the same time. They found that the presence of root bacteria muted the metabolic changes caused by elicitors and reduced the growth cost of immune activation.",
+    "why": "The paper suggests that root microbes may soften the trade-off between defence and growth, which matters for how plants balance protection against yield. The text does not show how broadly this holds across other plants or field conditions, so the wider significance remains open.",
+    "background": "- Root exudates: sugars, amino acids and defence compounds that roots release into the soil, which shape which microbes live nearby.\n- Commensal microbes: bacteria that live on roots without clearly harming the plant, and that can trigger mild immune responses.\n- Elicitors: molecules that switch on a plant's immune system when applied.\n- Glucosinolates, camalexin, phenylpropanoids: plant defence compounds, grouped by chemical family; they are part of the plant's chemical defence toolkit.\n- Growth-defence trade-off: the idea that activating defence often costs the plant growth, because resources are diverted.\n- Microcosm: a small, controlled experimental system standing in for a natural environment.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Root colonisation by commensal microbes activates plant immunity, which entails shifts in plant metabolism and root exudation; the latter being key for structuring root microbiomes. In this context, it remains unclear how commensals are impacted by immune responses they trigger and to what extent they shape metabolic and exudation responses linked to immune activation. We used a microcosm system enabling simultaneous exudate and microbiome analyses in which we stimulated the immune system of Arabidopsis plants with elicitors in presence vs. absence of commensal root bacteria. We compared elicitor vs. commensal induced immune stimulation dissecting growth, exudate and microbiome responses. Elicitor treatment induced strong metabolic responses in root and shoot tissues and in exudates; all strongly dampened by the presence of commensal root bacteria. Interestingly, exudates contained different defence compounds in presence of commensals (aliphatic and indole glucosinolates) compared to immune stimulation by elicitors (phenylpropanoid, camalexin and other indole metabolites). The commensals, experiencing mild shifts in composition upon elicitor treatment, also mitigated the growth penalty associated with immune stimulation. Root bacteria suppressed plant immunity at metabolite levels and thereby reduced the physiological costs of immune activation, a finding consistent with a buffering of the growth-defence trade-offs by commensal microbes.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769667",
+   "title": "Sequential PRC2 activities establish and maintain the H3K27me3 landscape during Arabidopsis embryogenesis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769667v1",
+   "authors": [
+    "Schwarze, M. A.",
+    "Diez-Santos, I.",
+    "Schmid, M. W.",
+    "Zorner, D.",
+    "Simonini, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769667 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Profiles H3K27me3, a repressive histone mark, across Arabidopsis embryo stages and shows that the PRC2 catalytic subunit MEA, though transiently expressed, is required for this mark at key body-plan regulators, while CLF affects fewer loci.",
+    "plain": "When a plant embryo develops, its cells must switch genes on and off in a precise order. This paper tracks one chemical tag on DNA packaging proteins, which helps keep certain genes switched off, across several stages of seed embryo development in the model plant Arabidopsis. The authors also tested two related enzyme parts, MEA and CLF, and found that MEA, despite being present only briefly, has a large and lasting effect on the tag at genes that set up the embryo's basic body plan.",
+    "why": "It suggests that similar enzyme subunits in the same complex can have very different jobs depending on when and where they act, which matters for understanding how plant development is controlled. The text does not say how far these findings extend beyond Arabidopsis embryos, so the wider significance is not established here.",
+    "background": "- Histones are proteins around which DNA is wrapped; chemical tags on them affect whether nearby genes are active.\n- H3K27me3 is a tag (three methyl groups added to lysine 27 of histone H3) that generally silences genes.\n- PRC2 (Polycomb Repressive Complex 2) is a protein complex that adds this tag; its catalytic subunits, such as MEA, CLF and SWN, do the chemistry.\n- Embryogenesis is the early development of an embryo; the globular and maturation stages are successive phases of seed embryo growth.\n- Arabidopsis thaliana is a small flowering plant widely used as a model organism.\n- Mutant embryos lacking MEA usually abort, so the rare survivors are informative but few.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Plant embryogenesis requires extensive transcriptional reprogramming to establish the embryonic body plan and coordinate maturation. Polycomb Repressive Complex 2 (PRC2) regulates plant development through histone H3 lysine 27 trimethylation (H3K27me3), yet its dynamics during embryogenesis and the contributions of individual PRC2 catalytic subunits remain poorly understood. Here, we profiled H3K27me3 across successive stages of Arabidopsis thaliana embryogenesis and investigated the roles of the PRC2 subunits MEDEA (MEA) and CURLY LEAF (CLF). H3K27me3 was extensively established by the globular stage and dynamically remodelled during maturation, with maturation-associated genes losing the mark and earlier embryonic regulators gaining it. Loss of MEA caused widespread, stage-specific H3K27me3 depletion at developmental and hormone-signalling regulators, persisting to maturation in the rare mea embryos that escape abortion. Strikingly, despite its lower accumulation and shorter expression window compared with CLF and SWINGER (SWN), MEA was required for H3K27me3 at key regulators of the embryonic body plan, whereas loss of CLF affected far fewer loci, predominantly associated with defence responses. Our findings show that the functional specialization of PRC2 catalytic subunits extends to the embryonic chromatin landscape, in which the transiently expressed MEA has a disproportionate and lasting influence on the chromatin landscape of the developing embryo.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.25.769201",
    "title": "Multi-scale three-dimensional visualization and analysis of barley anatomy using X-ray computed tomography",
@@ -18,12 +70,12 @@
    "primary_category": "plant biology",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "The paper tests X-ray computed tomography (XCT) on barley stems, comparing sample preparation (freeze-drying vs. critical point drying) and scan settings, and shows how the resulting 3D scans can be used to measure and segment anatomical features across scales.",
-    "plain": "Studying the inside of plant organs usually means slicing and preparing small samples, which is slow and only shows a few flat slices. This paper asks whether a medical-style X-ray 3D scanner can capture the internal structure of a larger crop, using barley stems as the example. The authors report that samples can be prepared without long processing or toxic stains, and that freeze-drying suited mature, sturdy tissue while critical point drying better preserved soft, growing tissue.",
-    "why": "Faster, non-destructive 3D views of crop anatomy could help plant scientists compare varieties, growing conditions, and mutants without the bottleneck of manual sectioning. The text presents this as a promising route to quantitative phenotyping; its practical reach beyond barley stems is not tested in the excerpt.",
+    "ai": true,
     "background": "- Plant anatomy: the internal tissue structure of plant organs such as stems, including cell layers and vascular (water- and sugar-carrying) bundles.\n- X-ray computed tomography (XCT): takes many X-ray images from different angles and computes a 3D model, similar in principle to a medical CT scan.\n- Phenotyping: measuring observable traits of organisms, often used to link plant structure to performance or genetics.\n- Sample drying: freeze-drying and critical point drying remove water while limiting damage to tissue structure.\n- Segmentation: computationally separating a 3D image into distinct parts, such as one tissue type from another.\n- Accession and mutant: a specific genetic line of a plant, or a line carrying a targeted genetic change.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper tests X-ray computed tomography (XCT) on barley stems, comparing sample preparation (freeze-drying vs. critical point drying) and scan settings, and shows how the resulting 3D scans can be used to measure and segment anatomical features across scales.",
+    "plain": "Studying the inside of plant organs usually means slicing and preparing small samples, which is slow and only shows a few flat slices. This paper asks whether a medical-style X-ray 3D scanner can capture the internal structure of a larger crop, using barley stems as the example. The authors report that samples can be prepared without long processing or toxic stains, and that freeze-drying suited mature, sturdy tissue while critical point drying better preserved soft, growing tissue.",
+    "why": "Faster, non-destructive 3D views of crop anatomy could help plant scientists compare varieties, growing conditions, and mutants without the bottleneck of manual sectioning. The text presents this as a promising route to quantitative phenotyping; its practical reach beyond barley stems is not tested in the excerpt."
    },
    "abstract": "Methods of determining plant anatomy often rely on time-consuming preparation techniques and targeted sampling of tissues of assumed importance. This typically involves single plane 2D examination over small profiles of sub-sampled plant tissue with limited ability for 3D extrapolation of internal anatomies of plant organs. This limitation can create phenotyping bottlenecks. These bottlenecks are particularly acute in plant species that are larger than commonly used model systems, which have typically been selected for their small size and suitability for high-density growth. Many major crop species, by contrast, are larger and have more complex internal structures. In this paper, we investigated whether X-ray computed tomography (XCT) provides an effective means of overcoming this phenotyping bottleneck, using the barley stem as a model system. Sample preparation approaches and scan parameters were compared. The resulting datasets were evaluated for qualitative observation and quantitative analyses of targeted volumetric structures. We demonstrate that plant samples suitable for XCT can be prepared without extended preparation times or toxic contrast agents. Freeze-drying provided cellular-resolution imaging of mature, structurally robust tissues, whereas critical point drying provided more reliable preservation of soft tissues undergoing active development. We then show how high-resolution scan data can be used to measure anatomical features in three dimensions, generate radial attenuation profiles, and extract computationally segmented models of isolated anatomical features. The scanning and analysis methods described here provide a means of recovering plant anatomy across multiple spatial scales in 3D digital reconstructions, providing routes to quantitative phenotyping in comparisons between different accessions, growth regimes, and mutants.",
    "source": "biorxiv"
@@ -42,12 +94,12 @@
    "primary_category": "plant biology",
    "date": "2026-11-30",
    "summary": {
-    "one_liner": "Ancestral-state reconstruction and phylogenetics across land plants, plus functional tests of SIAMESE-RELATED (SMR) CDK inhibitors in Marchantia polymorpha and a Chara braunii SMR gene, to trace the evolutionary origin of endoreduplication.",
-    "plain": "Plant cells sometimes copy their DNA again without dividing, which makes them grow larger; this is called endoreduplication. This paper asks whether that trick was already present in the earliest land plants, and what a family of cell-cycle brake proteins called SMRs does in a simple liverwort. The authors report that the trait appears to be absent in the common ancestor of land plants and arose separately in mosses and in seed plants, while SMR genes predate land plants.",
-    "why": "It suggests that the link between SMR proteins and endoreduplication is a later, derived addition rather than the original job of these proteins, which is useful for understanding how plant cell size control evolved. The text does not show how broadly these findings will hold beyond the species studied.",
+    "ai": true,
     "background": "- Cell cycle: the sequence of steps by which a cell grows, copies its DNA, and divides.\n- Endoreduplication: repeated DNA copying without division, producing cells with extra genome copies and often larger size.\n- CDK inhibitor: a protein that slows or blocks the enzymes (cyclin-dependent kinases) that drive cell division.\n- Land plants: the lineage including mosses, liverworts, ferns and seed plants; liverworts such as Marchantia are used as simple model organisms.\n- Ancestral-state reconstruction: inferring a trait's likely presence in an extinct common ancestor from its distribution in living species on an evolutionary tree.\n- Chara braunii: a green alga related to land plants, used here as an outgroup for comparison.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Ancestral-state reconstruction and phylogenetics across land plants, plus functional tests of SIAMESE-RELATED (SMR) CDK inhibitors in Marchantia polymorpha and a Chara braunii SMR gene, to trace the evolutionary origin of endoreduplication.",
+    "plain": "Plant cells sometimes copy their DNA again without dividing, which makes them grow larger; this is called endoreduplication. This paper asks whether that trick was already present in the earliest land plants, and what a family of cell-cycle brake proteins called SMRs does in a simple liverwort. The authors report that the trait appears to be absent in the common ancestor of land plants and arose separately in mosses and in seed plants, while SMR genes predate land plants.",
+    "why": "It suggests that the link between SMR proteins and endoreduplication is a later, derived addition rather than the original job of these proteins, which is useful for understanding how plant cell size control evolved. The text does not show how broadly these findings will hold beyond the species studied."
    },
    "abstract": "Endoreduplication is central to cell enlargement and differentiation in flowering plants, yet its evolutionary origin and relationship to core cell-cycle regulators remain poorly understood. SIAMESE-RELATED (SMR) proteins promote endoreduplication in angiosperms, but their ancestral function outside seed plants is unknown. We investigated the evolution of endoreduplication across land plants and the physiological role of SMRs in the liverwort Marchantia polymorpha. Ancestral-state reconstruction of endoreduplication levels in the vegetative body of the dominant generation supports the absence of this trait in the common ancestor of land plants, with at least two independent evolutionary origins in mosses and seed plants. Phylogenetic analysis of SMR proteins supports their origin before the diversification of land plants and their presence in species that lack endoreduplication. In Marchantia, SMR acts as a CDK inhibitor by suppressing cell division and promoting cell expansion, while loss of SMR results in increased growth but does not impair cell differentiation. In addition, an SMR gene from the alga Chara braunii is functional in Marchantia, revealing deep conservation of SMR activity. These findings are consistent with SMRs having originated before the emergence of land plants as regulators of cell size and suggest that their role in promoting endoreduplication is a derived function.",
    "source": "biorxiv"

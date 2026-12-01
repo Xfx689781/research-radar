@@ -1,7 +1,49 @@
 {
  "slug": "ml-theory",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "papers": [
+  {
+   "uid": "arxiv:2611.36343",
+   "title": "Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes",
+   "url": "https://arxiv.org/abs/2611.36343",
+   "authors": [
+    "Ba-Hien Tran"
+   ],
+   "label": "arXiv:2611.36343v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "Proposes Hamming-SAM, a sharpness-aware optimizer that searches for flat minima directly on the Boolean hypercube of binary network weights, using k-bit Hamming-ball perturbations and bit-flip descent instead of latent continuous weights.",
+    "plain": "Modern neural networks can be trained to use only two-valued (+1 or -1) weights, which are cheap to store and run. A common training trick, Sharpness-Aware Minimization, seeks settings where small changes do not hurt performance, but prior versions worked by pretending the weights were continuous. This paper instead defines the \"small changes\" as flipping a few individual bits, and reports a method that does this directly.</plain>\n<parameter name=\"why\">The work targets a mismatch between continuous perturbations and a discrete search space, which is a real conceptual issue for binary networks. The abstract claims improved in-distribution and out-of-distribution accuracy over standard binary training and latent-weight SAM baselines, but the text gives no specific numbers, so the size of the gain is unclear. Its links to PAC-Bayes, compression, and Forman-Ricci curvature are stated as theory and I have not checked them.</why>\n<parameter name=\"background\">- Neural network weights: the numbers a model learns; here restricted to just +1 or -1.\n- Binary neural networks: models whose weights are single bits, cheaper in memory and compute.\n- Loss landscape: the surface of error values over all possible weight settings; \"flat\" regions tend to generalize better.\n- Sharpness-Aware Minimization (SAM): a training method that looks for weights whose neighbourhood has low error.\n- Boolean hypercube: the set of all bit-string settings, here {-1,+1}^n, viewed as a graph.\n- Hamming ball: all bit strings within k flips of a given string.\n- PAC-Bayes and distributionally robust optimization: theoretical frameworks for bounding generalization and robustness.\n- Pseudo-Boolean analysis: the study of functions on bit strings; the discrete interaction Hessian is its second-order derivative analogue.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Sharpness-Aware Minimization (SAM) improves generalization in deep learning with continuous weights. However, applying it to binary neural networks through latent-weight heuristics suffers from a geometric mismatch: continuous perturbations do not faithfully probe the discrete loss landscape on $\\{-1,+1\\}^n$. We introduce Hamming-SAM, the first sharpness-aware optimizer that operates natively on the Boolean hypercube. It replaces the Euclidean $\\ell_p$-ball with a $k$-bit Hamming ball and solves the resulting discrete min-max problem by greedy ascent followed by sharpness-aware bit-flip descent. The objective is theoretically justified through the lens of PAC-Bayes, compression, and distributionally robust optimization. We prove an approximation guarantee for the ascent step and a finite-time convergence bound for the descent. Both are governed by the discrete interaction Hessian, the classical second-order derivative of pseudo-Boolean analysis, which serves as the unifying quantity connecting ascent quality to convergence rate. We further connect discrete flatness to Forman-Ricci curvature and algorithmic complexity. Experiments on a wide range of models and datasets demonstrate consistent improvements in in-distribution accuracy and out-of-distribution robustness over standard binary training and latent-space SAM baselines.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.36063",
+   "title": "pyconformal: Exact and Fast Conformal Prediction for Tabular Data and Time Series",
+   "url": "https://arxiv.org/abs/2611.36063",
+   "authors": [
+    "Valery Manokhin"
+   ],
+   "label": "arXiv:2611.36063v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-01",
+   "summary": {
+    "one_liner": "The paper audits thirteen conformal prediction packages, finds about thirty faults, and presents pyconformal, an MIT-licensed Python package with about thirty conformal methods, exact and faster algorithms, and tests against the methods' guarantees.",
+    "plain": "Conformal prediction is a way to attach error bars to predictions that is meant to hold no matter which model is used. The authors checked thirteen software packages and found that several lose that promised coverage through small implementation choices, such as how calibration windows or clipped levels are handled. They then describe pyconformal, a single package that aims to implement these methods correctly and faster.",
+    "why": "Software that quietly misses its stated coverage can make intervals look more reliable than they are, which matters for forecasting and decision-making. The reported speedups (for example, 0.37 seconds versus 75 seconds on a million points, with identical output) are concrete, but they are the authors' own benchmarks and have not been independently checked here.",
+    "background": "- Prediction interval: a range around a forecast that should contain the true value a set share of the time (e.g., 90%).\n- Coverage: the fraction of times the true value actually falls inside the interval.\n- Split conformal prediction: a method that uses a held-out calibration set to set interval widths, with a guarantee if data are exchangeable (order does not change their statistical behaviour).\n- Calibration window: the recent past data used to set the interval in time-series forecasting.\n- Venn-Abers calibration: a method for turning classifier scores into well-calibrated probabilities.\n- Adaptive conformal inference: an online method that adjusts its target level as new data arrive.\n- Integer arithmetic: exact calculation without rounding errors from floating-point numbers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Conformal prediction is used for its guarantee: if calibration and test data are exchangeable, a 90% split-conformal interval covers at least 90% of the time, for any model and any calibration size. That guarantee belongs to an exact procedure, and software loses it through small choices. We audited thirteen Python and R packages on data where the guarantee must hold, reading five conformal libraries module by module, and found about thirty faults. Two forecasting libraries cover 63% at a 90% target with their default of two calibration windows. One library's prediction sets cover 45% when rows are predicted one at a time. Two implementations of adaptive conformal inference clip the working level and lose the guarantee that defines the method. The basic split-conformal routines of the main libraries met their level in every test. We present pyconformal, an MIT-licensed package that implements about thirty conformal methods for regression, classification, probability calibration, predictive distributions, time series and panel data behind one interface. Every method is tested against its definition, against reference code where it exists, and against its guarantee. The package also contains algorithmic improvements: an exact Venn-Abers kernel in integer arithmetic, rank trees for online methods, closed forms for conformal predictive distributions, CV+ in 3 megabytes where MAPIE needs 3 gigabytes, and a repaired rule for conformal interquantile regression. With identical output, Venn-Abers calibration on a million points takes 0.37 seconds against 75 in the reference implementation, and conformal predictive intervals for a million test points take 0.01 seconds against 79 in crepes. We describe the design, the algorithms and what each gains in time and memory, the verification method, the audit and the benchmarks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33759",
    "title": "Understanding Double Descent through Universal Compression",
