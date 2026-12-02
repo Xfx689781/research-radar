@@ -3,6 +3,30 @@
  "updated": "2026-12-02",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.01.770205",
+   "title": "An engineered IgG Fc-bearing protein activator of myeloid cells is a potent nucleic acid vaccine adjuvant",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770205v1",
+   "authors": [
+    "Salvador-Mira, M.",
+    "Jimenez-Garcia, E.",
+    "Rubio-Camacho, M.",
+    "Garcia-Valtanen, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770205 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The authors build a membrane-anchored IgG Fc adjuvant (NAVA), delivered as DNA, that engages myeloid cells to boost DNA vaccine responses against viral membrane antigens, with human-Fc and mouse-Fc versions behaving differently.",
+    "plain": "Vaccines often need an add-on, called an adjuvant, to wake up the immune system. This paper tests a new kind of add-on: a protein built to sit on the surface of cells and grab onto immune cells that eat invaders and show them to other immune cells. The authors encoded it in DNA and tested it alongside DNA vaccines, finding a boost in one version (human-based) but not in the mouse version.",
+    "why": "It explores a less-studied idea, adjuvants that work at the cell membrane rather than as dissolved molecules, which may matter for vaccines against membrane-bound viral proteins. The text is a proof-of-concept in cells and animals, so its practical value for vaccines is not yet established.",
+    "background": "- Vaccine adjuvant: a substance added to a vaccine to strengthen the immune response.\n- DNA vaccine: genetic material that cells take up and use to make an antigen, which triggers immunity.\n- Antigen: a molecule the immune system recognises as foreign.\n- Myeloid cells: a family of immune cells, including macrophages and dendritic cells, that engulf material and present antigens.\n- Phagocytosis: cells engulfing particles or debris.\n- Fc region of IgG: the tail portion of an antibody that binds immune cell receptors.\n- MHC-II: molecules that display antigen fragments to helper T cells.\n- Transmembrane domain: the part of a protein that anchors it in a cell membrane.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Adjuvants are key components of vaccines that trigger innate immune mechanisms to boost subsequent antigen-specific responses. Yet, the potential of membrane adjuvants or adjuvants specifically designed to boost the immune response to membrane antigens remains largely unexplored. Here, we created nucleic acid vaccine adjuvants (NAVA) to interact with and modulate myeloid cells with the aim of increasing phagocytosis and antigen presentation. To that end, we fused IgG constant heavy chain domains to the transmembrane domain of CD70, resulting in high membrane expression of IgG Fc on transfected cells. In ex vivo cultures of human myeloid cells, an adjuvant bearing the Fc of human IgG1 (hNAVA) significantly increased phagocytosis and CXCL10 and IL-1RA secretion, whereas one bearing mouse Fc IgG2a (mNAVA) partially inhibited phagocytosis in equivalent mouse cells. In combination with DNA vaccines against viral membrane antigens, hNAVA had a boosting effect on antigen-specific humoral and T cell-mediated responses preceded by upregulation of MHC-II expression on skin dendritic cells at the site of injection. In contrast, mNAVA did not improve vaccine responses. Together, our data provide valuable proof-of-concept for the design and use of membrane-anchored adjuvants to interact with and modulate the function of immune cells at the cell-membrane interface.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.11.30.770262",
    "title": "Multi-Platform Vaccine Comparison Establishes CPS-CRM197 as a Benchmark Protective Antigen for Inhalational Melioidosis",
    "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770262v1",
@@ -51,48 +75,14 @@
    "primary_category": "immunology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A mouse aerosol-challenge study comparing Hcp1 delivered by six vaccine platforms, alone or with a CPS-CRM197 glycoconjugate, against Burkholderia pseudomallei K96243, finding CPS-CRM197 to be the dominant protective antigen and Hcp1 to add no measurable protection in the regimens tested.",
-    "plain": "Melioidosis is a serious infection caused by a soil and water bacterium, and no licensed vaccine exists yet. The researchers tested a protein called Hcp1 delivered in several different vaccine formats, alone or together with a sugar-coated antigen (CPS-CRM197), then exposed mice to the bacterium through the air. The sugar-based antigen was the one linked to better survival and lower bacterial levels, while Hcp1 alone did not prevent deaths.",
-    "why": "It gives a clearer reference point for judging future melioidosis vaccines: the authors argue new candidates should be compared against CPS-CRM197 alone. The findings come from mice and one bacterial strain, so how they carry over to humans is not established by this text.",
-    "background": "- Melioidosis: a potentially fatal infection caused by Burkholderia pseudomallei, which can be inhaled.\n- Antigen: a molecule that the immune system learns to recognize; vaccines present antigens to trigger protection.\n- Hcp1: a bacterial protein previously studied as a vaccine candidate.\n- CPS-CRM197: a bacterial sugar coat (capsular polysaccharide) chemically attached to a carrier protein to make it trigger a stronger immune response.\n- Vaccine platforms: different ways of delivering an antigen, such as purified protein, DNA, mRNA, self-amplifying RNA, bacterial membrane vesicles, or a modified adenovirus vector.\n- IgG antibodies: immune proteins in blood that bind specific targets; \"correlates of protection\" are immune measurements linked to survival or lower infection.\n- Aerosol challenge: exposing animals to infectious particles in the air to mimic inhaled infection.",
+    "one_liner": "In a mouse aerosol challenge model with Burkholderia pseudomallei K96243, a CPS-CRM197 glycoconjugate outperformed Hcp1 across multiple vaccine platforms, and adding Hcp1 did not improve CPS-CRM197-mediated protection.",
+    "plain": "Melioidosis is a serious infection caused by a soil and water bacterium, and no approved vaccine exists yet. This study tested two candidate antigens, a sugar-coat molecule (CPS-CRM197) and a bacterial protein (Hcp1), delivered through several vaccine technologies, then challenged mice with inhaled bacteria. The sugar-based vaccine gave the clearest protection, while Hcp1 alone did not prevent death.",
+    "why": "It offers a comparison across many vaccine platforms against one reference antigen, which may help developers choose a baseline for next-generation melioidosis vaccines. The text reports only mouse data, so how well these findings carry over to humans is not established here.",
+    "background": "- Melioidosis: an infection caused by Burkholderia pseudomallei, often acquired from soil or water, that can be severe, especially when inhaled.\n- Biodefense concern: the bacterium is considered a potential bioweapon threat, which drives vaccine research.\n- Antigen: a molecule that the immune system learns to recognize; vaccines deliver antigens.\n- Capsular polysaccharide (CPS): a sugar coating on the bacterium. CRM197 is a carrier protein attached to it so the immune system responds more strongly.\n- Hcp1: a protein the bacterium secretes, studied as a possible protective target.\n- Vaccine platforms: different delivery methods, including purified protein, DNA, mRNA, self-amplifying RNA, outer membrane vesicles (tiny bubbles from bacterial membranes), and a viral vector based on rhesus adenovirus.\n- Correlate of protection: a measurable immune marker that tracks with survival or lower infection.\n- IgG: an antibody type found in blood that binds to targets such as sugars or proteins.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Burkholderia pseudomallei, a gram-negative bacterium that causes melioidosis, remains a major public health and biodefense concern, and no licensed vaccine is currently available. Previous studies have identified a capsular polysaccharide CPS-CRM197 glycoconjugate and hemolysin co-regulated protein 1 (Hcp1) as among the most advanced protective antigens for melioidosis vaccine development, yet the relative contribution of Hcp1 to protection across vaccine platforms remains incompletely defined. Here, we compared Hcp1 delivered as a recombinant protein, or by DNA, mRNA, self-amplifying RNA (saRNA), as an outer membrane vesicle-associated antigen, or using rhesus adenovirus (RhAd)52 vector, either alone or in combination with CPS-CRM197, in a mouse aerosol challenge model using B. pseudomallei K96243. CPS-CRM197-containing regimens induced robust CPS-specific serum IgG responses and were associated with improved survival and reduced acute bacterial burden compared with Hcp1-only regimens. Hcp1 immunogenicity was platform-dependent, with measurable Hcp1-specific humoral and cellular responses in selected protein-, saRNA-, and RhAd52-based regimens. However, Hcp1-only vaccination did not provide protection against mortality, and addition of Hcp1 did not improve CPS-CRM197-mediated protection in the regimens tested. Correlates of protection analyses showed that CPS-specific IgG consistently correlated with reduced bacterial burden whereas Hcp1-specific IgG or T cell responses did not. These data support CPS-CRM197 as the dominant protective antigen in this platform-comparison study and suggest that next-generation melioidosis vaccines should be benchmarked against CPS-CRM197 alone to identify adjunct antigens and formulations that provide reproducible added protection.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.29.770087",
-   "title": "Age-associated remodelling of peripheral immune cell states and circulating inflammatory proteins in childhood.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770087v1",
-   "authors": [
-    "Du, M. R. M.",
-    "Gubbels, L.",
-    "Davies, K.",
-    "King, L.",
-    "Walker, H.",
-    "Wong, A. T. C.",
-    "Novakovic, B.",
-    "Saffery, R.",
-    "Levi, E.",
-    "Ramialison, M.",
-    "Ranganathan, S.",
-    "Rossello, F.",
-    "Shanthikumar, S.",
-    "Neeland, M. R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.29.770087 v1",
-   "primary_category": "immunology",
-   "date": "2026-12-02",
-   "summary": {
-    "one_liner": "Single-cell transcriptomic profiling of blood immune cells from 60 children aged 1-16, combined with plasma proteomics, maps how interferon, proliferation, IL-2/STAT5 and extracellular matrix signatures shift with age across childhood.",
-    "plain": "The study looks at how the immune system of healthy children changes as they grow up, since children respond to infections and disease differently from adults. The researchers took blood samples from 60 children aged 1 to 16 and examined individual immune cells and the proteins circulating in their plasma. They report that, with age, certain alarm-type interferon signals fall, memory T cells make up a growing share of cells, and several blood proteins change in step.",
-    "why": "It offers a detailed, cell-by-cell reference for what \"normal\" immune maturation looks like in childhood, which may help interpret paediatric immune responses. The text does not test any clinical outcome, so its link to disease susceptibility or treatment is a possibility rather than a demonstrated result.",
-    "background": "- Immune cells in blood (peripheral blood mononuclear cells) include B cells, T cells, natural killer cells and monocytes.\n- Single-cell transcriptomics measures which genes each individual cell is switching on, showing its functional state.\n- Plasma proteomics measures the proteins circulating in the liquid part of blood.\n- Interferons are signalling proteins the immune system releases during viral infections and other alarms; interferon-response signatures are groups of genes activated by them.\n- IL-2/STAT5 is a cytokine signalling pathway that drives T cell and B cell activity and growth.\n- Memory T cells are cells that remember past infections and respond faster on re-exposure.\n- Matrix metalloproteinases (MMP10, MMP12, MMP13) are enzymes that remodel the extracellular matrix, the scaffolding between cells.\n- The study is observational and cross-sectional in a sample of 60 children; it describes associations with age rather than causes.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Children differ from adults in their susceptibility to disease and their immune responses, yet age-associated changes in the healthy paediatric immune system remain incompletely characterised. Here, we used single cell transcriptomic profiling of peripheral blood mononuclear cells from 60 children aged 1-16 years and plasma proteomics to define how cellular and systemic immune states change across childhood. We found that age was associated with widespread transcriptional remodelling across immune populations, including downregulation of type I and type II interferon response signatures across multiple B cell, monocyte and T cell populations. In contrast, IL-2 STAT5 associated transcriptional programmes increased with age in B and conventional T cell populations, while cell cycle and proliferation associated signatures decreased in natural killer cells and effector T cell populations. These changes were accompanied by increasing memory T cell proportions and age-associated reductions in circulating proteins linked to interferon responses (CXCL9, LAMP3, CSF2RB, ITGB7, CD86) and cellular proliferation (TK1 and TYMS). Age was also associated with broader remodelling of cellular regulatory programmes, including post transcriptional regulation, metabolic processes and immune tissue interactions, alongside circulating protein changes associated with extracellular matrix regulation (MMP10, MMP12, MMP13). Together, these findings characterise childhood immune maturation as coordinated changes in immune cell composition and functional state, marked by a declining interferon-response signature, shifts in proliferative and cytokine signalling activity, and broader remodelling of immune-tissue regulatory programmes.",
    "source": "biorxiv"
   },
   {
