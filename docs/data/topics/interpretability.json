@@ -1,7 +1,51 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01593",
+   "title": "A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders",
+   "url": "https://arxiv.org/abs/2612.01593",
+   "authors": [
+    "Ilya Kuleshov",
+    "Artyom Sabitov",
+    "Alexey Zaytsev"
+   ],
+   "label": "arXiv:2612.01593v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper trains a sparse autoencoder on a vision-language model's activations for time-series plots, using palette augmentations to split features into content (signal shape) and style (color) banks, and finds that the content bank carries most of the information the model uses to answer questions.",
+    "plain": "Some AI systems answer questions about charts by looking at a picture of the data, such as a line graph. This paper asks which internal signals in such a model actually track the shape of the data rather than the colors used to draw it. The authors recolor the same plots, train a tool that sorts the model's internal features into \"content\" and \"style\" groups, and switch off each group to see what the model still needs.",
+    "why": "Understanding which internal features a model relies on is central to interpretability, and this paper suggests that a visual model's readings of time-series plots can be separated from superficial colour cues. The text does not show how far the result generalizes beyond the setup described, so its wider significance is uncertain.",
+    "background": "- Vision-language model: an AI that takes images and text and answers questions about them.\n- Time series: a sequence of measurements over time, such as prices or sensor readings, often shown as a line plot.\n- Sparse autoencoder: a tool that breaks a model's internal activity into a small number of separate, interpretable features.\n- Palette augmentation: recoloring the same plot to create varied training examples without changing the data.\n- Zero-out intervention: switching off a group of features to see how much the model's answers depend on them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Plots let vision-language models answer questions about time series by reading patterns such as trends, cycles, and spikes. The model sees those patterns alongside the colors used to draw them, so a simple change of palette can alter its visual representation even when the underlying signal is identical. In fact, the very features that respond to a change in the signal often respond to recoloring as well. We use palette augmentations to train a sparse autoencoder to separate these two sources of variation into content and style banks. Zero-out interventions show that the content bank carries most of the information the reconstructed model uses to answer questions about the time series, with little contribution from the style bank.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.38168",
+   "title": "Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs",
+   "url": "https://arxiv.org/abs/2611.38168",
+   "authors": [
+    "Damiano Anselmi"
+   ],
+   "label": "arXiv:2611.38168v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A minimal tanh RNN is trained on binary addition with carry, and the paper claims the training yields exact, zero-error Boolean-style logic regions in latent dimensions d=2, 3, 4, which are then reused as a fixed adder module inside a multiplication controller.",
+    "plain": "This paper studies whether a small recurrent neural network, a type of AI model that processes sequences one step at a time, can learn to add binary numbers perfectly rather than approximately. The authors report that, with a special penalty during training, the network's internal states settle into distinct regions that behave like exact logic gates, and they claim this holds for any sequence length. They also use this adder as a fixed building block for multiplication.",
+    "why": "Interpretability work that finds exact, human-readable algorithms inside a neural network is uncommon and could matter for trustworthy AI. However, the abstract makes strong claims (guaranteed zero error for arbitrary lengths, \"Super AI\", infinite-horizon reasoning) that the summary text alone does not substantiate, so the scope of the evidence should be checked against the full paper.",
+    "background": "- Recurrent neural network (RNN): a model that reads a sequence step by step, keeping a hidden state as memory.\n- Latent space: the hidden vector of numbers inside the network where its internal \"thinking\" happens.\n- tanh activation: a function squashing values into the range -1 to 1, used inside the network.\n- Binary addition with carry: adding 0/1 digits, passing a carry bit to the next position, like grade-school addition in base 2.\n- Dyadic rationals: numbers like 1/2, 3/4 that have finite binary expansions, representable exactly in computers.\n- Topological phase transition: a sudden qualitative change in the structure of a system's solutions, borrowed from physics.\n- Interpretability: work to understand what computations a trained model actually performs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The mechanistic interpretability of Recurrent Neural Networks (RNNs) executing exact algorithmic tasks remains challenging, as continuous latent spaces typically entangle logic within approximate, non-convex manifolds. We study continuous binary addition with carry using a minimal RNN with hyperbolic tangent activation. Introducing a saturated penalty---the repulsive dead-zone loss---on datasets of 256, 64, and even 16 additions, we show that the optimization landscape abruptly undergoes a topological phase transition to Boolean logic. Rather than stagnating in local minima, this transition quantizes the dynamics into compact, infinitely stable logical regions separated by a finite gap and mapped into their interiors, guaranteeing zero error over arbitrary sequence lengths. We prove exact invariance and zero-error execution in latent dimensions $d=2,3,4$. Crucially, the domain of structurally stable exact solutions includes nonempty open subsets in parameter space encompassing a dense set of dyadic rationals, ensuring that an appropriately optimized RNN inevitably converges into error-absorbing logical regions with infinite zero-error stability without requiring infinite precision. We further demonstrate hierarchical composability by using the exact neural adder as an immutable Arithmetic Logic Unit directed by a lightweight, memoryless neural controller to orchestrate sequential shift-and-add multiplication with absolute zero error over arbitrary lengths. Decomposing complex tasks into a hierarchy of topologically protected, statistically certain micro-tasks thus enables continuous dynamical systems to construct exact logical scaffolding. Serving as a proof of concept for the verticalization of AI via structurally stable neural modules, this result provides a robust path toward a \"Super AI'' capable of infinite-horizon reasoning.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34930",
    "title": "A gene informed benchmark for BioScoring of pathology foundation models",

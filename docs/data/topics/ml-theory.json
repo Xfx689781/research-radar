@@ -1,7 +1,55 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00236",
+   "title": "Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold",
+   "url": "https://arxiv.org/abs/2612.00236",
+   "authors": [
+    "Kaixin Zhang",
+    "Haodong Wen",
+    "Xinghan Li",
+    "Kaifeng Lyu"
+   ],
+   "label": "arXiv:2612.00236v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "This paper derives the limiting dynamics and implicit bias of Adam and related adaptive methods when the second-moment decay scales as 1-β2 = Θ(η^α) with 1 ≤ α < 2, extending prior results for the α = 2 case near a manifold of loss minimizers.",
+    "plain": "Training a neural network means nudging its settings downhill on a loss landscape, and many different settings can reach the same low loss. This paper studies which of those low-loss solutions the popular Adam optimizer tends to settle on, and how that depends on a tuning choice (how fast a running average of gradient sizes forgets old values). It extends earlier analysis to a wider range of that tuning choice and reports the resulting limiting behavior, with convergence guarantees for staying near the set of good solutions.",
+    "why": "Knowing which solutions an optimizer prefers, and why, bears on how models generalize, and Adam is among the most used training methods. The text indicates the results depend on the scaling regime, with a distinct extra drift term at α = 1, but the broader practical impact is not established in the text.",
+    "background": "- Learning rate (η): the step size in gradient descent; small η means small steps.\n- Implicit bias: the tendency of a training method to pick one solution among many that fit the data equally well.\n- Sharpness: how steeply the loss curves around a solution; flatter solutions are often linked to better generalization.\n- Adam: an optimizer that scales each parameter's step by a running average of squared gradients; β2 controls how long that average remembers past values.\n- Minimizer manifold: a connected set of parameter settings that all reach minimum loss.\n- Timescales: different parts of the system change at different speeds; here the model parameters and the Adam scaling factors evolve at different rates.\n- Stochastic dynamics: behavior driven by random noise, such as mini-batch sampling or label noise.\n- Katzenberger (1991): a classical result on limits of fast-slow random processes, which this work generalizes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The implicit bias of stochastic gradient descent (SGD) has been widely studied. But the implicit bias of Adam, one of the most widely used adaptive gradient methods (AGMs), remains less well understood. A key difficulty is that the model parameters and the adaptive preconditioner evolve on different timescales, depending on how $1-\\beta_2$ scales with the learning rate $\\eta$, where $\\beta_2$ is the second-moment decay coefficient. Under the scaling $1-\\beta_2=\\Theta(\\eta^2)$, termed the \"2-scheme\", Li et al. (2025) characterized Adam's dynamics near a manifold of loss minimizers and showed that Adam implicitly reduces a form of sharpness different from that associated with SGD. In practice, however, $1-\\beta_2$ can be much larger than $\\eta^2$, motivating the study of the scaling $1-\\beta_2=\\Theta(\\eta^\\alpha)$ with $\\alpha < 2$. In this work, we resolve the case where $1 \\leq \\alpha < 2$. We derive the limiting dynamics of AGMs, including Adam, over $O(\\eta^{-2})$ iterations and characterize the resulting implicit bias with $1 \\leq \\alpha < 2$, along with the convergence guarantees for approaching and remaining near the minimizer manifold. Under label noise, we recover the sharpness characterization of the 2-scheme for $1 < \\alpha < 2$, while an additional drift arising from third-order terms leads to a different implicit bias at $\\alpha=1$. To obtain these results, we develop a new framework for analyzing coupled stochastic dynamics with multiple timescales near a manifold. Technically, this framework generalizes the ideas of Katzenberger (1991) and sheds light on the limiting behavior characterization of a broader class of stochastic processes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00622",
+   "title": "Conformal Structure Optimisation under a Matched Guarantee",
+   "url": "https://arxiv.org/abs/2612.00622",
+   "authors": [
+    "Fanyi Wu",
+    "Zihan Yu",
+    "Samuel Kaski",
+    "Michele Caprio"
+   ],
+   "label": "arXiv:2612.00622v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper builds a Bayesian conformal prediction framework that uses highest predictive density regions under multimodal predictive distributions, and compares conformal optimisation strategies for set size under a PAC coverage guarantee.",
+    "plain": "Conformal prediction is a way to attach a range of likely answers to a model's prediction, with a statistical promise that the true answer falls inside that range as often as stated. This paper asks when a smarter shape for those ranges, based on Bayesian \"highest density\" regions that can handle several separate peaks of likelihood, makes the ranges noticeably smaller. The authors report that across unimodal, multimodal, overlapping and misspecified settings, these candidate shapes cut set size by up to 47%, with the biggest gains when the peaks are well separated.",
+    "why": "Shorter prediction ranges with the same coverage promise matter for any decision that relies on uncertainty bounds, such as medical or engineering prediction. The text does not establish how broadly the results transfer beyond the settings it tests, so the scope of the gain should be read from the paper itself.",
+    "background": "- Prediction set: a range or collection of possible outcomes given with a prediction, instead of a single value.\n- Coverage guarantee: a statistical promise that the true outcome lands inside the set at least a stated fraction of the time.\n- Conformal prediction: a model-free method that builds such sets from past errors on held-out data.\n- Bayesian posterior predictive distribution: the model's updated belief about new outcomes after seeing data.\n- Highest predictive density (HPD) region: the smallest set of outcomes that holds a given probability mass; it can split into several pieces when the distribution has multiple peaks (multimodal).\n- PAC guarantee: \"probably approximately correct,\" a high-probability version of a coverage promise.\n- Data splitting: dividing data into training and calibration parts, which affects both model quality and set width.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Conformal prediction (CP) is a widely used model-free uncertainty quantification technique that provides prediction sets with finite sample statistical coverage guarantees. While CP guarantees marginal coverage, the size and shape of its prediction sets depend on the choice of non-conformity scores and the underlying predictive model. When the underlying predictive model is complex or multimodal, incorporating the highest predictive density (HPD) regions derived from Bayesian posterior predictive distributions can give more adaptive and substantially smaller prediction sets. However, it remains unclear when and to what extent HPD regions improve CP set efficiency, and how different conformal optimisation strategies affect this improvement. Here, we provide a systematic construction and optimisation framework for Bayesian CP under multimodal predictive distribution, and study when HPD set geometry produces material efficiency gains. We also evaluate different conformal optimisation approaches under the same PAC coverage guarantee and quantify their relative efficiency across unimodal, multimodal, overlapping distributions, and under model misspecification. Across the four settings, HPD candidates reduce CP set size by up to 47%. The gain will be the most obvious when the multimodal distribution is well-separated. Our results also demonstrate that Bayesian CP-set efficiency depends jointly on HPD geometry, statistical coverage, data splitting allocation, and the characteristics of the optimisation parameters.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33759",
    "title": "Understanding Double Descent through Universal Compression",

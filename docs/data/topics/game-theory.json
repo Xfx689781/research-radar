@@ -1,7 +1,52 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01278",
+   "title": "Strategyproof Mechanisms Without Money for 2-Exchange Systems",
+   "url": "https://arxiv.org/abs/2612.01278",
+   "authors": [
+    "Javier Cembrano",
+    "Max Klimm",
+    "Martin Knaack",
+    "Arturo Merino"
+   ],
+   "label": "arXiv:2612.01278v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper gives a 6.018-approximate strategyproof (no-money) mechanism for independence systems defined by 2-exchange systems, including b-matchings, strongly base-orderable matroid intersections, and unit interval scheduling, along with logarithmic guarantees for generalized assignment with multi-job agents and improved bounds for unit-weight matchings.",
+    "plain": "The paper studies how to pick a good set of items when the items are owned by self-interested agents who might hide some of them to gain. The mechanism is designed so that hiding items never helps an agent, and the chosen set is guaranteed to be within a constant factor of the best possible total weight. The main result covers a broad class of selection rules, and the authors also report weaker but still logarithmic guarantees for assignment problems and sharper guarantees for simple matching cases.",
+    "why": "Mechanisms that cannot use payments are useful where money is unavailable or inappropriate, such as allocating resources among participants who would otherwise misreport. The text presents the constant-factor result as an improvement over the earlier logarithmic bound for matchings, but the wider practical significance is not discussed in the text, so its reach beyond this theory setting is unclear.",
+    "background": "- Mechanism design: designing rules so that participants do best by reporting honestly.\n- Strategyproof: no agent can gain by hiding some of its items.\n- Approximation ratio: how far the chosen solution's total weight is from the best possible; a 6.018-approximate mechanism gets at least about 1/6.018 of the optimum.\n- Independence system: a family of item sets that are \"feasible\" under some rule, such as a matching in a graph.\n- Matching: pairing up items or agents so that no one is used twice; b-matching allows up to b uses per node.\n- Matroid: an abstract structure generalizing forests and independent sets, used to model feasibility rules.\n- Generalized assignment: assigning jobs to machines with capacity and compatibility limits.\n- Scheduling with unit intervals: choosing non-overlapping time slots of equal length.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a mechanism design problem in which a ground set of items $E$ is distributed among self-interested agents. The existence of an item is private information of the agent owning it. A mechanism takes as input a set of reported items together with their intrinsic weights and returns a feasible set of items. A mechanism is strategyproof if no agent can increase the total weight of their items in the solution by withholding a subset of their items from the mechanism. It is $\\alpha$-approximate if the total weight of items selected is at least a $1/\\alpha$-fraction of the total weight of an optimal solution. Our main result is a $6.018$-approximate strategyproof mechanism for feasibility constraints defined by a $2$-exchange system. This class of independence systems is defined by a combinatorial exchange condition and includes, for example, $b$-matchings in general graphs, intersections of strongly base-orderable matroids, and unit interval scheduling. This constant-factor approximation generalizes and improves over a logarithmic approximation for matchings. We also obtain a strategyproof mechanism with logarithmic approximation for generalized assignment instances, where items represent compatibilities between jobs and machines. While prior work focused on the special case in which each agent controls a single job, we provide the first logarithmic approximation guarantee for the general setting in which agents may control multiple jobs. We finally provide improved approximation guarantees for matching instances with unit weights, beating the $2$-approximation given by a simple greedy mechanism for any finite number of agents and showing a strict separation between deterministic and randomized mechanisms for the case of two agents.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01633",
+   "title": "When Your Signal Matters to a Rival: Truthful Auctions with Interdependent Values",
+   "url": "https://arxiv.org/abs/2612.01633",
+   "authors": [
+    "Michal Feldman"
+   ],
+   "label": "arXiv:2612.01633v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper studies welfare approximation by truthful, randomized (universally truthful) and deterministic single-item auctions with interdependent values, giving tight factors under submodularity over signals and c-single crossing, and a fractional-chromatic-number characterization for dependency-graph valuations.",
+    "plain": "A seller offers one item to several bidders, and each bidder's sense of what the item is worth depends partly on what other bidders privately know. The paper asks how well an auction can get close to the best possible total value while still making it in each bidder's interest to report honestly. It reports matching upper and lower bounds for several classes of such valuations, and some improved guarantees for others.",
+    "why": "Auctions where one person's information changes another's value are common in practice, such as spectrum or resale settings, so guarantees for honest mechanisms matter. The text does not say how these results will be used outside theory, so the practical reach is unclear.",
+    "background": "- Single-item auction: one object, several bidders, the auction picks a winner and a price.\n- Truthful mechanism: a rule under which reporting your true value is each bidder's best move.\n- Universally truthful: truthful even when the auction uses randomness; deterministic means no randomness.\n- Interdependent values: a bidder's worth for the item depends on others' private signals, not only her own.\n- Welfare approximation factor: how far the achieved total value is from the best possible, measured as a ratio; a factor of 3 means at worst about a third of the optimum.\n- Submodularity and single crossing: mathematical conditions on how values change as signals change; they restrict which valuations are allowed.\n- Fractional chromatic number: a graph measure (a fractional version of how many colours are needed to colour a graph so neighbours differ).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study welfare approximation in one of the most basic auction settings, where a single item is sold to one of $n$ bidders. Values are {\\em interdependent}, so one bidder's signal can affect a rival's value. Despite extensive work on this problem, the best approximation factor achievable by truthful mechanisms has remained unknown even for some basic valuation classes. We establish tight factors for several of these classes and improve the known guarantees for others. Under submodularity over signals (SOS), we prove that the tight approximation factor for universally truthful mechanisms is $3$, closing the gap between the previous lower bound of $2$ and upper bound of $4$. When valuations also satisfy $c$-single crossing, we give a \\emph{deterministic} truthful mechanism that achieves a $c$-approximation, matching the known lower bound for deterministic mechanisms. Under $c$-single crossing alone, we give two universally-truthful mechanisms. For each fixed $c>1$, the first improves the dependence on $n$ from $O_c(\\sqrt{n})$ to $O_c(\\log n)$ for arbitrary finite signal spaces. The second removes the dependence on $n$ altogether: its approximation factor depends only on $c$ and the maximum number of signal levels per bidder. Finally, when each bidder's value depends on her own signal and on at most one rival's signal, we show that the tight universally-truthful approximation factor equals the fractional chromatic number of the dependency graph. This characterization requires neither SOS nor single crossing.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33193",
    "title": "Formalization, Transparency, and Collusion in Open-Source Game Theory",

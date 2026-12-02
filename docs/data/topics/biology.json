@@ -1,7 +1,57 @@
 {
  "slug": "biology",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.768344",
+   "title": "SCapyNetworks: a web server for single-cell transcriptomics data analysis pipeline for inferring gene regulatory networks",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.768344v1",
+   "authors": [
+    "Basu, S.",
+    "Das, T.",
+    "Tiwari, S.",
+    "Mishra, R. K.",
+    "Pandey, R.",
+    "Pandey, V."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.768344 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "SCapyNetworks is a web-based and standalone pipeline that chains single-cell RNA-seq preprocessing, differential gene expression analysis, and gene regulatory network inference into one accessible tool.",
+    "plain": "Single-cell experiments measure which genes are switched on in each individual cell, producing large, messy datasets. This paper describes SCapyNetworks, a tool that bundles the main steps of analysing such data, from cleaning it up to estimating which genes control which others, into one platform that is meant to be usable without heavy programming skills. The authors present its features, how it is built, and one representative use case.",
+    "why": "Many single-cell tools cover only part of the workflow and assume computing expertise, so an integrated, easier-to-use pipeline could help biology labs that lack bioinformatics staff. The provided text does not report benchmarks against other tools or validation of the inferred networks, so its practical impact is not yet established from this description alone.",
+    "background": "- Gene expression: how strongly each gene is active, often measured as RNA levels.\n- Single-cell RNA-seq (scRNA-seq): a method that measures gene activity separately in thousands of individual cells, revealing different cell types and states.\n- Preprocessing: cleaning and normalising raw measurements before analysis.\n- Differential gene expression: finding genes whose activity differs between groups of cells.\n- Gene regulatory network (GRN): a map of which genes influence the activity of other genes, inferred statistically from expression data.\n- Web server: a tool run in a browser, so users need not install software or write code.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Analysis of single-cell transcriptomics data (scRNA-seq) provides insight into cellular het-erogeneity and cell type-specific variation in gene expression patterns. However, inference of the un-derlying gene regulatory network is often less investigated. Also, existing tools for single-cell data analysis often require significant computational expertise and cover only limited parts of the analytical pipeline. Here we present SCapyNetworks, a web-based platform and standalone tool that integrates single-cell RNA-seq (scRNA-seq) data analysis steps, from preprocessing and differential gene ex-pression analysis to gene regulatory network (GRN) inference. Designed to be intuitive and easily accessible, our tool simplifies the analysis of diverse single-cell datasets. The key features of our tool, its implementation, and a demonstration of its utility through a representative use case are presented here.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.768982",
+   "title": "RNA profile selection and reuse in pseudo-multiome construction influence downstream gene regulatory network inference",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768982v1",
+   "authors": [
+    "Zheng, C.",
+    "Zhai, T.",
+    "Wang, Z.",
+    "Shen, L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.768982 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "This paper shows that how single-cell RNA and chromatin accessibility profiles are paired computationally, and how often RNA profiles are reused, can substantially change the gene regulatory networks inferred by SCENIC+ in a pediatric AML cohort and in benchmark datasets.",
+    "plain": "Researchers often measure gene activity (RNA) and DNA accessibility (ATAC) in different cells and then computationally match them up before building maps of which regulators control which genes. This study tests how sensitive those maps are to the matching method and to reusing the same RNA profile for several cells. The authors report that different pairing methods gave quite different networks, and that better cell-matching accuracy did not guarantee better networks.",
+    "why": "Many multimodal studies rely on such computationally paired data, so the finding that input construction can change results matters for how such networks are interpreted. The paper also reports a set of candidate relapse-associated regulators in a leukemia cohort, but the text does not establish their biological or clinical significance.",
+    "background": "- Single-cell RNA sequencing measures which genes are active in each cell.\n- Chromatin accessibility (scATAC-seq) measures which stretches of DNA are open, a proxy for regulatory activity such as enhancers.\n- Gene regulatory network (GRN): a map of which regulators (e.g., transcription factors) influence which target genes.\n- SCENIC+: a tool that infers enhancer-linked regulatory networks from paired RNA and ATAC data.\n- eRegulon: a regulator together with its linked enhancers and target genes, as defined by SCENIC+.\n- Pseudo-multiome: a dataset built by computationally pairing RNA and ATAC profiles that were measured separately.\n- Reuse: assigning the same RNA profile to multiple ATAC cells, which can distort downstream results.\n- Jaccard index: an overlap score between two sets (here, target gene sets), from 0 (none shared) to 1 (identical).\n- AML: acute myeloid leukemia, a blood cancer; diagnosis and relapse are the time points compared.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Computational integration of separately measured single-cell RNA sequencing (scRNA-seq) and chromatin accessibility (scATAC-seq) enables enhancer-linked gene regulatory network (GRN) inference, but the effects of RNA-ATAC partner selection and repeated RNA profile assignments on downstream networks remain incompletely characterized. In this study, we applied two previously published pairing constructions to a longitudinal pediatric acute myeloid leukemia cohort as inputs to SCENIC+ and found that they produced substantially divergent inferred networks: shared eRegulons exhibited median cell-type activity correlations of 0.72 to 0.81, whereas median target-gene Jaccard indices ranged from 0.07 to 0.10 across diagnosis and relapse samples. To separately quantify the effects of RNA partner selection and RNA reuse on the downstream network, we benchmarked pairing constructions against native-pairing SCENIC+ networks in peripheral blood and bone marrow datasets, with reuse multiplicities matched in the bone marrow comparison. In the bone marrow benchmark, inference-based pairing recovered more native RNA-ATAC partners than random pairing (982 versus 209 of 69,249 cells at reuse 2.008) but showed lower agreement across all seven network metrics. Across increasing reuse levels, the relative advantage of inference-based pairing reversed, accompanied by lower retention of within-cell-type AUCell variance than reuse-matched random pairing (94.9% versus 99.9% at reuse 2.008). A low-reuse random pairing approach was subsequently applied to the longitudinal leukemia cohort, substantially altering the inferred networks and yielding 55 candidate relapse-associated eRegulons, whose expression-score changes showed directional agreement in 59 paired adult AML patients. Our study demonstrates that cell-matching accuracy and cell-type activity correlation do not necessarily predict downstream GRN agreement, highlighting the importance of evaluating RNA reuse and input-construction sensitivity in multimodal regulatory inference.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.24.769011",
    "title": "Default template search through the ColabFold server supplies OpenFold3 benchmark targets with their own structures: frequency and bounds on the accuracy effect",
@@ -16,12 +66,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Measures how often the default ColabFold MMseqs2 template search gives OpenFold3 0.4.2 its own benchmark structures as templates, and bounds the resulting accuracy effect on 61 X-ray targets.",
-    "plain": "AI models that predict protein 3D shapes are usually tested on structures published after their training data ends. But when they run, they can also look up known structures as hints, and that lookup database may already contain the very structures being tested. This study checks how often that happens with one popular setup and whether it changes the scores.",
-    "why": "Benchmark scores for structure prediction models may be inflated if test answers leak in through the template database, which affects how far reported accuracy can be trusted. The paper's main finding is that the leak is common in this setup, while its average effect on accuracy was too small for this target set to detect.",
+    "ai": true,
     "background": "- Protein structure prediction: AI tools that predict a protein's 3D shape from its amino acid sequence.\n- Templates: known structures a model can use as hints when predicting a new one.\n- Training cutoff: the date after which structures are used only for testing, to avoid the model having seen them.\n- ColabFold / MMseqs2: a widely used online search service that finds matching sequences and templates.\n- Accuracy measures: RMSD in angstroms (distance error, lower is better) and DockQ (quality score for interfaces between protein partners).\n- Adjusted p-value: a statistical check on whether a difference could be chance, corrected for multiple comparisons.\n- Confidence bounds: the paper reports the smallest effect this sample could reliably detect, not a measured effect size.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Measures how often the default ColabFold MMseqs2 template search gives OpenFold3 0.4.2 its own benchmark structures as templates, and bounds the resulting accuracy effect on 61 X-ray targets.",
+    "plain": "AI models that predict protein 3D shapes are usually tested on structures published after their training data ends. But when they run, they can also look up known structures as hints, and that lookup database may already contain the very structures being tested. This study checks how often that happens with one popular setup and whether it changes the scores.",
+    "why": "Benchmark scores for structure prediction models may be inflated if test answers leak in through the template database, which affects how far reported accuracy can be trusted. The paper's main finding is that the leak is common in this setup, while its average effect on accuracy was too small for this target set to detect."
    },
    "abstract": "Protein structure prediction models are tested on structures released after their training data, but at prediction time they also search a database of known structures for templates, and that database can contain the test structures themselves. We measured how often this happens for OpenFold3 0.4.2 run with its default template search through the ColabFold MMseqs2 server, and whether it changes accuracy. Of 61 X-ray structures released after the 2021-09-30 training cutoff, only the 30 released on or before 17 May 2023, the inferred date of the servers template database, could retrieve their own entry. For 16 of these 30, the default search supplied the targets own entry or an entry released the same day with at least 99.3% sequence identity. We predicted all 61 targets (monomers and protein, small-molecule and nucleic-acid complexes) with the default search, with templates limited to the cutoff, without templates, and with only own and same-day entries removed; all settings of a category ran in one job, on one graphics card, from one set of alignments and template hits. The accuracy comparison bounds an effect rather than measuring it. Limiting templates to the cutoff changed monomer accuracy by a median of 0.036 [A] (adjusted p = 0.11), and with 15 monomers only shifts of about 0.26 [A] were detectable; without the seven targets used during pipeline development the median was 0.041 [A] (unadjusted p = 0.005). Interface accuracy of complexes was equivalent within 0.05 DockQ or 0.5 [A]; templates act per protein chain, so partner placement was not tested. Under this configuration, exposure of benchmark targets to their own structures is common, and its average effect was below what this target set can detect. Date-based benchmarks should limit templates to the training cutoff and report which templates were supplied.",
    "source": "biorxiv"
@@ -39,12 +89,12 @@
    "primary_category": "biophysics",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Compares AlphaFold2 ensembles, built by subsampling the MSA input at eight depths, against apo molecular dynamics ensembles for five human class A GPCRs, using three feature spaces and calibrated reference distributions.",
-    "plain": "Proteins can take many shapes, but AI structure predictors usually output one. This paper asks whether a method called AlphaFold2, run on many reduced versions of its evolutionary input, can produce a spread of shapes for five drug-target receptors that matches the spread seen in computer simulations of how those receptors move. The authors found that AlphaFold2 captured some motion features but covered only a restricted range of the simulated shapes.",
-    "why": "Receptor signaling depends on switching between shapes, so whether predictors can reproduce the full range of shapes matters for drug-design uses. The text does not show how far these results generalize beyond the five receptors and the chosen comparison metrics.",
+    "ai": true,
     "background": "- GPCRs (G protein-coupled receptors): a large family of cell-surface receptors that many drugs target; they change shape to send signals.\n- AlphaFold2: an AI tool that predicts a protein's 3D structure from its sequence.\n- MSA (multiple sequence alignment): a table of related protein sequences that AlphaFold2 uses as evolutionary input; subsampling it changes the diversity of predictions.\n- Molecular dynamics (MD): computer simulations of how atoms move over time, used here as a reference for the protein's motion.\n- Apo: the receptor without a bound ligand.\n- Principal components and feature spaces: ways of summarizing protein shape into a few numbers so different ensembles can be compared.\n- Ensemble: a collection of structures rather than a single model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Compares AlphaFold2 ensembles, built by subsampling the MSA input at eight depths, against apo molecular dynamics ensembles for five human class A GPCRs, using three feature spaces and calibrated reference distributions.",
+    "plain": "Proteins can take many shapes, but AI structure predictors usually output one. This paper asks whether a method called AlphaFold2, run on many reduced versions of its evolutionary input, can produce a spread of shapes for five drug-target receptors that matches the spread seen in computer simulations of how those receptors move. The authors found that AlphaFold2 captured some motion features but covered only a restricted range of the simulated shapes.",
+    "why": "Receptor signaling depends on switching between shapes, so whether predictors can reproduce the full range of shapes matters for drug-design uses. The text does not show how far these results generalize beyond the five receptors and the chosen comparison metrics."
    },
    "abstract": "Protein structure prediction has advanced rapidly, but a single predicted model captures one arrangement of a protein that may adopt many. For G protein-coupled receptors (GPCRs), whose signaling depends on transitions between conformational states, the question is whether prediction methods can generate ensembles that reflect the range of structures a receptor explores. AlphaFold2 (AF2) can be steered toward structural diversity by subsampling its multiple sequence alignment (MSA) input, yet it remains unclear how the resulting ensemble compares with the conformational landscape sampled by molecular dynamics (MD) simulation: not only in which structures are produced, but in how they are distributed across conformational space. We address this by comparing AF2 ensembles at eight MSA depths against deposited apo MD simulations of five human class A GPCRs, with three replicate trajectories per receptor, using three complementary feature spaces and calibrated reference distributions. Most receptor-setting combinations assigned all predictions to one MD-derived cluster. At the 32:320 alignment cap, every prediction for four receptors exceeded the nearest-MD-frame reference threshold in 20 distance principal components. All 40 ensembles exceeded the random-frame reference for backbone torsional divergence from pooled MD, and 17 were within the reference range of contiguous 20-ns windows. Paired resampling supported improved Cartesian motion agreement at 32:320 relative to the deepest cap. A harmonic model of the MD mean exceeded the best AF2 subspace overlap in four receptors. AF2 captured selected motion features while sampling a restricted range of MD conformations.",
    "source": "biorxiv"

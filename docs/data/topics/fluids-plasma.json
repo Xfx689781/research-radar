@@ -1,7 +1,56 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02030",
+   "title": "A Variational Lattice Boltzmann Approach to Quantum Computational Fluid Dynamics: Platform, Error Budget, and Verification",
+   "url": "https://arxiv.org/abs/2612.02030",
+   "authors": [
+    "Madhava Syamlal",
+    "Carter Copen",
+    "Prakash Saini",
+    "Sankaran Sundaresan",
+    "Benjamin P. Hall"
+   ],
+   "label": "arXiv:2612.02030v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper presents QubitFlux, a platform for a variational quantum lattice Boltzmann fluid solver (VQCFD) with a nine-level error budget, verified on plane Couette flow on a 4x4 lattice using simulated quantum backends, and explicitly makes no claim of quantum advantage.",
+    "plain": "Researchers are asking whether quantum computers could simulate fluid flow faster than ordinary computers. This paper builds a hybrid quantum-classical fluid solver and a software platform to run it, then tests a simple flow case on simulated quantum hardware. It finds that the method matches the classical calculation when errors are removed, but that the random noise from repeated measurements, and simulated device noise, degrade the answer.",
+    "why": "It gives a checked baseline and a way to measure errors step by step, which matters for judging whether quantum fluid solvers could ever beat classical ones. The authors state that their test case has a cheap classical equivalent, so it does not show any advantage.",
+    "background": "- Computational fluid dynamics (CFD): computer simulation of how fluids such as air or water move.\n- Lattice Boltzmann method (LBM): a simulation approach that tracks particle-like distributions on a grid and steps them forward in time.\n- Qubit: the basic unit of quantum information; N grid points can be stored in about log2 N qubits.\n- Hybrid quantum-classical: part of the calculation runs on a quantum circuit and part on an ordinary computer.\n- Shots: the number of repeated measurements taken from each quantum circuit; fewer shots means more random error.\n- Machine precision / round-off: the smallest error a computer can represent; here it means the method is exact up to rounding.\n- Plane Couette flow: a simple fluid flow between two parallel plates, one moving relative to the other.\n- Quantum advantage: a clear speed or capability gain of a quantum computer over the best classical methods.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "High-fidelity Computational Fluid Dynamics (CFD) on classical computers is limited by memory and data movement. Quantum computers offer a different trade: a flow field on N grid points can be held in log_2 N qubits. Whether this compact representation can yield a faster solver is an open question. This paper reports the status of one approach, Variational Quantum Computational Fluid Dynamics (VQCFD), which casts the Lattice Boltzmann Method (LBM) as a hybrid quantum-classical computation. We describe QubitFlux, a platform that hosts VQCFD solvers and runs an OpenFOAM-compatible case on classical, simulated-quantum, and quantum-hardware backends. The solver studied here holds each distribution function as M cosine modes and needs no optimizer. We also introduce a nine-level error budget that lets the errors of a quantum CFD solution be switched on one at a time, and apply it to plane Couette flow on a 4x4 lattice on simulated-quantum backends. For this case, the reformulation reproduces classical LBM to machine precision, and with an exact state preparation the representation error is at round-off. In contrast, the sampling error from a finite number of repetitions (shots) per circuit accumulates along the trajectory: at 10^5 shots per circuit, the velocity error after 100 steps is about 10%. Simulated device noise adds a bias that takes the solution past a pre-specified acceptance threshold within five steps. For this case the solver also has a cheap classical counterpart, so the case is a testbed, not a route to advantage. Quantum advantage is realizable only if both errors are under control, the mode count grows slowly enough with N, the quantities of interest stay few as N grows, and the representation has no classical counterpart of similar cost. We claim none here. The results establish a verified baseline, a platform, and a method for measuring progress toward advantage.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01322",
+   "title": "Hidden wave turbulence of a fragmenting fluid interface",
+   "url": "https://arxiv.org/abs/2612.01322",
+   "authors": [
+    "Saini Jatin Rao",
+    "Akhil Aravind",
+    "Akarsh Choudhary",
+    "Saptarshi Basu"
+   ],
+   "label": "arXiv:2612.01322v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper reports that the edge of liquid jets torn apart by blast waves (Weber number 10^3 to 10^5) contains both sparse shock-like jumps with k^-2 spectra and Burgers-like intermittency, and a nearly Gaussian background that appears to relax toward the capillary Kolmogorov–Zakharov spectrum k^-15/4, with frequency spectra consistent with capillary dispersion.",
+    "plain": "When a blast wave hits a liquid jet, the liquid surface is violently broken into droplets. This paper looks at the rippling edge of such a jet and asks whether its motion is turbulent. The authors describe two parts: rare sharp jumps that form as the surface steepens and folds, and a calmer background of small ripples that seems to follow a known pattern of turbulent capillary (surface-tension) waves.",
+    "why": "It suggests that orderly wave turbulence may persist underneath an event that looks like chaotic destruction, which could matter for modeling atomization and spray formation. The text does not show how far this extends beyond the blast-driven jets studied, so the broader connection remains uncertain.",
+    "background": "- Interface: the boundary between a liquid and surrounding gas.\n- Weber number: ratio of inertial (aerodynamic) forces to surface tension; large values mean strong forcing that tears liquid apart.\n- Wavenumber spectrum: how the energy of surface ripples is distributed across length scales; a power law k^-n describes how it falls off with ripple wavenumber k.\n- Kolmogorov–Zakharov spectrum: a predicted power-law energy cascade in turbulence; for capillary waves (driven by surface tension) the predicted exponent is -15/4.\n- Intermittency: energy is concentrated in rare, localized events rather than spread evenly; Burgers-like refers to shock-like jumps seen in the Burgers equation.\n- Gaussian: here, the fluctuations follow a bell-shaped statistical distribution, a sign of weak, non-intermittent turbulence.\n- Capillary dispersion: the relation between ripple wavelength and wave speed/frequency set by surface tension.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Whether a liquid interface fragmenting under strong aerodynamic forcing is turbulent remains unclear. The edge of liquid jets fragmented by blast waves (Weber number $We \\sim 10^{3}-10^{5}$) reveals two components. Sparse shock-like jumps, formed by interface steepening and folding, set $k^{-2}$ wavenumber spectra and Burgers-like intermittency. Between them, the interface is nearly Gaussian and relaxes toward the capillary Kolmogorov--Zakharov spectrum $k^{-15/4}$, with intrinsic frequency spectra that follow capillary dispersion. Capillary wave turbulence may therefore persist beneath catastrophic fragmentation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33412",
    "title": "Point vortex dynamics influenced by the surface motion",

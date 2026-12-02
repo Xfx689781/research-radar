@@ -1,7 +1,50 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02288",
+   "title": "Face-Constraint Independence, a Hall Criterion, and the Combinatorial Immersion C_{g-1} -> C_g for Hyperelliptic Surfaces of Arbitrary Genus",
+   "url": "https://arxiv.org/abs/2612.02288",
+   "authors": [
+    "Armando Rodado Amaris"
+   ],
+   "label": "arXiv:2612.02288v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper extends Delaunay realizability for hyperelliptic Riemann surfaces from genus two to all genera g ≥ 2, reducing realizability to a strict Hall-type matching condition on a dual triangulation and giving a combinatorial immersion between the strata of genus g−1 and g.",
+    "plain": "The paper studies which pattern-like combinatorial diagrams can be realized as the geometry of a hyperelliptic surface, a special kind of curved surface with symmetry, and extends earlier results from genus two to every genus. The main claims are that a diagram is realizable exactly when a certain matching condition holds on its dual triangulation, and that diagrams in one genus can be built from those in the genus below by inserting chords. The text also reports a cell decomposition for genus 2 and 3 that reproduces known orbifold Euler characteristics, and says some counting and Hall-condition instances were checked in the Lean 4 proof assistant.",
+    "why": "It is a specialist result in moduli of Riemann surfaces, offering a combinatorial handle on a space that is usually studied with algebraic or analytic tools. Its wider significance is unclear from the text alone, and the claims are stated as proved in the paper rather than checked independently here.",
+    "background": "- Riemann surface: a one-dimensional complex shape, here studied with its geometry.\n- Hyperelliptic surface: a surface with a symmetry (a two-to-one map to a sphere) whose branch points are the Weierstrass points.\n- Delaunay decomposition: a way of cutting a surface into triangles/cells determined by its metric, dual to a planar graph.\n- Circle-pattern realizability: whether a graph can be drawn with circles meeting at prescribed angles.\n- Hall condition / perfect fractional matching: a counting criterion for pairing up vertices with edges; here used as the test for realizability.\n- Moduli space stratum and orbifold Euler characteristic: invariants describing the size and shape of the space of such surfaces.\n- Lean 4: a proof assistant used to machine-check mathematical statements.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We extend the Delaunay realizability theory of hyperelliptic Riemann surfaces, developed in genus two in the author's thesis and in companion papers, to every genus g >= 2. The Weierstrass points of a hyperelliptic surface of genus g give a Delaunay decomposition of the quotient sphere, which has 2g+2 cone points of angle pi; it is dual to a planar graph G, and its realizability is governed by Springborn's circle-pattern system. We prove: (i) the face inequalities of this system follow from the vertex equations and positivity, by one Euler-characteristic argument valid in every genus and at every level of degeneracy; (ii) hence G is realizable if and only if its dual triangulation has a strictly positive fractional perfect matching, which by Berge's theorem on regularizable graphs is a strict Hall condition, with a bipartite exception exactly at the degenerate levels where all vertex degrees are even; (iii) a realization theorem identifying the solutions with the Delaunay decompositions of hyperelliptic surfaces with respect to their Weierstrass points, and a homeomorphism between the solution polytope and the realization space; (iv) a combinatorial immersion C_{g-1} -> C_g by chord insertion, with an exact criterion, through a demand-weighted Hall theorem, for which chords lift a realizable solution; and (v) a parity criterion for one-step vertex expansions: the graphs with no realizable expansion are exactly the realizable 4-regular ones, which generalizes the exceptional graph CE(160) of the thesis. A computation of the resulting cell decomposition of the hyperelliptic locus in genus 2 and 3 recovers the orbifold Euler characteristics -1/240 and -1/672 and the rational cohomology. The genus-2 and genus-3 instances of the counting lemma and of the Hall criterion are verified in Lean 4.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00397",
+   "title": "Cyclic functions in polydiscs and balls via free polynomials and Fourier spectral smoothness",
+   "url": "https://arxiv.org/abs/2612.00397",
+   "authors": [
+    "Evgeny Abakumov",
+    "Nikolai Nikolski"
+   ],
+   "label": "arXiv:2612.00397v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper studies cyclicity (whether a function's multiples by polynomials can approximate every function in a given space) for holomorphic functions on Reinhardt domains in several complex variables, using free polynomials, Fourier spectra, and weighted Drury–Arveson spaces on ℓ^{p'}-balls.",
+    "plain": "The paper asks when a function on a certain kind of multi-dimensional complex region is \"cyclic,\" meaning that by multiplying it by polynomials and taking limits one can build up every function in a given family of spaces. The authors show that, for a product of special functions called free functions, having no zeros in the region is enough for this property in a broad class of spaces. In a second part, they study a family of weighted spaces on balls and find, for one generator and a certain range of parameters, that a function is cyclic exactly when it has no zeros on the closed ball.",
+    "why": "The results give a precise criterion (absence of zeros) for a fundamental structural property in function spaces, extending classical one-variable results to several variables and to non-Hilbert settings such as weighted ℓ^p spaces. The text does not state wider applications, so its connections beyond operator and function theory are uncertain.",
+    "background": "- Holomorphic function: a complex-valued function that is differentiable in the complex sense, here of several complex variables.\n- Reinhardt domain: a region in complex space that is unchanged when each coordinate is rotated independently; polydiscs and ℓ^p-balls are examples.\n- Cyclic function: a function f in a space such that the closure of {p·f : p a polynomial} is the whole space; intuitively, f generates the entire space by multiplication.\n- Non-vanishing condition: cyclicity requires that f has no zeros in the domain, which is a necessary condition.\n- Banach space / reflexive space: complete normed vector spaces; reflexive ones have a particular duality property used in the norm-cyclicity result.\n- Fourier–Bohr transform: encoding a power series by its coefficients, with the \"spectrum\" being the set of exponents where coefficients are nonzero.\n- Drury–Arveson space: a standard reproducing-kernel space of holomorphic functions on the unit ball, here weighted and on ℓ^{p'}-balls.\n- Wiener algebra: the algebra of power series whose coefficients are absolutely summable.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study cyclicity in Banach spaces $BX$ of holomorphic functions on Reinhardt domains, obtained as Fourier--Bohr transforms of invariant sequence lattices $X$. Our framework extends beyond the Hilbert space setting and includes weighted $\\ell^p$ spaces for arbitrary $p$. Non-vanishing in the domain is a necessary condition for cyclicity. In the first part, we introduce the Wiener algebra $W(\\Omega)$ of absolutely bounded power series over a complete Reinhardt domain $\\Omega \\subset \\mathbb{C}^N$ and show that, unlike the classical case of the polydisc $\\mathbb{D}^N$, it is non-separable for domains with strictly convex modulus image (e.g. $\\ell^p$-balls, $1<p<\\infty$); this is why we work with its polynomially generated subalgebra $W_0(\\Omega)$. We define free functions and free polynomials, characterize free polynomials in terms of the Fourier spectrum and the arguments of the coefficients, and discuss the dependence of this property on $\\Omega$. We prove that for a finite product of free functions non-vanishing in $\\Omega$ is also sufficient for the weak cyclicity in $W(\\Omega)$, and hence for the norm cyclicity in reflexive spaces $BX \\supset W_0(\\Omega)$, in particular in weighted Hardy-type spaces of the polydisc. In the second part, we consider the weighted Drury--Arveson spaces $\\mathfrak{D}^p_s$ on $\\ell^{p'}$-balls and their ``spectral subalgebras'' generated by monomials from a restricted subgroup of $\\mathbb{Z}_+^N$. In the one-generator case, we identify such a subalgebra with a one-variable weighted space and obtain an explicit range of parameters in which it is a Banach algebra of functions extending continuously to the boundary, so that a function is cyclic if and only if it has no zeros on the closed ball. The same reduction transfers known results on Bergman, Dirichlet and Korenblum-type spaces of the disc to subspaces of $\\mathfrak{D}^p_s$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33697",
    "title": "Singularities in global pluripotential theory",

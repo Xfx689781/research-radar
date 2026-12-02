@@ -1,7 +1,54 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02032",
+   "title": "Studies on clustering of dynamical dark energy",
+   "url": "https://arxiv.org/abs/2612.02032",
+   "authors": [
+    "Yunliang Ren",
+    "Hoernisa Iminniyaz",
+    "Xiaofeng Yang",
+    "Xuwei Zhang",
+    "Jianfeng Meng"
+   ],
+   "label": "arXiv:2612.02032v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A study testing whether dynamical dark energy (with an evolving CPL equation of state) clusters, using the PPF perturbation framework with uniform and logarithmic priors on the rest-frame sound speed, against DESI DR2 BAO, CMB, lensing, supernova and chronometer data.",
+    "plain": "Dark energy is the unknown cause of the universe's accelerating expansion. This paper asks whether dark energy might clump together like ordinary matter, rather than staying perfectly smooth, and checks this against recent measurements of the sky. The authors find that current data leave this clumping question only weakly constrained, with no clear sign of substantial clumping.",
+    "why": "Recent DESI results hint that dark energy may change over time, so whether it also clusters is a natural follow-up test. The text reports that the apparent improvement over the standard model comes mainly from letting dark energy's equation of state evolve, not from the clustering parameter itself.",
+    "background": "- Dark energy: the unidentified component driving cosmic acceleration; standard model (LambdaCDM) treats it as a constant.\n- Equation of state w: ratio of dark energy's pressure to its energy density; CPL parametrization lets w change over time via w0 and wa.\n- Sound speed c_s^2: sets how far dark energy perturbations (ripples) can spread; small values let dark energy clump.\n- PPF: a simplified approximation for handling dark energy perturbations in cosmology codes.\n- BAO (baryon acoustic oscillations): a standard ruler from early-universe sound waves, used to map expansion history.\n- Priors: the assumed range of values before seeing data; uniform in c_s^2 versus uniform in log c_s^2 change how small values are weighted.\n- Bayesian model comparison: a statistical test of whether extra parameters are justified by the data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent results from the Dark Energy Spectroscopic Instrument (DESI) suggest that the dark energy equation of state may evolve, motivating a test of its clustering properties. We use the Chevallier--Polarski--Linder (CPL) parametrization and the parameterized post-Friedmann (PPF) framework for dark energy perturbations, exploring the rest-frame sound speed with uniform priors on $c_s^2$ and $\\log_{10}c_s^2$ and considering the limiting case $c_s^2=0$. The main data combination includes Planck primary cosmic microwave background (CMB) data, the joint CMB lensing likelihood from the Atacama Cosmology Telescope (ACT) DR6 and Planck PR4, PantheonPlus supernovae, DESI DR2 baryon acoustic oscillation (BAO) data, and Weyl potential measurements. Alternative combinations include DES-Dovekie supernovae and a late-time combination with cosmic chronometer (CC) data. For the full data combination, the uniform $c_s^2$ prior gives an almost featureless posterior, while the logarithmic prior yields a broad non-Gaussian distribution with greater weight at larger $c_s^2$, although small values remain allowed. Model comparison indicates that the improvement over the standard $\\Lambda$ cold dark matter ($\\Lambda$CDM) model arises mainly from allowing the CPL equation of state to evolve, whereas introducing the sound speed as an additional free parameter provides no consistent advantage over smooth $w_0w_a$CDM. Overall, current observations leave the clustering properties of dynamical dark energy only weakly constrained, with no clear determination of a characteristic sound speed and no statistically compelling indication of substantial dark energy clustering.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02366",
+   "title": "Charged-lepton asymmetries reshape neutrino flavor evolution in the early Universe",
+   "url": "https://arxiv.org/abs/2612.02366",
+   "authors": [
+    "Julien Froustey",
+    "Cyril Pitrou"
+   ],
+   "label": "arXiv:2612.02366v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper shows that including charged-lepton asymmetries in the mean-field neutrino oscillation dynamics, with a multi-momentum treatment, substantially changes how flavor-dependent neutrino asymmetries evolve before big-bang nucleosynthesis.",
+    "plain": "In the first seconds after the Big Bang, the universe contained slightly unequal amounts of matter and antimatter for each type of lepton (electrons, muons, tau particles and their neutrinos). Neutrinos can switch between types as they travel, which reshuffles these imbalances before the light elements form. The authors argue that earlier studies left out the small imbalance in charged leptons, and that including it changes this reshuffling a lot, delaying it and altering its outcome.",
+    "why": "Those early lepton imbalances feed into predictions for light-element abundances and the cosmic microwave background, so getting their evolution right matters for constraining early-universe physics. The text does not quantify how large the effect is on those observables, so its practical impact is still to be checked.",
+    "background": "- Lepton asymmetry: an excess of particles over antiparticles for a given lepton type; the text says these may be far larger than the baryon (proton and neutron) asymmetry.\n- Neutrino oscillation: neutrinos change between electron, muon and tau types as they propagate, governed by quantum mechanics.\n- Mean-field effect: an effective shift in neutrino energy caused by the average background of surrounding particles, here including charged leptons.\n- MeV era: roughly the first second after the Big Bang, when neutrinos were still coupled to the hot plasma.\n- Big-bang nucleosynthesis (BBN): formation of light nuclei such as helium and deuterium, a few minutes after the Big Bang.\n- Cosmic microwave background (CMB): the relic radiation from the early universe, whose anisotropies are measured by telescopes.\n- Multi-momentum treatment: tracking neutrinos at different energies rather than using one average energy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Primordial lepton asymmetries, possibly orders of magnitude larger than the baryon asymmetry, are key properties of particle physics in the early Universe. However, connecting them to cosmological observables, such as light-element abundances or cosmic microwave background anisotropies, requires an accurate treatment of their redistribution by neutrino oscillations prior to big-bang nucleosynthesis. We show that this evolution is dramatically altered when one includes the effect of charged-lepton asymmetries, which were prematurely neglected in previous studies. Indeed, even if small, they have a mean-field contribution to neutrino oscillations that strongly delays and eventually alters flavor conversions in the MeV era. We introduce a consistent, multi-momentum treatment of lepton asymmetries throughout this epoch, obtaining new preferred directions in the parameter space of flavor-dependent asymmetries.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34172",
    "title": "Black hole accretion flows as dark matter bolometers",

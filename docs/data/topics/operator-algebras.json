@@ -1,7 +1,52 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01294",
+   "title": "Cotype $2$ for Hardy quotients of noncommutative $L^1$-spaces",
+   "url": "https://arxiv.org/abs/2612.01294",
+   "authors": [
+    "Yi Gao",
+    "Jinghao Huang",
+    "Ran Xu",
+    "Yunpeng Zhu"
+   ],
+   "label": "arXiv:2612.01294v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves that Hardy quotients L^1(M)/H^1(M) attached to any subdiagonal algebra in an arbitrary von Neumann algebra have cotype 2, answering questions of Randrianantoanina (1998) and Pisier and Xu (2003).",
+    "plain": "This paper is about a kind of quotient space built from noncommutative integration theory, the quantum analogue of measuring the size of functions. The authors show that a specific geometric property, called cotype 2, holds for these quotient spaces in full generality. Two open questions posed by earlier researchers are answered as a result.",
+    "why": "The work settles questions that specialists had posed in 1998 and 2003, so it closes a known gap in the theory. The text does not say more about wider applications, so its reach beyond operator algebra theory is unclear.",
+    "background": "- Von Neumann algebra: a large algebra of bounded operators on a Hilbert space, serving as the quantum analogue of a space of measurable functions.\n- Noncommutative L^1-space: a space of integrable \"functions\" in this quantum setting, where the order of multiplication matters.\n- Subdiagonal algebra: a subalgebra with a special triangular-like structure, used to define Hardy spaces in this setting.\n- Hardy space H^1: the subspace of analytic-type elements inside L^1; the Hardy quotient is L^1 modulo H^1.\n- Cotype 2: a Banach space geometry condition, roughly saying the space is not too \"spread out\" in an averaged sense; it is a measure of how far a space is from containing very large cube-like structures.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that for every subdiagonal algebra in an arbitrary von Neumann algebra $M$, the associated Hardy quotient $L^1(M)/H^1(M)$ has cotype $2$. This answers questions posed by Randrianantoanina (1998) and by Pisier and Xu (2003).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01201",
+   "title": "Solidity and ultrapowers of tracial von Neumann algebras",
+   "url": "https://arxiv.org/abs/2612.01201",
+   "authors": [
+    "Xinyan Cao"
+   ],
+   "label": "arXiv:2612.01201v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper studies solidity and semisolidity of II_1 factors and tracial von Neumann algebras, their behavior under free ultrapowers, and the spectral-gap and orbit-closure properties of nonamenable subfactors inside solid factors.",
+    "plain": "This is about a class of infinite-dimensional algebras of symmetric operators, called von Neumann algebras, that are studied through a notion of \"solidity\" (roughly, how well the algebra's nonamenable pieces can be told apart from its tame ones). The authors show that several such notions do not change when one passes to an ultrapower, a limiting construction built from a free ultrafilter. They also prove some structural results about nonamenable subalgebras sitting inside solid algebras, and build a non-solid example with a special irreducibility property.",
+    "why": "The results clarify how solidity and its variants relate under ultrapowers, which is a central technical tool in this area of operator algebra theory. The text does not indicate wider applications beyond this subfield, so its broader significance is uncertain from the abstract alone.",
+    "background": "- Von Neumann algebra: a self-adjoint algebra of bounded operators on a Hilbert space, the operator-algebra analogue of a ring of measurable functions.\n- II_1 factor: a von Neumann algebra with trivial center and a finite trace, behaving like a \"continuous\" finite-dimensional matrix algebra.\n- Tracial: equipped with a trace, a linear way of assigning sizes to operators.\n- Amenable vs. nonamenable: an amenable algebra is \"tame\" (close to averaging-friendly structures); nonamenable ones are \"wild\".\n- Solid: an algebra is solid if the relative commutant of any diffuse subalgebra inside it is amenable.\n- Ultrapower: a limit construction over a free ultrafilter on the natural numbers, used to build new algebras from sequences of old ones.\n- Subfactor, irreducibility, spectral gap: a subalgebra that is itself a factor; irreducibility means it has no nontrivial commutant inside the ultrapower; spectral gap is a rigidity property of the unitary group.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we first prove that a type $\\mathrm{II}_1$ factor is solid if and only if it is $\\omega$-solid for any free ultrafilter $\\omega$ on $\\N$. We also prove that semisolidity and $\\omega$-semisolidity are equivalent for tracial von Neumann algebras. Among $\\mathrm{II}_1$ factors with separable predual, we show that unitary orbits of embeddings of nonamenable factors into solid factors are closed in the pointwise $\\|\\cdot\\|_2$-topology and that every unital nonamenable subfactor of a solid factor has weak spectral gap. Finally, we construct a non-solid type $\\mathrm{II}_1$ factor $M$ such that for every nonzero projection $p\\in M$, each irreducible nonamenable subfactor of $pMp$ remains irreducible in $(pMp)^\\omega$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33960",
    "title": "On Shepp's property in free probability",

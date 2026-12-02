@@ -1,7 +1,78 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769755",
+   "title": "Engram neurons retain a causal role in memory retrieval for up to one year",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769755v1",
+   "authors": [
+    "Rashid, A. J.",
+    "Golbabaei, A.",
+    "Josselyn, S.",
+    "Frankland, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769755 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Activity-tagged fear-learning neurons (engram cells) in the amygdala and hippocampus are shown, using optogenetic inhibition and activation, to remain causally involved in fear memory expression for up to one year after learning.",
+    "plain": "This study asks whether the specific brain cells that were active when an animal learned to fear something still matter for that memory much later. The researchers tagged the cells active during fear learning, then used light-based switches to turn them off or on at different delays afterward. They report that these cells still played a causal role in recalling the fear for up to a year, even though the wider brain circuits behind the memory changed over that time.",
+    "why": "It bears on a long-standing question of whether memories stay in fixed cell groups or drift to new ones over time, which matters for understanding how lasting memories are stored. The text is a short summary only, so the details of the experiments and how far the findings generalize beyond this setup cannot be judged from it.",
+    "background": "- Engram cells: a small group of neurons that becomes active during a learning experience and is thought to hold that memory.\n- Activity-dependent tagging: a method that marks neurons that were active at a specific moment so they can be studied later.\n- Optogenetics: using light to switch specific neurons on or off in living animals, to test whether they are needed for a behavior.\n- Amygdala and hippocampus: brain regions involved in emotional memory and in forming and recalling episodes, respectively.\n- Fear memory: in animal studies, usually measured by how much an animal freezes when reminded of a shock paired with a cue.\n- Memory consolidation/drift: the idea that memories change in their neural basis over days to months.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Neural representations change over time, raising questions about how memories persist. Using activity-dependent tagging, we labeled neurons recruited during fear learning and examined their contribution to memory across extended retention intervals. Optogenetic inhibition and activation revealed that amygdala and hippocampal engram neurons retain a causal role in memory expression for up to one year, even as the neural circuits supporting memory evolve over time.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.13.766241",
+   "title": "Directional motor encoding captured in human micro-ECoG enables brain-computer interface cursor control",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766241v1",
+   "authors": [
+    "Lehner, K. R.",
+    "Greene, R. J.",
+    "Luo, S.",
+    "Candrea, D.",
+    "Anushiravani, R.",
+    "Byun, Y. W.",
+    "Miller, J. S.",
+    "Murphy, M.",
+    "Dister, J.",
+    "Barth, K.",
+    "Srivastava, A.",
+    "Ho, E.",
+    "Ghorpade, E.",
+    "Berkowitz, J.",
+    "Claudi, F.",
+    "Lucas, M.",
+    "Mermel, C. H.",
+    "Strauss, J.",
+    "Ghatan, S.",
+    "Kellner, C. P.",
+    "Bederson, J. B.",
+    "Husari, K.",
+    "Rincon-Torroella, J.",
+    "Comair, Y.",
+    "Bettegowda, C.",
+    "Rapoport, B. I.",
+    "Crone, N. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.13.766241 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A high-density thin-film micro-electrocorticography (micro-ECoG) array on human hand motor cortex is reported to carry direction-specific population signals that support real-time two-dimensional cursor control, and the authors argue that directional information is encoded jointly in the timing and spatial pattern of activity across electrodes.",
+    "plain": "Brain-computer interfaces read brain signals and turn them into commands, such as moving a cursor. This paper reports that a thin sheet of tiny electrodes resting on the surface of the brain, without going into it, captured which direction a person intended to move their hand. The authors say this let people steer a cursor in two dimensions after only a few minutes of practice, which challenges the earlier belief that surface recordings only reflect how fast a movement is, not where it goes.",
+    "why": "Surface recordings are less invasive than electrodes placed inside brain tissue, so showing they carry directional information could matter for long-term clinical implants for people with paralysis. The text does not give performance figures or comparisons, so the size of the advance is hard to judge from this summary alone.",
+    "background": "- Brain-computer interface (BCI): a system that decodes brain activity into control signals for a computer or device.\n- Electrocorticography (ECoG): recording electrical activity from electrodes placed on the brain's outer surface, under the skull but not inside the tissue.\n- Micro-ECoG: ECoG with much smaller, more closely spaced electrodes, giving finer spatial detail.\n- Motor cortex: the brain region that plans and controls movement; the hand area is mapped within it.\n- Field potentials: summed electrical signals from many neurons, which are coarser than single-neuron spikes.\n- Population dynamics: the way activity across many neurons or electrodes changes over time as a group.\n- Dimensionality reduction: a statistical method that condenses many correlated signals into a few main patterns.\n- Permutation analysis: a test that shuffles data to check whether an observed effect exceeds chance.\n- Closed-loop control: the user sees the result of their brain activity in real time and adjusts it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Brain-computer interfaces translate neural activity into control signals, restoring autonomy for people with paralysis. Electrocorticography, in which thin electrodes rest on the cortical surface without penetrating the brain, offers a promising path to long-term neural interfaces, yet prior surface recordings have not achieved continuous, intuitive directional cursor control. Prior approaches required indirect decoding strategies and achieved only modest performance, leading to a prevailing view that surface field potentials encode only movement speed, but not direction. Here we show that a high-density thin-film micro-electrocorticography array captures direction-specific population dynamics in human hand motor cortex that support real-time closed-loop two-dimensional cursor control after minutes of training. Moreover, dimensionality reduction and permutation analyses show that directional encoding depends jointly on the temporal evolution and spatial coordination of distributed population activity. These findings overturn the view that surface recordings lack directional content and extend dynamical-systems models of motor control, previously restricted to intracortical recordings, to mesoscopic population responses at the cortical surface, establishing a platform for the study of human motor computation and the development of clinical neural interfaces.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.23.768676",
    "title": "Nanofabricated ultraflexible electrodes for chronic, high-density neural recording and stimulation",
@@ -38,12 +109,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "The paper reports an electron-beam lithography process for ultraflexible polymer neural probes that reaches up to 512 recording channels within a 240 µm² cross-section, and tests them in chronic animal recordings, stimulation, and intraoperative human temporal-cortex recordings.",
-    "plain": "Brain probes are thin devices that listen to and stimulate nerve cells, and they can only hold a limited number of contact points. This paper describes a more precise way of manufacturing very soft, thin polymer probes that packs far more contact points into the same small footprint. The authors report using these probes to record from and stimulate brain circuits in animals over months, and to record briefly during surgery in people.",
-    "why": "Packing many more recording points into a tiny, soft device could help scientists follow the same neurons over long periods and could inform future two-way brain-computer interfaces. The text does not give comparisons to existing probes beyond the stated tenfold increase in channel density, so its practical advantage remains to be judged from the full paper.",
+    "ai": true,
     "background": "- Neural probe: a thin implanted device with electrodes that record electrical signals from neurons or deliver small electrical pulses.\n- Channel: one electrical contact point on a probe; more channels means more neurons can be monitored at once.\n- Flexible/ultraflexible probe: made of soft polymer so it moves with brain tissue and causes less scarring over time.\n- Electron-beam lithography (EBL): a nanoscale patterning method that uses a focused electron beam to draw very fine circuit features.\n- Single-unit isolation: separating the signal of one individual neuron from its neighbors.\n- Intracortical microstimulation: delivering small electrical pulses inside the cerebral cortex to activate nearby circuits.\n- Chronic: lasting weeks to months in the same animal.\n- Lexical-semantic representation: how the brain encodes word meaning.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports an electron-beam lithography process for ultraflexible polymer neural probes that reaches up to 512 recording channels within a 240 µm² cross-section, and tests them in chronic animal recordings, stimulation, and intraoperative human temporal-cortex recordings.",
+    "plain": "Brain probes are thin devices that listen to and stimulate nerve cells, and they can only hold a limited number of contact points. This paper describes a more precise way of manufacturing very soft, thin polymer probes that packs far more contact points into the same small footprint. The authors report using these probes to record from and stimulate brain circuits in animals over months, and to record briefly during surgery in people.",
+    "why": "Packing many more recording points into a tiny, soft device could help scientists follow the same neurons over long periods and could inform future two-way brain-computer interfaces. The text does not give comparisons to existing probes beyond the stated tenfold increase in channel density, so its practical advantage remains to be judged from the full paper."
    },
    "abstract": "Flexible neural probes enable stable, long-term recording and stimulation with minimal tissue disruption, but their electrode density and channel count remain limited. Here, we report an electron-beam lithography (EBL) manufacturing strategy for ultraflexible polymer probes that increases channel density by over tenfold, accommodating up to 512 channels within a cross-sectional area of 240 {micro}m2. These high-density probes improve single-unit isolation, resolve functional connectivity, and enable months-long tracking of neuronal ensembles. Combined intracortical microstimulation and simultaneous recordings further enable spatially selective modulation and mapping of local microcircuits. We demonstrate these capabilities across diverse chronic animal models and establish translational feasibility through stable intraoperative recordings of lexical-semantic representations in human temporal cortex. Together, nanofabricated ultraflexible probes provide a versatile platform for longitudinal circuit investigations and high-density bidirectional brain-computer interfaces integrating neural recording with spatially selective stimulation.",
    "source": "biorxiv"
@@ -60,12 +131,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Spiking neural networks trained on reinforcement learning tasks with a weak, non-zero target firing rate homeostasis develop broadly distributed, irregular firing and match gradient-based regularization when inhibitory plasticity is used under Dale's law.",
-    "plain": "Brain cells keep their activity within a stable, low range, a process called homeostasis. The authors trained artificial networks of spiking neurons on learning tasks and varied how strongly this stabilizing pressure was applied. They report that a loose target, which pulls neurons toward a modest non-zero firing rate rather than silence, worked best, and it produced irregular spiking similar to what is seen in the brain.",
-    "why": "The work tests whether a brain-style stabilizing mechanism plays a role similar to regularization in machine learning, but for networks that communicate with discrete spikes rather than continuous values. It may link homeostasis, irregular firing, and learning, though the text alone does not show how far these findings extend beyond the simulated networks.",
+    "ai": true,
     "background": "- Spiking neurons send discrete electrical pulses (\"spikes\") rather than continuous signals.\n- Homeostatic plasticity: the brain's slow self-adjustment that keeps cell activity within a healthy range.\n- Regularization: a machine learning technique that adds a penalty to keep models simple and improve generalization.\n- Reinforcement learning: training by reward and punishment signals.\n- Irregular spiking: spike timing that looks random, with variability above a simple random (Poisson) process.\n- Dale's law: a neuron is either excitatory or inhibitory across all its outputs.\n- Inhibitory synaptic plasticity: adjustment of the connections from inhibitory neurons.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Spiking neural networks trained on reinforcement learning tasks with a weak, non-zero target firing rate homeostasis develop broadly distributed, irregular firing and match gradient-based regularization when inhibitory plasticity is used under Dale's law.",
+    "plain": "Brain cells keep their activity within a stable, low range, a process called homeostasis. The authors trained artificial networks of spiking neurons on learning tasks and varied how strongly this stabilizing pressure was applied. They report that a loose target, which pulls neurons toward a modest non-zero firing rate rather than silence, worked best, and it produced irregular spiking similar to what is seen in the brain.",
+    "why": "The work tests whether a brain-style stabilizing mechanism plays a role similar to regularization in machine learning, but for networks that communicate with discrete spikes rather than continuous values. It may link homeostasis, irregular firing, and learning, though the text alone does not show how far these findings extend beyond the simulated networks."
    },
    "abstract": "Neuronal activity in the mammalian forebrain is characterized by irregular spiking at low baseline rates, which are maintained by \"homeostatic\" plasticity of synapses and excitability. This homeostatic plasticity is similar to regularization in machine learning, where auxiliary losses that minimize neural networks' activity improve their performance and generalization abilities. Whether homeostatic plasticity serves a similar function in networks of neurons that communicate with spikes, rather than scalar rates, remains unknown. To investigate the interplay between homeostatic plasticity, spiking statistics, and learning, we trained spiking neural networks to perform reinforcement learning tasks. We found that networks were most effective with \"loose\" target rate homeostasis, in which a weak homeostatic loss brought neurons toward a non-zero firing rate. As a result, firing rates were broadly distributed around the target, with fewer silent or high firing rate neurons than their activity-minimizing or unregularized counterparts, and neurons developed super-Poisson irregular spiking that alternated between high rate regular spiking and a \"ground state\" mode of irregular low rate activity. These brain-like properties maintained neurons' eligibility for spike-based learning signals against a tendency for task learning to drive neurons toward excessively high-rate spiking or inactivity. Finally, we found that inhibitory synaptic plasticity was sufficient to match the performance of gradient-based regularization in networks constrained by Dale's law, producing task-trained networks that computed with loosely-balanced excitation and inhibition. These results suggest a close relationship between firing rate homeostasis, irregular spiking, and spike-based learning.",
    "source": "biorxiv"

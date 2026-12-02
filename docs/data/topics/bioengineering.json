@@ -1,7 +1,66 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.26.769474",
+   "title": "Dual-Enzyme Nanomotors Cross and Remodel the Vitreoretinal Interface to Support Intravitreal mRNA-LNP Delivery within the Retina",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769474v1",
+   "authors": [
+    "Fraire, J. C.",
+    "Toulis, V.",
+    "de Clerck, K.",
+    "Li, W.",
+    "Prado Morales, C.",
+    "Caelles, A.",
+    "Esporrin Ubieto, D.",
+    "Pujals Riatos, S.",
+    "Lezcano, F.",
+    "Fosch-Tena, A.",
+    "peynshaert, k.",
+    "Marfany, G.",
+    "remaut, k.",
+    "Sanchez, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.26.769474 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Urease- and collagenase-co-functionalized biodegradable PLGA nanomotors that move in urea fuel and remodel the vitreoretinal interface, enabling intravitreal mRNA-LNP delivery to inner retina in mice and bovine explants.",
+    "plain": "The eye's retina is hard to reach with gene-carrying particles injected into the gel-like fluid inside the eye, because a thin membrane at the retina's surface blocks them. This paper describes tiny biodegradable particles coated with two enzymes: one that uses urea as a fuel to push the particle along, and one that breaks down collagen, a structural protein. In bovine tissue and in mice, these particles crossed the membrane, and when given together with mRNA-carrying fat particles, they helped the mRNA produce its protein in the inner retina.",
+    "why": "Getting non-viral gene medicines into the retina through a simple eye injection would be a useful step for eye disease treatment, so the idea of a particle that opens a path through the barrier is worth watching. The text reports short-term and 30-day safety observations in mice and tissue-level results, but it does not show clinical use, so its real-world value remains untested.",
+    "background": "- Retina: the light-sensing layer at the back of the eye; the vitreous is the gel filling the eye's cavity.\n- Inner limiting membrane (ILM): a thin, dense layer on the retina's inner surface that acts as a barrier.\n- Intravitreal injection: an injection into the eye's gel-filled cavity, a common route for eye drugs.\n- Non-viral gene delivery: carrying genetic instructions (here mRNA) using synthetic particles rather than engineered viruses.\n- LNP (lipid nanoparticle): a fatty droplet that wraps and protects mRNA, the same kind of carrier used in some mRNA vaccines.\n- PLGA: a biodegradable polymer used in medical implants and drug capsules.\n- Enzymes: proteins that speed up chemical reactions; urease splits urea (producing gas that propels the particle), collagenase breaks down collagen.\n- Explants and in vivo: tissue removed from the body and studied in a dish, versus studies in living animals.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Intravitreal delivery is an attractive route for retinal gene therapy, but the vitreous and inner limiting membrane restrict how non-viral vectors access and distribute cargo within the retina. Here we report biodegradable dual-enzyme PLGA nanomotors (Col/Ur NMs), co-functionalized with collagenase and urease, that act as active modulators of the vitreoretinal interface to support intravitreal mRNA-loaded lipid nanoparticle (LNP) delivery. NMs combine urease-dependent fuel responsiveness with collagenase-mediated matrix remodeling, enhancing transport in collagen-rich and vitreous environments. In the presence of urea, they displayed fuel-dependent motion and enhanced spreading in bovine vitreous explants. In bovine vitreoretinal explants, fuel-activated NMs accumulated at and crossed the inner limiting membrane (ILM), generating localized discontinuities of the barrier, whereas urease-only and collagenase-only systems failed to efficiently cross the barrier. In mouse, intravitreal administration resulted in nanomotor penetration beyond the ILM, without widespread acute cell death, progressive long-term inflammation, or measurable photoreceptor degeneration after 30 days. Co-administration with GFP mRNA-loaded LNPs preserved LNP stability and resulted in transgene expression in the inner retina and ganglion cell layer. These findings establish enzyme-powered NMs as active barrier-modulating adjuvants for spatially controlled intravitreal non-viral gene delivery.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.26.769105",
+   "title": "Comparative Transcriptomic Analysis of a Kluyveromyces marxianus Chassis Expressing Heterologous Proteins with Different Expression Efficiencies",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769105v1",
+   "authors": [
+    "zhao, w.",
+    "Ren, H.",
+    "Zhou, J.",
+    "Yu, Y.",
+    "Lu, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.26.769105 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Transcriptomic comparison in an engineered Kluyveromyces marxianus yeast chassis expressing five heterologous proteins with different expression efficiencies, identifying candidate genes (ILV2, LYS21, LAA1, MNN1) and pathways linked to expression and secretion.",
+    "plain": "Researchers used a yeast strain that is engineered to make foreign proteins, and tested five different proteins in it. Some proteins were made and released well, while others (such as lysozyme and lactoferrin) built up poorly, mostly as clumps inside the cells. By measuring which genes the yeast switched on or off in each case, the team looked for host-side patterns linked to how well each protein was produced.",
+    "why": "Difficult-to-express proteins are a practical bottleneck in making food, medical and industrial ingredients with microbes, so candidate engineering targets could help future strain design. The text reports candidate genes and pathways, not proven fixes, so whether engineering these genes actually improves yields is still untested here.",
+    "background": "- Yeast chassis: a microbe engineered as a standard host for producing proteins.\n- Heterologous protein: a protein from another organism (e.g., human or cow) made in the yeast.\n- Transcriptomics: measuring which genes are active (their RNA messages) under given conditions.\n- Secretion vs. intracellular expression: whether the protein is released outside the cell or stays inside.\n- Soluble vs. insoluble: whether the protein stays properly dissolved or clumps into aggregates.\n- Protein folding: the process by which a chain of amino acids takes its correct 3D shape; oxidative folding involves forming chemical bonds that stabilize that shape.\n- Fed-batch cultivation: growing cells in a vessel with nutrients added over time; titer (g/L) is the amount of product per liter.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Kluyveromyces marxianus (KM) is a promising host for recombinant protein production, yet host transcriptional responses associated with different protein expression efficiencies remain poorly understood. Here, we constructed an engineered KM chassis, FDHY232, by combining multiple expression-enhancing genetic traits and evaluated the production of five heterologous proteins. Human ferritin heavy chain achieved efficient intracellular soluble expression, reaching an estimated titer of 14.73 g/L in 5 L fed-batch cultivation. Feruloyl esterase and {beta}-lactoglobulin variant B were efficiently secreted, whereas bovine lysozyme and human lactoferrin were poorly expressed and predominantly accumulated in intracellular insoluble fractions. Comparative transcriptomic analysis identified 18 candidate genes associated with protein expression efficiency and 29 candidate features distinguishing efficient intracellular expression from secretion. ILV2 and LYS21 were consistently expressed at higher levels in the efficiently expressed protein group, whereas LAA1 and MNN1 were associated with efficient secretion. Functional enrichment analysis revealed negative enrichment of translation and amino acid biosynthesis pathways in the poorly expressed protein group and positive enrichment of protein folding in the efficient secretion subgroup. These findings suggest that enhancing amino acid biosynthesis through ILV2 and LYS21, maintaining translational capacity, and enhancing oxidative folding may improve the production of difficult-to-express proteins. This study provides insights into protein-dependent host transcriptional responses and potential engineering targets for rational chassis optimization in KM.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.22.768418",
    "title": "Mucin methacryloyl (MuMA) based hydrogels: tunable features for tissue engineering and drug release control",
@@ -28,12 +87,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Hybrid hydrogels combining methacrylated mucin (MuMA) with gelatin methacryloyl (GelMA) and glycerin are characterized for mechanics, pore structure, cell response, water retention, and drug release for tissue engineering and drug delivery.",
-    "plain": "Researchers built soft, water-filled gel materials from mucin, the slippery protein found in mucus, mixed with a gelatin-based gel and glycerin. The aim was a scaffold that can be tuned for stiffness and pore size, supports cells, and releases drugs slowly. The text reports that the mixed gels had larger pores, were more elastic, held more water, and released drugs more slowly than mucin-only gels, with good biocompatibility.",
-    "why": "Scaffolds that balance stiffness, pore size, and slow drug release are a recurring design problem in tissue engineering and drug delivery, so the combination is of interest. The text is an abstract only, so the size of the effects, the test conditions, and how well the results would carry over to clinical or in vivo use cannot be judged from it.",
+    "ai": true,
     "background": "- Hydrogel: a soft, water-swollen network of polymer chains, used like a scaffold for growing cells or as a drug reservoir.\n- Mucin: a large, sugar-coated protein from mucus; here chemically modified (methacrylated) so it can be cross-linked into a gel, usually by light.\n- GelMA: gelatin with the same kind of light-curable chemical handle, widely used for cell-laden gels.\n- Glycerin: a simple plasticizer that makes films more flexible.\n- Phase shift (G/G'): a rheology measure of how much a soft material behaves like an elastic solid versus a viscous liquid; a lower value indicates more elastic behavior.\n- Drug release kinetics: how quickly a drug leaves the gel over time.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Hybrid hydrogels combining methacrylated mucin (MuMA) with gelatin methacryloyl (GelMA) and glycerin are characterized for mechanics, pore structure, cell response, water retention, and drug release for tissue engineering and drug delivery.",
+    "plain": "Researchers built soft, water-filled gel materials from mucin, the slippery protein found in mucus, mixed with a gelatin-based gel and glycerin. The aim was a scaffold that can be tuned for stiffness and pore size, supports cells, and releases drugs slowly. The text reports that the mixed gels had larger pores, were more elastic, held more water, and released drugs more slowly than mucin-only gels, with good biocompatibility.",
+    "why": "Scaffolds that balance stiffness, pore size, and slow drug release are a recurring design problem in tissue engineering and drug delivery, so the combination is of interest. The text is an abstract only, so the size of the effects, the test conditions, and how well the results would carry over to clinical or in vivo use cannot be judged from it."
    },
    "abstract": "Biopolymer-based hydrogels are widely used in tissue engineering and controlled drug delivery; however, simultaneously achieving tunable mechanical properties, favorable pore architecture, and controlled release characteristics remains challenging. In this study, we developed hybrid hydrogels based on mucin methacryloyl (MuMA), a methacrylated derivative of the naturally abundant glycoprotein mucin, combined with gelatin methacryloyl (GelMA) and glycerin to create materials with tailored physicochemical and biological properties. Compared with MuMA-only hydrogels, MuMA-GelMA hybrid hydrogels exhibited tunable mechanical behavior, larger pore sizes, and lower phase shift values (G/G'), indicating enhanced elastic characteristics. These structural and rheological properties supported improved cell adhesion and proliferation while facilitating nutrient transport within softer matrices. The hybrid hydrogels also demonstrated slower drug release kinetics, excellent biocompatibility, and enhanced water retention, highlighting their potential for cell-laden tissue constructs and sustained drug delivery applications. Furthermore, incorporation of glycerin as a plasticizing agent produced flexible and resilient hydrogel films with improved handling characteristics. This added functionality expands the utility of MuMA-based materials for the development of advanced biomedical devices. Owing to the unique chemical structure of mucin, MuMA readily participates in both physical and chemical interactions with polymers and therapeutic agents, providing a versatile platform for engineering hydrogels with tunable properties for tissue regeneration and controlled drug delivery.",
    "source": "biorxiv"
@@ -51,12 +110,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "The authors pair a transcription-factor-based pyruvate sensor with a toehold-switch RNA control layer in engineered bacteria, reporting a larger ON/OFF dynamic range and lower basal expression than the conventional PdhR-based sensor.",
-    "plain": "This paper describes a way to build a cell-based sensor that lights up when it detects pyruvate, a small molecule central to cell metabolism. The team added a second, RNA-level switch on top of the usual protein-based switch, so the sensor stays quieter when pyruvate is absent and turns on more strongly when it is present. In their tests, the new sensor had a 44.7-fold higher dynamic range and 210-fold lower background signal than the conventional version.",
-    "why": "Biosensors with a wide gap between \"off\" and \"on\" are useful for monitoring metabolites in engineered cells and for screening production strains. The text reports only lab results in one sensor and one molecule, so its broader usefulness beyond this system is not yet shown.",
+    "ai": true,
     "background": "- Whole-cell biosensor: engineered bacteria that produce a measurable signal (here, a reporter) when a target molecule is present.\n- Transcription factor (TF): a protein that switches genes on or off by binding DNA in response to a small molecule.\n- PdhR: a bacterial regulator that responds to pyruvate, used here as the sensing part.\n- Toehold switch: an engineered RNA structure that controls whether a cell can read a gene's message into protein; it opens up only when a specific RNA trigger is present.\n- Dynamic range / ON/OFF ratio: how much brighter the sensor gets when activated compared with its background; a larger number means a clearer signal.\n- Basal expression: the leftover signal when the target is absent.\n- Design-Build-Test-Learn (DBTL): an iterative engineering cycle of designing, building, measuring and refining constructs; Design of Experiments is a statistical method for planning which settings to test.\n- Plasmid copy number and ribosome binding site (RBS) strength: tuning knobs for how many copies of a DNA circle the cell carries and how efficiently it makes protein from an RNA message.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The authors pair a transcription-factor-based pyruvate sensor with a toehold-switch RNA control layer in engineered bacteria, reporting a larger ON/OFF dynamic range and lower basal expression than the conventional PdhR-based sensor.",
+    "plain": "This paper describes a way to build a cell-based sensor that lights up when it detects pyruvate, a small molecule central to cell metabolism. The team added a second, RNA-level switch on top of the usual protein-based switch, so the sensor stays quieter when pyruvate is absent and turns on more strongly when it is present. In their tests, the new sensor had a 44.7-fold higher dynamic range and 210-fold lower background signal than the conventional version.",
+    "why": "Biosensors with a wide gap between \"off\" and \"on\" are useful for monitoring metabolites in engineered cells and for screening production strains. The text reports only lab results in one sensor and one molecule, so its broader usefulness beyond this system is not yet shown."
    },
    "abstract": "Whole-cell biosensors based on transcription factors (TFs) provide a powerful approach for metabolite sensing, but their dynamic range can be constrained by the coupling of ligand recognition and reporter expression within a single transcriptional regulatory layer. Here, we developed a modular transcription factor-toehold switch (TF-TS) biosensor architecture. This architecture couples TF-mediated metabolite recognition to downstream translational activation with a toehold switch as an additional RNA regulatory layer. Using two rounds of Design-Build-Test-Learn cycles guided by Design of Experiments, we systematically optimized the toehold switch module by tuning plasmid copy number, ribosome binding site (RBS) strength, and inducer-controlled RNA expression. A medium-copy-number construct with a strong RBS achieved the highest ON/OFF ratio of 33.70 {+/-} 2.36. This optimized module was coupled to the pyruvate-responsive transcription factor PdhR. The resulting Pyr-toehold biosensor showed a 44.7-fold higher dynamic range and a 210-fold lower basal expression compared with the conventional PdhR-based biosensor. Temporal induction experiments further demonstrated that the two regulatory layers could be activated independently, enabling modulation of the timing and magnitude of reporter activation. Together, these results demonstrate that coupling TF-mediated metabolite recognition with programmable RNA-level translational control can improve both the dynamic range and temporal controllability of whole-cell biosensors. This modular architecture provides a potential framework for engineering biosensors with independently tunable signal output and regulatory dynamics.",
    "source": "biorxiv"

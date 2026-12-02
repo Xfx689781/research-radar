@@ -1,7 +1,54 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.767447",
+   "title": "Gestational Estrogen Suppression Alters Serine Racemase Expression in the Nonhuman Primate Placenta and Developing Fetal Brain",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.767447v1",
+   "authors": [
+    "Khoshravesh, S.",
+    "Liu, A.",
+    "Aberdeen, G. W.",
+    "Burd, I.",
+    "Roychaudhuri, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.767447 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "In pregnant baboons, blocking estrogen synthesis with letrozole raised serine racemase (the enzyme that makes D-serine) in the placenta and fetal prefrontal cortex, while estradiol replacement generally reversed or attenuated this effect.",
+    "plain": "This study looks at what happens to an enzyme that makes a brain signaling molecule when a pregnancy's natural estrogen is lowered. Researchers gave pregnant baboons a drug that blocks estrogen production, some animals also received estrogen back, and others got no treatment. They then measured the enzyme in the placenta and in the developing fetal brain.",
+    "why": "Estrogen during pregnancy is known to matter for placenta function and fetal brain growth, and D-serine helps signaling between brain cells, so a shift in this enzyme could be relevant to neurodevelopment. The text itself says it is not yet known whether these changes alter D-amino acid metabolism or brain development, so the link remains unproven.",
+    "background": "- Estrogen: a sex hormone that rises strongly during pregnancy and is made largely by the placenta.\n- Letrozole: a drug that blocks the body's making of estrogen (an aromatase inhibitor).\n- Serine racemase (SR): an enzyme that converts L-serine into D-serine.\n- D-serine: a mirror-image form of an amino acid that acts as a co-agonist at NMDA receptors, which are brain receptors involved in learning and nerve signaling.\n- Western blotting and immunofluorescence: lab methods to measure how much of a protein is present and where it sits in tissue.\n- Nonhuman primate model: baboons are used because their pregnancies and brain development are closer to humans than rodents.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gestational estrogen availability contributes to placental function and fetal brain development, yet its association with D-amino acid metabolism remains poorly understood. Serine racemase (SR) produces D-serine, an endogenous N-methyl-D-aspartate receptor co-agonist involved in neuronal signaling and neurodevelopment. Using a nonhuman primate model, we investigated whether suppression of endogenous estrogen synthesis alters SR expression in the placenta and developing fetal brain. Pregnant baboons received letrozole, letrozole with estradiol (E2) replacement, or no treatment during the second half of gestation. SR expression and localization were assessed in placenta and fetal prefrontal cortex by Western blotting and immunofluorescence. Letrozole increased SR protein abundance in the placenta (3.1-fold) and fetal prefrontal cortex (3.5-fold). E2 replacement attenuated placental SR expression by both methods. In the fetal brain, E2 replacement reduced SR-positive area by immunofluorescence, whereas SR protein abundance did not differ significantly between the letrozole and letrozole + E2 groups by Western blotting. SR was detected in CK7-positive trophoblasts and in neuronal, astrocytic, and vascular compartments of the fetal cortex. These findings show that gestational estrogen suppression is associated with increased SR expression in the primate placenta and developing fetal brain. Whether these changes alter D-amino acid metabolism or fetal neurodevelopment remains to be determined.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769765",
+   "title": "AlphaFold3 prediction of sweet protein binding to the human sweet taste receptor TAS1R2/TAS1R3",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769765v1",
+   "authors": [
+    "Berg, J.",
+    "Zhang, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769765 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Tests whether AlphaFold3 co-folding predictions of sweet proteins bound to the human TAS1R2/TAS1R3 sweet taste receptor identify plausible binding interfaces, using 19 ligands (15 non-sweet controls) with three seeds each.",
+    "plain": "Sweet-tasting proteins switch on the human sweet taste receptor at very low concentrations, but no experimental structure of one of these proteins bound to the receptor exists. The authors asked an AI structure predictor, AlphaFold3, to model these pairings and checked whether the predicted contact points matched earlier mutation studies. Only the monellin protein gave consistent, plausible-looking complexes; the thaumatin and brazzein models looked no different from those for non-sweet control molecules.",
+    "why": "It shows where AI structure prediction may be useful for receptor-ligand questions and where it is not yet reliable. The authors suggest the monellin model could guide further analysis and experiments, but this is a prediction, not a confirmed structure, and the text does not show that it has been tested experimentally.",
+    "background": "- Sweet taste receptor TAS1R2/TAS1R3 is a pair of proteins (a heterodimer) on the tongue that detects sugar-like taste.\n- Sweet proteins such as monellin, thaumatin and brazzein are large protein molecules that activate this receptor at nanomolar (very dilute) concentrations.\n- AlphaFold3 is an AI tool that predicts how molecules fold and bind together; \"co-folding\" means predicting a complex of two or more molecules at once.\n- \"Seeds\" are repeated runs with different random starting points, used to check whether predictions are stable.\n- Mutagenesis data are results from experiments where specific amino acids are changed to see which ones matter for binding.\n- The umami receptor TAS1R1/TAS1R3 is used as a comparison to test specificity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The extraction of meaningful information about functional macromolecular complexes from three-dimensional structure predictions represents a great opportunity and a challenge. Sweet proteins activate the human sweet taste receptor TAS1R2/TAS1R3 at nanomolar concentrations. No structure of a complex between a sweet protein and a receptor has been determined, and only limited information is available, from receptor and ligand mutagenesis. We asked whether co-folding prediction could locate the relevant interfaces, using AlphaFold3 to predict complexes of the full-length heterodimer with nineteen ligands at three independent seeds each, giving 285 models. Fifteen of the ligands have no reported sweet taste activity at this receptor and serve as controls. For the sweet protein monellin, the predicted complex structures were quite similar to one another, and the predicted interfaces were consistent with extant mutagenesis data. This consistency did not occur when TAS1R2 was replaced by TAS1R1, corresponding to the umami receptor. Two other sweet proteins, thaumatin and brazzein, did not yield consistent predicted structures and the characteristics of the family of predicted structures were not substantially different from those for the control proteins. Taken together, these results suggest that the predicted structures of the monellin-sweet receptor complex may be sufficiently close to reality to serve as the basis for further analysis and experimental design whereas the structures of the other complexes and the features that distinguish sweet from non-sweet proteins remain elusive through these methods.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.27.769623",
    "title": "Decoding emerging microbial lipids and proteins in diet-gut-liver crosstalk",
@@ -25,12 +72,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A 6-week rat study using milk or yogurt, with or without inulin, that uses multi-omics (bile acid quantification, untargeted metabolomics and proteomics) to map microbially modified lipids, novel dipeptide-bile acid conjugates, and gut-liver protein changes.",
-    "plain": "Gut bacteria chemically change fats and bile acids, and this study asks how different dairy foods (milk or yogurt, with or without a fibre called inulin) shift those changes. Healthy young male rats ate one of four diets for six weeks, and researchers measured molecules in the colon and liver. They report that the diets changed bile acids and that inulin raised some primary bile acids while lowering some secondary ones.",
-    "why": "The paper reports conjugated lipid species that the authors say have not been reported before, which may matter for understanding how diet and gut microbes influence liver fat and bile handling. The text is an abstract only, so the strength of these links and their relevance to people cannot be judged from it.",
+    "ai": true,
     "background": "- The gut microbiome: trillions of bacteria in the intestine that transform food compounds.\n- Bile acids: molecules made by the liver, released into the gut to digest fat, and altered by gut bacteria into primary and secondary forms.\n- Conjugated bile acids: bile acids chemically linked to another molecule, such as an amino acid or peptide.\n- Inulin: a soluble plant fibre that feeds some gut bacteria.\n- Multi-omics: measuring many molecule types (metabolites, proteins) together and combining them statistically (here, MOFA).\n- Untargeted metabolomics and FBMN: broad scans of small molecules, grouped by chemical similarity to help identify unknown compounds.\n- Mass spectrometry: an instrument that identifies molecules by their mass.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A 6-week rat study using milk or yogurt, with or without inulin, that uses multi-omics (bile acid quantification, untargeted metabolomics and proteomics) to map microbially modified lipids, novel dipeptide-bile acid conjugates, and gut-liver protein changes.",
+    "plain": "Gut bacteria chemically change fats and bile acids, and this study asks how different dairy foods (milk or yogurt, with or without a fibre called inulin) shift those changes. Healthy young male rats ate one of four diets for six weeks, and researchers measured molecules in the colon and liver. They report that the diets changed bile acids and that inulin raised some primary bile acids while lowering some secondary ones.",
+    "why": "The paper reports conjugated lipid species that the authors say have not been reported before, which may matter for understanding how diet and gut microbes influence liver fat and bile handling. The text is an abstract only, so the strength of these links and their relevance to people cannot be judged from it."
    },
    "abstract": "The gut microbiome produces and modifies a wide range of metabolites, yet microbial lipids remain comparatively overlooked. Here, we investigated how milk and yogurt matrices, with or without inulin, influence microbial metabolism and gut-liver communication in a 6-week controlled dietary intervention in healthy, growing male rats (n = 36). The animals were fed one of four diets containing (1) milk, (2) milk + 5% inulin, (3) yogurt or (4) yogurt + 5% inulin. Integrated multi-omics profiling was performed on colon content and liver samples to characterise microbially modified metabolites and their downstream physiological effects. This comprised targeted mass spectrometry-based bile acid quantification, untargeted metabolomics and proteomics. The diets modulated primary bile acids and novel microbiome-derived bile acid conjugates, including dipeptide-bile acid conjugates. Inulin supplementation increased primary bile acids such as chenodeoxycholic acid (CDCA) and glycocholic acid (GCA) and decreased secondary bile acids ursodeoxycholic acid (UDCA) and 12-oxolithocholic acid (12-oxo-LCA). Using feature-based molecular networking (FBMN), we annotated conjugated lipid species that have not been reported previously. Integration with multi-omics factor analysis (MOFA) revealed coordinated changes in metabolic features and protein signatures associated with host lipid metabolism and bile acid-related pathways. Overall, this study provides a comprehensive map of microbially modified lipids and novel bile acid conjugates shaped by dairy matrices. It links gut pH, colon content and liver metabolite profiles with protein signatures.",
    "source": "biorxiv"
@@ -52,12 +99,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Molecular dynamics simulations of the N-terminal fragment of Angptl4 alone and bound to lipoprotein lipase (LPL) suggest early inhibition works by restricting the enzyme's lid, and that the E40K variant and LPL-binding peptides affect this interaction, with experimental support for the peptide effects.",
-    "plain": "This paper looks at how a human protein called Angiopoietin-like 4 slows down an enzyme that breaks down fats carried in the blood. The authors used computer simulations of the protein's movements, alone and bound to the enzyme, and compared a common disease-linked version (E40K) with the normal one. They also tested short peptide pieces in the lab, which increased the enzyme's activity and reduced the protein's blocking effect.",
-    "why": "Lipoprotein lipase is central to clearing triglycerides from the blood, so understanding how its natural brake works could matter for fat-metabolism conditions. The text suggests peptide-based strategies as a possible direction, but this is an early study and the text does not show any therapeutic result.",
+    "ai": true,
     "background": "- Triglycerides: fats carried in the blood in particles called triglyceride-rich lipoproteins.\n- Lipoprotein lipase (LPL): an enzyme that breaks down these fats; it is the rate-limiting step, meaning it sets the overall pace.\n- Angiopoietin-like 4 (ANGPTL4): a human protein that inhibits LPL; the N-terminal fragment (nAngptl4) is the active part studied here.\n- Lid: a flexible flap on LPL that controls access to its active site.\n- Molecular dynamics (MD) simulation: computer modelling of how atoms move over time, typically over nanoseconds to microseconds.\n- Coiled-coil: a paired helical structure of protein chains; E40K is a single amino acid change (glutamate to lysine) that reduces protein function.\n- Peptide: a short chain of amino acids, used here as a test molecule.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Molecular dynamics simulations of the N-terminal fragment of Angptl4 alone and bound to lipoprotein lipase (LPL) suggest early inhibition works by restricting the enzyme's lid, and that the E40K variant and LPL-binding peptides affect this interaction, with experimental support for the peptide effects.",
+    "plain": "This paper looks at how a human protein called Angiopoietin-like 4 slows down an enzyme that breaks down fats carried in the blood. The authors used computer simulations of the protein's movements, alone and bound to the enzyme, and compared a common disease-linked version (E40K) with the normal one. They also tested short peptide pieces in the lab, which increased the enzyme's activity and reduced the protein's blocking effect.",
+    "why": "Lipoprotein lipase is central to clearing triglycerides from the blood, so understanding how its natural brake works could matter for fat-metabolism conditions. The text suggests peptide-based strategies as a possible direction, but this is an early study and the text does not show any therapeutic result."
    },
    "abstract": "The N-terminal fragment of Angiopoietin-like 4 (nAngptl4) potently inhibits lipoprotein lipase (LPL), the rate-limiting enzyme in triglyceride-rich lipoprotein (TRL) metabolism. However, the structural basis of nAngptl4-mediated inhibition remains poorly understood. Here, we present the first molecular dynamics (MD) simulations of nAngptl4, both in isolation and in complex with LPL. Our simulations reveal that nAngptl4 initiates LPL inhibition by restricting lid flexibility, rather than directly occluding the lipid pore, suggesting a reversible mechanism of inhibition that precedes longer-timescale destabilization. Simulations of the clinically relevant nAngptl4E40K loss-of-function variant reveal that E40K does not grossly destabilize the coiled-coil architecture but instead redistributes local electrostatic interactions to alter predicted self-association interfaces, which may prevent oligomerization. Surprisingly, experimental studies demonstrate that nAngptl4E40K-derived peptides capturing the LPL-binding sequence increase LPL activity and attenuate nAngptl4-mediated inhibition by disrupting the interaction between full-length nAngptl4 and LPL. Together, these findings support a biphasic model in which early reversible inhibition is driven by lid restriction, followed by further LPL engagement and nAngptl4 polymerization, which is prevented by E40K. This work provides the first atomistic insight into nAngptl4-mediated LPL regulation and highlights opportunities for peptide-based therapeutic strategies that block nAngptl4-mediated LPL inhibition to improve TRL metabolism.",
    "source": "biorxiv"

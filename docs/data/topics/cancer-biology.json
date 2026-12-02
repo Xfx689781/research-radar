@@ -1,7 +1,94 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.22.767511",
+   "title": "Astrocyte-mediated immune shielding protects melanoma brain metastases from microglia/macrophage induced Interferon stress and metabolic collapse",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.767511v1",
+   "authors": [
+    "Herrero, A.",
+    "Chen, Y.",
+    "Soria, F.",
+    "Armendariz-Burgoa, E.",
+    "Xiong, Z.",
+    "Ha, T.",
+    "Boyano, M.",
+    "Nguyen, Q.",
+    "Arteta, B.",
+    "Benedicto, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.22.767511 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "In a transgenic mouse model of intracranial melanoma, selective depletion of tumor-reactive proliferating astrocytes (TARA) reduced tumor growth, shifted the brain microenvironment toward inflammatory microglia/macrophages, and induced interferon and p53 stress responses in cancer cells, as reported in a preprint.</one_liner>\n<parameter name=\"plain\">Melanoma that spreads to the brain grows poorly treated, partly because nearby support cells called astrocytes appear to help it grow. This preprint tested what happens when a specific group of proliferating astrocytes is removed in mice with brain melanoma. The authors report that tumors shrank substantially (34-fold at late stages, per the text), immune cells called microglia and macrophages moved in, and the surviving cancer cells showed stress signals and slowed growth.",
+    "plain": "",
+    "why": "It suggests that the support cells around a brain tumor, not only the cancer cells themselves, could be a target for treatment and that they may shape whether the immune system can attack the tumor. Because this is an unreviewed preprint in mice, and the text gives only the abstract, how well these findings carry over to people is unclear.",
+    "background": "- Melanoma is a skin cancer; when it spreads to the brain, prognosis is poor.\n- The tumor microenvironment is the surrounding tissue and cells (support cells, immune cells, blood vessels) that a tumor interacts with.\n- Astrocytes are star-shaped support cells of the brain; here, a proliferating subset was studied.\n- Microglia and macrophages are immune cells of the brain and body that can clear or, in some cases, support tumors.\n- Interferon is a signaling protein that alerts and activates immune responses; p53 is a protein that halts cell division under stress.\n- Transgenic mouse model: mice genetically engineered so a chosen cell type can be switched off.\n- Spatial transcriptomics measures gene activity while keeping track of where cells sit in tissue.\n- The text is only an abstract, so methods, sample sizes and statistics are not available for checking.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Brain metastasis severely limits melanoma prognosis driven by permissive brain tumor microenvironment (TME), wherein astrocytes actively favor progression. Yet the microenvironmental consequences of disrupting tumor-reactive proliferating astrocytes (TARA) remain uncharacterized. Using transgenic mouse model, we selectively eliminated TARA in intracranial melanoma. Immunohistochemistry and spatial transcriptomics uncovered that TARA are essential for early and late tumor growth; notably, TARA depletion reduced 34-fold late melanoma growth. This depletion triggered proinflammatory, antigen presenting microglial/macrophage infiltration leading to melanoma cell tumorostatic reaction. Mechanistically, TARA ablation abrogated melanoma cell cycle machinery, upregulated interferon response and p53 pathways, resulting in stress-mediated, cytostatic and hypertrophic phenotype. Spatial transcriptome identified TARA-melanoma interaction through Lgals1-Itgb1, Vim-Cd44, reduced following TARA depletion. Moreover, increased Mif-Cd74 and Apoe-Scarb1 signaling in surviving cancer cells suggests potential activation feedback loops as a last resort to evade immune clearance. Targeting TARA rewires the metastatic TME, unleashing antitumor immunity to suppress brain metastasis. Graphical abstract O_FIG O_LINKSMALLFIG WIDTH=200 HEIGHT=200 SRC=\"FIGDIR/small/767511v1_ufig1.gif\" ALT=\"Figure 1\"> View larger version (76K): org.highwire.dtl.DTLVardef@1b9a85corg.highwire.dtl.DTLVardef@1dc4464org.highwire.dtl.DTLVardef@e0857org.highwire.dtl.DTLVardef@145c554_HPS_FORMAT_FIGEXP M_FIG C_FIG",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.26.769450",
+   "title": "Therapy-driven clonal selection links genomic heterogeneity to transcriptional cell-state adaptation in small cell lung cancer.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769450v1",
+   "authors": [
+    "Kaiser, L. C.",
+    "Jaoui, W.",
+    "Müller, C.",
+    "Schmiel, M.",
+    "Alavinejad, N.",
+    "Ruminska, A.",
+    "Zhang, L.",
+    "Ludwig, C.",
+    "Maas, L.",
+    "Nikolic, M.",
+    "Torres Fernandez, L. A.",
+    "Bosco, G.",
+    "Puhleva, D.",
+    "Mokhlesi, A.",
+    "Siefer, O.",
+    "John, F.",
+    "Höpker, K.",
+    "Weber, J.-P.",
+    "Hegedüs, B.",
+    "Doerr, F.",
+    "Bölükbas, S.",
+    "Panse, J. P.",
+    "Hagmeyer, L.",
+    "Padua Alves, C.",
+    "Werr, L.",
+    "Germer, M.",
+    "Schumacher, A.-L.",
+    "Bogus, M.",
+    "Courts, C.",
+    "Quaas, A.",
+    "Büttner, R.",
+    "Genovese, G.",
+    "Cartolano, M.",
+    "Lehmann, K.-V.",
+    "Peifer, M.",
+    "Thomas, R. K.",
+    "George, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.26.769450 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Using 85 patient-derived xenograft models of small cell lung cancer, the authors track in vivo clonal evolution under platinum chemotherapy, linking genomic subclone selection (including TP73 alterations) to single-cell transcriptional shifts toward EMT-associated states.",
+    "plain": "Small cell lung cancer is an aggressive lung cancer that usually responds to chemotherapy at first but often comes back resistant. The researchers grew tumors from patients in mice and sampled them over time during treatment, tracking how the cancer cells' genetic makeup and activity changed. They found that chemotherapy tends to favor cell groups that were already present and also produces new genetic changes, and that the surviving cells shift their behavior toward a more mobile, mesenchymal-like state.",
+    "why": "Tumor samples from patients are scarce, so a model that lets researchers watch resistance develop over time could help explain why treatment fails. The text links genetic diversity to changes in how cells behave, but it is a study in models and the findings have not been shown to translate directly to patients here.",
+    "background": "- Small cell lung cancer (SCLC): a fast-growing lung cancer; platinum drugs (such as cisplatin or carboplatin) are the standard first treatment.\n- Patient-derived xenograft (PDX): a tumor taken from a patient and implanted into an immunodeficient mouse, so it can be studied and grown further.\n- Clonal selection / subclones: a tumor is a mix of genetically distinct cell lineages; treatment can kill most and let resistant ones expand.\n- Phylogeny: a family-tree reconstruction of how cell lineages are related, based on mutations.\n- Single-cell transcriptomics: measuring which genes are active in each individual cell, to classify cell states.\n- EMT (epithelial-mesenchymal transition): a cell-state change in which cells lose sticky epithelial traits and gain more mobile, mesenchymal ones; linked to drug resistance.\n- TP73: a gene involved in DNA damage response that was repeatedly altered in the treated tumors.\n- Optimal-transport modeling: a mathematical method for matching one set of cell populations to another over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Platinum-based chemotherapy is the standard first-line treatment for patients with small cell lung cancer (SCLC), yet the scarcity of tumor specimens limits our understanding of how genetic and transcriptional heterogeneity interact to shape therapeutic resistance. To reconstruct tumor evolution in vivo, we leveraged a clinically annotated cohort of 85 SCLC patient-derived xenotransplant (PDX) models, and longitudinally profiled 33 models spanning distinct chemotherapy responses using mutation-based phylogenies and single-cell transcriptomics. Chemotherapy-sensitive tumors underwent extensive genomic evolution following treatment, driven by the selection of pre-existing subclones and the emergence of de novo clones harboring platinum-associated DNA damage. Prolonged chemotherapy exposure repeatedly selected alterations in SCLC-relevant genes, including TP73 implicating these events in therapeutic resistance. Across models, genomic heterogeneity was linked to transcriptional diversification and adaptive changes in tumor cell states. Integrating single-cell analyses of evolutionary dynamics with optimal-transport modeling and experimental interrogation of cell-state dynamics during chemotherapy revealed convergent enrichment of epithelial-mesenchymal transition (EMT)-associated states across distinct models, linking the persistence of resistant clones with transcriptional adaptation. Together, these findings establish an experimental in vivo framework for modelling clinically relevant tumor evolution in SCLC and elucidate how therapy-driven clonal selection links genomic heterogeneity to transcriptional cell-state adaptation to shape SCLC chemotherapy resistance.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.27.769801",
    "title": "Circulating exosomal PD-L1-targeting chimera for enhanced adoptive T cell transfer",
@@ -21,12 +108,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A bifunctional chimera (CELTAC) that binds exosomal PD-L1 and destabilizes tumour-derived extracellular vesicle membranes via a curvature-sensitive amphipathic helix, reported to clear circulating TDEs and boost adoptive T cell transfer in a mouse breast cancer model.",
-    "plain": "Tumours release tiny bubble-like particles, called extracellular vesicles, into the blood. These particles can carry a \"off switch\" protein (PD-L1) that calms immune cells and helps build niches where cancer spreads. This paper describes a engineered molecule, CELTAC, that grabs these particles and breaks their outer membranes apart. In a mouse model of breast cancer, the authors report that this cleared the particles, reduced lung spread, and helped transferred immune T cells reach the tumour.",
-    "why": "Immune-cell therapies often struggle to reach solid tumours, and this work proposes targeting the circulating vesicles rather than the tumour itself. It is an early preclinical study in mice, so whether the approach works in people is unknown; the abstract gives no safety or human data.",
+    "ai": true,
     "background": "- Extracellular vesicles: small membrane-wrapped particles that cells release; tumour-derived ones can carry signals that suppress immunity.\n- PD-L1: a protein on cell surfaces that signals immune T cells to stand down.\n- Adoptive T cell transfer (ACT): collecting a patient's immune T cells, expanding them, and infusing them back to fight disease.\n- Pre-metastatic niche: a prepared tissue environment, often in distant organs such as the lung, where cancer cells can later settle and grow.\n- Amphipathic helix: a protein segment with one water-loving and one water-repelling face, which can wedge into membranes.\n- Curvature-sensitive: binds preferentially to strongly curved surfaces, such as small vesicles.\n- Orthotopic model: a tumour implanted in its natural organ (here, the mammary gland) in mice.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A bifunctional chimera (CELTAC) that binds exosomal PD-L1 and destabilizes tumour-derived extracellular vesicle membranes via a curvature-sensitive amphipathic helix, reported to clear circulating TDEs and boost adoptive T cell transfer in a mouse breast cancer model.",
+    "plain": "Tumours release tiny bubble-like particles, called extracellular vesicles, into the blood. These particles can carry a \"off switch\" protein (PD-L1) that calms immune cells and helps build niches where cancer spreads. This paper describes a engineered molecule, CELTAC, that grabs these particles and breaks their outer membranes apart. In a mouse model of breast cancer, the authors report that this cleared the particles, reduced lung spread, and helped transferred immune T cells reach the tumour.",
+    "why": "Immune-cell therapies often struggle to reach solid tumours, and this work proposes targeting the circulating vesicles rather than the tumour itself. It is an early preclinical study in mice, so whether the approach works in people is unknown; the abstract gives no safety or human data."
    },
    "abstract": "Tumour-derived extracellular vesicles (TDEs) drive cancer progression by establishing immunosuppressive tumour microenvironments and pre-metastatic niches (PMNs), creating formidable barriers to adoptive T cell transfer (ACT) therapies. To address this, we developed CELTAC, a bifunctional \"capture-and-disrupt\" chimera designed to structurally ablate circulating PD-L1 TDEs in the bloodstream. CELTAC selectively binds exosomal PD-L1 and destabilizes the vesicle membrane via a curvature-sensitive amphipathic helix. Its systemic administration effectively cleared circulating TDEs, dismantled physical barriers mediated by cancer-associated fibroblasts, and completely abrogated PMN-driven lung metastasis in orthotopic mouse model of breast cancer. By eradicating these systemic obstacles, CELTAC dramatically amplified the tumour infiltration and therapeutic efficacy of ACT. This direct structural ablation approach successfully overcomes immune exclusion, establishing CELTAC as a highly translatable modular platform for extracellular vesicle-mediated diseases.",
    "source": "biorxiv"
@@ -44,12 +131,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A reformulation of the Iwata–Kawasaki–Shigesada metastasis model in terms of tumor age, which reduces the dynamics to an advection equation and yields long-time growth rates, stable age distributions, and exact detection-delay results for Gompertz and general growth laws.",
-    "plain": "This paper studies how a population of secondary tumors (metastases) builds up over time as they keep spreading from one primary tumor. The authors rewrite the standard mathematical model using each tumor's age, meaning the time since it started as a single cell, which makes the equations much simpler to analyze. From this they derive formulas for the long-run growth rate, the age mix of the tumors, and how many tumors can be detected at a given time.",
-    "why": "It gives analytic, checkable results for a model of cancer spread, which can help interpret how long-run metastatic burden relates to growth and seeding rates. The text itself does not show clinical application, and it notes the long-time formulas only become accurate after several years, so their use over shorter horizons is limited.",
+    "ai": true,
     "background": "- Metastasis: cancer cells leaving a primary tumor and forming new tumors elsewhere in the body.\n- Mathematical model: a set of equations describing how tumor numbers and sizes change over time; this paper analyzes one such model (IKS, from 2000).\n- Age-structured model: a way of tracking a population by how old each member is, here the time since a tumor began.\n- Advection equation: an equation describing something moving steadily along a line at a fixed speed, here tumor age increasing at unit rate.\n- Euler–Lotka equation: a classic equation from population biology linking birth rates, survival, and age to long-run growth.\n- Gompertz growth: a tumor growth law in which growth slows as the tumor gets larger.\n- Stable age distribution: the fixed proportion of individuals of each age that a growing population settles into over time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A reformulation of the Iwata–Kawasaki–Shigesada metastasis model in terms of tumor age, which reduces the dynamics to an advection equation and yields long-time growth rates, stable age distributions, and exact detection-delay results for Gompertz and general growth laws.",
+    "plain": "This paper studies how a population of secondary tumors (metastases) builds up over time as they keep spreading from one primary tumor. The authors rewrite the standard mathematical model using each tumor's age, meaning the time since it started as a single cell, which makes the equations much simpler to analyze. From this they derive formulas for the long-run growth rate, the age mix of the tumors, and how many tumors can be detected at a given time.",
+    "why": "It gives analytic, checkable results for a model of cancer spread, which can help interpret how long-run metastatic burden relates to growth and seeding rates. The text itself does not show clinical application, and it notes the long-time formulas only become accurate after several years, so their use over shorter horizons is limited."
    },
    "abstract": "The mathematical model of Iwata, Kawasaki and Shigesada (IKS; Iwata et al. 2000) describes the dynamic evolution of the distribution of tumors produced through continuous metastasis and growth of tumors emitted from a primary tumor. We recast the IKS model in terms of the age of the tumor, the time since the metastasis first appeared as a single cell. In this transformed space, transport advances with unit speed and the McKendrick-von Foerster equation reduces to a simple advection partial differential equation, which permits full mathematical analysis. For general growth and seeding laws, we derive the long-time growth rate from an Euler-Lotka equation, together with the stable age distribution and the reproduction number of a metastasis. A closed hierarchy of moments gives the number, mean age and total size of the metastases from one scalar equation. For Gompertz growth, the Euler Lotka equation is explicit and yields the seeding coefficient from the growth rate. For a fixed detection size, we obtain an exact delay identity: the metastases detectable at any time are those that existed earlier by the time needed to reach that size. Numerical solutions show that the long-time formulas become accurate only after several years.",
    "source": "biorxiv"

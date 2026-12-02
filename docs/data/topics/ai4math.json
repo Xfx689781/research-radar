@@ -1,7 +1,50 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02057",
+   "title": "Formal Semantics and Machine-Checked Metatheory for General Fault Trees in Lean 4",
+   "url": "https://arxiv.org/abs/2612.02057",
+   "authors": [
+    "Adnan Rashid"
+   ],
+   "label": "arXiv:2612.02057v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A reusable Lean 4 formalization of Boolean semantics for general fault trees (AND, OR, NOT, NAND, NOR), with machine-checked proofs of structural properties, Boolean laws, semantic equivalence, and monotonicity of positive trees, illustrated on a satellite solar-array deployment case study.",
+    "plain": "Fault trees are diagrams engineers use to work out how combinations of component failures can lead to a whole system failing. This paper builds a shared, computer-checked foundation for writing such diagrams in the Lean 4 proof assistant, so that different safety analyses can reuse the same definitions instead of each defining their own. The authors prove that trees built only from \"positive\" gates (no negation) behave monotonically, meaning more failures never make the top-level failure disappear, and they test the framework on a satellite solar-array deployment model.",
+    "why": "Safety-critical systems such as spacecraft need failure analyses that can be checked rather than trusted on inspection, and a common semantic base could let many such analyses be verified in one place. The text does not report comparisons with other tools or measures of how much effort this saves in practice, so the size of the benefit is unclear.",
+    "background": "- Fault tree analysis: a logic diagram where basic component failures are combined with AND/OR-type gates to determine whether a top-level system failure occurs.\n- Boolean logic: statements that are only true or false; AND, OR, NOT, NAND (not-and), NOR (not-or) are its basic operations.\n- Monotonicity: if a system fails under some set of failures, it still fails when more components fail. Positive trees (no NOT-type gates) have this property; negated gates can break it.\n- Interactive theorem prover: software (here Lean 4) in which mathematical statements and proofs are written and mechanically checked.\n- Metatheory: proofs about the formal language itself (its structure and rules), not just about individual fault trees.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Fault Tree Analysis (FTA) is widely used to model and analyze failure propagation in safety-critical systems. While interactive theorem proving has been applied to formalize fault-tree analyses, comparatively less attention has been devoted to reusable semantic foundations upon which multiple verified analyses can be systematically developed. This paper presents an executable semantic framework for general fault trees in the Lean 4 interactive theorem prover. The framework defines a unified abstract syntax supporting AND, OR, NOT, NAND, and NOR gates, together with Boolean semantics over finite sets of failed basic events. We develop a machine-checked metatheory covering structural properties, Boolean algebraic laws, semantic equivalence, and monotonicity. The positive fragment is characterized within the general language, and we formally prove that every positive fault tree is semantically monotone. The effectiveness of the framework is demonstrated through the formalization of a satellite solar-array mechanical deployment. The case study shows that realistic engineering fault trees can be represented, executed, and verified using the generic semantic infrastructure without requiring model-specific semantic definitions or monotonicity proofs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00494",
+   "title": "LeanExplore Bench: A Benchmark for Lean 4 Declaration Search",
+   "url": "https://arxiv.org/abs/2612.00494",
+   "authors": [
+    "Justin Asher",
+    "Pietro Pellegrino"
+   ],
+   "label": "arXiv:2612.00494v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "LeanExplore Bench is a 3,200-query benchmark for evaluating search engines over Lean 4 declarations drawn from Mathlib, with four query types and scores for four hosted engines, a BM25 baseline, and the authors' own engine Lumen.",
+    "plain": "Mathematicians who write proofs in the Lean programming language rely on a shared library called Mathlib, which holds thousands of named results. This paper builds a test set of 3,200 search questions, each linked to the library entries that answer it, to measure how well different search tools find the right entries. Among the outside tools tested, Lean Finder scored highest, while the authors' own tool Lumen scored highest overall, though it was tuned on the same benchmark's development split.",
+    "why": "Finding the right existing result is a daily bottleneck for people formalizing mathematics, and a shared benchmark lets different search tools be compared on equal terms. The finding that counting additional correct answers raises hosted-engine scores by 8 to 12 points suggests that how relevance is judged matters as much as the search method itself. The text does not show how these scores carry over to real users or to other libraries.",
+    "background": "- Lean 4: a proof assistant and programming language in which mathematical statements and proofs can be checked by a computer.\n- Mathlib: the large community library of formalized mathematics written in Lean.\n- Declaration: a named definition, theorem or lemma in the library.\n- Search engine benchmark: a fixed set of queries with known correct answers, used to compare tools.\n- BM25: a classic keyword-matching ranking method, used here as a simple baseline.\n- MRR@10 (mean reciprocal rank at 10): a score for how high the first correct answer appears in the top 10 results; higher is better.\n- Development split: a portion of the data used for tuning, separate from the portion used for final testing.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present LeanExplore Bench, a benchmark for search engines that index Lean 4 declarations. It consists of 3,200 queries about Mathlib, split evenly across four types of query: names and keywords; natural language; formal statements and proof states; and questions derived from Lean Zulip threads. Every query is paired with one or more Mathlib declarations that answer it. We report scores for four hosted engines, a BM25 baseline, and Lumen, the development version of LeanExplore. Among the hosted engines, Lean Finder leads with an MRR@10 of 83.4, ahead of LeanSearch at 73.6, Octo Search at 67.0, and LeanExplore at 48.4. Lumen, which we designed on the benchmark's development split and which searches the descriptions that the query writer saw, scores 92.5. A query often has correct answers beyond the declaration it was written for, and counting them raises the scores of the hosted engines by 8 to 12 points. The dataset and the code are public.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33165",
    "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",

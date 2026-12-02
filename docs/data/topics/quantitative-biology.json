@@ -1,7 +1,60 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00120",
+   "title": "What's in a contact? Limited contact time reshapes epidemics on networks",
+   "url": "https://arxiv.org/abs/2612.00120",
+   "authors": [
+    "Akshara Aravinda",
+    "Ari S. Freedman",
+    "Ulrik Hvid",
+    "Kim Sneppen",
+    "Bjarke Frost Nielsen"
+   ],
+   "label": "arXiv:2612.00120v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Using edge-based models and contact-time data, the paper argues that total contact time between partners does not scale with their number of partners for social contacts, so scale-free social networks keep an epidemic threshold while sexual networks stay threshold-free.",
+    "plain": "Computer models of how diseases spread through networks of people usually assume that the more contacts a person has, the more total time they spend with each one. The authors checked real social and sexual contact data and found this holds for sexual networks but clearly fails for ordinary social contact. Accounting for this limited contact time changes the predicted spread: social networks still have a tipping point for an outbreak, unlike the classic result.",
+    "why": "The classic result that scale-free networks have no epidemic threshold is a well-known idea in disease modelling, so a change to it matters for how outbreaks in social settings are forecast. The text shows the mechanism (contact time as a function of degree) but does not say how far the result generalises beyond the datasets examined.",
+    "background": "- Network model: people are nodes and contacts are links; \"degree\" is how many partners a person has.\n- Epidemic threshold: a critical level of transmissibility below which an outbreak dies out; a threshold-free network has no such cutoff.\n- Scale-free network: a network where a few people have very many contacts and most have few.\n- Edge-based framework: a modelling approach that tracks infection along individual links rather than whole nodes.\n- Degree-time relation (tau_k): how total contact time grows with the number of partners.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Models of epidemics on networks generally assume total contact time scales with degree. Examining social and sexual contact data, we find this holds for sexual networks but is strongly violated for social contact. Using an edge-based framework, we show that (scale-free) social contact networks retain an epidemic threshold - contradicting the classic result that thresholds vanish - while sexual networks remain threshold-free. The degree-time relation $\\tau_k$ emerges as the central object governing degree bias, transmission tree topology and epidemic curve shape.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.41630",
+   "title": "Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks",
+   "url": "https://arxiv.org/abs/2611.41630",
+   "authors": [
+    "Ram\\'{o}n Nartallo-Kaluarachchi",
+    "David Beers",
+    "Elvira G. Guzm\\'{a}n",
+    "Gustavo Deco",
+    "Morten L. Kringelbach",
+    "Renaud Lambiotte",
+    "Alain Goriely",
+    "Mason A. Porter"
+   ],
+   "label": "arXiv:2611.41630v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proposes \"Hodge vorticity,\" a vortex measure based on discrete Hodge theory that works on general undirected networks, and applies it to XY-model simulations and to brain networks and fMRI-type neuroimaging data.",
+    "plain": "Brain activity often swirls in vortex-like patterns, but existing ways of detecting these swirls assume the brain is a regular grid of squares. This paper offers a method that works on any network of connected regions, and tests it on simulated oscillator models and on human neuroimaging data. The authors report that task-driven brain activity shows more vortex-like behavior than resting-state activity, and that it is also more complex by their measure.",
+    "why": "Vortex-like patterns are a candidate way of describing how coordinated activity moves across the brain, so a method that does not require a grid could make such analyses applicable to real connectivity networks. The link to brain function is still a claim about associations in the data, and the text does not establish what the vortices do functionally.",
+    "background": "- Coupled phase oscillators: units that each have a timing \"phase\" and nudge their neighbours toward matching timing; widely used as a simple model of brain rhythms.\n- XY model: a standard physics model of such oscillators on a square lattice; Monte-Carlo simulation means estimating its behaviour by repeated random sampling.\n- Vortex: a point around which phases rotate, like water circling a drain; vorticity measures how much such rotation there is.\n- Discrete Hodge theory: a way of doing calculus-like bookkeeping (flows, circulation, \"curl\") on networks rather than smooth surfaces.\n- Structural vs. functional brain networks: structural networks show physical wiring; functional data (e.g., fMRI) show activity correlations over time.\n- Eigenmodes of the Hodge Laplacian: the basic patterns of flow on a network, used here to build a complexity measure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The dynamics of brain networks include complex and coordinated spatiotemporal patterns, and it is thus common to model brain dynamics using coupled phase oscillators on networks. They provide an important lens to study vortex-like dynamics in the human brain. Approaches to identify vortices in neuronal dynamics have relied on a geometric picture of the brain, and they have approximated the cortex as a regular grid of plaquettes (i.e., the small regions of a regular lattice), rather than as a network of interconnected regions. The reason for this is that traditional approaches to identify vortices rely on a regular organization of plaquettes. In this paper, we introduce a framework that is based on discrete Hodge theory to identify and quantify the amount of vortex-like dynamics on networks with general undirected topologies. We evaluate our approach, in which we calculate a generalized notion of vorticity that we call \\emph{Hodge vorticity}, using Monte-Carlo (MC) simulations of the XY model on a two-dimensional square lattice, MC simulations on structural brain networks of different sizes, and comparisons of} our results with a traditional vortex-identification approach. We then apply our vortex-identification approach to human functional neuroimaging data and provide evidence that task-activated dynamics have higher vorticities than the resting state. Finally, we expand the neuroimaging data in eigenmodes of a normalized Hodge Laplacian, and we use them to calculate a measure of the complexity of the dynamics. We thereby illustrate that task-activated vortex-like neuronal dynamics are more complex than resting-state neuronal dynamics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33634",
    "title": "The evolution of extreme spatial heterochiasmy in amphibians: interactions between sex-specific meiotic program and chromosome architecture",

@@ -1,7 +1,57 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01822",
+   "title": "Large-sample Statistics of Flares in Eclipsing Binaries Based on TESS and Gaia Data",
+   "url": "https://arxiv.org/abs/2612.01822",
+   "authors": [
+    "Yu-Fei Chen",
+    "Sheng-Bang Qian",
+    "Li-Ying Zhu",
+    "Xiao Zhou",
+    "Fang-Bin Meng",
+    "Er-Gang Zhao"
+   ],
+   "label": "arXiv:2612.01822v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A statistical survey of flares in 3420 TESS eclipsing binaries, using Gaia DR3 component parameters, that reports flare rates by spectral type, a flare frequency index, and binary-versus-single differences in flare energy and duration.",
+    "plain": "Stars sometimes suddenly brighten for a short time; these events are called flares. This paper looks at flares across a large catalog of pairs of stars that pass in front of each other (eclipsing binaries), observed by NASA's TESS satellite. The authors built an automatic method to spot flares in the light curves, estimate their energy, and then compare the results with each star's properties from the Gaia survey.",
+    "why": "Most earlier flare work studied individual stars, especially very energetic \"superflares,\" so a large statistical sample is a different kind of evidence. The results bear on stellar magnetic activity and on how habitable conditions around planet-hosting stars might be affected, though the text does not directly test either link.",
+    "background": "- Stellar flare: a sudden, short-lived burst of brightness on a star's surface, caused by magnetic energy being released.\n- Eclipsing binary: two stars orbiting each other whose paths line up so they periodically dim each other as seen from Earth.\n- Light curve: a record of a star's brightness over time.\n- TESS and Gaia: a NASA satellite that measures brightness over time, and an ESA mission that measures precise positions, distances and properties of stars.\n- Spectral type: a classification of stars by surface temperature, ordered from hot A-type to cool M-type.\n- Flare frequency distribution (dN/dE): how many flares of a given energy occur; a steeper slope means small flares are much more common than large ones.\n- Superflare: an unusually energetic flare, far larger than typical solar flares.\n- Nanoflare: a hypothetical, much smaller flare; the paper links these to a cooling-timescale idea.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Stellar flares are one of the most prominent phenomena on the surface of stars, and they can have a profound impact on the space environment, constrain the stellar magnetic evolution theory, and support livable exoplanet surveys. Limited by observations, previous research was aimed at individual flaring stars, especially those with superflares. Here we searched for flares in a large-scale eclipsing-binary catalog to check their overall behavior. We constructed a new method to automatically recognize flares, extract the flare signal from a light-curve base on the adjacent flux-difference array, and calculate flare energy in terms of the synthetic luminosity of binaries. Utilizing this method, we analyzed 3420 Transiting Exoplanet Survey Satellite (TESS) eclipsing binaries, 1330 of which return 9090 flare signals. Based on the result, we provide statistics that show relations between flare behavior and individual component parameters that are obtained from Gaia DR3. The main conclusions include: (1) the flare rate among different spectral types of stars increases from A to M types, and over 60% of M-type stars in binaries have flares; (2) the frequency of flares $dN/dE \\sim 1.68 \\pm 0.05$, and this is similar to the most active G-type dwarfs; (3) flares on binaries emit more energy and last longer than those on single stars; (4) the peak ratio of flares is constrained partly by tidal potential, which may lead to multiple nanoflares causing an extended cooling timescale.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00156",
+   "title": "The Deep Euclid Bulge Survey: 150 million stars, the IMF across the bulge, and the discovery of wide binaries",
+   "url": "https://arxiv.org/abs/2612.00156",
+   "authors": [
+    "Cheyanne Shariat",
+    "Daniel R. Weisz",
+    "Kareem El-Badry",
+    "Andrew E. Dolphin"
+   ],
+   "label": "arXiv:2612.00156v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Using deep Euclid imaging of the Galactic Bulge, the authors build a 150-million-star catalog, measure its completeness, calibrate astrometry to Gaia, estimate the stellar mass function and wide-binary fraction, and compare against the upcoming Roman bulge survey.",
+    "plain": "This paper uses images from the Euclid space telescope to make a very detailed catalog of about 150 million stars in the central bulge of our Milky Way galaxy. The authors check how many faint stars they can reliably detect, and they measure how stars of different masses are distributed. They also use older Hubble images from 2004–2005 to track how stars move over 20 years, which reveals pairs of stars that orbit each other from far apart.",
+    "why": "The catalog covers a crowded, dusty region that is hard to observe, and it is meant to serve as a reference for NASA's future Roman telescope survey of the same area. The finding that wide star pairs are about one-third as common in the bulge as near the Sun, which the authors attribute to nearby stars passing by and breaking pairs apart over billions of years, connects to how stellar systems survive in dense environments. The text does not show how well these explanations hold up beyond this data set.",
+    "background": "- The Galactic Bulge is the dense, central region of the Milky Way, full of old stars and heavy dust that blocks light.\n- Euclid is a European space telescope; Roman is a NASA telescope planned for the same region.\n- Photometry means measuring star brightness; astrometry means measuring star positions and motions. Gaia is a space mission that provides the precise reference positions used for calibration.\n- Completeness is the fraction of real stars that a survey actually detects at a given brightness; 50% completeness means half are missed.\n- The initial mass function (IMF) describes how many stars form at each mass; the slope (alpha) summarizes that distribution.\n- A wide binary is a pair of stars bound together but separated by thousands of astronomical units (one au is the Earth–Sun distance). Proper motion is the apparent drift of a star across the sky, in milliarcseconds per year.\n- A parsec (pc) is about 3.26 light-years; an arcminute is 1/60 of a degree.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a deep photometric and astrometric catalog of the Galactic Bulge with Euclid, containing about 150 million stars over 5.1 deg$^2$ at 0.1 arcsec resolution. By performing crowded-field photometry of all 16 exposures with DOLPHOT, we resolve about three times more stars and reach 2--3 mag deeper than the public Q2 catalog. Using artificial star tests, we quantify the survey sensitivity, finding 50% completeness at $I_E\\approx24$ (AB) in crowded fields and $I_E\\approx26.5$ in the sparsest (dustiest) regions. We calibrate stellar positions to the Gaia DR3 reference frame, reaching a precision of 0.7 mas at $I_E<20$ and 2.8 mas at $I_E\\approx24.3$. After correcting for extinction and incompleteness, the density of G/K stars falls from about 6,500 arcmin$^{-2}$ at 200 pc from the Galactic Center to about 2,700 arcmin$^{-2}$ at 400 pc. Scaling these densities, we predict that the five Roman bulge fields contain 120--260 million stars brighter than F146 = 23--25. The completeness-corrected catalog indicates a nearly uniform initial mass function across the inner bulge. The IMF slope ranges from $\\alpha=-2.31$ to $-2.50$ over 0.66--0.84 $M_\\odot$, with a mean of $-2.39\\pm0.05$. Combining Euclid with HST images from 2004--2005, we measure 20-year proper motions in two small regions with a precision of $\\sim0.1$ mas yr$^{-1}$. Both regions show an excess of comoving pairs at 1,000--4,100 au, revealing a population of wide binaries in the bulge. We infer an intrinsic wide binary fraction of about 2% at 1,000--5,000 au, roughly one-third that of the solar neighborhood. This deficit is well explained by disruption from stellar flybys in the dense bulge over about 10 Gyr. The catalog has roughly the resolution and depth of the Roman Galactic Bulge Time Domain Survey and provides an early astrometric epoch, optical reference and short-baseline light curves for stars Roman will monitor.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33598",
    "title": "Transport of High Energy Protons from CME-Shock to the Sun and its Connection to Extended Gamma-rays Observed by FERMI",

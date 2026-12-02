@@ -1,7 +1,53 @@
 {
  "slug": "economics",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01415",
+   "title": "Efficient learning using U-statistics with a valid instrumental variable",
+   "url": "https://arxiv.org/abs/2612.01415",
+   "authors": [
+    "Shuyuan Chen",
+    "Yifan Cui"
+   ],
+   "label": "arXiv:2612.01415v1",
+   "primary_category": "stat.ML",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper extends U-statistic estimators of rank-type causal effects (probabilistic index, win ratio) to settings with unmeasured confounding by using a valid instrumental variable, and derives semiparametric efficient, asymptotically normal estimators for overall, complier, and nudge populations via debiased machine learning with cross-fitting.",
+    "plain": "Studies often compare two groups by asking how likely a person from one group is to do better than a person from the other, but hidden factors can distort such comparisons when people choose their own treatment. This paper shows how to make these comparisons when a \"nudge\" (an outside push, like an encouragement or random assignment) is available to help separate out those hidden factors. The authors identify what can be estimated under stated structural assumptions and build estimators that they show behave well statistically, with valid confidence intervals.",
+    "why": "Rank-type measures such as the win ratio are common in clinical trials and other applied work, and many real studies cannot rule out hidden confounding. Combining them with instrumental variables could widen where these tools can be used, though the text alone does not show how practical or robust the assumptions are in real data.",
+    "background": "- Potential outcomes: what a person would experience under each treatment, only one of which is observed.\n- Unmeasured confounding: hidden factors that affect both treatment choice and outcome, biasing naive comparisons.\n- Instrumental variable: a factor that nudges people toward a treatment without directly affecting the outcome, used to isolate effects.\n- Complier: a person whose treatment choice is changed by the instrument.\n- U-statistic: an average over all pairs of observations, used for comparing two groups.\n- Probabilistic index / win ratio: rank-based summaries of how often one group's outcomes beat the other's.\n- Semiparametric efficiency and debiased machine learning: methods for getting the most precise estimates possible while using flexible machine-learning models for nuisance parts, with cross-fitting to avoid overfitting bias.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "$U$-statistics provide a principled way to compare potential outcomes across treatment groups, especially for rank-type estimands such as the probabilistic index and win ratio. However, most of the existing methods rely on the strong assumption of no unmeasured confounding. In this paper, we extend $U$-statistic estimation to settings with hidden confounders by leveraging instrumental variables. We consider three target populations: overall, complier, and nudge, and present identification results under appropriate structural assumptions. Building upon the framework of debiased machine learning, we derive semiparametric efficient influence functions for these estimands and introduce a tailored cross-fitting strategy that facilitates theoretical analysis. The resulting estimators are asymptotically normal and achieve the semiparametric efficiency bound, thereby enabling valid inference for the target causal estimands.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00224",
+   "title": "Defense Dynamics: A Quantitative Model of War",
+   "url": "https://arxiv.org/abs/2612.00224",
+   "authors": [
+    "Galo Nuno",
+    "Philipp Renner",
+    "Dominic Rohner",
+    "Simon Scheidegger"
+   ],
+   "label": "arXiv:2612.00224v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A computational general-equilibrium model of defensive interstate war that tracks how macroeconomic and military variables evolve jointly during and after conflict, featuring an intertemporal \"guns versus butter\" trade-off.",
+    "plain": "The paper asks how a major war between countries affects an economy over both the short and long term. Past studies have measured separate effects of war, such as on output or on people, but not how these pieces fit together. The authors build a simulation model of a country defending itself and report that it reproduces the patterns seen in past wartime data.",
+    "why": "War is a large shock, and a single model that links its effects could help explain why they persist over time. The text does not report specific quantitative results or policy implications, so its broader significance is unclear from this summary alone.",
+    "background": "- General-equilibrium model: a simulation of an entire economy in which households, firms and government interact and prices adjust.\n- Reduced-form evidence: studies that estimate the effect of one event (such as war exposure) on one outcome, without modelling the mechanism.\n- Guns versus butter: the trade-off between spending on weapons (guns) and on consumer goods (butter).\n- Intertemporal trade-off: a choice whose costs and benefits fall at different points in time, such as spending now to reduce damage later.\n- Calibration: setting a model's parameters so its outputs match observed data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "It is hard to think of shocks more consequential in the long run than major interstate wars. Yet, while past research has documented reduced-form effects of war exposure on a series of specific dimensions, we lack an overall understanding of how all bits and pieces fit together. For gaining this big-picture understanding of the short- and long-run macroeconomic effects of interstate war, we build the first computational general-equilibrium framework of defensive war, allowing us to track and quantify the joint evolution of key macroeconomic and military variables during and after conflict. We identify an inter-temporal ``guns versus butter'' trade-off, which forces the government to sacrifice consumption by producing weapons in order to reduce wartime damage. Our model replicates the empirical evidence regarding aggregate dynamics during conflicts.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34722",
    "title": "How Large are Monetary Policy Effects? dentifying the Shocks in a VAR also Identifies the Constants",

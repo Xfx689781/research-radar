@@ -1,7 +1,73 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.29.770047",
+   "title": "Rivenprost, a Selective EP4 Receptor Agonist, Promotes Osteogenic Differentiation of Human Dental Pulp Stem Cells: Influence of a Collagen Membrane",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770047v1",
+   "authors": [
+    "Bastidas-Gomez, M.-C.",
+    "Bendahan, Z. C.",
+    "Escobar, L. M.",
+    "Coronel-Ruiz, C.",
+    "Varon-Bogota, N.",
+    "Perez-Mancipe, A.",
+    "Castellanos, J. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.29.770047 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "In vitro study testing whether the selective EP4 receptor agonist Rivenprost (ONO-4819) drives osteoblastic differentiation of human dental pulp stem cells in monolayer and on a porcine pericardium collagen membrane, compared with PGE2 and an osteoinduction medium control.",
+    "plain": "This lab study asks whether a drug that selectively switches on one receptor (EP4) can push stem cells from human baby or adult tooth pulp to become bone-forming cells. The researchers grew these cells alone and on a collagen sheet, then compared a new drug, Rivenprost, with the body's natural signal PGE2. Rivenprost pushed the cells further toward bone-making than PGE2 in the tests reported, though the results come from cell cultures only.",
+    "why": "Bone regeneration in dentistry depends on getting stem cells to build bone, and a more selective signal could in principle reduce unwanted effects of broader prostaglandin signalling. The text only reports cell-culture results, so any link to clinical use in people is unproven and would need animal and human studies.",
+    "background": "- Stem cells can be coaxed into becoming specific cell types, such as bone-forming osteoblasts.\n- Prostaglandin E2 (PGE2) is a natural signalling molecule; its receptors (EP1 to EP4) trigger different responses. EP4 activation is reported to be bone-building.\n- Rivenprost is a drug that acts selectively on EP4.\n- Markers used: RUNX2, osterix and osteocalcin are genes that control bone-cell development; alkaline phosphatase (ALP) is an early bone enzyme; alizarin red and von Kossa stain calcium deposits (mineralization).\n- Monolayer means cells growing flat in a single layer in a dish.\n- CC50 is the concentration that kills half of the cells in a test.\n- The study used concentrations of 1 µM and 1 nM and measured results on days 3 and 7.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Introduction: Selective activation of the prostaglandin E2 (PGE2) receptor EP4 is anabolic in bone, but its effect on human dental pulp stem cells (hDPSCs) is unknown. Objective: To evaluate the effect of the EP4 agonist Rivenprost (ONO-4819) on the proliferation and osteoblastic differentiation of hDPSCs cultured in monolayer and on a collagen membrane, compared with PGE2. Methodology: hDPSCs were isolated from premolars and characterized by flow cytometry, and the 50% cytotoxic concentration (CC50) of each compound was determined. Cells were treated with Rivenprost or PGE2 (1 M and 1 nM) for 3 and 7 days in monolayer and on a porcine pericardium collagen membrane; osteoinduction medium (OIM) was the positive control. Proliferation, alkaline phosphatase (ALP) activity, mineralization (alizarin red, von Kossa), gene expression of RUNX2, osteocalcin (OCN), osterix (OSX), osteopontin and type I collagen (RT-qPCR), RUNX2, OCN, OSX and IBSP protein (immunofluorescence, Western blot) and cell morphology on the membrane (scanning electron microscopy, SEM) were evaluated. Results: The CC50 was 1.6 mM for PGE2 and 25 M for Rivenprost. In monolayer, both compounds transiently increased cell number on day 3. Rivenprost increased ALP activity on day 3, and all treatments increased alizarin red staining. On day 7 in monolayer, Rivenprost increased RUNX2 more than 150-fold and OCN about 200-fold, exceeding PGE2 and OIM, whereas OSX responded mainly to OIM. RUNX2 protein was more intense with Rivenprost. On SEM, Rivenprost-treated cells showed long dendrite-like filopodia, and cells treated with 1 nM PGE2 showed bleb-like surface protrusions. Conclusions: Rivenprost induced osteoblastic differentiation of hDPSCs more strongly than PGE2, increasing ALP activity and RUNX2 and OCN expression at concentrations as low as 1 nM, with comparable mineralization. The collagen membrane supported cell adhesion, where Rivenprost 1 nM produced the highest ALP activity and type I collagen expression.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770122",
+   "title": "Ubiquitination of non-muscle myosins restricts pre-ciliary vesicle transport to determine cilium size",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770122v1",
+   "authors": [
+    "Mukhopadhyay, U.",
+    "Ebnicher, G.",
+    "Aufdermauer, J.",
+    "Adams, M.",
+    "Gharbi, S.",
+    "Husnjak, K.",
+    "Boskovic, M.",
+    "Maischein, H.-M.",
+    "Buettner, C.",
+    "Rettel, M.",
+    "Stein, F.",
+    "Ghezellou, P.",
+    "Parmar, B.",
+    "Mosler, T.",
+    "Muench, C.",
+    "Garcia-Saez, A. J.",
+    "Stainier, D. Y. R.",
+    "Dikic, I.",
+    "Bhogaraju, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770122 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "UBE4B-mediated ubiquitination and turnover of non-muscle myosins MYH9/10 limits delivery of pre-ciliary vesicles to the ciliary base, thereby setting primary cilium length in cells and zebrafish.",
+    "plain": "Cells build small hair-like antennae called cilia, and each one must stop growing at the right length. This paper reports that an enzyme, UBE4B, tags a motor protein (MYH9/10) so it is broken down, which limits how many transport bubbles (vesicles) reach the base of the cilium. When UBE4B is lost, more vesicles pile up there and cilia grow two to three times longer than normal; in zebrafish, the same loss lengthens cilia across several tissues and causes left-right patterning defects.",
+    "why": "It suggests a specific control point for how cells cap the size of an organelle by restricting the supply of building material, rather than only by controlling assembly. Because the zebrafish results link the pathway to developmental abnormalities, it may bear on ciliopathies, though the text does not establish a direct human disease link.",
+    "background": "- Primary cilia: single, non-motile signaling antennae on most cells; their length matters for signaling.\n- Pre-ciliary vesicles: small membrane bubbles carried to the cilium base, where they are assembled into the cilium.\n- Myosins: motor proteins that move cargo along the cell's internal scaffolding; MYH9/10 are non-muscle members.\n- Ubiquitination: attaching a small protein tag (ubiquitin) that often marks a protein for degradation; UBE4B is an enzyme that does this.\n- Degron: a engineered tag that allows rapid, acute depletion of a protein, used to separate direct from indirect effects.\n- Ciliopathies: human disorders caused by defective cilia, often with left-right and developmental problems.\n- Zebrafish: a small vertebrate model used to test cilia function in whole embryos.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Organelle growth and size are precisely controlled by coordinated delivery and assembly of cellular cargo, yet how cells restrict cargo supply to prevent excessive organelle growth remains poorly understood. Here, we use primary cilia, dynamic signaling organelles, whose assembly and growth depend on the delivery of pre-ciliary vesicles, as a model for addressing this question. We identify ubiquitin-dependent regulation of non-muscle myosins, MYH9/10, as a conserved mechanism that actively controls pre-ciliary vesicle delivery to determine cilium size. UBE4B mediated ubiquitination and turnover of MYH9/10 limits pre-ciliary vesicle transport to the ciliary base, thereby preventing excessive ciliary growth. Loss or acute degron mediated depletion of UBE4B nearly doubles the pre-ciliary vesicle accumulation at the ciliary base and produces cilia that are two- to threefold longer than normal. Depletion of MYH9/10 rescues the excessive ciliary growth caused by UBE4B loss, establishing UBE4B-MYH9/10 pathway as a critical regulator of cilium size. Overexpression of wild type, but not catalytically-inactive, UBE4B abolishes ciliogenesis. In zebrafish, ube4b-deficiency causes elongation of primary and motile cilia across multiple tissues, including nodal cilia, accompanied by ciliopathy-associated developmental abnormalities such as left-right patterning defects. Together, our findings identify ubiquitin dependent regulation of trafficking motors as a conserved mechanism to actively regulate organelle size and development.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.23.768578",
    "title": "Experiment-promoted modeling of division mode structures during spinal motoneurogenesis",
@@ -21,12 +87,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Mathematical models of how neural progenitor cells in the developing mouse-like spinal cord choose between proliferative and neurogenic division modes, fitted to population and single-cell lineage data, to test three candidate division-mode structures.",
-    "plain": "The paper looks at how the cells that build the spinal cord in an embryo decide whether to make more copies of themselves or to turn into nerve cells. The authors built computer models of three possible rulebooks for these decisions and checked them against experimental counts of cells and against tracked family trees of individual cells. They found that one rulebook, where a cell can directly make two nerve cells right after making two progenitor cells, does not fit the data, while two others still fit.",
-    "why": "Getting the balance between cell self-copying and neuron production right sets how large an organ grows and how many neurons it ends up with, so the model-based approach may be useful for developmental biology. The text does not show direct applications beyond this system, and it leaves open whether a progenitor born from a neurogenic division can still divide to make two progenitors.",
+    "ai": true,
     "background": "- Neural progenitors are stem-like cells that divide to produce more progenitors or neurons.\n- Symmetric division produces two identical daughter cells; asymmetric division produces two different ones.\n- Here PP = two progenitors, PN = one progenitor plus one neuron, NN = two neurons.\n- Olig2 is a marker protein used to identify a specific motoneuron-lineage population.\n- Single-cell lineage tracking follows a cell and its descendants over time.\n- Model fitting means adjusting model parameters until simulated results match measured data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Mathematical models of how neural progenitor cells in the developing mouse-like spinal cord choose between proliferative and neurogenic division modes, fitted to population and single-cell lineage data, to test three candidate division-mode structures.",
+    "plain": "The paper looks at how the cells that build the spinal cord in an embryo decide whether to make more copies of themselves or to turn into nerve cells. The authors built computer models of three possible rulebooks for these decisions and checked them against experimental counts of cells and against tracked family trees of individual cells. They found that one rulebook, where a cell can directly make two nerve cells right after making two progenitor cells, does not fit the data, while two others still fit.",
+    "why": "Getting the balance between cell self-copying and neuron production right sets how large an organ grows and how many neurons it ends up with, so the model-based approach may be useful for developmental biology. The text does not show direct applications beyond this system, and it leaves open whether a progenitor born from a neurogenic division can still divide to make two progenitors."
    },
    "abstract": "In the developing spinal cord, neural progenitors initially divide mainly to produce two progenitors (PP), then progressively switch to neurogenic asymmetric divisions (one progenitor + one neuron, PN) and terminal symmetric divisions (two neurons, NN). The transition between these division modes is critical in determining organ size and the number of differentiated neurons. We previously identified two scenarios of division mode structure matching the population-level kinetics of progenitors and neurons: in the standard one (1), progenitors are homogeneous and can perform all division types; in the second (2), progenitors split into two restricted pools, where P generates only PP and PN, and P derived from PN generates only PN or NN. Here, we add a third scenario (3) with a single restriction: P from PN produces only PN or NN. We first tuned all parameters within each model to account for biological and experimental variability, fitting data at the population scale. We found that cell cycle duration and individual variability in developmental timing must be finely adjusted to link embryonic stages with incubation times. We also show that the experimental protocol slows development and that the kinetics of marker appearance must be considered. Numerical fitting showed that proliferation alone could not account for the increase in the Olig2 population, requiring an external influx of new progenitor cells. Finally, comparing predicted and experimental single-cell lineages shows that a progenitor can undergo a NN division directly after a PP division, ruling out scenario 2. Scenarios 1 and 3 remain compatible with the data, leaving unresolved whether a progenitor issued from a PN division can still perform a PP division.",
    "source": "biorxiv"
@@ -52,12 +118,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A protocol paper describing how adult stem cell-derived intestinal organoids were grown from endoscopic caecal biopsies of healthy donors, Crohn's disease patients and spondyloarthritis patients, expanded in in-house conditioned media, and pushed toward epithelial differentiation.",
-    "plain": "Doctors took small tissue samples from the large intestine of people with different conditions, including healthy people, Crohn's disease patients and patients with spondyloarthritis, a long-term inflammatory disease. The researchers grew these cells into tiny three-dimensional clusters, called organoids, that resemble the lining of the gut. They report that the method worked across all three groups and that gene activity and imaging suggested the cells had matured into gut-lining cell types.",
-    "why": "Organoids keep the donor's genetic background, so a workflow like this could later help study gut inflammation and personalised treatment. The text claims this is the first formal description of intestinal organoids from spondyloarthritis patients, but it does not show whether the organoids reveal disease differences, so their practical value remains unclear.",
+    "ai": true,
     "background": "- Organoids: small lab-grown clusters of cells that self-organise into miniature tissue with some of the structure of the real organ.\n- Stem cells: cells that can renew themselves and become several cell types; here, they come from intestinal biopsies.\n- Culture media: nutrient liquids that keep cells alive and steer them to grow or mature; these were made in-house from conditioned media (liquid previously used to grow cells), which may be cheaper but less uniform than commercial mixes.\n- Epithelial differentiation: the process by which the cells mature into the specialised cells forming the gut lining.\n- Crohn's disease and spondyloarthritis: chronic inflammatory conditions; spondyloarthritis mainly affects the spine and joints, and gut inflammation is suspected to contribute.\n- Gene expression and imaging: methods for checking which genes are active and what the cells look like; the text describes them only qualitatively.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A protocol paper describing how adult stem cell-derived intestinal organoids were grown from endoscopic caecal biopsies of healthy donors, Crohn's disease patients and spondyloarthritis patients, expanded in in-house conditioned media, and pushed toward epithelial differentiation.",
+    "plain": "Doctors took small tissue samples from the large intestine of people with different conditions, including healthy people, Crohn's disease patients and patients with spondyloarthritis, a long-term inflammatory disease. The researchers grew these cells into tiny three-dimensional clusters, called organoids, that resemble the lining of the gut. They report that the method worked across all three groups and that gene activity and imaging suggested the cells had matured into gut-lining cell types.",
+    "why": "Organoids keep the donor's genetic background, so a workflow like this could later help study gut inflammation and personalised treatment. The text claims this is the first formal description of intestinal organoids from spondyloarthritis patients, but it does not show whether the organoids reveal disease differences, so their practical value remains unclear."
    },
    "abstract": "Human adult stem cell-derived intestinal organoids (HIOs) are self-organized three-dimensional multicellular structures that recapitulate key architectural and cellular features of the human intestinal epithelium. HIOs retain the donors genetic background and provide a model for basic and translational research with possible applications in precision medicine. Here, we present an integrated workflow to generate adult human donor-derived organoids from endoscopic caecal biopsies, expand them, and drive their epithelial differentiation. Following primary culture, the workflow uses two in-house-formulated culture media -- an expansion medium to maintain the stem cell lineage, and a differentiation medium to promote epithelial maturation. Both formulations are based on conditioned media and represent tunable media with the potential advantage of lower costs. Using this protocol, we generated HIOs from a donor cohort including conditions potentially linked to a spectrum of intestinal inflammation, namely healthy donors, patients with Crohns disease, and patients with spondyloarthritis (SpA) -- another incurable disease in which intestinal inflammation is suspected to play a key pathogenic role. We illustrated feasibility across clinically diverse donor groups while targeted gene expression and qualitative imaging supported the acquisition of differentiated epithelial features in HIOs. To our knowledge, this is the first study formally describing the generation of intestinal organoids from SpA patients. Graphical abstract O_FIG O_LINKSMALLFIG WIDTH=200 HEIGHT=109 SRC=\"FIGDIR/small/768531v1_ufig1.gif\" ALT=\"Figure 1\"> View larger version (37K): org.highwire.dtl.DTLVardef@7cb97forg.highwire.dtl.DTLVardef@764118org.highwire.dtl.DTLVardef@1abce7eorg.highwire.dtl.DTLVardef@81cebf_HPS_FORMAT_FIGEXP M_FIG C_FIG HighlightsO_LIWe implemented an integrated workflow to generate and characterize organoids from human caecal biopsies C_LIO_LIThe donor cohort spans healthy subjects, spondyloarthritis, and Crohns disease patients C_LIO_LIGene expression and imaging supported differentiated epithelial features in organoids C_LI",
    "source": "biorxiv"

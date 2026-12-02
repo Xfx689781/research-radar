@@ -1,7 +1,53 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00290",
+   "title": "Steering a Hive: Scale-Free Beamforming for Very Large Antenna Arrays",
+   "url": "https://arxiv.org/abs/2612.00290",
+   "authors": [
+    "Raghu Mudumbai",
+    "Bradley Hamilton",
+    "Soura Dasgupta"
+   ],
+   "label": "arXiv:2612.00290v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A distributed, scale-free scheme for very large antenna arrays in which elements adaptively learn zero-forcing beamforming weights from only aggregate feedback sent by a central array processor, without prior channel knowledge.",
+    "plain": "A large antenna array can pick up a faint signal better than a small one, but the central processor that combines all the received signals becomes a bottleneck as the array grows. This paper proposes a design where the processor never sees each element's raw signal, only summary feedback about the whole array, so the cost does not grow with the number of elements. The authors show this with an iterative method in which the elements adjust their own settings using a small amount of that feedback.",
+    "why": "Scaling antenna arrays is central to large wireless and radar systems, so a way to avoid the processing and bandwidth bottleneck is relevant. The text does not report measured performance or comparisons against classical methods, so how well it works in practice is unclear from this abstract alone.",
+    "background": "- An antenna array is many antennas whose signals are combined to focus on a desired direction or signal (beamforming).\n- Beamforming gain grows with the number of elements, but classical methods need central computation and data transfer that grow with array size.\n- Zero-forcing weights are the combining coefficients chosen to cancel interference while passing the desired signal.\n- \"Channel knowledge\" means knowing how the signal travels from source to each antenna; the method is said to work without it.\n- Distributed optimization means each element updates itself using limited feedback rather than a central solver.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the general problem of a very large antenna array that seeks to detect a desired signal by optimally combining the signals received by each array element at an array processor without prior channel knowledge. While large arrays can deliver proportionally large beamforming gains, the array size is limited in practice by computational and bandwidth requirements that grow with the number of elements with classical array processing techniques. We propose a novel method to overcome this bottleneck that imposes a constraint that the array must always function as a hive collective. Specifically, we require that the array processor can only access aggregate information from the array as a whole and has no access to the raw received signals or other local information at individual array nodes. Likewise, all information from the array processor must be addressed to the array as a whole and be independent of the array size. Thus individual array nodes are rendered entirely invisible to each other and to the array processor. This ensures that all processing in the array is completely scale-free. We demonstrate this concept with an iterative optimization algorithm that allows the array elements to adaptively learn the optimal zero-forcing beamforming weights in a distributed fashion guided by a small amount of feedback from the array processor without requiring any prior channel knowledge.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00882",
+   "title": "Blind Equalization for Underwater Acoustic Channels Using Bernoulli Sparse Variational Autoencoders",
+   "url": "https://arxiv.org/abs/2612.00882",
+   "authors": [
+    "Kaixuan Cong",
+    "Jun Tao",
+    "Yulin Wang"
+   ],
+   "label": "arXiv:2612.00882v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A variational autoencoder blind equalizer for underwater acoustic channels that models sparse channel support with Bernoulli variables and uses a closed-form sparsity regularizer in its evidence lower bound, compared against CMA and prior VAE equalizers.",
+    "plain": "Sound signals sent underwater get smeared and distorted by echoes and noise, and a receiver must undo that distortion without knowing the channel in advance. This paper proposes a neural-network-based method for doing that, built around the fact that underwater echo paths are usually sparse, meaning only a few of them carry much energy. The authors report that their method beat a classic baseline (the constant modulus algorithm) and earlier neural methods in their experiments.",
+    "why": "Reliable underwater communication matters for ocean sensing, submarine networks and underwater robotics, where radio waves travel poorly. The text reports only that the method outperformed the comparison methods in experiments; it does not give the size of the gain or the conditions tested, so its practical value is unclear from this summary alone.",
+    "background": "- Equalization: undoing distortion a signal picks up while travelling through a channel (here, water).\n- Blind equalization: doing this without sending known training data to learn the channel first.\n- Underwater acoustic channel: sound travelling through water, with multipath echoes that spread signals over time; it is highly dispersive and often noisy (low signal-to-noise ratio).\n- Sparsity: most channel taps are near zero, with only a few strong paths.\n- Constant modulus algorithm (CMA): a classic blind equalization method that assumes the signal has constant amplitude.\n- Variational autoencoder (VAE): a neural network that learns a compressed probabilistic model of data, trained by maximizing an evidence lower bound (ELBO).\n- Bernoulli variable: a yes/no switch, here indicating whether each channel path is active.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Blind equalization for underwater acoustic (UWA) communications remains challenging in highly dispersive and low signal-to-noise ratio (SNR) channels. Motivated by the success of variational autoencoder (VAE) blind equalization in wireless communications, we propose a VAE equalizer tailored for UWA communications. It makes use of the sparse property of UWA channels by introducing Bernoulli-distributed channel-support variables into the physical generative model, and is named the Bernoulli sparse variational autoencoder (BS-VAE) equalizer. An analytically tractable evidence lower bound (ELBO) with a closed-form sparsity regularization term, is derived. It was employed to drive the training of the equalizer. Pool experimental results showed the proposed BS-VAE equalizer consistently outperforms conventional constant modulus algorithm (CMA) and existing VAE blind equalizers.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34677",
    "title": "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator",

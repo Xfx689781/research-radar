@@ -1,7 +1,58 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00567",
+   "title": "Equivariant Neural Network-Augmented Polarizable Force Fields for Solvent Simulations: Water as an Example",
+   "url": "https://arxiv.org/abs/2612.00567",
+   "authors": [
+    "Anoop Ajaya Kumar Nair",
+    "Moritz Sallermann",
+    "Magnus Andreas Hilduberg Christiansen",
+    "Hannes J\\'onsson",
+    "Elvar \\\"Orn J\\'onsson"
+   ],
+   "label": "arXiv:2612.00567v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "SCME-MACE couples a physics-based polarizable multipole water model (SCME) with a MACE equivariant graph neural network that is trained by difference learning to correct only the short-range residual, and validates it on water clusters, liquid water and ice.",
+    "plain": "Computer simulations of water need to capture both how its electric charges shift in response to neighbours (a long-range effect) and the short-range quantum effects behind hydrogen bonds. This paper combines a traditional physics-based water model that handles the long-range charge effects with a machine-learned model that handles the short-range part. The machine-learned part is trained only to fix what the physics model misses, so the long-range electrostatics are not counted twice.",
+    "why": "Machine-learned potentials are usually limited by a finite cutoff distance, so they miss long-range forces; this hybrid design is a way to get both. The text reports that the hybrid recovers the correct long-range decay of interaction energy beyond the network's cutoff, where standard MACE fails, and reproduces infrared spectra, which suggests a route for other solvent simulations, though the text does not show how far it generalises beyond water.",
+    "background": "- Force field: a mathematical rule giving the energy of atoms as a function of their positions; used to run molecular simulations.\n- Polarizability: how much a molecule's charge distribution shifts in an electric field, e.g. from nearby molecules.\n- Multipole expansion: describing charge distribution by point-like terms (dipole, quadrupole, hexadecapole) instead of individual electrons.\n- Machine-learned interatomic potential: a neural network trained on quantum-chemistry calculations to predict atomic energies and forces.\n- Cutoff radius: the maximum distance over which a model looks at neighbouring atoms; interactions beyond it are ignored.\n- Equivariant network: a model whose predictions rotate consistently with the molecule, so physical symmetries are respected.\n- Foundation model (mace-mp-0): a general pretrained model that is then adapted to a specific task.\n- Difference learning: training a model to predict only the error of a cheaper model.\n- DFT (density-functional theory): a standard quantum-mechanical method used as the reference here.\n- Hydrogen bonding: a weak attraction between a hydrogen atom and a nearby electronegative atom, central to water's behaviour.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Accurate molecular simulations of water require a faithful description of both the long-range, self-consistent electrostatic polarization response and the short-range quantum-mechanical interactions that govern hydrogen bonding. Physically motivated polarizable force fields capture the former with well-defined, transferable parameters, while machine-learned interatomic potentials excel at the latter but, due to their finite atomic cutoffs, cannot represent long-range and many-body electrostatic effects without additional architecture-specific machinery. Here we present SCME-MACE, a hybrid potential that combines the Single-Center Multipole Expansion (SCME), a polarizable force field built on geometry-dependent multipole moments up to the hexadecapole and self-consistently induced dipole and quadrupole moments, with an equivariant graph neural network based on the Message Passing Atomic Cluster Expansion (MACE) architecture. The neural network component is trained, via a difference-learning approach starting from the mace-mp-0 foundation model, to correct only the residual short-range interactions not captured by SCME, avoiding double counting of long-range electrostatics. We validate SCME-MACE against density-functional-theory reference data for water dimers, trimers, and clusters up to hexamers, as well as for liquid water and ice. The hybrid model reproduces reference interaction energies with sub-meV-per-atom accuracy, correctly recovers the long-range asymptotic decay of the interaction energy beyond the neural network's cutoff radius, where standard MACE fails, captures the induction-driven anisotropy of cluster polarizabilities, and reproduces infrared vibrational spectra, demonstrating a transferable and interpretable route to combining physical and data-driven potentials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01907",
+   "title": "Dual-Loop Active Learning for Low-Data De Novo Molecular Generation under CNS and Docking Constraints",
+   "url": "https://arxiv.org/abs/2612.01907",
+   "authors": [
+    "Shahzeb Khan",
+    "Chiara Pallara",
+    "Barbara Monti",
+    "Isaac Filella-Merce",
+    "Victor Guallar",
+    "Alexis Molina"
+   ],
+   "label": "arXiv:2612.01907v1",
+   "primary_category": "q-bio.BM",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A nested active-learning loop adapts a pretrained chemical language model with 138 SIK3-related seed molecules, using drug-likeness/BBB filters in an inner loop and Glide docking in an outer loop, with a fixed-corpus control and a Chemformer beam-search comparison.",
+    "plain": "Drug designers want new candidate molecules for brain-related targets, but there is often very little data on the target itself. This paper tests whether an AI text-style model that writes molecules can be improved with a small amount of data by repeatedly checking its output against rules and a docking score, then feeding the chosen molecules back into its training set. The authors report that pass rates and docking-hit rates rose over iterations, and that a version without this update did not show the same gain.",
+    "why": "It offers a low-data way to guide molecule generation under several constraints at once, which matters where experimental data is scarce. The evidence is purely computational, as the authors themselves stress, so its practical value for drug discovery is still unproven.",
+    "background": "- Chemical language model: an AI model trained on molecule text notations (such as SMILES strings) that generates new molecules.\n- Active learning: a loop where the model's outputs are scored, the best ones are selected, and they are added back to training data.\n- Nested loops: an inner loop of fast filters (drug-likeness, synthetic accessibility, novelty, blood-brain barrier descriptors) and an outer loop using slower docking simulation.\n- Docking (Glide): a computer simulation estimating how well a molecule binds a protein target; a rough proxy, not a measure of real activity.\n- CNS: central nervous system, the brain and spinal cord; crossing the blood-brain barrier is a key hurdle for such drugs.\n- Chemformer with beam search: a related model and a decoding method that picks high-probability outputs; here it lost diversity.\n- Fixed-corpus control: a comparison run where training data is not updated, used to test whether updating itself causes the gains.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In drug discovery, designing new molecules for CNS targets is challenging when target-specific data is scarce and desirable properties cannot be reduced to a single reward. We study whether a pretrained chemical language model can be adapted under a constrained regime using nested active learning (AL). Starting with $138$ Salt-Inducible Kinase~3 (SIK3) related molecules, the inner loop filters new chemical entities (NCEs) for drug-likeness, synthetic accessibility (SA), novelty, and BBB-relevant descriptors; an outer loop uses Glide Standard Precision docking to select molecules and write them back into the training corpus. Across six iterations, the model repeatedly improves within fixed constraint levels: property-filter pass rates increase from $54.3\\%$ to $60.9\\%$ and docking-hit rates from $6.4\\%$ to $7.4\\%$ in the first iteration pair, with analogous recovery under stricter cutoffs. A fixed-corpus control does not show this recovery, supporting a role for iterative training corpus updating in guiding the search toward the desired chemical space. An alternative Chemformer setup with beam search decoding loses diversity under the same schedule. We therefore present AL as a promising low-data strategy for computationally constrained tasks such as CNS molecular design, while emphasising that the reported evidence is computational and requires experimental validation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33408",
    "title": "Computing hydration free energies and crystalline solubility of drug-like molecules with MACE",

@@ -1,7 +1,49 @@
 {
  "slug": "logic",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00624",
+   "title": "Homotopy Type Theory and Elementary $\\infty$-Toposes: Proof of the Internal Language Conjecture",
+   "url": "https://arxiv.org/abs/2612.00624",
+   "authors": [
+    "Yoshihiro Maruyama"
+   ],
+   "label": "arXiv:2612.00624v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves that elementary ∞-toposes and homotopy type theory with enough univalent universes are exactly equivalent via context localization, extending the internal-language correspondence to the ∞-categorical setting.",
+    "plain": "This paper is about two different ways of doing mathematics with \"spaces\" and \"sets of equal things\": one based on geometric structures called toposes, and one based on a formal logical language called homotopy type theory. The authors show that these two frameworks correspond precisely, so that each can be translated into the other without losing content. The abstract describes this as an equivalence of the two settings, including with versions that specify a particular universe of types or a classifier.",
+    "why": "Getting a clean dictionary between a logical language and a geometric or categorical structure is a central goal of the field, and the abstract claims it holds in the most general ∞-categorical setting. The claim is only the abstract's; I have not checked the proofs, and the work is technical enough that its significance would be best judged by specialists.",
+    "background": "- Category theory: objects and maps (morphisms) between them, with \"∞-categories\" adding higher-dimensional maps between maps.\n- Topos: a category that behaves like a generalized universe of sets, with its own internal logic.\n- Homotopy type theory: a formal language in which types behave like spaces, and \"univalence\" says equivalent types can be identified.\n- Universe: a type whose elements are types; \"univalent\" means it respects equivalence in the above sense.\n- Internal language: the logic a topos can \"speak\" about itself.\n- Equivalence of ∞-categories: a looser, up-to-equivalence notion of two frameworks being the same.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove an exact correspondence between elementary $\\infty$-toposes and homotopy type theory with enough univalent universes. We define an elementary $\\infty$-topos as a finitely complete, locally cartesian closed $\\infty$-category in which every morphism belongs to a pullback-stable class $S_p$ that is classified by a univalent morphism $p$, contains the identity of the terminal object and the relative diagonal of $p$, and is closed under composition and dependent products. Specifically, we prove that context localization induces an equivalence between the $\\infty$-category of elementary $\\infty$-toposes and the $\\infty$-category of models of homotopy type theory with enough univalent universes. Every small coherent diagram of elementary $\\infty$-toposes lifts, up to natural equivalence, to the localization of strict models. For an ordinary indexing category, a strict realization on a full sieve extends, up to objectwise weak equivalence, to a strict realization of the whole diagram. The equivalence induced by context localization extends to models with a specified universe and elementary $\\infty$-toposes with a specified closed univalent classifier. The mapping space between such objects is the union of components represented by locally cartesian closed functors that preserve the specified classifier up to equivalence.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01938",
+   "title": "On a fragment of the universal theory of the real exponential field and $x^y$-integer parts of its models",
+   "url": "https://arxiv.org/abs/2612.01938",
+   "authors": [
+    "Konstantin Kovalyov"
+   ],
+   "label": "arXiv:2612.01938v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper shows that a theory of real closed exponential fields, extended by Taylor-type lower bounds for exp, captures a large part of the universal theory of (R, e^x), and uses this to give a Shepherdson-style description of the x^y-integer parts of its models.",
+    "plain": "This is mathematical logic about the real numbers with the exponential function added. The author studies a specific set of extra rules (inequalities saying exp(x) is at least its first few Taylor-series terms) and asks which simple universal statements about exp follow from them. The main findings are that these rules prove every true universal statement in which exponentiation is used only as exp(x) for one fixed variable, and that a known style of result about integer parts carries over to this setting.",
+    "why": "The question of which universal statements about the real exponential function are provable from a finite, explicit axiom set is a basic problem in the model theory of exponentiation. The text says it remains open whether the full universal theory is covered, so the partial result is the main contribution, and the link to Shepherdson's theorem on integer parts connects it to classical work on models of arithmetic.",
+    "background": "- Model theory: a \"theory\" is a set of axioms, and a \"model\" is a structure satisfying them.\n- Universal sentence: a statement of the form \"for all x, ... \" with no \"there exists\", so it can be checked on all elements without searching for witnesses.\n- Real closed field: an ordered field of real numbers' algebraic kind, where every odd-degree polynomial has a root and the real numbers are the standard example.\n- Real exponential field (R, e^x): the real numbers with the exponential function as an added operation.\n- Taylor-series bounds: exp(x) is at least 1 + x + ... + x^n/n! for odd n, a standard inequality.\n- Open induction (IOpen): induction restricted to quantifier-free formulas, a weak fragment of arithmetic.\n- Integer part: in a non-standard model, the part of the numbers behaving like the integers; Shepherdson's theorem classically describes these for models of arithmetic.\n- Generalized Bernoulli inequalities: inequalities of the form (1+x)^y >= 1 + xy type, used here as extra axioms.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we study the theory of exponential fields augmented by the axioms \\[ \\exp(x) \\geq 1 + x + \\dots + \\frac{x^n}{n!} \\] for each odd $n \\in \\mathbb N$, studied in [1], where it is denoted by $\\mathsf{T_2}$. We prove that $\\mathsf{T_2}$ axiomatizes a substantial fragment of the universal theory of the real exponential field $(\\mathbb R, e^x)$. Namely, every true purely universal sentence in which exponentiation occurs only in subterms of the form $\\exp(x)$ for a fixed variable $x$ is provable in $\\mathsf{T_2}$. It remains unknown whether the universal theory of $(\\mathbb R, e^x)$ is provable in $\\mathsf{T_2}$. Based on this result, we establish an analogue of Shepherdson's Theorem for real closed exponential fields satisfying $\\mathsf{T_2}$. Namely, the $x^y$-integer parts (that is, integer parts whose positive parts are closed under $x^y=\\exp(y\\log x)$) of models $\\mathsf{RCF} + \\mathsf{T_2}$ are exactly the models of the theory of quantifier-free induction $\\mathsf{IOpen}$ together with a finite set of natural axioms for $x^y$ and a scheme of generalized Bernoulli inequalities.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34109",
    "title": "A family of forcings with hyperfinite equivalence of generics",

@@ -1,7 +1,53 @@
 {
  "slug": "pde",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01808",
+   "title": "Notes on Eigenvalue Problems Associated with a Wave Equation on Open Domains",
+   "url": "https://arxiv.org/abs/2612.01808",
+   "authors": [
+    "Jeffrey W. Banks",
+    "William D. Henshaw",
+    "Ngan Le",
+    "Donald W. Schwendeman"
+   ],
+   "label": "arXiv:2612.01808v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A short note studying eigenvalue problems for the wave equation on open (unbounded) domains, their truncated bounded versions with radiation boundary conditions, and discrete finite-difference analogues, together with energy decay estimates.",
+    "plain": "This note looks at the natural vibration \"modes\" of waves spreading out into unbounded space, such as sound or light radiating into the air, and at how those modes behave when the space is cut off for computer simulation. The author reports that some continuous versions of the problem have no finite eigenvalues, while their computer approximations always do. The text also gives energy estimates indicating that waves generally lose energy on open domains, so the eigenvalues tend to lie in one half of the complex plane.",
+    "why": "Understanding these eigenvalues helps explain whether numerical schemes for the wave equation stay stable and why the WaveHoltz method for Helmholtz problems converges. The text does not go beyond these points, so its wider practical impact is not established here.",
+    "background": "- Wave equation: a PDE describing how waves such as sound or light propagate in time.\n- Eigenvalue problem: finding special frequencies or modes for which the solution keeps its shape while oscillating.\n- Open or unbounded domain: a region extending to infinity, so waves can escape rather than reflect back.\n- Sommerfeld radiation condition: a far-field requirement that outgoing waves move away from the source, not inward.\n- Absorbing / radiation boundary conditions: artificial conditions placed on a truncated computational boundary so waves leave the simulated box with minimal reflection.\n- Finite difference approximation: replacing derivatives with differences on a grid to get a computable discrete system.\n- Energy estimate: a bound on how the total energy of a solution changes over time, used to judge stability.\n- Complex plane: eigenvalues are complex numbers; \"half of the plane\" refers to a restriction on their real and imaginary parts.\n- Helmholtz problem: a time-independent wave equation for steady oscillation at a fixed frequency.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This note contains a brief discussion of eigenvalue problems associated with the wave equation on open domains. These eigenvalue problems play an important role in understanding the stability of numerical schemes for solving the wave equation, as well as the convergence theory of the WaveHoltz algorithm for solving Helmholtz problems. We consider continuous problems on infinite or semi-infinite domains subject to a far-field condition such as the Sommerfeld radiation condition. For numerical simulations, unbounded domains are often truncated using absorbing boundary conditions (ABCs) or radiation boundary conditions (RBCs). Thus, we also consider associated eigenvalue problems for these bounded domains subject to RBCs, and their discrete counterparts using finite difference approximations. Some of the continuous problems are shown to have no finite eigenvalues whereas the discrete versions always have eigenvalues. Energy estimates for the wave equation on domains with open boundaries are also given. These estimates show that the energy generally decays for problems on open domains, and for problems on bounded domains with RBCs. This implies that, in general, the eigenvalues are expected to lie in a certain half of the complex plane.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01239",
+   "title": "Partial segregation of arbitrary order: regularity and free boundaries",
+   "url": "https://arxiv.org/abs/2612.01239",
+   "authors": [
+    "Lorenzo Giaretto",
+    "Nicola Soave"
+   ],
+   "label": "arXiv:2612.01239v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "This paper studies energy-minimizing configurations of R^d-valued functions under partial segregation constraints (at most k-1 components positive at each point), proving sharp free-boundary structure for d=k, Hölder regularity below the threshold 3/4 for k=4 in the plane, and new branching and singular-point phenomena for (d,k)=(4,3).",
+    "plain": "The paper looks at several substances (or populations) that must spread out in space while keeping their interfaces as short and smooth as possible, with the rule that at any point only some of them may be present. The authors ask how smooth the boundaries between these regions can be when the number of substances and the space dimension change. They prove results for several cases, including a sharp description of boundary structure in general dimensions and a smoothness bound for four substances in the plane, and they find a configuration where a boundary splits into branches.",
+    "why": "Segregation problems connect pure analysis of PDEs with models of competing populations and phase separation, so the regularity results matter for the theory itself. The text does not say how the results would be used outside this area, so any wider application is uncertain.",
+    "background": "- Dirichlet energy: a measure of how much a function changes from place to place; minimizers are the smoothest-possible arrangements under constraints.\n- Segregation problem: several vector-valued components compete, and their supports are kept (nearly) disjoint, producing sharp interfaces.\n- Partial segregation: at most k-1 of the d components may be nonzero at any point, a weaker constraint than total segregation (k=2).\n- Hölder regularity C^{0,α}: a quantified smoothness; larger α means smoother. The paper's threshold is 3/4.\n- Free boundary: the interface between regions where components are positive and where they are zero.\n- Blow-up limit and homogeneous profile: zooming in on a singular point to see the simplest model behavior there.\n- Branching point: a place where a single interface splits into several.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider nonnegative $\\mathbf{R}^d$-valued configurations minimizing the Dirichlet energy under partial segregation constraints, which allow at most $k-1$ components to be positive at each point. Previous studies of optimal regularity and free-boundary structure have focused on the cases $k=2$ (total segregation) and $d=k=3$ (three-component partial segregation). In this paper, we investigate how more general choices of $d$ and $k$ affect the optimal regularity of minimizing configurations and the structure of their free boundaries, establishing general results and identifying new phenomena in selected cases. For $d=k$, we prove a sharp structure theorem for the free boundary in arbitrary space dimension. For $k=4$ in the plane, we establish H\\\"older regularity for every exponent below the sharp threshold $3/4$, for all $d\\ge4$, and prove $C^{0,3/4}$ regularity when $d=4$. Thus, the four-component problem has the same optimal regularity as the three-component case; the key point is that energy minimality now excludes the homogeneous profile with the lowest admissible degree, in contrast to what happens for $k=2$ or $k=3$. Finally, for $(d,k)=(4,3)$, we show that a one-dimensional blow-up limit does not imply regularity of the free boundary, and describe the possible behaviors at singular points. We also construct an extremal configuration with a branching point, a further new phenomenon in segregation problems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34456",
    "title": "Existence of odd-frequency free boundary points in the Signorini problem",

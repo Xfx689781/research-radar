@@ -1,7 +1,50 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2611.41792",
+   "title": "Circuit complexity of $\\operatorname{CLIQUE}$ with a logarithmic negation budget",
+   "url": "https://arxiv.org/abs/2611.41792",
+   "authors": [
+    "Bruno Andrades"
+   ],
+   "label": "arXiv:2611.41792v1",
+   "primary_category": "cs.CC",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves that any polynomial-size Boolean circuit computing the CLIQUE(n, floor(n/2)) function needs at least (1/2)log n − log log n − O(1) NOT gates, which is tight up to a constant factor by a prior result of Fischer.",
+    "plain": "The paper studies how many \"negation\" switches a computer circuit needs in order to solve a standard graph problem: deciding whether a graph with n vertices contains a clique (a group of vertices all connected to each other) of half its size. It shows that a circuit of polynomial size must use at least about half the logarithm of n, minus smaller terms, NOT gates. The authors note this matches an earlier upper bound by Fischer up to a constant factor.",
+    "why": "Lower bounds on how many NOT gates are needed are a precise way to ask how much the \"negation\" step matters in circuit computation, and the result is close to the known best possible. The text does not say what broader consequences it has, so its wider significance is unclear from this summary alone.",
+    "background": "- Boolean circuit: a network of AND, OR and NOT gates computing a yes/no function of inputs.\n- Size: the number of gates; polynomial size means it grows only as a polynomial in n.\n- NOT gate: a gate that flips a bit; circuit complexity sometimes counts these separately from AND/OR gates.\n- CLIQUE(n, k): the problem of deciding whether an n-vertex graph contains k vertices that are all pairwise connected; here k = floor(n/2).\n- Logarithm: log n grows very slowly; \"log log n\" is the logarithm of that.\n- Asymptotic bounds: \"up to a constant factor\" means the lower and upper bounds differ only by a fixed multiplier as n grows.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that any polynomial-size circuit computing $\\operatorname{CLIQUE}(n,\\lfloor n/2\\rfloor)$ uses at least $\\frac12\\log n-\\log\\log n-O(1)$ $\\operatorname{NOT}$ gates. This is optimal up to a constant factor by a result of Fischer.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02300",
+   "title": "Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs",
+   "url": "https://arxiv.org/abs/2612.02300",
+   "authors": [
+    "Pravesh K. Kothari",
+    "Andrew D. Lin"
+   ],
+   "label": "arXiv:2612.02300v1",
+   "primary_category": "cs.CC",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves that semidefinite extended formulations approximating Max 3-XOR within a factor of 2-ε need size exp(√n), improving a prior exp(log²n/loglog n) bound, and extends the result to CSPs whose predicates support pairwise uniform distributions.",
+    "plain": "The paper studies how big a computer program must be to solve certain puzzle-like optimization problems approximately, where many yes/no conditions must be satisfied at once. It shows that one popular family of methods, semidefinite programs, needs a size that grows exponentially with the square root of the problem size, which is a stronger limit than was previously known. The authors say the proof was produced with help from an AI system, which they describe as having developed the technical steps.",
+    "why": "Lower bounds like this show limits on what a whole class of efficient algorithms can achieve, which matters for theory of approximation. The text does not show wider consequences beyond this model, and the AI-assisted proof process is itself noted as a point of interest, though the text gives little detail on how reliable that process was.",
+    "background": "- Constraint satisfaction problem (CSP): a set of conditions on variables, where the goal is to satisfy as many as possible.\n- Max 3-XOR: each condition involves three variables and says their XOR (parity) is a given value; the task is to satisfy as many as possible.\n- Approximation factor: an algorithm that is guaranteed to get within a stated fraction of the best possible answer.\n- Semidefinite programming (SDP): a convex optimization method that relaxes hard problems into more tractable matrix problems.\n- Extended formulation: a way to encode an optimization problem as a linear-style program with extra helper variables; its size measures how hard the method is.\n- Positive semidefinite (PSD) rank: a matrix measure that equals the smallest size of such a formulation; lower bounds on it give lower bounds on formulation size.\n- Pairwise uniform distribution: a distribution where any two variables look like independent random coin flips.\n- Fourier moments: a way of breaking a function into parity-like components, used here as a technical tool.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that every semidefinite extended formulation that approximates Max 3-XOR to within a factor of $2-\\epsilon$ requires $\\exp(\\sqrt{n})$ size, improving the previous lower bound of $\\exp(\\log^2 n/\\log\\log n)$ [LRS15]. More generally, our lower bound extends to approximating any constraint satisfaction problem to a factor better than a uniformly random assignment whenever the predicate supports a pairwise uniform probability distribution. Our results follow from improving the lower bound of [LRS15] on the positive semidefinite rank of a matrix associated with a CSP instance. The proof was developed by trying to tinker with the argument of [LRS15] with GPT-6 Astra Pro. We asked GPT to factorize the noisy $\\mathrm{T}_\\rho Q$ factor in the positive semidefinite decomposition of the pattern matrix and bound the separating functional in terms of the high-degree Fourier moments of the factor. All technical ideas in executing this plan are due to GPT Astra Pro.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33738",
    "title": "Toggle Tree: A New Data Structure for Efficient Parallel Graph Processing",

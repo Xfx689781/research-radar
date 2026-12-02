@@ -1,7 +1,52 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00051",
+   "title": "Topological Origins of the Entanglement Length in Linear Polymers",
+   "url": "https://arxiv.org/abs/2612.00051",
+   "authors": [
+    "Kasturi Barkataki",
+    "Yunqi Li",
+    "Benjamin Aspinall",
+    "Eleni Panagiotou"
+   ],
+   "label": "arXiv:2612.00051v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Molecular dynamics simulations of coarse-grained linear polymer melts use knot and linking invariants (Jones polynomial, second Vassiliev measure, Gauss linking integral, Milnor triple linking) to quantify topological entanglement and relate it to the entanglement length.",
+    "plain": "Long plastic-like molecules in a melt get tangled with one another, and this tangling controls how the material flows. The paper uses computer simulations and mathematical tools borrowed from knot theory to count and measure these tangles at the level of single chains, pairs of chains, and triples of chains. The authors report that the tangling grows with chain length and that a shift appears near a chain length of about 90 units, which they link to the entanglement length.",
+    "why": "Entanglement length is a key number used to predict how polymers flow, so a topological account of where it comes from could tie microscopic structure to bulk behaviour. The text is limited to simulation results from one model, so how far the findings generalise to real polymers is not shown here.",
+    "background": "- Polymer melt: many long chain molecules packed together without solvent.\n- Entanglement: chains cannot pass through each other, so they act like constraints that slow flow; the entanglement length is the typical chain segment size between these constraints.\n- Coarse-grained simulation: a simplified model where groups of atoms are represented as single beads.\n- Knot theory: a branch of mathematics classifying knots; invariants such as the Jones polynomial give a fingerprint that distinguishes knot types.\n- Linking: two closed loops are linked if they cannot be pulled apart; the Gauss linking integral measures this for pairs, and the Milnor triple linking measure extends it to three loops.\n- Trefoil knot: the simplest nontrivial knot type.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Polymer entanglement plays a central role in determining the dynamics and rheology of materials. Its microscopic origins however remain challenging to understand, partially due to the lack of meaningful quantitative approaches to account for the interplay of local topological constraints and the global polymer chain conformational complexity. Using molecular dynamics simulations of coarse-grained linear polymers in a melt, we develop a quantitative topological framework for measuring the single chain, pairwise and triple-chain entanglement and its relation to the entanglement length, a key parameter in describing polymer rheology. Our method is based on the Jones polynomial, the second Vassiliev measure, the Gauss linking integral, and the Milnor triple-linking measure, all of which are evaluated directly on linear polymers. We show that topological complexity at all levels grows systematically with molecular weight with a distinct hierarchy showcasing single and triple linking as more relevant to polymer entanglement effects. In particular, we find a topological transition at $N_e \\approx 90$ (the entanglement length) which signals the appearance of highly complex chain conformations analogous to classical knots and the emergence of a rare special type of triple linking. We find that knotting becomes tighter with molecular weight, with trefoil knots occupying a progressively smaller fraction of the polymer contour while retaining an approximately constant knot length, equal to $N_e$. These results suggest that the emergence of the entangled regime in linear polymers is accompanied by topological organization across multiple levels, extending beyond pairwise interaction (contacts) of chains alone.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00441",
+   "title": "Charged Colloidal Crystals as a Third Soft-Matter Brazovskii Platform",
+   "url": "https://arxiv.org/abs/2612.00441",
+   "authors": [
+    "Hao Wu"
+   ],
+   "label": "arXiv:2612.00441v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A derivation, from a finite-range lattice model plus screened electrostatics, of a Gaussian shell-softening kernel for charged colloidal crystals using the dilation field as order parameter, with a claimed Brazovskii-type first-order transition, a spinodal at xi_c=(1+sqrt(gamma))^2, and a fitted width exponent of 0.502.",
+    "plain": "The paper looks at tiny charged particles suspended in liquid that arrange themselves into crystal-like patterns. It asks whether these crystals can show a particular kind of sudden structural change, driven by fluctuations in a band of preferred wavelengths, of the sort seen in liquid crystals and block copolymers. The author derives a mathematical model for this and reports predicted length scales, a transition point, and a fitted exponent, all from the stated model rather than from experiments.",
+    "why": "If the model holds, charged colloidal crystals could be tuned with particle charge, salt level, and lattice interactions to test a transition type that has so far been studied in other soft materials. The text gives only theory and a numerical fit, so any link to real experiments is untested here.",
+    "background": "- Colloids: micron-scale particles suspended in a liquid; charged ones repel each other through a screened electric field.\n- Screening length (Debye length): the distance over which charges in salt water shield each other.\n- Brazovskii transition: a fluctuation-driven first-order change where order forms at a preferred finite wavelength, not at zero wavelength.\n- Order parameter: a single number that tracks the phase; here, the local compression or expansion of the lattice (divergence of displacement).\n- Structure factor: a measure of how strongly the particle arrangement repeats at each wavelength, often measured by scattering.\n- Spinodal: the point where a phase becomes unstable and changes without an energy barrier.\n- Fisher–Widom line: a boundary separating regimes of oscillating versus monotonic decay of correlations.\n- Fitted exponent: a power-law slope estimated from numerical data over a limited range.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Brazovskii mechanism describes fluctuation-induced first-order transitions associated with soft modes on a finite-wave-vector shell. Here we derive a Gaussian shell-softening kernel for charged colloidal crystals from screened electrostatic softening and nonlocal elastic rigidity, using the scalar dilation field $\\theta=\\nabla\\cdot\\mathbf u$ as the order parameter. A finite-range central-force lattice supplies the positive strain-gradient term, and Gaussian integration of the electrostatic field supplies the screened softening term. The kernel reaches its Gaussian spinodal at $\\xi_c=(1+\\sqrt{\\gamma})^2$ and yields the onset period $L\\approx2\\pi\\sqrt{\\ell\\lambda_D}$. The structure-factor width scales as $(\\xi_c-\\xi)^{1/2}$; a full-kernel numerical fit over a finite interval gives exponent $0.502$. The same kernel predicts a Fisher--Widom boundary and explicit oscillation and decay wave vectors. Peak position, peak width, and real-space decay are therefore related experimental probes of one microscopic action. Since particle charge, ionic strength, and lattice interactions provide distinct controls, these results establish charged colloidal crystals as a third soft-matter Brazovskii platform alongside liquid crystals and block copolymers.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34194",
    "title": "Length-scales and fractal scaling in dairy gels: comparisons of the insights from ultra-small angle neutron scattering and rheology",

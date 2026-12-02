@@ -1,7 +1,49 @@
 {
  "slug": "probability",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02435",
+   "title": "Absorbing Empirical Strata for Interacting Particle Systems",
+   "url": "https://arxiv.org/abs/2612.02435",
+   "authors": [
+    "Jean-Gabriel Attali"
+   ],
+   "label": "arXiv:2612.02435v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves that, almost surely, the limiting spatial empirical profiles of finite-spin interacting particle systems evolve under the measure semigroup, yielding absorbing stationary strata, moving tunnels, and historic classes, with dynamical isolation results for Glauber–Ising and voter dynamics.",
+    "plain": "The paper studies large systems of simple units that each take one of a few states and change over time based on their neighbours, such as spins in a magnet or opinions in a voter model. It looks at the overall spatial pattern of states across the system and shows that, with probability one, the possible limiting patterns move in a predictable way under the system's averaged dynamics. Using this, the authors identify regions of pattern-space that trajectories cannot enter or leave at finite times, and apply this to the two-dimensional Ising magnet at low temperature and to the voter model.",
+    "why": "The results describe which large-scale patterns can persist or be reached in finite time, which is a structural question about how microscopic randomness shapes macroscopic behaviour. The text does not say how these findings bear on applications beyond the two models named, so connections to other areas are not established here.",
+    "background": "- Interacting particle system: many units on a lattice, each with a small set of states, updating randomly according to neighbours.\n- Empirical profile: the fraction of sites in each state across space, viewed as a limit of the actual configuration.\n- Measure semigroup: the family of operators describing how probability distributions evolve in time under the dynamics.\n- Glauber–Ising model: a model of magnetic spins on a grid that flip randomly; at low temperature it has two preferred (\"pure\") phases.\n- Voter model: a simple opinion model where each site copies a random neighbour's opinion.\n- Stationary stratum, tunnel, invariant sector: sets of patterns that are fixed points, transient paths, or sets the dynamics cannot leave, respectively.\n- Topological entropy and pressure: measures of how many distinct configurations a system can support, from statistical mechanics and dynamics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove a pathwise transport principle for spatial empirical profiles of finite-spin interacting particle systems: almost surely, empirical limit sets evolve under the measure semigroup. This yields absorbing stationary strata, moving empirical tunnels, and historic classes. When local observables evolve analytically under the measure semigroup, the associated pathwise macroscopic cores are dynamically isolated: they can neither be entered nor left at finite time. Under finite-time injectivity, this rigidity extends to complete empirical profiles: distinct tunnels cannot merge and stationary strata are dynamically isolated. For low-temperature two-dimensional Glauber--Ising dynamics, this gives three invariant sectors associated with the two pure empirical phases and their complement. The centered sector contains both a stationary coexistence stratum and a nonstationary Bernoulli tunnel which never reaches it at finite time. The centered core is equilibrium-null but has full topological entropy and full Ising pressure. We also obtain absorbing historic regions and analogous confined empirical tunnels for the voter model.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01525",
+   "title": "Elephant random walks and fractional Brownian motions",
+   "url": "https://arxiv.org/abs/2612.01525",
+   "authors": [
+    "Yuzaburo Nakano"
+   ],
+   "label": "arXiv:2612.01525v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper gives sufficient conditions under which the scaling limit of nearest-neighbor elephant random walks is a Gaussian Volterra process, and shows that suitable parameter choices yield fractional Brownian motion and Riemann–Liouville fractional Brownian motion with Hurst parameter H > 1/2.",
+    "plain": "This paper studies a simple random walk in which each step tends to copy the direction of a randomly chosen earlier step, so the walker has a long memory of its past. The authors ask which smooth random curves appear when such walks are viewed at large scales and squeezed to a continuous path. They give conditions under which the limit is a known family of random curves, and show that with a suitable choice of parameters the limits are fractional Brownian motion and a related variant.",
+    "why": "Long-memory random paths appear in modelling settings where past behaviour keeps influencing the future, such as some physical and economic time series. Connecting a simple, interpretable walk with these standard limiting processes may help explain where such memory comes from; the text does not address specific applications, so the wider relevance is a reasonable expectation rather than a stated result.",
+    "background": "- Random walk: a path made of repeated random steps; its large-scale limit is often a continuous random curve.\n- Elephant random walk: a walk where each new step repeats or reverses a randomly chosen past step, with a parameter controlling how strongly the past is remembered.\n- Gaussian process: a random curve whose joint behaviour is bell-curve (normal) distributed.\n- Brownian motion: the basic continuous random curve; fractional Brownian motion generalises it with a Hurst parameter H controlling roughness and memory (H > 1/2 means positive long-range dependence).\n- Volterra process: a process built as a weighted sum of past noise, with a kernel that encodes memory.\n- Scaling limit: the continuous curve obtained by rescaling time and space of a discrete walk.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate what class of Gaussian processes appears as the scaling limit of nearest-neighbor elephant random walks (ERWs), and consider the problem of how to obtain a long-range memory Gaussian process as the limiting process. We provide a set of sufficient conditions for the scaling limit of nearest-neighbor ERWs to be a Gaussian Volterra process. As an application, we show that nearest-neighbor ERWs with an appropriate choice of parameters scale to a fractional Brownian motion and the Riemann--Liouville fractional Brownian motion with Hurst parameter $H>1/2$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34304",
    "title": "Converse comparison of $g$-expectations and uniqueness of generators of BSDEs: a novel approach and some sharp results",

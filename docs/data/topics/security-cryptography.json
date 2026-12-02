@@ -1,7 +1,52 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01392",
+   "title": "zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference with Open Weights",
+   "url": "https://arxiv.org/abs/2612.01392",
+   "authors": [
+    "Tomer Solberg"
+   ],
+   "label": "arXiv:2612.01392v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "zk-Sable adds a zero-knowledge layer on top of the Sable proof system so each client gets a roughly 0.8 MiB proof that a batched, bit-exact integer LLM inference was done correctly, without revealing other clients' prompts or replies, using recursive proof composition with stated soundness bounds.",
+    "plain": "The paper is about proving that an AI language model really produced a particular reply to a particular prompt, without showing anyone the private data of the other users in the same batch. The authors wrap an existing proof system in extra proof layers, which shrinks each client's proof to about 0.8 MiB and lets a client check it in about a second. The proofs were timed on GPUs for several 32B-scale models, with the proved version of the model being somewhat less accurate than the standard full-precision one.",
+    "why": "Being able to check that a hosted model ran as claimed, while keeping users' data private, matters for trust in outsourced AI services. The text reports measured costs and accuracy losses, but its security claims rest on stated assumptions (such as an ideal-permutation model of Poseidon2 and forked-transcript arguments) that a specialist would need to review; it is not yet clear how these results would be used in practice.",
+    "background": "- Zero-knowledge proof: a way to convince someone a statement is true without revealing the underlying secret data.\n- Recursive proofs: proofs that verify other proofs, so several proof checks are folded into one smaller proof.\n- Quantization: storing model numbers as low-precision integers to make computation cheaper and exactly reproducible.\n- Bit-exact inference: the computation gives identical outputs down to the last bit, so it can be re-checked.\n- Soundness error: the chance a cheating prover gets a false proof accepted; smaller (like 2^-101) is better.\n- Random oracle / Fiat-Shamir: a standard idealization that turns interactive proofs into non-interactive ones via a hash function.\n- Perplexity and MMLU: common measures of language model quality; lower perplexity is better, higher MMLU score is better.\n- Poseidon2: a hash function designed to be efficient inside proof systems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sable proves that a committed, integer-quantized transformer produced a given reply from a given prompt, bit for bit, but its proofs are hundreds of MiB, are not zero-knowledge, and reveal every sequence of a batch. zk-Sable turns a Sable proof of a batch into a zero-knowledge proof of about 0.8 MiB per client, which reveals that client's own statement and hides the other clients' prompts and replies, the trace and the main proof; the model and its weights are public. Two recursive layers in Sable's proof system prove the main verifier, then the first layer's verifier and the batch statement; a third proves the second's verifier in zero knowledge. We prove the final layer statistical zero-knowledge (honest-verifier; non-interactive in the programmable random-oracle model; computational as implemented with ChaCha20) and knowledge sound in the random-oracle model. Each layer's round-by-round soundness error is at most 2^-103.4 per hash evaluation, and the composition's 2^-101.4 in an ideal-permutation model of Poseidon2, assuming that the recorded circuits compute their verifiers, which we test, and that Fiat-Shamir keeps the per-layer bound for the main proof and the inner layers. On one RTX PRO 6000 GPU, for Qwen2.5-32B, Qwen3-32B and Qwen3-30B-A3B with up to four sequences of 4,096 tokens or one of 16,384, each ending in a 16-token greedy reply, the main proof takes 99 to 713 s and the recursion adds a median of 17 to 32%, after a one-time preparation per model and shape; each client's proof verifies in about 1 s. On eight GPUs, under the same assumptions and our argument for forked transcripts, the 45-layer GLM-5.3-Flash is proved at 4K and 16K tokens in 147 to 396 s, and warm recursion adds 186 to 316 s per batch. The proved integer function loses accuracy: WikiText-2 perplexity is 1.9 to 8.3% above BF16 (up to 9.9% on 16K-token PG-19 windows) and MMLU 1.4 to 1.6 points lower.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00649",
+   "title": "Verifiable Tabular Foundation Models",
+   "url": "https://arxiv.org/abs/2612.00649",
+   "authors": [
+    "Ulrich A\\\"ivodji",
+    "L\\'eo Gagnon",
+    "Marc-Olivier Killijian",
+    "Louis Tremblay Thibault"
+   ],
+   "label": "arXiv:2612.00649v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper builds a SNARK-based verifiable computation system that proves correct classification by TabPFN v2, an open-weight tabular foundation model, with an offline phase covering in-context learning and an online phase covering per-query inference.",
+    "plain": "The paper asks whether a machine-learning model that makes predictions on spreadsheet-style data can come with a short mathematical receipt showing it ran correctly, without re-running the whole model. The authors do this for TabPFN v2, an openly available model, and report that a classification can be proved in a few seconds. They also note that splitting the work into a one-time setup step and a per-query step yields a related kind of proof, which they call Proof of In-Context Learning.",
+    "why": "Being able to check that a deployed AI service really ran the stated model matters when outputs drive decisions. The reported gains are relative to prior work proving LLM inference, and the text does not say how those comparisons were set up, so they should be read as the authors' own claims. The paper does not claim zero-knowledge privacy for its proofs.",
+    "background": "- Verifiable computation: a way for a prover to convince a verifier that a computation was done correctly, without the verifier redoing it.\n- SNARK: a short, quickly checkable proof of this kind, here with proofs under 2 MB that verify in hundreds of milliseconds.\n- Tabular foundation model: a large pretrained model for rows-and-columns data that makes predictions from examples given in its input, with no further training.\n- In-context learning: the model learns a task from examples supplied at prediction time rather than by updating its weights.\n- Zero-knowledge: proofs that reveal nothing beyond the claim's truth; this paper explicitly does not provide it.\n- Context compression: shrinking the example data fed to the model to speed up inference, at some cost in accuracy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "With the increasing ubiquity of AI systems comes the need for more robust guarantees with respect to those deployed systems. Cryptographic primitives such as Verifiable Computation are appropriate tools for certifying critical properties about deployed services in general. In this work, we demonstrate for the first time that Tabular Foundation Models (TFMs) can be subjected to Verifiable Computation techniques while maintaining practical performance levels. More precisely, our prototype proves correct classification in the order of seconds. To achieve this, we build off of TabPFN v2, an open-weight TFM, and design an efficient SNARK system to prove its correct execution. Practical efficiency is attained by exploiting the structure of TabPFN v2 to separate our protocol in offline/online phases, where the offline phase proves in-context learning and may be executed once per training set while the online phase supplies proofs of correct inference. Interestingly and of independent interest, this separation yields a new notion of Proof of Learning for free. We provide a detailed discussion on this matter highlighting properties specific to this new notion, which we call Proof of In-Context Learning. We also make use of recent advances in context compression to make gains in online efficiency at a small cost in offline efficiency and accuracy. Our experiments demonstrate online proving times in less than $2$ seconds with proofs smaller than $2$MB verifiable in hundreds of milliseconds. We do not claim zero-knowledge for these proofs. Compared to prior art focused on proving LLM inference in zero-knowledge, this represents an improvement of up to $50\\times$, $12\\times$ and $100\\times$ respectively.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34229",
    "title": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",

@@ -1,7 +1,55 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01165",
+   "title": "Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments",
+   "url": "https://arxiv.org/abs/2612.01165",
+   "authors": [
+    "Yu-Chieh Chao",
+    "Weyl Lu",
+    "Yubei Chen",
+    "Zhi Ding"
+   ],
+   "label": "arXiv:2612.01165v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper builds simple visual test environments with exactly known semantic entropy and uses them to evaluate a progressive latent-space compression method (PLLC) against known lower bounds on coding rate, then applies it to Caltech-101 classification and Cityscapes segmentation.",
+    "plain": "Compression programs shrink data, but for natural images nobody knows the true minimum size, so it is hard to tell how good a compressor is. This paper builds simple synthetic image worlds where the minimum amount of information needed for the task is known exactly, and uses them to check a new method that compresses the internal representations of image-recognition models. On those test worlds the method keeps the original task accuracy at sizes close to the known minimum, and on real photo datasets it compresses the representations while keeping the models' performance.",
+    "why": "Most learned image compression is judged by comparing against other methods rather than against a known limit, so a testbed with a measurable target could make progress easier to diagnose. The link to real data is still unproven: the text says the synthetic environments do not match natural images, and the real-data results only show that performance is preserved, not that the rate is near optimal.",
+    "background": "- Lossless/lossy compression: storing data in fewer bits; the \"rate\" is bits per item.\n- Entropy: the average amount of information (in bits) needed to describe something; a lower bound on how small a lossless code can get.\n- Latent representation: the compact internal numbers a neural network computes from an input.\n- Quantized bottleneck: forcing those numbers onto a small set of discrete levels so they can be stored as bits.\n- Rate regularization: a training penalty that pushes the model to use fewer bits.\n- Downstream task: the final job the model performs, such as classifying an image or labeling each pixel.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Classical compression theory follows a rate-verification paradigm: prove a lower bound on the achievable coding rate, then design codes that approach this bound. Learned image compression has largely advanced through empirical comparison instead, partly because the entropy of natural images is unknown and the distance to the optimal rate cannot be directly measured. This paper proposes a step toward bringing rate verification back into learned compression. We construct a series of simple controlled visual environments whose task-relevant semantic entropy is exactly computable, making it possible to evaluate learned compressors by their distance to a known lower bound. These environments are not intended to match the full complexity of natural images; rather, they provide rate-verifiable testbeds for developing and diagnosing compression methods before transferring them to real-world data. Within this framework, we propose Progressive Lossless Latent Compression (PLLC), a unified latent-space method that compresses latent representations of downstream task models. PLLC first learns a quantized bottleneck that meets reference performance, defined as the downstream performance of the original task model before the compression module is inserted. It then progressively strengthens rate regularization. In controlled classification and segmentation environments, this strategy preserves reference performance at coding rates approaching the known semantic entropy lower bounds. We then apply PLLC to real-world Caltech-101 classification and Cityscapes segmentation, where the exact minimum rates for preserving task performance are unknown. On both benchmarks, PLLC compresses the latent representations while maintaining the original task models' downstream performance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2611.37930",
+   "title": "Weight-$6$ Generalized Bicycle Codes with Growing Dimension and Minimum Distance",
+   "url": "https://arxiv.org/abs/2611.37930",
+   "authors": [
+    "Thamadathil Aswanth",
+    "Sakshi Dang",
+    "Gyanendra K. Verma",
+    "Navin Kashyap"
+   ],
+   "label": "arXiv:2611.37930v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper gives a polynomial description of generalized bicycle quantum codes, derives a minimum-distance formula in terms of polynomial weights, and constructs infinite weight-6 LDPC families whose dimension and distance both grow as Θ(n^{1/3}).",
+    "plain": "This paper is about a family of error-correcting codes designed to protect information stored in quantum computers. The authors describe these codes using polynomials, which makes it easier to work out their core properties, such as how many logical bits they hold and how many errors they can detect or fix. They build new infinite families of such codes in which each check involves only a few bits, and show that both the number of protected bits and the code's error-correcting strength grow with code size.",
+    "why": "Quantum codes that stay sparse (low-density) while still growing in capacity and distance are a central goal for practical fault-tolerant quantum computing. The text does not say how these codes compare with other known constructions, so their practical significance is not established here.",
+    "background": "- Quantum error correction: protecting quantum bits by spreading information across many physical qubits and checking for errors with repeated measurements.\n- CSS codes: a construction that builds quantum codes from two classical parity-check matrices.\n- Block-circulant matrices: matrices built from shifted copies of a single row pattern, which keeps the structure compact.\n- LDPC (low-density parity-check): codes where each check involves only a few bits, which keeps decoding practical.\n- Code parameters: n is the number of physical bits, k the number of logical bits protected, and d the minimum distance (the smallest number of errors that can go undetected as a logical error).\n- Θ(n^{1/3}): both k and d grow proportionally to the cube root of n.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Generalized Bicycle (GB) codes form an important class of quantum error-correcting codes constructed within the Calderbank-Shor-Steane (CSS) framework using block-circulant matrices. In this work, we study the polynomial description of GB codes to obtain explicit characterizations of their stabilizers and logical operators, and derive a formula for the minimum distance in terms of polynomial weights. Using this framework, we prove a distance lower bound for a broader construction and prove equality in two parameter regimes. We present explicit constructions of infinite families of GB codes with weight-$6$ stabilizer generators, arising from an asymmetric $(2,4)$ split of row weights in the two circulant blocks. These constructions preserve the low-density parity-check (LDPC) property and achieve dimension and minimum distance both growing as $\\Theta(n^{1/3})$, where $n$ denotes the blocklength.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34468",
    "title": "Exponential Analysis for Trace-Distance Errors in Quantum Information Theory",

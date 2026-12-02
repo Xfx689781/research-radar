@@ -1,7 +1,50 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01601",
+   "title": "Moments of the number of integral points on quadratic twists of elliptic curves",
+   "url": "https://arxiv.org/abs/2612.01601",
+   "authors": [
+    "Seokhyun Choi"
+   ],
+   "label": "arXiv:2612.01601v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper studies moments (averages of powers) of the number of integral points on the quadratic twists of a fixed rational elliptic curve, showing the analytic rank one contribution to each fixed moment vanishes in the limit, unconditionally for curves without rational 2-torsion and for the full family under Goldfeld's conjecture.",
+    "plain": "The paper looks at a family of curves built from one fixed curve by rescaling it with a number D, and asks how many whole-number solutions these curves have on average. It shows that the part of that average coming from curves with the most \"free\" rational directions (analytic rank one) shrinks to zero, under stated conditions. It also gives estimates for counting solutions within ranges of size.",
+    "why": "Counting points on families of elliptic curves is a central theme in number theory, and results about averages over whole families bear on questions about how often curves have rank one or higher. The text does not say more about wider applications, so the broader significance is unclear from this summary alone.",
+    "background": "- Elliptic curve: the set of solutions to a cubic equation y^2 = x^3 + Ax + B, which forms a group and can be studied with number theory.\n- Integral points: solutions where both x and y are whole numbers.\n- Quadratic twist: a related curve obtained by rescaling the equation with a number D; here E_D is defined by y^2 = x^3 + D^2 A x + D^3 B.\n- Rank: the number of independent rational solutions in a suitable sense; analytic rank is a value computed from an L-function, used as a proxy.\n- Moments: averages of a quantity raised to a fixed power (first moment is the ordinary average, second moment involves squares, and so on).\n- Rational 2-torsion: points of order two with rational coordinates, a special case excluded in the first result.\n- Goldfeld's conjecture: a widely believed statement that most quadratic twists have analytic rank zero or one, used here as an assumption.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study moments of the number of integral points on the quadratic twists $E_D : y^2=x^3+D^2Ax+D^3B$ of a fixed elliptic curve $E:y^2=x^3+Ax+B$ over $\\mathbb{Q}$. Excluding rational $2$-torsion points, we prove that the analytic rank one contribution to every fixed moment tends to zero. Under Goldfeld's conjecture, we prove the same conclusion over the full family. We also estimate moments of the number of integral points in prescribed height ranges.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02193",
+   "title": "L-functions from nothing",
+   "url": "https://arxiv.org/abs/2612.02193",
+   "authors": [
+    "Andrew R. Booker",
+    "Andrew V. Sutherland"
+   ],
+   "label": "arXiv:2612.02193v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper refines the Farmer–Koutsoliotas–Lemurell method for enumerating L-functions of abelian surfaces over Q with small conductor, giving a complete list under standard conjectures for conductors up to 1500 and partial results up to 3125, including a proof that exactly two isogeny classes of modular abelian surfaces have good reduction outside {7}.</one_liner>\n<parameter name=\"plain\">The paper is about building a catalogue of certain mathematical objects, called L-functions, that are linked to two-dimensional shapes defined by polynomial equations with rational coefficients. The authors improve an existing search method so that it can list all such objects whose \"conductor\" (a number measuring how badly the shape behaves at primes) is at most 1500. For some larger conductors, up to 3125, they get only partial lists.",
+    "plain": "",
+    "why": "Cataloguing these objects tests conjectures that tie them to modular forms, and the text reports one concrete result: exactly two such surfaces have good reduction outside the prime 7. The text does not say how far this goes beyond the specific cases listed, so its wider significance is best judged by specialists.",
+    "background": "- L-function: a function built from an infinite sum over integers, encoding arithmetic data about an algebraic object.\n- Abelian surface: a two-dimensional geometric object (a higher-dimensional analogue of a torus) defined by equations with rational coefficients.\n- Conductor: an integer that measures how much an object's arithmetic departs from being \"nice\" at each prime; small conductor means a simpler object.\n- Good reduction outside a set of primes: the object is well-behaved at every prime not in that set.\n- Isogeny class: a group of objects that are related by maps preserving their basic arithmetic structure; counting classes counts essentially distinct objects.\n- Modular: the object corresponds to a modular form, a highly symmetric function on the complex plane.\n- Standard conjectures: widely believed but unproven statements that the enumeration relies on for its completeness claims.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We make several improvements to the method of Farmer, Koutsoliotas, and Lemurell for enumerating L-functions associated to abelian surfaces over Q of small conductor. Subject to standard conjectures, we provide a complete enumeration for all conductors N <= 1500, and partial results for some N as large as 3125. In particular, we prove that there are exactly two isogeny classes of modular abelian surfaces with good reduction outside of {7}.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33781",
    "title": "Murmurations in Short Intervals for Elliptic Curves Ordered by Height",

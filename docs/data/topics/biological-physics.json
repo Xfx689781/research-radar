@@ -1,7 +1,58 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02317",
+   "title": "GPU-parallel flicker spectroscopy of red blood cell populations",
+   "url": "https://arxiv.org/abs/2612.02317",
+   "authors": [
+    "Jorge Barcenilla Gonz\\'alez",
+    "Sandra Montalvo-Quir\\'os",
+    "Claudia Varela-Guisasola",
+    "Carlos del Pozo-Rojas",
+    "Lorena \\'Alvarez P\\'erez",
+    "Jose M. S\\'anchez Vel\\'azquez",
+    "Fernando D\\'iaz de Mar\\'ia",
+    "Francisco Monroy",
+    "Diego Herr\\'aez-Aguilar"
+   ],
+   "label": "arXiv:2612.02317v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A GPU-parallel extension of contour-based red blood cell flicker spectroscopy that tracks all eligible cells in a brightfield recording at once and fits a confined Helfrich membrane model to estimate per-cell bending rigidity, tension and cytoskeletal confinement.",
+    "plain": "Red blood cells constantly jiggle in a tiny, natural way, and this jiggle reflects how stiff and tense their outer membrane is. Until now, measuring this jiggle has been done one cell at a time, which is slow. The authors built a method that uses deep learning to pick usable cells and graphics-card processing to follow the edges of many cells in an ordinary microscope video at once.",
+    "why": "Measuring mechanics across thousands of cells rather than a handful could make membrane stiffness a practical population-level readout. The text reports 4,729 cells from six healthy donors and a detectable response to the drug quercetin, but it does not show clinical use, so any link to diagnosis is speculative.",
+    "background": "- Red blood cell membrane: a thin flexible shell around the cell, supported by an internal protein mesh (the cytoskeleton).\n- Flicker: the small, spontaneous wobbling of the membrane seen under a microscope.\n- Helfrich model: a standard physics description of how curved membranes bend, using a bending rigidity (resistance to bending) and a tension (how stretched the membrane is).\n- Confinement: the effect of the cytoskeleton limiting the membrane's motion.\n- Contour tracking: following the cell's outline frame by frame with sub-pixel precision.\n- GPU: a graphics processor used here to run many calculations in parallel.\n- Quercetin: a plant-derived compound used in the study as a controlled perturbation of the membrane.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The spontaneous membrane fluctuations of red blood cells (RBCs), known as flickering, provide access to membrane mechanics within Helfrich's curvature-elasticity framework. However, contour-based flicker spectroscopy has remained predominantly a single-cell technique, limiting its applicability to population-scale studies. Here, we introduce GPU-parallel flicker spectroscopy to interrogate simultaneously all eligible RBCs within a conventional brightfield recording. Combining deep-learning-based cell selection with GPU-batched sub-pixel contour tracking and motion correction, the method preserves the spatial, temporal and modal structure of individual membrane fluctuations. Increasing the number of tracked cells from one to seven increases the tracking time by only 11%. An instrument-corrected, confined Helfrich model yields cell-resolved estimates of effective bending rigidity, tension and cytoskeletal confinement, complemented by spatially resolved descriptors of membrane dynamics. This multiscale representation transforms conventional videomicroscopy into mechanical maps of cell populations. We demonstrate the method on 4,729 RBCs from six healthy donors, resolving donor-dependent mechanical heterogeneity and detecting the response to a controlled membrane perturbation by quercetin. By extending Helfrich-based membrane fluctuation spectroscopy to the population scale, this technology provides a framework for fluctuation-based mechano-cytometry.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01642",
+   "title": "Spheroid rounding conceals lasting changes in cell contacts",
+   "url": "https://arxiv.org/abs/2612.01642",
+   "authors": [
+    "Liyang Wang",
+    "Tao Zhang"
+   ],
+   "label": "arXiv:2612.01642v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "In a three-dimensional vertex model of a spheroid, cell-neighbor rewiring keeps accumulating after the outline has re-rounded following a motility pulse, and early measurements of contact change improve forecasts of late remodeling in both simulated and organoid data.",
+    "plain": "The paper asks whether a tissue-like ball of cells keeps a lasting record of being squeezed or pushed, even when its outer shape looks normal again. Using computer simulations of a cell-packing model, the authors found that cells keep swapping neighbors after the shape has recovered, and that solid-like and fluid-like tissues behave differently. They also report that tracking how many neighbors change early on predicts later remodeling better than shape and cell count alone, including in membrane movies of mouse mammary organoids.",
+    "why": "Shape alone can look fully recovered while the internal cell contacts have changed, so this suggests a cheap early measurement that could help track tissue memory in development or disease. The text supports the simulation and organoid results, but how general the link is to real tissues beyond these cases is not shown here.",
+    "background": "- Vertex model: a computer model in which cells are drawn as polyhedron-like shapes whose edges and faces can deform, used to study tissue mechanics.\n- Spheroid: a roughly round, multicellular clump of cells, often used as a lab stand-in for tissue.\n- Topological memory: a record kept in which cells touch which other cells, rather than in their positions or shape.\n- Neighbor swapping (T1-type change): when two cells lose contact with each other and new neighbors form, changing the contact network.\n- Solid-like vs fluid-like tissue: solid-like tissue resists rearrangement; fluid-like tissue flows and rearranges more easily.\n- Organoid: a small, lab-grown 3D tissue culture derived from cells, here mouse mammary cells imaged by membrane movies.\n- Forecasting error: how far predictions of later remodeling miss the measured values, used here to judge the value of an early measurement.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Macroscopic shape and cell-displacement fields are standard readouts of tissue mechanics, yet many internal cell packings share the same spherical outline and cells can slide past one another without swapping partners. What breaks this degeneracy -- what determines how much topological memory survives a deformation cycle, and what minimal observable captures it? As a spheroid in a three-dimensional vertex model regains its round outline after a motility pulse, its cells continue to lose their original neighbors. A weak pulse leaves a stable excess of altered contacts in solid-like tissue relative to age-matched undriven controls. In fluid-like tissue the gap narrows as the controls catch up. Pausing between equal bursts lets cells in fluid-like tissue move farther relative to their neighbors during the second burst while changing fewer partners on balance. Sliding along shared faces could accommodate this extra motion. Measuring excess contact change early in recoil improves forecasts based on pulse parameters and peak deformation. The error in predicting late remodeling falls by more than half after continuous pulses and by over a third after interrupted pulses. In membrane movies of six mouse mammary organoids growing without an imposed pulse, adding the first 33 minutes of contact change to shape and cell count cuts the error in forecasting cumulative remodeling over 132 minutes by 43% across held-out organoids.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34610",
    "title": "Stochastic Failure Dynamics in a Model Peptidoglycan Mesh under Hydrolysis and Mechanical Loading",

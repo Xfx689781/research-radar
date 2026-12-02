@@ -1,7 +1,53 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01811",
+   "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
+   "url": "https://arxiv.org/abs/2612.01811",
+   "authors": [
+    "Gianluca Peri",
+    "Francesco D'Angelo",
+    "Andrea Nocentini",
+    "Pier Paolo Panti",
+    "Duccio Fanelli"
+   ],
+   "label": "arXiv:2612.01811v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proposes using neural architecture search to tune LSTM networks for financial time series forecasting, as an alternative to hand-designed models like DeepLOB, and benchmarks them with a classification-with-rejection framing.",
+    "plain": "The paper looks at predicting short-term price movements in financial markets from order-book data, the record of buy and sell orders. Instead of relying on specially hand-built network designs, the authors let an automated search pick the network structure for a standard type of model called an LSTM. The text claims this works on several kinds of market data without manual changes, with only small losses in accuracy compared with the specialised designs.",
+    "why": "Specialised forecasting models are costly to design and tied to one data format, so a single automatically tuned model that adapts to different data would be practically useful. The paper's use of classification-with-rejection, where the model may decline to predict when unsure, is a new angle for this setting, according to the authors; the text alone does not show how much it matters in practice.",
+    "background": "- Time series: measurements recorded in order over time, such as prices.\n- Limit order book (LOB): the live list of pending buy and sell orders at each price level; \"top-of-the-book\" means only the best bid and ask.\n- LSTM (Long Short-Term Memory): a neural network type that handles sequences by keeping a running memory.\n- Neural Architecture Search (NAS): automated methods that search for a good network design rather than having a person choose it.\n- Inductive bias: built-in assumptions in a model's design that guide what it learns.\n- DeepLOB: an existing deep network designed specifically for order-book data, used here as the benchmark.\n- Classification with rejection: the model can abstain on uncertain cases instead of always giving an answer.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Modern machine learning models for financial time series forecasting, e.g. DeepLOB, leverage ad hoc architectures, characterized by strong inductive biases, to achieve state-of-the-art performance. We show that the architectural tailoring can be avoided, with minimal performance losses, by deploying appropriate NAS (Neural Architecture Search) techniques on LSTM (Long Short-Term Memory) models. The result of this novel paradigm is a machine learning framework capable of working on diverse kinds of financial time series data (e.g. top-of-the-book data, full LOB, etc.) without any adjustments. Furthermore, our benchmarking efforts employ the lens of classification-with-rejection, that to the best of the authors' knowledge has not been used before in this context, despite its relevance for it.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02245",
+   "title": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
+   "url": "https://arxiv.org/abs/2612.02245",
+   "authors": [
+    "Luciano Juvinski"
+   ],
+   "label": "arXiv:2612.02245v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A comparative analysis of how exposed virtual asset service providers in Brazil and the United States are to quantum cryptanalysis, benchmarked against banks and public blockchains (Bitcoin, Ethereum, Solana), with case studies of several named firms.",
+    "plain": "The paper asks what happens to crypto exchanges and custodians if future quantum computers can break the cryptographic keys that protect digital assets. It argues these firms resemble banks more than public blockchains, because one organization can coordinate a migration to safer keys and move client assets together. The authors compare three exposure profiles, gather recent estimates of exposed keys on Bitcoin, Ethereum and Solana, and conclude that the remaining risk sits mainly in native crypto assets held in custody, which follow each protocol's upgrade schedule.",
+    "why": "Quantum risk to digital-asset security is a live policy and industry question, and the paper ties it to regulation and to who controls migration. The text does not show how strong the supporting evidence is, so readers should treat its comparative conclusions as the authors' argument rather than settled findings.",
+    "background": "- Public-key cryptography: a lock-and-key system where a public address can be shared, but the matching private key must stay secret to authorize transactions.\n- Quantum cryptanalysis: using future quantum computers to derive private keys from public information, which could break current signature schemes.\n- Exposed keys: on some blockchains, a public key becomes visible on-chain once funds are spent from an address, leaving it permanently open to such attacks.\n- VASPs (virtual asset service providers): firms such as exchanges and custodians that hold or move crypto for clients; they are roughly analogous to banks in this framing.\n- Custody and tokenization: custody means a firm holds the keys for clients; tokenized assets are real-world assets represented by tokens, with ownership records kept off-chain.\n- Prudential supervision: regulatory oversight of financial firms' safety and soundness.\n- Protocol upgrade: a coordinated change to a blockchain's rules, which requires broad participant agreement.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service providers, or VASPs, in Brazil and the United States. It argues that, in the face of this risk, these providers have more in common with banks than with the public blockchains where their assets live. Like banks, they operate under prudential supervision, concentrate the migration decision in a single organization, protect keys in their own infrastructure, and can migrate all client assets in a coordinated way. Public blockchains, on the other hand, expose keys permanently and depend on distributed governance and on the individual action of millions of users. The paper compares the three exposure profiles, gathers recent estimates of exposed keys in Bitcoin, Ethereum, and Solana, and analyzes cases such as Anchorage Digital, DTCC, Nuclea, Parfin, and Liqi. It finds that the remaining exposure is concentrated in native crypto assets held in custody, which follow the upgrade schedule of each protocol, while tokenized assets with off-chain ownership records can be reconciled even after a severe event.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34171",
    "title": "Rank-size analysis of optimal portfolio weights with a reverse-engineering application",

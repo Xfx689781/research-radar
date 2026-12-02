@@ -1,7 +1,50 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00271",
+   "title": "The single-trace BPS cohomology in 4d and 3d",
+   "url": "https://arxiv.org/abs/2612.00271",
+   "authors": [
+    "Connor Behan",
+    "Davide Gaiotto"
+   ],
+   "label": "arXiv:2612.00271v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper uses twisted holography (a correspondence linking a gauge theory's BPS operators to closed strings in a B-model background) to organize the calculation of single-trace BPS spectra in several 4d N=1 and 3d N=2 gauge theories at large N and tree level.",
+    "plain": "The paper is about counting the simplest stable building blocks (called BPS states) in certain quantum field theories, the mathematical models physicists use for particles and their interactions. The authors borrow ideas from a duality between these theories and string-like objects in a different geometric setting, which they use to organize and simplify the counting. They report that their counts match the predictions of supergravity (gravity-based) descriptions for three specific theories: Leigh-Strassler, conifold and ABJM.",
+    "why": "The text reports agreement with known supergravity spectra for three well-studied theories, which is a consistency check rather than a new physical discovery. It may be of interest to researchers working on holography and BPS counting, but the abstract alone does not show how broadly the method extends.",
+    "background": "- Gauge theory: a quantum field theory built from symmetry groups (here with N colours in the large-N limit).\n- BPS states: special states protected by supersymmetry, whose counts are often stable under changes in coupling.\n- Supersymmetry (N=1 in 4d, N=2 in 3d): the number of symmetry generators relating bosons and fermions.\n- Single-trace operators: gauge-invariant combinations built from a single chain of fields.\n- Holography / AdS-CFT: a correspondence between a gauge theory and a gravity theory in one higher dimension.\n- Twisted holography: a version relating gauge theories to B-model topological strings on a complex geometry.\n- Superpotential and Chern-Simons terms: specific interaction terms in the theory's Lagrangian.\n- Supergravity: the low-energy gravity description used for the comparison; tree level means leading-order calculation without quantum loop corrections.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We apply ideas from twisted holography to organize and simplify the calculation of spaces of BPS states in several 4d ${\\cal N}=1$ and 3d ${\\cal N}=2$ gauge theories. At large $N$ and tree level, single-trace BPS operators match B-model closed strings, and superpotential and Chern-Simons couplings match deformations of the B-model background. Our results agree with the supergravity BPS spectra of the Leigh-Strassler, conifold and ABJM theories.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01398",
+   "title": "Anomaly cancellation and the existence of gauge-invariant Weyl measures on the lattice",
+   "url": "https://arxiv.org/abs/2612.01398",
+   "authors": [
+    "Xing-Bo Yuan"
+   ],
+   "label": "arXiv:2612.01398v1",
+   "primary_category": "hep-lat",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves that, on rectangular four-torus lattices with Wilson and kernel mass one, a gauge-invariant local integration measure for overlap Weyl fermions exists exactly when the cubic anomaly (including mixed terms) and Witten's SU(2) anomaly on the long-root SU(2) of each simple factor cancel, extending Craig's construction to all such spectra.",
+    "plain": "Physicists want to put chiral particles, whose left- and right-handed versions behave differently, onto a computer lattice without breaking the gauge symmetry that governs their forces. This paper asks when that is possible on a simple grid shaped like a four-dimensional torus. The authors find that it works precisely when two specific mathematical \"anomaly\" sums cancel, and they build the required measure explicitly for such cases.",
+    "why": "It settles a precise existence question for lattice chiral gauge theories, which have been hard to formulate, and it explicitly covers the Standard Model and a single 16 of Spin(10). The text also says lattice tori miss some anomalies (mixed gauge-gravitational and certain global ones), so the equivalence is limited to these geometries; its wider physical significance is for the authors and specialists to judge.",
+    "background": "- Weyl fermion: a massless particle with a definite handedness; chiral gauge theories use these.\n- Gauge symmetry: the rule-based symmetry (like SU(2) or SU(3)) that governs forces between particles.\n- Lattice: a discrete grid of points used to make quantum field theory computable; a torus is a grid with periodic edges.\n- Anomaly: a quantum inconsistency that breaks a classical symmetry; anomaly cancellation is needed for a consistent theory.\n- Cubic anomaly and Witten's SU(2) anomaly: two specific anomaly conditions; the cubic one is a sum over charges cubed.\n- Overlap fermions and Wilson parameter: a lattice formulation of chiral fermions and its tuning parameter.\n- Integration measure: the rule for summing over field configurations in a path integral; here it must be local and gauge-invariant.\n- Global anomalies and torsion of the fundamental group: topological obstructions beyond local calculations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Overlap Weyl fermions define chiral gauge theories on the lattice once a smooth, local and gauge-invariant integration measure is found. L\\\"uscher constructed such a measure for anomaly-free abelian theories, under an additional odd-charge multiplicity assumption in sectors with magnetic flux. We show that, for every compact connected gauge group, on rectangular lattice four-tori at Wilson parameter and kernel mass one and for sufficiently smooth gauge fields, such a measure exists if and only if two anomalies cancel: the cubic anomaly on the whole Lie algebra, including its mixed terms, and Witten's $\\mathrm{SU}(2)$ anomaly on the long-root $\\mathrm{SU}(2)$ of every simple factor. The proof constructs the current explicitly, and its key steps do not depend on the representation: ordered colour traces control locality, and a reduction of five-dimensional histories to long-root subgroups controls integrability. Every spectrum that is anomaly-free in the continuum thus admits the lattice measure, but the converse fails: lattice tori do not detect the mixed gauge-gravitational anomaly and, when the torsion of the fundamental group is not cyclic, certain further global anomalies; for example, a trifundamental Weyl fermion admits a lattice measure on every lattice torus but is anomalous on other spacetimes. The result extends Craig's recent construction to every spectrum satisfying the two anomaly-cancellation conditions. In particular, it treats the Standard Model directly and establishes the existence of a local measure for a single $\\mathbf{16}$ of $\\mathrm{Spin}(10)$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2610.15905",
    "title": "Quantum limit cycles from phase coupling: A framework for NISQ thermodynamic devices",

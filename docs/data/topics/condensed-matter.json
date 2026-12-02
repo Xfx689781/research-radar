@@ -1,7 +1,53 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01370",
+   "title": "Scatterings of ultracold atoms in mixed dimensions",
+   "url": "https://arxiv.org/abs/2612.01370",
+   "authors": [
+    "Chenzheng Yu",
+    "Shina Tan"
+   ],
+   "label": "arXiv:2612.01370v1",
+   "primary_category": "cond-mat.quant-gas",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Theoretical study of two-body scattering between a three-dimensional ultracold atom and a second atom confined to quasi-two-dimensional or quasi-one-dimensional motion by a harmonic trap, covering cross sections, scattering parameters, low-energy resonances versus 1/a, and expansions for small scattering length.",
+    "plain": "This paper studies what happens when two atoms collide at very low temperatures, with one atom free to move in three dimensions and the other squeezed by a trap so it can only move freely in two dimensions (or one). The authors define the collision measures for this \"mixed dimensions\" setup and compute them numerically. They report a series of resonances as the interaction strength is varied, give approximate positions for these resonances when the scattering length is positive and small compared with the trap size, and expand the results in powers of the scattering length when it is small in magnitude.",
+    "why": "Ultracold atom experiments can confine atoms to lower dimensions, so knowing how collisions behave in mixed dimensions helps interpret such experiments. The text does not say what specific experiments or applications it connects to, so that link is not established here.",
+    "background": "- Ultracold atoms: atoms cooled to temperatures near absolute zero, where quantum effects dominate collisions.\n- Scattering length (a): a single number summarizing how strongly two atoms interact at low energy; its inverse 1/a controls how close the system is to a resonance.\n- Scattering cross section: a measure of how likely and in what ways colliding particles deflect or interact.\n- Elastic vs. inelastic scattering: elastic means the atoms keep their internal energy; inelastic means some energy is converted into other forms.\n- Harmonic confinement: a trap that holds particles like a spring; a strong trap freezes motion in one or more directions, producing effectively 2D or 1D motion, with confinement length l_perp setting the scale.\n- Resonance: a sharp peak in scattering behavior when the interaction strength hits a particular value.\n- Prior work: builds on Nishida and Tan (2008, 2010) papers, which the text cites but does not describe.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Based on previous studies in Y. Nishida and S. Tan, Phys. Rev. Lett. 101, 170401 (2008) and Phys. Rev. A 82, 062713 (2010), we investigate the scatterings of two ultracold atoms in mixed dimensions (with one atom being free to move in three dimensions, while the other atom being confined by some harmonic potential to quasi-two-dimensions or quasi-one-dimension), with particular emphasis on the low-energy regime. We define the elastic and the inelastic scattering cross sections and many scattering parameters in mixed dimensions, find their relationships, and numerically compute them. These numerical results demonstrate the presence of a series of resonances as one varies $1/a$, where $a$ is the atomic scattering length. We show approximate formulas for the resonance positions when $a$ is positive and much smaller than the harmonic confinement length $l_\\perp$. For $|a|\\ll l_\\perp$ we expand the scattering cross sections and the scattering parameters in powers of $a$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01899",
+   "title": "Half-integer non-Abelian topological insulators",
+   "url": "https://arxiv.org/abs/2612.01899",
+   "authors": [
+    "Hanchao Wu",
+    "Huisheng Xu",
+    "Luqi Yuan",
+    "Liang Jin"
+   ],
+   "label": "arXiv:2612.01899v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper introduces half-integer non-Abelian topological phases in condensed matter, treating a Hamiltonian and its inversion counterpart together to obtain a quantized geometric-phase sum rule, non-Hermitian analytic continuation, and a gap-resolved bulk-boundary correspondence for counting edge states.",
+    "plain": "The paper studies a way of classifying the electronic behavior of certain crystal-like materials, where the quantum states of electrons carry tangled \"memory\" (geometric phases) that normally resist clean counting. The authors pair a material's description with its mirror-image version (under inversion) and show that the combined description gives a whole-number label, while a single description can carry a half-integer label tied to unpaired edge states. They test this on a tunable multiband lattice model, where they report switching of edge-state location and interface effects.",
+    "why": "It extends topological band theory beyond the symmetry settings where non-Abelian topology has so far been well controlled, and it links edge-state counting to a geometric origin. Its practical relevance to devices or other fields is not established in the text, and the claims rest on a theoretical model rather than experiments described here.",
+    "background": "- Topological insulator: a material that conducts only at its edges or surfaces while its interior is insulating, with the edge behavior protected by a mathematical invariant.\n- Bloch band: the set of allowed electron energy levels in a repeating crystal lattice, as a function of momentum.\n- Geometric (Berry-type) phase: a phase acquired by a quantum state as its parameters are varied around a loop; it can encode topology.\n- Non-Abelian topology: a case where several bands are entangled and must be treated together, so their phases do not simply add up.\n- Inversion symmetry: a symmetry where the system looks the same when every point is reflected through a central point.\n- Half-integer invariant: a topological label that takes values like 1/2, 3/2, which corresponds to an unpaired edge state.\n- Bulk-boundary correspondence: the principle that the count of edge states is set by the bulk topology.\n- Non-Hermitian continuation: extending a physical model to a mathematical version with gain or loss, used here as a tool to reveal the origin of the invariant.\n- Temporal interface: a boundary in time where a system's properties abruptly change, used to probe scattering.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Integer non-Abelian topological phases with inversion symmetry or related combined symmetries have expanded the scope of topological band theory; however, further exploration of non-Abelian topology without these symmetries has been hindered by non-quantized geometric phases arising from tangled Bloch bands. Here, we discover half-integer non-Abelian topological phases and develop a unified framework by treating a Hamiltonian and its inversion counterpart on equal footing. We demonstrate that the geometric phases of corresponding bands obey a quantized sum rule; the combined description admits an integer-valued topological characterization, whereas either Hamiltonian alone can exhibit half-integer topology associated with unpaired edge states. Through non-Hermitian analytic continuation, we reveal the geometric origin of half-integer topology and establish a gap-resolved bulk-boundary correspondence predicting the number of edge states in each band gap. Applying this framework to a tunable multiband lattice model, we demonstrate unique half-integer topological phenomena, including topological-phase-transition-induced switching of edge state localization and arrangement-dependent interface phenomena. Temporal-interface scattering provides signatures of these transitions. Our findings pave the way for the characterization and manipulation of half-integer non-Abelian topology, opening new opportunities for engineering topological matter.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34145",
    "title": "Nontrivial criticality and weakly first-order transitions in the frustrated spin-1 chain with single-ion anisotropy",

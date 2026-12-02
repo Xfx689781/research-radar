@@ -1,7 +1,51 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02286",
+   "title": "Real-Time TDDFT with the Skala Neural-Network Functional: Excitation Energies and Current-Density Correction",
+   "url": "https://arxiv.org/abs/2612.02286",
+   "authors": [
+    "Pulkit Joshi",
+    "Marek Sierka"
+   ],
+   "label": "arXiv:2612.02286v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper implements the neural-network exchange-correlation functional Skala in TURBOMOLE via GauXC and benchmarks it for real-time TDDFT excitation energies on QUEST valence states, with a current-density-corrected kinetic energy density.",
+    "plain": "The paper tests a machine-learned recipe for approximating how electrons interact inside molecular calculations, and asks how well it predicts the energies at which molecules absorb light. The authors built the method into a standard quantum chemistry program and compared it against several established approaches on a published benchmark set. They also tested a correction that accounts for electron current flow, which lowered the predicted excitation energies slightly.",
+    "why": "Neural-network functionals are being developed to improve the accuracy of quantum chemistry calculations, and this work checks one of them on excited states, which it was not trained on. The results are mixed: it does well on some classes of states and worse on charge-transfer and Rydberg states, so the paper is best read as a careful benchmark rather than a general claim of superiority.",
+    "background": "- Density functional theory (DFT): a method that computes molecular electron behaviour from electron density, using an approximate \"exchange-correlation\" term that carries most of the difficulty.\n- Time-dependent DFT (TDDFT): an extension used to predict excited states, i.e. the energies at which molecules absorb light.\n- Real-time TDDFT: simulates how electron density evolves in time under a light pulse, rather than solving for excitations directly.\n- Skala: a neural-network exchange-correlation functional; the paper states it has no exact exchange and was not trained on excitation energies.\n- Valence and Rydberg states: valence states involve bonding-type electrons; Rydberg states are diffuse, highly extended excitations.\n- Charge-transfer states: excitations where electron density moves substantially from one part of a molecule to another.\n- Mean absolute error (MAE) in eV: average size of the prediction error against reference values; smaller is better.\n- Functional names (PBE0, CAM-B3LYP, TPSS, r2SCAN): established approximations to the exchange-correlation term used for comparison.\n- QUEST database: a published benchmark set of excitation energies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We report the implementation of the neural-network exchange-correlation functional Skala in TURBOMOLE through GauXC and its use in real-time time-dependent density functional theory with the current-corrected kinetic energy density. Although Skala contains no exact exchange and was trained without molecular excitation energies, it gives a mean absolute error of 0.21 eV for 34 bright valence states selected from the QUEST database, compared with 0.26 eV for CAM-B3LYP and 0.39 eV for the meta-generalized gradient approximations TPSS and r$^2$SCAN, and for the 26 $\\pi\\to\\pi^*$ states among them it has the smallest mean absolute error of the nine functionals tested. It is less accurate than PBE0 and CAM-B3LYP for the compounds of the QUEST charge-transfer set, where its error increases with the charge-transfer character assigned in QUEST, and for Rydberg states in the def2-TZVPD basis set; over all 49 valence states its mean absolute error of 0.24 eV is close to the 0.23 eV of CAM-B3LYP. The current correction lowers all 50 valence excitation energies examined, by 0.022 eV on average for $\\pi\\to\\pi^*$ states and by up to 0.306 eV for $n\\to\\pi^*$ and $\\sigma\\to\\pi^*$ states of small molecules, in agreement with a first-order estimate, and changes the mean absolute errors by 0.02 eV or less.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02427",
+   "title": "Exact virial relation linking kinetic correlation and total energy for approximate density functionals",
+   "url": "https://arxiv.org/abs/2612.02427",
+   "authors": [
+    "Raina Y. Xu",
+    "Viktor N. Staroverov"
+   ],
+   "label": "arXiv:2612.02427v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper shows that the total energy from common density-functional approximations satisfies the exact virial relation T_s + T_c = -E (for atoms and stationary molecular geometries in the complete-basis-set limit), with T_c defined through uniform coordinate scaling of the correlation functional.",
+    "plain": "Computer models of electrons in atoms and molecules often rely on approximate formulas, called density functionals, to estimate energy. This paper checks whether those approximate formulas still obey a classic exact rule, the virial relation, that ties together different kinds of energy. The authors report that they do, for atoms and for molecules at stable geometries, when the calculations use sufficiently large sets of basis functions.",
+    "why": "The result suggests a practical way to get a hard-to-compute piece of energy, the kinetic correlation energy, directly from quantities that are easier to obtain. It may matter for developers of density functionals, though the text alone does not show how widely this would be used.",
+    "background": "- Density functional: a formula that estimates a system's energy from its electron density, the distribution of electrons in space.\n- Virial relation: an exact identity relating kinetic (motion) energy and potential (interaction) energy in a stable system.\n- Kinetic correlation energy: the part of the motion energy caused by electrons avoiding one another, not captured by the simple non-interacting picture.\n- Uniform coordinate scaling: stretching or shrinking all electron positions by the same factor, used to define the kinetic correlation energy.\n- Complete-basis-set limit: the idealized result when the set of mathematical functions used in the calculation is made as large as needed.\n- Nuclear-force term: an extra correction needed for molecular geometries that are not at equilibrium, where atomic nuclei feel net forces.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that the self-consistent total energy $E$ obtained with common density-functional approximations obeys the virial relation $T_{\\rm s}+T_{\\rm c}=-E$ for atoms and stationary molecular geometries in the complete-basis-set limit, as though the functional were exact. Here, $T_{\\rm s}$ is the noninteracting kinetic energy and $T_{\\rm c}$ is the kinetic correlation energy defined by the uniform-coordinate-scaling response of the correlation functional. Although approximate correlation functionals are generally nonhomogeneous under this scaling, the coordinate-scaling expression for $T_{\\rm c}$ provides precisely the kinetic$\\unicode{x2013}$potential weighting required for the virial relation to hold. For nonstationary molecular geometries, the relation includes an additional nuclear-force term. It follows that, with sufficiently flexible basis sets, $T_{\\rm c}$ can be evaluated for approximate density functionals directly from $E$, $T_{\\rm s}$, and nuclear gradients when necessary.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33377",
    "title": "Dressed Time-Dependent Density Functional Theory: Opening and Closing a Pandora's box",

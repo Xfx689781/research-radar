@@ -1,7 +1,51 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01306",
+   "title": "Characterizations of Amenable $W^{*}$-Dynamical Systems via Furstenberg Entropy",
+   "url": "https://arxiv.org/abs/2612.01306",
+   "authors": [
+    "Beomrae Jang",
+    "Hun Hee Lee",
+    "Ebrahim Samei"
+   ],
+   "label": "arXiv:2612.01306v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper relates amenability of W*-dynamical systems (noncommutative analogues of group actions on spaces) to maximality of Furstenberg entropy, proves one direction under rapid decay of the group, shows the converse can fail in the noncommutative setting, and gives equivalent characterizations via the Poisson boundary and the noncommutative Radon–Nikodym factor.",
+    "plain": "The paper studies when a mathematical system built from a group acting on a noncommutative space (a setting where the usual notion of \"points\" is replaced by operator algebras) is \"amenable,\" meaning it behaves in a nearly averaging-friendly way. It uses a measure of randomness called Furstenberg entropy to test this property. The authors show one direction of the link under a condition called rapid decay, prove a converse under different assumptions, and find that the converse does not hold in general, using a constructed noncommutative counterexample.",
+    "why": "The result clarifies where the classical link between entropy and amenability, known for ordinary group actions, stops working once the setting becomes noncommutative. It is a specialist contribution; its wider significance beyond operator algebras and group dynamics is not stated in the text.",
+    "background": "- Group action: a group (a set of symmetries with a combining rule) acting on a space by transformations.\n- Amenability: a property of groups or systems that allows a kind of approximately invariant averaging; widely studied in analysis.\n- W*-dynamical system: a group acting on a von Neumann algebra, the noncommutative counterpart of a measure space.\n- Furstenberg entropy: an entropy-type invariant of a group action, measuring how much randomness a boundary-type structure carries.\n- Poisson boundary: a canonical boundary of a random walk on a group, used to compute Furstenberg entropy.\n- Rapid decay property: a technical condition on a group's operator norms, satisfied by many familiar groups.\n- Radon–Nikodym factor: a density-type object relating two measures; here its noncommutative version.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study characterizations of amenable $W^{*}$-dynamical systems via Furstenberg entropy. We first show that, if a countable discrete group has the rapid decay property, then the Furstenberg entropy of the associated crossed product is maximal. Conversely, we prove that maximality of the Furstenberg entropy implies amenability under different assumption. In contrast to the classical setting, however, we also show that the converse fails in general by constructing a genuinely noncommutative counterexample. Finally, we obtain several equivalent characterizations of the maximality of Furstenberg entropy in terms of the Poisson boundary and the noncommutative Radon--Nikodym factor.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00462",
+   "title": "A Poincar\\'e-Birkhoff Theorem for Non-Convex Billiard Tables",
+   "url": "https://arxiv.org/abs/2612.00462",
+   "authors": [
+    "Tobias Witt"
+   ],
+   "label": "arXiv:2612.00462v1",
+   "primary_category": "math.SG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "For billiard tables with possibly non-convex, disk-like boundaries, the paper proves infinitely many primitive periodic orbits with prescribed linkings and quadratic growth under a sharp condition on a pair of intersecting 2-bounce orbits, using a generalized Morse index tied to symplectic field theory.",
+    "plain": "This paper studies closed paths a ball can take when it bounces around inside a billiard table, a flat region with a curved edge. The authors show that, under a specific condition on two particular bouncing paths that cross each other, there are infinitely many distinct closed paths of a certain type, and the number of bounce points in them grows quickly. They say these paths differ from those predicted by the classical Poincaré-Birkhoff theorem for elliptic tables.",
+    "why": "Counting periodic billiard orbits is a long-standing question in dynamical systems, and the paper extends results beyond convex tables, where the usual tools are more straightforward. The text links the work to holomorphic curve methods from symplectic field theory, though how far that connection reaches cannot be judged from the abstract alone.",
+    "background": "- Billiard table: a region whose boundary the ball reflects off; the path is a billiard orbit.\n- Periodic orbit: a path that eventually repeats exactly.\n- 2-bounce orbit: a path that hits the boundary twice and closes up.\n- Convex vs. non-convex boundary: convex curves bulge outward everywhere; non-convex ones have inward dips.\n- Elliptic table: a table whose billiard dynamics behave in a regular, stable way near certain orbits.\n- Poincaré-Birkhoff theorem: a classical result guaranteeing periodic orbits of certain types under twist-map conditions.\n- Linking and Morse index: topological labels for how orbits wind around each other, and a counting tool from calculus of variations.\n- Symplectic field theory: a modern framework using holomorphic curves to count and classify such orbits.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Consider a disk-like billiard table with smooth, possibly non-convex boundary, admitting an intersecting pair of 2-bounce orbits A and B. Under a sharp condition on the lengths and endpoint curvatures of A and B, we prove the existence of infinitely many primitive periodic orbits with prescribed linkings and quadratic growth in the number of bounce points. For elliptic billiard tables, these are distinct from the orbits predicted by the classical Poincar\\'e-Birkhoff theorem. The proof builds on a generalization of the Morse index that ties the billiard geometry and holomorphic curve methods from symplectic field theory in a sharp quantitative way.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34165",
    "title": "Entropic continuity of Lyapunov exponents in arbitrary dimension",

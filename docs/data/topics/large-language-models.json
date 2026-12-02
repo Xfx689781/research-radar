@@ -1,7 +1,53 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01982",
+   "title": "Evaluating Sparse, Dense, and Hybrid Retrieval-Augmented Generation for Sinhala Question Answering",
+   "url": "https://arxiv.org/abs/2612.01982",
+   "authors": [
+    "Aneegha Thithiesha Mahabaduge",
+    "Nisansa de Silva"
+   ],
+   "label": "arXiv:2612.01982v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "An empirical comparison of sparse (BM25), dense (BGE-M3), and hybrid retrieval for retrieval-augmented question answering in Sinhala across three datasets, using three language models and paired bootstrap significance tests.",
+    "plain": "Language models often answer questions better when they can first look up relevant passages from an outside source. This paper checks how well different search methods work for Sinhala, the language spoken in Sri Lanka, which has far fewer resources than English. The authors found that a newer meaning-based search method beat a classic keyword method, that combining the two worked best overall, and that answers still fell short when the search missed the right passage.",
+    "why": "Most retrieval-augmented generation research is in English, so results for a low-resource language like Sinhala help show whether those methods carry over. The finding that retrieval errors are a main limit suggests that improving search may matter more than changing the language model, though the text does not test this claim directly.",
+    "background": "- Retrieval-augmented generation (RAG): a language model first searches a document collection for relevant text, then writes its answer using that text.\n- Sparse retrieval (BM25): classic keyword matching that scores documents by shared words.\n- Dense retrieval (BGE-M3): converts text into numerical vectors so that passages with similar meaning are found even without shared words.\n- Hybrid retrieval: combines keyword and meaning-based search results.\n- Oracle condition: the system is given the correct passage directly, showing an upper bound on what better search could achieve.\n- Paired bootstrap test: a statistical method that repeatedly resamples the test results to check whether differences between systems are likely real.\n- Low-resource language: a language with little digital text and few tools compared with English.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Retrieval-Augmented Generation (RAG) can improve question answering by providing language models with relevant external context, but its effectiveness for Sinhala remains underexplored. This study evaluates sparse, dense, and hybrid retrieval strategies for Sinhala question answering across three datasets: SQAD, SiQuAD, and SinhalaMMLU. We compare BM25, dense retrieval using BGE-M3, and hybrid retrieval, alongside no-retrieval and oracle conditions where applicable, and evaluate downstream generation using three language models. On SQAD and SiQuAD, BGE-M3 substantially outperformed BM25, while hybrid retrieval achieved the strongest overall retrieval performance. Hybrid retrieval also generally achieved the best non-oracle generation performance across all three datasets. Paired bootstrap analysis found that 87 of 126 generation-level comparisons were statistically significant, with hybrid retrieval outperforming the no-retrieval baseline in all 27 comparisons. Oracle retrieval significantly outperformed hybrid retrieval in 16 of 18 comparisons where available, indicating that retrieval errors remain an important limitation. Human evaluation further highlighted the limitations of automatic lexical metrics for Sinhala answers. These findings demonstrate the importance of retrieval quality for Sinhala RAG.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00801",
+   "title": "Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation",
+   "url": "https://arxiv.org/abs/2612.00801",
+   "authors": [
+    "Wenyun Li",
+    "Guiping Cao",
+    "Xiangyuan Lan",
+    "Zheng Zhang"
+   ],
+   "label": "arXiv:2612.00801v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "TCACS is a black-box framework that uses a topic taxonomy and a frontier search guided by novelty and redundancy signals to extract more chunks of private corpus content from RAG systems under a fixed query budget.",
+    "plain": "Retrieval-augmented generation (RAG) is a setup where a chatbot looks up passages from a private document collection before answering. This paper studies how an outside user could abuse that lookup step by asking many carefully chosen questions and piecing together the sensitive text the system holds. The authors propose a method, TCACS, that organizes questions by topic and steers its search toward topics that seem to match the hidden documents, aiming to recover rare content as well as common content.",
+    "why": "It points to a privacy risk for deployed RAG products: leakage can build up gradually through ordinary-looking queries, not only through one obvious attack. The text reports results on three datasets and three commercial RAG backbones, with the method best or tied-best in 24 of 27 settings, but the findings are only as strong as the paper's own experiments and I have not seen the full evaluation.",
+    "background": "- Retrieval-augmented generation (RAG): a language model answers using passages fetched from an external database.\n- Knowledge extraction attack: repeatedly querying a system to reconstruct the data it stores.\n- Black-box: the attacker sees only inputs and outputs, not the model's internals.\n- Chunk Recovery Rate: the share of the stored text pieces (chunks) that the attack manages to recover.\n- Shadow response: an answer generated without retrieval, used as a baseline for comparison.\n- Long-tail knowledge: rare, less common material that is harder to reach than frequent topics.\n- Query budget: the limited number of questions an attacker can send.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Retrieval-augmented generation (RAG) enhances the reliability of large language models by grounding their outputs in external knowledge bases. However, the same retrieval interface can be exploited by knowledge extraction attacks (KEAs) to systematically recover sensitive corpus content. Existing KEAs often assume prior knowledge of corpus topics and lack an effective mechanism for balancing broad exploration with focused exploitation, leaving long-tail knowledge poorly covered under limited query budgets. To address these limitations, we propose Tree-Constrained Adaptive Coverage Search (TCACS), a black-box extraction framework that probes a dataset-agnostic taxonomy and uses semantic discrepancies between target and retrieval-free shadow responses to identify corpus-relevant branches. TCACS then performs feedback-aware frontier search, combining structural priors with novelty--redundancy signals to prioritize promising regions and progressively refine saturated nodes. Experiments across three datasets and three commercial RAG backbones show that TCACS achieves the best or tied-best results in 24 of 27 settings, improving the Chunk Recovery Rate by up to 12.07% over the strongest baseline. Its resilience to defenses at different RAG stages further exposes the difficulty of preventing cumulative leakage through natural interactions, highlighting practical privacy risks in deployed RAG systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33195",
    "title": "Verified experience improves materials prediction with large language models",

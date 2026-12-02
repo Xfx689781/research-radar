@@ -1,7 +1,49 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02266",
+   "title": "Finite generation of Cox rings of Kontsevich spaces of rational quartics",
+   "url": "https://arxiv.org/abs/2612.02266",
+   "authors": [
+    "Alex Massarenti"
+   ],
+   "label": "arXiv:2612.02266v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves that the Cox ring of the Kontsevich moduli space of degree-4 rational curves in P^r is finitely generated for every r ≥ 1, by showing these spaces are of Fano type (Mori dream spaces with log terminal total coordinate spaces).",
+    "plain": "The paper studies a geometric space whose points parametrize rational curves of degree 4 sitting inside projective space of dimension r. It asks whether a certain algebraic object attached to that space, its Cox ring, can be described by a finite list of generators. The authors show that it can, for every dimension r, by proving the space has a special \"Fano type\" structure.",
+    "why": "Finite generation of Cox rings is a central question for deciding whether a space behaves well under standard tools of birational geometry, such as running a Mori program. The text is short and gives only the main statement, so it does not show what further consequences follow or how the methods extend beyond quartic curves.",
+    "background": "- Moduli space of stable maps (Kontsevich space): a space whose points are maps from curves of a given genus and degree into a target space; here genus 0, degree 4, target P^r.\n- Projective space P^r: the space of lines through the origin in r+1 dimensions, a standard model for geometry.\n- Cox ring: an algebraic ring that records all the divisors (combinations of hypersurfaces) on a space at once; finite generation means a finite list of building blocks suffices.\n- Mori dream space: a space whose birational behaviour is well controlled because its Cox ring is finitely generated.\n- Fano type and log terminal singularities: conditions on how mild the singularities are and how positive the canonical class is; they imply finite generation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that the Cox ring of the Kontsevich moduli space $\\overline M_{0,0}(\\mathbb{P}^r,4)$ is finitely generated for every $r\\ge1$. More precisely, these spaces are of Fano type; that is, they are Mori dream spaces and their total coordinate spaces have log terminal singularities.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00526",
+   "title": "The categorical Hilbert square and the two double EPW sextics of a Gushel-Mukai fourfold",
+   "url": "https://arxiv.org/abs/2612.00526",
+   "authors": [
+    "Lucas Li Bassi"
+   ],
+   "label": "arXiv:2612.00526v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper shows that the derived category of each smooth double EPW sextic attached to an ordinary Gushel-Mukai fourfold is equivalent to the categorical Hilbert square of the fourfold's Kuznetsov component, realizes these covers as moduli spaces of stable objects, and constructs an untwisted Fourier-Mukai equivalence between the two sides for suitable stability conditions.",
+    "plain": "The paper studies a certain four-dimensional shape (a Gushel-Mukai fourfold, a type of algebraic variety defined by polynomial equations) and two related higher-dimensional spaces, called double EPW sextics, that are built from it. The authors show that the way these related spaces can be described by their \"categories of objects\" matches a construction called the categorical Hilbert square. They also describe each of these spaces as a family of stable objects, and for some special cases they find a transformation between the two spaces that is different from one already known.",
+    "why": "Equivalences between derived categories are a central way mathematicians test whether two geometric objects are \"the same\" from a homological viewpoint, so a new explicit equivalence for discriminant-twenty fourfolds is of interest to specialists in this area. The text does not say how this connects to applications outside algebraic geometry, so beyond that field the impact is unclear.",
+    "background": "- Algebraic variety: a space cut out by polynomial equations; a fourfold is a complex dimension-four version.\n- Derived category: a large algebraic bookkeeping structure that records the objects and maps of a variety; two varieties with equivalent derived categories share many hidden properties.\n- Fourier-Mukai equivalence: a standard kind of transformation between derived categories, defined by a kernel object.\n- Gushel-Mukai fourfold and Kuznetsov component: a specific class of fourfolds and a piece of its derived category that carries most of its interesting structure.\n- EPW sextic: a special hyperkähler (symplectic, highly symmetric) variety; the double version is a double cover of it.\n- Moduli space of stable objects: a parameter space whose points are stable objects of a category, depending on a chosen stability condition.\n- Discriminant: an integer invariant of the fourfold that classifies its type.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A smooth ordinary complex Gushel-Mukai fourfold determines two double EPW sextics. We show that the derived category of each smooth cover is equivalent to the categorical Hilbert square of the Kuznetsov component of the fourfold. We realize each such cover, with its hyperplane polarization, as a moduli space of stable objects. When both covers are smooth, the same stability condition realizes both. More generally, for every primitive algebraic Mukai class v of square two and every v-generic stability condition in the distinguished component, we construct an untwisted Fourier-Mukai equivalence from the derived category of the moduli space to the categorical Hilbert square. It sends the ideal of each point to the determinant-normalized equivariant square of the corresponding stable object. For some fourfolds of discriminant twenty, a suitable choice of stability condition and phase lifts gives an equivalence between the smooth covers that admits no vector bundle kernel in degree zero and hence differs from the known rank-eight transform.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33771",
    "title": "Semiorthogonal decompositions of limit categories for symmetric stacks",

@@ -1,7 +1,62 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01441",
+   "title": "Guided wave spectral monitoring for defect detection in moving wires",
+   "url": "https://arxiv.org/abs/2612.01441",
+   "authors": [
+    "Georg Watzl",
+    "Wolfgang Haderer",
+    "Klarissa Meirer",
+    "Edgar Scherleitner",
+    "Dominik Katzler",
+    "Johannes Kronsteiner",
+    "Clemens Gr\\\"unsteidl"
+   ],
+   "label": "arXiv:2612.01441v1",
+   "primary_category": "physics.class-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A guided-wave ultrasonic method that uses the axial motion of an aluminum wire as a natural scan, with a local 2D Fourier transform revealing defect-scattering branches whose wavenumbers are sums or differences of incident and scattered modes, demonstrated with laser-ultrasonic measurements on artificially defected wires.",
+    "plain": "Wires are often drawn through several stages in a factory, and a hidden flaw inside can snap the wire and stop production. This paper describes a way to look for such flaws while the wire is still moving, using sound waves sent along the wire. The authors show, in laboratory tests on aluminum wires with artificial defects, that a mathematical re-arrangement of the recorded signals makes weak echoes from a defect easier to see than in the raw recordings.",
+    "why": "Catching flaws between drawing stages could help prevent wire breaks and downtime in manufacturing, which is the practical motivation. The text says the approach may also support locating and classifying defects and is not limited to laser ultrasound, but these extensions are not tested in the paper.",
+    "background": "- Guided waves: sound waves that travel along a long object such as a wire, confined by its boundaries, and can take several propagation modes.\n- Wavenumber: how many wave cycles fit per unit length; the spatial counterpart of frequency.\n- Space-time data: recordings of signal versus both position and time along the wire.\n- Two-dimensional Fourier transform: a standard tool that splits such data into its component wave patterns; here it is applied to a short sliding window so it updates continuously.\n- Laser ultrasound: generating and detecting ultrasound with pulsed lasers, without touching the part.\n- Scattering: the partial reflection of a wave when it meets a defect.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Wire manufacturing commonly relies on multi-stage drawing, during which embedded defects may cause wire breakage and production interruptions. This motivates non-destructive inspection methods capable of detecting defects in moving wires between drawing stages. We present an ultrasonic guided-wave monitoring approach that exploits the inherent motion of the wire as a scanning mechanism. As a defect moves relative to fixed excitation and detection positions, the changing propagation paths of incident and scattered waves produce characteristic position-dependent structures in the measured space-time data. A local two-dimensional Fourier transform yields a spatiotemporal spectrum whose scattering-related branches correspond to sums or differences of the incident and scattered modal wavenumbers, depending on the relative defect position. Laser-ultrasonic measurements on aluminum wires containing artificial defects demonstrate the formation and position-dependent evolution of these spectral signatures. The results show that local spectral analysis can improve the visibility of weak defect-scattered signals compared with the original space-time representation. The finite spatial analysis window enables continuously updated spectral evaluation, providing a basis for future in-line monitoring applications. Beyond defect detection, the resulting spectral signatures may also provide information for defect localization and classification. The underlying monitoring principle is not restricted to laser ultrasound.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01579",
+   "title": "Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy",
+   "url": "https://arxiv.org/abs/2612.01579",
+   "authors": [
+    "T. S. Pinheiro",
+    "W. Rondan",
+    "M. F. Malateaux",
+    "M. Lozada",
+    "I. Y. Abe",
+    "R. M. N. de Assun\\c{c}ao",
+    "K. F. Albertin",
+    "A. Champi"
+   ],
+   "label": "arXiv:2612.01579v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Study of how the reduction (heat-treatment) temperature of TiO2 nanotubes decorated with reduced graphene oxide affects their defect structure, as read out by Raman spectroscopy, with 420 °C reported as the optimum.",
+    "plain": "Titanium dioxide is a material that can help break down pollutants when lit with ultraviolet light, but it only responds to a narrow band of that light. This paper mixes it with a carbon-based sheet material (graphene oxide) and heats the mixture to different temperatures to find the setting that gives the cleanest, least defective structure. The authors report that about 420 °C worked best, based on laser-scattering measurements of the material.",
+    "why": "Making a photocatalyst that works with more of the light spectrum is a long-standing goal, so the question of how to tune the heat treatment matters for that. The text also mentions possible uses in CO2 storage, but it does not show any CO2 test, so that link remains speculative.",
+    "background": "- Photocatalyst: a material that speeds up chemical reactions, such as breaking down pollutants, when light hits it.\n- Titanium dioxide (TiO2): a common photocatalyst; its 3.2 eV band gap means it mainly absorbs ultraviolet light.\n- Nanotubes: tiny hollow tubes, here made of TiO2.\n- Graphene oxide (GO) and reduced GO (rGO): carbon sheets with oxygen groups; heating reduces (removes) many of those groups and restores some of graphene's electrical and light-absorbing behaviour.\n- Dip-coating: dipping a material into a liquid and withdrawing it to leave a thin coating.\n- Raman spectroscopy: shining a laser on a material and reading the scattered light to identify its structure and defects. The D and G bands and their ratio (ID/IG) are common indicators of disorder in carbon.\n- Band gap: the energy needed for a material to absorb light and start a reaction.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Titanium oxide (TiO2) is an excellent photocatalyst, under ultraviolet light irradiation, for the degradation of various organic pollutants. However, TiO2 is limited by its high band gap value (3.2 eV). To overcome this limitation, graphene oxide (GO) and its derivatives, with their high specific surface area and excellent light absorption properties, can enhance the efficiency of the photocatalytic properties of TiO2 nanotubes. In this study, a material with potential use in photocatalysis was prepared by thermally incorporating GO into titanium oxide nanotubes (TiO2NTs) using dip-coating deposition. The samples were characterized by Raman spectroscopy, field emission gun scanning electron microscopy (FEG-SEM), Fourier transform infrared spectroscopy (FTIR), Thermogravimetric analysis/differential scanning calorimetry/differential thermogravimetry and UV Vis spectroscopy. These techniques allowed for the observation of the effect of thermal treatment on the nanocomposite. It was determined that the optimum temperature for the thermal treatment of the TiO2NTs/GO nanocomposite is 420 {\\deg}C, evidenced by the analyzed Raman parameters (G-band, FWHM, ID/IG, distance between defects - LD and G-band position), which are consistent with a material that has few defects (increased LD). Furthermore, the characterizations demonstrated the satisfactory formation of a reduction of functional groups for the formation of uniform TiO2/rGO nanotubes, decrease in the edge defects of GO, tuning of the diameter TiO2 and confirming the efficiency of the synthesis process of these nanostructures. Finally, the results are promising for potential applications in devices for photocatalysis and CO2 storage.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33544",
    "title": "Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe",

@@ -1,7 +1,89 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.11.24.26368765",
+   "title": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368765v1",
+   "authors": [
+    "Jennings, L. J.",
+    "Forster, A. J.",
+    "Docker, J.",
+    "Rapi, K.",
+    "Flaxman, A.",
+    "Rockett, G.",
+    "Wu, Y.",
+    "Chong, A.",
+    "Weston, S.",
+    "Hollingdale, B.",
+    "Trimby-Smith, P.",
+    "Bajer, A.",
+    "Hendry, J. A.",
+    "Beaumont, E.",
+    "Roberts, T.",
+    "Piazza, P.",
+    "Dicko, A.",
+    "Hamaluba, M.",
+    "Olotu, A.",
+    "Ouedraogo, J.-B.",
+    "Natama, H. M.",
+    "Tinto, H.",
+    "Stockdale, L.",
+    "Hill, A. V. S.",
+    "Mentzer, A. J.",
+    "Datoo, M. S.",
+    "Band, G."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.24.26368765 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A pilot study applies a long-read amplicon sequencing panel (adapted from NOMADS to the PacBio platform) to dried blood spot DNA from 319 children in the R21/Matrix-M Phase III trial, characterizing full-length PfCSP and nine other P. falciparum loci for polyclonality, haplotypes, and antimalarial resistance markers.",
+    "plain": "Malaria vaccines now being rolled out target a protein on the malaria parasite's surface, so there is concern the parasite could evolve versions that the vaccine no longer recognizes. This pilot study sequenced that protein's gene, plus nine other gene regions, from malaria infections in children who took part in a large vaccine trial in Burkina Faso, Mali and Kenya. It found that about half of the infections contained more than one parasite strain, and that the vaccine-targeted region varied a lot, though the small sample could not show whether the vaccine changes which variants survive.",
+    "why": "Tracking how parasite genes change under vaccination is an early warning step for judging whether vaccines will keep working as they spread. The authors say the methods are already being applied to more than 4,500 trial timepoints, but the pilot itself is too small to show real vaccine escape effects.",
+    "background": "- Malaria is caused by Plasmodium falciparum parasites, spread by mosquitoes.\n- R21/Matrix-M is a malaria vaccine targeting the CSP protein on the parasite's surface; it is approved and being rolled out in sub-Saharan Africa.\n- Polyclonal infection means one person's infection contains several genetically distinct parasite strains.\n- Haplotype: a set of gene variants inherited together on one stretch of DNA.\n- Amplicon sequencing: copying (amplifying) a targeted DNA region and reading its full sequence; long-read sequencing reads long stretches in one piece, which helps resolve repeats.\n- Dried blood spots: small dried samples of blood on paper, used to store DNA from field studies.\n- Vaccine escape: parasite variants that evade vaccine-induced immunity.\n- Antimalarial resistance markers: gene variants linked to drug resistance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "With the rollout of effective liver-stage vaccines against Plasmodium falciparum (P. falciparum) malaria across sub-Saharan Africa, a major concern is that parasite populations might evolve genetic forms of vaccine resistance. Here, we describe a pilot project to sequence the PfCSP gene, which encodes the major immunological target of the currently approved vaccines, and nine other gene regions in infections of children in the R21/Matrix-M vaccine Phase III trial. Our approach uses DNA extracted from study dried blood spots, and adapts the recently-developed NOMADS long-read amplicon panel to the PacBio platform. We develop a pipeline to call full-length amino acid sequences and infer polyclonality, and apply this to a single clinical infection from each of 319 children recruited at age 5-17 months, from four study sites in Burkina Faso, Mali, and Kenya. Approximately half of these infections are inferred to be polyclonal; we observed lower levels of polyclonality in infections of R21-vaccinated individuals, and in individuals who experienced fewer episodes in the year following vaccination. At CSP, we find that no study haplotype perfectly matches the full CSP reference coding sequence, and only 8% fully match the vaccine-encoded C-terminal sequence. The majority of haplotype variation was observed in the central NANP/NVDP repeat (37-46 repeats), in the Th2R and Th3R epitope regions, and at a common 19-residue deletion variant. No major differences in variant frequencies were observed between R21-vaccinated and control participants, but we caution that these pilot data are not sufficiently powered to detect plausible true vaccine escape effects. Our data provide a new resource of P. falciparum haplotype data across CSP and multiple other loci in these populations, and we illustrate this by analysing antimalarial resistance profiles in detail. The methods described here are now being applied across more than 4,500 trial timepoints in the R21/Matrix-M Phase III study.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.11.28.26369140",
+   "title": "Active case finding detects earlier-stage tuberculosis among hard-to-reach people who smoke drugs",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26369140v1",
+   "authors": [
+    "Niemand, N.",
+    "Bouton, T.",
+    "Malatesta, S.",
+    "Overbeck, V.",
+    "Thomson, S. J.",
+    "Weber, S.",
+    "Rooney, J. A.",
+    "Cesare, N.",
+    "Carney, T.",
+    "Theron, D.",
+    "Farhat, M.",
+    "Horsburgh, C. R.",
+    "White, L. F.",
+    "Warren, R.",
+    "Jacobson, K. R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.28.26369140 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A South African observational comparison of microbiologically confirmed tuberculosis in people who smoke drugs, finding that active case finding via peer recruitment detected cases with lower smear positivity, slower culture positivity and less lung involvement than passive self-referral.",
+    "plain": "Tuberculosis (TB) is a lung infection that spreads through the air, and it is often caught late in people who are hard to reach by clinics. This study looked at people who smoke drugs in Worcester, South Africa, who had confirmed TB. It compared people found by going out to them through peer recruitment with people who came forward on their own, and found the outreach group had less advanced disease.",
+    "why": "Finding TB earlier in groups that rarely visit clinics may help limit spread to others, which matters for public health planning. The text does not show whether earlier detection actually reduced transmission or improved outcomes; that is the authors' suggestion, not a tested result.",
+    "background": "- Tuberculosis (TB): a bacterial infection, mainly of the lungs, that spreads through coughing and breathing.\n- Passive case finding: waiting for sick people to come to a clinic and self-refer.\n- Active case finding: going to find people, here through respondent-driven peer recruitment (participants refer others from their own networks).\n- Sputum smear: a quick microscope test of mucus for TB bacteria; a \"smear positive\" result usually means more bacteria and more infectious disease.\n- Culture time-to-positivity: how many days a lab culture takes to grow bacteria; longer times usually mean fewer bacteria.\n- Adjusted odds ratio (aOR): a statistical measure of how much more or less likely an outcome is in one group after accounting for other factors; values below 1 mean less likely.\n- Subclinical TB: infection with no or very mild symptoms.\n- Sample is small (188 people, 54 via outreach) and from one city, so results may not generalise.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Introduction Early identification and treatment of tuberculosis (TB) disease are critical to reducing community transmission and improving outcomes. Methods We compared characteristics of people who smoke drugs (PWSD) with microbiologically confirmed TB (N=188) in Worcester South Africa: diagnosed through passive case finding (PCF; self-referral, N=134) or active case finding (ACF; respondent-driven peer recruitment, N=54). Descriptive statistics and adjusted regression models compared participant characteristics, smear grade, culture time-to-positivity (TTP), and radiographic disease burden by approach. Results Participants were predominantly male (N=151, 80.3%), unemployed (N=156, 83.0%), and previously imprisoned (N=115, 61.2%). Compared with PCF, ACF participants were more likely to have a history of imprisonment (adjusted odds ratio [aOR] 7.94, 95%CI 2.97, 21.33), have less education (aOR 0.35, 95%CI 0.16, 0.75), and were less underweight (aOR 0.34, 95%CI 0.16, 0.73). ACF participants were 88% less likely smear positive (aOR 0.12, 95%CI 0.05, 0.28, p<0.01), had 1.43 days longer culture TTP (exp[beta] 1.43, 95%CI 1.21,1.7, p<0.01), and 39% lower percent lung involvement (beta -0.39, 95%CI -0.73,-0.04, p=0.03). Conclusion ACF can identify early, subclinical TB among vulnerable populations such as PWSD, who might otherwise delay care. By reaching different subpopulations and earlier than PCF, ACF could reduce transmission among hard-to-reach groups.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.11.27.26369129",
    "title": "Central Nervous System Complications of Invasive Group A Streptococcal Infection in Children: A UK National Cohort Study, 2022-2025",
@@ -40,12 +122,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A UK national multicentre cohort of 48 children (2022–2025) with central nervous system complications of invasive group A streptococcal infection, describing clinical phenotypes, diagnosis, imaging, surgery, and late outcomes during the post-COVID resurgence.",
-    "plain": "This study looks at rare but serious brain and spinal-area infections caused by group A strep bacteria in children, a problem that rose again after the COVID-19 pandemic. Clinicians across the UK reported data on 48 children admitted between 2022 and 2025, and specialists reviewed the cases. Most children had an earlier ear, mastoid or sinus infection, and about a third had pus collecting under the skull lining; at late follow-up, 6 of 47 had died and 15 of 47 had lasting neurological problems.",
-    "why": "The outcomes are substantial: 45% of children with known outcomes died or had neurological sequelae, which supports the authors' call for long-term neurodevelopmental follow-up. The study is descriptive and uncontrolled, so it cannot show causes or compare treatments, and it does not establish why the resurgence occurred.",
+    "ai": true,
     "background": "- Group A streptococcus (GAS) is a common bacterium that can cause sore throats and skin infections; \"invasive\" (iGAS) means it spreads into normally sterile parts of the body.\n- CNS (central nervous system) means the brain, spinal cord and their coverings.\n- Subdural empyema is a collection of pus between the skull and the brain's outer covering; meningitis is inflammation of the membranes around the brain.\n- Cerebral venous thrombosis is a blood clot in the veins draining the brain.\n- Mastoiditis is infection of the bone behind the ear, and otitis media is middle-ear infection.\n- Culture (growing bacteria in a lab) and PCR (detecting bacterial DNA) are the diagnostic tests reported.\n- Sequelae means lasting after-effects of an illness.\n- Case series without a comparison group: results describe this group only.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A UK national multicentre cohort of 48 children (2022–2025) with central nervous system complications of invasive group A streptococcal infection, describing clinical phenotypes, diagnosis, imaging, surgery, and late outcomes during the post-COVID resurgence.",
+    "plain": "This study looks at rare but serious brain and spinal-area infections caused by group A strep bacteria in children, a problem that rose again after the COVID-19 pandemic. Clinicians across the UK reported data on 48 children admitted between 2022 and 2025, and specialists reviewed the cases. Most children had an earlier ear, mastoid or sinus infection, and about a third had pus collecting under the skull lining; at late follow-up, 6 of 47 had died and 15 of 47 had lasting neurological problems.",
+    "why": "The outcomes are substantial: 45% of children with known outcomes died or had neurological sequelae, which supports the authors' call for long-term neurodevelopmental follow-up. The study is descriptive and uncontrolled, so it cannot show causes or compare treatments, and it does not establish why the resurgence occurred."
    },
    "abstract": "Background: Central Nervous System (CNS) invasive Group A Streptococcal infection (iGAS) in children is uncommon but severe; the clinical spectrum during the iGAS resurgence post-COVID pandemic is poorly described. Methods: We conducted a UK multicenter national cohort study of children aged <18 years admitted from January 2022 to March 2025 with CNS complications of iGAS disease. Clinician-reported data were reviewed by a panel of pediatric infectious diseases specialists and neuroradiologists. Results: Forty-eight children were included; median age was 57 months, 29/48 (60%) were male. Antecedent neurological risk factors were recorded in 28/48 (58%), most commonly otitis media in 10/48 (21%), mastoiditis in 10/48 (21%) and sinus infection in 6/48 (13%). The predominant CNS phenotypes were subdural empyema in 16/48 (33%), meningitis in 13/48 (27%), and intracranial thrombosis in 9/48 (19%). Diagnostic confirmation was by culture alone in 34/48 (71%) and PCR alone in 5/48 (10%). Neuroimaging showed suppurative intracranial disease in 33/48 (69%) and venous sinus or cerebral venous thrombosis in 18/48 (38%). 22/48 (46%) children required intensive care and 37/48 (77%) underwent surgery including Ear, Nose, and Throat (ENT) procedures in 17/48 (35%) and neurosurgical procedures in 25/48 (52%). At late outcome assessment, 6/47 (13%) had died and 15/47 (32%) had neurological sequelae. Conclusions: This largest European national cohort of CNS complications from iGAS shows a substantial burden across childhood, with death or neurological sequelae at late outcome assessment in 21/47 (45%) children with known outcomes. Long-term neurodevelopmental follow-up is essential.",
    "source": "medrxiv"
@@ -68,12 +150,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A retrospective chart review of 301 hospital-reported catheter-associated urinary tract infections (CAUTIs) across five Maryland and Washington, DC hospitals found 20.9% were never treated with antibiotics, mostly because another diagnosis explained the symptoms, and that absence of pyuria predicted non-treatment.",
-    "plain": "Hospitals report infections to national tracking systems using a fixed set of rules, and a urinary catheter infection can be counted under those rules even when a doctor decides it is not really a urinary infection. This study reviewed the medical charts of 301 such reported cases from 2023 to 2026 at five hospitals. About one in five was not treated with antibiotics, and in most of those cases the chart showed a different diagnosis, most often a lung or breathing infection.",
-    "why": "The reporting rule is used to judge hospital infection rates, so counting cases that clinicians consider not to be urinary infections may distort those numbers and push staff toward unnecessary antibiotics. The authors suggest the surveillance definition could be revised, for example by requiring pyuria (white blood cells in urine), but the text only proposes this for further evaluation and does not test a new definition.",
+    "ai": true,
     "background": "- Catheter-associated urinary tract infection (CAUTI): a urinary infection in a person who has had a urinary catheter, a thin tube draining the bladder.\n- NHSN (National Healthcare Safety Network): the US national system where hospitals report infections; its definitions decide what counts as a reportable case.\n- Surveillance definition: a fixed checklist of criteria for counting a case, which can differ from a clinician's diagnosis.\n- Pyuria: white blood cells in the urine, a sign of inflammation; the study used a threshold of 10 per high-power field or more than 50 per microliter.\n- Antimicrobial stewardship: efforts to use antibiotics only when needed.\n- Retrospective chart review: studying records already in the medical file rather than enrolling new patients.\n- Adjusted odds ratio: a measure of how strongly a factor is linked to an outcome after accounting for other factors.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A retrospective chart review of 301 hospital-reported catheter-associated urinary tract infections (CAUTIs) across five Maryland and Washington, DC hospitals found 20.9% were never treated with antibiotics, mostly because another diagnosis explained the symptoms, and that absence of pyuria predicted non-treatment.",
+    "plain": "Hospitals report infections to national tracking systems using a fixed set of rules, and a urinary catheter infection can be counted under those rules even when a doctor decides it is not really a urinary infection. This study reviewed the medical charts of 301 such reported cases from 2023 to 2026 at five hospitals. About one in five was not treated with antibiotics, and in most of those cases the chart showed a different diagnosis, most often a lung or breathing infection.",
+    "why": "The reporting rule is used to judge hospital infection rates, so counting cases that clinicians consider not to be urinary infections may distort those numbers and push staff toward unnecessary antibiotics. The authors suggest the surveillance definition could be revised, for example by requiring pyuria (white blood cells in urine), but the text only proposes this for further evaluation and does not test a new definition."
    },
    "abstract": "Background: The National Healthcare Safety Network (NHSN) catheter associated urinary tract infection (CAUTI) surveillance definition may not correlate well with clinical infection. Objective: To describe the frequency of antibiotic treatment of NHSN reported CAUTIs and identify factors associated with non-treatment. Methods: Retrospective study of adults with NHSN reported CAUTI at five hospitals (two teaching, three community) in Maryland and Washington, DC, January 2023 to May 2026. Antibiotic indication and alternative diagnoses for symptoms were extracted from the electronic health record by chart review. Results: Of 301 CAUTI events, 63 (20.9%) were not treated with antibiotics. Fever was the qualifying criterion for CAUTI in 244 (81.1%), localizing urinary findings were present in only 62 (20.60%); and the urinalysis lacked pyuria (WBC <10/HPF or <=50/uL) for 37 patients (12.3%). There was a greater proportion of untreated CAUTIs in teaching hospitals compared to community sites (23.7% vs 10.8%; P=0.023) and in intensive care units (ICUs) than non-ICUs (27.1% vs 15.3%; P=0.012). An alternative diagnosis was documented in 59 of 63 untreated CAUTIs (93.7%), most often respiratory infection. In multivariable analysis, absence of pyuria was the strongest predictor of non-treatment status (adjusted odds ratio, 4.19; 95% CI, 1.92 - 9.14). Conclusions: Most CAUTI events met the NHSN definition based on fever alone, and one in five was not treated, usually due to an alternative diagnosis. Alternative surveillance definition criteria, including lack of pyuria and antimicrobial treatment of UTI, warrant further evaluation.",
    "source": "medrxiv"

@@ -1,7 +1,49 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01319",
+   "title": "Betweenness-based comparability and independence of irrelevant alternatives",
+   "url": "https://arxiv.org/abs/2612.01319",
+   "authors": [
+    "Hidekazu Anno"
+   ],
+   "label": "arXiv:2612.01319v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper shows that a new comparability condition on betweenness-based social preferences implies Arrow's independence of irrelevant alternatives, and characterizes related social welfare functions via Wilson's theorem and strong strategy-proofness.",
+    "plain": "The paper studies how a group can combine individual preferences into one group ranking when each person judges options by \"betweenness,\" meaning whether one option sits between two others in their ranking. The authors introduce a weaker-looking requirement on how these comparisons work, called one-sided comparability, and show it alone guarantees a well-known fairness property from social choice theory. They also identify which group decision rules satisfy it and relate it to resistance to strategic misreporting.",
+    "why": "Arrow's independence of irrelevant alternatives is a central property in social choice, so showing that a different and simpler-to-state condition already delivers it is of interest to specialists. The text does not indicate wider applications, so its broader significance beyond this theoretical line of work is unclear.",
+    "background": "- Social welfare function: a rule that turns many individuals' rankings of options into one group ranking.\n- Independence of irrelevant alternatives (IIA): the group's ranking of two options should depend only on how individuals rank those two, not on other options.\n- Betweenness (Grandmont, 1978): a way of describing preferences where an agent's relation to options is judged by whether one lies between others, rather than by a full ranking alone.\n- Comparability: a condition requiring that the relevant preferences can be compared with one another in a consistent way.\n- Non-imposition: every social ranking pattern is attainable by some profile of individual preferences; the rule is not fixed in advance.\n- Strategy-proofness: no individual gains by misreporting their true preferences. Strong strategy-proofness is a stricter version.\n- Dictatorial / null rules: rules where one individual's preferences fully determine the outcome, or where the outcome never changes.\n- Wilson's theorem: a classical result characterizing social welfare functions that satisfy IIA-type conditions.\n- Strict vs. weak preference domain: whether individuals may be indifferent between options.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study preference aggregation when agents compare social preferences using betweenness (Grandmont, 1978). We introduce a new comparability condition, one-sided comparability, and show that it alone implies Arrow's independence of irrelevant alternatives. Building on Wilson's theorem, we characterize social welfare functions satisfying one-sided comparability and non-imposition. We further establish that a social welfare function satisfies strong strategy-proofness and non-imposition if and only if it is strongly dictatorial or null. Consequently, under non-imposition, one-sided comparability is equivalent to independence of irrelevant alternatives on the strict preference domain and to strong strategy-proofness on the weak preference domain.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01355",
+   "title": "Betweenness-based comparability and dictatorship: Two-agent case",
+   "url": "https://arxiv.org/abs/2612.01355",
+   "authors": [
+    "Hidekazu Anno"
+   ],
+   "label": "arXiv:2612.01355v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "In a two-agent social choice setting where agents compare social orderings by betweenness (Grandmont, 1978), a comparability condition together with unanimity is shown to imply dictatorship.",
+    "plain": "The paper asks how a group of people with different preferences can have their views combined into one group ranking of options. It studies a particular way of comparing rankings, called betweenness, and reports a main result: when there are only two people, a comparability requirement plus a unanimity requirement forces the group ranking to simply follow one person's view. The text provided is a short abstract, so the exact conditions and proof are not shown here.",
+    "why": "It is a negative-style impossibility result, showing how a natural fairness-like requirement can collapse into dictatorship in the smallest case of two agents. It may matter for the broader literature on Arrow-type aggregation theorems, but the abstract alone does not show how far the result extends beyond two agents.",
+    "background": "- Social choice / preference aggregation: combining individual rankings of alternatives into one social ranking.\n- Social ordering: a complete ranking of options for the group, such as best to worst, possibly with ties.\n- Unanimity: if everyone strictly prefers one option to another, the group must do so too.\n- Dictatorship: the social ranking always matches one specific agent's ranking, whatever others think.\n- Betweenness relation (Grandmont, 1978): a way of comparing sets of rankings where one ranking lies \"between\" two others; the paper's comparability condition is built on this idea.\n- Arrow's impossibility theorem is the classic background result of this kind.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study preference aggregation when agents compare social orderings based on betweenness (Grandmont, 1978). Our main theorem establishes that a comparability condition combined with unanimity implies dictatorship when the number of agents is two.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34271",
    "title": "AI Misalignment and the Limits of Market Discipline",

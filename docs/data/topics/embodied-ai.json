@@ -1,7 +1,54 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00916",
+   "title": "DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation",
+   "url": "https://arxiv.org/abs/2612.00916",
+   "authors": [
+    "Yuheng Zhao",
+    "Jianshu Hu",
+    "Zhiyuan Guan",
+    "Shujia Li",
+    "Yutong Ban"
+   ],
+   "label": "arXiv:2612.00916v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "DexLaWAM is a language-conditioned bimanual dexterous manipulation policy that predicts future visual features with a latent world model and is supervised with future object poses and their relation to end-effectors, reporting 42.7% overall task performance on DexJoCo and outperforming π0.5, GR00T-N1.5, and LaWAM.",
+    "plain": "Robots that use two hands with many fingers to handle objects need to understand fine contact details between the hands and the things they touch. This paper proposes a robot control model that first imagines what the scene will look like next, then uses that imagined information to pick actions, and it is trained with extra hints about where objects will be and how the hands sit relative to them. The authors report that on their two-handed tasks in the DexJoCo benchmark it reaches 42.7% overall task performance, higher than the three baseline systems they compare against.",
+    "why": "Dexterous two-handed manipulation is harder than gripper-based work, and the paper targets a specific gap: coarse visual features miss object detail. The text reports only a single benchmark score and does not say how large the gains are in absolute terms or whether they hold on real robots, so its broader significance is uncertain.",
+    "background": "- Policy: the learned rule that maps what a robot sees and is told to what it does next.\n- World model: a system that predicts how the scene will change; a latent version predicts compressed feature summaries rather than raw images.\n- Pretraining on egocentric data: learning from first-person video of humans doing tasks before fine-tuning on robots.\n- Dexterous manipulation: using multi-fingered hands, as opposed to simple two-jaw grippers.\n- Bimanual: using both hands together.\n- Action chunk: a short sequence of planned robot movements produced at once.\n- VLM (vision-language model): a model that jointly processes images and text.\n- End-effector: the tool or hand tip at the end of a robot arm.\n- Baselines: π0.5 and GR00T-N1.5 are other robot foundation models; LaWAM is the latent world-action model this work builds on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric data, but extending their success to dexterous manipulation tasks remains challenging because the coarse-grained nature of latent feature representations makes it difficult to fully model the fine details of interactions between dexterous hands and objects. To better incorporate object-awareness into action generation, we introduce DexLaWAM, a geometry-supervised latent world-action framework for language-conditioned bimanual dexterous manipulation. Building on a pretrained latent action model, the policy predicts future visual features from the current observation and instruction. A joint interaction encoder aggregates the predicted future features into compact tokens via learnable queries, which are then applied to the action expert. During policy training, future object poses and their relation with end-effectors are used as supervision for grounding the generation of tokens with geometric knowledge. Conditioned on the combination of generated visual tokens, predicted world states, and semantics from VLM, an object-aware action expert would be able to generate action chunks without explicit object pose inputs at inference time. On the bimanual tasks of DexJoCo, DexLaWAM reaches 42.7$\\%$ in terms of overall task performance, significantly surpassing $\\pi_{0.5}$, GR00T-N1.5, and LaWAM.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02001",
+   "title": "Can Policy Structure Compensate for Simplified Training Environments in Autonomous Driving?",
+   "url": "https://arxiv.org/abs/2612.02001",
+   "authors": [
+    "Simon Idoko",
+    "Arun Kumar Singh"
+   ],
+   "label": "arXiv:2612.02001v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A learned cross-entropy-method trajectory optimizer, trained with imitation and reinforcement learning only on straight roads in a lightweight simulator, transfers zero-shot to CARLA and is evaluated on Longest6 v2 and custom traffic scenarios.",
+    "plain": "Self-driving software usually learns in detailed, expensive simulators with many road types and traffic situations. This paper asks whether a well-designed decision structure can make up for training in a much simpler, straight-road virtual world. The authors train a driving controller in that simple setting and test it, without further tuning, in the more complex CARLA simulator.",
+    "why": "It suggests that how a policy is structured may reduce how much costly simulation is needed before transfer to harder conditions, which matters for cheaper development of driving systems. The text does not establish how general this is beyond CARLA and the listed benchmarks, and the policy relies on privileged information (exact positions, speeds and lane boundaries) that real vehicles do not get directly.",
+    "background": "- Autonomous driving policy: the decision-making component that chooses steering and speed.\n- CARLA and Longest6 v2: a standard open driving simulator and a benchmark route set within it; driving score and route completion are the headline metrics.\n- Cross-entropy method: a sampling-based optimizer that repeatedly samples candidate plans, keeps the best, and refits its sampling distribution.\n- Imitation learning (copying expert demonstrations) and reinforcement learning (learning from reward) are combined here.\n- Privileged information: ground-truth state the agent sees in simulation but a real car would have to estimate.\n- Zero-shot transfer: running the trained policy in a new environment without any further training.\n- Baselines named in the text include PDM-Lite, CaRL, Think2Drive and Roach.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Autonomous driving requires policies that can handle different road layouts, traffic conditions, and the behavior of surrounding vehicles. However, training across these diverse scenarios in an advanced simulator can be computationally expensive. In this work, we investigate whether the policy structure can compensate for simplified training environments and support transfer to more complex driving conditions. We propose a structured, continuous-action driving policy modeled as a learned trajectory optimizer. Specifically, we develop a learned variant of the cross-entropy method (LCEM), trained exclusively in a lightweight simulator containing only straight roads using a combination of Imitation and Reinforcement Learning. Operating on privileged information---specifically instantaneous actor positions, velocities, and lane boundaries---the policy transfers directly to CARLA without fine-tuning. On the standard Longest6 v2 benchmark, the transferred policy achieves a driving score of 61 and 91\\% route completion, with results comparable to other evaluated baselines and higher scores than Think2Drive and Roach on both metrics. Moreover, in custom scenarios involving slow-moving traffic and static parked vehicles, our approach substantially outperforms all evaluated baselines. We also discuss several factors that help or prevent the successful transfer from simple training environments to more complex CARLA scenarios. Specifically, we show that route reference waypoints play a key role -- preprocessing the agent's reference lines on Longest6 v2 improves the driving score to 68 and route completion to 98\\%, leaving a five-point driving score gap to PDM-Lite and CaRL.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34403",
    "title": "Recoverability policy editing for closed-loop safety in autonomous driving",

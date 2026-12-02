@@ -1,7 +1,50 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00533",
+   "title": "Phase transitions of centrally grafted copolymers and formation of aggregates by the segments",
+   "url": "https://arxiv.org/abs/2612.00533",
+   "authors": [
+    "Binghao Tian",
+    "Michael Bachmann"
+   ],
+   "label": "arXiv:2612.00533v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Using microcanonical inflection-point analysis of replica-exchange Monte Carlo simulations, this paper maps the phase behavior of a coarse-grained model of a centrally grafted branched copolymer attached to a solid substrate, identifying expanded, adsorbed/desorbed globular, and crystalline phases and composite aggregates within them.",
+    "plain": "This paper studies a simple computer model of a flexible polymer chain (a long string of linked units) that is attached to a surface by its middle unit, so it has two arms sticking out. The authors simulated how this molecule changes its shape and organization as conditions shift, and they tracked energy and entropy to find where sharp changes occur. They report distinct phases, including expanded, stuck-or-free compact blobs, and crystal-like arrangements, and they find that parts of the chains form stable clusters in several of these phases.",
+    "why": "Surface-attached polymers matter for coatings, biological interfaces and nanoscale materials, so understanding when they collapse, stick, or order is useful. The text describes a model study only, so its relevance to specific real systems is not shown here.",
+    "background": "- Polymer: a long chain of repeated units; a coarse-grained model lumps many atoms into one bead.\n- Grafted polymer: one point of the chain is fixed to a surface; here the chain is fixed at its central unit, giving two arms.\n- Phase transition: an abrupt change in structure or behavior, like water freezing, here between shapes such as expanded and compact.\n- Microcanonical analysis: studies a system at fixed energy, using entropy (a count of possible arrangements) and its derivatives to locate transitions.\n- Replica-exchange Monte Carlo: a simulation method that runs many copies at different conditions and swaps them to explore states more thoroughly.\n- Adsorbed/desorbed: stuck to or detached from the surface.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The branched copolymer-substrate system we investigate in this study represents a hybrid interface where the central monomer of a flexible polymer chain is grafted to a solid substrate. The presence of two subchains extending from the grafted monomer introduces additional structural complexity compared to end-grafted polymers. Different energy scales for interchain and intrachain monomer-monomer interactions cause even more heterogeneity. We employ the microcanonical inflection-point analysis method to study the phase behavior of a coarse-grained model for this system. For this purpose, extensive replica-exchange Monte Carlo simulations of the model were performed. Microcanonical statistical analyses of the entropy and its derivatives, combined with a detailed analysis of structural phase parameters, reveal distinct transitions between expanded, desorbed/adsorbed globular, and crystalline phases. This combined analysis uncovers the emergence of stable composite aggregates in several structural phases.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02062",
+   "title": "Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models",
+   "url": "https://arxiv.org/abs/2612.02062",
+   "authors": [
+    "McKinley K. Paul"
+   ],
+   "label": "arXiv:2612.02062v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper computes complex-time zero loci of the speciation and collapse transitions in a generative diffusion model on a two-class Gaussian mixture, mapping speciation to the Curie-Weiss magnet (second-order) and identifying collapse (memorization onset) as first-order via a time-parameterized random energy model.",
+    "plain": "Generative diffusion models create new samples by starting from noise and gradually denoising it back into data. This paper studies two sudden changes in that reverse process: the point where a sample commits to one class (speciation), and the point where it locks onto a single training image so it can no longer generalize (collapse). The authors locate where the mathematical \"zeros\" of a partition function sit for these two events, a tool from physics for classifying phase transitions.",
+    "why": "It applies a classic statistical-physics method, Yang-Lee zeros, to a model of machine learning for the first time, as the abstract claims. Its link to memorization in real diffusion models is stated as a finding, but the scope is a simplified two-class Gaussian setting, so how far the results carry to practical models is uncertain.",
+    "background": "- Partition function: a sum over all configurations of a system that encodes its thermodynamics.\n- Phase transition: an abrupt qualitative change, such as water freezing or magnetization appearing.\n- Yang-Lee zeros: complex values where the partition function vanishes; as they approach the real axis in large systems, they signal a transition, and their approach pattern indicates its order (first or second).\n- Order of a transition: first-order shows a jump; second-order shows a continuous change.\n- Diffusion model: a generative model that learns to reverse a noising process; the \"score\" is the gradient of the log probability used to denoise.\n- Gaussian mixture: data drawn from several bell-shaped clusters; here two classes.\n- Curie-Weiss magnet: a simple mean-field model of magnetism with a known second-order transition.\n- Random energy model: a solvable disordered model with a sharp, first-order-like transition.\n- Memorization vs. generalization: reproducing training examples versus producing new samples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Yang and Lee showed that phase transitions are signaled by zeros of the partition function that approach the physical axis in the thermodynamic limit. Later work showed that the way in which the zeros approach the axis gives the order of the transition. However, partition-function zeros have not been located for any statistical-mechanics model of machine learning. Biroli and coworkers showed that the backward trajectories of a generative diffusion model on a two-class Gaussian mixture, with the exact empirical score, pass through two transitions: speciation, at which a trajectory commits to a class, and collapse, at which it commits to a single training image and can no longer generalize. This work presents the first computation of the zero loci of these transitions in complex diffusion time, thus extending Yang-Lee analysis to models of learning. For speciation, the joint density of $N$ cloned backward trajectories, introduced here, is shown to be identical to the partition function of the Curie-Weiss magnet and thus shares its well-known zero locus. These zeros approach the real axis along $45^\\circ$ rays, identifying speciation as a second-order transition. The rays also follow from K.C. Lee's two-phase cumulant expansion of the zero condition, which was developed for first-order transitions and is here extended to a second-order transition. For collapse, the training point on which a trajectory ends competes with a time-parameterized random energy model (REM) formed by the rest of its class, as found by Biroli and coworkers. The zeros show that collapse, which heralds the onset of memorization, is a first-order transition. Furthermore, its leading zero determines the width of the memorization regime at the finite training-set size conditions relevant to real diffusion models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34004",
    "title": "Discrete truncated Wigner approximation of the quantum phase transition in the transverse-field Ising model",

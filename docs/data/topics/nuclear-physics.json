@@ -1,7 +1,64 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01361",
+   "title": "Sub-Threshold $\\mathrm{^{99m}Tc}$ Production Suggests Formation of a Bound Dineutron State",
+   "url": "https://arxiv.org/abs/2612.01361",
+   "authors": [
+    "Lars Eggimann",
+    "Borys Bondar",
+    "Gaia Dellepiane",
+    "Alexander Leonard Gottstein",
+    "Samuel Dominique Juillerat",
+    "Eva Marie Kasanda",
+    "Isidre Mateu",
+    "Ihor Melnyk",
+    "Nadiia Sakhno",
+    "Sofia Spivak",
+    "Ruslan Yermolenko",
+    "Ihor M. Kadenko",
+    "Saverio Braccini"
+   ],
+   "label": "arXiv:2612.01361v1",
+   "primary_category": "nucl-ex",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The authors measure sub-threshold production of technetium-99m from proton bombardment of enriched molybdenum-100 and interpret the excess activity as evidence for a bound two-neutron (dineutron) state, constraining its binding energy to about 1.5–2.5 MeV.",
+    "plain": "Nuclear physicists asked whether two neutrons can stick together as a bound pair, which is usually considered impossible. They fired protons at molybdenum targets at energies below the level normally needed to make technetium-99m, and still saw a measurable amount of it. They say this extra signal is hard to explain without a bound pair of neutron that escapes during the reaction.",
+    "why": "Whether two neutrons can form a bound system is a basic question about the strong nuclear force, and the paper offers an experimental hint plus a numerical range for the binding energy. The text does not say how firmly the result is established, and the constraint depends on combining the measurement with earlier Big Bang nucleosynthesis limits, so it should be read as a suggestive result that needs independent confirmation.",
+    "background": "- Threshold energy: the minimum projectile energy needed for a nuclear reaction to occur; here about 7.8 MeV for the (p,2n) reaction.\n- Sub-threshold: measurements made below that minimum energy, where the reaction should not happen under ordinary assumptions.\n- Dineutron: a hypothetical pair of neutrons bound together; if it escapes in the reaction, the effective threshold drops by its binding energy.\n- Binding energy (MeV): the energy that holds a bound system together; a mega-electron-volt is a unit of nuclear energy.\n- Technetium-99m: a metastable isotope widely used in medical imaging, produced here as the reaction product.\n- Cross section: a measure of how likely a reaction is at a given energy.\n- Big Bang nucleosynthesis: calculations of early-universe element formation, used here to set upper limits on the dineutron binding energy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the possible formation of a bound dineutron $^2\\mathrm{n}$ via the $\\mathrm{^{100}Mo(p,\\,^{2}n)^{99m}Tc}$ nuclear reaction by performing sub-threshold cross-section measurements of the $\\mathrm{^{100}Mo(p,{2n})^{99m}Tc}$ nuclear reaction. The escape of a dineutron in the outgoing channel would effectively lower the $7.8 \\, \\text{MeV}$ threshold of the $\\mathrm{^{100}Mo(p,{2n})^{99m}Tc}$ reaction by its binding energy. Following the irradiation of highly enriched $\\mathrm{^{100}Mo}$ targets with proton beams below the threshold energy, significant $\\mathrm{^{99m}Tc}$ activity was observed, after accounting for all known proton and neutron-induced nuclear reactions as background contributions. This observation suggests the formation of a bound dineutron state. Combining our experimental observations with upper limits obtained from Big Bang nucleosynthesis calculations reported in previous studies, we constrain the dineutron binding energy to $1.5(7) \\, \\text{MeV} \\lesssim B_{^2\\mathrm{n}} \\lesssim 2.5 \\, \\text{MeV}$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02134",
+   "title": "Dyson-Schwinger equation studies of neutron star matter: Roles of vertex corrections and momentum dependence of renormalization functions",
+   "url": "https://arxiv.org/abs/2612.02134",
+   "authors": [
+    "Zhao-Kun Yang",
+    "Jie Huang",
+    "Hao-Fu Zhu",
+    "Guo-Zhu Liu"
+   ],
+   "label": "arXiv:2612.02134v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "This paper extends a Dyson-Schwinger many-body approach to neutron star matter by solving the full frequency-momentum dependence of the renormalization functions together with lowest-order vertex corrections, refitting quantum hadrodynamics parameters, and smoothly matching the core equation of state to a realistic crust.",
+    "plain": "Neutron stars are extremely dense stellar remnants, and their size and maximum mass depend on how matter behaves at those densities. This paper refines an earlier theoretical calculation by including effects the earlier work had left out, then computes how big neutron stars are and how easily they deform. The authors report that their models give radii consistent with a very small, low-mass star (HESS J1731-347) and a maximum mass near 2.5 solar masses, though the text does not show the full size of the remaining uncertainties.",
+    "why": "Neutron star radii and maximum masses are key constraints on dense matter physics, and the paper claims its refined models fit both a small-radius observation and the heaviest known neutron stars at once. Whether this holds up depends on details the summary does not give, so it is best read as a model-based consistency check rather than a settled result.",
+    "background": "- Neutron star: the collapsed core of a massive star, with roughly 1.4 times the Sun's mass packed into a city-sized sphere.\n- Equation of state: the rule relating pressure to density for a material; it determines how large and how massive a star can be.\n- Mass-radius relation and tidal deformability: observable properties (star size for a given mass, and how much its shape is stretched by a companion's gravity) used to test equations of state.\n- Quantum hadrodynamics: a relativistic model in which nucleons (protons and neutrons) exchange mesons; its parameters are tuned to match known properties of ordinary atomic nuclei.\n- Dyson-Schwinger equations: a nonperturbative quantum field theory method that sums up many-body interaction effects through coupled equations; \"vertex corrections\" are the lowest-order interaction corrections to how a particle's self-energy is computed.\n- Core-crust matching: joining the dense inner-core description to the thinner, less dense outer crust.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Dyson-Schwinger equations provide a nonperturbative field-theoretical framework to incorporate quantum many-body effects in dense matter beyond conventional relativistic mean-field theory. In a recent work, this framework was adopted to investigate the influence of nuclear quantum many-body effects on the equation of state of neutron stars, where the momentum dependence of renormalization functions $A_{0,1,2}(p_0,|\\mathbf{p}|)$ and the vertex corrections to the nucleon self-energy were omitted. Those calculations gave rise to predictions broadly consistent with astrophysical observations but tended to yield overly large neutron-star radii and excessively high tidal deformabilities, in part due to the lack of a self-consistent core-crust treatment. To quantify the uncertainties from such approximations and improve the theoretical description, here we relax both simplifications and solve the coupled equations of $A_{0,1,2}(p_0,|\\mathbf{p}|)$ with full frequency-momentum dependence together with the lowest-order vertex corrections. We refit the parameters of quantum hadrodynamics models, constrained by the empirical saturation properties of nuclear matter. We furthermore implement smooth matching between the core and realistic crust equations of state. With the resulting unified equation of state, we compute the mass--radius relation of neutron stars and the tidal deformability $\\Lambda_{1.4}$. Our theoretical results are in reasonable agreement with astrophysical observations. In particular, our models produce neutron-star radii compatible with the extremely small radius ($R \\approx 10.4\\,\\mathrm{km}$) of the recently observed ultra-low-mass neutron star HESS J1731-347 ($M \\approx 0.77\\,M_\\odot$). Remarkably, the same models support a maximum neutron-star mass up to $M_{\\mathrm{TOV}} \\approx 2.5\\,M_\\odot$, which can accommodate all currently known massive neutron stars.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34503",
    "title": "Nuclear Modification of $\\pi^0$ Production in pO and OO Collisions with ALICE",

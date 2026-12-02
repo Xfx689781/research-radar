@@ -1,7 +1,59 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01470",
+   "title": "Speaker Separation via Audio Language Modeling",
+   "url": "https://arxiv.org/abs/2612.01470",
+   "authors": [
+    "Luca A. Lanzend\\\"orfer",
+    "Constantin Pinkl",
+    "Florian Gr\\\"otschla",
+    "Roger Wattenhofer"
+   ],
+   "label": "arXiv:2612.01470v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "LlaSep applies a causal language model over discrete codec audio tokens to generatively separate mixed speech into per-speaker token streams, conditioned on the tokenized mixture and pretrained speech-encoder features, and reports results on LibriCSS and CallHome.",
+    "plain": "When several people talk at once, a recording becomes a tangle that is hard to pull apart into each person's voice. This paper proposes handling that by treating the audio as a sequence of short digital \"tokens,\" much like words in a text, and training a language model to write out a separate token stream for each speaker. The authors report competitive separation and speaker-labeling results on two standard test sets, with noticeably better audio quality than earlier methods.",
+    "why": "It suggests that the text-model approach that has worked well for language could also be used for splitting overlapping voices, which is a long-standing problem in speech processing. The text alone does not show how broadly this holds beyond the two benchmarks and the synthetic training data.",
+    "background": "- Speaker separation: pulling individual voices out of a mixed recording.\n- Diarization: working out who spoke when, in a conversation.\n- Audio tokens / neural codec: compressing audio into a short sequence of discrete symbols that can be decoded back to sound.\n- Causal language model: a model that predicts the next symbol from earlier ones, like the text models behind chatbots.\n- Supervised fine-tuning: further training a model on examples with known correct answers.\n- Baselines: earlier methods the new system is compared against, here ones using continuous spectrograms rather than tokens.\n- LibriCSS and CallHome: standard benchmark datasets for overlapping and telephone speech.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose LlaSep, an autoregressive approach for speaker separation. LlaSep uses discrete audio tokens with a causal language model to generatively separate mixed speech signals. Unlike existing methods that rely on continuous spectral representations and task-specific components our system operates entirely in the discrete token domain. LlaSep generates per-speaker codec token streams in a single decoding pass, conditioned on the tokenized mixture and semantic features from a pretrained speech encoder. LlaSep is trained via supervised fine-tuning on ground-truth speaker tokens from a large-scale synthetic multilingual conversation dataset spanning seven languages and 15k hours. Evaluation on LibriCSS and CallHome demonstrates competitive separation and diarization performance and substantially higher audio quality compared to previous baselines, demonstrating that token-level language modeling is a viable paradigm for multi-speaker speech processing.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00824",
+   "title": "UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis",
+   "url": "https://arxiv.org/abs/2612.00824",
+   "authors": [
+    "Joonyong Park",
+    "Hounsu Kim",
+    "Yoonjeong Park",
+    "Ryota Kawamatsu",
+    "Wataru Nakata",
+    "Yuki Saito",
+    "Satoru Fukayama",
+    "Juhan Nam"
+   ],
+   "label": "arXiv:2612.00824v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "UTMOST is a single multi-task predictor that scores emotional text-to-speech samples for quality (qMOS), emotion similarity (eMOS), valence, arousal, dominance, and perceived emotion category, consolidated from a VoiceMOS Challenge 2026 Track 2 system.",
+    "plain": "Researchers who build emotional computer voices usually have people listen and rate each clip for how natural it sounds and how well it expresses the intended feeling, which is slow and costly. This paper presents UTMOST, one model that tries to predict both kinds of rating automatically, along with the emotional tone of the voice and which emotion listeners hear. The authors report that it beats a official baseline and several existing predictors on the challenge data, and that it also does reasonably on general English and Spanish speech sets.",
+    "why": "Automatic predictors have mostly covered speech quality, not whether the emotion matches the intent, so a tool that covers both could speed up testing of expressive voices. The text does not show how widely the model will be adopted or how well it generalizes beyond the tested corpora.",
+    "background": "- MOS (mean opinion score): an average listener rating, usually on a 1 to 5 scale, used to judge speech quality.\n- TTS (text-to-speech): software that turns written text into spoken audio.\n- Emotion similarity: how closely a synthetic voice's emotion matches the emotion it was meant to convey.\n- Valence, arousal, dominance: three standard dimensions for describing emotion: how positive, how intense or energetic, and how in-control a feeling seems.\n- VoiceMOS Challenge: a shared competition where teams build automatic predictors of listener ratings and are ranked against each other.\n- Rank correlation: a measure of how well a predictor orders samples the same way human raters do.\n- Baseline and emotion2vec+: a reference model supplied by the organizers, and a pretrained emotion-focused speech model used for comparison.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Subjective evaluation of emotional speech synthesis rates two properties of each sample: its quality and how well it conveys the intended emotion. However, no automatic predictor has covered the second property. This paper presents UTMOST, a single model that returns quality MOS (qMOS), emotion-similarity MOS (eMOS), valence, arousal, dominance, and the perceived emotion category of the input speech. The UTMOST model originates from our T02 system for Track 2 of the VoiceMOS Challenge 2026, which achieved the highest utterance-level rank correlation among submitted systems for both required metrics, qMOS and eMOS. UTMOST consolidates this multi-model system into one model trained on the full training set, with comparable predictive performance. UTMOST outperforms the official qMOS baseline on the challenge evaluation set and five public MOS predictors on the development set, while remaining competitive on general English and Spanish TTS corpora. On the challenge evaluation set, it also outperforms emotion2vec+ in perceived-emotion classification and predicts listener-rated emotion similarity more accurately than an emotion2vec+-based category-probability proxy. We release UTMOST and the T02 system at https://github.com/sarulab-speech/UTMOST.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34626",
    "title": "Investigation of generalization to unseen audio generation models in audio--text semantic-alignment score prediction",

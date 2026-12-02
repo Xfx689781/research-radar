@@ -1,7 +1,108 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "news:34c5bbb61c7db5c5",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "authors": [
+    "Julie Bort"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Amazon Web Services (AWS) has released Ergo, its first in-house open-weight AI model, which it presents as a U.S.-made alternative meant to keep enterprise prompts and data away from proprietary model makers.",
+    "plain": "Amazon's cloud division has put out a new AI model called Ergo that companies can download and run themselves. The article says the pitch is that businesses would not have to send their questions and data to outside companies that keep their own AI models closed. The text is very short, so it gives no details on how Ergo performs or how it works.",
+    "why": "Companies worry about the data they send to AI services, and an open-weight model that can run on their own systems is one possible answer. The article is thin, so it is unclear how much this changes the market; it mainly signals Amazon's entry into open-weight models.",
+    "background": "- Open-weight model: an AI model whose trained settings (weights) are published so others can download and run it, unlike closed models that are only available through a company's service.\n- Prompt: the question or instruction a user types into an AI system.\n- Enterprise \"exhaust\": the article's term for the data trail a business leaves behind when using AI services, such as prompts and records of usage.\n- AWS (Amazon Web Services): Amazon's cloud computing division, which hosts software for many companies.\n- The article's framing of Ergo as a \"U.S. (not Chinese)\" model suggests a competitive context with Chinese open-weight models, but the text does not elaborate.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:574d73863e278ecf",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "OpenAI and Amazon Web Services (AWS) announced an expanded partnership aimed at helping enterprises strengthen cybersecurity and move AI systems into production use.",
+    "plain": "OpenAI, the company behind ChatGPT, and Amazon's cloud division AWS are widening their working relationship. The stated goals are to help large organizations defend against cyber threats and to get AI tools running in their everyday operations. The text is a short summary and does not describe specific products, terms, or results.",
+    "why": "Large businesses rely on cloud providers to run software, so deals like this can shape which AI tools companies adopt and how they secure them. The text gives no figures or details, so its practical impact is uncertain.",
+    "background": "- AWS is Amazon's cloud computing service, which companies use to rent computing power and host software.\n- OpenAI develops AI models such as those behind ChatGPT.\n- \"Bringing AI into production\" means moving AI from testing into real, day-to-day business use.\n- \"Enterprises\" refers to large organizations rather than individual consumers.\n- \"Cyber defenses\" means protections against hacking, data theft, and similar digital attacks.\n- re:Invent is AWS's large annual cloud conference, where such announcements are often made.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:91808a9b191a5835",
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Nvidia CEO Jensen Huang, in congressional testimony, defended the company's sales of AI chips to China and denied export-control violations, while addressing his ties to a suspected Chinese intelligence asset.",
+    "plain": "Nvidia's chief executive, Jensen Huang, told a U.S. congressional hearing that his company's sales of advanced AI chips to China were legal and did not break export rules. He also responded to questions about his relationship with a person suspected of working for Chinese intelligence. The article is brief and does not give details of the testimony beyond these points.",
+    "why": "Chips are a central part of the U.S.-China technology rivalry, and national security questions about who gets them can shape company policy and government rules. The article does not say what lawmakers will do next, so its longer significance is uncertain.",
+    "background": "- Export controls: U.S. rules that limit which advanced technology, including AI chips, can be sold to certain countries, such as China, usually to protect national security.\n- Nvidia: a U.S. company that makes graphics processors (GPUs), which are widely used to train and run AI systems.\n- Congressional testimony: formal statements given under oath to lawmakers, often during hearings on policy or oversight.\n- Suspected intelligence asset: a person believed to be secretly helping a foreign government's intelligence service. The article reports only suspicion, not a finding.\n- The text is short and gives no detail on specific sales, rules, or evidence, so readers should look for fuller reporting.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:5568840391b08b4b",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "authors": [],
+   "label": "Google DeepMind News",
+   "primary_category": "deepmind.google",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A news item titled \"CellGemma: Predicting cell responses to help accelerate cancer research,\" which provides no body text beyond its title, so its specific methods and results cannot be assessed.",
+    "plain": "The title points to a project called CellGemma that aims to predict how cells respond, with cancer research as the goal. The article itself has no text, so it does not say what was built, how well it works, or what was found. Treat this as a headline only.",
+    "why": "Predicting how cells react to drugs or conditions could in principle speed up the search for cancer treatments, but this piece does not show whether CellGemma does that. Its significance is unconfirmed until a fuller account is available.",
+    "background": "- \"Predicting cell responses\" means using computer models to estimate how cells change when exposed to something, such as a drug, without running every experiment in a lab.\n- \"Gemma\" in the name suggests a family of AI language models, which are often adapted to tasks beyond text; the article does not confirm this link.\n- Cancer research often tests many candidate drugs on cells, which is slow and costly, so computer predictions are sometimes proposed as a way to narrow the options.\n- Claims about AI speeding up medical research should be checked against published results, which this item does not provide.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:4bf7fccf283ba4cb",
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A short news item reporting that SpaceX and Nvidia have disclosed a chip configuration for Elon Musk's planned \"Starmind\" satellite constellation, with a headline claim of roughly $19 billion in chips launched into space each year.",
+    "plain": "The article is about a plan to put computer chips into orbit as part of a large group of satellites that SpaceX, Elon Musk's rocket and satellite company, wants to build. It says SpaceX and the chipmaker Nvidia have revealed which chips the system would use. The text is only one sentence in the body, so it gives no detail on how many chips, how the system would work, or what it would cost beyond the headline figure.",
+    "why": "Putting computing hardware in orbit would be a new kind of use for satellites, and it touches on the wider race to supply AI computing power. The source is too thin to say how real or near-term the plan is, so treat the headline figure as the company-linked claim it is.",
+    "background": "- A satellite constellation is a large group of satellites working together, usually in low orbit around Earth.\n- Nvidia designs the specialized chips (graphics processors) widely used to train and run AI software.\n- SpaceX is the rocket and satellite company founded by Elon Musk.\n- The \"$19 billion per year\" figure is a headline estimate; the article text does not explain how it was calculated.\n- Space-based computing faces hard problems such as power supply, heat removal, radiation damage to chips, and the cost of launch.\n- The article's body is a single sentence, so the source is thin and should be read with caution.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "source": "rss"
+  },
   {
    "uid": "news:ed7669a97ff74302",
    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -13,12 +114,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A news report says Indian AI startup Soket AI closed a roughly $27 million funding round led by India-based investors after other venture capital firms reportedly declined, and that it is now in talks to raise more than $200 million to build a trillion-parameter model by 2027.",
-    "plain": "This is a news story about Soket AI, an Indian startup that is trying to build a very large artificial intelligence model. According to the article's headline and summary, it raised about $27 million with India as the lead source of money, after some venture capital investors reportedly held back. It is now reportedly seeking more than $200 million more to pursue its goal of a trillion-parameter model in 2027.",
-    "why": "It shows how funding for large AI model development is being pursued outside the usual U.S. and Chinese centers, and how investors weigh the cost of such projects. The text is very short, so it does not explain the reasons investors held back or how realistic the 2027 timeline is.",
+    "ai": true,
     "background": "- A startup is a young company, often funded by venture capital (investment firms that buy shares in risky new companies).\n- A funding round is a stage where a company raises money from investors; a \"lead\" investor puts in the most money and sets terms.\n- An AI model is a software system trained on large amounts of data to perform tasks such as understanding or generating text.\n- Parameters are the adjustable numbers inside an AI model; a trillion-parameter model is one with about a thousand billion such numbers, which generally requires very large computing budgets.\n- The article is brief, so details such as investor names, valuations, and the exact reasons for the reluctance are not available from this text.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news report says Indian AI startup Soket AI closed a roughly $27 million funding round led by India-based investors after other venture capital firms reportedly declined, and that it is now in talks to raise more than $200 million to build a trillion-parameter model by 2027.",
+    "plain": "This is a news story about Soket AI, an Indian startup that is trying to build a very large artificial intelligence model. According to the article's headline and summary, it raised about $27 million with India as the lead source of money, after some venture capital investors reportedly held back. It is now reportedly seeking more than $200 million more to pursue its goal of a trillion-parameter model in 2027.",
+    "why": "It shows how funding for large AI model development is being pursued outside the usual U.S. and Chinese centers, and how investors weigh the cost of such projects. The text is very short, so it does not explain the reasons investors held back or how realistic the 2027 timeline is."
    },
    "abstract": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
    "source": "rss"
@@ -34,12 +135,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Apple is reportedly signing content partnerships with major and local news publishers to supply news material for its Siri AI assistant, as rival AI companies face lawsuits over their use of news content.",
-    "plain": "Apple is making deals with news organizations, from large national media brands to local outlets, so that its Siri voice assistant can use their news content. The article frames this as a contrast with other AI companies that are being sued over using news articles without such arrangements. The text is short and does not give the financial terms or the specific publishers involved.",
-    "why": "Licensing deals like this are one way AI companies may try to avoid legal disputes over the copyrighted news they rely on, which matters for publishers and for how AI assistants answer news questions. The article does not say how the deals work in detail, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Siri is Apple's built-in voice assistant on iPhones and other devices.\n- Many AI companies train or draw on large amounts of online text, including news articles, which can be copyrighted.\n- Some news publishers have sued AI companies, arguing that using their articles without permission or payment infringes their rights.\n- A licensing deal is a contract in which a publisher allows content to be used in exchange for payment or other terms.\n- Local outlets are smaller regional newspapers, sites, or broadcasters serving a specific area.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Apple is reportedly signing content partnerships with major and local news publishers to supply news material for its Siri AI assistant, as rival AI companies face lawsuits over their use of news content.",
+    "plain": "Apple is making deals with news organizations, from large national media brands to local outlets, so that its Siri voice assistant can use their news content. The article frames this as a contrast with other AI companies that are being sued over using news articles without such arrangements. The text is short and does not give the financial terms or the specific publishers involved.",
+    "why": "Licensing deals like this are one way AI companies may try to avoid legal disputes over the copyrighted news they rely on, which matters for publishers and for how AI assistants answer news questions. The article does not say how the deals work in detail, so its wider significance is uncertain."
    },
    "abstract": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
    "source": "rss"
@@ -55,12 +156,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Anthropic reportedly delayed the pretraining of its next model by six weeks, and critics question whether its lobbying and a leaked draft bill match its public calls for slower frontier AI development.",
-    "plain": "The article reports that Anthropic, an AI company, has pushed back the start of training its next large AI model by six weeks. It also says critics think the company's lobbying efforts and a leaked draft of a proposed law send a different message than its public call, from CEO Dario Amodei, for rules that slow the most advanced AI. The text is only a short summary, so the reasons for the delay and the details of the draft bill are not given.",
-    "why": "It touches on a live debate about whether AI companies should slow down and how they lobby for rules, which matters for policy and for how the industry is governed. The text is too brief to show the full evidence, so how much weight to give the critics' claims is unclear.",
+    "ai": true,
     "background": "- Pretraining: the first and most expensive stage of building an AI model, where it learns from huge amounts of text or data. Delaying it delays the whole project.\n- Frontier AI: the most capable and newest AI systems, which are the focus of safety concerns and regulation.\n- Lobbying: paid efforts to influence lawmakers and government policy.\n- Draft bill: a proposed law that has not been passed; a leaked one is a version that became public without official release.\n- Critics' argument: the claim is that public statements about safety and slowing down may not match the company's political actions. This is a claim by critics, not an established finding.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Anthropic reportedly delayed the pretraining of its next model by six weeks, and critics question whether its lobbying and a leaked draft bill match its public calls for slower frontier AI development.",
+    "plain": "The article reports that Anthropic, an AI company, has pushed back the start of training its next large AI model by six weeks. It also says critics think the company's lobbying efforts and a leaked draft of a proposed law send a different message than its public call, from CEO Dario Amodei, for rules that slow the most advanced AI. The text is only a short summary, so the reasons for the delay and the details of the draft bill are not given.",
+    "why": "It touches on a live debate about whether AI companies should slow down and how they lobby for rules, which matters for policy and for how the industry is governed. The text is too brief to show the full evidence, so how much weight to give the critics' claims is unclear."
    },
    "abstract": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
    "source": "rss"
@@ -76,12 +177,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "A news item reporting that Google has reversed a controversial AI training policy after criticism from consumer advocates and a law firm's investigation into its AI training practices.",
-    "plain": "Google has changed course on a policy about how it trains its AI systems. The change came after consumer advocacy groups criticized the policy and a law firm began looking into Google's AI training practices. The text is a short summary and does not say exactly what the original policy was or what the new one is.",
-    "why": "It shows that public pressure and legal scrutiny can lead large AI companies to revise how they use data for training. Because the article gives few details, its wider significance is unclear from this text alone.",
+    "ai": true,
     "background": "- AI training: building AI models requires large amounts of data, and companies decide what data they may use.\n- Consumer advocates: groups that press for consumer rights and privacy protections.\n- Law firm investigation: a legal team looking into possible wrongdoing, often on behalf of affected people or clients; it can lead to lawsuits or regulatory complaints.\n- Policy reversal: a company undoing a decision it had announced.\n- Note: the source text is only a two-sentence summary, so specifics of the policy are not available here.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item reporting that Google has reversed a controversial AI training policy after criticism from consumer advocates and a law firm's investigation into its AI training practices.",
+    "plain": "Google has changed course on a policy about how it trains its AI systems. The change came after consumer advocacy groups criticized the policy and a law firm began looking into Google's AI training practices. The text is a short summary and does not say exactly what the original policy was or what the new one is.",
+    "why": "It shows that public pressure and legal scrutiny can lead large AI companies to revise how they use data for training. Because the article gives few details, its wider significance is unclear from this text alone."
    },
    "abstract": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
    "source": "rss"
@@ -97,12 +198,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Amazon's AWS has launched AI-native Docs, Sheets, and Slides apps, with built-in AI agents called Quick, positioned as a challenge to Microsoft and Google's office software.",
-    "plain": "Amazon's cloud division, AWS, has launched a set of office tools for writing documents, building spreadsheets, and making presentations. The main selling point is that AI helper programs, called agents, are built into these tools and can take an active role in the work. The text is very short, so it does not say how the tools work in detail or how well they perform.",
-    "why": "This is a new entrant in the competition over office software, where Microsoft and Google already dominate, so it may signal how large software companies plan to put AI at the center of everyday tools. The article is thin, though, so it is unclear how much this will change how people actually work.",
+    "ai": true,
     "background": "- AWS (Amazon Web Services) is Amazon's cloud computing business, which sells computing services to companies.\n- Docs, Sheets, and Slides are the word processing, spreadsheet, and presentation apps that Microsoft (Word, Excel, PowerPoint) and Google (Google Docs, Sheets, Slides) offer.\n- \"AI-native\" means the tools were designed around AI from the start, rather than having AI added later.\n- An \"AI agent\" is a program that can carry out multi-step tasks on its own for a user, not just answer a single question.\n- \"Quick\" is the name the article gives to these built-in agents.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Amazon's AWS has launched AI-native Docs, Sheets, and Slides apps, with built-in AI agents called Quick, positioned as a challenge to Microsoft and Google's office software.",
+    "plain": "Amazon's cloud division, AWS, has launched a set of office tools for writing documents, building spreadsheets, and making presentations. The main selling point is that AI helper programs, called agents, are built into these tools and can take an active role in the work. The text is very short, so it does not say how the tools work in detail or how well they perform.",
+    "why": "This is a new entrant in the competition over office software, where Microsoft and Google already dominate, so it may signal how large software companies plan to put AI at the center of everyday tools. The article is thin, though, so it is unclear how much this will change how people actually work."
    },
    "abstract": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
    "source": "rss"

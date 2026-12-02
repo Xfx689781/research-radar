@@ -1,7 +1,50 @@
 {
  "slug": "topology",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00575",
+   "title": "Decomposing Persistence Modules Efficiently in Theory and Practice",
+   "url": "https://arxiv.org/abs/2612.00575",
+   "authors": [
+    "Tamal K. Dey",
+    "Maksim Lavrenko"
+   ],
+   "label": "arXiv:2612.00575v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper gives polynomial-time preprocessing that splits finitely generated persistence modules over a fixed finite field into smaller pieces, then applies the AIDA decomposition algorithm to the reduced anti-transposed matrices, and reports severalfold speedups over the Meat-Axe software.",
+    "plain": "The paper looks at how to break a complicated mathematical object, a persistence module that arises when tracking shape data across scales, into its simplest building blocks. Existing general-purpose software is slow on the large inputs common in topological data analysis, and a faster method from that field becomes slow when one key parameter grows. The authors add preprocessing steps that split the input into smaller parts and simplify them, so the faster method can finish in polynomial time, and they report that the full pipeline runs several times faster than the current state of the art.",
+    "why": "Faster decomposition of persistence modules matters for topological data analysis tools that process large point clouds or datasets. The text reports experimental speedups but does not show results beyond the stated comparisons, so the practical impact should be judged from the authors' benchmarks.",
+    "background": "- Persistence module: an algebraic object (a family of vector spaces linked by maps, indexed by scale) that encodes how topological features appear and disappear.\n- Topological data analysis (TDA): methods that extract shape-like structure from data.\n- Finitely generated module: a module described by a finite set of generators and relations, here given as a matrix presentation.\n- Indecomposable: cannot be split into a direct sum of two nontrivial pieces; the goal is to write the module as a sum of these.\n- Finite field: a number system with finitely many elements, such as the integers mod a prime.\n- Polynomial time vs. exponential time: polynomial-time algorithms scale manageably with input size; exponential ones blow up quickly.\n- Meat-Axe: a general-purpose algorithm and software for decomposing modules over finite fields.\n- Anti-transposed matrix: a matrix obtained by flipping a matrix across its anti-diagonal, used as the input format here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the problem of computing a decomposition of a finitely generated persistence module into indecomposables from its presentation. Over a fixed finite field, a polynomial-time algorithm for the problem is known, but the existing general-purpose software (Meat-Axe) runs slowly on typical large inputs in topological data analysis (TDA). On the other hand, a recent algorithm (AIDA) designed in topological data analysis runs much faster in practice but has exponential complexity in terms of a parameter dictated by the maximum number of relations sharing a grade. This exponential dependence slows down its associated software when this parameter reaches a modest value. We propose polynomial-time preprocessing techniques that split the input module into smaller direct summands and identify summands that are already indecomposable. For each remaining summand, we compute a change of generator basis and refine its grading to make the generator grades distinct while preserving an indecomposable decomposition. Applying AIDA to the resulting anti-transposed matrices then recovers the remaining indecomposables in polynomial time. Our experiments show that this entire polynomial-time pipeline beats the state of the art severalfold.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00495",
+   "title": "Cup-length of oriented Grassmann manifolds $\\widetilde G_{n,4}$",
+   "url": "https://arxiv.org/abs/2612.00495",
+   "authors": [
+    "Antonije Suboti\\'c"
+   ],
+   "label": "arXiv:2612.00495v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper computes the exact Z_2-cup-length (a standard measure of how many nontrivial mod-2 cohomology classes can be multiplied together without vanishing) of the oriented Grassmann manifold G~_{n,4} for every n ≥ 4.",
+    "plain": "The paper studies a geometric shape: the space of all oriented 4-dimensional flat planes passing through the origin in n-dimensional space. It asks a precise counting question about how \"tangled\" this shape is, measured by how many special algebraic features can be multiplied together before the product becomes zero. The text states that the author determines this exact number for every choice of n from 4 upward.",
+    "why": "Cup-length is a topological invariant, so exact values like this help classify and distinguish spaces that look alike on the surface. The text does not say how the result connects to other problems, so its wider significance is unclear from this excerpt alone.",
+    "background": "- Grassmann manifold G~_{n,4}: the space of oriented 4-dimensional subspaces of R^n; a smooth geometric object.\n- Cohomology: an algebraic bookkeeping system that assigns invariants to a space and records how its features fit together.\n- Z_2 coefficients: calculations done modulo 2, where 1+1=0.\n- Cup product: a way of multiplying cohomology classes to get new classes.\n- Cup-length: the longest chain of nonzero classes whose product is still nonzero; a lower-bound tool for topological complexity and similar questions.</background>\n<parameter name=\"difficulty\">research-level",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "In this paper we calculate the exact value of the $\\mathbb{Z}_2$-cup-length of the Grassmann manifold $\\widetilde G_{n,4}$ of oriented $4$-planes in $\\mathbb R^n$ for all $n\\ge 4$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33663",
    "title": "Graded Monoidal Categories and Internalization",

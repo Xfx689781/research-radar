@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02291",
+   "title": "Ricci flow from Reshetnyak surfaces",
+   "url": "https://arxiv.org/abs/2612.02291",
+   "authors": [
+    "Marco Flaim",
+    "Andoni Royo Abrego"
+   ],
+   "label": "arXiv:2612.02291v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves existence and uniqueness of Ricci flow starting from compact Reshetnyak surfaces (surfaces with bounded integral curvature), extending earlier results for Alexandrov surfaces by combining the Topping–Yin construction with Chen–Li convergence results and an a priori estimate from monotonicity of the L^1 norm of scalar curvature.",
+    "plain": "This paper studies a smoothing process called Ricci flow, which gradually reshapes a curved surface, and asks whether it can start from a rougher kind of surface than before. These \"Reshetnyak surfaces\" are allowed to have curvature that is only controlled on average, not pointwise, and they arise as limits of ordinary smooth surfaces. The authors show that the flow exists and is unique in this setting, building on earlier work for a related class called Alexandrov surfaces.",
+    "why": "It extends the reach of Ricci flow, a central tool in geometry, to less regular surfaces that appear as limits of smooth ones. The text does not say more about its wider impact, so the significance beyond this extension is unclear from the text alone.",
+    "background": "- Ricci flow: a process that evolves a metric (the rule for measuring distances) on a surface so its curvature smooths out over time.\n- Curvature: how strongly a surface bends; here measured as a total or average amount rather than at each point.\n- Alexandrov surface: a surface whose curvature is bounded below or above in a synthetic (distance-based) sense, without needing smoothness.\n- Reshetnyak surface: a more general class, with bounded integral curvature (the total curvature in any region is controlled), containing Alexandrov surfaces.\n- Radon measure: a generalized way of assigning \"amount of curvature\" to regions, including concentrated amounts at points.\n- L^1 norm of scalar curvature: the average absolute size of curvature over the surface, used here as a monitored quantity.\n- A priori estimate: a bound derived in advance that keeps the flow from blowing up, enabling existence arguments.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reshetnyak surfaces, or Alexandrov surfaces with bounded integral curvature, are a natural generalization of Alexandrov surfaces with curvature bounded below or above, and they arise as limits of Riemannian surfaces with uniformly bounded integral curvature. In this paper, we address the existence and uniqueness of Ricci flow starting from compact Reshetnyak surfaces, thereby extending previous results on Alexandrov surfaces. We combine the construction of Topping--Yin for Ricci flows from general Radon measures with recent convergence results for Reshetnyak surfaces by Chen--Li, and use the monotonicity of the $L^1$ norm of the scalar curvature along Ricci flow to obtain the main a priori estimate.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00891",
+   "title": "Morse Index and Multiplicity One in One-Parameter Anisotropic Min--Max Theory",
+   "url": "https://arxiv.org/abs/2612.00891",
+   "authors": [
+    "Xiaoxiang Jiao",
+    "Wenduo Zou"
+   ],
+   "label": "arXiv:2612.00891v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves that every smooth even elliptic integrand on a closed Riemannian three-manifold admits a closed embedded minimal surface of Morse index at most one, and that for a generic (residual) class of integrands the first anisotropic width is realized by a two-sided surface with multiplicity one and Morse index exactly one.",
+    "plain": "The paper studies special surfaces that are \"as flat as possible\" in a space with a directional rule for measuring area, which generalizes the ordinary notion of soap-film-like surfaces. The authors show that such a surface always exists in a fairly simple form, and that for most choices of the rule, the surface found by their min-max construction appears once and is as stable as possible.</plain>\n<parameter name=\"why\">Minimal surfaces and their Morse index are central tools in the geometry of three-dimensional spaces, and the Morse index counts how many independent ways a surface can be deformed to reduce area. Results like this, which pin down index and multiplicity, feed into the broader min-max program; the text does not itself indicate further applications, so the wider impact is uncertain.</plain>\n<parameter name=\"background\">- Riemannian three-manifold: a curved three-dimensional space with a rule for measuring lengths.\n- Minimal surface: a surface that is locally area-minimizing, like a soap film, with zero mean curvature.\n- Elliptic integrand: a generalized way of measuring area that depends on the direction of the surface's tangent plane; \"even\" means it treats a surface and its orientation reversal the same.\n- Anisotropic: direction-dependent, as opposed to isotropic (the same in all directions).\n- Min-max theory: a method of finding minimal surfaces by sweeping a family of surfaces through space and tracking the largest area along the sweep.\n- Morse index: the number of independent directions in which a surface can be perturbed to decrease area; index one means it is \"nearly stable.\"\n- Multiplicity one: the surface is produced once, not as multiple overlapping copies.\n- Residual set: a set that is large in the Baire-category sense, meaning \"generic\" or true for most choices.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Let $(M^3,g)$ be a closed Riemannian three-manifold. We prove that every smooth even elliptic integrand $\\Phi$ admits a nonempty smooth closed embedded $\\Phi$-minimal surface of Morse index at most one. For a residual set of smooth elliptic integrands, we also show that the first anisotropic width is realized by a smooth closed embedded two-sided boundary with multiplicity one and Morse index exactly one. Our proof is based on the min--max theory for prescribed anisotropic mean curvature. We establish compactness theorems for surfaces of bounded Morse index and develop interpolation and deformation results that preserve uniform mass-ratio bounds. We also prove a bumpy integrand theorem and use prescribed anisotropic mean curvature surfaces to obtain multiplicity one. Finally, we establish the exact Morse index by ruling out stability of the surface realizing the first width.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33476",
    "title": "Nonlocal approximation of stable minimal surfaces with prescribed number of connected components",

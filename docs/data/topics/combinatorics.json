@@ -1,7 +1,51 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00253",
+   "title": "Ramsey theory for trees without amalgamation",
+   "url": "https://arxiv.org/abs/2612.00253",
+   "authors": [
+    "Stevo Todorcevic",
+    "Spencer Unger"
+   ],
+   "label": "arXiv:2612.00253v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A research-level combinatorics paper extending infinite-dimensional Ramsey theory for trees to spaces of copies of the rationals and the Rado graph, with a topological characterization behind a known finite big Ramsey degrees result and an abstract Ramsey theorem for a weaker notion lacking amalgamation.",
+    "plain": "The paper studies a question about how unavoidable order appears when you colour the pieces of a very large, infinitely branching structure. It proves several general theorems about tree-shaped structures and applies them to the rational numbers and to the Rado graph, an infinite network of points. The text only summarises the main results at a high level, so the exact statements are not given here.",
+    "why": "Ramsey theory asks when order must appear inside large structures, and results on infinite versions connect combinatorics with set theory and topology. The text does not say how far the results reach beyond these specific examples, so the wider significance is uncertain from this summary alone.",
+    "background": "- Ramsey theory: when you colour the parts of a large structure, some fully uniform sub-structure must survive.\n- Infinite-dimensional Ramsey theory: a version where the structure is infinite and the colourings act on its finite pieces.\n- Trees: branching hierarchical structures, used here as a tool.\n- The rational numbers and the Rado graph: standard infinite countable structures (the Rado graph is a countable network where any finite pattern of links can be found).\n- Big Ramsey degrees: a count of how many colour-classes of copies of a structure are needed for a Ramsey-type property to hold.\n- Amalgamation: a compatibility property that lets two finite pieces be glued together consistently; the paper studies a setting where it fails.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove some theorems about the infinite dimensional Ramsey theory of trees and apply the ideas to the study of spaces of copies of the rationals and the Rado graph. We also prove a topological characterization underlying the first author's proof of Devlin's theorem that the rationals have finite big Ramsey degrees. Finally, we give a natural instance where a version of the first author's ``Abstract Ramsey Theorem\" holds for a weak notion of Ramsey where underlying finite approximations fail the amalgamation axiom.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00648",
+   "title": "A new characterization of designs and an associated LP bound",
+   "url": "https://arxiv.org/abs/2612.00648",
+   "authors": [
+    "Michael Kiermaier",
+    "Lukas Klawuhn"
+   ],
+   "label": "arXiv:2612.00648v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper gives a Cauchy–Schwarz-based characterization of t-designs in regular semilattices via averaged intersection distributions, and derives a purely combinatorial linear programming bound on simple t-design size that is related to Delsarte's spectral LP bound.",
+    "plain": "The paper is about \"designs,\" which are carefully balanced collections of objects, such as blocks of points, where every small group of points appears in the same number of blocks. The authors show that this balance can be tested with a single inequality becoming an equality, and they use this to build a bound on how large such a collection can be. The bound is computed by linear programming, a standard optimization method, but uses only counting-style quantities rather than spectral ones.",
+    "why": "The authors claim the single-equality criterion appears new even for classical designs, and they show that Delsarte's LP bound is at least as strong as their new combinatorial bound in the more restricted setting. The new bound may still give non-elementary results and applies to regular semilattices that lack an association scheme structure; the text does not say how much these results matter beyond that.",
+    "background": "- A t-design: a family of subsets such that every t-element subset is covered equally often (a balance condition).\n- Semilattice: a partially ordered structure in which any two elements have a well-defined meeting point; it generalizes the subsets-of-a-set setting.\n- Intersection distribution: how often pairs of blocks overlap in each possible size.\n- Cauchy–Schwarz inequality: a basic inequality bounding averages of products; equality holds exactly when the quantities are proportional.\n- Linear programming (LP) bound: an upper bound on the size of a code or design obtained by optimizing a linear objective under linear constraints.\n- Delsarte's LP bound: the classical spectral version of this bound, built from an association scheme and its dual distribution.\n- Association scheme: a symmetric structure on pairs of objects with a fixed set of relation types; used by Delsarte.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study designs in regular semilattices through their averaged intersection distribution. By a Cauchy--Schwarz argument, we obtain a system of inequalities such that equality at level $t$ is equivalent to the $t$-design property. This single-equality criterion appears to be new even for classical combinatorial designs. It also leads to an entirely combinatorial linear programming bound on the size of a simple $t$-design, analogous to Delsarte's spectral bound. In the more restrictive Delsarte-regular setting, we identify the averaged intersection distribution as the $\\nu$-transform of the inner distribution and relate the resulting $\\nu$-distribution explicitly to Delsarte's dual distribution. This shows that Delsarte's LP bound is at least as strong as the new combinatorial bound. The latter can nevertheless yield non-elementary results and remains available for regular semilattices without an association scheme structure.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33423",
    "title": "From random intersection to spatial graphs: a unified asymptotic framework",

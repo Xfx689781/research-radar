@@ -1,7 +1,52 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00558",
+   "title": "Super- and Quadratic-Hedging Mean-Field Games as Risk Aversion Limits of Portfolio Games",
+   "url": "https://arxiv.org/abs/2612.00558",
+   "authors": [
+    "Dirk Becherer",
+    "Stefanie Hesse",
+    "Ludovic Tangpi"
+   ],
+   "label": "arXiv:2612.00558v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper defines a superhedging mean-field game and a quadratic hedging mean-field game as limiting cases of an exponential-utility portfolio-and-hedging mean-field game, and links their equilibria to minimal supersolutions of McKean-Vlasov and standard backward stochastic differential equations.",
+    "plain": "This paper studies a large population of investors, each choosing how to invest and how to hedge a financial obligation, where their choices depend on the average behaviour of everyone else. It looks at what happens when investors become extremely risk-averse or, at the other extreme, nearly risk-neutral, and finds that each extreme gives a different simpler game. The authors prove that an equilibrium exists and is unique for each of the three games and show how each can be computed by solving a single-agent control problem.",
+    "why": "The work connects several standard hedging frameworks (superhedging, quadratic hedging, exponential utility) within one mean-field setting, which may help in understanding how risk attitudes shape market equilibria. The text does not show practical applications, so the wider significance is unclear from the abstract alone.",
+    "background": "- Mean-field game: a model of many interacting agents where each agent responds to the average behaviour of the population.\n- Hedging: taking positions that offset the risk of a financial liability.\n- Superhedging: finding the cheapest starting amount that guarantees covering a liability with no risk.\n- Exponential utility: a way of modelling risk aversion, where the attitude is set by a single parameter.\n- Backward stochastic differential equation (BSDE): an equation solved backward in time from a future target, widely used in finance and control.\n- McKean-Vlasov equation: a dynamic equation whose coefficients depend on the distribution of the population.\n- Supersolution: a bound-type solution of a BSDE that stays above the required target.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce a novel superhedging mean-field game and show that it arises as an infinite risk aversion limit of a mean-field game of competitive investment and hedging under exponential utility preferences, as relevant mean-field quantities converge. In the opposite regime of vanishing risk aversion, we identify another limiting game, namely a quadratic hedging mean-field game. Moreover, we reveal a further connection between the exponential and quadratic hedging games through an analytic expansion of equilibrium strategies under liability perturbations. For each of the three games, we establish existence and uniqueness of the mean-field equilibrium. Our analysis reveals one-to-one connections between equilibria of the superhedging mean-field game, minimal supersolutions of an associated McKean-Vlasov BSDE, and minimal supersolutions of a corresponding non-McKean-Vlasov BSDE. The latter characterize the solution of an associated single-agent control problem, from which the mean-field equilibrium can be constructed directly. Analogous correspondences and single-agent characterizations are established for the other two mean-field games.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00789",
+   "title": "Optimal control of chaotic systems with state constraints and target objectives: Application to the Lorenz-63 system",
+   "url": "https://arxiv.org/abs/2612.00789",
+   "authors": [
+    "Ihtisham Ul Haq",
+    "Serge Richard"
+   ],
+   "label": "arXiv:2612.00789v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper applies optimal control with state and control constraints to the Lorenz-63 chaotic system, comparing zero-triggered and early-triggered constraint formulations against control simulation experiments and model predictive control on success rate and perturbation size.",
+    "plain": "The paper studies how to steer a chaotic system, a system whose behaviour is very sensitive to small changes, so that it stays in a desired region or follows a chosen path. The authors use a standard textbook model of weather-like chaos, the Lorenz-63 system, as a test case. They report that an \"early-triggered\" version of their method succeeds more often and needs smaller nudges than the alternatives they compared.",
+    "why": "Keeping chaotic systems on track with small, well-timed inputs is a classic control problem, and the paper gives a direct comparison of several approaches on one benchmark. Its relevance to real systems such as weather or engineering processes is not shown in the text, so any wider application is an open question.",
+    "background": "- Chaotic system: a deterministic system whose long-term behaviour is hard to predict because tiny differences in starting conditions grow quickly.\n- Lorenz-63: a simple three-variable set of equations, originally a model of atmospheric convection, widely used as a test case for chaos.\n- Optimal control: choosing inputs over time to best achieve a goal, usually while minimising the effort used.\n- State constraints: rules that keep the system inside an allowed region during control.\n- Model predictive control: repeatedly re-planning control actions over a short future horizon using a model.\n- Success rate and perturbation magnitude: how often the target is reached and how large the applied nudges are.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this work, we apply optimal control (OPC) theory with state and control constraints to the Lorenz--63 system. Firstly, we develop an OPC framework to guide the system along a reference trajectory while minimizing the control effort. Secondly, we provide an OPC setting with state and control constraints to keep the system within a desired region. We consider two state-constraint functions that correspond to zero-triggered optimal control and early-triggered optimal control. The performance of these methods is examined for different perturbation limits and control-window lengths. We also compare the success rates and perturbation magnitudes of our methods with those of control simulation experiments and model predictive control. The results show that the early-triggered optimal control increases the success rate and reduces the required perturbation magnitude.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33923",
    "title": "Wasserstein-Fisher-Rao Reconstruction of Discrete space Population Dynamics",

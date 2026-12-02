@@ -1,7 +1,56 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.769692",
+   "title": "Enterobacter sp. SA187 induces early flowering time on Arabidopsis thaliana under low nitrate conditions",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769692v1",
+   "authors": [
+    "Decouard, B.",
+    "Ilyas, A.",
+    "Mauve, C.",
+    "de Zelicourt, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.769692 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A multi-omics study finds that the root-colonizing bacterium Enterobacter sp. SA187 accelerates flowering and bolting in Arabidopsis under low nitrate, with flowering-related transcripts altered in shoots and the effect persisting in the ethylene-insensitive ein2-1 mutant.",
+    "plain": "Plants need nitrogen to grow, and when nitrate is scarce they can change when they flower. This paper tests whether a beneficial bacterium, Enterobacter sp. SA187, changes that timing in the lab plant Arabidopsis. The authors combined measurements of small molecules and gene activity, then checked flowering time, stem growth and flower and seed-pod counts in plants grown with little nitrate.",
+    "why": "It suggests a possible way that helpful soil microbes could help crops cope with poor nitrogen supply, which matters for reducing fertilizer use. The text does not show whether the effect would carry over to crops in fields, so that link remains open.",
+    "background": "- Nitrate is a main form of nitrogen plants take up from soil; low supply limits growth.\n- Arabidopsis thaliana is a small model plant widely used in plant biology.\n- Flowering (\"bolting\" is the rapid stem elongation before flowering) is controlled by a network of regulator genes.\n- Ethylene is a plant hormone; ein2-1 is a mutant that cannot respond to it, used to test whether ethylene is needed for the effect.\n- Multi-omics means combining large-scale datasets (metabolites and transcripts) to find patterns.\n- Plant-associated bacteria can colonize roots and influence plant growth and stress responses.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Nitrogen (N) availability is a major determinant of plant growth, metabolism, and developmental transitions, including flowering time. Beneficial plant-associated microorganisms have emerged as promising tools to improve plant adaptation to N limitation, yet the molecular mechanisms underlying these interactions remain incompletely understood. This study investigates how the beneficial bacterium Enterobacter sp. SA187 (SA187) influences flowering time in Arabidopsis thaliana under low N availability. Multi-omics integration of metabolomic and transcriptomic analyses identified molecular signatures that distinguish SA187-inoculated from mock-inoculated plants. Alongside enrichment of stress- and phytohormone-related pathways, flowering and reproductive development emerged as significantly enriched biological processes in shoots. Key flowering regulators such as SEPALLATA3, FLP2 and COL1 were among the transcripts associated with SA187 inoculation. Phenotypic analyses demonstrated that these molecular signatures were accompanied by accelerated flowering, increased stem elongation, and enhanced reproductive performance, including higher flower and silique production under low nitrate conditions. Bolting kinetics confirmed that SA187 significantly promoted the transition to flowering in both wild-type and the ethylene-insensitive ein2-1 mutant, suggesting that this developmental response is independent of ethylene signalling. Together, our results show that SA187 promotes coordinated metabolic and transcriptional reprogramming under low nitrate and identify flowering-associated molecular signatures linked to improved reproductive development. These findings provide new insights into how beneficial bacteria influence plant developmental strategies under nutrient limitation and highlight multi-omics integration as a powerful approach for identifying biomarkers associated with beneficial plant-microbe interactions.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.24.768816",
+   "title": "Response of barley (Hordeum vulgare) leaves to vapour pressure deficit (VPD) involves rapid shifts in transcript pools",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768816v1",
+   "authors": [
+    "Paul, M.",
+    "Tanskanen, J.",
+    "Kollist, H.",
+    "Merilo, E.",
+    "Schulman, A. H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.24.768816 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "In barley leaves, a sudden rise in vapour pressure deficit produced a fast, biphasic stomatal conductance response (an initial passive rise, then an active drop and partial recovery over about 40 minutes), paired with rapid, time-resolved RNA-seq changes in gene expression.",
+    "plain": "Plants open and close tiny pores on their leaves to trade water for carbon dioxide, and how dry the air is (vapour pressure deficit) strongly affects that trade. This study raised air dryness suddenly around barley leaves, measured how far the pores opened, and sampled leaf RNA every 10 minutes to see which genes switched their activity.",
+    "why": "Barley's water use under changing humidity matters for yield in dry conditions, and the study points to specific genes that could be candidates for future drought-tolerance work. The text does not show whether these genes change water use or yield in the field, so that link remains a hypothesis.",
+    "background": "- Vapour pressure deficit (VPD): how much more water vapour the air could hold; higher VPD means air pulls water out of leaves faster.\n- Stomata: small pores on leaf surfaces that open and close; stomatal conductance (Gs) measures how open they are.\n- Hydropassive vs active response: an immediate physical change from water loss versus a slower, regulated biological response.\n- Transcriptome / RNA-seq: a survey of which genes are being copied into RNA, showing which genes are switched up or down.\n- Differentially expressed genes (DEGs): genes whose activity clearly differs between conditions.\n- Receptor-like kinases and calcineurin-binding proteins: signalling proteins that relay stress messages inside cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Barley (Hordeum vulgare L.) growth and productivity are sensitive to environmental fluctuations, such as changes in air humidity and the resulting vapour pressure deficit (VPD), which impact plant transpiration, stomatal conductance, and hence photosynthesis. We investigated the rapid stomatal and transcriptomic responses of barley to elevated VPD. Using a custom-built gas-exchange platform, stomatal conductance (Gs) was measured, and leaf RNA samples collected, at 10-minute intervals post-VPD increase. RNA-seq analysis was performed to assess changes in transcript abundance and affected pathways and networks. We found a hydropassive increase in Gs immediately following the VPD shift, followed by a sharp decline as an active response within 10 min, and a gradual recovery by 40 min, demonstrating rapid acclimation to VPD in barley. Rapid changes in transcript abundance for differentially expressed genes (DEGs) were seen, with sharp downregulation of some DEGs already 2 min after VPD increase. Key genes, including those encoding receptor-like kinases, an ABCG48 protein, and calcineurin-binding protein, were linked to rapid stress responses. These findings highlight adaptation to short-term VPD changes in barley through coordinated physiological and molecular mechanisms, providing insights into potential genetic targets for improving drought tolerance. This research contributes to strategies for enhancing water-use efficiency and resilience in barley under fluctuating environmental conditions.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.27.769666",
    "title": "Presence of Root Microbiota Dampens Metabolic Responses to Elicitors",
@@ -19,12 +68,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "In Arabidopsis, root commensal bacteria dampen the metabolic, root-exudate and growth responses triggered by immune elicitors, and shift which defence compounds appear in exudates, with the microbes themselves changing only mildly.",
-    "plain": "Plant roots host friendly bacteria that can switch on the plant's immune system, but that immune response has costs, such as slower growth and changed chemistry. This study grew Arabidopsis plants in a controlled setup that lets researchers measure both the chemicals the roots release and the microbes living on them. The team triggered immunity with chemical elicitors, with and without root bacteria, and found that the bacteria strongly reduced the immune-linked metabolic changes and eased the growth penalty.",
-    "why": "The text suggests that commensal microbes can buffer the trade-off between growth and defence in plants, which matters for understanding plant health and microbiome engineering. The text does not show how general this effect is beyond this plant and setup, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Commensal microbes: harmless or beneficial bacteria living on plant roots without causing disease.\n- Plant immunity: the plant's defence system, which can be triggered by microbes or by chemical signals called elicitors.\n- Root exudates: sugars, acids and defence-related compounds that roots release into the soil, shaping which microbes grow nearby.\n- Glucosinolates, camalexin, phenylpropanoids and indole metabolites: classes of plant defence chemicals.\n- Growth-defence trade-off: defending against threats often costs the plant growth.\n- Microcosm: a small, controlled experimental system.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "In Arabidopsis, root commensal bacteria dampen the metabolic, root-exudate and growth responses triggered by immune elicitors, and shift which defence compounds appear in exudates, with the microbes themselves changing only mildly.",
+    "plain": "Plant roots host friendly bacteria that can switch on the plant's immune system, but that immune response has costs, such as slower growth and changed chemistry. This study grew Arabidopsis plants in a controlled setup that lets researchers measure both the chemicals the roots release and the microbes living on them. The team triggered immunity with chemical elicitors, with and without root bacteria, and found that the bacteria strongly reduced the immune-linked metabolic changes and eased the growth penalty.",
+    "why": "The text suggests that commensal microbes can buffer the trade-off between growth and defence in plants, which matters for understanding plant health and microbiome engineering. The text does not show how general this effect is beyond this plant and setup, so its wider significance is uncertain."
    },
    "abstract": "Root colonisation by commensal microbes activates plant immunity, which entails shifts in plant metabolism and root exudation; the latter being key for structuring root microbiomes. In this context, it remains unclear how commensals are impacted by immune responses they trigger and to what extent they shape metabolic and exudation responses linked to immune activation. We used a microcosm system enabling simultaneous exudate and microbiome analyses in which we stimulated the immune system of Arabidopsis plants with elicitors in presence vs. absence of commensal root bacteria. We compared elicitor vs. commensal induced immune stimulation dissecting growth, exudate and microbiome responses. Elicitor treatment induced strong metabolic responses in root and shoot tissues and in exudates; all strongly dampened by the presence of commensal root bacteria. Interestingly, exudates contained different defence compounds in presence of commensals (aliphatic and indole glucosinolates) compared to immune stimulation by elicitors (phenylpropanoid, camalexin and other indole metabolites). The commensals, experiencing mild shifts in composition upon elicitor treatment, also mitigated the growth penalty associated with immune stimulation. Root bacteria suppressed plant immunity at metabolite levels and thereby reduced the physiological costs of immune activation, a finding consistent with a buffering of the growth-defence trade-offs by commensal microbes.",
    "source": "biorxiv"
@@ -44,12 +93,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "Profiles H3K27me3, a repressive histone mark deposited by PRC2, across Arabidopsis embryo stages and tests how the catalytic subunits MEA and CLF shape that landscape during embryogenesis.",
-    "plain": "This paper looks at how a plant embryo switches genes on and off as it develops, using a chemical tag on the proteins that package DNA as a switch-like marker. The researchers tracked that tag across successive embryo stages and checked what happens when two related enzymes that place it, MEDEA (MEA) and CURLY LEAF (CLF), are missing. They report that the tag is widely placed by the globular stage and reshuffled during maturation, and that losing MEA removes it from key developmental and hormone-signalling genes, even in the few embryos that survive.",
-    "why": "It suggests that one briefly expressed enzyme can have an outsized, lasting effect on the embryo's gene-control map, which is a sharper picture of how PRC2 subunits specialise than was previously available. The text does not show how far these findings extend beyond Arabidopsis or to other organisms, so that link remains open.",
+    "ai": true,
     "background": "- Embryogenesis: the early development of an embryo from a single cell into a organised body plan.\n- Transcriptional reprogramming: changing which genes are active at a given time.\n- Histone and chromatin: DNA is wrapped around histone proteins; chemical marks on histones affect whether nearby genes can be read.\n- H3K27me3: a methyl tag on lysine 27 of histone H3 that is generally associated with keeping genes silent.\n- PRC2 (Polycomb Repressive Complex 2): a protein complex that adds H3K27me3; MEA, CLF and SWN are its catalytic (enzyme) subunits.\n- Arabidopsis thaliana: a small flowering plant widely used as a laboratory model.\n- Globular stage and maturation: named phases of early and late embryo development.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Profiles H3K27me3, a repressive histone mark deposited by PRC2, across Arabidopsis embryo stages and tests how the catalytic subunits MEA and CLF shape that landscape during embryogenesis.",
+    "plain": "This paper looks at how a plant embryo switches genes on and off as it develops, using a chemical tag on the proteins that package DNA as a switch-like marker. The researchers tracked that tag across successive embryo stages and checked what happens when two related enzymes that place it, MEDEA (MEA) and CURLY LEAF (CLF), are missing. They report that the tag is widely placed by the globular stage and reshuffled during maturation, and that losing MEA removes it from key developmental and hormone-signalling genes, even in the few embryos that survive.",
+    "why": "It suggests that one briefly expressed enzyme can have an outsized, lasting effect on the embryo's gene-control map, which is a sharper picture of how PRC2 subunits specialise than was previously available. The text does not show how far these findings extend beyond Arabidopsis or to other organisms, so that link remains open."
    },
    "abstract": "Plant embryogenesis requires extensive transcriptional reprogramming to establish the embryonic body plan and coordinate maturation. Polycomb Repressive Complex 2 (PRC2) regulates plant development through histone H3 lysine 27 trimethylation (H3K27me3), yet its dynamics during embryogenesis and the contributions of individual PRC2 catalytic subunits remain poorly understood. Here, we profiled H3K27me3 across successive stages of Arabidopsis thaliana embryogenesis and investigated the roles of the PRC2 subunits MEDEA (MEA) and CURLY LEAF (CLF). H3K27me3 was extensively established by the globular stage and dynamically remodelled during maturation, with maturation-associated genes losing the mark and earlier embryonic regulators gaining it. Loss of MEA caused widespread, stage-specific H3K27me3 depletion at developmental and hormone-signalling regulators, persisting to maturation in the rare mea embryos that escape abortion. Strikingly, despite its lower accumulation and shorter expression window compared with CLF and SWINGER (SWN), MEA was required for H3K27me3 at key regulators of the embryonic body plan, whereas loss of CLF affected far fewer loci, predominantly associated with defence responses. Our findings show that the functional specialization of PRC2 catalytic subunits extends to the embryonic chromatin landscape, in which the transiently expressed MEA has a disproportionate and lasting influence on the chromatin landscape of the developing embryo.",
    "source": "biorxiv"

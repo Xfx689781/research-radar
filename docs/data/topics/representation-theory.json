@@ -1,7 +1,50 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00259",
+   "title": "On the structure of simple and Verma modules for the tetrahedron small quantum group",
+   "url": "https://arxiv.org/abs/2612.00259",
+   "authors": [
+    "Juan David Ferreira",
+    "Agust\\'in Garc\\'ia Iglesias"
+   ],
+   "label": "arXiv:2612.00259v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper computes simple and Verma module structure, Hilbert series, characters and blocks for the small quantum group of the tetrahedron rack (a 72-dimensional Nichols algebra over F_4 ⋊ C_6), and shows a weight permutation is induced by a braided autoequivalence.",
+    "plain": "The paper studies the basic building blocks (irreducible \"simple\" pieces) of a particular algebraic structure called a small quantum group, built from a small combinatorial object called the tetrahedron rack. The authors count and describe its 56 simple pieces, find that their size profiles are symmetric when read in both directions, and sort the larger Verma pieces into groups called blocks. They also show that a certain rearrangement of labels comes from a symmetry of the surrounding category.",
+    "why": "The text presents this as a detailed computational case study, with GAP code offered so the method can be reused on other examples. Its connection to wider questions in quantum algebra and tensor categories is stated in the abstract, but the text does not say how far the results reach beyond this one example.",
+    "background": "- Representation theory: studying an algebra by how it acts on vector spaces; a \"simple module\" is an irreducible piece that cannot be broken down further.\n- Verma module: a standard large module built from a highest weight, used as a building block for the others.\n- Character and Hilbert series: generating functions that record the dimensions of graded pieces of a module.\n- Block: a group of modules that are linked to each other and cannot be separated in the category.\n- Nichols algebra and rack: an algebra built from a set with a symmetry-type operation (here the tetrahedron rack); the \"small quantum group\" is a finite-dimensional quantum-type algebra derived from it.\n- Braided autoequivalence: a structure-preserving self-map of a braided tensor category, which respects the braiding (a way of swapping objects).\n- GAP: a computer algebra system used for the calculations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the irreducible representations of the small quantum group attached to the tetrahedron rack, namely the Drinfeld double of the bosonization of the $72$-dimensional Nichols algebra $\\mathfrak{B}(\\operatorname{Aff}(4,\\omega),-1)$ over $G=\\mathbb{F}_4\\rtimes C_6$. We compute the dimensions, Hilbert series and graded characters of its $56$ simple modules and show that all the Hilbert series are palindromic. We express the characters of the Verma modules as $\\mathbb{Z}_{\\ge0}[q^{-1}]$-combinations of shifted irreducible characters, which yields the blocks of the representation category. Finally, we show that the permutation of the weights sending the top weight of each simple module to its bottom weight is induced by a braided autoequivalence of the category of $\\mathrm{D}(\\Bbbk G)$-modules. Along the way we survey the algebraic framework, propose a systematic approach to these computations, and provide GAP algorithms that can be applied to other examples.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01908",
+   "title": "Classification of spherical nilcones",
+   "url": "https://arxiv.org/abs/2612.01908",
+   "authors": [
+    "Eric Yen-Yo Chen"
+   ],
+   "label": "arXiv:2612.01908v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper determines, for a semisimple group G' acting irreducibly on V and G = G'·G_m, exactly when the nilcone N(V) is a spherical G-variety.",
+    "plain": "The paper studies a geometric object called the nilcone, built from a symmetry group acting on a vector space. It asks when this object is \"spherical,\" meaning its symmetry is as tame as possible, with a dense orbit for a Borel subgroup (a maximal solvable subgroup). The authors state that they settle this question completely, giving a classification of the cases.",
+    "why": "The authors say the question is motivated by automorphic period computations in relative Langlands duality, a major research program linking number theory and symmetry. The excerpt gives no further detail on how the classification is used there, so the connection is a stated motivation rather than a shown result.",
+    "background": "- Semisimple group: a symmetry group built from simple pieces, such as rotations and transformations of spaces.\n- Irreducible representation: a basic way such a group acts on a vector space, with no smaller invariant subspace.\n- Nilcone: the set of vectors in V whose orbit under the group has the \"nilpotent\" property, a cone-shaped subvariety.\n- Spherical variety: a space with a group action that has a dense orbit of a Borel subgroup; a measure of how simple the symmetry is.\n- Relative Langlands duality: a research program relating symmetries of number-theoretic objects to dual symmetry groups.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $G'$ be a semisimple group over $\\mathbf{C}$, $V$ an irreducible representation of $G'$, and $G = G' \\cdot \\mathbf{G}_m$, with $\\mathbf{G}_m$ acting on $V$ by scalars. Motivated by automorphic period computations in relative Langlands duality, we determine when the nilcone $\\mathcal{N}(V)$ is a spherical $G$-variety.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34187",
    "title": "Tensor ideals of oligomorphic permutation categories",

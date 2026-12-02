@@ -1,7 +1,56 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00656",
+   "title": "Seeing Only What Exists: Visibility-Aware Contrastive Learning for Concept-Level Hallucination in Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.00656",
+   "authors": [
+    "Hikaru Shijo",
+    "Yutaka Yoshihama",
+    "Yasunori Ishii",
+    "Takayoshi Yamashita"
+   ],
+   "label": "arXiv:2612.00656v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A fine-tuning method for CLIP-style vision-language models that uses soft concept-visibility scores from a large vision-language model to penalize alignment with attributes absent from the image, evaluated on CUB and Oxford-IIIT Pet.",
+    "plain": "Image-and-text AI models like CLIP can be confidently wrong, claiming an image shows a feature (such as a bird's wing color) that is not actually there. This paper proposes a way to retrain such a model so it is discouraged from matching images to features that are likely not visible. The authors report that this reduces these false claims on two image datasets while also improving classification.",
+    "why": "Hallucination, meaning confident claims about things not present, is a practical concern for AI systems used in recognition tasks. The approach is worth noting because it changes the training objective itself rather than only adjusting outputs, but the text gives only a brief summary, so how broadly it generalizes beyond these two datasets is unclear.",
+    "background": "- CLIP: a model trained to match images with text descriptions, used for zero-shot recognition (labeling things without task-specific training).\n- Contrastive learning: training that pulls matching image-text pairs together in an internal \"embedding\" space and pushes mismatched pairs apart.\n- Hallucination here: the model assigns high confidence to an attribute that is not in the picture.\n- LVLM: a large vision-language model, a bigger AI that can look at images and answer questions about them; here it supplies the visibility scores.\n- Soft visibility score: a graded estimate (not just yes/no) of how likely a concept is visible in the image.\n- CUB and Oxford-IIIT Pet: standard image datasets of bird species and pet breeds, used as test benchmarks.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Vision-Language Models (VLMs) such as CLIP achieve strong performance in zero-shot recognition, but often suffer from hallucination, assigning high confidence to visual attributes absent from the image. This issue arises because conventional contrastive learning optimizes only relative similarity between positive and negative pairs and does not explicitly penalize alignment with absent concepts. In this work, we propose a fine-tuning framework to mitigate hallucination in VLMs. Based on concept visibility scores predicted by a large vision-language model (LVLM), we introduce a contrastive learning objective with soft concept visibility that aligns image embeddings with visually supported concepts while suppressing responses to likely invisible ones. Experiments on CUB and Oxford-IIIT Pet show that the proposed method effectively reduces hallucinated attributes while improving classification performance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00983",
+   "title": "Let Diffusion Turn to Fidelity: A One-Step x-Prediction Diffusion Model for Faithful Real-World Image Super-Resolution",
+   "url": "https://arxiv.org/abs/2612.00983",
+   "authors": [
+    "Luyang Xiao",
+    "Zijiu Yang",
+    "Yong Liu",
+    "Yanyin Guo",
+    "Junwei Li"
+   ],
+   "label": "arXiv:2612.00983v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Proposes XSR, a one-step diffusion model for real-world image super-resolution that uses x-prediction (predicting the clean signal directly) and a three-stage training pipeline with LoRA adapters and distillation to improve fidelity to the low-resolution input.",
+    "plain": "This paper is about making blurry or low-resolution photos sharp again using AI, while keeping the result faithful to the original image. Existing methods often produce sharp-looking textures that do not match the input. The authors train a model that predicts the clean image directly, and then compress a slow multi-step version into a single step so it runs faster.",
+    "why": "Image upscaling is a common task, and the paper targets a known trade-off between looking realistic and staying true to the source. The text reports state-of-the-art results on several benchmarks, but the summary does not give the specific numbers, so the size of the gain is unclear from this text alone.",
+    "background": "- Super-resolution: reconstructing a high-resolution image from a low-resolution one.\n- Diffusion model: an AI method that generates images by gradually removing noise, usually over many steps.\n- Fidelity vs. perceptual quality: how faithful the output is to the input versus how realistic it looks.\n- x-prediction vs. velocity prediction: two ways a network can be trained to remove noise; x-prediction outputs the clean image directly.\n- DiT (diffusion transformer): a transformer-based backbone for diffusion models.\n- LoRA adapters: small add-on weight modules that adapt a large pre-trained model cheaply.\n- Distillation: training a fast student model to imitate a slower teacher model, here reducing many steps to one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Diffusion models substantially improve perceptual quality in real-world image super-resolution through rich generative priors. However, existing methods still struggle to preserve fidelity to the low-resolution input, often leading to inconsistencies in reconstructed textures. Recently, JiT has demonstrated that x-prediction, which directly predicts clean features, enables more accurate denoising than velocity prediction, offering a new perspective for improving reconstruction fidelity. Motivated by this insight, we propose XSR, a one-step x-prediction diffusion model for faithful image super-resolution. Specifically, we introduce a training-friendly three-stage training pipeline: (i) training a multi-step super-resolution model by integrating low-resolution guidance into the attention mechanism of a pre-trained DiT-based diffusion model; (ii) developing an x-Predict transformation block alongside LoRA adapters in the model, enabling it to directly predict clean features from noisy ones; and (iii) distilling the multi-step super-resolution model into a one-step super-resolution model. As a result, XSR achieves state-of-the-art performance in both reconstruction fidelity and perceptual quality across multiple benchmark datasets while enabling efficient inference with only a single diffusion step.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34025",
    "title": "Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability",

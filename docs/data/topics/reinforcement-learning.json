@@ -1,7 +1,56 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02008",
+   "title": "$\\delta$-APO: Domain Adaptive Policy Optimization for Large Multimodal Learning",
+   "url": "https://arxiv.org/abs/2612.02008",
+   "authors": [
+    "Thanh-Dat Truong",
+    "Huu-Thien Tran",
+    "Vinh-Tiep Nguyen",
+    "Ashley Dowling",
+    "Bhiksha Raj",
+    "Khoa Luu"
+   ],
+   "label": "arXiv:2612.02008v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proposes δ-APO, a reinforcement-learning fine-tuning method that adapts a large multimodal model to an unlabeled target domain using sequence-level rewards derived from Maximum Mean Discrepancy objectives, without a learned reward model.",
+    "plain": "Large vision-and-language AI models often perform worse when used on data that looks different from what they were trained on, and the new data usually has no answer labels. This paper describes a way to adjust such a model using labeled examples from the original domain and unlabeled examples from the new one. It scores the model's answers with two signals that compare how the two sets of inputs and responses look, and then updates the model with a reinforcement-learning method.",
+    "why": "Adapting models to new domains without labels is a practical problem for deployed AI systems, so the approach may be relevant to that work. The text reports state-of-the-art results on several multimodal adaptation benchmarks, but it gives no specific numbers in this summary, so the size of the gain is unclear.",
+    "background": "- Large Multimodal Models (LMMs): AI models that take in both images (or other inputs) and text and generate text.\n- Distribution shift: when the data a model sees after deployment differs from its training data.\n- Unsupervised domain adaptation: adjusting a model to a new data source without labeled answers from that source.\n- Reinforcement learning from rewards: training a model by scoring its outputs and nudging it toward higher-scoring ones.\n- Group Relative Policy Optimization (GRPO): a reinforcement-learning method that compares several sampled answers to the same input to decide which to favor.\n- Maximum Mean Discrepancy (MMD): a statistical distance that measures how different two sets of samples are.\n- Reference model: a fixed copy of a model used as a stable source of representations.\n- Risk bound: a mathematical guarantee limiting how much error the adapted model can have on the target data, under stated assumptions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large Multimodal Models (LMMs) encounter distribution shifts when deployed in environments without target response annotations. Unsupervised domain adaptation addresses this setting, but adapting variable-length responses requires feedback that guides transfer while preserving multimodal correctness. To address this problem, we propose Domain-Adaptive Policy Optimization DAPO or ($\\delta$-APO), which derives sequence-level rewards from labeled source pairs and unlabeled target inputs without a learned reward model. Our $\\delta$-APO approach presents two complementary signals: a domain discrepancy reward that guides target behavior toward correct source behavior, and a compatibility reward that discourages input-inconsistent alignment. Both arise as analytical witnesses of explicit Maximum Mean Discrepancy objectives over frozen reference-model representations. Group Relative Policy Optimization uses these rewards to update the LMM without human preferences or a learned value function. We establish that the dual rewards recover the adaptation policy gradient, characterize compatibility separation, and derive a target-risk bound under behavior sufficiency. Experimental results across different multimodal domain adaptation benchmarks show the State-of-the-Art (SOTA) performance of our proposed method.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00694",
+   "title": "Instability of Meta-Learning Intrinsic Rewards for Policy Gradient Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.00694",
+   "authors": [
+    "Dilith Jayakody",
+    "Domenic Rosati",
+    "Janarthanan Rajendran"
+   ],
+   "label": "arXiv:2612.00694v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper shows that meta-learned intrinsic rewards (LIRPG-style) can collapse to near-random policies in high-dimensional domains with a shared policy-value encoder, attributing this to large, high-variance value losses from dense, non-stationary rewards, and reports that decoupling policy and value optimization with phasic policy gradient methods helps.",
+    "plain": "Reinforcement learning is a way of training software agents by rewarding good actions. This paper looks at a method that learns its own internal \"bonus\" rewards to help agents learn when outside rewards are rare. The authors find that in complex, high-dimensional settings this method can fail badly, especially when the agent trains on these internal rewards alone, and they trace the cause to noisy, constantly shifting training signals that overwhelm the shared parts of the network. Separating the policy and value parts of training is reported as a simple fix.",
+    "why": "Learned reward shaping is a popular idea for sparse-reward problems, so a documented failure mode in high-dimensional settings matters for anyone building on it. The text does not say how widely the failure occurs beyond the domains studied, so its generality is an open question.",
+    "background": "- Reinforcement learning: an agent learns by trying actions and receiving reward signals.\n- Policy: the agent's rule for choosing actions; value function: an estimate of how good a situation is in future reward terms.\n- Policy gradient: a family of methods that adjust the policy directly based on reward feedback.\n- Intrinsic reward: an internal bonus signal the agent gives itself, as opposed to the task's external (extrinsic) reward.\n- Meta-learning: learning the learning signal itself, here the intrinsic reward, across tasks or training runs.\n- Shared encoder: one neural network front end that both the policy and value parts use, so their training updates interact.\n- Phasic policy gradient: a variant that trains the policy and value parts separately to reduce interference.\n- Non-stationary: the reward target keeps changing over training; high variance means the training signal is noisy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Meta-learned intrinsic rewards are a powerful tool for shaping policy learning in reinforcement learning, particularly when extrinsic rewards are sparse, delayed, or unavailable. Learning Intrinsic Rewards for Policy Gradient (LIRPG) RL methods introduced this paradigm and serves as the foundation on which subsequent meta-learned intrinsic reward methods are built. While LIRPG and LIRPG-based methods have shown strong results in low-dimensional domains, their behavior in high-dimensional domains, where the policy and value networks use a shared encoder, remains poorly understood. In this work, we analyze meta-learned intrinsic rewards in high-dimensional domains and uncover a consistent failure mode, particularly when training with intrinsic rewards alone, where performance collapses to near-random behavior. We identify the root cause as dense, non-stationary intrinsic rewards inducing large and high-variance value losses that dominate shared encoder updates, suppressing policy learning. We further demonstrate that decoupling policy and value optimization, using existing phasic policy gradient methods, is one simple and effective approach to addressing this issue.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34840",
    "title": "Provably Efficient Offline Discounted Reinforcement Learning under Recursive Entropic Risk",

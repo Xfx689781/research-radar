@@ -1,7 +1,65 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00183",
+   "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H$\\alpha$ Census",
+   "url": "https://arxiv.org/abs/2612.00183",
+   "authors": [
+    "Zhuhai Li",
+    "Ruobing Dong",
+    "Jun Hashimoto",
+    "Chen Xie",
+    "Haochang Jiang",
+    "Myriam Benisty",
+    "H\\'ector C\\'anovas",
+    "Yuhiko Aoyama",
+    "Claudio Caceres",
+    "Julien H. Girard",
+    "Sebastiaan Y. Haffert",
+    "Yasuhiro Hasegawa",
+    "Takayuki Muto",
+    "Ricardo Ramirez",
+    "Soumyadeep C. Sarkar",
+    "Motohide Tamura",
+    "Kevin Wagner"
+   ],
+   "label": "arXiv:2612.00183v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A VLT/MUSE survey of 60 protoplanetary disks searches for H-alpha emission from accreting protoplanets, recovers known companions, reports one new candidate (HD 34282), and sets detection limits that give a 95% upper bound of 14% on the fraction of disks hosting a planet as H-alpha bright as WISPIT 2b.",
+    "plain": "Young stars are surrounded by disks of gas and dust, and new planets may be forming inside them by pulling in gas. This paper describes a large search, using the MUSE instrument on the Very Large Telescope, for the faint red glow (H-alpha light) that such growing planets give off. The authors looked at 60 disks, found one new candidate, and found that only planets as bright as the most luminous known examples would have been reliably seen.",
+    "why": "Direct detections of forming planets are rare, so a uniform survey that puts an upper limit on how common bright accreting planets are helps calibrate theories of planet formation. The paper also shows that current sensitivity is too low to say much about fainter accreting planets, which is a clear limit on what the survey can conclude.",
+    "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- Protoplanet: a planet still growing by accreting gas and dust.\n- Accretion: material falling onto a growing body; here it is traced by H-alpha, a specific red light emitted by hot infalling gas.\n- H-alpha luminosity: how bright that emission is; brighter usually means faster accretion, but the link relies on empirical relations the paper adopts.\n- Millimeter-continuum substructures: ring and gap patterns seen in disk dust, often taken as hints of forming planets.\n- Sensitivity limit (5 sigma): the faintest signal that can be distinguished from noise at a set confidence level.\n- Occurrence rate / upper limit: the fraction of disks hosting such planets; a 95% upper limit means the data rule out rates above that value with 95% confidence.\n- Known benchmarks: PDS 70 b and c and WISPIT 2b are previously confirmed H-alpha-emitting planets used for comparison.\n- Projected separation: apparent distance from the star on the sky, in astronomical units (au).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Accreting protoplanets embedded in protoplanetary disks provide a direct view of ongoing planet formation. Yet confirmed examples remain rare, and their occurrence rate is poorly constrained. Here we present a systematic VLT/MUSE H$\\alpha$ search for accreting protoplanets in 60 protoplanetary disks, the largest survey of this kind to date. Over 85% of the targets show resolved millimeter-continuum substructures. Using a uniform reduction and sensitivity-estimation framework, we recover all previously reported companions in the usable field of view, identify a new H$\\alpha$ companion candidate around HD 34282, and derive $5\\sigma$ H$\\alpha$ line-luminosity limits for all targets. We use three known H$\\alpha$-emitting protoplanets, PDS 70 b, PDS 70 c, and WISPIT 2b, as empirical benchmarks for interpreting these limits. Twenty observations are sensitive to planets no fainter in H$\\alpha$ than WISPIT 2b throughout projected separations of 40-100 au. No such planet is detected in this sensitivity-selected subsample, yielding a one-sided 95% upper limit of 14% on the fraction of disks hosting at least one such planet. By contrast, only six and two observations reach the H$\\alpha$ luminosities of PDS 70 b and c, respectively, throughout the same interval, leaving the occurrence of these fainter accreting planets poorly constrained. For a fiducial PDS 70 c-like planet, our H$\\alpha$ limits also imply typical planet-to-star accretion-rate ratio upper limits of $\\lesssim 0.01$, assuming negligible local extinction and the adopted H$\\alpha$--accretion relations. These results provide a statistical benchmark for the occurrence and growth of H$\\alpha$-bright giant planets, while highlighting the limited sensitivity to fainter accretors.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00893",
+   "title": "Study of D-region Ionospheric Response to Solar Ionization Using Electron Continuity-Based Modeling and Very Low Frequency Signal Propagation Analysis",
+   "url": "https://arxiv.org/abs/2612.00893",
+   "authors": [
+    "Sayak Chakraborty"
+   ],
+   "label": "arXiv:2612.00893v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A thesis that uses an electron continuity model of the Earth's lower ionosphere (D-region) to simulate electron density during solar flares and quiet-time solar EUV forcing, and links it to sub-ionospheric VLF radio signal propagation via Wait's parameters and the LWPC model.",
+    "plain": "This thesis studies the thin, electrically charged layer of the upper atmosphere about 60 to 80 km up, which changes when the Sun flares. The author built a physics-based computer model of how the number of free electrons in that layer responds to solar X-rays and ultraviolet light, then used it to predict how very low frequency radio signals travel around the Earth. The text reports that the simulated signals agree with observations for several flare events and with quiet-time measurements over India.",
+    "why": "Radio signals that bounce between the ground and this layer are a practical way to monitor space weather, so a model that predicts them without tuning to observations could be useful. The text does not show how widely the approach generalises beyond the cases described.",
+    "background": "- The ionosphere is the part of the upper atmosphere ionised by sunlight; the D-region is its lowest part, roughly 60 to 80 km up.\n- Solar flares briefly boost X-ray output, which adds free electrons to this layer within minutes.\n- The electron continuity equation is a balance of how electrons are produced, lost and moved; solving it gives electron density over time.\n- Solar zenith angle is how high the Sun sits in the sky; it controls how much radiation reaches a given spot.\n- VLF (very low frequency, about 3 to 30 kHz) radio signals reflect off the D-region, so changes in its electron density show up as changes in signal amplitude.\n- Wait's parameters describe the height and sharpness of that reflecting boundary; LWPC is a standard code for modelling VLF propagation.\n- IRI is a widely used empirical model of the ionosphere used here for comparison.\n- The Gnevyshev gap is a known double-peaked pattern in solar activity around solar maximum.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This thesis presents a comprehensive investigation of the Earth's lower ionosphere (D-region) using a physics-based numerical modeling framework. The Electron Continuity Equation (ECE) is solved to simulate electron density (Ne) variations during solar flares, primarily driven by solar X-ray radiation. The effects of solar zenith angle are incorporated to examine the spatio-temporal evolution of Ne across different latitudes and seasons. A key contribution is the characterization of the D-region electron density response time delay (dt), defined as the time lag between peak solar X-ray flux and the corresponding peak in Ne. Annual variations reveal the influence of solar zenith angle and slant radiation effects. Statistical analysis of 455 solar flares shows a weak and dispersed inverse relationship between dt and peak X-ray flux. Altitude-dependent analysis across 60-80 km reveals a non-monotonic variation in dt, with a transition near 74-75 km. The model is further extended to incorporate solar EUV radiation under quiet conditions during Solar Cycle 24 (2008-2019). The resulting electron density profiles exhibit a dual-peak structure during solar maximum, consistent with the Gnevyshev gap, and are validated against the IRI model. An integrated autonomous framework couples the ECE-based model with log-linear extraction of Wait's parameters and the LWPC propagation model to simulate sub-ionospheric VLF signal amplitudes without observational tuning. The simulations show strong agreement with observations for multiple solar flare events and propagation paths. Finally, the framework is applied to quiet-time multi-station VLF observations over India, reproducing diurnal, seasonal, and geographical variations. This work establishes a physics-based approach linking solar forcing, D-region dynamics, and VLF propagation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34613",
    "title": "Discovery of Trailing Spiral Dust Alignment in the Dust Polarization of HL Tau at $\\lambda = 2.1$ mm",

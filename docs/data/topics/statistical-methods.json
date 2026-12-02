@@ -1,7 +1,54 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00241",
+   "title": "Multilevel Markov Chain Monte Carlo for a Class of Partially Observed Diffusions with Noiseless Observations",
+   "url": "https://arxiv.org/abs/2612.00241",
+   "authors": [
+    "Riccardo Saporiti",
+    "Fabio Nobile",
+    "Ajay Jasra"
+   ],
+   "label": "arXiv:2612.00241v1",
+   "primary_category": "stat.CO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper develops multilevel Markov chain Monte Carlo methods, built on a particle filter from Zhumekenov et al., for Bayesian inference on partially observed diffusions where observations are noiseless, linear functions of the diffusion at sparse times, and conjectures an O(ε⁻² log(ε)²) cost for mean-square error O(ε²).",
+    "plain": "The paper is about estimating unknown settings of a randomly evolving system, such as a diffusion (a process that drifts and jitters over time), when we only see exact readings of it at a few time points. Because those readings are noiseless, the hidden path is pinned to specific surfaces at each observation time, which makes the estimation harder. The authors design a multilevel sampling method that uses coarser and finer time-step approximations together to reduce computing cost, and they state a conjecture about how the cost scales with accuracy, supported by numerical examples.",
+    "why": "Efficient Bayesian inference for hidden continuous-time processes matters in fields that fit such models, such as finance and biology, but the text does not say how far the method reaches beyond the examples given. The key claim is a conjecture rather than a proven result, so its scope should be read with that caveat.",
+    "background": "- Diffusion: a random process evolving continuously in time, like a particle jittering while drifting.\n- Partially observed: only some quantities, at some times, are measured; the rest stays hidden.\n- Noiseless observation: the measurement is exact, with no added random error, which constrains the hidden path.\n- Bayesian estimation: combining prior beliefs about unknown parameters with data to get a probability distribution over them.\n- Markov chain Monte Carlo (MCMC): a method that generates random samples to approximate such a distribution.\n- Particle filter: a method that tracks many weighted guesses of a hidden state as new data arrive.\n- Multilevel method: combining cheap coarse approximations with fewer expensive fine ones to lower total computing cost.\n- Mean-square error: a standard measure of average squared estimation error; the stated target is O(ε²) error.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we consider Bayesian estimation of partially observed diffusions and associated parameters when the data are observed at regular and low-frequency time intervals as linear and noiseless functions of the diffusion at the given time point. This problem is particularly challenging because it constrains the diffusion process, at observation times, to particular manifolds defined by the noiseless data. Moreover, in most applications one must also time-discretize the diffusion process, further complicating matters. Using the particle filter of Zhumekenov et al. (arXiv:2601.08411), we develop new multilevel Markov chain Monte Carlo algorithms to estimate expectations of the posterior distribution. We conjecture that to achieve a mean-square error in estimation of $\\mathcal{O}(\\epsilon^2)$ for $\\epsilon>0$, the computational effort required is $\\mathcal{O}(\\epsilon^{-2}\\log(\\epsilon)^2)$. Several numerical examples support this claim.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01135",
+   "title": "Forecasting Network-Linked Functional Time Series",
+   "url": "https://arxiv.org/abs/2612.01135",
+   "authors": [
+    "Wenjun Yang",
+    "Haixu Wang",
+    "Han Lin Shang",
+    "Jingjing Wu"
+   ],
+   "label": "arXiv:2612.01135v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Proposes a graph-temporal functional additive model (GTFAM) that forecasts collections of functional time series linked by a network, separating within-node temporal dynamics from cross-node graph effects, with an estimation error bound and simulation and Japanese mortality experiments.",
+    "plain": "The paper looks at data where each observation is a whole curve (such as a death-rate-by-age curve) recorded over time for many places that are connected by geography, like neighboring prefectures. The authors build a forecasting model that predicts future curves by combining each place's own history with information from its linked neighbors. In simulations it beat several comparison methods, and on Japanese prefecture mortality data it performed competitively while giving an easier-to-read breakdown of the effects.",
+    "why": "Many real datasets (regional health, environmental, or economic curves) have both a time pattern and a spatial or network structure, and ignoring either can weaken forecasts. The theoretical bound on estimation error, which shrinks as more forecast time points are used, gives some formal support, though the text does not show how large the practical gains are beyond the reported simulations and one application.",
+    "background": "- Functional time series: data where each time point is an entire curve (e.g., mortality rate as a function of age), not a single number.\n- Graph / network: a set of nodes (here, regions) with links between those that are neighbors or related.\n- Additive model: a prediction built as a sum of separate parts, here a within-region temporal part and a cross-region graph part.\n- Regularization: a penalty added during fitting that discourages overly complex solutions and helps keep the two parts distinct.\n- Estimation error bound: a mathematical guarantee on how far the estimated model can be from the true one for a given sample size.\n- Benchmarks: existing forecasting methods used for comparison.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Functional time series often arise in network-linked settings. A representative example is the collection of age-specific mortality curves observed over time across geographically connected regions. Each region corresponds to a node in a graph, and connections between neighboring regions represent potential dependence in the mortality patterns. We refer to collections of functional time series connected through a graph as network-linked functional time series. Existing forecasting methods, however, typically either ignore the network structure or are not designed for functional observations on a graph. To address this, we develop a graph-temporal functional additive model (GTFAM) that combines a within-node temporal component with a cross-node graph component to forecast future functional observations. Regularization encourages the two components to capture distinct predictive information. We study the finite-sample properties of the proposed estimator by establishing an estimation error bound. Under suitable assumptions, this bound decreases as the number of forecast time points increases. Simulation studies show that GTFAM improves forecasting accuracy relative to several benchmarks. In an application to Japanese prefecture-level age-specific mortality data, the model achieves competitive forecasting performance while providing an interpretable decomposition.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34057",
    "title": "Design-based causal inference for ROC curves",

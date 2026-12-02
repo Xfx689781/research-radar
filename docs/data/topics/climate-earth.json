@@ -1,7 +1,62 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02227",
+   "title": "Generative emulation of past and near-future climate variability",
+   "url": "https://arxiv.org/abs/2612.02227",
+   "authors": [
+    "Violette Launeau",
+    "Mathieu Vrac",
+    "Francesco Immorlano",
+    "L\\'eo Lemordant",
+    "Stephan Mandt",
+    "Pierre Gentine"
+   ],
+   "label": "arXiv:2612.02227v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper trains a flow-matching generative model (Genevra) on an Earth System Model large ensemble to emulate joint monthly temperature and precipitation anomalies as a function of CO2, aerosols and month, then fine-tunes it on reanalysis data to correct mean and rare-event statistics.",
+    "plain": "Climate models are expensive to run, so they produce only a limited number of simulated climate histories, which makes very rare extremes hard to estimate. This paper builds a generative AI model that learns from existing model runs and then adjusts itself using real observed-style data, so it can produce many more simulated months of temperature and rainfall. The authors report that, after this correction, it matches established statistical bias-correction methods on mean conditions, extreme-value statistics and the link between temperature and precipitation.",
+    "why": "It offers a way to generate far more samples of rare climate extremes than the available simulations allow, which matters for risk estimates of heat and rainfall events. The text does not show how well the rare-event samples hold up beyond the stated comparisons, so the reliability of the extreme-tail results should be checked in the full paper.",
+    "background": "- Earth System Model (ESM): a computer model of the climate system; running many simulations (an ensemble) is costly.\n- Large ensemble: many simulations of the same model with slightly different starting conditions, giving multiple possible climate histories.\n- Anomaly: departure of a value (temperature, rainfall) from its typical or average value for that month.\n- Reanalysis: a gridded record of past weather and climate that blends observations with a model.\n- Bias correction: statistical adjustment that makes model output match observations.\n- Extreme-value statistics: methods for estimating how often rare, very large events occur.\n- Generative model / flow matching: a machine-learning method that learns a probability distribution and can produce new samples from it.\n- Joint distribution: the combined pattern of two variables (here temperature and precipitation) together.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent climate extremes have exceeded many historical observational records. Yet, estimating changes in those extremes with Earth System Models is limited by their biases and the cost of those simulations, inherently limiting the sampling of the rarest extreme events. To address this gap, we train Genevra, a flow-matching generative model on an Earth System Model large ensemble to learn the joint distribution of monthly temperature and precipitation anomalies as a function of CO2 concentration, aerosols, and month, and fine-tune on reanalysis correcting both mean and rare-event statistics. On mean state, extreme-value statistics and temperature-precipitation dependence, the fine-tuned model performs on par with established statistical bias correction methods. Whereas these methods are limited to the number of realizations the Earth System Model provides, Genevra is able to achieve unprecedented sampling of past and future climate variability at the global scale, including the simulation of rare extreme events.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01953",
+   "title": "A stage-by-stage checklist for responsible AI in weather and climate modelling",
+   "url": "https://arxiv.org/abs/2612.01953",
+   "authors": [
+    "Amirpasha Mozaffari",
+    "Filippo Dainelli",
+    "Marina Casta\\~no",
+    "Llu\\'is Palma",
+    "Alessio Melli",
+    "Oscar Dimdore-Miles",
+    "Bruna Gr\\`avalos Tall\\'o",
+    "Yara Yousef",
+    "Amanda Duarte"
+   ],
+   "label": "arXiv:2612.01953v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A practical, stage-by-stage checklist for weather and climate scientists to assess machine-learning/AI model development across environmental sustainability, equity and fairness, and trustworthiness and transparency, with examples drawn from existing literature.",
+    "plain": "Scientists are increasingly using machine learning (computer programs that learn patterns from data) to build weather and climate models. This paper turns a growing set of ideas about doing this responsibly into a list of questions researchers can ask themselves at each step of building a model. The questions cover three areas: the energy and computing cost, who benefits or is left out, and whether the results can be trusted and explained.",
+    "why": "Many groups agree that AI in climate science should be green, fair and transparent, but it is often unclear how to act on that in daily work. A usable checklist may help make those goals concrete, though the text does not report any test of whether researchers actually use it or whether it changes outcomes.",
+    "background": "- Machine learning (ML): software that learns patterns from data instead of following hand-written rules.\n- Weather and climate models: computer simulations of the atmosphere, oceans and land, used for forecasts and long-term projections.\n- Earth system modelling: studying the climate as a connected system of air, water, ice, land and life.\n- Responsible AI: a set of principles (sustainability, fairness, trust, transparency) for designing AI so it causes less harm.\n- Model development pipeline: the sequence of steps from collecting data to training, testing and releasing a model.\n- Environmental cost: the electricity and computing hardware that training large models consumes.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "As machine learning and artificial intelligence find their way into nearly every aspect of climate, weather, and Earth system modelling, it is worth analysing how our design decisions shape the science, the computational resources required, and the communities affected by our models. A growing body of literature discusses the ethical, equitable, green, transparent, and trustworthy implementation of ML/AI in Earth and environmental sciences, yet translating these principles into day-to-day research practice remains a challenge. Here, we distill these discussions into a practical checklist that ML/AI and Earth science practitioners can use to assess their own applications across three dimensions of responsible AI: environmental sustainability, equity and fairness, and trustworthiness and transparency. For each question, we point to concrete examples and actionable suggestions from recent literature, in order to bridge the gap between aspirational principles and the decisions researchers face at every stage of the model development pipeline.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33383",
    "title": "Basin-Scale Nonlinear Dynamics of Thermohaline Ocean Circulation. Part I: Theory",

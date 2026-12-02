@@ -1,7 +1,49 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00175",
+   "title": "Formation of supermassive black holes in galactic nuclei. III. Merging intermediate-mass black holes and intermediate-mass ratio inspirals as LISA probes of seed growth",
+   "url": "https://arxiv.org/abs/2612.00175",
+   "authors": [
+    "Abbas Askar"
+   ],
+   "label": "arXiv:2612.00175v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A population-synthesis study predicting how many gravitational-wave events from intermediate-mass black holes falling into galactic nuclei LISA could detect, and how gas accretion onto the central black hole changes the expected intermediate-mass-ratio inspiral fraction.",
+    "plain": "The paper asks whether the space gravitational-wave detector LISA could spot signals from medium-sized black holes spiralling into the centre of a galaxy, and whether those signals could reveal how the galaxy's giant central black hole grew. The authors simulate galaxies and their central star clusters across 42 models, tracking how these medium-sized black holes arrive, merge, grow by eating gas, and get kicked by gravitational-wave recoil. They find only a few detections are expected over four years, but gas accretion raises the share of the heavier inspiral signals from about 2% to about 23%.",
+    "why": "It links a future space mission to a long-standing open question about where supermassive black holes come from. The authors are explicit that a high share of these inspiral signals would not by itself prove that gas accretion grew a delivered seed, since mergers with an existing massive black hole can also produce them.",
+    "background": "- Black hole seeds: supermassive black holes may have grown from smaller \"seed\" black holes, possibly intermediate-mass ones (roughly hundreds to hundreds of thousands of Suns).\n- Dynamical friction: a drag from surrounding stars that makes massive clumps sink toward a galaxy's centre.\n- Nuclear star cluster (NSC): a dense star cluster at the centre of many galaxies.\n- Eddington rate: the maximum steady rate at which a black hole can accrete matter; \"10% of Eddington\" means it feeds at a tenth of that limit.\n- Gravitational waves and LISA: ripples in spacetime from merging black holes; LISA is a planned space-based detector.\n- Mass ratio: the ratio of the small to the large black hole's mass; intermediate-mass ratio inspirals (IMRIs) have ratios between about 1/10,000 and 1/100.\n- Population synthesis: statistical simulation of many model galaxies to predict event counts.\n- Gravitational-wave recoil: a kick a merged black hole receives from asymmetric wave emission, which can eject it from the centre.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Intermediate-mass black holes (IMBHs) formed in dense star clusters can reach galactic centres when their host clusters sink by dynamical friction and merge into nuclear star clusters (NSCs). These IMBHs could seed supermassive black holes or contribute to their growth. We predict the number and properties of mergers detectable with the Laser Interferometer Space Antenna (LISA) when multiple IMBHs reach the same nucleus, and assess whether these observations could constrain this formation and growth scenario. We extend our population synthesis of galaxies and NSCs to follow IMBH delivery, central black hole growth through gas accretion, mergers, and gravitational-wave recoil. We compute expected LISA detections for 42 models. In our fiducial model, the central black hole doubles its mass every 300 Myr, about 10% of the Eddington rate. We expect 2.3 detections in four years using the present-day number density of galaxies, or 0.76 using the observed number density of galaxies of the same stellar mass at the merger redshift. For NSCs assembled between redshifts 4 and 1, our models give 0.1-6 detections, depending mainly on how many IMBHs reach the nucleus and when they arrive. Gas accretion increases the fraction of detected heavy intermediate-mass ratio inspirals (IMRIs; mass ratios $10^{-4} \\le q < 10^{-2}$) from 2.3% to 23%. This difference remains when less favourable assumptions are combined, but with six times fewer detections. LISA could constrain this scenario, although few detections are expected. In our fiducial models, the probability of detecting at least one IMRI in four years is 41% with accretion and 5% without it. However, IMBHs merging with a pre-existing massive black hole also produce IMRIs. A high IMRI fraction alone would therefore not establish growth of a delivered seed by gas accretion. Other formation channels and model uncertainties must be considered.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00166",
+   "title": "Cosmic Distances from Neutrino Spectra",
+   "url": "https://arxiv.org/abs/2612.00166",
+   "authors": [
+    "Gonzalo Herrera"
+   ],
+   "label": "arXiv:2612.00166v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proposes using the energy spectrum of high-energy neutrinos from accreting supermassive black hole coronae, via a luminosity-hardness relation, as a new distance indicator that could constrain the Hubble constant and neutrino opacity of the Universe.",
+    "plain": "Astronomers measure distances to faraway objects mostly using light, in a chain of steps called the cosmic distance ladder. This paper proposes a different route: using neutrinos, ghostly particles that pass through matter almost freely, and the shape of their energy spectrum. The authors argue that in the hot regions around supermassive black holes, brighter sources produce harder (higher-energy) neutrino spectra, which could act like a standard yardstick once calibrated on nearby sources.",
+    "why": "If the relation holds, it would offer a distance measure that does not depend on light, which could help check the Hubble constant, a long-running tension in cosmology. The text only reports that two bright Seyfert galaxies, NGC 1068 and NGC 4151, are consistent with the prediction, so the idea is untested with a larger sample.",
+    "background": "- Cosmic distance ladder: a chain of distance methods, each calibrated by the one before, used to measure how fast the Universe expands.\n- Hubble constant: the rate at which the Universe expands today; measurements from different methods currently disagree.\n- Neutrinos: nearly massless, electrically neutral particles that rarely interact, so they travel from their source without being absorbed.\n- Neutrino spectrum: how many neutrinos arrive at each energy; its slope (spectral index) describes whether the energies are high or low.\n- Accreting supermassive black hole and corona: a black hole feeding on gas, surrounded by a hot plasma region where particles are accelerated.\n- Seyfert galaxy: a galaxy with a very bright, active central black hole.\n- Standard candle analogy: type Ia supernovae have a known brightness relation that makes them distance markers; the paper draws an analogy to this.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The cosmic distance ladder has so far been built almost entirely with photons. Here we show that high-energy neutrinos can measure cosmic distances with their own spectra. In the coronae of accreting supermassive black holes, the maximum proton energy sets both the neutrino luminosity and the spectral index seen by neutrino telescopes, so that brighter sources appear harder, much as brighter type Ia supernovae fade more slowly. The spectrum fixes where the proton cutoff lies but not how much power is injected below it, but in coronal models that normalization is expected to follow the black hole mass. Calibrated on nearby sources with redshift-independent distances, the relation would turn neutrino telescopes into a distance ladder able to measure the Hubble constant below 10% precision and to test the opacity of the Universe to high-energy neutrinos. The two currently brightest Seyfert galaxies in IceCube data, NGC 1068 and NGC 4151, are consistent with the predicted relation. Once established with a larger population of sources, this luminosity-hardness calibration would enable an independent, direct neutrino cosmology.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34625",
    "title": "The tangled warp of the Milky Way II: The red clump",

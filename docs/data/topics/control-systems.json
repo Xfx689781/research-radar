@@ -1,7 +1,53 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00793",
+   "title": "Robust and Nonsmooth Control Barrier Functions Based on Captivity-Escape Games",
+   "url": "https://arxiv.org/abs/2612.00793",
+   "authors": [
+    "Manuel Hess",
+    "Janne Bosch",
+    "Christopher Bohn",
+    "Soeren Hohmann"
+   ],
+   "label": "arXiv:2612.00793v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper builds nonsmooth control barrier functions from captivity-escape differential games of kind to represent maximal robust control invariant sets, and pairs them with an optimal-decay CBF-QP for runtime safety filtering.",
+    "plain": "The paper is about keeping a controlled system inside a safe region even when disturbances push against it, and when that safe region has sharp or irregular edges. Existing safety methods assume smooth edges, which makes them overly cautious. The authors use a game-theory framework to describe the largest safe region, write it as a barrier function, and add a real-time safety filter that adjusts how fast the barrier may change without losing safety.",
+    "why": "Safety filters for robots and vehicles often give up part of the usable operating region to satisfy smoothness assumptions, so handling nonsmooth boundaries could reduce that conservatism. The text does not report comparative performance numbers beyond a single numerical example, so the practical gain is not yet established.",
+    "background": "- Control invariant set: a region where, once a system starts inside, a suitable controller keeps it there forever.\n- Robust: still holds under bounded unknown disturbances.\n- Control barrier function (CBF): a scalar function whose sign separates safe from unsafe states; its rate of change is constrained so the safe region is preserved.\n- CBF-quadratic program (QP): a small optimization solved at each instant to pick the control that satisfies the barrier condition while staying close to the desired input.\n- Differential game: a model where a controller and a disturbance (adversary) act against each other over time. A \"game of kind\" asks whether a goal can be achieved at all; a \"game of degree\" asks how well it can be achieved, with a value function measuring the outcome.\n- Nonsmooth boundary: an edge with corners or kinks, where ordinary derivatives do not exist.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper presents a method for constructing control barrier functions (CBFs) that ensure robust control invariance for sets with potentially nonsmooth boundaries. In general, the maximal robust control invariant set of constrained systems exhibits a nonsmooth boundary. However, existing approaches rely on smooth CBFs, which induce conservatism, as invariance can only be ensured for subsets with smooth boundaries. This motivates the use of nonsmooth CBFs that have the potential to capture the maximal robust control invariant set. Therefore, we complement an existing method for constructing robust control invariant sets through a captivity-escape differential game of kind to provide a CBF representation of the resulting set. To enable runtime intervention for safety-critical control, we employ an optimal-decay CBF-quadratic program (QP). The optimal-decay CBF-QP determines an admissible rate of change of the barrier function along the system dynamics online, thereby ensuring feasibility of the optimization problem without compromising invariance. In addition, we propose a CBF construction method that uses nested invariant sets obtained via the game of kind. We show that the resulting barrier function coincides with the value function of the related game of degree under given assumptions. We demonstrate the proposed construction methods in a numerical example and illustrate the effectiveness of the runtime intervention.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00945",
+   "title": "Recovery-Aware Energy-Limiting Control Barrier Functions for Input-Constrained Quadrotors",
+   "url": "https://arxiv.org/abs/2612.00945",
+   "authors": [
+    "WangYang Liu",
+    "Shuling Wang"
+   ],
+   "label": "arXiv:2612.00945v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Budget-CBLF is a two-stage quadratic-program safety filter for quadrotors near thrust and body-rate limits, layering a recovery-aware energy-limiting control barrier function over a lateral control-barrier-Lyapunov function and a vertical high-order CBF, evaluated in PX4/AirSim software-in-the-loop tests under wind fields.",
+    "plain": "Drones flying through narrow corridors can run out of motor power when they brake sideways hard to avoid an obstacle, since tilting the body to steer also reduces the lift available to hold altitude. This paper proposes a control layer that limits how much attitude and rate \"energy\" the drone uses, temporarily loosens that limit during urgent recoveries, and then tightens it again at a set pace. In simulated tests with wind, the authors report shorter time spent at the safety boundary and less motor saturation than several baseline methods.",
+    "why": "Safe flight near actuator limits is a practical problem for drones in gusty or cluttered settings, and the approach trades some actuator effort against safety margin in an explicit way. The evidence is limited to software-in-the-loop simulation with reported percentage improvements; the text does not show real-flight results, so its practical value outside simulation is unconfirmed.",
+    "background": "- Quadrotor: a drone with four rotors; it controls motion by tilting and changing rotor thrust.\n- Control barrier function (CBF): a mathematical \"fence\" that keeps a system inside a safe region by constraining its commands at each moment.\n- Quadratic program (QP): a fast optimization step that picks the closest safe command to the one requested.\n- Control-barrier-Lyapunov function (CBLF): a variant combining a safety fence with a stability-driving term.\n- High-order CBF (HOCBF): a safety fence for constraints that depend on higher derivatives, such as acceleration.\n- Actuator saturation: when motors hit their maximum output and cannot respond further; PWM (pulse-width modulation) is the signal that drives the motors.\n- Software-in-the-loop (SITL): testing the flight software against a simulated vehicle and environment, without real hardware flight.\n- Linear programming duality and \"closed-form conditions\": mathematical tools used to derive explicit checkable formulas for when the constraints can be satisfied together.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quadrotors near thrust and body-rate limits in corridors must maintain lateral clearance and altitude safety under crosswinds, disturbances, and actuation delays. Urgent lateral braking tilts the airframe to redirect thrust for obstacle avoidance, reducing vertical lift margin and pushing motors toward saturation. We propose Budget-CBLF, a two-stage quadratic program (QP) safety filter that layers a recovery-aware energy-limiting control barrier function (CBF) above a lateral control-barrier-Lyapunov function (CBLF) and a vertical high-order CBF (HOCBF). The energy constraint bounds attitude-and-rate energy while dynamically expanding its budget during urgent recoveries and releasing it at a controlled rate, preserving primary safety slacks. Exploiting the quadrotor's structure, we derive exact closed-form pointwise compatibility conditions via linear programming duality in at most three scalar evaluations, plus an authority-loss bound, a convex tradeoff frontier, and practical invariance and return-time guarantees under execution residuals. In PX4/AirSim software-in-the-loop (SITL) tests under Niigata wind fields, Budget-CBLF achieves 29.8% shorter boundary exposure than HOCBF and over 95% less oscillation than FxT-CBF. Compared with Base-CBLF under adversarial roll, it reduces peak lateral offset by 10.38%, vertical slack by 49.5%, and pulse-width modulation (PWM) saturation by 80.02%. These results confirm that Budget-CBLF provides stronger safety and actuator protection under disturbances.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33514",
    "title": "Model Predictive Control of a Multirotor UAV with a Cable-Suspended Payload: A Comparison of Shifted and Transformer-Based Warm Starts",

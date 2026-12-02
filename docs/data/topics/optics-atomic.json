@@ -1,7 +1,66 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00883",
+   "title": "Single-pixel computational spectroscopy via reconfigurable multimode-fiber encoding",
+   "url": "https://arxiv.org/abs/2612.00883",
+   "authors": [
+    "Dongxu Zhu",
+    "Sen Geng",
+    "Yuanhao Li",
+    "Maohan Li",
+    "Cong Jiang",
+    "Zheng Hu",
+    "Rui Zhu",
+    "Xiangze Ma",
+    "Xiuxiu Zhang",
+    "Zhuoren Wan",
+    "Ming Yan",
+    "Heping Zeng"
+   ],
+   "label": "arXiv:2612.00883v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A single-pixel spectrometer that uses reconfigurable modal excitation in a multimode fiber as the encoding patterns, reporting broadband reconstruction over 60 nm and resolution of two lines 30 MHz (0.24 pm) apart, about half the fiber's nominal correlation width.",
+    "plain": "This paper describes a way to measure the colors of light very precisely using a single light detector rather than an array of detectors. The team changes how light travels through a multimode optical fiber, which creates many different wavelength-dependent patterns, and then computes the spectrum from those patterns. They report reconstructing a 60 nm band of near-infrared light from only 2.5% of the available settings, and separating two laser lines that are 0.24 picometers apart.",
+    "why": "Precise spectral measurement underpins molecular spectroscopy and remote sensing, and using one detector instead of many could make such instruments simpler. The text does not compare its approach against existing spectrometers or discuss practical deployment, so its broader significance is unclear from this text alone.",
+    "background": "- Spectroscopy: measuring how much light is present at each wavelength (color), which reveals what a material or gas is made of.\n- Single-pixel imaging/spectroscopy: collecting a signal with one detector under many known patterns, then computing the full result from those measurements.\n- Multimode fiber: an optical fiber that carries light along many spatial paths (modes) at once; changing how light is launched changes the output pattern.\n- Correlation width: the smallest wavelength difference over which the fiber's wavelength-dependent responses are roughly similar; resolving finer detail than this is \"super-resolution.\"\n- Units: 1 picometer is a trillionth of a meter; 30 MHz at telecom wavelengths corresponds to about 0.24 pm.\n- Residual standard deviation: a measure of how far the reconstructed spectrum deviates from the reference.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Single-pixel computational spectroscopy offers a powerful approach to molecular spectroscopy and remote sensing, yet achieving sub-picometer spectral resolution remains challenging. Here, we demonstrate single-pixel computational spectroscopy with sub-correlation-width super-resolution enabled by reconfigurable multimode-fiber (MMF) encoding. By reconfiguring the modal excitation while maintaining a fixed projection onto a single-mode fiber, we generate diverse wavelength-dependent intensity responses that serve as encoding patterns for computational spectral reconstruction. In a broadband configuration, we reconstruct spectra spanning 60 nm (1540-1600 nm) using only 2.5% of the available modulation states, with a residual standard deviation below 8%. In a separate high-resolution configuration, we track single-frequency laser shifts in 2 MHz increments and resolve two spectral lines separated by 30 MHz (0.24 pm), corresponding to approximately half the nominal MMF correlation width. These results demonstrate both broadband spectral reconstruction and sub-correlation-width resolution in a single-pixel architecture, offering a versatile approach to high-resolution computational spectroscopy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00620",
+   "title": "A zero-dead-time optical lattice clock with continuously renewed atoms",
+   "url": "https://arxiv.org/abs/2612.00620",
+   "authors": [
+    "Ryoto Takeuchi",
+    "Koki Nishida",
+    "Shigenori Tsuji",
+    "Shoichi Okaba",
+    "Ichiro Ushijima",
+    "Masao Takamoto",
+    "Hidetoshi Katori"
+   ],
+   "label": "arXiv:2612.00620v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A two-zone optical lattice clock in which a moving lattice transports 88Sr atoms past interrogation and detection zones, so a continuous stream of atoms steers the clock laser without the dead-time gaps that cause Dick-effect noise.",
+    "plain": "Atomic clocks keep time by locking a laser to the vibration frequency of atoms, but in standard designs the atoms are prepared, probed and read out one batch at a time, and the pauses between batches let laser noise leak into the result. This paper describes a different setup in which atoms are carried along by a moving trap of light, so that fresh atoms are always being probed and the laser gets feedback without interruption. The authors report that the stabilised laser resolves a Ramsey interference pattern (a standard clock measurement) with a 12-second dark time, and reaches a comparison instability of 5 parts in 10^18 after a few hundred seconds.",
+    "why": "Removing the gaps between measurements is a known route to lower clock noise, and this work shows a single moving stream of atoms can be used for laser stabilisation, which the text presents as an experimental blueprint for compact clocks. Its practical impact on future clocks is not established by this text alone, and the 1×10^-15 flicker floor reported at higher transport speed is a noise level, not a performance claim.",
+    "background": "- Optical clock: uses the very high frequency of light absorbed by atoms (here strontium) as a reference, with fractional stability quoted as parts in 10^18.\n- Optical lattice: a standing wave of laser light that traps atoms in an array of small potential wells.\n- Ramsey fringes: interference pattern from two probe pulses separated by a waiting (dark) time; used to measure how well the laser matches the atomic transition.\n- Dick effect: noise in which gaps in clock measurements fold laser noise into the measured frequency.\n- Dead time: the interval during which the laser is not being checked against the atoms.\n- Flicker floor: a noise level that stops improving with averaging time.\n- Two isotopes: 88Sr atoms are transported and steer the laser, while an independent 87Sr transition is interrogated.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Optical clocks use atomic transitions to control laser frequency and resolve fractional frequency shifts at the $10^{-18}$ level, enabling precision tests and gravitational sensing. Their performance relies on an ultrastable laser preserving phase between atomic measurements. In conventional optical lattice clocks, atoms are prepared, interrogated and detected serially in time; the gaps alias laser noise through the Dick effect. Existing zero-dead-time clocks fill these gaps by alternating between independently prepared ensembles. Longitudinal interrogation of transported atoms offers a single-stream alternative, but its ability to stabilise a clock laser has not been demonstrated. Here we show that a moving optical lattice maps the clock sequence from time into space, providing uninterrupted feedback from a continuously renewed stream of $^{88}\\mathrm{Sr}$ atoms. The stabilised light resolves Ramsey fringes with a 12-s dark time on an independent $^{87}\\mathrm{Sr}$ clock transition and reaches a fractional comparison instability of $5\\times10^{-18}$ after a few hundred seconds. At higher transport speed, feedback suppresses added laser noise with a $1\\times10^{-15}$ flicker floor. These modes demonstrate the complementary functions of a two-zone clock: narrow-linewidth frequency discrimination and rapid stabilisation. Together, these results provide an experimental blueprint for compact optical clocks targeting $10^{-18}$-level stability using centimetre-scale reference cavities.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34518",
    "title": "Site-Resolved Optical Spectroscopy of Thulium in Solid Argon",

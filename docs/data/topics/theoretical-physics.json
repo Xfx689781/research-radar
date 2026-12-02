@@ -1,7 +1,52 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01827",
+   "title": "A Variational Approach to Quantum Field Theory",
+   "url": "https://arxiv.org/abs/2612.01827",
+   "authors": [
+    "Mart\\'i Rovira",
+    "Vincenzo Greco",
+    "Robert Perry",
+    "Assumpta Parre\\~no"
+   ],
+   "label": "arXiv:2612.01827v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper tests whether a neural network can serve as the trial wave function in the variational method, to get non-perturbative energy upper bounds for scalar field theories with quartic couplings as a step toward strongly coupled theories like QCD.",
+    "plain": "Physicists want to know the lowest energy levels of quantum systems where the interactions are too strong for standard approximation methods to work. This paper uses the variational method, which guesses a trial description of the system and gives an upper limit on its energy, and asks whether a neural network can make that guess. The authors study simpler test theories (scalar fields with quartic, or fourth-power, interactions) as a first step.",
+    "why": "Strongly coupled theories such as quantum chromodynamics, the theory of the strong nuclear force, are hard to handle with standard tools, so a flexible, general trial description could be useful. The text is only an abstract, though, so it does not show how well the approach works, and its value for QCD remains to be seen.",
+    "background": "- Quantum field theory: a framework where particles are excitations of underlying fields.\n- Perturbation theory: approximating by expanding in a small coupling strength; it fails when the coupling is strong.\n- Variational method: choosing a trial state and minimizing its energy; the result is always an upper bound on the true lowest energy.\n- Trial wave function (ansatz): the guessed mathematical form of the system's state, which controls how accurate the bound is.\n- Neural network: a flexible function with adjustable parameters, here used as the trial state.\n- Scalar field theory with quartic coupling: a simple toy model with a spinless field and a fourth-power self-interaction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In strongly coupled field theories, perturbation theory cannot be employed to study the low-energy spectrum. Thus, non-perturbative techniques are required. We employ the variational method, a rigorous, non-perturbative approach which provides variational upper bounds on the energy eigenstates of the theory. An essential step in the variational method is the choice of trial wave function. In this work, we study the viability of employing a neural network as our variational ansatz. As a first step towards phenomenologically interesting strongly coupled theories like quantum chromodynamics, we study scalar field theories with quartic couplings.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00178",
+   "title": "The Proper-Time Geometry of Scattering Amplitudes",
+   "url": "https://arxiv.org/abs/2612.00178",
+   "authors": [
+    "Yingxuan Xu"
+   ],
+   "label": "arXiv:2612.00178v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proposes representing multiloop scattering amplitudes in Schwinger proper-time so that different Feynman diagrams share one geometric space, and demonstrates it on two-loop Higgs-pair and triple-Higgs production with exact masses.",
+    "plain": "Particle physicists predict outcomes of collisions using scattering amplitudes, which are built from many diagrams that each require hard-to-solve integrals. This paper rewrites these calculations in a different mathematical form, called Schwinger proper time, where the diagrams sit in a shared geometric space. The authors report that this makes two-loop Higgs-pair and triple-Higgs calculations feasible as numerical computations that run in seconds to minutes on a laptop.",
+    "why": "Making multiloop amplitudes routine to compute matters for predicting Higgs production at colliders, where precision is limited by these calculations. The claim of a unified geometric picture for gauge invariance, singularities and causality is a broader idea that the provided text only outlines, so its general reach is not yet shown here.",
+    "background": "- Scattering amplitude: a quantity whose square gives the probability of particle collision outcomes.\n- Feynman diagram: a picture of one way particles can interact; each contributes a term to the amplitude.\n- Loop: a closed internal path in a diagram; \"two-loop\" means two such internal paths, making the math harder.\n- Feynman integral: the mathematical expression for a single diagram, often very hard to evaluate exactly.\n- Proper time (Schwinger): an alternative parameterization of particle propagation that turns integrals into a different form.\n- Higgs pair / triple-Higgs production: collider processes that probe the Higgs self-interaction and its coupling to the top quark.\n- Exact masses: the calculation keeps the real particle masses rather than approximating them.\n- Gauge invariance, UV/IR singularities, causality: standard consistency and divergence properties of quantum field theory.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The simplicity of scattering amplitudes is lost when they are expressed in terms of individual Feynman integrals. We show that this simplicity can be preserved in Schwinger proper time, where different Feynman diagrams form a common geometric space. Gauge invariance, ultraviolet and infrared singularities, and causality can thus be understood within a unified geometric framework. By eliminating the need to solve individual Feynman integrals, this representation turns otherwise intractable multiloop amplitude calculations into routine numerical computations. We demonstrate its power by calculating two-loop top-Yukawa and Higgs self-coupling contributions to Higgs-pair and triple-Higgs production with exact masses in the physical scattering region, requiring only seconds and minutes, respectively, on a personal laptop.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34026",
    "title": "Kiselev black hole from semiclassical gravity with conformal anomaly",

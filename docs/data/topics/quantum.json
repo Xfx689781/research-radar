@@ -1,7 +1,57 @@
 {
  "slug": "quantum",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.02250",
+   "title": "Scaling Laws for Neural Quantum Error Decoding",
+   "url": "https://arxiv.org/abs/2612.02250",
+   "authors": [
+    "Zhai Wang",
+    "Muchun Yang",
+    "Boyu Jin",
+    "Di Luo"
+   ],
+   "label": "arXiv:2612.02250v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper derives low-noise scaling laws for the mutual information between syndromes and logical outcomes in CSS quantum error-correcting codes under independent Pauli noise, and uses the resulting geometric coefficient to motivate memory (RNN width) choices for generative neural decoders.",
+    "plain": "Quantum computers need error correction to fix tiny faults in their bits, and a neural network can be trained to guess which fault happened from the measurement pattern. This paper asks how much useful information those measurements carry about the logical outcome when physical noise is low, and how that depends on the code's layout and the noise rate. The authors report a leading term proportional to p log2(1/p), with a coefficient that counts single faults affecting both sides of a chosen cut, and they test this against exact and Monte Carlo calculations for toric, 2D color, and bivariate-bicycle codes.",
+    "why": "It offers a principled link between code geometry, noise level, and how much memory a neural decoder needs, which could guide decoder design. The text does not show how well the calibrated RNN-width relations perform in practice, so the practical payoff is unclear from this excerpt alone.",
+    "background": "- Quantum error correction (QEC): encoding logical information across many noisy physical qubits so errors can be detected and undone.\n- Syndrome: the pattern of parity-check measurements that reveals errors without revealing the logical information.\n- CSS codes: a common family of quantum codes built from two classical codes.\n- Pauli noise: independent bit-flip and phase-flip errors on each qubit.\n- Mutual information: how many bits one variable tells you about another; here, syndromes versus logical outcomes.\n- Low-noise scaling p log(1/p): the way a quantity behaves when the error rate p is small.\n- Recurrent neural network (RNN): a network with internal memory, whose width sets its capacity.\n- Toric, color, and bivariate-bicycle codes: specific code families with different geometric layouts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We derive geometric and noise scaling laws for predictive information in quantum error correction (QEC) and use them to guide the design of generative neural decoders. For finite Calderbank-Shor-Steane (CSS) codes under independent Pauli noise, the mutual information across a cut in the joint syndrome-logical distribution has a leading low-noise term proportional to $p\\log_2(1/p)$. Its coefficient is a channel-weighted count of single faults affecting both sides of the cut, linking code geometry and noise to a necessary memory bound for recurrent neural network (RNN) decoders. Exact and Monte Carlo calculations test the information scaling for toric, 2D color, and bivariate-bicycle (BB) codes. We use the geometric coefficient and noise dependence to calibrate empirical RNN-width relations and select candidate widths for generative decoding under specified likelihood-based performance criteria. Together, these scaling law results connect the physical fault structure of quantum error correction codes to practical choices of neural decoder capacity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2507.01246",
+   "title": "Quantum Machine Learning for State Tomography Using Classical Data",
+   "url": "https://arxiv.org/abs/2507.01246",
+   "authors": [
+    "Shabnam Jabeen",
+    "Dmytro Kurdydyk",
+    "Aadi Palnitkar",
+    "Mihir Talati",
+    "Jeffrey Yan",
+    "Jinghong Yang"
+   ],
+   "label": "arXiv:2507.01246v2",
+   "primary_category": "quant-ph",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "A variational quantum circuit is trained on classical measurement outcomes to reconstruct unknown quantum states, tested in simulation and on IBM and IonQ hardware, including with incomplete measurement bases.",
+    "plain": "Quantum computers hold information in states that cannot be directly copied or read out, so scientists must rebuild a full description of a state from many measurements. This paper proposes a machine-learning method that does this rebuilding using only the ordinary measurement results, rather than needing direct access to the quantum state itself. The authors report reconstructions with fidelity (a score of how closely the rebuilt state matches the true one) of 90% or higher in the scenarios described.",
+    "why": "Full state reconstruction becomes very hard as systems grow, so a method that runs on today's noisy hardware and works with incomplete measurements could matter for practical benchmarking. The text does not give a detailed comparison with existing tomography methods, so its scalability claims are the authors' own and are not established here.",
+    "background": "- Quantum state tomography: reconstructing the full description of an unknown quantum state from repeated measurements.\n- Fidelity: a 0-to-1 score of how similar a reconstructed state is to the true state.\n- Variational quantum circuit: a small, adjustable quantum circuit whose settings are tuned by a classical optimizer, as in machine learning.\n- NISQ (noisy intermediate-scale quantum) devices: current quantum computers that are small and error-prone.\n- Measurement bases: the set of directions in which a qubit is measured; \"incomplete\" means not all standard directions are used.\n- GHZ states and spin chain ground states: standard example quantum states used as test cases.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reconstructing quantum states from measurement data represents a formidable challenge in quantum information science, especially as system sizes grow beyond the reach of traditional tomography methods. While recent studies have explored quantum machine learning (QML) for quantum state tomography (QST), nearly all rely on idealized assumptions, such as direct access to the unknown quantum state as quantum data input, which are incompatible with current hardware constraints. In this work, we present a QML-based tomography protocol that operates entirely on classical measurement data and is fully executable on noisy intermediate-scale quantum (NISQ) devices. Our approach employs a variational quantum circuit trained to reconstruct quantum states based solely on measurement outcomes. We test the method in simulation, achieving high-fidelity reconstructions of diverse quantum states, including GHZ states, spin chain ground states, and states generated by random circuits. The protocol is then validated on quantum hardware from IBM and IonQ. Additionally, we demonstrate accurate tomography is possible using incomplete measurement bases, a crucial step towards scaling up our protocol. Our results in various scenarios illustrate successful state reconstruction with fidelity reaching 90% or higher. To our knowledge, this is the first QML-based tomography scheme that has been implemented on real quantum processors using exclusively classical measurements. This work establishes the feasibility of QML-based tomography on current quantum platforms and offers a scalable pathway for practical quantum state reconstruction.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33806",
    "title": "QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference",

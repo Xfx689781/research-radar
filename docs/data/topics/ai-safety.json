@@ -1,7 +1,57 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01116",
+   "title": "CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models",
+   "url": "https://arxiv.org/abs/2612.01116",
+   "authors": [
+    "Saikat Mondal",
+    "Deeksha Varshney",
+    "Mamta",
+    "Lokesh Sahuji",
+    "Asif Ekbal"
+   ],
+   "label": "arXiv:2612.01116v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "CulturaVerse is a black-box, single-turn jailbreak framework that rewrites harmful requests using culturally grounded figurative language in six Indian languages and reports high attack success rates across 13 LLMs.",
+    "plain": "Companies train chatbots to refuse harmful requests, but those safeguards can sometimes be bypassed by rephrasing the request. This paper proposes a way to disguise harmful requests using local cultural references, symbols, and figurative sayings in English, Bengali, Hindi, Marathi, Punjabi, and Urdu. The authors report that many tested models, including Gemma3-27B and Gemini2.0-Flash, often complied with these disguised requests, with average attack success rates above 93% for those two models.",
+    "why": "It points to a gap in safety testing: defenses tested mainly on translated or generic-style prompts may miss harm expressed through culture-specific figurative language, which matters for the many non-English users of these systems. The text does not describe how the transformations were validated or whether the results hold outside the tested models, so the scope of the findings should be checked against the full paper.",
+    "background": "- Large language models (LLMs) are chatbots or text models trained on huge amounts of text.\n- \"Alignment\" means post-training steps (such as instruction tuning and preference optimization) that teach models to refuse harmful requests.\n- A \"jailbreak\" is a prompt crafted to get a model to ignore its safety training.\n- \"Black-box, single-turn\" means the attacker only sees inputs and outputs, and sends one message per attempt.\n- Attack Success Rate (ASR) is the share of attempts that get a harmful response; refusal rate is the share that get declined.\n- Figurative language means metaphor, symbolism, and idiom rather than literal wording.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Large language models (LLMs) are aligned through instruction tuning, preference optimization, and other post-training techniques intended to align their behavior with human values and safety policies. These techniques aim to make models refuse requests for harmful content. However, aligned LLMs still remain vulnerable to jailbreak attacks that preserve harmful intent while altering the surface form of a request. While prior work has examined multilingual jailbreaks, most approaches rely on translated prompts or generic stylistic obfuscation, and overlook harmful intent expressed through culturally grounded figurative language. In this work, we introduce CulturaVerse, the first multilingual attack framework to evaluate robustness of LLM safety alignment using culturally grounded figurative transformations across Indian languages. CulturaVerse transforms harmful queries using language-specific cultural references, symbolism, and figurative expression across English, Bengali, Hindi, Marathi, Punjabi, and Urdu. We evaluate 12 open-source and one proprietary LLMs under a black-box single-turn setting. Our experiments demonstrate that CulturaVerse significantly weaken the safety alignment across models and languages. Large models such as Gemma3-27B and Gemini2.0-Flash frequently achieve more than 93% Attack Success Rates (ASR) on average with very low refusal behavior, while models focused on Indian languages such as Krutrim-1 and Sarvam-M also exhibit substantial vulnerabilities across Indian languages",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.00242",
+   "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+   "url": "https://arxiv.org/abs/2612.00242",
+   "authors": [
+    "Daniel Vennemeyer",
+    "Saptarshi Ghosh",
+    "Yidan Jin",
+    "Tommaso Giovannini",
+    "Tianyu Jiang"
+   ],
+   "label": "arXiv:2612.00242v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proposes Natural Language Dictionaries (NLD), a method that learns natural-language descriptions of sub-behaviors (e.g., types of sycophancy) from examples as trainable soft prompts, then finds activation directions that track and steer each one, and reports better description-direction alignment and selectivity than PCA and sparse autoencoders across sycophancy, deception, and emotion.",
+    "plain": "Researchers often treat a broad trait of AI chatbots, such as flattering users (sycophancy), as one thing, even though different answers can show it in different ways. This paper introduces a method that learns a small set of plain-language labels for these separate ways directly from example responses, and then finds patterns inside the model that match and can adjust each label. The text reports that these labels matched their internal patterns more closely than those from two standard techniques, and that they detected the behavior in new datasets about as well as or better than those techniques and expert-written categories.",
+    "why": "Being able to name and separately control the distinct components of a behavior like sycophancy could help with auditing and steering models, and the paper's comparisons are a concrete, checkable claim. Its practical value beyond the three tested behaviors is not established by the text.",
+    "background": "- LLM: a large language model, the kind of AI that generates text.\n- Activations: the internal numerical signals a model computes while processing text.\n- Steering: nudging a model's internal activations along a direction to change its behavior.\n- Soft prompt: a learned, trainable set of numbers used as a prompt in place of written words.\n- PCA (principal component analysis): a standard statistical method that finds the main directions of variation in data.\n- Sparse autoencoder (SAE): a tool that tries to break a model's internal signals into a set of more interpretable features.\n- Sycophancy: a model telling users what they want to hear rather than what is accurate.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) produce descriptions that often sound plausible but fail to track their directions. We propose Natural Language Dictionaries (NLD), which learns a small set of natural-language descriptions directly from examples of the behavior. Each description starts as a trainable soft prompt that the model uses to rate how strongly a response expresses it. NLD trains these prompts so that their ratings together explain how responses with the behavior differ from one another, and then finds directions in the model's activations that track and steer each one. Across social sycophancy, deception, and emotion, NLD's descriptions consistently match their directions more closely than those of PCA and SAEs. NLD dictionaries are also more selective, as steering along one entry changes its own behavior more than the others. Finally, both NLD's descriptions and its directions detect the behavior in new datasets, matching or exceeding PCA, SAEs, and expert taxonomies.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33398",
    "title": "Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models",

@@ -1,7 +1,61 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769159",
+   "title": "exploreSE: interactive exploration of RNA-Seq data in the context of human genetic evidence",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769159v1",
+   "authors": [
+    "Spitzer, J.",
+    "Krause, C.",
+    "Maniezki, L. M.",
+    "Zimmer, S.",
+    "Gerdes, N.",
+    "Noethen, M. M.",
+    "Hartmann, G.",
+    "Schmidt, S. V.",
+    "Billmann, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769159 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "exploreSE is an R package and Shiny web app that lets bench and clinical scientists interactively explore RNA-seq results, including dimensionality reduction, differential expression comparisons, and links to human genetic evidence from GWAS, rare-variant burden tests and monogenic disease genes.",
+    "plain": "Labs that measure which genes are switched on or off in samples (a method called RNA-seq) generate large tables of results that are hard for non-specialists to interpret. This paper describes exploreSE, a software tool that lets biologists and clinicians look at those results through interactive plots, without needing much programming. It also connects the results to known human genetic findings about disease.",
+    "why": "Interpreting gene-activity data is a bottleneck between data analysis and lab or clinical follow-up, so a tool aimed at that step may be useful. The text describes the tool's features but gives no evidence of how well it works in practice, so its real value is uncertain.",
+    "background": "- RNA-seq: a method that measures how active each gene is in a sample.\n- Differential expression: finding genes whose activity differs between groups, such as diseased versus healthy samples.\n- Dimensionality reduction: squashing many measurements into a few plottable dimensions so samples can be compared visually.\n- GWAS (genome-wide association studies): statistical scans that link common genetic variants to traits or diseases.\n- Rare-variant burden analysis: checks whether people with a disease carry more rare, damaging genetic changes in a given gene.\n- Monogenic disease: a disease caused by a change in a single gene.\n- R and Shiny: a programming language for statistics and a framework for building interactive web apps in it.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "RNA-seq is a central technique for basic and translational biomedical research. While processing and initial analysis are often performed by technology platforms or more specialised analysts, the interpretation and downstream tasks require wet-lab or clinician scientists. We present exploreSE, an R package and Shiny app that helps these scientists make choices about central research questions, results interpretation and follow-up experiments, once a data analyst made the prior statistical choices. Scientists with minimal computational training can explore their data's description, both through dimensionality reduction and expression plotting, investigate and interpret differential expression analysis results, compare effects across results, and integrate their findings in the context of human genetic evidence, i.e. genes implicated by genome-wide association studies, rare-variant burden analyses and monogenic forms of disease.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.28.769752",
+   "title": "Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769752v1",
+   "authors": [
+    "Buschel, I.",
+    "Nahrstedt, V.",
+    "Kuznets-Speck, B.",
+    "Marr, C.",
+    "Goyal, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.28.769752 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Four statistical methods agree on a shared set of \"memory genes\" whose expression stays persistent across cell divisions; these genes have slow mRNA turnover and CpG-depleted promoters and respond more strongly to CRISPR perturbation than expression-matched controls, with a single relaxation rate proposed to explain both stability and responsiveness.",
+    "plain": "Genetically identical cells grown in the same conditions still differ in how active their genes are, and for some genes those differences are passed on to daughter cells. This paper asks which genes show this kind of inherited \"memory\" and what sets them apart. The authors report that several detection methods point to the same genes, that these genes tend to have longer-lasting messenger RNA, and that they react more strongly when other genes are switched off in large CRISPR screens.",
+    "why": "The text suggests a link between how long a gene's expression lasts and how much it responds to disruption, which could help predict which genes are sensitive to perturbation. The scope is large (21 screens, about 78,000 perturbations), but I cannot judge from the abstract alone how strong or general the effect is, and the proposed model's details are not given here.",
+    "background": "- Gene expression: how strongly a gene is turned on, measured here by the amount of its messenger RNA (mRNA).\n- Cell memory: when a gene's activity level is inherited by daughter cells after division, rather than reset.\n- mRNA half-life: how long a typical mRNA molecule lasts before it is broken down; longer means slower turnover.\n- Bursts: gene activity often switches on and off in short pulses; burst frequency and size are compared here.\n- CpG-depleted promoters: the control region before a gene (the promoter) has few CG letter pairs, a DNA feature linked to regulation.\n- CRISPR screens: experiments that knock out or disrupt many genes one at a time and measure how the rest of the cell's genes respond.\n- Expression-matched controls: comparison genes chosen to have similar activity levels, so differences are not just due to how active the gene is.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Genetically identical cells in the same environment differ in gene expression. For some genes, differences persist across cell divisions. Available methods identify such memory genes using different statistics and have never been compared on the same cells. What distinguishes memory genes, and how they act within a regulatory network, is unknown. Here we show that four methods converge on a common set of memory genes, which are characterized by slow turnover, with longer mRNA half-lives and CpG-depleted promoters, but not by more frequent or longer bursts. Across 21 CRISPR screens covering 78,210 perturbations and 22 million cells, these genes responded more strongly to perturbation than expression-matched controls, while perturbing them produced no larger response than perturbing any other gene. A theoretical model, validated empirically across datasets, traces their stability and responsiveness to a single relaxation rate. Expression memory therefore has a hitherto unappreciated function: predicting how strongly a gene responds to perturbation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.29.770010",
    "title": "Associating estimated gene expression with neuroimaging phenotypes across people and brain regions with AGENT-P.",
@@ -17,12 +71,12 @@
    "primary_category": "genomics",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "AGENT-P is an open pipeline that runs four transcriptome-wide association study (TWAS) methods across eight brain regions to link genetically predicted gene expression with neuroimaging traits, using either individual genotypes or existing GWAS summary results.",
-    "plain": "This paper describes a software toolkit that helps brain-imaging researchers find which genes are linked to brain structure, such as the size of brain regions. The authors ran it on gray-matter volumes from about 39,565 UK Biobank participants and on three large genetic studies covering 84 brain measures. They report that different methods partly agree, that combining results across methods increased the number of detected associations, and that the approach found some biologically relevant genes that standard genetic scans missed.",
-    "why": "Genetic studies of the brain often miss genes, and this pipeline is meant to make a middle-ground method easier for neuroimaging labs to use. Its value depends on how well predicted gene expression reflects real biology, which the summary text does not establish in detail.",
+    "ai": true,
     "background": "- GWAS (genome-wide association study): scans common DNA variants across many people to find ones linked to a trait.\n- Gene expression: how strongly a gene is switched on, which affects how much of its product the cell makes.\n- TWAS (transcriptome-wide association study): predicts each gene's expression from a person's DNA, then tests whether that predicted expression tracks with a trait. It sits between a DNA scan and direct expression measurement.\n- Neuroimaging phenotypes: measurable brain features from MRI scans, such as regional volume, surface area and cortical thickness.\n- Meta-analysis: statistically combining results from several analyses to gain power.\n- UK Biobank: a large public health database with genetic and imaging data from many adults.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "AGENT-P is an open pipeline that runs four transcriptome-wide association study (TWAS) methods across eight brain regions to link genetically predicted gene expression with neuroimaging traits, using either individual genotypes or existing GWAS summary results.",
+    "plain": "This paper describes a software toolkit that helps brain-imaging researchers find which genes are linked to brain structure, such as the size of brain regions. The authors ran it on gray-matter volumes from about 39,565 UK Biobank participants and on three large genetic studies covering 84 brain measures. They report that different methods partly agree, that combining results across methods increased the number of detected associations, and that the approach found some biologically relevant genes that standard genetic scans missed.",
+    "why": "Genetic studies of the brain often miss genes, and this pipeline is meant to make a middle-ground method easier for neuroimaging labs to use. Its value depends on how well predicted gene expression reflects real biology, which the summary text does not establish in detail."
    },
    "abstract": "Investigations of the genetic basis of neuroimaging phenotypes largely center around genome-wide association studies (GWAS) or transcriptomic analyses. Transcriptome-wide association studies (TWAS) offer a middle ground by linking neuroimaging phenotypes with genetically regulated gene expression. Despite the potential of TWAS, however, these methods remain underused in neuroimaging research, in considerable part due to a fragmented set of methodologies. Here, we increase the accessibility of this approach by developing AGENT-P (Association of Gene Expression to Neural Traits Pipeline), an integrated, comprehensive, and accessible pipeline for TWAS of neuroimaging phenotypes. AGENT-P integrates four popular TWAS methods for eight brain regions and can be readily extended to include additional models and brain regions. It associates estimated gene expression with neural phenotypes by using either individual genotype data or pre-computed GWAS results. It can also combine associations across methods and regions through meta-analysis. To illustrate the use of AGENT-P, we used it to perform a TWAS on regional gray-matter volumes from 39,565 UK Biobank participants, and to enhance three prominent genome-wide association studies spanning 84 brain phenotypes of brain volume, surface area, and thickness. We found that 1) competing TWAS methods showed considerable but incomplete agreement, 2) meta-analyses increased the sensitivity of TWAS over individual associations, and 3) TWAS could find biologically relevant genes that were otherwise undetected by GWAS. Together, AGENT-P helps advance neuroimaging genomics by increasing the accessibility of TWAS to neuroimaging researchers.",
    "source": "biorxiv"
@@ -42,12 +96,12 @@
    "primary_category": "genetics",
    "date": "2026-12-01",
    "summary": {
-    "one_liner": "The paper develops and characterises a set of microsatellite genetic markers in the Indian Peninsular Rock Agama (Psammophilus dorsalis), testing them on 325 lizards sampled over four years from one population in Rishi Valley, Andhra Pradesh.",
-    "plain": "Researchers who want to track who is related to whom, or how genes move through a wild animal population, need a set of reliable genetic \"fingerprints.\" This paper builds such a set for a small territorial lizard from peninsular India, a species already widely studied for its behaviour and colour. The authors report that six marker sites, which vary a lot between individuals, were enough to tell individual lizards apart.",
-    "why": "Genetic tools for reptiles, and especially Indian lizards, are scarce, so a tested marker set for a well-studied species may be useful to later population genetics work. The text does not report any broader finding about the lizard's biology, so its wider significance is limited to providing these resources.",
+    "ai": true,
     "background": "- Microsatellites: short, repeated stretches of DNA that vary in length between individuals; used as genetic fingerprints.\n- Genotyping: determining an individual's genetic profile at chosen DNA sites.\n- Heterozygosity: how often an individual carries two different versions of a gene at a site; high values make markers more informative.\n- Polygynous: males mate with several females.\n- Agamids: a family of Old World lizards; Psammophilus dorsalis is a territorial species in peninsular India with a roughly one-year lifespan.\n- Population genetics: the study of how genetic variation is distributed and changes within and between groups of organisms.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper develops and characterises a set of microsatellite genetic markers in the Indian Peninsular Rock Agama (Psammophilus dorsalis), testing them on 325 lizards sampled over four years from one population in Rishi Valley, Andhra Pradesh.",
+    "plain": "Researchers who want to track who is related to whom, or how genes move through a wild animal population, need a set of reliable genetic \"fingerprints.\" This paper builds such a set for a small territorial lizard from peninsular India, a species already widely studied for its behaviour and colour. The authors report that six marker sites, which vary a lot between individuals, were enough to tell individual lizards apart.",
+    "why": "Genetic tools for reptiles, and especially Indian lizards, are scarce, so a tested marker set for a well-studied species may be useful to later population genetics work. The text does not report any broader finding about the lizard's biology, so its wider significance is limited to providing these resources."
    },
    "abstract": "Genotyping individuals of a species is essential for investigating genetic and evolutionary processes that shape natural populations. However, genetic resources at present are unevenly available across taxonomic groups, with gaps in genetic information in reptiles and lizards. Here we describe methods for development and characterisation of microsatellites in Psammophilus dorsalis, a polygynous and territorial lizard species, endemic to peninsular India. This species lives for a year in the wild, and adults experience a single breeding season. Due to a short lifespan and diverse behavioural and chromatic traits, P. dorsalis has been a study system for more than 20 research articles since 2000, addressing behavioural and eco-evolutionary questions. We characterised microsatellites and used them to assess genetic variation among 325 individuals sampled over 4 years from a natural population of these lizards in Rishi Valley, Andhra Pradesh, India. We find that only six microsatellite marker loci with very high heterozygosity are sufficient to characterise genotypic variation among P. dorsalis individuals. This study is one of very few studies that characterise microsatellite markers for lizard species in India, demonstrating their application in individual level genotyping to uncover genetic processes acting in a population. These microsatellite markers provide valuable genetic resources for future population genetic and evolutionary studies in P. dorsalis and other Indian agamids.",
    "source": "biorxiv"

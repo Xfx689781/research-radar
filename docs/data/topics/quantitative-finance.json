@@ -1,7 +1,51 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.01061",
+   "title": "Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry",
+   "url": "https://arxiv.org/abs/2612.01061",
+   "authors": [
+    "Xiaoyu Li",
+    "Zhizhou Sha",
+    "Shuozhe Li"
+   ],
+   "label": "arXiv:2612.01061v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper studies uniform estimation of portfolio fourth moments across all weight vectors, showing that under a sign-symmetry assumption in an orthogonal basis the problem reduces to entrywise matrix control, with minimax-matched rates and a factor-model extension.",
+    "plain": "The paper asks how well you can estimate the \"fourth-order\" risk of any portfolio at once, using only a fixed history of asset returns. The authors show that if returns have a certain symmetry in a chosen coordinate system, the hard problem becomes a simpler matrix estimation problem that a polynomial-time method can handle. They also check the rates against theoretical lower bounds and test the approach on 49 daily industry portfolios.",
+    "why": "Estimating higher-order moments such as cokurtosis is central to portfolio risk, but the text notes that with no structure the optimal rate needs exponential-time estimators and no known polynomial-time method works when the number of observations is of order the number of assets. The paper's reduction and factor-model results may matter for that gap, though the text does not establish practical impact beyond its own simulations and the 49-portfolio study.",
+    "background": "- Portfolio fourth moment: the average of the fourth power of a portfolio's return, a measure of extreme-tail risk; the sample cokurtosis tensor is its multi-asset estimate.\n- Minimax rate: the best error achievable by any estimator in the worst case; lower bounds show nothing can beat them.\n- Sign-symmetric law: a distribution unchanged when the sign of any coordinate in the chosen basis is flipped.\n- Orthogonal basis / eigenbasis: a rotated coordinate system (e.g., from principal components of a covariance estimate) in which the data's directions are uncorrelated.\n- Median-of-means: a robust averaging technique that gives reliable estimates under heavy tails.\n- Eigengap: the gap between the largest and next eigenvalues of the covariance, which controls how stable the leading directions are.\n- Factor model: returns driven by a few common factors plus noise; here r sign-symmetric factors.\n- Effective rank: a measure of how many directions meaningfully contribute to the covariance.\n- HOSVD: higher-order singular value decomposition, a tensor analogue of the matrix SVD.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study uniform estimation of the portfolio fourth moment $m_4(w) = \\mathbb{E}\\langle w,x\\rangle^4$ over weights $w\\in\\mathbb{R}^n$ of $n$ assets from $T$ i.i.d. observations. Without structure, the minimax rate $\\sqrt{n/T}$ is attained only by exponential-time estimators, the sample cokurtosis tensor needs $T$ of order $n^2$ (sub-Gaussian case), and no polynomial-time procedure is known to succeed when $T$ is of order $n$. Motivated by even-core estimators, we analyze laws sign-symmetric in an orthogonal basis. In a known basis, normalizing $m_4(w)$ by the squared variance gives a quadratic form on the probability simplex, reducing uniform tensor control to entrywise matrix control: an $O(n^2T)$ median-of-means estimator attains uniform relative error $\\sqrt{\\mu\\log n/T}$ under eighth moments bounded by $\\mu$, matched by minimax lower bounds in $(n,T)$ for fixed $\\mu$ and jointly in $(n,\\mu,T)$ for $T\\ge\\mu\\log n$. For an eigenbasis of an independent covariance estimate $\\widehat{\\Sigma}$ in a factor model with $r$ sign-symmetric factors and a rotation-invariant bulk, only the $r$ factor directions matter, adding error $\\sqrt{\\mu_* r}\\|\\widehat{\\Sigma}-\\Sigma\\|_{\\mathrm{op}}/g$ on the scale $\\|\\Sigma\\|_{\\mathrm{op}}^2\\|w\\|^4$ ($g$ the eigengap). A one-factor Gaussian lower bound of order $\\sqrt{n\\sigma^2/(\\theta T)}$ (for $T$ above a threshold of order $n\\sigma^2\\theta/g^2$) links the rate to effective rank. We also derive the exact expectation of the HOSVD Gram matrix. Simulations confirm the contrast between relative and absolute scales and the bias floor without bulk rotation invariance, while studies on 49 daily industry portfolios show how non-stationarity and extreme-day concentration keep Gaussian and elliptical baselines competitive at moderate $T$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01555",
+   "title": "A Note on Geometric Spot Response and Smile Transport",
+   "url": "https://arxiv.org/abs/2612.01555",
+   "authors": [
+    "Tatsuki Nakajima"
+   ],
+   "label": "arXiv:2612.01555v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper gives a geometric reading of how the implied-volatility smile responds to changes in the spot price in the short-maturity limit, linking this response to the metric geometry of the underlying diffusion in one-factor stochastic-volatility models.",
+    "plain": "The paper looks at how the pattern of option prices across strikes (the \"smile\") shifts when the underlying asset's price moves, for options that expire very soon. It reframes this shift as a directional change measured in the geometry of the model's underlying random process. For one class of stochastic-volatility models, it shows the leading terms of this shift are tied to a known formula, and that a further term can be written using Gaussian curvature.",
+    "why": "The known static-dynamic restriction in stochastic-volatility models is recast in geometric terms, which may help connect option-smile dynamics to differential geometry. The text does not show how far the framework extends beyond the one-factor setting it treats, so its broader reach is unclear.",
+    "background": "- Implied volatility: the volatility value that makes a model option price match the market price; a \"smile\" is its variation across strikes.\n- Short-maturity regime: the limit where options expire very soon, where smile behaviour follows simplified asymptotic formulas.\n- Stochastic volatility: models in which the volatility of the asset is itself random, here with one driving factor.\n- Quadratic covariation: a measure of how two random processes jointly fluctuate, used to define the spot response.\n- Diffusion metric and log-forward level sets: a geometric way of measuring distances on the space of states the process moves through; the \"normal\" direction is perpendicular to the level curves of the log-forward price.\n- Hamilton–Jacobi relation and least action: tools from PDE and variational theory that link the smile's transport to a value function.\n- Gaussian curvature: a standard measure of how a surface bends at a point.\n- Skew-stickiness ratio: a known quantity describing how the smile slope relates to how it moves with the spot.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the spot response of the implied-volatility smile in the short-maturity regime and relate it to the geometry of the underlying diffusion. A spot response defined through quadratic covariation admits a geometric interpretation, for Markov diffusions, as a directional derivative along the metric normal to log-forward level sets. Applying this response to short-maturity implied volatility defines a model-induced smile transport field. For a translation-invariant one-factor stochastic-volatility (1FSV) model, the Hamilton--Jacobi relation constrains the leading finite-moneyness transport in terms of the least action and its strike derivative. Its at-the-money expansion recovers the known universal short-maturity skew-stickiness ratio and shows that the first non-universal transport coefficient can be expressed using Gaussian curvature of the diffusion metric. The resulting framework provides a geometric reformulation of the known static--dynamic restriction in 1FSV models, linking quadratic-covariation response to short-time diffusion geometry.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.34567",
    "title": "Large deviations for integrated exponentials of Gaussian Volterra processes - application to variance options",

@@ -1,7 +1,50 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.00719",
+   "title": "Dimension-free estimates for Stein's maximal functions",
+   "url": "https://arxiv.org/abs/2612.00719",
+   "authors": [
+    "Panwang Wang",
+    "Xudong Nie"
+   ],
+   "label": "arXiv:2612.00719v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper proves dimension-free L^p bounds for Stein's maximal functions M^α on R^d for 3/2 < p ≤ 2 and Re α > (3−d)/2, with constants independent of the dimension d ≥ 3.",
+    "plain": "The paper studies a way of averaging a function over spheres of growing size, a tool from analysis that measures how well an averaged picture stays bounded. The main question is whether the size of the bound can be kept under control as the number of dimensions grows, instead of getting worse with each added dimension. The authors show that, for a certain range of exponents p and parameter α, the bound holds with a constant that does not depend explicitly on the dimension.",
+    "why": "Estimates that do not degrade as dimension increases matter in harmonic analysis and related areas such as high-dimensional probability and geometry, where many-dimensional problems are common. The text itself does not describe specific applications, so any wider connection is uncertain from this excerpt alone.",
+    "background": "- Maximal function: an operator that takes the largest average of a function over a family of shrinking or growing regions around each point.\n- Stein's maximal function M^α: a family of such averages over spheres, weighted by a complex parameter α; the real part of α controls how strongly the weighting acts.\n- L^p norm: a way of measuring the size of a function; L^p bounds say the output is no larger than a fixed multiple of the input in this measure.\n- Dimension-free estimate: a bound whose constant does not blow up as the space gets more dimensions.\n- The exponent range 3/2 < p ≤ 2 and the condition Re α > (3−d)/2 define where the result holds.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We mainly study the dimension-free $L^p$-inequalities of Stein's maximal functions ${M}^{\\alpha}$. We prove that there is a constant $C_{p,\\alpha}$ such that $$ \\left\\|{M}^{\\alpha}f\\right\\|_{L^p(\\mathbb{R}^{d})}\\leq C_{p,\\alpha}\\|f\\|_{L^p(\\mathbb{R}^{d})} $$ for $3/2<p\\leq2$, ${\\rm{Re}}\\,\\alpha>\\frac{3-d}{2}$, where $C_{p,\\alpha}$ is a constant which may depend on $p$ and $\\alpha$, but not explicitly on the dimension $d\\geq3$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.01785",
+   "title": "Sharp logarithmic bounds and endpoint estimates for multilinear rough singular integral operators",
+   "url": "https://arxiv.org/abs/2612.01785",
+   "authors": [
+    "Xi Cen"
+   ],
+   "label": "arXiv:2612.01785v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "The paper settles the remaining range of logarithmic-power bounds for multilinear rough singular integral operators and their maximal truncations, including a single-L^1 endpoint estimate on the real line, with matching lower bounds.",
+    "plain": "The paper studies a family of averaging-type operators that take several input functions, combine them through a kernel with mean-zero (cancellation) structure, and ask how well they map between function spaces. It finds the exact logarithmic extra factor needed for these maps to hold, and shows that without that factor they can fail, sometimes even for kernels that are only slightly more than integrable. It also handles an endpoint case where one input is only in L^1, which had been posed as an open question.",
+    "why": "The work pins down sharp conditions (an L log L requirement on the kernel) for estimates that the text says were previously open in part, and it comes with matching lower bounds that show the conditions cannot be weakened. Its relevance beyond harmonic analysis specialists is not stated in the text, so broader connections are unclear.",
+    "background": "- Singular integral operators: averaging operators with a kernel whose integral is zero over the sphere (the \"mean-zero\" condition), acting like a generalized Hilbert transform.\n- Rough kernels: the kernel Omega is only assumed to be integrable on the sphere, not smooth.\n- Multilinear: the operator takes several functions at once, and Holder-type exponents 1/p = sum of 1/p_i link the input and output spaces.\n- L^p spaces: function classes measuring size; L^infinity bounded functions, L^1 integrable functions, weak L^{p,infinity} a slightly weaker size notion.\n- L log L: a mild extra integrability condition, slightly stronger than L^1.\n- Maximal truncation: taking the supremum of truncated averages over scales.\n- BMO: bounded mean oscillation, a function class between L^infinity-type and unbounded behavior.\n- Fourier decay and square functions: standard tools for splitting a function into frequency pieces and controlling their sum.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We resolve the remaining range of the logarithmic-power question of Dosidis, Park, and Slav\\'ikov\\'a~\\Fullcite[Trans. Amer. Math. Soc., 2026, (1.16)]{DPS}. For arbitrary $m\\ge2$ and $d\\ge1$, we establish $\\prod_{i=1}^m L^{p_i}\\to L^p$ estimates for the principal-value multilinear rough singular integral operator $T_\\Omega$ and its classical maximal truncation $T_\\Omega^{*}$ under the mean-zero condition on $\\Omega\\in L\\log L(\\Sph^{md-1})$, where $1<p_i\\le\\infty$, $1\\le p<\\infty$, and $1/p=\\sum_{i=1}^m1/p_i$. We obtain matching quantitative lower bounds and show that for $p<1$ even weak boundedness can fail for a fixed kernel belonging to every $L(\\log L)^A$, $A\\ge0$. For a fixed continuous odd kernel, the principal-value and maximal truncated operators fail the bound $(L^\\infty)^m\\to\\BMO$. We also resolve the single-$L^1$ problem for these operators posed by Honz\\'ik~\\Fullcite[2026, Section~5]{Honzik} on the real line, establishing $L^1\\times\\prod_{i=2}^m L^{p_i}\\to L^{p,\\infty}$ for bounded mean-zero kernels with $1<p_i\\le\\infty$ $(i\\ge2)$ and $1/p=1+\\sum_{i=2}^m1/p_i$. At $p=1$, the sharp condition is again $L\\log L$. Radial square-function averaging and local Fourier decay reduce the frequency sum to one logarithm. For the weak endpoint, cancellation-weighted logarithmic Fourier sampling combines modes of equal total frequency to obtain summable decay away from the bad intervals.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2611.33556",
    "title": "The Kalton--Peck space disproves Rubio de Francia's conjecture",
