@@ -3,6 +3,33 @@
  "updated": "2026-12-02",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.11.30.770420",
+   "title": "Uptake and role of asparagine in the energy metabolism of Trypanosoma cruzi",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770420v1",
+   "authors": [
+    "Marchese, L.",
+    "Damasceno, F. S.",
+    "Souza, R. O. O.",
+    "Biran, M.",
+    "Bringaud, F.",
+    "Alencar, M.",
+    "Silber, A. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770420 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "In Trypanosoma cruzi, the parasite behind Chagas disease, asparagine is taken up by an active, proton-gradient-driven, low-specificity transporter and serves as an energy substrate that outperforms aspartate, partly via an aspartate-independent catabolic route yielding alanine.",
+    "plain": "This study looks at how the parasite that causes Chagas disease takes in and burns a particular amino acid, asparagine, for energy. The researchers found that the parasite pulls asparagine across its outer membrane using a energy-requiring pump-like system, and that asparagine kept cells alive during starvation, boosted oxygen use and membrane charge in mitochondria, and worked better as fuel than the related amino acid aspartate.",
+    "why": "It adds to the picture of how this parasite fuels itself, which matters because its amino acid metabolism is a possible target for new treatments, though the text does not test any drug. The finding that asparagine can be broken down by a route that bypasses aspartate is the most notable point, and its wider significance for Chagas disease is not established here.",
+    "background": "- Trypanosoma cruzi is a single-celled parasite that causes Chagas disease, spread mainly by insect vectors.\n- Epimastigotes are one of the parasite's life-cycle forms, grown in the lab; mammalian stages infect host cells.\n- Amino acids are building blocks of proteins that cells can also burn for energy.\n- Asparagine is an amino acid; aspartate is closely related, and asparagine is essentially its amide form.\n- Active uptake means a cell uses energy to pull a substance in against its concentration gradient; here the driving force is a gradient of protons (H+) across the membrane.\n- Mitochondria are the cell's energy-producing compartments; oxygen consumption and membrane potential are standard measures of their activity.\n- 1H-NMR is a spectroscopy method that identifies small molecules in a sample, used here to detect excreted alanine.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The protozoan parasite Trypanosoma cruzi, the causative agent of Chagas disease, depends on amino acids for core bioenergetic and developmental functions, including ATP production and host cell invasion. While aspartate's role in energy metabolism and cell differentiation has been reported, the uptake and bioenergetic potential of its amidated form, asparagine, remain unknown. Here, we investigated asparagine uptake and its metabolic role in T. cruzi. Our results show that the uptake of asparagine in T. cruzi epimastigotes is an active process dependent on the plasma membrane H+ gradient, driven by a low-specificity, non-stereoselective system. Additionally, this transport system retains its activity at up to 50{degrees}C and is more active in T. cruzi mammalian developmental stages. Asparagine was able to sustain cell viability during starvation, trigger mitochondrial O2 consumption, and maintain mitochondrial inner membrane potential. Remarkably, asparagine resulted in a more effective energy source than aspartate. 1H-NMR analysis revealed that asparagine catabolism leads to the excretion of alanine, an end-product not observed during aspartate utilization. These findings establish asparagine as a key bioenergetic substrate in T. cruzi and indicate that its superior bioenergetic performance arises from a markedly more efficient uptake and from a catabolism that can proceed both through conversion to aspartate and through an alternative, aspartate-independent route.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.11.30.767447",
    "title": "Gestational Estrogen Suppression Alters Serine Racemase Expression in the Nonhuman Primate Placenta and Developing Fetal Brain",
    "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.767447v1",
@@ -17,36 +44,14 @@
    "primary_category": "biochemistry",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "In pregnant baboons, blocking estrogen synthesis with letrozole raised serine racemase (the enzyme that makes D-serine) in the placenta and fetal prefrontal cortex, while estradiol replacement generally reversed or attenuated this effect.",
-    "plain": "This study looks at what happens to an enzyme that makes a brain signaling molecule when a pregnancy's natural estrogen is lowered. Researchers gave pregnant baboons a drug that blocks estrogen production, some animals also received estrogen back, and others got no treatment. They then measured the enzyme in the placenta and in the developing fetal brain.",
-    "why": "Estrogen during pregnancy is known to matter for placenta function and fetal brain growth, and D-serine helps signaling between brain cells, so a shift in this enzyme could be relevant to neurodevelopment. The text itself says it is not yet known whether these changes alter D-amino acid metabolism or brain development, so the link remains unproven.",
-    "background": "- Estrogen: a sex hormone that rises strongly during pregnancy and is made largely by the placenta.\n- Letrozole: a drug that blocks the body's making of estrogen (an aromatase inhibitor).\n- Serine racemase (SR): an enzyme that converts L-serine into D-serine.\n- D-serine: a mirror-image form of an amino acid that acts as a co-agonist at NMDA receptors, which are brain receptors involved in learning and nerve signaling.\n- Western blotting and immunofluorescence: lab methods to measure how much of a protein is present and where it sits in tissue.\n- Nonhuman primate model: baboons are used because their pregnancies and brain development are closer to humans than rodents.",
+    "one_liner": "In pregnant baboons, blocking estrogen synthesis with letrozole raised serine racemase (the enzyme that makes D-serine) in the placenta and fetal prefrontal cortex, while estradiol replacement altered it in mixed ways.",
+    "plain": "This study asks whether the mother's estrogen levels during pregnancy affect an enzyme that makes D-serine, a signaling molecule used by brain cells, in both the placenta and the developing fetal brain. Researchers gave pregnant baboons a drug that blocks estrogen production, some of them also received estrogen back, and some were left untreated. Blocking estrogen raised the enzyme's levels in both the placenta and the fetal brain's prefrontal cortex.",
+    "why": "Estrogen is known to matter for placental function and fetal brain development, and D-serine helps regulate a key brain receptor involved in learning and neuron signaling. The paper shows an association, not a functional effect, and the authors state that whether these changes alter D-amino acid metabolism or brain development is still unknown.",
+    "background": "- Estrogen: a sex hormone that rises strongly during pregnancy, partly made by the placenta.\n- Letrozole: a drug that blocks the body's own estrogen synthesis (an aromatase inhibitor).\n- Placenta: the organ linking mother and fetus, supplying oxygen and nutrients.\n- Serine racemase: an enzyme that converts L-serine into D-serine, a mirror-image form of an amino acid.\n- D-serine: a brain signaling molecule that helps activate NMDA receptors, which are involved in neuron communication and learning.\n- Western blotting and immunofluorescence: lab methods to measure how much protein is present and where it sits in tissue.\n- Nonhuman primate model: baboons are used because their pregnancy and brain development are closer to humans than rodents.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Gestational estrogen availability contributes to placental function and fetal brain development, yet its association with D-amino acid metabolism remains poorly understood. Serine racemase (SR) produces D-serine, an endogenous N-methyl-D-aspartate receptor co-agonist involved in neuronal signaling and neurodevelopment. Using a nonhuman primate model, we investigated whether suppression of endogenous estrogen synthesis alters SR expression in the placenta and developing fetal brain. Pregnant baboons received letrozole, letrozole with estradiol (E2) replacement, or no treatment during the second half of gestation. SR expression and localization were assessed in placenta and fetal prefrontal cortex by Western blotting and immunofluorescence. Letrozole increased SR protein abundance in the placenta (3.1-fold) and fetal prefrontal cortex (3.5-fold). E2 replacement attenuated placental SR expression by both methods. In the fetal brain, E2 replacement reduced SR-positive area by immunofluorescence, whereas SR protein abundance did not differ significantly between the letrozole and letrozole + E2 groups by Western blotting. SR was detected in CK7-positive trophoblasts and in neuronal, astrocytic, and vascular compartments of the fetal cortex. These findings show that gestational estrogen suppression is associated with increased SR expression in the primate placenta and developing fetal brain. Whether these changes alter D-amino acid metabolism or fetal neurodevelopment remains to be determined.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769765",
-   "title": "AlphaFold3 prediction of sweet protein binding to the human sweet taste receptor TAS1R2/TAS1R3",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769765v1",
-   "authors": [
-    "Berg, J.",
-    "Zhang, T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769765 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-12-02",
-   "summary": {
-    "one_liner": "Tests whether AlphaFold3 co-folding predictions of sweet proteins bound to the human TAS1R2/TAS1R3 sweet taste receptor identify plausible binding interfaces, using 19 ligands (15 non-sweet controls) with three seeds each.",
-    "plain": "Sweet-tasting proteins switch on the human sweet taste receptor at very low concentrations, but no experimental structure of one of these proteins bound to the receptor exists. The authors asked an AI structure predictor, AlphaFold3, to model these pairings and checked whether the predicted contact points matched earlier mutation studies. Only the monellin protein gave consistent, plausible-looking complexes; the thaumatin and brazzein models looked no different from those for non-sweet control molecules.",
-    "why": "It shows where AI structure prediction may be useful for receptor-ligand questions and where it is not yet reliable. The authors suggest the monellin model could guide further analysis and experiments, but this is a prediction, not a confirmed structure, and the text does not show that it has been tested experimentally.",
-    "background": "- Sweet taste receptor TAS1R2/TAS1R3 is a pair of proteins (a heterodimer) on the tongue that detects sugar-like taste.\n- Sweet proteins such as monellin, thaumatin and brazzein are large protein molecules that activate this receptor at nanomolar (very dilute) concentrations.\n- AlphaFold3 is an AI tool that predicts how molecules fold and bind together; \"co-folding\" means predicting a complex of two or more molecules at once.\n- \"Seeds\" are repeated runs with different random starting points, used to check whether predictions are stable.\n- Mutagenesis data are results from experiments where specific amino acids are changed to see which ones matter for binding.\n- The umami receptor TAS1R1/TAS1R3 is used as a comparison to test specificity.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The extraction of meaningful information about functional macromolecular complexes from three-dimensional structure predictions represents a great opportunity and a challenge. Sweet proteins activate the human sweet taste receptor TAS1R2/TAS1R3 at nanomolar concentrations. No structure of a complex between a sweet protein and a receptor has been determined, and only limited information is available, from receptor and ligand mutagenesis. We asked whether co-folding prediction could locate the relevant interfaces, using AlphaFold3 to predict complexes of the full-length heterodimer with nineteen ligands at three independent seeds each, giving 285 models. Fifteen of the ligands have no reported sweet taste activity at this receptor and serve as controls. For the sweet protein monellin, the predicted complex structures were quite similar to one another, and the predicted interfaces were consistent with extant mutagenesis data. This consistency did not occur when TAS1R2 was replaced by TAS1R1, corresponding to the umami receptor. Two other sweet proteins, thaumatin and brazzein, did not yield consistent predicted structures and the characteristics of the family of predicted structures were not substantially different from those for the control proteins. Taken together, these results suggest that the predicted structures of the monellin-sweet receptor complex may be sufficiently close to reality to serve as the basis for further analysis and experimental design whereas the structures of the other complexes and the features that distinguish sweet from non-sweet proteins remain elusive through these methods.",
    "source": "biorxiv"
   },
   {

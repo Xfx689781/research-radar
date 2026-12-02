@@ -3,52 +3,56 @@
  "updated": "2026-12-02",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.11.30.769692",
-   "title": "Enterobacter sp. SA187 induces early flowering time on Arabidopsis thaliana under low nitrate conditions",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769692v1",
+   "uid": "biorxiv:10.64898/2026.11.30.770425",
+   "title": "Prime editing validates the major functional variant of the flowering time gene Photoperiod-H1 in barley",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770425v1",
    "authors": [
-    "Decouard, B.",
-    "Ilyas, A.",
-    "Mauve, C.",
-    "de Zelicourt, A."
+    "Liu, S.",
+    "Buchmann, G.",
+    "Rütjes, T.",
+    "Akinade, G.",
+    "Mitterlechner, M.",
+    "Walla, A.",
+    "von Korff, M."
    ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.769692 v1",
+   "label": "bioRxiv doi:10.64898/2026.11.30.770425 v1",
    "primary_category": "plant biology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A multi-omics study finds that the root-colonizing bacterium Enterobacter sp. SA187 accelerates flowering and bolting in Arabidopsis under low nitrate, with flowering-related transcripts altered in shoots and the effect persisting in the ethylene-insensitive ein2-1 mutant.",
-    "plain": "Plants need nitrogen to grow, and when nitrate is scarce they can change when they flower. This paper tests whether a beneficial bacterium, Enterobacter sp. SA187, changes that timing in the lab plant Arabidopsis. The authors combined measurements of small molecules and gene activity, then checked flowering time, stem growth and flower and seed-pod counts in plants grown with little nitrate.",
-    "why": "It suggests a possible way that helpful soil microbes could help crops cope with poor nitrogen supply, which matters for reducing fertilizer use. The text does not show whether the effect would carry over to crops in fields, so that link remains open.",
-    "background": "- Nitrate is a main form of nitrogen plants take up from soil; low supply limits growth.\n- Arabidopsis thaliana is a small model plant widely used in plant biology.\n- Flowering (\"bolting\" is the rapid stem elongation before flowering) is controlled by a network of regulator genes.\n- Ethylene is a plant hormone; ein2-1 is a mutant that cannot respond to it, used to test whether ethylene is needed for the effect.\n- Multi-omics means combining large-scale datasets (metabolites and transcripts) to find patterns.\n- Plant-associated bacteria can colonize roots and influence plant growth and stress responses.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Nitrogen (N) availability is a major determinant of plant growth, metabolism, and developmental transitions, including flowering time. Beneficial plant-associated microorganisms have emerged as promising tools to improve plant adaptation to N limitation, yet the molecular mechanisms underlying these interactions remain incompletely understood. This study investigates how the beneficial bacterium Enterobacter sp. SA187 (SA187) influences flowering time in Arabidopsis thaliana under low N availability. Multi-omics integration of metabolomic and transcriptomic analyses identified molecular signatures that distinguish SA187-inoculated from mock-inoculated plants. Alongside enrichment of stress- and phytohormone-related pathways, flowering and reproductive development emerged as significantly enriched biological processes in shoots. Key flowering regulators such as SEPALLATA3, FLP2 and COL1 were among the transcripts associated with SA187 inoculation. Phenotypic analyses demonstrated that these molecular signatures were accompanied by accelerated flowering, increased stem elongation, and enhanced reproductive performance, including higher flower and silique production under low nitrate conditions. Bolting kinetics confirmed that SA187 significantly promoted the transition to flowering in both wild-type and the ethylene-insensitive ein2-1 mutant, suggesting that this developmental response is independent of ethylene signalling. Together, our results show that SA187 promotes coordinated metabolic and transcriptional reprogramming under low nitrate and identify flowering-associated molecular signatures linked to improved reproductive development. These findings provide new insights into how beneficial bacteria influence plant developmental strategies under nutrient limitation and highlight multi-omics integration as a powerful approach for identifying biomarkers associated with beneficial plant-microbe interactions.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768816",
-   "title": "Response of barley (Hordeum vulgare) leaves to vapour pressure deficit (VPD) involves rapid shifts in transcript pools",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768816v1",
-   "authors": [
-    "Paul, M.",
-    "Tanskanen, J.",
-    "Kollist, H.",
-    "Merilo, E.",
-    "Schulman, A. H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768816 v1",
-   "primary_category": "plant biology",
-   "date": "2026-12-02",
-   "summary": {
-    "one_liner": "In barley leaves, a sudden rise in vapour pressure deficit produced a fast, biphasic stomatal conductance response (an initial passive rise, then an active drop and partial recovery over about 40 minutes), paired with rapid, time-resolved RNA-seq changes in gene expression.",
-    "plain": "Plants open and close tiny pores on their leaves to trade water for carbon dioxide, and how dry the air is (vapour pressure deficit) strongly affects that trade. This study raised air dryness suddenly around barley leaves, measured how far the pores opened, and sampled leaf RNA every 10 minutes to see which genes switched their activity.",
-    "why": "Barley's water use under changing humidity matters for yield in dry conditions, and the study points to specific genes that could be candidates for future drought-tolerance work. The text does not show whether these genes change water use or yield in the field, so that link remains a hypothesis.",
-    "background": "- Vapour pressure deficit (VPD): how much more water vapour the air could hold; higher VPD means air pulls water out of leaves faster.\n- Stomata: small pores on leaf surfaces that open and close; stomatal conductance (Gs) measures how open they are.\n- Hydropassive vs active response: an immediate physical change from water loss versus a slower, regulated biological response.\n- Transcriptome / RNA-seq: a survey of which genes are being copied into RNA, showing which genes are switched up or down.\n- Differentially expressed genes (DEGs): genes whose activity clearly differs between conditions.\n- Receptor-like kinases and calcineurin-binding proteins: signalling proteins that relay stress messages inside cells.",
+    "one_liner": "Using the PE5max prime-editing system, the authors introduced a single G-to-T change in barley's Ppd-H1 gene encoding G659W and show it reproduces the delayed flowering and reduced spike fertility of the natural ppd-H1 allele, implicating it as the major functional variant.",
+    "plain": "Barley varieties in European spring fields carry a natural version of a gene (Ppd-H1) that delays flowering and affects how the grain-bearing head develops and how well it sets seed. Several nearby genetic differences were suspected to cause these effects, so the researchers used a precise gene-editing tool to change just one letter of the DNA in a standard barley variety and see what happened. The edited plants showed the same delayed flowering and reduced fertility as the natural version, and they produced much less of the flowering signal gene FT1.",
+    "why": "It pins down one specific amino-acid change as the main cause of several linked traits in a crop, which matters for breeding barley for different climates. The text supports the claim for this one variety and conditions; whether the result generalises to other backgrounds is not shown in the abstract.",
+    "background": "- Flowering time (photoperiod response): plants sense day length to decide when to flower; Ppd-H1 is a key regulator of this in barley.\n- Haplotype/allele: a version of a gene, here the natural ppd-H1 version carrying several linked changes.\n- Non-synonymous polymorphism: a DNA difference that changes the protein's amino acid; G659W swaps glycine for tryptophan within the CCT domain, a protein region that binds DNA or other proteins.\n- Prime editing: a gene-editing method that rewrites a chosen DNA sequence without cutting both strands; PE5max is a particular, improved version.\n- FT1 (florigen): a signal protein made in leaves that travels to the shoot apex to trigger flowering.\n- Core clock genes: genes that keep a roughly 24-hour internal rhythm.\n- Pleiotropic: one gene affecting several traits at once.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Barley (Hordeum vulgare L.) growth and productivity are sensitive to environmental fluctuations, such as changes in air humidity and the resulting vapour pressure deficit (VPD), which impact plant transpiration, stomatal conductance, and hence photosynthesis. We investigated the rapid stomatal and transcriptomic responses of barley to elevated VPD. Using a custom-built gas-exchange platform, stomatal conductance (Gs) was measured, and leaf RNA samples collected, at 10-minute intervals post-VPD increase. RNA-seq analysis was performed to assess changes in transcript abundance and affected pathways and networks. We found a hydropassive increase in Gs immediately following the VPD shift, followed by a sharp decline as an active response within 10 min, and a gradual recovery by 40 min, demonstrating rapid acclimation to VPD in barley. Rapid changes in transcript abundance for differentially expressed genes (DEGs) were seen, with sharp downregulation of some DEGs already 2 min after VPD increase. Key genes, including those encoding receptor-like kinases, an ABCG48 protein, and calcineurin-binding protein, were linked to rapid stress responses. These findings highlight adaptation to short-term VPD changes in barley through coordinated physiological and molecular mechanisms, providing insights into potential genetic targets for improving drought tolerance. This research contributes to strategies for enhancing water-use efficiency and resilience in barley under fluctuating environmental conditions.",
+   "abstract": "Prime editing enables to uncover the functional significance of natural genetic variation and harnessing it for crop improvement. The natural ppd-H1 haplotype of the barley photoperiod-response gene Ppd-H1 selected in European spring barley has pleiotropic effects on developmental timing, shoot and spike architecture, and stress susceptibility. Several linked non-synonymous polymorphisms have been proposed as the functional variants, but their individual contributions to these pleiotropic effects remain unresolved. In silico structural analyses suggested a natural glycine-to-tryptophan change (G659W) within the conserved CCT domain as a primary candidate for altering Ppd-H1 function. Using the PE5max prime-editing system, we introduced the corresponding G-to-T nucleotide substitution into a wild-type Ppd-H1 allele introgressed into the spring barley cultivar Golden Promise. The resulting Ppd-H1G659W line reconstituted the pleiotropic effects associated with the natural ppd-H1 variant, including delayed inflorescence development and flowering, and reduced spike fertility under both control and elevated temperatures. Ppd-H1G659W caused a strong downregulation of the florigen FLOWERING LOCUS T1 (FT1) but did not alter diurnal expression of core clock genes. Together, these findings provide direct experimental evidence that G659W is the major pleiotropic variant within the natural ppd-H1 allele and highlight the potential of prime editing in targeted allele transfer for crop improvement.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770132",
+   "title": "Genome-Wide Analysis Reveals an Immune-Response-Like Transcriptional Program in Aluminum-Exposed Arabidopsis thaliana Roots",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770132v1",
+   "authors": [
+    "Zhang, L.",
+    "Bao, X.",
+    "Ding, Y.",
+    "Tabandeh, M.",
+    "Basit, F.",
+    "Deepak, V."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770132 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-02",
+   "summary": {
+    "one_liner": "Reanalysis of two public Arabidopsis root RNA-seq datasets shows that aluminum exposure preferentially upregulates core defense/immune-response genes, with partial overlap to flg22 and abiotic stress transcriptional profiles.",
+    "plain": "Aluminum dissolved in soil can harm plant roots, especially in acidic soils. This paper re-examined existing gene-activity measurements from a model plant's roots exposed to aluminum for a few hours and found that many genes normally switched on by the plant's immune system were also switched on.",
+    "why": "It suggests aluminum stress may trigger part of the same defense program that plants use against microbes, which could matter for understanding how crops sense metal stress. The text is based only on reanalysis of existing data, so the functional meaning of the overlap is not established here.",
+    "background": "- Arabidopsis thaliana: a small flowering plant widely used as a lab model.\n- Aluminum (Al): a metal that becomes toxic to roots when soil is acidic.\n- Transcriptomics / RNA-seq: measuring which genes are switched on (more RNA made) under a given condition.\n- Immune response: plants detect microbial signals (elicitors such as flg22, a bacterial flagellum peptide) and switch on defense genes.\n- Core immunity response (CIR) genes: a reference set of defense genes used for comparison.\n- Gene Ontology (GO) analysis: a method for finding groups of genes with shared functions that are over-represented.\n- Odds ratio: how much more likely a gene is to be upregulated in one group than another; values above 1 indicate enrichment.\n- Hypoxia: low oxygen conditions; oxidative stress: damage from reactive oxygen molecules.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Previous transcriptomic studies of aluminum (Al) stress have largely focused on toxicity and tolerance, leaving its relationship with plant immune-response signatures poorly understood. We examined genome-wide transcriptional responses in two public Arabidopsis thaliana root RNA-sequencing datasets (25 {micro}M AlCl3 for 3 h and 10 {micro}M AlCl3 for 6 h). Gene Ontology analysis highlighted hypoxia- and defense-related responses at 3 h. Core defense/immune genes were preferentially upregulated in both datasets (odds ratios of 2.76 and 1.95), with enrichment persisting after expression stratification and exclusion of selected hypoxia- and oxidative-stress-associated genes. Immune-associated genes, including BIK1, PBL2, WRKY33, and CERK1, were significantly upregulated in both experiments. Among common elicitor-upregulated genes excluding core immunity response (CIR) members, 84.7% and 43.7% were upregulated, compared with 21.4% and 21.3% of genes outside these reference sets. Nine CIR genes were upregulated in both datasets, with no preferential upregulation relative to other common elicitor-responsive genes. Cross-stress comparisons revealed varying degrees of transcriptional similarity with elicitor and abiotic stress responses. The rapid stress response element (RSRE) was enriched among genes jointly upregulated by Al and flg22. Together, these findings reveal an immune-response-like transcriptional program in aluminum-exposed Arabidopsis roots.",
    "source": "biorxiv"
   },
   {
