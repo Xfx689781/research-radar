@@ -3,6 +3,38 @@
  "updated": "2026-12-03",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.11.25.769320",
+   "title": "Sparse Perturbation-guided Inference for Dynamic Reconstruction of Cyclic Regulatory Networks from Single-Cell Data",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769320v1",
+   "authors": [
+    "Lu, H.",
+    "Zhou, X.",
+    "Li, H.",
+    "Wang, Y.",
+    "Yin, C.",
+    "Liu, Y.",
+    "Fan, L.",
+    "Zhai, L.",
+    "Zhao, Y.",
+    "Sun, X.",
+    "Feng, X.",
+    "Sun, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769320 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "SPIDER is a framework that reconstructs large cyclic gene regulatory networks from single-cell data by combining sparse perturbation experiments with regulatory structure learned from unperturbed cells, building local causal graphs that are merged into global networks.",
+    "plain": "Cells control their genes through networks in which genes switch each other on and off, sometimes in loops. Researchers can knock down individual genes to test cause and effect, but they can only do this for a small subset of genes. This paper describes a computational method, SPIDER, that uses the network structure seen in normal cells to work out causal links in local neighbourhoods and then stitches these pieces into a larger map.",
+    "why": "Feedback loops drive how cells change state, so better maps of them could matter for understanding disease and cell fate. The text reports improved reconstruction on synthetic and biological datasets and predictions of withheld perturbation responses, but the strength of these claims beyond the paper itself is not something this summary can assess.",
+    "background": "- Gene regulatory network: a map of which genes influence which others.\n- Single-cell data: measurements of gene activity in individual cells, often from many cells at once.\n- Perturbation experiment: deliberately switching off or changing a gene and observing what else changes, providing evidence of cause and effect.\n- Cyclic (feedback) network: a loop where gene A affects B, which affects A, so effects can circle back.\n- Causal inference: estimating cause-and-effect links from data rather than mere correlation.\n- Dynamical model: a mathematical model of how gene activity changes over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Perturbation experiments provide direct causal evidence for reconstructing gene regulatory networks from single-cell data, but their limited coverage typically spans only a fraction of the regulatory system, constraining large-scale cyclic network reconstruction. Here we develop SPIDER (Sparse Perturbation-guided Inference for Dynamic Reconstruction), a computational framework that addresses sparse global perturbation coverage through topology-guided local-to-global causal inference. SPIDER leverages regulatory structures learned from unperturbed cells to define locally identifiable causal spaces, where concentrated perturbation evidence supports reliable inference and complementary nonlinear and stochastic dynamical models resolve cyclic regulatory relationships. The resulting local causal graphs are progressively integrated into larger global regulatory networks. Across synthetic and diverse biological perturbation datasets, SPIDER improves cyclic network reconstruction, recovers regulatory architectures substantially beyond direct perturbation coverage, reveals disease- and context-specific feedback programs associated with cellular state transitions, and supports in silico prediction of withheld perturbation responses. SPIDER provides a general strategy for reconstructing large scale cyclic regulatory architectures from sparse perturbational evidence.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.01.770660",
    "title": "Towards automated development of computational biology methods",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770660v1",
@@ -24,48 +56,14 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "TusoAI is an agentic AI system that autonomously develops computational biology methods by jointly searching over code and auxiliary biological datasets, reporting gains across 14 problems in single-cell/spatial genomics, protein biology, and statistical/functional genetics.",
-    "plain": "Building a new computer method for analyzing biological data usually takes researchers a lot of reading, trial-and-error, and programming. This paper describes TusoAI, an AI agent that tries to do much of that work itself: it reads related literature, tests different models and ways of combining data sources, and writes the software. The authors report that it produced methods for 14 problems that they say beat the best published methods on the benchmarks they used.",
-    "why": "It is a concrete example of AI agents being used for scientific method development rather than only for answering questions, which could speed up bioinformatics work. The reported gains are from the authors' own benchmark comparisons, and the text does not show how well the methods hold up outside those tests or in independent evaluation.",
-    "background": "- Computational biology: using software and statistics to analyze biological data such as gene activity, DNA regulation, and genetic variants.\n- Benchmark: a standard test dataset and scoring rule used to compare methods.\n- AI agent: a system that plans and carries out multi-step tasks, such as running experiments and editing code, with limited human direction.\n- Single-cell and spatial genomics: measuring gene activity in individual cells, including where cells sit in tissue.\n- Variant-effect prediction: estimating whether a change in DNA or protein is harmful.\n- Enhancer-gene linking: working out which DNA regulatory regions control which genes.\n- Zero-shot: making predictions without training on labeled examples for the specific task.\n- AUROC: a score from 0 to 1 for how well a classifier separates two outcomes; higher is better.",
+    "one_liner": "TusoAI is an agentic AI system that autonomously develops computational biology methods through joint code-and-data-space optimization, reporting gains across 14 problems in single-cell, spatial, protein, and genetics analysis.",
+    "plain": "Writing new software methods for analyzing biological data is slow and labor-intensive, requiring literature review, many experiments, and coding. This paper describes TusoAI, an AI agent that tries to automate that process by reading the literature, testing modeling and data-combining strategies, and writing the code itself. The authors report that it produced methods that beat published ones on 14 tasks, though these are the authors' own claims and are summarized in the text only.",
+    "why": "It points toward using AI agents to speed up scientific software development, which could matter for fast-changing data types. The reported gains are the authors' claims from their own benchmarks, so independent testing would be needed before weighing their size.",
+    "background": "- Computational biology: using software and statistics to interpret biological data such as gene activity and genetic variants.\n- Benchmark: a standard test dataset used to compare methods fairly.\n- AI agent: a system that plans and runs multi-step tasks, such as writing and testing code, with a large language model (LLM).\n- Single-cell and spatial genomics: measuring gene activity in individual cells, sometimes with their tissue location.\n- Enhancer-gene linking: working out which regulatory DNA regions control which genes.\n- Variant-effect prediction: estimating whether a DNA or protein change is harmful.\n- AUROC: a score from 0 to 1 for how well a classifier separates two outcomes; higher is better.\n- Zero-shot: making predictions without training on labeled examples for the specific task.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Computational method development is central to biological discovery, but struggles to keep pace with rapidly evolving and increasingly complex data types, as developing each new method requires extensive literature review, experimentation with diverse modeling and data integration strategies, and time-consuming software implementation. AI agents hold great promise for automating and accelerating method development, but existing approaches struggle to scale to large codebases and overlook substantial opportunities for integrating vast and diverse biological datasets. We introduce TusoAI, an agentic AI system that autonomously develops novel computational biology methods through a joint code-and-data-space optimization over repository scale codebases and dozens of auxiliary biological datasets. TusoAI emulates the research cycle by grounding the search space in scientific literature and iteratively experimenting with new modeling and data integration strategies while prioritizing efficiency and interpretability and requiring little in LLM API cost to run. We further integrate TusoAI's optimization strategy with the general-purpose biomedical AI agent Biomni to enable fully open-ended method development purely from natural language. We applied TusoAI to advance the state of the art across 14 problems in computational biology, spanning single-cell and spatial genomics, protein biology, and statistical and functional genetics. Across 9 single-cell and spatial genomics tasks with established benchmarks, TusoAI developed novel, domain-specific algorithms for just 10$ that achieve 4.3 - 40.6% improvements in predictive performance and 4.9 - 59.8x improvements in computational efficiency over the best published methods. In peptide-MHC interaction prediction, TusoAI substantially redesigns the machine learning model behind the leading method to improve cross-MHC-class prediction AUROC from 0.744 to 0.928. Applied to enhancer-gene linking,TusoAI parses dozens of functional genomics data sources to build a supervised framework with 23 new features that achieves up to 375.7% greater enrichment of distal enhancer-gene links compared to the next best methods. To enhance regulatory variant-effect prediction, TusoAI autonomously built a shared supervised framework on top of AlphaGenome integrating 42 complementary genomic features such as conservation and population-level information with cross-validation over thousands of candidate models to improve 14 separate prediction tasks by up to 45%. In missense variant-effect prediction, TusoAI develops a zero-shot, functionally informed method integrating 18 protein and genomic context priors to predict pathogenicity and functional fitness, outperforming on ClinVar and DMS benchmarks. Applied to unseen gene perturbation prediction, TusoAI develops a CPU-based machine learning framework integrating 9 carefully tuned gene embeddings with an ensemble of models each capturing perturbation-specific effects to achieve up to 32.17% higher performance across 27 distinct evaluation metrics. In summary, TusoAI represents a powerful and accessible foundation towards automating computational method development and accelerating biological discovery.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.01.770639",
-   "title": "A heart cell atlas reveals cell-type diversity enabling prediction of disease severity and drug response",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770639v1",
-   "authors": [
-    "Park, J.",
-    "Jo, H.",
-    "Woo, T.",
-    "Kim, C.",
-    "Lee, C.",
-    "Kim, J.",
-    "Kim, H.",
-    "Heo, K.-S.",
-    "Park, H.-J.",
-    "Kook, H.",
-    "Jeong, D.",
-    "Jung, I.",
-    "Lee, H.",
-    "Kim, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.01.770639 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-12-03",
-   "summary": {
-    "one_liner": "The authors integrate many public single-cell and single-nucleus heart transcriptomic datasets into a cross-disease human cardiac atlas, then use it to build disease-severity predictors, infer gene regulatory networks, and run signature-based drug repositioning for cardiac fibrosis.",
-    "plain": "Heart disease is a leading cause of death, but it is still unclear how the heart changes as diseases get worse. The authors pooled many separate studies that measured which genes are active in individual heart cells, creating one large map covering several cardiovascular diseases. They used this map to predict how severe a disease is, to suggest which genes control shifts in cell behaviour, and to look for existing drugs that might counter scarring (fibrosis) of heart tissue.",
-    "why": "Combining small studies into one larger, multi-disease dataset is a practical way to get more statistical power than any single study offers. The drug-prediction part is a computational suggestion only, and the text gives no experimental or clinical validation beyond recovering known anti-fibrotic compounds, so its therapeutic value remains to be tested.",
-    "background": "- Single-cell and single-nucleus transcriptomics: methods that measure which genes are switched on in each individual cell (nuclei are used when whole cells are hard to isolate).\n- Cell atlas: a reference map listing the cell types in a tissue and their gene-activity profiles.\n- Gene regulatory network: a model of which genes and regulatory factors influence the activity of other genes.\n- Cardiac fibrosis: excess scar-like tissue that stiffens the heart and is common across heart diseases.\n- Drug repositioning: finding new uses for existing drugs by matching their effects to a disease's gene-activity signature.\n- Batch integration: correcting for differences between studies so their data can be analysed together.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Cardiovascular diseases remain a leading cause of mortality worldwide, but the mechanisms underlying disease progression are incompletely understood. Although numerous public single-cell and single-nucleus transcriptomic datasets are available, most studies are limited by small sample sizes and insufficient disease diversity, making comprehensive cross-disease analyses challenging. Here, we constructed a large-scale integrated human cardiac single-cell atlas across diverse cardiovascular diseases to characterize disease-associated cardiac remodeling. The cell-type-resolved cardiac atlas provides not only high-performance predictive molecular signatures for disease severity but also gene regulatory networks underlying disease-associated cellular state transitions. Furthermore, using diverse gene signatures derived from the cardiac atlas, we performed computational drug repositioning focused on cardiac fibrosis, a common pathological process across cardiovascular diseases. Multilayer integration achieved the strongest drug prediction performance and consistently recovered known anti-fibrotic and cardioprotective compounds. This study provides mechanistic insights into cardiovascular disease progression and offers a foundation for the development of novel therapeutic strategies.",
    "source": "biorxiv"
   },
   {

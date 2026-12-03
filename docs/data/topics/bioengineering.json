@@ -17,10 +17,10 @@
    "primary_category": "bioengineering",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper characterizes the bacterial multidrug regulators RamR and MtrR as broadly binding, evolvable scaffolds for small-molecule biosensors, profiling responses to over 3,000 drugs and benchmarking computational prediction methods.",
-    "plain": "Biosensors are engineered proteins that switch on a measurable signal when they meet a specific chemical, such as a drug. This paper tests two bacterial proteins, RamR and MtrR, as starting points that can be reshaped to detect many different molecules. The authors measured how each protein responded to more than 3,000 pharmaceuticals and then used one round of evolution to improve sensors for many chiral drugs (molecules that exist in mirror-image forms) and for steroids.",
-    "why": "Biosensors that take a long time to develop for each new target are a bottleneck in synthetic biology and diagnostics. The paper suggests a route to faster, more general sensor design, and the prediction benchmarks may help others choose scaffolds, though the text does not show how well these sensors perform outside the lab.",
-    "background": "- Biosensor: an engineered biological part (here, a protein controlling gene expression) that reports the presence of a target molecule.\n- Scaffold: a natural protein framework that can be modified to recognize new targets.\n- Multidrug regulator: a bacterial protein that controls genes for pumping out many different drugs and binds various compounds.\n- Directed evolution: repeated rounds of random mutation and selection to improve a protein's function.\n- Chiral / enantiomer: molecules that are mirror images of each other; a sensor is enantioselective if it responds to only one of the pair.\n- Co-folding and fingerprint similarity: computational ways of predicting whether a molecule will bind, based on its structure or chemical features.",
+    "one_liner": "The paper characterizes two bacterial multidrug regulators, RamR and MtrR, as broadly binding, evolvable scaffolds for small-molecule biosensors, profiling responses to over 3,000 drugs and benchmarking computational prediction methods.",
+    "plain": "Biosensors are engineered proteins that switch on a measurable signal when they meet a specific small molecule, such as a drug. Building a new one usually takes long rounds of laboratory evolution, and each one is tailored to a single target. This paper studies two bacterial proteins that already bind many different drugs, and uses them as starting points that can be adjusted to detect a wider range of molecules, including specific mirror-image forms (enantiomers) of chiral drugs.",
+    "why": "The approach aims to cut the time and effort needed to make biosensors for new chemicals, which matters for drug screening and synthetic biology tools. The text reports a single evolution round producing improved sensors for many targets, but whether this generalizes beyond these two proteins and these compounds is not yet shown.",
+    "background": "- Biosensor: a protein or cell system that produces a signal (often light or a fluorescent readout) when it binds a target molecule.\n- Transcription regulator: a protein that binds DNA to switch genes on or off; here, binding a drug changes its grip on DNA.\n- Multidrug regulator: a bacterial protein that naturally binds many structurally different compounds, which makes it a flexible starting point.\n- Directed evolution: repeatedly mutating a protein and selecting variants with the desired behavior.\n- Chiral molecule and enantiomer: molecules that exist as mirror-image pairs; enantioselective sensors respond to only one or to one form more strongly.\n- Fingerprint and embedding: numerical encodings of a molecule's structure used by computer models to compare compounds.\n- Co-folding: computational prediction of how a protein and a small molecule fold together.",
     "difficulty": "research-level",
     "ai": true
    },
@@ -28,27 +28,32 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.11.29.770077",
-   "title": "Modulating Adipose Cells and Tissues via Audible Range of Acoustic Stimulation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770077v1",
+   "uid": "biorxiv:10.64898/2026.12.01.767726",
+   "title": "Zero-shot methionine removal enables protein expression in compact, tunable polycistronic circuits",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.767726v1",
    "authors": [
-    "Kumeta, M.",
-    "Nagatomo, H.",
-    "Hirose, N.",
-    "Ichimura, A."
+    "Dev, I.",
+    "Phung, N.-A.",
+    "Ibrahim, N.",
+    "Duan, M.",
+    "Goel, A.",
+    "Kwon, J. H.",
+    "Sujaritchai, G. T.",
+    "Ramesh, P.",
+    "Shapiro, M. G."
    ],
-   "label": "bioRxiv doi:10.64898/2026.11.29.770077 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.01.767726 v1",
    "primary_category": "bioengineering",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "In cultured 3T3-L1 preadipocytes and an obese mouse model, audible-range sound (peaks near 100 Hz and 10 kHz) was reported to suppress adipocyte differentiation and hypertrophy in vivo.",
-    "plain": "Fat cells are the body's stores of energy, and they grow larger and multiply when a person becomes obese. This study asked whether sound in the range people can hear could change how fat cells develop. In cell cultures, the researchers found two frequency ranges, peaking near 100 Hz and 10 kHz, that reduced fat cell maturation, and in mice exposed to 10 kHz sound for an hour a day over six weeks, fat cells grew less and some fat-making marker genes were less active.",
-    "why": "If sound can reliably shape fat tissue without surgery or drugs, it could point toward a new non-invasive way to influence body tissues. The text does not show how large or durable the effect is, whether it would work in humans, or what mechanism is involved, so this is an early animal-stage finding.",
-    "background": "- Adipocytes are fat cells; \"hypertrophy\" means they swell with stored fat.\n- Preadipocytes are immature fat cells that can develop into mature adipocytes (differentiation).\n- 3T3-L1 is a standard mouse cell line used to study fat cell development in the lab.\n- Hz (hertz) is cycles per second; 10 kHz is 10,000 cycles per second, and the audible range for humans is roughly 20 Hz to 20 kHz.\n- Pa (pascal) is a unit of pressure; 100 Pa describes the strength of the sound wave.\n- Gene expression markers show how active genes linked to fat formation are.\n- The text is a short abstract only, so details such as sample sizes, controls, and statistics are not available.",
-    "difficulty": "intermediate",
+    "one_liner": "A computational pipeline using protein language models and structure-based methods predicts methionine-to-other substitutions that keep proteins active, enabling compact multi-gene expression circuits in mammalian cells via leaky ribosomal scanning.",
+    "plain": "Cells often read a gene's message and start building a protein at the first start signal, so genes placed together on one message need internal \"start\" amino acids (methionines) removed to work properly. This paper describes a computer method that suggests which methionines can be swapped for other amino acids without breaking the protein, avoiding slow lab screening of many mutant versions. The authors used it to make working versions of a luciferase enzyme and five gas-vesicle proteins, and used them to build gene circuits that produced gas vesicles with about ten times the acoustic contrast of previously reported systems.</plain>\n<parameter name=\"why\">Being able to edit proteins to remove problem amino acids without trial-and-error could make it easier to pack several genes into one compact unit for mammalian synthetic biology. The text reports the order-of-magnitude gain in acoustic contrast for gas vesicles, but it does not say how this would transfer to other proteins or applications.",
+    "why": "",
+    "background": "- Ribosome: the cell's machinery that reads messenger RNA and builds proteins.\n- Ribosomal scanning: the ribosome starts at the first start signal it finds; \"leaky\" scanning means some ribosomes skip it and start at later ones, letting one message make several proteins.\n- Polycistronic circuit: a single genetic unit carrying several genes that are expressed together.\n- Methionine: an amino acid that serves as the standard protein start signal; internal copies can cause unwanted extra starts.\n- Protein language model: a machine-learning model trained on protein sequences that scores how plausible a sequence change is, without task-specific training (\"zero-shot\").\n- Gas vesicles: gas-filled protein shells that make cells visible to ultrasound; acoustic contrast is how strongly they show up in ultrasound imaging.\n- Renilla luciferase: a light-producing enzyme often used as a reporter of gene activity.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Acoustic waves are a ubiquitous form of physical energy present in the environment and within body tissues. Our previous research elucidated cellular responses to acoustic stimulation, which influence gene expression, metabolic processes, morphological regulation, and stromal cell differentiation activities. In the present study, we focused on adipose cells, which exhibited notable sensitivity to acoustic stimulation. We employed 3T3-L1 preadipocytes to screen various acoustic conditions and identified low and high frequency ranges peaking at 100 Hz and 10 kHz, respectively, as effective in suppressing adipocyte differentiation. To evaluate the effects in vivo, we used a mouse obesity model in conjunction with acoustic stimulation. Anesthetized mice were exposed to 10 kHz acoustic transmission at 100 Pa for one hour per day using a vibrational device over a six-week period. Analysis of the dissected adipose tissues revealed a statistically significant suppression of adipocyte hypertrophy and a reduction in the expression of several adipogenesis marker genes. Collectively, this study demonstrates that acoustic transmission within the audible range can modulate adipocytes in vivo, paving the way for the development of non-invasive tissue control technologies utilizing acoustic stimulation.",
+   "abstract": "Leaky ribosomal scanning (LRS) offers a tunable and compact framework for expressing multi-gene constructs in mammalian cells. Yet the modularity of genetic parts in LRS-based circuits is severely limited for proteins containing internal methionines. Removing such methionines typically requires time-consuming and costly screening of mutant libraries. Here, we introduce a computational pipeline for zero-shot methionine removal and demonstrate its ability to generate methionine-free proteins for tunable polycistronic expression. We implement and compare the effectiveness of several protein language models and structure-based methods to predict successful substitutions and then use our pipeline to generate active methionine-free mutants of Renilla Luciferase and five proteins required for the assembly of gas vesicles. We then use these methionine-less genetic parts to compose LRS-based polycistronic circuits for the expression of gas vesicles, achieving an order of magnitude improvement in acoustic contrast compared to previously reported systems. Our zero-shot mutagenesis pipeline facilitates the implementation of more complex synthetic biology in mammalian cells and provides a broader framework for replacing genetically or chemically undesirable amino acids in proteins while preserving their function.",
    "source": "biorxiv"
   },
   {
