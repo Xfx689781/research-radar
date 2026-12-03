@@ -3,6 +3,27 @@
  "updated": "2026-12-03",
  "papers": [
   {
+   "uid": "news:f87e4b7932376405",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Nvidia CEO Jensen Huang told lawmakers that the company cut off AI chip supplies to Malaysian data center operator Megaspeed in June 2025 after it resisted equipment inspections amid smuggling concerns.",
+    "plain": "Nvidia, the maker of the chips that power most AI systems, stopped selling to a Malaysian company called Megaspeed in June 2025. According to CEO Jensen Huang, the reason was that Megaspeed resisted letting Nvidia inspect its equipment, at a time when there were worries that chips were being smuggled to China. The article reports Huang's explanation to lawmakers; it does not include the company's side or independent confirmation.",
+    "why": "It shows how chip makers are trying to police where their advanced products end up, which matters for US export controls aimed at keeping top AI hardware away from China. The article is short, so it is unclear how widespread such cut-offs are or what came of this one.",
+    "background": "- Data center operator: a company that rents out large banks of computers, often with AI chips, to other businesses.\n- Chip smuggling: getting restricted chips to a country that is not allowed to buy them, often by routing through third countries such as Malaysia.\n- Export controls: US government rules that limit sales of advanced chips to China.\n- Equipment inspection: a check by the supplier to confirm its products are being used where they were sent and not diverted.\n- Congressional testimony: statements a witness gives to lawmakers, which are generally on the record but are the speaker's own account.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+   "source": "rss"
+  },
+  {
    "uid": "news:a7ba952ed867e5a7",
    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
@@ -11,10 +32,10 @@
    "primary_category": "openai.com",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "OpenAI and Salesforce have expanded their partnership so that Salesforce sales, marketing, and revenue operations workflows are available inside ChatGPT and \"dots\" through an updated plugin.",
-    "plain": "Two large software companies, OpenAI (maker of ChatGPT) and Salesforce (a business software firm best known for customer relationship management tools), are widening a deal they already had. The change lets people run common company tasks from Salesforce's sales, marketing, and revenue teams directly from ChatGPT and a product called dots, using an updated plugin. The source is a short announcement, so it does not describe results or usage numbers.",
-    "why": "It shows how AI chat tools are being connected to the business software that companies already use to track customers and sales. Whether this changes how work gets done is not something the text shows yet.",
-    "background": "- ChatGPT: OpenAI's AI chatbot that can answer questions and take actions through add-ons.\n- Salesforce: a company whose software helps businesses manage customer data, sales pipelines, and marketing campaigns.\n- Plugin: a small add-on that lets one software product connect to and use another.\n- Revenue operations: the internal team work that tracks sales, marketing, and customer income to keep a company's money flow organized.\n- dots: named in the text as another product that gets the same integration; the article does not explain what it is.\n- The text is a brief announcement with no details on features, pricing, availability dates, or outcomes.",
+    "one_liner": "OpenAI and Salesforce have expanded their partnership so that Salesforce sales, marketing, and revenue operations workflows can be used inside ChatGPT and dots via an updated plugin.",
+    "plain": "Two large software companies have widened a working agreement. The change lets business teams that handle sales, marketing, and revenue tracking use their Salesforce tools from within the ChatGPT chatbot and a product called dots. The text is a short announcement and does not say how the plugin works in detail.",
+    "why": "It is a commercial integration that shows AI chatbots being connected to the business software companies already use to run customer relationships. The source is brief, so its wider significance (adoption, results, or pricing) is unclear from this text alone.",
+    "background": "- ChatGPT: OpenAI's AI chatbot, which can be extended with plugins that connect it to outside services.\n- Salesforce: a major company whose software helps businesses manage customers, sales deals, and marketing campaigns.\n- Plugin: an add-on that links one piece of software to another so they can share information and actions.\n- Revenue operations: the internal business work of coordinating sales, marketing, and customer support so a company's income is tracked and grown.\n- dots: a product named in the announcement; the text gives no further description of it.\n- Partnership expansion: a business agreement to work together more closely, here extended to new features or products.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -30,35 +51,14 @@
    "primary_category": "deepmind.google",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A news item titled \"CellGemma: Predicting cell responses to help accelerate cancer research,\" which is about an AI model aimed at predicting how cells respond, but the provided text is empty, so its details cannot be checked.",
-    "plain": "This item appears to be about a tool called CellGemma that uses artificial intelligence to predict how cells react, with the goal of speeding up cancer research. The text provided is empty, so I cannot say what the tool does in detail, how it was built, or what it found. Treat the headline as the only available information.",
-    "why": "Predicting how cells respond to drugs or conditions could in principle help researchers screen treatments faster, but the text does not show any results or evidence, so its significance is unclear. It may connect to the wider effort to use AI models on biological data, though that link is not confirmed by the source.",
-    "background": "- Cells respond to drugs, mutations, and other stimuli in ways that researchers often need to measure in the lab, which is slow and costly.\n- An AI model that \"predicts cell responses\" would be trained on biological data to estimate these outcomes without running every experiment.\n- \"Gemma\" is the name of a family of open AI models from Google; the title suggests CellGemma is built on that family, but the text does not confirm this.\n- Headlines like this often describe early-stage tools; claims about accelerating research should be checked against the original source.",
+    "one_liner": "A news item titled \"CellGemma: Predicting cell responses to help accelerate cancer research,\" which suggests an AI model aimed at predicting how cells respond, but the article body is missing, so its details cannot be confirmed.",
+    "plain": "This item appears to be about CellGemma, a tool meant to predict how cells react in cancer research. The text available is only the headline, so it does not say how the tool works or what it found. Treat anything beyond the title as unconfirmed until the full article is read.",
+    "why": "Using AI to forecast how cells respond to drugs or conditions could speed up early cancer research by narrowing which experiments to run. Whether CellGemma does this well, or how it compares with existing methods, cannot be judged from the title alone.",
+    "background": "- \"Cells\" here means the basic units of living tissue; researchers study how they react to treatments.\n- Predicting cell responses means using computer models to guess the outcome of an experiment before or instead of running it in a lab.\n- \"Gemma\" is a family of open AI language models from Google; the name suggests CellGemma may be built on that kind of model, but the text does not confirm this.\n- Early computer predictions still need lab and clinical testing before they matter for patients.",
     "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:009531a027bbdc42",
-   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-   "authors": [
-    "Tim De Chant"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-03",
-   "summary": {
-    "one_liner": "SpaceX plans to buy more than 13,000 Bloom fuel cells to power its Starmind data center, and air pollution rules may complicate the plan.",
-    "plain": "SpaceX intends to buy over 13,000 Bloom fuel cells to supply electricity to a data center called Starmind. The article says that air pollution regulations could get in the way of this plan. The text is a short summary, so it does not give details on how the rules would apply or what the company has said in response.",
-    "why": "Large data centers need huge amounts of power, and how that power is generated is becoming a public and regulatory question. This story may connect to wider debates about AI infrastructure and local air quality, but the text is too brief to say how serious the regulatory obstacle is.",
-    "background": "- Data center: a building full of computer servers, often used to train and run AI systems, that needs a steady, large electricity supply.\n- Fuel cell: a device that makes electricity from a fuel (often natural gas or hydrogen) through a chemical reaction rather than burning it, so it can run on-site without a grid connection.\n- Bloom Energy: a company that makes solid-oxide fuel cells, which the article names as the supplier.\n- Air pollution regulations: government rules that limit emissions such as nitrogen oxides from power sources; permits under these rules can control whether a plant can be built or run.\n- Starmind: the data center the article is about; the text gives no further detail on it.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
    "source": "rss"
   },
   {
@@ -70,10 +70,10 @@
    "primary_category": "openai.com",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A short announcement describing how Momentic's AI agents, built on two OpenAI-branded models named GPT-6.2 Sol and GPT-6 Luna, are used to run software tests, hunt for bugs, and diagnose failures.",
-    "plain": "The article is about a company called Momentic, which makes software that tests other software. Its tests are run by AI \"agents\" that check how app workflows behave, search for bugs, and work out why something broke. The text says this is meant to free engineers from that routine work so they can spend more time building.",
-    "why": "It is a product-level example of AI being used to automate quality checks in software development, a area many teams are exploring. The text gives no performance data, customer results or independent evidence, so it is best read as a company's description of its product rather than proof that it works well.",
-    "background": "- Software testing: checking that an app works as intended, often by running scripted steps again and again.\n- \"Adapt as products change\": tests that break when a button or screen is renamed are a common, costly problem; the headline suggests the tests adjust automatically, but the text does not explain how.\n- AI agents: programs that take a goal and carry out several steps on their own, usually by calling an AI language model.\n- Model names: GPT-6.2 Sol and GPT-6 Luna are the models the text names; the article does not describe their capabilities.\n- Bug bash: a session where many people hunt for bugs in an app at once.\n- The article is very short and gives no details on methods, accuracy, or results.",
+    "one_liner": "A short announcement says Momentic uses two OpenAI-style models, named GPT-6.2 Sol and GPT-6 Luna, to power AI agents that run software tests and diagnose failures.",
+    "plain": "The article describes a company called Momentic that builds software testing tools. Its AI \"agents\" (programs that carry out multi-step tasks on their own) check how app workflows behave, look for bugs, and work out why tests fail, so that engineers have more time for building new features. The text is a single promotional-style sentence and gives no details on how well it works.",
+    "why": "It is a small example of AI being used to automate quality checking in software development, an area many companies are trying. The text does not show results, customers, or how the tests \"adapt,\" so its wider significance is unclear.",
+    "background": "- Software testing: checking that an app works correctly, often by running it through common user steps.\n- AI agent: a system that takes a goal and performs a sequence of actions, such as clicking through an app, with less step-by-step human control.\n- Bug-bash: a short, team-wide session where people hunt for defects in a product.\n- Model names: GPT-6.2 Sol and GPT-6 Luna are named in the text as the underlying AI models; the text gives no details about them.\n- The article is brief and promotional; claims about performance are not supported in the text.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -91,10 +91,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A news item reporting that venture investors Sequoia, Index, and Bessemer back Ora's $75M funding round, with Ora valued at $435M six months after founding, as it works with Google, Anthropic, and OpenAI on AI agent research.",
-    "plain": "This is a short business news item about Ora, a young company that says it is trying to make the web easier for AI agents (software that can act on a user's behalf) to use. Three investment firms, Sequoia, Index, and Bessemer, have put in $75 million, which values the company at $435 million only six months after it was founded. The article also says Ora is working with Google, Anthropic, and OpenAI on agent research.",
-    "why": "It shows continued investor interest in tools that let AI agents work with websites, a theme that may matter for how online services are built. The text gives little detail on what Ora actually builds or has shown, so its real significance is unclear.",
-    "background": "- AI agent: software that carries out multi-step tasks for a person, such as browsing or filling in forms, rather than only answering questions.\n- Venture capital: money invested in young companies in exchange for ownership, often by firms like Sequoia, Index, and Bessemer.\n- Valuation: the estimated total worth of a company, set by its funding round; it is not the same as revenue or profit.\n- Funding round: a single period in which a startup raises money from investors.\n- The article is a funding announcement and does not include technical results, product details, or independent evaluation.",
+    "one_liner": "A news item reporting that venture firms Sequoia, Index, and Bessemer back a $75M funding round for Ora, a startup valued at $435M six months after founding, which is working with Google, Anthropic, and OpenAI on AI agent research aimed at making the web ready for AI agents.",
+    "plain": "This is a business news item about a young startup called Ora. Three investment firms, Sequoia, Index, and Bessemer, have backed a $75 million funding round, and the company is now valued at $435 million, only six months after it was founded. The article says Ora is working with Google, Anthropic, and OpenAI on research into AI \"agents,\" which are programs that can carry out tasks on a person's behalf.",
+    "why": "It shows how much investor money is flowing into tools meant to let AI agents act on websites, and that large AI labs are involved in that work. The text does not give details of what Ora's product does or what its research has found, so its wider impact is unclear.",
+    "background": "- A \"valuation\" is the estimated company worth set by investors in a funding round; it is not a sale price.\n- Venture capital firms like Sequoia, Index, and Bessemer invest in early-stage startups in exchange for ownership stakes.\n- An \"AI agent\" is an AI system that takes actions, such as browsing or filling in forms, rather than only answering questions.\n- Google, Anthropic, and OpenAI are major AI developers; the article only says Ora works with them on agent research.\n- \"Making the web ready for AI agents\" likely means changing websites or their tools so software can use them reliably, but the article does not explain how.\n- The article is short and gives no product details, technical methods, or results.",
     "difficulty": "introductory",
     "ai": true
    },
