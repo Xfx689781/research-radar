@@ -1,7 +1,106 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "news:a7ba952ed867e5a7",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "OpenAI and Salesforce have expanded their partnership so that Salesforce sales, marketing, and revenue operations workflows are available inside ChatGPT and \"dots\" through an updated plugin.",
+    "plain": "Two large software companies, OpenAI (maker of ChatGPT) and Salesforce (a business software firm best known for customer relationship management tools), are widening a deal they already had. The change lets people run common company tasks from Salesforce's sales, marketing, and revenue teams directly from ChatGPT and a product called dots, using an updated plugin. The source is a short announcement, so it does not describe results or usage numbers.",
+    "why": "It shows how AI chat tools are being connected to the business software that companies already use to track customers and sales. Whether this changes how work gets done is not something the text shows yet.",
+    "background": "- ChatGPT: OpenAI's AI chatbot that can answer questions and take actions through add-ons.\n- Salesforce: a company whose software helps businesses manage customer data, sales pipelines, and marketing campaigns.\n- Plugin: a small add-on that lets one software product connect to and use another.\n- Revenue operations: the internal team work that tracks sales, marketing, and customer income to keep a company's money flow organized.\n- dots: named in the text as another product that gets the same integration; the article does not explain what it is.\n- The text is a brief announcement with no details on features, pricing, availability dates, or outcomes.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:5568840391b08b4b",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "authors": [],
+   "label": "Google DeepMind News",
+   "primary_category": "deepmind.google",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A news item titled \"CellGemma: Predicting cell responses to help accelerate cancer research,\" which is about an AI model aimed at predicting how cells respond, but the provided text is empty, so its details cannot be checked.",
+    "plain": "This item appears to be about a tool called CellGemma that uses artificial intelligence to predict how cells react, with the goal of speeding up cancer research. The text provided is empty, so I cannot say what the tool does in detail, how it was built, or what it found. Treat the headline as the only available information.",
+    "why": "Predicting how cells respond to drugs or conditions could in principle help researchers screen treatments faster, but the text does not show any results or evidence, so its significance is unclear. It may connect to the wider effort to use AI models on biological data, though that link is not confirmed by the source.",
+    "background": "- Cells respond to drugs, mutations, and other stimuli in ways that researchers often need to measure in the lab, which is slow and costly.\n- An AI model that \"predicts cell responses\" would be trained on biological data to estimate these outcomes without running every experiment.\n- \"Gemma\" is the name of a family of open AI models from Google; the title suggests CellGemma is built on that family, but the text does not confirm this.\n- Headlines like this often describe early-stage tools; claims about accelerating research should be checked against the original source.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:009531a027bbdc42",
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "authors": [
+    "Tim De Chant"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "SpaceX plans to buy more than 13,000 Bloom fuel cells to power its Starmind data center, and air pollution rules may complicate the plan.",
+    "plain": "SpaceX intends to buy over 13,000 Bloom fuel cells to supply electricity to a data center called Starmind. The article says that air pollution regulations could get in the way of this plan. The text is a short summary, so it does not give details on how the rules would apply or what the company has said in response.",
+    "why": "Large data centers need huge amounts of power, and how that power is generated is becoming a public and regulatory question. This story may connect to wider debates about AI infrastructure and local air quality, but the text is too brief to say how serious the regulatory obstacle is.",
+    "background": "- Data center: a building full of computer servers, often used to train and run AI systems, that needs a steady, large electricity supply.\n- Fuel cell: a device that makes electricity from a fuel (often natural gas or hydrogen) through a chemical reaction rather than burning it, so it can run on-site without a grid connection.\n- Bloom Energy: a company that makes solid-oxide fuel cells, which the article names as the supplier.\n- Air pollution regulations: government rules that limit emissions such as nitrogen oxides from power sources; permits under these rules can control whether a plant can be built or run.\n- Starmind: the data center the article is about; the text gives no further detail on it.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:f9f78bf750281d1a",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A short announcement describing how Momentic's AI agents, built on two OpenAI-branded models named GPT-6.2 Sol and GPT-6 Luna, are used to run software tests, hunt for bugs, and diagnose failures.",
+    "plain": "The article is about a company called Momentic, which makes software that tests other software. Its tests are run by AI \"agents\" that check how app workflows behave, search for bugs, and work out why something broke. The text says this is meant to free engineers from that routine work so they can spend more time building.",
+    "why": "It is a product-level example of AI being used to automate quality checks in software development, a area many teams are exploring. The text gives no performance data, customer results or independent evidence, so it is best read as a company's description of its product rather than proof that it works well.",
+    "background": "- Software testing: checking that an app works as intended, often by running scripted steps again and again.\n- \"Adapt as products change\": tests that break when a button or screen is renamed are a common, costly problem; the headline suggests the tests adjust automatically, but the text does not explain how.\n- AI agents: programs that take a goal and carry out several steps on their own, usually by calling an AI language model.\n- Model names: GPT-6.2 Sol and GPT-6 Luna are the models the text names; the article does not describe their capabilities.\n- Bug bash: a session where many people hunt for bugs in an app at once.\n- The article is very short and gives no details on methods, accuracy, or results.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:e16714a289787132",
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "authors": [
+    "Jagmeet Singh"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A news item reporting that venture investors Sequoia, Index, and Bessemer back Ora's $75M funding round, with Ora valued at $435M six months after founding, as it works with Google, Anthropic, and OpenAI on AI agent research.",
+    "plain": "This is a short business news item about Ora, a young company that says it is trying to make the web easier for AI agents (software that can act on a user's behalf) to use. Three investment firms, Sequoia, Index, and Bessemer, have put in $75 million, which values the company at $435 million only six months after it was founded. The article also says Ora is working with Google, Anthropic, and OpenAI on agent research.",
+    "why": "It shows continued investor interest in tools that let AI agents work with websites, a theme that may matter for how online services are built. The text gives little detail on what Ora actually builds or has shown, so its real significance is unclear.",
+    "background": "- AI agent: software that carries out multi-step tasks for a person, such as browsing or filling in forms, rather than only answering questions.\n- Venture capital: money invested in young companies in exchange for ownership, often by firms like Sequoia, Index, and Bessemer.\n- Valuation: the estimated total worth of a company, set by its funding round; it is not the same as revenue or profit.\n- Funding round: a single period in which a startup raises money from investors.\n- The article is a funding announcement and does not include technical results, product details, or independent evaluation.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+   "source": "rss"
+  },
   {
    "uid": "news:34c5bbb61c7db5c5",
    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
@@ -13,12 +112,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Amazon Web Services (AWS) has released Ergo, its first in-house open-weight AI model, which the article presents as a U.S.-made alternative meant to keep enterprise prompts and data away from proprietary model makers.",
-    "plain": "Amazon's cloud division has put out a new AI model called Ergo, and says it is its first model built in-house that anyone can download and run. The article says the aim is to give businesses an American option that does not require them to send their questions and data to companies that keep their models private.",
-    "why": "Companies worry that the data they type into AI tools may be collected or reused, so a downloadable model they can run themselves could matter to them. The text is short and does not give details on how Ergo performs or how it is licensed, so its wider significance is unclear.",
+    "ai": true,
     "background": "- \"Open-weight\" model: the trained model's learned settings are published, so others can download, inspect, and run it on their own computers or servers, instead of only using it through a company's website or API.\n- \"Proprietary\" model: a model kept private by its maker, accessed only through the maker's service.\n- \"Prompts\" and \"data\": the questions, instructions, and documents a user feeds into an AI system.\n- \"Enterprise exhaust\": the article's term for the data trail a business leaves when using AI tools, such as prompts and usage information.\n- AWS (Amazon Web Services): Amazon's cloud computing arm, which rents computing and software services to businesses.\n- The article's framing of a \"U.S. (not Chinese)\" model reflects a wider competition among AI developers across countries.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Amazon Web Services (AWS) has released Ergo, its first in-house open-weight AI model, which the article presents as a U.S.-made alternative meant to keep enterprise prompts and data away from proprietary model makers.",
+    "plain": "Amazon's cloud division has put out a new AI model called Ergo, and says it is its first model built in-house that anyone can download and run. The article says the aim is to give businesses an American option that does not require them to send their questions and data to companies that keep their models private.",
+    "why": "Companies worry that the data they type into AI tools may be collected or reused, so a downloadable model they can run themselves could matter to them. The text is short and does not give details on how Ergo performs or how it is licensed, so its wider significance is unclear."
    },
    "abstract": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
    "source": "rss"
@@ -34,12 +133,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Reliance Jio and Accenture are forming a $480M venture that would use Reliance's businesses to build and test AI products and use Accenture's global customer base to sell them, with Jio reportedly targeting the U.S. enterprise AI market.",
-    "plain": "Jio, the telecom arm of India's Reliance group led by Mukesh Ambani, is teaming up with the consulting and technology firm Accenture on a joint business worth $480 million. The idea, as described, is that Reliance's own companies would serve as a testing ground for new AI tools, and Accenture's large roster of corporate clients would be the sales channel. The article's headline says the target is businesses in the United States.",
-    "why": "It shows how a large Indian conglomerate is trying to move into business-focused AI services in the U.S., a market where big consulting firms are already active. The article is short and gives few details, so it is unclear how the venture will work in practice or how large its returns might be.",
+    "ai": true,
     "background": "- Reliance Industries is a large Indian conglomerate; Jio is its telecom and digital services unit, chaired by Mukesh Ambani.\n- Accenture is a global consulting and IT services company that works with many large companies.\n- \"Enterprise AI\" means AI tools sold to businesses (for example, for operations or customer work), not to consumers.\n- A \"venture\" here means a joint business arrangement between two companies; the article does not say how ownership is split.\n- The article is brief and gives no product names, timelines, or revenue figures beyond the $480M total.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Reliance Jio and Accenture are forming a $480M venture that would use Reliance's businesses to build and test AI products and use Accenture's global customer base to sell them, with Jio reportedly targeting the U.S. enterprise AI market.",
+    "plain": "Jio, the telecom arm of India's Reliance group led by Mukesh Ambani, is teaming up with the consulting and technology firm Accenture on a joint business worth $480 million. The idea, as described, is that Reliance's own companies would serve as a testing ground for new AI tools, and Accenture's large roster of corporate clients would be the sales channel. The article's headline says the target is businesses in the United States.",
+    "why": "It shows how a large Indian conglomerate is trying to move into business-focused AI services in the U.S., a market where big consulting firms are already active. The article is short and gives few details, so it is unclear how the venture will work in practice or how large its returns might be."
    },
    "abstract": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
    "source": "rss"
@@ -53,12 +152,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A short announcement says OpenAI and Amazon Web Services (AWS) are expanding their partnership to help enterprises improve cyber defenses and move AI into production use.",
-    "plain": "Two large tech companies, OpenAI (maker of ChatGPT) and Amazon's cloud division AWS, say they are widening their working relationship. The stated goals are helping businesses protect themselves against cyber threats and getting AI tools running in real day-to-day operations. The text gives no details on how this will work.",
-    "why": "Partnerships like this show where large AI providers and cloud hosts are putting their effort, especially into security and business adoption. The text is too thin to say what the expansion concretely includes, so its real significance is unclear.",
+    "ai": true,
     "background": "- OpenAI develops AI models such as the GPT series behind ChatGPT.\n- AWS is Amazon's cloud computing service, where companies rent computing power and software.\n- \"Enterprises\" means large businesses and organizations.\n- \"Cyber defenses\" means protections against hacking, data theft and similar attacks.\n- \"Bringing AI into production\" means moving AI from testing into everyday, live use.\n- re:Invent is AWS's large annual conference, where this was announced.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short announcement says OpenAI and Amazon Web Services (AWS) are expanding their partnership to help enterprises improve cyber defenses and move AI into production use.",
+    "plain": "Two large tech companies, OpenAI (maker of ChatGPT) and Amazon's cloud division AWS, say they are widening their working relationship. The stated goals are helping businesses protect themselves against cyber threats and getting AI tools running in real day-to-day operations. The text gives no details on how this will work.",
+    "why": "Partnerships like this show where large AI providers and cloud hosts are putting their effort, especially into security and business adoption. The text is too thin to say what the expansion concretely includes, so its real significance is unclear."
    },
    "abstract": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
    "source": "rss"
@@ -74,12 +173,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Nvidia CEO Jensen Huang, in congressional testimony, defended his company's sales of AI chips to China and denied export-control violations, while addressing his ties to a suspected Chinese intelligence asset.",
-    "plain": "Nvidia's chief executive, Jensen Huang, told a U.S. congressional hearing that selling advanced AI chips to China was justified and that his company did not break rules limiting such exports. He also responded to questions about his relationship with someone suspected of working for Chinese intelligence. The article is brief and does not give details of the testimony beyond these points.",
-    "why": "Lawmakers are scrutinizing how the most powerful AI chips reach China, which bears on U.S. trade policy and national security. The article gives no detail on any formal findings or charges, so its outcome is unclear.",
+    "ai": true,
     "background": "- Nvidia is a major maker of graphics processors (GPUs) used to train and run AI systems.\n- Export controls are U.S. government rules that limit sending advanced technology to certain countries, including China, to protect national security.\n- Congressional testimony is sworn or formal statements given to lawmakers during a hearing; it is not a court verdict.\n- A \"suspected intelligence asset\" means a person believed by investigators to be secretly helping a foreign government's spy agency; the article does not establish that this is true.\n- The article is a short news summary, so specifics of the allegations and Huang's full answers are not available here.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Nvidia CEO Jensen Huang, in congressional testimony, defended his company's sales of AI chips to China and denied export-control violations, while addressing his ties to a suspected Chinese intelligence asset.",
+    "plain": "Nvidia's chief executive, Jensen Huang, told a U.S. congressional hearing that selling advanced AI chips to China was justified and that his company did not break rules limiting such exports. He also responded to questions about his relationship with someone suspected of working for Chinese intelligence. The article is brief and does not give details of the testimony beyond these points.",
+    "why": "Lawmakers are scrutinizing how the most powerful AI chips reach China, which bears on U.S. trade policy and national security. The article gives no detail on any formal findings or charges, so its outcome is unclear."
    },
    "abstract": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
    "source": "rss"
@@ -95,12 +194,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A short news item reporting that SpaceX and Nvidia disclosed the chip setup planned for Elon Musk's proposed \"Starmind\" satellite constellation, with a headline claim of about $19 billion of chips launched into space each year.",
-    "plain": "The article is about a plan to put large numbers of computer chips into orbit as part of a future network of satellites called Starmind. According to the text, SpaceX and the chipmaker Nvidia have now said which chip arrangement they intend to use. The text itself is only two sentences long, so it gives no details on how the chips would work, how many satellites there would be, or how the figures were calculated.",
-    "why": "Plans to run computing hardware in orbit would be a notable shift in where AI processing happens, if they go ahead. The text is too thin to judge how realistic the plan is, so treat the headline dollar figure and the timeline as unconfirmed.",
+    "ai": true,
     "background": "- Starmind: the name given in the article for a planned constellation (a large group of coordinated satellites); the text does not describe its purpose beyond this.\n- SpaceX: the rocket and satellite company run by Elon Musk.\n- Nvidia: a major maker of the graphics processors (chips) widely used to train and run AI systems.\n- Chip configuration: the particular mix and arrangement of chips planned for the satellites; the article does not specify it.\n- The $19 billion figure is a headline claim about yearly spending or value on chips launched; the article does not explain its basis.\n- Source is a single brief news item with no quoted officials or primary documents provided.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short news item reporting that SpaceX and Nvidia disclosed the chip setup planned for Elon Musk's proposed \"Starmind\" satellite constellation, with a headline claim of about $19 billion of chips launched into space each year.",
+    "plain": "The article is about a plan to put large numbers of computer chips into orbit as part of a future network of satellites called Starmind. According to the text, SpaceX and the chipmaker Nvidia have now said which chip arrangement they intend to use. The text itself is only two sentences long, so it gives no details on how the chips would work, how many satellites there would be, or how the figures were calculated.",
+    "why": "Plans to run computing hardware in orbit would be a notable shift in where AI processing happens, if they go ahead. The text is too thin to judge how realistic the plan is, so treat the headline dollar figure and the timeline as unconfirmed."
    },
    "abstract": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
    "source": "rss"

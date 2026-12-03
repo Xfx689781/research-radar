@@ -1,7 +1,52 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.04287",
+   "title": "Universal modularity conjectures for elliptic modular forms: obstructions",
+   "url": "https://arxiv.org/abs/2612.04287",
+   "authors": [
+    "Catherine Hsu",
+    "Alice Pozzi",
+    "Carl Wang-Erickson"
+   ],
+   "label": "arXiv:2612.04287v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper formulates a universal modularity conjecture relating Hecke algebras of weight k≥2 elliptic modular forms at levels Γ1(N) (N squarefree, prime to p) to a moduli ring of Galois representations, up to explicit obstructions tied to the fundamental class of the modular curve, and develops ℓ-local deformation theories for two ramified Hecke operators.",
+    "plain": "This is a research-level paper in number theory about the link between two kinds of mathematical objects: modular forms (symmetric functions on the upper half-plane that encode number-theoretic data) and Galois representations (ways that symmetries of the roots of polynomials act on linear spaces). The authors propose a conjecture saying that a natural map between a ring built from Galois representations and a ring built from modular forms is an isomorphism, except for specified obstructions. The text says the work also constructs a moduli stack, a geometric family-of-objects space, for these representations.",
+    "why": "The text presents this as a conjecture, not a proven result, so its value lies in the proposed framework and the technical tools it develops. It sits within the modularity program that connects Galois representations and modular forms, which is a central theme in modern number theory; beyond that, the text does not say what follow-up consequences are expected.",
+    "background": "- Modular forms: highly symmetric complex functions with rich arithmetic coefficients; weight k and level N describe their symmetry type and arithmetic complexity.\n- Hecke algebra: a ring of operators acting on modular forms, whose structure records which forms share the same arithmetic \"fingerprint\".\n- Galois representation: a way the symmetry group of the rational numbers acts on vector spaces; these encode arithmetic data.\n- Modularity: the phenomenon that certain Galois representations come from modular forms.\n- Deformation theory: the study of how a representation can vary in families, here organized into a ring (the moduli ring).\n- Congruences modulo p and ℓ: working with remainders, over the p-adic integers Z_p and related rings.\n- Ramification at a prime ℓ: the local behaviour of a representation at primes dividing the level.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We formulate a modularity conjecture for Hecke algebras $\\mathbf{T}$ over $\\mathbf{Z}_p$ of elliptic modular forms of weight $k\\geq 2$ and levels as deep as $\\Gamma_1(N)$, where $N$ is a squarefree positive integer relatively prime to $p$. The conjecture proposes that a surjective map from $R$ to $\\mathbf{T}$ is an isomorphism, up to specified obstructions, where $R$ is a moduli ring for Galois representations. The conjecture is said to be \"universal\" in the sense that there are no excluded congruence classes of Galois representations or Hecke eigensystems. The obstructions are related to the absence of the Hecke eigensystem of the fundamental class of the modular curve among eigensystems realized by modular forms. The key technical development is the formulation of $\\ell$-local deformation theories for two choices of a ramified Hecke operator at each prime $\\ell \\mid N$. A byproduct of this development is the construction of a moduli stack of Galois representations corresponding to weight $k$ and level $\\Gamma_1(N)$ modular forms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02859",
+   "title": "Hasse principles from BSD for small Selmer corank",
+   "url": "https://arxiv.org/abs/2612.02859",
+   "authors": [
+    "Jean-Louis Colliot-Th\\'el\\`ene",
+    "Alexei N. Skorobogatov"
+   ],
+   "label": "arXiv:2612.02859v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper derives Hasse principles for Kummer surfaces and quartic del Pezzo surfaces over Q, with the Brauer–Manin obstruction, using Swinnerton-Dyer's method under a BSD hypothesis that the text says is now unconditional for Selmer corank at most 1.",
+    "plain": "The paper is about a question in number theory: when a geometric shape defined by equations has a solution in ordinary rational numbers, it is checked whether it has solutions in every local number system as well. The text says earlier results that depended on an unproven conjecture about elliptic curves (the Birch and Swinnerton-Dyer conjecture) now hold without that assumption, for curves of small \"Selmer corank\". The authors apply this to explicit families of Kummer surfaces and quartic del Pezzo surfaces.",
+    "why": "It shows how a conditional line of argument can become unconditional once the underlying conjecture is settled in a special case, which is the main point of interest. The text does not explain how far this reaches beyond the families it treats, and the claim about the OpenAI proof is stated in the source and is not independently checked here.",
+    "background": "- Rational numbers (Q): fractions; the question is whether equations have solutions in these.\n- Hasse principle: a global solution exists if local solutions exist everywhere (over the real numbers and each p-adic number system).\n- Elliptic curve: a smooth cubic-type curve whose rational points form a group.\n- Birch and Swinnerton-Dyer (BSD) conjecture: a conjectured link between the number of rational points on an elliptic curve and an L-function; unproven in general.\n- Selmer group and corank: a finite-type group that bounds rational points; its \"corank\" is the size of its infinite part.\n- Brauer–Manin obstruction: an extra arithmetic test that can rule out local-to-global passage.\n- Kummer and del Pezzo surfaces: classes of algebraic surfaces studied in this area.\n- Picard rank: a count of independent curves on a surface, used to classify it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We discuss conditional results on the Hasse principle obtained by Swinnerton-Dyer's method that became unconditional after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1. The Hasse principle with the Brauer--Manin obstruction is established for explicit families of Kummer surfaces and quartic del Pezzo surfaces of Picard rank 1 over Q.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01601",
    "title": "Moments of the number of integral points on quadratic twists of elliptic curves",
@@ -13,12 +58,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper studies moments of the number of integral points on the quadratic twists of a fixed elliptic curve over Q, proving that the analytic rank one contribution to each fixed moment vanishes in the limit, unconditionally for the family excluding rational 2-torsion and conditionally on Goldfeld's conjecture for the full family.",
-    "plain": "The paper looks at a family of curves built by rescaling one fixed curve with a number D, and asks how many whole-number points these curves have on average. It shows that the part of that average coming from curves with exactly one independent rational point (the \"analytic rank one\" part) goes to zero as the family grows. It also gives results about counting such points in given size ranges.",
-    "why": "Counting points on families of curves is a central theme in number theory, and results about averages over families bear on conjectures such as Goldfeld's about how often ranks are zero or one. The text does not say more about wider applications, so the wider significance is uncertain.",
+    "ai": true,
     "background": "- Elliptic curve: a smooth cubic curve y^2 = x^3 + Ax + B, whose rational points form a finite-generated group.\n- Rational points and integral points: points with rational coordinates, and those with whole-number coordinates.\n- Quadratic twist: a related curve E_D obtained by rescaling by a number D; varying D gives a family.\n- Rank: the number of independent rational points of infinite order; rank zero and rank one are the simplest cases.\n- Analytic rank: a value from the L-function of the curve that is conjectured to equal the rank.\n- Moments: averages of a quantity raised to a fixed power, taken over a family.\n- Goldfeld's conjecture: a conjecture that in a typical quadratic twist family, half the curves have rank zero and half have rank one.\n- 2-torsion: points of order 2 on the curve; these are excluded in the unconditional result.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies moments of the number of integral points on the quadratic twists of a fixed elliptic curve over Q, proving that the analytic rank one contribution to each fixed moment vanishes in the limit, unconditionally for the family excluding rational 2-torsion and conditionally on Goldfeld's conjecture for the full family.",
+    "plain": "The paper looks at a family of curves built by rescaling one fixed curve with a number D, and asks how many whole-number points these curves have on average. It shows that the part of that average coming from curves with exactly one independent rational point (the \"analytic rank one\" part) goes to zero as the family grows. It also gives results about counting such points in given size ranges.",
+    "why": "Counting points on families of curves is a central theme in number theory, and results about averages over families bear on conjectures such as Goldfeld's about how often ranks are zero or one. The text does not say more about wider applications, so the wider significance is uncertain."
    },
    "abstract": "We study moments of the number of integral points on the quadratic twists $E_D : y^2=x^3+D^2Ax+D^3B$ of a fixed elliptic curve $E:y^2=x^3+Ax+B$ over $\\mathbb{Q}$. Excluding rational $2$-torsion points, we prove that the analytic rank one contribution to every fixed moment tends to zero. Under Goldfeld's conjecture, we prove the same conclusion over the full family. We also estimate moments of the number of integral points in prescribed height ranges.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper refines the Farmer–Koutsoliotas–Lemurell method for enumerating L-functions of abelian surfaces over Q with small conductor, giving a complete list up to conductor 1500 under standard conjectures and partial results up to 3125, including a proof that exactly two isogeny classes of modular abelian surfaces have good reduction outside {7}.",
-    "plain": "The paper is about cataloguing a specific family of mathematical objects, called L-functions, that are tied to two-dimensional shapes defined by polynomial equations over the rational numbers. The authors improve an existing computer-assisted search method and use it to list all such objects with a \"conductor\" (a number measuring how simple their arithmetic behaviour is) up to 1500, with partial coverage up to 3125. One specific result stated in the text is that exactly two such surfaces arise from modular forms and are unramified everywhere except at the prime 7.",
-    "why": "Lists like this are used to test and find patterns in conjectures about L-functions and modularity, which sit at the centre of modern number theory. The text does not say more specifically what follow-on work it feeds into, and the completeness claims depend on standard conjectures that are assumed rather than proven.",
+    "ai": true,
     "background": "- Rational numbers (Q): fractions; the setting for the problem.\n- Abelian surface: a two-dimensional geometric object (a higher-dimensional analogue of a torus) defined by polynomial equations.\n- Conductor: an integer that measures how much a object's arithmetic deviates from being \"nice\" at each prime; small conductor means simpler behaviour.\n- L-function: an infinite series built from counting solutions to equations modulo primes; it encodes arithmetic information about the object.\n- Good reduction outside {p}: the object's equations stay well-behaved modulo every prime except p.\n- Isogeny class: a group of objects that are related by maps preserving their arithmetic structure; counting classes avoids double-counting.\n- Modular: the L-function matches one coming from a modular form, a symmetric function on the complex plane.\n- Standard conjectures: widely believed but unproven statements the completeness results rely on.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper refines the Farmer–Koutsoliotas–Lemurell method for enumerating L-functions of abelian surfaces over Q with small conductor, giving a complete list up to conductor 1500 under standard conjectures and partial results up to 3125, including a proof that exactly two isogeny classes of modular abelian surfaces have good reduction outside {7}.",
+    "plain": "The paper is about cataloguing a specific family of mathematical objects, called L-functions, that are tied to two-dimensional shapes defined by polynomial equations over the rational numbers. The authors improve an existing computer-assisted search method and use it to list all such objects with a \"conductor\" (a number measuring how simple their arithmetic behaviour is) up to 1500, with partial coverage up to 3125. One specific result stated in the text is that exactly two such surfaces arise from modular forms and are unramified everywhere except at the prime 7.",
+    "why": "Lists like this are used to test and find patterns in conjectures about L-functions and modularity, which sit at the centre of modern number theory. The text does not say more specifically what follow-on work it feeds into, and the completeness claims depend on standard conjectures that are assumed rather than proven."
    },
    "abstract": "We make several improvements to the method of Farmer, Koutsoliotas, and Lemurell for enumerating L-functions associated to abelian surfaces over Q of small conductor. Subject to standard conjectures, we provide a complete enumeration for all conductors N <= 1500, and partial results for some N as large as 3125. In particular, we prove that there are exactly two isogeny classes of modular abelian surfaces with good reduction outside of {7}.",
    "source": "arxiv"

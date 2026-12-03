@@ -1,7 +1,50 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03653",
+   "title": "Central sequences and McDuff decompositions of the Thompson group factor",
+   "url": "https://arxiv.org/abs/2612.03653",
+   "authors": [
+    "Baojie Jiang",
+    "Wenming Wu"
+   ],
+   "label": "arXiv:2612.03653v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper shows that the central sequence inclusion for the commutator subgroup of Thompson's group F inside F's group von Neumann algebra is an irreducible inclusion of II_1 factors, and derives super McDuff and no-McDuff-decomposition results for intermediate algebras.",
+    "plain": "The paper studies a infinite group called the Thompson group F and its commutator subgroup (the part built from all its \"twists\" of one another). It works with the operator algebras that encode these groups, which are the mathematical objects that generalize matrices to infinite settings. The authors prove a structural property of how these algebras sit inside one another and draw consequences about which intermediate algebras can or cannot be split into simpler pieces.",
+    "why": "The text states a partial answer to a question posed by Kunnawalkam Elayavalli, the case where the intermediate algebra is the whole group algebra. Its significance beyond this specialist setting is not discussed in the text, so I cannot say more about wider connections.",
+    "background": "- Group von Neumann algebra: an operator algebra built from a discrete group, acting on a Hilbert space.\n- II_1 factor: a type of infinite-dimensional operator algebra with a finite trace, the analogue of a continuous-dimensional matrix algebra.\n- Central sequence algebra: sequences of elements (indexed by a free ultrafilter on the natural numbers, a way of taking a \"limit at infinity\") that commute with the algebra in the limit.\n- McDuff decomposition: writing a factor as a tensor product with the hyperfinite II_1 factor; \"super McDuff\" means this holds for the algebra's central sequences too.\n- Irreducible inclusion: the relative commutant is trivial, meaning the inclusion has no nontrivial central elements shared between the two sides.\n- Jones index: a number measuring the size of one subfactor inside another, here possibly infinite.\n- Thompson group F: a finitely presented infinite group, with commutator subgroup F'.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Consider the Thompson group $F$ and its commutator subgroup $F'=[F,F]$. Let $\\mathcal M$ and $\\mathcal P$ be the group von Neumann algebras of $F$ and $F'$, respectively. We prove that $\\mathcal M'\\cap \\mathcal P^\\omega\\subseteq \\mathcal P'\\cap \\mathcal M^\\omega$ is an irreducible inclusion of $\\mathrm{II}_1$ factors, where $\\omega$ is any free ultrafilter on $\\N$. For any intermediate von Neumann algebra $\\mathcal P\\subseteq \\mathcal Q\\subseteq \\mathcal M$, the central sequence algebra $\\mathcal Q'\\cap \\mathcal Q^\\omega$ is therefore a $\\mathrm{II}_1$ factor, so $\\mathcal Q$ is super McDuff. The case $\\mathcal Q=\\mathcal M$ answers a question of Kunnawalkam Elayavalli. We also show that if $\\mathcal Q\\cong \\mathcal N\\vtensor \\mathcal R$, where $\\mathcal N$ is a $\\mathrm{II}_1$ factor and $\\mathcal R$ is the hyperfinite $\\mathrm{II}_1$ factor, then $\\mathcal N\\cong \\mathcal Q$. Thus $\\mathcal Q$ admits no McDuff decomposition. For nested intermediate factors $\\mathcal Q_1\\subseteq \\mathcal Q_2$, the inclusion $\\mathcal M'\\cap \\mathcal Q_1^\\omega\\subseteq \\mathcal M'\\cap \\mathcal Q_2^\\omega$ is irreducible and has Jones index $[\\mathcal Q_2:\\mathcal Q_1]$, possibly infinite.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03081",
+   "title": "Tensor products of the Razak--Jacelon algebra and reduced free group C$^*$-algebras",
+   "url": "https://arxiv.org/abs/2612.03081",
+   "authors": [
+    "Norio Nawata"
+   ],
+   "label": "arXiv:2612.03081v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper shows that tensoring the Razak–Jacelon algebra with reduced free group C*-algebras of different finite ranks yields isomorphic algebras, and derives that O_2 tensored with C_r*(F_n) is independent of n ≥ 2.",
+    "plain": "The paper studies a family of abstract mathematical objects called operator algebras, which are collections of bounded linear operators closed under algebraic operations. It asks when two such algebras built from free groups (groups with n independent generators) are actually the same up to isomorphism once a particular simple algebra, the Razak–Jacelon algebra, is attached to both. The authors show that these combined algebras coincide for all ranks n and m of at least 2, and also for a related construction using the interval [0,1].",
+    "why": "It settles, within the stated framework, a question about whether free group algebras of different ranks become indistinguishable after stabilising with a well-behaved simple algebra; the text does not say more about wider consequences. It builds on a recent result by Shlyakhtenko, and the corollary for O_2 is presented as a further consequence.",
+    "background": "- C*-algebra: a algebra of bounded operators on a Hilbert space, closed under adjoint and norm limits; a basic setting for quantum physics and noncommutative geometry.\n- Reduced group C*-algebra C_r*(G): an operator algebra built from a group G, here the free group F_n on n generators.\n- Tensor product (⊗): a way of combining two algebras into a larger one, analogous to forming pairs of independent systems.\n- Free product (*): a combination of two algebras in which their elements do not commute, analogous to free groups.\n- Isomorphic: structurally identical, so that one can be translated into the other without loss.\n- Tracial state: a normalised, averaging-type functional that behaves like a trace (like an expected value) and is needed to define the algebras.\n- Simple, nuclear, Z-stable, KK-equivalent to zero: technical regularity and homology-type conditions that single out the Razak–Jacelon algebra W.\n- O_2: the Cuntz algebra generated by two isometries with orthogonal ranges.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $\\mathcal{W}$ be the Razak--Jacelon algebra, that is, the unique $\\mathcal{Z}$-stable simple separable nuclear monotracial C$^*$-algebra that is $KK$-equivalent to $\\{0\\}$. We show that $\\mathcal{W}\\otimes C_r^*(\\mathbb{F}_{n+1})$ and $\\mathcal{W}\\otimes ((C_r^*(\\mathbb{F}_n), \\tau_{C_r^*(\\mathbb{F}_n)})*(C([0,1]), \\tau_{\\mathrm{Leb}}))$ are isomorphic for any $n\\in\\mathbb{N}$, where $\\tau_{C_r^*(\\mathbb{F}_n)}$ is the unique tracial state on $C_r^*(\\mathbb{F}_n)$ if $n\\geq 2$ and the tracial state on $C_r^*(\\mathbb{F}_1)=C(\\mathbb{T})$ induced by the Haar measure on $\\mathbb{T}$ if $n=1$, and $\\tau_{\\mathrm{Leb}}$ is the tracial state on $C([0,1])$ induced by the Lebesgue measure on $[0,1]$. Combining this result with a recent result of Shlyakhtenko, we see that $\\mathcal{W}\\otimes C_r^*(\\mathbb{F}_{n})$ and $\\mathcal{W}\\otimes C_r^*(\\mathbb{F}_{m})$ are isomorphic for any $n, m\\geq 2$. As a corollary, we also show that $\\mathcal{O}_2\\otimes C_r^*(\\mathbb{F}_{n})$ and $\\mathcal{O}_2\\otimes C_r^*(\\mathbb{F}_{m})$ are isomorphic for any $n, m\\geq 2$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01294",
    "title": "Cotype $2$ for Hardy quotients of noncommutative $L^1$-spaces",
@@ -16,12 +59,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper proves that Hardy quotients L^1(M)/H^1(M) attached to subdiagonal algebras in an arbitrary von Neumann algebra M have cotype 2, answering questions of Randrianantoanina (1998) and Pisier and Xu (2003).",
-    "plain": "This paper studies a certain quotient space built from noncommutative integrability (an extension of the classical L^1 space of integrable functions to operator settings) modulo a \"Hardy\" subspace of analytic-type elements. The authors show that this space has a geometric property called cotype 2, which constrains how its vectors can be averaged in a norm-controlled way. The result settles two open questions that earlier researchers had posed.",
-    "why": "The text settles questions raised by two earlier papers in this area, which is the main reason it matters to specialists. Beyond that, the text does not say what further applications it has; the connection to wider operator theory or harmonic analysis is not stated in the given passage.",
+    "ai": true,
     "background": "- Von Neumann algebra: a large algebra of bounded operators on a Hilbert space, the noncommutative analogue of measurable functions.\n- Noncommutative L^1 space: the operator-algebra version of the space of integrable functions, built from a von Neumann algebra and a trace or state.\n- Subdiagonal algebra: a subalgebra with an analyticity-type structure, generalising the algebra of bounded analytic functions on the disc.\n- Hardy space H^1: the subspace of L^1 consisting of \"analytic\" elements; the quotient L^1/H^1 is the object studied.\n- Cotype: a Banach-space geometry notion measuring how much averages of vectors can be controlled in norm; cotype 2 is a specific, fairly mild and well-behaved level of this.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that Hardy quotients L^1(M)/H^1(M) attached to subdiagonal algebras in an arbitrary von Neumann algebra M have cotype 2, answering questions of Randrianantoanina (1998) and Pisier and Xu (2003).",
+    "plain": "This paper studies a certain quotient space built from noncommutative integrability (an extension of the classical L^1 space of integrable functions to operator settings) modulo a \"Hardy\" subspace of analytic-type elements. The authors show that this space has a geometric property called cotype 2, which constrains how its vectors can be averaged in a norm-controlled way. The result settles two open questions that earlier researchers had posed.",
+    "why": "The text settles questions raised by two earlier papers in this area, which is the main reason it matters to specialists. Beyond that, the text does not say what further applications it has; the connection to wider operator theory or harmonic analysis is not stated in the given passage."
    },
    "abstract": "We prove that for every subdiagonal algebra in an arbitrary von Neumann algebra $M$, the associated Hardy quotient $L^1(M)/H^1(M)$ has cotype $2$. This answers questions posed by Randrianantoanina (1998) and by Pisier and Xu (2003).",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper studies solidity and semisolidity of II_1 factors and tracial von Neumann algebras, their behaviour under taking ultrapowers, and related rigidity properties of subfactors.",
-    "plain": "This paper is about a classification-style question in the theory of operator algebras, which are infinite-dimensional analogues of matrix algebras with a notion of \"trace\" playing the role of averaging. The authors ask whether a structural property called solidity can be checked using a single \"ultrapower\" construction instead of all of them, and how that property constrains smaller pieces sitting inside such algebras. The text reports that the answers are yes for several of these questions, and it also gives an example of an algebra that fails to be solid while still having a specific rigidity feature.",
-    "why": "The results sharpen the relationships between solidity, semisolidity, and their ultrapower versions, which are central tools for deciding when subalgebras of these algebras are rigid. The text does not discuss applications beyond this area, so its wider significance is uncertain to me.",
+    "ai": true,
     "background": "- Von Neumann algebra: a self-adjoint algebra of bounded operators on a Hilbert space, the setting for quantum probability and operator theory.\n- II_1 factor: a von Neumann algebra with a faithful, finite trace that has no nontrivial centre and no minimal projections in the usual sense; a continuous, \"infinite-dimensional matrix\" type object.\n- Tracial von Neumann algebra: a von Neumann algebra equipped with a faithful normal tracial state, which gives a way to measure size and define a 2-norm.\n- Amenable vs nonamenable: a loose notion of \"averageable\" symmetry; amenable algebras are the tame ones, nonamenable ones are the more rigid, complicated ones.\n- Solidity and semisolidity: structural properties saying that the relative commutant or certain subalgebras are amenable in a controlled way.\n- Ultrapower (with respect to a free ultrafilter): a limit construction that builds a larger algebra from a sequence of copies, used to test properties \"at infinity\".\n- Subfactor and weak spectral gap: a smaller II_1 factor inside a larger one, and a rigidity condition on how its unitaries behave.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies solidity and semisolidity of II_1 factors and tracial von Neumann algebras, their behaviour under taking ultrapowers, and related rigidity properties of subfactors.",
+    "plain": "This paper is about a classification-style question in the theory of operator algebras, which are infinite-dimensional analogues of matrix algebras with a notion of \"trace\" playing the role of averaging. The authors ask whether a structural property called solidity can be checked using a single \"ultrapower\" construction instead of all of them, and how that property constrains smaller pieces sitting inside such algebras. The text reports that the answers are yes for several of these questions, and it also gives an example of an algebra that fails to be solid while still having a specific rigidity feature.",
+    "why": "The results sharpen the relationships between solidity, semisolidity, and their ultrapower versions, which are central tools for deciding when subalgebras of these algebras are rigid. The text does not discuss applications beyond this area, so its wider significance is uncertain to me."
    },
    "abstract": "In this paper, we first prove that a type $\\mathrm{II}_1$ factor is solid if and only if it is $\\omega$-solid for any free ultrafilter $\\omega$ on $\\N$. We also prove that semisolidity and $\\omega$-semisolidity are equivalent for tracial von Neumann algebras. Among $\\mathrm{II}_1$ factors with separable predual, we show that unitary orbits of embeddings of nonamenable factors into solid factors are closed in the pointwise $\\|\\cdot\\|_2$-topology and that every unital nonamenable subfactor of a solid factor has weak spectral gap. Finally, we construct a non-solid type $\\mathrm{II}_1$ factor $M$ such that for every nonzero projection $p\\in M$, each irreducible nonamenable subfactor of $pMp$ remains irreducible in $(pMp)^\\omega$.",
    "source": "arxiv"

@@ -1,7 +1,58 @@
 {
  "slug": "systems",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03911",
+   "title": "A Systematization of Synthetic Network Data Augmentation",
+   "url": "https://arxiv.org/abs/2612.03911",
+   "authors": [
+    "Zerui Chen",
+    "Xinchen Zhang",
+    "Fenghao Dong",
+    "Yucheng Yin",
+    "Vyas Sekar",
+    "Shinan Liu"
+   ],
+   "label": "arXiv:2612.03911v1",
+   "primary_category": "cs.NI",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A systematization that classifies synthetic data augmentation for networking by data source and generation target, and benchmarks seven generative models on five network datasets (telemetry, NetFlow, packet captures) across 18,611 downstream training runs.",
+    "plain": "Networking researchers often lack enough labeled examples to train good models, so they create artificial data to fill the gap. This paper asks whether that fake data actually helps, since earlier studies reported both gains and losses under different setups. The authors sort prior methods by where the samples come from and what kind of data is generated, then test seven generative models on five network datasets.",
+    "why": "The results suggest synthetic data is not a universal fix: whether it helps depends on the data context, and the choice of source and target matters. The authors offer guidelines for practitioners, though the text does not show how well these carry over beyond the datasets tested.",
+    "background": "- Labeled data: examples where the correct answer is known, used to train models.\n- Data augmentation: adding extra training examples, here generated artificially rather than collected.\n- Generative model: a program that learns the patterns of real data and produces new, similar examples.\n- Downstream task: the actual job the trained model performs, such as intrusion detection, performance prediction, or resource optimization.\n- NetFlow: summary records of network traffic between endpoints; packet capture: raw recordings of network packets.\n- Anomaly detection: flagging unusual behavior; classification: assigning items to categories; regression: predicting a number.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The scarcity of high-quality labeled data has significantly challenged the training of robust models for networking applications, such as resource optimization, performance prediction, and intrusion detection. However, whether synthetic data improves downstream utility remains debated. Existing studies report both improvements and degradation, each under its own setup and without a unified description of the strategy. We therefore identify the two key design choices that define the augmentation strategy: where to sample (data source) and what to generate (generation target), and use them to taxonomize prior work. We build a unified evaluation framework and benchmark 7 generative models on 5 network datasets spanning telemetry records, NetFlow records, and packet captures, across 18,611 downstream training runs. This systematization reveals several key insights. First, synthetic augmentation does not have a universally effective strategy; its effectiveness depends on the data context. Second, source selection balances gains and losses: historical augmentation leads in average classification gains, while local augmentation limits average losses most in anomaly detection and regression. Third, conditional generation by mixing up data attributes provides the most reliable default, while conditioning on rare classes provides high-risk, high-reward augmentation. Fourth, combining multiple synthesis strategies has strong potential, but selecting effective recipes remains an open problem. We provide practitioners and researchers with guidelines for more reliable data augmentation for networking.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04149",
+   "title": "In-Network PTP: Offloading IEEE-1588 to SmartNIC for Heterogeneous Cloud Environments",
+   "url": "https://arxiv.org/abs/2612.04149",
+   "authors": [
+    "Sounak (Shaun)",
+    "Ghosh",
+    "Pavani Kuppili",
+    "Miriam Leeser",
+    "Michael Zink"
+   ],
+   "label": "arXiv:2612.04149v1",
+   "primary_category": "cs.NI",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes offloading the full IEEE 1588 Precision Time Protocol loop (timestamping, packet handling, offset computation, and hardware clock correction) into a SmartNIC dataplane using a P4 pipeline plus custom RTL, evaluated on an FPGA platform in a heterogeneous cloud testbed.",
+    "plain": "Computer clocks in data centers need to agree with each other very closely, and the standard method for doing this has software steps that add unpredictable delays. This paper moves the whole clock-correction process onto a network card (SmartNIC) built from programmable hardware, so the steps happen in the card's fast data path rather than in software. The authors report large reductions in client-side processing latency and faster convergence on their test setup.",
+    "why": "Tight, predictable clock agreement matters for distributed databases, financial and telemetry systems, and cloud services that order events by time. The text reports specific gains (up to 99.992% latency reduction, up to 20.2x faster convergence), but these come from the authors' own FPGA testbed, and the text does not show how well they would carry over to production clouds.",
+    "background": "- Clock synchronization: keeping many computers' clocks aligned to within very small time differences.\n- IEEE 1588 PTP (Precision Time Protocol): the standard network protocol for this, which exchanges timestamped messages to estimate clock offset.\n- Hardware timestamping vs. software control: timestamps taken by the network hardware are precise, but the software that uses them to correct the clock adds variable delay.\n- PHC (PTP Hardware Clock): the clock circuit on a network card that PTP adjusts.\n- SmartNIC: a network interface card with its own programmable processor or logic, able to run work normally done by the host CPU.\n- P4: a language for describing how network packets are processed in a programmable pipeline.\n- FPGA and RTL: reconfigurable chips and the low-level hardware description used to build custom circuits on them.\n- Virtualization and orchestration layers: software abstractions in cloud platforms that can add timing jitter.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Precise time synchronization is critical for dis- tributed cloud systems and data center applications, yet re- mains challenging in heterogeneous environments. Existing IEEE 1588 Precision Time Protocol (PTP) implementations rely on a hybrid architecture that combines hardware timestamping with software-based control loops, introducing non-deterministic delays between when timestamps are generated, offsets computed, and then clock is corrected. These delays can span thousands of clock cycles, causing the computed offset to become stale and limiting achievable synchronization accuracy. Furthermore, this latency is often exacerbated in heterogeneous cloud environments due to additional virtualization and orchestration layers. In this work, we present a SmartNIC architecture for in-network PTP processing, that moves the entire synchronization loop, including timestamping, packet processing, offset computation, and PTP Hardware Clock (PHC) control, into the dataplane. Our design integrates a P4-programmable pipeline with custom RTL modules enabling low-latency and deterministic clock synchronization while remaining compatible with IEEE-1588 PTP. We implement our design on an FPGA-based platform and evaluate it on a heterogeneous cloud testbed; demonstrating up to 99.992% or 12,650x reduction in client-side PTP processing latency, up to 20.2x faster convergence time & improved synchronization accuracy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00723",
    "title": "Multi-Tier Autonomic Resource Orchestration Framework for Dynamic Service Elasticity across Federated Cloud Environments",
@@ -13,12 +64,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Proposes Cloud-SAP, a five-layer autonomic (self-adjusting) resource orchestration framework that uses feedback control loops at each layer to scale tenant applications across hybrid and federated clouds, with a proof-of-concept on OpenNebula.",
-    "plain": "Cloud providers rent out computing capacity, and a customer's application has to keep running well when demand goes up and down. This paper describes a framework that manages that capacity in five stacked layers, from individual machines up to negotiation between different cloud companies. Each layer adjusts resources automatically, and the authors report that in their tests and simulations this cut deployment cost by 20% compared with scaling at a single layer.",
-    "why": "Keeping applications responsive while controlling cloud bills matters to any organisation that runs services on rented infrastructure. The text reports only a single cost figure from the authors' own experiments and simulations, so the result should be read as preliminary until independent tests confirm it.",
+    "ai": true,
     "background": "- Cloud computing: renting computing power, storage and networking from remote data centres instead of owning servers.\n- Autoscaling: automatically adding or removing resources as load changes.\n- Horizontal vs. vertical scaling: adding more machines versus giving existing machines more capacity.\n- Containers: lightweight packages that bundle an application with what it needs to run.\n- Feedback control loop: measure a system, compare it to a target, and adjust, repeatedly.\n- Hybrid and federated clouds: mixes of private and public clouds, or several providers cooperating.\n- OpenNebula: an open-source platform for managing cloud infrastructure.\n- Quality of Service (QoS): the level of performance a customer is promised.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Proposes Cloud-SAP, a five-layer autonomic (self-adjusting) resource orchestration framework that uses feedback control loops at each layer to scale tenant applications across hybrid and federated clouds, with a proof-of-concept on OpenNebula.",
+    "plain": "Cloud providers rent out computing capacity, and a customer's application has to keep running well when demand goes up and down. This paper describes a framework that manages that capacity in five stacked layers, from individual machines up to negotiation between different cloud companies. Each layer adjusts resources automatically, and the authors report that in their tests and simulations this cut deployment cost by 20% compared with scaling at a single layer.",
+    "why": "Keeping applications responsive while controlling cloud bills matters to any organisation that runs services on rented infrastructure. The text reports only a single cost figure from the authors' own experiments and simulations, so the result should be read as preliminary until independent tests confirm it."
    },
    "abstract": "The Cloud-SAP framework employs a layered autonomic computing strategy to retain Quality of Service (QoS) of tenant applications in heterogeneous and distributed cloud environments. Cloud computing uses a layered architecture composed of five levels: first, execution environment controllers (EAC); second, containerised workload orchestrators (CWO); third, application stack managers (AS); fourth, cloud instance provisioners (CP); and fifth, \"federated cloud\" (FC) manager for negotiating between providers. Adaptive scaling through horizontal and vertical provisioning is facilitated by feedback control loops at all levels. A proof-of-concept implementation on OpenNebula and extensive experiments and simulations validate the approach. The results indicate that the solution reduces the cost of deployment by 20% as compared to single-layer scaling solutions, while enabling consistent application performance through coordinated decisions made across abstraction layers. The architecture is ideal for hybrid and federated clouds with efficient collaboration of multiple providers for dynamic workloads. This approach offers an agnostic federation model for providers and a reference architecture that can be reused for enterprise cloud systems with complex multi-layered resource management.",
    "source": "arxiv"
@@ -34,12 +85,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper proposes replicating the state of every simulation object across all (or several) NUMA nodes of a shared-memory machine so that parallel discrete event simulation workers can always read local copies, and reports integrating this into the PARSIR platform.",
-    "plain": "Large multi-processor computers split their memory into zones that are fast for some processors and slow for others. This paper studies how to run large computer simulations on such machines when the work shifts unpredictably over time. The authors keep a copy of each simulated object's state in every memory zone, so whichever processor handles an object can read it locally, and they note that because real workloads mostly read rather than write, keeping these copies up to date costs little.",
-    "why": "Memory placement on NUMA hardware is a practical performance limit for parallel software, and the approach targets cases where static or dynamic placement of objects cannot be optimized. The text only describes the design and its integration into PARSIR; it gives no measured results in the excerpt, so its actual benefit is not shown here.",
+    "ai": true,
     "background": "- NUMA (Non-Uniform Memory Access): in multi-processor machines, each processor reaches nearby memory faster than distant memory.\n- Parallel discrete event simulation (PDES): a method for running a simulation split into objects that exchange timed events, spread across many processors.\n- Simulation object state: the data an object holds at a given simulated time, which must be read and updated as events are processed.\n- Replication: keeping several copies of the same data so each processor can use a nearby one; updates must be propagated to all copies.\n- Shared-memory multiprocessor and POSIX/Linux: the hardware and operating-system setting in which PARSIR runs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes replicating the state of every simulation object across all (or several) NUMA nodes of a shared-memory machine so that parallel discrete event simulation workers can always read local copies, and reports integrating this into the PARSIR platform.",
+    "plain": "Large multi-processor computers split their memory into zones that are fast for some processors and slow for others. This paper studies how to run large computer simulations on such machines when the work shifts unpredictably over time. The authors keep a copy of each simulated object's state in every memory zone, so whichever processor handles an object can read it locally, and they note that because real workloads mostly read rather than write, keeping these copies up to date costs little.",
+    "why": "Memory placement on NUMA hardware is a practical performance limit for parallel software, and the approach targets cases where static or dynamic placement of objects cannot be optimized. The text only describes the design and its integration into PARSIR; it gives no measured results in the excerpt, so its actual benefit is not shown here."
    },
    "abstract": "One of the characteristics of modern multiprocessor machines is Non-Uniform-Memory-Access (NUMA). It has been integrated in the chipset in order to enable scalability of memory accesses by different CPUs to different RAM zones, in particular the NUMA-local ones. At the same time, NUMA-remote zones of memory are accessed with higher latency and imposing higher traffic on the interconnection network across memory components. We face this problem in the context of Parallel Discrete Event Simulation (PDES) by proposing a ubiquity-based solution where the state of any simulation object is present at any time instant in all (or multiple) NUMA-nodes. It can therefore be accessed by the CPU running a worker thread of the PDES engine exploiting NUMA locality. Our solution provides the support for managing the object-state replicas transparently via instrumentation and operating system services. Also, it allows the exploitation of the natural read-intensiveness of real-world workloads for making the cost to update the state replicas negligible. Our solution addresses the core problem related to the impossibility of optimizing (either statically or dynamically) the placement of simulation objects (their states) on the different NUMA-nodes. This is typical in scenarios of non-isotropic variable workloads along the simulation time axis. We integrated our NUMA-ubiquity proposal in the open source PARSIR (PARallel SImulation Runner) platform, which has been recently developed for effectively running PDES on top of shared-memory multiprocessor machines and Posix/Linux operating systems.",
    "source": "arxiv"

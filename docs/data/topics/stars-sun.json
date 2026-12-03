@@ -1,7 +1,60 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.02619",
+   "title": "UV escape fraction of young massive star clusters and implications for the high-redshift universe",
+   "url": "https://arxiv.org/abs/2612.02619",
+   "authors": [
+    "Donglin Wu",
+    "Claude Cournoyer-Cloutier",
+    "Stefan Reissl",
+    "Brooke Polak",
+    "Sabrina M. Appel",
+    "Eric P. Andersson",
+    "Ralf S. Klessen",
+    "Mordecai-Mark Mac Low"
+   ],
+   "label": "arXiv:2612.02619v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Post-processed radiative transfer calculations of Lyman continuum and far-UV escape fractions from TORCH simulations of young massive star cluster formation and evolution, identifying cloud mass and compactness, stellar spatial distribution, and ejected massive stars as key modulators, plus sensitivity to dust-to-gas ratio.",
+    "plain": "Young star clusters are groups of newborn stars, and many early-universe galaxies formed most of their stars in such clusters. This paper asks how much of the ultraviolet light that can ionize hydrogen (the Lyman continuum) escapes from these clusters into surrounding space, which matters for how the early universe became ionized. The authors simulated how clusters form and evolve, then traced how light travels through the surrounding gas and dust to estimate the escaping fractions.",
+    "why": "Escaping ionizing light from early galaxies is one of the candidate sources for cosmic reionization, so the factors that set this escape are relevant to reionization models. The paper also argues that dust levels must be accounted for when interpreting JWST observations of high-redshift clusters; the text does not show how large the effect is in observations.",
+    "background": "- Lyman continuum (LyC) photons: ultraviolet light energetic enough to ionize hydrogen.\n- Escape fraction: the share of light produced inside a star cluster that gets out into space.\n- Reionization: the period when the early universe's neutral hydrogen was ionized again by the first stars and galaxies.\n- Far-ultraviolet (FUV): slightly lower-energy ultraviolet light, observable in galaxy spectra.\n- Dust-to-gas ratio (DGR): how much dust there is per unit of gas; low-metallicity early galaxies are expected to have much less.\n- Radiative transfer and ray tracing: computer methods that follow how light is absorbed and scattered as it passes through gas and dust.\n- Post-processing: applying calculations to saved simulation outputs rather than running them within the simulation.\n- JWST: the James Webb Space Telescope, used to observe distant galaxies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "At high redshift, a large fraction of stars are formed in star clusters. Therefore, understanding the escape of Lyman continuum (LyC) photons from massive star clusters is necessary to understand how early galaxies contribute to cosmic reionization. In this paper, we model LyC and far-ultraviolet escape fractions from simulations of massive star cluster formation and evolution carried out using TORCH, which resolves the stellar dynamics and feedback of individual stars. We compute these escape fractions in post-processing using a ray-tracing scheme and the radiative transfer code POLARIS, respectively. By examining the evolution in escape fractions for different clusters, we identify three important factors that modulate LyC escape: the initial mass and compactness of the cloud, the spatial distribution of the stars, and the number of massive stars ejected from the cloud. These three factors need to be carefully modeled in future reionization models. Through varying the dust-to-gas ratio (DGR) in post-processing, we also highlight the sensitivity of the observed FUV spectrum to the DGR. Thus, the DGR must be considered when interpreting JWST observations of high-redshift clusters, since high-redshift, low-metallicity galaxies likely have DGRs several orders of magnitude lower than the local universe.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04307",
+   "title": "Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes",
+   "url": "https://arxiv.org/abs/2612.04307",
+   "authors": [
+    "Daniel Mar\\'in Pina",
+    "Stefano Rinaldi",
+    "Michela Mapelli",
+    "Christian Burt",
+    "V\\'ictor L\\'opez Oller"
+   ],
+   "label": "arXiv:2612.04307v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A Bayesian comparison of Gaia DR4 dormant black hole binaries against synthetic populations from star clusters (PeTar+SEVN) and isolated binary evolution (SEVN), estimating the cluster-formed fraction and using eccentricity as a discriminant.",
+    "plain": "Gaia's fourth data release lists 26 candidate \"dormant\" black holes, which are black holes paired with an ordinary star that they orbit without visibly feeding on it. This paper asks whether these pairs formed alone from a single pair of stars or were shaped by a crowded young star cluster. The authors built computer models of both routes and checked which better matches the observed orbits.",
+    "why": "Knowing where these black holes come from tells us how stars and black holes are born and paired, and the paper ties this to the pair-instability mass gap seen in gravitational-wave data. The reported numbers depend on modelling assumptions, so they should be read as estimates rather than settled results.",
+    "background": "- Dormant black hole: a black hole in a close orbit with a normal star, not currently accreting gas, so it is found by measuring the star's wobble.\n- Gaia: a European space telescope that measures star positions and motions precisely; DR4 is a planned data release.\n- Binary star: two stars orbiting each other; orbital period and eccentricity (how stretched the orbit is) are key measurable traits.\n- Star cluster dynamics: in dense young clusters, close encounters can swap or pair stars, creating binaries that isolated stars would not form.\n- N-body simulation: a computer simulation tracking gravitational interactions among many bodies.\n- Bayesian inference: a method for weighing how well each model explains the observed data.\n- Pair-instability mass gap: a range of black hole masses thought to be rarely produced by collapsing very massive stars.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Gaia Data Release 4 (DR4) contains 26 candidate dormant black holes (BHs) in detached binaries with luminous companions, the first sample large enough for population studies. Their formation channel, isolated binaries or star clusters, remains a key open question. Here, we present a Bayesian inference study comparing their orbital periods, eccentricities, and mass ratios with two synthetic populations of detectable dormant BHs: one formed in low-mass young star clusters, simulated with the $N$-body code PeTar coupled with SEVN, and one formed through isolated binary evolution, simulated with SEVN under the same assumptions. With this approach, we aim to quantify how many dormant BHs formed dynamically in clusters. Our simulations indicate that $71_{-16}^{+11}\\%$ of all dormant BHs form in clusters, but, as they are harder to detect, they make up only $43_{-16}^{+16}\\%$ of the detected sample. The combined model is strongly preferred over purely isolated ($\\ln\\mathcal{B}=5.1$) and purely dynamical ($\\ln\\mathcal{B}=8.4$) models. If $\\sim16\\%$ of stars form in low-mass bound clusters, clusters are $\\sim4$ times more efficient per unit stellar mass than the field at forming detectable Gaia BHs. We classify eight systems, including Gaia BH1 and BH3, as likely to originate from clusters and ten as isolated, while six remain undetermined. Eccentricity is the main discriminant: all cluster-originated systems have $e \\geq 0.43$, while most isolated ones have $e\\leq0.21$. Using a weakly modelled inference method, we estimate the lower edge of the pair-instability mass gap to be at $\\sim43.7^{+7.1}_{-6.3}\\,$M$_\\odot$, consistent with gravitational-wave constraints. Our simulations indicate that, under state-of-the-art assumptions for natal kicks and binary evolution, both isolated binary evolution and cluster dynamics play a role in the evolution of dormant BHs.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01822",
    "title": "Large-sample Statistics of Flares in Eclipsing Binaries Based on TESS and Gaia Data",
@@ -18,12 +71,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A statistical survey of flares in 3420 TESS eclipsing binaries, using Gaia DR3 component parameters, that reports flare rates by spectral type, a flare frequency index near 1.68, and comparisons between binary and single-star flares.",
-    "plain": "Stars sometimes release sudden bursts of light called flares. This paper looks for them in a large set of star pairs that pass in front of each other (eclipsing binaries), using data from NASA's TESS satellite. The authors built an automated method to spot flares and estimate how much energy each one released, then compared flare behavior with the basic properties of the stars.",
-    "why": "Most earlier flare studies focused on single stars, especially rare superflares, so a large statistical sample is a useful complement. The results may bear on how stellar magnetic activity evolves and on whether flaring stars are hospitable to planets, though the text itself does not establish those links.",
+    "ai": true,
     "background": "- Stellar flare: a sudden brightening of a star's surface, caused by magnetic energy being released.\n- Eclipsing binary: two stars orbiting each other so that they periodically block each other's light, producing dips in brightness.\n- TESS: a NASA space telescope that measures star brightness over time (light curves).\n- Gaia DR3: a catalog of precise star positions, distances and physical properties, used here for each component's parameters.\n- Spectral type: a classification (A, F, G, K, M) based on surface temperature; M stars are the coolest and dimmest common dwarfs.\n- Flare frequency distribution dN/dE: how often flares of a given energy occur; a steeper slope means small flares are much more common than big ones.\n- Superflare: an unusually energetic flare, far larger than typical solar flares.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A statistical survey of flares in 3420 TESS eclipsing binaries, using Gaia DR3 component parameters, that reports flare rates by spectral type, a flare frequency index near 1.68, and comparisons between binary and single-star flares.",
+    "plain": "Stars sometimes release sudden bursts of light called flares. This paper looks for them in a large set of star pairs that pass in front of each other (eclipsing binaries), using data from NASA's TESS satellite. The authors built an automated method to spot flares and estimate how much energy each one released, then compared flare behavior with the basic properties of the stars.",
+    "why": "Most earlier flare studies focused on single stars, especially rare superflares, so a large statistical sample is a useful complement. The results may bear on how stellar magnetic activity evolves and on whether flaring stars are hospitable to planets, though the text itself does not establish those links."
    },
    "abstract": "Stellar flares are one of the most prominent phenomena on the surface of stars, and they can have a profound impact on the space environment, constrain the stellar magnetic evolution theory, and support livable exoplanet surveys. Limited by observations, previous research was aimed at individual flaring stars, especially those with superflares. Here we searched for flares in a large-scale eclipsing-binary catalog to check their overall behavior. We constructed a new method to automatically recognize flares, extract the flare signal from a light-curve base on the adjacent flux-difference array, and calculate flare energy in terms of the synthetic luminosity of binaries. Utilizing this method, we analyzed 3420 Transiting Exoplanet Survey Satellite (TESS) eclipsing binaries, 1330 of which return 9090 flare signals. Based on the result, we provide statistics that show relations between flare behavior and individual component parameters that are obtained from Gaia DR3. The main conclusions include: (1) the flare rate among different spectral types of stars increases from A to M types, and over 60% of M-type stars in binaries have flares; (2) the frequency of flares $dN/dE \\sim 1.68 \\pm 0.05$, and this is similar to the most active G-type dwarfs; (3) flares on binaries emit more energy and last longer than those on single stars; (4) the peak ratio of flares is constrained partly by tidal potential, which may lead to multiple nanoflares causing an extended cooling timescale.",
    "source": "arxiv"
@@ -42,12 +95,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Using deep Euclid imaging of the Galactic Bulge (about 150 million stars over 5.1 deg²) combined with 2004–2005 HST images, this paper reports the stellar initial mass function, a wide-binary fraction about one-third of the solar neighborhood value, and a catalog meant to support the upcoming Roman Bulge survey.",
-    "plain": "The paper builds a large, deep star catalog of the central bulge of our Milky Way using the Euclid space telescope. From it, the authors estimate how many stars of each mass form and find that this pattern looks nearly the same across the inner bulge. They also find pairs of stars that drift together across the sky at wide separations, and fewer of them than near the Sun, which they attribute to passing stars breaking these pairs apart over billions of years.",
-    "why": "The bulge is a hard place to study because it is crowded and dusty, so a catalog that goes deeper and resolves more stars is useful in itself. It also gives the Roman telescope team a reference dataset and early positions for stars Roman will later monitor. The wide-binary deficit links star formation to the dynamical history of dense stellar environments, though the interpretation rests on the authors' modelling and should be checked by others.",
+    "ai": true,
     "background": "- Galactic Bulge: the dense, dusty central region of the Milky Way, full of old stars.\n- Euclid and HST: space telescopes; Euclid gives wide, deep images, HST gives older images used to measure motion over 20 years.\n- Photometry and astrometry: measuring star brightness and precise positions on the sky.\n- Completeness: the fraction of real stars a survey actually detects at a given brightness; artificial star tests measure this.\n- Initial mass function (IMF): the relative number of stars born at each mass; its slope describes how steeply numbers fall with mass.\n- Wide binary: two stars orbiting each other at thousands of astronomical units (one au is the Earth–Sun distance), weakly bound and easily broken apart.\n- Proper motion: the apparent drift of a star across the sky over time; comoving pairs drift together.\n- Gaia DR3: a star-position reference catalog used to calibrate positions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using deep Euclid imaging of the Galactic Bulge (about 150 million stars over 5.1 deg²) combined with 2004–2005 HST images, this paper reports the stellar initial mass function, a wide-binary fraction about one-third of the solar neighborhood value, and a catalog meant to support the upcoming Roman Bulge survey.",
+    "plain": "The paper builds a large, deep star catalog of the central bulge of our Milky Way using the Euclid space telescope. From it, the authors estimate how many stars of each mass form and find that this pattern looks nearly the same across the inner bulge. They also find pairs of stars that drift together across the sky at wide separations, and fewer of them than near the Sun, which they attribute to passing stars breaking these pairs apart over billions of years.",
+    "why": "The bulge is a hard place to study because it is crowded and dusty, so a catalog that goes deeper and resolves more stars is useful in itself. It also gives the Roman telescope team a reference dataset and early positions for stars Roman will later monitor. The wide-binary deficit links star formation to the dynamical history of dense stellar environments, though the interpretation rests on the authors' modelling and should be checked by others."
    },
    "abstract": "We present a deep photometric and astrometric catalog of the Galactic Bulge with Euclid, containing about 150 million stars over 5.1 deg$^2$ at 0.1 arcsec resolution. By performing crowded-field photometry of all 16 exposures with DOLPHOT, we resolve about three times more stars and reach 2--3 mag deeper than the public Q2 catalog. Using artificial star tests, we quantify the survey sensitivity, finding 50% completeness at $I_E\\approx24$ (AB) in crowded fields and $I_E\\approx26.5$ in the sparsest (dustiest) regions. We calibrate stellar positions to the Gaia DR3 reference frame, reaching a precision of 0.7 mas at $I_E<20$ and 2.8 mas at $I_E\\approx24.3$. After correcting for extinction and incompleteness, the density of G/K stars falls from about 6,500 arcmin$^{-2}$ at 200 pc from the Galactic Center to about 2,700 arcmin$^{-2}$ at 400 pc. Scaling these densities, we predict that the five Roman bulge fields contain 120--260 million stars brighter than F146 = 23--25. The completeness-corrected catalog indicates a nearly uniform initial mass function across the inner bulge. The IMF slope ranges from $\\alpha=-2.31$ to $-2.50$ over 0.66--0.84 $M_\\odot$, with a mean of $-2.39\\pm0.05$. Combining Euclid with HST images from 2004--2005, we measure 20-year proper motions in two small regions with a precision of $\\sim0.1$ mas yr$^{-1}$. Both regions show an excess of comoving pairs at 1,000--4,100 au, revealing a population of wide binaries in the bulge. We infer an intrinsic wide binary fraction of about 2% at 1,000--5,000 au, roughly one-third that of the solar neighborhood. This deficit is well explained by disruption from stellar flybys in the dense bulge over about 10 Gyr. The catalog has roughly the resolution and depth of the Roman Galactic Bulge Time Domain Survey and provides an early astrometric epoch, optical reference and short-baseline light curves for stars Roman will monitor.",
    "source": "arxiv"

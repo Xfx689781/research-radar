@@ -1,7 +1,73 @@
 {
  "slug": "biology",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770660",
+   "title": "Towards automated development of computational biology methods",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770660v1",
+   "authors": [
+    "Turcan, A.",
+    "Dorans, E.",
+    "Kwon, J.",
+    "Hou, K.",
+    "Siwek, J.",
+    "Das, J.",
+    "Chikina, M.",
+    "Pinello, L.",
+    "Li, L.",
+    "Price, A.",
+    "Huang, K.",
+    "Zhang, M. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770660 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "TusoAI is an agentic AI system that autonomously writes and tests new computational biology methods by jointly searching over code and auxiliary biological datasets, reporting gains on 14 benchmark-style problems.",
+    "plain": "Building a new computer method for analyzing biological data usually takes a lot of reading, trial and error, and programming. This paper describes TusoAI, an AI agent that tries to do much of that work itself: it reads the literature, proposes modeling ideas, pulls in many extra biological datasets, and iterates on code. The authors report that it produced methods that beat published ones on 14 tasks spanning single-cell, protein, and genetics problems.",
+    "why": "If AI agents can reliably produce working research software, this could speed up method development across many areas of biology. The text reports benchmark gains, but these are the authors' own comparisons, and the paper does not show how well the results hold up outside the chosen tasks or how often the agent fails.",
+    "background": "- Computational biology: using software and statistics to interpret biological data such as gene activity, proteins, and genetic variants.\n- AI agent: a system that chains together an AI language model with tools (such as running code) to carry out multi-step tasks with little human direction.\n- Benchmark: a standard test dataset and scoring rule used to compare methods fairly.\n- Single-cell and spatial genomics: measuring gene activity in individual cells, sometimes with their physical positions in tissue.\n- Enhancer-gene linking: working out which regulatory DNA regions control which genes.\n- Variant-effect prediction: estimating whether a change in DNA or protein sequence is harmful.\n- AUROC: a 0 to 1 score for how well a method ranks positive cases above negative ones; higher is better.\n- Zero-shot: making predictions without training on labeled examples for the specific task.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Computational method development is central to biological discovery, but struggles to keep pace with rapidly evolving and increasingly complex data types, as developing each new method requires extensive literature review, experimentation with diverse modeling and data integration strategies, and time-consuming software implementation. AI agents hold great promise for automating and accelerating method development, but existing approaches struggle to scale to large codebases and overlook substantial opportunities for integrating vast and diverse biological datasets. We introduce TusoAI, an agentic AI system that autonomously develops novel computational biology methods through a joint code-and-data-space optimization over repository scale codebases and dozens of auxiliary biological datasets. TusoAI emulates the research cycle by grounding the search space in scientific literature and iteratively experimenting with new modeling and data integration strategies while prioritizing efficiency and interpretability and requiring little in LLM API cost to run. We further integrate TusoAI's optimization strategy with the general-purpose biomedical AI agent Biomni to enable fully open-ended method development purely from natural language. We applied TusoAI to advance the state of the art across 14 problems in computational biology, spanning single-cell and spatial genomics, protein biology, and statistical and functional genetics. Across 9 single-cell and spatial genomics tasks with established benchmarks, TusoAI developed novel, domain-specific algorithms for just 10$ that achieve 4.3 - 40.6% improvements in predictive performance and 4.9 - 59.8x improvements in computational efficiency over the best published methods. In peptide-MHC interaction prediction, TusoAI substantially redesigns the machine learning model behind the leading method to improve cross-MHC-class prediction AUROC from 0.744 to 0.928. Applied to enhancer-gene linking,TusoAI parses dozens of functional genomics data sources to build a supervised framework with 23 new features that achieves up to 375.7% greater enrichment of distal enhancer-gene links compared to the next best methods. To enhance regulatory variant-effect prediction, TusoAI autonomously built a shared supervised framework on top of AlphaGenome integrating 42 complementary genomic features such as conservation and population-level information with cross-validation over thousands of candidate models to improve 14 separate prediction tasks by up to 45%. In missense variant-effect prediction, TusoAI develops a zero-shot, functionally informed method integrating 18 protein and genomic context priors to predict pathogenicity and functional fitness, outperforming on ClinVar and DMS benchmarks. Applied to unseen gene perturbation prediction, TusoAI develops a CPU-based machine learning framework integrating 9 carefully tuned gene embeddings with an ensemble of models each capturing perturbation-specific effects to achieve up to 32.17% higher performance across 27 distinct evaluation metrics. In summary, TusoAI represents a powerful and accessible foundation towards automating computational method development and accelerating biological discovery.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770639",
+   "title": "A heart cell atlas reveals cell-type diversity enabling prediction of disease severity and drug response",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770639v1",
+   "authors": [
+    "Park, J.",
+    "Jo, H.",
+    "Woo, T.",
+    "Kim, C.",
+    "Lee, C.",
+    "Kim, J.",
+    "Kim, H.",
+    "Heo, K.-S.",
+    "Park, H.-J.",
+    "Kook, H.",
+    "Jeong, D.",
+    "Jung, I.",
+    "Lee, H.",
+    "Kim, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770639 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The authors integrate many public single-cell and single-nucleus heart transcriptome datasets across diverse cardiovascular diseases to build a cell-type-resolved cardiac atlas, then use it to predict disease severity, infer gene regulatory networks, and run signature-based drug repositioning for cardiac fibrosis.",
+    "plain": "Heart disease is a leading cause of death, but it is not fully clear how it gets worse over time. The researchers pooled many existing gene-activity studies of human heart cells, covering several kinds of heart disease, into one large map. They used this map to find molecular markers that track how severe a disease is, and to search for existing drugs that might reverse scarring of the heart tissue.",
+    "why": "Combining many small datasets into one larger resource is a practical way to see patterns that single studies miss, and drug repositioning could shorten the search for treatments. The text reports that the combined approach predicted drugs best and recovered known anti-fibrotic and cardioprotective compounds, but it does not show that any new drug works in patients, so the clinical value remains to be tested.",
+    "background": "- Single-cell and single-nucleus RNA sequencing: methods that measure which genes are active in each individual cell (or cell nucleus), giving a cell-by-cell inventory of tissue.\n- Cell atlas: a reference map listing the cell types in a tissue and how they differ in healthy versus diseased states.\n- Cardiac fibrosis: excessive scar-like tissue build-up in the heart, which stiffens it and impairs function; a common endpoint across many heart diseases.\n- Gene regulatory network: a model of which genes (often via transcription factors) switch other genes on or off.\n- Drug repositioning: finding new uses for existing drugs by matching their effects on gene activity to a disease's gene signature.\n- Integration across datasets: correcting for differences between studies so that data from different labs and patients can be compared together.\n- Abstract only: the text gives no sample sizes, specific diseases, performance figures, or named drugs, so the details of results cannot be checked from this summary.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cardiovascular diseases remain a leading cause of mortality worldwide, but the mechanisms underlying disease progression are incompletely understood. Although numerous public single-cell and single-nucleus transcriptomic datasets are available, most studies are limited by small sample sizes and insufficient disease diversity, making comprehensive cross-disease analyses challenging. Here, we constructed a large-scale integrated human cardiac single-cell atlas across diverse cardiovascular diseases to characterize disease-associated cardiac remodeling. The cell-type-resolved cardiac atlas provides not only high-performance predictive molecular signatures for disease severity but also gene regulatory networks underlying disease-associated cellular state transitions. Furthermore, using diverse gene signatures derived from the cardiac atlas, we performed computational drug repositioning focused on cardiac fibrosis, a common pathological process across cardiovascular diseases. Multilayer integration achieved the strongest drug prediction performance and consistently recovered known anti-fibrotic and cardioprotective compounds. This study provides mechanistic insights into cardiovascular disease progression and offers a foundation for the development of novel therapeutic strategies.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.30.768344",
    "title": "SCapyNetworks: a web server for single-cell transcriptomics data analysis pipeline for inferring gene regulatory networks",
@@ -18,12 +84,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "SCapyNetworks is a web-based and standalone pipeline that chains single-cell RNA-seq preprocessing, differential gene expression analysis, and gene regulatory network inference into one accessible tool.",
-    "plain": "Single-cell experiments measure which genes are active in thousands of individual cells, but turning that raw data into a map of how genes control one another usually requires strong programming skills and several separate tools. This paper describes SCapyNetworks, a web platform and downloadable program meant to handle the whole sequence of steps in one place, from cleaning the data to estimating the gene regulatory network. The text presents the tool's features, how it is built, and one representative example of its use.",
-    "why": "Making network inference from single-cell data accessible to researchers without deep computing expertise could widen who can run these analyses. The text does not report benchmark comparisons with existing tools, so its accuracy and advantages over alternatives cannot be judged from this description alone.",
+    "ai": true,
     "background": "- Single-cell RNA-seq (scRNA-seq): a method that measures gene activity (expression) separately in each cell, revealing differences between cell types.\n- Gene expression: how strongly a gene is switched on, often read as a level of its messenger RNA.\n- Differential gene expression analysis: finding genes whose activity differs between groups of cells, such as healthy versus diseased or one cell type versus another.\n- Gene regulatory network (GRN): a map of which genes influence the activity of other genes, typically drawn as nodes and arrows.\n- Network inference: estimating such a map statistically from expression data, not directly observing it.\n- Preprocessing: cleaning and normalizing raw measurements before analysis, to remove noise and technical artifacts.\n- Web server: a tool run through a browser, so users need not install or code software.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "SCapyNetworks is a web-based and standalone pipeline that chains single-cell RNA-seq preprocessing, differential gene expression analysis, and gene regulatory network inference into one accessible tool.",
+    "plain": "Single-cell experiments measure which genes are active in thousands of individual cells, but turning that raw data into a map of how genes control one another usually requires strong programming skills and several separate tools. This paper describes SCapyNetworks, a web platform and downloadable program meant to handle the whole sequence of steps in one place, from cleaning the data to estimating the gene regulatory network. The text presents the tool's features, how it is built, and one representative example of its use.",
+    "why": "Making network inference from single-cell data accessible to researchers without deep computing expertise could widen who can run these analyses. The text does not report benchmark comparisons with existing tools, so its accuracy and advantages over alternatives cannot be judged from this description alone."
    },
    "abstract": "Analysis of single-cell transcriptomics data (scRNA-seq) provides insight into cellular het-erogeneity and cell type-specific variation in gene expression patterns. However, inference of the un-derlying gene regulatory network is often less investigated. Also, existing tools for single-cell data analysis often require significant computational expertise and cover only limited parts of the analytical pipeline. Here we present SCapyNetworks, a web-based platform and standalone tool that integrates single-cell RNA-seq (scRNA-seq) data analysis steps, from preprocessing and differential gene ex-pression analysis to gene regulatory network (GRN) inference. Designed to be intuitive and easily accessible, our tool simplifies the analysis of diverse single-cell datasets. The key features of our tool, its implementation, and a demonstration of its utility through a representative use case are presented here.",
    "source": "biorxiv"
@@ -42,12 +108,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "This paper examines how the choice of which RNA profile is paired with which chromatin accessibility profile, and how often RNA profiles are reused, changes gene regulatory networks inferred by SCENIC+ from pediatric AML single-cell data.",
-    "plain": "Researchers often measure gene activity (RNA) and chromatin openness (ATAC) in different cells and then computationally stitch them together to guess which genes are controlled by which switches. This paper shows that the way the stitching is done, including reusing the same RNA profile for several cells, can change the resulting networks substantially. It also reports that a pairing method that matches cells more accurately did not produce networks that agreed better with the reference.",
-    "why": "The work points to a practical risk: a method that looks good on a simple accuracy check may still yield different biological conclusions. The authors apply their pipeline to a longitudinal leukemia cohort and report 55 candidate relapse-associated regulons, though these are computational candidates and the text does not show them have been validated experimentally.",
+    "ai": true,
     "background": "- Single-cell RNA sequencing (scRNA-seq) measures which genes are active in each cell.\n- scATAC-seq measures which DNA regions are open, a proxy for regulatory switches such as enhancers.\n- Because the two are often measured in different cells, computational \"pseudo-multiome\" pairing assigns RNA profiles to ATAC cells.\n- A gene regulatory network (GRN) is a map of which regulators influence which target genes; SCENIC+ is a tool that infers such maps.\n- An eRegulon is a regulator plus its linked enhancers and target genes in SCENIC+.\n- Reuse means the same RNA profile is assigned to multiple ATAC cells, which can distort results.\n- Acute myeloid leukemia (AML) is a blood cancer; relapse means it returns after treatment.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper examines how the choice of which RNA profile is paired with which chromatin accessibility profile, and how often RNA profiles are reused, changes gene regulatory networks inferred by SCENIC+ from pediatric AML single-cell data.",
+    "plain": "Researchers often measure gene activity (RNA) and chromatin openness (ATAC) in different cells and then computationally stitch them together to guess which genes are controlled by which switches. This paper shows that the way the stitching is done, including reusing the same RNA profile for several cells, can change the resulting networks substantially. It also reports that a pairing method that matches cells more accurately did not produce networks that agreed better with the reference.",
+    "why": "The work points to a practical risk: a method that looks good on a simple accuracy check may still yield different biological conclusions. The authors apply their pipeline to a longitudinal leukemia cohort and report 55 candidate relapse-associated regulons, though these are computational candidates and the text does not show them have been validated experimentally."
    },
    "abstract": "Computational integration of separately measured single-cell RNA sequencing (scRNA-seq) and chromatin accessibility (scATAC-seq) enables enhancer-linked gene regulatory network (GRN) inference, but the effects of RNA-ATAC partner selection and repeated RNA profile assignments on downstream networks remain incompletely characterized. In this study, we applied two previously published pairing constructions to a longitudinal pediatric acute myeloid leukemia cohort as inputs to SCENIC+ and found that they produced substantially divergent inferred networks: shared eRegulons exhibited median cell-type activity correlations of 0.72 to 0.81, whereas median target-gene Jaccard indices ranged from 0.07 to 0.10 across diagnosis and relapse samples. To separately quantify the effects of RNA partner selection and RNA reuse on the downstream network, we benchmarked pairing constructions against native-pairing SCENIC+ networks in peripheral blood and bone marrow datasets, with reuse multiplicities matched in the bone marrow comparison. In the bone marrow benchmark, inference-based pairing recovered more native RNA-ATAC partners than random pairing (982 versus 209 of 69,249 cells at reuse 2.008) but showed lower agreement across all seven network metrics. Across increasing reuse levels, the relative advantage of inference-based pairing reversed, accompanied by lower retention of within-cell-type AUCell variance than reuse-matched random pairing (94.9% versus 99.9% at reuse 2.008). A low-reuse random pairing approach was subsequently applied to the longitudinal leukemia cohort, substantially altering the inferred networks and yielding 55 candidate relapse-associated eRegulons, whose expression-score changes showed directional agreement in 59 paired adult AML patients. Our study demonstrates that cell-matching accuracy and cell-type activity correlation do not necessarily predict downstream GRN agreement, highlighting the importance of evaluating RNA reuse and input-construction sensitivity in multimodal regulatory inference.",
    "source": "biorxiv"

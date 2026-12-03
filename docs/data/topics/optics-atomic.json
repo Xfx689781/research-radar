@@ -1,7 +1,54 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03047",
+   "title": "Neuromorphic computing based on photonic multiplexing",
+   "url": "https://arxiv.org/abs/2612.03047",
+   "authors": [
+    "David J. Moss"
+   ],
+   "label": "arXiv:2612.03047v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A review of optical neural networks that use photonic multiplexing (encoding information across time, wavelength and space at once) and an outlook on the technologies needed to advance hybrid multiplexing schemes.",
+    "plain": "This is a review article about computing with light instead of electricity, specifically using optical neural networks, which are brain-inspired computing systems built from light. The authors survey recent work that packs many signals into one optical device by sorting them by timing, color (wavelength) and physical position, and they outline which technologies will be needed to push these methods further. The text is a short abstract, so it does not report specific new experiments or numbers.",
+    "why": "Optical neural networks could in principle perform many operations in parallel and move large amounts of data quickly, which matters for energy-hungry AI workloads. Whether these hopes pay off depends on engineering progress that this review only sketches, so its practical impact is uncertain from the abstract alone.",
+    "background": "- Neural network: a computing model, loosely inspired by the brain, that learns patterns by adjusting weighted connections between simple units.\n- Photonics: technology that uses light (photons) rather than electrons to carry and process information.\n- Multiplexing: sending several signals through one channel by separating them along a dimension such as time slot, color, or spatial path.\n- Wavelength: the \"color\" of light; different colors can carry separate signals in the same waveguide.\n- Photonic integration: fitting optical components onto small chips, as electronic circuits are on silicon chips.\n- Optical neural network (ONN): a neural network whose core operations are carried out by light traveling through optical components.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The simultaneous advances in artificial neural networks and photonic integration technologies have spurred extensive research in optical computing and optical neural networks (ONNs). The potential to simultaneously exploit multiple physical dimensions of time, wavelength and space give ONNs the ability to achieve computing operations with high parallel-ism and large data throughput. Different photonic multiplexing techniques based on these multiple degrees of freedom have enabled ONNs with large scale interconnectivity and linear computing functions. Here, we review the recent advances of ONNs based on different approaches to photonic multiplexing, and present our outlook on key technologies needed to further advance these photonic multiplexing/hybrid-multiplexing techniques of ONNs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03190",
+   "title": "On-chip frequency-modulated laser with suppressed residual amplitude modulation",
+   "url": "https://arxiv.org/abs/2612.03190",
+   "authors": [
+    "Scott Bailey",
+    "Lothar Ratschbacher",
+    "Hannes Griesser",
+    "Sarah Scholten",
+    "Andre Luiten",
+    "Andy Boes"
+   ],
+   "label": "arXiv:2612.03190v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A fully integrated chip-scale method that creates stable laser sidebands by modulating injection current in a GaAs-on-SiN master-oscillator power-amplifier, using asymmetric AM and FM responses to cancel residual amplitude modulation (RAM), reported at 39 dB suppression at 10 MHz.",
+    "plain": "Lasers used for very precise measurements are often tuned by adding small wobbles to their frequency, but they also pick up unwanted changes in brightness that spoil the measurement. This paper describes a way to build that wobble directly onto a tiny laser chip by changing its electrical drive current, and to cancel the unwanted brightness change at the same time. The authors report that they reduced the unwanted brightness modulation by 39 dB at 10 MHz on their device.",
+    "why": "Stabilising lasers on a chip without bulky external modulators could matter for portable atomic clocks, magnetometers and other quantum sensors, though the text does not show any such device being built. The paper's claim is that the achieved residual modulation level meets the stated requirements for high-precision sideband locking, which is a specific technical benchmark rather than a broad performance claim.",
+    "background": "- Sideband locking: a laser's frequency is stabilised by comparing it with a reference using small modulation tones (sidebands) added to the light.\n- Residual amplitude modulation (RAM): unwanted change in a laser's brightness that accompanies the intended frequency modulation and can bias measurements.\n- Master-oscillator power-amplifier (MOPA): a small seed laser followed by an amplifier stage on the same chip.\n- Injection current modulation: varying the electrical current driving a semiconductor laser to change its output.\n- Fractional RAM instability and RAM index: measures of how large and how stable the unwanted brightness modulation is; lower is better.\n- GaAs-on-SiN: a chip platform combining gallium arsenide light-emitting material with silicon nitride waveguides.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Photonic integrated laser sources offer a compact, scalable platform for precision metrology and quantum sensing. In many cases this requires stabilising their emission to frequency references via sideband modulation techniques such as Pound-Drever-Hall and frequency modulation spectroscopy. Here, we present a fully integrated modulation scheme that synthesises stable sidebands via injection current modulation of semiconductor gain material whilst suppressing residual amplitude modulation (RAM). Utilising an integrated master-oscillator power-amplifier laser, this approach exploits amplitude and frequency modulation responses of the laser and amplifier that are asymmetric in phase and/or magnitude to dynamically cancel RAM. Applying this technique to a GaAs-on-SiN platform, we actively suppress intrinsic RAM by 39 dB at 10 MHz, achieving a RAM index of 10 ppm and a fractional RAM instability of $2.4 \\times 10^{-7}$. This active, chip-scale RAM reduction scheme meets the stringent RAM instability requirements for high-precision sideband locking.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00883",
    "title": "Single-pixel computational spectroscopy via reconfigurable multimode-fiber encoding",
@@ -24,12 +71,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A single-pixel spectrometer that reconfigures modal excitation in a multimode fiber to encode wavelength-dependent patterns, enabling computational reconstruction of broadband spectra and sub-correlation-width resolution of closely spaced laser lines.",
-    "plain": "This paper describes a way to measure the colors of light using a single light detector instead of an array of many. The team sends light through a multimode optical fiber, changes how that light is excited inside the fiber, and records how much light gets through each time. A computer then rebuilds the spectrum from these recordings. They report reconstructing a 60 nm-wide band using only 2.5% of the available settings, and separating two laser lines about 0.24 picometers apart.",
-    "why": "The work reports measuring spectral detail finer than the fiber's own correlation width, which is a notable resolution result for a single-detector design. Its practical reach beyond the lab (for example in molecular spectroscopy or remote sensing) is not established in the text.",
+    "ai": true,
     "background": "- Spectroscopy: measuring how much light is absorbed or transmitted at each wavelength (color), which reveals what a material or gas is made of.\n- Single-pixel detection: using one light sensor rather than a camera-like array, with the scene or spectrum encoded through a series of patterns and then computationally decoded.\n- Multimode fiber: an optical fiber wide enough to carry many light paths (modes) at once; each mode responds differently to wavelength.\n- Correlation width: roughly the smallest wavelength difference over which the fiber's response pattern stays similar; resolving features below it is the \"super-resolution\" claim.\n- Picometer: one trillionth of a meter; 0.24 pm is a tiny wavelength shift, corresponding to about 30 MHz in frequency at this wavelength range.\n- Residual standard deviation: a measure of how far the reconstructed spectrum deviates from the reference, here reported as below 8%.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A single-pixel spectrometer that reconfigures modal excitation in a multimode fiber to encode wavelength-dependent patterns, enabling computational reconstruction of broadband spectra and sub-correlation-width resolution of closely spaced laser lines.",
+    "plain": "This paper describes a way to measure the colors of light using a single light detector instead of an array of many. The team sends light through a multimode optical fiber, changes how that light is excited inside the fiber, and records how much light gets through each time. A computer then rebuilds the spectrum from these recordings. They report reconstructing a 60 nm-wide band using only 2.5% of the available settings, and separating two laser lines about 0.24 picometers apart.",
+    "why": "The work reports measuring spectral detail finer than the fiber's own correlation width, which is a notable resolution result for a single-detector design. Its practical reach beyond the lab (for example in molecular spectroscopy or remote sensing) is not established in the text."
    },
    "abstract": "Single-pixel computational spectroscopy offers a powerful approach to molecular spectroscopy and remote sensing, yet achieving sub-picometer spectral resolution remains challenging. Here, we demonstrate single-pixel computational spectroscopy with sub-correlation-width super-resolution enabled by reconfigurable multimode-fiber (MMF) encoding. By reconfiguring the modal excitation while maintaining a fixed projection onto a single-mode fiber, we generate diverse wavelength-dependent intensity responses that serve as encoding patterns for computational spectral reconstruction. In a broadband configuration, we reconstruct spectra spanning 60 nm (1540-1600 nm) using only 2.5% of the available modulation states, with a residual standard deviation below 8%. In a separate high-resolution configuration, we track single-frequency laser shifts in 2 MHz increments and resolve two spectral lines separated by 30 MHz (0.24 pm), corresponding to approximately half the nominal MMF correlation width. These results demonstrate both broadband spectral reconstruction and sub-correlation-width resolution in a single-pixel architecture, offering a versatile approach to high-resolution computational spectroscopy.",
    "source": "arxiv"
@@ -51,12 +98,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A two-zone optical lattice clock in which a moving lattice transports 88Sr atoms past interrogation and detection regions, so a continuously renewed atom stream steers the clock laser with no dead time, and the stabilised laser resolves Ramsey fringes on an independent 87Sr transition.",
-    "plain": "Atomic clocks keep time by locking a laser to the vibration frequency of atoms, but in most designs the atoms are prepared, probed and read out one batch at a time, leaving gaps when the laser is not being checked. This paper describes a clock where a moving beam of light carries a continuous stream of strontium atoms through the measurement steps, so the laser gets feedback without those gaps. The authors report a stability of 5 parts in 10^18 after a few hundred seconds, and a laser noise floor of 1 part in 10^15 at higher transport speed.",
-    "why": "Gaps between measurements let laser noise leak into clock errors (the Dick effect), so removing them is a known route to better clocks. The text suggests the approach could enable compact clocks with centimetre-scale reference cavities aiming for 10^-18 stability, but that is a stated target, not a demonstrated result.",
+    "ai": true,
     "background": "- Optical clock: uses the frequency of light absorbed by atoms (here strontium) as a very steady timekeeper.\n- Optical lattice: a standing light pattern that holds atoms in place, like an egg tray of light.\n- Fractional frequency instability: how much the measured frequency wobbles, as a fraction of the total; 10^-18 is extremely small.\n- Dick effect: errors caused by laser noise during the gaps when the atoms are not being probed.\n- Dead time: the idle period between measurements in which the laser is not corrected.\n- Ramsey fringes: interference patterns from two light pulses separated in time, used to pin down the atomic frequency.\n- Flicker floor: a noise level that does not average down further with longer measurement time.\n- Two isotopes: 88Sr is used for transport and stabilisation; 87Sr provides the independent clock transition.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A two-zone optical lattice clock in which a moving lattice transports 88Sr atoms past interrogation and detection regions, so a continuously renewed atom stream steers the clock laser with no dead time, and the stabilised laser resolves Ramsey fringes on an independent 87Sr transition.",
+    "plain": "Atomic clocks keep time by locking a laser to the vibration frequency of atoms, but in most designs the atoms are prepared, probed and read out one batch at a time, leaving gaps when the laser is not being checked. This paper describes a clock where a moving beam of light carries a continuous stream of strontium atoms through the measurement steps, so the laser gets feedback without those gaps. The authors report a stability of 5 parts in 10^18 after a few hundred seconds, and a laser noise floor of 1 part in 10^15 at higher transport speed.",
+    "why": "Gaps between measurements let laser noise leak into clock errors (the Dick effect), so removing them is a known route to better clocks. The text suggests the approach could enable compact clocks with centimetre-scale reference cavities aiming for 10^-18 stability, but that is a stated target, not a demonstrated result."
    },
    "abstract": "Optical clocks use atomic transitions to control laser frequency and resolve fractional frequency shifts at the $10^{-18}$ level, enabling precision tests and gravitational sensing. Their performance relies on an ultrastable laser preserving phase between atomic measurements. In conventional optical lattice clocks, atoms are prepared, interrogated and detected serially in time; the gaps alias laser noise through the Dick effect. Existing zero-dead-time clocks fill these gaps by alternating between independently prepared ensembles. Longitudinal interrogation of transported atoms offers a single-stream alternative, but its ability to stabilise a clock laser has not been demonstrated. Here we show that a moving optical lattice maps the clock sequence from time into space, providing uninterrupted feedback from a continuously renewed stream of $^{88}\\mathrm{Sr}$ atoms. The stabilised light resolves Ramsey fringes with a 12-s dark time on an independent $^{87}\\mathrm{Sr}$ clock transition and reaches a fractional comparison instability of $5\\times10^{-18}$ after a few hundred seconds. At higher transport speed, feedback suppresses added laser noise with a $1\\times10^{-15}$ flicker floor. These modes demonstrate the complementary functions of a two-zone clock: narrow-linewidth frequency discrimination and rapid stabilisation. Together, these results provide an experimental blueprint for compact optical clocks targeting $10^{-18}$-level stability using centimetre-scale reference cavities.",
    "source": "arxiv"

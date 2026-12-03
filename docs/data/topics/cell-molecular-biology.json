@@ -1,7 +1,73 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770189",
+   "title": "Screening development-altering candidate effectors from a plant-parasitic cyst nematode",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770189v1",
+   "authors": [
+    "Molloy, B.",
+    "Zhou, J.",
+    "Xia, C.",
+    "Desikan, P.",
+    "Goodman, P.",
+    "Kranse, O. P.",
+    "Abraham, J.",
+    "Damm, A.",
+    "Jezierska-Suwinska, A. G.",
+    "Rugen-Hankey, M.",
+    "Hanlon, V. C. T.",
+    "Kika, J. L.",
+    "Sonawala, U.",
+    "de Souza, V. H. M.",
+    "Mendonca, M.",
+    "Harpum, G.",
+    "Ellison, E. E.",
+    "Derevnina, L.",
+    "Eves-van den Akker, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770189 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A screen of 74 gland-cell effector candidates from the beet cyst nematode Heterodera schachtii, overexpressed in Arabidopsis, uses automated time-lapse imaging to find proteins that alter host growth and clusters them by growth signature.",
+    "plain": "Parasitic nematodes are tiny worms that infect plant roots and reshape them into a feeding site they can live off. They do this by releasing proteins called effectors, but only a few of these proteins have known roles in changing the plant's development. This study tested 74 candidate effectors from the beet cyst nematode by producing them inside Arabidopsis plants and watching how the roots and shoots grew over time.",
+    "why": "",
+    "background": "- Plant-parasitic nematodes are roundworms that infect plant roots.\n- Effectors are proteins a parasite secretes into its host to manipulate it.\n- Pharyngeal gland cells are the nematode's secretory cells that produce these effectors.\n- A feeding site is a specialised plant structure, formed from root cells, that the nematode feeds from.\n- Arabidopsis thaliana is a small model plant; Nicotiana benthamiana is a relative of tobacco often used to test immune responses.\n- Overexpression means making a protein in the host at higher than normal levels to see its effect.\n- Time-lapse imaging records growth repeatedly over time, allowing growth curves to be compared.\n- Clustering groups items by similarity in measured features.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Upon infection, plant-parasitic nematodes secrete a mixture of proteins termed effectors from two sets of pharyngeal gland cells into host root tissue. This triggers dramatic changes in host biology, including immune suppression and the formation of a specialised, plant-derived feeding site from which the nematode acquires nutrition. Despite the centrality of feeding-site formation to nematode parasitism, few effectors that mediate the underlying changes in host cell or developmental biology are known. Here we screened 74 gland-cell-expressed candidate effectors from the beet cyst nematode, Heterodera schachtii, for development-altering functions in the host plant Arabidopsis thaliana. Automated time-lapse imaging of effector overexpression lines revealed a large number of candidates with evidence of altered growth trajectories. These effects were almost exclusively inhibitory and predominantly specific to the roots. By contrast, only two candidates showed evidence of modulating immunity when screened in Nicotiana benthamiana. Clustering of eight growth parameters extracted from mean growth trajectories for each line resolved groups of effectors with distinct, often tissue specific, signatures, suggesting that diverse effectors can converge on a small number of growth outcomes. These results establish a phenotype-first route to screen and prioritise candidate effectors for further mechanistic characterisation, and substantially expand the known repertoire of candidate development-altering effectors in a major crop pest.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.29.770047",
+   "title": "Rivenprost, a Selective EP4 Receptor Agonist, Promotes Osteogenic Differentiation of Human Dental Pulp Stem Cells: Influence of a Collagen Membrane",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770047v1",
+   "authors": [
+    "Bastidas-Gomez, M.-C.",
+    "Bendahan, Z. C.",
+    "Escobar, L. M.",
+    "Coronel-Ruiz, C.",
+    "Varon-Bogota, N.",
+    "Perez-Mancipe, A.",
+    "Castellanos, J. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.29.770047 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "In vitro study testing whether the selective EP4 receptor agonist Rivenprost (ONO-4819) drives osteoblastic differentiation of human dental pulp stem cells, alone and on a porcine pericardium collagen membrane, compared with PGE2.",
+    "plain": "Researchers grew stem cells taken from human teeth and tested two chemical signals that act on the same cell receptor, EP4: a drug called Rivenprost and the body's natural messenger PGE2. They checked whether these signals push the cells to become bone-forming cells, both on a plain culture dish and on a collagen sheet meant to hold cells in place. Rivenprost produced stronger bone-related gene and enzyme responses than PGE2, though mineral deposition was similar between them.",
+    "why": "Bone-building stem cells are a central problem in dental and bone repair, and this shows a receptor-targeted drug may be more potent than the natural messenger in these cells. The work is limited to laboratory cell cultures, so it says nothing yet about whether this helps bone repair in people or animals.",
+    "background": "- Stem cells can turn into several cell types; osteoblasts are the cells that make bone.\n- Prostaglandin E2 (PGE2) is a natural signaling molecule that binds several receptors; EP4 is one of them.\n- Rivenprost is a drug designed to activate only the EP4 receptor.\n- Markers used: RUNX2, osterix and osteocalcin are genes that switch on during bone formation; alkaline phosphatase (ALP) is an enzyme made by bone-forming cells; alizarin red and von Kossa stains show calcium mineral.\n- CC50 is the concentration that kills half of the cells in a test, used to set safe dose limits.\n- Results come from cell cultures over 3 and 7 days, with fold changes reported in gene expression; no animal or patient data are included.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Introduction: Selective activation of the prostaglandin E2 (PGE2) receptor EP4 is anabolic in bone, but its effect on human dental pulp stem cells (hDPSCs) is unknown. Objective: To evaluate the effect of the EP4 agonist Rivenprost (ONO-4819) on the proliferation and osteoblastic differentiation of hDPSCs cultured in monolayer and on a collagen membrane, compared with PGE2. Methodology: hDPSCs were isolated from premolars and characterized by flow cytometry, and the 50% cytotoxic concentration (CC50) of each compound was determined. Cells were treated with Rivenprost or PGE2 (1 M and 1 nM) for 3 and 7 days in monolayer and on a porcine pericardium collagen membrane; osteoinduction medium (OIM) was the positive control. Proliferation, alkaline phosphatase (ALP) activity, mineralization (alizarin red, von Kossa), gene expression of RUNX2, osteocalcin (OCN), osterix (OSX), osteopontin and type I collagen (RT-qPCR), RUNX2, OCN, OSX and IBSP protein (immunofluorescence, Western blot) and cell morphology on the membrane (scanning electron microscopy, SEM) were evaluated. Results: The CC50 was 1.6 mM for PGE2 and 25 M for Rivenprost. In monolayer, both compounds transiently increased cell number on day 3. Rivenprost increased ALP activity on day 3, and all treatments increased alizarin red staining. On day 7 in monolayer, Rivenprost increased RUNX2 more than 150-fold and OCN about 200-fold, exceeding PGE2 and OIM, whereas OSX responded mainly to OIM. RUNX2 protein was more intense with Rivenprost. On SEM, Rivenprost-treated cells showed long dendrite-like filopodia, and cells treated with 1 nM PGE2 showed bleb-like surface protrusions. Conclusions: Rivenprost induced osteoblastic differentiation of hDPSCs more strongly than PGE2, increasing ALP activity and RUNX2 and OCN expression at concentrations as low as 1 nM, with comparable mineralization. The collagen membrane supported cell adhesion, where Rivenprost 1 nM produced the highest ALP activity and type I collagen expression.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.30.770157",
    "title": "CUSSCO: A clearing method optimised for large and complex organoids",
@@ -33,12 +99,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "CUSSCO is a staining and optical clearing workflow using a new refractive-index matching reagent (OrganoRIM) that makes organoids up to about 3 mm across transparent enough for deep, high-resolution whole-mount imaging, with an extension (E-CUSSCO) to mouse organs and human biopsies.",
-    "plain": "Organoids are lab-grown miniature tissues, and the larger ones are opaque, so light cannot pass through them to show their inner structure. This paper describes a method that treats these samples with a special reagent so they become see-through, and then stains them so their cells can be imaged in three dimensions. The authors report that it works on organoids up to about 3 mm wide, and they also adapt it for whole mouse organs and human tissue samples.",
-    "why": "Existing clearing methods were mainly built for samples under about 300 micrometres, so larger organoids were hard to image throughout their volume. A protocol that works on millimetre-scale samples in about four days could help researchers study how cells interact and respond to exposures inside bigger models. The text describes these goals but does not show results beyond the stated size range, so the practical impact is best judged from the full paper.",
+    "ai": true,
     "background": "- Organoids: small 3D tissue models grown from stem cells in a dish.\n- Optical clearing: chemically treating tissue so it becomes transparent, letting light and microscopes see deep inside.\n- Refractive index: how strongly a material bends light; matching it across a sample reduces scattering that makes tissue look cloudy.\n- Whole-mount imaging: imaging an entire intact sample rather than thin slices.\n- Immuno-labelling: tagging specific proteins with antibodies that glow under a microscope.\n- Endogenous reporter fluorescence: natural glowing markers built into cells, which the method reportedly preserves.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "CUSSCO is a staining and optical clearing workflow using a new refractive-index matching reagent (OrganoRIM) that makes organoids up to about 3 mm across transparent enough for deep, high-resolution whole-mount imaging, with an extension (E-CUSSCO) to mouse organs and human biopsies.",
+    "plain": "Organoids are lab-grown miniature tissues, and the larger ones are opaque, so light cannot pass through them to show their inner structure. This paper describes a method that treats these samples with a special reagent so they become see-through, and then stains them so their cells can be imaged in three dimensions. The authors report that it works on organoids up to about 3 mm wide, and they also adapt it for whole mouse organs and human tissue samples.",
+    "why": "Existing clearing methods were mainly built for samples under about 300 micrometres, so larger organoids were hard to image throughout their volume. A protocol that works on millimetre-scale samples in about four days could help researchers study how cells interact and respond to exposures inside bigger models. The text describes these goals but does not show results beyond the stated size range, so the practical impact is best judged from the full paper."
    },
    "abstract": "Organoids are powerful three-dimensional (3D) models of human tissue development, homeostasis, and disease. Advances in organoid engineering, including increased cellular diversity, spatial organisation, and long-term maturation, have yielded larger, more complex structures, routinely reaching several hundred micrometres to multiple millimetres in diameter. While such organoids enable the study of intricate cell-cell interactions and responses to environmental exposures, existing optical clearing techniques are largely optimised for samples under ~300 um, and dedicated protocols allowing deep, high-resolution whole-mount imaging in these larger models remain lacking. Here, we describe a Combined User-Friendly Strategy for the Staining and Clearing of large Organoids (CUSSCO). This clearing protocol leverages a novel refractive-index matching reagent, OrganoRIM, to enable efficient optical clearing of organoids up to ~3 mm in diameter. This low-toxicity approach is compatible with diverse organoid types, preserves endogenous reporter fluorescence, supports immuno-labelling and requires only 4 days from sample fixation to imaging. We further extend the workflow to whole murine organs and human biopsies through E-CUSSCO. Together, CUSSCO and E-CUSSCO provide flexible and scalable optical clearing workflows for large organoids, murine and human tissues, enabling high-resolution 3D imaging across increasingly complex biological systems, supporting investigations of tissue organisation, cellular interactions and responses to environmental perturbations.",
    "source": "biorxiv"
@@ -72,12 +138,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "UBE4B-mediated ubiquitination and turnover of non-muscle myosins MYH9/10 limits delivery of pre-ciliary vesicles to the ciliary base, thereby setting primary cilium length in cells and zebrafish.",
-    "plain": "Cells build small hair-like antennae called cilia, and the paper asks how a cell keeps these from growing too long. The authors found that an enzyme, UBE4B, tags a motor protein (MYH9/10, a non-muscle myosin) tagging it for breakdown, which limits how many membrane bubbles reach the base of the cilium. When UBE4B was lost, cilia grew two to three times longer than normal, and removing the myosin reversed this; in zebrafish, losing ube4b produced longer cilia and left-right patterning defects.",
-    "why": "It suggests a specific molecular brake on how much material an organelle receives, which may matter for understanding ciliopathies, human developmental disorders linked to cilia. The text does not show how directly these findings apply to human disease, so that connection remains a hypothesis.",
+    "ai": true,
     "background": "- Primary cilia: single, immobile hair-like projections on most cells that act as signaling hubs; their length matters.\n- Pre-ciliary vesicles: small membrane bubbles carried to the base of the cilium, where they assemble into the cilium.\n- Myosins: motor proteins that move cargo along cell tracks; MYH9/10 are non-muscle forms.\n- Ubiquitination: attaching a small protein tag (ubiquitin) to a protein, often marking it for degradation; UBE4B is an enzyme that does this.\n- Degron: a tag that allows rapid, controlled depletion of a protein, used here to remove UBE4B acutely.\n- Ciliopathies: human disorders caused by defective cilia; zebrafish are used as a whole-animal model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "UBE4B-mediated ubiquitination and turnover of non-muscle myosins MYH9/10 limits delivery of pre-ciliary vesicles to the ciliary base, thereby setting primary cilium length in cells and zebrafish.",
+    "plain": "Cells build small hair-like antennae called cilia, and the paper asks how a cell keeps these from growing too long. The authors found that an enzyme, UBE4B, tags a motor protein (MYH9/10, a non-muscle myosin) tagging it for breakdown, which limits how many membrane bubbles reach the base of the cilium. When UBE4B was lost, cilia grew two to three times longer than normal, and removing the myosin reversed this; in zebrafish, losing ube4b produced longer cilia and left-right patterning defects.",
+    "why": "It suggests a specific molecular brake on how much material an organelle receives, which may matter for understanding ciliopathies, human developmental disorders linked to cilia. The text does not show how directly these findings apply to human disease, so that connection remains a hypothesis."
    },
    "abstract": "Organelle growth and size are precisely controlled by coordinated delivery and assembly of cellular cargo, yet how cells restrict cargo supply to prevent excessive organelle growth remains poorly understood. Here, we use primary cilia, dynamic signaling organelles, whose assembly and growth depend on the delivery of pre-ciliary vesicles, as a model for addressing this question. We identify ubiquitin-dependent regulation of non-muscle myosins, MYH9/10, as a conserved mechanism that actively controls pre-ciliary vesicle delivery to determine cilium size. UBE4B mediated ubiquitination and turnover of MYH9/10 limits pre-ciliary vesicle transport to the ciliary base, thereby preventing excessive ciliary growth. Loss or acute degron mediated depletion of UBE4B nearly doubles the pre-ciliary vesicle accumulation at the ciliary base and produces cilia that are two- to threefold longer than normal. Depletion of MYH9/10 rescues the excessive ciliary growth caused by UBE4B loss, establishing UBE4B-MYH9/10 pathway as a critical regulator of cilium size. Overexpression of wild type, but not catalytically-inactive, UBE4B abolishes ciliogenesis. In zebrafish, ube4b-deficiency causes elongation of primary and motile cilia across multiple tissues, including nodal cilia, accompanied by ciliopathy-associated developmental abnormalities such as left-right patterning defects. Together, our findings identify ubiquitin dependent regulation of trafficking motors as a conserved mechanism to actively regulate organelle size and development.",
    "source": "biorxiv"

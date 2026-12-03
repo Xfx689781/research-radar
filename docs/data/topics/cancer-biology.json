@@ -1,7 +1,78 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770249",
+   "title": "Driving Phenylalanine-to-Tyrosine Misincorporation Generates Neoantigens and Enhances Anti-Tumor Immunity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770249v1",
+   "authors": [
+    "Costiniti, V.",
+    "Korn, M.",
+    "Tran, W. C.",
+    "Babu, N. R.",
+    "Sohn, A.",
+    "Clotea, I.",
+    "Kim, M.",
+    "Yarmarkovich, M.",
+    "Ueberheide, B.",
+    "Biancur, D.",
+    "Banh, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770249 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper reports that raising tyrosine relative to phenylalanine in pancreatic tumors induces phenylalanine-to-tyrosine mistranslation errors that create new neoantigens, and that this combined with checkpoint blockade reduces tumor burden in mice.",
+    "plain": "Pancreatic cancer is hard to treat with immunotherapy partly because it has few mutations, which means the immune system has few abnormal targets to recognize. This study explores a different route: changing the balance of two amino acids (phenylalanine and tyrosine) in the tumor so that the cell's protein-building machinery sometimes swaps one for the other, creating new abnormal protein pieces the immune system could target. In mice, the authors raised tyrosine levels with a drug called nitisinone and found that this, combined with immune checkpoint blockade, reduced tumor burden.",
+    "why": "It offers a possible way to create immune targets in tumors that carry few mutations, a limitation that has made pancreatic cancer resistant to immunotherapy. Whether this holds up in patients is not shown by the text, which describes mouse and laboratory work only.",
+    "background": "- Neoantigen: a protein fragment unique to cancer cells that the immune system can recognize as foreign.\n- Mistranslation: an error during protein synthesis where the wrong amino acid is inserted into a protein, here phenylalanine swapped for tyrosine.\n- Amino acids: the building blocks of proteins; phenylalanine and tyrosine are chemically similar.\n- MHC / immunopeptides: molecules on cell surfaces that display small protein fragments to T-cells.\n- Immune checkpoint blockade: drugs that release the brakes on T-cells so they attack tumors.\n- Nitisinone: an approved drug that blocks an enzyme (HPD), which raises tyrosine levels in the body.\n- PDAC: pancreatic ductal adenocarcinoma, a common and deadly pancreatic cancer.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Neoantigen-based cancer immunotherapy is a promising approach that enables highly specific targeting of cancer cells through different biological tools and minimizing damage to healthy tissues. Despite this advantage, neoantigen therapies face significant challenges which can limit tumor immunogenicity, such as tumor heterogeneity, variable mutation rates, and immune evasion through loss or downregulation of antigen presentation. Pancreatic ductal adenocarcinoma (PDAC) is considered one of the most resistant tumors to immunotherapy in part due to its relatively low mutational burden, which results in poor neoantigen presentation and weak immune responses. However, several studies have demonstrated that PDAC patients with higher immunogenicity exhibit improved survival. In this work we show that systemic neoantigen production can be induced in PDAC and other cancers by leveraging the tumor microenvironment, specifically by tuning amino acid availability. By engineering new tools to monitor and target phenylalanine-to-tyrosine (FtY) substitutions in vitro and in vivo, we demonstrate that FtY mistranslational errors in PDAC can be modulated by altering the balance between phenylalanine (Phe) and tyrosine (Tyr). We demonstrated that FtY misincorporation reshapes the cancer cell proteome, generating new classes of targetable FtY neoantigens, including cell surface proteins (e.g. MHC) or immunopeptides. To induce FtY errors in PDAC tumors, mice were treated with nitisinone (an FDA approved HPD inhibitor) to increase Tyr levels. We found that Tyr elevation in vivo combined with immune checkpoint blockade (ICB), reduces tumor burden by enhanced T-cell cytotoxicity. Our findings reveal an anti-tumor therapeutic strategy that turns the translational error of FtY misincorporation into a targeted vulnerability.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769625",
+   "title": "Fusobacterium nucleatum-derived 2-hydroxybutyric acid drives metastasis in colorectal cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769625v1",
+   "authors": [
+    "Pianka, M.-L.",
+    "Zhang, X.",
+    "Chen, L.-S.",
+    "Le, T. T.",
+    "Krause, T.",
+    "Mager, L. F.",
+    "Schmaeche, T.",
+    "Stange, D. E.",
+    "Denisov, N.",
+    "Springer, F.",
+    "Batzilla, A.",
+    "Buettner, M.",
+    "Olberg, S.",
+    "Tillmanns, K.",
+    "Zimmermann, M.",
+    "Zeller, G.",
+    "Laketa, V.",
+    "Heikenwaelder, M.",
+    "Dalpke, A. H.",
+    "Stein-Thoeringer, C. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769625 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Fusobacterium nucleatum-derived 2-hydroxybutyric acid is reported to induce the stress-response gene ATF3 in colorectal cancer cells and to increase mitochondrial respiration, migration, and liver metastasis in mouse models.",
+    "plain": "Colorectal cancer often contains a gut bacterium called Fusobacterium nucleatum, and this study asks whether the chemicals that bacterium produces can change how cancer cells cope with stress. The authors screened bacterial products for ones that switch on a stress-response gene (ATF3), and identified 2-hydroxybutyric acid as a candidate. In cell cultures, organoids (lab-grown mini-tissues from patients), and germ-free and bacteria-colonized mice, this molecule was linked to more cancer spread to the liver.",
+    "why": "It proposes a specific bacterial metabolite as a link between gut microbes and cancer spread, which could point to new markers or targets. The text is only a summary, so the strength of the evidence, the effect sizes, and whether the findings apply to human patients remain unclear.",
+    "background": "- Colorectal cancer (CRC): cancer of the colon or rectum; metastasis means spread to other organs, here the liver.\n- Fusobacterium nucleatum: a bacterium found more often in some colorectal tumors.\n- Metabolite: a small molecule made by cells or microbes during metabolism; 2-hydroxybutyric acid is one such molecule.\n- ATF3 and Nrf2: proteins that help cells respond to stress; ATF3 is the readout used to find active molecules.\n- Mitochondrial respiration: how cells burn fuel to make energy.\n- Organoids: small three-dimensional cell clusters grown from patient tissue, used as lab models.\n- Germ-free and gnotobiotic mice: mice raised without microbes, or with only defined microbes added, used to test cause and effect.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background and aims: Colorectal cancer (CRC) progression is shaped by inflammatory and metabolic stress responses, yet how metabolic products of CRC-associated bacteria modulate stress-adaptive programs in malignant cells remains incompletely understood. Given the roles of Nrf2 and ATF3 in tumor-cell adaptation to stress, we investigated whether Fusobacterium nucleatum (Fn) engages these stress responses through bacterial metabolic effectors and influences CRC progression. Methods: Human CRC transcriptomic and microbial data were analyzed for Nrf2- and ATF3-associated stress-response signatures. Fn-CRC cell co-culture, ATF3-guided activity-based fractionation, and untargeted metabolomics were used to identify bioactive bacterial metabolites. Metabolic and tumor-associated phenotypes were assessed in CRC cells, patient-derived organoids, and a germ-free and a gnotobiotic mouse model of liver metastasis. Results: Nrf2- and ATF3-associated stress-response signatures were increased in primary CRC compared with adjacent tissue and showed positive associations with Fusobacterium abundance within primary tumors. Activity-guided metabolite discovery revealed 2-hydroxybutyric (2-HB) acid as a candidate Fn-derived metabolite that induced ATF3 expression in CRC cells. Threonine supplementation increased 2-HB abundance and ATF3-inducing activity of Fn-conditioned medium. 2-HB enhanced mitochondrial respiration and tumor-cell migration. In germfree and gnotobiotic mice, Fn colonization and 2-HB administration increased hepatic metastatic burden after splenic tumor cell injections. Fn colonization was accompanied by increased 2-HB abundance in intestinal samples and plasma. 2-HB induced ATF3 expression in patient-derived CRC organoids, but not in non-malignant colonic cell models. Discussion: In this study we identified 2-HB as a Fn-associated metabolic effector that engages tumor-cell stress responses and promotes phenotypes associated with CRC progression, linking bacterial metabolism to malignant-cell adaptation and metastatic outgrowth. Keywords: microbial metabolism; ATF3; tumor-microbiota interactions; stress response",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.22.767511",
    "title": "Astrocyte-mediated immune shielding protects melanoma brain metastases from microglia/macrophage induced Interferon stress and metabolic collapse",
@@ -22,12 +93,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "In a transgenic mouse model of intracranial melanoma, selective depletion of tumor-reactive proliferating astrocytes (TARA) reduced tumor growth, shifted the brain microenvironment toward inflammatory microglia/macrophages, and induced interferon and p53 stress responses in cancer cells, as reported in a preprint.",
-    "plain": "Melanoma that spreads to the brain grows poorly controlled, and nearby support cells in the brain, called astrocytes, appear to help it grow. This preprint tests what happens when a specific group of dividing, tumor-responsive astrocytes is removed in mice, and reports that tumors then grew much less, with immune cells in the brain becoming more active against the cancer.",
-    "why": "The work suggests that the brain's support cells can shield tumors from immune attack, which could point to new ways of treating brain metastases. The text is an abstract only, and the findings come from mice and have not been peer reviewed, so how far they apply to human patients is unknown.",
+    "ai": true,
     "background": "- Brain metastasis: cancer that has spread from another site, here melanoma (a skin cancer), into the brain.\n- Tumor microenvironment: the surrounding tissue and cells that a tumor interacts with, which can help or hinder it.\n- Astrocytes: star-shaped support cells of the brain that normally maintain nerve tissue but can be recruited by tumors.\n- Microglia/macrophages: immune cells of the brain and body that can engulf debris and attack threats.\n- Interferon response: a set of immune signals that alert cells to viral or other threats and can slow their growth.\n- p53 pathway: a cell's built-in stress and damage response that can halt cell division.\n- Transgenic mouse model: a mouse engineered to carry a specific genetic change, allowing researchers to target particular cells.\n- Spatial transcriptomics: a method that measures which genes are active in each location within a tissue slice.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a transgenic mouse model of intracranial melanoma, selective depletion of tumor-reactive proliferating astrocytes (TARA) reduced tumor growth, shifted the brain microenvironment toward inflammatory microglia/macrophages, and induced interferon and p53 stress responses in cancer cells, as reported in a preprint.",
+    "plain": "Melanoma that spreads to the brain grows poorly controlled, and nearby support cells in the brain, called astrocytes, appear to help it grow. This preprint tests what happens when a specific group of dividing, tumor-responsive astrocytes is removed in mice, and reports that tumors then grew much less, with immune cells in the brain becoming more active against the cancer.",
+    "why": "The work suggests that the brain's support cells can shield tumors from immune attack, which could point to new ways of treating brain metastases. The text is an abstract only, and the findings come from mice and have not been peer reviewed, so how far they apply to human patients is unknown."
    },
    "abstract": "Brain metastasis severely limits melanoma prognosis driven by permissive brain tumor microenvironment (TME), wherein astrocytes actively favor progression. Yet the microenvironmental consequences of disrupting tumor-reactive proliferating astrocytes (TARA) remain uncharacterized. Using transgenic mouse model, we selectively eliminated TARA in intracranial melanoma. Immunohistochemistry and spatial transcriptomics uncovered that TARA are essential for early and late tumor growth; notably, TARA depletion reduced 34-fold late melanoma growth. This depletion triggered proinflammatory, antigen presenting microglial/macrophage infiltration leading to melanoma cell tumorostatic reaction. Mechanistically, TARA ablation abrogated melanoma cell cycle machinery, upregulated interferon response and p53 pathways, resulting in stress-mediated, cytostatic and hypertrophic phenotype. Spatial transcriptome identified TARA-melanoma interaction through Lgals1-Itgb1, Vim-Cd44, reduced following TARA depletion. Moreover, increased Mif-Cd74 and Apoe-Scarb1 signaling in surviving cancer cells suggests potential activation feedback loops as a last resort to evade immune clearance. Targeting TARA rewires the metastatic TME, unleashing antitumor immunity to suppress brain metastasis. Graphical abstract O_FIG O_LINKSMALLFIG WIDTH=200 HEIGHT=200 SRC=\"FIGDIR/small/767511v1_ufig1.gif\" ALT=\"Figure 1\"> View larger version (76K): org.highwire.dtl.DTLVardef@1b9a85corg.highwire.dtl.DTLVardef@1dc4464org.highwire.dtl.DTLVardef@e0857org.highwire.dtl.DTLVardef@145c554_HPS_FORMAT_FIGEXP M_FIG C_FIG",
    "source": "biorxiv"
@@ -79,12 +150,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Using 85 patient-derived xenograft (PDX) models of small cell lung cancer (SCLC), with 33 profiled longitudinally by mutation-based phylogenies and single-cell transcriptomics, this study links therapy-driven clonal selection to EMT-associated cell-state adaptation under platinum chemotherapy.",
-    "plain": "Small cell lung cancer often responds to chemotherapy at first and then comes back resistant. This study grew tumors from patients inside mice, sampled them before and after treatment, and tracked how the tumor's genetic lineages and cell behaviors changed. The authors report that resistant subgroups of cells survived and expanded under treatment, and that these survivors shifted toward a more mobile, EMT-like cell state.",
-    "why": "Tumor samples from patients are scarce, so an in vivo framework for watching resistance develop over time could be useful for future studies. The reported link between genetic diversity and changes in cell state may help explain why resistance arises, though the text does not show that it leads to new treatments.",
+    "ai": true,
     "background": "- Small cell lung cancer (SCLC): an aggressive lung cancer that usually responds first to platinum-based chemotherapy, then often relapses.\n- Patient-derived xenograft (PDX): a patient's tumor piece implanted into an immunodeficient mouse so it can be studied and grown.\n- Clonal selection and subclones: a tumor is a mix of genetically distinct cell lineages; treatment can kill most and let resistant ones dominate.\n- Mutation-based phylogeny: a family-tree reconstruction of cell lineages built from their DNA mutations.\n- Single-cell transcriptomics: measuring which genes are active in each individual cell, to classify cell states.\n- Epithelial-mesenchymal transition (EMT): a shift in which cells lose firm attachments and become more migratory and drug-tolerant.\n- Optimal-transport modeling: a mathematical method for matching how a population of cells changes from one state or time point to another.\n- TP73: a gene noted in the text as repeatedly altered under prolonged chemotherapy.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using 85 patient-derived xenograft (PDX) models of small cell lung cancer (SCLC), with 33 profiled longitudinally by mutation-based phylogenies and single-cell transcriptomics, this study links therapy-driven clonal selection to EMT-associated cell-state adaptation under platinum chemotherapy.",
+    "plain": "Small cell lung cancer often responds to chemotherapy at first and then comes back resistant. This study grew tumors from patients inside mice, sampled them before and after treatment, and tracked how the tumor's genetic lineages and cell behaviors changed. The authors report that resistant subgroups of cells survived and expanded under treatment, and that these survivors shifted toward a more mobile, EMT-like cell state.",
+    "why": "Tumor samples from patients are scarce, so an in vivo framework for watching resistance develop over time could be useful for future studies. The reported link between genetic diversity and changes in cell state may help explain why resistance arises, though the text does not show that it leads to new treatments."
    },
    "abstract": "Platinum-based chemotherapy is the standard first-line treatment for patients with small cell lung cancer (SCLC), yet the scarcity of tumor specimens limits our understanding of how genetic and transcriptional heterogeneity interact to shape therapeutic resistance. To reconstruct tumor evolution in vivo, we leveraged a clinically annotated cohort of 85 SCLC patient-derived xenotransplant (PDX) models, and longitudinally profiled 33 models spanning distinct chemotherapy responses using mutation-based phylogenies and single-cell transcriptomics. Chemotherapy-sensitive tumors underwent extensive genomic evolution following treatment, driven by the selection of pre-existing subclones and the emergence of de novo clones harboring platinum-associated DNA damage. Prolonged chemotherapy exposure repeatedly selected alterations in SCLC-relevant genes, including TP73 implicating these events in therapeutic resistance. Across models, genomic heterogeneity was linked to transcriptional diversification and adaptive changes in tumor cell states. Integrating single-cell analyses of evolutionary dynamics with optimal-transport modeling and experimental interrogation of cell-state dynamics during chemotherapy revealed convergent enrichment of epithelial-mesenchymal transition (EMT)-associated states across distinct models, linking the persistence of resistant clones with transcriptional adaptation. Together, these findings establish an experimental in vivo framework for modelling clinically relevant tumor evolution in SCLC and elucidate how therapy-driven clonal selection links genomic heterogeneity to transcriptional cell-state adaptation to shape SCLC chemotherapy resistance.",
    "source": "biorxiv"

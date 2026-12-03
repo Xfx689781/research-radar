@@ -1,7 +1,53 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03802",
+   "title": "QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions",
+   "url": "https://arxiv.org/abs/2612.03802",
+   "authors": [
+    "Yuya O. Nakagawa",
+    "Soichiro Nishio",
+    "Wataru Mizukami"
+   ],
+   "label": "arXiv:2612.03802v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes starting a classical DMRG calculation from a mix of a random matrix product state and a quantum-selected configuration interaction (QSCI) wave function, and tests it on polycyclic aromatic hydrocarbons and transition-metal complexes with classically simulated sampling.",
+    "plain": "Computing the electronic structure of molecules is hard for classical computers, and quantum devices that are still noisy may help by supplying good starting points. This paper describes a hybrid approach: a quantum-selected method produces an initial guess that is then fed into a classical method called DMRG, which is used to refine the answer. The authors tested this on several larger molecules, using simulated rather than real quantum hardware.",
+    "why": "Hybrid quantum-classical workflows are an active question for near-term quantum computers, and this work offers a concrete way to pair them with established classical tools. The reported gains are modest (slightly lower energies, better convergence), and the quantum part was simulated classically, so real hardware benefit remains untested from this text alone.",
+    "background": "- Electronic structure: computing the energy and arrangement of electrons in a molecule; the energy is the main quantity of interest.\n- Wave function: a mathematical description of the electrons' state; a good starting guess speeds up and improves the calculation.\n- Configuration interaction (CI): a method that improves a wave function by mixing in many electron arrangements; selected CI keeps only the important ones.\n- QSCI: uses a quantum computer to sample electron arrangements, then solves the energy problem on a classical computer within that subset.\n- DMRG (density matrix renormalization group): a classical method that handles strongly correlated electrons by compressing the wave function into a chain-like structure (matrix product state).\n- Spin contamination: an unphysical mixing of electron spin states that can mislead a calculation.\n- NEVPT2: a second-order perturbation correction that adds dynamic correlation to an energy estimate.\n- Variational energy: an energy estimate that is always at or above the true ground-state energy, so lower is better.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantum-selected configuration interaction (QSCI) is a promising method for applying noisy intermediate-scale quantum and early fault-tolerant quantum computing devices to quantum chemistry, but its accuracy on near-term hardware is often limited by noise, finite sampling, and the lack of clear guidelines for choosing effective input states. In this study, we propose QSCI-seeded DMRG, which uses a superposition of a random matrix product state and the QSCI wave function as the initial state of the density matrix renormalization group (DMRG), a powerful classical method for quantum chemistry. We evaluate the proposed method for polycyclic aromatic hydrocarbons and transition-metal complexes with 20 to 34 spatial orbitals, using classical selected configuration interaction wave functions and QSCI wave functions with classically simulated sampling. We show that the proposed method can improve convergence by avoiding spin contamination, which can occur with random initial states, and can also achieve slightly lower variational energies than with an initial state based only on orbital occupation numbers. We also demonstrate a workflow that applies $N$-electron valence state second-order perturbation theory to QSCI-seeded DMRG. Our results suggest a promising quantum-classical hybrid strategy that combines near-term quantum devices with established classical methods such as DMRG and subsequent perturbation theory.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02767",
+   "title": "Improving sensitivity in 4-pulse DEER spectroscopy with broadband observer pulses",
+   "url": "https://arxiv.org/abs/2612.02767",
+   "authors": [
+    "Eric R. Lowe",
+    "Stefan Stoll",
+    "J. P. Kestner"
+   ],
+   "label": "arXiv:2612.02767v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes swept (frequency-chirped) observer pulses with a composite-pulse inversion, called BERTS DEER, to broaden the excitation bandwidth in 4-pulse DEER and compares it numerically with conventional Gaussian observer pulses for nitroxide and copper spin labels.",
+    "plain": "DEER is a pulsed electron spin resonance method that measures distances between two labelled sites in molecules, which helps reveal how large molecules are shaped. This paper asks whether changing the shape of the microwave pulses that address the \"observer\" spins can give a cleaner signal. The authors optimised pulse shapes on a computer and found the new approach gives a modest gain for nitroxide labels but a 45% improvement in the signal-to-noise measure for copper labels.",
+    "why": "Better sensitivity in distance measurements can make it practical to study samples that are dilute or hard to prepare, which matters for structural biology. The result is a simulation-based comparison, so its value for real experiments depends on how well these optimised pulses perform on hardware, which the summary does not show.",
+    "background": "- EPR (electron paramagnetic resonance): spectroscopy that detects unpaired electrons using microwaves and a magnetic field.\n- Spin labels: stable radical tags (here nitroxide or copper) attached to molecules so their electrons can be detected.\n- DEER (double electron-electron resonance): a 4-pulse method that measures distances between two spin labels from how their spins influence each other.\n- Observer and pump spins: in DEER, one set of spins is flipped by \"pump\" pulses while the \"observer\" spins are detected; this paper concerns the observer pulses.\n- Excitation bandwidth: the range of frequencies a pulse can flip; wider bandwidth flips more spins at once.\n- Swept/chirped pulses: pulses whose frequency changes over time to cover a wider range.\n- Composite pulse: a sequence of simpler pulses designed to produce a more accurate overall spin flip.\n- Modulation-to-noise ratio: a measure of how strong the distance-dependent signal is relative to noise.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Increasing the observer excitation bandwidth in double electron-electron resonance (DEER) spectroscopy increases the absolute modulation-to-noise ratio. We show that this bandwidth increase can be achieved using swept observer pulses, with the observer spins inverted by a composite pulse to avoid phase dispersion, an approach we call BERTS (broadband echo refocused by triple sweep) DEER. To compare this with conventional DEER using monochromatic Gaussian observer pulses, we numerically optimize the pulse shapes of both sequences for nitroxide and copper spin labels, accounting for the microwave resonator transfer function and a power constraint. While the benefit for nitroxides is modest, for copper, swept observer pulses increase the modulation-to-noise ratio by 45% compared to Gaussian observer pulses.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02286",
    "title": "Real-Time TDDFT with the Skala Neural-Network Functional: Excitation Energies and Current-Density Correction",
@@ -14,12 +60,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper implements the neural-network exchange-correlation functional Skala in TURBOMOLE via GauXC and benchmarks it for real-time TDDFT excitation energies on QUEST valence states, with and without a current-density-corrected kinetic energy density.",
-    "plain": "The paper tests a machine-learned formula for approximating how electrons interact inside molecules, used to predict the energies at which molecules absorb light. The authors added this formula to a standard quantum chemistry program and compared its predictions against reference data for many molecular excitations. They also checked how a correction based on electron current flow shifts those energies.",
-    "why": "Predicting excitation energies accurately is central to modelling light absorption and photochemistry, so a learned functional that performs comparably to established hybrid methods without exact exchange is of interest. The paper's results are mixed: it does well on pi-to-pi* states but is weaker on charge-transfer and Rydberg states, so its broader usefulness is not yet settled.",
+    "ai": true,
     "background": "- Density functional theory (DFT): a standard way to compute molecular electron behaviour by working with electron density rather than full wavefunctions.\n- Exchange-correlation functional: the approximate part of DFT that accounts for electron interactions; Skala is a neural-network version of this.\n- Time-dependent DFT (TDDFT): extends DFT to predict how molecules respond to light, giving excitation energies (the energy needed to lift an electron to a higher state).\n- Real-time TDDFT: simulates electron motion over time rather than solving for excitations directly.\n- Hybrid functionals (e.g. PBE0, CAM-B3LYP): include a share of exact exchange; Skala contains none.\n- Benchmark and error metrics: mean absolute error (MAE) in electronvolts (eV) measures average deviation from reference values.\n- Pi-to-pi* (π→π*), n-to-pi*, charge-transfer and Rydberg states: classes of electronic excitations with different characters.\n- Meta-GGA functionals (TPSS, r2SCAN): intermediate-complexity approximations that use kinetic energy density.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper implements the neural-network exchange-correlation functional Skala in TURBOMOLE via GauXC and benchmarks it for real-time TDDFT excitation energies on QUEST valence states, with and without a current-density-corrected kinetic energy density.",
+    "plain": "The paper tests a machine-learned formula for approximating how electrons interact inside molecules, used to predict the energies at which molecules absorb light. The authors added this formula to a standard quantum chemistry program and compared its predictions against reference data for many molecular excitations. They also checked how a correction based on electron current flow shifts those energies.",
+    "why": "Predicting excitation energies accurately is central to modelling light absorption and photochemistry, so a learned functional that performs comparably to established hybrid methods without exact exchange is of interest. The paper's results are mixed: it does well on pi-to-pi* states but is weaker on charge-transfer and Rydberg states, so its broader usefulness is not yet settled."
    },
    "abstract": "We report the implementation of the neural-network exchange-correlation functional Skala in TURBOMOLE through GauXC and its use in real-time time-dependent density functional theory with the current-corrected kinetic energy density. Although Skala contains no exact exchange and was trained without molecular excitation energies, it gives a mean absolute error of 0.21 eV for 34 bright valence states selected from the QUEST database, compared with 0.26 eV for CAM-B3LYP and 0.39 eV for the meta-generalized gradient approximations TPSS and r$^2$SCAN, and for the 26 $\\pi\\to\\pi^*$ states among them it has the smallest mean absolute error of the nine functionals tested. It is less accurate than PBE0 and CAM-B3LYP for the compounds of the QUEST charge-transfer set, where its error increases with the charge-transfer character assigned in QUEST, and for Rydberg states in the def2-TZVPD basis set; over all 49 valence states its mean absolute error of 0.24 eV is close to the 0.23 eV of CAM-B3LYP. The current correction lowers all 50 valence excitation energies examined, by 0.022 eV on average for $\\pi\\to\\pi^*$ states and by up to 0.306 eV for $n\\to\\pi^*$ and $\\sigma\\to\\pi^*$ states of small molecules, in agreement with a first-order estimate, and changes the mean absolute errors by 0.02 eV or less.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper shows that the total energy from common density-functional approximations satisfies the virial relation T_s + T_c = -E for atoms and stationary molecules in the complete-basis-set limit, with a nuclear-force correction for nonstationary geometries, so T_c can be extracted from E, T_s and nuclear gradients.",
-    "plain": "Density-functional theory is a standard way chemists compute the energies of atoms and molecules, but its approximate versions are imperfect. This paper checks a rule from exact physics, a balance between kinetic energy (motion of electrons) and total energy, and finds that approximate methods still obey it for atoms and stable molecular shapes when the calculation uses a large enough set of mathematical basis functions. That lets one estimate a hard-to-compute piece of the electron motion directly from quantities the calculation already gives.",
-    "why": "It matters because it gives a way to obtain the kinetic correlation energy from routine outputs, which could help in building or testing approximate functionals. The text does not show practical impact beyond this, so the broader significance is uncertain.",
+    "ai": true,
     "background": "- Density-functional theory (DFT): a method that computes a system's energy from its electron density rather than from full wavefunctions.\n- Approximate functional: a practical formula standing in for the exact, unknown energy rule in DFT.\n- Kinetic energy split: total kinetic energy is divided into a noninteracting part (T_s) and a correction from electron interactions (T_c, the kinetic correlation energy).\n- Virial relation: an exact balance between kinetic and potential energy for a system at equilibrium; here written as T_s + T_c = -E.\n- Coordinate scaling: stretching all electron positions uniformly by a factor, used to define T_c and to test how functionals behave.\n- Complete-basis-set limit: the idealized result when the mathematical basis used for the calculation is made arbitrarily large.\n- Stationary geometry: a molecular shape where the forces on the nuclei vanish; nonstationary shapes need an extra force term.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the total energy from common density-functional approximations satisfies the virial relation T_s + T_c = -E for atoms and stationary molecules in the complete-basis-set limit, with a nuclear-force correction for nonstationary geometries, so T_c can be extracted from E, T_s and nuclear gradients.",
+    "plain": "Density-functional theory is a standard way chemists compute the energies of atoms and molecules, but its approximate versions are imperfect. This paper checks a rule from exact physics, a balance between kinetic energy (motion of electrons) and total energy, and finds that approximate methods still obey it for atoms and stable molecular shapes when the calculation uses a large enough set of mathematical basis functions. That lets one estimate a hard-to-compute piece of the electron motion directly from quantities the calculation already gives.",
+    "why": "It matters because it gives a way to obtain the kinetic correlation energy from routine outputs, which could help in building or testing approximate functionals. The text does not show practical impact beyond this, so the broader significance is uncertain."
    },
    "abstract": "We show that the self-consistent total energy $E$ obtained with common density-functional approximations obeys the virial relation $T_{\\rm s}+T_{\\rm c}=-E$ for atoms and stationary molecular geometries in the complete-basis-set limit, as though the functional were exact. Here, $T_{\\rm s}$ is the noninteracting kinetic energy and $T_{\\rm c}$ is the kinetic correlation energy defined by the uniform-coordinate-scaling response of the correlation functional. Although approximate correlation functionals are generally nonhomogeneous under this scaling, the coordinate-scaling expression for $T_{\\rm c}$ provides precisely the kinetic$\\unicode{x2013}$potential weighting required for the virial relation to hold. For nonstationary molecular geometries, the relation includes an additional nuclear-force term. It follows that, with sufficiently flexible basis sets, $T_{\\rm c}$ can be evaluated for approximate density functionals directly from $E$, $T_{\\rm s}$, and nuclear gradients when necessary.",
    "source": "arxiv"

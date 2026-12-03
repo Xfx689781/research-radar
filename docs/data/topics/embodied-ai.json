@@ -1,7 +1,62 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03166",
+   "title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots",
+   "url": "https://arxiv.org/abs/2612.03166",
+   "authors": [
+    "Kenya Mori",
+    "Shoichi Matsuda",
+    "Taiki Ishigaki",
+    "Mehdi Benallegue",
+    "Marwan Hamze",
+    "Soh Yukizaki",
+    "Eiichi Yoshida"
+   ],
+   "label": "arXiv:2612.03166v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper adds explicit leg linkage mechanisms to the joint-level dynamics of a humanoid robot, showing in simulation and on hardware that their effect on reflected motor inertia and torque transmission varies with posture and motion, and that modeling them improves reproduction of real responses during large-amplitude motions.",
+    "plain": "Many humanoid robots use small linked rods, like those in a bicycle brake or a folding chair, so that the motors can sit higher up the leg and the lower leg stays light. These linkages make the force from the motor reach the joint differently depending on the leg's pose, which computer models often leave out. The authors built this pose-dependence into the model, tested it in simulation, and compared it with a real humanoid robot.",
+    "why": "Gaps between simulated and real robots are a major obstacle to training robot control with learning methods and moving those controllers onto hardware (Sim-to-Real transfer). The text suggests that a missing linkage model may be one source of such gaps, but it only points toward future work on learning-based control and does not show that this improves control itself.",
+    "background": "- Humanoid robot: a human-shaped robot whose joints are driven by motors.\n- Linkage mechanism: a set of connected rigid bars that transmit motor motion to a joint, often to move heavy motors closer to the hip and lighten the lower leg.\n- Reflected motor inertia: how heavy a joint feels to the motor, as seen through the mechanism; it changes with the leg's configuration.\n- Joint-space dynamics: the equations describing how joint angles respond to torques.\n- Sim-to-Real transfer: training a controller in simulation and deploying it on a physical robot, where mismatches in the model can cause failures.\n- State-dependent: the behavior changes depending on the current pose or motion of the robot.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Linkage mechanisms are commonly incorporated into humanoid robots to improve their motion capabilities. Although these mechanisms contribute to reducing distal inertia, they also make torque transmission from the actuators to the joints state-dependent. These state-dependent variations may introduce discrepancies between simulation and hardware, but their influence has not been sufficiently investigated. In this study, we explicitly incorporate linkage mechanisms into the joint-level dynamics of a humanoid robot and investigate how they induce state-dependent variations in quantities such as the reflected motor inertia. Simulation results demonstrate that the influence of the linkage mechanisms depends on the robot's motion and becomes particularly significant during dynamic motions involving a wide range of joint configurations. Experiments using a real humanoid robot further show that explicit linkage modeling can improve the reproduction of hardware responses, particularly during large-amplitude motions. These findings provide a basis for future investigations into the impact of explicit linkage modeling on learning-based control and Sim-to-Real transfer.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03194",
+   "title": "PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.03194",
+   "authors": [
+    "Zhuding Liang",
+    "Tianyi Yan",
+    "Xingtai Gui",
+    "Jikai Wang",
+    "Jiahao Gong",
+    "Feiyang Tan",
+    "Cheng-zhong Xu",
+    "Jianbing Shen"
+   ],
+   "label": "arXiv:2612.03194v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "PACR is a plug-and-play regularizer for end-to-end imitation-learning driving planners that penalizes only locally infeasible trajectories, measured as analytically reconstructed acceleration and steering demands normalized against vehicle and road-friction limits (feasibility boundary at ρ=1).",
+    "plain": "Self-driving planners trained by copying human driving can propose paths that look right on a map but would require the car to accelerate or steer harder than it physically can, given its make and the road's grip. This paper proposes a training add-on, PACR, that checks each planned trajectory against the vehicle's and road's physical limits and penalizes only the parts that go beyond them. The authors also built a benchmark variant, Bench2Drive-PACR, with several vehicle platforms and friction conditions, and report fewer physical violations and better driving scores on it and on NAVSIM.",
+    "why": "Planners that produce physically unrealizable plans are a practical safety and reliability concern, and a method that adds physics limits without changing the inference pipeline could be easy to adopt. Its real-world significance is unclear from this text alone, since the results are reported on simulation benchmarks and the abstract gives no quantitative figures.",
+    "background": "- Imitation learning: training a model to reproduce recorded human driving decisions.\n- End-to-end driving: a single neural network maps sensor input directly to planned motion.\n- Trajectory: the predicted path and speed profile the car should follow.\n- Actuation limits: the maximum acceleration, braking, and steering the vehicle can produce.\n- Road friction: how much grip the tires have, which bounds how hard the car can turn or brake without slipping.\n- Regularization: an extra penalty term added to training so the model favors certain behaviors.\n- Closed-loop evaluation: testing the driving system while it controls a simulated car that reacts to its own actions, rather than scoring single predictions.\n- Controller saturation: when the low-level control system hits its physical output limits and can no longer track the plan.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Imitation learning teaches end-to-end autonomous driving planners where to go, but does not force their predicted motions to stay within vehicle and road capabilities. Consequently, geometrically accurate trajectories can still demand accelerations or steering actions that the execution system cannot realize. Existing remedies are typically architecturally intrusive and environment-rigid, altering inference pipelines while overlooking varying vehicle platforms and road friction. To bridge this planning-to-execution gap, we propose PACR (Physics-AwareConstraintRegularization), a plug-and-play framework that explicitly aligns trajectory demands with vehicle--road capability limits. By normalizing analytically reconstructed motion and actuation demands against target capability limits, PACR establishes a unified feasibility boundary at $\\rho=1$. Rather than suppressing motion indiscriminately, PACR selectively penalizes only local violations, preserving full driving agility within the capability while guiding the planner toward physically executable plans. To verify its closed-loop benefits across diverse execution environments, we further build Bench2Drive-PACR across multiple vehicle platforms and road-friction conditions. Experiments on Bench2Drive-PACR and NAVSIM show that PACR reduces physical violations and relieves controller saturation, translating improved planning feasibility into superior trajectory tracking and higher driving scores.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00916",
    "title": "DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation",
@@ -17,12 +72,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "DexLaWAM is a language-conditioned bimanual dexterous manipulation policy that predicts future visual features with a pretrained latent action model and uses future object poses and hand-object relations as training-time geometric supervision, reporting 42.7% overall task performance on DexJoCo.",
-    "plain": "Robots with multi-fingered hands find it hard to handle objects precisely, partly because the compressed visual summaries they learn from lose fine detail about how hands touch objects. This paper proposes a robot policy that imagines future visual features from the current scene and instruction, and during training it is also taught to predict where objects will be and how they relate to the hands. At run time it acts without needing object pose inputs, and the authors report 42.7% overall task performance on their DexJoCo bimanual benchmark, above the comparison systems pi0.5, GR00T-N1.5, and LaWAM.",
-    "why": "Dexterous two-handed manipulation is a hard open problem for robots, and this work suggests that adding geometric supervision to learned world models may help close the gap between coarse visual features and fine hand-object control. The text reports only one benchmark and a single headline number, so how well the gains transfer to real robots or other tasks is not shown here.",
+    "ai": true,
     "background": "- Robot policy: a learned mapping from camera observations and instructions to motor commands.\n- World model: a model that predicts how the scene will look after actions; a latent version predicts compressed features instead of raw pixels.\n- Latent action model: a model that learns compact action-like codes from video, often pretrained on large egocentric (first-person) datasets.\n- Dexterous manipulation: using multi-fingered hands rather than simple two-jaw grippers.\n- Bimanual: using both arms or hands together.\n- Action chunk: a short sequence of future actions produced at once.\n- VLM (vision-language model): a model that links images and text, used here for semantic understanding.\n- Object pose: an object's position and orientation in space.\n- Baselines: pi0.5 and GR00T-N1.5 are other robot foundation models; LaWAM is the prior latent world-action model this builds on.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "DexLaWAM is a language-conditioned bimanual dexterous manipulation policy that predicts future visual features with a pretrained latent action model and uses future object poses and hand-object relations as training-time geometric supervision, reporting 42.7% overall task performance on DexJoCo.",
+    "plain": "Robots with multi-fingered hands find it hard to handle objects precisely, partly because the compressed visual summaries they learn from lose fine detail about how hands touch objects. This paper proposes a robot policy that imagines future visual features from the current scene and instruction, and during training it is also taught to predict where objects will be and how they relate to the hands. At run time it acts without needing object pose inputs, and the authors report 42.7% overall task performance on their DexJoCo bimanual benchmark, above the comparison systems pi0.5, GR00T-N1.5, and LaWAM.",
+    "why": "Dexterous two-handed manipulation is a hard open problem for robots, and this work suggests that adding geometric supervision to learned world models may help close the gap between coarse visual features and fine hand-object control. The text reports only one benchmark and a single headline number, so how well the gains transfer to real robots or other tasks is not shown here."
    },
    "abstract": "Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric data, but extending their success to dexterous manipulation tasks remains challenging because the coarse-grained nature of latent feature representations makes it difficult to fully model the fine details of interactions between dexterous hands and objects. To better incorporate object-awareness into action generation, we introduce DexLaWAM, a geometry-supervised latent world-action framework for language-conditioned bimanual dexterous manipulation. Building on a pretrained latent action model, the policy predicts future visual features from the current observation and instruction. A joint interaction encoder aggregates the predicted future features into compact tokens via learnable queries, which are then applied to the action expert. During policy training, future object poses and their relation with end-effectors are used as supervision for grounding the generation of tokens with geometric knowledge. Conditioned on the combination of generated visual tokens, predicted world states, and semantics from VLM, an object-aware action expert would be able to generate action chunks without explicit object pose inputs at inference time. On the bimanual tasks of DexJoCo, DexLaWAM reaches 42.7$\\%$ in terms of overall task performance, significantly surpassing $\\pi_{0.5}$, GR00T-N1.5, and LaWAM.",
    "source": "arxiv"
@@ -39,12 +94,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A learned cross-entropy-method trajectory optimizer, trained with imitation and reinforcement learning only on straight roads in a lightweight simulator, transfers zero-shot to CARLA and is evaluated on Longest6 v2 and custom traffic scenarios.",
-    "plain": "Self-driving systems are usually trained in detailed, expensive simulators on many road types. This paper asks whether a well-designed control structure can make up for training in a much simpler virtual world that only has straight roads. The authors train a driving policy in that simple world, use privileged information such as exact positions and speeds of nearby vehicles, and then run it unchanged in the more realistic CARLA simulator.",
-    "why": "It suggests that cheaper training setups might still yield driving controllers that work on harder scenarios, which matters for the cost of developing autonomous driving systems. The text reports that the transferred policy is comparable to several baselines on the benchmark, and that preprocessing route waypoints closes much of the gap to the top methods; the broader significance beyond this benchmark is not established here.",
+    "ai": true,
     "background": "- Autonomous driving policy: a rule or learned function that chooses steering and speed from what the car senses.\n- Simulator: a virtual environment used to train and test driving software before real roads.\n- CARLA: a widely used open-source driving simulator; Longest6 v2 is a benchmark of long routes in it.\n- Cross-entropy method: a sampling-based optimization technique that repeatedly samples candidate plans and keeps the best ones; here it is learned.\n- Imitation learning: training by copying examples from an expert driver. Reinforcement learning: training by trial and reward.\n- Privileged information: exact state data (e.g., true positions of other vehicles) that a real car would not have directly.\n- Zero-shot transfer: running a policy in a new environment without any further training.\n- Driving score and route completion: standard CARLA metrics for how well and how far a car completes its route.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A learned cross-entropy-method trajectory optimizer, trained with imitation and reinforcement learning only on straight roads in a lightweight simulator, transfers zero-shot to CARLA and is evaluated on Longest6 v2 and custom traffic scenarios.",
+    "plain": "Self-driving systems are usually trained in detailed, expensive simulators on many road types. This paper asks whether a well-designed control structure can make up for training in a much simpler virtual world that only has straight roads. The authors train a driving policy in that simple world, use privileged information such as exact positions and speeds of nearby vehicles, and then run it unchanged in the more realistic CARLA simulator.",
+    "why": "It suggests that cheaper training setups might still yield driving controllers that work on harder scenarios, which matters for the cost of developing autonomous driving systems. The text reports that the transferred policy is comparable to several baselines on the benchmark, and that preprocessing route waypoints closes much of the gap to the top methods; the broader significance beyond this benchmark is not established here."
    },
    "abstract": "Autonomous driving requires policies that can handle different road layouts, traffic conditions, and the behavior of surrounding vehicles. However, training across these diverse scenarios in an advanced simulator can be computationally expensive. In this work, we investigate whether the policy structure can compensate for simplified training environments and support transfer to more complex driving conditions. We propose a structured, continuous-action driving policy modeled as a learned trajectory optimizer. Specifically, we develop a learned variant of the cross-entropy method (LCEM), trained exclusively in a lightweight simulator containing only straight roads using a combination of Imitation and Reinforcement Learning. Operating on privileged information---specifically instantaneous actor positions, velocities, and lane boundaries---the policy transfers directly to CARLA without fine-tuning. On the standard Longest6 v2 benchmark, the transferred policy achieves a driving score of 61 and 91\\% route completion, with results comparable to other evaluated baselines and higher scores than Think2Drive and Roach on both metrics. Moreover, in custom scenarios involving slow-moving traffic and static parked vehicles, our approach substantially outperforms all evaluated baselines. We also discuss several factors that help or prevent the successful transfer from simple training environments to more complex CARLA scenarios. Specifically, we show that route reference waypoints play a key role -- preprocessing the agent's reference lines on Longest6 v2 improves the driving score to 68 and route completion to 98\\%, leaving a five-point driving score gap to PDM-Lite and CaRL.",
    "source": "arxiv"

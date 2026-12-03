@@ -1,7 +1,55 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03645",
+   "title": "Proceedings 20th International Workshop on the ACL2 Theorem Prover and Its Applications",
+   "url": "https://arxiv.org/abs/2612.03645",
+   "authors": [
+    "Alessandro Coglio",
+    "Sudarshan Srinivasan"
+   ],
+   "label": "arXiv:2612.03645v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "This is the front matter for the 20th ACL2 Theorem Prover workshop proceedings, describing the workshop series as a forum for users of the ACL2 automated reasoning system.",
+    "plain": "This is the introduction to a collection of papers from a workshop on ACL2, a computer program that checks mathematical and engineering proofs automatically. The text describes the workshop as a place where users share work on the software and its uses. It does not describe any specific result or individual paper.",
+    "why": "It points to an established community that uses formal proof tools, which matter for checking the correctness of software and hardware. The text itself gives no specific findings, so its direct significance for AI-driven mathematics is unclear from this excerpt alone.",
+    "background": "- Theorem prover: software that checks whether a stated logical claim follows from given rules, step by step.\n- ACL2: a theorem prover in the Boyer-Moore family, used in industry, based on the Lisp programming language.\n- Proceedings: a published collection of papers presented at a conference or workshop.\n- Automated reasoning: using computers to carry out logical deduction, often as part of formal verification.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The ACL2 Workshop series is the major technical forum for users of the ACL2 theorem proving system to present research related to the ACL2 theorem prover and its applications. ACL2 is an industrial-strength automated reasoning system, the latest in the Boyer-Moore family of theorem provers. The 2005 ACM Software System Award was awarded to Boyer, Kaufmann, and Moore for their work on ACL2 and the other theorem provers in the Boyer-Moore family.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02458",
+   "title": "Bipartite Edge Recovery in Formalized Mathematics",
+   "url": "https://arxiv.org/abs/2612.02458",
+   "authors": [
+    "Bockman Cheung",
+    "Ryan Divan",
+    "Eli Perman",
+    "Justin M. Baker",
+    "Matthew Sottile",
+    "Andrea L. Bertozzi"
+   ],
+   "label": "arXiv:2612.02458v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper frames the link between natural-language math sources and their Lean formal-library counterparts as a bipartite knowledge graph, and studies recovering and generating these \"formalizes\" cross-edges as a sparse, many-to-many link-prediction task solved with gradient-boosted scores, a global assignment step, and LLM deferral.",
+    "plain": "Mathematicians are increasingly translating whole papers and textbooks into computer-checked libraries, but nobody has a reliable way to confirm that the human-readable text and the formal code actually match. This paper treats the matching as a linking puzzle: it tries to recover which informal statements correspond to which formal declarations, and to generate such pairs when autoformalizing new text. Across six community projects, the authors report that their pipeline beats an LLM-only baseline on precision and F1 while costing less than half as much in API calls.",
+    "why": "Checking that a formal library faithfully reflects the published mathematics is a real bottleneck for large-scale formalization, so a cheaper, more accurate matching method could matter for that work. The text also claims it transfers to improving formalization of research mathematics, but the abstract gives little detail on how far that transfer goes.",
+    "background": "- Autoformalization: using AI to translate informal mathematics into a formal, machine-checkable language.\n- Lean: a proof assistant and programming language in which formal mathematical libraries are written.\n- LaTeX: the typesetting markup in which most mathematics papers are written; here it stands for the informal natural-language side.\n- Knowledge graph with bipartite edges: a network with two kinds of nodes (informal statements and formal declarations) where links only join one kind to the other.\n- Link prediction: guessing which missing connections should exist in a network.\n- Many-to-many matching: one statement may map to several declarations and vice versa, and some items have no partner at all.\n- Gradient-boosted scores: a standard machine-learning method that combines many simple decision rules to score candidate pairs.\n- Precision and F1: measures of how many predicted links are correct and how well they balance missed and false links.\n- LLM deferral: sending only uncertain cases to a large language model, which saves cost.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem of verifying that the two representations, a natural-language (NL) source and a formal-language (FL) library, are equivalent. We model the pairing as a bipartite knowledge graph (KG) whose cross-edges, labeled \\emph{formalizes}, link NL statement(s) to the corresponding FL declaration(s). We study the recovery and generation of these cross-edges as a link-prediction problem. Recovery predicts human-labeled cross-edges between existing NL-FL corpora; generation is autoformalization of NL that produces these cross-edges together with the formal declarations. These problems are particularly challenging as they may be sparse and many-to-many: a statement may be split into several declarations, a declaration may serve several statements, and many vertices may have no counterpart. We leverage community-developed projects with labeled \\LaTeX{} (NL) and Lean (FL) cross-edges to train a model combining gradient-boosted edge scores, a global assignment that may leave a statement unmatched, and deferral of uncertain edges to an LLM. Across six projects, our pipeline improves edge precision and $F_1$ over an LLM-only baseline at less than half of its API cost, and it transfers to improved formalization of research mathematics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02057",
    "title": "Formal Semantics and Machine-Checked Metatheory for General Fault Trees in Lean 4",
@@ -13,12 +61,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A reusable Lean 4 formalization of Boolean semantics for general fault trees (AND, OR, NOT, NAND, NOR), with machine-checked proofs of algebraic laws, semantic equivalence, and monotonicity of positive trees, illustrated on a satellite solar-array deployment case study.",
-    "plain": "Fault trees are diagrams engineers use to work out how a combination of component failures can cause a system-level failure, such as a satellite panel that does not unfold. This paper builds a shared, computer-checked set of definitions for these diagrams inside the Lean 4 proof assistant, so that separate analyses can reuse the same foundations. The authors prove that fault trees using only the basic gates are \"monotone,\" meaning more failures can never make the top-level failure go away, and they show the framework on a satellite solar-array deployment model.",
-    "why": "Safety-critical engineering relies on fault-tree analyses, and machine-checked foundations could make such analyses more trustworthy and easier to reuse. The text presents this as a framework and case study rather than a broad empirical result, so its practical impact is best judged once others build on it.",
+    "ai": true,
     "background": "- Fault tree: a logic diagram where basic component failures are combined by AND/OR gates to predict a top-level system failure.\n- Boolean logic: statements that are simply true or false; AND, OR, NOT, NAND, NOR are standard logic operations.\n- Monotonicity: a property where adding more failures can only keep or trigger the top failure, never cancel it. NOT gates can break this, which is why the positive (NOT-free) fragment matters.\n- Interactive theorem prover (Lean 4): software where mathematical statements and their proofs are written and checked by the computer.\n- Formal semantics: a precise mathematical meaning assigned to a diagram so that its behavior can be proven rather than just argued.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A reusable Lean 4 formalization of Boolean semantics for general fault trees (AND, OR, NOT, NAND, NOR), with machine-checked proofs of algebraic laws, semantic equivalence, and monotonicity of positive trees, illustrated on a satellite solar-array deployment case study.",
+    "plain": "Fault trees are diagrams engineers use to work out how a combination of component failures can cause a system-level failure, such as a satellite panel that does not unfold. This paper builds a shared, computer-checked set of definitions for these diagrams inside the Lean 4 proof assistant, so that separate analyses can reuse the same foundations. The authors prove that fault trees using only the basic gates are \"monotone,\" meaning more failures can never make the top-level failure go away, and they show the framework on a satellite solar-array deployment model.",
+    "why": "Safety-critical engineering relies on fault-tree analyses, and machine-checked foundations could make such analyses more trustworthy and easier to reuse. The text presents this as a framework and case study rather than a broad empirical result, so its practical impact is best judged once others build on it."
    },
    "abstract": "Fault Tree Analysis (FTA) is widely used to model and analyze failure propagation in safety-critical systems. While interactive theorem proving has been applied to formalize fault-tree analyses, comparatively less attention has been devoted to reusable semantic foundations upon which multiple verified analyses can be systematically developed. This paper presents an executable semantic framework for general fault trees in the Lean 4 interactive theorem prover. The framework defines a unified abstract syntax supporting AND, OR, NOT, NAND, and NOR gates, together with Boolean semantics over finite sets of failed basic events. We develop a machine-checked metatheory covering structural properties, Boolean algebraic laws, semantic equivalence, and monotonicity. The positive fragment is characterized within the general language, and we formally prove that every positive fault tree is semantically monotone. The effectiveness of the framework is demonstrated through the formalization of a satellite solar-array mechanical deployment. The case study shows that realistic engineering fault trees can be represented, executed, and verified using the generic semantic infrastructure without requiring model-specific semantic definitions or monotonicity proofs.",
    "source": "arxiv"
@@ -35,12 +83,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "LeanExplore Bench is a 3,200-query benchmark for evaluating search engines over Lean 4 Mathlib declarations, covering name, natural-language, formal-statement, and Zulip-derived queries, and it scores four hosted engines, a BM25 baseline, and the authors' development system Lumen.",
-    "plain": "Mathematicians who use the Lean proof assistant store many results as named entries in a large shared library called Mathlib. This paper builds a test set of 3,200 questions that people might ask to find the right entry, and uses it to compare several search tools. The authors report that the best hosted tool, Lean Finder, scored 83.4 on their ranking measure, while their own tool Lumen scored 92.5, though Lumen was tuned on the same benchmark's development split.",
-    "why": "Finding the right existing result is a daily bottleneck when formalizing mathematics, and a shared, public benchmark makes search tools comparable. The authors' own tool was designed on part of the benchmark, so its lead is less clear-cut than the raw number suggests; the finding that many queries have more than one correct answer also matters for fair scoring.",
+    "ai": true,
     "background": "- Lean 4: a programming language and proof assistant in which mathematical statements and proofs are checked by computer.\n- Mathlib: Lean's large community library of formalized mathematics, organized into named declarations (theorems, definitions).\n- Search engine benchmark: a fixed set of queries with known correct answers, used to score tools on the same test.\n- BM25: a classic keyword-matching ranking method, used here as a simple baseline.\n- MRR@10 (mean reciprocal rank at 10): a score for how high the first correct answer appears in the top 10 results; higher is better.\n- Lean Zulip: the Lean community's discussion forum, source of some queries.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "LeanExplore Bench is a 3,200-query benchmark for evaluating search engines over Lean 4 Mathlib declarations, covering name, natural-language, formal-statement, and Zulip-derived queries, and it scores four hosted engines, a BM25 baseline, and the authors' development system Lumen.",
+    "plain": "Mathematicians who use the Lean proof assistant store many results as named entries in a large shared library called Mathlib. This paper builds a test set of 3,200 questions that people might ask to find the right entry, and uses it to compare several search tools. The authors report that the best hosted tool, Lean Finder, scored 83.4 on their ranking measure, while their own tool Lumen scored 92.5, though Lumen was tuned on the same benchmark's development split.",
+    "why": "Finding the right existing result is a daily bottleneck when formalizing mathematics, and a shared, public benchmark makes search tools comparable. The authors' own tool was designed on part of the benchmark, so its lead is less clear-cut than the raw number suggests; the finding that many queries have more than one correct answer also matters for fair scoring."
    },
    "abstract": "We present LeanExplore Bench, a benchmark for search engines that index Lean 4 declarations. It consists of 3,200 queries about Mathlib, split evenly across four types of query: names and keywords; natural language; formal statements and proof states; and questions derived from Lean Zulip threads. Every query is paired with one or more Mathlib declarations that answer it. We report scores for four hosted engines, a BM25 baseline, and Lumen, the development version of LeanExplore. Among the hosted engines, Lean Finder leads with an MRR@10 of 83.4, ahead of LeanSearch at 73.6, Octo Search at 67.0, and LeanExplore at 48.4. Lumen, which we designed on the benchmark's development split and which searches the descriptions that the query writer saw, scores 92.5. A query often has correct answers beyond the declaration it was written for, and counting them raises the scores of the hosted engines by 8 to 12 points. The dataset and the code are public.",
    "source": "arxiv"

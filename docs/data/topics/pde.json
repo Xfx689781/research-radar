@@ -1,7 +1,49 @@
 {
  "slug": "pde",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03687",
+   "title": "Smooth convergence of the inverse Monge-Amp\\`ere flow on Fano manifolds",
+   "url": "https://arxiv.org/abs/2612.03687",
+   "authors": [
+    "Yi Yao"
+   ],
+   "label": "arXiv:2612.03687v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper shows that the inverse Monge–Ampère flow on a Fano manifold converges smoothly to a Kähler–Einstein potential whenever Kähler–Einstein metrics exist, without assuming anything about holomorphic vector fields, and gives several equivalent convergence criteria.",
+    "plain": "The paper studies a process that gradually reshapes a geometric object, called a metric, on a special kind of curved space (a Fano manifold) until it settles into a particularly balanced shape. The authors show that when such a balanced shape exists, the process settles into it smoothly, and they give several equivalent tests for when this settling happens. They also show that a key quantity in the process stays bounded from above whether or not it settles.",
+    "why": "Deciding when a curved space has a canonical \"perfectly balanced\" metric is a central question in complex geometry, and the flow gives a constructive route to it. The text does not say how far the results reach beyond this setting, so any wider connections are uncertain.",
+    "background": "- Fano manifold: a complex geometric space with positive curvature in a suitable sense, which is the setting here.\n- Kähler–Einstein metric: a special metric on such a space whose curvature is perfectly uniform; its existence is the hypothesis.\n- Potential: a single function from which the metric is built; the flow acts on this function.\n- Gradient flow: a process that steadily decreases a given functional (here the Ding functional), like water running downhill.\n- Ricci potential: a function describing how the space's curvature is distributed; the key bound concerns it.\n- Smooth convergence: the process settles to a limit with all derivatives controlled, not just roughly.\n- Laplacian: a second-order differential operator measuring how a function differs from its local average.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "On Fano manifolds, the inverse Monge--Amp\\`ere flow is the gradient flow of Ding functional. When a Fano manifold admits K\\\"ahler--Einstein metrics, we show that the flow converges smoothly to a K\\\"ahler--Einstein potential, without assumptions on holomorphic vector fields. Several equivalent convergence criteria are also given. Whether or not the flow converges, we show that the Ricci potentials $\\rho_{t}$ are uniformly bounded above. Our proof is based on a new estimate of the Laplacian of $\\exp\\rho_{t}$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04100",
+   "title": "Stationary Hamilton--Jacobi Equations on Infinite Locally Finite Networks",
+   "url": "https://arxiv.org/abs/2612.04100",
+   "authors": [
+    "Zhiheng Wang"
+   ],
+   "label": "arXiv:2612.04100v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper studies stationary Hamilton–Jacobi equations on infinite, connected, locally finite metric networks under the Siconolfi–Sorrentino vertex condition, characterizing global viscosity solutions via a discrete functional equation, the critical level c, the Aubry set, and a Busemann-function representation of solutions.",
+    "plain": "This paper looks at a type of equation that describes the lowest-cost way to travel or spread across a very large network of nodes joined by edges, where the network has no end. The authors show that solutions covering the whole network exist exactly when a chosen level is at or above a specific critical value. They also show that every such solution can be built as the pointwise minimum of simpler shifted \"distance-like\" functions taken along certain backward paths.",
+    "why": "The text presents this as a structural result for infinite networks, extending finite-network theory to a setting where some infima may not be attained by closed loops. Its connections to other areas (such as dynamics or optimal control on graphs) are not discussed in the text, so I cannot say more about wider impact.",
+    "background": "- Hamilton–Jacobi equation: an equation describing how a quantity evolves or is optimized over time or space, often arising in optimal control.\n- Viscosity solution: a generalized, weak notion of solution used when classical smooth solutions do not exist.\n- Metric network / graph: nodes (vertices) joined by edges with lengths; \"locally finite\" means each node has finitely many neighbours.\n- Critical value and Aubry set: the threshold level at which solutions first exist, and the set of nodes where the lowest-cost behaviour is concentrated.\n- Busemann function: a function measuring how distances behave going off to infinity along a path; used here as building blocks.\n- Calibrated path: a path along which the solution's change exactly matches the cost, so the solution is tight along it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study stationary Hamilton--Jacobi equations on infinite, connected, locally finite metric networks with the vertex condition of Siconolfi and Sorrentino. Restriction to the vertices identifies global viscosity solutions with solutions of a discrete functional equation, and we prove that global solutions exist precisely at the levels $a\\ge c$, where $c$ is a finite critical value. A vertex $x$ belongs to the Aubry set if the critical action potential satisfies $S_c(x,x)=0$. On an infinite network, this infimum need not be attained by a closed walk. When the Aubry vertex set is nonempty, admissible data on it admit a maximal critical extension. A critical solution coincides with this extension if every vertex is the endpoint of a backward path calibrated by that solution and meeting the Aubry set. An example exhibits two distinct critical solutions with the same Aubry data when this recurrence condition fails for one of them. For every $a\\geq c$, we represent each global viscosity solution on the whole network as a pointwise minimum of additive translates of Busemann functions obtained from its backward calibrated paths. At $a=c$, the Busemann classes in this formula belong to the compact set of extended static classes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01808",
    "title": "Notes on Eigenvalue Problems Associated with a Wave Equation on Open Domains",
@@ -16,12 +58,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A short note studying eigenvalue problems for the wave equation on open (unbounded) domains, their truncated bounded versions with radiation boundary conditions, and discrete finite-difference analogues, with energy estimates implying eigenvalues lie in a half of the complex plane.",
-    "plain": "This note looks at the wave equation, which describes how waves like sound or light spread, when it is set up on an unbounded space where waves can escape to infinity. The author examines the mathematical \"resonant modes\" of this setup, and also of versions cut off at an artificial boundary, as used in computer simulations. The text reports that some continuous versions have no finite eigenvalues, while their computer-discretized counterparts always do.",
-    "why": "Understanding these eigenvalues matters for judging whether numerical schemes for wave simulations stay stable, and for the convergence theory of the WaveHoltz method for Helmholtz problems, as the text states. The text does not go beyond this, so its wider practical impact is unclear from the excerpt alone.",
+    "ai": true,
     "background": "- Wave equation: a PDE describing how waves propagate in time and space.\n- Eigenvalue problem: finding special frequencies (modes) at which a system oscillates in a fixed pattern.\n- Open or unbounded domain: a region extending to infinity, so waves can leave it.\n- Sommerfeld radiation condition: a far-field rule saying waves should travel outward, not arrive from infinity.\n- Absorbing / radiation boundary conditions: artificial edge conditions that let waves exit a truncated simulation box without reflecting.\n- Finite difference: approximating derivatives on a grid to turn the continuous problem into a computable one.\n- Energy decay and the complex plane: if energy shrinks over time, the modes' complex frequencies must lie in a particular half of the complex plane.\n- Helmholtz problem: a steady-state wave equation at a fixed frequency.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A short note studying eigenvalue problems for the wave equation on open (unbounded) domains, their truncated bounded versions with radiation boundary conditions, and discrete finite-difference analogues, with energy estimates implying eigenvalues lie in a half of the complex plane.",
+    "plain": "This note looks at the wave equation, which describes how waves like sound or light spread, when it is set up on an unbounded space where waves can escape to infinity. The author examines the mathematical \"resonant modes\" of this setup, and also of versions cut off at an artificial boundary, as used in computer simulations. The text reports that some continuous versions have no finite eigenvalues, while their computer-discretized counterparts always do.",
+    "why": "Understanding these eigenvalues matters for judging whether numerical schemes for wave simulations stay stable, and for the convergence theory of the WaveHoltz method for Helmholtz problems, as the text states. The text does not go beyond this, so its wider practical impact is unclear from the excerpt alone."
    },
    "abstract": "This note contains a brief discussion of eigenvalue problems associated with the wave equation on open domains. These eigenvalue problems play an important role in understanding the stability of numerical schemes for solving the wave equation, as well as the convergence theory of the WaveHoltz algorithm for solving Helmholtz problems. We consider continuous problems on infinite or semi-infinite domains subject to a far-field condition such as the Sommerfeld radiation condition. For numerical simulations, unbounded domains are often truncated using absorbing boundary conditions (ABCs) or radiation boundary conditions (RBCs). Thus, we also consider associated eigenvalue problems for these bounded domains subject to RBCs, and their discrete counterparts using finite difference approximations. Some of the continuous problems are shown to have no finite eigenvalues whereas the discrete versions always have eigenvalues. Energy estimates for the wave equation on domains with open boundaries are also given. These estimates show that the energy generally decays for problems on open domains, and for problems on bounded domains with RBCs. This implies that, in general, the eigenvalues are expected to lie in a certain half of the complex plane.",
    "source": "arxiv"
@@ -38,12 +80,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "This paper studies minimizers of the Dirichlet energy for R^d-valued configurations under partial segregation constraints (at most k-1 components positive at each point), proving a sharp free-boundary structure theorem for d=k, Hölder regularity results for k=4 in the plane, and new singular behavior for (d,k)=(4,3).</one_liner>\n<parameter name=\"plain\">The paper looks at several substances or populations that must stay mostly apart: at any point, only a limited number of them may be present, and the setup asks for the arrangement with the least \"tension\" (Dirichlet energy). It asks how smooth these optimal arrangements are and what their boundaries between regions look like when the numbers of components and dimensions change. The main results are a sharp boundary-structure theorem when the number of dimensions equals the number of components, Hölder smoothness for four components in the plane, and an example with a branching boundary point.",
-    "plain": "",
-    "why": "Segregation problems connect partial differential equations to models of competing populations and multi-phase materials, and the paper shows that increasing the number of components does not always change regularity in the way one might expect. The summary is based only on the abstract, so the strength and reach of the results beyond the stated cases are not something I can assess here.",
+    "ai": true,
     "background": "- Dirichlet energy: a measure of how much a function \"bends\" or varies; minimizers are the smoothest-possible configurations under constraints.\n- Segregation problem: several vector-valued components compete so that they tend to occupy disjoint regions; \"partial\" segregation allows some overlap, but caps how many components can be nonzero at once.\n- Free boundary: the interface between regions where a component is positive and where it is zero; its shape is part of what is studied.\n- Regularity: how smooth (e.g., Hölder continuous with exponent alpha, a measure of how finely a function can change) the minimizer is; a sharper exponent means smoother.\n- Homogeneous profile and blow-up: simple self-similar solutions used to zoom in on singular points and classify behavior.\n- Branching point: a place where a boundary splits into several pieces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper studies minimizers of the Dirichlet energy for R^d-valued configurations under partial segregation constraints (at most k-1 components positive at each point), proving a sharp free-boundary structure theorem for d=k, Hölder regularity results for k=4 in the plane, and new singular behavior for (d,k)=(4,3).</one_liner>\n<parameter name=\"plain\">The paper looks at several substances or populations that must stay mostly apart: at any point, only a limited number of them may be present, and the setup asks for the arrangement with the least \"tension\" (Dirichlet energy). It asks how smooth these optimal arrangements are and what their boundaries between regions look like when the numbers of components and dimensions change. The main results are a sharp boundary-structure theorem when the number of dimensions equals the number of components, Hölder smoothness for four components in the plane, and an example with a branching boundary point.",
+    "plain": "",
+    "why": "Segregation problems connect partial differential equations to models of competing populations and multi-phase materials, and the paper shows that increasing the number of components does not always change regularity in the way one might expect. The summary is based only on the abstract, so the strength and reach of the results beyond the stated cases are not something I can assess here."
    },
    "abstract": "We consider nonnegative $\\mathbf{R}^d$-valued configurations minimizing the Dirichlet energy under partial segregation constraints, which allow at most $k-1$ components to be positive at each point. Previous studies of optimal regularity and free-boundary structure have focused on the cases $k=2$ (total segregation) and $d=k=3$ (three-component partial segregation). In this paper, we investigate how more general choices of $d$ and $k$ affect the optimal regularity of minimizing configurations and the structure of their free boundaries, establishing general results and identifying new phenomena in selected cases. For $d=k$, we prove a sharp structure theorem for the free boundary in arbitrary space dimension. For $k=4$ in the plane, we establish H\\\"older regularity for every exponent below the sharp threshold $3/4$, for all $d\\ge4$, and prove $C^{0,3/4}$ regularity when $d=4$. Thus, the four-component problem has the same optimal regularity as the three-component case; the key point is that energy minimality now excludes the homogeneous profile with the lowest admissible degree, in contrast to what happens for $k=2$ or $k=3$. Finally, for $(d,k)=(4,3)$, we show that a one-dimensional blow-up limit does not imply regularity of the free boundary, and describe the possible behaviors at singular points. We also construct an extremal configuration with a branching point, a further new phenomenon in segregation problems.",
    "source": "arxiv"

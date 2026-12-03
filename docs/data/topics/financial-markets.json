@@ -1,7 +1,50 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03609",
+   "title": "From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin",
+   "url": "https://arxiv.org/abs/2612.03609",
+   "authors": [
+    "Jan Wo{\\l}yniak",
+    "Robert \\'Slepaczuk"
+   ],
+   "label": "arXiv:2612.03609v1",
+   "primary_category": "q-fin.ST",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A chronological evaluation of 45 frozen hourly Bitcoin forecast streams from seven model families, passed through a trading decision layer with abstention, threshold adaptation, and annual configuration selection, finds that every model-based procedure loses net capital at 10 basis points per exposure change, while buy-and-hold and cash results differ sharply.",
+    "plain": "The paper asks whether computer forecasts of hourly Bitcoin prices can be turned into profitable trading. The authors tested 45 fixed forecasting models from seven families on 2018 to 2025 data, letting each one decide when to hold Bitcoin, when to stay in cash, and when to abstain. Across these tests, the forecasts were less accurate than simply assuming the next price equals the current one, and every model-driven trading approach lost money after trading costs.",
+    "why": "It is a careful negative result that separates forecast accuracy from trading profit, which matters for anyone assuming better predictions automatically yield better returns. The text reports its own statistical checks, but its scope is limited to one asset, one period, and one set of cost assumptions, so it should not be read as a general verdict on forecasting markets.",
+    "background": "- Hourly forecast: a prediction of Bitcoin's price return over the next hour.\n- Frozen model: a model whose settings are fixed in advance and not retrained during the test.\n- Mean absolute error (MAE): the average size of forecast misses; lower is better.\n- Persistence baseline: predicting that the price stays where it is now.\n- Decision layer with abstention: a rule that converts forecasts into buy, sell, or no-trade choices.\n- Basis point: one hundredth of one percent; 10 bps is 0.1% per unit of position change.\n- Buy-and-hold: buying Bitcoin once and holding it through the whole period.\n- Block resampling: a statistical method that reshuffles chunks of past data to test whether results could be luck.\n- Confidence interval including zero: the data cannot rule out no real difference.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We evaluate 45 frozen forecast streams from seven families through a chronological decision layer with abstention, IR* threshold adaptation and annual configuration selection. We use 2017 calibration histories and 65,646 common return intervals in 2018-2025, execute at one-minute-delayed opens and charge actual exposure changes. We find higher H1 mean absolute error than origin-price persistence for every family. At ten basis points per exposure-unit change, all seven annual-selected procedures lose net capital, with cumulative returns between -47.03% and -6.84%; every common H1 procedure also loses. Fully invested buy-and-hold BTC returns 918.57% on the same marks, while model procedures hold sparse exposures. Under the same selector, reversal loses less than every annual-selected model account and six of seven common H1 accounts; cash outperforms all of them. Large forecast deviations often oppose preceding price changes, but their subsequent returns and tail sample sizes differ substantially. We replay H1 threshold selection and switching costs in block resampling; every reference simultaneous interval against buy-and-hold or active controls includes zero.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04096",
+   "title": "Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors",
+   "url": "https://arxiv.org/abs/2612.04096",
+   "authors": [
+    "Sebastien Valeyre"
+   ],
+   "label": "arXiv:2612.04096v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper measures how the correlation matrix of 500 stocks' five-minute returns evolves over time, reduces it to 23 market-neutral risk factors, and shows that a model where only factor volatilities are stochastic (with constant factor correlations) reproduces the measured eigenvector and eigenvalue patterns better than five standard alternatives calibrated on a single parameter.",
+    "plain": "Stock prices move together in patterns that shift over time, and the matrix that records these co-movements is hard to track because measurement noise hides its real changes. The authors group 500 stocks into 23 risk factors built from financial information, which makes the changes easier to observe. They find that a simple model in which only the factors' volatilities (how much they swing) randomly vary fits the observed changes better than five standard alternatives.",
+    "why": "Tracking how correlations between assets change matters for portfolio construction and risk management, since diversification depends on them. The paper's main idea, that non-orthogonal factors alone can make the leading eigenvectors wander, is a specific modelling claim; its practical significance beyond this dataset is not established in the text.",
+    "background": "- Correlation matrix: a table giving how strongly each pair of stock returns moves together.\n- Eigenvalues and eigenvectors: the main directions and strengths of variation in that table; the largest eigenvalue often reflects overall market movement.\n- Returns: percentage price changes; five-minute returns are measured over short intervals.\n- Measurement noise: random errors in estimates that can mask true changes in the matrix.\n- Stochastic volatility: volatility that itself changes randomly over time.\n- Market-neutral factors: combinations of stocks designed to have little exposure to overall market direction.\n- Wishart processes, Wright-Fisher diffusion, random walks on rotation matrices: standard random-process models for matrices, used here as benchmarks.\n- Calibration: fitting a model's parameter to some data, then testing it on other data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Measuring how the correlation matrix of stock returns changes over time is difficult, because the changes of the true matrix are hidden by measurement noise. We use five minute returns and reduce the matrix of 500 stocks to 23 market-neutral risk factors built from financial information, which makes it possible to measure the increments of the matrix. We characterise them by two patterns: the growth with the time lag of their largest eigenvalue, and the distribution of their eigenvalues. We consider a model in which only the volatilities of the risk factors are stochastic, a stochastic volatility model with constant correlations applied to the factors instead of the assets. Because the factors are not orthogonal, this is sufficient to make the eigenvectors diffuse: the leading eigenvectors are invested, at each date, in the factors that are the most volatile at that date. We compare this model with five standard models, based on Wishart processes, on the Wright-Fisher diffusion and on random walks on rotation matrices. Each model is calibrated on a single parameter, and the models are judged on the quantities that were not used in the calibration. The model driven by the factor volatilities is the closest to the measurements",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01811",
    "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
@@ -17,12 +60,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper argues that neural architecture search applied to LSTM networks can match the performance of hand-designed, domain-specific models (such as DeepLOB) on financial limit-order-book forecasting, and evaluates this with classification-with-rejection.",
-    "plain": "The paper looks at predicting short-term price moves in financial markets from order-book data, the lists of buy and sell offers traders post. Instead of building a custom network for each data format, the authors use an automated search to design a general-purpose type of network (an LSTM, a common model for sequences). They report that this approach works across different kinds of order-book data with only minor losses in accuracy compared with specialised models.",
-    "why": "If a single automatically designed model can handle many kinds of market data without hand-tuning, that could lower the effort needed to build forecasting tools. The text does not give enough detail to judge how large the gains or losses are, so its practical value remains unclear.",
+    "ai": true,
     "background": "- Time series forecasting: predicting future values from a sequence of past values.\n- Limit order book (LOB): the live record of outstanding buy and sell offers at each price level; \"top-of-the-book\" means only the best prices.\n- LSTM (Long Short-Term Memory): a neural network type designed to learn patterns across long sequences.\n- Neural Architecture Search (NAS): automated methods that try many network designs and keep the best one.\n- Inductive bias: built-in assumptions in a model's structure that suit a certain kind of data; \"ad hoc\" architectures are tailored to one problem.\n- DeepLOB: an existing, specialised deep network for order-book prediction, used here as a reference point.\n- Classification with rejection: the model may decline to make a prediction when unsure, and performance is judged with that option included.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues that neural architecture search applied to LSTM networks can match the performance of hand-designed, domain-specific models (such as DeepLOB) on financial limit-order-book forecasting, and evaluates this with classification-with-rejection.",
+    "plain": "The paper looks at predicting short-term price moves in financial markets from order-book data, the lists of buy and sell offers traders post. Instead of building a custom network for each data format, the authors use an automated search to design a general-purpose type of network (an LSTM, a common model for sequences). They report that this approach works across different kinds of order-book data with only minor losses in accuracy compared with specialised models.",
+    "why": "If a single automatically designed model can handle many kinds of market data without hand-tuning, that could lower the effort needed to build forecasting tools. The text does not give enough detail to judge how large the gains or losses are, so its practical value remains unclear."
    },
    "abstract": "Modern machine learning models for financial time series forecasting, e.g. DeepLOB, leverage ad hoc architectures, characterized by strong inductive biases, to achieve state-of-the-art performance. We show that the architectural tailoring can be avoided, with minimal performance losses, by deploying appropriate NAS (Neural Architecture Search) techniques on LSTM (Long Short-Term Memory) models. The result of this novel paradigm is a machine learning framework capable of working on diverse kinds of financial time series data (e.g. top-of-the-book data, full LOB, etc.) without any adjustments. Furthermore, our benchmarking efforts employ the lens of classification-with-rejection, that to the best of the authors' knowledge has not been used before in this context, despite its relevance for it.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A comparative policy paper arguing that virtual asset service providers in Brazil and the US resemble banks more than public blockchains in their exposure to quantum cryptanalysis, based on key-exposure estimates for Bitcoin, Ethereum, and Solana and case studies of several named firms.",
-    "plain": "The paper looks at how future quantum computers could break the cryptographic locks that protect digital assets. It compares crypto exchanges and custodians in Brazil and the US with traditional banks and with public blockchains such as Bitcoin, Ethereum and Solana. The authors conclude that the main leftover risk sits in native crypto assets held in custody, which will be updated on each network's own upgrade schedule, while tokenized assets with off-chain ownership records could be reconciled even after a severe event.",
-    "why": "Quantum threats to public-key cryptography are a growing concern for anyone holding digital assets, and the paper suggests that who controls the keys changes how exposed an asset is. It may interest readers in financial regulation and custody, though the text alone does not show how regulators or firms have responded to its proposals.",
+    "ai": true,
     "background": "- Public-key cryptography: a pair of keys (private and public) used to prove ownership and authorize transfers; the private key must stay secret.\n- Quantum cryptanalysis: attempts to break such codes using future quantum computers, which could derive private keys from public information.\n- Public blockchain: an open ledger (e.g., Bitcoin, Ethereum, Solana) maintained by many independent participants, where keys and balances are visible.\n- VASP (virtual asset service provider): a company that holds, exchanges or moves crypto assets for clients, somewhat like a bank for digital assets.\n- Custody: a firm holding keys or assets on behalf of clients.\n- Tokenized assets: traditional assets (such as securities) represented as digital tokens, with ownership also recorded off-chain.\n- Prudential supervision: regulatory oversight of financial firms' safety and soundness.\n- Migration/upgrade: moving assets to new, quantum-resistant cryptography, which requires coordinated protocol or user action.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A comparative policy paper arguing that virtual asset service providers in Brazil and the US resemble banks more than public blockchains in their exposure to quantum cryptanalysis, based on key-exposure estimates for Bitcoin, Ethereum, and Solana and case studies of several named firms.",
+    "plain": "The paper looks at how future quantum computers could break the cryptographic locks that protect digital assets. It compares crypto exchanges and custodians in Brazil and the US with traditional banks and with public blockchains such as Bitcoin, Ethereum and Solana. The authors conclude that the main leftover risk sits in native crypto assets held in custody, which will be updated on each network's own upgrade schedule, while tokenized assets with off-chain ownership records could be reconciled even after a severe event.",
+    "why": "Quantum threats to public-key cryptography are a growing concern for anyone holding digital assets, and the paper suggests that who controls the keys changes how exposed an asset is. It may interest readers in financial regulation and custody, though the text alone does not show how regulators or firms have responded to its proposals."
    },
    "abstract": "This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service providers, or VASPs, in Brazil and the United States. It argues that, in the face of this risk, these providers have more in common with banks than with the public blockchains where their assets live. Like banks, they operate under prudential supervision, concentrate the migration decision in a single organization, protect keys in their own infrastructure, and can migrate all client assets in a coordinated way. Public blockchains, on the other hand, expose keys permanently and depend on distributed governance and on the individual action of millions of users. The paper compares the three exposure profiles, gathers recent estimates of exposed keys in Bitcoin, Ethereum, and Solana, and analyzes cases such as Anchorage Digital, DTCC, Nuclea, Parfin, and Liqi. It finds that the remaining exposure is concentrated in native crypto assets held in custody, which follow the upgrade schedule of each protocol, while tokenized assets with off-chain ownership records can be reconciled even after a severe event.",
    "source": "arxiv"

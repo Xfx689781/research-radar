@@ -1,7 +1,78 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.02665",
+   "title": "Metal-Poor but Water-Rich: The Protoplanetary Disks of $\\alpha$-Enhanced Stars",
+   "url": "https://arxiv.org/abs/2612.02665",
+   "authors": [
+    "J\\'ea Adams Redai",
+    "Jenny Calahan",
+    "Karin I. \\\"Oberg",
+    "Sean M. Andrews",
+    "Alice Booth",
+    "William Balmer",
+    "Vedant Chandra"
+   ],
+   "label": "arXiv:2612.02665v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Using the DALI thermochemical disk code, this paper shows that alpha-enhanced (O, Mg, Si-rich relative to Fe) stars with [Fe/H] = -0.5 host disks with roughly 2.8 times more ice per unit of refractory dust between 2 and 10 au, raising the solid mass beyond the water snowline by 30%.",
+    "plain": "Planets are built from dust and ice in disks of gas and grit that orbit young stars. Stars poor in iron but rich in oxygen and similar elements may have disks with less solid material, which could make giant planets harder to build, yet giant planets have still been found around such stars. The authors simulated a disk with the chemistry measured for these stars and found that the extra oxygen gets locked into water and carbon dioxide ice, leaving more solid material to build planet cores.",
+    "why": "It offers a chemical explanation for why some metal-poor stars host giant planets, and it predicts that giant planets should be more common around alpha-enhanced stars at the same iron content. This is a model-based prediction from one disk setup, so whether it holds in real systems is still untested here.",
+    "background": "- Metallicity [Fe/H]: how iron-rich a star is compared with the Sun; -0.5 means about a third of the Sun's iron.\n- Alpha elements (O, Mg, Si): elements whose abundance relative to iron differs between stellar populations; \"alpha-enhanced\" means high ratio to iron.\n- Protoplanetary disk: the rotating disk of gas and dust around a young star from which planets form.\n- Snowline: the distance from the star beyond which water freezes into ice, letting solid mass pile up.\n- Ice vs. refractory dust: volatile ices (water, CO2) versus rocky or metallic grains that survive high temperatures.\n- DALI: a computer code that models disk temperature, chemistry, and dust together.\n- APOGEE: a survey measuring stellar chemical compositions.\n- Hot Jupiter: a gas giant planet orbiting very close to its star.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Metal-poor disks are thought to lack the inventory of solids needed to form giant planets, yet hot Jupiters have been found around stars with metallicities as low as [Fe/H] = -0.7. Stars at these metallicities tend to be enhanced in the $\\alpha$ elements O, Mg, and Si relative to Fe, and there are hints that the planet hosts tend to have especially high [$\\alpha$/Fe]. We explored how $\\alpha$-enhancement alters the chemistry of the disk material, and whether those changes could affect planet formation. We used the thermochemical code Dust And LInes (DALI) to simulate the evolution of O and C in a protoplanetary disk with a bulk metallicity of [Fe/H] = -0.5. We adopted the median high-$\\alpha$ and low-$\\alpha$ compositions measured by APOGEE and compared them to a scaled-solar disk, in which every element is reduced by the same factor as Fe. In the high-$\\alpha$ disk, the enhanced O was mainly incorporated into water and CO$_2$ ice. The solids between 2 and 10 au carried 2.8$\\times$ as much ice per unit of refractory dust as the scaled-solar disk, whether the O was initially partitioned into water or atoms. The inventory of solids is therefore what changes with $\\alpha$-enhancement. The extra ice raised the solid mass beyond the water snowline by 30%, which may help giant planet cores form in metal-poor disks. If so, giant planets should be more common around high-$\\alpha$ stars than around low-$\\alpha$ stars at the same [Fe/H].",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02820",
+   "title": "Gaia Data Release 4: Astrometric orbit determination for exoplanet discovery",
+   "url": "https://arxiv.org/abs/2612.02820",
+   "authors": [
+    "J. Sahlmann",
+    "J. -B. Delisle",
+    "B. Holl",
+    "D. S\\'egransan",
+    "A. Sozzetti",
+    "M. Pinamonti",
+    "D. Barbato",
+    "A. Barbieri",
+    "C. Cantero",
+    "M. Chritin",
+    "P. Giacobbe",
+    "M. G. Lattanzi",
+    "E. Licata",
+    "F. Arenou",
+    "A. Barbier",
+    "P. Gavras",
+    "G. Gracia-Abril",
+    "N. Leclerc",
+    "D. Mohamed",
+    "A. Polidoro",
+    "J. Portell",
+    "W. Roux",
+    "G. Sadowski",
+    "D. Teyssier"
+   ],
+   "label": "arXiv:2612.02820v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "This paper describes the Gaia DR4 exoplanet pipeline, which fits astrometric (sky-position wobble) orbits to 66 months of Gaia data and publishes 150,830 orbit solutions, including unresolved triple-system solutions and an exoplanet candidate catalogue.",
+    "plain": "Astronomers used the Gaia space telescope's precise measurements of star positions to detect the tiny back-and-forth wobble a star makes when a planet orbits it. This paper describes the software pipeline that processed the first 66 months of Gaia data and produced about 150,000 orbit solutions. Roughly 1% of these look like systems with planet-sized companions, and many match stars already known to host giant planets.",
+    "why": "The orbits are published openly in the Gaia DR4 archive, so other researchers can explore them, with the stated aim of eventually building a first full census of temperate giant planets. The text does not give a measured success rate or independent validation, so the value of the candidates should be judged once follow-up work appears.",
+    "background": "- Astrometry: measuring the exact positions of stars on the sky over time.\n- Gaia: a European space telescope that has been mapping the positions and motions of stars in the Milky Way.\n- Star wobble: a star pulled by an orbiting planet moves slightly around the system's common centre, which can be seen in its position changes.\n- Keplerian orbit: the simple elliptical orbit a body follows under one central pull; \"single-Keplerian\" means one companion.\n- Mass function: a quantity from the wobble that gives a lower limit on the companion's mass, used to judge whether it could be a planet rather than a star.\n- Unresolved triple system: three objects that appear as one point of light in the telescope, so their combined motion must be untangled.\n- Data release (DR): a public batch of Gaia results; DR4 is the fourth.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The first Gaia astrometric orbits describing the motions of stars orbited by extrasolar planets were published in Gaia DR3. These had been obtained by processing 34 months of Gaia data with an astrometric `exoplanet pipeline`. Here we present the Gaia DR4 exoplanet pipeline that processed the first 66 months of Gaia data. It produced 150830 orbit solutions that are published across four tables in the Gaia DR4 archive. Those contain mostly single-Keplerian orbits but also the only Gaia DR4 astrometric solutions that identify unresolved triple systems, i.e. single-Keplerian orbits combined with accelerations or a second Keplerian. Roughly 1 % of these solutions correspond to systems with small mass functions compatible with exoplanet companions, which include the astrometric orbits of many stars with known giant exoplanets and new orbit discoveries that form the basis of the Gaia DR4 exoplanet candidate catalogue. With the astrometric time series for all sources published in Gaia DR4, this work lays the foundation for subsequent astrometric orbit exploration by the scientific community that will result in the first comprehensive census and population study of temperate giant exoplanets.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00183",
    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H$\\alpha$ Census",
@@ -29,12 +100,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A VLT/MUSE survey of 60 protoplanetary disks searches for H-alpha emission from accreting protoplanets, recovers known companions, reports one new candidate (HD 34282), and gives 14% as a one-sided 95% upper limit on the fraction of disks hosting an H-alpha-bright planet at 40-100 au.",
-    "plain": "Young stars are surrounded by disks of gas and dust, and some baby planets within them pull in gas and glow faintly at a specific red light (H-alpha). This paper reports a large telescope search of 60 such disks for that glow. The team found one new candidate, and the results suggest that planets bright enough to match the known examples are fairly rare, though fainter ones could not be ruled out.",
-    "why": "Direct detections of forming planets are still rare, so a statistical limit on how often they occur helps test planet-formation theory. The authors note that the survey is much less sensitive to fainter accreting planets, so the occurrence of those remains poorly constrained.",
+    "ai": true,
     "background": "- Protoplanets: young planets still forming and gathering gas from their surrounding disk.\n- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- H-alpha (H$\\alpha$): a specific red spectral line of hydrogen; accreting gas emits it, so it can reveal planets that are still growing.\n- MUSE: an instrument on ESO's Very Large Telescope (VLT) that records spectra across a wide field, letting astronomers look for this line.\n- Millimeter-continuum substructures: rings and gaps seen in dust emission, often hinting at unseen planets.\n- Sensitivity limit (5 sigma): the faintest signal that can be detected with high statistical confidence; non-detection only rules out planets brighter than this.\n- au (astronomical unit): the Earth-Sun distance, used to measure separations between a star and a planet.\n- Upper limit / occurrence rate: a bound on how common something is, not a measured value.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A VLT/MUSE survey of 60 protoplanetary disks searches for H-alpha emission from accreting protoplanets, recovers known companions, reports one new candidate (HD 34282), and gives 14% as a one-sided 95% upper limit on the fraction of disks hosting an H-alpha-bright planet at 40-100 au.",
+    "plain": "Young stars are surrounded by disks of gas and dust, and some baby planets within them pull in gas and glow faintly at a specific red light (H-alpha). This paper reports a large telescope search of 60 such disks for that glow. The team found one new candidate, and the results suggest that planets bright enough to match the known examples are fairly rare, though fainter ones could not be ruled out.",
+    "why": "Direct detections of forming planets are still rare, so a statistical limit on how often they occur helps test planet-formation theory. The authors note that the survey is much less sensitive to fainter accreting planets, so the occurrence of those remains poorly constrained."
    },
    "abstract": "Accreting protoplanets embedded in protoplanetary disks provide a direct view of ongoing planet formation. Yet confirmed examples remain rare, and their occurrence rate is poorly constrained. Here we present a systematic VLT/MUSE H$\\alpha$ search for accreting protoplanets in 60 protoplanetary disks, the largest survey of this kind to date. Over 85% of the targets show resolved millimeter-continuum substructures. Using a uniform reduction and sensitivity-estimation framework, we recover all previously reported companions in the usable field of view, identify a new H$\\alpha$ companion candidate around HD 34282, and derive $5\\sigma$ H$\\alpha$ line-luminosity limits for all targets. We use three known H$\\alpha$-emitting protoplanets, PDS 70 b, PDS 70 c, and WISPIT 2b, as empirical benchmarks for interpreting these limits. Twenty observations are sensitive to planets no fainter in H$\\alpha$ than WISPIT 2b throughout projected separations of 40-100 au. No such planet is detected in this sensitivity-selected subsample, yielding a one-sided 95% upper limit of 14% on the fraction of disks hosting at least one such planet. By contrast, only six and two observations reach the H$\\alpha$ luminosities of PDS 70 b and c, respectively, throughout the same interval, leaving the occurrence of these fainter accreting planets poorly constrained. For a fiducial PDS 70 c-like planet, our H$\\alpha$ limits also imply typical planet-to-star accretion-rate ratio upper limits of $\\lesssim 0.01$, assuming negligible local extinction and the adopted H$\\alpha$--accretion relations. These results provide a statistical benchmark for the occurrence and growth of H$\\alpha$-bright giant planets, while highlighting the limited sensitivity to fainter accretors.",
    "source": "arxiv"
@@ -50,12 +121,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A thesis that models electron density in Earth's lower ionosphere (the D-region) during solar flares and quiet periods using the electron continuity equation, and links the results to simulated very low frequency (VLF) radio signal propagation, including comparisons with observations over India.",
-    "plain": "This work studies the thin layer of charged particles high in the atmosphere, about 60 to 80 km up, that reflects long-wave radio signals. It uses a physics-based computer model to simulate how that layer responds when intense X-rays from solar flares and ordinary sunlight add ionization, and then checks whether the simulated radio signals match real recordings. The author reports that the model agrees with observations for several flare events and with quiet-time signals across several stations in India.",
-    "why": "Changes in this lower layer affect how radio signals travel and how space weather from the Sun reaches the ground, so a model that reproduces observed signals without tuning to them could be useful for monitoring. The text does not give a broader claim about its impact, and the exoplanet label on the field does not match the content, which is entirely about Earth's atmosphere.",
+    "ai": true,
     "background": "- Ionosphere: the upper atmosphere, partly ionized by sunlight; the D-region is its lowest part (roughly 60 to 90 km).\n- Solar flare: a sudden burst of X-rays and extreme ultraviolet light from the Sun that ionizes the D-region within minutes.\n- Electron density: how many free electrons are present per unit volume; it controls how radio waves are reflected.\n- Electron continuity equation: a bookkeeping equation that balances how electrons are created, lost, and moved.\n- VLF (very low frequency, about 3 to 30 kHz): long-wave radio signals that bounce between the ground and the D-region, so their strength reveals changes there.\n- Solar zenith angle: how high the Sun sits in the sky; it sets how much radiation reaches a given place.\n- Solar cycle: the roughly 11-year rise and fall of solar activity; the text covers Cycle 24 (2008 to 2019).\n- Wait's parameters and LWPC: standard descriptors of the VLF waveguide and a standard propagation model used to compute the signal.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A thesis that models electron density in Earth's lower ionosphere (the D-region) during solar flares and quiet periods using the electron continuity equation, and links the results to simulated very low frequency (VLF) radio signal propagation, including comparisons with observations over India.",
+    "plain": "This work studies the thin layer of charged particles high in the atmosphere, about 60 to 80 km up, that reflects long-wave radio signals. It uses a physics-based computer model to simulate how that layer responds when intense X-rays from solar flares and ordinary sunlight add ionization, and then checks whether the simulated radio signals match real recordings. The author reports that the model agrees with observations for several flare events and with quiet-time signals across several stations in India.",
+    "why": "Changes in this lower layer affect how radio signals travel and how space weather from the Sun reaches the ground, so a model that reproduces observed signals without tuning to them could be useful for monitoring. The text does not give a broader claim about its impact, and the exoplanet label on the field does not match the content, which is entirely about Earth's atmosphere."
    },
    "abstract": "This thesis presents a comprehensive investigation of the Earth's lower ionosphere (D-region) using a physics-based numerical modeling framework. The Electron Continuity Equation (ECE) is solved to simulate electron density (Ne) variations during solar flares, primarily driven by solar X-ray radiation. The effects of solar zenith angle are incorporated to examine the spatio-temporal evolution of Ne across different latitudes and seasons. A key contribution is the characterization of the D-region electron density response time delay (dt), defined as the time lag between peak solar X-ray flux and the corresponding peak in Ne. Annual variations reveal the influence of solar zenith angle and slant radiation effects. Statistical analysis of 455 solar flares shows a weak and dispersed inverse relationship between dt and peak X-ray flux. Altitude-dependent analysis across 60-80 km reveals a non-monotonic variation in dt, with a transition near 74-75 km. The model is further extended to incorporate solar EUV radiation under quiet conditions during Solar Cycle 24 (2008-2019). The resulting electron density profiles exhibit a dual-peak structure during solar maximum, consistent with the Gnevyshev gap, and are validated against the IRI model. An integrated autonomous framework couples the ECE-based model with log-linear extraction of Wait's parameters and the LWPC propagation model to simulate sub-ionospheric VLF signal amplitudes without observational tuning. The simulations show strong agreement with observations for multiple solar flare events and propagation paths. Finally, the framework is applied to quiet-time multi-station VLF observations over India, reproducing diurnal, seasonal, and geographical variations. This work establishes a physics-based approach linking solar forcing, D-region dynamics, and VLF propagation.",
    "source": "arxiv"

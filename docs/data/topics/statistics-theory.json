@@ -1,7 +1,53 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03263",
+   "title": "Inference on Winners with Hidden Risk-Taking: Stage Records and Reference Data",
+   "url": "https://arxiv.org/abs/2612.03263",
+   "authors": [
+    "Bolun Qu",
+    "Erniel Bayhon Barrios",
+    "Eu-Gene Siew",
+    "How Chinh Lee"
+   ],
+   "label": "arXiv:2612.03263v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "This paper studies confidence sets for the quality of a contest winner when interim standings shift second-stage risk-taking that is not recorded, deriving minimax conditional-coverage rates under different information structures in a Gaussian model.",
+    "plain": "The paper asks how much we can learn about who is truly the best contestant in a two-stage contest when the choices people make in the second stage, after seeing the interim standings, are hidden from us. Contestants are assumed to adjust how much risk they take based on where they stand, which can distort the final scores. The authors measure how wide a confidence interval must be for the winner's underlying quality, and how that width shrinks as more reference data becomes available.",
+    "why": "The setting is relevant to any ranking or selection problem where people react strategically to interim feedback, so the winner's apparent quality can be misread. The text gives precise rate results under a Gaussian benchmark and states that they extend to dependent actions and non-Gaussian errors; its practical reach beyond this model is not shown in the text.",
+    "background": "- Confidence set: a range of plausible values built from data that should contain the true value with a stated probability.\n- Conditional coverage: the guarantee holds specifically when a given contestant wins, not just on average.\n- Minimax rate: the best worst-case width any valid method can achieve; here it is a function of H, the maximum gap between the winner's quality and the best quality.\n- Gaussian model: errors follow a bell-shaped normal distribution.\n- Response-corrected contrasts: differences between stage scores adjusted for how risk-taking changed.\n- Reference contests: separate past contests with known qualities used to learn how contestants respond.\n- Lebesgue measure: here, simply the length (width) of an interval.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Interim standings can change contestants' second-stage risk-taking. When these choices go unrecorded, which scores support inference on the winner's quality? Each contestant's quality is its expected final total before play. We require confidence sets with at least nominal coverage conditional on each contestant winning, uniformly over qualities and admissible mechanisms. Consider a three-contestant Gaussian benchmark with power-law costs, forecast variance $s=3$ and mean-preserving variance responses. Let $H$ bound the winner's quality shortfall from the best. At fixed confidence, exact interim gaps and final totals yield minimax conditional expected Lebesgue measure of order $1+H$ for any number of reference contests. With the benchmark mechanism known, the gaps determine response probabilities, yet adding one contestant's interim score gives constant order. With that score and an unknown mechanism, the order is $1+H/\\sqrt{R+1}$ when $R$ independent reference contests with known zero qualities record gaps, actions and high-action second-stage scores. In the Gaussian model on a specified parameter rectangle, an interval based on response-corrected stage contrasts attains this minimax rate without knowing $H$ for every fixed field size $K\\ge3$. All three-contestant rates extend to a class of dependent actions and non-Gaussian joint errors.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04129",
+   "title": "Minimax estimation of the order of separated Gaussian location mixtures",
+   "url": "https://arxiv.org/abs/2612.04129",
+   "authors": [
+    "\\'Elisabeth Gassiat",
+    "Zacharie Naulet"
+   ],
+   "label": "arXiv:2612.04129v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "This paper gives minimax-optimal error rates for estimating the number of components in a separated Gaussian location mixture in the super-resolution regime, using a threshold on eigenvalues of an empirical Toeplitz operator built from the empirical characteristic function.",
+    "plain": "The paper asks how many hidden clusters generate a set of data points, when the clusters are bell-shaped blobs that may sit very close together. It determines how quickly the chance of guessing the count too high or too low can shrink as the sample grows. The counting method works by checking eigenvalues of a matrix built from the data's characteristic function and comparing them to a threshold.",
+    "why": "Counting components in a mixture is a basic statistical task, and the result pins down how many samples are needed when components are closely spaced, which is the hard case. The abstract says the analysis also recovers and extends recent sample-complexity results, though I have not checked those against the earlier work.",
+    "background": "- Gaussian location mixture: data drawn from several bell-shaped (normal) distributions with different centres, where the centres are the hidden \"atoms\".\n- Order of a mixture: the number of components; estimating it is the question here.\n- Minimax rate: the best error rate any estimator can achieve in the worst case over a class of problems.\n- Separation and super-resolution: components closer than the usual resolution limit (here sqrt(K)·Δ ≤ 1) are hard to tell apart.\n- Characteristic function: a Fourier-type transform of a distribution; the empirical version is estimated from the data.\n- Toeplitz operator and eigenvalues: a structured matrix whose eigenvalues act as a score; a threshold on them decides the count.\n- Gaussian kernel matrix: a matrix of similarities between points under a bell-shaped kernel; its smallest eigenvalue is bounded in the paper.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the estimation of the number of components of a Gaussian location mixture with identity covariance in dimension $d$, uniformly over the mixing measures with at most $K$ atoms, weights at least $p_{\\min}$ and separation at least $\\Delta$. We consider the super-resolution regime $\\sqrt K\\Delta\\le1$. We determine the optimal rates of the two possible errors: the probabilities of overestimating and of underestimating the order can both decay like $\\exp(-n\\,p_{\\min}^2(c\\sqrt K\\Delta)^{4K-4})$, and neither can decay faster than $\\exp(-n\\,p_{\\min}^2(C\\sqrt K\\Delta)^{4K-4})$ unless the other is large, for absolute constants $c<C$. The dimension only enters through the number of samples necessary for both errors to be small, of order $d/(p_{\\min}^2\\Delta^4)$, which is also sufficient for these rates to hold. The estimator counts the eigenvalues of an empirical Toeplitz operator, built from the empirical characteristic function of the observations, above a threshold that balances the two errors. With a threshold at the level of the noise it also yields, without the knowledge of $p_{\\min}$ and $\\Delta$, sample complexity bounds that recover and extend recent results. The analysis rests on a lower bound for the smallest eigenvalue of the Gaussian kernel matrix of separated points and on the construction of multivariate interpolating polynomials of small norm. Both are free of the dimension, and may be of independent interest for super-resolution and interpolation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00542",
    "title": "Volatility of volatility and leverage under infinite-variation jumps: a square-root law",
@@ -13,12 +59,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Minimax rates for estimating volatility of volatility and leverage of an Itô semimartingale from high-frequency data when the jump compensator is bounded in a Blumenthal-Getoor norm of index β<2, with rates depending on how the compensator may vary in time.",
-    "plain": "This paper studies how accurately two hidden features of a randomly moving price process can be estimated when it is sampled very frequently. The features are how much the price's volatility itself fluctuates, and how strongly the price and its volatility move together. The main finding is that the achievable accuracy depends on how jumpy the process is: over the standard class, the rate is n to the power -1/4 or n to the power -(2-β)/4, so jumps hurt unless β is at most 1.",
-    "why": "The result gives matching upper and lower bounds, so it settles the best possible accuracy for these quantities under the stated assumptions. It may matter for financial risk modelling with high-frequency data, though the text alone does not show how far the results carry beyond this setting.",
+    "ai": true,
     "background": "- High-frequency data: many observations over a fixed time span, so n is the number of samples.\n- Itô semimartingale: a continuous-time random process with drift, diffusion (continuous random wiggles) and jumps.\n- Volatility: the size of the process's random fluctuations; volatility of volatility is how much that size itself varies.\n- Leverage: the covariation between price moves and volatility moves.\n- Blumenthal-Getoor index β: a measure of how frequent small jumps are; smaller β means jumps are less intense at small scales.\n- Compensator: the predictable average part of the jump activity.\n- Minimax rate: the best worst-case error rate any estimator can achieve.\n- Characteristic-function estimator: a statistical method that works with the Fourier transform of the data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Minimax rates for estimating volatility of volatility and leverage of an Itô semimartingale from high-frequency data when the jump compensator is bounded in a Blumenthal-Getoor norm of index β<2, with rates depending on how the compensator may vary in time.",
+    "plain": "This paper studies how accurately two hidden features of a randomly moving price process can be estimated when it is sampled very frequently. The features are how much the price's volatility itself fluctuates, and how strongly the price and its volatility move together. The main finding is that the achievable accuracy depends on how jumpy the process is: over the standard class, the rate is n to the power -1/4 or n to the power -(2-β)/4, so jumps hurt unless β is at most 1.",
+    "why": "The result gives matching upper and lower bounds, so it settles the best possible accuracy for these quantities under the stated assumptions. It may matter for financial risk modelling with high-frequency data, though the text alone does not show how far the results carry beyond this setting."
    },
    "abstract": "We determine the minimax rates for estimating the volatility of volatility $\\langle c,c\\rangle_1$ (under a standard regularity condition on the volatility coefficients) and the leverage $\\langle X,c\\rangle_1$ from $n$ high-frequency observations of an It\\^o semimartingale whose jump compensator is bounded in the Blumenthal-Getoor norm of index $\\beta<2$. The rates depend on how the compensator may vary in time. Over the standard nonparametric class, which leaves this variation unrestricted, the minimax rate is $n^{-1/4}\\vee n^{-(2-\\beta)/4}$. Its jump term is the square root of the jump bias of spot-variance estimation at a fixed frequency, so the jump-free rate $n^{-1/4}$ is attained only for $\\beta\\le1$. If the compensator is an It\\^o process this critical index rises to $3/2$, and L\\'evy jumps impose no barrier. Whether the logarithm of the Jacod-Reiss rate for integrated volatility enters these rates is determined by the regularity of the compensator at the sampling scale. Jumps that react to the price within a sampling interval also show that, for indices above one, the Jacod-Reiss rate is not attainable over their general class. The lower bounds over the standard class use a hidden spot-variance shift that moves both functionals by the square root of its size, and characteristic-function estimators on blocks of class-dependent length attain the rates.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Proves a joint central limit theorem for linear spectral statistics of separable sample covariance matrices with only finite fourth moments, non-diagonal population matrices, and an indefinite T_2n, using a new linearization argument for Stieltjes transforms.",
-    "plain": "The paper studies large tables of random data, where the number of variables grows along with the number of observations, and asks how summary totals computed from the eigenvalues of the resulting covariance matrix behave. It shows that these totals fluctuate in a predictable bell-curve pattern, under weaker assumptions than before: the data need not be Gaussian, and the structural matrices involved need not be diagonal. Two simulation experiments are reported as checks that the theory matches numerical behaviour.",
-    "why": "Central limit results of this kind let statisticians attach error bars and hypothesis tests to spectral summaries of large random matrices, which matter for high-dimensional data analysis. The text does not discuss specific applications, so its practical reach beyond the theory is not established here.",
+    "ai": true,
     "background": "- Sample covariance matrix: a matrix built from data that summarizes how variables vary together.\n- Eigenvalues: the characteristic \"stretching\" values of a matrix; their collection is its spectrum.\n- Linear spectral statistic: a sum of a fixed function applied to every eigenvalue (e.g., a trace).\n- Central limit theorem: the result that suitably centred and scaled sums look approximately normal (bell-shaped).\n- High-dimensional regime: the number of variables is comparable to the number of observations, so classical asymptotics can fail.\n- Separable model: the data's row and column dependence are modelled by two separate matrices T_1n and T_2n.\n- Fourth moment: a measure of how heavy the tails of the entries' distribution are; \"finite fourth moment\" is a mild tail condition.\n- Stieltjes transform: an analytic tool that encodes a spectrum and is used to derive limit theorems.\n- Linearization: a technique that rewrites a nonlinear matrix problem as a larger linear one, making it easier to analyse.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proves a joint central limit theorem for linear spectral statistics of separable sample covariance matrices with only finite fourth moments, non-diagonal population matrices, and an indefinite T_2n, using a new linearization argument for Stieltjes transforms.",
+    "plain": "The paper studies large tables of random data, where the number of variables grows along with the number of observations, and asks how summary totals computed from the eigenvalues of the resulting covariance matrix behave. It shows that these totals fluctuate in a predictable bell-curve pattern, under weaker assumptions than before: the data need not be Gaussian, and the structural matrices involved need not be diagonal. Two simulation experiments are reported as checks that the theory matches numerical behaviour.",
+    "why": "Central limit results of this kind let statisticians attach error bars and hypothesis tests to spectral summaries of large random matrices, which matter for high-dimensional data analysis. The text does not discuss specific applications, so its practical reach beyond the theory is not established here."
    },
    "abstract": "We establish a joint central limit theorem for linear spectral statistics of high-dimensional separable sample covariance matrices \\[ \\mathbf S_n=n^{-1}\\mathbf{T}_{1n}\\mathbf{X}_n\\mathbf{T}_{2n}\\mathbf{X}_n^*\\mathbf{T}_{1n}^*. \\] Our result allows for general finite fourth moments of the entries of $\\mathbf X_n$ without imposing Gaussian moment-matching conditions. In addition, neither $\\mathbf T_{1n}^*\\mathbf T_{1n}$ nor $\\mathbf T_{2n}$ is required to be diagonal, and $\\mathbf T_{2n}$ may be indefinite. The proof relies on a novel linearization technique for the analysis of the Stieltjes transform. Two Monte Carlo experiments illustrate the accuracy of our theoretical results.",
    "source": "arxiv"

@@ -1,7 +1,52 @@
 {
  "slug": "probability",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03975",
+   "title": "Likelihood-based Inference for Multi-species Stochastic Interacting Particle Systems",
+   "url": "https://arxiv.org/abs/2612.03975",
+   "authors": [
+    "Oliver Nash",
+    "Grigorios A. Pavliotis",
+    "Nikolas Kantas"
+   ],
+   "label": "arXiv:2612.03975v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Maximum likelihood inference for multi-species interacting particle systems with species-dependent confining potentials and superlinear, non-symmetric interactions, covering well-posedness, propagation of chaos, identifiability via a Schur complement of the Fisher information, and local asymptotic normality and efficiency of the MLE in the large-population limit.",
+    "plain": "The paper studies a model where many particles, grouped into several populations, move randomly while being pulled toward a centre and pushed or pulled by one another. The authors ask whether the model's unknown settings can be estimated from continuous observation of every particle over a fixed time window. They show that, as the number of particles grows, the system behaves like a simpler limit where each particle feels only the average crowd, and they identify exactly which parameter combinations can and cannot be recovered.",
+    "why": "Interacting particle systems arise in models of crowds, populations, and neural or biological networks, so rigorous estimation theory for them matters for fitting such models to data. The text reports theoretical guarantees (efficiency of the maximum likelihood estimator, and cases where parameters are not identifiable even in principle), but it says nothing about applications beyond numerical experiments, so practical impact is unclear from the text alone.",
+    "background": "- Stochastic differential equations: equations describing motion driven by random noise.\n- Interacting particle system: many particles whose motion depends on the positions of the others.\n- Confining potential: a force that pulls particles back toward a region.\n- Mean-field limit and propagation of chaos: as the number of particles grows, each particle behaves like an independent particle driven by the average population.\n- Relative entropy: a measure of how different two probability distributions are.\n- Likelihood and maximum likelihood estimator: the parameter values that make the observed data most probable.\n- Fisher information: a measure of how much data reveals about a parameter; a singular or degenerate version signals non-identifiability.\n- Schur complement: a matrix operation used here to isolate the directions of parameter space that cannot be learned.\n- Local asymptotic normality and efficiency: the estimator's errors become approximately Gaussian and as small as theoretically possible.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study parametric inference for multi-species stochastic interacting particle systems, in which several populations of particles evolve under species-dependent confining potentials, self-interactions and cross-interactions. We allow superlinear self-interactions and non-symmetric cross-interactions, and assume that all particles are observed continuously on a fixed time interval. We first prove well-posedness and propagation of chaos at a dimension-free rate, and bound the relative entropy between the interacting system and its mean-field limit uniformly in the number of particles. We then characterise local identifiability through a Schur complement of the Fisher information, which identifies exactly the parameter directions that cannot be recovered, and show that identifiability can fail at stationarity. In the large-population limit, we prove local asymptotic normality of the statistical experiment, and consistency, asymptotic normality and efficiency of the maximum likelihood estimator; the limiting Fisher information is that of independent mean-field particles with the law frozen at the true parameter. Numerical experiments illustrate our results.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04250",
+   "title": "Markov equivalence class sizes of affine preferential attachment graphs",
+   "url": "https://arxiv.org/abs/2612.04250",
+   "authors": [
+    "Rafael Engel",
+    "Dominik Schmid"
+   ],
+   "label": "arXiv:2612.04250v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper studies how large Markov equivalence classes (sets of causal graphs indistinguishable from observational data) are on random affine preferential attachment graphs, showing bounded exponential moments under uniform attachment and a phase transition in expected class size under preferential attachment.",
+    "plain": "The paper looks at random networks grown one node at a time, the kind used to model structures where new links tend to go to already well-connected nodes. In causal inference, a graph of cause-and-effect arrows often can't be pinned down exactly from data, so one only gets a family of graphs that look the same statistically; this family is called a Markov equivalence class. The authors measure how big these families are on such random networks and find that, for uniform attachment, even the exponential moments of their size stay bounded, while for preferential attachment the expected size changes behavior at a critical point.",
+    "why": "Knowing how many causal structures a dataset can't tell apart matters for how much causal conclusions can be trusted, and this gives a precise mathematical account on a standard random model. The text does not say how the results apply to real data, so any wider significance is unclear from this abstract alone.",
+    "background": "- Directed acyclic graph: a diagram of arrows between variables with no loops, used to represent cause and effect.\n- Markov equivalence: two such diagrams are equivalent if they imply the same statistical independence patterns, so data cannot distinguish them.\n- Markov equivalence class: the full set of diagrams that look identical to the data.\n- Preferential attachment: a random growth rule where new nodes link more often to nodes that already have many links, producing a few highly connected hubs.\n- Affine preferential attachment: a tunable version where the chance of linking depends linearly on a node's degree plus a constant.\n- Exponential moment: an average of exp(tX) for a random quantity X; boundedness means the tails of X are controlled.\n- Phase transition: a sharp change in behavior as a parameter crosses a critical value.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In causal inference, directed acyclic graphs are generally only identified up to Markov equivalence. We study Markov equivalence class sizes for a family of random graphs generated by an affine preferential attachment mechanism. We show that all exponential moments of the Markov equivalence class size remain bounded for a uniform attachment mechanism. For preferential attachment, we establish a phase transition in the asymptotic order of the expected Markov equivalence class size.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02435",
    "title": "Absorbing Empirical Strata for Interacting Particle Systems",
@@ -13,12 +58,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper proves that, almost surely, limit sets of spatial empirical profiles of finite-spin interacting particle systems evolve under the measure semigroup, yielding absorbing stationary strata, moving tunnels, and isolated sectors for low-temperature 2D Glauber–Ising and voter dynamics.",
-    "plain": "The paper studies large grids of simple on/off or up/down \"particles\" that flip randomly according to local rules, and asks how the overall pattern of states across the grid behaves over time. The authors prove that, with probability one, the possible long-run patterns (the \"empirical limit sets\") move in a predictable way governed by the averaged dynamics. Under extra conditions they show some groups of patterns cannot be entered or left at finite times, and they apply this to the low-temperature Ising model and the voter model.",
-    "why": "The result gives a precise, path-by-path description of how large-scale patterns in random systems can stay trapped or separated, which bears on metastability and phase coexistence. The text does not show how far these ideas extend beyond the two models named, so broader significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Interacting particle system: many randomly updating sites on a lattice, each with a finite set of possible states, where each update depends on neighbours.\n- Empirical profile: the spatial picture of how often each state appears in regions of the lattice, as the system evolves.\n- Measure semigroup: the rule that pushes a probability distribution forward in time under the dynamics.\n- Glauber–Ising model: a standard model of magnetism in which spins flip at random, with a temperature parameter; at low temperature it has two stable \"pure\" phases (mostly up or mostly down).\n- Voter model: a simple opinion model where each site copies a random neighbour.\n- Absorbing / invariant set: a set of configurations that, once entered, the dynamics cannot leave (or cannot enter, for isolation).\n- Topological entropy and pressure: measures of how many distinct patterns a system can produce, from dynamical systems and statistical mechanics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that, almost surely, limit sets of spatial empirical profiles of finite-spin interacting particle systems evolve under the measure semigroup, yielding absorbing stationary strata, moving tunnels, and isolated sectors for low-temperature 2D Glauber–Ising and voter dynamics.",
+    "plain": "The paper studies large grids of simple on/off or up/down \"particles\" that flip randomly according to local rules, and asks how the overall pattern of states across the grid behaves over time. The authors prove that, with probability one, the possible long-run patterns (the \"empirical limit sets\") move in a predictable way governed by the averaged dynamics. Under extra conditions they show some groups of patterns cannot be entered or left at finite times, and they apply this to the low-temperature Ising model and the voter model.",
+    "why": "The result gives a precise, path-by-path description of how large-scale patterns in random systems can stay trapped or separated, which bears on metastability and phase coexistence. The text does not show how far these ideas extend beyond the two models named, so broader significance is unclear from this abstract alone."
    },
    "abstract": "We prove a pathwise transport principle for spatial empirical profiles of finite-spin interacting particle systems: almost surely, empirical limit sets evolve under the measure semigroup. This yields absorbing stationary strata, moving empirical tunnels, and historic classes. When local observables evolve analytically under the measure semigroup, the associated pathwise macroscopic cores are dynamically isolated: they can neither be entered nor left at finite time. Under finite-time injectivity, this rigidity extends to complete empirical profiles: distinct tunnels cannot merge and stationary strata are dynamically isolated. For low-temperature two-dimensional Glauber--Ising dynamics, this gives three invariant sectors associated with the two pure empirical phases and their complement. The centered sector contains both a stationary coexistence stratum and a nonstationary Bernoulli tunnel which never reaches it at finite time. The centered core is equilibrium-null but has full topological entropy and full Ising pressure. We also obtain absorbing historic regions and analogous confined empirical tunnels for the voter model.",
    "source": "arxiv"
@@ -34,12 +79,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper gives sufficient conditions under which the scaling limit of nearest-neighbor elephant random walks is a Gaussian Volterra process, and shows that suitable parameter choices yield fractional Brownian motion and Riemann–Liouville fractional Brownian motion with Hurst parameter H > 1/2.",
-    "plain": "This paper studies a simple random walk in which each step tends to copy the walker's own past moves, so the walk has a long memory. The authors ask which smooth, bell-curve-type random paths arise when such walks are zoomed out to a large scale. They give a set of conditions under which the limit is a known family of Gaussian processes, and show that certain parameter choices produce fractional Brownian motion and a closely related variant.",
-    "why": "Fractional Brownian motion is a standard model for random paths with long-range memory, used in fields such as finance, hydrology and physics. The paper connects a discrete, memory-driven walk to this continuous model, which may help explain where such memory comes from; the text does not go beyond this claim.",
+    "ai": true,
     "background": "- Random walk: a path made of repeated random steps; its large-scale limit is often Brownian motion.\n- Elephant random walk: a discrete walk whose next step depends on the sign of a randomly chosen earlier step, so the past strongly influences the future.\n- Scaling limit: the continuous random path obtained by rescaling a discrete walk as the number of steps grows.\n- Gaussian process: a random function whose values follow jointly normal (bell-curve) distributions.\n- Fractional Brownian motion: a Gaussian process with long-range dependence, governed by the Hurst parameter H (H = 1/2 gives ordinary Brownian motion; H > 1/2 means positively correlated increments).\n- Volterra process: a Gaussian process written as a weighted integral of white noise with a kernel; the Riemann–Liouville variant is one such kernel.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives sufficient conditions under which the scaling limit of nearest-neighbor elephant random walks is a Gaussian Volterra process, and shows that suitable parameter choices yield fractional Brownian motion and Riemann–Liouville fractional Brownian motion with Hurst parameter H > 1/2.",
+    "plain": "This paper studies a simple random walk in which each step tends to copy the walker's own past moves, so the walk has a long memory. The authors ask which smooth, bell-curve-type random paths arise when such walks are zoomed out to a large scale. They give a set of conditions under which the limit is a known family of Gaussian processes, and show that certain parameter choices produce fractional Brownian motion and a closely related variant.",
+    "why": "Fractional Brownian motion is a standard model for random paths with long-range memory, used in fields such as finance, hydrology and physics. The paper connects a discrete, memory-driven walk to this continuous model, which may help explain where such memory comes from; the text does not go beyond this claim."
    },
    "abstract": "We investigate what class of Gaussian processes appears as the scaling limit of nearest-neighbor elephant random walks (ERWs), and consider the problem of how to obtain a long-range memory Gaussian process as the limiting process. We provide a set of sufficient conditions for the scaling limit of nearest-neighbor ERWs to be a Gaussian Volterra process. As an application, we show that nearest-neighbor ERWs with an appropriate choice of parameters scale to a fractional Brownian motion and the Riemann--Liouville fractional Brownian motion with Hurst parameter $H>1/2$.",
    "source": "arxiv"

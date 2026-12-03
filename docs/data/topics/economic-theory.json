@@ -1,7 +1,49 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.04276",
+   "title": "Characterizations of Sequential Scoring Rules in Rank Aggregation",
+   "url": "https://arxiv.org/abs/2612.04276",
+   "authors": [
+    "Patrick Lederer"
+   ],
+   "label": "arXiv:2612.04276v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper gives axiomatic characterizations of four sequential social preference functions (Instant Runoff, Sequential Plurality, and their Veto-based analogues) for rank aggregation, using relaxed versions of Young's axioms for the Kemeny rule plus new proportionality and stability properties.",
+    "plain": "When several people each rank the same options, a voting method must combine those rankings into one group ranking. This paper studies four step-by-step methods of doing that, which work by repeatedly eliminating or counting options, and shows that each can be pinned down by a short list of fairness-style rules. The authors argue these methods are reasonable alternatives to the well-known Kemeny method, which has known problems with stability and proportionality.",
+    "why": "Kemeny's method is a standard reference point in rank aggregation, so offering principled alternatives that address its known weaknesses is of interest to researchers in social choice and in areas that merge rankings, such as search ranking or sports and polling. The text itself is only an abstract, so the strength of the results and their practical uptake cannot be judged from it.",
+    "background": "- Rank aggregation: combining several ordered lists (rankings) into one consensus ordering.\n- Social preference function (SPF): a rule that takes a set of input rankings and returns one or more allowed group rankings.\n- Kemeny rule: a method choosing the ranking that agrees most with the inputs; a common benchmark.\n- Axiomatic characterization: showing a method is the only one satisfying a specific list of desirable properties.\n- Young (1988): a well-known result characterizing the Kemeny rule by such properties.\n- Sequential scoring rules: methods that decide the ranking in stages, e.g. Instant Runoff (repeatedly removing the lowest-ranked option) and Sequential Plurality (repeatedly picking by first-place counts), with veto-based variants that count last places instead.\n- Stability and proportionality: informal fairness-type properties; the abstract says the Kemeny rule fails on these.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In rank aggregation, the goal is to combine multiple input rankings into a single output ranking. In computational social choice, this problem is typically modeled via social preference functions (SPFs), which map profiles of strict and complete input rankings to non-empty sets of output rankings. In this paper, we provide axiomatic characterizations of four sequential SPFs, namely Instant Runoff, Sequential Plurality, and their Veto-based analogues. Our characterizations combine relaxations of the axioms that feature in Young's (1988) influential characterization of the Kemeny rule with novel proportionality and stability properties. These ``Kemeny-style'' characterizations of sequential scoring rules show that they are serious alternatives to the Kemeny rule in rank aggregation, as they share a common normative basis while addressing known stability and proportionality failures of the Kemeny rule.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04080",
+   "title": "A Revealed Preference Approach to Multidimensional Screening",
+   "url": "https://arxiv.org/abs/2612.04080",
+   "authors": [
+    "Maxwell Rosenthal"
+   ],
+   "label": "arXiv:2612.04080v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes a revealed-preference framework for multidimensional screening in which a principal, facing many possible agent preference distributions consistent with observed choices, designs mechanisms that maximize worst-case payoff, and characterizes when \"update\" mechanisms built from vertically differentiated allocations are optimal.",
+    "plain": "A seller or regulator wants to offer contracts to people whose tastes it cannot see directly, but it has records of how a population chose among several menus of options. The paper asks how to design the offer when many different taste patterns fit those records equally well. The author's answer is to pick the offer that does best even under the least favorable of those patterns, and to show that this can beat simply copying one of the menus already seen in the data.",
+    "why": "Screening problems, where a designer infers hidden types to sort people into options, appear in pricing, insurance, taxation and regulation, and this paper offers a way to use choice data without committing to one assumed distribution of preferences. The text does not indicate practical applications or empirical tests, so its real-world reach is uncertain.",
+    "background": "- Screening: a designer offers a menu of options so that different types of people self-select into different ones, without observing their types directly.\n- Multidimensional screening: people differ along more than one hidden trait, which makes the design problem much harder than the one-trait case.\n- Revealed preference: inferring what people value from the choices they actually make.\n- Worst-case (robust) evaluation: scoring a design by its payoff under the least favorable belief consistent with the data, instead of one chosen belief.\n- Vertically differentiated allocations: options that differ in quality or amount in a single ranked sense, so one is uniformly better or worse than another.\n- Mechanism: the set of options and rules a designer offers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper develops a data-driven approach to multidimensional screening. The principal observes a population of decision makers each choose from a finite number of exogenously-specified sets of allocations, and her beliefs about the agent's preferences are informed by this data. In our model, there are a multiplicity of preference distributions that are consistent with the principal's observations. Rather than assign privilege to any one distribution, she evaluates mechanisms by computing their worst-case payoff against the set of distributions that are compatible with the choice data. We show that there are circumstances in which the principal can do better than using a mechanism that recreates one of the choice environments in her data set, even if she has no information about the agent's preferences beyond what is implied by the data. More broadly, we allow for arbitrary domains of preferences, and identify conditions under which update mechanisms that use only allocations that are vertically differentiated from the allocations in the principal's data set are optimal.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01319",
    "title": "Betweenness-based comparability and independence of irrelevant alternatives",
@@ -13,12 +55,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper studies social welfare functions when agents compare alternatives via betweenness preferences, introducing a one-sided comparability condition that implies Arrow's independence of irrelevant alternatives and connecting it to strategy-proofness and Wilson's characterization.",
-    "plain": "This paper is about how a group can combine the preferences of its members into one group ranking when each member's preferences are of a particular kind, called betweenness. The authors propose a new condition, \"one-sided comparability,\" and show that it by itself guarantees a well-known fairness property from social choice theory: whether the group ranks two options does not depend on unrelated options. They also work out which group decision rules satisfy this condition together with other requirements.",
-    "why": "Arrow's independence of irrelevant alternatives is a central property in social choice, so showing that a weaker-looking comparability condition is enough to imply it, and relating it to strategy-proofness, clarifies how these properties fit together. The text does not discuss applications, so its wider significance beyond this theoretical setting is unclear.",
+    "ai": true,
     "background": "- Social welfare function: a rule that turns individual rankings of options into one group ranking.\n- Arrow's independence of irrelevant alternatives (IIA): the group's ranking of two options should depend only on individuals' rankings of those two, not on other options.\n- Betweenness preferences (Grandmont, 1978): a way of comparing sets of options (lotteries) where a mix of two options is ranked between them, rather than assuming the standard expected-utility form.\n- Comparability: a condition on whether preferences over options can be compared at all.\n- Strategy-proofness: no agent gains by misreporting their true preferences.\n- Non-imposition: every ranking of options is achievable by some profile of individual preferences.\n- Dictatorial / null rules: a dictatorial rule follows one fixed agent's preferences; a null rule ignores preferences altogether.\n- Wilson's theorem: a classic result characterizing social welfare functions that satisfy IIA with non-imposition.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies social welfare functions when agents compare alternatives via betweenness preferences, introducing a one-sided comparability condition that implies Arrow's independence of irrelevant alternatives and connecting it to strategy-proofness and Wilson's characterization.",
+    "plain": "This paper is about how a group can combine the preferences of its members into one group ranking when each member's preferences are of a particular kind, called betweenness. The authors propose a new condition, \"one-sided comparability,\" and show that it by itself guarantees a well-known fairness property from social choice theory: whether the group ranks two options does not depend on unrelated options. They also work out which group decision rules satisfy this condition together with other requirements.",
+    "why": "Arrow's independence of irrelevant alternatives is a central property in social choice, so showing that a weaker-looking comparability condition is enough to imply it, and relating it to strategy-proofness, clarifies how these properties fit together. The text does not discuss applications, so its wider significance beyond this theoretical setting is unclear."
    },
    "abstract": "We study preference aggregation when agents compare social preferences using betweenness (Grandmont, 1978). We introduce a new comparability condition, one-sided comparability, and show that it alone implies Arrow's independence of irrelevant alternatives. Building on Wilson's theorem, we characterize social welfare functions satisfying one-sided comparability and non-imposition. We further establish that a social welfare function satisfies strong strategy-proofness and non-imposition if and only if it is strongly dictatorial or null. Consequently, under non-imposition, one-sided comparability is equivalent to independence of irrelevant alternatives on the strict preference domain and to strong strategy-proofness on the weak preference domain.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "In the two-agent case, the paper shows that a comparability condition on betweenness-based social preferences, together with unanimity, implies that one agent must be a dictator.",
-    "plain": "This paper asks how a group of people with different rankings of options can combine them into one group ranking. It studies a setting where each person's comparison of rankings follows a \"betweenness\" rule, meaning one ranking lies between two others. The main result is that, with only two people, a comparability requirement plus unanimity forces the group ranking to follow just one person's view.",
-    "why": "Results of this kind, where a fairness-style requirement collapses into dictatorship, mark the limits of what democratic-style aggregation can achieve. The text does not say how far the result extends beyond two agents, so its wider reach is unclear.",
+    "ai": true,
     "background": "- Social ordering: a complete ranking of options chosen to represent a group.\n- Unanimity: if everyone strictly prefers one option, the group must too.\n- Dictatorship: the group ranking always matches one specific person's ranking.\n- Betweenness (Grandmont, 1978): a relation where one option is \"between\" two others in a preference ordering, used here to compare social orderings.\n- Comparability: a condition requiring that the relevant orderings can be compared under the stated rule.\n- Arrow-style impossibility results: a family of theorems showing that reasonable aggregation rules often force dictatorship.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In the two-agent case, the paper shows that a comparability condition on betweenness-based social preferences, together with unanimity, implies that one agent must be a dictator.",
+    "plain": "This paper asks how a group of people with different rankings of options can combine them into one group ranking. It studies a setting where each person's comparison of rankings follows a \"betweenness\" rule, meaning one ranking lies between two others. The main result is that, with only two people, a comparability requirement plus unanimity forces the group ranking to follow just one person's view.",
+    "why": "Results of this kind, where a fairness-style requirement collapses into dictatorship, mark the limits of what democratic-style aggregation can achieve. The text does not say how far the result extends beyond two agents, so its wider reach is unclear."
    },
    "abstract": "We study preference aggregation when agents compare social orderings based on betweenness (Grandmont, 1978). Our main theorem establishes that a comparability condition combined with unanimity implies dictatorship when the number of agents is two.",
    "source": "arxiv"

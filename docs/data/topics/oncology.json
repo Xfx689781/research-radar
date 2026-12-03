@@ -1,6 +1,6 @@
 {
  "slug": "oncology",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
   {
    "uid": "medrxiv:10.64898/2026.11.30.26369337",
@@ -39,12 +39,12 @@
    "primary_category": "oncology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A machine-learning classifier trained on C-circle assay results and applied to off-target reads from the MSK-IMPACT clinical sequencing panel maps ALT (alternative lengthening of telomeres) across 78,709 tumors in 81 cancer types, and relates ALT to ATRX/DAXX status, RB1 loss, genomic instability, metastasis and outcome.",
-    "plain": "Some cancer cells keep their chromosome ends (telomeres) from wearing down by using a backup copying method called ALT, rather than the enzyme telomerase. Doctors currently have no routine, reliable test for this, so the authors built a computer model that spots ALT from genetic data already collected by a standard tumor sequencing panel. Applied to tens of thousands of tumors, they report that ALT prevalence differs widely between cancer types and that the common genetic markers ATRX and DAXX often miss ALT.",
-    "why": "If validated, this could let routine tumor sequencing flag which patients might respond to ALT-targeted treatments, without a separate assay. The text does not report how well the classifier performs on independent samples or whether it has been tested clinically, so the practical value remains to be shown.",
+    "ai": true,
     "background": "- Telomeres: protective caps at the ends of chromosomes that shorten as cells divide.\n- Telomerase: the usual enzyme that maintains telomeres; most cancers use it.\n- ALT: a telomerase-independent route that lengthens telomeres through DNA recombination; found in roughly 10-15% of cancers, per the abstract.\n- C-circle assay: a lab test that detects the circular DNA fragments characteristic of ALT; used here as the training reference.\n- ATRX/DAXX: genes whose loss is commonly used as a stand-in marker for ALT, which the paper argues is unreliable.\n- Off-target reads: DNA fragments captured by a sequencing panel that were not aimed at the genes of interest; the authors use these as the model's input.\n- Machine-learning classifier: a model trained on labeled examples to predict a category for new samples.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A machine-learning classifier trained on C-circle assay results and applied to off-target reads from the MSK-IMPACT clinical sequencing panel maps ALT (alternative lengthening of telomeres) across 78,709 tumors in 81 cancer types, and relates ALT to ATRX/DAXX status, RB1 loss, genomic instability, metastasis and outcome.",
+    "plain": "Some cancer cells keep their chromosome ends (telomeres) from wearing down by using a backup copying method called ALT, rather than the enzyme telomerase. Doctors currently have no routine, reliable test for this, so the authors built a computer model that spots ALT from genetic data already collected by a standard tumor sequencing panel. Applied to tens of thousands of tumors, they report that ALT prevalence differs widely between cancer types and that the common genetic markers ATRX and DAXX often miss ALT.",
+    "why": "If validated, this could let routine tumor sequencing flag which patients might respond to ALT-targeted treatments, without a separate assay. The text does not report how well the classifier performs on independent samples or whether it has been tested clinically, so the practical value remains to be shown."
    },
    "abstract": "Alternative lengthening of telomeres (ALT) sustains replicative immortality in 10-15% of cancers, yet clinical detection remains limited by the lack of scalable assays and unreliable ATRX/DAXX genetic surrogates. We developed a machine learning classifier using off-target reads from the FDA-authorized MSK-IMPACT sequencing panel, trained against C-circle measurements, and mapped ALT across 78,709 tumors representing 81 cancer types. Predicted ALT prevalence varied by more than 40-fold across lineages, revealing previously unrecognized ALT-positive subsets in cancers traditionally considered ALT-negative. ATRX/DAXX genotype misclassified ALT in both directions, while ATRX helicase-domain missense variants emerged as an ALT-permissive class beyond truncation mutations. ALT was associated with RB1 loss, genomic instability, and lineage-specific patterns of metastasis and clinical outcome. This pan-cancer atlas establishes a scalable approach to identify ALT in routine tumor sequencing, enabling patient stratification for ALT-targeted therapies while providing a resource to study the genetic determinants and biology of this telomere maintenance mechanism.",
    "source": "medrxiv"

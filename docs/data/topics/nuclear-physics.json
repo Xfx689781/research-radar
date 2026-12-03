@@ -1,7 +1,54 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.04065",
+   "title": "Quantifying the thermal resonance contribution to the low-pT pion yield in heavy-ion collisions at the LHC",
+   "url": "https://arxiv.org/abs/2612.04065",
+   "authors": [
+    "Tim Weinreich",
+    "Rossana Facen",
+    "Federica Capellino",
+    "Andrea Dubla",
+    "Silvia Masciocchi",
+    "Ilya Selyuzhenkov"
+   ],
+   "label": "arXiv:2612.04065v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A systematic study of how uncertainties in hadron resonance masses, branching ratios and resonance content affect the low-pT charged pion spectra in 0-5% central Pb-Pb collisions at 2.76 TeV, using the TRENTo + FluiduM + FastReso hybrid model chain.",
+    "plain": "When heavy nuclei are smashed together at very high energy, they briefly form a hot, dense fluid, and the particles that spill out are counted by experiments. Measured numbers of slow-moving pions (a common light particle) come out higher than a leading computer model predicts. This paper asks whether the uncertainty in the known properties of short-lived heavier particles that decay into pions could explain the gap. The authors find that these uncertainties account for only part of the excess.",
+    "why": "The low-momentum pion excess is a long-standing mismatch between data and the standard hydrodynamic picture of the fluid, and this work narrows down one possible cause. The text suggests the remaining gap likely points to additional physics, but it does not identify what that physics is.",
+    "background": "- Heavy-ion collisions at the LHC recreate a quark-gluon plasma, a very hot fluid-like state of matter, for a tiny fraction of a second.\n- Hybrid hydrodynamic models describe the fluid's expansion and then convert it into particles; here the chain is TRENTo (initial conditions), FluiduM (fluid evolution), and FastReso (decay of unstable resonances).\n- Resonances are short-lived heavier particles that decay into pions and other hadrons, so their decays add to the final pion count.\n- Transverse momentum (pT) is the sideways momentum of a particle; the low-pT region is where the excess appears.\n- Branching ratios are the fractions of a particle's decays that go into each possible final state; masses and branching ratios have experimental uncertainties.\n- Centrality 0-5% means the most head-on collisions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Experimental measurements of the transverse momentum spectra in heavy-ion collisions at the LHC and top RHIC energies show an excess of low-transverse-momentum pions compared to state-of-the-art hybrid hydrodynamic model calculations. Since resonance decays contribute substantially to the pion yield, an incomplete treatment of the experimental uncertainties of the resonance parameters is a possible source of this discrepancy. In this work, we systematically investigate the sensitivity of the charged pion pT spectra in Pb-Pb collisions at 2.76 TeV in the 0-5% centrality class to the considered hadron resonance`s content and to uncertainties in masses and branching ratios within the TRENTo + FluiduM + FastReso framework. Our results show that resonance-parameter uncertainties can account for only part of the observed pion excess, indicating that the discrepancy between experimental data and hybrid hydrodynamic calculations at low pT cannot be explained solely by uncertainties in the hadronic resonance sector and likely requires additional physical mechanisms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02698",
+   "title": "Shell Model Methods, Statistical Nuclear Reactions, and Beta-delayed Neutron Emission",
+   "url": "https://arxiv.org/abs/2612.02698",
+   "authors": [
+    "Oliver Gorton"
+   ],
+   "label": "arXiv:2612.02698v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A PhD dissertation that combines shell-model nuclear structure calculations with statistical reaction codes to test hypotheses about beta-delayed neutron emission, using 94Rb as a case study.",
+    "plain": "The paper looks at a type of radioactive decay in which an unstable atomic nucleus first emits an electron and then ejects a neutron. Current models often fail to match experiments on how often this happens. The author tests three possible explanations and builds new computer tools that join two kinds of modeling, then argues for this combined approach using rubidium-94 as an example.",
+    "why": "Beta-delayed neutron emission matters for understanding how heavy elements form in stars (the r-process) and for predicting the decay of fission products in reactors. The text does not report specific results or numbers, so its practical impact is unclear from this excerpt alone.",
+    "background": "- Beta decay: a nucleus turns a neutron into a proton and emits an electron.\n- Beta-delayed neutron emission: in some cases the new nucleus is so energetic it ejects a neutron right away.\n- Shell model: a quantum-mechanical method that describes how protons and neutrons are arranged inside a nucleus.\n- Statistical reaction codes: software that estimates how a excited nucleus will shed energy by emitting particles, treating it as a large, many-level system.\n- r-process: rapid neutron capture in stellar explosions that produces many heavy elements.\n- Fission fragments: the pieces left when heavy nuclei split apart.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "An ongoing problem in nuclear physics is our ability to predict the rate of neutron and gamma emission of short-lived nuclei. This is especially true for beta-delayed neutron emission, an important but understudied reaction relevant to r-process nucleosynthesis and the decay of fission fragments. In this dissertation, I examine three hypotheses to explain this puzzling discrepancy between our models and experimental results. To improve our predictive capabilities, I have developed a suite of new computational tools which combine nuclear structure from the shell model with statistical reaction codes. Finally, I argue in favor of such a unified framework, and I use the beta-delayed neutron emission of 94Rb as a case study.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01361",
    "title": "Sub-Threshold $\\mathrm{^{99m}Tc}$ Production Suggests Formation of a Bound Dineutron State",
@@ -25,12 +72,12 @@
    "primary_category": "nucl-ex",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Sub-threshold measurements of 100Mo(p,2n)99mTc activity are interpreted as possible evidence for a bound two-neutron (dineutron) state, with the binding energy constrained to about 1.5–2.5 MeV using Big Bang nucleosynthesis limits from earlier studies.",
-    "plain": "The paper asks whether two neutrons can stick together as a short-lived pair inside atomic nuclei. The authors bombarded enriched molybdenum-100 targets with protons at energies too low for the usual reaction to make technetium-99m, and still detected a clear amount of it. They say this extra signal, after subtracting all known background reactions, points toward a bound pair of neutrons and gives an estimate of how tightly they would be held together.",
-    "why": "Whether two neutrons can form a bound state has long been debated, and a confirmed bound state would change how nuclear forces are modeled. The text does not show how firm the result is: the conclusion depends on background subtraction and on combining with limits from earlier cosmology calculations, so independent checks would matter.",
+    "ai": true,
     "background": "- Nuclear reaction threshold: the minimum beam energy needed for a reaction to occur; here 7.8 MeV for the usual route.\n- Sub-threshold: measured below that minimum energy, where the standard route should be forbidden.\n- Dineutron: a pair of neutrons treated as a single unit; a bound one would be a very short-lived state.\n- Binding energy: the energy needed to pull the pair apart; the paper's estimate is 1.5–2.5 MeV.\n- Tc-99m: a metastable form of technetium that emits detectable radiation and is widely used in medical imaging.\n- Big Bang nucleosynthesis: the early-universe chemistry of light elements, used here to set upper limits on the binding energy.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Sub-threshold measurements of 100Mo(p,2n)99mTc activity are interpreted as possible evidence for a bound two-neutron (dineutron) state, with the binding energy constrained to about 1.5–2.5 MeV using Big Bang nucleosynthesis limits from earlier studies.",
+    "plain": "The paper asks whether two neutrons can stick together as a short-lived pair inside atomic nuclei. The authors bombarded enriched molybdenum-100 targets with protons at energies too low for the usual reaction to make technetium-99m, and still detected a clear amount of it. They say this extra signal, after subtracting all known background reactions, points toward a bound pair of neutrons and gives an estimate of how tightly they would be held together.",
+    "why": "Whether two neutrons can form a bound state has long been debated, and a confirmed bound state would change how nuclear forces are modeled. The text does not show how firm the result is: the conclusion depends on background subtraction and on combining with limits from earlier cosmology calculations, so independent checks would matter."
    },
    "abstract": "We investigate the possible formation of a bound dineutron $^2\\mathrm{n}$ via the $\\mathrm{^{100}Mo(p,\\,^{2}n)^{99m}Tc}$ nuclear reaction by performing sub-threshold cross-section measurements of the $\\mathrm{^{100}Mo(p,{2n})^{99m}Tc}$ nuclear reaction. The escape of a dineutron in the outgoing channel would effectively lower the $7.8 \\, \\text{MeV}$ threshold of the $\\mathrm{^{100}Mo(p,{2n})^{99m}Tc}$ reaction by its binding energy. Following the irradiation of highly enriched $\\mathrm{^{100}Mo}$ targets with proton beams below the threshold energy, significant $\\mathrm{^{99m}Tc}$ activity was observed, after accounting for all known proton and neutron-induced nuclear reactions as background contributions. This observation suggests the formation of a bound dineutron state. Combining our experimental observations with upper limits obtained from Big Bang nucleosynthesis calculations reported in previous studies, we constrain the dineutron binding energy to $1.5(7) \\, \\text{MeV} \\lesssim B_{^2\\mathrm{n}} \\lesssim 2.5 \\, \\text{MeV}$.",
    "source": "arxiv"
@@ -49,12 +96,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "This paper extends a Dyson-Schwinger many-body framework for neutron-star matter by solving the full frequency-momentum dependence of the renormalization functions together with lowest-order vertex corrections, refitting quantum hadrodynamics parameters, and matching to a realistic crust equation of state.",
-    "plain": "Neutron stars are extremely dense stellar remnants, and predicting their size and maximum mass depends on how nuclear matter behaves at high density. This study improves an earlier theoretical calculation by including effects it had previously left out, and then computes how large neutron stars of different masses should be. The authors report that their models give radii consistent with a very small neutron star (HESS J1731-347) and a maximum mass near 2.5 solar masses, which they say can accommodate all currently known massive neutron stars.",
-    "why": "Neutron-star radii and maximum masses are key observables that constrain the behavior of dense matter, and the paper claims its refined model addresses earlier overestimates of radius and tidal deformability. Whether this holds up depends on how the approximations and fitted parameters are tested, which the summary text alone does not show; the link to observations should be read as a reported agreement, not a settled result.",
+    "ai": true,
     "background": "- Neutron stars: collapsed stellar cores about 1.4 times the Sun's mass packed into roughly 10–12 km across; their size and maximum mass depend on the equation of state (how pressure relates to density).\n- Equation of state: the rule linking pressure, density and energy in matter, used to build neutron-star models.\n- Dyson-Schwinger equations: a nonperturbative method from quantum field theory that describes how particles' effective properties are dressed by interactions in a many-body medium.\n- Renormalization functions and vertex corrections: mathematical quantities describing how particle propagation and interactions are modified by the surrounding medium; the paper now keeps their full dependence on energy and momentum.\n- Quantum hadrodynamics: a relativistic effective model of nuclear matter with parameters fixed by known nuclear properties such as saturation density.\n- Tidal deformability: how easily a neutron star is stretched by a companion's gravity, inferred from gravitational-wave observations.\n- Crust: the thin outer layer of a neutron star with a different, lower-density equation of state, which must be joined smoothly to the dense core.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper extends a Dyson-Schwinger many-body framework for neutron-star matter by solving the full frequency-momentum dependence of the renormalization functions together with lowest-order vertex corrections, refitting quantum hadrodynamics parameters, and matching to a realistic crust equation of state.",
+    "plain": "Neutron stars are extremely dense stellar remnants, and predicting their size and maximum mass depends on how nuclear matter behaves at high density. This study improves an earlier theoretical calculation by including effects it had previously left out, and then computes how large neutron stars of different masses should be. The authors report that their models give radii consistent with a very small neutron star (HESS J1731-347) and a maximum mass near 2.5 solar masses, which they say can accommodate all currently known massive neutron stars.",
+    "why": "Neutron-star radii and maximum masses are key observables that constrain the behavior of dense matter, and the paper claims its refined model addresses earlier overestimates of radius and tidal deformability. Whether this holds up depends on how the approximations and fitted parameters are tested, which the summary text alone does not show; the link to observations should be read as a reported agreement, not a settled result."
    },
    "abstract": "Dyson-Schwinger equations provide a nonperturbative field-theoretical framework to incorporate quantum many-body effects in dense matter beyond conventional relativistic mean-field theory. In a recent work, this framework was adopted to investigate the influence of nuclear quantum many-body effects on the equation of state of neutron stars, where the momentum dependence of renormalization functions $A_{0,1,2}(p_0,|\\mathbf{p}|)$ and the vertex corrections to the nucleon self-energy were omitted. Those calculations gave rise to predictions broadly consistent with astrophysical observations but tended to yield overly large neutron-star radii and excessively high tidal deformabilities, in part due to the lack of a self-consistent core-crust treatment. To quantify the uncertainties from such approximations and improve the theoretical description, here we relax both simplifications and solve the coupled equations of $A_{0,1,2}(p_0,|\\mathbf{p}|)$ with full frequency-momentum dependence together with the lowest-order vertex corrections. We refit the parameters of quantum hadrodynamics models, constrained by the empirical saturation properties of nuclear matter. We furthermore implement smooth matching between the core and realistic crust equations of state. With the resulting unified equation of state, we compute the mass--radius relation of neutron stars and the tidal deformability $\\Lambda_{1.4}$. Our theoretical results are in reasonable agreement with astrophysical observations. In particular, our models produce neutron-star radii compatible with the extremely small radius ($R \\approx 10.4\\,\\mathrm{km}$) of the recently observed ultra-low-mass neutron star HESS J1731-347 ($M \\approx 0.77\\,M_\\odot$). Remarkably, the same models support a maximum neutron-star mass up to $M_{\\mathrm{TOV}} \\approx 2.5\\,M_\\odot$, which can accommodate all currently known massive neutron stars.",
    "source": "arxiv"

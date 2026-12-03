@@ -1,7 +1,91 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.01.26369439",
+   "title": "Rising Carbapenem Non-Susceptibility and Difficult-to-Treat Resistance in Sterile Body Fluid Cultures: A 12-Year Surveillance Study in Southern Saudi Arabia",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369439v1",
+   "authors": [
+    "Shabi, Y.",
+    "Alharbi, N. A.",
+    "Assiri, R. A.",
+    "Somily, A. M.",
+    "Binkhamis, K.",
+    "Alqahtani, A. J.",
+    "Mohamed, S.",
+    "Alshahre, A. H.",
+    "Bosaily, A. J. M.",
+    "Alshahrani, M. M.",
+    "Tahtouh, E.",
+    "Asiri, N. y. A.",
+    "Al-Atif, H. M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.01.26369439 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A 12-year retrospective culture surveillance study of non-CSF sterile body fluid bacterial isolates from hospitalized patients aged 12 and older at a single hospital in southern Saudi Arabia, reporting species mix, resistance patterns, and temporal trends (2013 to August 2024).",
+    "plain": "Hospitals test fluids that should normally be free of germs, such as blood-free body fluids from the abdomen, chest, or joints, to find the bacteria causing infections and which drugs still work against them. This study looked back at 739 such bacterial samples from 657 adult and teenage patients at one hospital in southern Saudi Arabia over about 12 years. It found that most were gram-negative bacteria, and that resistance to several antibiotic classes, especially carbapenems and fluoroquinolones, rose over the period.",
+    "why": "Rising resistance to last-line antibiotics such as carbapenems limits the choices doctors have when treating serious infections before test results are back. The findings are from one hospital, so they may not represent the wider region, but they support tracking resistance by specimen type and guiding antibiotic stewardship efforts.",
+    "background": "- Sterile body fluid: normally germ-free fluids (e.g., peritoneal, pleural, joint fluid), where any bacteria are usually significant.\n- Gram-negative vs gram-positive bacteria: a lab staining classification; gram-negative bacilli here are rod-shaped germs with an outer membrane, including E. coli and Klebsiella.\n- Antimicrobial non-susceptibility: the lab result that a germ is \"intermediate\" or \"resistant\" to a drug, meaning it may not respond to standard doses.\n- Carbapenems and fluoroquinolones: broad-spectrum antibiotic classes; carbapenems are often reserved for serious infections.\n- Difficult-to-treat resistance: resistance to all first-line options in a standard panel, leaving few treatment choices.\n- AAPC (average annual percentage change): the average yearly rate of change in a trend, fitted with a regression model; the 95% CI shows the uncertainty range.\n- Stewardship: programs that guide appropriate antibiotic use.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Introduction: Antimicrobial resistance surveillance from sterile body fluid cultures can inform empiric therapy and stewardship, but specimen-specific longitudinal data from Saudi Arabia are limited. We described microbiologic composition, antimicrobial non-susceptibility, and 12-year temporal trends among non-cerebrospinal fluid (non-CSF) sterile body fluid bacterial isolates from hospitalized patients. Methodology: This retrospective culture-based surveillance study included hospitalized patients aged [&ge;]12 years at Aseer Central Hospital, southern Saudi Arabia, with eligible non-CSF sterile body fluid cultures collected from 2013 through August 2024. Repeat isolates of the same species from the same patient within 14 days were excluded. Intermediate and resistant results were classified as non-susceptible. Segmented binomial regression estimated average annual percentage change (AAPC) with 95% confidence intervals (CIs). Results: Among 739 isolate-episodes from 657 patients, gram-negative bacilli (GNB) accounted for 72.9%. The predominant species were Escherichia coli (25.4%), Klebsiella pneumoniae (19.4%), Acinetobacter baumannii (7.6%), and Pseudomonas aeruginosa (6.8%). Gram-positive cocci decreased over time (AAPC, -4.8%; 95% CI, -8.0 to -1.6), whereas K. pneumoniae increased (AAPC, 7.3%; 95% CI, 0.8-13.8). Fluoroquinolone non-susceptibility (51.3%; AAPC, 4.5%), carbapenem non-susceptibility (32.5%; AAPC, 9.4%), and difficult-to-treat resistance (26.0%; AAPC, 9.8%) increased. Extended-spectrum cephalosporin non-susceptibility among Enterobacterales was common (57.1%) but showed no significant trend. Conclusions: Non-CSF sterile body fluid isolates were predominantly GNB, with increasing fluoroquinolone and carbapenem non-susceptibility and difficult-to-treat resistance, supporting specimen-specific surveillance and stewardship attention to resistant GNB.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.11.30.26369299",
+   "title": "Anti-rotavirus antibody before and after ROTARIX associated with risk of severe rotavirus gastroenteritis in infants",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369299v1",
+   "authors": [
+    "Lemire, G.",
+    "Brackett, C.",
+    "Woodyear, S.",
+    "Seaton, K. E.",
+    "Sawant, S.",
+    "Wilson, E.",
+    "Pablo, J. V.",
+    "Robles, J. M.",
+    "Teng, A. A.",
+    "Shandling, A. D.",
+    "Edgar, J. M.",
+    "Hu, K.",
+    "Oberai, A.",
+    "Yee, A.",
+    "Liang, X.",
+    "Huffer, B.",
+    "Quigley, C.",
+    "Carnacchi, A.",
+    "Do, B.",
+    "Goodman, D.",
+    "Qureshi, M. U.",
+    "Slager, D. L.",
+    "Beatman, E.",
+    "Hyrien, O.",
+    "Cryz, S.",
+    "Gast, C.",
+    "Campo, J. J.",
+    "Kwatra, G.",
+    "Caddy, S. L.",
+    "Tomaras, G.",
+    "Fiore-Gartland, A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.30.26369299 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Serum from infants in a Phase 3 trial, sampled before and after ROTARIX or an injectable trivalent P2-VP8 candidate, was profiled for anti-rotavirus antibody types and function to find markers linked to risk of severe rotavirus gastroenteritis.",
+    "plain": "Rotavirus is a common cause of severe diarrhea in babies, and the ROTARIX vaccine is given by mouth to prevent it. Researchers took blood samples from infants in a clinical trial and measured several kinds of immune antibodies to see which ones were linked to whether a child later got severe disease. Among children who got ROTARIX, higher levels of one antibody type, IgA, after vaccination were tied to lower risk, but this link did not appear in children who got the injected candidate vaccine.",
+    "why": "The text suggests a possible reason ROTARIX may work less well in some infants: antibodies passed from the mother may get in the way of the vaccine's immune response. This could help guide future vaccine design, though the text does not show that the findings would change current practice.",
+    "background": "Rotavirus causes severe diarrhea (gastroenteritis) in infants and young children. ROTARIX is an oral live vaccine. Antibodies are immune proteins; IgA and IgG are classes of them, and IgG has subclasses such as IgG3. Neutralization means antibodies block a virus from infecting cells. Tertiles split study participants into three equal-sized groups by level. Maternally derived antibody is antibody a baby receives from its mother before birth. Biomarkers are measurable signs linked to an outcome, not proof of cause.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Serum samples obtained from infants pre-and post-immunization with either oral ROTARIX or an experimental, injectable trivalent P2-VP8 vaccine candidate (TV P2-VP8) in a Phase 3 efficacy trial were evaluated for anti-rotavirus antibody to identify prospective biomarkers associated with risk of severe rotavirus gastroenteritis (SRVGE). Assays assessed binding antibodies, intracellular and extracellular neutralization of rotavirus, antibody-dependent cellular phagocytosis (ADCP), and full proteome antibody specificities. Among ROTARIX recipients, higher post-vaccination anti-rotavirus IgA was associated with reduced risk of SRVGE, while no such association was observed for the TV P2-VP8 group. Additional post-ROTARIX correlates of reduced risk included FcR engagement and anti-VP6 and anti-VP8 IgG3. At baseline, elevated extracellular neutralization was associated with increased risk of SRVGE in the ROTARIX group. Intracellular neutralization was also associated with increased risk, with infants in the highest tertile having a significantly higher risk of SRVGE than infants in the lowest tertile. These results are consistent with published hypotheses that maternally derived antibody interferes with the ability of ROTARIX to engender a protective immune response. Taken together, this study expands our understanding of anti-rotavirus immunity and helps to inform improvement of rotavirus vaccination strategies.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.11.24.26368765",
    "title": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial",
@@ -39,12 +123,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A pilot study applies a long-read amplicon sequencing panel (NOMADS, adapted to PacBio) to dried blood spots from 319 children in the R21/Matrix-M Phase III trial, characterising full-length PfCSP and nine other P. falciparum loci and inferring polyclonality.",
-    "plain": "Malaria vaccines now being rolled out in Africa target a protein on the malaria parasite, and there is a concern that the parasite could evolve versions that the vaccine no longer recognises. In this pilot, researchers read the genetic sequences of the parasite from finger-prick blood spots taken from 319 young children in a vaccine trial in Burkina Faso, Mali and Kenya. They found a lot of genetic variation, including in the vaccine-target region, and about half of the infections appeared to contain more than one parasite strain.",
-    "why": "Vaccine escape by parasite genetic change is a question that matters for how long liver-stage malaria vaccines stay useful, and this paper provides a new dataset of parasite genetic variation in the populations where the vaccines are used. The authors state that the pilot is too small to detect real vaccine-escape effects, so the work is best read as a method and resource rather than evidence of resistance.",
+    "ai": true,
     "background": "- Malaria is caused by Plasmodium parasites; P. falciparum is the most deadly species.\n- The R21/Matrix-M vaccine targets the circumsporozoite protein (CSP), a surface protein the parasite uses early in infection, in its liver stage.\n- Vaccine escape means the parasite changing so that vaccine-induced immunity no longer works well.\n- Amplicon sequencing: copying and reading specific chosen gene regions rather than whole genomes; long-read platforms (PacBio) read longer stretches, so full-length gene variants can be seen at once.\n- Dried blood spots are small blood samples on filter paper, used to store DNA from field studies.\n- Polyclonal infection means one person carries several genetically distinct parasite strains at once.\n- Haplotype means a combination of variants that sit together on the same DNA molecule.\n- NANP/NVDP are repeat motifs of amino acids within CSP; repeats are short sequences that repeat in tandem.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A pilot study applies a long-read amplicon sequencing panel (NOMADS, adapted to PacBio) to dried blood spots from 319 children in the R21/Matrix-M Phase III trial, characterising full-length PfCSP and nine other P. falciparum loci and inferring polyclonality.",
+    "plain": "Malaria vaccines now being rolled out in Africa target a protein on the malaria parasite, and there is a concern that the parasite could evolve versions that the vaccine no longer recognises. In this pilot, researchers read the genetic sequences of the parasite from finger-prick blood spots taken from 319 young children in a vaccine trial in Burkina Faso, Mali and Kenya. They found a lot of genetic variation, including in the vaccine-target region, and about half of the infections appeared to contain more than one parasite strain.",
+    "why": "Vaccine escape by parasite genetic change is a question that matters for how long liver-stage malaria vaccines stay useful, and this paper provides a new dataset of parasite genetic variation in the populations where the vaccines are used. The authors state that the pilot is too small to detect real vaccine-escape effects, so the work is best read as a method and resource rather than evidence of resistance."
    },
    "abstract": "With the rollout of effective liver-stage vaccines against Plasmodium falciparum (P. falciparum) malaria across sub-Saharan Africa, a major concern is that parasite populations might evolve genetic forms of vaccine resistance. Here, we describe a pilot project to sequence the PfCSP gene, which encodes the major immunological target of the currently approved vaccines, and nine other gene regions in infections of children in the R21/Matrix-M vaccine Phase III trial. Our approach uses DNA extracted from study dried blood spots, and adapts the recently-developed NOMADS long-read amplicon panel to the PacBio platform. We develop a pipeline to call full-length amino acid sequences and infer polyclonality, and apply this to a single clinical infection from each of 319 children recruited at age 5-17 months, from four study sites in Burkina Faso, Mali, and Kenya. Approximately half of these infections are inferred to be polyclonal; we observed lower levels of polyclonality in infections of R21-vaccinated individuals, and in individuals who experienced fewer episodes in the year following vaccination. At CSP, we find that no study haplotype perfectly matches the full CSP reference coding sequence, and only 8% fully match the vaccine-encoded C-terminal sequence. The majority of haplotype variation was observed in the central NANP/NVDP repeat (37-46 repeats), in the Th2R and Th3R epitope regions, and at a common 19-residue deletion variant. No major differences in variant frequencies were observed between R21-vaccinated and control participants, but we caution that these pilot data are not sufficiently powered to detect plausible true vaccine escape effects. Our data provide a new resource of P. falciparum haplotype data across CSP and multiple other loci in these populations, and we illustrate this by analysing antimalarial resistance profiles in detail. The methods described here are now being applied across more than 4,500 trial timepoints in the R21/Matrix-M Phase III study.",
    "source": "medrxiv"
@@ -74,12 +158,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A South African observational comparison of tuberculosis (TB) cases among people who smoke drugs, found through active peer-driven case finding versus self-referral, reporting lower bacterial load on smear, longer culture time-to-positivity, and less lung involvement in the actively found group.",
-    "plain": "Tuberculosis is a lung infection that spreads through the air, and people who smoke drugs often reach care late or not at all. This study looked at 188 people with lab-confirmed TB in Worcester, South Africa, comparing 134 who came forward on their own with 54 who were found through peer recruitment, where participants referred others from their networks. The researchers found that the peer-found group had less advanced disease on several measures, though the text describes these as associations from a single study.",
-    "why": "The work speaks to whether going to hard-to-reach communities can catch TB earlier, which matters for limiting spread. The text does not show that earlier detection actually reduces transmission; the authors suggest this as a possibility, and the study design cannot confirm it.",
+    "ai": true,
     "background": "- Tuberculosis (TB): a bacterial infection, usually of the lungs, that spreads through coughing and breathing.\n- Passive case finding: waiting for people with symptoms to come to a clinic.\n- Active case finding: going out to look for cases, here through peer referral networks.\n- Smear test: a microscope check of sputum for bacteria; \"smear positive\" means many bacteria were visible.\n- Culture time-to-positivity: how many days a sample takes to grow bacteria in the lab; longer times usually mean fewer bacteria.\n- Adjusted odds ratio: a measure of how much more or less likely an outcome is in one group after accounting for other factors.\n- Subclinical TB: infection with no or few obvious symptoms yet.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A South African observational comparison of tuberculosis (TB) cases among people who smoke drugs, found through active peer-driven case finding versus self-referral, reporting lower bacterial load on smear, longer culture time-to-positivity, and less lung involvement in the actively found group.",
+    "plain": "Tuberculosis is a lung infection that spreads through the air, and people who smoke drugs often reach care late or not at all. This study looked at 188 people with lab-confirmed TB in Worcester, South Africa, comparing 134 who came forward on their own with 54 who were found through peer recruitment, where participants referred others from their networks. The researchers found that the peer-found group had less advanced disease on several measures, though the text describes these as associations from a single study.",
+    "why": "The work speaks to whether going to hard-to-reach communities can catch TB earlier, which matters for limiting spread. The text does not show that earlier detection actually reduces transmission; the authors suggest this as a possibility, and the study design cannot confirm it."
    },
    "abstract": "Introduction Early identification and treatment of tuberculosis (TB) disease are critical to reducing community transmission and improving outcomes. Methods We compared characteristics of people who smoke drugs (PWSD) with microbiologically confirmed TB (N=188) in Worcester South Africa: diagnosed through passive case finding (PCF; self-referral, N=134) or active case finding (ACF; respondent-driven peer recruitment, N=54). Descriptive statistics and adjusted regression models compared participant characteristics, smear grade, culture time-to-positivity (TTP), and radiographic disease burden by approach. Results Participants were predominantly male (N=151, 80.3%), unemployed (N=156, 83.0%), and previously imprisoned (N=115, 61.2%). Compared with PCF, ACF participants were more likely to have a history of imprisonment (adjusted odds ratio [aOR] 7.94, 95%CI 2.97, 21.33), have less education (aOR 0.35, 95%CI 0.16, 0.75), and were less underweight (aOR 0.34, 95%CI 0.16, 0.73). ACF participants were 88% less likely smear positive (aOR 0.12, 95%CI 0.05, 0.28, p<0.01), had 1.43 days longer culture TTP (exp[beta] 1.43, 95%CI 1.21,1.7, p<0.01), and 39% lower percent lung involvement (beta -0.39, 95%CI -0.73,-0.04, p=0.03). Conclusion ACF can identify early, subclinical TB among vulnerable populations such as PWSD, who might otherwise delay care. By reaching different subpopulations and earlier than PCF, ACF could reduce transmission among hard-to-reach groups.",
    "source": "medrxiv"

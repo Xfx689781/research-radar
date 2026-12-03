@@ -1,7 +1,54 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.02586",
+   "title": "Fractionalized Excitations in Gapless Topological Phases",
+   "url": "https://arxiv.org/abs/2612.02586",
+   "authors": [
+    "Francisco Divi",
+    "Dominic V. Else"
+   ],
+   "label": "arXiv:2612.02586v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper develops a general theory of fractionalized excitations in two-dimensional gapless phases and quantum critical points using premodular tensor categories, identifying three types (I gapless; II and III gapped) and classifying how microscopic symmetries can fractionalize in each.",
+    "plain": "Physicists have a well-developed description of how particles can split into pieces with fractional properties in systems that have an energy gap. This paper extends that description to systems without a gap, where energy levels can be arbitrarily close to zero, including the special critical points between phases. The authors report that such systems can have three kinds of fractional excitations, and they work out how symmetries of the underlying system can be fractionalized in each case.",
+    "why": "Gapless and critical phases are harder to classify than gapped ones, so a general framework for them fills a real gap in the theory. The text also links the results to mixed-state topological phases, a related area of current interest, though the abstract does not show how far that connection extends.",
+    "background": "- Gapped vs gapless: a gapped system has a minimum energy cost to excite it; a gapless one does not, so low-energy excitations exist at any scale.\n- Topological phase: a phase of matter whose key properties depend on global structure and are robust to local disturbances.\n- Anyons / braiding statistics: exotic particles in 2D whose exchange behaviour is neither bosonic nor fermionic.\n- Fractional quantum numbers: charges or similar labels that take fractional values, such as those in the fractional quantum Hall effect.\n- Symmetry fractionalization: when a symmetry of the system acts on excitations in a fractional way.\n- Tensor categories: an algebraic language for classifying anyons and their fusion rules; premodular categories are a generalization that allows some excitations to be non-braiding.\n- Quantum critical point: a transition point between two phases of matter where the system is gapless.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Both gapped and gapless phases of matter can host fractionalized excitations which can exhibit exotic braiding statistics and fractional quantum numbers. While a general treatment of fractionalization has been developed for gapped topological phases in two spatial dimensions, it does not apply to gapless systems. In this paper, we develop a general theory of fractionalization in gapless phases of matter (or quantum critical points) in two spatial dimensions, based on the mathematical formalism of premodular tensor categories. We find that there can actually be three different classes of fractionalized excitations, which we call types I, II, and III, with type I being gapless, and types II and III being gapped. Only type II exists in gapped topological phases. We show that all three types can carry fractional quantum numbers under microscopic symmetries, and give the general classification of such symmetry fractionalization. Finally, we discuss close parallels with properties of mixed-state topological phases.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02573",
+   "title": "Mixed-State and Gapless Topological Phases: a Unified Framework",
+   "url": "https://arxiv.org/abs/2612.02573",
+   "authors": [
+    "Rui Wen",
+    "Alison Warman",
+    "Francisco Divi",
+    "Dominic V. Else",
+    "Sakura Schafer-Nameki"
+   ],
+   "label": "arXiv:2612.02573v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Proposes a SymTFT-based framework that classifies mixed-state topological phases under general (including non-invertible) microscopic symmetries, arguing for a one-to-one correspondence with gapless topological phases via condensable algebras in the SymTFT, and checks this in 1+1d and 2+1d.",
+    "plain": "This paper looks at topological phases of matter in systems that are not in a pure, isolated quantum state but are mixed, as happens when a system is disturbed by noise or open-system dynamics. The authors propose a general way to sort these mixed phases into classes using a higher-dimensional \"bulk\" theory that encodes the symmetry. They argue that these mixed phases correspond one-to-one with gapless topological phases, and they test this in one and two spatial dimensions.",
+    "why": "It offers a single organizing principle linking two areas (mixed states from noise and gapless systems) that had been studied separately, which may help classify phases in open quantum systems. The text does not show how far the approach extends beyond the cases it checks, so its general scope should be read as a proposal.",
+    "background": "- Topological phase: a phase of matter whose key properties do not change under smooth deformations, often robust to local disturbances.\n- Mixed state: a statistical mixture of quantum states, typical of systems coupled to an environment (decoherence), as opposed to a pure state.\n- Gapless system: a system whose energy spectrum has no gap above the ground state, so excitations can be arbitrarily low in energy.\n- Symmetry: a transformation (e.g., a global phase rotation) that leaves the system unchanged; \"strong\" and \"weak\" symmetry differ in how they act on mixed states.\n- Quantum channel: a physical process that maps one quantum state to another, such as noise.\n- SymTFT (symmetry topological field theory): a higher-dimensional topological theory whose boundary encodes a symmetry; a condensable algebra is a set of excitations that can be consistently condensed at that boundary.\n- Pre-modular categories: algebraic structures used to classify 2+1d topological orders.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Topological phases of gapped and gapless quantum many-body systems at zero temperature have been explored extensively, leading to numerous classification results. For mixed states, such as those produced by decoherence and open-system dynamics, a systematic analysis has so far been lacking. In this paper, we propose a general framework from the Symmetry Topological Field Theory (SymTFT) to classify mixed-state topological phases in any spatial dimension, enriched by general, including non-invertible, microscopic symmetries. The crucial feature is that despite their different physical interpretations, both gapless topological phases and topological mixed-state phases are characterized by the same data, namely a condensable algebra in the SymTFT for the microscopic symmetry $\\mathcal{C}$. Consequently, there is a one-to-one correspondence between gapless and mixed-state topological phases. We evidence this proposal concretely in 1+1d, where it agrees with known classifications of mixed topological phases, and 2+1d, where we recover the classification of mixed topological orders in terms of pre-modular categories, and extend it to mixed symmetry-enriched topological orders. Our general results, including the gapless-mixed one-to-one correspondence, are based on enforcing the microscopic symmetry as a strong symmetry of the channels that are used to relate different mixed states. However, in the case of group symmetries, we show that the classification based on weakly symmetric channels can also be derived as a consequence. We furthermore propose that connectivity of mixed phases under strongly symmetric local quantum channels is captured by maps between condensable algebras.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01370",
    "title": "Scatterings of ultracold atoms in mixed dimensions",
@@ -14,12 +61,12 @@
    "primary_category": "cond-mat.quant-gas",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A theoretical study of two-body collisions between ultracold atoms where one atom moves freely in three dimensions and the other is trapped in a quasi-two- or quasi-one-dimensional harmonic well, computing elastic and inelastic cross sections and scattering parameters at low energy.",
-    "plain": "The paper looks at what happens when two atoms cooled to near absolute zero collide, but one atom is confined by a trap so it can only move freely in fewer dimensions, while the other roams in three. The authors define the collision measures for this \"mixed-dimension\" setup and compute them numerically. They report a series of resonances (sharp peaks in the collision response) as the strength of the interaction is varied, and give approximate formulas for where these peaks occur.",
-    "why": "Mixed-dimension collisions are a setting where cold-atom experiments can probe few-body physics in controlled geometries, so the results may guide such experiments. The text does not describe specific experiments, so the practical reach is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Ultracold atoms: atomic gases cooled to within millionths of a degree of absolute zero, used as controllable quantum test systems.\n- Scattering: how two particles deflect or change state when they collide; a cross section measures how likely that is.\n- Scattering length (a): a single number summarizing the strength of the short-range interaction between two atoms; its inverse 1/a tunes the interaction.\n- Resonance: a sharp enhancement of a collision quantity at particular interaction strengths.\n- Harmonic trap: a confining potential shaped like a spring, which can squeeze motion to two or one effective dimensions when the trap is tight.\n- Elastic vs. inelastic: whether colliding particles keep their internal energy state or change it.\n- Low-energy regime: collisions at very small kinetic energy, where only the simplest scattering parameters matter.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical study of two-body collisions between ultracold atoms where one atom moves freely in three dimensions and the other is trapped in a quasi-two- or quasi-one-dimensional harmonic well, computing elastic and inelastic cross sections and scattering parameters at low energy.",
+    "plain": "The paper looks at what happens when two atoms cooled to near absolute zero collide, but one atom is confined by a trap so it can only move freely in fewer dimensions, while the other roams in three. The authors define the collision measures for this \"mixed-dimension\" setup and compute them numerically. They report a series of resonances (sharp peaks in the collision response) as the strength of the interaction is varied, and give approximate formulas for where these peaks occur.",
+    "why": "Mixed-dimension collisions are a setting where cold-atom experiments can probe few-body physics in controlled geometries, so the results may guide such experiments. The text does not describe specific experiments, so the practical reach is unclear from the abstract alone."
    },
    "abstract": "Based on previous studies in Y. Nishida and S. Tan, Phys. Rev. Lett. 101, 170401 (2008) and Phys. Rev. A 82, 062713 (2010), we investigate the scatterings of two ultracold atoms in mixed dimensions (with one atom being free to move in three dimensions, while the other atom being confined by some harmonic potential to quasi-two-dimensions or quasi-one-dimension), with particular emphasis on the low-energy regime. We define the elastic and the inelastic scattering cross sections and many scattering parameters in mixed dimensions, find their relationships, and numerically compute them. These numerical results demonstrate the presence of a series of resonances as one varies $1/a$, where $a$ is the atomic scattering length. We show approximate formulas for the resonance positions when $a$ is positive and much smaller than the harmonic confinement length $l_\\perp$. For $|a|\\ll l_\\perp$ we expand the scattering cross sections and the scattering parameters in powers of $a$.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper introduces \"half-integer\" non-Abelian topological phases in band structures that lack inversion or related symmetries, using a unified framework that pairs a Hamiltonian with its inversion counterpart, a quantized geometric-phase sum rule, and a gap-resolved bulk-boundary correspondence counting edge states.",
-    "plain": "The paper studies a kind of topological order in the energy bands of electrons in crystals, which can force special states to appear on the edges of a material. Earlier methods could not handle these cases without extra symmetry because the relevant geometric phases were not quantized. The authors pair a system with its mirror-image (inversion) version, show that a combined quantity is a whole number, and test the idea on a tunable multiband lattice model.",
-    "why": "It extends non-Abelian topological band theory to settings without the symmetries that previously made it tractable, and it links edge-state counts to a gap-by-gap rule. The text reports model-level predictions such as switching of edge-state localization and temporal-interface scattering signatures, but it does not show experimental realization, so practical impact is uncertain.",
+    "ai": true,
     "background": "- Topological insulator: a material that is an insulator in its interior but conducts along its edges or surfaces, with the edge behavior protected by the bulk band structure.\n- Energy bands and gaps: electron energies in a crystal form bands separated by gaps; topology is classified per gap.\n- Bloch bands and geometric (Berry-type) phase: a phase acquired by electron wavefunctions as the crystal momentum is varied around a loop; it can be used to define topological invariants.\n- Non-Abelian: the band states can mix under transformations, so the phases do not simply commute; this makes the invariants richer than the simple abelian case.\n- Inversion symmetry: a spatial mirror-like symmetry through a point; many known topological classifications rely on it.\n- Half-integer topology: an invariant that takes half-whole-number values, so a single Hamiltonian can have unpaired edge states; the combined pair gives a whole number.\n- Bulk-boundary correspondence: the principle that bulk topological invariants predict edge states.\n- Non-Hermitian analytic continuation: extending a Hamiltonian into complex or non-Hermitian form to reveal hidden structure.\n- Temporal interface: a sudden change in the system over time, used to study scattering of waves.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces \"half-integer\" non-Abelian topological phases in band structures that lack inversion or related symmetries, using a unified framework that pairs a Hamiltonian with its inversion counterpart, a quantized geometric-phase sum rule, and a gap-resolved bulk-boundary correspondence counting edge states.",
+    "plain": "The paper studies a kind of topological order in the energy bands of electrons in crystals, which can force special states to appear on the edges of a material. Earlier methods could not handle these cases without extra symmetry because the relevant geometric phases were not quantized. The authors pair a system with its mirror-image (inversion) version, show that a combined quantity is a whole number, and test the idea on a tunable multiband lattice model.",
+    "why": "It extends non-Abelian topological band theory to settings without the symmetries that previously made it tractable, and it links edge-state counts to a gap-by-gap rule. The text reports model-level predictions such as switching of edge-state localization and temporal-interface scattering signatures, but it does not show experimental realization, so practical impact is uncertain."
    },
    "abstract": "Integer non-Abelian topological phases with inversion symmetry or related combined symmetries have expanded the scope of topological band theory; however, further exploration of non-Abelian topology without these symmetries has been hindered by non-quantized geometric phases arising from tangled Bloch bands. Here, we discover half-integer non-Abelian topological phases and develop a unified framework by treating a Hamiltonian and its inversion counterpart on equal footing. We demonstrate that the geometric phases of corresponding bands obey a quantized sum rule; the combined description admits an integer-valued topological characterization, whereas either Hamiltonian alone can exhibit half-integer topology associated with unpaired edge states. Through non-Hermitian analytic continuation, we reveal the geometric origin of half-integer topology and establish a gap-resolved bulk-boundary correspondence predicting the number of edge states in each band gap. Applying this framework to a tunable multiband lattice model, we demonstrate unique half-integer topological phenomena, including topological-phase-transition-induced switching of edge state localization and arrangement-dependent interface phenomena. Temporal-interface scattering provides signatures of these transitions. Our findings pave the way for the characterization and manipulation of half-integer non-Abelian topology, opening new opportunities for engineering topological matter.",
    "source": "arxiv"

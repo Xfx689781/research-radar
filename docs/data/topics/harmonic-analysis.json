@@ -1,7 +1,51 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03844",
+   "title": "Phase retrieval for wavelet transforms in arbitrary dimensions",
+   "url": "https://arxiv.org/abs/2612.03844",
+   "authors": [
+    "Hartmut F\\\"uhr"
+   ],
+   "label": "arXiv:2612.03844v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper shows that, for continuous wavelet transforms on semidirect products R^n ⋊ H with an irreducible, square-integrable quasi-regular representation, some admissible wavelet f exists whose transform modulus |W_f g| determines any L^2(R^n) signal g up to a unimodular scalar, via an \"operator recovery\" condition and a commutant-based criterion.",
+    "plain": "A common task in signal processing is to rebuild a signal from only the strength of its wavelet coefficients, with the timing or phase information lost. This paper studies when that is possible for a broad family of wavelet transforms in any number of dimensions. The authors show that a suitable wavelet exists which lets any signal be recovered from these magnitudes alone, up to an overall sign or phase factor.",
+    "why": "Phase retrieval, recovering a signal from magnitude-only measurements, matters in areas such as imaging and optics, where phase is hard or impossible to measure. The text only supports a mathematical existence result; it does not say how such wavelets would be built or used in practice, so any applied payoff is unclear from this text alone.",
+    "background": "- Wavelet transform: a way of decomposing a signal into pieces localized in both position and scale (frequency), using a family of shifted and stretched copies of one function called a wavelet.\n- Phase retrieval: reconstructing a signal from the magnitude of a transform alone, discarding phase.\n- Semidirect product R^n ⋊ H: a group built from translations in n-dimensional space combined with a group H of transformations (such as rotations or dilations) acting on it.\n- Quasi-regular representation and square-integrable: the mathematical machinery that defines the wavelet transform for the group, and a condition ensuring it is well behaved, so an \"admissible\" wavelet is one that makes the transform invertible.\n- L^2 and Hilbert-Schmidt operators: the space of finite-energy functions (signals) and a space of well-behaved linear maps on it.\n- Unimodular scalar: a complex number of size one, i.e. a pure phase factor, which is the only ambiguity allowed in recovery.\n- Commuting algebra (commutant): the set of operators that commute with a given family of operators, used here to characterize which wavelets satisfy the operator recovery condition.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the phase retrieval problem for wavelet transforms associated to general semidirect products $G = \\mathbb{R}^n \\rtimes H$. We show that if the associated quasi-regular representation is irreducible and square-integrable, there exists an admissible vector $f \\in L^2(\\mathbb{R}^n)$ such that every $g \\in L^2(\\mathbb{R}^n)$ can be recovered up to a unimodular scalar from the modulus $|W_f g|$ of its continuous wavelet transform. This follows from a stronger condition on $f$, called \\textbf{operator recovery}, requiring that the conjugation action of $\\pi$ on the rank-one operator $f \\otimes f$ generates a system with dense span in the space of Hilbert-Schmidt operators on $L^2(\\mathbb{R}^n)$. We establish a general criterion characterizing such vectors, based on an explicit description of the commuting algebra of the conjugation action, and show the existence of admissible wavelets that fulfill this condition.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04206",
+   "title": "Legendre-Bessel Fourier Analysis and Discrete Translation Symmetry",
+   "url": "https://arxiv.org/abs/2612.04206",
+   "authors": [
+    "Enrico Celeghini",
+    "Manuel Gadella",
+    "Mariano A. del Olmo"
+   ],
+   "label": "arXiv:2612.04206v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper builds a Fourier framework for finite and infinite trains of phase-weighted, compactly supported functions, using normalized Legendre polynomials on an interval, with spherical Bessel functions appearing as exact Fourier transforms of the resulting \"compactly supported Legendre modes.\"",
+    "plain": "The paper studies how a small pattern repeated at regular spacing behaves under the Fourier transform, which splits a signal into its frequency components. It uses a family of functions built from Legendre polynomials, whose transforms are given exactly by known special functions called spherical Bessel functions. The author reports that, in the limit of infinitely many copies, the frequencies collapse onto a regularly spaced grid shifted by a fixed phase.",
+    "why": "The text gives exact formulas linking a basis of orthogonal polynomials to a unitary change of basis between Legendre and Fourier bases, which may be of interest to people working on signal sampling or spectral design. Its relevance beyond this mathematical setting is not established in the text, and I am not sure what practical applications the author has in mind.",
+    "background": "- Fourier transform: a way of rewriting a function as a sum or integral of simple waves at different frequencies.\n- Compact support: the function is zero outside a bounded interval.\n- Legendre polynomials: a family of orthogonal polynomials on an interval, used as a basis for functions there.\n- Spherical Bessel functions: standard special functions that arise in wave and spherical problems.\n- Dirichlet and Fejér kernels: standard functions describing the interference pattern of sums of evenly spaced copies.\n- Dirac comb: an infinite, evenly spaced series of spikes, the idealized object a sampled spectrum converges to.\n- Unitary change of basis: a length-preserving rewriting of a function in a different set of coordinates.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop a unified Fourier and symmetry framework for finite and infinite phase-weighted trains generated by compactly supported functions. For a finite train with spacing $T>0$ between consecutive translated copies, the Fourier transform factorizes into the transform of the elementary function and a shifted Dirichlet factor, while the normalized spectral intensity is modulated by the corresponding Fej\\'er kernel. Specializing to the normalized Legendre basis on an interval $[a,b]$, we introduce compactly supported Legendre modes (CSLMs), whose Fourier transforms are given exactly by spherical Bessel functions $j_n(z)$. The finite trains satisfy the discrete translation-character relation up to two explicit boundary terms, which recede to opposite infinities as the number of translated copies increases. In the infinite-train limit, exact translation symmetry restricts the Fourier spectrum to the shifted reciprocal lattice $\\{p_r=(2\\pi r+\\phi)/T\\}_{r\\in\\mathbb Z}$, while the elementary Legendre-Bessel function determines the corresponding spectral amplitudes. At the amplitude and normalized-intensity levels, the Dirichlet and Fej\\'er kernels, respectively, converge distributionally to the same shifted reciprocal Dirac comb. The construction extends to arbitrary functions in $L^2([a,b])$ through their Legendre expansions. In the adjacent-profile cases $T=b-a$ and $\\phi=0$, the sampled values $\\sqrt{2n+1}(-i)^n \\,j_n(\\pi r)$ are the matrix elements of the unitary change of basis between the normalized Legendre and centered Fourier bases of $L^2([a,b])$. The resulting framework connects compact support, Legendre-Bessel Fourier analysis, finite-train interference, discrete translation symmetry, reciprocal-lattice sampling, and spectral design within a single construction.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00719",
    "title": "Dimension-free estimates for Stein's maximal functions",
@@ -14,12 +58,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper proves dimension-free L^p bounds for Stein's maximal functions M^α on R^d for 3/2 < p ≤ 2 and Re α > (3−d)/2, with constants that do not depend explicitly on the dimension d ≥ 3.",
-    "plain": "The paper studies a way of averaging a function over spheres of many sizes and asks whether the sizes of the resulting bounds stay under control as the number of dimensions grows. It shows that, for a certain range of exponents p and a parameter α, the averaging operator is bounded in a norm whose constant does not depend explicitly on the dimension. The text given is only the abstract, so the proof methods and any further results are not visible here.",
-    "why": "Constants that do not blow up as dimension grows matter in harmonic analysis because many problems in high dimensions need bounds that stay uniform. The text does not say what specific applications it connects to, so its wider significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Maximal function: an operator that takes the largest local average of a function around each point; it measures how a function's averages behave.\n- L^p norm: a way of measuring the size of a function; the bound ||Mf|| ≤ C||f|| says the averaging operator does not blow up the size of f in the L^p sense.\n- Stein's maximal function M^α: a family of averaging operators over spheres, with a fractional parameter α that controls smoothing; Re α means the real part of α.\n- Dimension-free estimate: a bound whose constant does not depend explicitly on the number of dimensions d.\n- Exponent p: 3/2 < p ≤ 2 is the range of L^p spaces considered here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves dimension-free L^p bounds for Stein's maximal functions M^α on R^d for 3/2 < p ≤ 2 and Re α > (3−d)/2, with constants that do not depend explicitly on the dimension d ≥ 3.",
+    "plain": "The paper studies a way of averaging a function over spheres of many sizes and asks whether the sizes of the resulting bounds stay under control as the number of dimensions grows. It shows that, for a certain range of exponents p and a parameter α, the averaging operator is bounded in a norm whose constant does not depend explicitly on the dimension. The text given is only the abstract, so the proof methods and any further results are not visible here.",
+    "why": "Constants that do not blow up as dimension grows matter in harmonic analysis because many problems in high dimensions need bounds that stay uniform. The text does not say what specific applications it connects to, so its wider significance is unclear from this abstract alone."
    },
    "abstract": "We mainly study the dimension-free $L^p$-inequalities of Stein's maximal functions ${M}^{\\alpha}$. We prove that there is a constant $C_{p,\\alpha}$ such that $$ \\left\\|{M}^{\\alpha}f\\right\\|_{L^p(\\mathbb{R}^{d})}\\leq C_{p,\\alpha}\\|f\\|_{L^p(\\mathbb{R}^{d})} $$ for $3/2<p\\leq2$, ${\\rm{Re}}\\,\\alpha>\\frac{3-d}{2}$, where $C_{p,\\alpha}$ is a constant which may depend on $p$ and $\\alpha$, but not explicitly on the dimension $d\\geq3$.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper settles the remaining range of logarithmic-power bounds for multilinear rough singular integral operators and their maximal truncations, including a single-L^1 endpoint result on the real line posed by Honzík.",
-    "plain": "The paper studies a family of averaging operators from harmonic analysis, which are tools for measuring how functions behave under oscillating, cancelling kernels. It asks under what size conditions on the kernel and on the input functions these operators stay bounded between function spaces. The authors give sharp answers: the needed condition is an L log L size condition on the kernel, and they show that weaker conditions can fail, with matching lower bounds.",
-    "why": "The result pins down exactly how much extra integrability is needed, which matters for a specialist audience working on singular integrals and their multilinear versions. The text does not claim wider applications, so any connection to other areas is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Singular integral operator: an averaging operator with a kernel that is not absolutely integrable, defined as a principal value (a limit that cancels the singularity).\n- Rough kernel: a kernel Omega with only integrability on the sphere, not smooth.\n- Mean-zero condition: the kernel averages to zero over the sphere, which provides cancellation.\n- Multilinear: the operator takes several input functions at once; Holder-type exponents satisfy 1/p equals the sum of the 1/p_i.\n- L^p spaces, weak L^{p,infty}, BMO, and L log L: standard function-size classes; L log L is a slightly stronger integrability condition than L^1.\n- Maximal truncation: a supremum over truncated versions of the operator.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper settles the remaining range of logarithmic-power bounds for multilinear rough singular integral operators and their maximal truncations, including a single-L^1 endpoint result on the real line posed by Honzík.",
+    "plain": "The paper studies a family of averaging operators from harmonic analysis, which are tools for measuring how functions behave under oscillating, cancelling kernels. It asks under what size conditions on the kernel and on the input functions these operators stay bounded between function spaces. The authors give sharp answers: the needed condition is an L log L size condition on the kernel, and they show that weaker conditions can fail, with matching lower bounds.",
+    "why": "The result pins down exactly how much extra integrability is needed, which matters for a specialist audience working on singular integrals and their multilinear versions. The text does not claim wider applications, so any connection to other areas is unclear from the abstract alone."
    },
    "abstract": "We resolve the remaining range of the logarithmic-power question of Dosidis, Park, and Slav\\'ikov\\'a~\\Fullcite[Trans. Amer. Math. Soc., 2026, (1.16)]{DPS}. For arbitrary $m\\ge2$ and $d\\ge1$, we establish $\\prod_{i=1}^m L^{p_i}\\to L^p$ estimates for the principal-value multilinear rough singular integral operator $T_\\Omega$ and its classical maximal truncation $T_\\Omega^{*}$ under the mean-zero condition on $\\Omega\\in L\\log L(\\Sph^{md-1})$, where $1<p_i\\le\\infty$, $1\\le p<\\infty$, and $1/p=\\sum_{i=1}^m1/p_i$. We obtain matching quantitative lower bounds and show that for $p<1$ even weak boundedness can fail for a fixed kernel belonging to every $L(\\log L)^A$, $A\\ge0$. For a fixed continuous odd kernel, the principal-value and maximal truncated operators fail the bound $(L^\\infty)^m\\to\\BMO$. We also resolve the single-$L^1$ problem for these operators posed by Honz\\'ik~\\Fullcite[2026, Section~5]{Honzik} on the real line, establishing $L^1\\times\\prod_{i=2}^m L^{p_i}\\to L^{p,\\infty}$ for bounded mean-zero kernels with $1<p_i\\le\\infty$ $(i\\ge2)$ and $1/p=1+\\sum_{i=2}^m1/p_i$. At $p=1$, the sharp condition is again $L\\log L$. Radial square-function averaging and local Fourier decay reduce the frequency sum to one logarithm. For the weak endpoint, cancellation-weighted logarithmic Fourier sampling combines modes of equal total frequency to obtain summable decay away from the bad intervals.",
    "source": "arxiv"

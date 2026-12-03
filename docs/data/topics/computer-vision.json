@@ -1,7 +1,55 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03856",
+   "title": "AutoCache: Agent-Designed Caching for Image and Video Generation",
+   "url": "https://arxiv.org/abs/2612.03856",
+   "authors": [
+    "Canyu Shen",
+    "Yang Chen",
+    "Gezhi Zhu",
+    "Xuemei Zhou",
+    "Teng Long",
+    "Vincent Tao Hu"
+   ],
+   "label": "arXiv:2612.03856v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "AutoCache uses an LLM-driven search agent to automatically discover training-free caching policies that decide when diffusion samplers can reuse cached backbone computations for image and video generation.",
+    "plain": "Generating images or videos with diffusion models means running a large neural network many times in a row, which is slow. This paper describes a method that speeds this up by letting a language model automatically design the rules for when the system can skip a full computation and reuse an earlier result, instead of relying on rules a person wrote by hand. The authors report that one selected rule per model gave roughly 2 to 3 times faster generation than uncached runs, while keeping outputs closer to the reference than the caching methods they compared against.",
+    "why": "Speeding up generative models without retraining them matters for cost and access, and automating the design of such rules could reduce the need for expert tuning. The text reports only speedup and fidelity figures for three specific models, so how well the approach generalizes beyond them is not shown here.",
+    "background": "- Diffusion sampling: image and video generators start from noise and refine it over many steps, each requiring a full pass through a large network.\n- Caching: reusing an intermediate result from a previous step instead of recomputing it, trading some accuracy for speed.\n- Caching policy: a rule that looks at signals from the current generation state and decides whether to recompute or reuse.\n- Training-free: the method needs no additional model training; it only changes how sampling runs.\n- LLM search agent: a language model that proposes candidate rules, which are then scored and refined over repeated rounds.\n- Reference fidelity: how closely the output matches a reference result, used here as the quality measure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Diffusion sampling is expensive because it repeatedly evaluates a large backbone. Caching accelerates it by reusing computations across steps. Existing methods use hand-designed signals and decision rules to determine when reuse is appropriate. These choices require expertise to develop. We introduce AutoCache, a training-free framework that uses a large language model (LLM) search agent to automatically discover caching policies for image and video generation. Each policy extracts signals from the sampling state and decides whether to compute the full backbone or reuse its cached residual. AutoCache searches these policies through repeated proposal and evaluation. The selected policies run directly during sampling without additional LLM calls. Across Qwen-Image-2.1, FLUX3-Image-Klein-Base, and Wan2.1-T2V-1.3B, one selected policy per backbone achieves 1.99--3.14$\\times$ speedups over uncached inference while improving reference fidelity over the evaluated caching baselines. Our code will be released.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03809",
+   "title": "Value Locality in Specialized Vision Transformers",
+   "url": "https://arxiv.org/abs/2612.03809",
+   "authors": [
+    "Daniel Stopel",
+    "Freddy Gabbay"
+   ],
+   "label": "arXiv:2612.03809v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper reports strong value locality in the attention blocks of general-purpose Vision Transformers and proposes using it to build training-free, structurally transformed \"Specialized ViTs\" (S=ViTs) for efficiency.",
+    "plain": "Vision Transformers are image-recognition models that are slow and memory-hungry, especially when they are used for only one narrow job. This paper studies how these general models behave in that narrow setting and finds that a certain internal part of the model, the attention block, contains a lot of redundancy. The authors suggest this redundancy can be exploited to make the model smaller and faster without retraining it.",
+    "why": "Cutting the cost of large image models without retraining could matter for deployment on limited hardware. The text is only an abstract, though, so it does not show how large the efficiency gains are or how well accuracy holds up in practice.",
+    "background": "- Vision Transformer (ViT): a neural network that splits an image into patches and uses attention to relate them.\n- Self-attention: a mechanism where each patch looks at every other patch; its cost grows quadratically with the number of patches.\n- Attention \"value\" vectors: the content each patch passes along during attention.\n- Value locality: the idea that these value vectors are similar or predictable across nearby inputs or positions, so they can be simplified.\n- Training-free compression: shrinking a trained model by rewriting its structure, with no further training runs.\n- Specialized deployment: using a general model for only a narrow task, where not all of its capacity is needed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Transformers have achieved remarkable success in computer vision, yet the Vision Transformer (ViT) architecture remains computationally and memory intensive due to the quadratic cost of self-attention and large intermediate activations. Many deployments apply ViTs to specialized tasks, where full model generality is unnecessary. We analyze how general-purpose ViTs behave under such conditions and identify a key property: strong value locality in the attention block. This redundancy enables the construction of Specialized Vision Transformers (S=ViTs) through structural transformations -- without retraining -- paving the way for lightweight, training-free compression techniques that preserve accuracy while significantly improving efficiency.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00656",
    "title": "Seeing Only What Exists: Visibility-Aware Contrastive Learning for Concept-Level Hallucination in Vision-Language Models",
@@ -16,12 +64,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A fine-tuning method for CLIP-style vision-language models that uses soft, LVLM-predicted concept visibility scores in a contrastive loss to suppress confident matches to attributes absent from the image, evaluated on CUB and Oxford-IIIT Pet.",
-    "plain": "AI systems that pair pictures with text can sometimes claim an image shows a feature it does not actually show, such as a bird with a red wing patch when there is none. This paper proposes a way to retrain such a model so it is penalized for matching images to features that are likely not visible. The authors report that, on two image datasets (bird species and pet breeds), this reduces these false claims while also improving classification accuracy.",
-    "why": "Hallucination, confidently asserting things that are not there, is a central reliability concern for vision-language models, and this paper targets it directly at the level of individual visual attributes. The text does not say how well the approach transfers beyond the two datasets it tests, so its broader significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Vision-language models (such as CLIP) learn to match images and text descriptions by placing them close together in a shared numerical space.\n- Zero-shot recognition means classifying images into categories without training on examples of those categories, using text labels instead.\n- Contrastive learning trains a model to pull matching image-text pairs together and push mismatched pairs apart.\n- Hallucination here means the model gives high confidence to attributes that are not actually in the image.\n- A large vision-language model (LVLM) is a bigger model that can answer questions about images; this paper uses it to estimate how visible each concept is.\n- Soft visibility means each concept gets a graded score rather than a simple yes or no.\n- CUB and Oxford-IIIT Pet are standard image datasets of bird species and pet breeds.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A fine-tuning method for CLIP-style vision-language models that uses soft, LVLM-predicted concept visibility scores in a contrastive loss to suppress confident matches to attributes absent from the image, evaluated on CUB and Oxford-IIIT Pet.",
+    "plain": "AI systems that pair pictures with text can sometimes claim an image shows a feature it does not actually show, such as a bird with a red wing patch when there is none. This paper proposes a way to retrain such a model so it is penalized for matching images to features that are likely not visible. The authors report that, on two image datasets (bird species and pet breeds), this reduces these false claims while also improving classification accuracy.",
+    "why": "Hallucination, confidently asserting things that are not there, is a central reliability concern for vision-language models, and this paper targets it directly at the level of individual visual attributes. The text does not say how well the approach transfers beyond the two datasets it tests, so its broader significance is unclear from this abstract alone."
    },
    "abstract": "Vision-Language Models (VLMs) such as CLIP achieve strong performance in zero-shot recognition, but often suffer from hallucination, assigning high confidence to visual attributes absent from the image. This issue arises because conventional contrastive learning optimizes only relative similarity between positive and negative pairs and does not explicitly penalize alignment with absent concepts. In this work, we propose a fine-tuning framework to mitigate hallucination in VLMs. Based on concept visibility scores predicted by a large vision-language model (LVLM), we introduce a contrastive learning objective with soft concept visibility that aligns image embeddings with visually supported concepts while suppressing responses to likely invisible ones. Experiments on CUB and Oxford-IIIT Pet show that the proposed method effectively reduces hallucinated attributes while improving classification performance.",
    "source": "arxiv"
@@ -41,12 +89,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Proposes XSR, a one-step diffusion model for real-world image super-resolution that uses x-prediction (predicting the clean signal directly) and is distilled from a multi-step, low-resolution-guided DiT-based model, aiming to improve fidelity to the input.",
-    "plain": "This paper is about making blurry or low-quality photos sharper while staying true to the original content. Current AI methods can produce sharp-looking results but often invent textures that do not match the low-resolution input. The authors build a model that predicts the clean image directly and compresses a slow, multi-step process into a single step, and they report state-of-the-art results on several benchmarks.",
-    "why": "Fidelity, meaning how faithfully a restored image matches what the input actually shows, is a known tension with the perceptual sharpness that generative models provide. Single-step inference also matters for practical speed, so the approach may be of interest to people working on fast image restoration; the text alone does not show how large the gains are or how well they hold outside the reported benchmarks.",
+    "ai": true,
     "background": "- Image super-resolution: recovering a high-resolution image from a low-resolution one.\n- Diffusion models: generative models that create images by gradually removing noise, usually over many steps.\n- Denoising target: a model can be trained to predict the noise, the velocity (a combined direction of change), or the clean image itself (\"x-prediction\").\n- DiT (Diffusion Transformer): a diffusion model built on transformer attention blocks.\n- LoRA adapters: small add-on weight modules that fine-tune a large model cheaply.\n- Distillation: training a fast student model to mimic a slower teacher model, here reducing many steps to one.\n- Fidelity vs. perceptual quality: how closely the output matches the input versus how natural it looks to a viewer.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes XSR, a one-step diffusion model for real-world image super-resolution that uses x-prediction (predicting the clean signal directly) and is distilled from a multi-step, low-resolution-guided DiT-based model, aiming to improve fidelity to the input.",
+    "plain": "This paper is about making blurry or low-quality photos sharper while staying true to the original content. Current AI methods can produce sharp-looking results but often invent textures that do not match the low-resolution input. The authors build a model that predicts the clean image directly and compresses a slow, multi-step process into a single step, and they report state-of-the-art results on several benchmarks.",
+    "why": "Fidelity, meaning how faithfully a restored image matches what the input actually shows, is a known tension with the perceptual sharpness that generative models provide. Single-step inference also matters for practical speed, so the approach may be of interest to people working on fast image restoration; the text alone does not show how large the gains are or how well they hold outside the reported benchmarks."
    },
    "abstract": "Diffusion models substantially improve perceptual quality in real-world image super-resolution through rich generative priors. However, existing methods still struggle to preserve fidelity to the low-resolution input, often leading to inconsistencies in reconstructed textures. Recently, JiT has demonstrated that x-prediction, which directly predicts clean features, enables more accurate denoising than velocity prediction, offering a new perspective for improving reconstruction fidelity. Motivated by this insight, we propose XSR, a one-step x-prediction diffusion model for faithful image super-resolution. Specifically, we introduce a training-friendly three-stage training pipeline: (i) training a multi-step super-resolution model by integrating low-resolution guidance into the attention mechanism of a pre-trained DiT-based diffusion model; (ii) developing an x-Predict transformation block alongside LoRA adapters in the model, enabling it to directly predict clean features from noisy ones; and (iii) distilling the multi-step super-resolution model into a one-step super-resolution model. As a result, XSR achieves state-of-the-art performance in both reconstruction fidelity and perceptual quality across multiple benchmark datasets while enabling efficient inference with only a single diffusion step.",
    "source": "arxiv"

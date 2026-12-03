@@ -1,7 +1,52 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.02747",
+   "title": "Eliminating Reversible Orbits",
+   "url": "https://arxiv.org/abs/2612.02747",
+   "authors": [
+    "Shahriar Aslani",
+    "Abdol-Reza Mansouri",
+    "Daniel Offin"
+   ],
+   "label": "arXiv:2612.02747v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper refines the notion of reversible Hamiltonians and reversible orbits (following Bernard) and shows that adding a generic magnetic Hamiltonian to a classical Hamiltonian removes all reversible orbits from the perturbed system.",
+    "plain": "This paper studies systems that follow fixed physical rules of motion, such as a particle moving under forces, and asks when a trajectory can retrace itself backwards in time. The authors sharpen the definitions of these \"reversible\" motions, and they show that adding a generic magnetic term to the energy rules of a classical system leaves it with no such self-retracing paths.",
+    "why": "Reversible orbits are a standard object in the study of Hamiltonian dynamics, so a result that removes them generically is of interest to specialists. The text is short and gives no details on applications or on how far the result extends, so its wider significance is unclear.",
+    "background": "- Hamiltonian: a function (usually total energy) that determines how a mechanical system moves over time.\n- Orbit: the path a system traces through its space of states as time passes.\n- Reversible orbit: an orbit that, under a time-reversal symmetry, maps onto itself when run backwards.\n- Magnetic Hamiltonian: an energy term describing motion influenced by a magnetic field, which can break time-reversal symmetry.\n- \"Generic\": holds for almost all choices of the added term, not for every special case.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We revisit and refine the concept of reversible Hamiltonians and reversible orbits, inspired by Bernard. Furthermore, we show that by adding a generic magnetic Hamiltonian to a classical Hamiltonian, the resulting perturbed Hamiltonian admits no reversible orbits.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03115",
+   "title": "Lyapunov Stability of Fornasini--Marchesini Systems: Wiener-Algebra Methods and a Complete $2\\times2$ Classification",
+   "url": "https://arxiv.org/abs/2612.03115",
+   "authors": [
+    "Alain Bourget",
+    "Tyler McMillen"
+   ],
+   "label": "arXiv:2612.03115v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper gives a necessary and sufficient Wiener-norm condition for Lyapunov stability of two-dimensional Fornasini–Marchesini systems with arbitrary bounded boundary data, and a complete algebraic classification of stability for 2×2 coefficient matrices.",
+    "plain": "The paper studies a discrete system whose state at each grid point depends on its neighbours in two directions, the kind of model used for images or multi-dimensional signals. It asks when such a system stays bounded (Lyapunov stable) for any bounded starting data. For 2×2 matrices, the authors sort all cases into asymptotically stable, neutrally stable, or unstable, using a checkable algebraic test.",
+    "why": "The result offers a full answer for the smallest non-trivial matrix size, which is a concrete step beyond general criteria. The text notes an unusual example in which the combined matrix is unitary for every unit-modulus pair of inputs, so the instability comes from subtler effects; I cannot tell from the text how far these results extend beyond 2×2 matrices.",
+    "background": "- A discrete dynamical system: a rule that updates a state step by step over a grid of indices (i, j) rather than over time alone.\n- Lyapunov stability: the state remains bounded for all bounded inputs, rather than growing without limit.\n- Matrix coefficients A and B (n×n complex matrices) and the characteristic polynomial det(I − zA − wB), whose zeros govern behaviour.\n- Eigenvalues: special numbers of a matrix that set growth or decay rates; \"critical\" ones sit on the boundary between decay and growth.\n- Wiener algebra: a space of functions with summable Fourier coefficients, used here to control the transfer matrices.\n- Unitary matrix: a matrix that preserves lengths, so it neither shrinks nor grows vectors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study Lyapunov stability of two-dimensional Fornasini--Marchesini systems $$ x_{i,j}=Ax_{i-1,j}+Bx_{i,j-1}, $$ where $A,B\\in\\mathcal{M}_n(\\mathbb{C})$, under arbitrary bounded boundary data. For matrices of any size, we establish a necessary and sufficient condition for Lyapunov stability in terms of uniform Wiener-norm bounds on powers of two associated transfer matrices. We then relate these bounds to the contact order and phase variation of critical eigenvalue branches. For $2\\times 2$ coefficient matrices, we obtain a complete classification of asymptotic stability, neutral stability, and instability, together with an explicit algebraic criterion involving the characteristic polynomial $\\det(I-zA-wB)$. The classification identifies nonlinear phase variation and resonant coupling as distinct mechanisms of instability on the critical spectral boundary. In particular, we exhibit a family of unstable systems for which $zA+wB$ is unitary for every $|z|=|w|=1$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01306",
    "title": "Characterizations of Amenable $W^{*}$-Dynamical Systems via Furstenberg Entropy",
@@ -15,12 +60,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper relates amenability of W*-dynamical systems (noncommutative analogues of group actions on spaces) to the maximality of their Furstenberg entropy, proving partial converses and a noncommutative counterexample.",
-    "plain": "This paper is about a question of when a mathematical system that mixes a group's symmetries with a noncommutative (quantum-style) algebra of measurements is \"amenable,\" meaning it is well behaved in a technical averaging sense. The authors use a measure of randomness called Furstenberg entropy to test this. They show one direction holds under a stated condition on the group, and that the reverse direction can fail in the noncommutative setting, which contrasts with the classical case.",
-    "why": "It sharpens the link between an averaging property and a randomness measure, and it shows that a known classical equivalence does not carry over unchanged to noncommutative settings. The text does not say how far these results reach beyond this setting, so the wider significance is uncertain.",
+    "ai": true,
     "background": "- Group action: a group (a set of symmetries) acting on a space or algebra.\n- Amenability: a property of groups or actions that allows an approximately invariant averaging; central to operator algebra theory.\n- W*-dynamical system: a noncommutative analogue of a measure-preserving group action, built from a von Neumann algebra (an algebra of bounded quantum-style observables).\n- Crossed product: a larger algebra built from an action and a group, encoding both.\n- Furstenberg entropy: a randomness or information measure for group actions, defined via a boundary (Poisson boundary) of a random walk on the group.\n- Rapid decay property: a technical growth condition on a group's functions, used to control norms.\n- Radon–Nikodym factor: a density-type quantity relating two states or measures.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper relates amenability of W*-dynamical systems (noncommutative analogues of group actions on spaces) to the maximality of their Furstenberg entropy, proving partial converses and a noncommutative counterexample.",
+    "plain": "This paper is about a question of when a mathematical system that mixes a group's symmetries with a noncommutative (quantum-style) algebra of measurements is \"amenable,\" meaning it is well behaved in a technical averaging sense. The authors use a measure of randomness called Furstenberg entropy to test this. They show one direction holds under a stated condition on the group, and that the reverse direction can fail in the noncommutative setting, which contrasts with the classical case.",
+    "why": "It sharpens the link between an averaging property and a randomness measure, and it shows that a known classical equivalence does not carry over unchanged to noncommutative settings. The text does not say how far these results reach beyond this setting, so the wider significance is uncertain."
    },
    "abstract": "We study characterizations of amenable $W^{*}$-dynamical systems via Furstenberg entropy. We first show that, if a countable discrete group has the rapid decay property, then the Furstenberg entropy of the associated crossed product is maximal. Conversely, we prove that maximality of the Furstenberg entropy implies amenability under different assumption. In contrast to the classical setting, however, we also show that the converse fails in general by constructing a genuinely noncommutative counterexample. Finally, we obtain several equivalent characterizations of the maximality of Furstenberg entropy in terms of the Poisson boundary and the noncommutative Radon--Nikodym factor.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math.SG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "For disk-shaped billiard tables with possibly non-convex boundaries, the paper proves infinitely many primitive periodic orbits with prescribed linkings and quadratic growth under a sharp condition on a pair of intersecting 2-bounce orbits, using a generalized Morse index tied to symplectic field theory.",
-    "plain": "This paper studies balls bouncing inside a flat table with a curved edge, where the edge may bend inward as well as outward. It looks for closed paths that repeat after several bounces, and shows that under a precise condition on two special bouncing paths that cross each other, there are infinitely many such closed paths, with more bounces needed as they get more complicated. The authors say these paths differ from those the classical Poincaré-Birkhoff theorem predicts for elliptic tables.",
-    "why": "Periodic orbits in billiards are a standard test case for understanding how rigid or chaotic a system is, and the text indicates the result goes beyond the classical counting theorem for elliptic tables. The method links billiard geometry with holomorphic curve techniques from symplectic field theory, which may be of interest to researchers working across these areas; the text does not discuss wider applications.</why>\n<parameter name=\"background\">- Billiard table: a region in which a point-like ball moves in straight lines and reflects off the boundary with equal angles in and out.\n- Periodic orbit: a path that closes on itself after some number of bounces.\n- 2-bounce orbit: a path that hits the boundary twice and returns to its start.\n- Convex vs non-convex boundary: convex curves bulge outward everywhere; non-convex ones have inward dips, which change the dynamics.\n- Elliptic table: a table whose dynamics are regular in a specific sense, where the classical Poincaré-Birkhoff theorem guarantees some periodic orbits.\n- Linking: how closed paths wind around each other or around the center of the table, which distinguishes orbits topologically.\n- Morse index: a counting tool that measures how a path can be deformed, used to locate critical points of a function.\n- Symplectic field theory and holomorphic curves: advanced tools from geometry used here to count and control solutions.",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For disk-shaped billiard tables with possibly non-convex boundaries, the paper proves infinitely many primitive periodic orbits with prescribed linkings and quadratic growth under a sharp condition on a pair of intersecting 2-bounce orbits, using a generalized Morse index tied to symplectic field theory.",
+    "plain": "This paper studies balls bouncing inside a flat table with a curved edge, where the edge may bend inward as well as outward. It looks for closed paths that repeat after several bounces, and shows that under a precise condition on two special bouncing paths that cross each other, there are infinitely many such closed paths, with more bounces needed as they get more complicated. The authors say these paths differ from those the classical Poincaré-Birkhoff theorem predicts for elliptic tables.",
+    "why": "Periodic orbits in billiards are a standard test case for understanding how rigid or chaotic a system is, and the text indicates the result goes beyond the classical counting theorem for elliptic tables. The method links billiard geometry with holomorphic curve techniques from symplectic field theory, which may be of interest to researchers working across these areas; the text does not discuss wider applications.</why>\n<parameter name=\"background\">- Billiard table: a region in which a point-like ball moves in straight lines and reflects off the boundary with equal angles in and out.\n- Periodic orbit: a path that closes on itself after some number of bounces.\n- 2-bounce orbit: a path that hits the boundary twice and returns to its start.\n- Convex vs non-convex boundary: convex curves bulge outward everywhere; non-convex ones have inward dips, which change the dynamics.\n- Elliptic table: a table whose dynamics are regular in a specific sense, where the classical Poincaré-Birkhoff theorem guarantees some periodic orbits.\n- Linking: how closed paths wind around each other or around the center of the table, which distinguishes orbits topologically.\n- Morse index: a counting tool that measures how a path can be deformed, used to locate critical points of a function.\n- Symplectic field theory and holomorphic curves: advanced tools from geometry used here to count and control solutions."
    },
    "abstract": "Consider a disk-like billiard table with smooth, possibly non-convex boundary, admitting an intersecting pair of 2-bounce orbits A and B. Under a sharp condition on the lengths and endpoint curvatures of A and B, we prove the existence of infinitely many primitive periodic orbits with prescribed linkings and quadratic growth in the number of bounce points. For elliptic billiard tables, these are distinct from the orbits predicted by the classical Poincar\\'e-Birkhoff theorem. The proof builds on a generalization of the Morse index that ties the billiard geometry and holomorphic curve methods from symplectic field theory in a sharp quantitative way.",
    "source": "arxiv"

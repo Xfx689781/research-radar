@@ -1,7 +1,58 @@
 {
  "slug": "quantum",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.02966",
+   "title": "Decoherence-resilient distributed quantum sensing beyond the standard quantum limit",
+   "url": "https://arxiv.org/abs/2612.02966",
+   "authors": [
+    "Dong-Hyun Kim",
+    "Ilhwan Kim",
+    "Yosep Kim",
+    "Seongjin Hong",
+    "Yong-Su Kim",
+    "Kwang Jo Lee",
+    "Changhyoup Lee",
+    "Hyang-Tag Lim"
+   ],
+   "label": "arXiv:2612.02966v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes and experimentally demonstrates a distributed quantum sensing protocol that uses local Hadamard operations on a four-photon GHZ state to estimate the average of four phases over 7 km of fiber under dephasing, retaining sensitivity gains beyond the standard quantum limit.",
+    "plain": "Several sensors spread across different locations can work together to measure a shared quantity more precisely by linking them through entangled particles, which here are photons. In practice, noise makes these links fall apart and can make the quantum approach worse than ordinary classical measurement. The authors report a method using simple local operations at each node that keeps a measurable advantage under noise, shown with four photons sent over 7 km of fiber.",
+    "why": "It addresses a practical obstacle to quantum sensor networks, namely that decoherence can erase the advantage of entanglement. The reported gains (1.72 to 3.01 dB over the standard quantum limit) are modest and come from one experimental setup, so their wider significance for real networks is not established by the text.",
+    "background": "- Standard quantum limit (SQL): the best precision achievable with unentangled, classical-style probes; beating it requires entanglement.\n- Distributed sensing: several spatially separated sensors jointly estimate a global quantity, such as the average of their individual phases.\n- Entanglement: a correlation between particles that cannot be described separately; here a four-photon Greenberger–Horne–Zeilinger (GHZ) state.\n- Dephasing (decoherence): noise that randomizes the relative phase in a quantum state, degrading its quantum advantage.\n- Local Hadamard operation: a basic single-qubit transformation applied separately at each node.\n- Decibel (dB): a logarithmic ratio; 3 dB corresponds to roughly a doubling of the measured quantity's ratio.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Distributed quantum sensing exploits entangled states to estimate global functions of physical quantities with enhanced sensitivity beyond the standard quantum limit (SQL). In practice, however, unavoidable decoherence degrades quantum coherence and can lead to sensitivities lower than those of classical strategies. Here, we propose and experimentally demonstrate a noise-robust distributed quantum sensing protocol that employs local unitary operations to maintain enhancement beyond the SQL under dephasing. Using a four-photon Greenberger--Horne--Zeilinger state with the local Hadamard operations, we estimate the average of four phases distributed across four nodes via 7 km of optical fiber in a dephasing environment and observe enhancements from $1.72\\pm0.29$ dB to $3.01\\pm0.17$ dB over the SQL. Our results establish a practical route to decoherence-resilient quantum sensor networks with currently available entangled resources.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02666",
+   "title": "Adaptive Quantum Kernels for Small-Data Classification",
+   "url": "https://arxiv.org/abs/2612.02666",
+   "authors": [
+    "Dario Melegari",
+    "Alessandro Verri",
+    "Paolo Solinas"
+   ],
+   "label": "arXiv:2612.02666v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes an adaptive quantum kernel classifier, tuned in two stages (cross-validation for circuit depth and regularization, then optimization of circuit parameters and classifier weights), and benchmarks it against classical methods on five small real-world datasets.",
+    "plain": "Researchers tested a method that uses a small quantum circuit to measure how similar data points are, then uses that measure to sort examples into classes. They tried it on five small real-world datasets, where only limited examples are available for training. The authors report that after their optimization step the quantum model did better than the chosen classical baseline on four datasets and about equally on the fifth.",
+    "why": "The work targets small-data classification, a setting where quantum methods are sometimes proposed as useful, so the comparison is relevant to that claim. The text reports 20 wins out of 25 comparisons across datasets and splits, but the datasets are few and the text gives no detail on their size or on how large the gains were, so it does not show a general advantage.",
+    "background": "- Classification: training a model to assign labels (e.g., disease vs. healthy) from examples.\n- Kernel method: a technique that scores how similar two inputs are; here the similarity is computed by a quantum circuit.\n- Quantum circuit: a sequence of operations on quantum bits (qubits); \"layers\" are repeated blocks of these operations, and more layers make the circuit more expressive.\n- Cross-validation: splitting training data into parts to choose settings without peeking at test data.\n- Regularization: a penalty that discourages overfitting.\n- Balanced accuracy: an accuracy measure that averages performance across classes, so it is fair when classes are unequal in size.\n- Baseline: a standard classical method used as a reference point.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this work, we propose a quantum machine learning approach based on adaptive quantum kernels and evaluate its classification performance on five small, real-world datasets. The training procedure consists of two stages. First, cross-validation selects the number of circuit layers and the regularization parameter. Second, kernel classifier optimization determines the circuit parameters and classifier weights. We show that this second stage is crucial for improving the classification performance. After optimization, the quantum model achieves higher mean test balanced accuracy than the selected classical baseline on four datasets and comparable performance on the remaining dataset. When all classical methods considered are included in the comparison, the quantum model achieves higher test balanced accuracy in 20 of the 25 comparisons across datasets and train-test splits (80% of cases).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02250",
    "title": "Scaling Laws for Neural Quantum Error Decoding",
@@ -16,12 +67,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper derives low-noise scaling laws for the mutual information between syndromes and logical outcomes in CSS quantum codes under independent Pauli noise, and uses the geometric coefficient to motivate memory (RNN width) choices for generative neural decoders.",
-    "plain": "Quantum computers make errors, and a decoder must read the error-check measurements (syndromes) to infer what went wrong and whether the stored logical information was affected. This paper asks how much information those checks carry about the logical outcome as the physical error rate changes, and how that depends on the layout of the code. It reports that, at low noise, this information scales like p·log2(1/p), with a coefficient that counts single faults touching both sides of a chosen cut in the code.",
-    "why": "Choosing how large a neural decoder needs to be is a practical question for quantum error correction, and the paper proposes a link between code geometry, noise and decoder memory. The text does not show how well the proposed width relations perform beyond the calibration described, so their practical value remains to be tested.",
+    "ai": true,
     "background": "- Quantum error correction (QEC): encoding logical information across many noisy physical qubits so errors can be detected and fixed.\n- Syndrome: the pattern of parity-check measurement results that signals where errors likely occurred.\n- CSS codes: a family of quantum codes built from two classical parity-check codes, with bit-flip and phase-flip checks handled separately.\n- Independent Pauli noise: each qubit independently suffers simple bit-flip, phase-flip or both errors with some probability p.\n- Mutual information: a measure, in bits, of how much knowing one variable reduces uncertainty about another.\n- Toric, 2D color and bivariate-bicycle codes: specific code constructions tested in the paper.\n- Recurrent neural network (RNN): a neural network with internal memory, used here as a decoder; its width is the size of that memory.\n- Scaling law: a formula showing how a quantity changes with a parameter, here the noise rate p.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives low-noise scaling laws for the mutual information between syndromes and logical outcomes in CSS quantum codes under independent Pauli noise, and uses the geometric coefficient to motivate memory (RNN width) choices for generative neural decoders.",
+    "plain": "Quantum computers make errors, and a decoder must read the error-check measurements (syndromes) to infer what went wrong and whether the stored logical information was affected. This paper asks how much information those checks carry about the logical outcome as the physical error rate changes, and how that depends on the layout of the code. It reports that, at low noise, this information scales like p·log2(1/p), with a coefficient that counts single faults touching both sides of a chosen cut in the code.",
+    "why": "Choosing how large a neural decoder needs to be is a practical question for quantum error correction, and the paper proposes a link between code geometry, noise and decoder memory. The text does not show how well the proposed width relations perform beyond the calibration described, so their practical value remains to be tested."
    },
    "abstract": "We derive geometric and noise scaling laws for predictive information in quantum error correction (QEC) and use them to guide the design of generative neural decoders. For finite Calderbank-Shor-Steane (CSS) codes under independent Pauli noise, the mutual information across a cut in the joint syndrome-logical distribution has a leading low-noise term proportional to $p\\log_2(1/p)$. Its coefficient is a channel-weighted count of single faults affecting both sides of the cut, linking code geometry and noise to a necessary memory bound for recurrent neural network (RNN) decoders. Exact and Monte Carlo calculations test the information scaling for toric, 2D color, and bivariate-bicycle (BB) codes. We use the geometric coefficient and noise dependence to calibrate empirical RNN-width relations and select candidate widths for generative decoding under specified likelihood-based performance criteria. Together, these scaling law results connect the physical fault structure of quantum error correction codes to practical choices of neural decoder capacity.",
    "source": "arxiv"
@@ -42,12 +93,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A variational quantum circuit is trained on classical measurement outcomes to reconstruct unknown quantum states, with simulation and hardware tests on IBM and IonQ devices and a partial-basis variant.",
-    "plain": "Quantum computers need a way to figure out what quantum state they have produced, which is done by \"tomography\": measuring the system many ways and piecing the results together. This paper proposes a machine-learning method that works only from ordinary measurement results, rather than needing direct access to the quantum state, so it can run on today's noisy hardware. The authors report simulated reconstructions of several kinds of states and tests on real IBM and IonQ machines, with fidelities (a closeness score, where 1 is perfect) of 90% or higher in various scenarios.",
-    "why": "State reconstruction gets harder as systems grow, so a method that runs on current hardware and uses only classical data is relevant to practical quantum computing. The text does not give details on how well the approach scales beyond the small cases tested, so its long-term significance is unclear.",
+    "ai": true,
     "background": "- Quantum state: the full description of a quantum system, which grows exponentially in size with the number of qubits.\n- Quantum state tomography: reconstructing that state from repeated measurements in different bases.\n- Variational quantum circuit: a parameterized quantum circuit whose settings are tuned by a classical optimizer, as in machine learning.\n- NISQ (noisy intermediate-scale quantum) devices: current quantum hardware with limited qubits and substantial errors.\n- Fidelity: a 0-to-1 score of how closely the reconstructed state matches the true one.\n- GHZ state and spin chain ground state: standard benchmark states of multiple entangled qubits.\n- Measurement basis: the set of directions in which a qubit is measured; \"incomplete\" bases means not all standard directions are used.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A variational quantum circuit is trained on classical measurement outcomes to reconstruct unknown quantum states, with simulation and hardware tests on IBM and IonQ devices and a partial-basis variant.",
+    "plain": "Quantum computers need a way to figure out what quantum state they have produced, which is done by \"tomography\": measuring the system many ways and piecing the results together. This paper proposes a machine-learning method that works only from ordinary measurement results, rather than needing direct access to the quantum state, so it can run on today's noisy hardware. The authors report simulated reconstructions of several kinds of states and tests on real IBM and IonQ machines, with fidelities (a closeness score, where 1 is perfect) of 90% or higher in various scenarios.",
+    "why": "State reconstruction gets harder as systems grow, so a method that runs on current hardware and uses only classical data is relevant to practical quantum computing. The text does not give details on how well the approach scales beyond the small cases tested, so its long-term significance is unclear."
    },
    "abstract": "Reconstructing quantum states from measurement data represents a formidable challenge in quantum information science, especially as system sizes grow beyond the reach of traditional tomography methods. While recent studies have explored quantum machine learning (QML) for quantum state tomography (QST), nearly all rely on idealized assumptions, such as direct access to the unknown quantum state as quantum data input, which are incompatible with current hardware constraints. In this work, we present a QML-based tomography protocol that operates entirely on classical measurement data and is fully executable on noisy intermediate-scale quantum (NISQ) devices. Our approach employs a variational quantum circuit trained to reconstruct quantum states based solely on measurement outcomes. We test the method in simulation, achieving high-fidelity reconstructions of diverse quantum states, including GHZ states, spin chain ground states, and states generated by random circuits. The protocol is then validated on quantum hardware from IBM and IonQ. Additionally, we demonstrate accurate tomography is possible using incomplete measurement bases, a crucial step towards scaling up our protocol. Our results in various scenarios illustrate successful state reconstruction with fidelity reaching 90% or higher. To our knowledge, this is the first QML-based tomography scheme that has been implemented on real quantum processors using exclusively classical measurements. This work establishes the feasibility of QML-based tomography on current quantum platforms and offers a scalable pathway for practical quantum state reconstruction.",
    "source": "arxiv"

@@ -1,7 +1,53 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.04269",
+   "title": "A Compact Rooted-Tree ILP Formulation for the Balanced Minimum Evolution Problem",
+   "url": "https://arxiv.org/abs/2612.04269",
+   "authors": [
+    "Brandon Leahy",
+    "Pavel Skums"
+   ],
+   "label": "arXiv:2612.04269v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "An integer linear programming (ILP) formulation that encodes rooted phylogenetic trees with binary root-to-leaf paths and attachment depths, using O(n²L) variables instead of the O(n³) of a prior unrooted model, to solve Balanced Minimum Evolution exactly.",
+    "plain": "This paper is about finding the best family tree, or evolutionary tree, linking a set of species from their pairwise distances. The exact search for the best tree under a standard scoring rule, Balanced Minimum Evolution, is known to be very hard for computers. The authors write the problem as a integer programming model with a more compact set of variables, and their tests on simulated and biological data show it is competitive on small cases and gives increasingly better solutions than the older model as the number of species grows.",
+    "why": "Exact tree-building methods are useful for checking how well faster heuristic methods do, so a smaller model that scales better could matter for phylogenetics. The text reports computational results but does not say how far the gains would carry to very large datasets.",
+    "background": "- Phylogenetic tree: a branching diagram showing how species or sequences are evolutionarily related.\n- Distance-based criterion: a scoring rule that judges a tree by how well its branch lengths reproduce measured distances between species.\n- Balanced Minimum Evolution (BME): one such scoring rule; finding the best tree under it is NP-hard, meaning no known method solves all cases quickly as the problem grows.\n- Integer linear programming (ILP): a way to state an optimization problem with linear rules and whole-number choices, then solve it with specialized software.\n- Binary encoding: representing each species' position in the tree as a string of 0s and 1s (its path from the root).\n- Rooted vs. unrooted tree: a rooted tree has a designated ancestor at the top; an unrooted tree does not specify one.\n- Number of variables: the count of unknowns the solver must decide; fewer variables usually means a smaller search problem.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Balanced Minimum Evolution (BME) is a distance-based criterion for phylogenetic tree reconstruction whose exact optimization is NP-hard and computationally challenging. We introduce an integer linear programming formulation based on a binary encoding of rooted phylogenetic trees. Each taxon is represented by a root-to-leaf binary path and an attachment depth, allowing distances between pairs of leaves to be expressed in terms of their depths and those of their most recent common ancestors. Although the constraints are defined for rooted trees, the objective function represents the BME objective value of the corresponding unrooted tree. The resulting model uses $\\mathcal{O}(n^2L)$ variables for a prescribed maximum depth $L$, where $n$ is the number of taxa, and therefore requires $\\mathcal{O}(n^2\\log n)$ variables when $L=\\mathcal{O}(\\log n)$. This improves upon a previous unrooted formulation requiring $\\mathcal{O}(n^3)$ variables regardless of tree depth. Computational experiments on noisy additive, Euclidean, and biological data show that the proposed formulation is competitive on smaller instances and provides increasingly strong solutions relative to the existing formulation as the number of taxa grows. These results support rooted binary encoding as a compact and effective framework for exact Balanced Minimum Evolution optimization.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02470",
+   "title": "Initial Controlled Studies of Weight Space Programming in Biological Foundation Models",
+   "url": "https://arxiv.org/abs/2612.02470",
+   "authors": [
+    "Daanish Qureshi",
+    "Aakash Patel",
+    "Syed Asad Rizvi",
+    "David van Dijk"
+   ],
+   "label": "arXiv:2612.02470v1",
+   "primary_category": "q-bio.GN",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "An initial study testing whether a large language model can directly edit the weights of a small single-cell transcriptomic foundation model (Cell2Sentence 14M) to make it recognize cell types it was never fine-tuned on, benchmarked against a simple marker-gene list.",
+    "plain": "Researchers asked a large language model to rewrite the internal numerical settings of a small biology model so it could recognize cell types it had not been trained to label, without any retraining. The edits did make the model recognize some of those held-out cell types where it previously recognized none. However, a simple list of marker genes written by the same language model did better at identifying the same cells.",
+    "why": "It is an early look at whether language models can steer other AI models by editing their weights directly, which could matter for controllable biological models. The paper itself reports that the edits did not beat a simple baseline, so its practical value is currently a preliminary demonstration rather than a proven method.",
+    "background": "- Weights: the adjustable numbers inside a neural network that determine its behavior.\n- Fine-tuning: further training a pretrained model on new data, usually with gradient-based optimizers.\n- Foundation model: a large general-purpose model pretrained on broad data and then adapted to specific tasks.\n- Transcriptomics: measuring which genes are active in cells; single-cell versions profile individual cells.\n- Cell2Sentence (C2S): a method that turns a cell's gene-activity profile into text so language models can process it.\n- Recall: the fraction of true examples of a category that the model correctly identifies.\n- Zero-shot: performing a task with no examples of that specific task during training.\n- Marker genes: genes known to be strongly active in a particular cell type, used as a classic identification rule.\n- Note: the text names \"GPT-6 Astra\" as the LLM; this brief does not verify that model's identity or capabilities beyond what the paper states.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Weight-space programming asks a large language model (LLM) to change a network by writing its weights, with no gradients or training. Unlike traditional weight updates through optimizers and stochastic gradient descent, weight-space programming provides the potential to make directed edits to neural network weights that achieve targeted objectives such as improved performance or steerable generation. Biological domains such as transcriptomics are prime examples of where controllable generation can benefit model behavior and performance, controlling class predictions or improving performance by editing weight dependence on certain inputs. In this work, we conduct an initial study of the ability of the LLM GPT-6 Astra to perform weight-space edits on transcriptomic foundation models, specifically Cell2Sentence (C2S). Natural killer (NK), B and dendritic cells were held out of the fine-tuning of a small 14M C2S model, whose base model had seen their expression but never their names, and in this model GPT-6 Astra was able to change 256 to 768 weights, which raised recall on those unseen labels from 0 before the edit to a median over 3 sessions of 0.787 for NK cells (range 0.043 to 0.931), 0.336 for B cells (0.076 to 0.393) and 0.495 for dendritic cells (0.248 to 0.581). A marker gene list written by the same LLM, with no model at all, recovers more of these cells than the edits do: set to give the label to as many other cells as each edit did, its median recall is 0.967 for NK, 0.927 for B and 0.866 for dendritic. These results represent an initial demonstration of zero-shot behavior induced in biological foundation models through weight-space editing, and raise an interesting direction of language-guided weight-space editing for targeted behaviors, while showing that in these tests the edits did not exceed a simple marker-list baseline.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00120",
    "title": "What's in a contact? Limited contact time reshapes epidemics on networks",
@@ -17,12 +63,12 @@
    "primary_category": "q-bio.PE",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Using contact-time data, the authors show that for social (scale-free) contact networks total contact time does not scale with the number of contacts, so an epidemic threshold survives, whereas sexual networks stay threshold-free, with a degree-time relation governing degree bias, transmission trees and epidemic curves.",
-    "plain": "Standard models of how diseases spread through networks of people assume that the total time spent with a person grows in step with how many people they know. This paper checks that assumption against social and sexual contact data and finds it holds for sexual contacts but is strongly violated for social contacts. The authors then show that this difference changes the outcome: social contact networks still have a tipping point for spread, while sexual networks do not.",
-    "why": "The classic result that epidemics on scale-free networks have no threshold is a well-known idea in network epidemiology, so showing it can fail under realistic contact-time limits matters for how outbreak risk is modelled. The text does not say how far these findings extend beyond the datasets examined, so the wider implications are uncertain.",
+    "ai": true,
     "background": "- Contact network: a map where people are points and links are contacts between them.\n- Degree: the number of contacts a person has.\n- Scale-free network: a network where a few people have very many contacts and most have few.\n- Epidemic threshold: the level of transmissibility below which an outbreak dies out instead of spreading widely.\n- Edge-based framework: a modelling method that tracks the links (contacts) between people rather than the people themselves.\n- Degree-time relation (τ_k): how total contact time with a person grows as their number of contacts grows.\n- Transmission tree: the record of who infected whom during an outbreak.\n- Epidemic curve: the graph of new cases over time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using contact-time data, the authors show that for social (scale-free) contact networks total contact time does not scale with the number of contacts, so an epidemic threshold survives, whereas sexual networks stay threshold-free, with a degree-time relation governing degree bias, transmission trees and epidemic curves.",
+    "plain": "Standard models of how diseases spread through networks of people assume that the total time spent with a person grows in step with how many people they know. This paper checks that assumption against social and sexual contact data and finds it holds for sexual contacts but is strongly violated for social contacts. The authors then show that this difference changes the outcome: social contact networks still have a tipping point for spread, while sexual networks do not.",
+    "why": "The classic result that epidemics on scale-free networks have no threshold is a well-known idea in network epidemiology, so showing it can fail under realistic contact-time limits matters for how outbreak risk is modelled. The text does not say how far these findings extend beyond the datasets examined, so the wider implications are uncertain."
    },
    "abstract": "Models of epidemics on networks generally assume total contact time scales with degree. Examining social and sexual contact data, we find this holds for sexual networks but is strongly violated for social contact. Using an edge-based framework, we show that (scale-free) social contact networks retain an epidemic threshold - contradicting the classic result that thresholds vanish - while sexual networks remain threshold-free. The degree-time relation $\\tau_k$ emerges as the central object governing degree bias, transmission tree topology and epidemic curve shape.",
    "source": "arxiv"
@@ -45,12 +91,12 @@
    "primary_category": "q-bio.NC",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper introduces \"Hodge vorticity,\" a vortex measure based on discrete Hodge theory that works on general undirected networks, and applies it to XY-model simulations, structural brain networks, and task versus resting-state functional neuroimaging data.",
-    "plain": "Researchers studying the brain often look for swirling, vortex-like patterns in activity, but existing methods assume the brain is a regular grid of squares. This paper offers a way to measure swirling activity on any network of connected regions, not just a grid. The authors report that activity recorded during tasks shows higher vorticity than resting-state activity, and that task-driven swirling dynamics are more complex.",
-    "why": "Brain activity is usually modeled as a network rather than a grid, so a vortex measure that works directly on networks could make these analyses more faithful to the brain's structure. The task-versus-rest finding is suggestive, but the text alone does not show how robust it is or how it relates to cognition.",
+    "ai": true,
     "background": "- Coupled phase oscillators: units whose timing (phase) influences their neighbors; used as simple models of neural rhythms.\n- XY model: a standard physics model of such oscillators on a lattice; Monte Carlo simulation means estimating behavior by random sampling of configurations.\n- Vortex (in this context): a point around which phases rotate, like water swirling around a drain; vorticity measures how much such rotation there is.\n- Discrete Hodge theory: a mathematical framework that decomposes flows on networks into rotating (curl-like), gradient, and harmonic parts, extending ideas from calculus to graphs.\n- Hodge Laplacian: a matrix operator whose eigenmodes (characteristic patterns) are used here to describe the dynamics and measure complexity.\n- Structural vs. functional brain data: structural networks show physical connections; functional data show activity over time, here compared between task and rest.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces \"Hodge vorticity,\" a vortex measure based on discrete Hodge theory that works on general undirected networks, and applies it to XY-model simulations, structural brain networks, and task versus resting-state functional neuroimaging data.",
+    "plain": "Researchers studying the brain often look for swirling, vortex-like patterns in activity, but existing methods assume the brain is a regular grid of squares. This paper offers a way to measure swirling activity on any network of connected regions, not just a grid. The authors report that activity recorded during tasks shows higher vorticity than resting-state activity, and that task-driven swirling dynamics are more complex.",
+    "why": "Brain activity is usually modeled as a network rather than a grid, so a vortex measure that works directly on networks could make these analyses more faithful to the brain's structure. The task-versus-rest finding is suggestive, but the text alone does not show how robust it is or how it relates to cognition."
    },
    "abstract": "The dynamics of brain networks include complex and coordinated spatiotemporal patterns, and it is thus common to model brain dynamics using coupled phase oscillators on networks. They provide an important lens to study vortex-like dynamics in the human brain. Approaches to identify vortices in neuronal dynamics have relied on a geometric picture of the brain, and they have approximated the cortex as a regular grid of plaquettes (i.e., the small regions of a regular lattice), rather than as a network of interconnected regions. The reason for this is that traditional approaches to identify vortices rely on a regular organization of plaquettes. In this paper, we introduce a framework that is based on discrete Hodge theory to identify and quantify the amount of vortex-like dynamics on networks with general undirected topologies. We evaluate our approach, in which we calculate a generalized notion of vorticity that we call \\emph{Hodge vorticity}, using Monte-Carlo (MC) simulations of the XY model on a two-dimensional square lattice, MC simulations on structural brain networks of different sizes, and comparisons of} our results with a traditional vortex-identification approach. We then apply our vortex-identification approach to human functional neuroimaging data and provide evidence that task-activated dynamics have higher vorticities than the resting state. Finally, we expand the neuroimaging data in eigenmodes of a normalized Hodge Laplacian, and we use them to calculate a measure of the complexity of the dynamics. We thereby illustrate that task-activated vortex-like neuronal dynamics are more complex than resting-state neuronal dynamics.",
    "source": "arxiv"

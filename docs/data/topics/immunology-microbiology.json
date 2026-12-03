@@ -1,7 +1,68 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769651",
+   "title": "Rational design of a multi-antigen ChAdOx2 influenza A virus vaccine: co-expression of two neuraminidase proteins with matrix protein 1 elicits cellular and humoral immunity in mice.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769651v1",
+   "authors": [
+    "Hlavac, M.",
+    "Dema, B.",
+    "Ulaszewska, M.",
+    "Bhasin, R.",
+    "Jones, D.",
+    "Morris, S.",
+    "Gilbert, S. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769651 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A mouse study testing a single-dose, replication-deficient ChAdOx2 adenoviral vaccine that co-expresses M1 and two neuraminidase subtypes (NA1 and NA2), comparing a single-cassette and a dual-cassette design for antigen expression and immunogenicity.",
+    "plain": "Seasonal flu shots mainly train the immune system against one surface protein that changes often, so they must be updated every year. This paper describes a vaccine built on a harmless, engineered cold-virus carrier that delivers three influenza proteins at once, aiming for broader protection. In mice, a version that split the genetic cargo across two locations made one protein (M1) express better and still produced immune responses to both neuraminidase proteins, though the response to NA1 was weaker.",
+    "why": "Vaccines aimed at internal or less variable flu proteins could in principle offer protection that does not need yearly reformulation, which is why this design work is of interest. The results are limited to mice and to immune measurements, with no challenge or protection data yet, and the authors state that a pig challenge study is still to come.",
+    "background": "- Influenza A has surface proteins haemagglutinin (HA) and neuraminidase (NA), which drift genetically, so seasonal vaccines are reformulated yearly.\n- M1 (matrix protein 1) and nucleoprotein (NP) are internal and more conserved across strains, so they are candidate targets for broader vaccines.\n- ChAdOx2 is a chimpanzee-derived adenovirus vector, made replication-deficient, used to carry genes into cells so they produce target proteins.\n- \"Tricistronic cassette\" means one genetic unit encoding three proteins; a \"dual-cassette\" design places genes at two separate sites in the vector.\n- ELISpot counts immune cells that release interferon-gamma when exposed to a protein (a cellular T-cell response); ELISA measures antibody levels (humoral response).\n- Western blot and densitometry are lab methods to detect and quantify protein levels in cultured cells.\n- Mouse results are an early step; they do not by themselves show the vaccine protects against infection.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: The protective immunity elicited by current seasonal influenza vaccines is directed principally against haemagglutinin, which undergoes frequent antigenic drift and necessitates annual review of vaccine composition. Adenoviral-vectored vaccines encoding neuraminidase and the conserved nucleoprotein (NP) and matrix protein 1 (M1) antigens have previously shown strong immunogenicity and protection in a porcine influenza model. Building on this, the present study aimed to design a trivalent vaccine co-expressing M1 together with two neuraminidase subtypes (NA1 and NA2) within the packaging constraints of a first-generation adenoviral vector. Methods: Bivalent and trivalent constructs were generated using a replication-deficient chimpanzee adenoviral vector backbone (ChAdOx2), encoding the M1 and two neuraminidases in either a single tricistronic cassette or across two independent genomic loci (dual-cassette design). Antigen expression was assessed by Western blot and densitometry in transduced cells. The lead trivalent construct was evaluated in BALB/c mice alongside two bivalent vaccines (encoding M1 and a single NA) and a negative control, using a single intramuscular dose. Antigen-specific cellular and humoral immunity was measured by interferon-gamma ELISpot and endpoint IgG ELISA four weeks post-immunisation. Results: The dual cassette trivalent vector provided improved M1 expression compared to the single-cassette trivalent design, while maintaining strong expression of both neuraminidases. In mice, the dual-cassette trivalent vaccine elicited NA2 and M1 responses comparable to or exceeding the corresponding bivalent vaccines in both cellular and humoral compartments, alongside detectable, albeit lowered, NA1-specific immunity. Conclusions: A single-dose trivalent adenoviral vaccine encoding two neuraminidase subtypes and M1 can be engineered through dual-locus antigen distribution and drives multi-antigen immunity in mice. The trivalent vaccine, alongside its bivalent comparators, will now be evaluated for immunogenicity and efficacy in a porcine influenza challenge model.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.29.770087",
+   "title": "Age-associated remodelling of peripheral immune cell states and circulating inflammatory proteins in childhood.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770087v1",
+   "authors": [
+    "Du, M. R. M.",
+    "Gubbels, L.",
+    "Davies, K.",
+    "King, L.",
+    "Walker, H.",
+    "Wong, A. T. C.",
+    "Novakovic, B.",
+    "Saffery, R.",
+    "Levi, E.",
+    "Ramialison, M.",
+    "Ranganathan, S.",
+    "Rossello, F.",
+    "Shanthikumar, S.",
+    "Neeland, M. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.29.770087 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Single-cell RNA profiling of blood immune cells and plasma proteomics in 60 children aged 1–16 years maps how interferon, proliferation, IL-2/STAT5 and extracellular-matrix-related programmes shift with age.",
+    "plain": "This study looks at how the immune system changes as healthy children grow up, from age 1 to 16. The researchers took blood samples, measured the genetic activity of individual immune cells, and measured proteins circulating in the plasma. They found that signals tied to interferon (a family of antiviral alarm signals) fade with age, while memory T cells make up a growing share of immune cells.",
+    "why": "Children respond to infections and vaccines differently from adults, and a clearer map of normal immune maturation gives a baseline for judging deviations. The text reports associations in a single cohort of 60 children; it does not test whether these changes cause differences in disease or vaccine response, so its clinical relevance remains unclear.",
+    "background": "- Peripheral blood mononuclear cells (PBMCs): immune cells drawn from a blood sample, including T cells, B cells, natural killer (NK) cells and monocytes.\n- Single-cell transcriptomics: measuring which genes are active in each individual cell, to sort cells into states and types.\n- Interferons (type I and II): signalling proteins the immune system releases during viral infection and other alarms; their response signatures are sets of genes they switch on.\n- Memory T cells: T cells that persist after an earlier encounter with an antigen and respond faster next time.\n- IL-2/STAT5: a cytokine signalling pathway that promotes T and B cell activity and growth.\n- Plasma proteomics: measuring the abundance of proteins in the liquid part of blood.\n- Extracellular matrix (e.g., MMP10, MMP12, MMP13): the scaffolding around cells in tissue; matrix metalloproteinases remodel it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Children differ from adults in their susceptibility to disease and their immune responses, yet age-associated changes in the healthy paediatric immune system remain incompletely characterised. Here, we used single cell transcriptomic profiling of peripheral blood mononuclear cells from 60 children aged 1-16 years and plasma proteomics to define how cellular and systemic immune states change across childhood. We found that age was associated with widespread transcriptional remodelling across immune populations, including downregulation of type I and type II interferon response signatures across multiple B cell, monocyte and T cell populations. In contrast, IL-2 STAT5 associated transcriptional programmes increased with age in B and conventional T cell populations, while cell cycle and proliferation associated signatures decreased in natural killer cells and effector T cell populations. These changes were accompanied by increasing memory T cell proportions and age-associated reductions in circulating proteins linked to interferon responses (CXCL9, LAMP3, CSF2RB, ITGB7, CD86) and cellular proliferation (TK1 and TYMS). Age was also associated with broader remodelling of cellular regulatory programmes, including post transcriptional regulation, metabolic processes and immune tissue interactions, alongside circulating protein changes associated with extracellular matrix regulation (MMP10, MMP12, MMP13). Together, these findings characterise childhood immune maturation as coordinated changes in immune cell composition and functional state, marked by a declining interferon-response signature, shifts in proliferative and cytokine signalling activity, and broader remodelling of immune-tissue regulatory programmes.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770205",
    "title": "An engineered IgG Fc-bearing protein activator of myeloid cells is a potent nucleic acid vaccine adjuvant",
@@ -16,12 +77,12 @@
    "primary_category": "immunology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The authors build a membrane-anchored IgG Fc adjuvant (NAVA), delivered as DNA, that engages myeloid cells to boost DNA vaccine responses against viral membrane antigens, with human-Fc and mouse-Fc versions behaving differently.",
-    "plain": "Vaccines often need an add-on, called an adjuvant, to wake up the immune system. This paper tests a new kind of add-on: a protein built to sit on the surface of cells and grab onto immune cells that eat invaders and show them to other immune cells. The authors encoded it in DNA and tested it alongside DNA vaccines, finding a boost in one version (human-based) but not in the mouse version.",
-    "why": "It explores a less-studied idea, adjuvants that work at the cell membrane rather than as dissolved molecules, which may matter for vaccines against membrane-bound viral proteins. The text is a proof-of-concept in cells and animals, so its practical value for vaccines is not yet established.",
+    "ai": true,
     "background": "- Vaccine adjuvant: a substance added to a vaccine to strengthen the immune response.\n- DNA vaccine: genetic material that cells take up and use to make an antigen, which triggers immunity.\n- Antigen: a molecule the immune system recognises as foreign.\n- Myeloid cells: a family of immune cells, including macrophages and dendritic cells, that engulf material and present antigens.\n- Phagocytosis: cells engulfing particles or debris.\n- Fc region of IgG: the tail portion of an antibody that binds immune cell receptors.\n- MHC-II: molecules that display antigen fragments to helper T cells.\n- Transmembrane domain: the part of a protein that anchors it in a cell membrane.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The authors build a membrane-anchored IgG Fc adjuvant (NAVA), delivered as DNA, that engages myeloid cells to boost DNA vaccine responses against viral membrane antigens, with human-Fc and mouse-Fc versions behaving differently.",
+    "plain": "Vaccines often need an add-on, called an adjuvant, to wake up the immune system. This paper tests a new kind of add-on: a protein built to sit on the surface of cells and grab onto immune cells that eat invaders and show them to other immune cells. The authors encoded it in DNA and tested it alongside DNA vaccines, finding a boost in one version (human-based) but not in the mouse version.",
+    "why": "It explores a less-studied idea, adjuvants that work at the cell membrane rather than as dissolved molecules, which may matter for vaccines against membrane-bound viral proteins. The text is a proof-of-concept in cells and animals, so its practical value for vaccines is not yet established."
    },
    "abstract": "Adjuvants are key components of vaccines that trigger innate immune mechanisms to boost subsequent antigen-specific responses. Yet, the potential of membrane adjuvants or adjuvants specifically designed to boost the immune response to membrane antigens remains largely unexplored. Here, we created nucleic acid vaccine adjuvants (NAVA) to interact with and modulate myeloid cells with the aim of increasing phagocytosis and antigen presentation. To that end, we fused IgG constant heavy chain domains to the transmembrane domain of CD70, resulting in high membrane expression of IgG Fc on transfected cells. In ex vivo cultures of human myeloid cells, an adjuvant bearing the Fc of human IgG1 (hNAVA) significantly increased phagocytosis and CXCL10 and IL-1RA secretion, whereas one bearing mouse Fc IgG2a (mNAVA) partially inhibited phagocytosis in equivalent mouse cells. In combination with DNA vaccines against viral membrane antigens, hNAVA had a boosting effect on antigen-specific humoral and T cell-mediated responses preceded by upregulation of MHC-II expression on skin dendritic cells at the site of injection. In contrast, mNAVA did not improve vaccine responses. Together, our data provide valuable proof-of-concept for the design and use of membrane-anchored adjuvants to interact with and modulate the function of immune cells at the cell-membrane interface.",
    "source": "biorxiv"
@@ -75,12 +136,12 @@
    "primary_category": "immunology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "In a mouse aerosol challenge model with Burkholderia pseudomallei K96243, a CPS-CRM197 glycoconjugate outperformed Hcp1 across multiple vaccine platforms, and adding Hcp1 did not improve CPS-CRM197-mediated protection.",
-    "plain": "Melioidosis is a serious infection caused by a soil and water bacterium, and no approved vaccine exists yet. This study tested two candidate antigens, a sugar-coat molecule (CPS-CRM197) and a bacterial protein (Hcp1), delivered through several vaccine technologies, then challenged mice with inhaled bacteria. The sugar-based vaccine gave the clearest protection, while Hcp1 alone did not prevent death.",
-    "why": "It offers a comparison across many vaccine platforms against one reference antigen, which may help developers choose a baseline for next-generation melioidosis vaccines. The text reports only mouse data, so how well these findings carry over to humans is not established here.",
+    "ai": true,
     "background": "- Melioidosis: an infection caused by Burkholderia pseudomallei, often acquired from soil or water, that can be severe, especially when inhaled.\n- Biodefense concern: the bacterium is considered a potential bioweapon threat, which drives vaccine research.\n- Antigen: a molecule that the immune system learns to recognize; vaccines deliver antigens.\n- Capsular polysaccharide (CPS): a sugar coating on the bacterium. CRM197 is a carrier protein attached to it so the immune system responds more strongly.\n- Hcp1: a protein the bacterium secretes, studied as a possible protective target.\n- Vaccine platforms: different delivery methods, including purified protein, DNA, mRNA, self-amplifying RNA, outer membrane vesicles (tiny bubbles from bacterial membranes), and a viral vector based on rhesus adenovirus.\n- Correlate of protection: a measurable immune marker that tracks with survival or lower infection.\n- IgG: an antibody type found in blood that binds to targets such as sugars or proteins.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a mouse aerosol challenge model with Burkholderia pseudomallei K96243, a CPS-CRM197 glycoconjugate outperformed Hcp1 across multiple vaccine platforms, and adding Hcp1 did not improve CPS-CRM197-mediated protection.",
+    "plain": "Melioidosis is a serious infection caused by a soil and water bacterium, and no approved vaccine exists yet. This study tested two candidate antigens, a sugar-coat molecule (CPS-CRM197) and a bacterial protein (Hcp1), delivered through several vaccine technologies, then challenged mice with inhaled bacteria. The sugar-based vaccine gave the clearest protection, while Hcp1 alone did not prevent death.",
+    "why": "It offers a comparison across many vaccine platforms against one reference antigen, which may help developers choose a baseline for next-generation melioidosis vaccines. The text reports only mouse data, so how well these findings carry over to humans is not established here."
    },
    "abstract": "Burkholderia pseudomallei, a gram-negative bacterium that causes melioidosis, remains a major public health and biodefense concern, and no licensed vaccine is currently available. Previous studies have identified a capsular polysaccharide CPS-CRM197 glycoconjugate and hemolysin co-regulated protein 1 (Hcp1) as among the most advanced protective antigens for melioidosis vaccine development, yet the relative contribution of Hcp1 to protection across vaccine platforms remains incompletely defined. Here, we compared Hcp1 delivered as a recombinant protein, or by DNA, mRNA, self-amplifying RNA (saRNA), as an outer membrane vesicle-associated antigen, or using rhesus adenovirus (RhAd)52 vector, either alone or in combination with CPS-CRM197, in a mouse aerosol challenge model using B. pseudomallei K96243. CPS-CRM197-containing regimens induced robust CPS-specific serum IgG responses and were associated with improved survival and reduced acute bacterial burden compared with Hcp1-only regimens. Hcp1 immunogenicity was platform-dependent, with measurable Hcp1-specific humoral and cellular responses in selected protein-, saRNA-, and RhAd52-based regimens. However, Hcp1-only vaccination did not provide protection against mortality, and addition of Hcp1 did not improve CPS-CRM197-mediated protection in the regimens tested. Correlates of protection analyses showed that CPS-specific IgG consistently correlated with reduced bacterial burden whereas Hcp1-specific IgG or T cell responses did not. These data support CPS-CRM197 as the dominant protective antigen in this platform-comparison study and suggest that next-generation melioidosis vaccines should be benchmarked against CPS-CRM197 alone to identify adjunct antigens and formulations that provide reproducible added protection.",
    "source": "biorxiv"

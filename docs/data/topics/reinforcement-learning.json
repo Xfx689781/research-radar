@@ -1,7 +1,56 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03981",
+   "title": "From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation",
+   "url": "https://arxiv.org/abs/2612.03981",
+   "authors": [
+    "Zhuoxuan Jiang",
+    "Jing Chen",
+    "Tianyang Zhang",
+    "Wen Si",
+    "Shaohua Zhang"
+   ],
+   "label": "arXiv:2612.03981v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A two-stage reinforcement learning framework (TVRPO) that first trains a stronger math problem solver (ProSolver) with verifiable rewards and then uses it to calibrate a generator (ProGenerator) so the generated math word problems are more reliably solvable.",
+    "plain": "This paper is about getting AI language models to write math word problems that actually have a correct answer. The authors first train a model to be a better problem solver, then use that solver to guide a second model that writes the problems. According to the abstract, the resulting system generates solvable problems more often than strong baselines across several model backbones.",
+    "why": "Many AI-generated problems turn out to be unsolvable or ill-posed, which limits their use in education and training data. The idea of using a solver as a feedback signal for a generator is a practical one, though the abstract gives no detailed numbers, so the size of the gain is unclear from this text alone.",
+    "background": "- Large language model (LLM): a text-generating AI system trained on large amounts of writing.\n- Reinforcement learning (RL): training by trial and error, where a model is rewarded for good outputs.\n- Policy optimization: a family of RL methods that adjust a model's behaviour based on rewards.\n- Verifiable reward: a score that can be checked automatically, such as whether a final answer matches.\n- Solvability: whether a problem has a well-defined answer that can be derived from the information given.\n- Calibration reward model: a model used to score how well outputs meet a target, here how solvable a generated problem is.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Automatically generating reliable math word problems (MWPs) is both important and challenging. Although recent approaches based on large language models (LLMs) have shown promising progress, they still struggle to guarantee the solvability of generated problems. In this paper, we investigate how the intrinsic problem-solving capabilities of LLMs affect solvability in MWP generation and propose a novel Two-stage Verifiable Reward-based Policy Optimization framework (TVRPO) for training a more reliable problem generation model. In Stage 1, we introduce Solver-Enhanced Policy Optimization (SEPO) to train a Problem Solver Model, termed ProSolver, with substantially enhanced problem-solving ability. In Stage 2, ProSolver is repurposed as a calibration reward model to guide the training of a Problem Generator Model, termed ProGenerator, through our proposed Generation-Calibrated Policy Optimization (GCPO) method. For both stages, we design new verifiable reward functions and use carefully curated small-scale datasets to guide the training process. Extensive experiments using various LLM backbones demonstrate that TVRPO consistently improves the generation of solvable MWPs compared with strong baselines. Our work highlights the promising potential of explicitly incorporating problem-solving ability into the generation of mathematically rigorous content.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03635",
+   "title": "Learning the Myopic Policy in Restless Bandits with Unknown Markovian Dynamics",
+   "url": "https://arxiv.org/abs/2612.03635",
+   "authors": [
+    "Ori Barak",
+    "Tomer Gafni",
+    "Shai Ginzach",
+    "Kobi Cohen"
+   ],
+   "label": "arXiv:2612.03635v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes MLRB, an online learning algorithm that learns the myopic (greedy, belief-based) arm-selection policy for restless multi-armed bandits with unknown Markov dynamics and partial observability, and proves a finite-time logarithmic regret bound relative to a myopic genie.",
+    "plain": "The paper studies a repeated decision problem: at each step, a player picks one of several options (arms) that each change over time in hidden ways, and gets a reward based on what it sees. The authors skip the usual comparison against the single best fixed option and instead measure how well the learner does against an ideal player who knows the full dynamics and always follows a simple greedy rule. Their method, MLRB, learns the rules and tracks beliefs about each option's state as it goes, and the text reports that it beats existing methods in simulations.",
+    "why": "Restless bandits model real problems such as spectrum access, client selection in federated learning, and recommendations, where options keep changing even when not chosen. Changing the benchmark from a fixed arm to a dynamic myopic policy is a conceptual shift, but the text gives only the abstract, so the strength of the bound and the simulation evidence cannot be checked here.",
+    "background": "- Multi-armed bandit: repeatedly choosing among options with unknown rewards, balancing trying new options against using known good ones.\n- Restless bandit: options keep changing state even when not picked, which makes optimal planning very hard.\n- Markov dynamics: the next state depends only on the current state, with transition probabilities.\n- Partial observability and belief state: the learner sees only some information, so it keeps a probability estimate of each hidden state.\n- Myopic policy: a greedy rule that picks the option with the best immediate expected reward given current beliefs.\n- Regret: the total reward shortfall compared with a benchmark; logarithmic regret means the shortfall grows very slowly over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the restless multi-armed bandit (RMAB) problem, where at each time a player chooses one of K arms, observes its state, and receives a reward, while all arms evolve according to unknown Markovian dynamics. This problem class has been applied to a variety of problems, including spectrum access with time-varying channels, federated learning with client selection over unreliable links, and recommendation systems with evolving user preferences. Solving the RMAB problem is mathematically intractable even when the arm dynamics are known, making it particularly challenging in the unknown dynamics setting. Existing approaches for unknown dynamics typically employ weak regret benchmarks, comparing performance against the best fixed arm selected in hindsight. In this work, we move beyond the conventional weak regret framework by establishing a learning framework centered on the myopic policy, a dynamic, belief-dependent strategy. We introduce a regret criterion relative to a myopic genie with full knowledge of the underlying dynamics and develop the Myopic Learning for Restless Bandits (MLRB) algorithm to learn this policy under unknown dynamics and partial observability. The algorithm integrates adaptive exploration, online estimation of Markovian dynamics, and belief-state tracking to enable dynamic arm selection. We establish a finite-time regret bound and show that MLRB achieves logarithmic regret with respect to the myopic genie under appropriate conditions. Simulation results show that MLRB significantly outperforms state-of-the-art methods, validating the effectiveness of our approach.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02008",
    "title": "$\\delta$-APO: Domain Adaptive Policy Optimization for Large Multimodal Learning",
@@ -18,12 +67,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper proposes δ-APO, a reward-based policy optimization method that adapts large multimodal models to unlabeled target domains using sequence-level rewards derived from Maximum Mean Discrepancy objectives, without a learned reward model.",
-    "plain": "Large AI models that handle both images and text often perform worse when deployed on data that looks different from their training data, and the new data has no answer labels. This paper describes a way to adjust such a model using labeled examples from the original data and unlabeled examples from the new setting. The authors report state-of-the-art results on several multimodal adaptation benchmarks, though the text does not give the detailed numbers.",
-    "why": "Adapting models to new settings without labels is a practical problem for deployed AI systems, so the approach may be of interest to that community. The text does not show how large the gains are or how the method compares beyond the summary claim, so its significance should be judged after reading the full experiments.",
+    "ai": true,
     "background": "- Large multimodal models (LMMs): AI systems that take in images and text and generate text responses.\n- Distribution shift: when the data a model meets at deployment differs from what it was trained on.\n- Unsupervised domain adaptation: adjusting a model to a new data setting using no labels for the new data.\n- Reinforcement learning and policy gradients: updating a model based on reward signals for its outputs.\n- Group Relative Policy Optimization (GRPO): a training method that scores a group of sampled responses against each other rather than using a separate value model.\n- Maximum Mean Discrepancy (MMD): a statistical distance that measures how different two sets of data representations are.\n- Reward model: a learned scoring function; this method avoids needing one.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes δ-APO, a reward-based policy optimization method that adapts large multimodal models to unlabeled target domains using sequence-level rewards derived from Maximum Mean Discrepancy objectives, without a learned reward model.",
+    "plain": "Large AI models that handle both images and text often perform worse when deployed on data that looks different from their training data, and the new data has no answer labels. This paper describes a way to adjust such a model using labeled examples from the original data and unlabeled examples from the new setting. The authors report state-of-the-art results on several multimodal adaptation benchmarks, though the text does not give the detailed numbers.",
+    "why": "Adapting models to new settings without labels is a practical problem for deployed AI systems, so the approach may be of interest to that community. The text does not show how large the gains are or how the method compares beyond the summary claim, so its significance should be judged after reading the full experiments."
    },
    "abstract": "Large Multimodal Models (LMMs) encounter distribution shifts when deployed in environments without target response annotations. Unsupervised domain adaptation addresses this setting, but adapting variable-length responses requires feedback that guides transfer while preserving multimodal correctness. To address this problem, we propose Domain-Adaptive Policy Optimization DAPO or ($\\delta$-APO), which derives sequence-level rewards from labeled source pairs and unlabeled target inputs without a learned reward model. Our $\\delta$-APO approach presents two complementary signals: a domain discrepancy reward that guides target behavior toward correct source behavior, and a compatibility reward that discourages input-inconsistent alignment. Both arise as analytical witnesses of explicit Maximum Mean Discrepancy objectives over frozen reference-model representations. Group Relative Policy Optimization uses these rewards to update the LMM without human preferences or a learned value function. We establish that the dual rewards recover the adaptation policy gradient, characterize compatibility separation, and derive a target-risk bound under behavior sufficiency. Experimental results across different multimodal domain adaptation benchmarks show the State-of-the-Art (SOTA) performance of our proposed method.",
    "source": "arxiv"
@@ -41,12 +90,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper shows that meta-learned intrinsic rewards (LIRPG-style) can collapse policy learning in high-dimensional domains with a shared policy-value encoder, and that decoupling policy and value optimization via phasic policy gradient methods is one simple remedy.",
-    "plain": "Some AI training methods let a program learn its own \"bonus\" signals, called intrinsic rewards, to guide it when real rewards are rare or late. This paper finds that these learned bonuses can fail badly in complex, high-dimensional settings: when training relies on the bonuses alone, the agent's performance falls to near-random. The authors trace the cause to the bonuses changing constantly and densely, which creates large, noisy value-estimate errors that drown out the updates that should improve the agent's policy.",
-    "why": "Meta-learned intrinsic rewards are a growing research direction, and this paper points to a specific, reproducible failure mode in methods built on LIRPG. The proposed fix, separating the policy and value updates, is simple, though the text alone does not show how broadly it generalizes.",
+    "ai": true,
     "background": "- Reinforcement learning: an agent learns by trying actions and getting reward signals.\n- Policy gradient: a method that directly adjusts the agent's action-choosing rule based on reward.\n- Extrinsic vs. intrinsic reward: real task reward from the environment vs. an internally generated bonus meant to encourage exploration or learning.\n- Meta-learning: learning the learning signal itself, here the intrinsic reward function.\n- Value function: a learned estimate of future reward, used to judge actions; its errors produce the \"value loss.\"\n- Shared encoder: one neural network component feeding both the policy and value networks, so their updates interact.\n- Phasic policy gradient: a variant that separates policy and value training to reduce such interference.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that meta-learned intrinsic rewards (LIRPG-style) can collapse policy learning in high-dimensional domains with a shared policy-value encoder, and that decoupling policy and value optimization via phasic policy gradient methods is one simple remedy.",
+    "plain": "Some AI training methods let a program learn its own \"bonus\" signals, called intrinsic rewards, to guide it when real rewards are rare or late. This paper finds that these learned bonuses can fail badly in complex, high-dimensional settings: when training relies on the bonuses alone, the agent's performance falls to near-random. The authors trace the cause to the bonuses changing constantly and densely, which creates large, noisy value-estimate errors that drown out the updates that should improve the agent's policy.",
+    "why": "Meta-learned intrinsic rewards are a growing research direction, and this paper points to a specific, reproducible failure mode in methods built on LIRPG. The proposed fix, separating the policy and value updates, is simple, though the text alone does not show how broadly it generalizes."
    },
    "abstract": "Meta-learned intrinsic rewards are a powerful tool for shaping policy learning in reinforcement learning, particularly when extrinsic rewards are sparse, delayed, or unavailable. Learning Intrinsic Rewards for Policy Gradient (LIRPG) RL methods introduced this paradigm and serves as the foundation on which subsequent meta-learned intrinsic reward methods are built. While LIRPG and LIRPG-based methods have shown strong results in low-dimensional domains, their behavior in high-dimensional domains, where the policy and value networks use a shared encoder, remains poorly understood. In this work, we analyze meta-learned intrinsic rewards in high-dimensional domains and uncover a consistent failure mode, particularly when training with intrinsic rewards alone, where performance collapses to near-random behavior. We identify the root cause as dense, non-stationary intrinsic rewards inducing large and high-variance value losses that dominate shared encoder updates, suppressing policy learning. We further demonstrate that decoupling policy and value optimization, using existing phasic policy gradient methods, is one simple and effective approach to addressing this issue.",
    "source": "arxiv"

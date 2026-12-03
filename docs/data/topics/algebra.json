@@ -1,7 +1,53 @@
 {
  "slug": "algebra",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03345",
+   "title": "Embeddings of simple $n$-Lie algebras into derived central quotients of Cantarini--Kac algebras of type~$S$",
+   "url": "https://arxiv.org/abs/2612.03345",
+   "authors": [
+    "Luisa M. Camacho",
+    "Xinru Cao",
+    "Bakhrom A. Omirov",
+    "Yuhui Tan"
+   ],
+   "label": "arXiv:2612.03345v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper shows that derived central quotients of unital simple generalized Poisson n-Lie algebras are simple, realizes related n-Lie algebras inside Jacobian-type algebras of type S, gives simplicity criteria for several weighted Jacobian, Wronskian and monomial constructions, and conjectures that every infinite-dimensional simple n-Lie algebra embeds into a derived central quotient of a Cantarini–Kac algebra of type S.",
+    "plain": "The paper studies a family of algebras with a multi-input \"bracket\" operation, which generalize the familiar two-input Lie bracket. It asks when these algebras are \"simple\" (have no nontrivial pieces that can be split off), and when they can be embedded inside a known larger family of algebras built from power series. The authors give criteria for simplicity in several constructions and show how a number of known examples fit into that larger family.",
+    "why": "Classifying simple n-Lie algebras is a basic structural question in algebra, and the paper gives explicit embeddings and simplicity criteria for several known examples. The closing conjecture is a broad claim that the authors state but do not prove in this text, so its status should be treated as open.",
+    "background": "- Lie algebra: a set with a bilinear bracket satisfying the Jacobi identity; an n-Lie algebra replaces the two-input bracket with an n-input one.\n- Simple algebra: one with no nontrivial ideals (no proper sub-structures closed under the bracket with everything).\n- Derived central quotient: the algebra modulo its center and the span of brackets, a standard way to extract a simpler core.\n- Jacobian and Wronskian brackets: n-input operations built from determinants of partial derivatives (Jacobian) or of a matrix of derivatives (Wronskian).\n- Formal power series: infinite polynomial-type expressions in variables; the ring S = K[[x_1,...,x_n]].\n- Field of fractions: the field obtained from an integral domain by allowing division, as with rationals from integers.\n- Infinite-dimensional: the algebra has no finite basis.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "It is established that for every unital simple generalized Poisson $n$-Lie algebra $\\mathcal{GP}$ ($n\\geq 3$), its derived central quotient is a simple $n$-Lie algebra. We realize the underlying $n$-Lie algebra of $\\mathcal{GP}$ as a subalgebra of the Jacobian algebra $\\mathcal S=\\mathbb K[[x_1,\\ldots,x_n]]$, where $\\mathbb K$ is the fraction field of the underlying commutative algebra. This realization induces an embedding of the derived central quotient into $\\mathcal S/\\mathbb K$. For a nonzero weighted Jacobian and Wronskian brackets defined by commuting derivations on a unital commutative domain, we show that the associated Poisson or generalized Poisson $n$-Lie algebra is simple precisely when the weight is invertible and the domain has no nonzero proper ideal invariant under all the defining derivations. A simplicity criterion is obtained for Pozhidaev's monomial algebras. The resulting simple algebras, the $(n+1)$-dimensional vector product algebra $O^n$, and the Cantarini--Kac algebras of types $W$ and $SW$ all admit explicit embeddings into algebras of type~$S$. For each $m\\geq1$, the Wronskian construction with $m$ fixed columns yields a family of simple $n$-Lie algebras. The corresponding Jacobian construction never yields a simple $n$-Lie algebra on the full coefficient algebra. Every embedding of a simple $n$-Lie algebra $\\mathcal L$ into an algebra $\\mathcal S$ of type~$S$ induces an embedding of $\\mathcal L$ into the derived central quotient of $\\mathcal S$. In view of the embeddings above, we conjecture that every infinite-dimensional simple $n$-Lie algebra over an algebraically closed field of characteristic zero embeds into the derived central quotient of a Cantarini--Kac algebra of type~$S$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03509",
+   "title": "Leaf-restriction Hopf algebras on reduced forests and nested cumulants",
+   "url": "https://arxiv.org/abs/2612.03509",
+   "authors": [
+    "Xing Gao",
+    "Yong Yu"
+   ],
+   "label": "arXiv:2612.03509v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper builds leaf-restriction Hopf algebras on reduced forests with local admissibility bounds, gives a coassociativity criterion, an explicit cancellation-free antipode, and a primitive-element basis, and uses these to recover nested cumulants with a filtered-degree bound under approximate factorization.",
+    "plain": "The paper studies a combinatorial algebra built from tree-shaped diagrams, where you split a tree by grouping its leaves (the endpoints) into allowed blocks. The authors show how to set up this structure without shrinking edges, and they find a clean formula for its antipode, a kind of inverse operation. They then use the building blocks of this structure to recover nested cumulants, which are quantities that measure how variables are entangled beyond their pairwise relationships.",
+    "why": "The work offers a structural framework that connects tree-indexed combinatorics with cumulant theory, which appears in probability and in the expansion of random-matrix and quantum-field-type calculations. The text does not show how far the approach extends beyond the stated application, so its wider reach is uncertain.",
+    "background": "- Hopf algebra: an algebra that also has a way to split elements (coproduct) and an inverse-like map (antipode), used to organize combinatorial structures.\n- Coassociativity: a consistency rule saying that splitting in stages gives the same result as splitting all at once.\n- Reduced forest: a collection of rooted trees with certain simplifications (e.g., no contracted edges) used as the indexing objects.\n- Leaves and leaf partitions: leaves are endpoints of a tree; a partition groups them into blocks, and admissibility limits which groupings are allowed.\n- Primitive elements: elements whose coproduct splits only trivially; they often generate the whole structure.\n- Cumulants: quantities that isolate the genuinely joint part of random variables, beyond what lower-order moments capture.\n- Approximate factorization: an assumption that distant or independent parts of a system behave nearly independently, used to control error sizes.\n- Filtered degree: a size-type grading used to bound how large a computed value can be.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct leaf-restriction Hopf algebras on reduced forests subject to local admissibility bounds, without contracting edges, and characterize coassociativity by an explicit compatibility condition. Admissible leaf partitions yield a cancellation-free antipode formula and a basis of the space of primitive elements that freely generates the Hopf algebra as a commutative algebra. The maximum admissible block number $\\mathcal N_\\lambda(\\tau)$ determines the reduced-coproduct depth of $\\tau$ and satisfies a recursion for reduced and mixing trees. As an application, we recover nested cumulants by evaluating the primitive elements associated with the blocks of admissible leaf partitions. Under approximate factorization, we bound the filtered degree of each such value in terms of the leaf degrees and the maximum admissible block number.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01590",
    "title": "Stable wildness and tame quotients of free metabelian Lie algebras",
@@ -14,12 +60,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper defines a GL(V)-equivariant invariant ω from IA automorphisms of the free metabelian Lie algebra M_n to Λ²V, uses it to detect stably wild automorphisms, and identifies the quotient of IA automorphisms by tame ones with Λ²V for n ≥ 5.",
-    "plain": "This paper studies symmetry-like transformations of a particular algebraic structure built from n letters, the free metabelian Lie algebra, and asks which of them can be built from simple elementary steps (\"tame\") and which cannot (\"wild\"). The authors attach to each transformation an invariant, an element of a fixed vector space, that is zero exactly when the transformation is tame in a stable sense. Using this invariant, they show that certain specific transformations are wild, and that for n at least 5 the wild part is exactly measured by that vector space.",
-    "why": "Whether an automorphism is tame is a classical, hard question in algebra, and the paper gives a computable invariant that settles many cases, including showing that some explicit maps are not tame and that lifting to a larger solvable Lie algebra is possible only for tame maps. The connections to group and algebra automorphism theory are stated in the text, but the wider significance beyond this specialist setting is not something the text itself establishes.",
+    "ai": true,
     "background": "- Lie algebra: a vector space with a bracket operation [x,y] satisfying antisymmetry and the Jacobi identity; \"free\" means generated by letters with no extra relations.\n- Metabelian: the commutator of commutators vanishes (the algebra is two steps from abelian).\n- Automorphism: a structure-preserving bijection of an algebra onto itself; IA automorphisms act trivially on the abelianization V = M_n/M_n'.\n- Tame: generated by a standard set of elementary automorphisms; wild: not so generated.\n- Stably tame: remains tame after adding extra free generators.\n- Equivariant homomorphism: a map that commutes with the linear change-of-basis action GL(V).\n- Exterior square Λ²V: a standard vector-space construction built from V.\n- K_1 class and Fox Jacobian: algebraic tools for measuring the invariant; not needed in detail for the main message.\n- Derived length: how many nested commutator steps until the algebra becomes abelian.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper defines a GL(V)-equivariant invariant ω from IA automorphisms of the free metabelian Lie algebra M_n to Λ²V, uses it to detect stably wild automorphisms, and identifies the quotient of IA automorphisms by tame ones with Λ²V for n ≥ 5.",
+    "plain": "This paper studies symmetry-like transformations of a particular algebraic structure built from n letters, the free metabelian Lie algebra, and asks which of them can be built from simple elementary steps (\"tame\") and which cannot (\"wild\"). The authors attach to each transformation an invariant, an element of a fixed vector space, that is zero exactly when the transformation is tame in a stable sense. Using this invariant, they show that certain specific transformations are wild, and that for n at least 5 the wild part is exactly measured by that vector space.",
+    "why": "Whether an automorphism is tame is a classical, hard question in algebra, and the paper gives a computable invariant that settles many cases, including showing that some explicit maps are not tame and that lifting to a larger solvable Lie algebra is possible only for tame maps. The connections to group and algebra automorphism theory are stated in the text, but the wider significance beyond this specialist setting is not something the text itself establishes."
    },
    "abstract": "Let $M_n$ be the free metabelian Lie algebra of rank $n$ over a field $F$, and let $V=M_n/M_n'$. To every IA automorphism $\\varphi$ of $M_n$ we attach an element $\\omega(\\varphi)\\in\\Lambda_F^2V$: the trace of a relative $K_1$ class of a noncommutative Fox Jacobian whose coefficient algebra has square-zero commutator ideal. The map $\\omega$ is a $GL(V)$-equivariant homomorphism, vanishes on tame automorphisms, and is compatible with adjoining free generators. Consequently the cubic Chein automorphism $w\\mapsto w+[[t,z],w]$, fixing the other free generators, is stably wild for every $n\\geq 3$, and so is the four-variable Lie analogue of Anick's automorphism. An exponential automorphism $exp(\\operatorname{ad}m)$ has invariant $-(n-1)m_2$, where $m_2$ is the quadratic component of $m$. For $n\\geq 5$, explicit finite commutator identities together with Umirbaev's generation theorem show that $\\omega$ identifies the quotient of IA automorphisms by tame IA automorphisms with $(\\Lambda_F^2V,+)$; in particular, $exp(\\operatorname{ad}m)$ is then tame exactly when $(n-1)m_2=0$. In every rank, an automorphism is stably tame if and only if $\\omega$ vanishes on its IA part; for $n\\geq 5$ every primitive element of $M_n$ is tame, whereas some primitive systems of $n-1$ elements are not. For free Lie algebras and free metabelian groups the analogous invariants vanish identically, and $\\omega$ obstructs lifting automorphisms of $M_n$ already to the free solvable Lie algebra of derived length three; for $n\\geq 5$, an automorphism of $M_n$ lifts to that algebra if and only if it is tame. Finally, for $n\\geq 4$ we approximate the cubic Chein automorphism to every finite degree by words of eight elementary automorphisms, all fixing $t$ and $z$. All results hold over arbitrary fields.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper gives an explicit bound on the order of defect groups of a finite group block in terms of its number of ordinary irreducible characters (answering Brauer's Problem 21), and proves the Hethelyi–Külshammer conjecture for primes p ≥ 14401.",
-    "plain": "This is about the internal structure of finite symmetry-like groups, studied through modular representation theory, which splits a group's behaviour into pieces called blocks. The paper shows that if a block has only a given number of basic \"character\" building blocks, then its defect groups (a measure of how much prime-power symmetry it carries) cannot be too large, and it gives an explicit size limit. It also proves a lower bound on how many such characters a block must have when its defect is positive, for sufficiently large primes.",
-    "why": "Brauer's problems are a long-standing list of central questions in representation theory, so settling one with an explicit bound is a meaningful step. The text does not describe wider applications, so its reach beyond this area is unclear.",
+    "ai": true,
     "background": "- Finite group: a group with finitely many elements, such as the symmetries of a finite object.\n- Prime p and p-groups: groups whose size is a power of a prime p.\n- Block: an indivisible piece of a group's modular representation theory, grouping related representations.\n- Defect group: a p-subgroup attached to a block that measures its p-part \"size\".\n- Ordinary irreducible characters: basic building blocks of how a group acts as linear transformations over the complex numbers.\n- Brauer's problems: a list of open questions posed by Richard Brauer that guide the field.\n- Hethelyi–Külshammer conjecture: a proposed lower bound on the number of characters in a block of positive defect, here given as 2√(p−1).\n- Quasisimple groups and primitive linear groups: standard building-block families of finite groups used in the proof.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives an explicit bound on the order of defect groups of a finite group block in terms of its number of ordinary irreducible characters (answering Brauer's Problem 21), and proves the Hethelyi–Külshammer conjecture for primes p ≥ 14401.",
+    "plain": "This is about the internal structure of finite symmetry-like groups, studied through modular representation theory, which splits a group's behaviour into pieces called blocks. The paper shows that if a block has only a given number of basic \"character\" building blocks, then its defect groups (a measure of how much prime-power symmetry it carries) cannot be too large, and it gives an explicit size limit. It also proves a lower bound on how many such characters a block must have when its defect is positive, for sufficiently large primes.",
+    "why": "Brauer's problems are a long-standing list of central questions in representation theory, so settling one with an explicit bound is a meaningful step. The text does not describe wider applications, so its reach beyond this area is unclear."
    },
    "abstract": "For a block of a finite group, we bound the order of its defect groups explicitly in terms of the number of its ordinary irreducible characters, answering Brauer's Problem~21. We also establish the H\\'ethelyi--K\\\"ulshammer conjecture for $p\\geqslant14401$: every $p$-block of positive defect contains at least $2\\sqrt{p-1}$ ordinary irreducible characters. The proof uses primitive linear groups and blocks of quasisimple groups.",
    "source": "arxiv"

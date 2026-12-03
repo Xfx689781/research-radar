@@ -1,7 +1,57 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.27.769675",
+   "title": "An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769675v1",
+   "authors": [
+    "Badet, T.",
+    "Gning, O.",
+    "Croll, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.27.769675 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A graph-based pangenome built from 27 chromosome-level assemblies of the wheat pathogen Zymoseptoria tritici, showing that transposable elements make up about 60% of its unique sequence and enabling genome-wide association studies of fungicide resistance and host infection.",
+    "plain": "This paper is about a fungus that causes disease in wheat and how its genes vary from strain to strain. The researchers combined detailed genome sequences from 27 fungal isolates collected around the world into one map-like reference, which they call a graph-based pangenome. That map covers about 237 million letters of DNA, nearly six times the length of the single reference genome that was previously used.",
+    "why": "Fungal pathogens can adapt quickly to crops and fungicides, and a single reference genome misses much of their variation, so a fuller map may help link genes to traits. The text reports that the map was used for genome-wide association studies of fungicide resistance and host infection, but it does not give the strength of those results here, so the practical payoff is still to be judged from the full paper.",
+    "background": "- A genome is the complete set of DNA instructions an organism carries; a reference genome is one agreed-upon version used for comparison.\n- A pangenome is the total set of genes found across many individuals of one species, including genes some members lack.\n- Presence-absence variation means a segment of DNA is present in some individuals and missing in others.\n- A graph-based pangenome stores shared and variable DNA as branching paths, so one structure can represent many versions at once.\n- Transposable elements are mobile DNA sequences that can copy or move around the genome.\n- Genome-wide association studies (GWAS) scan many genetic variants to find ones statistically linked to a trait, such as drug resistance.\n- Zymoseptoria tritici is a fungus that causes leaf disease in wheat; fungicides are chemicals used to kill or suppress such fungi.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Rapid adaptation in microbial pathogens is often driven by expansive pangenomes, where large portions of the genome exhibit presence-absence variation. However, fully capturing this genetic diversity remains a major bottleneck in studying emerging pathogen traits. Here, we present a graph-based pangenome for Zymoseptoria tritici, a major fungal pathogen of wheat. We constructed the pangenome using chromosome-level assemblies of 27 globally sampled isolates, resulting in a sequence space of 237 Mb, nearly six times larger than the current reference genome. Remarkably, approximately 60% of the graph consists of unique transposable element insertions, underscoring their central role in genome evolution. We further demonstrate that this graph-based framework enables genome-wide association studies of key life-history traits, including fungicide resistance and host infection. This work introduces the first graph-based pangenome of a highly diverse fungal pathogen, providing a powerful resource for uncovering the genetic basis of adaptation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770290",
+   "title": "Voxel-level contrastive embeddings reveal 276 loci across shared and region-specific subcortical genetic architectures",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770290v1",
+   "authors": [
+    "Islam, S. M. S.",
+    "Zhao, X.",
+    "Xia, T.",
+    "Guo, B.",
+    "Chen, H.",
+    "Xie, Z.",
+    "Zhi, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770290 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A voxel-level contrastive deep-learning model produces 128-dimensional brain-region embeddings whose multivariate GWAS across 16 subcortical regions yields 276 aggregate loci, with partial replication and cross-ancestry directional concordance reported.",
+    "plain": "Genetic studies of brain shape usually boil each brain region down to a single number, such as its volume, which can hide fine detail. This paper trained a machine-learning model on brain scans from about 4,600 UK Biobank volunteers to turn small 3D patches inside 16 deep brain regions into compact numerical summaries, then searched for gene variants linked to those summaries. It reports 276 genetic loci, with many not seen in earlier large volume and shape studies.",
+    "why": "The approach offers a way to study within-region brain variation that single-number measures miss, which may help link genes to brain structure and, eventually, to brain disorders. The text does not show whether these loci have clinical or functional consequences; the cell-type and gene-prioritization results are reported as associations and would need follow-up work.",
+    "background": "- GWAS (genome-wide association study): a scan of common DNA variants across many people to find ones statistically linked to a trait.\n- Locus (plural loci): a specific region of the genome that is associated with a trait.\n- Subcortical regions: deep brain structures such as the thalamus, hippocampus and basal ganglia.\n- T1-weighted MRI: a standard type of brain scan that shows tissue contrast.\n- Voxel: a single 3D pixel of a scan.\n- Contrastive learning: a training method where a model learns to make similar inputs produce similar numerical codes and dissimilar inputs produce different ones.\n- Embedding: a list of numbers that summarizes a piece of data for a computer.\n- Multivariate GWAS: a gene scan that tests many related measures at once rather than one.\n- Bonferroni correction: a strict adjustment for testing many hypotheses at once, lowering false positives.\n- Replication: checking whether a finding appears again in a separate group of people.\n- Ancestry concordance: whether the direction of a gene effect matches across genetically different groups.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Genome-wide association studies of subcortical brain morphology have largely relied on scalar or low-dimensional phenotypes, leaving within-region variation underexplored. We trained a 3D voxel-level contrastive model on T1-weighted brain MRI from 4,586 UK Biobank participants and mean-pooled 128-dimensional voxel embeddings within 16 regions to generate brain-region embeddings (BREs). Multivariate GWAS of regional BREs in 22,878 discovery participants identified 276 aggregate loci, of which 44.6% replicated at Bonferroni-corrected significance in 12,359 independent participants. In a genetically heterogeneous cohort outside the White British cluster (N = 6,470), allelic direction was concordant at 241 of 276 loci (87.3%). Overall, 176 loci (63.8%) did not overlap loci from a large subcortical-volume meta-analysis or a subcortical shape GWAS, and 135 (48.9%) were region-specific. Across regions, cell-type analyses showed positive structural-cell and negative neuronal-cell coefficients, while prioritized genes implicated morphogenetic pathways. These findings reveal region-specific and shared genetic architecture underlying subcortical brain morphology.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.25.769159",
    "title": "exploreSE: interactive exploration of RNA-Seq data in the context of human genetic evidence",
@@ -21,12 +71,12 @@
    "primary_category": "genomics",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "exploreSE is an R package and Shiny app that lets wet-lab and clinical scientists interactively explore processed RNA-seq differential expression results, dimensionality-reduction plots, and their links to human genetic evidence (GWAS, rare-variant burden, and monogenic disease genes).",
-    "plain": "RNA-seq is a method that measures how active each gene is in a sample. Analysts usually do the statistical processing, but the biologists and clinicians who must interpret the results often lack the coding skills to dig into them. This paper presents exploreSE, a software tool with a point-and-click web interface that lets such researchers look at their data, compare results, and check whether their genes of interest also appear in human genetic disease studies.",
-    "why": "It targets a practical gap: turning finished gene-activity analyses into interpretable findings and follow-up experiments without needing a bioinformatician. Its value depends on how well it works in real projects, which the text alone does not show.",
+    "ai": true,
     "background": "- RNA-seq: a sequencing method that counts how much messenger RNA each gene produces, as a proxy for gene activity.\n- Differential expression: statistical comparison of gene activity between conditions (e.g., disease vs. healthy).\n- Dimensionality reduction: methods (such as PCA) that compress many measurements into a few plottable axes to show sample similarity.\n- R / Shiny: R is a statistical programming language; Shiny turns R code into an interactive web app.\n- GWAS: genome-wide association studies linking genetic variants to traits or diseases.\n- Rare-variant burden analysis: testing whether rare genetic variants cluster in a gene among people with a disease.\n- Monogenic disease: diseases caused by a variant in a single gene.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "exploreSE is an R package and Shiny app that lets wet-lab and clinical scientists interactively explore processed RNA-seq differential expression results, dimensionality-reduction plots, and their links to human genetic evidence (GWAS, rare-variant burden, and monogenic disease genes).",
+    "plain": "RNA-seq is a method that measures how active each gene is in a sample. Analysts usually do the statistical processing, but the biologists and clinicians who must interpret the results often lack the coding skills to dig into them. This paper presents exploreSE, a software tool with a point-and-click web interface that lets such researchers look at their data, compare results, and check whether their genes of interest also appear in human genetic disease studies.",
+    "why": "It targets a practical gap: turning finished gene-activity analyses into interpretable findings and follow-up experiments without needing a bioinformatician. Its value depends on how well it works in real projects, which the text alone does not show."
    },
    "abstract": "RNA-seq is a central technique for basic and translational biomedical research. While processing and initial analysis are often performed by technology platforms or more specialised analysts, the interpretation and downstream tasks require wet-lab or clinician scientists. We present exploreSE, an R package and Shiny app that helps these scientists make choices about central research questions, results interpretation and follow-up experiments, once a data analyst made the prior statistical choices. Scientists with minimal computational training can explore their data's description, both through dimensionality reduction and expression plotting, investigate and interpret differential expression analysis results, compare effects across results, and integrate their findings in the context of human genetic evidence, i.e. genes implicated by genome-wide association studies, rare-variant burden analyses and monogenic forms of disease.",
    "source": "biorxiv"
@@ -46,12 +96,12 @@
    "primary_category": "genomics",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Four methods for detecting memory genes (genes whose expression levels persist across cell divisions) converge on a shared set, which show slow mRNA turnover and CpG-depleted promoters and respond more strongly to CRISPR perturbations than matched controls.",
-    "plain": "Cells that are genetically identical can still differ in how active their genes are, and for some genes these differences are passed on when the cell divides. This paper compares several computational methods for finding such \"memory\" genes on the same cells and finds they agree on a common set. Across many large gene-knockout experiments, these genes tended to react more strongly when disturbed, which the authors link to how slowly their messenger RNA is cleared out of the cell.",
-    "why": "It suggests that a gene's tendency to keep its activity state across generations may help predict how strongly it responds to genetic disruption, a potentially useful guide for interpreting perturbation screens. The text does not show how far this generalises beyond the datasets studied, so its wider significance remains to be tested.",
+    "ai": true,
     "background": "- Gene expression: how much a gene is turned into RNA and protein in a cell.\n- Memory genes: genes whose activity level stays similar in a cell and its daughter cells, rather than resetting.\n- mRNA half-life: how long a messenger RNA molecule lasts before being broken down; longer means slower turnover.\n- Promoter and CpG: the DNA region that switches a gene on; CpG (a C next to a G in DNA) is a chemical marker, and CpG-depleted promoters have fewer of these.\n- Transcriptional bursting: genes switch on and off in short bursts; burst frequency and size are things the paper tested but found not to explain memory.\n- CRISPR screen: a method that knocks out or silences many genes in cells and measures the effect on the rest of the cell's gene activity.\n- Theoretical model: a mathematical description; here a single \"relaxation rate\" governs both stability and responsiveness.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Four methods for detecting memory genes (genes whose expression levels persist across cell divisions) converge on a shared set, which show slow mRNA turnover and CpG-depleted promoters and respond more strongly to CRISPR perturbations than matched controls.",
+    "plain": "Cells that are genetically identical can still differ in how active their genes are, and for some genes these differences are passed on when the cell divides. This paper compares several computational methods for finding such \"memory\" genes on the same cells and finds they agree on a common set. Across many large gene-knockout experiments, these genes tended to react more strongly when disturbed, which the authors link to how slowly their messenger RNA is cleared out of the cell.",
+    "why": "It suggests that a gene's tendency to keep its activity state across generations may help predict how strongly it responds to genetic disruption, a potentially useful guide for interpreting perturbation screens. The text does not show how far this generalises beyond the datasets studied, so its wider significance remains to be tested."
    },
    "abstract": "Genetically identical cells in the same environment differ in gene expression. For some genes, differences persist across cell divisions. Available methods identify such memory genes using different statistics and have never been compared on the same cells. What distinguishes memory genes, and how they act within a regulatory network, is unknown. Here we show that four methods converge on a common set of memory genes, which are characterized by slow turnover, with longer mRNA half-lives and CpG-depleted promoters, but not by more frequent or longer bursts. Across 21 CRISPR screens covering 78,210 perturbations and 22 million cells, these genes responded more strongly to perturbation than expression-matched controls, while perturbing them produced no larger response than perturbing any other gene. A theoretical model, validated empirically across datasets, traces their stability and responsiveness to a single relaxation rate. Expression memory therefore has a hitherto unappreciated function: predicting how strongly a gene responds to perturbation.",
    "source": "biorxiv"

@@ -1,7 +1,56 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03242",
+   "title": "T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics",
+   "url": "https://arxiv.org/abs/2612.03242",
+   "authors": [
+    "Zeyu Shen",
+    "Shiji Peng",
+    "Enrique Mallada",
+    "Zhuoyuan Wang",
+    "Laixi Shi"
+   ],
+   "label": "arXiv:2612.03242v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "T2S-MPC is a fully online learning-based model predictive control framework that adapts a neural residual dynamics model at two timescales (fast output layer, slow hidden layer) and linearizes it for real-time control under continuously changing dynamics.",
+    "plain": "Robots often face conditions that shift over time, such as gusts of wind or changing ground contact, so the mathematical model the controller uses becomes inaccurate. This paper proposes a controller that keeps updating its learned correction to that model while it runs, fast for recent changes and slower for longer-term patterns. The authors report tests on a simulated quadrotor (a small drone) in time-varying wind, a simulated quadruped robot in changing conditions, and a real drone in varying wind, where it outperformed learning-based baselines.",
+    "why": "Keeping a robot's model accurate while conditions drift is a practical bottleneck for real-world control, and the text reports real-time hardware results, which is what makes the work relevant. The text does not give enough detail to judge how large the gains are or how well the approach generalizes beyond the tested settings.",
+    "background": "- Model predictive control (MPC): at each moment, the controller uses a model of the system to plan several steps ahead, applies the first step, and repeats.\n- Model mismatch: the gap between the model's predictions and what the real system actually does.\n- Residual dynamics model: a learned add-on that predicts only the error of a basic physics model.\n- Neural network layers: the hidden layers form learned internal features, while the final output layer maps them to predictions; adapting only the last layer is cheap and fast.\n- Two-timescale updates: parts of a system adjusted at different speeds, here fast for recent data and slow for accumulated data.\n- Linear approximation: replacing a complex nonlinear function with a straight-line (locally linear) version so an optimizer can solve it quickly.\n- Online adaptation: learning continuously during operation rather than only before deployment.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Robots deployed in the physical world often operate under time-varying dynamics, where evolving disturbances, contact conditions, and system properties can cause persistent model mismatch and degrade closed-loop performance. Learning-based model predictive control (MPC) provides a natural framework for addressing this mismatch, but existing online approaches face challenges in continuously adapting ex- pressive dynamics models while meeting tight computational requirements. We propose two-timescale model predictive control (T2S-MPC), a fully online learning-based MPC framework for real-time con- trol under continuously changing dynamics. T2S-MPC learns a neural residual dynamics model using a two-timescale update scheme: the linear output layer adapts rapidly to recent changes, while the hidden- layer representation is refined more slowly using accumulated deployment data. A time-conditioned dy- namics model captures temporal variation over the prediction horizon, while a local linear approxima- tion of the learned residual enables efficient integration with MPC. We evaluate T2S-MPC on quadro- tor tracking under time-varying wind and quadruped locomotion under changing environmental condi- tions, with further hardware validation on a physical quadrotor under dynamically varying wind. Results demonstrate effective online adaptation and real-time closed-loop control under continuously evolving dy- namics, outperforming learning-based MPC baselines. Code and demonstration videos are available at https://github.com/Zeyuu0920/real-time-T2S-MPC.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03432",
+   "title": "Prediction-Conditioned Reach-Avoid Control Barrier Value Functions",
+   "url": "https://arxiv.org/abs/2612.03432",
+   "authors": [
+    "Hyeontae Sung",
+    "Zeyuan Feng",
+    "Somil Bansal",
+    "Jason J. Choi"
+   ],
+   "label": "arXiv:2612.03432v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A prediction-conditioned reach-avoid value function, used as a barrier in a minimal-intervention safety filter with a GPU-parallelized, particle-based chance-constrained extension, for safe crowd navigation among stochastic pedestrians.",
+    "plain": "Robots that move among people need to avoid collisions without freezing up or driving overly cautiously. This paper proposes a way to combine short-term motion predictions of nearby people with a longer-term safety guarantee, so the robot can steer away from trouble that would otherwise only show up beyond its planning window. The authors report fewer collisions than standard baselines in simulated crowd scenarios with up to 10 pedestrians, while staying about as efficient as the best baseline.",
+    "why": "Safe yet non-conservative motion around people is a practical problem for service and delivery robots, and the work ties together two approaches (prediction-based planning and reachability-based safety) that are usually used separately. The text does not show real-robot tests, so how well the results carry over to physical settings is unclear.",
+    "background": "- Model predictive control (MPC): repeatedly planning a short motion over a finite time window and applying the first step.\n- Chance-constrained planning: requiring that the probability of collision stay below a set level, rather than demanding zero risk.\n- Hamilton-Jacobi reachability: a method that computes the set of states from which a system can be kept safe (or forced into a target) over unlimited time, usually assuming worst-case behavior from others.\n- Barrier / value function: a function that scores how safe a state is; a safety filter alters a planned action only when needed to keep the robot safe.\n- Reach-avoid: reaching a goal region while avoiding unsafe regions.\n- Particle-based methods: representing uncertainty with many sampled possible futures, computed in parallel on a GPU for speed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Navigating dense, human-populated environments requires autonomous robots to be both safe and non-conservative. Prediction-based planners, such as chance-constrained MPC, enable efficient motion over a finite horizon but can steer into states where future collisions become inevitable beyond the prediction horizon. Meanwhile, Hamilton-Jacobi reachability guarantees infinite-horizon safety under worst-case assumptions, commonly resulting in overly cautious behavior. We resolve this dilemma with a prediction-conditioned reach-avoid framework, in which the robot avoids collisions under predicted agent trajectories while steering out of the worst-case unsafe set within the prediction window. The resulting value function acts as a barrier function in a minimal-intervention safety filter, guaranteeing infinite-horizon safety against the predicted behavior. To handle multiple stochastic agents in real time, we introduce a GPU-parallelized, particle-based chance-constrained extension of the filter, which leverages a learned reach-avoid value function conditioned on forecasted action sequences. Evaluated in multi-pedestrian crowd navigation scenarios with up to 10 agents, our method achieves substantially fewer collisions than standard reachability and chance-constrained MPC baselines, while remaining comparable in efficiency with the most performant baseline.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00793",
    "title": "Robust and Nonsmooth Control Barrier Functions Based on Captivity-Escape Games",
@@ -16,12 +65,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper builds nonsmooth control barrier functions from captivity-escape differential games to certify robust control invariance for constraint sets with nonsmooth boundaries, and pairs them with an optimal-decay CBF-QP for runtime safety filtering.",
-    "plain": "Engineers often need a controlled system, such as a robot or vehicle, to stay inside a safe region even when disturbances push it around. The paper addresses safe regions whose edges are not smooth, which existing safety methods handle poorly. The authors construct a barrier function for such a region from a game-theoretic computation, and add a real-time safety filter that adjusts how fast the barrier can change so the controller stays feasible.",
-    "why": "Existing smooth barrier functions can be conservative, meaning they certify only smaller safe sets than are truly achievable, so a nonsmooth formulation could recover more of the maximal safe set. The text does not report the size of this gain, so its practical importance rests on the numerical example, which is only described briefly.",
+    "ai": true,
     "background": "- Control invariant set: a region from which a system can be kept forever once it starts inside.\n- Robust version: the guarantee holds even under unknown bounded disturbances.\n- Control barrier function (CBF): a scalar function whose sign separates safe from unsafe states; enforcing a decay condition keeps the system safe.\n- CBF-QP: a small optimization solved at each instant that modifies the controller minimally to satisfy the barrier condition.\n- Differential game: a two-player model where a controller and a disturbance compete; a \"game of kind\" asks whether a state is winning, a \"game of degree\" asks by how much.\n- Value function: the game's payoff as a function of the starting state; here it serves as the barrier.\n- Nonsmooth: the boundary has corners or kinks, so ordinary derivatives do not exist everywhere.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds nonsmooth control barrier functions from captivity-escape differential games to certify robust control invariance for constraint sets with nonsmooth boundaries, and pairs them with an optimal-decay CBF-QP for runtime safety filtering.",
+    "plain": "Engineers often need a controlled system, such as a robot or vehicle, to stay inside a safe region even when disturbances push it around. The paper addresses safe regions whose edges are not smooth, which existing safety methods handle poorly. The authors construct a barrier function for such a region from a game-theoretic computation, and add a real-time safety filter that adjusts how fast the barrier can change so the controller stays feasible.",
+    "why": "Existing smooth barrier functions can be conservative, meaning they certify only smaller safe sets than are truly achievable, so a nonsmooth formulation could recover more of the maximal safe set. The text does not report the size of this gain, so its practical importance rests on the numerical example, which is only described briefly."
    },
    "abstract": "This paper presents a method for constructing control barrier functions (CBFs) that ensure robust control invariance for sets with potentially nonsmooth boundaries. In general, the maximal robust control invariant set of constrained systems exhibits a nonsmooth boundary. However, existing approaches rely on smooth CBFs, which induce conservatism, as invariance can only be ensured for subsets with smooth boundaries. This motivates the use of nonsmooth CBFs that have the potential to capture the maximal robust control invariant set. Therefore, we complement an existing method for constructing robust control invariant sets through a captivity-escape differential game of kind to provide a CBF representation of the resulting set. To enable runtime intervention for safety-critical control, we employ an optimal-decay CBF-quadratic program (QP). The optimal-decay CBF-QP determines an admissible rate of change of the barrier function along the system dynamics online, thereby ensuring feasibility of the optimization problem without compromising invariance. In addition, we propose a CBF construction method that uses nested invariant sets obtained via the game of kind. We show that the resulting barrier function coincides with the value function of the related game of degree under given assumptions. We demonstrate the proposed construction methods in a numerical example and illustrate the effectiveness of the runtime intervention.",
    "source": "arxiv"
@@ -38,12 +87,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Proposes Budget-CBLF, a two-stage quadratic-program safety filter for input-constrained quadrotors that adds a recovery-aware energy-limiting control barrier function above a lateral control-barrier-Lyapunov function and a vertical high-order CBF, and reports software-in-the-loop comparisons under wind fields.",
-    "plain": "The paper looks at how a small drone can keep away from obstacles and stay at a safe height when it is already close to its maximum motor thrust and turning speed, for example in gusty wind. The authors add a \"budget\" rule that limits how much tilting and spinning effort the drone uses, temporarily allows more effort during urgent recovery moves, and then gradually lowers the allowance again. In simulation tests with the PX4/AirSim flight stack, the reported results include shorter time in unsafe boundary zones and less motor saturation than several baselines.",
-    "why": "Drones often need to brake hard near obstacles, and doing so can push motors to their limits and leave no spare lift, so a method that trades these demands explicitly may matter for safe autonomous flight. The reported gains come from software-in-the-loop simulation only, with no flight hardware results in the text, so their practical strength is not yet established.",
+    "ai": true,
     "background": "- Quadrotor: a drone with four rotors whose thrust and tilt are set by motor commands.\n- Control barrier function (CBF): a mathematical \"safety fence\" that a controller must keep the system inside; a safety filter modifies commands only when needed to respect it.\n- Control-barrier-Lyapunov function (CBLF) and high-order CBF: variants of the safety fence that handle stability and systems where safety depends on higher derivatives, such as acceleration.\n- Quadratic program (QP): a small optimization problem solved at each control step to find the closest safe command.\n- Actuator saturation: when a motor is already at its maximum, it cannot respond to further commands.\n- Software-in-the-loop (SITL): testing the autopilot software in simulation rather than on a real aircraft.\n- PWM: pulse-width modulation, the signal that sets motor power.\n- Linear programming duality: a standard optimization technique used here to derive the compatibility conditions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes Budget-CBLF, a two-stage quadratic-program safety filter for input-constrained quadrotors that adds a recovery-aware energy-limiting control barrier function above a lateral control-barrier-Lyapunov function and a vertical high-order CBF, and reports software-in-the-loop comparisons under wind fields.",
+    "plain": "The paper looks at how a small drone can keep away from obstacles and stay at a safe height when it is already close to its maximum motor thrust and turning speed, for example in gusty wind. The authors add a \"budget\" rule that limits how much tilting and spinning effort the drone uses, temporarily allows more effort during urgent recovery moves, and then gradually lowers the allowance again. In simulation tests with the PX4/AirSim flight stack, the reported results include shorter time in unsafe boundary zones and less motor saturation than several baselines.",
+    "why": "Drones often need to brake hard near obstacles, and doing so can push motors to their limits and leave no spare lift, so a method that trades these demands explicitly may matter for safe autonomous flight. The reported gains come from software-in-the-loop simulation only, with no flight hardware results in the text, so their practical strength is not yet established."
    },
    "abstract": "Quadrotors near thrust and body-rate limits in corridors must maintain lateral clearance and altitude safety under crosswinds, disturbances, and actuation delays. Urgent lateral braking tilts the airframe to redirect thrust for obstacle avoidance, reducing vertical lift margin and pushing motors toward saturation. We propose Budget-CBLF, a two-stage quadratic program (QP) safety filter that layers a recovery-aware energy-limiting control barrier function (CBF) above a lateral control-barrier-Lyapunov function (CBLF) and a vertical high-order CBF (HOCBF). The energy constraint bounds attitude-and-rate energy while dynamically expanding its budget during urgent recoveries and releasing it at a controlled rate, preserving primary safety slacks. Exploiting the quadrotor's structure, we derive exact closed-form pointwise compatibility conditions via linear programming duality in at most three scalar evaluations, plus an authority-loss bound, a convex tradeoff frontier, and practical invariance and return-time guarantees under execution residuals. In PX4/AirSim software-in-the-loop (SITL) tests under Niigata wind fields, Budget-CBLF achieves 29.8% shorter boundary exposure than HOCBF and over 95% less oscillation than FxT-CBF. Compared with Base-CBLF under adversarial roll, it reduces peak lateral offset by 10.38%, vertical slack by 49.5%, and pulse-width modulation (PWM) saturation by 80.02%. These results confirm that Budget-CBLF provides stronger safety and actuator protection under disturbances.",
    "source": "arxiv"

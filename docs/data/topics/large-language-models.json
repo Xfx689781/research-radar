@@ -1,7 +1,60 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03002",
+   "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
+   "url": "https://arxiv.org/abs/2612.03002",
+   "authors": [
+    "Vy Nguyen",
+    "Ziqi Xu",
+    "Jeffrey Chan",
+    "Estrid He",
+    "Feng Xia",
+    "Renqiang Luo",
+    "Erik Cambria",
+    "Xiuzhen Zhang"
+   ],
+   "label": "arXiv:2612.03002v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "UnCommit is a post-training method that identifies a low-dimensional representation subspace associated with \"overcommitment\" (confidently answering when unsupported) and trains a lightweight LoRA adapter to steer those representations toward abstention, reducing hallucinations in dense and MoE language models.",
+    "plain": "Large language models sometimes give fluent, confident answers that are wrong, instead of saying they don't know. This paper argues that the root issue is a persistent habit the authors call \"overcommitment,\" where the model keeps producing plausible-sounding continuations even without support. The proposed method, UnCommit, finds the internal patterns linked to this habit and adds a small add-on module that nudges the model toward abstaining in those cases.",
+    "why": "Hallucination is a central obstacle to trusting language models, and the paper frames it as a behaviour to be suppressed rather than only a knowledge gap. The reported gain is a 9.6-percentage-point reduction in false commitment rate over the strongest baseline, but the text gives no further detail on how the benchmarks were set up, so the size and generality of the effect should be checked against the full paper.",
+    "background": "- Hallucination: a model producing fluent but incorrect or unsupported answers.\n- Abstention: a model declining to answer or saying it is uncertain.\n- Post-training: adjusting a model after its main training, often with extra examples or targeted changes.\n- LoRA adapter: a small add-on set of trainable weights that modifies a large model without retraining all of it.\n- Representation subspace: a low-dimensional slice of the model's internal activations used to separate behaviours.\n- Mixture-of-Experts (MoE): a model architecture that routes inputs to different specialist sub-networks.\n- False commitment rate: how often the model answers when it should have abstained.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large language models often hallucinate, producing fluent yet incorrect answers rather than acknowledging uncertainty. A large body of prior work mitigates this problem by improving model capability and factual grounding, incorporating external evidence, and encouraging abstention under uncertainty. Despite these efforts, recent research suggests that, even with error-free training data and explicit abstention examples, models retain a persistent tendency to generate plausible but unsupported continuations under common training and evaluation practices. We call this tendency overcommitment. We propose Unlearning Overcommitment (UnCommit), a post-training framework that treats overcommitment as a behavioural tendency to be suppressed, thereby reducing hallucinated answers. UnCommit estimates a low-dimensional representation subspace in which overcommitment is distinguishable from legitimate answering and general instruction-following, then trains a lightweight LoRA adapter to redirect overcommitted representations toward abstention while preserving desired behaviours. Across dense and Mixture-of-Experts (MoE) models and diverse benchmarks, UnCommit reduces hallucinations through appropriate abstention, achieving a 9.6-percentage-point reduction in false commitment rate over the strongest baseline, while also reducing hallucinated responses on unseen factual benchmarks and largely preserving legitimate answering behaviour.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04010",
+   "title": "OOM@GermEval Shared Task 2026: Classical ML, ModernGBERT, and Few-Shot LLMs for German Offensive Language Detection",
+   "url": "https://arxiv.org/abs/2612.04010",
+   "authors": [
+    "Henri Fr\\\"ohlich",
+    "Marinus Holitschke",
+    "Matej-David Minar",
+    "Paula Wimmer",
+    "Tibah Hussein"
+   ],
+   "label": "arXiv:2612.04010v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A shared-task submission comparing classical machine learning, a fine-tuned German transformer (ModernGBERT-134M), and few-shot prompting of Qwen2.5-14B, plus a majority-vote ensemble, for four German offensive-language detection subtasks at GermEval 2026.",
+    "plain": "This paper is a team's entry in a competition that asks computer systems to flag harmful German social media posts, such as abusive or violent language. The authors tried three kinds of systems and also combined them by majority vote. They report that a German language model that was specially trained on this kind of task scored best on three of the four subtasks, while a large general-purpose AI model given only a few examples lagged behind. The majority vote helped most on violence detection, the hardest subtask.",
+    "why": "The text reports that fine-tuned, domain-specific models still beat few-shot use of a large language model on this specialized German task, which is a useful data point for anyone choosing between small specialized models and general LLMs. It is a single shared-task entry, so the result mainly describes this setup rather than a general rule.",
+    "background": "- Shared task: a public competition where many teams run their systems on the same data and are scored the same way.\n- Offensive / harmful language detection: automatically labeling posts as abusive, violent, etc.\n- Macro F1: a score from 0 to 1 that balances precision and recall, averaged across classes; higher is better.\n- Transformer: a neural network architecture behind modern language models; \"fine-tuning\" means further training a pretrained model on labeled examples.\n- Few-shot prompting: giving a large language model a handful of worked examples in the prompt instead of retraining it.\n- Majority vote ensemble: combining several classifiers by taking the label most of them agree on.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Detecting harmful content in social media is crucial for maintaining safe online spaces but remains challenging due to the nuanced nature of abusive language. This paper describes our submission to the GermEval 2026 Shared Task on Harmful Content Detection in Social Media, addressing all four subtasks. We explore and compare three approaches: classical machine learning classifiers, the modern transformer-based model ModernGBERT-134M, and a large language model approach using Qwen2.5-14B in a few-shot prompting setup. Additionally, we evaluate an ensemble utilizing a majority vote of all three methods. Our results show that the fine-tuned ModernGBERT appears to consistently perform better than the other standalone approaches, achieving the highest macro f1 scores in C2A ($0.8436$), DBO ($0.5975$) and DEF ($0.7467$). While the few-shot large language model (LLM) approach lags behind, the majority vote ensemble successfully improves robustness on the most challenging subtask, Violence Detection, reaching an f1 score of $0.3831$. Our findings highlight the continued competitiveness of domain-specific fine-tuned transformers over broader few-shot LLMs for highly specialized German text classification.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01982",
    "title": "Evaluating Sparse, Dense, and Hybrid Retrieval-Augmented Generation for Sinhala Question Answering",
@@ -14,12 +67,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A controlled comparison of sparse (BM25), dense (BGE-M3), and hybrid retrieval for retrieval-augmented question answering in Sinhala, across three datasets and three language models, with paired bootstrap significance testing and human evaluation of answers.",
-    "plain": "Language models often answer questions better when they first look up relevant passages from a document collection, a method called retrieval-augmented generation. This paper asks whether that works well for Sinhala, a language with far fewer digital resources than English. The authors tested three ways of finding passages across three Sinhala question-answering datasets and found that combining search methods generally worked best.",
-    "why": "Most retrieval-augmented systems are developed and tested on English, so results for lower-resource languages like Sinhala are useful for checking whether the same design choices carry over. The paper also reports that retrieval mistakes remain a major limit, which matters for anyone building question-answering tools for such languages; the text does not indicate broader impact beyond these experiments.",
+    "ai": true,
     "background": "- Question answering: a system reads a question and produces an answer.\n- Retrieval-augmented generation (RAG): before answering, the system searches a collection of texts and gives the best matches to a language model.\n- Sparse retrieval (BM25): ranks documents by matching the exact words in the question.\n- Dense retrieval (BGE-M3): converts text into numerical vectors so that passages with similar meaning can be found even with different wording.\n- Hybrid retrieval: combines the two kinds of search.\n- Oracle condition: the system is given the known correct passage, showing the best case if retrieval were perfect.\n- Paired bootstrap test: a statistical method for judging whether one system's score advantage is likely real rather than chance.\n- Lexical metrics: scores that count overlapping words between a system's answer and a reference answer; the paper says these can miss answer quality in Sinhala.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A controlled comparison of sparse (BM25), dense (BGE-M3), and hybrid retrieval for retrieval-augmented question answering in Sinhala, across three datasets and three language models, with paired bootstrap significance testing and human evaluation of answers.",
+    "plain": "Language models often answer questions better when they first look up relevant passages from a document collection, a method called retrieval-augmented generation. This paper asks whether that works well for Sinhala, a language with far fewer digital resources than English. The authors tested three ways of finding passages across three Sinhala question-answering datasets and found that combining search methods generally worked best.",
+    "why": "Most retrieval-augmented systems are developed and tested on English, so results for lower-resource languages like Sinhala are useful for checking whether the same design choices carry over. The paper also reports that retrieval mistakes remain a major limit, which matters for anyone building question-answering tools for such languages; the text does not indicate broader impact beyond these experiments."
    },
    "abstract": "Retrieval-Augmented Generation (RAG) can improve question answering by providing language models with relevant external context, but its effectiveness for Sinhala remains underexplored. This study evaluates sparse, dense, and hybrid retrieval strategies for Sinhala question answering across three datasets: SQAD, SiQuAD, and SinhalaMMLU. We compare BM25, dense retrieval using BGE-M3, and hybrid retrieval, alongside no-retrieval and oracle conditions where applicable, and evaluate downstream generation using three language models. On SQAD and SiQuAD, BGE-M3 substantially outperformed BM25, while hybrid retrieval achieved the strongest overall retrieval performance. Hybrid retrieval also generally achieved the best non-oracle generation performance across all three datasets. Paired bootstrap analysis found that 87 of 126 generation-level comparisons were statistically significant, with hybrid retrieval outperforming the no-retrieval baseline in all 27 comparisons. Oracle retrieval significantly outperformed hybrid retrieval in 16 of 18 comparisons where available, indicating that retrieval errors remain an important limitation. Human evaluation further highlighted the limitations of automatic lexical metrics for Sinhala answers. These findings demonstrate the importance of retrieval quality for Sinhala RAG.",
    "source": "arxiv"
@@ -38,12 +91,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "TCACS is a black-box attack that uses a topic tree and feedback-driven frontier search to extract more corpus chunks from retrieval-augmented generation (RAG) systems under a limited query budget, and the paper also tests how well defenses at different RAG stages hold up.",
-    "plain": "Many AI chatbots look up documents in a private database before they answer. This paper studies how someone could abuse that lookup step by asking many carefully chosen questions and piecing together the private text that comes back. The authors propose a method that explores a general topic tree, checks which branches seem to touch the hidden data, and focuses effort on promising areas, and they report it recovers more content than prior approaches across three datasets and three commercial systems.",
-    "why": "The work points to a practical privacy risk: leakage can build up gradually through ordinary-looking questions, and the authors report that defenses at different stages did not easily stop it. It matters for anyone deploying RAG systems on sensitive documents, though the text does not show how it would fare against all real-world safeguards.",
+    "ai": true,
     "background": "- Retrieval-augmented generation (RAG): an AI model fetches passages from an external document store before writing an answer.\n- Knowledge extraction attack: repeatedly querying a system to reconstruct the documents it holds, without seeing them directly.\n- Black-box: the attacker sees only inputs and outputs, not the model's internals.\n- Chunk Recovery Rate: the share of the private document pieces (chunks) that the attack successfully recovers.\n- Shadow response: a comparison answer generated without retrieval, used to spot where the target's answer reveals retrieved content.\n- Query budget: the limited number of questions an attacker can send.\n- Long-tail knowledge: rare or less common content that is hard to reach by generic questions.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "TCACS is a black-box attack that uses a topic tree and feedback-driven frontier search to extract more corpus chunks from retrieval-augmented generation (RAG) systems under a limited query budget, and the paper also tests how well defenses at different RAG stages hold up.",
+    "plain": "Many AI chatbots look up documents in a private database before they answer. This paper studies how someone could abuse that lookup step by asking many carefully chosen questions and piecing together the private text that comes back. The authors propose a method that explores a general topic tree, checks which branches seem to touch the hidden data, and focuses effort on promising areas, and they report it recovers more content than prior approaches across three datasets and three commercial systems.",
+    "why": "The work points to a practical privacy risk: leakage can build up gradually through ordinary-looking questions, and the authors report that defenses at different stages did not easily stop it. It matters for anyone deploying RAG systems on sensitive documents, though the text does not show how it would fare against all real-world safeguards."
    },
    "abstract": "Retrieval-augmented generation (RAG) enhances the reliability of large language models by grounding their outputs in external knowledge bases. However, the same retrieval interface can be exploited by knowledge extraction attacks (KEAs) to systematically recover sensitive corpus content. Existing KEAs often assume prior knowledge of corpus topics and lack an effective mechanism for balancing broad exploration with focused exploitation, leaving long-tail knowledge poorly covered under limited query budgets. To address these limitations, we propose Tree-Constrained Adaptive Coverage Search (TCACS), a black-box extraction framework that probes a dataset-agnostic taxonomy and uses semantic discrepancies between target and retrieval-free shadow responses to identify corpus-relevant branches. TCACS then performs feedback-aware frontier search, combining structural priors with novelty--redundancy signals to prioritize promising regions and progressively refine saturated nodes. Experiments across three datasets and three commercial RAG backbones show that TCACS achieves the best or tied-best results in 24 of 27 settings, improving the Chunk Recovery Rate by up to 12.07% over the strongest baseline. Its resilience to defenses at different RAG stages further exposes the difficulty of preventing cumulative leakage through natural interactions, highlighting practical privacy risks in deployed RAG systems.",
    "source": "arxiv"

@@ -1,7 +1,69 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.04288",
+   "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+   "url": "https://arxiv.org/abs/2612.04288",
+   "authors": [
+    "Sebastian Dick",
+    "Peter Skopp",
+    "Alexander G. Donchev",
+    "Michael Bergdorf",
+    "Abhijit Raman",
+    "Simon Axelrod",
+    "Milena Mathew",
+    "Mihail Bogojeski",
+    "Mark A. Moraes",
+    "David E. Shaw"
+   ],
+   "label": "arXiv:2612.04288v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "PENNe is a machine-learned interatomic potential that combines a short-range neural network with explicit long-range physics terms, trained only on quantum-chemistry data, and reports coupled-cluster-level accuracy on interaction energies at roughly 100,000-atom scale on one GPU.",
+    "plain": "Simulating how proteins fold or how drugs stick to their targets requires knowing the forces between huge numbers of atoms, but the most accurate quantum calculations are far too slow for that. This paper presents PENNe, a fast learned model that imitates those accurate calculations while being much cheaper to run. The authors report that it matches the high-accuracy reference more closely than other learned models they tested, and that it reproduces some measured liquid properties and folds a small protein into its known shape, even though it never saw experimental data.",
+    "why": "Making high-accuracy quantum-level energies affordable for systems of this size could matter for drug discovery and protein science, if the results hold up under wider testing. The text reports benchmarks and a single protein-folding example, so its broader usefulness is not yet established.",
+    "background": "- Interatomic potential: a formula that gives the energy of a group of atoms and the forces on them, so molecular dynamics simulations can move atoms over time.\n- Quantum-mechanical (QM) methods: calculations from quantum physics that are accurate but very expensive; coupled-cluster theory is considered a gold-standard level of accuracy.\n- Machine-learned potential (MLIP): a neural network trained to copy QM results, aiming for near-QM accuracy at much lower cost.\n- Density functional theory (DFT): a cheaper, widely used quantum method; ωB97M-V is one specific DFT functional.\n- Long-range interactions: forces between distant atoms, which short-range models often miss and which PENNe models with explicit physics formulas.\n- Hydration free energy: the energy cost of moving a molecule from a vacuum into water, a common test of simulation accuracy.\n- CLN025: a small, fast-folding miniprotein often used as a test case.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractable for simulating such processes. Here, we introduce PENNe (Physics-Enhanced Neural Network), a machine-learned interatomic potential (MLIP) that accurately approximates energies and forces using orders of magnitude less computation than QM calculations, allowing it to scale to approximately 100,000 atoms on a single GPU. PENNe, which was trained exclusively on QM and QM-derived data, combines a short-range neural network architecture with explicit physically motivated functions that capture long-range interactions. Its ability to reproduce highly accurate interaction energies generalizes to systems larger than those in its coupled-cluster training data; for these larger systems, its errors relative to local coupled-cluster calculations are several times smaller than those of other MLIPs we tested. Notably, PENNe's accuracy on our interaction energy benchmarks exceeds that of density functional theory (specifically, $\\omega$B97M-V), the reference method most MLIPs have been trained against. In addition, PENNe closely aligns with experimentally determined densities of liquids and hydration free energies of neutral and charged molecules, despite not having been trained on experimental data. PENNe also demonstrated its ability to model biomolecular systems by folding the miniprotein CLN025 to its experimentally determined structure in an unbiased molecular dynamics simulation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02753",
+   "title": "Comparing Bragg coherent diffraction imaging and molecular statics simulations to investigate three-dimensional strain field in metallic nanocrystals",
+   "url": "https://arxiv.org/abs/2612.02753",
+   "authors": [
+    "Maxime Dupraz",
+    "Guillaume Beutier",
+    "Marc Verdier",
+    "Steven J. Leake",
+    "Ewen Bellec",
+    "Corentin Chatelier",
+    "David Simonne",
+    "Cl\\'ement Atlan",
+    "Eugen Rabkin",
+    "Tobias Schulli",
+    "St\\'ephane Labat",
+    "Marie-Ingrid Richard"
+   ],
+   "label": "arXiv:2612.02753v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper compares Bragg coherent X-ray diffraction imaging measurements of 3D strain in individual metal nanocrystals against atomistic molecular statics simulations using interatomic potentials, and examines how material, potential, size, voxel resolution and boundary conditions affect the strain maps.",
+    "plain": "Metal nanocrystals are tiny crystal grains, a few tens of nanometres across, and their internal stretching and squeezing (strain) affects how they behave. The authors pair a special X-ray imaging method with computer simulations of atoms to map this strain in three dimensions and check that the two agree. They report that, for metal particles sitting on a support, the strain is mainly set by surfaces relaxing toward their natural equilibrium shape, plus extra strain from heating and cooling during sample preparation.",
+    "why": "Mapping strain in three dimensions at the nanoscale helps link a particle's atomic structure to its function, for example in catalysts or electronics. The paper also points to machine-learning interatomic potentials as a way to scale atomistic simulations to larger, more realistic particles; the text does not show how far that has been tested.",
+    "background": "- Strain: the local stretching or compression of a crystal lattice, measured as relative change in atomic spacing.\n- Bragg diffraction: X-rays scattered by a crystal's regular atomic planes produce a pattern whose details encode the lattice's position and distortion.\n- Bragg coherent X-ray diffraction imaging: a method that uses coherent (phase-consistent) X-rays to reconstruct a 3D image of a single crystal, including its strain.\n- Interatomic potential: a mathematical rule describing how atoms push and pull on each other; used to simulate atoms without quantum calculations.\n- Molecular statics: computing the lowest-energy, static atomic arrangement of a structure, rather than simulating motion over time.\n- Voxel: a single 3D pixel in a reconstructed image; voxel resolution sets the finest detail captured.\n- Machine-learning interatomic potential: an interatomic potential trained on quantum-level data, aiming for accuracy close to quantum methods at lower cost.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding three-dimensional (3D) strain and displacement fields in metallic nanocrystals is essential for linking structure to function at the nanoscale. Here, we compare Bragg coherent X-ray diffraction imaging with atomistic modeling to resolve and interpret 3D strain distributions in individual nanocrystals. Bragg coherent X-ray diffraction imaging reveals detailed defect structures and heterogeneous surface relaxation. These features are quantitatively reproduced through simulations of nanocrystals, typically a few tens of nanometres in size, using interatomic potentials, from which diffraction patterns, as well as three-dimensional displacement and strain fields, are computed, enabling direct comparison with experiment. We assess how material choice, interatomic potential, particle size, voxel resolution and boundary conditions shape the resulting strain maps. For supported metal nanocrystals, we show that the 3D strain distribution is governed by the relaxation of free surfaces toward the equilibrium crystal shape, together with interfacial strain arising from thermal mismatch during sample preparation. We further highlight the potential of emerging machine-learning interatomic potentials to bridge the gap between current atomistic models and realistic large-scale simulations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00567",
    "title": "Equivariant Neural Network-Augmented Polarizable Force Fields for Solvent Simulations: Water as an Example",
@@ -17,12 +79,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "SCME-MACE couples a physics-based polarizable multipole water model (SCME) with an equivariant graph neural network (MACE), trained by difference learning from the mace-mp-0 foundation model to correct only short-range residuals, and validates it on water clusters, liquid water, ice and IR spectra.",
-    "plain": "Simulating water accurately on a computer requires capturing both long-range electric effects, where each molecule's charge distribution responds to all the others, and short-range quantum effects such as hydrogen bonds. This paper combines a classical physics model that handles the long-range electric part with a machine-learned model that handles the short-range part. The learned component is trained only to fix what the physics model misses, so the two do not count the same electrostatics twice.",
-    "why": "Machine-learned potentials are usually limited by a finite interaction cutoff, so they miss effects that reach farther, and this hybrid is reported to recover the long-range decay that standard MACE gets wrong. The approach may be relevant to simulating other solvents or molecular systems where long-range electrostatics matter, but the text does not establish that wider applicability.",
+    "ai": true,
     "background": "- Molecular simulation: computing how atoms move and interact, often using an energy model called a potential or force field.\n- Polarizable force field: a model where charge distributions respond to their surroundings; SCME describes molecules with multipole moments (charge, dipole, quadrupole, and higher terms) that depend on geometry.\n- Machine-learned interatomic potential: a neural network trained on quantum-chemistry reference data to predict energies and forces.\n- Equivariance: the network's predictions rotate consistently with the molecule, so physical behavior is respected.\n- Cutoff radius: the distance beyond which a model ignores interactions between atoms; finite cutoffs make long-range effects hard to capture.\n- Foundation model and difference learning: a large pretrained model (mace-mp-0) is adjusted with a smaller correction term rather than trained from scratch.\n- DFT (density functional theory): a standard quantum-chemistry method used here as the reference.\n- Hydrogen bonding, dimers/trimers/hexamers: water clusters of two, three, and six molecules used as test systems.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "SCME-MACE couples a physics-based polarizable multipole water model (SCME) with an equivariant graph neural network (MACE), trained by difference learning from the mace-mp-0 foundation model to correct only short-range residuals, and validates it on water clusters, liquid water, ice and IR spectra.",
+    "plain": "Simulating water accurately on a computer requires capturing both long-range electric effects, where each molecule's charge distribution responds to all the others, and short-range quantum effects such as hydrogen bonds. This paper combines a classical physics model that handles the long-range electric part with a machine-learned model that handles the short-range part. The learned component is trained only to fix what the physics model misses, so the two do not count the same electrostatics twice.",
+    "why": "Machine-learned potentials are usually limited by a finite interaction cutoff, so they miss effects that reach farther, and this hybrid is reported to recover the long-range decay that standard MACE gets wrong. The approach may be relevant to simulating other solvents or molecular systems where long-range electrostatics matter, but the text does not establish that wider applicability."
    },
    "abstract": "Accurate molecular simulations of water require a faithful description of both the long-range, self-consistent electrostatic polarization response and the short-range quantum-mechanical interactions that govern hydrogen bonding. Physically motivated polarizable force fields capture the former with well-defined, transferable parameters, while machine-learned interatomic potentials excel at the latter but, due to their finite atomic cutoffs, cannot represent long-range and many-body electrostatic effects without additional architecture-specific machinery. Here we present SCME-MACE, a hybrid potential that combines the Single-Center Multipole Expansion (SCME), a polarizable force field built on geometry-dependent multipole moments up to the hexadecapole and self-consistently induced dipole and quadrupole moments, with an equivariant graph neural network based on the Message Passing Atomic Cluster Expansion (MACE) architecture. The neural network component is trained, via a difference-learning approach starting from the mace-mp-0 foundation model, to correct only the residual short-range interactions not captured by SCME, avoiding double counting of long-range electrostatics. We validate SCME-MACE against density-functional-theory reference data for water dimers, trimers, and clusters up to hexamers, as well as for liquid water and ice. The hybrid model reproduces reference interaction energies with sub-meV-per-atom accuracy, correctly recovers the long-range asymptotic decay of the interaction energy beyond the neural network's cutoff radius, where standard MACE fails, captures the induction-driven anisotropy of cluster polarizabilities, and reproduces infrared vibrational spectra, demonstrating a transferable and interpretable route to combining physical and data-driven potentials.",
    "source": "arxiv"
@@ -43,12 +105,12 @@
    "primary_category": "q-bio.BM",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A nested active-learning loop adapts a pretrained chemical language model with 138 SIK3-related seed molecules, using drug-likeness/BBB filters in an inner loop and Glide docking in an outer loop to write selected molecules back into training data.",
-    "plain": "The paper looks at how to design new drug-like molecules aimed at the brain when only a small amount of target-specific data exists. The authors start from 138 known molecules related to a kinase target called SIK3, and use a computer model that proposes new molecules. Over six rounds, candidates are screened for drug-likeness, ease of synthesis, novelty and brain-access properties, then the best are docked (a computer simulation of how well they fit the target), and the chosen ones are added back into the training data.",
-    "why": "It offers a way to make useful molecule generation work with little data and several competing goals at once, which matters for hard targets such as brain drugs. The results are computational only, and the text says experimental validation is still required, so its practical value is not yet established.",
+    "ai": true,
     "background": "- Chemical language model: a neural network trained on molecule text strings (such as SMILES) to generate new molecules.\n- Active learning: a loop where the model's outputs are checked and the best ones are fed back as training data to guide later rounds.\n- Docking (Glide): a computer estimate of how strongly a molecule binds a protein target; a proxy, not a lab measurement.\n- BBB (blood-brain barrier): the barrier that limits which drugs reach the brain; CNS means central nervous system.\n- Drug-likeness and synthetic accessibility (SA): rough computed scores for whether a molecule resembles drugs and can plausibly be made.\n- Fixed-corpus control: a comparison run where the training data is not updated, to test whether the feedback loop itself matters.\n- Beam search and diversity: decoding methods; diversity means the generated molecules are varied rather than near-copies.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A nested active-learning loop adapts a pretrained chemical language model with 138 SIK3-related seed molecules, using drug-likeness/BBB filters in an inner loop and Glide docking in an outer loop to write selected molecules back into training data.",
+    "plain": "The paper looks at how to design new drug-like molecules aimed at the brain when only a small amount of target-specific data exists. The authors start from 138 known molecules related to a kinase target called SIK3, and use a computer model that proposes new molecules. Over six rounds, candidates are screened for drug-likeness, ease of synthesis, novelty and brain-access properties, then the best are docked (a computer simulation of how well they fit the target), and the chosen ones are added back into the training data.",
+    "why": "It offers a way to make useful molecule generation work with little data and several competing goals at once, which matters for hard targets such as brain drugs. The results are computational only, and the text says experimental validation is still required, so its practical value is not yet established."
    },
    "abstract": "In drug discovery, designing new molecules for CNS targets is challenging when target-specific data is scarce and desirable properties cannot be reduced to a single reward. We study whether a pretrained chemical language model can be adapted under a constrained regime using nested active learning (AL). Starting with $138$ Salt-Inducible Kinase~3 (SIK3) related molecules, the inner loop filters new chemical entities (NCEs) for drug-likeness, synthetic accessibility (SA), novelty, and BBB-relevant descriptors; an outer loop uses Glide Standard Precision docking to select molecules and write them back into the training corpus. Across six iterations, the model repeatedly improves within fixed constraint levels: property-filter pass rates increase from $54.3\\%$ to $60.9\\%$ and docking-hit rates from $6.4\\%$ to $7.4\\%$ in the first iteration pair, with analogous recovery under stricter cutoffs. A fixed-corpus control does not show this recovery, supporting a role for iterative training corpus updating in guiding the search toward the desired chemical space. An alternative Chemformer setup with beam search decoding loses diversity under the same schedule. We therefore present AL as a promising low-data strategy for computationally constrained tasks such as CNS molecular design, while emphasising that the reported evidence is computational and requires experimental validation.",
    "source": "arxiv"

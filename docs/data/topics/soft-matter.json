@@ -1,7 +1,53 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.04131",
+   "title": "A transient-network theory of active soft matter with two remodelling channels",
+   "url": "https://arxiv.org/abs/2612.04131",
+   "authors": [
+    "Stefano Turzi"
+   ],
+   "label": "arXiv:2612.04131v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A continuum transient-network framework with two remodelling channels, only one coupled to chemical power, shows how active nematics and biological solids can hold elastic stress under isometric conditions while consuming chemical energy at zero net remodelling rate.",
+    "plain": "The paper builds a mathematical model of materials that use chemical energy to reshape themselves, such as living tissues and active liquid crystals. Its key idea is that two internal remodelling processes can push in opposite directions, so the material keeps a stress while burning fuel even when its overall rate of change is zero. The authors test this on a creep experiment where the motor activity is switched on late, and they use it to separate \"the material sagged less\" from \"the material actually shortened\" and to estimate the energy spent.",
+    "why": "It offers a way to account for energy use in living or active materials that hold load without visible change, which matters for understanding tissue mechanics and active matter. The text does not show experimental validation, so how far the framework applies to real tissues remains unclear from this abstract alone.",
+    "background": "- Creep: a material slowly deforming under a constant applied force.\n- Isometric condition: the length is held fixed, so no shortening occurs.\n- Active matter: systems, such as cell-based fluids or tissues, that consume energy to generate motion or stress.\n- Active nematic: a fluid of rod-like units, often cytoskeletal filaments, whose alignment is driven by internal motors.\n- Transient network: a material whose linking bonds break and re-form over time, so it can flow and also resist stress.\n- Non-affine motion: attachment points move in a less uniform way than the overall strain would predict.\n- Second-moment balance: a averaged equation tracking how the network's connections are distributed, used here to link the microscopic picture to the continuum law.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop a continuum remodelling framework suited to both active nematic fluids and biological solids, accounting for chemical energy consumption. The model comprises two remodelling channels, only one of which is coupled to chemical power. Opposing internal remodelling rates can therefore sustain an elastic stress under isometric conditions, with positive chemical power consumption even when the net remodelling rate vanishes. A transient-network description provides a microscopic interpretation of the two channels in terms of connector renewal and non-affine motion of the attachment sites. Comparing the second-moment balance with the continuum law identifies the remodelling currents and the active driving force. We apply the model to a force-controlled creep test with delayed motor activation, distinguishing reduced creep from actual shortening and quantifying the associated chemical expenditure.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04272",
+   "title": "Effect of elasticity on the drying pattern of confined colloidal droplets",
+   "url": "https://arxiv.org/abs/2612.04272",
+   "authors": [
+    "Ilaria Beechey-Newman",
+    "Andreas Andersen Hennig",
+    "Yann Dumay",
+    "Ren\\'e Tammen",
+    "Erika Eiser"
+   ],
+   "label": "arXiv:2612.04272v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Study of how adding Laponite nanoclay, which gels the aqueous phase, changes the fingering and cracking drying patterns of particle-laden droplets confined in quasi-sealed flat cells.",
+    "plain": "A drop of water carrying tiny suspended particles can leave a pattern as it dries. When the drop is trapped in a nearly sealed flat cell, evaporation slows and the leftover particles form a maze-like fingering pattern. This paper adds a clay (Laponite) that turns the water into a soft gel as it dries, and reports that the pattern then ranges from cracking and fracturing to fingering that looks similar to the clay-free case, with the fingers' shape altered by small amounts of clay.",
+    "why": "Drying patterns matter for coatings, inks and printed films, where unwanted cracks or uneven deposits are a problem. The authors suggest the clay particles attach to the colloid surfaces and act like a surfactant, which is a possible explanation for the shape changes, though the text gives only this proposal and not a full test of it.",
+    "background": "- A colloid is a fluid with tiny solid particles spread through it, such as milk or paint.\n- A \"coffee-ring\" is the dark rim left when a drop dries and pushes particles to its edge.\n- Evaporation confined in a nearly sealed cell is slowed, so drying proceeds in a different way.\n- Laponite is a synthetic clay made of thin disc-shaped nanoparticles; at higher concentration it turns water into a gel with elastic, solid-like behaviour.\n- Elasticity means a material springs back under stress; it can make a drying film crack instead of flowing into fingers.\n- A surfactant is a substance (like soap) that accumulates at interfaces and changes how surfaces behave.\n- Fingering instabilities are branched, finger-like patterns that form as a liquid front invades or recedes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sessile droplets containing suspended solid particles often display drying patterns resembling a coffee-ring, with most colloids deposited at the contact line [1]. However, when the evaporation of a particle-laden droplet is strongly throttled due to being confined in a flat quasi-sealed cylindrical cell, the resulting drying patterns show an outer monolayer followed by an abrupt transition to a labyrinth-like fingering pattern[2]. Here we show how the fingering pattern changes when we introduce Laponite clay to the continuous aqueous phase of the droplet, which induces gelation of the aqueous phase of the colloidal sample during the drying process. On varying the Laponite concentration, the samples show vastly different drying behaviours ranging from cracking and fracturing as a result of induced elasticity, to fingering instabilities resembling patterns formed by aqueous colloid suspensions without any added clay, though the presence of small quantities of Laponite does alter the fingering morphology. We propose that the disc-shaped nano-clays stick to the colloidal surface, acting like a surfactant, which accounts for the morphological differences in the fingering regimes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00051",
    "title": "Topological Origins of the Entanglement Length in Linear Polymers",
@@ -16,12 +62,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Molecular dynamics simulations of coarse-grained linear polymer melts use knot and linking invariants (Jones polynomial, second Vassiliev measure, Gauss linking integral, Milnor triple linking) to quantify single-chain, pairwise and triple-chain topological entanglement and relate it to the entanglement length.",
-    "plain": "Long plastic-like molecules in a melt get tangled with each other, and this tangling controls how the material flows. The authors used computer simulations of simplified polymer chains and applied mathematical tools from knot theory to measure how tangled the chains are at several levels. They report that a change in topological behaviour appears at a chain length of about 90 units, which they match to the known entanglement length, and that knots in longer chains become tighter.",
-    "why": "Entanglement length is a key parameter in polymer rheology, yet its microscopic origin is hard to pin down, so a quantitative topological measure could help connect molecular structure to flow behaviour. The text does not show how far these findings generalise beyond the simulated coarse-grained model, so their wider significance remains to be tested.",
+    "ai": true,
     "background": "- Polymers: long chains of repeated units; a \"melt\" is many such chains packed together without solvent.\n- Entanglement: chains cannot pass through one another, so they act like tangled strings that resist flow.\n- Entanglement length (N_e): the typical chain length between effective entanglement points; here about 90 units.\n- Rheology: the study of how materials flow and deform.\n- Knot theory: a branch of topology that classifies tangles; the Jones polynomial is a standard knot invariant, and the trefoil is the simplest nontrivial knot.\n- Linking measures (Gauss linking integral, Milnor triple linking): numerical ways to quantify how loops or chain segments wind around each other, pairwise or in threes.\n- Molecular dynamics: computer simulation that moves each particle according to physical forces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Molecular dynamics simulations of coarse-grained linear polymer melts use knot and linking invariants (Jones polynomial, second Vassiliev measure, Gauss linking integral, Milnor triple linking) to quantify single-chain, pairwise and triple-chain topological entanglement and relate it to the entanglement length.",
+    "plain": "Long plastic-like molecules in a melt get tangled with each other, and this tangling controls how the material flows. The authors used computer simulations of simplified polymer chains and applied mathematical tools from knot theory to measure how tangled the chains are at several levels. They report that a change in topological behaviour appears at a chain length of about 90 units, which they match to the known entanglement length, and that knots in longer chains become tighter.",
+    "why": "Entanglement length is a key parameter in polymer rheology, yet its microscopic origin is hard to pin down, so a quantitative topological measure could help connect molecular structure to flow behaviour. The text does not show how far these findings generalise beyond the simulated coarse-grained model, so their wider significance remains to be tested."
    },
    "abstract": "Polymer entanglement plays a central role in determining the dynamics and rheology of materials. Its microscopic origins however remain challenging to understand, partially due to the lack of meaningful quantitative approaches to account for the interplay of local topological constraints and the global polymer chain conformational complexity. Using molecular dynamics simulations of coarse-grained linear polymers in a melt, we develop a quantitative topological framework for measuring the single chain, pairwise and triple-chain entanglement and its relation to the entanglement length, a key parameter in describing polymer rheology. Our method is based on the Jones polynomial, the second Vassiliev measure, the Gauss linking integral, and the Milnor triple-linking measure, all of which are evaluated directly on linear polymers. We show that topological complexity at all levels grows systematically with molecular weight with a distinct hierarchy showcasing single and triple linking as more relevant to polymer entanglement effects. In particular, we find a topological transition at $N_e \\approx 90$ (the entanglement length) which signals the appearance of highly complex chain conformations analogous to classical knots and the emergence of a rare special type of triple linking. We find that knotting becomes tighter with molecular weight, with trefoil knots occupying a progressively smaller fraction of the polymer contour while retaining an approximately constant knot length, equal to $N_e$. These results suggest that the emergence of the entangled regime in linear polymers is accompanied by topological organization across multiple levels, extending beyond pairwise interaction (contacts) of chains alone.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A theoretical derivation of a Gaussian shell-softening kernel for charged colloidal crystals, using the scalar dilation field as order parameter, showing a Brazovskii-type fluctuation-induced first-order transition with a spinodal at ξ_c=(1+√γ)² and a finite-interval numerical exponent of 0.502 for the structure-factor width.",
-    "plain": "The paper asks whether charged particles suspended in liquid, which arrange themselves into crystal-like lattices, can undergo the same kind of sudden structural change that has been seen in liquid crystals and block copolymers. The authors build a mathematical model from electrostatic screening and the elastic stiffness of the lattice, and they work out where the model becomes unstable and what spacing and decay patterns it predicts. The text presents these as derived predictions; it does not report experiments.",
-    "why": "If the model holds, it suggests charged colloidal crystals could be a tunable testbed for fluctuation-driven transitions, with peak position, peak width and real-space decay offering measurable links to one underlying description. The text does not include any experimental comparison, so whether these predictions match real suspensions is unknown from this text alone.",
+    "ai": true,
     "background": "Brazovskii mechanism: a theory where thermal fluctuations of a soft mode at a finite wavelength, rather than at zero wavelength, turn a smooth change into an abrupt first-order transition. Colloids: micron-sized particles suspended in a liquid. Screened electrostatics: charges in a salty liquid interact over a short distance, the Debye length λ_D. Structure factor: a measure of how strongly a material scatters waves at each spacing, often probed by X-ray or light scattering. Spinodal: the point where a phase loses stability. Fisher–Widom line: a boundary separating regimes of different decay of correlations in fluids. Dilation field: the local fractional stretching or compression of a lattice, here θ = ∇·u. Gaussian approximation: a simplified treatment that keeps only quadratic terms, so fluctuations are treated as independent waves.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical derivation of a Gaussian shell-softening kernel for charged colloidal crystals, using the scalar dilation field as order parameter, showing a Brazovskii-type fluctuation-induced first-order transition with a spinodal at ξ_c=(1+√γ)² and a finite-interval numerical exponent of 0.502 for the structure-factor width.",
+    "plain": "The paper asks whether charged particles suspended in liquid, which arrange themselves into crystal-like lattices, can undergo the same kind of sudden structural change that has been seen in liquid crystals and block copolymers. The authors build a mathematical model from electrostatic screening and the elastic stiffness of the lattice, and they work out where the model becomes unstable and what spacing and decay patterns it predicts. The text presents these as derived predictions; it does not report experiments.",
+    "why": "If the model holds, it suggests charged colloidal crystals could be a tunable testbed for fluctuation-driven transitions, with peak position, peak width and real-space decay offering measurable links to one underlying description. The text does not include any experimental comparison, so whether these predictions match real suspensions is unknown from this text alone."
    },
    "abstract": "The Brazovskii mechanism describes fluctuation-induced first-order transitions associated with soft modes on a finite-wave-vector shell. Here we derive a Gaussian shell-softening kernel for charged colloidal crystals from screened electrostatic softening and nonlocal elastic rigidity, using the scalar dilation field $\\theta=\\nabla\\cdot\\mathbf u$ as the order parameter. A finite-range central-force lattice supplies the positive strain-gradient term, and Gaussian integration of the electrostatic field supplies the screened softening term. The kernel reaches its Gaussian spinodal at $\\xi_c=(1+\\sqrt{\\gamma})^2$ and yields the onset period $L\\approx2\\pi\\sqrt{\\ell\\lambda_D}$. The structure-factor width scales as $(\\xi_c-\\xi)^{1/2}$; a full-kernel numerical fit over a finite interval gives exponent $0.502$. The same kernel predicts a Fisher--Widom boundary and explicit oscillation and decay wave vectors. Peak position, peak width, and real-space decay are therefore related experimental probes of one microscopic action. Since particle charge, ionic strength, and lattice interactions provide distinct controls, these results establish charged colloidal crystals as a third soft-matter Brazovskii platform alongside liquid crystals and block copolymers.",
    "source": "arxiv"

@@ -1,7 +1,53 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.04236",
+   "title": "Efficient ground-state search of fully connected spin glasses with memcomputing",
+   "url": "https://arxiv.org/abs/2612.04236",
+   "authors": [
+    "Valerian Demaurex",
+    "Chesson Sipling",
+    "Massimiliano Di Ventra"
+   ],
+   "label": "arXiv:2612.04236v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes a memcomputing dynamical approach that reportedly finds ground states of fully connected Ising spin glasses with planted solutions, with median integration steps growing polynomially with spin count over the sizes tested, versus exponential scaling for parallel tempering and dynamical Ising machines on the same instances.",
+    "plain": "The paper looks at a hard puzzle from physics: finding the lowest-energy arrangement of many magnetic \"spins\" that point up or down and pull on each other in tangled, conflicting ways. The authors use a memory-based dynamical method called memcomputing and report that it reaches the lowest-energy state in a number of steps that grows only polynomially with the number of spins, for the sizes they tested. Two other methods they compared against grew exponentially on the same test cases.",
+    "why": "Spin glasses are a standard model for hard optimization, and the claimed scaling difference, if it holds beyond the tested sizes, bears on how well such dynamical methods might handle rugged energy landscapes in other systems. The text gives only the abstract-level claims, so the strength of the comparison and its generality cannot be judged from it alone.",
+    "background": "- Spin glass: a model of magnetic spins with random, competing interactions, so no arrangement can satisfy every pull at once (frustration).\n- Ground state: the lowest-energy configuration of the system; the target of the search.\n- Energy landscape: a map of energy over all configurations; rugged landscapes trap simple search methods in local minima (near-best but not best states).\n- Planted solution: a test instance built with a known answer, so success can be checked.\n- Scaling: how the running time grows with problem size; polynomial growth is far gentler than exponential growth.\n- Comparison methods: parallel tempering (running many copies at different \"temperatures\" and swapping them) and dynamical Ising machines (hardware or simulated systems that settle toward low-energy states).\n- Memcomputing: a computing approach using dynamical systems with memory, described in the text as turning local minima into saddle points.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Finding the ground state(s) of spin glasses is a notoriously difficult problem due to both spin frustration and disorder, which create a nonconvex energy landscape with a massive number of nearly degenerate local minima. Here, we show that the memcomputing approach circumvents this problem by transforming these local minima into saddle points while preserving the global ones, and by creating memory-induced long-range correlations in the spin variables. We apply this approach to finding the ground state of fully connected Ising spin glasses with planted solutions. We find that the median number of integration steps to reach a ground state scales polynomially with the number of spins, up to the sizes tested. For the same instances, both parallel tempering and the dynamical Ising machines tested scale exponentially. These results then provide a blueprint for using memory-driven collective dynamics to navigate efficiently the nonconvex energy landscapes typically encountered in a wide variety of physical systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02585",
+   "title": "Non-equilibrium boundary transition from thermal bulk criticality",
+   "url": "https://arxiv.org/abs/2612.02585",
+   "authors": [
+    "Subhayan Sahu",
+    "Yijian Zou",
+    "Timothy H. Hsieh"
+   ],
+   "label": "arXiv:2612.02585v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "In the tricritical Ising model, tuning a boundary fugacity produces a non-Markovian boundary transition (special boundary) between two asymptotically Markovian phases, with scale-invariant conditional mutual information, and the scaling predictions are checked in the Ising and compact boson models.",
+    "plain": "The paper asks whether the edge of a system that is in ordinary thermal equilibrium can show a sharp change in how its parts are correlated, even though the bulk is a standard equilibrium state. The authors study a classic model of magnetism at its critical point and find that adjusting one boundary parameter moves the edge between two regimes, with a special boundary in between. They measure this with conditional mutual information, a statistical measure of how much two regions share beyond what a third region already explains.",
+    "why": "It challenges the intuition that a classical Gibbs (thermal equilibrium) state is always Markovian, meaning it has only short-range correlations, even at a critical point. The text reports scaling and renormalization-group predictions checked in two models, but its wider significance for other systems is not established from the text alone.",
+    "background": "- Gibbs state: the standard equilibrium probability distribution of a system at a given temperature.\n- Markovian: the system's correlations are fully mediated by nearby regions, so distant parts are conditionally independent given a local region.\n- Critical point: a temperature where correlations become long-range and the system looks similar at all length scales.\n- Boundary (ordinary, special, extraordinary): the edge of a system can behave differently from its interior; these are the three standard boundary universality classes.\n- Fugacity: a weight given to configurations at the boundary, playing the role of a tunable boundary parameter.\n- Conditional mutual information (CMI): a measure of shared information between two regions given a third; scale invariance means it does not change with the size of the regions.\n- Renormalization group: a framework for how physics changes when viewed at larger length scales.\n- Tricritical Ising and compact boson models: standard solvable models used as test cases in statistical physics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "While a classical Gibbs state is Markovian at every temperature, even at a thermal critical point, we show that its spatial boundary can undergo a non-Markovian transition tuned by a single boundary parameter. Specifically, in the tricritical Ising model, we find that tuning the boundary fugacity drives a transition between two asymptotically Markovian phases, which become local Gibbs states when coarse-grained to a sublinear length. These two phases, one with and one without long-range order (`extraordinary' and `ordinary' boundaries, respectively), are separated by a non-Markovian transition (`special' boundary) in which the conditional mutual information (CMI) is scale invariant. We also find that bulk marginals have scale-invariant CMI, and we verify the scaling and renormalization-group predictions for the CMI in the Ising and compact boson models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00533",
    "title": "Phase transitions of centrally grafted copolymers and formation of aggregates by the segments",
@@ -14,12 +60,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Coarse-grained simulations of a centrally grafted branched copolymer on a substrate, analyzed with microcanonical inflection-point analysis, identify expanded, desorbed/adsorbed globular, and crystalline phases and composite aggregates formed by polymer segments.",
-    "plain": "This study looks at a long molecular chain whose middle link is attached to a solid surface, so it branches into two arms. The authors used computer simulations of a simplified model and tracked how the chain's energy and disorder change with temperature-like conditions. They report distinct shifts between loose, stuck-down compact, and ordered crystal-like states, and that some segments group together into stable clusters.",
-    "why": "Surface-attached polymers matter for coatings, biological interfaces, and materials design, so understanding when they switch between states is useful. The text does not indicate specific applications, and the work is a theoretical model rather than a tested material, so its relevance beyond this model is uncertain.",
+    "ai": true,
     "background": "- Polymer: a long chain of repeated units (monomers).\n- Copolymer: a chain made of more than one type of monomer; here the two types have different attraction strengths.\n- Grafted: one end or point of the chain is permanently attached to a surface.\n- Coarse-grained model: a simplified representation that treats groups of atoms as single beads.\n- Phase transition: an abrupt change in the overall state of a system, like water freezing.\n- Microcanonical analysis: studying a system at fixed energy, looking at how its entropy (a measure of disorder or number of possible arrangements) changes with energy to locate transitions.\n- Replica-exchange Monte Carlo: a simulation method that runs copies of the system at different conditions and swaps them to explore states more efficiently.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Coarse-grained simulations of a centrally grafted branched copolymer on a substrate, analyzed with microcanonical inflection-point analysis, identify expanded, desorbed/adsorbed globular, and crystalline phases and composite aggregates formed by polymer segments.",
+    "plain": "This study looks at a long molecular chain whose middle link is attached to a solid surface, so it branches into two arms. The authors used computer simulations of a simplified model and tracked how the chain's energy and disorder change with temperature-like conditions. They report distinct shifts between loose, stuck-down compact, and ordered crystal-like states, and that some segments group together into stable clusters.",
+    "why": "Surface-attached polymers matter for coatings, biological interfaces, and materials design, so understanding when they switch between states is useful. The text does not indicate specific applications, and the work is a theoretical model rather than a tested material, so its relevance beyond this model is uncertain."
    },
    "abstract": "The branched copolymer-substrate system we investigate in this study represents a hybrid interface where the central monomer of a flexible polymer chain is grafted to a solid substrate. The presence of two subchains extending from the grafted monomer introduces additional structural complexity compared to end-grafted polymers. Different energy scales for interchain and intrachain monomer-monomer interactions cause even more heterogeneity. We employ the microcanonical inflection-point analysis method to study the phase behavior of a coarse-grained model for this system. For this purpose, extensive replica-exchange Monte Carlo simulations of the model were performed. Microcanonical statistical analyses of the entropy and its derivatives, combined with a detailed analysis of structural phase parameters, reveal distinct transitions between expanded, desorbed/adsorbed globular, and crystalline phases. This combined analysis uncovers the emergence of stable composite aggregates in several structural phases.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper computes complex-time zero loci of the speciation and memorization-collapse transitions in a two-class Gaussian-mixture generative diffusion model, mapping them onto Curie-Weiss and random-energy-model partition functions and applying Yang-Lee zero analysis.",
-    "plain": "Generative diffusion models create new data by gradually removing noise, and along the way a generated sample can commit to one category and then to one specific training example, which hurts its ability to generalize. This paper uses the mathematics of phase transitions from physics, specifically where a system's partition-function zeros lie in the complex plane, to classify these two commitment events. The author reports that speciation behaves like a second-order transition and that collapse, the onset of memorization, behaves like a first-order transition.",
-    "why": "It applies a established physics tool to a question about how machine-learning models generalize versus memorize, which is a live practical concern. The text is a theoretical analysis of one simplified model, so its relevance to real diffusion models rests on the claim that the leading zero sets the memorization width at finite training-set sizes; that claim is not independently tested in the text.",
+    "ai": true,
     "background": "- Phase transition: an abrupt qualitative change in a system, such as water freezing, controlled by a parameter like temperature.\n- Partition function: a sum over all configurations of a system that encodes its thermodynamic behavior; in Yang-Lee theory, phase transitions appear as its zeros approaching the real axis in the large-system limit.\n- Yang-Lee zeros: zeros of the partition function in the complex plane; how they approach the real axis indicates the order of a transition (second-order vs first-order).\n- Curie-Weiss magnet: a solvable model of magnetism where all spins interact equally, serving as a standard example of a second-order transition.\n- Random energy model (REM): a disordered model where energy levels are random, used here as a stand-in for the competing training points.\n- Generative diffusion model: a method that generates data by reversing a gradual noising process; \"speciation\" means choosing a class, and \"collapse\" means choosing one training image.\n- Gaussian mixture: a simple synthetic data distribution made of several bell-shaped clusters, used as a testbed.\n- Second-order vs first-order transition: second-order transitions change smoothly (continuous), first-order transitions show a jump.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper computes complex-time zero loci of the speciation and memorization-collapse transitions in a two-class Gaussian-mixture generative diffusion model, mapping them onto Curie-Weiss and random-energy-model partition functions and applying Yang-Lee zero analysis.",
+    "plain": "Generative diffusion models create new data by gradually removing noise, and along the way a generated sample can commit to one category and then to one specific training example, which hurts its ability to generalize. This paper uses the mathematics of phase transitions from physics, specifically where a system's partition-function zeros lie in the complex plane, to classify these two commitment events. The author reports that speciation behaves like a second-order transition and that collapse, the onset of memorization, behaves like a first-order transition.",
+    "why": "It applies a established physics tool to a question about how machine-learning models generalize versus memorize, which is a live practical concern. The text is a theoretical analysis of one simplified model, so its relevance to real diffusion models rests on the claim that the leading zero sets the memorization width at finite training-set sizes; that claim is not independently tested in the text."
    },
    "abstract": "Yang and Lee showed that phase transitions are signaled by zeros of the partition function that approach the physical axis in the thermodynamic limit. Later work showed that the way in which the zeros approach the axis gives the order of the transition. However, partition-function zeros have not been located for any statistical-mechanics model of machine learning. Biroli and coworkers showed that the backward trajectories of a generative diffusion model on a two-class Gaussian mixture, with the exact empirical score, pass through two transitions: speciation, at which a trajectory commits to a class, and collapse, at which it commits to a single training image and can no longer generalize. This work presents the first computation of the zero loci of these transitions in complex diffusion time, thus extending Yang-Lee analysis to models of learning. For speciation, the joint density of $N$ cloned backward trajectories, introduced here, is shown to be identical to the partition function of the Curie-Weiss magnet and thus shares its well-known zero locus. These zeros approach the real axis along $45^\\circ$ rays, identifying speciation as a second-order transition. The rays also follow from K.C. Lee's two-phase cumulant expansion of the zero condition, which was developed for first-order transitions and is here extended to a second-order transition. For collapse, the training point on which a trajectory ends competes with a time-parameterized random energy model (REM) formed by the rest of its class, as found by Biroli and coworkers. The zeros show that collapse, which heralds the onset of memorization, is a first-order transition. Furthermore, its leading zero determines the width of the memorization regime at the finite training-set size conditions relevant to real diffusion models.",
    "source": "arxiv"

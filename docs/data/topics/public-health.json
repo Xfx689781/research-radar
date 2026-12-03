@@ -1,7 +1,70 @@
 {
  "slug": "public-health",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.01.26369361",
+   "title": "Community and stakeholder perspectives on the socioecological factors shaping cholera prevention and control in Zambia: A qualitative study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369361v1",
+   "authors": [
+    "Bwembya, J.",
+    "Fallah, M.",
+    "Tabaro, C.",
+    "Olawande, O.",
+    "Mesfin, A.",
+    "Bamutura, M.",
+    "Osman, S.",
+    "Mwangilwa, K.",
+    "Banda, M.",
+    "Sianga, M.",
+    "Simooya, C.",
+    "Zulu, J.",
+    "Shaweno, T.",
+    "Kingebeni, P.",
+    "Shempela, D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.01.26369361 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A qualitative descriptive study of community members, cholera survivors, leaders, health workers and officials in urban Lusaka and rural Monze District, Zambia, examining socioecological factors shaping cholera transmission, prevention and care-seeking.",
+    "plain": "Cholera is a diarrheal disease spread through contaminated water and food, and it keeps returning to Zambia. This study asked people in the capital Lusaka and in rural Monze District, along with local leaders, health workers and officials, how they understand the disease, how it spreads, and what they do to prevent it and where they go for treatment. The team ran focus group discussions, interviews and key informant interviews with 56 participants in total, mostly in the local languages Nyanja or Tonga.",
+    "why": "Cholera control depends on everyday beliefs and conditions, not only on medical tools, so bringing community and stakeholder views together can help explain why prevention and treatment succeed or fail. The text does not report findings, so its specific conclusions cannot yet be judged.",
+    "background": "- Cholera: an acute diarrheal illness caused by bacteria in contaminated water or food; it can be fatal without prompt rehydration.\n- Socioecological factors: influences that work together at several levels, such as household habits, community norms, local services, water and sanitation, and national policy.\n- Qualitative descriptive study: a research approach that gathers people's own accounts in their words, rather than counting outcomes or testing a treatment.\n- Focus group discussion: a facilitated conversation with a small group; in-depth interview: a one-to-one conversation; key informant interview: a conversation with people holding specialist or leadership roles.\n- Lusaka is Zambia's urban capital; Monze is a rural district to the south.\n- The study was conducted in spring 2026 and the text describes methods only; no results appear in the excerpt.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Cholera remains a recurrent public health threat in Zambia, yet little qualitative evidence integrates community and stakeholder perspectives on the factors shaping its prevention and control. We explored perceptions, beliefs, and practices related to cholera transmission, prevention, and care-seeking. Between 30 April and 18 May 2026, we conducted a qualitative descriptive study in urban Lusaka and rural Monze District, comprising six focus group discussions, six in-depth interviews, and twelve key informant interviews (56 participants: community members, cholera survivors and caregivers, community and traditional leaders, health workers, and public health and humanitarian officials; 16 encounters in Lusaka and 8 in Monze). Encounters were held mainly in Nyanja or Tonga, audio-recorded, transcribed",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.11.27.26369000",
+   "title": "Development and Validation of the SHERLOC Model: A Disease Model for Non-Small Cell Lung Cancer",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369000v1",
+   "authors": [
+    "Griffin, D. C.",
+    "Shamsi, S. I. A.",
+    "Gibson, A. A.",
+    "Dean, M. L.",
+    "Navani, V.",
+    "Cheung, W. Y.",
+    "Tremblay, A.",
+    "Spackman, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.27.26369000 v1",
+   "primary_category": "health economics",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "This paper describes a microsimulation disease model for non-small cell lung cancer (NSCLC), built in R and validated against a patient cohort and an external pharmacoeconomic report, then applied to a cost-effectiveness case study of two targeted-therapy trials (FLAURA2 and MARIPOSA).",
+    "plain": "Researchers built a computer simulation of how lung cancer patients might progress over 25 years, to estimate the costs and health benefits of treatments. They tested it against real patient records and against a published Canadian drug-review report. They then used it to compare two newer drug combinations with osimertinib, the existing standard treatment.",
+    "why": "Health systems must decide which expensive cancer drugs to fund, and a reusable, openly described model could let analysts compare many treatments without rebuilding a model each time. The text does not show how widely the model has been adopted, and its results rest on list prices and one database, so its practical reach is still unclear.",
+    "background": "- Non-small cell lung cancer (NSCLC): the most common type of lung cancer, making up more than 85% of diagnoses according to the text.\n- Microsimulation: a computer model that simulates individual patients moving through health states (e.g., progression, death) to estimate average outcomes.\n- QALY (quality-adjusted life year): one year of life in full health; time in poorer health counts for less.\n- Incremental cost-effectiveness ratio (ICER): extra cost per extra QALY gained by a new treatment compared with an older one. Higher values mean the new option is less good value.\n- Internal/external validation: checking a model against the data it was built from, and against independent data or reports. R2 and mean absolute percent error (MAPE) are accuracy measures.\n- FLAURA2 and MARIPOSA: clinical trials testing newer targeted drug combinations for NSCLC patients.\n- Osimertinib: an established targeted lung cancer drug, used here as the comparator.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "ObjectiveLung Cancer is the leading cause of cancer-related death internationally, with Non-Small Cell Lung Cancer (NSCLC) representing more than 85% of diagnoses. Despite the large number of economic evaluations in NSCLC, most utilize decision-problem-specific models. To address this, we developed and validated a microsimulation model for NSCLC and demonstrated it by performing a case study assessing the FLAURA2 and MARIPOSA trials. MethodsUtilizing survival data from a cohort derived from the Glans-Look Lung Cancer Research (GLR) database, publicly available list prices, and relevant literature, a microsimulation with a 25-year time horizon was developed in R that estimates average costs, quality-adjusted life years (QALYs), and life-years (LYs). The model was validated internally and externally through calculated mean absolute percent error (MAPE), mean absolute error (MAE), and R2. Case study results were compared to Canadas Drug Agencys (CDA-AMC) pharmacoeconomic report. ResultsNSCLC was estimated to cost $205,470 (95% CI: $200,950-$209,990) with average QALYs per case of 3.39 (95% CI: 3.31-3.46). Internal validation had an R2 of 0.9721 against the GLR cohort and an R2 of 0.8795 externally, with an MAPE of 13.9%. Incremental costs for osimertinib plus platinum pemetrexed, and amivantamab plus lazertinib against osimertinib were $110,525 (95% CI: $106,969-$114,082) and $186,855 (95% CI: $181,060-192,651), and incremental QALYs were 0.413 (95% CI: 0.389-0.436) and 0.483 (95% CI: 0.461-0.504), slightly lower than the CDA-AMCs deterministic/probabilistic findings. Incremental cost-effectiveness ratios were $267,908 and $387,223. ConclusionsThe model represents a transparent, internally and externally validated foundation for the assessment of preventative and oncology health technology interventions in lung cancer.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.11.27.26369149",
    "title": "Factors influencing outbreak and routine vaccination in Nigeria: a qualitative comparative study of adult COVID-19 and childhood measles and malaria programs",
@@ -16,12 +79,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A qualitative study of 132 participants across three Nigerian states, using focus groups and interviews analyzed through thematic coding and mapped to the socio-ecological model, examines factors shaping adult COVID-19 vaccination and childhood measles and malaria vaccination.",
-    "plain": "This paper looks at why vaccination programs in Nigeria went well or poorly: a COVID-19 vaccine drive for adults, and routine childhood shots for measles and malaria. The researchers held focus group discussions and interviews with 132 people in three states and grouped what they said by level, from individual beliefs to health systems and government policy. They found that some barriers applied to all the programs, while others were specific to one vaccine.",
-    "why": "Understanding what helps or hinders each program can guide how future vaccine rollouts are planned in lower-income countries. The paper's own conclusion is that approaches working for one program should not be assumed to transfer to another without changes. The text does not report how well its findings would apply beyond these three states.",
+    "ai": true,
     "background": "- Vaccine hesitancy: reluctance or delay in accepting a vaccine, even when it is available.\n- Routine vs. outbreak-response vaccination: ongoing childhood immunization schedules versus campaigns launched to respond to a sudden threat such as COVID-19.\n- Measles and malaria vaccines: measles is a long-established childhood vaccine; the malaria vaccine is newer and the paper discusses it as a prospective program.\n- Focus group discussion and in-depth interview: qualitative methods that collect people's own accounts rather than counting responses.\n- Thematic analysis: grouping interview material into recurring themes.\n- Socio-ecological model: a framework that organizes influences from individual to community, health system and policy levels.\n- LMIC: low- and middle-income country.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A qualitative study of 132 participants across three Nigerian states, using focus groups and interviews analyzed through thematic coding and mapped to the socio-ecological model, examines factors shaping adult COVID-19 vaccination and childhood measles and malaria vaccination.",
+    "plain": "This paper looks at why vaccination programs in Nigeria went well or poorly: a COVID-19 vaccine drive for adults, and routine childhood shots for measles and malaria. The researchers held focus group discussions and interviews with 132 people in three states and grouped what they said by level, from individual beliefs to health systems and government policy. They found that some barriers applied to all the programs, while others were specific to one vaccine.",
+    "why": "Understanding what helps or hinders each program can guide how future vaccine rollouts are planned in lower-income countries. The paper's own conclusion is that approaches working for one program should not be assumed to transfer to another without changes. The text does not report how well its findings would apply beyond these three states."
    },
    "abstract": "Evidence on factors influencing implementation and uptake of specific, less-established adult and childhood vaccination programs in LMICs, including Nigeria, is limited. We explored factors influencing implementation and uptake of COVID-19 vaccination for adults, and measles and malaria vaccination for children in Nigeria. We conducted eight focus group discussions and 53 interviews with 132 purposively selected participants across three Nigerian states. Data were analyzed using inductive thematic analysis and subsequently mapped to the socio-ecological model. Factors operated across individual, interpersonal, community, health-system, and policy levels. Some were crosscutting; others were program-specific. Health systems readiness for vaccine delivery and program adaptations influenced the implementation of adult and childhood vaccination. Adaptive service delivery and high-level political commitment shaped the COVID-19 vaccination effort. Vaccine-specific hesitancy emerged among individuals who vaccinated their children against measles but declined COVID-19 vaccination. Additional vaccination touchpoints posed challenges for childhood programs. For prospective malaria vaccination, participants anticipated caregiver interest alongside concerns about completing the dosing schedule. Findings underscore the need to tailor communication and delivery strategies to vaccination programs and contexts. Shared implementation challenges suggest opportunities to strengthen delivery capabilities across routine and outbreak-response vaccination, without assuming that approaches effective for one program will be transferable without modification.",
    "source": "medrxiv"
@@ -45,12 +108,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A single-centre observational study of 175,004 emergency visits (2023–2025) at a tertiary hospital in Barra Mansa, Brazil, linking low-complexity demand, Manchester-protocol triage, geographic mapping of nearby Basic Health Units, and a 24.33% medical-record incompleteness rate.",
-    "plain": "This paper looks at a hospital emergency room in a Brazilian city where most patients come in with non-urgent problems that could likely be handled by local primary clinics. The authors counted visits, mapped nearby clinics, and checked how complete the patient records were. They report that about two-thirds of visits were low-complexity cases and nearly a quarter of records were incomplete, with the gaps concentrated in the least severe visits.",
-    "why": "Crowded emergency rooms and gaps in patient records both affect care quality and the health data that local officials use to plan services. The paper is a single hospital's experience, so it shows an association and a local pattern rather than a proven cause, though the authors argue that the overload directly drives the record gaps.",
+    "ai": true,
     "background": "- Emergency services: hospital departments that treat urgent and non-urgent cases; \"low-complexity\" means cases that do not need emergency-level treatment.\n- Primary Health Care (Basic Health Units): community clinics that are meant to be the first point of contact and to handle routine problems.\n- Manchester protocol: a standard triage system that sorts patients by urgency using colour-coded categories.\n- Medical record incompleteness: patient charts missing required information, which weakens later health tracking.\n- Georeferencing: placing addresses or facilities on a map to study where they are located relative to each other.\n- Observational, descriptive and analytical study: records existing data and looks for patterns and links, without assigning treatments.\n- Tertiary reference hospital: a large specialist hospital that receives referrals from other facilities.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A single-centre observational study of 175,004 emergency visits (2023–2025) at a tertiary hospital in Barra Mansa, Brazil, linking low-complexity demand, Manchester-protocol triage, geographic mapping of nearby Basic Health Units, and a 24.33% medical-record incompleteness rate.",
+    "plain": "This paper looks at a hospital emergency room in a Brazilian city where most patients come in with non-urgent problems that could likely be handled by local primary clinics. The authors counted visits, mapped nearby clinics, and checked how complete the patient records were. They report that about two-thirds of visits were low-complexity cases and nearly a quarter of records were incomplete, with the gaps concentrated in the least severe visits.",
+    "why": "Crowded emergency rooms and gaps in patient records both affect care quality and the health data that local officials use to plan services. The paper is a single hospital's experience, so it shows an association and a local pattern rather than a proven cause, though the authors argue that the overload directly drives the record gaps."
    },
    "abstract": "High demand for low-complexity care in emergency services reflects structural and operational failures in Primary Health Care, incomplete medical records. This article measures the impact of care overload on the rate of medical record incompleteness in a tertiary reference hospital complex. This is a single-center, observational, descriptive, and analytical study of emergency visits conducted between 2023 and 2025 at Santa Casa de Misericordia in Barra Mansa, RJ, utilizing the Manchester protocol, geoprocessing, and descriptive/analytical statistics. Out of 175,004 total admissions, low-complexity cases accounted for 67.85% of the demand, and georeferencing demonstrated a strong concentration of Basic Health Units in the immediate surroundings of the hospital, exacerbated by a lack of extended-hours care coverage, alongside an alarming medical record incompleteness rate of 24.33%, which was concentrated in lower-severity visits. The study demonstrates that saturation by low- complexity demands and the high rate of incomplete records reflect a direct consequence of the inversion of care flow. This overload degrades the quality of health information, creating critical gaps for epidemiological surveillance and public management.",
    "source": "medrxiv"

@@ -1,7 +1,58 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.04229",
+   "title": "Spectral signatures of local sources in the secondary cosmic ray fluxes",
+   "url": "https://arxiv.org/abs/2612.04229",
+   "authors": [
+    "Zhanfeng Zhu",
+    "Andrii Neronov",
+    "Dmitri Semikoz",
+    "Michael Kachelrie{\\ss}"
+   ],
+   "label": "arXiv:2612.04229v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes that spectral features in primary and secondary cosmic-ray fluxes up to the knee energy may be imprints of a few nearby sources tied to known Solar-neighborhood star formation.",
+    "plain": "Cosmic rays are high-energy particles that reach Earth from space. This paper asks whether, if these particles spread slowly through our local part of the Milky Way, a handful of nearby sources could leave visible bumps or features in their energy spectrum. The authors study how several known nearby sources might imprint such features on both the original (primary) particles and the lighter particles they produce in collisions (secondary).",
+    "why": "If correct, measured spectral features could be linked to specific nearby source properties such as age, distance and composition, and to star formation near the Sun. The text is a short abstract, so the strength of the evidence and the specific results cannot be judged from it.",
+    "background": "- Cosmic rays: charged particles from space; their energy spectrum shows how many arrive at each energy.\n- Primary vs. secondary cosmic rays: primaries come directly from sources; secondaries are made when primaries collide with interstellar gas.\n- Diffusion: the slow, random wandering of charged particles through magnetic fields in the galaxy.\n- The knee: an energy (around 10^15 electron volts) where the cosmic-ray spectrum steepens.\n- Spectral feature: a bump, dip or change in slope in the energy distribution.\n- Star formation activity: regions where young massive stars form and later die, possibly accelerating cosmic rays.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The locally observed cosmic ray (CR) flux may be composed of the contributions from only a small number of sources, if CRs diffuse slowly in the local Galactic disk. In this case, individual nearby sources leave an identifiable imprint on the spectra of the primary and secondary CR components. These traces, in the form of spectral features, carry information on the source properties, such as their age, distance, and elemental composition. We study the imprints of several known local sources on the primary and secondary CR spectra and propose that the observed spectral features up to the energy of the CR knee can be interpreted as signatures of known star formation activity in the Solar neighborhood.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03079",
+   "title": "Breaking the $H_0$-$\\omega_{\\rm b}f_d$ Degeneracy of Fast Radio Bursts with a Calibrated Energy Distribution",
+   "url": "https://arxiv.org/abs/2612.03079",
+   "authors": [
+    "Yang Liu",
+    "Bao Wang",
+    "Wen-Long Zhang",
+    "Jun-Jie Wei",
+    "Mart\\'{i}n L\\'{o}pez-Corredoira",
+    "Pu-Xun Wu",
+    "Xue-Feng Wu"
+   ],
+   "label": "arXiv:2612.03079v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper shows that the Hubble constant and the diffuse baryon density, which are degenerate in FRB dispersion-measure-redshift data, can be separated by calibrating the characteristic energy E* of the FRB energy distribution, and reports measurements from CHIME/FRB Catalog II with 1893 non-repeating and 125 localized FRBs.",
+    "plain": "Fast radio bursts are brief, very bright radio flashes from distant galaxies. The authors ask whether these flashes can measure two cosmic quantities at once: the expansion rate of the universe (the Hubble constant) and how much ordinary matter is spread between galaxies. They find that the energy distribution of the bursts can help separate the two, and their main fit gives a value for the diffuse matter density, but the Hubble constant result depends on an assumed energy scale.",
+    "why": "Measuring the Hubble constant with independent methods matters because different methods give somewhat different values, and FRBs offer a new route to test this. The approach is only as good as the energy calibration, which the text says would require many localized nearby FRBs with independent host-galaxy distances; the paper itself treats that calibration as a future step, so its H0 value is illustrative.",
+    "background": "- Hubble constant (H0): the present expansion rate of the universe, in km/s per megaparsec.\n- Dispersion measure (DM): how much a radio pulse is delayed by free electrons along its path; it grows with distance, so it can act as a distance gauge.\n- Redshift: how much light is stretched by cosmic expansion; a proxy for distance.\n- Baryon density (ω_b f_d): the amount of ordinary matter in the diffuse gas between galaxies.\n- Degeneracy: two parameters produce the same observed effect, so data cannot tell them apart alone.\n- Localized FRB: a burst whose host galaxy has been identified, giving its redshift.\n- Standard candle analogy: Type Ia supernovae have a known peak brightness, which lets astronomers measure distances; here E* plays a similar calibrating role.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fast radio bursts (FRBs) are a promising probe of the Hubble constant ($H_0$) and the diffuse baryon density ($\\omega_{\\rm b}f_d$), but the two are fully degenerate in the dispersion measure (DM)-redshift relation. In this work, we show that this degeneracy can be broken by using the characteristic energy $E_*$ of the FRB energy distribution. Jointly modeling the DM and isotropic-equivalent energy distributions of unlocalized FRBs, together with the DM measurements of localized FRBs, allows us to determine the combinations $\\omega_{\\rm b}f_d/h$ and $\\lg E_*+2\\lg h$. Once $E_*$ is calibrated independently of $H_0$, these combinations can be inverted to yield $H_0$ and $\\omega_{\\rm b}f_d$ simultaneously. Applying this framework to 1893 non-repeating FRBs from CHIME/FRB Catalog II and 125 localized FRBs, we measure $\\omega_{\\rm b}f_d/h=0.038\\pm0.004$ and $\\lg E_*+2\\lg h=40.7\\pm0.1$. As an illustration, adopting $\\lg E_*=41.0$ then yields $H_0=68^{+9}_{-8}~\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ and $\\omega_{\\rm b}f_d=0.026\\pm0.004$ (statistical uncertainties only). Our results demonstrate that, if large numbers of FRBs in the nearby universe become localized, independent distance measurements to their host galaxies may allow $E_*$ to be calibrated in a manner analogous to the absolute magnitude calibration of Type Ia supernovae, and FRBs would then measure $H_0$ and the diffuse baryon density simultaneously.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00621",
    "title": "Cosmic Rays from High-z Massive Halos",
@@ -14,12 +65,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A theoretical study of how accretion shocks in massive dark matter halos at redshift about 10 may accelerate cosmic-ray electrons and protons, and what X-ray emission and intergalactic heating these cosmic rays could produce.",
-    "plain": "This paper looks at the very early universe, roughly when it was only a few hundred million years old, and asks whether high-energy particles called cosmic rays could have been produced there. The authors consider gas falling into very massive clumps of dark matter, where shock waves may speed particles up. They estimate the highest energies these particles could reach, and the faint X-rays and gas heating that might follow.",
-    "why": "Cosmic rays from the early universe may have changed how the gas between galaxies was heated, ionized, and magnetized, which affects how the first structures formed. The text presents this as a theoretical estimate of a possibly detectable X-ray signal, and it does not claim an observation, so its real-world significance remains uncertain.",
+    "ai": true,
     "background": "- Cosmic rays: fast-moving charged particles (electrons and protons) accelerated to very high energies.\n- Dark matter halo: a large, invisible clump of dark matter that gravitationally pulls in ordinary gas.\n- Accretion shock: a shock wave formed where infalling gas slams into the halo's hot interior; these shocks can accelerate particles.\n- Redshift about 10: a time when the universe was roughly 500 million years old; higher redshift means earlier.\n- Intergalactic medium (IGM): the thin gas filling space between galaxies.\n- Inverse-Compton scattering: a process where high-energy electrons boost low-energy background microwave photons into X-rays.\n- Cosmic microwave background (CMB): the leftover glow from the early universe, filling all of space.\n- Ionization and heating: knocking electrons off atoms and raising gas temperature.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical study of how accretion shocks in massive dark matter halos at redshift about 10 may accelerate cosmic-ray electrons and protons, and what X-ray emission and intergalactic heating these cosmic rays could produce.",
+    "plain": "This paper looks at the very early universe, roughly when it was only a few hundred million years old, and asks whether high-energy particles called cosmic rays could have been produced there. The authors consider gas falling into very massive clumps of dark matter, where shock waves may speed particles up. They estimate the highest energies these particles could reach, and the faint X-rays and gas heating that might follow.",
+    "why": "Cosmic rays from the early universe may have changed how the gas between galaxies was heated, ionized, and magnetized, which affects how the first structures formed. The text presents this as a theoretical estimate of a possibly detectable X-ray signal, and it does not claim an observation, so its real-world significance remains uncertain."
    },
    "abstract": "The impacts of cosmic rays (CRs) on cosmological evolution at the early universe are still an open question. These first-generation CRs are proposed to heat up and ionize intergalactic medium (IGM) and generate magnetic fields in large scales. In this work, we investigate CR acceleration by accretion shocks in massive dark matter halos at the redshift of $\\sim 10$, where the cooling of shocked thermal gas can be ignored. The maximum accelerated energies of both electrons and protons are discussed. A potential detectable X-ray emission is expected, which is produced by inverse-Compton scattering between CR electrons and cosmic microwave background photons. These X ray could heat the IGM. Only CR protons with energy close to the maximum energy could escape into the IGM, whose cooling timescales due to collision with thermal particles are longer than the age of the universe at high redshift. Although two body scattering with these CRs can hardly heat up IGM, collective processes of CRs in IGM could efficiently heat IGM.",
    "source": "arxiv"
@@ -40,12 +91,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Proposes that stars orbiting close to supermassive black holes collide with surrounding stars at relativistic speeds (~0.1c), producing shock-heated fireballs that the authors predict as X-ray bursts lasting hours, with possible optical and radio afterglows.",
-    "plain": "Some galaxies' central black holes flare up in repeated bursts called quasi-periodic eruptions, which may come from a star crashing through a disk of gas. This paper asks whether a companion star near the black hole could also be hit by other stars, and what such crashes would look like. The authors estimate how often these collisions happen using computer models of crowded star clusters, and simulate the resulting hot blast, which they predict would give off X-rays for one to several hours.",
-    "why": "If these collisions occur, they would give a new kind of flash from galactic centers and a way to probe the stars packed closest to supermassive black holes, which are hard to observe directly. The link to the eruption-flare observations is an interpretation the authors propose, not something the text confirms.",
+    "ai": true,
     "background": "- Supermassive black holes sit at the centers of galaxies and have masses of millions to hundreds of millions of Sun's masses.\n- Quasi-periodic eruptions (QPEs) are repeating X-ray flares from some galaxy centers; one proposed cause is a star passing through a gas disk around the black hole.\n- A gravitational radius is a natural unit of distance near a black hole, set by its mass; \"hundreds\" of them means a fairly close orbit.\n- Relativistic speed here means a sizable fraction of light speed (0.1c is one tenth of light speed).\n- Fokker-Planck models are statistical simulations of how stars in a dense cluster gain or lose energy and move over time.\n- Radiation hydrodynamics simulations track both the flow of gas and the light it emits.\n- Collision rates are quoted per companion per year; the abstract gives about 10^-5 to 10^-4 per year.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes that stars orbiting close to supermassive black holes collide with surrounding stars at relativistic speeds (~0.1c), producing shock-heated fireballs that the authors predict as X-ray bursts lasting hours, with possible optical and radio afterglows.",
+    "plain": "Some galaxies' central black holes flare up in repeated bursts called quasi-periodic eruptions, which may come from a star crashing through a disk of gas. This paper asks whether a companion star near the black hole could also be hit by other stars, and what such crashes would look like. The authors estimate how often these collisions happen using computer models of crowded star clusters, and simulate the resulting hot blast, which they predict would give off X-rays for one to several hours.",
+    "why": "If these collisions occur, they would give a new kind of flash from galactic centers and a way to probe the stars packed closest to supermassive black holes, which are hard to observe directly. The link to the eruption-flare observations is an interpretation the authors propose, not something the text confirms."
    },
    "abstract": "The star-disk collision interpretation of quasi-periodic eruptions suggests that some supermassive black holes host stellar companions at orbital separations of order hundreds of gravitational radii. Using time-dependent Fokker-Planck models of nuclear star clusters, we estimate that these companions undergo collisions with surrounding stars at rates of $O(10^{-5}-10^{-4})\\,\\mathrm{yr}^{-1}$ per companion for black hole masses of $10^6-10^8 M_\\odot$. With relative velocities of order $0.1c$, such starclashes generate energetic, shock-heated fireballs. Our three-dimensional radiation hydrodynamics simulations predict luminous X-ray bursts lasting one to several hours. Reprocessing of the fireball radiation by nearby gas clouds and interaction of the ejecta with the gaseous medium may produce optical and radio counterparts, respectively. Subsequent tidal disruption and accretion of the collision debris may power additional emission. These transients may provide an independent probe of stellar populations in the immediate vicinity of supermassive black holes.",
    "source": "arxiv"

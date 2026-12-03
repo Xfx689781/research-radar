@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03660",
+   "title": "Left-invariant Codazzi tensor fields on solvable Lie groups are parallel",
+   "url": "https://arxiv.org/abs/2612.03660",
+   "authors": [
+    "Charif Bourzik",
+    "Othmane Dani",
+    "Mehdi Nabil"
+   ],
+   "label": "arXiv:2612.03660v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proves that every left-invariant Codazzi tensor field on a connected solvable Riemannian Lie group is parallel.",
+    "plain": "The paper studies a special kind of geometric structure on curved spaces that are built from symmetric group actions, namely shapes that look the same from every point when moved around by the group. The author proves that a particular type of tensor field (a rule that assigns a matrix-like object to each point, with a consistency condition called the Codazzi equation) on these spaces never changes direction as you move, meaning it is \"parallel.\" The text given is only the stated goal, so the details of the proof are not shown here.",
+    "why": "It settles a classification-type question for a broad family of spaces (solvable Lie groups), which helps narrow down what Codazzi tensors can look like on them. The text does not say what wider applications it has, so any connection beyond this area is uncertain.",
+    "background": "- Riemannian manifold: a smooth curved space with a way to measure lengths and angles.\n- Lie group: a space that is also a group of symmetries, with smooth multiplication.\n- Left-invariant: a structure that is unchanged when the group moves points around by left multiplication.\n- Solvable Lie group: a Lie group built from simpler pieces in a layered way, a restricted and well-studied class.\n- Tensor field: an object assigned smoothly to each point, such as a generalized matrix describing curvature or shape.\n- Codazzi tensor: a tensor satisfying a compatibility equation (Codazzi equation) that links its change from point to point.\n- Parallel: a tensor whose value stays constant as it is transported along the space, using the space's connection.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The goal of this paper is to prove that every left-invariant Codazzi tensor field on a connected solvable Riemannian Lie group is parallel.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03015",
+   "title": "On the L\\'evy-Gromov isoperimetric inequality and concentration of measure on K-super Perelman Ricci flows",
+   "url": "https://arxiv.org/abs/2612.03015",
+   "authors": [
+    "Xiang-Dong Li"
+   ],
+   "label": "arXiv:2612.03015v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proves that a dynamic (time-dependent) K-super Perelman Ricci flow property is equivalent to the Bakry–Ledoux functional form of the extended Lévy–Gromov isoperimetric inequality, and derives Gaussian isoperimetry and concentration consequences in the initial metric.",
+    "plain": "The paper studies shapes of curved spaces that change over time, where the way distances evolve follows a geometric flow known as Perelman's Ricci flow. It shows that a specific curvature-type condition on such an evolving space is equivalent to a standard geometric inequality about how much room a set of given measure needs at its boundary. Under an extra assumption about how fast a probability distribution settles to equilibrium, this gives results on how measure concentrates near the starting geometry.",
+    "why": "The result extends a known theorem of Bakry and Ledoux from static spaces to evolving ones, which is a natural generalization within geometric analysis. Its connection to concentration of measure and probability on changing spaces is the main reason it may matter, though the text gives no wider impact claims and I cannot judge its significance beyond that.",
+    "background": "- Riemannian manifold: a smooth curved space in which distances and angles are measured locally.\n- Ricci flow: a process that deforms a curved space's metric over time, smoothing it out; Perelman's version is a well-known variant.\n- Isoperimetric inequality: a bound relating the volume of a region to the size of its boundary; the Lévy–Gromov version compares this with a model space of constant curvature.\n- Concentration of measure: the phenomenon that most of a probability distribution's mass lies close to any sufficiently large set.\n- Curvature-dimension condition (Γ2 ≥ KΓ): a condition on curvature expressed through a differential operator, used to control how functions behave.\n- Semigroup and Witten Laplacian: tools from analysis describing how heat-like diffusion spreads on a space; the Witten Laplacian is a weighted version tied to a probability density.\n- Convergence to equilibrium: how quickly a diffusing distribution approaches its stationary state.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we prove the equivalence between the \\(K\\)-super Perelman Ricci flow property and the Bakry--Ledoux functional form of the extended L\\'evy--Gromov isoperimetric inequality on time-dependent Riemannian manifolds. This extends the famous result of Bakry and Ledoux on the L\\'evy--Gromov isoperimetric inequality from static Riemannian manifolds with $\\Gamma_{2}\\geq K\\Gamma$ to time-dependent manifolds with the dynamic \\(K\\)-super Perelman Ricci flow property. As an application, we obtain Gaussian isoperimetry and concentration in the initial metric under a fixed probability measure and an explicit convergence-to-equilibrium assumption. We also discuss stationary one-dimensional models and the limits of frozen-time comparison. The proofs are based on the dynamic Bakry--\\'Emery--Ledoux semigroup approach, the time-dependent Kato inequality, and the dynamic Bochner formula for the time-dependent Witten Laplacian.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02291",
    "title": "Ricci flow from Reshetnyak surfaces",
@@ -14,12 +58,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper proves existence and uniqueness of Ricci flow starting from compact Reshetnyak surfaces (surfaces with bounded integral curvature), extending earlier results for Alexandrov surfaces by combining the Topping–Yin construction with Chen–Li convergence results and an a priori estimate from monotonicity of the L^1 norm of scalar curvature.",
-    "plain": "This paper studies how a curved surface can smoothly evolve over time under Ricci flow, a process that tends to smooth out curvature, when the starting surface is rough rather than smooth. These rough starting surfaces are Reshetnyak surfaces, where curvature is only controlled in an averaged sense and may be concentrated at points. The authors show that such a flow exists and is unique, extending earlier work done for the related Alexandrov surfaces.",
-    "why": "It extends the reach of Ricci flow to less regular surfaces, which matters for understanding how geometric flows behave when the input is not smooth. The text does not say more about wider applications, so the broader connections are unclear from the abstract alone.",
+    "ai": true,
     "background": "- Riemannian surface: a smooth curved two-dimensional space, with curvature measuring how it bends.\n- Ricci flow: an evolution equation that deforms a surface's metric over time, tending to even out its curvature (introduced by Hamilton; used by Perelman in 3D).\n- Alexandrov surface: a surface whose curvature is bounded below or above in a synthetic sense, without needing smoothness.\n- Bounded integral curvature: the total curvature in any region is controlled, even if curvature is not bounded pointwise. Reshetnyak surfaces are the limits of such surfaces.\n- Radon measure: a generalized way of assigning \"amount of curvature\" to regions, allowing point concentrations.\n- A priori estimate: a bound on the solution derived before knowing it exists, used to show existence via limits.\n- Scalar curvature: a single number at each point summarizing curvature; its L^1 norm is the total absolute size over the surface.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves existence and uniqueness of Ricci flow starting from compact Reshetnyak surfaces (surfaces with bounded integral curvature), extending earlier results for Alexandrov surfaces by combining the Topping–Yin construction with Chen–Li convergence results and an a priori estimate from monotonicity of the L^1 norm of scalar curvature.",
+    "plain": "This paper studies how a curved surface can smoothly evolve over time under Ricci flow, a process that tends to smooth out curvature, when the starting surface is rough rather than smooth. These rough starting surfaces are Reshetnyak surfaces, where curvature is only controlled in an averaged sense and may be concentrated at points. The authors show that such a flow exists and is unique, extending earlier work done for the related Alexandrov surfaces.",
+    "why": "It extends the reach of Ricci flow to less regular surfaces, which matters for understanding how geometric flows behave when the input is not smooth. The text does not say more about wider applications, so the broader connections are unclear from the abstract alone."
    },
    "abstract": "Reshetnyak surfaces, or Alexandrov surfaces with bounded integral curvature, are a natural generalization of Alexandrov surfaces with curvature bounded below or above, and they arise as limits of Riemannian surfaces with uniformly bounded integral curvature. In this paper, we address the existence and uniqueness of Ricci flow starting from compact Reshetnyak surfaces, thereby extending previous results on Alexandrov surfaces. We combine the construction of Topping--Yin for Ricci flows from general Radon measures with recent convergence results for Reshetnyak surfaces by Chen--Li, and use the monotonicity of the $L^1$ norm of the scalar curvature along Ricci flow to obtain the main a priori estimate.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "In a closed three-dimensional Riemannian manifold, the paper proves existence of an even elliptic integrand-minimal embedded surface of Morse index at most one, and for a residual set of integrands that the first anisotropic width is realized by a two-sided surface with multiplicity one and Morse index exactly one, via anisotropic min-max theory.",
-    "plain": "This paper is about finding special surfaces, the kind that look like soap films, inside a closed three-dimensional curved space. The surfaces are minimal with respect to a generalized notion of area, called an anisotropic integrand, where different directions can be weighted differently. The authors show that such a surface exists with very little instability, and that for a generic choice of weighting it is a simple, one-layer surface that is stable in only one direction.",
-    "why": "Min-max constructions of minimal surfaces are a central tool in geometry, and sharp control of Morse index (the number of independent ways a surface can be shrunk to lower its area) is a key step in understanding them. The text suggests the work extends this theory to anisotropic settings, but its wider consequences are not described in the text, so I cannot say more with confidence.",
+    "ai": true,
     "background": "- Closed Riemannian three-manifold: a compact curved three-dimensional space with no boundary.\n- Minimal surface: a surface that is locally area-minimizing under small deformations, like a soap film with zero mean curvature.\n- Anisotropic integrand (elliptic integrand): a rule for measuring area that depends on the direction of the surface's tangent plane, so some orientations cost more than others.\n- Min-max theory: a method for finding minimal surfaces by sweeping a family of surfaces across the space and tracking the largest area reached along the best sweep.\n- Morse index: the number of independent directions in which a surface can be perturbed to decrease area; index one means it is unstable in just one direction.\n- Multiplicity one: the surface covers its image exactly once, not as several sheets stacked on each other.\n- Residual set: a set that is generic in the Baire-category sense, meaning it holds for most but not necessarily all integrands.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a closed three-dimensional Riemannian manifold, the paper proves existence of an even elliptic integrand-minimal embedded surface of Morse index at most one, and for a residual set of integrands that the first anisotropic width is realized by a two-sided surface with multiplicity one and Morse index exactly one, via anisotropic min-max theory.",
+    "plain": "This paper is about finding special surfaces, the kind that look like soap films, inside a closed three-dimensional curved space. The surfaces are minimal with respect to a generalized notion of area, called an anisotropic integrand, where different directions can be weighted differently. The authors show that such a surface exists with very little instability, and that for a generic choice of weighting it is a simple, one-layer surface that is stable in only one direction.",
+    "why": "Min-max constructions of minimal surfaces are a central tool in geometry, and sharp control of Morse index (the number of independent ways a surface can be shrunk to lower its area) is a key step in understanding them. The text suggests the work extends this theory to anisotropic settings, but its wider consequences are not described in the text, so I cannot say more with confidence."
    },
    "abstract": "Let $(M^3,g)$ be a closed Riemannian three-manifold. We prove that every smooth even elliptic integrand $\\Phi$ admits a nonempty smooth closed embedded $\\Phi$-minimal surface of Morse index at most one. For a residual set of smooth elliptic integrands, we also show that the first anisotropic width is realized by a smooth closed embedded two-sided boundary with multiplicity one and Morse index exactly one. Our proof is based on the min--max theory for prescribed anisotropic mean curvature. We establish compactness theorems for surfaces of bounded Morse index and develop interpolation and deformation results that preserve uniform mass-ratio bounds. We also prove a bumpy integrand theorem and use prescribed anisotropic mean curvature surfaces to obtain multiplicity one. Finally, we establish the exact Morse index by ruling out stability of the surface realizing the first width.",
    "source": "arxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03059",
+   "title": "LLM-Assisted Exploration of Equally Good Concept Bottleneck Models",
+   "url": "https://arxiv.org/abs/2612.03059",
+   "authors": [
+    "Haosen Shi",
+    "Sichao Li",
+    "Sai Ma",
+    "Chudi Zhong"
+   ],
+   "label": "arXiv:2612.03059v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "PluralCBM is a diversity-regularized joint-training framework that finds several semantically distinct but similarly accurate concept bottleneck models within LLM-generated concept spaces, evaluated on text classification tasks.",
+    "plain": "Many AI systems make decisions without showing their reasons. This paper looks at a type of model that first names human-readable ideas (concepts) and then decides based only on those ideas. The authors propose a method that, instead of producing one such model, finds several models that are about equally accurate but rely on different sets of concepts, so users can see more than one possible explanation.",
+    "why": "In high-stakes areas such as medicine, finance, and content safety, seeing that more than one reasonable explanation exists can help people check and steer a model. The text reports that the method shows more distinct decision rationales than existing baselines, but the abstract gives only a high-level summary, so the size and reliability of that gain are not clear from this text alone.",
+    "background": "- Interpretability: methods for understanding why an AI model makes the decisions it does.\n- Concept bottleneck model (CBM): a model that predicts through a middle layer of human-understandable concepts, such as \"mentions fever,\" before giving a final answer.\n- Large language model (LLM): a text-trained AI system; here it is used to propose the list of candidate concepts.\n- Concept space: the full set of candidate concepts a model can draw on.\n- Joint training with diversity regularization: training several models together while adding a penalty that pushes them to differ from one another.\n- Baselines: existing methods the new approach is compared against.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Interpretability is essential for high-stakes scenarios as it allows users to verify models' decision making process. Concept bottleneck models (CBMs) provide such interpretability by making predictions from intermediate, human-understandable concepts. Recent methods use large language models (LLMs) to automatically construct concept vocabularies and build CBMs with scalability and transparency. However, they typically produce a single model through a deterministic pipeline, overlooking the diversity and complementary information available within large concept spaces. In this work, we introduce PluralCBM, a diversity-regularized joint-training framework for discovering semantically distinct yet comparably accurate CBMs within LLM-generated concept spaces. We evaluate the coverage and validity of the resulting concept spaces across two text classification tasks. Empirically, our method exhibits more semantically distinct decision-making rationales than existing baselines across four practical high-stakes tasks in medicine, finance, and content safety, allowing users to audit and steer model behavior.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02691",
+   "title": "Interpretable generative graph attention for representation learning and reconstruction of multimodal neuroimaging data",
+   "url": "https://arxiv.org/abs/2612.02691",
+   "authors": [
+    "Meenu Ajith",
+    "Ishaan Batta",
+    "Vince Calhoun"
+   ],
+   "label": "arXiv:2612.02691v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A multimodal GATv2 graph-attention generative model reconstructs structural gray-matter volumes and static functional connectivity graphs from a large neuroimaging cohort, and traces how biological sex information flows from inputs through latent representations to attention maps, aggregated over functional brain subdomains.",
+    "plain": "Researchers built a type of AI model that learns compact summaries of brain scans, combining brain structure measurements with maps of how brain regions communicate. They used biological sex as a test case to see how that information is kept and shown at each stage of the model. The paper reports that the model reconstructs the data well and separates the sexes strongly, and it presents the attention patterns as a way to point to brain networks involved.",
+    "why": "Many brain-imaging AI models are hard to interpret, so a method that tracks where a condition's signal appears inside the model and maps it back to brain networks may be useful for studying clinical or biological variables. The text does not show how these findings compare with other methods or whether the brain-network links hold up biologically, so its practical value is still uncertain.",
+    "background": "- Generative model: a neural network that learns to compress data into a small set of numbers (a latent representation) and rebuild the original from them.\n- Multimodal: combining different kinds of measurements, here brain structure (gray-matter volume) and brain function (functional connectivity).\n- Graph: a set of nodes (brain regions) linked by edges (strength of connection); graph attention lets the model weigh some connections more than others.\n- Attention map: a record of which connections the model emphasized, which can be inspected to see what it relies on.\n- Functional connectivity: a measure of how synchronously different brain regions activity rises and falls over a scan.\n- Interpretability: the effort to explain in understandable terms what a model has learned.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Deep generative architectures offer a means of learning low-dimensional representations for reconstruction and prediction from multimodal neuroimaging data. Here, we study how condition-specific information from structural and functional brain features is represented across a reconstruction architecture and visualized biologically. We develop a multimodal GATv2 framework using structural gray matter volumes and static functional network connectivity graphs. The framework systematically analyzes how condition-specific group differences and predictability evolve from input embeddings through latent representations to attention maps. To enhance interpretability, representations are aggregated across functional brain subdomains, linking model behavior to higher-order brain network interactions. Using biological sex as the target condition in a large neuroimaging cohort, the framework achieves robust multimodal reconstruction and strong sex discriminability. Overall, this work highlights the potential of deep generative architectures as interpretable tools for characterizing the effects of biological and clinical variables through relevant brain representations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.01593",
    "title": "A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders",
@@ -15,12 +62,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper trains a sparse autoencoder on a vision-language model's internal activations for time-series plots, using palette augmentations to split features into content (signal shape) and style (colour) banks, and finds the content bank carries most of the information used for question answering.",
-    "plain": "Some AI models answer questions about charts by looking at pictures of data, such as a line graph of a stock price. This paper asks which parts of the model's internal representation actually track the data's shape and which track the colours used in the plot. The authors recolour the same plots to teach a tool to separate these two kinds of variation, and then test which part the model relies on.",
-    "why": "Models that read charts can be swayed by cosmetic choices like colour, which matters for trusting their answers about data. The work offers a way to pull apart content from style inside a model's internals, and it may be relevant to interpretability more broadly, though the abstract alone does not show how far the method generalises.",
+    "ai": true,
     "background": "- Vision-language model: an AI system that takes both images and text and answers questions about them.\n- Time series: a sequence of measurements over time, such as daily temperatures or prices.\n- Sparse autoencoder: a tool that re-expresses a model's internal signals as a small set of readable features, each ideally meaning one thing.\n- Palette augmentation: redrawing the same plot with different colours to create training variation.\n- Zero-out intervention: switching off a group of features and checking how much the model's answers change, to gauge how much it depends on them.\n- Content vs. style bank: the two groups of features the authors aim to separate, one for the data's shape and one for its appearance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper trains a sparse autoencoder on a vision-language model's internal activations for time-series plots, using palette augmentations to split features into content (signal shape) and style (colour) banks, and finds the content bank carries most of the information used for question answering.",
+    "plain": "Some AI models answer questions about charts by looking at pictures of data, such as a line graph of a stock price. This paper asks which parts of the model's internal representation actually track the data's shape and which track the colours used in the plot. The authors recolour the same plots to teach a tool to separate these two kinds of variation, and then test which part the model relies on.",
+    "why": "Models that read charts can be swayed by cosmetic choices like colour, which matters for trusting their answers about data. The work offers a way to pull apart content from style inside a model's internals, and it may be relevant to interpretability more broadly, though the abstract alone does not show how far the method generalises."
    },
    "abstract": "Plots let vision-language models answer questions about time series by reading patterns such as trends, cycles, and spikes. The model sees those patterns alongside the colors used to draw them, so a simple change of palette can alter its visual representation even when the underlying signal is identical. In fact, the very features that respond to a change in the signal often respond to recoloring as well. We use palette augmentations to train a sparse autoencoder to separate these two sources of variation into content and style banks. Zero-out interventions show that the content bank carries most of the information the reconstructed model uses to answer questions about the time series, with little contribution from the style bank.",
    "source": "arxiv"
@@ -36,12 +83,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A minimal tanh RNN trained on binary addition with carry is reported to converge to exact, Boolean-like latent regions, with claimed zero-error behavior over arbitrary sequence lengths for latent dimensions d=2, 3, 4, plus a shift-and-add multiplier built on it.",
-    "plain": "The paper asks whether a small neural network that learns to add binary numbers digit by digit can end up doing the job exactly, rather than approximately. The authors report that, with a special training penalty (a \"repulsive dead-zone loss\"), training settles into compact regions of the network's internal state that behave like clean logic gates. They also report using this adder as a fixed building block for multiplication.",
-    "why": "Getting neural networks to execute exact algorithms rather than approximate them matters for interpretability and reliability, so the question is worth attention. However, the text is a single abstract with broad claims (such as \"Super AI\" and infinite-horizon reasoning) that go well beyond a toy addition task, so those should be treated as the authors' aspirations rather than established results.",
+    "ai": true,
     "background": "- Recurrent neural network (RNN): a network that processes a sequence one step at a time, carrying a hidden \"memory\" vector between steps.\n- Binary addition with carry: adding two binary numbers bit by bit, passing a carry to the next position, as in grade-school addition.\n- tanh activation: a smooth squashing function that keeps values between -1 and 1.\n- Latent space: the network's internal vector of numbers at each step.\n- Dyadic rationals: numbers like 1/2, 3/4, 5/8, which have exact finite binary representations.\n- Zero-error generalization: the claim that the network stays correct for any input length, not just the lengths seen in training.\n- Arithmetic Logic Unit (ALU): the part of a processor that performs arithmetic and logic operations.\n- Shift-and-add multiplication: multiplying by repeatedly shifting and adding partial results, as in long multiplication.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A minimal tanh RNN trained on binary addition with carry is reported to converge to exact, Boolean-like latent regions, with claimed zero-error behavior over arbitrary sequence lengths for latent dimensions d=2, 3, 4, plus a shift-and-add multiplier built on it.",
+    "plain": "The paper asks whether a small neural network that learns to add binary numbers digit by digit can end up doing the job exactly, rather than approximately. The authors report that, with a special training penalty (a \"repulsive dead-zone loss\"), training settles into compact regions of the network's internal state that behave like clean logic gates. They also report using this adder as a fixed building block for multiplication.",
+    "why": "Getting neural networks to execute exact algorithms rather than approximate them matters for interpretability and reliability, so the question is worth attention. However, the text is a single abstract with broad claims (such as \"Super AI\" and infinite-horizon reasoning) that go well beyond a toy addition task, so those should be treated as the authors' aspirations rather than established results."
    },
    "abstract": "The mechanistic interpretability of Recurrent Neural Networks (RNNs) executing exact algorithmic tasks remains challenging, as continuous latent spaces typically entangle logic within approximate, non-convex manifolds. We study continuous binary addition with carry using a minimal RNN with hyperbolic tangent activation. Introducing a saturated penalty---the repulsive dead-zone loss---on datasets of 256, 64, and even 16 additions, we show that the optimization landscape abruptly undergoes a topological phase transition to Boolean logic. Rather than stagnating in local minima, this transition quantizes the dynamics into compact, infinitely stable logical regions separated by a finite gap and mapped into their interiors, guaranteeing zero error over arbitrary sequence lengths. We prove exact invariance and zero-error execution in latent dimensions $d=2,3,4$. Crucially, the domain of structurally stable exact solutions includes nonempty open subsets in parameter space encompassing a dense set of dyadic rationals, ensuring that an appropriately optimized RNN inevitably converges into error-absorbing logical regions with infinite zero-error stability without requiring infinite precision. We further demonstrate hierarchical composability by using the exact neural adder as an immutable Arithmetic Logic Unit directed by a lightweight, memoryless neural controller to orchestrate sequential shift-and-add multiplication with absolute zero error over arbitrary lengths. Decomposing complex tasks into a hierarchy of topologically protected, statistically certain micro-tasks thus enables continuous dynamical systems to construct exact logical scaffolding. Serving as a proof of concept for the verticalization of AI via structurally stable neural modules, this result provides a robust path toward a \"Super AI'' capable of infinite-horizon reasoning.",
    "source": "arxiv"

@@ -1,7 +1,50 @@
 {
  "slug": "topology",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03919",
+   "title": "PL Dowker: Dowker persistent homology of point clouds witnessed by simplicial complexes",
+   "url": "https://arxiv.org/abs/2612.03919",
+   "authors": [
+    "David Lanners",
+    "Adam Onus"
+   ],
+   "label": "arXiv:2612.03919v1",
+   "primary_category": "cs.CG",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper introduces PL Dowker, an implementation of Dowker persistent homology that pairs a point cloud with a geometric simplicial complex (e.g., lines or meshes) instead of only a point cloud, computes the filtration via quadratic programs and distance queries, and proves a new stability result.",
+    "plain": "Many datasets are better described by shapes like lines or surfaces made of small flat pieces, not just scattered dots, but standard tools only take dots. This paper builds a method that compares a set of dots with such a shape, measuring how their relationship changes across scales. The authors report that their version is surprisingly fast compared with methods that first sample points from the shape.",
+    "why": "It extends a tool for studying relationships between two data sets to richer geometric objects, which could matter wherever data come from curves or meshes rather than point samples. The text does not show how far the approach applies beyond the reported comparisons, so its wider impact is uncertain.",
+    "background": "- Persistent homology: a method that tracks holes and loops in data as you grow a radius around points, showing which features persist across scales.\n- Dowker persistent homology: a version that studies a relation between two sets (for example, which points of one set are near which points of another), rather than one set alone.\n- Point cloud: a finite collection of points sampled from some space.\n- Simplicial complex: a shape built by gluing together simple pieces such as points, edges, triangles and their higher-dimensional analogues; a geometric one is embedded in space, like a mesh.\n- Filtration: a nested sequence of growing shapes indexed by scale, used to compute persistence.\n- Quadratic program: an optimization problem with a quadratic objective and linear constraints, used here to compute distances to the shape.\n- Stability result: a guarantee that small changes in the input cause only small changes in the output.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Dowker persistent homology is a persistent homology (PH) theory of relations, and has emerged as a promising tool to study the shape of interactions of pairs of point clouds. However, modern data is often naturally represented by higher-dimensional structures such as lines and meshes, where point clouds only offer an approximation of the true data. To address this, we introduce PL Dowker: the first implementation of Dowker PH that supports a pair consisting of a point cloud and a geometric simplicial complex. We show that the filtration can be computed by solving a manageable number of quadratic programs and distance queries, and demonstrate that our implementation is surprisingly efficient compared to existing methods which subsample from the geometric simplicial complex. We also prove a new stability result for Dowker PH.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03386",
+   "title": "Weak boundedness of characteristic classes for foliated sphere bundles",
+   "url": "https://arxiv.org/abs/2612.03386",
+   "authors": [
+    "Shuhei Maruyama"
+   ],
+   "label": "arXiv:2612.03386v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proves weak boundedness of the Euler class (and, for smooth bundles, the Pontryagin classes) for foliated oriented sphere bundles, and deduces hyperbolicity of the Euler class, answering a question of Nariman.",
+    "plain": "This work is about a question in the geometry of shapes that are sliced into parallel layers, called foliations. Earlier results showed that certain numerical measures of how a sphere-shaped bundle twists, the Euler class and first Pontryagin class, can be unbounded for such layered structures, and Nariman asked whether the Euler class is at least \"hyperbolic\" in Gromov's sense. The paper proves a weak boundedness property for the Euler class, which gives the hyperbolicity answer, and extends the boundedness result to the Pontryagin classes for smooth sphere bundles.",
+    "why": "It settles an open question posed by Nariman and clarifies which characteristic classes stay controlled on foliated spaces, a topic linking differential topology and geometric group theory. The text does not indicate wider applications beyond this area.",
+    "background": "- Sphere bundle: a family of spheres attached over a base space, like circles or spheres placed at every point of a surface.\n- Foliation: a decomposition of a space into parallel sheets (leaves) of lower dimension.\n- Characteristic classes (Euler, Pontryagin): integer-valued or cohomological invariants that measure how a bundle twists.\n- Bounded / weakly bounded: a norm-type size control on these invariants over the foliated space; unbounded means no uniform size limit.\n- Gromov hyperbolicity (in this context): a condition on how a class's size behaves, introduced by Gromov; the text only states it is the sense used.\n- Prior work: Monod and Nariman, who showed unboundedness for foliated oriented S^3-bundles.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Monod and Nariman proved that the Euler class and the first Pontryagin class for foliated oriented $S^3$-bundles are unbounded, and Nariman asked whether the Euler class is hyperbolic in the sense of Gromov. In this paper, we prove the weak boundedness of the Euler class for foliated oriented sphere bundles. As a corollary, we obtain the hyperbolicity of the Euler class, which answers the question of Nariman. We also prove the weak boundedness, and hence the hyperbolicity, of the Pontryagin classes for foliated oriented smooth sphere bundles.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00575",
    "title": "Decomposing Persistence Modules Efficiently in Theory and Practice",
@@ -14,12 +57,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper gives polynomial-time preprocessing and a refined grading that let the AIDA algorithm decompose finitely generated persistence modules over a fixed finite field, with experiments reported as several times faster than the prior state of the art.",
-    "plain": "The paper is about sorting a large, tangled algebraic object, called a persistence module, into its simplest independent pieces, which is a core step in topological data analysis of shape-like data. The existing general-purpose software is slow on typical large inputs, and a faster method from the same field has a cost that grows exponentially with a parameter tied to how many relations share the same grade. The authors add polynomial-time preprocessing that splits the input and sets aside pieces that are already simple, then makes the remaining pieces easier to handle so the faster method can finish the job.",
-    "why": "Decomposing persistence modules is a bottleneck for software used in topological data analysis, so a speedup of the reported size could matter to practitioners. The text reports experimental speedups of several times over the state of the art, but I cannot judge from the abstract alone how broadly these gains hold across other inputs.",
+    "ai": true,
     "background": "- Persistence module: an algebraic structure that records how topological features (such as loops or clusters) appear and disappear across a sequence of scales.\n- Indecomposable: a piece that cannot be split further into smaller independent parts; a decomposition writes the module as a direct sum of such pieces.\n- Presentation: a description of a module by generators (basic elements) and relations (rules they satisfy), usually given as a matrix.\n- Grade: the scale or position at which a generator appears.\n- Finite field: a number system with finitely many elements, here used for computation.\n- Polynomial-time vs exponential: polynomial time means running cost grows at a manageable rate with input size; exponential means it grows explosively.\n- Meat-Axe and AIDA: named algorithms/software; Meat-Axe is general-purpose, AIDA was designed for topological data analysis.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives polynomial-time preprocessing and a refined grading that let the AIDA algorithm decompose finitely generated persistence modules over a fixed finite field, with experiments reported as several times faster than the prior state of the art.",
+    "plain": "The paper is about sorting a large, tangled algebraic object, called a persistence module, into its simplest independent pieces, which is a core step in topological data analysis of shape-like data. The existing general-purpose software is slow on typical large inputs, and a faster method from the same field has a cost that grows exponentially with a parameter tied to how many relations share the same grade. The authors add polynomial-time preprocessing that splits the input and sets aside pieces that are already simple, then makes the remaining pieces easier to handle so the faster method can finish the job.",
+    "why": "Decomposing persistence modules is a bottleneck for software used in topological data analysis, so a speedup of the reported size could matter to practitioners. The text reports experimental speedups of several times over the state of the art, but I cannot judge from the abstract alone how broadly these gains hold across other inputs."
    },
    "abstract": "We consider the problem of computing a decomposition of a finitely generated persistence module into indecomposables from its presentation. Over a fixed finite field, a polynomial-time algorithm for the problem is known, but the existing general-purpose software (Meat-Axe) runs slowly on typical large inputs in topological data analysis (TDA). On the other hand, a recent algorithm (AIDA) designed in topological data analysis runs much faster in practice but has exponential complexity in terms of a parameter dictated by the maximum number of relations sharing a grade. This exponential dependence slows down its associated software when this parameter reaches a modest value. We propose polynomial-time preprocessing techniques that split the input module into smaller direct summands and identify summands that are already indecomposable. For each remaining summand, we compute a change of generator basis and refine its grading to make the generator grades distinct while preserving an indecomposable decomposition. Applying AIDA to the resulting anti-transposed matrices then recovers the remaining indecomposables in polynomial time. Our experiments show that this entire polynomial-time pipeline beats the state of the art severalfold.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper computes the exact Z_2-cup-length of the oriented Grassmannian G̃_{n,4} (oriented 4-planes in R^n) for every n ≥ 4.",
-    "plain": "This paper is about a geometric shape called the oriented Grassmann manifold: the space of all ways to pick a flat 4-dimensional slice through the origin of n-dimensional space, with a direction assigned to it. The author works out a precise number, the \"cup-length,\" which measures how many nontrivial algebraic features of the shape can be multiplied together before the product vanishes. The result gives the exact value of this number for every size of ambient space with n at least 4.",
-    "why": "Cup-length is a standard invariant that gives lower bounds on how complicated a space is, so an exact value for this family of spaces is a concrete addition to the known calculations. The text does not say what further applications it has, so its wider significance is unclear from the text alone.",
+    "ai": true,
     "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a sphere or torus.\n- Grassmann manifold G_{n,k}: the space of all k-dimensional flat planes through the origin in n-dimensional space; the oriented version G̃_{n,k} also records a direction (orientation) on each plane.\n- Cohomology: an algebraic bookkeeping system that assigns rings of invariants to a space and detects its shape.\n- Z_2 coefficients: calculations done using only the numbers 0 and 1, where 1+1=0.\n- Cup product: a way of multiplying cohomology classes; the cup-length is the longest nonzero product of positive-degree classes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper computes the exact Z_2-cup-length of the oriented Grassmannian G̃_{n,4} (oriented 4-planes in R^n) for every n ≥ 4.",
+    "plain": "This paper is about a geometric shape called the oriented Grassmann manifold: the space of all ways to pick a flat 4-dimensional slice through the origin of n-dimensional space, with a direction assigned to it. The author works out a precise number, the \"cup-length,\" which measures how many nontrivial algebraic features of the shape can be multiplied together before the product vanishes. The result gives the exact value of this number for every size of ambient space with n at least 4.",
+    "why": "Cup-length is a standard invariant that gives lower bounds on how complicated a space is, so an exact value for this family of spaces is a concrete addition to the known calculations. The text does not say what further applications it has, so its wider significance is unclear from the text alone."
    },
    "abstract": "In this paper we calculate the exact value of the $\\mathbb{Z}_2$-cup-length of the Grassmann manifold $\\widetilde G_{n,4}$ of oriented $4$-planes in $\\mathbb R^n$ for all $n\\ge 4$.",
    "source": "arxiv"

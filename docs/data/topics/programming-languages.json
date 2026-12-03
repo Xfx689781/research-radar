@@ -1,7 +1,66 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.02482",
+   "title": "RBioBench: an execution-based benchmark for biomedical R code generation",
+   "url": "https://arxiv.org/abs/2612.02482",
+   "authors": [
+    "Xihao Piao",
+    "Dong Wang",
+    "Ziwei Yang",
+    "Zhenyu He",
+    "Zhao Tian",
+    "Yilong Zhang",
+    "Erick Scott",
+    "Jiacheng Lin",
+    "Lingwei Zhu",
+    "Junjie Chen",
+    "Zheng Chen",
+    "Jimeng Sun"
+   ],
+   "label": "arXiv:2612.02482v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "RBioBench is a 296-task benchmark that scores AI-generated R code for biomedical analyses against hidden reference outputs, separating code that fails to run from code that runs but gives wrong answers.",
+    "plain": "AI tools are increasingly asked to write R code for medical and biology data analysis. This paper introduces a test set of 296 such tasks, checked against known correct results, to see whether the code actually produces right answers and not just runs. The best model passed 55.4% of tasks on its first attempt, and agents that run and fix their own code reached up to 82.4%.",
+    "why": "Code that runs without error can still give plausible but wrong scientific results, which matters when outputs feed clinical or research decisions. The benchmark and its checking tool may help build AI agents that catch their own mistakes, though the text does not show how well this transfers to real research workflows.",
+    "background": "- R is a programming language widely used for statistics and bioinformatics.\n- Bioconductor and Pharmaverse are collections of R software packages for biology and clinical/pharmaceutical analysis.\n- A benchmark is a fixed set of tasks used to compare systems fairly.\n- \"Interface errors\" are mistakes such as calling a function or argument that does not exist, so the code crashes.\n- \"Silent errors\" run without crashing but produce incorrect results.\n- A \"pass rate\" is the share of tasks where the output matches the reference result.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Language models and coding agents increasingly generate R code for biomedical analyses, but reliable results require more than code that runs. Existing benchmarks rarely compare outputs with reference results or distinguish execution failures from silent errors that produce plausible but incorrect results. We introduce RBioBench, a benchmark of 296 Bioconductor and Pharmaverse tasks with hidden reference outputs and diagnostic tools that separate interface errors, which prevent code from running, from silent errors. Evaluated directly across all tasks, the best-performing model passes 55.4%; most clinical-task crashes stem from nonexistent functions or arguments. Agents that execute and revise code achieve pass rates of up to 82.4%, primarily by correcting interface errors, yet 25% of their error-free runs still generate incorrect outputs. These findings suggest that execution feedback helps agents learn how to use scientific software more than what analyses to perform. RBioBench offers a benchmark and a verifier for self-correcting scientific agents.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02476",
+   "title": "Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs",
+   "url": "https://arxiv.org/abs/2612.02476",
+   "authors": [
+    "Ishara Mawelle Kankanamge",
+    "Joshua Jeppson",
+    "Bingqing Hu",
+    "Landon Taylor",
+    "Zhen Zhang",
+    "Yihao Sun",
+    "Steve Petruzza"
+   ],
+   "label": "arXiv:2612.02476v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "This paper presents an interactive visual analytics framework that takes transient and structural output from probabilistic model checkers (PRISM, Storm) for Population CTMCs and links it to coordinated views (state-space embeddings, state summaries, parallel coordinates) under a shared timeline.",
+    "plain": "Computer tools that check the behavior of random systems, such as populations of interacting agents, give precise numbers but are hard to interpret. This paper describes a visual tool that loads those results and shows them as linked pictures that can be explored over time. The authors demonstrate it with three exploratory examples, showing how it can help users find and fix problems when simplifying a model.",
+    "why": "Making verification results easier to inspect could help engineers debug complex stochastic models that are hard to read from raw numbers alone. The text does not report user studies or measured gains, so its practical value beyond the three demonstrations is unclear.",
+    "background": "- Model checking: automatically verifying that a system model meets a specification, e.g., by computing probabilities.\n- CTMC (continuous-time Markov chain): a model where a system jumps between states at random times, with rates governing the jumps.\n- Population CTMC: a CTMC whose states count how many individuals are in each category, so the state space can be very large.\n- Transient analysis: computing how the state probabilities change over time, not just in the long run.\n- State-space abstraction: simplifying a model by grouping states; refinement makes the grouping finer.\n- Parallel coordinates: a plot style where each variable is a vertical axis and each data point is a line across axes, used for filtering multivariate data.\n- Tools named: PRISM and Storm are established probabilistic model checkers.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying spatiotemporal system dynamics. The framework supports coordinated visual views, including low-dimensional state-space embeddings to map topology, visual state-space summaries, and parallel coordinate projections for multivariate filtering. Synchronized by a global timeline controller, these views enable users to track how probabilistic behavior and transition structures evolve continuously over time. We demonstrate the tool's utility through three exploratory use cases, illustrating how time-synchronized, multi-view visualization provides an effective diagnostic environment for evaluating and debugging state-space abstraction refinements in complex stochastic systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00595",
    "title": "Quantum Program Verification Needs a New SAT/SMT Solver",
@@ -13,12 +72,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper identifies a new SAT/SMT-style satisfiability problem for quantum predicates arising in quantum program verification, gives a logical syntax and laws for quantum predicates, establishes an additive normal form, and develops algorithms for solving the problem on that normal form.",
-    "plain": "Computer tools that check whether classical programs are correct rely on solvers that decide yes-or-no logical questions. This paper argues that checking quantum programs needs a different kind of question, because quantum properties are described by \"quantum predicates\" rather than simple true/false statements. The authors set up a logic for these predicates, show how to rewrite them into a standard combined form, and describe algorithms for answering the satisfiability questions in that form.",
-    "why": "Verification tools for quantum programs are an emerging need as quantum computing develops, and the paper claims the lack of suitable solvers is a bottleneck for them. The text presents this as a foundation for future solver design; it does not report implemented solvers or benchmark results, so the practical impact is still unclear.",
+    "ai": true,
     "background": "- SAT/SMT solver: a program that decides whether a logical formula can be made true, widely used to check classical software.\n- Program verification: mathematically proving that a program behaves as intended.\n- Quantum predicate (also called an \"effect\"): a quantum analogue of a true/false condition, represented by operators that give a degree of truth in a quantum setting, rather than a simple yes or no.\n- Boolean propositional logic: ordinary and/or/not logic, the classical baseline the paper mirrors.\n- Normal form: a standard rewritten shape for expressions, making them easier to compare and manipulate.\n- Additive normal form: a standard shape built from sums of simpler terms.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper identifies a new SAT/SMT-style satisfiability problem for quantum predicates arising in quantum program verification, gives a logical syntax and laws for quantum predicates, establishes an additive normal form, and develops algorithms for solving the problem on that normal form.",
+    "plain": "Computer tools that check whether classical programs are correct rely on solvers that decide yes-or-no logical questions. This paper argues that checking quantum programs needs a different kind of question, because quantum properties are described by \"quantum predicates\" rather than simple true/false statements. The authors set up a logic for these predicates, show how to rewrite them into a standard combined form, and describe algorithms for answering the satisfiability questions in that form.",
+    "why": "Verification tools for quantum programs are an emerging need as quantum computing develops, and the paper claims the lack of suitable solvers is a bottleneck for them. The text presents this as a foundation for future solver design; it does not report implemented solvers or benchmark results, so the practical impact is still unclear."
    },
    "abstract": "SAT/SMT solvers have become an enabling technology in classical program verification. In this paper, we show that a new form of SAT/SMT problem arises naturally in quantum program verification and has become a key bottleneck in the development of efficient verification tools. We then formalise this problem in a logical language of quantum predicates (also called effects in the quantum foundations literatures), analogous to Boolean propositional logic. Technically, we introduce the syntax of quantum predicates and develop a series of logical laws that enable their symbolic manipulation and reasoning. In particular, we establish an additive normal form for quantum predicates. Building on these results, we develop algorithms for solving the SAT/SMT problems for quantum predicates in additive normal form. We hope that these ideas and results lay a theoretical and algorithmic foundation for the design and implementation of dedicated SAT/SMT solvers for quantum program verification.",
    "source": "arxiv"
@@ -34,12 +93,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper argues that AI coding agents outpace human code review and proposes \"review by exception,\" where code is accepted against independently established verification checks and humans review only changes to specifications, verification mechanisms, or changes outside pre-authorized classes.",
-    "plain": "AI coding tools can now write software faster than people can read and check it. The authors say simply speeding up human review will not fix two old problems: people watching an automated system often miss rare failures, and they slowly lose the skill to step in when the automation breaks. Their proposed alternative is to trust code that passes independently defined checks, and to have people look closely only at the checks themselves and at changes that fall outside pre-approved categories.",
-    "why": "As AI writing of code grows, the bottleneck shifts from writing to verifying, which affects software quality, safety, and oversight rules. The text is a position paper that proposes an approach and discusses its limits; it does not report experimental results, so how well the approach works in practice is not shown here.",
+    "ai": true,
     "background": "- Coding agents: AI systems that write and modify software with little step-by-step human input.\n- Code review: a developer reading someone else's changes before they are accepted into a project.\n- Verification criteria: automated or formal tests and specifications that define what correct behaviour means, independent of how the code was written.\n- Bainbridge's 1983 \"Ironies of Automation\" paper: argues that automating a task can leave the human supervisor poorly prepared to take over when the automation fails, because they are rarely practising the task and are bad at spotting rare faults.\n- Specifications: precise descriptions of what software must do.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper argues that AI coding agents outpace human code review and proposes \"review by exception,\" where code is accepted against independently established verification checks and humans review only changes to specifications, verification mechanisms, or changes outside pre-authorized classes.",
+    "plain": "AI coding tools can now write software faster than people can read and check it. The authors say simply speeding up human review will not fix two old problems: people watching an automated system often miss rare failures, and they slowly lose the skill to step in when the automation breaks. Their proposed alternative is to trust code that passes independently defined checks, and to have people look closely only at the checks themselves and at changes that fall outside pre-approved categories.",
+    "why": "As AI writing of code grows, the bottleneck shifts from writing to verifying, which affects software quality, safety, and oversight rules. The text is a position paper that proposes an approach and discusses its limits; it does not report experimental results, so how well the approach works in practice is not shown here."
    },
    "abstract": "Coding agents can write code faster than developers can review it. Simply attempting to accelerate code review does not address two problems that Bainbridge identified more than 40 years ago: human operators struggle to detect infrequent failures and gradually lose the skills required to intervene when automation fails. To establish a more scalable approach to accepting agent-written code, we argue that acceptance should be based on independently established verification criteria rather than manual review of every change. We propose \\emph{review by exception}, in which human review is required for changes to specifications and verification mechanisms and for changes outside predefined, authorized classes. We also discuss the limitations of review by exception and its implications for software engineering practice, AI safety, and AI governance.",
    "source": "arxiv"

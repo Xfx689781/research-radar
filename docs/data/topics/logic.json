@@ -1,7 +1,50 @@
 {
  "slug": "logic",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.02977",
+   "title": "Nielsen-Schreier implies choice",
+   "url": "https://arxiv.org/abs/2612.02977",
+   "authors": [
+    "Matthew A. Niemiro"
+   ],
+   "label": "arXiv:2612.02977v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "Working in ZF set theory without choice, the paper uses first cohomology of discrete sets to show that vanishing of abelian cohomology is equivalent to choice (and to projectivity of Z[X]), disproving a conjecture of Blass, and that Nielsen-Schreier implies choice.",
+    "plain": "This paper is about the axiom of choice, a basic principle in set theory that lets you pick one element from each of infinitely many sets all at once, and whether it can be proved from weaker assumptions. The authors translate questions about choice into questions about algebraic objects (groups and their \"cohomology,\" a way of measuring how structures can fail to split apart). They show that one such algebraic property holds exactly when choice holds, and that a well-known group theory theorem from 1920s-1930s, the Nielsen-Schreier theorem, is strong enough to force choice.",
+    "why": "The text says this settles an open problem from 1930 and corrects a conjecture of Blass, so it matters to specialists in set theory and the foundations of mathematics. It connects the logical status of choice to algebra and topology, though the text alone does not show wider consequences.",
+    "background": "- Zermelo-Fraenkel set theory (ZF): the standard axioms of set theory, here without the axiom of choice.\n- Axiom of choice: the principle that a choice of one element from each set in a family always exists; it is independent of ZF.\n- Discrete space: a topological space where every subset is open, so it carries no geometric structure beyond its points.\n- Cohomology (first cohomology H^1): an algebraic invariant that measures certain \"twisting\" or non-splitting in a structure; vanishing means no such obstructions.\n- Abelian group: a group where the order of combining elements does not matter.\n- Projective module: an algebraic object that has the lifting property, a kind of freeness-like condition.\n- Free group: a group built from generators with no relations beyond group axioms; Nielsen-Schreier says subgroups of free groups are free.\n- Blass and Diaconescu: earlier work by these authors on choice and cohomology that this paper builds on.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In Zermelo-Fraenkel set theory, a set $X$ regarded as a discrete space may possess nontrivial first cohomology. Building on the work of Blass and Diaconescu, we develop elementary techniques to quantify the axiom of choice in $H^1$ and \"embed\" choice problems into an algebro-topological context. We apply this perspective to settle two old problems. First, we prove that abelian cohomology effectively measures choice over $X$: the vanishing $H^1(X;A) =0 $ for all abelian groups $A$ is equivalent to (1) the axiom of choice over $X$ and (2) projectivity of the abelian group $\\mathbb{Z}[X]$. This disproves a conjecture of Blass and recovers his characterizations of choice. Second, we prove that the Nielsen-Schreier theorem (that every subgroup of a free group is free) implies abelian vanishing, hence the axiom of choice. This settles an open problem dating back to 1930.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03871",
+   "title": "A definability principle for coherent theories and computability structures in arithmetic",
+   "url": "https://arxiv.org/abs/2612.03871",
+   "authors": [
+    "Jonathan Sterling",
+    "Lingyuan Ye"
+   ],
+   "label": "arXiv:2612.03871v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proves a definability principle in the internal logic of the classifying topos of a coherent theory, and applies it to arithmetic to get Church's thesis, a Lawvere fixed-point object Σ, and a internal second incompleteness theorem via Löb induction.",
+    "plain": "This paper is about the formal foundations of mathematics, specifically a way of reasoning inside a special mathematical setting (a topos) built from a set of logical rules for arithmetic. The authors prove a general principle saying that the propositions in that setting can be described by formulas, and they use it to draw an analogy between a \"synthetic\" theory of computability and ordinary arithmetic. They report that a generic model of arithmetic in this setting satisfies Church's thesis, and that they can reproduce Gödel's fixed-point and second incompleteness results inside it.",
+    "why": "It gives a new way to relate computability and Gödel-style limits on provability through a single categorical framework, extending duality axioms previously used for Horn theories. The text does not say what further applications it may have, so its wider significance is unclear from the abstract alone.",
+    "background": "- Coherent theory: a logical theory whose axioms use a restricted class of formulas (finite conjunctions, disjunctions, existential quantifiers).\n- Topos: a mathematical universe with its own internal logic, which can differ from classical logic.\n- Classifying topos: a topos that encodes all models of a given theory.\n- Church's thesis: the claim that every intuitively computable function is computable by a formal procedure (e.g., a Turing machine).\n- Synthetic computability: an approach that treats computability as a primitive notion inside a logical system instead of defining it with machines.\n- Lawvere fixed-point object: a categorical abstraction of the diagonal argument behind Gödel's fixed-point lemma.\n- Löb induction: a principle about provability used in the proof of Gödel's second incompleteness theorem.\n- Semi-decidable: a property whose positive cases can be confirmed by a procedure, though negative cases may never be settled.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove a synthetic definability principle that holds in the internal logic of the classifying topos of any coherent theory, generalising the related duality axioms for Horn theories that have seen recent use in synthetic mathematics. In the case of the classifying topos of a coherent theory of arithmetic, the definability principle substantiates a new analogy between synthetic computability and arithmetic. In particular, we show that its generic model $\\mathsf{N}$ in its classifying topos satisfies Church's thesis; we also have a dominance $\\Sigma$ of definable propositions, equivalently $\\mathsf{N}$-semi-decidable propositions, which satisfies the enumerability axiom $\\mathsf{N} \\twoheadrightarrow \\Sigma^{\\mathsf{N}}$ from synthetic computability. This makes $\\Sigma$ a Lawvere fixed-point object, corresponding to G\\\"odel's fixed-point construction. We also prove the second incompleteness theorem for coherent arithmetic via the definability principle, by constructing the internal provability predicate $\\square \\colon \\Sigma \\to \\Sigma$ and showing it has strong L\\\"ob induction.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00624",
    "title": "Homotopy Type Theory and Elementary $\\infty$-Toposes: Proof of the Internal Language Conjecture",
@@ -13,12 +56,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper proves an equivalence between elementary ∞-toposes (a higher-categorical generalization of toposes) and models of homotopy type theory with enough univalent universes, via context localization, and extends this to coherent diagrams and to models with a specified universe or classifier.",
-    "plain": "This paper is about two different ways of doing mathematics: one based on geometric-style \"toposes\" and one based on a formal language of types in which equal things can be treated as paths between them. The authors show that these two frameworks correspond exactly, so each can be translated into the other. They also show that this correspondence works for diagrams of such structures and for versions that come with a specified \"universe\" of types.",
-    "why": "The result settles the internal language conjecture, which asks whether the type-theoretic language can fully describe these ∞-toposes, and it links abstract category theory with the foundations used in computer-checked mathematics. The abstract only states the claims, so the reach of the result beyond this specialist setting is something a reader should check in the full paper.",
+    "ai": true,
     "background": "- Category theory: objects and structure-preserving maps between them, organized as a \"category\".\n- ∞-category: a version where maps can have higher-dimensional \"homotopies\" (ways for two maps to be equal), so equalities themselves carry structure.\n- Topos: a mathematical universe with logic and sets-like behavior, generalizing the category of sets and sheaves on spaces.\n- Elementary ∞-topos: an axiomatic, higher-categorical version of a topos, defined by finite limits, a closure property for dependent products, and a classifier for certain maps.\n- Homotopy type theory: a formal foundation in which types behave like spaces and equality is a path; univalence says equivalent types can be identified.\n- Universe and classifier: a type or object whose elements stand for all small types (or maps) of a given kind.\n- Internal language: the logical language that a categorical structure can interpret, and the correspondence between syntax and semantics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves an equivalence between elementary ∞-toposes (a higher-categorical generalization of toposes) and models of homotopy type theory with enough univalent universes, via context localization, and extends this to coherent diagrams and to models with a specified universe or classifier.",
+    "plain": "This paper is about two different ways of doing mathematics: one based on geometric-style \"toposes\" and one based on a formal language of types in which equal things can be treated as paths between them. The authors show that these two frameworks correspond exactly, so each can be translated into the other. They also show that this correspondence works for diagrams of such structures and for versions that come with a specified \"universe\" of types.",
+    "why": "The result settles the internal language conjecture, which asks whether the type-theoretic language can fully describe these ∞-toposes, and it links abstract category theory with the foundations used in computer-checked mathematics. The abstract only states the claims, so the reach of the result beyond this specialist setting is something a reader should check in the full paper."
    },
    "abstract": "We prove an exact correspondence between elementary $\\infty$-toposes and homotopy type theory with enough univalent universes. We define an elementary $\\infty$-topos as a finitely complete, locally cartesian closed $\\infty$-category in which every morphism belongs to a pullback-stable class $S_p$ that is classified by a univalent morphism $p$, contains the identity of the terminal object and the relative diagonal of $p$, and is closed under composition and dependent products. Specifically, we prove that context localization induces an equivalence between the $\\infty$-category of elementary $\\infty$-toposes and the $\\infty$-category of models of homotopy type theory with enough univalent universes. Every small coherent diagram of elementary $\\infty$-toposes lifts, up to natural equivalence, to the localization of strict models. For an ordinary indexing category, a strict realization on a full sieve extends, up to objectwise weak equivalence, to a strict realization of the whole diagram. The equivalence induced by context localization extends to models with a specified universe and elementary $\\infty$-toposes with a specified closed univalent classifier. The mapping space between such objects is the union of components represented by locally cartesian closed functors that preserve the specified classifier up to equivalence.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper shows that a specific axiom system T2 for real closed exponential fields captures a large fragment of the universal theory of (R, e^x), and proves a Shepherdson-type characterization of the x^y-integer parts of its models.",
-    "plain": "The paper studies a set of logical rules that describe the real numbers together with the exponential function e^x. It shows that these rules prove every true statement of a certain simple form, where the exponential appears only as e^x for one fixed variable x. It also describes which structures can arise as \"integer parts\" for models of these rules, in a form similar to a classical result of Shepherdson.",
-    "why": "The work sharpens what is known about the decidability and axiomatization of the real exponential field, a central topic in mathematical logic. It is not clear from the text whether the full universal theory is covered; the authors state this remains open.",
+    "ai": true,
     "background": "- First-order logic: statements built from variables, quantifiers and symbols; a \"universal\" sentence has only \"for all\" quantifiers.\n- Real closed field: an ordered field of real-number type where every odd-degree polynomial has a root and the field is maximal in this sense; RCF is its axiom system.\n- Exponential field: a real closed field with an added exponential function exp(x) = e^x.\n- Axiomatization: a finite or recursive list of rules from which all true statements of a theory can be proved.\n- Integer part: in a model that is not the standard integers, the \"integer-like\" elements; Shepherdson's theorem describes such parts for models of arithmetic.\n- Open induction (IOpen): the induction principle restricted to quantifier-free formulas.\n- Bernoulli inequality: the bound (1+x)^n >= 1+nx type, generalized here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that a specific axiom system T2 for real closed exponential fields captures a large fragment of the universal theory of (R, e^x), and proves a Shepherdson-type characterization of the x^y-integer parts of its models.",
+    "plain": "The paper studies a set of logical rules that describe the real numbers together with the exponential function e^x. It shows that these rules prove every true statement of a certain simple form, where the exponential appears only as e^x for one fixed variable x. It also describes which structures can arise as \"integer parts\" for models of these rules, in a form similar to a classical result of Shepherdson.",
+    "why": "The work sharpens what is known about the decidability and axiomatization of the real exponential field, a central topic in mathematical logic. It is not clear from the text whether the full universal theory is covered; the authors state this remains open."
    },
    "abstract": "In this paper, we study the theory of exponential fields augmented by the axioms \\[ \\exp(x) \\geq 1 + x + \\dots + \\frac{x^n}{n!} \\] for each odd $n \\in \\mathbb N$, studied in [1], where it is denoted by $\\mathsf{T_2}$. We prove that $\\mathsf{T_2}$ axiomatizes a substantial fragment of the universal theory of the real exponential field $(\\mathbb R, e^x)$. Namely, every true purely universal sentence in which exponentiation occurs only in subterms of the form $\\exp(x)$ for a fixed variable $x$ is provable in $\\mathsf{T_2}$. It remains unknown whether the universal theory of $(\\mathbb R, e^x)$ is provable in $\\mathsf{T_2}$. Based on this result, we establish an analogue of Shepherdson's Theorem for real closed exponential fields satisfying $\\mathsf{T_2}$. Namely, the $x^y$-integer parts (that is, integer parts whose positive parts are closed under $x^y=\\exp(y\\log x)$) of models $\\mathsf{RCF} + \\mathsf{T_2}$ are exactly the models of the theory of quantifier-free induction $\\mathsf{IOpen}$ together with a finite set of natural axioms for $x^y$ and a scheme of generalized Bernoulli inequalities.",
    "source": "arxiv"

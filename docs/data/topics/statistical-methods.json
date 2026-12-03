@@ -1,7 +1,52 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:1707.04306",
+   "title": "A Scalable Algorithm for Gaussian Graphical Models with Change-Points",
+   "url": "https://arxiv.org/abs/1707.04306",
+   "authors": [
+    "Yves Atchade",
+    "Leland Bybee"
+   ],
+   "label": "arXiv:1707.04306v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proposes an approximate majorize-minimize algorithm, plus a Markov Chain Monte Carlo variant, for locating change-points in Gaussian graphical models with many nodes and observation times, with a high-probability consistency result and an application to S&P 500 data from 2000 to 2016.",
+    "plain": "The paper is about finding the moment when the web of relationships among many measured quantities suddenly shifts, such as when the way stocks move together changes. Brute-force search for such a moment becomes very slow when there are many variables and many time points. The authors propose a faster approximate method and report that it is much quicker than brute force and that it lands close to the true change-point on simulated data.",
+    "why": "Detecting structural shifts in networks of correlated variables matters for finance, neuroscience and other areas where relationships change over time. The text reports a speed gain and a theoretical guarantee under stated conditions, but the abstract alone does not show how well the method performs on real data beyond the single S&P 500 example.",
+    "background": "- Graphical model: a way to represent which variables are linked to which, often via the inverse of the covariance (correlation) matrix.\n- Gaussian: assumes the data follow a bell-shaped (normal) distribution.\n- Change-point: a time at which the statistical behaviour of the data shifts.\n- Majorize-minimize (MM): an optimisation strategy that repeatedly replaces a hard problem with an easier upper-bounding one and minimises that.\n- Markov Chain Monte Carlo (MCMC): a sampling method that explores possible answers randomly to approximate a distribution.\n- High probability convergence: the method reaches a good answer with probability close to one under stated assumptions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Graphical models with change-points are computationally challenging to fit, particularly in cases where the number of observation points and the number of nodes in the graph are large. Focusing on Gaussian graphical models, we introduce an approximate majorize-minimize (MM) algorithm that can be useful for computing change-points in large graphical models. The proposed algorithm is an order of magnitude faster than a brute force search. Under some regularity conditions on the data generating process, we show that with high probability, the algorithm converges to a value that is within statistical error of the true change-point. A fast implementation of the algorithm using Markov Chain Monte Carlo is also introduced. The performances of the proposed algorithms are evaluated on synthetic data sets and the algorithm is also used to analyze structural changes in the S&P 500 over the period 2000-2016.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02763",
+   "title": "Structural Approximations for Multivariate Locally Stationary Time Series with Applications to Seizure Detection in Multichannel EEG",
+   "url": "https://arxiv.org/abs/2612.02763",
+   "authors": [
+    "Xiucai Ding",
+    "Chen Qian",
+    "Jeffrey Wang"
+   ],
+   "label": "arXiv:2612.02763v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper shows that a broad class of multivariate locally stationary time series can be approximated by a time-varying vector autoregressive (VAR) model, develops sieve estimators for its coefficients with a consistency result, and applies the resulting features to seizure detection in multichannel scalp EEG.",
+    "plain": "The paper looks at how to tell seizure from non-seizure brain activity recorded on many EEG electrodes at once, where the links between signals can shift over short periods. The authors model these recordings with a changing set of linear rules that relate each signal to its recent past, and they build classification features from how those rules change over time. On the Siena Scalp EEG Database, they report that their method scored highest on accuracy, F1 score and seizure sensitivity among the methods they compared.",
+    "why": "Seizure detection from EEG is a practical problem where rare events and unequal class sizes make learning hard, and the paper's theory aims to justify the modelling choice rather than just report a benchmark. The text does not show how the method compares with clinical standards or how well it generalises beyond the one database, so its practical value is still uncertain.",
+    "background": "- Time series: data recorded in order over time, such as EEG voltages.\n- Locally stationary process: a signal whose statistical behaviour changes slowly over time, so it looks roughly constant over short windows.\n- Vector autoregression (VAR): a model that predicts each signal from the past values of all signals together; its coefficient matrices describe how channels influence one another.\n- Time-varying coefficients: the VAR rules are allowed to change smoothly over time.\n- Sieve estimator: a method that estimates a complex function by fitting increasingly flexible approximating families as data grow.\n- Consistency: as data grows, the estimate converges to the true value.\n- Scalp EEG: electrical brain activity recorded through electrodes on the scalp; seizures appear as abnormal patterns across channels.\n- Accuracy, F1 score, sensitivity: classification metrics; sensitivity is the share of true seizures that are caught, and F1 balances precision and recall.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Distinguishing seizure from non-seizure events in multichannel scalp electroencephalography (EEG) requires methods that capture evolving relationships within and across channels. These relationships can change over short intervals, while limited labeled events and unequal class sizes complicate classification. Motivated by this problem, we develop a framework that connects multivariate time series approximation, coefficient estimation, and feature-based classification. We first establish that a general class of multivariate locally stationary processes admits a time-varying vector autoregressive (VAR) approximation with smoothly varying coefficient matrices and a lag order that grows logarithmically with the series length. We then develop sieve-based estimators for the VAR coefficient matrices and establish their consistency. Building on these results, we construct discriminative classification features that summarize temporal changes in the estimated coefficient matrices, with the matrix norm and classification threshold selected from labeled training data. Numerical simulations demonstrate strong performance under class imbalance and temporally localized differences in dependence, together with robustness over the noise levels considered. In the analysis of the Siena Scalp EEG Database, the proposed method achieves the highest accuracy, F1 score, and seizure sensitivity among the methods compared.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00241",
    "title": "Multilevel Markov Chain Monte Carlo for a Class of Partially Observed Diffusions with Noiseless Observations",
@@ -15,12 +60,12 @@
    "primary_category": "stat.CO",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper develops multilevel Markov chain Monte Carlo methods, built on a particle filter from Zhumekenov et al., for Bayesian inference on partially observed diffusions observed through noiseless, low-frequency linear data, and conjectures a computational cost of O(ε^-2 log(ε)^2) for mean-square error O(ε^2).",
-    "plain": "The paper looks at a statistical estimation problem: we have a randomly evolving system (a diffusion, such as a drifting price or a moving particle) that we cannot see directly, and we only get exact readings of some function of it at widely spaced times. The authors design a computational method for estimating the most plausible values of the system's parameters and states given those readings. They state a conjecture about how much computing effort the method needs for a target accuracy, and say that numerical examples support it.",
-    "why": "Estimating hidden states from exact but sparse measurements is a recurring problem in finance, physics, and biology, and cost-reduction methods like multilevel estimation can matter when simulations are expensive. The result is a conjecture backed by numerical examples, not a proven theorem, so its strength should be judged accordingly.",
+    "ai": true,
     "background": "- Diffusion: a random process that evolves continuously over time, like a jittering particle or a fluctuating asset price.\n- Partially observed: only some quantities are measured, not the full state.\n- Noiseless observation: the measurement is exact, with no added measurement error, which forces the hidden process onto a constrained set at observation times.\n- Time-discretization: approximating a continuous process by steps in time, which introduces simulation error.\n- Bayesian estimation / posterior distribution: combining prior beliefs with data to get a probability distribution over unknown parameters and states.\n- Markov chain Monte Carlo (MCMC): a method that generates random samples from a complicated probability distribution by a chain of random moves.\n- Particle filter: a method that tracks many weighted guesses (\"particles\") of a hidden state as data arrive.\n- Multilevel method: combining cheap coarse approximations with fewer expensive fine ones to reduce total computing cost.\n- Mean-square error and computational effort: the typical squared error of the estimate, and the total computing work needed to reach it.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops multilevel Markov chain Monte Carlo methods, built on a particle filter from Zhumekenov et al., for Bayesian inference on partially observed diffusions observed through noiseless, low-frequency linear data, and conjectures a computational cost of O(ε^-2 log(ε)^2) for mean-square error O(ε^2).",
+    "plain": "The paper looks at a statistical estimation problem: we have a randomly evolving system (a diffusion, such as a drifting price or a moving particle) that we cannot see directly, and we only get exact readings of some function of it at widely spaced times. The authors design a computational method for estimating the most plausible values of the system's parameters and states given those readings. They state a conjecture about how much computing effort the method needs for a target accuracy, and say that numerical examples support it.",
+    "why": "Estimating hidden states from exact but sparse measurements is a recurring problem in finance, physics, and biology, and cost-reduction methods like multilevel estimation can matter when simulations are expensive. The result is a conjecture backed by numerical examples, not a proven theorem, so its strength should be judged accordingly."
    },
    "abstract": "In this paper, we consider Bayesian estimation of partially observed diffusions and associated parameters when the data are observed at regular and low-frequency time intervals as linear and noiseless functions of the diffusion at the given time point. This problem is particularly challenging because it constrains the diffusion process, at observation times, to particular manifolds defined by the noiseless data. Moreover, in most applications one must also time-discretize the diffusion process, further complicating matters. Using the particle filter of Zhumekenov et al. (arXiv:2601.08411), we develop new multilevel Markov chain Monte Carlo algorithms to estimate expectations of the posterior distribution. We conjecture that to achieve a mean-square error in estimation of $\\mathcal{O}(\\epsilon^2)$ for $\\epsilon>0$, the computational effort required is $\\mathcal{O}(\\epsilon^{-2}\\log(\\epsilon)^2)$. Several numerical examples support this claim.",
    "source": "arxiv"
@@ -39,12 +84,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Proposes a graph-temporal functional additive model (GTFAM) that forecasts collections of functional time series linked by a graph, splitting predictions into within-node temporal and cross-node graph components, with an estimation error bound and simulation and Japanese mortality experiments.",
-    "plain": "This paper looks at forecasting data where each observation is a whole curve, such as age-specific death rates, recorded over time for many connected places like neighboring regions. The authors build a model that predicts each region's future curve using both its own history and the patterns of nearby regions. Their method is shown to beat several benchmark approaches in simulations and is applied to Japanese prefecture mortality data, where it performs competitively and gives an easy-to-read breakdown of the prediction.",
-    "why": "Many real datasets (health, climate, economics) combine curves with geographic or network structure, and existing forecasting tools often ignore that structure. The approach is a methodological contribution; the text does not indicate its adoption beyond the presented experiments.",
+    "ai": true,
     "background": "- Functional time series: each time point's data is an entire curve (e.g., mortality rate as a function of age), not a single number.\n- Graph/network: a set of nodes (regions) with links between pairs that are neighbors or otherwise related.\n- Additive model: the prediction is written as a sum of separate parts, here a within-region temporal part and a cross-region graph part, which makes the decomposition interpretable.\n- Regularization: a penalty added during fitting that discourages overly complex solutions and helps the two parts capture different information.\n- Estimation error bound: a mathematical guarantee on how far the estimate may be from the truth in finite samples; the text says the bound shrinks as the number of forecast time points grows, under stated assumptions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes a graph-temporal functional additive model (GTFAM) that forecasts collections of functional time series linked by a graph, splitting predictions into within-node temporal and cross-node graph components, with an estimation error bound and simulation and Japanese mortality experiments.",
+    "plain": "This paper looks at forecasting data where each observation is a whole curve, such as age-specific death rates, recorded over time for many connected places like neighboring regions. The authors build a model that predicts each region's future curve using both its own history and the patterns of nearby regions. Their method is shown to beat several benchmark approaches in simulations and is applied to Japanese prefecture mortality data, where it performs competitively and gives an easy-to-read breakdown of the prediction.",
+    "why": "Many real datasets (health, climate, economics) combine curves with geographic or network structure, and existing forecasting tools often ignore that structure. The approach is a methodological contribution; the text does not indicate its adoption beyond the presented experiments."
    },
    "abstract": "Functional time series often arise in network-linked settings. A representative example is the collection of age-specific mortality curves observed over time across geographically connected regions. Each region corresponds to a node in a graph, and connections between neighboring regions represent potential dependence in the mortality patterns. We refer to collections of functional time series connected through a graph as network-linked functional time series. Existing forecasting methods, however, typically either ignore the network structure or are not designed for functional observations on a graph. To address this, we develop a graph-temporal functional additive model (GTFAM) that combines a within-node temporal component with a cross-node graph component to forecast future functional observations. Regularization encourages the two components to capture distinct predictive information. We study the finite-sample properties of the proposed estimator by establishing an estimation error bound. Under suitable assumptions, this bound decreases as the number of forecast time points increases. Simulation studies show that GTFAM improves forecasting accuracy relative to several benchmarks. In an application to Japanese prefecture-level age-specific mortality data, the model achieves competitive forecasting performance while providing an interpretable decomposition.",
    "source": "arxiv"

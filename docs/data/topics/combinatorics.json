@@ -1,7 +1,50 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03094",
+   "title": "Classification of 24-point spherical $5$-designs on $\\Sph^3$",
+   "url": "https://arxiv.org/abs/2612.03094",
+   "authors": [
+    "Zhuo Cheng",
+    "Deyu Yu"
+   ],
+   "label": "arXiv:2612.03094v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper proves that any spherical 5-design on the 3-sphere needs at least 24 points, classifies all 24-point examples as unions of four Hopf-fibre hexagons over a regular tetrahedron, and deduces that no 24-point code on the 3-sphere is universally optimal.",
+    "plain": "The paper studies how to place a small number of points evenly on the surface of a four-dimensional ball's boundary sphere, the 3-sphere, so that they average out well in many directions. It shows that the fewest points that can do this to a certain level of evenness is 24, and it lists every arrangement that achieves exactly 24. The authors also conclude that none of these 24-point arrangements is \"universally optimal,\" meaning it is not the best possible spacing for every reasonable way of measuring spread.",
+    "why": "Well-spread point configurations on spheres connect geometry, coding theory (packing codewords as far apart as possible), and numerical integration (averaging a function using sample points). The result settles a specific conjecture by Cohn, Conway, Elkies and Kumar, so it matters to people working on optimal spherical codes; its wider reach beyond this setting is not stated in the text.",
+    "background": "- Sphere S^3: the surface of a ball in four-dimensional space, the set of unit vectors in R^4.\n- Spherical t-design: a finite point set whose average of any polynomial of degree at most t equals the average over the whole sphere; a 5-design is even on this scale up to degree 5.\n- Spherical code: a set of points chosen so that the minimum distance between them is large.\n- Universal optimality: a code that minimises energy for every energy function of a certain decreasing type, a strong form of being optimal.\n- Hopf fibration: a way of splitting the 3-sphere into circles, each lying over a point of the ordinary 2-sphere; the paper's hexagons sit in these circles.\n- Regular tetrahedron: a four-faced solid with equal edges, whose four vertices are placed on the 2-sphere.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that every spherical $5$-design on $\\Sph^3$ has at least $24$ points and give a complete classification of the extremal configurations. Up to orthogonal transformation, every $24$-point spherical $5$-design is the union of four regular hexagons lying in the Hopf fibres over the vertices of a regular tetrahedron in $\\Sph^2$. As a consequence, no $24$-point spherical code on $\\Sph^3$ is universally optimal, proving a conjecture of Cohn, Conway, Elkies, and Kumar \\cite{CohnConwayElkiesKumar2007}.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02508",
+   "title": "Smallest Counterexamples for Target Ramsey Numbers",
+   "url": "https://arxiv.org/abs/2612.02508",
+   "authors": [
+    "Naoki Yoshida"
+   ],
+   "label": "arXiv:2612.02508v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper identifies the bowtie as the smallest isolate-free graph whose target Ramsey number exceeds its ordinary Ramsey number, shows the 3x3 grid is the first square grid with such a gap, and gives a general lower bound for bounded-degree targets that improves the asymptotic grid ratio from 4/3 to sqrt(17)/3.</one_liner>\n<parameter name=\"plain\">The paper studies a question about coloring the edges of a complete network: when two colors are used, how large must the network be to force a copy of a given pattern in one color? For a specific family of patterns, the authors find the smallest examples where the target version of this number is larger than the ordinary version. They report that the bowtie (two triangles sharing one corner) is the smallest such pattern, and that the 3x3 grid is the first square grid where the gap appears.",
+    "plain": "",
+    "why": "The text answers two questions posed by Lecomte and gives a concrete asymptotic improvement for square grids, which matters for specialists in Ramsey theory. Its wider relevance beyond this area is not stated in the text, so I cannot say more.",
+    "background": "- Ramsey number: the smallest network size that forces a monochromatic copy of a pattern when edges are two-colored.\n- Target Ramsey number: a variant where one asks for a monochromatic copy of a graph that is in a specified target set, which can differ from the ordinary number.\n- Graph: dots (vertices) joined by lines (edges); \"isolate-free\" means no vertex is unconnected.\n- Bowtie: two triangles sharing a single vertex, five vertices and six edges.\n- Grid graph: vertices arranged in a rectangle with edges between neighbors; a 3x3 grid has nine vertices.\n- Bounded maximum degree: no vertex has more than a fixed number of connections.\n- Asymptotic lower bound: a bound that holds for large sizes, here on the ratio of the two Ramsey numbers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The bowtie, formed by two triangles sharing a vertex, attains both the minimum order and the minimum size among isolate-free graphs whose target Ramsey number exceeds their ordinary Ramsey number. Its ordinary and target Ramsey numbers are 9 and 10, respectively. The first square grid with a strict gap is the $3\\times3$ grid. Its ordinary Ramsey number is 12 and its target Ramsey number is at least 14. These results answer two questions of Lecomte. Among graphs with five vertices and six edges, the bowtie is the unique counterexample up to isomorphism. Reproducible computations establish the five-edge cases needed for minimality and the ordinary Ramsey upper bound for the grid. Lean checks a finite lemma for the bowtie upper bound and parts of the lower-bound arguments. A general lower bound for targets of bounded maximum degree gives a strict gap for every sufficiently long two-row ladder and improves the asymptotic lower bound on the ratio of target to ordinary Ramsey numbers for square grids from $4/3$ to $\\sqrt{17}/3$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00253",
    "title": "Ramsey theory for trees without amalgamation",
@@ -14,12 +57,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A研究 of infinite-dimensional Ramsey theory for trees, applied to spaces of copies of the rationals and the Rado graph, with a topological characterization behind a known result on big Ramsey degrees of the rationals and an abstract Ramsey theorem for a weaker notion of Ramsey property that does not satisfy amalgamation.</one_liner>\n<parameter name=\"plain\">This paper is about Ramsey theory, the study of how order is forced to appear inside large structures. It works with tree-shaped objects and with two standard infinite structures, the rational numbers and the Rado graph. The text says the authors prove several theorems in this area, give a topological description that supports a known result about the rationals, and identify one natural case where a general Ramsey principle still holds under a weaker condition.",
-    "plain": "",
-    "why": "The text gives only the abstract, so its importance is hard to judge from here. It appears to connect combinatorics of infinite structures with topology and with Devlin's theorem on the rationals, which is a recognized result in the field.",
+    "ai": true,
     "background": "- Ramsey theory: in any sufficiently large structure, some regular sub-pattern must appear.\n- Infinite structures: the rational numbers and the Rado graph are standard countable examples.\n- Big Ramsey degrees: a count of how many distinct \"types\" a substructure can take under colouring; Devlin proved these are finite for the rationals.\n- Amalgamation: a property saying that finite pieces can be consistently glued together; its failure is the main obstacle the paper addresses.\n- Trees: branching structures used here as the basic objects for the infinite-dimensional theory.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A研究 of infinite-dimensional Ramsey theory for trees, applied to spaces of copies of the rationals and the Rado graph, with a topological characterization behind a known result on big Ramsey degrees of the rationals and an abstract Ramsey theorem for a weaker notion of Ramsey property that does not satisfy amalgamation.</one_liner>\n<parameter name=\"plain\">This paper is about Ramsey theory, the study of how order is forced to appear inside large structures. It works with tree-shaped objects and with two standard infinite structures, the rational numbers and the Rado graph. The text says the authors prove several theorems in this area, give a topological description that supports a known result about the rationals, and identify one natural case where a general Ramsey principle still holds under a weaker condition.",
+    "plain": "",
+    "why": "The text gives only the abstract, so its importance is hard to judge from here. It appears to connect combinatorics of infinite structures with topology and with Devlin's theorem on the rationals, which is a recognized result in the field."
    },
    "abstract": "We prove some theorems about the infinite dimensional Ramsey theory of trees and apply the ideas to the study of spaces of copies of the rationals and the Rado graph. We also prove a topological characterization underlying the first author's proof of Devlin's theorem that the rationals have finite big Ramsey degrees. Finally, we give a natural instance where a version of the first author's ``Abstract Ramsey Theorem\" holds for a weak notion of Ramsey where underlying finite approximations fail the amalgamation axiom.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper characterizes t-designs in regular semilattices via an averaged intersection distribution and a Cauchy--Schwarz-derived inequality system, yielding a combinatorial LP bound on simple t-design size and relating it to Delsarte's LP bound in the Delsarte-regular case.",
-    "plain": "The paper studies \"designs,\" which are carefully balanced collections of objects (such as sets of blocks or codewords) spread so that certain overlap patterns occur evenly. The authors show that a balance condition at a given level can be checked with a single equality taken from a family of inequalities, a criterion they say appears new even for classical designs. They use this to build a bound on how large such a balanced collection can be, obtained purely by counting rather than by spectral (eigenvalue) methods.",
-    "why": "The result gives a counting-based route to size limits for designs, and in the Delsarte-regular setting the paper says this bound is never stronger than Delsarte's LP bound. It is also said to apply to regular semilattices that lack an association scheme structure, where spectral tools may not be available, though the text does not show how broadly it applies in practice.",
+    "ai": true,
     "background": "- Design (t-design): a family of objects where every small group of t points, or every overlap pattern up to level t, appears equally often.\n- Semilattice: a partially ordered structure of subsets, used here to organize how objects intersect.\n- Intersection distribution: the fractions of pairs of objects that overlap in each possible amount.\n- Cauchy--Schwarz inequality: a basic inequality bounding averages of products, used to derive the constraints.\n- Linear programming (LP) bound: an upper limit on a set's size found by optimizing a linear objective under linear constraints.\n- Delsarte's LP bound: a classical, spectral-method version of this kind of limit for codes and designs, based on an association scheme.\n- Association scheme: a symmetric structure with eigenvalue data that the spectral method uses.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper characterizes t-designs in regular semilattices via an averaged intersection distribution and a Cauchy--Schwarz-derived inequality system, yielding a combinatorial LP bound on simple t-design size and relating it to Delsarte's LP bound in the Delsarte-regular case.",
+    "plain": "The paper studies \"designs,\" which are carefully balanced collections of objects (such as sets of blocks or codewords) spread so that certain overlap patterns occur evenly. The authors show that a balance condition at a given level can be checked with a single equality taken from a family of inequalities, a criterion they say appears new even for classical designs. They use this to build a bound on how large such a balanced collection can be, obtained purely by counting rather than by spectral (eigenvalue) methods.",
+    "why": "The result gives a counting-based route to size limits for designs, and in the Delsarte-regular setting the paper says this bound is never stronger than Delsarte's LP bound. It is also said to apply to regular semilattices that lack an association scheme structure, where spectral tools may not be available, though the text does not show how broadly it applies in practice."
    },
    "abstract": "We study designs in regular semilattices through their averaged intersection distribution. By a Cauchy--Schwarz argument, we obtain a system of inequalities such that equality at level $t$ is equivalent to the $t$-design property. This single-equality criterion appears to be new even for classical combinatorial designs. It also leads to an entirely combinatorial linear programming bound on the size of a simple $t$-design, analogous to Delsarte's spectral bound. In the more restrictive Delsarte-regular setting, we identify the averaged intersection distribution as the $\\nu$-transform of the inner distribution and relate the resulting $\\nu$-distribution explicitly to Delsarte's dual distribution. This shows that Delsarte's LP bound is at least as strong as the new combinatorial bound. The latter can nevertheless yield non-elementary results and remains available for regular semilattices without an association scheme structure.",
    "source": "arxiv"

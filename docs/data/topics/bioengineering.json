@@ -1,7 +1,56 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770293",
+   "title": "Generalizable biosensor design using multidrug regulators as versatile scaffolds",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770293v1",
+   "authors": [
+    "Zhao, N. N.",
+    "Funk, J.",
+    "Gazizov, A.",
+    "Silver, P. A.",
+    "d'Oelsnitz, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770293 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper characterizes the bacterial multidrug regulators RamR and MtrR as broadly binding, evolvable biosensor scaffolds, profiling their responses to over 3,000 drugs, benchmarking computational prediction methods, and reporting evolved sensors for chiral drugs and steroids.",
+    "plain": "Biosensors are engineered proteins that switch on in response to a specific chemical, such as a drug, and are used to detect those chemicals. This paper tests two bacterial proteins, RamR and MtrR, as starting points that can be adapted to recognize many different molecules. The authors measured how each protein responded to over 3,000 pharmaceuticals, then used one round of directed evolution to produce sensors that were more sensitive or more selective for many drugs and steroids.",
+    "why": "The main limit on building new biosensors is how long evolution campaigns take and how poorly a design transfers from one chemical to another, so a reusable scaffold that needs only one evolution round could speed up sensor development. The text reports these results only for the tested compounds, so how well the approach generalizes to other targets is not yet shown.",
+    "background": "- Biosensor: a genetically encoded switch (often a regulator protein driving a reporter gene) that produces a signal when it binds a target molecule.\n- Multidrug regulator: a bacterial protein that normally controls expression of efflux pumps and can bind many structurally different drugs.\n- Scaffold: a protein framework that can be modified to bind new targets.\n- Directed evolution: generating many protein variants and selecting those with the desired behavior, repeated over rounds.\n- Chiral / enantiomer: molecules that are mirror-image forms of each other; enantioselective sensors respond to one form more than the other.\n- Co-folding and fingerprint similarity: computational ways to predict whether a molecule will bind a protein, based on 3D structure models or on chemical structure descriptors.\n- Sensitivity and selectivity: how weak a concentration can be detected and how well the sensor avoids responding to similar molecules.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Genetically encoded small-molecule biosensors underpin a wide range of synthetic biology applications. Their applications are limited by the time required for typical evolution campaigns and the lack of generalizability to other chemical targets. Here we characterize two bacterial multidrug regulators, RamR and MtrR, as broadly binding and evolvable biosensor scaffolds. We profiled their response to over 3,000 diverse pharmaceuticals, defining the chemical landscape accessible to each protein. Using this dataset, we benchmarked four classes of computational approaches for predicting compound response from chemical structure: structure-based co-folding, similarity in fingerprint and learned-embedding space, classical supervised learning, and a deep learning model. To map the mutational space available for engineering, we assessed over 10 binding-pocket variants for each regulator and identified the substitutions that disrupt DNA binding. A single round of evolution identified biosensors that improved in sensitivity and/or selectivity for 13 chiral drug targets from RamR, and 8 steroid targets and 1 chiral drug target from MtrR. From RamR, we identified enantioselective biosensors for both enantiomers of praziquantel, bupivacaine, ketamine, and vesamicol and enantioselective sensors for only one enantiomer of citalopram, omeprazole, and tomoxetine. From MtrR, improvements were concentrated in sensitivity towards steroids, with improved variants for formestane, androstenedione, exemestane, boldione, ethinyl estradiol, 16-epiestriol, estradiol, estriol, and an enantioselective biosensor for R-Bay-K-8644. Our methods present RamR and MtrR as two complementary scaffolds for biosensor engineering and establish a route towards a broader panel of promiscuous, highly evolvable scaffolds for chemical-agnostic biosensor design.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.29.770077",
+   "title": "Modulating Adipose Cells and Tissues via Audible Range of Acoustic Stimulation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770077v1",
+   "authors": [
+    "Kumeta, M.",
+    "Nagatomo, H.",
+    "Hirose, N.",
+    "Ichimura, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.29.770077 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "In cultured 3T3-L1 preadipocytes and an obese mouse model, audible-range sound at about 100 Hz and 10 kHz was tested for suppressing adipocyte differentiation, with 10 kHz at 100 Pa applied to anesthetized mice for one hour daily over six weeks reducing fat-cell hypertrophy and some adipogenesis marker genes.",
+    "plain": "Researchers asked whether sound waves that humans can hear could change how fat cells develop and grow. They first tested many sound conditions on fat-precursor cells in a dish, then exposed obese mice to a 10 kHz tone for an hour a day for six weeks. The fat tissue from those mice showed smaller fat cells and lower activity of some genes linked to making new fat cells.",
+    "why": "If the effect holds up, it would suggest a non-invasive way to influence tissue, which may be of interest for obesity research. The text does not show whether the effect changes body weight, metabolism, or health outcomes, or whether it would work in people, so its wider significance is uncertain.",
+    "background": "- Adipocytes are fat cells; preadipocytes are their precursors, and adipogenesis is the process by which they form.\n- Hypertrophy means cells grow larger, which is a feature of fat accumulation in obesity.\n- 3T3-L1 is a standard mouse cell line used to study fat cell development in the lab.\n- Marker genes are genes whose activity signals a particular process, here fat-cell formation.\n- Audible range is roughly 20 Hz to 20 kHz; 100 Pa is a sound pressure unit, and the text does not state the exact setup or distance.\n- The text reports only a statistically significant result, without effect sizes or full methods.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Acoustic waves are a ubiquitous form of physical energy present in the environment and within body tissues. Our previous research elucidated cellular responses to acoustic stimulation, which influence gene expression, metabolic processes, morphological regulation, and stromal cell differentiation activities. In the present study, we focused on adipose cells, which exhibited notable sensitivity to acoustic stimulation. We employed 3T3-L1 preadipocytes to screen various acoustic conditions and identified low and high frequency ranges peaking at 100 Hz and 10 kHz, respectively, as effective in suppressing adipocyte differentiation. To evaluate the effects in vivo, we used a mouse obesity model in conjunction with acoustic stimulation. Anesthetized mice were exposed to 10 kHz acoustic transmission at 100 Pa for one hour per day using a vibrational device over a six-week period. Analysis of the dissected adipose tissues revealed a statistically significant suppression of adipocyte hypertrophy and a reduction in the expression of several adipogenesis marker genes. Collectively, this study demonstrates that acoustic transmission within the audible range can modulate adipocytes in vivo, paving the way for the development of non-invasive tissue control technologies utilizing acoustic stimulation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.26.769474",
    "title": "Dual-Enzyme Nanomotors Cross and Remodel the Vitreoretinal Interface to Support Intravitreal mRNA-LNP Delivery within the Retina",
@@ -26,12 +75,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Biodegradable PLGA nanomotors co-loaded with collagenase and urease move under urea fuel, cross the inner limiting membrane in bovine explants and mouse eyes, and help deliver GFP mRNA-LNPs into inner retina after intravitreal injection.",
-    "plain": "The eye's retina is hard to reach with gene medicines injected into the gel-like fluid inside the eye, because a thin membrane at the retina's surface blocks them. This paper tests tiny, biodegradable particles that carry two enzymes: one that uses urea as fuel to push them along, and one that breaks down collagen, a protein that helps form tissue barriers. In lab tissue and mice, the particles crossed the membrane, and when given together with mRNA-carrying fat particles, they helped the mRNA produce a glowing marker protein in inner retinal cells.",
-    "why": "Intravitreal injection is a practical route for eye gene therapy, and this work proposes a way to make non-viral carriers reach the retina more effectively. The text reports short-term safety and 30-day observations in mice, but it does not establish whether the approach would work in people or how it compares with existing delivery methods.",
+    "ai": true,
     "background": "- Intravitreal injection: delivering a drug into the vitreous, the clear gel filling the eye.\n- Inner limiting membrane (ILM): a thin layer at the retina's inner surface that acts as a barrier.\n- Non-viral vector: a delivery carrier that is not a virus, here lipid nanoparticles (LNPs) carrying mRNA.\n- mRNA: a short-lived genetic message that cells read to make a protein; here a green fluorescent protein (GFP) marker.\n- Nanomotor: a nanoscale particle that moves by converting a chemical fuel into motion; here urease reacts with urea to propel it.\n- Enzymes: proteins that speed up chemical reactions; collagenase breaks down collagen, urease breaks down urea.\n- PLGA: a biodegradable polymer already used in medical devices.\n- Explant: tissue removed from an organism and studied outside the body.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Biodegradable PLGA nanomotors co-loaded with collagenase and urease move under urea fuel, cross the inner limiting membrane in bovine explants and mouse eyes, and help deliver GFP mRNA-LNPs into inner retina after intravitreal injection.",
+    "plain": "The eye's retina is hard to reach with gene medicines injected into the gel-like fluid inside the eye, because a thin membrane at the retina's surface blocks them. This paper tests tiny, biodegradable particles that carry two enzymes: one that uses urea as fuel to push them along, and one that breaks down collagen, a protein that helps form tissue barriers. In lab tissue and mice, the particles crossed the membrane, and when given together with mRNA-carrying fat particles, they helped the mRNA produce a glowing marker protein in inner retinal cells.",
+    "why": "Intravitreal injection is a practical route for eye gene therapy, and this work proposes a way to make non-viral carriers reach the retina more effectively. The text reports short-term safety and 30-day observations in mice, but it does not establish whether the approach would work in people or how it compares with existing delivery methods."
    },
    "abstract": "Intravitreal delivery is an attractive route for retinal gene therapy, but the vitreous and inner limiting membrane restrict how non-viral vectors access and distribute cargo within the retina. Here we report biodegradable dual-enzyme PLGA nanomotors (Col/Ur NMs), co-functionalized with collagenase and urease, that act as active modulators of the vitreoretinal interface to support intravitreal mRNA-loaded lipid nanoparticle (LNP) delivery. NMs combine urease-dependent fuel responsiveness with collagenase-mediated matrix remodeling, enhancing transport in collagen-rich and vitreous environments. In the presence of urea, they displayed fuel-dependent motion and enhanced spreading in bovine vitreous explants. In bovine vitreoretinal explants, fuel-activated NMs accumulated at and crossed the inner limiting membrane (ILM), generating localized discontinuities of the barrier, whereas urease-only and collagenase-only systems failed to efficiently cross the barrier. In mouse, intravitreal administration resulted in nanomotor penetration beyond the ILM, without widespread acute cell death, progressive long-term inflammation, or measurable photoreceptor degeneration after 30 days. Co-administration with GFP mRNA-loaded LNPs preserved LNP stability and resulted in transgene expression in the inner retina and ganglion cell layer. These findings establish enzyme-powered NMs as active barrier-modulating adjuvants for spatially controlled intravitreal non-viral gene delivery.",
    "source": "biorxiv"
@@ -51,12 +100,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper builds an engineered Kluyveromyces marxianus yeast chassis and uses comparative transcriptomics (genome-wide mRNA profiling) across five heterologous proteins with different expression efficiencies to nominate candidate host genes and pathways for rational optimization.",
-    "plain": "Researchers use yeast as a factory to make useful proteins, but some proteins are made easily while others are made poorly. This study engineered a strain of the yeast Kluyveromyces marxianus and tested five foreign proteins, then compared which yeast genes were active when each protein was produced well versus poorly. The authors point to a few candidate genes and pathways, such as amino acid biosynthesis, translation and protein folding, as possible engineering targets.",
-    "why": "Difficult-to-express proteins limit yeast-based production of food, medical and industrial proteins, so host-side targets could help. The text reports candidate associations, not proven causes, so the engineering suggestions still need testing in follow-up experiments.",
+    "ai": true,
     "background": "- Heterologous protein: a protein the host cell is not naturally built to make, here introduced into yeast.\n- Chassis: a standardized host organism engineered to serve as a production platform.\n- Transcriptomics: measuring which genes are switched on and how strongly, usually via their messenger RNA.\n- Intracellular vs. secreted: the protein either stays inside the cell or is exported out of it, which is easier to purify.\n- Soluble vs. insoluble: soluble proteins stay dissolved and folded; insoluble ones clump into aggregates, often a sign of poor folding.\n- Translation and protein folding: the cell machinery that builds proteins from amino acids and shapes them into working form.\n- Titer (g/L): the amount of product per liter of culture; the 14.73 g/L figure is an estimate from one 5 L fed-batch run.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds an engineered Kluyveromyces marxianus yeast chassis and uses comparative transcriptomics (genome-wide mRNA profiling) across five heterologous proteins with different expression efficiencies to nominate candidate host genes and pathways for rational optimization.",
+    "plain": "Researchers use yeast as a factory to make useful proteins, but some proteins are made easily while others are made poorly. This study engineered a strain of the yeast Kluyveromyces marxianus and tested five foreign proteins, then compared which yeast genes were active when each protein was produced well versus poorly. The authors point to a few candidate genes and pathways, such as amino acid biosynthesis, translation and protein folding, as possible engineering targets.",
+    "why": "Difficult-to-express proteins limit yeast-based production of food, medical and industrial proteins, so host-side targets could help. The text reports candidate associations, not proven causes, so the engineering suggestions still need testing in follow-up experiments."
    },
    "abstract": "Kluyveromyces marxianus (KM) is a promising host for recombinant protein production, yet host transcriptional responses associated with different protein expression efficiencies remain poorly understood. Here, we constructed an engineered KM chassis, FDHY232, by combining multiple expression-enhancing genetic traits and evaluated the production of five heterologous proteins. Human ferritin heavy chain achieved efficient intracellular soluble expression, reaching an estimated titer of 14.73 g/L in 5 L fed-batch cultivation. Feruloyl esterase and {beta}-lactoglobulin variant B were efficiently secreted, whereas bovine lysozyme and human lactoferrin were poorly expressed and predominantly accumulated in intracellular insoluble fractions. Comparative transcriptomic analysis identified 18 candidate genes associated with protein expression efficiency and 29 candidate features distinguishing efficient intracellular expression from secretion. ILV2 and LYS21 were consistently expressed at higher levels in the efficiently expressed protein group, whereas LAA1 and MNN1 were associated with efficient secretion. Functional enrichment analysis revealed negative enrichment of translation and amino acid biosynthesis pathways in the poorly expressed protein group and positive enrichment of protein folding in the efficient secretion subgroup. These findings suggest that enhancing amino acid biosynthesis through ILV2 and LYS21, maintaining translational capacity, and enhancing oxidative folding may improve the production of difficult-to-express proteins. This study provides insights into protein-dependent host transcriptional responses and potential engineering targets for rational chassis optimization in KM.",
    "source": "biorxiv"

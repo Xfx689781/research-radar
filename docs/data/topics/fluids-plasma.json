@@ -1,7 +1,55 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03225",
+   "title": "Magnetohydrodynamic Investigations of the Magnetic Mirror Dipole",
+   "url": "https://arxiv.org/abs/2612.03225",
+   "authors": [
+    "Li Jinhai",
+    "Wang Jiejun",
+    "Liu Teng",
+    "Zhang Guoshu"
+   ],
+   "label": "arXiv:2612.03225v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A simulation study (using the DEGS magnetohydrodynamic code) of a proposed magnetic mirror dipole fusion concept, reporting plasma pressure, temperature, confinement time, and projected D-D fusion power and gain relative to Kesner's baseline design.",
+    "plain": "This paper looks at a design for a fusion reactor that uses a magnetic field to hold a very hot gas (plasma) in place. The authors ran computer simulations of their proposed version, not a physical machine, and report plasma conditions and a projected fusion output using deuterium fuel only. They also estimate that tritium building up inside the plasma could eventually make fusion self-sustaining.",
+    "why": "Fusion designs that use only deuterium, rather than the deuterium-tritium mix that needs scarce tritium, would ease a major fuel-supply problem if they worked in practice. The claims are simulation-based and the text itself gives only a single modeled case, so they should be read as a proposal to be tested rather than a demonstrated result.",
+    "background": "- Nuclear fusion: joining light atomic nuclei releases energy; deuterium (D) and tritium (T) are hydrogen isotopes.\n- Plasma: a gas so hot its atoms are split into charged particles, held by magnetic fields.\n- Magnetic dipole confinement: a plasma held around a magnet-like field shape, which in practice needs large superconducting coils kept cold.\n- Magnetic mirror: a field arrangement that reflects charged particles at its ends, which can help trap them.\n- Magnetohydrodynamics (MHD): a simplified fluid model of electrically conducting plasma; simulations here use this model rather than full experiments.\n- Q (fusion gain): fusion power out divided by heating power in; Q above 1 means more energy out than put in. The paper's Q is 0.66, below 1.\n- Ignition: the point where fusion heating alone keeps the plasma hot without external heating.\n- Tritium fraction: the share of tritium in the fuel mix; the paper says ignition needs above 1.5% once tritium produced in the plasma is counted.\n- Kesner's baseline: an earlier magnetic dipole design used by the authors for comparison.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Magnetic dipole has long been widely recognized as highly promising confinement platforms for fusion research. Nevertheless, this configuration still encounters a set of persistent, unresolved engineering bottlenecks, including robust superconducting coil levitation, reliable cryogenic cooling, loss of closed flux surfaces, and the requirement for excessively large vacuum vessel volumes. To address these fundamental limitations, we propose an innovative magnetic mirror dipole concept and perform a series of dedicated numerical simulation studies. Here we show, magnetohydrodynamic simulations carried out using the DEGS code yield a peak plasma pressure of 5 MPa, a peak ion temperature of 52.6 keV, an energy confinement time of 56.4 s, and a peak plasma density of 2.97e20/m3. The derived net D-D fusion power reaches 9.4 MW with a fusion gain factor Q of 0.66. With in-plasma accumulation of D-D-produced tritium accounted for, fusion ignition becomes achievable at a tritium fraction above 1.5%. Compared with Kesner's baseline design, the present magnetic mirror dipole scheme exhibits a significant quantitative improvement in fusion performance. This configuration is therefore promising for D-D fusion applications, offering a pathway to bypass the tritium self-sufficiency challenge inherent to D-T systems. The magnetic mirror dipole thus serves as a highly competitive and technically viable candidate for future commercial fusion development.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04075",
+   "title": "Frequency-selective initial-value calculation of Alfv\\'en eigenmodes and quasimodes with arbitrary fast-ion distributions",
+   "url": "https://arxiv.org/abs/2612.04075",
+   "authors": [
+    "Zeyu Cai",
+    "Yutian Ren",
+    "Huasheng Xie",
+    "Chang Liu"
+   ],
+   "label": "arXiv:2612.04075v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "The paper introduces a frequency-selective initial-value method (implemented in the KIMEX code) that can extract subdominant discrete Alfvén eigenmodes and continuum-associated quasimodes, including with arbitrary tabulated fast-ion distributions and Landau damping, and demonstrates it on a benchmark, an ion-acoustic wave case, and a tokamak equilibrium with neutral beam injection.",
+    "plain": "Fusion reactors contain hot, fast-moving ions that can interact with waves in the plasma, like a surfer catching a wave, and this can cause them to leak out of the confined region. Simulating these waves over time normally shows only the strongest one, which hides weaker waves that have similar characteristics. The authors built a time-stepping method that can be steered to let a chosen weaker wave dominate, and they tested it on a benchmark case, a damped wave, and a realistic tokamak setup.",
+    "why": "Fast-ion losses from Alfvén waves are a practical concern for fusion devices, so tools that can isolate weaker modes may help interpret which modes matter for ion transport. The text reports that the method recovers a candidate subdominant low-frequency mode in the tokamak case, but whether that mode is physically important is not established by the abstract alone.",
+    "background": "- Plasma: a hot, ionised gas confined by magnetic fields in devices such as tokamaks.\n- Alfvén wave/mode: a magnetic-field-guided wave in a plasma; \"eigenmode\" is a discrete, stable wave pattern, while \"quasimode\" is a broader, damped structure tied to a continuum of frequencies.\n- Fast ions: energetic ions, e.g. from neutral beam heating, whose distribution in energy and direction affects wave growth or damping.\n- Growth rate and damping: whether a wave grows or fades over time; the strongest-growing mode normally dominates a time simulation.\n- Landau damping: energy transfer from a wave to particles moving at similar speeds, which damps the wave without collisions.\n- Initial-value vs eigenvalue calculation: time-evolution simulation versus solving directly for the wave frequencies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Coherent Alfv\\'en modes can resonate with fast ions in fusion plasmas and affect their transport. Physical-time initial-value simulations favour the branch with the largest net growth rate, making it difficult to separate subdominant modes with similar mode numbers. Here we construct an alternative discrete evolution in which a selected weaker mode can dominate within a few steps while retaining the complex spatial amplitude excited by the original perturbation. Compared with classical frequency-domain eigenvalue calculations, this alternative initial-value method recovers both discrete eigenmodes and quasimodes associated with the continuum within a single formulation that accounts for damping consistently. Our code KIMEX (Kinetic Initial-value Mode EXtraction) accepts arbitrary tabulated fast-ion distributions and is robust to the levels of numerical noise. We demonstrate the method on a toroidicity-induced Alfv\\'en eigenmode benchmark, a strongly Landau-damped ion-acoustic wave, and a realistic tokamak equilibrium with strong neutral beam injection. In the tokamak case, the method resolves both the dominant beta-induced Alfv\\'en eigenmodes and a candidate subdominant low-frequency mode.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02030",
    "title": "A Variational Lattice Boltzmann Approach to Quantum Computational Fluid Dynamics: Platform, Error Budget, and Verification",
@@ -17,12 +65,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper presents QubitFlux, a platform for a variational quantum lattice Boltzmann fluid solver, a nine-level error budget for separating quantum-specific errors, and a verification on plane Couette flow on a 4x4 lattice using simulated quantum backends.",
-    "plain": "Computers that simulate how fluids flow usually need huge amounts of memory. This paper tests whether a quantum computer, which can store a flow field on N grid points using only about log2 N quantum bits, could help. The authors built a software platform and a method for tracking each source of error, then ran a small, simple flow case on simulated quantum computers.",
-    "why": "It is a careful, self-critical status report: it shows that the quantum formulation can match classical results when errors are removed, and that finite measurement sampling (shots) and simulated device noise degrade the answer quickly. The authors explicitly claim no quantum advantage, so its value is as a verified baseline and a way to measure progress, not as evidence that quantum fluid solvers are faster.",
+    "ai": true,
     "background": "- Lattice Boltzmann Method (LBM): a way to simulate fluid flow by tracking particle-like distributions on a grid, using simple local steps.\n- Qubit: the basic unit of quantum information; n qubits can encode 2^n values in a quantum state.\n- Hybrid quantum-classical computation: part of the work runs on a quantum circuit and part on a normal computer.\n- Shots: the number of repeated measurements on a quantum circuit; each measurement gives only a random sample, so fewer shots means noisier estimates.\n- Representation error and device noise: errors from encoding the data in quantum states and from imperfect real hardware, respectively.\n- Plane Couette flow: a simple benchmark flow between two parallel plates, one moving relative to the other.\n- Quantum advantage: a practical speed or cost gain over the best classical method, which this paper does not claim.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper presents QubitFlux, a platform for a variational quantum lattice Boltzmann fluid solver, a nine-level error budget for separating quantum-specific errors, and a verification on plane Couette flow on a 4x4 lattice using simulated quantum backends.",
+    "plain": "Computers that simulate how fluids flow usually need huge amounts of memory. This paper tests whether a quantum computer, which can store a flow field on N grid points using only about log2 N quantum bits, could help. The authors built a software platform and a method for tracking each source of error, then ran a small, simple flow case on simulated quantum computers.",
+    "why": "It is a careful, self-critical status report: it shows that the quantum formulation can match classical results when errors are removed, and that finite measurement sampling (shots) and simulated device noise degrade the answer quickly. The authors explicitly claim no quantum advantage, so its value is as a verified baseline and a way to measure progress, not as evidence that quantum fluid solvers are faster."
    },
    "abstract": "High-fidelity Computational Fluid Dynamics (CFD) on classical computers is limited by memory and data movement. Quantum computers offer a different trade: a flow field on N grid points can be held in log_2 N qubits. Whether this compact representation can yield a faster solver is an open question. This paper reports the status of one approach, Variational Quantum Computational Fluid Dynamics (VQCFD), which casts the Lattice Boltzmann Method (LBM) as a hybrid quantum-classical computation. We describe QubitFlux, a platform that hosts VQCFD solvers and runs an OpenFOAM-compatible case on classical, simulated-quantum, and quantum-hardware backends. The solver studied here holds each distribution function as M cosine modes and needs no optimizer. We also introduce a nine-level error budget that lets the errors of a quantum CFD solution be switched on one at a time, and apply it to plane Couette flow on a 4x4 lattice on simulated-quantum backends. For this case, the reformulation reproduces classical LBM to machine precision, and with an exact state preparation the representation error is at round-off. In contrast, the sampling error from a finite number of repetitions (shots) per circuit accumulates along the trajectory: at 10^5 shots per circuit, the velocity error after 100 steps is about 10%. Simulated device noise adds a bias that takes the solution past a pre-specified acceptance threshold within five steps. For this case the solver also has a cheap classical counterpart, so the case is a testbed, not a route to advantage. Quantum advantage is realizable only if both errors are under control, the mode count grows slowly enough with N, the quantities of interest stay few as N grows, and the representation has no classical counterpart of similar cost. We claim none here. The results establish a verified baseline, a platform, and a method for measuring progress toward advantage.",
    "source": "arxiv"
@@ -41,12 +89,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper reports that the edge of liquid jets fragmented by blast waves contains both sparse shock-like jumps (giving k^-2 spectra and Burgers-like intermittency) and a nearly Gaussian background that appears to follow the capillary Kolmogorov–Zakharov spectrum k^-15/4, suggesting capillary wave turbulence may persist during catastrophic fragmentation.",
-    "plain": "When a blast wave hits a liquid jet, the liquid surface breaks into droplets, and this paper asks whether the rippling surface before breakup behaves like turbulence. The authors describe two components on the jet edge: rare sharp, shock-like jumps formed as the surface steepens and folds, and a calmer, more random background between them. They report that this background seems to follow a known statistical pattern for small ripples driven by surface tension, which suggests this kind of wave turbulence may continue even under violent breakup.",
-    "why": "Violent fragmentation is central to spray, atomization and blast-related engineering, and the text suggests that orderly small-scale wave turbulence may coexist with it rather than being replaced. The connection to practical breakup models is not established in the text, so its implications for those models remain unclear.",
+    "ai": true,
     "background": "- Liquid interface: the boundary between a liquid and surrounding gas, here a jet's edge.\n- Blast wave: a sudden pressure shock in air that pushes on the liquid.\n- Weber number (We ~ 10^3–10^5): ratio of aerodynamic inertia to surface tension; large values mean violent forcing.\n- Wavenumber spectrum: a breakdown of how much ripple energy sits at each spatial scale; k^-2 and k^-15/4 are power-law slopes.\n- Capillary waves: small ripples whose restoring force is surface tension.\n- Wave turbulence: a statistical state where many interacting waves exchange energy across scales, described by Kolmogorov–Zakharov spectra.\n- Intermittency: energy concentrated in rare, strong events rather than spread evenly; Burgers-like refers to shock-forming behavior.\n- Gaussian: here, a statistically \"ordinary\" random signal without rare large excursions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports that the edge of liquid jets fragmented by blast waves contains both sparse shock-like jumps (giving k^-2 spectra and Burgers-like intermittency) and a nearly Gaussian background that appears to follow the capillary Kolmogorov–Zakharov spectrum k^-15/4, suggesting capillary wave turbulence may persist during catastrophic fragmentation.",
+    "plain": "When a blast wave hits a liquid jet, the liquid surface breaks into droplets, and this paper asks whether the rippling surface before breakup behaves like turbulence. The authors describe two components on the jet edge: rare sharp, shock-like jumps formed as the surface steepens and folds, and a calmer, more random background between them. They report that this background seems to follow a known statistical pattern for small ripples driven by surface tension, which suggests this kind of wave turbulence may continue even under violent breakup.",
+    "why": "Violent fragmentation is central to spray, atomization and blast-related engineering, and the text suggests that orderly small-scale wave turbulence may coexist with it rather than being replaced. The connection to practical breakup models is not established in the text, so its implications for those models remain unclear."
    },
    "abstract": "Whether a liquid interface fragmenting under strong aerodynamic forcing is turbulent remains unclear. The edge of liquid jets fragmented by blast waves (Weber number $We \\sim 10^{3}-10^{5}$) reveals two components. Sparse shock-like jumps, formed by interface steepening and folding, set $k^{-2}$ wavenumber spectra and Burgers-like intermittency. Between them, the interface is nearly Gaussian and relaxes toward the capillary Kolmogorov--Zakharov spectrum $k^{-15/4}$, with intrinsic frequency spectra that follow capillary dispersion. Capillary wave turbulence may therefore persist beneath catastrophic fragmentation.",
    "source": "arxiv"

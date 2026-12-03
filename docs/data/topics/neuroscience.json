@@ -1,7 +1,59 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770394",
+   "title": "Goal-directed learning is hemispherically segregated in the dorsal striatum",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770394v1",
+   "authors": [
+    "Hart, G.",
+    "Burton, T. J.",
+    "Nolan, C. R.",
+    "Khosrowabadi, E.",
+    "Bertran-Gonzalez, J.",
+    "Balleine, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770394 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "In mice, direct-pathway striatal projection neurons and their dopamine inputs in the posterior dorsomedial striatum are needed to learn goal-directed action-outcome links for contralateral actions but not ipsilateral ones, and these contralateral associations in turn shape long-term changes in dopamine reward-prediction-error signals.</one_liner>\n<parameter name=\"plain\">The brain learns that certain actions lead to certain results, and this paper asks whether that learning is split between the two sides of the brain in a way that matches how the body moves. The authors report that a specific group of brain cells in one area of the striatum, along with their dopamine input, is needed for learning about actions made on the opposite side of the body, but not for actions on the same side. They also report that these learned associations feed back to influence the long-term tuning of the dopamine learning signal.",
+    "plain": "",
+    "why": "It challenges the common assumption that learning circuits are arranged evenly across both hemispheres, suggesting they instead follow the lateralised layout of movement. The work may matter for understanding how habits and goal-directed choices are organised, but the text alone does not show how far these findings generalise beyond the tested setup.",
+    "background": "- Striatum: a deep brain region that helps turn learned outcomes into actions.\n- Dorsomedial striatum: the inner upper part of the striatum, linked to goal-directed behaviour.\n- Goal-directed learning: learning that an action produces a specific outcome, so the action is chosen for that result.\n- Direct pathway: one of two main output routes of striatal neurons, linked to promoting movement.\n- Dopamine reward-prediction-error: a teaching signal that reflects whether an outcome was better or worse than expected.\n- Lateralisation: the tendency of one hemisphere to control the opposite side of the body (contralateral) more than the same side (ipsilateral).\n- The summary is based only on the abstract; methods and detailed results were not provided.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Associative learning circuits are generally assumed to be organised bilaterally, whereas sensory inputs and motor outputs are strongly lateralised. Therefore, how associative learning is aligned with this sensorimotor organisation remains unclear. Here, we show that direct-pathway projection neurons within the posterior dorsomedial striatum and their dopaminergic inputs are required to learn goal-directed action-outcome relationships for contralateral actions, but not for ipsilateral actions. We further show that contralateral action-outcome associations encoded by these neurons regulate the long-term adaptation of dopamine reward-prediction-error signals. Together, these findings point to a reciprocal interaction: action-related dopamine signals shape striatal plasticity for encoding contralateral action-outcome associations, while those associations, in turn, guide the long-term adjustment of dopamine learning signals across the brain. This reveals the sensorimotor-dependent hemispheric organisation of goal-directed learning in the striatum.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770399",
+   "title": "Propofol anesthesia reduces cortical communication complexity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770399v1",
+   "authors": [
+    "Sakelliadou, D. G.",
+    "Bardon, A. G.",
+    "Brincat, S. L.",
+    "Donoghue, J. A.",
+    "Brown, E. N.",
+    "Miller, E. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770399 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "In non-human primates, propofol anesthesia was found to strengthen interareal communication while collapsing it onto fewer neural activity dimensions that were broadcast across cortex and modulated by delta-rhythm phase.",
+    "plain": "This study asks how general anesthesia switches off consciousness, specifically whether it disrupts the way different brain regions talk to each other. The researchers recorded neural activity in monkeys before, during, and after propofol anesthesia and measured how strongly and in what patterns one cortical area communicated with another. They report that communication actually got stronger under anesthesia, but was carried by far fewer distinct activity patterns, and the remaining signals depended on the timing of slow brain waves.",
+    "why": "It challenges the common idea that anesthesia simply silences cortical communication, suggesting instead that the loss of complexity matters. It may help link earlier findings about brain-rhythm synchronization to the population-level signals that carry information between areas, though the text alone does not establish how far these results generalize to humans or to consciousness itself.",
+    "background": "- General anesthesia: drugs such as propofol that render people unconscious; a leading theory holds that they disrupt communication across the cortex (the brain's outer layer).\n- Interareal communication: signaling between different cortical regions, here measured from groups of neurons (neural populations).\n- Dimensions / activity patterns: distinct coordinated firing patterns across many neurons; fewer dimensions means a less varied signal.\n- Feedforward signals: information passed up the processing hierarchy from sensory areas toward higher ones.\n- Delta rhythms: slow brain waves (roughly 1–4 Hz); phase refers to where a wave is in its cycle.\n- Non-human primates: monkeys used as a model for human brain function.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A prominent theory of how general anesthesia induces unconsciousness proposes that it disrupts normal cortical communication. However, most of the evidence thus far has come from studies of brain rhythm synchronization and comparisons of feedforward sensory signals at different levels of the cortical hierarchy. We directly quantified interareal communication between neuronal populations before, during, and after recovery from propofol anesthesia in non-human primates (NHPs). We found that anesthesia actually increased the strength of interareal communication, but dramatically reduced the complexity of the neural patterns mediating it. In the awake state, communication between each pair of areas was conveyed through multiple dimensions (distinct activity patterns), and each area multiplexed partially distinct activity patterns to interact with different communication partners. Under anesthesia, communication collapsed down toward a single dimension that was instead broadcast across all cortical areas. The remaining communication under anesthesia used largely distinct neural patterns from the awake state and, unlike the awake state, was strongly modulated by low-frequency delta rhythms: It was strongest when delta phase was aligned between a pair of areas. These results directly demonstrate the changes in neural population communication induced by anesthesia, and relate them to previous work at the level of brain rhythms.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.27.769755",
    "title": "Engram neurons retain a causal role in memory retrieval for up to one year",
@@ -16,12 +68,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Activity-tagged fear-learning neurons (engram cells) in the amygdala and hippocampus are shown, using optogenetic inhibition and activation, to remain causally involved in fear memory expression for up to one year after learning, even as the supporting circuits change.",
-    "plain": "Scientists want to know how a memory stays stored in the brain for a long time when the brain's activity pattern keeps shifting. In this study, mice learned a fear association, the cells active during that learning were tagged so they could be found again, and then those cells were switched off or on with light at different delays. The authors report that these tagged cells still mattered for recalling the fear memory up to a year later.</plain>\n<parameter name=\"why\">It bears on a long-standing question of whether a memory depends on the same cells over time or moves elsewhere. The text does not show how broadly the finding applies beyond this fear paradigm, so its wider significance is uncertain.</plain>\n<parameter name=\"background\">- Engram: the group of neurons whose activity is thought to encode a specific memory.\n- Activity-dependent tagging: a genetic method that marks neurons that were active during a particular experience.\n- Optogenetics: using light to switch specific neurons on or off in living animals.\n- Amygdala and hippocampus: brain regions involved in emotional memory and in forming and recalling memories of events and places.\n- Fear conditioning: a standard lab task where an animal learns to associate a neutral cue with an unpleasant stimulus.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Activity-tagged fear-learning neurons (engram cells) in the amygdala and hippocampus are shown, using optogenetic inhibition and activation, to remain causally involved in fear memory expression for up to one year after learning, even as the supporting circuits change.",
+    "plain": "Scientists want to know how a memory stays stored in the brain for a long time when the brain's activity pattern keeps shifting. In this study, mice learned a fear association, the cells active during that learning were tagged so they could be found again, and then those cells were switched off or on with light at different delays. The authors report that these tagged cells still mattered for recalling the fear memory up to a year later.</plain>\n<parameter name=\"why\">It bears on a long-standing question of whether a memory depends on the same cells over time or moves elsewhere. The text does not show how broadly the finding applies beyond this fear paradigm, so its wider significance is uncertain.</plain>\n<parameter name=\"background\">- Engram: the group of neurons whose activity is thought to encode a specific memory.\n- Activity-dependent tagging: a genetic method that marks neurons that were active during a particular experience.\n- Optogenetics: using light to switch specific neurons on or off in living animals.\n- Amygdala and hippocampus: brain regions involved in emotional memory and in forming and recalling memories of events and places.\n- Fear conditioning: a standard lab task where an animal learns to associate a neutral cue with an unpleasant stimulus.",
+    "why": ""
    },
    "abstract": "Neural representations change over time, raising questions about how memories persist. Using activity-dependent tagging, we labeled neurons recruited during fear learning and examined their contribution to memory across extended retention intervals. Optogenetic inhibition and activation revealed that amygdala and hippocampal engram neurons retain a causal role in memory expression for up to one year, even as the neural circuits supporting memory evolve over time.",
    "source": "biorxiv"
@@ -63,12 +115,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A high-density thin-film micro-electrocorticography (micro-ECoG) array on human hand motor cortex captured direction-specific population activity that supported real-time two-dimensional cursor control, and dimensionality-reduction and permutation analyses tie directional encoding to both the timing and spatial coordination of that activity.",
-    "plain": "Brain-computer interfaces read brain signals to let people control things like a cursor, which can help people with paralysis. This paper reports that a very dense, thin electrode sheet resting on the surface of the brain, without going into it, carried information about which direction a person intended to move, not just how fast. Participants were able to steer a cursor in two dimensions in real time after a few minutes of training.",
-    "why": "Surface recordings were long thought to carry only movement speed, so showing directional content matters for whether less invasive, longer-lasting brain interfaces can offer intuitive control. The link to dynamical-systems models of motor control is a plausible research direction, but the text alone does not show how far these results generalise beyond the reported participants and task.",
+    "ai": true,
     "background": "- Brain-computer interface (BCI): a system that decodes brain signals into commands, such as moving a cursor.\n- Electrocorticography (ECoG): electrodes placed on the brain's outer surface, under the skull, without penetrating brain tissue. Less invasive than implanted electrodes that enter the brain.\n- Micro-ECoG: a much denser version with tiny electrodes spaced closely together, here on a thin film.\n- Motor cortex: the brain region that plans and drives movement.\n- Population dynamics: the coordinated activity of many neurons or electrodes over time, analysed as a whole rather than one at a time.\n- Dimensionality reduction and permutation analyses: statistical tools that simplify many signals into main patterns and test whether observed patterns exceed chance.\n- Closed-loop control: the user sees the result of their brain signals in real time and adjusts accordingly.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A high-density thin-film micro-electrocorticography (micro-ECoG) array on human hand motor cortex captured direction-specific population activity that supported real-time two-dimensional cursor control, and dimensionality-reduction and permutation analyses tie directional encoding to both the timing and spatial coordination of that activity.",
+    "plain": "Brain-computer interfaces read brain signals to let people control things like a cursor, which can help people with paralysis. This paper reports that a very dense, thin electrode sheet resting on the surface of the brain, without going into it, carried information about which direction a person intended to move, not just how fast. Participants were able to steer a cursor in two dimensions in real time after a few minutes of training.",
+    "why": "Surface recordings were long thought to carry only movement speed, so showing directional content matters for whether less invasive, longer-lasting brain interfaces can offer intuitive control. The link to dynamical-systems models of motor control is a plausible research direction, but the text alone does not show how far these results generalise beyond the reported participants and task."
    },
    "abstract": "Brain-computer interfaces translate neural activity into control signals, restoring autonomy for people with paralysis. Electrocorticography, in which thin electrodes rest on the cortical surface without penetrating the brain, offers a promising path to long-term neural interfaces, yet prior surface recordings have not achieved continuous, intuitive directional cursor control. Prior approaches required indirect decoding strategies and achieved only modest performance, leading to a prevailing view that surface field potentials encode only movement speed, but not direction. Here we show that a high-density thin-film micro-electrocorticography array captures direction-specific population dynamics in human hand motor cortex that support real-time closed-loop two-dimensional cursor control after minutes of training. Moreover, dimensionality reduction and permutation analyses show that directional encoding depends jointly on the temporal evolution and spatial coordination of distributed population activity. These findings overturn the view that surface recordings lack directional content and extend dynamical-systems models of motor control, previously restricted to intracortical recordings, to mesoscopic population responses at the cortical surface, establishing a platform for the study of human motor computation and the development of clinical neural interfaces.",
    "source": "biorxiv"

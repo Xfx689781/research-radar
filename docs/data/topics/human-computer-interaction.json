@@ -1,7 +1,55 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.03463",
+   "title": "A dataset of hand and head kinematics, eye-tracking, and task progress during tea preparation in VR",
+   "url": "https://arxiv.org/abs/2612.03463",
+   "authors": [
+    "J. Rominger (University of Tuebingen)",
+    "A. Pourmo (Universite catholique de Louvain)",
+    "J. Gaus (University of Tuebingen)",
+    "N. Russwinkel (University of Luebeck)",
+    "P. Beckerle (University of Erlangen Nuremberg)",
+    "D. Haeufle (University of Tuebingen)"
+   ],
+   "label": "arXiv:2612.03463v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "TEAPOT is an open-source VR dataset of synchronized hand, head, gaze, and task-progress recordings from 45 participants making tea, with a demonstration of gaze and task-state features improving random-forest prediction of grasp intentions (F1-score).",
+    "plain": "This paper releases a shared collection of body-movement recordings from 45 people who made tea inside a virtual reality (VR) setting. It tracks where their hands and head move, where they look, and which step of the task they are on. The authors show that adding gaze and task-step information helps a simple prediction model guess when someone is about to grab an object.",
+    "why": "Datasets that combine hand, head, eye, and task information are uncommon, and VR tracking gives precise labels for when a hand touches or a gaze lands on an object. This may be useful for work on intent detection, movement planning, and interfaces that respond to people, though the text does not assess how well the data generalise beyond tea-making.",
+    "background": "- VR headsets and controllers track hand and head position, which can be recorded over time.\n- Eye-tracking measures where a person is looking.\n- A dataset is a shared collection of recordings that others can reuse for analysis.\n- Grasp intention means predicting that a person is about to pick something up.\n- Random forest is a common, relatively simple machine-learning method that combines many decision trees.\n- F1-score is a accuracy measure that balances false alarms and missed detections (0 to 1, higher is better).\n- Tea-making is used as a task where steps have a clear goal but can happen in different orders, some optional.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Understanding the interplay between head, hand, gaze, and scene is crucial for applications like intent detection, movement planning, and human-computer interaction. However, existing datasets often lack the multimodal depth or controlled environments needed for robust analysis. Here, we introduce TEAPOT, an open-source dataset capturing synchronized hand, head, gaze, and task tracking data from 45 participants performing a tea-making task in virtual reality (VR). Tea-making is an interesting task as it has a clear overall aim (make tea) with distinct required actions, but their order can vary and some are optional. Collected via a multi-center approach, TEAPOT leverages VR's precise tracking to enable clear labeling of object-hand and object-gaze interactions, a novelty in multimodal datasets. We demonstrate the dataset's utility by training random forests to predict grasp intentions, showing that incorporating gaze and task state data improves prediction accuracy (F1-score). Beyond intent detection, TEAPOT supports research in movement planning, task planning in VR, hand-object interaction, and decision-making processes. By providing a rich, multimodal resource with rare modality combinations, TEAPOT fills a critical gap for data-driven studies in these domains.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.03453",
+   "title": "From European AI Policy to Educational Practice: Challenges and Priorities for Generative AI in Greek Higher Education",
+   "url": "https://arxiv.org/abs/2612.03453",
+   "authors": [
+    "Katerina Psaroudaki",
+    "Paraskevi Fragopoulou"
+   ],
+   "label": "arXiv:2612.03453v1",
+   "primary_category": "cs.CY",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A cross-sectional online survey of 2,088 staff at Greek universities, analysed with descriptive statistics and inductive qualitative coding, examines AI literacy, pedagogical readiness, policy awareness, and assessment changes against European and Greek policy frameworks.",
+    "plain": "Generative AI tools such as chatbots are changing how universities teach and grade, and national and European rules on AI are still being turned into everyday classroom practice. This study asked university staff in Greece how prepared they feel, how much they know about the relevant policies, and what they have changed in their teaching. It found that most had adjusted their teaching or assessment, mainly to protect academic integrity, while far fewer felt ready to guide students in using AI responsibly.",
+    "why": "The paper points to a gap between institutional policy and what happens in classrooms, which is a concern for many universities beyond Greece. The text reports survey percentages and open-ended responses only; it does not show how the findings would generalise to other countries or institutions, and the survey relied on self-reported answers.",
+    "background": "- Generative AI: software (such as large language models) that produces text, images or code in response to prompts.\n- AI literacy: the ability to understand, evaluate and use AI tools appropriately, including recognising their errors and limits.\n- Critical AI literacy: going beyond tool skills to questioning how AI works, its biases, and its social effects.\n- Academic integrity: keeping student work honest, for example against unacknowledged AI-written text.\n- Assessment redesign: changing how students are tested (for example, in-class work or oral exams) so that AI misuse matters less.\n- Cross-sectional survey: a single snapshot of many people at one time, which shows associations rather than cause and effect.\n- Inductive qualitative analysis: reading open-ended answers and grouping recurring themes without a fixed starting framework.\n- Context: the study was run among staff at Greek universities and references the EU AI policy framework.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The rise of generative artificial intelligence (GenAI) is transforming higher education, raising questions about pedagogical readiness, institutional governance, and translating AI policies into practice. This study examines self-reported AI literacy, pedagogical readiness, policy awareness, and changes in teaching and assessment among staff at Greek universities, emphasizing critical AI literacy and equity A cross-sectional online survey in July 2026 collected 2088 responses, analyzed using descriptive statistics and inductive qualitative analysis of two open-ended questions. Findings are situated within European and Greek policy frameworks. Results show a gap between educators' perceived ability to critically evaluate AI-generated outputs (88.4%) and readiness to guide students in responsible AI use (36.1%). Despite limited policy awareness, most respondents had adapted their teaching or assessment, primarily to safeguard academic integrity rather than develop students' critical AI literacy, despite recognizing its importance. Inequalities in access to AI tools and students' ability to use them were acknowledged but received limited attention in institutional policy priorities. Qualitative findings highlighted barriers including heavy workload, large classes, and scarce resources. Governance, pedagogical readiness, and educational adaptation do not necessarily progress in parallel. Translating AI policy into pedagogical practice is thus not only a regulatory but also a pedagogical and organizational challenge. The study advocates a bidirectional approach: institutional policies should inform practice, while educators' experiences and needs should inform policy development and revision. Clear guidelines, targeted pedagogical training, assessment redesign, and organizational support emerge as priorities for responsible, critical and inclusive AI integration in higher education.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.00309",
    "title": "Practice improves performance with uncertainty visualization tasks",
@@ -15,12 +63,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A short review arguing that practice with an uncertainty visualization can substantially improve task performance, and that the ranking of visualizations by performance can shift before versus after practice.",
-    "plain": "Charts that show how uncertain a forecast or estimate is can be hard to read well. This short paper reviews evidence that people get noticeably better at using such charts after deliberate practice, and that which chart looks best can change once people have practiced. The authors suggest that evaluations of these visualizations should measure performance over time, not just at a single first attempt.",
-    "why": "If people's scores on a chart mostly reflect how much they have practiced, comparing charts on a first try may point to the wrong winner. This matters for anyone choosing how to show risk or forecast uncertainty to decision-makers. The text is a brief review, so the strength of the evidence behind its claims is not detailed here.",
+    "ai": true,
     "background": "- Uncertainty visualization: graphics that show how reliable an estimate is, such as error bars or spread of possible outcomes.\n- Decision-making with uncertain information: people must act on estimates that may be wrong.\n- Evaluation of visualizations: researchers usually test charts by measuring how accurately people use them in tasks.\n- Practice effect (learning curve): performance usually improves with repeated use, so a single test can misrank designs.\n- The paper is short and reviews evidence rather than reporting a new large study; details of the experiments are not in the given text.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A short review arguing that practice with an uncertainty visualization can substantially improve task performance, and that the ranking of visualizations by performance can shift before versus after practice.",
+    "plain": "Charts that show how uncertain a forecast or estimate is can be hard to read well. This short paper reviews evidence that people get noticeably better at using such charts after deliberate practice, and that which chart looks best can change once people have practiced. The authors suggest that evaluations of these visualizations should measure performance over time, not just at a single first attempt.",
+    "why": "If people's scores on a chart mostly reflect how much they have practiced, comparing charts on a first try may point to the wrong winner. This matters for anyone choosing how to show risk or forecast uncertainty to decision-makers. The text is a brief review, so the strength of the evidence behind its claims is not detailed here."
    },
    "abstract": "Uncertainty visualization is an important tool for helping people make decisions based on estimates, predictions, and other sources of uncertain information. Designing and evaluating the extent to which different visualizations support optimal decision-making is an ongoing effort. In this short paper, we review evidence that purposeful practice with a visualization can substantially improve task performance, and that the rank ordering of task performance using visualizations can change before and after practice. Providing opportunities for practice might not always be practical in every application, but during evaluation it can be helpful to characterize how performance changes with practice to provide a fuller understanding of performance attributable to the visualization used.",
    "source": "arxiv"
@@ -38,12 +86,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "Two online experiments (N=256 and N=250) compare five ways of visualizing distributions of vehicle trajectories in mixed urban/rural settings, measuring how well people perform a trajectory interception task with each display across practice.",
-    "plain": "The paper asks how best to draw many possible routes that cars might take through towns and countryside, so that people can make good decisions based on them. Participants did a task of predicting where a vehicle would be intercepted, with one of five display styles. Showing all the possible paths (as a spaghetti plot or a density contour) did better than showing just one most likely path, and both did far better than showing only start and end points.",
-    "why": "Designers of driver-assistance and traffic displays need ways to show uncertainty about where vehicles will go, and this work offers evidence from controlled experiments that showing the full spread of possibilities helps people. The text does not say how these results transfer to real vehicle interfaces, so that link remains an open question.",
+    "ai": true,
     "background": "- Vehicle trajectory: the path a vehicle is predicted or observed to follow over time.\n- Spaghetti plot: many thin lines, one per possible path, drawn together on one map.\n- Density contour plot: shaded or outlined regions showing where paths are concentrated.\n- Single most likely trajectory: a display showing only the one path considered most probable, hiding the uncertainty.\n- Online experiment: participants complete a task remotely through a web browser; N is the number of participants.\n- Interception task: participants judge where or when they would need to act to meet a moving vehicle.\n- Practice effects: performance improves with repeated trials and feedback, which the authors say narrowed differences between the two best displays.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Two online experiments (N=256 and N=250) compare five ways of visualizing distributions of vehicle trajectories in mixed urban/rural settings, measuring how well people perform a trajectory interception task with each display across practice.",
+    "plain": "The paper asks how best to draw many possible routes that cars might take through towns and countryside, so that people can make good decisions based on them. Participants did a task of predicting where a vehicle would be intercepted, with one of five display styles. Showing all the possible paths (as a spaghetti plot or a density contour) did better than showing just one most likely path, and both did far better than showing only start and end points.",
+    "why": "Designers of driver-assistance and traffic displays need ways to show uncertainty about where vehicles will go, and this work offers evidence from controlled experiments that showing the full spread of possibilities helps people. The text does not say how these results transfer to real vehicle interfaces, so that link remains an open question."
    },
    "abstract": "Distributions of vehicle trajectories through mixed urban/rural environments are challenging to visualize for a number of reasons. To assess which candidate visualizations of trajectories might support better task performance across the course of practice, we conducted two online experiments with human participants. In each experiment, participants completed a trajectory interception task in one of five possible visualization conditions. In the first experiment (N=256), after substantial improvements in task performance due to practice, the spaghetti plot and density contour plot slightly out-performed two visualizations that showed a single most likely trajectory, with all four far out-performing a visualization that showed only the start- and end-points for each trajectory. Experiment 2 (N=250) used a more complex version of the task, with results indicating that the spaghetti and density contour visualizations substantially out-performed the others. Taken together, these findings illustrate the advantages of visualizations that explicitly represent the distribution of trajectories, rather than showing only a single most likely trajectory. The surprisingly similar performance of the spaghetti and density contour visualizations following practice suggest that performance differences among distributional displays might be short-lived when participants have the opportunity to learn from iterated task performance with feedback.",
    "source": "arxiv"

@@ -1,7 +1,58 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "papers": [
+  {
+   "uid": "arxiv:2612.02711",
+   "title": "Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model",
+   "url": "https://arxiv.org/abs/2612.02711",
+   "authors": [
+    "Chau-Lam Yu",
+    "Harish Baki",
+    "Sukanta Basu"
+   ],
+   "label": "arXiv:2612.02711v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "A hybrid nowcasting framework uses a pretrained tabular foundation model (TabPFN) to combine recent New York State Mesonet surface observations, archived HRRR model forecasts, and neighborhood lagged cross-correlations to predict convective wind gusts out to six hours.",
+    "plain": "This paper looks at predicting sudden, strong wind gusts from thunderstorms over New York State, a short-range forecasting problem that is hard because gusts change quickly and occur in small areas. The authors combine recent readings from ground weather stations with archived forecasts from a regional weather model, using a pretrained machine-learning model designed for spreadsheet-style data. They report that this combined approach beat four simpler comparison methods across the whole six-hour window.",
+    "why": "Short-term warnings for damaging gusts matter for public safety and for utilities and other operators, and the paper suggests a computationally cheap way to merge observations with model guidance. Its reach beyond this test region and period is not established by the text, which reports backtesting results only.",
+    "background": "- Nowcasting: forecasting the next few hours of weather from current conditions.\n- Convective wind gust: a brief, strong surge of wind from thunderstorms.\n- NWP (numerical weather prediction): forecasts made by running physics-based atmospheric computer models.\n- HRRR: the High-Resolution Rapid Refresh, a US regional weather model updated hourly.\n- New York State Mesonet: a network of automated weather stations across New York.\n- Tabular foundation model (TabPFN): a machine-learning model pretrained on many synthetic tables so it can make predictions on new spreadsheet-style data without extensive task-specific training.\n- Persistence baseline: simply assuming the current conditions will continue unchanged.\n- Feature importance: a measure of how much each input variable contributes to the predictions.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Nowcasting of extreme convective wind gusts remains challenging because of their rapid evolution and highly localized occurrence. Existing approaches generally rely on two complementary sources of predictability: recent surface observations, which capture local atmospheric boundary layer conditions, and numerical weather prediction (NWP) forecasts, which provide forward-looking guidance on the mesoscale and synoptic-scale evolution of the atmosphere. In this study, we develop a hybrid wind gust nowcasting framework based on the Tabular Prior-data Fitted Network (TabPFN), a pretrained foundation model for tabular prediction. The framework uses near-surface observations from the New York State Mesonet (NYSM) in conjunction with archived forecasts from the High-Resolution Rapid Refresh (HRRR) model. To account for spatial variability, we further augment the predictors with neighborhood-based lagged cross-correlations derived from historical NYSM observations. We evaluate the framework against four baselines: (i) persistence, (ii) raw HRRR gust potential, (iii) TabPFN-based statistical postprocessing of HRRR guidance, and (iv) TabPFN-based prediction using NYSM observations alone. Backtesting results show that the hybrid framework outperforms all four baselines over the entire six-hour forecast horizon and better captures the spatiotemporal evolution of extreme wind gust events. Feature importance analysis reveals a gradual shift in predictor importance with forecast lead time. Recent surface observations dominate the short-lead predictions, whereas HRRR-derived predictors become increasingly important beyond 2-3 hours and eventually dominate. These findings demonstrate the promise of pretrained tabular foundation models as computationally efficient tools for wind gust nowcasting, because they integrate the complementary sources of predictability from recent observations and NWP guidance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.02723",
+   "title": "Observation-space verification of AI weather models in JEDI",
+   "url": "https://arxiv.org/abs/2612.02723",
+   "authors": [
+    "Cl\\'ementine Hardy Gas",
+    "Yannick Tr\\'emolet",
+    "Fran\\c{c}ois H\\'ebert",
+    "Liam Adams",
+    "F\\'abio Diniz",
+    "Steven Vahl",
+    "Thomas Aulign\\'e",
+    "Dale M. Barker"
+   ],
+   "label": "arXiv:2612.02723v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-03",
+   "summary": {
+    "one_liner": "This paper adds a generic forecast-to-observation interface to JEDI and uses it to compare two AI forecast systems (ECMWF's AIFS and NeuralGCM) with the physics-based MPAS model through observation-minus-forecast departures, without assimilating any data.",
+    "plain": "Weather forecasts are checked against what real instruments measure, such as weather balloons, aircraft, and satellites. This paper tests whether newer AI weather models can be used in the step where forecasts are combined with observations, which requires their predictions to match those measurements when converted by the same software the assimilation system uses. The authors found that for clear skies over the ocean, the AI forecasts match the observations about as well as or better than the physics-based model for most instrument types, while other differences mostly come from how the model's state is presented to the calculation (vertical levels, model top height, output frequency) and from things the models do not predict, such as cloud.",
+    "why": "Machine-learning weather models are increasingly considered for operational forecasting, and data assimilation is where forecasts become the starting point for every forecast, so this test shows which observation types these models can already support. The text reports results for one month (July 2026) and a limited set of cases, so how far they generalise is not established from this description alone.",
+    "background": "- Data assimilation: blending a forecast with new measurements to estimate the current state of the atmosphere.\n- Observation-minus-forecast (O-F) departure: the difference between what an instrument measured and what the model predicts it should measure; smaller differences mean better agreement.\n- JEDI (Joint Effort for Data assimilation Integration): a shared software framework for data assimilation.\n- Reanalysis: a gridded, historical reconstruction of the atmosphere used as a reference for checking forecasts.\n- AIFS and NeuralGCM: AI or hybrid AI-physics weather models; MPAS is a conventional physics-based model.\n- Radiosondes, aircraft reports, satellite winds and radiances: the main observation types compared.\n- Model levels vs. pressure levels: ways of dividing the atmosphere vertically in the model output.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Machine-learning weather models now forecast the atmosphere about as well as conventional physics-based models when both are compared with gridded reanalyses. Using them in data assimilation, where forecasts are combined with observations to estimate the state of the atmosphere, requires a stricter test: their forecasts must reproduce what real instruments measure when converted into the observed quantities by the same software that the assimilation system uses. We add to the Joint Effort for Data assimilation Integration (JEDI) a generic interface through which a forecast model is run while JEDI computes the simulated observations along the forecast. We use it to compare two versions of the European Centre for Medium-Range Weather Forecasts Artificial Intelligence Forecasting System (AIFS), with 13 pressure levels and 137 model levels, and the hybrid NeuralGCM model with a physics-based model, the Model for Prediction Across Scales (MPAS). Observation-minus-forecast (O-F) departures for radiosondes, aircraft, satellite winds and satellite radiances are computed over daily 30-hour forecasts in July 2026, without assimilating any observations. For cloud-free scenes over the ocean and below the stratosphere, the machine-learning forecasts are as close to or closer to the observations than the physics-based reference for most observation types, and this is not explained by a loss of forecast variability. Elsewhere, the differences come mainly from how the model state is presented to the observation calculations: the number of vertical levels, the height of the model top, how often forecast states are provided, and quantities the models do not predict, cloud in particular. The 137-level AIFS meets our screening criteria for most observation types. The results show which observations each model can already support in data assimilation and which require further development.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02227",
    "title": "Generative emulation of past and near-future climate variability",
@@ -18,12 +69,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "The paper trains a flow-matching generative model (Genevra) on an Earth System Model large ensemble to emulate joint monthly temperature and precipitation anomalies conditioned on CO2, aerosols and month, then fine-tunes it on reanalysis to correct mean and rare-event statistics.",
-    "plain": "Climate simulations are expensive to run, so they produce only a limited number of runs, which makes very rare extremes hard to estimate. This paper builds a machine-learning model that learns from existing simulation runs and then adjusts itself using real observation-based records. The authors report that after this adjustment, it matches established statistical correction methods on mean conditions, extreme-value statistics and the link between temperature and precipitation, and can generate far more simulated climate variability than the original runs provide.",
-    "why": "Estimating how often rare extremes will occur is central to climate risk planning, and cheap emulators that can produce many samples could help with that. The text does not show how well the extreme-event samples hold up in practice, and the \"unprecedented sampling\" claim rests on the authors' own evaluation, so its reliability should be judged from the full paper.",
+    "ai": true,
     "background": "- Earth System Model (ESM): a computer model of the climate system; a \"large ensemble\" is many runs of the same model with slightly different starting conditions.\n- Reanalysis: a gridded historical climate dataset that blends observations with a model.\n- Anomaly: the departure of a value from its typical (average) level for that place and month.\n- Bias correction: statistical adjustment that nudges model output toward observed statistics.\n- Extreme-value statistics: methods for describing the size and frequency of rare, high or low values.\n- Flow-matching generative model: a machine-learning method that learns to transform random noise into samples resembling a target dataset, similar in family to diffusion models.\n- Emulator: a fast statistical stand-in for a slower physical model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper trains a flow-matching generative model (Genevra) on an Earth System Model large ensemble to emulate joint monthly temperature and precipitation anomalies conditioned on CO2, aerosols and month, then fine-tunes it on reanalysis to correct mean and rare-event statistics.",
+    "plain": "Climate simulations are expensive to run, so they produce only a limited number of runs, which makes very rare extremes hard to estimate. This paper builds a machine-learning model that learns from existing simulation runs and then adjusts itself using real observation-based records. The authors report that after this adjustment, it matches established statistical correction methods on mean conditions, extreme-value statistics and the link between temperature and precipitation, and can generate far more simulated climate variability than the original runs provide.",
+    "why": "Estimating how often rare extremes will occur is central to climate risk planning, and cheap emulators that can produce many samples could help with that. The text does not show how well the extreme-event samples hold up in practice, and the \"unprecedented sampling\" claim rests on the authors' own evaluation, so its reliability should be judged from the full paper."
    },
    "abstract": "Recent climate extremes have exceeded many historical observational records. Yet, estimating changes in those extremes with Earth System Models is limited by their biases and the cost of those simulations, inherently limiting the sampling of the rarest extreme events. To address this gap, we train Genevra, a flow-matching generative model on an Earth System Model large ensemble to learn the joint distribution of monthly temperature and precipitation anomalies as a function of CO2 concentration, aerosols, and month, and fine-tune on reanalysis correcting both mean and rare-event statistics. On mean state, extreme-value statistics and temperature-precipitation dependence, the fine-tuned model performs on par with established statistical bias correction methods. Whereas these methods are limited to the number of realizations the Earth System Model provides, Genevra is able to achieve unprecedented sampling of past and future climate variability at the global scale, including the simulation of rare extreme events.",
    "source": "arxiv"
@@ -47,12 +98,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-02",
    "summary": {
-    "one_liner": "A practical, stage-by-stage checklist for weather and climate scientists to assess machine learning projects on environmental sustainability, equity and fairness, and trustworthiness and transparency, with examples drawn from existing literature.",
-    "plain": "Machine learning is now used across weather and climate science, but the ethical and environmental principles often discussed for AI are hard to apply in everyday research. This paper turns those discussions into a checklist that researchers can run through at each step of building a model. The checklist covers three areas: the energy and computing cost of a model, fairness to the people and places it affects, and whether the model can be trusted and explained.",
-    "why": "Weather and climate models inform decisions about energy, agriculture, and disaster planning, so how they are built matters beyond the science itself. The text does not report any testing of the checklist, so its practical value is untested from the abstract alone.",
+    "ai": true,
     "background": "- Machine learning (ML) / AI: computer methods that learn patterns from data rather than following hand-written physics rules alone.\n- Earth system modelling: computer simulations of the atmosphere, oceans, land, and ice, used to forecast weather and project climate.\n- Model development pipeline: the sequence of steps from choosing data and designing a model, through training and testing, to deployment.\n- Responsible AI: the idea that AI should be built with attention to its environmental cost, who benefits or is harmed, and whether people can understand and rely on it.\n- Checklist: a set of questions a practitioner asks themselves at each stage, with suggested actions.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A practical, stage-by-stage checklist for weather and climate scientists to assess machine learning projects on environmental sustainability, equity and fairness, and trustworthiness and transparency, with examples drawn from existing literature.",
+    "plain": "Machine learning is now used across weather and climate science, but the ethical and environmental principles often discussed for AI are hard to apply in everyday research. This paper turns those discussions into a checklist that researchers can run through at each step of building a model. The checklist covers three areas: the energy and computing cost of a model, fairness to the people and places it affects, and whether the model can be trusted and explained.",
+    "why": "Weather and climate models inform decisions about energy, agriculture, and disaster planning, so how they are built matters beyond the science itself. The text does not report any testing of the checklist, so its practical value is untested from the abstract alone."
    },
    "abstract": "As machine learning and artificial intelligence find their way into nearly every aspect of climate, weather, and Earth system modelling, it is worth analysing how our design decisions shape the science, the computational resources required, and the communities affected by our models. A growing body of literature discusses the ethical, equitable, green, transparent, and trustworthy implementation of ML/AI in Earth and environmental sciences, yet translating these principles into day-to-day research practice remains a challenge. Here, we distill these discussions into a practical checklist that ML/AI and Earth science practitioners can use to assess their own applications across three dimensions of responsible AI: environmental sustainability, equity and fairness, and trustworthiness and transparency. For each question, we point to concrete examples and actionable suggestions from recent literature, in order to bridge the gap between aspirational principles and the decisions researchers face at every stage of the model development pipeline.",
    "source": "arxiv"
