@@ -1,7 +1,55 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.04453",
+   "title": "Massive neutrinos meet emergent dark energy in light of DESI DR2",
+   "url": "https://arxiv.org/abs/2612.04453",
+   "authors": [
+    "Yi-Min Zhang",
+    "Tian-Nuo Li",
+    "Guo-Hong Du",
+    "Tonghua Liu",
+    "Xiaolei Li",
+    "Jing-Fei Zhang",
+    "Xin Zhang"
+   ],
+   "label": "arXiv:2612.04453v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "This paper tests how emergent dark energy models (MEDE and PEDE) change cosmological upper limits on the sum of neutrino masses, using CMB, DESI DR2 BAO and supernova data, and compares them with ΛCDM and w0waCDM.",
+    "plain": "Cosmologists want to know how heavy neutrinos are and what dark energy, the unknown cause of the universe's accelerating expansion, is doing. This paper checks whether the answer to one question depends on the model chosen for the other. Using combined cosmic background, galaxy-distribution and supernova measurements, the authors find that the neutrino mass limit shifts noticeably depending on which dark energy model is assumed.",
+    "why": "Neutrino mass limits matter for particle physics and for interpreting large-scale structure, and the paper argues that these limits are not model-independent. The reported neutrino limit for MEDE (0.131 eV versus 0.073 eV in ΛCDM) and the higher Hubble constant found for PEDE show how sensitive the results are; whether these shifts hold up depends on the data sets and analysis choices, which the summary text does not fully establish.",
+    "background": "- Dark energy: an unknown component driving the universe's accelerating expansion; models describe how its strength changes over time (the \"equation of state\").\n- ΛCDM: the standard baseline cosmological model, with a constant dark energy term.\n- w0waCDM: an extension where dark energy's equation of state changes linearly with time.\n- Phantom behavior: a dark energy state whose equation of state dips below -1.\n- Neutrino mass sum (Σmν): the combined mass of the three neutrino types, inferred indirectly from cosmological data, in electron volts (eV).\n- BAO (baryon acoustic oscillations): a fixed-length ruler imprinted in galaxy distributions, used to measure expansion history.\n- CMB: the leftover glow from the early universe.\n- Hubble constant (H0): the present expansion rate of the universe.\n- Sigma-level statements (\"statistically favored\") compare how well models fit the same data; they do not prove a model is true.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent baryon acoustic oscillation (BAO) measurements from DESI have brought new opportunities and challenges to the study of the nature of dark energy and neutrino masses. In this work, we investigate the impact of emergent dark energy models on cosmological neutrino mass constraints. By combining cosmic microwave background (CMB), DESI DR2 BAO, and supernova data, we find that the metastable emergent dark energy (MEDE) and $w_0w_a$CDM models yield very similar neutrino mass constraints owing to their similar dark energy equation-of-state evolution. For the CMB+DESI+DES-Dovekie data, the MEDE model yields an upper limit of $\\sum m_\\nu<0.131\\,\\mathrm{eV}$, relaxing the corresponding limit of $0.073\\,\\mathrm{eV}$ in $\\Lambda$CDM by approximately 79\\%. Interestingly, the phenomenologically emergent dark energy (PEDE) model yields $\\sum m_\\nu=0.142\\pm0.047\\,\\mathrm{eV}$, together with a higher Hubble constant of $H_0=71.01\\pm0.41\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$, owing to its persistent phantom behavior. We also find that the MEDE model is statistically favored over the $\\Lambda$CDM model and performs comparably to the $w_0w_a$CDM model, whereas the PEDE model provides a substantially worse fit to the observational data. Our study demonstrates that cosmological neutrino mass constraints depend on the evolution of dark energy and highlights the importance of accounting for the consistency of dark energy models with observational data when constraining neutrino masses.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04947",
+   "title": "Diagnosing dark energy in the post-DESI era: From effective dynamics to multi-probe consistency tests",
+   "url": "https://arxiv.org/abs/2612.04947",
+   "authors": [
+    "Xin Zhang"
+   ],
+   "label": "arXiv:2612.04947v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A review of post-DESI dark-energy research that treats evolving dark energy as an effective description and tests it against interacting dark-energy, modified-gravity, Hubble-tension, S8-tension and neutrino-mass constraints, with multi-probe consistency checks.",
+    "plain": "This review looks at whether the accelerating expansion of the universe is caused by a fixed \"cosmological constant\" or by something that changes over time. Recent measurements from the DESI survey, combined with cosmic microwave background and supernova data, show a moderate hint of time-varying dark energy. The authors argue this hint is not yet a firm detection, and they outline how several competing explanations and measurement problems could mimic it.",
+    "why": "Dark energy makes up most of the universe's energy content, so whether it changes over time would matter a great deal for fundamental physics. The text itself stresses that the current evidence is moderate and may reflect systematics or degeneracies, so its importance depends on how future surveys resolve those questions.",
+    "background": "- Dark energy: the unknown component driving cosmic acceleration; the simplest model is a cosmological constant (the \"LambdaCDM\" model).\n- Equation of state (w): the ratio of dark energy's pressure to its energy density; a constant w = -1 matches a cosmological constant. \"Phantom crossing\" means w moves across -1 over time.\n- Baryon acoustic oscillations (BAO): a leftover sound-wave pattern in the early universe used as a standard ruler to measure expansion history.\n- DESI: a large spectroscopic survey that measures galaxy and quasar positions to map BAO.\n- CMB and supernovae: other cosmological datasets that constrain expansion history.\n- Hubble tension and S8 tension: disagreements between early-universe and late-universe measurements of the expansion rate and of matter clustering.\n- Neutrino mass: a small mass parameter that affects structure growth and is entangled with dark-energy fits.\n- Effective description: a simplified model that captures observables without specifying the underlying physics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The recent baryon acoustic oscillation (BAO) measurements from the Dark Energy Spectroscopic Instrument (DESI) have sharpened one of the central questions in modern cosmology: whether cosmic acceleration is driven by a true cosmological constant or by new physics in the dark sector, gravity, or the early Universe. Although DESI BAO data alone remain broadly consistent with flat $\\Lambda$CDM model, their combination with cosmic microwave background (CMB) and supernova observations shows a moderate preference for an evolving dark-energy equation of state, often associated with effective phantom-crossing behavior. This preference should not be interpreted as a definitive detection of a time-varying dark-energy fluid. Rather, it exposes a broader degeneracy among late-time dynamical dark energy, dark-sector interactions, modified gravity, early-Universe sound-horizon calibration, neutrino-mass inference and residual systematics. In this review, we summarize the post-DESI status of dark-energy research, emphasizing both the significance and the limitations of the present evidence. We discuss dynamical dark energy as an effective description of the expansion history, compare it with interacting dark-energy and modified-gravity interpretations, and examine how the Hubble tension, the $S_8$ tension and cosmological neutrino-mass constraints act as joint consistency tests of the underlying framework. We further highlight the role of future geometry, growth, absolute-distance and baryon-distribution probes, together with reproducible multi-probe likelihoods, in distinguishing physical mechanisms from statistical fluctuations and residual systematics. We argue that the post-DESI era is shifting dark-energy research from parameter fitting toward multi-sector physical diagnosis.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03097",
    "title": "Phantom dark energy does not necessarily imply a Big Rip",
@@ -15,12 +63,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Using a silent-universe framework, the paper argues that shear and Weyl curvature (inhomogeneous degrees of freedom) can prevent the Big Rip singularity that a phantom dark energy equation of state (w < -1) would otherwise produce in homogeneous FLRW models.",
-    "plain": "Some dark energy models predict that, if dark energy keeps getting stronger, the universe could tear itself apart in a \"Big Rip\" in the far future. This paper asks whether that outcome is unavoidable if the universe is not perfectly smooth and uniform. The authors report that sufficiently large lumpiness, stretching and distortion of space can change the late-time behaviour and stop the runaway growth, even when dark energy is still in the \"phantom\" regime.",
-    "why": "The Big Rip is a dramatic claimed consequence of phantom dark energy, so whether it is really forced by the measured equation of state matters for how we read cosmological data. The text does not show how large the inhomogeneities must be or how likely they are in our universe, so the practical significance is uncertain.",
+    "ai": true,
     "background": "- Dark energy: the unknown component thought to drive the accelerating expansion of the universe.\n- Equation of state parameter w: the ratio of a dark energy's pressure to its energy density; w = -1 corresponds to a cosmological constant, and w < -1 is called \"phantom\".\n- FLRW model: the standard idealised model that assumes the universe is uniform and isotropic (same in every place and direction) on large scales.\n- Big Rip: a hypothetical future singularity where expansion becomes infinite in finite time, tearing apart galaxies, stars and eventually atoms.\n- Shear and Weyl curvature: measures of how space is distorted or stretched non-uniformly, which go beyond the smooth FLRW picture.\n- Silent universe: a simplified class of inhomogeneous cosmological models in which certain gravitational effects are set aside to make the equations tractable.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using a silent-universe framework, the paper argues that shear and Weyl curvature (inhomogeneous degrees of freedom) can prevent the Big Rip singularity that a phantom dark energy equation of state (w < -1) would otherwise produce in homogeneous FLRW models.",
+    "plain": "Some dark energy models predict that, if dark energy keeps getting stronger, the universe could tear itself apart in a \"Big Rip\" in the far future. This paper asks whether that outcome is unavoidable if the universe is not perfectly smooth and uniform. The authors report that sufficiently large lumpiness, stretching and distortion of space can change the late-time behaviour and stop the runaway growth, even when dark energy is still in the \"phantom\" regime.",
+    "why": "The Big Rip is a dramatic claimed consequence of phantom dark energy, so whether it is really forced by the measured equation of state matters for how we read cosmological data. The text does not show how large the inhomogeneities must be or how likely they are in our universe, so the practical significance is uncertain."
    },
    "abstract": "The possibility of a future Big Rip singularity is one of the most dramatic consequences proposed for phantom dark energy models with an equation of state parameter $w<-1$. In the standard homogeneous and isotropic Friedmann--Lema\\^{i}tre--Robertson--Walker (FLRW) framework, phantom equation of state leads to divergence of the expansion rate and the energy density of dark energy, resulting in the Big Rip. However, this conclusion relies on the assumption that the Universe remains perfectly homogeneous and isotropic at late times. In this work, we investigate whether $w<-1$ necessarily implies a Big Rip when inhomogeneous cosmic degrees of freedom are included. Using a silent-universe framework, we examine the influence of shear and Weyl curvature on the future evolution of phantom cosmologies. We find that sufficiently large inhomogeneities can alter the late-time dynamics and prevent the divergence associated with a Big Rip, even when the effective equation of state remains in the phantom regime. Our results demonstrate that measurements of $w<-1$ alone is not sufficient to determine the ultimate fate of the Universe. Instead, the occurrence of a Big Rip depends on the interplay between dark-energy dynamics and the evolution of cosmic inhomogeneities. These findings highlight the importance of going beyond homogeneous FLRW models when considering the long-term fate of phantom cosmologies.",
    "source": "arxiv"
@@ -111,12 +159,12 @@
    "primary_category": "astro-ph.IM",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "This paper describes fiberassign, the software algorithm that assigns the robotic fibers on DESI's focal plane to observable targets, and reports how it performed during the survey's Run 1a.",
-    "plain": "The paper is about the software that decides which target object each optical fiber should point at during a telescope observation. Think of it as a scheduling problem: thousands of fibers must be matched to a much larger pool of possible targets, quickly and in a repeatable way. The authors describe the algorithm and report how well it worked during the first observing run of the Dark Energy Spectroscopic Instrument.",
-    "why": "Getting the right fibers onto the right targets directly limits how much galaxy and quasar data the survey collects, which in turn affects its measurements of dark energy. The text states the algorithm is meant to be survey-independent, but it does not say how it compares with other tools or what it might be used for beyond DESI.",
+    "ai": true,
     "background": "- DESI is a spectroscopic survey: it measures the light from many galaxies and quasars to get their distances and map the large-scale structure of the universe.\n- Optical fibers are thin light guides placed on a focal plane at the telescope; each one collects light from a single target.\n- A focal plane is the surface where the light from the sky is brought into focus and where the fibers sit.\n- Fiber assignment is the matching of fibers to targets, subject to physical constraints such as fibers colliding with each other.\n- \"Deterministic\" means that the same inputs always give the same output, which makes results reproducible.\n- \"Run 1a\" refers to an early phase of the survey's observations.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This paper describes fiberassign, the software algorithm that assigns the robotic fibers on DESI's focal plane to observable targets, and reports how it performed during the survey's Run 1a.",
+    "plain": "The paper is about the software that decides which target object each optical fiber should point at during a telescope observation. Think of it as a scheduling problem: thousands of fibers must be matched to a much larger pool of possible targets, quickly and in a repeatable way. The authors describe the algorithm and report how well it worked during the first observing run of the Dark Energy Spectroscopic Instrument.",
+    "why": "Getting the right fibers onto the right targets directly limits how much galaxy and quasar data the survey collects, which in turn affects its measurements of dark energy. The text states the algorithm is meant to be survey-independent, but it does not say how it compares with other tools or what it might be used for beyond DESI."
    },
    "abstract": "We present fiberassign, the fiber-to-target assignment algorithm developed for the Dark Energy Spectroscopic Instrument (DESI). fiberassign is designed to quickly, efficiently and deterministically assign a focal plane of fibers to a subset of all potentially observable targets. fiberassign reliably handles an evolving focal plane model to generate reproducible fiber assignments for given survey and observation parameters. In this work we detail the fiberassign algorithm, which is designed to be survey-independent, and outline its use by the DESI collaboration during Run 1a. We analyze the results of this survey's fiber assignment over the course of this survey to demonstrate the effectiveness and completeness of the fiberassign algorithm, specifically in regards to the DESI science case.",
    "source": "arxiv"

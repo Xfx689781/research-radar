@@ -1,7 +1,57 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05123",
+   "title": "EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation",
+   "url": "https://arxiv.org/abs/2612.05123",
+   "authors": [
+    "Chang Liu",
+    "Yuan-Jie Dong",
+    "Rui Song",
+    "Ya-Jun Hu",
+    "Lei Sun",
+    "Jian-Qing Gao"
+   ],
+   "label": "arXiv:2612.05123v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "EduCS is a 1,456-hour Mandarin-English code-switched educational speech corpus with IPA phonetic annotations, built with a multimodal-LLM-assisted pipeline and evaluated by fine-tuning CosyVoice3 and dots.tts-soar.",
+    "plain": "The paper introduces a large collection of recorded Chinese-English classroom-style lectures, where teachers mix the two languages mid-sentence, along with written transcripts. The transcripts mark how words were actually spoken and include phonetic spellings of English words, so that speech-generating computer systems can learn to pronounce them. The authors report that models fine-tuned on this data produced clearer mixed-language speech and more accurate pronunciation than comparison models.",
+    "why": "Text-to-speech systems often stumble when two languages are mixed, which matters for language-learning and educational audio. The corpus and its evaluation sets could be useful for others building such systems, though the text gives no evidence of how well the gains transfer beyond the authors' test sets.",
+    "background": "- Code-switching: switching between two languages within one conversation or sentence.\n- Speech generation (text-to-speech, TTS): software that turns written text into spoken audio.\n- Fine-tuning: further training an existing model on a new dataset to adapt it.\n- Speaker diarization: automatically working out who is speaking when in a recording.\n- Automatic speech recognition (ASR): software that converts speech to text; used here to filter transcripts.\n- Word error rate (WER): share of words a recognizer gets wrong, used as a proxy for intelligibility.\n- IPA (International Phonetic Alphabet): a standard set of symbols for writing how sounds are pronounced.\n- Speech tokens: discrete units that represent audio so language-model-style systems can generate it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper presents EduCS, a 1,456-hour Mandarin-English code-switched educational corpus for speech generation. To process long-form teaching recordings, we develop a pipeline that combines vocal extraction, speaker diarization, context-aware annotation with a multimodal large language model, and transcript filtering based on automatic speech recognition (ASR). The resulting transcripts preserve rich punctuation, actual spoken forms, and phonetic demonstrations using International Phonetic Alphabet (IPA) annotations. Moreover, we construct EduCS-eval and EduCS-eval-IPA to assess code-switched speech generation and IPA pronunciation accuracy, respectively. To evaluate EduCS, we fine-tune CosyVoice3 with discrete speech tokens and dots.tts-soar with continuous speech representations. Experimental results show improved code-switched intelligibility and naturalness on EduCS-eval. Under matched data duration and training budgets, fine-tuning on a subset of EduCS yields lower word error rates and higher naturalness preference than fine-tuning on TALCS. Besides, models fine-tuned on EduCS achieve substantially higher IPA pronunciation accuracy on EduCS-eval-IPA than the evaluated open-source TTS models that support English phoneme input.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05293",
+   "title": "Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning",
+   "url": "https://arxiv.org/abs/2612.05293",
+   "authors": [
+    "Xu Li",
+    "Yanglin Zhang",
+    "Mingdong Yu",
+    "Zhizheng Wu"
+   ],
+   "label": "arXiv:2612.05293v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A streaming generative target speaker extraction system that first transcribes the target speaker chunk by chunk with a target-speaker ASR model, then resynthesizes their speech with a codec language model conditioned on the text and semantic features.",
+    "plain": "The paper addresses how to pull one person's voice out of a recording where several people talk at once, while doing it live as audio arrives rather than after the whole clip is available. Earlier live versions became hard to understand and sounded worse when they only saw short pieces of audio. The authors' approach first writes down what the target speaker says in short chunks, then regenerates clean speech from that text plus the mixed audio.",
+    "why": "Real-time separation of a single voice matters for things like hearing aids, calls, and meeting transcription, where waiting for the full recording is not an option. The text states that the method beats prior streaming generative systems on intelligibility at every chunk size tested on Libri2Mix, with perceptual quality close to offline generative models; how well this carries over to real-world conditions is not shown in the given text.",
+    "background": "- Target speaker extraction (TSE): isolating one named or cued speaker from a mixture of voices.\n- Streaming: processing audio in small consecutive chunks as it arrives, instead of the whole file at once.\n- Chunk size: the length of each audio piece processed at a time (here 80 ms to 2 s); smaller chunks mean less context and lower delay.\n- Automatic speech recognition (ASR): software that turns speech into text; target-speaker ASR transcribes only the chosen speaker.\n- Codec language model: a model that generates compressed audio tokens, similar to how language models generate words, then decoded into sound.\n- Intelligibility and perceptual quality: how easily words can be understood, and how natural the audio sounds to listeners.\n- Libri2Mix: a standard benchmark of mixed two-speaker audio built from audiobook recordings.\n- First-packet latency: the delay before the first output audio appears.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Generative models have advanced target speaker extraction (TSE), but most condition on the entire input speech and are unsuitable for streaming. With limited context, existing streaming TSE models lose intelligibility and perceptual quality as the chunk shrinks. We propose a streaming generative TSE architecture that integrates target-speaker automatic speech recognition (TS-ASR) to provide reliable semantic conditioning. A TS-ASR model transcribes the target speaker chunk by chunk, and a codec language model generates the target speech frame by frame from the recognized text, target-aware semantic features of the TS-ASR model, and mixture codec tokens. A single model supports chunk sizes from 80 ms to 2 s and offline inference. On Libri2Mix, it outperforms prior streaming generative TSE in intelligibility at every chunk size, with perceptual quality comparable to offline generative models, and runs in real time with low first-packet latency on one GPU. Our code and models are available at https://github.com/AmphionTeam/Listen-Then-Resynthesize.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03556",
    "title": "Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech",
@@ -18,12 +68,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A CPU-friendly streaming speech recognizer for dysarthric (motor-speech-impaired) speech, built on a fine-tuned causal Zipformer transducer with INT8 ONNX export, reporting leaderboard results on the SAPC2 Track 2 challenge plus a perceptual-clarity analysis and a small CNN-GRU prototype.",
-    "plain": "This paper describes a speech-to-text system designed to transcribe real-time speech from people whose speech is hard to understand because of muscle or nerve conditions affecting articulation. The authors fine-tuned a small model so it can run live on an ordinary computer processor, and reported that it beat a stated baseline on an official test set. They also found that transcription errors tracked how clear listeners judged the speech to be, perhaps even more than the medical cause of the speech difficulty.",
-    "why": "Speech recognition that works for atypical speakers and runs on ordinary hardware could make voice-based tools more accessible. The finding that clarity to listeners predicts errors at least as well as medical diagnosis is a useful angle for evaluating such systems, though the results come from one challenge and a 100-recording local subset, so generality is unclear.",
+    "ai": true,
     "background": "- Streaming ASR: software that transcribes speech as it arrives, in small chunks, rather than after the whole recording.\n- Dysarthria: slurred or hard-to-follow speech caused by neurological or muscular conditions.\n- Zipformer / transducer: a neural network architecture commonly used for speech recognition.\n- CER / WER: character and word error rates; lower is better.\n- Greedy vs. beam search: fast single-best decoding versus keeping several candidate transcriptions to choose from, which is slower but often more accurate.\n- INT8 / ONNX: compressing numbers to 8-bit integers and using a portable model format to speed up inference on CPUs.\n- Latency (first-token, last-token): how long the system takes to start and finish producing output.\n- SpecAugment: a training technique that masks parts of the audio spectrogram to improve robustness.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A CPU-friendly streaming speech recognizer for dysarthric (motor-speech-impaired) speech, built on a fine-tuned causal Zipformer transducer with INT8 ONNX export, reporting leaderboard results on the SAPC2 Track 2 challenge plus a perceptual-clarity analysis and a small CNN-GRU prototype.",
+    "plain": "This paper describes a speech-to-text system designed to transcribe real-time speech from people whose speech is hard to understand because of muscle or nerve conditions affecting articulation. The authors fine-tuned a small model so it can run live on an ordinary computer processor, and reported that it beat a stated baseline on an official test set. They also found that transcription errors tracked how clear listeners judged the speech to be, perhaps even more than the medical cause of the speech difficulty.",
+    "why": "Speech recognition that works for atypical speakers and runs on ordinary hardware could make voice-based tools more accessible. The finding that clarity to listeners predicts errors at least as well as medical diagnosis is a useful angle for evaluating such systems, though the results come from one challenge and a 100-recording local subset, so generality is unclear."
    },
    "abstract": "Real-time dysarthric speech recognition is difficult because articulation varies widely across speakers while streaming systems must run under strict CPU latency limits. We present our Track 2 (Streaming ASR) system for the Speech Accessibility Project Challenge 2 (SAPC2). We fine-tuned a 66.1M-parameter causal Zipformer transducer on the SAPC2 training set, supplemented with TORGO recordings and 41,850 synthetic utterances from Qwen and Kokoro TTS. Training used randomized causal chunk sizes, SpecAugment, and acoustic perturbations. We also expanded the vocabulary from 500 to 510 tokens to emit digits directly while keeping the original token IDs intact. For CPU deployment, we exported the model to mixed-precision INT8 ONNX and streamed 100-ms audio chunks through sherpa-onnx. On the official Test1 leaderboard, our greedy model reached 22.18% CER and 31.73% WER, beating the 34.59% CER baseline, with a 1.38 s median stable first-token latency and 117 ms last-token delay. On a 100-recording local subset, 4-path beam search further lowered WER to 19.47% (12.59% CER). Perceptual annotations of 437 samples show that recognition errors track perceived speech clarity (19.30% WER on clear vs. 57.28% on unclear speech) at least as strongly as medical etiology. Finally, we introduce Cadrate ASR, a 2.70M-parameter dual-rate CNN-GRU prototype that cuts CPU compute time below Zipformer, highlighting the trade-off between raw inference speed and recognition accuracy.",
    "source": "arxiv"
@@ -43,12 +93,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Swarlekha adapts the pretrained Chatterbox text-to-speech model to Nepali using a custom Devanagari tokenizer and rank-8 low-rank adaptation of its speech-token predictor, with zero-shot voice cloning and a web demo.",
-    "plain": "This paper describes how a team took an existing speech-generation system, trained mainly for English, and adjusted it so it can read Nepali aloud and copy a speaker's voice from a short sample. They used publicly available Nepali recordings and transcripts from OpenSLR and trained for over 60 hours on limited hardware. A listening test with 30 usable responses gave an average naturalness-style score of 4.09 out of 5.",
-    "why": "It is a concrete example of how small languages with little labeled speech data might get usable voice synthesis by building on existing pretrained models rather than training from scratch. The text is a single project report with a small listening test, so its results show feasibility rather than a general advance, and the authors themselves flag reference-audio quality, pronunciation, and reproducibility of evaluation as open issues.",
+    "ai": true,
     "background": "- Text-to-speech (TTS): software that turns written text into spoken audio.\n- Zero-shot voice cloning: producing speech in a voice from a short reference clip, without retraining for that speaker.\n- Pretrained model: a system already trained on large data that can be reused and adapted.\n- Tokenizer (byte-pair): splits text into smaller units the model can process; a Devanagari tokenizer is built for the Nepali script.\n- Low-rank adaptation (LoRA): a cheap way to fine-tune only a small set of added parameters instead of the whole model; rank-8 sets the size of those additions.\n- Speech tokens: discrete units that represent sound, which the model predicts before a vocoder converts them to audio.\n- Vocoder: the component that turns predicted speech representations into an audible waveform.\n- Mean opinion score (MOS): a 1-to-5 human rating scale where higher means better.\n- Fundamental frequency (F0) / pitch: the main pitch of a voice; RMSE measures average error in Hz.\n- Cosine similarity: a score of how close two speaker embeddings are; 1 is identical.\n- FP16 and gradient accumulation: techniques to save memory and train with limited hardware.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Swarlekha adapts the pretrained Chatterbox text-to-speech model to Nepali using a custom Devanagari tokenizer and rank-8 low-rank adaptation of its speech-token predictor, with zero-shot voice cloning and a web demo.",
+    "plain": "This paper describes how a team took an existing speech-generation system, trained mainly for English, and adjusted it so it can read Nepali aloud and copy a speaker's voice from a short sample. They used publicly available Nepali recordings and transcripts from OpenSLR and trained for over 60 hours on limited hardware. A listening test with 30 usable responses gave an average naturalness-style score of 4.09 out of 5.",
+    "why": "It is a concrete example of how small languages with little labeled speech data might get usable voice synthesis by building on existing pretrained models rather than training from scratch. The text is a single project report with a small listening test, so its results show feasibility rather than a general advance, and the authors themselves flag reference-audio quality, pronunciation, and reproducibility of evaluation as open issues."
    },
    "abstract": "Pretrained speech synthesis models offer a practical foundation for extending text-to-speech (TTS) to languages with limited paired speech and training resources. We present Swarlekha, a Nepali adaptation of Resemble AI's Chatterbox that combines a custom Devanagari byte-pair tokenizer with rank-8 low-rank adaptation of its T3 speech-token predictor. The speaker encoder, acoustic generator, and vocoder retain their pretrained weights. Corpus preparation uses publicly available Nepali audio and the accompanying transcriptions from OpenSLR, with audio standardization, voice activity detection, segmentation, and manifest construction. The training and validation splits contain 9,213 and 484 utterances, respectively, with mean durations of 3.52 and 3.55 seconds. Training uses FP16, a microbatch size of one, and 16-step gradient accumulation. The run exceeds 60 hours and ends at 35,900 of 50,000 planned steps, with the best validation loss of 2.1919 obtained at step 35,000. A listening evaluation with 30 usable responses yields a composite mean opinion score of 4.09/5 across naturalness, pronunciation, audio quality, and speaker similarity. Objective evaluation yields speaker embedding cosine similarity of 0.92, fundamental-frequency RMSE of 6.68 Hz, and pitch correlation of 0.93. A web application integrates Nepali and English synthesis pathways with reference-audio input, progress updates, playback, and download. The findings support the practical feasibility of adapting a pretrained speech-token pipeline for Nepali under constrained compute, while highlighting reference quality, pronunciation, and evaluation reproducibility as priorities for further work.",
    "source": "arxiv"

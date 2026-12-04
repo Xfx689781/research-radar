@@ -1,7 +1,54 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05135",
+   "title": "Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC",
+   "url": "https://arxiv.org/abs/2612.05135",
+   "authors": [
+    "Matin Motavali-Bashi",
+    "Omid Rezaei",
+    "Mohammad Mahdi Naghsh",
+    "Seyed Mohammad Karbasi"
+   ],
+   "label": "arXiv:2612.05135v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper designs a set of constant-modulus MIMO waveforms for joint radar sensing and multiuser downlink communication, minimizing complementary-set peak sidelobe level under symbol-level constructive interference constraints via an ℓp-norm approximation and a majorization-minimization algorithm.",
+    "plain": "Modern wireless systems are being built to do two jobs at once: send data to several users and also use radio echoes to sense nearby objects, like a radar. This paper designs the transmitted signals so that the radar part produces fewer false \"ghost\" echoes (sidelobes), while the users still receive their data reliably. The authors report that a complementary-set design reduces these sidelobes substantially and show the trade-off between radar clarity and communication reliability in numerical tests.",
+    "why": "Sharing one set of waveforms between sensing and communication is a central idea in integrated sensing and communication (ISAC) for future wireless and vehicular networks, so reducing radar sidelobes without hurting data delivery is a practical design concern. The text reports only simulation results, so its real-world impact is not yet clear.",
+    "background": "- Radar sidelobes: weak false peaks in a radar's response that can hide or mimic real targets; lower peak sidelobe level (PSL) is better.\n- Complementary sequences: groups of signals whose correlation side-effects cancel out when summed across the set, which suppresses sidelobes.\n- MIMO: multiple transmit and receive antennas, letting signals be shaped in space as well as time.\n- Constant-modulus (unimodular) waveforms: signals whose amplitude stays fixed, so only phase is chosen; this suits power-efficient hardware.\n- Constructive interference (CI): designing transmitted symbols so that interference from multiple antennas adds up helpfully at each user's receiver.\n- Majorization-minimization (MM): an iterative optimization method that repeatedly minimizes a simpler upper bound on a hard objective.\n- Nonconvex problem: an optimization problem with many local optima, so solvers can only find good, not guaranteed best, solutions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper investigates peak sidelobe level (PSL) minimization for multiuser multiple-input multiple-output (MIMO) integrated sensing and communication (ISAC) systems using complementary sets of sequences (CSS). A set of constant-modulus MIMO waveforms is jointly designed for radar sensing and downlink data transmission. Specifically, the radar criterion combines the aperiodic correlation functions across consecutive pulses to exploit complementary sidelobe cancellation while accounting for both auto- and cross-correlations among the transmitted waveforms. Meanwhile, symbol-level constructive interference (CI) is incorporated to satisfy the communication requirements of multiple users. These requirements are jointly captured in a nonconvex waveform-design problem, which is addressed using an $\\ell_p$-norm approximation of the complementary PSL, a squared-hinge penalty for CI constraint violations, and a majorization-minimization (MM) algorithm with closed-form updates of the unimodular waveform elements. Numerical results demonstrate substantial PSL reduction through complementary sidelobe cancellation and characterize the trade-off between radar sidelobe suppression and communication reliability.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05786",
+   "title": "Detection-Aware Beam Scheduling for Multi-Target Tracking in Phased-Array Radar Using Whittle-Index-Initialized Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.05786",
+   "authors": [
+    "Riajul Karim Chowdhury",
+    "Ahnaf Rashid Olee",
+    "Md. Asiful Islam"
+   ],
+   "label": "arXiv:2612.05786v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A detection-aware Whittle-index scheduler for single-beam phased-array radar dwell selection, with a permutation-equivariant set-attention policy initialized by imitation of the index and refined by PPO, evaluated in receiver-level and extended radar simulations.",
+    "plain": "A radar that follows several moving targets with one narrow beam can only look at one of them at a time, so it has to decide which track to update next. If it points at a target that is weakly lit, far away, or poorly located, the look fails, and enough failures cause the track to be lost. The paper proposes a way to choose these looks by estimating each look's chance of success and then uses a learning method to improve on that rule; in its simulations the learned scheduler kept more targets tracked than the index rule did.",
+    "why": "Deciding which target to look at with a limited sensor is a general resource-allocation problem, so the approach may be relevant beyond radar. The text reports simulation results only, with no hardware tests, so how well the gain carries over to real systems is not established.",
+    "background": "- Phased-array radar: a flat antenna that steers its beam electronically, so it can point at only one direction per dwell (a short look).\n- Track: the running estimate of a target's position and speed, with an uncertainty (covariance) attached.\n- Multi-armed bandit: a decision problem where you repeatedly pick one of several options that change over time; a \"restless\" version lets unchosen options keep changing.\n- Whittle index: a per-target priority score used to approximate the best schedule for restless bandits.\n- Monopulse: a method that estimates how far off-center a target is from the difference between received signals in several sub-beams.\n- Reinforcement learning and PPO (proximal policy optimization): training a decision policy from reward by trial and error; imitation means first copying an existing rule.\n- Permutation-equivariant set attention: a neural network whose output does not depend on the order in which targets are listed, and which lets targets inform one another.\n- Swerling I, clutter, data association, mutual coupling: standard radar-model features describing target fluctuation, background echoes, matching measurements to tracks, and antenna-element interference.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A single-beam phased-array radar that tracks multiple targets must select one track to update at each dwell. A dwell may fail when the target lies in a low-gain direction, is at long range, or is poorly localized by its track, and repeated failures cause the track to be lost. We formulate dwell scheduling as a restless multi-armed bandit and derive a detection-aware Whittle index, in which the success probability of each dwell is computed from the element pattern, the radar equation, the monopulse pointing error implied by the track covariance, and the detector; indexability is verified numerically. We then initialize a permutation-equivariant set-attention scheduler by imitation of the index and refine it with proximal policy optimization (PPO). All schedulers are evaluated in a receiver-level simulation with in-phase and quadrature (I/Q) monopulse measurements, and in a second scenario that adds range-Doppler processing, clutter, data association, Swerling I targets, and mutual coupling. With 16 targets, the set-attention scheduler loses 20% fewer tracks than the detection-aware index, and all 15 policies trained for 12-20 targets hold more targets in track than the index. In the second scenario with 16 targets, it holds 0.25 more targets than the index. Neither per-track networks nor rollout on the index reproduces this gain, which indicates that it arises from interactions between tracks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02994",
    "title": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems",
@@ -20,12 +67,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A diffusion-model-enhanced receiver that jointly estimates channels and detects data in asynchronous cell-free massive MIMO uplinks, exploiting delay-angle sparsity and unfolded into a trainable layer-wise architecture.",
-    "plain": "Wireless networks often use many distributed antennas (access points) that work together to receive signals from phones or devices. Because these antennas sit in different places, their signals arrive at slightly different times, which makes it hard to tell what channel the signal travelled through and what data was sent. This paper proposes a receiver that estimates the channel and decodes the data together, using both known physical patterns and statistics learned by a generative AI method called diffusion.",
-    "why": "Reliable uplink reception is a practical bottleneck for cell-free networks, which are a candidate design for future wireless systems. The paper reports that its receiver beats representative baselines in simulations, but the text gives no further detail on the size or conditions of that gain, so its practical significance is not yet established.",
+    "ai": true,
     "background": "- Massive MIMO: using many antennas at once to send and receive more data.\n- Cell-free architecture: many distributed access points cooperate instead of one large base station per cell.\n- Asynchronous propagation: signals from different access points arrive at different times.\n- Channel estimation: working out how a signal was distorted on its path.\n- Data detection: recovering the transmitted bits from the received signal.\n- Sparsity in the delay-angle domain: the channel is dominated by a few paths, which can be exploited.\n- Diffusion models: a class of generative AI that learns to produce realistic samples; here used as a learned prior on channel statistics.\n- Algorithm unfolding: turning an iterative algorithm into a fixed number of trainable network layers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A diffusion-model-enhanced receiver that jointly estimates channels and detects data in asynchronous cell-free massive MIMO uplinks, exploiting delay-angle sparsity and unfolded into a trainable layer-wise architecture.",
+    "plain": "Wireless networks often use many distributed antennas (access points) that work together to receive signals from phones or devices. Because these antennas sit in different places, their signals arrive at slightly different times, which makes it hard to tell what channel the signal travelled through and what data was sent. This paper proposes a receiver that estimates the channel and decodes the data together, using both known physical patterns and statistics learned by a generative AI method called diffusion.",
+    "why": "Reliable uplink reception is a practical bottleneck for cell-free networks, which are a candidate design for future wireless systems. The paper reports that its receiver beats representative baselines in simulations, but the text gives no further detail on the size or conditions of that gain, so its practical significance is not yet established."
    },
    "abstract": "Cell-free massive multiple-input multiple-output (CF-mMIMO) is a promising architecture for future wireless networks, offering improved spectral efficiency through distributed access point (AP) cooperation. However, asynchronous propagation across geographically distributed APs makes reliable uplink reception challenging. This paper investigates joint channel estimation and data detection (JCD) for asynchronous CF-mMIMO systems. By exploiting delay--angle domain sparsity, we develop a diffusion-enhanced JCD receiver framework that combines model-driven analytic priors with data-driven diffusion priors to exploit explicit channel sparsity and learned channel statistics. For efficient implementation, the resulting iterative JCD receiver is unfolded into a trainable architecture with layer-wise adaptive prior fusion. Simulation results show that the proposed receiver outperforms representative baselines in both channel estimation and data detection.",
    "source": "arxiv"
@@ -42,12 +89,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes a multi-conditional Wasserstein GAN with gradient penalty (G2AN) that generates synthetic vertical ground reaction force gait signals conditioned on Hoehn & Yahr severity stage, and tests these as augmentation for Parkinson's disease detection and severity staging on a very small dataset.",
-    "plain": "Gait sensors record how forces change under a person's feet as they walk, and these recordings can help spot Parkinson's disease, but there are very few labelled examples. The authors built a computer model that invents realistic fake walking recordings for each disease severity stage, then added these to the real data to train classifiers. They report that this raised binary detection accuracy from 65% to 85% and four-stage severity accuracy from 32% to 76%.",
-    "why": "Small medical datasets limit how well AI tools can be trained, so a way to expand them could matter for monitoring progressive neurological conditions. The text reports gains mainly on the most under-represented severity class, but it does not show how well these results hold on larger or independent datasets, so the practical value remains unclear.",
+    "ai": true,
     "background": "- Gait analysis: measuring how a person walks, here via vertical ground reaction force (the upward push of the ground under each foot).\n- Parkinson's disease: a progressive brain disorder affecting movement; the Hoehn & Yahr scale grades its severity in stages.\n- Data augmentation: creating extra artificial training examples to make a small dataset go further.\n- Generative adversarial network (GAN): two neural networks, one generating fake samples and one judging them, trained against each other.\n- Wasserstein GAN with gradient penalty: a more stable GAN training variant that measures how different real and fake distributions are.\n- Conditional generation: the generator is told a label (here, severity stage) so it produces samples of that class.\n- Classification accuracy: the share of test cases labelled correctly; binary means two classes, four-class means four.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a multi-conditional Wasserstein GAN with gradient penalty (G2AN) that generates synthetic vertical ground reaction force gait signals conditioned on Hoehn & Yahr severity stage, and tests these as augmentation for Parkinson's disease detection and severity staging on a very small dataset.",
+    "plain": "Gait sensors record how forces change under a person's feet as they walk, and these recordings can help spot Parkinson's disease, but there are very few labelled examples. The authors built a computer model that invents realistic fake walking recordings for each disease severity stage, then added these to the real data to train classifiers. They report that this raised binary detection accuracy from 65% to 85% and four-stage severity accuracy from 32% to 76%.",
+    "why": "Small medical datasets limit how well AI tools can be trained, so a way to expand them could matter for monitoring progressive neurological conditions. The text reports gains mainly on the most under-represented severity class, but it does not show how well these results hold on larger or independent datasets, so the practical value remains unclear."
    },
    "abstract": "The artificial intelligence introduction to signal processing is constrained by the scarcity of labelled data, particularly for gait analysis which has a great impact in bio-measurement and progressive neurological conditions such as Parkinson's disease. Synthetic data augmentation, in which artificial training samples are generated to expand the effective dataset, offers a route around this constraint. This study develops a novel gait multi-conditional Wasserstein generative adversarial network (G2AN) with gradient penalty to generate synthetic vertical ground reaction force gait signals conditioned on Hoehn & Yahr severity stage and evaluate them as augmentation for downstream Parkinson's disease classification. Synthetic-data augmentation raised binary Parkinson's disease detection accuracy from 65% to 85% and four-class severity staging accuracy from 32% to 76%, with the largest gains observed on the most under-represented severity class. The approach suggests that generative augmentation may offer a tractable route to improving severity classification on extremely small gait datasets.",
    "source": "arxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.04749",
+   "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
+   "url": "https://arxiv.org/abs/2612.04749",
+   "authors": [
+    "Rachid Ouyed (Department of Physics",
+    "Astronomy",
+    "University of Calgary",
+    "Alberta",
+    "Canada)"
+   ],
+   "label": "arXiv:2612.04749v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A proposal that the most active repeating fast radio bursts come from \"QCD magnetars\" (hybrid neutron stars whose cores convert to quark matter and release magnetic bubbles), tested against CHIME/FRB Catalog 2 energies and widths and FAST data on FRB 20240114A.",
+    "plain": "Fast radio bursts are millisecond flashes of radio waves from distant space, and some sources repeat. This paper proposes that the most active repeaters are old neutron stars whose cores have turned into quark matter, which releases magnetic \"bubbles\" that produce the flashes. The authors report that a model with five parameters reproduces the energies and widths of CHIME catalog bursts and the durations of many FAST bursts, within stated tolerances.",
+    "why": "It offers a single explanation for three puzzling traits of active repeaters: no detectable spin period, energies rarely above about 10^42 erg, and locations far from star formation. Whether it is right depends on the fits and predictions being tested against new data, and the text alone does not show how well alternative models fare.",
+    "background": "- Fast radio bursts (FRBs): brief, bright radio flashes from outside our galaxy; some repeat.\n- Neutron star: the dense remnant of a massive star that has exploded; roughly city-sized and extremely magnetic.\n- Magnetar: a neutron star with an unusually strong magnetic field, around 10^14 to 10^15 gauss in standard models; this paper proposes about 10^17 G in the core.\n- Quark matter / hybrid star: a neutron star whose core is converted to deconstructed quarks, a denser state of matter.\n- Spin period: how long the star takes to rotate once; periodic arrival times would reveal it.\n- Erg: a unit of energy; 10^42 erg is far more than the Sun emits in a second.\n- Fluence: total energy received per unit area from a burst.\n- CHIME/FRB and FAST: radio telescopes (Canada and China) that detect and monitor these bursts.\n- Polar cap: the region around a magnetic pole of a spinning star where emission is launched.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The most active repeating fast radio bursts (FRBs) show no spin period, burst energies rarely exceed 10^42 erg, and some sources lie far from star formation. We trace all three to a QCD magnetar: the hybrid star left when a massive neutron star's core converts to quark matter, up to tens of millions of years after birth. Classical magnetars get their field when the neutron star forms, in a supernova or a merger; here an isolated neutron star gains one long after its birth, when its core converts to a ferromagnetic quark phase. That core has a ~10^17 G field and holds ~10^49 erg, shed as magnetic bubbles. These surface in the polar cap with radii near 15 cm, and a group ringing together yields the FRB. Bubble size sets the frequency and bubble number the energy, so energies have a ceiling, a few times 10^41 erg near 1 GHz, at all durations. In some stars internal dissipation aligns magnetic and spin axes, and an observer on that axis sees bursts at every rotational phase, with no spin period in arrival times or, mostly, position angles. With five parameters the model reproduces the energies and brightest fluences of CHIME/FRB Catalog 2, and its median width within 30%. If the bubbles that surface together ring in step, like an antenna array, distances match, 5.6% of sources repeat (2.3% observed), and durations fit 11,553 FAST bursts of FRB 20240114A within a factor of three. A discharge cycle of the core surface can give FRB 20180916B's windows. Once the crust seals the polar cap, the star is an X-ray-bright magnetar like SGR 1935+2154 (FRB 200428). We predict bursts without bright X-rays, spin periods of 0.4-2 s in ordinary repeaters, and windows that open first at high frequency.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05387",
+   "title": "On the Position of Radio Pulsars with High-Energy Emission in the $\\dot{P}$--$P$ Diagram and Their Evolution",
+   "url": "https://arxiv.org/abs/2612.05387",
+   "authors": [
+    "I. F. Malov",
+    "M. A. Timirkeeva"
+   ],
+   "label": "arXiv:2612.05387v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Analysis of where radio pulsars with detected high-energy (gamma-ray) emission sit on the period–period-derivative diagram relative to the gamma-ray death line, and whether magnetic-dipole spin-down or additional ohmic losses are needed to explain their slowdown.",
+    "plain": "Pulsars are rapidly spinning dead stars that sweep beams of radio waves and sometimes high-energy radiation across space. This paper checks where a set of these pulsars, which also emit high-energy light, fall on a standard chart that plots how fast each one spins against how quickly it is slowing down. Most lie where simple models predict, except seven that behave oddly; the authors argue that the slowdown of very fast and very slow pulsars needs an extra energy-loss term from electric currents in the star's magnetic environment.",
+    "why": "The chart is a basic tool for estimating a pulsar's age and magnetic field, so whether simple models hold across pulsar classes affects how those estimates are trusted. The claim that extra ohmic losses are needed for millisecond and long-period pulsars is a proposal from this text; the text does not show how strongly the data constrain it.",
+    "background": "- Pulsar: a rapidly rotating neutron star left after a supernova, emitting beams of radiation.\n- Spin period P and its rate of change (period derivative, P-dot): together they indicate a pulsar's magnetic field strength and age.\n- P-dot–P diagram: a log-scale chart of pulsars; their positions reveal evolutionary tracks.\n- Death line: a boundary on the chart below which a pulsar is assumed too weak to produce detectable high-energy emission.\n- Magnetic dipole radiation model: the standard assumption that spin-down comes from radiation of a magnetic dipole.\n- Ohmic losses: energy dissipated by electric currents flowing through the star's magnetosphere, analogous to resistive heating in a wire.\n- Millisecond pulsars: very fast-spinning, old pulsars; long-period pulsars spin slowly.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The positions of radio pulsars with detected high-energy emission in the $\\dot{P}$--$P$ diagram have been analyzed. With the exception of seven objects exhibiting presumably anomalous evolutionary behavior, all pulsars in the sample lie above the death line calculated for gamma-ray pulsars. It is shown that the rotational spin-down of pulsars with periods $30\\,\\mathrm{ms} < P < 100\\,\\mathrm{ms}$ can be described within the conventional magnetic dipole radiation model. To explain the spin-down of millisecond and long-period pulsars, ohmic losses associated with electromagnetic fields and currents in the neutron star magnetosphere must be taken into account.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04229",
    "title": "Spectral signatures of local sources in the secondary cosmic ray fluxes",
@@ -16,12 +63,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes that spectral features in primary and secondary cosmic-ray fluxes up to the knee energy may be imprints of a few nearby sources tied to known Solar-neighborhood star formation.",
-    "plain": "Cosmic rays are high-energy particles that strike Earth from space. This paper asks whether the shape of their energy spectrum near us carries fingerprints of a few specific nearby sources, if the particles spread through the Galaxy slowly. The authors study how several known local sources would imprint features on both the original (primary) and the newly created (secondary) particles.",
-    "why": "If correct, bumps in the measured cosmic-ray spectrum could be linked to particular nearby star-forming regions, which would connect cosmic-ray measurements to specific astrophysical objects. The text alone does not show how strong or unique these signatures are, so the link should be treated as a proposal rather than an established result.",
+    "ai": true,
     "background": "- Cosmic rays: charged particles (mostly protons and atomic nuclei) arriving from space, with energies spanning many orders of magnitude.\n- Primary vs. secondary cosmic rays: primaries come directly from sources; secondaries are lighter particles produced when primaries collide with interstellar gas.\n- Spectrum: how the number of particles varies with energy; features are kinks or bumps in this curve.\n- Cosmic-ray knee: an energy (around the petaelectronvolt scale) where the spectrum steepens.\n- Diffusion: the random wandering of charged particles through the Galaxy's magnetic fields; slow diffusion means nearby sources dominate the local flux.\n- Star formation activity: regions where many massive stars form and later die, often producing supernovae that accelerate cosmic rays.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes that spectral features in primary and secondary cosmic-ray fluxes up to the knee energy may be imprints of a few nearby sources tied to known Solar-neighborhood star formation.",
+    "plain": "Cosmic rays are high-energy particles that strike Earth from space. This paper asks whether the shape of their energy spectrum near us carries fingerprints of a few specific nearby sources, if the particles spread through the Galaxy slowly. The authors study how several known local sources would imprint features on both the original (primary) and the newly created (secondary) particles.",
+    "why": "If correct, bumps in the measured cosmic-ray spectrum could be linked to particular nearby star-forming regions, which would connect cosmic-ray measurements to specific astrophysical objects. The text alone does not show how strong or unique these signatures are, so the link should be treated as a proposal rather than an established result."
    },
    "abstract": "The locally observed cosmic ray (CR) flux may be composed of the contributions from only a small number of sources, if CRs diffuse slowly in the local Galactic disk. In this case, individual nearby sources leave an identifiable imprint on the spectra of the primary and secondary CR components. These traces, in the form of spectral features, carry information on the source properties, such as their age, distance, and elemental composition. We study the imprints of several known local sources on the primary and secondary CR spectra and propose that the observed spectral features up to the energy of the CR knee can be interpreted as signatures of known star formation activity in the Solar neighborhood.",
    "source": "arxiv"
@@ -43,12 +90,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper shows that the Hubble constant and the diffuse baryon density can be separated using fast radio burst dispersion measures plus a calibrated characteristic energy of the FRB energy distribution, applied to CHIME/FRB Catalog II data.",
-    "plain": "Fast radio bursts are brief, very bright flashes of radio waves from distant space. The radio signal is slowed by free electrons along its path, and the amount of that slowing (the dispersion measure) grows with distance, but it depends on two unknowns that cannot be told apart from this alone: how fast the universe expands and how much ordinary matter is spread between galaxies. The authors show that adding the energy distribution of the bursts, once one characteristic energy is pinned down independently, lets the two be separated, and they report measured values from 1893 bursts with 125 localized ones.",
-    "why": "The Hubble constant is a central quantity in cosmology, and current measurements disagree with one another, so an independent route to it is of interest. The result is conditional: the H0 value quoted depends on assuming a value for the energy scale that the paper does not itself determine, and the uncertainties given are statistical only.",
+    "ai": true,
     "background": "- Hubble constant (H0): the present expansion rate of the universe, in km/s per megaparsec.\n- Fast radio burst (FRB): a millisecond-long radio flash from beyond our galaxy, of unclear origin.\n- Dispersion measure (DM): the total free-electron content along a signal's path; it rises with distance.\n- Baryon density (ω_b f_d): the amount of ordinary matter, and the fraction of it lying in diffuse gas between galaxies.\n- Redshift: a measure of how much a source's light is stretched by cosmic expansion, used as a distance proxy.\n- Localized FRB: a burst whose host galaxy has been identified, so its redshift is known.\n- Energy scale E*: the characteristic energy in the FRB energy distribution; the paper proposes calibrating it using galaxy distances, similar to how Type Ia supernovae are used.\n- Degeneracy: two parameters that produce the same observable, so data alone cannot separate them.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the Hubble constant and the diffuse baryon density can be separated using fast radio burst dispersion measures plus a calibrated characteristic energy of the FRB energy distribution, applied to CHIME/FRB Catalog II data.",
+    "plain": "Fast radio bursts are brief, very bright flashes of radio waves from distant space. The radio signal is slowed by free electrons along its path, and the amount of that slowing (the dispersion measure) grows with distance, but it depends on two unknowns that cannot be told apart from this alone: how fast the universe expands and how much ordinary matter is spread between galaxies. The authors show that adding the energy distribution of the bursts, once one characteristic energy is pinned down independently, lets the two be separated, and they report measured values from 1893 bursts with 125 localized ones.",
+    "why": "The Hubble constant is a central quantity in cosmology, and current measurements disagree with one another, so an independent route to it is of interest. The result is conditional: the H0 value quoted depends on assuming a value for the energy scale that the paper does not itself determine, and the uncertainties given are statistical only."
    },
    "abstract": "Fast radio bursts (FRBs) are a promising probe of the Hubble constant ($H_0$) and the diffuse baryon density ($\\omega_{\\rm b}f_d$), but the two are fully degenerate in the dispersion measure (DM)-redshift relation. In this work, we show that this degeneracy can be broken by using the characteristic energy $E_*$ of the FRB energy distribution. Jointly modeling the DM and isotropic-equivalent energy distributions of unlocalized FRBs, together with the DM measurements of localized FRBs, allows us to determine the combinations $\\omega_{\\rm b}f_d/h$ and $\\lg E_*+2\\lg h$. Once $E_*$ is calibrated independently of $H_0$, these combinations can be inverted to yield $H_0$ and $\\omega_{\\rm b}f_d$ simultaneously. Applying this framework to 1893 non-repeating FRBs from CHIME/FRB Catalog II and 125 localized FRBs, we measure $\\omega_{\\rm b}f_d/h=0.038\\pm0.004$ and $\\lg E_*+2\\lg h=40.7\\pm0.1$. As an illustration, adopting $\\lg E_*=41.0$ then yields $H_0=68^{+9}_{-8}~\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ and $\\omega_{\\rm b}f_d=0.026\\pm0.004$ (statistical uncertainties only). Our results demonstrate that, if large numbers of FRBs in the nearby universe become localized, independent distance measurements to their host galaxies may allow $E_*$ to be calibrated in a manner analogous to the absolute magnitude calibration of Type Ia supernovae, and FRBs would then measure $H_0$ and the diffuse baryon density simultaneously.",
    "source": "arxiv"

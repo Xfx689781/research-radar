@@ -1,7 +1,53 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05905",
+   "title": "On propagation of (strong-)convexity by real martingale diffusions",
+   "url": "https://arxiv.org/abs/2612.05905",
+   "authors": [
+    "Julio Backhoff",
+    "Armand Ley",
+    "Clara Unterberger"
+   ],
+   "label": "arXiv:2612.05905v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper gives an elementary proof, via Erlang's method of stages, that real-valued martingale diffusions preserve convexity, and extends the argument to compute second derivatives to obtain propagation of strong convexity results.",
+    "plain": "The paper studies random processes that wander along the real number line with no predictable drift, such as a simplified model of a stock price. It shows that if you average a bow-shaped (convex) function of where the process ends up, the averaged result is still bow-shaped in the starting point. It proves this with a simple probabilistic argument that splits time into small stages, and the same argument also gives the curvature of the averaged result.",
+    "why": "Convexity propagation is used in mathematical finance to compare option prices and trading strategies, so a simpler proof may make these comparisons easier to teach and apply. The stronger, curvature-based results are described by the authors as new; the text does not say how they will be used beyond this.",
+    "background": "- Martingale: a random process whose expected future value, given the present, equals its current value (a \"fair game\").\n- Diffusion: a continuously moving random process, like a jittering particle or a smoothly fluctuating price.\n- Convex function: a function whose graph curves upward like a bowl, so the chord between two points lies above the graph.\n- Strong convexity: a stronger form of bowl-shape, where the curvature is bounded below by a positive amount.\n- Expected value: the long-run average over all random outcomes.\n- Option price: the value of a contract that pays depending on a future asset price; convex payoffs are common.\n- Erlang's method of stages: approximating a waiting time by a sum of several small exponential waiting times, a standard trick in probability.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Martingale diffusions on the real line propagate convexity: the expected value of a convex function of the process at a given time is a convex function of its starting point. This well-known fact is for instance important in mathematical finance, as it leads to comparison results for option prices and strategies. In this article we recover this propagation of convexity result via an elementary probabilistic approach based on Erlang's method of stages. In fact, for regular functions the same arguments allow us to compute the second derivative of the expected value with respect to the starting point, in turn yielding various propagation of strong convexity results which seem to be novel.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05357",
+   "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting",
+   "url": "https://arxiv.org/abs/2612.05357",
+   "authors": [
+    "Sayan Dhan",
+    "Aryan Bhambu",
+    "Selvaraju Natarajan"
+   ],
+   "label": "arXiv:2612.05357v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Proposes a mean-reverting neural controlled SDE (ReC-SDE) and a heteroskedastic variant (HReC-SDE) for forecasting financial volatility, with stated well-posedness, positivity, dissipativity, and stability results under assumptions.",
+    "plain": "The paper looks at forecasting how much financial prices jump around, which is hard because volatility tends to persist, drifts over time, and sometimes shifts abruptly. The authors build a neural model based on stochastic differential equations, a way of describing a hidden state that evolves randomly over continuous time. Their version lets the hidden state react directly to changes in the observed data and pulls it back toward a baseline so it does not grow without limit.",
+    "why": "Volatility forecasting matters for risk management and option pricing, so better-performing models are of practical interest. The text reports that the proposed models gave the two lowest mean squared errors across the evaluated series, but it does not show how large the gains are or how the models compare on other metrics beyond QLIKE, so the practical significance is still to be judged.",
+    "background": "- Volatility: how strongly an asset's price fluctuates, often measured over time.\n- Stochastic differential equation (SDE): an equation describing a quantity that changes continuously with a random component.\n- Neural controlled SDE: a neural network whose hidden state is driven by an observed input path.\n- Mean reversion: a tendency for a quantity to drift back toward a long-run level.\n- GARCH: a standard statistical model in which today's volatility depends on recent shocks and past volatility.\n- Well-posedness and stability: mathematical guarantees that solutions exist, are unique, and do not blow up or diverge.\n- MSE and QLIKE: standard error measures for judging volatility forecasts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Financial volatility forecasting remains challenging due to volatility persistence, nonstationarity, and abrupt market fluctuations. Existing structured neural stochastic differential equations (SDEs) incorporate observations through learned transformations rather than directly using changes in the observed path to drive latent dynamics. We propose a mean-reverting neural controlled stochastic differential equation (ReC-SDE) that decomposes the latent drift into learnable coordinate wise mean reversion and an observation path controlled neural term, while retaining multiplicative latent diffusion. This decomposition enables direct responses to observed fluctuations while counteracting excessive latent state growth. We further introduce a heteroskedastic extension (HReC-SDE) with a novel variance augmented diffusion mechanism that decouples the overall magnitude of stochastic variation from its coordinate-wise modulation. The mechanism combines a positive stochastic variance process motivated by continuous time GARCH diffusion limits with bounded state-dependent diffusion. Under stated assumptions, we establish finite horizon well-posedness, variance positivity, dissipativity, and initial-state perturbation bounds, together with almost sure exponential stability of ReC-SDE under stronger conditions. The proposed models achieve the two lowest mean squared errors across all evaluated financial volatility series and the best average performance ranks. HReC-SDE achieves the lowest QLIKE on most series. Ablation experiments demonstrate the effectiveness of the architectural components, while additional evaluations show the point-forecasting advantages of ReC-SDE across varying forecast horizons and missing observation settings.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03947",
    "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting",
@@ -14,12 +60,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "VolSDEFactor uses a grammar-constrained Transformer policy to search for symbolic factors that parameterize a local Ornstein-Uhlenbeck volatility model, and reports better cross-sectional IC, ICIR and QLIKE than ten baselines on four Chinese equity universes.",
-    "plain": "The paper is about forecasting how much stock prices will swing, which investors need to judge risk. The authors automatically search for simple mathematical formulas (factors) built from market data, then feed those factors into a standard model of random price movement to produce volatility forecasts. On four Chinese stock universes they report better scores than ten comparison methods, while running far fewer formula searches and keeping a smaller pool of candidate factors.",
-    "why": "Combining automated formula discovery with volatility modelling is a less-explored link than stock-return prediction, so it is a reasonable direction to watch. The text gives only the headline comparisons, so how well the gains hold up beyond these markets and this setup is not yet clear.",
+    "ai": true,
     "background": "- Volatility: how much an asset's price fluctuates; forecasting it is central to risk management.\n- Symbolic factor: a short mathematical formula over market variables used to rank or predict assets.\n- Stochastic volatility model: a model in which volatility itself changes randomly over time.\n- Ornstein-Uhlenbeck process: a random process that drifts back toward an average level, often used for quantities that mean-revert.\n- IC and ICIR: measures of how well a ranking signal predicts returns across stocks; higher is better, and ICIR also rewards consistency.\n- QLIKE: a loss function for volatility forecasts; lower is better.\n- Transformer: a neural network architecture, here used to generate formulas token by token under grammar rules.\n- Reinforcement-style policy: a generator that is trained using a reward, here the improvement in forecasting performance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "VolSDEFactor uses a grammar-constrained Transformer policy to search for symbolic factors that parameterize a local Ornstein-Uhlenbeck volatility model, and reports better cross-sectional IC, ICIR and QLIKE than ten baselines on four Chinese equity universes.",
+    "plain": "The paper is about forecasting how much stock prices will swing, which investors need to judge risk. The authors automatically search for simple mathematical formulas (factors) built from market data, then feed those factors into a standard model of random price movement to produce volatility forecasts. On four Chinese stock universes they report better scores than ten comparison methods, while running far fewer formula searches and keeping a smaller pool of candidate factors.",
+    "why": "Combining automated formula discovery with volatility modelling is a less-explored link than stock-return prediction, so it is a reasonable direction to watch. The text gives only the headline comparisons, so how well the gains hold up beyond these markets and this setup is not yet clear."
    },
    "abstract": "Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic volatility modelling remains less explored. We propose VolSDEFactor, a framework that integrates symbolic factor discovery with stochastic volatility forecasting. A grammar masked policy uses a shared structure aware Transformer to generate formulas conditioned on partial expressions, retained factors, and their fitted decoder coefficients. The discovered factors parameterize a local Ornstein-Uhlenbeck process whose analytic conditional moments yield forward volatility forecasts. The policy learns from improvements in cross-sectional forecasting performance after refitting trial factor pools. Empirically, VolSDEFactor achieves the highest mean IC and ICIR and the lowest QLIKE across four Chinese equity universes compared with ten baselines, while using 97% fewer formula discovery attempts and a 60% smaller factor pool capacity compared with recent symbolic alpha discovery baselines.",
    "source": "arxiv"
@@ -39,12 +85,12 @@
    "primary_category": "q-fin.CP",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper trains a reinforcement learning agent to output active tilts relative to a benchmark portfolio, rewarding it with a differential information ratio, and tests this on 11 SPY sector ETFs against cap-weighted and equal-weighted benchmarks and mean-variance baselines.",
-    "plain": "The paper looks at how to use a learning computer program to manage a stock portfolio so that it beats a reference index. Instead of having the program choose every holding from scratch, it only learns how much to tilt away from the index's own weights. As a small test on 11 sector funds, the authors report that this approach beat both of two index benchmarks and the matching traditional optimization strategies.",
-    "why": "Many investment strategies are judged by how much they beat a benchmark, so framing the learning problem around that goal is a sensible design choice. The text presents this as a proof of concept on a small universe, so its general usefulness beyond these tests is not established here.",
+    "ai": true,
     "background": "- Portfolio weights: the share of money placed in each asset.\n- Benchmark: a reference index (here SPY, the S&P 500 fund, and an equal-weighted version) that active managers try to beat.\n- Active weights: the difference between a portfolio's holdings and the benchmark's holdings.\n- Information ratio: average excess return over the benchmark divided by how much that excess return varies; higher means more consistent outperformance.\n- Differential Sharpe ratio: a reward signal that updates step by step, adapted from the Sharpe ratio (return per unit of risk).\n- Reinforcement learning: a method where an agent learns by trial and reward, adjusting its actions to maximize cumulative reward.\n- Mean-variance optimization: a classic method that picks weights balancing expected return against risk.\n- GICS sector ETFs: funds that each track one industry sector of the US stock market.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper trains a reinforcement learning agent to output active tilts relative to a benchmark portfolio, rewarding it with a differential information ratio, and tests this on 11 SPY sector ETFs against cap-weighted and equal-weighted benchmarks and mean-variance baselines.",
+    "plain": "The paper looks at how to use a learning computer program to manage a stock portfolio so that it beats a reference index. Instead of having the program choose every holding from scratch, it only learns how much to tilt away from the index's own weights. As a small test on 11 sector funds, the authors report that this approach beat both of two index benchmarks and the matching traditional optimization strategies.",
+    "why": "Many investment strategies are judged by how much they beat a benchmark, so framing the learning problem around that goal is a sensible design choice. The text presents this as a proof of concept on a small universe, so its general usefulness beyond these tests is not established here."
    },
    "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
    "source": "arxiv"

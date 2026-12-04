@@ -1,7 +1,68 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06153",
+   "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+   "url": "https://arxiv.org/abs/2612.06153",
+   "authors": [
+    "Bofang Jia",
+    "Xinyang Song",
+    "Runxu He",
+    "Wei Xiao",
+    "Fengyin Ke",
+    "Haichao Liu",
+    "Qi Zhang",
+    "Bairan Zhang",
+    "Zhenyu Wu",
+    "Peizhi Tang",
+    "Minghui Lin",
+    "Shizhe Zhang",
+    "Jingsong Liang",
+    "Jingbo Gao",
+    "Yuquan Xue",
+    "Yudong Lin",
+    "Wanhua Li",
+    "Ziwei Wang"
+   ],
+   "label": "arXiv:2612.06153v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Proposes Self-Imagination Post-Training (SIP), which fine-tunes a World Action Model's video-prediction world model on the futures it imagined in successful rollouts (selected by one binary success label) while keeping the inverse-dynamics action expert frozen.",
+    "plain": "Robots that act by first imagining what the next few seconds of video should look like, then working out the motions that would produce that future, can imagine futures that look realistic but cannot actually be carried out. This paper proposes a fix: after the robot tries a task, keep only the imagined futures from attempts that succeeded and use them to retrain the imagination part. The text reports that this gives high task success in simulation and real-robot tests, and holds up under various perturbations.",
+    "why": "It targets a specific gap: training the imagined future to resemble recorded footage does not check whether the robot can act on it. Whether the gain holds beyond the authors' benchmarks is not something the text establishes, so the value is best judged after reading the experiments.",
+    "background": "- World Action Model (WAM): a robot policy with two parts, a world model that predicts future video and an action expert that infers the motions leading to that predicted future.\n- Inverse dynamics: working out which actions cause a given change between one state and the next.\n- Flow matching: a training method for generative models that learns to transform noise into data; here it is the world model's native training objective.\n- Post-training: further training of an already-trained model, here using the model's own successful attempts.\n- Offline training vs. rollouts: learning from fixed recorded data versus learning from the robot's own attempts at a task.\n- Frozen: the action expert's weights are kept fixed during this step.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. Such supervision makes the imagined future similar to the recorded observation but does not tell the world model whether the action expert can execute this future. To address this supervision mismatch, we propose Self-Imagination Post-Training (SIP), which aligns imagination to action by supervising the world model with the futures it imagined in successful rollouts. The action expert has already decoded these futures into actions that completed the task, so they give the world model direct feedback on its own imagination. SIP selects them with one binary success label per rollout, fits the world model to them with its native flow-matching objective, and keeps the action expert frozen. We evaluate SIP on both simulation benchmarks and real-world scenarios, where it achieves high task success, generalizes across diverse perturbations, and supports reliable deployment on real robots.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06035",
+   "title": "A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge",
+   "url": "https://arxiv.org/abs/2612.06035",
+   "authors": [
+    "Walter Iran Amador Valenzuela",
+    "Bo Zhou",
+    "Meng Cheng Lau"
+   ],
+   "label": "arXiv:2612.06035v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A lightweight hybrid vision system for a small robot car in the FIRA Urban Challenge combines classical lane and obstacle detection with a YOLOv8n traffic sign detector, coordinated by a state machine and a PD steering controller, and compares it against AprilTag-based sign recognition.",
+    "plain": "This paper describes a small self-driving robot built for a student competition that mimics city roads. The team combined traditional image-processing rules for following lane lines and spotting obstacles with a compact neural network that reads traffic signs. They also tested this against a simpler printed-marker system, finding the markers were more precise but the neural network held up better when signs were partly hidden, poorly lit, or seen at odd angles.",
+    "why": "It is a concrete example of how modest, low-power hardware can run a mix of classical vision and small deep-learning models for real-time navigation, which is relevant to embedded robotics. The text reports only one competition-style setup, so how well it generalizes beyond it is not shown.",
+    "background": "- Embedded robotics: robots running on onboard, low-power computers rather than cloud servers.\n- Classical computer vision: hand-designed image steps (edge and colour detection) to find lanes and obstacles.\n- YOLOv8n: a small, fast neural network that finds and labels objects in images.\n- AprilTag: a square printed marker with a pattern, used for precise position and orientation estimates.\n- Finite state machine: a control design where the robot switches between defined modes (e.g. line following, junction, obstacle avoidance).\n- PD controller: a simple feedback rule that adjusts steering based on current error and how fast the error is changing.\n- FPS (frames per second): how many camera images are processed each second; 14.5 FPS here.\n- RGB-D camera: a camera giving colour images and depth; only the colour stream was used.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving in the FIRA Urban Challenge using the AGILEX LIMO platform. The proposed system combines classical computer vision techniques for lane and obstacle detection with a YOLOv8n-based traffic sign recognition module. A hierarchical finite state machine architecture coordinates line following, junction handling, traffic sign interpretation, and obstacle avoidance, while a proportional-derivative controller generates real-time steering commands. To evaluate the suitability of learning-based perception for embedded robotic platforms, a comparative study between AprilTag and YOLO-based traffic sign recognition was conducted. Experimental results demonstrate that although AprilTags provide superior geometric accuracy, the YOLO-based approach offers greater robustness under partial occlusion, varying illumination conditions, and non-ideal viewing angles. Operating entirely on onboard CPU resources using only the RGB stream from an RGB-D camera, the proposed framework achieved an average processing rate of 14.5 FPS while successfully performing autonomous navigation tasks in FIRA-style environments. The results demonstrate that combining lightweight deep learning with classical vision methods provides an effective solution for embedded autonomous driving applications.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03166",
    "title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots",
@@ -19,12 +80,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper explicitly models leg linkage mechanisms in a humanoid robot's joint-level dynamics, showing how they make motor-to-joint torque transmission state-dependent and how this affects simulation-hardware agreement, with simulation and real-robot experiments.",
-    "plain": "Many humanoid robots use small linked rods, like a bicycle-pedal or knee-bar mechanism, to move their leg joints. These rods mean the strength and effective weight a motor \"feels\" at a joint changes depending on the robot's pose. The authors built this effect into the robot's joint model and checked how much it matters, both in simulation and on a real humanoid.",
-    "why": "Computer simulations are often used to train robot control software before it runs on hardware, and gaps between the two (the \"Sim-to-Real\" problem) can cause failures. The text suggests that ignoring these pose-dependent linkage effects may contribute to such gaps, especially in large, dynamic motions, but the work is a basis for future study rather than a demonstrated fix for learning-based control.",
+    "ai": true,
     "background": "- Humanoid robot: a robot with a human-like body, moved by motors at its joints.\n- Linkage mechanism: a set of connected rods that transfers motor motion to a joint, often to reduce the weight felt at the leg's far end.\n- Reflected motor inertia: how heavy a joint feels to its motor, as seen through the mechanism.\n- State-dependent: changes depending on the current joint positions and motion.\n- Sim-to-Real transfer: moving a controller learned or tuned in simulation onto a physical robot.\n- Joint-space dynamics: how joint motions relate to the torques applied at the joints.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper explicitly models leg linkage mechanisms in a humanoid robot's joint-level dynamics, showing how they make motor-to-joint torque transmission state-dependent and how this affects simulation-hardware agreement, with simulation and real-robot experiments.",
+    "plain": "Many humanoid robots use small linked rods, like a bicycle-pedal or knee-bar mechanism, to move their leg joints. These rods mean the strength and effective weight a motor \"feels\" at a joint changes depending on the robot's pose. The authors built this effect into the robot's joint model and checked how much it matters, both in simulation and on a real humanoid.",
+    "why": "Computer simulations are often used to train robot control software before it runs on hardware, and gaps between the two (the \"Sim-to-Real\" problem) can cause failures. The text suggests that ignoring these pose-dependent linkage effects may contribute to such gaps, especially in large, dynamic motions, but the work is a basis for future study rather than a demonstrated fix for learning-based control."
    },
    "abstract": "Linkage mechanisms are commonly incorporated into humanoid robots to improve their motion capabilities. Although these mechanisms contribute to reducing distal inertia, they also make torque transmission from the actuators to the joints state-dependent. These state-dependent variations may introduce discrepancies between simulation and hardware, but their influence has not been sufficiently investigated. In this study, we explicitly incorporate linkage mechanisms into the joint-level dynamics of a humanoid robot and investigate how they induce state-dependent variations in quantities such as the reflected motor inertia. Simulation results demonstrate that the influence of the linkage mechanisms depends on the robot's motion and becomes particularly significant during dynamic motions involving a wide range of joint configurations. Experiments using a real humanoid robot further show that explicit linkage modeling can improve the reproduction of hardware responses, particularly during large-amplitude motions. These findings provide a basis for future investigations into the impact of explicit linkage modeling on learning-based control and Sim-to-Real transfer.",
    "source": "arxiv"
@@ -47,12 +108,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "PACR is a plug-and-play regularizer that penalizes only the locally infeasible parts of an end-to-end driving planner's trajectories, normalizing analytically reconstructed acceleration and steering demands against vehicle and road-friction limits, and reports reduced physical violations and higher closed-loop driving scores on Bench2Drive-PACR and NAVSIM.",
-    "plain": "Self-driving planners trained by copying human driving can draw paths that look right on paper but would demand more acceleration or steering than a real car can deliver, especially on slippery roads or with different vehicles. This paper proposes PACR, an add-on training penalty that checks each planned motion against the vehicle's and road's physical limits and only discourages the moments that exceed them. The authors report that it reduces these physically impossible demands and improves how well the car follows its planned path and how well it drives in simulation.",
-    "why": "Most driving research focuses on where a car should go, so making plans respect what the hardware and road can actually do is a practical gap to close. The approach is described as not changing the inference pipeline, which may make it easier to adopt, though the text does not show how well it transfers to real vehicles.",
+    "ai": true,
     "background": "- Imitation learning: training a model to reproduce human driving examples.\n- End-to-end driving: a single neural network maps sensor input directly to planned trajectories.\n- Trajectory feasibility: whether a planned path can be physically executed given acceleration and steering limits.\n- Friction limit: how much grip the tires have on the road; wet or icy surfaces lower it.\n- Regularization: an extra penalty term added during training to steer a model toward preferred behavior.\n- Closed-loop evaluation: testing the driving system while it controls a simulated car that reacts to its own actions, rather than scoring single predictions.\n- Driving score: a benchmark metric for overall performance in simulation (Bench2Drive, NAVSIM).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PACR is a plug-and-play regularizer that penalizes only the locally infeasible parts of an end-to-end driving planner's trajectories, normalizing analytically reconstructed acceleration and steering demands against vehicle and road-friction limits, and reports reduced physical violations and higher closed-loop driving scores on Bench2Drive-PACR and NAVSIM.",
+    "plain": "Self-driving planners trained by copying human driving can draw paths that look right on paper but would demand more acceleration or steering than a real car can deliver, especially on slippery roads or with different vehicles. This paper proposes PACR, an add-on training penalty that checks each planned motion against the vehicle's and road's physical limits and only discourages the moments that exceed them. The authors report that it reduces these physically impossible demands and improves how well the car follows its planned path and how well it drives in simulation.",
+    "why": "Most driving research focuses on where a car should go, so making plans respect what the hardware and road can actually do is a practical gap to close. The approach is described as not changing the inference pipeline, which may make it easier to adopt, though the text does not show how well it transfers to real vehicles."
    },
    "abstract": "Imitation learning teaches end-to-end autonomous driving planners where to go, but does not force their predicted motions to stay within vehicle and road capabilities. Consequently, geometrically accurate trajectories can still demand accelerations or steering actions that the execution system cannot realize. Existing remedies are typically architecturally intrusive and environment-rigid, altering inference pipelines while overlooking varying vehicle platforms and road friction. To bridge this planning-to-execution gap, we propose PACR (Physics-AwareConstraintRegularization), a plug-and-play framework that explicitly aligns trajectory demands with vehicle--road capability limits. By normalizing analytically reconstructed motion and actuation demands against target capability limits, PACR establishes a unified feasibility boundary at $\\rho=1$. Rather than suppressing motion indiscriminately, PACR selectively penalizes only local violations, preserving full driving agility within the capability while guiding the planner toward physically executable plans. To verify its closed-loop benefits across diverse execution environments, we further build Bench2Drive-PACR across multiple vehicle platforms and road-friction conditions. Experiments on Bench2Drive-PACR and NAVSIM show that PACR reduces physical violations and relieves controller saturation, translating improved planning feasibility into superior trajectory tracking and higher driving scores.",
    "source": "arxiv"

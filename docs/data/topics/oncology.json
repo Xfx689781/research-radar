@@ -1,7 +1,32 @@
 {
  "slug": "oncology",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.02.26369490",
+   "title": "Predicting the optimal switching time for extinction therapy in cancer",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369490v1",
+   "authors": [
+    "Wang, W.",
+    "Brown, J. S.",
+    "Gatenby, R. A.",
+    "Jones, C. D.",
+    "Schrider, D. R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.02.26369490 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Simulation and prostate-cancer trial data are used to test whether early tumor-size measurements can predict when to switch to a second drug in an extinction-therapy strategy, with the timing of the nadir (lowest tumor burden) as the target.",
+    "plain": "Cancer drugs often stop working because tumors evolve resistance. One proposed fix, extinction therapy, gives a second treatment at the moment the tumor is at its smallest and most vulnerable, but it is unclear how to tell when that moment is. This paper uses computer simulations and past prostate-cancer patient data to test whether a few early measurements of tumor size can predict that timing.",
+    "why": "Choosing when to switch treatments is a practical problem that affects whether a second therapy can finish off a tumor, so a simple early-warning method would matter if it holds up. The text reports that the prediction worked better in simulations than standard scan-and-wait practice, but that noise degraded it and the nadir prediction in patients was weak, so its clinical value remains uncertain.",
+    "background": "- Therapeutic resistance: tumors evolve so that a drug stops working.\n- Extinction therapy: a second treatment timed to hit the tumor when its population is at a low point (the nadir).\n- Evolutionary simulation: a computer model that tracks how a population of cancer cells changes and adapts over time.\n- Approximate Bayesian computation (ABC): a statistical method that estimates unknown quantities by comparing simulated data with observed data.\n- PSA (prostate-specific antigen): a blood marker used to track prostate cancer burden; an inexact proxy for tumor size.\n- Clinical trials MAINSAIL and VENICE: the patient datasets the authors analyzed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Therapeutic resistance remains a major source of treatment failure and disease progression in cancer. Evolutionary models can help identify new vulnerabilities created as therapy changes the size and composition of a tumor. Extinction therapy seeks to exploit these vulnerabilities by applying a second treatment after an effective first treatment has reduced the cancer population to a vulnerable state, typically near its nadir. The timing of this second strike critical, but we do not know how best to assay tumor growth to determine when this second strike should occur. Using genetically explicit evolutionary simulations, Approximate Bayesian computation (ABC) for prediction, and analysis of longitudinal data from prostate cancer patients, we examined whether early treatment response can forecast nadir timing and inform treatment switching. From the simulation data, we showed that our ABC prediction can inform when to switch with relatively few assays of tumor cell population size taken early during the course of treatment; this approach outperformed standard practice of performing intermittent scans and switching treatments after observing progression/recurrence. However, the accuracy of the ABC prediction was affected by noise, suggesting that multiple independent measures should be used if possible. Using data from PSA from subjects in MAINSAIL and VENICE prostate cancer clinical trials, we were able to distinguish between patients that would go on to experience early progression from those for whom progression would be more delayed, although prediction of the nadir was weak. This likely reflects the variability among individuals in the trials and the inexact nature of the PSA test. That said, we were successful at predicting whether a subject was likely to progress in the near term. Together these results suggest that early, well timed surveillance of tumors--ideally with multiple assay modalities--can inform when to switch therapeutic agents as part of extinction therapy.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.11.30.26369337",
    "title": "Machine-learning inference of alternative lengthening of telomeres (ALT) from tumor sequencing defines the pan-cancer ALT landscape",

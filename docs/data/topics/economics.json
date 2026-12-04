@@ -1,7 +1,54 @@
 {
  "slug": "economics",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06239",
+   "title": "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development",
+   "url": "https://arxiv.org/abs/2612.06239",
+   "authors": [
+    "Philipp Stark",
+    "Alexandros Sopasakis",
+    "Ola Hall",
+    "Markus Grillitsch"
+   ],
+   "label": "arXiv:2612.06239v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A multi-view representation-learning framework that fuses mobility, production, and firm-ownership data via graph diffusion to build a shared latent space of Swedish industries, and uses an opportunity-density measure to relate regional industrial structure to entry, exit, and startup outcomes.",
+    "plain": "The paper asks where a region's industries are likely to grow, shrink, or see new firms appear, given what it already produces and how its industries are connected. The authors combine several kinds of data on Swedish industries over three decades into one shared map of industries. They then score each region's \"opportunity density,\" which mixes how closely nearby industries resemble a target industry with how large those local industries are, and find that higher scores go with more industry entry and startups and less exit.",
+    "why": "Industrial path development, the idea that regions branch into related new activities, is a central question in regional economics, and this paper offers a way to measure opportunity directly from heterogeneous data. Its reported associations are observational, so the text does not show that the measure causes the outcomes, and the strength of its contribution beyond existing relatedness measures is not established in the text.",
+    "background": "- Industrial path development: how regions move into new industries related to ones they already have.\n- Classification versions: industry codes (like NACE or SNI) are revised over time, so industries from different periods must be matched.\n- Latent representation: a learned set of numerical coordinates that summarizes each industry's position in a common space.\n- Multi-view learning: combining several data sources (views) that each describe the same objects from a different angle.\n- Graph diffusion: spreading influence across a network of connections so that indirect links count as well as direct ones.\n- Percentage-point effects: differences in probabilities; \"117-136% of baseline\" compares the effect to the typical rate.\n- Startup formation, entry, and exit: new firms or industries appearing, or disappearing, in a region.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Regional opportunities for industrial development arise when local conditions favor particular economic activities. These conditions depend in part on a region's existing industry profile and on the economic relationships among its activities. Heterogeneous data sources on mobility, production, and firm ownership provide complementary evidence about this underlying industrial structure. We therefore develop a multi-view representation-learning framework for industries that integrates these different sources into a shared latent representation. By using graph diffusion, the framework captures both direct and indirect connections between industries. Applied to Swedish industries over three decades and three classification versions, the learned representation places industries from different classification periods within a common latent space. To evaluate this operationalization of opportunity, we construct an opportunity-density measure by combining latent similarity with local industry size. Higher opportunity density is consistently associated with industry entry and startup formation and with lower industry exit. Across classification periods, a one-standard-deviation increase in opportunity density is associated with 5.3-6.2 percentage-point higher industry-entry probabilities (117-136% of baseline rates), 8.9-13.7 percentage-point lower industry-exit probabilities (145-208%), and 1.1-1.7 percentage-point higher startup-formation probabilities (131-187%). Opportunity density remains associated with these outcomes in 41 of 42 models after accounting for information contained in the individual data sources. Our machine-learning framework shows how heterogeneous data can be integrated into a common latent structure and used to operationalize regional opportunity spaces, providing a new approach to studying industrial path development.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05536",
+   "title": "Mixed-Frequency Considerations for Functional VARs",
+   "url": "https://arxiv.org/abs/2612.05536",
+   "authors": [
+    "Stephanie Ettmeier",
+    "Chi Hyun Kim",
+    "Frank Schorfheide"
+   ],
+   "label": "arXiv:2612.05536v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Extends the functional VAR (a model jointly tracking cross-sectional earnings densities and macro aggregates) to mixed frequencies via state-space methods, separating errors from low-frequency sampling of the cross-section and from yearly-averaged outcomes, with simulations and German SIAB earnings data.",
+    "plain": "This paper studies how to model the whole distribution of something, such as workers' earnings, alongside broad economic indicators when the survey data and the economic statistics come at different time frequencies. The authors separate two kinds of information loss: sampling the cross-section only occasionally, and seeing only yearly averages instead of period-by-period values. Using theory, simulations, and German administrative earnings data, they report that the first loss is minor when the model shrinks estimates strongly, while yearly averaging can distort estimated distributions and impulse responses when individual volatility is high.",
+    "why": "Mixing data frequencies is a common practical problem in macroeconomics and labour economics, and the paper offers ex-ante diagnostics and a way to detect and damp spurious cycles. The text does not show how widely these tools would be adopted, so their broader practical value is uncertain.",
+    "background": "- Vector autoregression (VAR): a model where several time series are each predicted from their own and each other's past values, used to trace how shocks spread over time (impulse responses).\n- Functional data: treating an entire distribution (e.g., the full earnings distribution in a year) as one object rather than a single average.\n- Mixed frequency: combining data recorded at different intervals, such as yearly and monthly or quarterly.\n- State-space model: a framework that links unobserved underlying states to observed data, used here to handle missing or aggregated observations.\n- Temporal aggregation: replacing period-level values with averages over a longer period, which can hide dynamics.\n- Shrinkage: pulling noisy estimates toward a common value to reduce estimation error.\n- Aliasing: when sampling less often makes fast fluctuations appear as false slow cycles.\n- Marginal data density: a measure of model fit used for comparing models in Bayesian estimation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of yearly averages in place of period-level outcomes. Using an analytical decomposition, simulation experiments, and German administrative earnings data (SIAB), we show that low-frequency sampling introduces only minor distortions under sufficient shrinkage, whereas temporal aggregation can distort estimated distributions and impulse responses when idiosyncratic volatility is high relative to the heterogeneity of unit-specific means. Under weak shrinkage, low-frequency sampling can induce aliasing: spurious cycles at the sampling frequency. We show how to detect and damp such cycles, document that numerical marginal data density approximations become unreliable under weak shrinkage, and propose two ex-ante diagnostics for temporal aggregation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03305",
    "title": "Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data",
@@ -16,12 +63,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A study of how researcher choices in constructing satellite-based rainfall instruments for instrumental variable designs affect first-stage strength, exogeneity concerns, and reported significance, using a literature review of 4,191 papers and household panel data from six African countries.",
-    "plain": "Many economists use rainfall, measured from satellites, as a natural experiment to study things like farm income or household welfare. This paper asks how much the choice of rainfall measure and data product can change the results. The authors used AI to review 4,191 papers and then tested fourteen rainfall measures from six satellite products on more than 23,000 households in six African countries.",
-    "why": "It bears on how much trust to place in a common research design, since flexible choices about which weather measure to use could shift results toward significance. The text does not show how widespread the problem is beyond the papers and countries it examines, so the scope of its implications is uncertain.",
+    "ai": true,
     "background": "- Instrumental variables (IV): a method that uses an outside factor (here, rainfall) that affects a variable of interest but is otherwise unrelated to the outcome, to isolate cause and effect.\n- Relevance: the instrument must actually predict the variable it is meant to explain (the \"first stage\").\n- Exogeneity / exclusion restriction: the instrument must affect the outcome only through that variable, with no other channel.\n- Fixed effects: controls that absorb all stable differences between households (or places) over time, so comparisons use only changes within each unit.\n- Remote sensing: measuring weather from satellite data products, which differ in how they are built and processed.\n- Specification search: trying many reasonable analysis choices and reporting the ones that look significant.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A study of how researcher choices in constructing satellite-based rainfall instruments for instrumental variable designs affect first-stage strength, exogeneity concerns, and reported significance, using a literature review of 4,191 papers and household panel data from six African countries.",
+    "plain": "Many economists use rainfall, measured from satellites, as a natural experiment to study things like farm income or household welfare. This paper asks how much the choice of rainfall measure and data product can change the results. The authors used AI to review 4,191 papers and then tested fourteen rainfall measures from six satellite products on more than 23,000 households in six African countries.",
+    "why": "It bears on how much trust to place in a common research design, since flexible choices about which weather measure to use could shift results toward significance. The text does not show how widespread the problem is beyond the papers and countries it examines, so the scope of its implications is uncertain."
    },
    "abstract": "We study how researcher discretion affects the credibility of rainfall-based instrumental variables (IVs). Using generative AI, we review 4,191 research papers and show that multiple rainfall measures instrument the same outcome, while individual measures instrument multiple endogenous variables. We then analyze fourteen rainfall metrics from six remote sensing products using panel data from over 23,000 households in six African countries. Adding household fixed effects substantially weakens first-stage relevance, while alternative metrics and products yield different coefficients and significance levels. The findings reveal a tension between instrument relevance and exogeneity, raising concerns about exclusion restriction violations and highlighting opportunities for selective inference.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper develops a difference-in-differences framework with staggered adoption, neighbourhood spillovers, and weakly dependent errors across units, proposing a double inverse-probability-weighted estimator with network-HAC inference, and applies it to Pay-As-You-Throw waste pricing in Emilia-Romagna, Italy.",
-    "plain": "The paper asks how a policy that is adopted at different times by different towns affects both the towns that adopt it and their neighbours that do not. The authors apply this to municipalities that charge residents by the amount of waste they throw away. They report that charging by quantity cut residual waste in adopting towns and appeared to push some waste into neighbouring towns that had not adopted it.",
-    "why": "",
+    "ai": true,
     "background": "- Difference-in-differences (DiD): compares changes over time between units that received a policy and units that did not, to estimate the policy's effect.\n- Staggered adoption: different units start the policy at different dates.\n- Interference / spillovers: one unit's outcome depends on its neighbours' treatment status.\n- Inverse-probability weighting: reweights observations by how likely they were to receive their treatment, to correct for non-random selection.\n- Cross-section dependence: outcomes of nearby units are correlated even after accounting for the policy; HAC (heteroskedasticity- and autocorrelation-consistent) covariance estimators adjust standard errors for this.\n- Pay-As-You-Throw (PAYT): a municipal waste fee tied to how much residents throw away.\n- Bootstrap: a resampling method used here to build confidence intervals.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops a difference-in-differences framework with staggered adoption, neighbourhood spillovers, and weakly dependent errors across units, proposing a double inverse-probability-weighted estimator with network-HAC inference, and applies it to Pay-As-You-Throw waste pricing in Emilia-Romagna, Italy.",
+    "plain": "The paper asks how a policy that is adopted at different times by different towns affects both the towns that adopt it and their neighbours that do not. The authors apply this to municipalities that charge residents by the amount of waste they throw away. They report that charging by quantity cut residual waste in adopting towns and appeared to push some waste into neighbouring towns that had not adopted it.",
+    "why": ""
    },
    "abstract": "In this paper, we study identification, estimation, and inference in Difference-in-Differences (DiD) settings with multiple time periods, staggered treatment adoption, neighbourhood interference, and residual cross-section dependence. In this context, treatment interference complicates the identification of causal parameters, while residual dependence in potential outcomes can invalidate conventional inference procedures even after spillovers have been accounted for. We develop a DiD framework that identifies four distinct population causal parameters: the average direct effect of treatment in the absence of spillovers, the average joint effect of treatment under spillover exposure, and the average spillover effects on treated and never-treated units. We propose a double inverse-probability-weighting estimator that separately adjusts for selection into treatment timing and selection into spillover exposure. In our framework, we allow the stochastic components of potential outcomes to be weakly dependent across units. We establish the consistency and joint asymptotic normality of our estimators and develop a network-HAC covariance matrix estimator and a spatial HAC Gaussian $\\sup$-$t$ bootstrap for pointwise and simultaneous confidence intervals. In a set of Monte Carlo experiments we show that our estimators have small finite-sample bias and are correctly sized. Finally, we apply our methodology to evaluate Pay-As-You-Throw municipal waste pricing policies in Emilia-Romagna, Italy. We find that quantity-based charging reduces residual municipal waste by 70 to 94 kg per-capita in adopting municipalities, while generating positive spatial spillovers on neighbouring untreated municipalities of 18 to 36 kg per capita (roughly one-fifth to one-half of the direct per-capita reduction in an adopting municipality), consistent with the hypothesis of cross-border waste tourism.",
    "source": "arxiv"

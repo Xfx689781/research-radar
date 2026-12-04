@@ -1,7 +1,80 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06229",
+   "title": "The vertex deviation of young giants with Gaia DR4: Two types of spiral arm in the Milky Way disc?",
+   "url": "https://arxiv.org/abs/2612.06229",
+   "authors": [
+    "Natsuki Funakoshi",
+    "Daisuke Kawata",
+    "Brian Thorsbro",
+    "George M. Seabroke",
+    "Aisha S. Almannaei",
+    "Robert J. J. Grand",
+    "Jason A. S. Hunt"
+   ],
+   "label": "arXiv:2612.06229v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Using 12,899 young giant stars from Gaia DR4, the paper maps the vertex deviation (velocity-ellipse tilt) across the Milky Way disc with a hierarchical Bayesian forward model and compares it with stellar over-densities and high-mass star-forming regions to test density-wave versus dynamic/transient spiral-arm models.",
+    "plain": "The Milky Way's spiral arms are still debated: are they stable waves of density, or temporary patterns that come and go? The authors used the velocities of about 13,000 young giant stars measured by the Gaia space telescope to map a measure of how the stars' motions are tilted across the galactic disc. They found that the pattern depends on distance from the galactic centre: in the outer disc it does not match the simple wave prediction, while in the inner disc it does.",
+    "why": "The result suggests that two different kinds of spiral structure may coexist in our galaxy, depending on radius, which would bear on how spiral arms form and persist. The text does not give further implications, and the conclusion is framed as a suggestion (\"appears to\", \"suggest\") rather than settled.",
+    "background": "- Milky Way disc: the flat, rotating disc of stars that holds our Sun; spiral arms are denser lanes within it.\n- Gaia: a European space observatory that measures precise positions and motions of stars; DR4 is a later data release.\n- Density-wave theory: a model in which spiral arms are stable, rotating waves of higher density.\n- Dynamic/transient arms: an alternative view in which arms are temporary features that form and fade.\n- Vertex deviation (l_v): the angle by which the cloud of stellar velocities is tilted in the plane of the disc; its sign flips are a test of arm models.\n- Young giants and high-mass star-forming regions: tracers of recent star formation used to map where the arms are.\n- Hierarchical Bayesian forward model: a statistical method that fits a model to the data while accounting for measurement uncertainties and grouping.\n- Galactocentric radius: distance from the centre of the galaxy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The nature of the spiral arms of the Milky Way is still under debate. The vertex deviation, $l_{\\mathrm{v}}$, measures the tilt of the velocity ellipse in the radial--azimuthal velocity plane and provides a critical test of spiral-arm models. Classical density-wave theory predicts that $l_{\\mathrm{v}}$ changes sign both near arm density maxima and in inter-arm regions. In simulations with dynamic/transient spiral arms, this pattern of sign changes is not always seen, and $l_{\\mathrm{v}}$ near arm density maxima can be positive, negative, or close to zero. Using 12,899 young giants with \\textit{Gaia} DR4, we map $l_{\\mathrm{v}}$ in the Milky Way disc with a hierarchical Bayesian forward model, and compare the map with the over-density of young giants and with the spiral arms traced by high-mass star-forming regions. We find that the relation between $l_{\\mathrm{v}}$ and the spiral structure differs with Galactocentric radius. In the outer disc, at $R \\gtrsim 10$ kpc, $l_{\\mathrm{v}}$ does not show the behaviour expected for density waves: it is positive at the Perseus arm and negative at the Outer arm. This is consistent with dynamic/transient spiral arm picture. In contrast, in the inner disc, at $R \\approx 7$-$9.5$ kpc, $l_{\\mathrm{v}}$ appears to change sign as expected for density waves. These results suggest that density-wave-like and dynamic-arm-like behaviour coexist in the Milky Way disc depending on radius.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04495",
+   "title": "Realistic Lightcurves and Observability of Quasars and Supermassive Black Hole Binaries in LSST",
+   "url": "https://arxiv.org/abs/2612.04495",
+   "authors": [
+    "Edyn Davies",
+    "Maria Charisi",
+    "Daniel D'Orazio",
+    "Christopher Tiede",
+    "Ilsang Yoon",
+    "Weixiang Yu",
+    "Jessie Runnoe",
+    "Andjelka B. Kova\\v{c}evi\\'c",
+    "Dragana Ili\\'c",
+    "Luka Popovi\\'c",
+    "Sa\\v{s}a Simi\\'c",
+    "Lorenzo Bertassi",
+    "Megan Davis",
+    "Marta Fatovi\\'c",
+    "Alister Graham",
+    "Lorena Hernandez-Garcia",
+    "Dieu Nguyen",
+    "Marcin Marculewicz",
+    "Swayamtrupta Panda",
+    "Claudio Ricci",
+    "Fabio Rigamonti",
+    "Magdalena Siwek",
+    "Beatrice Sala",
+    "Amy Secunda",
+    "Francesco Tombesi",
+    "Fan Zou"
+   ],
+   "label": "arXiv:2612.04495v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper simulates six-band LSST-like lightcurves of quasars hosting supermassive black hole binaries, with periodic signals from accretion modulation, Doppler boosting and self-lensing injected onto DRW/DHO quasar variability, and matched quasar-only control samples, to assess which binaries are detectable.",
+    "plain": "Some pairs of giant black holes orbiting each other at the centres of galaxies may show up as bright quasars whose brightness rises and falls on a regular cycle. This paper builds a large set of computer-simulated light curves of such systems, as they would look to the planned LSST survey, and compares them with simulated quasars that have no pair. The authors report which kinds of binaries would be visible and which signals would be hard to pick out from ordinary quasar flickering.",
+    "why": "Finding close black hole pairs would help test how galaxies merge and how black holes grow, and this paper gives a benchmark for searching for them in a large survey. The main caution is that the authors find most simulated signals are weak, with more than half having signal-to-noise below 1, so detection is expected to be difficult; the text does not show whether real LSST data will confirm these expectations.",
+    "background": "- Supermassive black holes: millions to billions of times the Sun's mass, found at galaxy centres.\n- Quasar: a very bright, actively feeding black hole; its brightness flickers randomly over time.\n- Binary: two such black holes orbiting each other; a periodic signal would repeat with the orbit.\n- Lightcurve: a record of brightness versus time.\n- LSST: the Legacy Survey of Space and Time, a large telescope survey that will photograph the sky repeatedly in six colour bands.\n- Damped random walk / damped harmonic oscillator: statistical models of quasar flickering.\n- Signal-to-noise ratio: how strong a signal is compared with random scatter; below 1 means the signal is weaker than the noise.\n- Doppler boosting and self-lensing: brightness changes from motion toward the observer and from one black hole's gravity bending light from the other.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Supermassive black hole (SMBH) binaries may be detected as quasars with periodic variability in the Legacy Survey of Space and Time (LSST). Binaries can produce a variety of bright periodic signals due to periodic modulations in the accretion rate, relativistic Doppler boosting, and self-lensing. We present a large suite of simulated SMBH binary lightcurves that incorporate these mechanisms for a broad range of physical and observing parameters. The periodic signals are injected on quasar variability, described by the Damped Random Walk (DRW) and the Damped Harmonic Oscillator (DHO) models, and parameters correlated with the quasar/binary properties. We produce six-band lightcurves with LSST-like photometric errors and observing patterns. We also produce a control sample of quasar variability-only lightcurves with similar DRW/DHO properties, mean magnitudes, and observing patterns. We explore which quasar/binary parameters produce observable lightcurves in LSST and conclude that high-mass systems ($M_{tot}\\gtrsim10^9M_{\\odot}$) can remain observable out to redshift $\\sim$5-7, whereas low-mass binaries ($M_{tot}\\lesssim10^7M_{\\odot}$) are restricted to redshift $\\lesssim$0.5. We demonstrate that the $r$ and $i$ bands provide the best lightcurves for periodicity searches. Binaries are more variable than single-SMBH quasars, with lightcurve variance $\\sim35-45\\%$ higher. However, they produce relatively weak signals with $>50\\%$ of simulations showing signal-to-noise ratios $<1$, and may be challenging to detect. Simulations with periodic accretion for high eccentricity, and high mass ratio binaries produce the strongest signals. We provide four datasets of 600,000 lightcurves each (two with binary signals and two with quasar variability only), along with the code that generated them. These lightcurves can serve as a benchmark for quasar variability studies and quasar periodicity searches.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02588",
    "title": "Supermassive Black Hole Accretion Rates and Mass Growth During Galaxy Mergers",
@@ -14,12 +87,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Using close galaxy pairs in SDSS at z < 0.2 where one member hosts a broad-line AGN with a single-epoch virial black hole mass, the paper measures Eddington ratios and mass growth of SMBHs during mergers versus nonmergers.",
-    "plain": "When two galaxies collide and merge, their gravity can funnel gas toward the centers, where it can feed the giant black holes there. This study looks at pairs of nearby galaxies in a large sky survey, where one galaxy has an actively feeding black hole, and estimates how fast those black holes are eating and how much they grow. The authors report that feeding is somewhat faster in merging galaxies than in non-merging ones, and that the growth per feeding episode is modest.",
-    "why": "Direct measurements of how fast black holes grow during mergers have been scarce, so this observational test matters for models of black hole growth. The authors link their results to black hole spins, gravitational waves from black hole pairs (pulsar timing arrays and LISA), recoil kicks, and early massive black holes seen by JWST, but these links are the authors' own implications and are not tested in this text.</precision>\n<parameter name=\"background\">- Supermassive black hole (SMBH): a black hole millions to billions of times the Sun's mass, found at galaxy centers.\n- Accretion: gas falling onto a black hole, which heats up and shines as an active galactic nucleus (AGN).\n- Broad-line AGN: an AGN whose gas clouds moving fast show wide spectral lines, allowing a mass estimate.\n- Single-epoch virial method: estimating black hole mass from one spectrum using line width and brightness.\n- Eddington ratio: how fast a black hole is feeding compared with the maximum rate at which its radiation can balance its gravity.\n- Major/minor merger: a merger of similar-sized versus very unequal galaxies; \"secondary\" is the less massive partner.\n- Undermassive SMBH: a black hole that is small relative to its galaxy's bulge of stars.\n- Gravitational waves and pulsar timing arrays: ways of detecting ripples in spacetime from orbiting black holes.",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using close galaxy pairs in SDSS at z < 0.2 where one member hosts a broad-line AGN with a single-epoch virial black hole mass, the paper measures Eddington ratios and mass growth of SMBHs during mergers versus nonmergers.",
+    "plain": "When two galaxies collide and merge, their gravity can funnel gas toward the centers, where it can feed the giant black holes there. This study looks at pairs of nearby galaxies in a large sky survey, where one galaxy has an actively feeding black hole, and estimates how fast those black holes are eating and how much they grow. The authors report that feeding is somewhat faster in merging galaxies than in non-merging ones, and that the growth per feeding episode is modest.",
+    "why": "Direct measurements of how fast black holes grow during mergers have been scarce, so this observational test matters for models of black hole growth. The authors link their results to black hole spins, gravitational waves from black hole pairs (pulsar timing arrays and LISA), recoil kicks, and early massive black holes seen by JWST, but these links are the authors' own implications and are not tested in this text.</precision>\n<parameter name=\"background\">- Supermassive black hole (SMBH): a black hole millions to billions of times the Sun's mass, found at galaxy centers.\n- Accretion: gas falling onto a black hole, which heats up and shines as an active galactic nucleus (AGN).\n- Broad-line AGN: an AGN whose gas clouds moving fast show wide spectral lines, allowing a mass estimate.\n- Single-epoch virial method: estimating black hole mass from one spectrum using line width and brightness.\n- Eddington ratio: how fast a black hole is feeding compared with the maximum rate at which its radiation can balance its gravity.\n- Major/minor merger: a merger of similar-sized versus very unequal galaxies; \"secondary\" is the less massive partner.\n- Undermassive SMBH: a black hole that is small relative to its galaxy's bulge of stars.\n- Gravitational waves and pulsar timing arrays: ways of detecting ripples in spacetime from orbiting black holes."
    },
    "abstract": "Galaxy mergers induce tidal torques that concentrate gas in the centers of merging galaxies, triggering accretion onto their supermassive black holes (SMBHs). However, the accretion rates and subsequent SMBH mass growth during galaxy mergers have not been well measured observationally. We address this gap using a sample of close galaxy pairs at z < 0.2 in the Sloan Digital Sky Survey, where one galaxy in each pair hosts a broad-line active galactic nucleus (AGN) for which we can measure a robust SMBH mass using the single-epoch virial method. These SMBH mass estimates enable a direct measurement of the Eddington ratio, and we find that the median Eddington ratio of AGNs in galaxy mergers is 1.2 times higher than that of AGNs in nonmergers. Eddington ratios are also systematically higher in major mergers, secondary galaxies, and SMBHs that are undermassive relative to the stellar bulge mass. In fact, we find that the most undermassive SMBHs have the highest Eddington ratios. We also find that a SMBH in a galaxy merger grows in mass by a median of 22% during an accretion episode. Such an accretion event during a galaxy merger drives the typical SMBH mass ratio up by 4%. Our results are significant because they imply higher SMBH spins, stronger gravitational waves from SMBH binaries detected by pulsar timing arrays and LISA, higher velocity gravitational-wave recoil kicks from merged SMBHs, and aid in the buildup of surprisingly massive, high redshift SMBHs detected by the James Webb Space Telescope.",
    "source": "arxiv"
@@ -35,12 +108,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A reanalysis of the standard scaling relations used to estimate broad line region size and black hole mass in AGN, proposing a two-term BLR size formula that also depends on black hole mass and applying it to several large samples under thin-disk models with spin up to 0.7.",
-    "plain": "Galaxies with very bright cores, called active galactic nuclei, are powered by gas falling onto a supermassive black hole. Astronomers estimate the black hole's mass indirectly, using how bright the core looks at one wavelength and how wide the gas emission lines are. This paper argues that the usual shortcut ignores part of the physics, because the number of ionizing photons from the hot disk depends on both the black hole mass and how fast gas falls in.",
-    "why": "Black hole mass estimates from this method are widely used across studies of galaxy growth, so a systematic shift of up to about 0.6 dex (a factor of roughly 4) for the most massive objects would matter if it holds. The text is a single-author reanalysis that depends on adopted thin-disk models and spin assumptions, so its size and robustness are not yet settled by independent checks.",
+    "ai": true,
     "background": "- Active galactic nuclei (AGN): bright cores of galaxies fueled by a supermassive black hole.\n- Accretion disk: a flat, spinning disk of gas that spirals into the black hole and glows brightly.\n- Broad line region (BLR): a cloud of fast-moving gas near the black hole that produces broadened emission lines in the spectrum.\n- Reverberation mapping: timing how long emission-line changes lag behind brightness changes to measure the BLR radius.\n- Scaling relation: an empirical rule linking one measurable quantity (such as luminosity) to another (such as size or mass).\n- Ionizing photons: high-energy light that ionizes gas, which sets the size of the BLR.\n- Spin parameter: a dimensionless measure of how fast the black hole rotates, from 0 to 1.\n- Dex: a logarithmic unit; 0.6 dex is a factor of about 4.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A reanalysis of the standard scaling relations used to estimate broad line region size and black hole mass in AGN, proposing a two-term BLR size formula that also depends on black hole mass and applying it to several large samples under thin-disk models with spin up to 0.7.",
+    "plain": "Galaxies with very bright cores, called active galactic nuclei, are powered by gas falling onto a supermassive black hole. Astronomers estimate the black hole's mass indirectly, using how bright the core looks at one wavelength and how wide the gas emission lines are. This paper argues that the usual shortcut ignores part of the physics, because the number of ionizing photons from the hot disk depends on both the black hole mass and how fast gas falls in.",
+    "why": "Black hole mass estimates from this method are widely used across studies of galaxy growth, so a systematic shift of up to about 0.6 dex (a factor of roughly 4) for the most massive objects would matter if it holds. The text is a single-author reanalysis that depends on adopted thin-disk models and spin assumptions, so its size and robustness are not yet settled by independent checks."
    },
    "abstract": "Thin accretion disks around supermassive black holes (BHs) are thought to be the powerhouse of most active galactic nuclei (AGN). Given the disk luminosity and the spectral energy distribution (SED), one can derive the characteristic properties of AGN using scaling relationships between the disk luminosity at a certain wavelength, the size of the broad line region (BLR), and the width of the emission lines emitted by the gas surrounding the BH. In this paper, I discuss the limitations of the scaling relations used for decades to estimate the central BH mass and show that a BLR size based only on $(\\lambda L_{\\lambda}) ^{\\beta}$ leads, in many cases, to erroneous results. This is because the number of ionizing photons emitted by the disk, which underpins such scaling relations, depends on both BH mass and accretion rate and cannot be uniquely determined from monochromatic luminosities like $L_{5100}$ and $L_{3000}$. Adding a second term proportional to $\\lambda L_{\\lambda} /M_{BH}$ to the BLR size equation significantly changes $R_{\\rm BLR}$ and $M_{\\rm BH}$. I applied the two-term method to several large AGN samples and found that for the adopted thin-disk models with spin parameters of 0.7 or less, the new method yields black hole masses that are systematically smaller than conventional single-term estimates, by up to about 0.6 dex for the most massive AGN.",
    "source": "arxiv"

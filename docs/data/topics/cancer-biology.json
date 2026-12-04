@@ -1,7 +1,66 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.770939",
+   "title": "Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1",
+   "authors": [
+    "Zhao, C.",
+    "Huang, H.-Y.",
+    "Zheng, X.-N.",
+    "Zeng, J.-M.",
+    "Ma, S.-S.",
+    "Feng, L.",
+    "Tian, L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.770939 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Single-cell and TCR sequencing of colorectal liver metastases, plus lineage tracing in mice, show that tumor-infiltrating innate-like T cells lose Znf683 and shift toward a naive-like state, and that IL-7/IL-15 treatment restores Znf683 and their differentiation in a Znf683-dependent way.",
+    "plain": "Cancer that spreads to the liver can be attacked by the immune system's T cells, but these cells often wear out. This paper looks at a specialized group of T cells, called innate-like T cells, found in liver tumors of colorectal cancer patients and in a mouse model. The authors found that these cells lose a key regulatory protein, Znf683, and drift back toward an immature-looking state rather than becoming exhausted, and that giving the mice IL-7 and IL-15 signals restores that protein and helps the cells mature again.",
+    "why": "It suggests a different reason for weak immune responses in tumors, namely loss of tissue-adapted differentiation rather than classic exhaustion, and points to a possible way to reverse it with cytokines that are already studied in immunotherapy. Whether this carries over to patients is not shown by the text alone, since the therapeutic evidence comes from mouse experiments.",
+    "background": "- T cells are immune cells that recognize and kill threats; conventional T cells are the main type studied in cancer.\n- Innate-like T cells sit between the fast, general immune system and the slower, targeted one, and often live in specific tissues such as the liver.\n- T cell \"exhaustion\" is a well-known state in tumors where T cells stop working effectively.\n- Znf683 (also called Hobit) is a transcription factor, a protein that switches genes on or off, needed for these cells to settle into liver tissue.\n- Single-cell RNA-seq reads gene activity in individual cells; TCR-seq reads the receptor sequences that identify related T cell clones.\n- Chromatin accessibility and enhancers describe how open and active regions of DNA are for gene control.\n- IL-7 and IL-15 are signaling proteins (cytokines) that support T cell survival and growth.\n- Lineage tracing uses fluorescent markers to follow where cells come from and how they change over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Innate-like T cells (ILTCs) are specialized T cell subsets that bridge innate and adaptive immunity, yet their therapeutic potential in cancer immunotherapy remains largely unexplored compared with conventional T cells. By integrating single-cell RNA-seq and TCR-seq data from liver metastases (LvMet) of patients with colorectal cancer, we show that tumor-infiltrating ILTCs deviate from the classical exhaustion paradigm of conventional T cells: rather than becoming exhausted, they adopt a naive-like phenotype. Differential gene expression analysis, combined with fluorescent lineage tracing in a mouse model of LvMet, identified Znf683 (Hobit), a zinc-finger transcription factor essential for liver ILTC differentiation, whose downregulation is associated with ILTC dedifferentiation in the metastatic microenvironment. Mechanistically, Znf683 remodels the enhancer landscape and restricts chromatin accessibility at naive-associated loci, thereby enforcing ILTC differentiation and tissue residency. We further show that in vivo administration of IL-7 and IL-15 markedly restores Znf683 expression in LvMet-infiltrating ILTCs, whereas genetic ablation of Znf683 largely abolishes the ability of IL-7/IL-15 to promote ILTC differentiation. Collectively, our findings identify Znf683 downregulation as a central defect in tumor-infiltrating ILTCs and demonstrate that restoring Znf683 through IL-7/IL-15 therapy couples ILTC differentiation with immune surveillance to restrict LvMet.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.25.769090",
+   "title": "ACTIVE SUPER-ENHANCERS RELATED GENES PROFILING FOR THE IDENTIFICATION OF KEY ACTORS OF OSTEOSARCOMA METASTATIC DISSEMINATION",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769090v1",
+   "authors": [
+    "Lavaud, M.",
+    "Tesfaye, R. A.",
+    "Charrier, C.",
+    "Battaglia, S.",
+    "Thepault, R. A.",
+    "Baudhuin, M.",
+    "Brounais-Le Royer, B.",
+    "Lecanda, F.",
+    "Verrecchia, F.",
+    "Lamoureux, F.",
+    "Georges, S.",
+    "Ory, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.25.769090 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "ChIP-seq profiling of the active enhancer mark H3K27ac in osteosarcoma samples groups tumours into two clusters that track metastatic capacity, and combined knockdown of three super-enhancer-linked genes is reported to affect metastatic behaviour in vitro.",
+    "plain": "This study looks at osteosarcoma, the most common primary bone cancer, and asks why some tumours spread to other parts of the body while others do not. The researchers mapped marked regions of switched-on DNA control elements in tumour samples and found that the pattern sorts the samples into two groups that match how metastatic they were. They then pointed to three nearby genes that were more active in the metastatic samples.",
+    "why": "Spreading (metastasis) is what makes many bone cancers hard to treat, so candidate targets that control it are of interest. The text reports that lowering any one of the three genes alone did not reduce metastatic behaviour in cell lines, but lowering all three together did; this is a laboratory result and has not been tested in patients, and the text does not give the size of the effects.",
+    "background": "- Osteosarcoma: a malignant cancer of bone, most common in young people.\n- Metastasis: spread of cancer cells from the original tumour to distant organs.\n- Enhancer: a stretch of DNA that boosts how strongly nearby genes are switched on; H3K27ac is a chemical tag that marks active enhancers.\n- Super-enhancer: an unusually large, densely packed cluster of enhancers that drives strong expression of key genes, especially those defining a cell's identity.\n- ChIP-seq: a method to find where a given tag sits on DNA across the genome.\n- RNA-seq: a method that measures how much of each gene's message is present in a sample.\n- Topologically associated domain (TAD): a neighbourhood of DNA within which enhancers and genes tend to interact.\n- Knockdown: experimentally reducing a gene's activity to see what it does.\n- In vitro: experiments done in cultured cells rather than in living animals or people.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We performed chromatin-immunoprecipitation coupled with sequencing (ChIP-Seq) against H3K27ac, a hallmark of active enhancers, on different osteosarcoma samples. Analysis of these generated datasets highlights distinct profiles of active super-enhancers (SEs), separating the osteosarcoma samples into two groups. This clustering of samples coincides with their metastatic capacities. Through RNA-Sequencing (RNA-Seq) data sets, we identified overexpressed target genes of active SEs, enclosed in their domains of action (Topologically Associated Domains), in metastatic samples. With the support of the literature, we highlight three genes that may play a crucial role in osteosarcoma metastatic evolution. Individual down expressions of these genes do not impair metastatic capacities of osteosarcoma cell lines in vitro, as opposed to the inhibition of the three identified genes simultaneously. Thus, through the study of the epigenome of various osteosarcoma samples, we highlighted that active SEs related genes can dictate tumour cells behaviour like their metastatic capacities. This is consistent with the observations of our peers demonstrating a crucial function of SEs in influencing cells fate, whether physiological or pathological. With this strategy, we dust off new robust therapeutic targets to fight against osteosarcoma, the most frequent malignant primary bone tumour.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.30.770249",
    "title": "Driving Phenylalanine-to-Tyrosine Misincorporation Generates Neoantigens and Enhances Anti-Tumor Immunity",
@@ -23,12 +82,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper reports that raising tyrosine relative to phenylalanine in pancreatic tumors in mice causes mistranslation errors (Phe swapped for Tyr during protein synthesis), generating new tumor-specific peptides that may be targets for T cells, and that this combines with checkpoint blockade to reduce tumor burden.",
-    "plain": "Cancer cells sometimes make proteins with the wrong amino acid, which can create unusual fragments the immune system might recognize as foreign. This paper describes a way to increase these errors in pancreatic tumors by changing the balance of two amino acids, phenylalanine and tyrosine, using a drug already approved for another use (nitisinone). The authors report that this, combined with immune checkpoint blockade, reduced tumor burden in mice through stronger T-cell attack.</plain>\n<parameter name=\"why\">Pancreatic cancer is hard to treat with immunotherapy partly because it has few mutations to create targets, so a way to generate new targets from protein-making errors could be notable if it holds up. The text is a summary only, so the size and durability of the effect, and whether it applies to humans, cannot be judged from it.</why>\n<parameter name=\"background\">- Neoantigen: a protein fragment unique to cancer cells that immune T cells can recognize.\n- Immune checkpoint blockade (ICB): drugs that release the brakes on T cells so they attack tumors.\n- Mistranslation: an error in building a protein where the wrong amino acid is inserted at a position.\n- Amino acids: the building blocks of proteins; phenylalanine (Phe) and tyrosine (Tyr) are similar, so cells can confuse them.\n- Nitisinone: an approved drug that blocks an enzyme (HPD), which raises tyrosine levels in the body.\n- Pancreatic ductal adenocarcinoma (PDAC): the most common form of pancreatic cancer, known for resisting immunotherapy.\n- MHC and immunopeptides: molecules on cell surfaces that display protein fragments to T cells.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper reports that raising tyrosine relative to phenylalanine in pancreatic tumors in mice causes mistranslation errors (Phe swapped for Tyr during protein synthesis), generating new tumor-specific peptides that may be targets for T cells, and that this combines with checkpoint blockade to reduce tumor burden.",
+    "plain": "Cancer cells sometimes make proteins with the wrong amino acid, which can create unusual fragments the immune system might recognize as foreign. This paper describes a way to increase these errors in pancreatic tumors by changing the balance of two amino acids, phenylalanine and tyrosine, using a drug already approved for another use (nitisinone). The authors report that this, combined with immune checkpoint blockade, reduced tumor burden in mice through stronger T-cell attack.</plain>\n<parameter name=\"why\">Pancreatic cancer is hard to treat with immunotherapy partly because it has few mutations to create targets, so a way to generate new targets from protein-making errors could be notable if it holds up. The text is a summary only, so the size and durability of the effect, and whether it applies to humans, cannot be judged from it.</why>\n<parameter name=\"background\">- Neoantigen: a protein fragment unique to cancer cells that immune T cells can recognize.\n- Immune checkpoint blockade (ICB): drugs that release the brakes on T cells so they attack tumors.\n- Mistranslation: an error in building a protein where the wrong amino acid is inserted at a position.\n- Amino acids: the building blocks of proteins; phenylalanine (Phe) and tyrosine (Tyr) are similar, so cells can confuse them.\n- Nitisinone: an approved drug that blocks an enzyme (HPD), which raises tyrosine levels in the body.\n- Pancreatic ductal adenocarcinoma (PDAC): the most common form of pancreatic cancer, known for resisting immunotherapy.\n- MHC and immunopeptides: molecules on cell surfaces that display protein fragments to T cells.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "Neoantigen-based cancer immunotherapy is a promising approach that enables highly specific targeting of cancer cells through different biological tools and minimizing damage to healthy tissues. Despite this advantage, neoantigen therapies face significant challenges which can limit tumor immunogenicity, such as tumor heterogeneity, variable mutation rates, and immune evasion through loss or downregulation of antigen presentation. Pancreatic ductal adenocarcinoma (PDAC) is considered one of the most resistant tumors to immunotherapy in part due to its relatively low mutational burden, which results in poor neoantigen presentation and weak immune responses. However, several studies have demonstrated that PDAC patients with higher immunogenicity exhibit improved survival. In this work we show that systemic neoantigen production can be induced in PDAC and other cancers by leveraging the tumor microenvironment, specifically by tuning amino acid availability. By engineering new tools to monitor and target phenylalanine-to-tyrosine (FtY) substitutions in vitro and in vivo, we demonstrate that FtY mistranslational errors in PDAC can be modulated by altering the balance between phenylalanine (Phe) and tyrosine (Tyr). We demonstrated that FtY misincorporation reshapes the cancer cell proteome, generating new classes of targetable FtY neoantigens, including cell surface proteins (e.g. MHC) or immunopeptides. To induce FtY errors in PDAC tumors, mice were treated with nitisinone (an FDA approved HPD inhibitor) to increase Tyr levels. We found that Tyr elevation in vivo combined with immune checkpoint blockade (ICB), reduces tumor burden by enhanced T-cell cytotoxicity. Our findings reveal an anti-tumor therapeutic strategy that turns the translational error of FtY misincorporation into a targeted vulnerability.",
    "source": "biorxiv"
@@ -63,12 +122,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "In colorectal cancer, the gut bacterium Fusobacterium nucleatum appears to produce 2-hydroxybutyric acid, which activates the stress-response gene ATF3 in tumour cells and is linked to more liver metastasis in mouse models.",
-    "plain": "This study asks whether bacteria living in a colon tumour can change how cancer cells cope with stress and spread. The authors traced a small molecule, 2-hydroxybutyric acid, made by Fusobacterium nucleatum, that switches on a stress-response gene called ATF3 in cancer cells. In germ-free and bacteria-colonised mice, the bacterium and this molecule were associated with more tumour spread to the liver.",
-    "why": "It links a bacterial metabolite to a specific stress-response pathway and to metastasis, which may suggest new targets for colorectal cancer research. The text is an abstract only, so the strength of the evidence, the size of the effects and whether the findings apply to patients remain unclear.",
+    "ai": true,
     "background": "- Colorectal cancer: cancer of the colon or rectum; metastasis means spread of tumour cells to other organs, here the liver.\n- Fusobacterium nucleatum: a bacterium found in higher amounts in some colorectal tumours.\n- Metabolite: a small molecule produced during chemical processing by cells or microbes.\n- Nrf2 and ATF3: proteins that help cells respond to stress; the study looked at gene activity signatures linked to them.\n- Germ-free mice: animals raised without any microbes, used to test the effect of adding a specific bacterium.\n- Organoids: small lab-grown 3D clusters of cells that mimic patient tissue.\n- Mitochondrial respiration: how cells use oxygen to produce energy.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In colorectal cancer, the gut bacterium Fusobacterium nucleatum appears to produce 2-hydroxybutyric acid, which activates the stress-response gene ATF3 in tumour cells and is linked to more liver metastasis in mouse models.",
+    "plain": "This study asks whether bacteria living in a colon tumour can change how cancer cells cope with stress and spread. The authors traced a small molecule, 2-hydroxybutyric acid, made by Fusobacterium nucleatum, that switches on a stress-response gene called ATF3 in cancer cells. In germ-free and bacteria-colonised mice, the bacterium and this molecule were associated with more tumour spread to the liver.",
+    "why": "It links a bacterial metabolite to a specific stress-response pathway and to metastasis, which may suggest new targets for colorectal cancer research. The text is an abstract only, so the strength of the evidence, the size of the effects and whether the findings apply to patients remain unclear."
    },
    "abstract": "Background and aims: Colorectal cancer (CRC) progression is shaped by inflammatory and metabolic stress responses, yet how metabolic products of CRC-associated bacteria modulate stress-adaptive programs in malignant cells remains incompletely understood. Given the roles of Nrf2 and ATF3 in tumor-cell adaptation to stress, we investigated whether Fusobacterium nucleatum (Fn) engages these stress responses through bacterial metabolic effectors and influences CRC progression. Methods: Human CRC transcriptomic and microbial data were analyzed for Nrf2- and ATF3-associated stress-response signatures. Fn-CRC cell co-culture, ATF3-guided activity-based fractionation, and untargeted metabolomics were used to identify bioactive bacterial metabolites. Metabolic and tumor-associated phenotypes were assessed in CRC cells, patient-derived organoids, and a germ-free and a gnotobiotic mouse model of liver metastasis. Results: Nrf2- and ATF3-associated stress-response signatures were increased in primary CRC compared with adjacent tissue and showed positive associations with Fusobacterium abundance within primary tumors. Activity-guided metabolite discovery revealed 2-hydroxybutyric (2-HB) acid as a candidate Fn-derived metabolite that induced ATF3 expression in CRC cells. Threonine supplementation increased 2-HB abundance and ATF3-inducing activity of Fn-conditioned medium. 2-HB enhanced mitochondrial respiration and tumor-cell migration. In germfree and gnotobiotic mice, Fn colonization and 2-HB administration increased hepatic metastatic burden after splenic tumor cell injections. Fn colonization was accompanied by increased 2-HB abundance in intestinal samples and plasma. 2-HB induced ATF3 expression in patient-derived CRC organoids, but not in non-malignant colonic cell models. Discussion: In this study we identified 2-HB as a Fn-associated metabolic effector that engages tumor-cell stress responses and promotes phenotypes associated with CRC progression, linking bacterial metabolism to malignant-cell adaptation and metastatic outgrowth. Keywords: microbial metabolism; ATF3; tumor-microbiota interactions; stress response",
    "source": "biorxiv"

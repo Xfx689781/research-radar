@@ -1,7 +1,51 @@
 {
  "slug": "algebra",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06253",
+   "title": "Pointed Hopf algebras over non-abelian groups with decomposable braidings, II",
+   "url": "https://arxiv.org/abs/2612.06253",
+   "authors": [
+    "Iv\\'an Angiono",
+    "Omar Steven Guti\\'errez"
+   ],
+   "label": "arXiv:2612.06253v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Classifies finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding is a sum of two simple Yetter-Drinfeld modules (one tied to the transpositions of S_3, one two-dimensional), gives a minimal presentation of the associated Nichols algebras (dimension 2304), confirms the Andruskiewitsch-Schneider Conjecture for them, and shows all liftings are cocycle deformations of bosonizations.",
+    "plain": "This is a paper in abstract algebra about a particular family of symmetry-like structures built from groups, called pointed Hopf algebras. The authors work out every example of this kind whose underlying building block splits into two pieces, and they write down a compact set of generators and rules describing the key internal algebra, which has dimension 2304. They then check a conjecture of Andruskiewitsch and Schneider for these cases and describe all the ways the structures can be \"lifted\" or deformed.</plain>\n<parameter name=\"why\">The work is a continuation (part II) of a classification program for Hopf algebras over non-abelian groups, and it settles a specific case of the Andruskiewitsch-Schneider Conjecture. The text does not say what wider applications it has, so its reach beyond this line of research is unclear.",
+    "why": "",
+    "background": "- Group: a set with an operation such as composition of symmetries; S_3 is the group of permutations of three objects.\n- Hopf algebra: an algebraic structure combining multiplication and a compatible way of splitting elements; \"pointed\" means its simple pieces come from group elements.\n- Yetter-Drinfeld module: a representation of a group together with a compatible action, used to describe braidings (rules for swapping objects).\n- Nichols algebra: the algebra attached to a braiding; its dimension measures the size of the structure.\n- Lifting / cocycle deformation: ways of building a larger Hopf algebra from a simpler one, or twisting it while keeping key properties.\n- Andruskiewitsch-Schneider Conjecture: a conjectured finiteness/dimension statement about these Nichols algebras.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We describe all finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding is one of two Yetter-Drinfeld modules related by the Weyl groupoid; each of them decomposes as the sum of two simple objects, the one attached to the transpositions of $\\mathbb{S}_3$ and a two-dimensional one, and its Nichols algebra has dimension $2304$. We give a minimal presentation by generators and relations of the corresponding Nichols algebras and show that the Andruskiewitsch-Schneider Conjecture holds for these pointed Hopf algebras. Finally, we compute all the liftings, and prove that all of them are cocycle deformations of the corresponding bosonizations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05244",
+   "title": "The Noetherian property for enveloping algebras in positive characteristic",
+   "url": "https://arxiv.org/abs/2612.05244",
+   "authors": [
+    "Joel Summerfield",
+    "Lewis Topley"
+   ],
+   "label": "arXiv:2612.05244v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper tests the Sierra–Walton conjecture in positive characteristic, showing that for certain graded Lie algebras (finite-dimensional degree-0 part, containing an N-graded subalgebra of nonzero polylogarithmic growth), the enveloping algebra is Noetherian exactly when the Lie algebra is finite-dimensional, without assuming simplicity or perfectness.",
+    "plain": "The paper concerns a conjecture about algebraic structures built from Lie algebras, which are systems of abstract \"twisting\" operations. The conjecture says that a certain big derived structure (the enveloping algebra) has a finiteness property, called being Noetherian, only when the underlying system has finitely many independent parts. The author proves this for a specific class of such systems over fields where arithmetic works modulo a prime number, rather than in the usual setting of ordinary numbers.",
+    "why": "It extends a conjecture that was previously studied mainly in characteristic zero, and it does so without the extra simplicity or perfectness assumptions used before. The text does not say what broader applications it may have, so its wider significance is unclear from this excerpt alone.",
+    "background": "- Lie algebra: an algebraic structure with a bracket operation, used to describe symmetries.\n- Enveloping algebra U(L): a ring built from a Lie algebra L that encodes its structure.\n- Noetherian ring: a ring where every chain of ideals stops growing, a kind of finiteness condition.\n- Characteristic: the prime p such that adding 1 to itself p times gives 0; characteristic zero is the usual setting for rational numbers.\n- Graded Lie algebra: one split into pieces indexed by degrees, like layers.\n- Polylogarithmic growth: a measure of how quickly the dimension of pieces grows, slower than exponential but possibly unbounded.\n- Conjecture: a stated claim not yet proven in general.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Sierra--Walton conjecture posits that if $L$ is a Lie algebra over a field of characteristic zero then the enveloping algebra $U(L)$ is Noetherian if and only if $L$ is finite-dimensional. The purpose of this article is to attack the conjecture over a field of positive characteristic. We demonstrate that the conjecture holds for graded Lie algebras whose homogeneous component of degree $0$ is finite-dimensional and which contain an $\\mathbb{N}$-graded Lie subalgebra of non-zero polylogarithmic growth. In contrast to existing characteristic zero results, we do not have to assume that our Lie algebra is simple or perfect.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03345",
    "title": "Embeddings of simple $n$-Lie algebras into derived central quotients of Cantarini--Kac algebras of type~$S$",
@@ -16,12 +60,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper studies when simple n-Lie algebras (algebras with an n-argument bracket) arise as derived central quotients of Cantarini–Kac algebras of type S, via explicit embeddings built from Jacobian and Wronskian brackets, and conjectures a general embedding result.",
-    "plain": "This is about algebraic structures in which the multiplication takes n inputs instead of two, and the question is whether certain simple examples of them can be placed inside a known family of such structures. The authors show that for a class of these algebras the quotient they study is again simple, and they give simplicity criteria for several constructions. They also conjecture that every infinite-dimensional simple example of this kind can be embedded in that family, but the conjecture is not proved here.",
-    "why": "It maps out which known simple n-Lie algebras sit inside a common ambient family, which helps organise a classification problem. Its wider significance is unclear from the text alone, and the general conjecture remains open.",
+    "ai": true,
     "background": "- n-Lie algebra: a generalisation of a Lie algebra in which the bracket takes n arguments rather than two.\n- Simple algebra: one with no nontrivial ideals (no proper sub-structures closed under multiplication by anything in the algebra).\n- Derived central quotient: a smaller algebra obtained by factoring out a central part and then taking the derived (commutator-generated) subspace.\n- Jacobian and Wronskian brackets: specific n-argument brackets built from determinants of partial derivatives, here defined using commuting derivations on a commutative ring.\n- Embedding: an injective structure-preserving map placing one algebra inside another.\n- Formal power series ring K[[x_1,...,x_n]] and its fraction field K.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies when simple n-Lie algebras (algebras with an n-argument bracket) arise as derived central quotients of Cantarini–Kac algebras of type S, via explicit embeddings built from Jacobian and Wronskian brackets, and conjectures a general embedding result.",
+    "plain": "This is about algebraic structures in which the multiplication takes n inputs instead of two, and the question is whether certain simple examples of them can be placed inside a known family of such structures. The authors show that for a class of these algebras the quotient they study is again simple, and they give simplicity criteria for several constructions. They also conjecture that every infinite-dimensional simple example of this kind can be embedded in that family, but the conjecture is not proved here.",
+    "why": "It maps out which known simple n-Lie algebras sit inside a common ambient family, which helps organise a classification problem. Its wider significance is unclear from the text alone, and the general conjecture remains open."
    },
    "abstract": "It is established that for every unital simple generalized Poisson $n$-Lie algebra $\\mathcal{GP}$ ($n\\geq 3$), its derived central quotient is a simple $n$-Lie algebra. We realize the underlying $n$-Lie algebra of $\\mathcal{GP}$ as a subalgebra of the Jacobian algebra $\\mathcal S=\\mathbb K[[x_1,\\ldots,x_n]]$, where $\\mathbb K$ is the fraction field of the underlying commutative algebra. This realization induces an embedding of the derived central quotient into $\\mathcal S/\\mathbb K$. For a nonzero weighted Jacobian and Wronskian brackets defined by commuting derivations on a unital commutative domain, we show that the associated Poisson or generalized Poisson $n$-Lie algebra is simple precisely when the weight is invertible and the domain has no nonzero proper ideal invariant under all the defining derivations. A simplicity criterion is obtained for Pozhidaev's monomial algebras. The resulting simple algebras, the $(n+1)$-dimensional vector product algebra $O^n$, and the Cantarini--Kac algebras of types $W$ and $SW$ all admit explicit embeddings into algebras of type~$S$. For each $m\\geq1$, the Wronskian construction with $m$ fixed columns yields a family of simple $n$-Lie algebras. The corresponding Jacobian construction never yields a simple $n$-Lie algebra on the full coefficient algebra. Every embedding of a simple $n$-Lie algebra $\\mathcal L$ into an algebra $\\mathcal S$ of type~$S$ induces an embedding of $\\mathcal L$ into the derived central quotient of $\\mathcal S$. In view of the embeddings above, we conjecture that every infinite-dimensional simple $n$-Lie algebra over an algebraically closed field of characteristic zero embeds into the derived central quotient of a Cantarini--Kac algebra of type~$S$.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper builds leaf-restriction Hopf algebras on reduced forests with local admissibility bounds, gives a coassociativity criterion and a cancellation-free antipode formula, and applies them to recover nested cumulants and bound their filtered degree under approximate factorization.",
-    "plain": "This is a piece of abstract algebra about how to break down tree-shaped structures into smaller pieces in a consistent way. The authors define a set of such \"leaf-restriction\" operations on forests, with limits on which groupings of leaves are allowed. They use this framework to recover nested cumulants, which are quantities that describe how random variables are entangled, and they bound how large these quantities can be under an approximate independence assumption.",
-    "why": "The work gives a structured, algebraic way to organize nested cumulants through tree combinatorics, which may be useful to researchers in probability and combinatorial algebra. The text does not show how far the approach extends beyond the cases treated, so its wider reach is unclear.",
+    "ai": true,
     "background": "- Hopf algebra: an algebra with a compatible way of splitting elements (coproduct) and an antipode map; used to organize combinatorial structures.\n- Rooted/reduced forest: a collection of tree-shaped graphs, with a reduction convention that removes certain trivial parts.\n- Coassociativity: a consistency condition requiring that repeated splitting gives the same result in any order.\n- Primitive elements: elements whose splitting is trivial, which here form a basis generating the algebra.\n- Cumulants: quantities derived from moments of random variables that measure joint dependence; \"nested\" means they depend on a hierarchy of groupings.\n- Approximate factorization: an assumption that joint behavior nearly splits into independent parts, used to bound the sizes of cumulants.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds leaf-restriction Hopf algebras on reduced forests with local admissibility bounds, gives a coassociativity criterion and a cancellation-free antipode formula, and applies them to recover nested cumulants and bound their filtered degree under approximate factorization.",
+    "plain": "This is a piece of abstract algebra about how to break down tree-shaped structures into smaller pieces in a consistent way. The authors define a set of such \"leaf-restriction\" operations on forests, with limits on which groupings of leaves are allowed. They use this framework to recover nested cumulants, which are quantities that describe how random variables are entangled, and they bound how large these quantities can be under an approximate independence assumption.",
+    "why": "The work gives a structured, algebraic way to organize nested cumulants through tree combinatorics, which may be useful to researchers in probability and combinatorial algebra. The text does not show how far the approach extends beyond the cases treated, so its wider reach is unclear."
    },
    "abstract": "We construct leaf-restriction Hopf algebras on reduced forests subject to local admissibility bounds, without contracting edges, and characterize coassociativity by an explicit compatibility condition. Admissible leaf partitions yield a cancellation-free antipode formula and a basis of the space of primitive elements that freely generates the Hopf algebra as a commutative algebra. The maximum admissible block number $\\mathcal N_\\lambda(\\tau)$ determines the reduced-coproduct depth of $\\tau$ and satisfies a recursion for reduced and mixing trees. As an application, we recover nested cumulants by evaluating the primitive elements associated with the blocks of admissible leaf partitions. Under approximate factorization, we bound the filtered degree of each such value in terms of the leaf degrees and the maximum admissible block number.",
    "source": "arxiv"

@@ -1,7 +1,53 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05760",
+   "title": "Magnetic-octupole hyperfine structure along isoelectronic sequences: prospects for quantum logic spectroscopy",
+   "url": "https://arxiv.org/abs/2612.05760",
+   "authors": [
+    "Ruben de Groote",
+    "Deviprasath Palani"
+   ],
+   "label": "arXiv:2612.05760v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Proposes measuring nuclear magnetic-octupole moments in highly charged ions with p electron or p hole structure using quantum logic spectroscopy and radiofrequency or microwave hyperfine interrogation, supported by screened relativistic calculations across ten isoelectronic sequences.",
+    "plain": "Atomic nuclei have shapes and magnetic properties that can be probed by how their surrounding electrons' energy levels split. One of these properties, the magnetic octupole moment, has been measured for only a few nuclei because it is hard to extract. This paper proposes studying ions with more electrons removed, using a technique that pairs a well-controlled \"logic\" ion with the target ion to read out its state, and reports calculations suggesting many candidate ions across 43 elements.",
+    "why": "It offers a common experimental strategy that could extend these nuclear measurements to many more stable and radioactive nuclei, which could inform nuclear structure studies. The text is a theoretical proposal based on calculations, so the practical feasibility and actual measurement outcomes remain untested here.",
+    "background": "- Hyperfine structure: tiny energy splittings of atomic levels caused by the nucleus's magnetic and electric properties.\n- Magnetic octupole moment: a higher-order nuclear magnetic property, weaker and harder to measure than the magnetic dipole moment.\n- Isoelectronic sequence: a family of ions with the same number of electrons, differing only in nuclear charge; higher charge states have stronger relativistic effects.\n- Quantum logic spectroscopy: using one ion (a control ion) whose quantum state is manipulated and read out, coupled to a target ion whose spectrum is hard to probe directly.\n- Fine-structure transition: an energy split from electron spin-orbit coupling, used here as the optical interface.\n- Radiative lifetime: how long an excited atomic state lasts before emitting light; relevant to whether a transition is usable.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Nuclear magnetic-octupole moments have been measured for relatively few nuclei, in part because their extraction requires precision spectroscopy of suitable electronic states and control of higher-order hyperfine mixing. We propose extending these measurements to ions in higher charge states by combining quantum logic spectroscopy with radiofrequency or microwave interrogation of the hyperfine structure. Ions with a single $p$ electron or $p$ hole offer a common electronic structure in which a fine-structure transition provides the interface for quantum logic, and the $J=3/2$ level supports the octupole interaction. Using screened relativistic calculations across ten isoelectronic sequences, we find that the octupole electronic factor increases with charge while the magnetic-dipole--electric-quadrupole mixing contribution from the fine-structure partner decreases relative to that factor. Comparisons with correlated atomic calculations test the validity of the screened model. From the optical wavelengths and estimated radiative lifetimes, we find candidate ions in 43 elements. These results identify a common experimental strategy for extending magnetic-octupole-moment measurements to a substantially wider range of stable and radioactive nuclei.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05229",
+   "title": "Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers",
+   "url": "https://arxiv.org/abs/2612.05229",
+   "authors": [
+    "Bahad{\\i}r Utku Kesgin",
+    "Eren Akyol",
+    "Murat Ku\\c{s}cu",
+    "U\\u{g}ur Te\\u{g}in"
+   ],
+   "label": "arXiv:2612.05229v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper proposes and experimentally tests an optofluidic random laser (a flowing dye in a structured microchannel, pumped by a microchip laser) whose competing lasing modes provide the nonlinearity for optical image classification, with the input encoded in the pump shape via phase-only holograms.",
+    "plain": "Neural networks, the AI systems behind image recognition, need a \"nonlinear\" step that bends signals in complicated ways, and this is hard to do with light. The authors use a laser made of flowing dye whose many light patterns compete for the same energy source, and they shape the pump light to carry the image. Using a simple trained readout on top, they report classification accuracy comparable to digital neural networks on several tasks, such as remote sensing and breast ultrasound images.",
+    "why": "It offers a physical route to the nonlinear computation that optical computers usually lack, which could matter for faster or lower-power AI hardware. The text supports the reported accuracy claims only as described in the abstract; how well the approach scales to larger or harder tasks is not shown here, so its wider significance is uncertain.",
+    "background": "- Neural network: a computing model that learns to classify inputs, such as images, by adjusting weights.\n- Nonlinear function: a rule where output is not proportional to input; needed for networks to learn complex patterns.\n- Laser: a device that emits coherent light when a gain medium is pumped with energy.\n- Random laser: a laser whose feedback comes from scattering off random structures rather than mirrors, so many modes lit at once compete.\n- Mode competition: different light patterns share limited gain and suppress one another, creating nonlinearity.\n- Holograms (phase-only): patterns that shape the phase of light, here used to write the input image onto the pump beam.\n- Linear readout: a simple trained layer that maps measured signals to class labels.\n- Deep residual network: a standard deep learning architecture used here as a digital benchmark.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Optical computing harnesses the parallelism of light for machine learning, but nonlinear functions that are necessary for neural networks remain difficult to realize optically. Random lasers draw their feedback from multiple scattering, so many lasing modes with random spatial profiles compete for one shared gain medium. Here, we show that this mode competition acts as a nonlinear medium for optical computing. Our processor is an optofluidic random laser, a dye solution flowing through a structured microchannel and pumped by a sub-nanosecond microchip laser. Input images are written as phase-only holograms that shape the pump at constant pump energy, so the data reshape the gain landscape rather than the emitted light. We first show analytically that pump-mode overlaps act as fixed random weights and that mode competition in a random laser acts as a nonlinear computing medium. We then show experimentally that the random laser yields high accuracies, on par with digital neural networks, in tasks ranging from remote sensing to biomedical image classification. With only a trained linear readout, the laser outperforms the same readout of the raw input on remote-sensing and material-texture classification and matches a deep residual network on breast ultrasound images. Our approach also enables all-optical classification by recognizing the spectral fingerprint of each class. Since the flowing dye renews the gain and the chip and the fluid set the modes, these results open a route to self-renewing and reconfigurable photonic neural networks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03047",
    "title": "Neuromorphic computing based on photonic multiplexing",
@@ -13,12 +59,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A review of optical neural networks that use multiplexing of time, wavelength and space to run many computations in parallel, with an outlook on the technologies needed to advance hybrid multiplexing schemes.",
-    "plain": "This is a review article about computers that use light instead of electricity to perform the calculations behind neural networks, the pattern-recognition systems used in modern AI. The authors survey several ways of sending many signals through the same hardware at once by sharing it across time, colour (wavelength) and physical location. They then describe which engineering advances they think are still needed to make these methods more capable.",
-    "why": "Light can carry many signals at once, so optical hardware could in principle process large amounts of data quickly and with little energy, which matters as AI workloads grow. The text itself is a general overview and does not report new experimental results, so its practical impact will depend on how far the cited technologies mature.",
+    "ai": true,
     "background": "- Neural network: a computing model made of layers of weighted connections, which is the core of most modern AI.\n- Optical neural network (ONN): a neural network whose multiplications and sums are carried out by light passing through optical components.\n- Multiplexing: sending several signals through one channel by separating them in some dimension, such as time slots, colours or spatial paths.\n- Wavelength: the colour of light; different wavelengths can carry independent data streams.\n- Photonic integration: fitting optical components onto small chips, as electronics are fitted onto silicon chips.\n- Parallelism and throughput: how many operations run at the same time and how much data is processed per second.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A review of optical neural networks that use multiplexing of time, wavelength and space to run many computations in parallel, with an outlook on the technologies needed to advance hybrid multiplexing schemes.",
+    "plain": "This is a review article about computers that use light instead of electricity to perform the calculations behind neural networks, the pattern-recognition systems used in modern AI. The authors survey several ways of sending many signals through the same hardware at once by sharing it across time, colour (wavelength) and physical location. They then describe which engineering advances they think are still needed to make these methods more capable.",
+    "why": "Light can carry many signals at once, so optical hardware could in principle process large amounts of data quickly and with little energy, which matters as AI workloads grow. The text itself is a general overview and does not report new experimental results, so its practical impact will depend on how far the cited technologies mature."
    },
    "abstract": "The simultaneous advances in artificial neural networks and photonic integration technologies have spurred extensive research in optical computing and optical neural networks (ONNs). The potential to simultaneously exploit multiple physical dimensions of time, wavelength and space give ONNs the ability to achieve computing operations with high parallel-ism and large data throughput. Different photonic multiplexing techniques based on these multiple degrees of freedom have enabled ONNs with large scale interconnectivity and linear computing functions. Here, we review the recent advances of ONNs based on different approaches to photonic multiplexing, and present our outlook on key technologies needed to further advance these photonic multiplexing/hybrid-multiplexing techniques of ONNs.",
    "source": "arxiv"
@@ -39,12 +85,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A chip-scale method that creates stable laser sidebands by modulating the injection current of a GaAs-on-SiN master-oscillator power-amplifier laser, while cancelling residual amplitude modulation (RAM) by exploiting asymmetric amplitude and frequency responses, reporting 39 dB RAM suppression at 10 MHz, a RAM index of 10 ppm, and fractional RAM instability of 2.4 × 10⁻⁷.",
-    "plain": "Many precision measurements work by locking a laser's frequency to a reference, which requires adding small side-frequencies to the light. Usually this is done with bulky external modulators, and the process leaves an unwanted leftover wobble in the light's brightness. This paper shows that the side-frequencies can be produced directly on a small chip by varying the electric current driving the laser, and that the unwanted brightness wobble can be actively cancelled this way. The authors report that they reduced it by 39 dB at 10 MHz.",
-    "why": "Making frequency-locking work on a photonic chip could shrink laser systems used in metrology and quantum sensing. The text says the residual wobble meets the stability requirements for high-precision sideband locking, but it does not show a full end-to-end sensing or clock demonstration, so the practical impact is still to be tested.",
+    "ai": true,
     "background": "- Laser sideband: a small copy of the laser frequency shifted up or down by a set amount, used as a reference for locking.\n- Pound-Drever-Hall and frequency modulation spectroscopy: standard techniques that lock a laser to a reference cavity or atomic transition using sidebands.\n- Residual amplitude modulation (RAM): unwanted changes in light brightness that accompany intended frequency modulation and can bias locking.\n- Injection current modulation: changing the electric current into a semiconductor laser to change its output light.\n- Master-oscillator power-amplifier (MOPA): a seed laser followed by an amplifier stage that boosts power.\n- ppm, dB, and fractional instability: parts per million, decibels of suppression (10 dB is a factor of 10), and the relative stability of a quantity over time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A chip-scale method that creates stable laser sidebands by modulating the injection current of a GaAs-on-SiN master-oscillator power-amplifier laser, while cancelling residual amplitude modulation (RAM) by exploiting asymmetric amplitude and frequency responses, reporting 39 dB RAM suppression at 10 MHz, a RAM index of 10 ppm, and fractional RAM instability of 2.4 × 10⁻⁷.",
+    "plain": "Many precision measurements work by locking a laser's frequency to a reference, which requires adding small side-frequencies to the light. Usually this is done with bulky external modulators, and the process leaves an unwanted leftover wobble in the light's brightness. This paper shows that the side-frequencies can be produced directly on a small chip by varying the electric current driving the laser, and that the unwanted brightness wobble can be actively cancelled this way. The authors report that they reduced it by 39 dB at 10 MHz.",
+    "why": "Making frequency-locking work on a photonic chip could shrink laser systems used in metrology and quantum sensing. The text says the residual wobble meets the stability requirements for high-precision sideband locking, but it does not show a full end-to-end sensing or clock demonstration, so the practical impact is still to be tested."
    },
    "abstract": "Photonic integrated laser sources offer a compact, scalable platform for precision metrology and quantum sensing. In many cases this requires stabilising their emission to frequency references via sideband modulation techniques such as Pound-Drever-Hall and frequency modulation spectroscopy. Here, we present a fully integrated modulation scheme that synthesises stable sidebands via injection current modulation of semiconductor gain material whilst suppressing residual amplitude modulation (RAM). Utilising an integrated master-oscillator power-amplifier laser, this approach exploits amplitude and frequency modulation responses of the laser and amplifier that are asymmetric in phase and/or magnitude to dynamically cancel RAM. Applying this technique to a GaAs-on-SiN platform, we actively suppress intrinsic RAM by 39 dB at 10 MHz, achieving a RAM index of 10 ppm and a fractional RAM instability of $2.4 \\times 10^{-7}$. This active, chip-scale RAM reduction scheme meets the stringent RAM instability requirements for high-precision sideband locking.",
    "source": "arxiv"

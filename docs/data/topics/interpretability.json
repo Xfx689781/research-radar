@@ -1,7 +1,53 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06321",
+   "title": "Linear? Representation? Hypothesis?",
+   "url": "https://arxiv.org/abs/2612.06321",
+   "authors": [
+    "Benjamin Heinzerling",
+    "Kentaro Inui"
+   ],
+   "label": "arXiv:2612.06321v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper organizes the many meanings of the linear representation hypothesis in neural networks into seven claim categories with assessment criteria, and tests several of them on number representations in language models.",
+    "plain": "Researchers often say that AI language models store concepts as straight-line directions inside their internal activations, but the phrase is used in many different ways. This paper sorts those uses into seven distinct claims and explains how to check each one. On experiments with how models represent numbers, the authors found that simple probes could read the number out accurately, but the readout transferred poorly across different prompts and steering the model using probe directions often failed.",
+    "why": "Interpretability work relies on this idea to explain and edit model behavior, so clarifying which claims are actually supported matters for trusting those methods. The authors say the distinctions also apply beyond linear hypotheses, though the text does not show that in detail.",
+    "background": "- Activations: the numerical values inside a neural network when it processes input.\n- Probe: a simple classifier trained to read a property (such as a number) from those activations.\n- Linear decodability: whether a property can be read out by a straight-line (linear) function of the activations.\n- Intervention or steering: changing activations along a direction to see if the model's output changes as predicted.\n- Transfer: whether a probe or direction that works in one setting also works in another, such as a different prompt format.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly supports linear decodability, with more variable findings for geometry, transfer, and behavioral control. We illustrate these distinctions through experiments on number representations, finding accurate decoding alongside limited transfer across prompts and unsuccessful interventions based on probe predictions. Our framework can help contextualize existing findings and guide experiments that test explicit representational claims. Since many of these distinctions are independent of linearity, we expect the framework to be useful beyond the LRH.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04835",
+   "title": "TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models",
+   "url": "https://arxiv.org/abs/2612.04835",
+   "authors": [
+    "Vaibhav Achar",
+    "Jathin Shettigar Nagabhushan",
+    "Abhishek Bhardwaj",
+    "Saptarshi Sengupta"
+   ],
+   "label": "arXiv:2612.04835v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "TS-Edit adapts language-model editing methods (causal tracing, ROME, sequential ROME, MEMIT) to locate and correct adversarially corrupted forecasts in the time-series foundation model TimesFM 2.5, using masked white-box attacks (FGSM, BIM, PGD).",
+    "plain": "Large forecasting models trained on time-series data, such as those used for power grids, traffic and finance, can be tricked by carefully crafted hidden manipulations of their input. This paper asks whether the internal spot responsible for a bad forecast can be found and corrected after such an attack, without retraining the whole model. The authors locate the damaged layer with a tracing method and make a small, targeted edit to its weights, which reduces the forecast error on the attacked inputs while leaving behaviour on clean inputs nearly unchanged.",
+    "why": "It tests whether a technique first developed to edit facts in language models also works on a different kind of model and task, which bears on safety for infrastructure forecasting. The text reports results on a few datasets and attacks, but the evaluation is limited to one model and the restoration-versus-specificity trade-off means the edits are not free, so it is best read as an early feasibility study.",
+    "background": "- Time-series foundation model: a large neural network pretrained on many time series that can forecast new series without task-specific training (zero-shot).\n- Adversarial attack: a small, deliberately designed change to input data that causes a model to fail; FGSM, BIM and PGD are standard gradient-based versions.\n- Backdoor / white-box attack: the attacker knows the model's internals and can compute gradients through it.\n- Causal tracing: a method that measures which internal layers most affect an output by perturbing and restoring parts of the network.\n- Model editing (ROME, MEMIT): closed-form updates to specific feed-forward weights that change one stored association while trying to leave other behaviour alone.\n- Key-value memory view: the idea that feed-forward layers act like lookup tables mapping input patterns to stored outputs.\n- NRMSE: normalized root-mean-square error, a scale-free measure of forecast error (lower is better).\n- Specificity drift: how much the edit changes outputs on clean, unattacked inputs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Time-series foundation models (TSFMs) report strong zero-shot forecasting performance, but where they store factual associations internally that drive a particular forecast, and whether the association can be corrected after a malicious attack are open questions. While these models are increasingly deployed in industrial settings such as power grids, traffic and finance, they remain vulnerable to careful backdoor injections inducing catastrophic operational hazards. To address this, we introduce TS-Edit, a novel model editing framework for adversarial defense in TSFMs. We extend model interpretability approaches built for language models such as causal tracing, ROME, sequential ROME and MEMIT on TimesFM 2.5, a decoder-only transformer model and evaluate the framework on popular time-series benchmarks. We use masked white-box attacks (FGSM, BIM and PGD) to corrupt a single segment of the context window; causal tracing then localizes the damage across various MLP layers and a closed-form rank-one update to the identified feed-forward weight then repairs the corrupted forecast. For instance, a single ROME edit after PGD on UCI Electricity reduces the corrupted-forecast NRMSE by 38.5x, with clean-input specificity drift on the order of 10^-4. Reusing the same PGD-localized layer for BIM and FGSM (cross-attack transfer) repairs those attacks by 12.2x and 1.2x respectively, and consistent results across datasets. Subsequent iterative editing exposes a restoration-versus-specificity trade-off. Sequential ROME gives the most consistent restoration across attacks, whereas MEMIT attains both the lowest error and the lowest specificity under the strongest attack, PGD. In every case the clean-input drift remains negligible. Together, these results demonstrate that both the key-value memory interpretation of feed-forward layers and their localized editability can extend beyond language models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03059",
    "title": "LLM-Assisted Exploration of Equally Good Concept Bottleneck Models",
@@ -16,12 +62,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "PluralCBM is a diversity-regularized joint-training framework that finds several semantically distinct, comparably accurate concept bottleneck models within LLM-generated concept spaces, evaluated on text classification tasks.",
-    "plain": "Some AI systems are built to explain their answers by first naming human-readable ideas (called concepts) and then deciding from those. Existing methods that use large language models to pick these concepts usually produce just one such explanation-based model. This paper proposes a method that instead searches for several models that are about equally accurate but rely on different sets of concepts, so a user can compare the different reasons behind the predictions.",
-    "why": "Being able to see more than one plausible reasoning path could help people audit or steer AI decisions in high-stakes areas such as medicine, finance, and content safety. The text reports that the method shows more semantically distinct rationales than baselines across four such tasks, but the abstract gives little detail on how large the gains are, so the practical value is not yet established.",
+    "ai": true,
     "background": "- Concept bottleneck model (CBM): a model that first predicts a list of human-readable concepts (for example, \"contains a dosage number\") and then makes its final prediction only from those concepts.\n- Large language model (LLM): a text-generating AI system used here to propose the concept vocabulary.\n- Joint training with diversity regularization: training several models together while adding a penalty that pushes them to differ from each other.\n- Concept space: the full pool of candidate concepts from which a model can pick.\n- Interpretability: the degree to which a person can understand why a model made a given decision.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PluralCBM is a diversity-regularized joint-training framework that finds several semantically distinct, comparably accurate concept bottleneck models within LLM-generated concept spaces, evaluated on text classification tasks.",
+    "plain": "Some AI systems are built to explain their answers by first naming human-readable ideas (called concepts) and then deciding from those. Existing methods that use large language models to pick these concepts usually produce just one such explanation-based model. This paper proposes a method that instead searches for several models that are about equally accurate but rely on different sets of concepts, so a user can compare the different reasons behind the predictions.",
+    "why": "Being able to see more than one plausible reasoning path could help people audit or steer AI decisions in high-stakes areas such as medicine, finance, and content safety. The text reports that the method shows more semantically distinct rationales than baselines across four such tasks, but the abstract gives little detail on how large the gains are, so the practical value is not yet established."
    },
    "abstract": "Interpretability is essential for high-stakes scenarios as it allows users to verify models' decision making process. Concept bottleneck models (CBMs) provide such interpretability by making predictions from intermediate, human-understandable concepts. Recent methods use large language models (LLMs) to automatically construct concept vocabularies and build CBMs with scalability and transparency. However, they typically produce a single model through a deterministic pipeline, overlooking the diversity and complementary information available within large concept spaces. In this work, we introduce PluralCBM, a diversity-regularized joint-training framework for discovering semantically distinct yet comparably accurate CBMs within LLM-generated concept spaces. We evaluate the coverage and validity of the resulting concept spaces across two text classification tasks. Empirically, our method exhibits more semantically distinct decision-making rationales than existing baselines across four practical high-stakes tasks in medicine, finance, and content safety, allowing users to audit and steer model behavior.",
    "source": "arxiv"
@@ -39,12 +85,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A multimodal GATv2 graph-attention autoencoder is applied to structural gray matter volumes and static functional connectivity graphs to study how biological sex information is encoded from inputs through latent space to attention maps, with representations aggregated over functional brain subdomains.",
-    "plain": "This paper uses a type of neural network that compresses brain scan data into a small set of summary numbers and then rebuilds it. The authors use it to ask how information about biological sex shows up at each stage, from the raw brain measurements to the attention patterns the model learns. They report that the model rebuilds the multimodal data well and separates male and female participants strongly in a large brain imaging dataset.",
-    "why": "Neural networks are often hard to inspect, so a model that can be traced back to specific brain networks may be useful for studying how biological or clinical variables relate to brain organization. The text does not establish how these findings translate to clinical use or to conditions beyond sex, so the broader significance remains uncertain.",
+    "ai": true,
     "background": "- Brain imaging modalities: structural MRI measures gray matter volume (how much of the brain's outer tissue is in each region); functional MRI measures activity correlations between regions, summarized as a functional connectivity graph.\n- Graph: a set of nodes (brain regions) connected by edges (strength of relation between them).\n- Autoencoder: a network that compresses input into a low-dimensional latent representation and reconstructs the input from it.\n- Graph attention (GATv2): a network layer that learns how much weight to give each connection when combining information from neighbors; the resulting weights are the \"attention maps.\"\n- Interpretability: methods for explaining which inputs or internal features drive a model's output.\n- Predictability / discriminability: how well a condition (here, sex) can be recovered from the representation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A multimodal GATv2 graph-attention autoencoder is applied to structural gray matter volumes and static functional connectivity graphs to study how biological sex information is encoded from inputs through latent space to attention maps, with representations aggregated over functional brain subdomains.",
+    "plain": "This paper uses a type of neural network that compresses brain scan data into a small set of summary numbers and then rebuilds it. The authors use it to ask how information about biological sex shows up at each stage, from the raw brain measurements to the attention patterns the model learns. They report that the model rebuilds the multimodal data well and separates male and female participants strongly in a large brain imaging dataset.",
+    "why": "Neural networks are often hard to inspect, so a model that can be traced back to specific brain networks may be useful for studying how biological or clinical variables relate to brain organization. The text does not establish how these findings translate to clinical use or to conditions beyond sex, so the broader significance remains uncertain."
    },
    "abstract": "Deep generative architectures offer a means of learning low-dimensional representations for reconstruction and prediction from multimodal neuroimaging data. Here, we study how condition-specific information from structural and functional brain features is represented across a reconstruction architecture and visualized biologically. We develop a multimodal GATv2 framework using structural gray matter volumes and static functional network connectivity graphs. The framework systematically analyzes how condition-specific group differences and predictability evolve from input embeddings through latent representations to attention maps. To enhance interpretability, representations are aggregated across functional brain subdomains, linking model behavior to higher-order brain network interactions. Using biological sex as the target condition in a large neuroimaging cohort, the framework achieves robust multimodal reconstruction and strong sex discriminability. Overall, this work highlights the potential of deep generative architectures as interpretable tools for characterizing the effects of biological and clinical variables through relevant brain representations.",
    "source": "arxiv"

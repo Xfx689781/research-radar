@@ -1,7 +1,53 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05258",
+   "title": "Closures for drag, lift, and torque for dynamic arrays of spherocylinders using an Immersed Boundary Method",
+   "url": "https://arxiv.org/abs/2612.05258",
+   "authors": [
+    "R. Panjabi",
+    "A. H. Huijgen",
+    "M. W. Baltussen"
+   ],
+   "label": "arXiv:2612.05258v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Particle-resolved immersed boundary simulations of freely moving spherocylinders (aspect ratio 4) at solid fractions 0.1–0.4 and Reynolds numbers 5–500 derive closures for drag, lift, and torque, including mean, standard deviation, and an integral fluctuation timescale.",
+    "plain": "Many industrial powders and granules are rod-like or capsule-shaped rather than round, and the fluid force on them is hard to predict. This paper simulates many such capsule-shaped particles moving freely in a fluid, resolving the flow around each one, and records the forces and torques on them. It reports how these forces depend on the particle's angle to the flow, on the fluid's Reynolds number (a measure of how fast and turbulent the flow is), and on how crowded the particles are.",
+    "why": "Simple force formulas for non-round particles would help engineers model processes such as fluidization, conveying, and granulation, which the text names as motivations. The text claims this is the first particle-resolved study of freely moving spherocylinders of this kind, and it proposes a stochastic model built from the correlations; how well that model works in practice is not shown in the text provided.",
+    "background": "- Spherocylinder: a cylinder with hemispherical caps; aspect ratio 4 means length is four times its width.\n- Drag: fluid force resisting motion along the flow; lift: force sideways to the flow; torque: force that rotates the particle.\n- Solid fraction (φ): share of the volume occupied by particles.\n- Reynolds number (Re): ratio of inertial to viscous forces; low Re means slow, syrupy flow, high Re means faster, more inertial flow.\n- Particle-resolved simulation: computes the flow around each individual particle rather than using averaged equations.\n- Immersed boundary method: a numerical technique that represents solid surfaces on a fixed fluid grid.\n- Stochastic model: a model that uses random fluctuations, here driven by the measured variability and timescale.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Non-spherical particles are frequently encountered in industrial particle-processing applications, including granulation, conveying, and fluidization. Understanding the hydrodynamic forces acting on these particles is essential for optimizing these processes. Although previous studies have derived hydrodynamic correlations from static configurations, this work presents the first particle-resolved computational fluid dynamics simulations to determine the drag force and hydrodynamic torque of freely moving spherocylinders with an aspect ratio of 4. The suspensions have solid fractions of $\\phi = 0.1- 0.4$ and Reynolds numbers of $Re = 5 - 500$. Independent of initial configuration, the particles adopt a random orientation distribution with a slight preferred orientation of $60\\degree$ relative to the flow direction. The drag force scales with the sine-squared of the orientation angle, whereas the lift and pitching torque scale with a combination of the sine and cosine of the orientation angle. Drag force, lift and pitching torque all increase with increasing Reynolds number and solid fraction, whilethe lateral drag and other torque components are not significant. As the random particle motion introduces substantial variability in these quantities, the mean and standard deviation of the significant forces and torque are correlated across the investigated flow conditions. Besides these correlations, the moving particle simulations also provide an integral timescale for the fluctuations. All these correlations combined model the full dynamics of moving particles using a stochastic model to describe the full dynamics of processes such as fluidization.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2608.12485",
+   "title": "Dual gauge theory for two-dimensional superfluid turbulence",
+   "url": "https://arxiv.org/abs/2608.12485",
+   "authors": [
+    "Tobias Helbig",
+    "Sayak Bhattacharjee",
+    "Srinivas Raghu"
+   ],
+   "label": "arXiv:2608.12485v2",
+   "primary_category": "cond-mat.quant-gas",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper reformulates two-dimensional superfluid turbulence as a dual gauge theory in which point vortices source an emergent U(1) gauge field, and numerically reports an inverse energy cascade and Kolmogorov-like kinetic energy spectrum.",
+    "plain": "Superfluids are fluids that flow without friction, and when they churn chaotically in two dimensions, they are full of tiny whirlpools called vortices. This paper rewrites the motion of these whirlpools using a mathematical framework borrowed from electromagnetism, where the vortices act like electric charges. The authors simulated this setup with forcing and damping and found it settles into a steady turbulent state.",
+    "why": "The approach offers a new way to describe superfluid turbulence through a dual description, and the simulations reproduce features known from ordinary 2D fluid turbulence. The text does not show how far the method extends beyond these simulations, so its broader value is uncertain.",
+    "background": "- Superfluid: a fluid with zero viscosity that can flow without losing energy to friction.\n- Two-dimensional turbulence: chaotic flow confined to a plane, where energy tends to move toward large scales (an \"inverse cascade\") rather than small ones.\n- Vortex: a whirlpool-like swirl of fluid; in superfluids, vortices are quantised and point-like.\n- Gauge field / U(1): the mathematical structure of electromagnetism; here it is an emergent field, not a real electromagnetic one.\n- Duality: rewriting one physical problem in the mathematical language of another so the vortices become the sources of a field.\n- Kolmogorov scaling: a predicted power-law relation between energy and scale in turbulent flow, used as a benchmark.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We describe turbulent hydrodynamics of superfluids in two spatial dimensions through a dual formulation, in which point-like vortices are coupled to an emergent 2+1 dimensional $U(1)$ gauge field. The turbulent cascade of superfluid kinetic energy manifests as transfer between modes of the dual electric field. The dual equations of motion directly yield superfluid hydrodynamics. We numerically evolve these in the presence of forcing and dissipation and find that the system approaches a turbulent statistical steady state. In the nearly incompressible regime, we observe clustering of like-signed vortices and an approximately constant negative incompressible energy flux over a broad wavenumber range, signalling the presence of an inverse energy cascade. The incompressible kinetic energy spectrum is consistent with Kolmogorov's scaling law for two-dimensional fluid turbulence, with closer agreement when only the energy contribution from clustered vortices is considered.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03225",
    "title": "Magnetohydrodynamic Investigations of the Magnetic Mirror Dipole",
@@ -16,12 +62,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A simulation study (using the DEGS magnetohydrodynamic code) of a proposed magnetic mirror dipole fusion concept, reporting plasma pressure, temperature, confinement time, and D-D fusion power and gain estimates, with comparison to Kesner's baseline dipole design.",
-    "plain": "This paper proposes a new way to confine very hot fuel for fusion, using a magnetic setup that combines a dipole magnet with mirror-like ends. The authors ran computer simulations rather than experiments, and they report that the design could reach high temperatures and pressures and produce a modest amount of fusion power from deuterium-deuterium reactions. The simulated fusion gain is below 1, so the device would not yet release more energy than it consumes.",
-    "why": "Fusion researchers are looking for confinement designs that avoid some engineering problems of current dipole and tokamak-style machines, and this paper is one proposed option. The results rest only on simulation, and the text gives no experimental check, so the claims about commercial promise should be treated as the authors' own view rather than established.",
+    "ai": true,
     "background": "- Fusion: joining light atomic nuclei (here deuterium with deuterium) releases energy; the gain factor Q is fusion power out divided by heating power in, and Q above 1 is needed to break even.\n- Magnetic confinement: strong magnetic fields hold hot plasma (ionized gas) away from walls.\n- Magnetic dipole: a configuration resembling a planetary magnetic field, created by a levitated superconducting ring coil.\n- Magnetic mirror: field lines that compress at the ends and reflect particles back toward the middle.\n- Magnetohydrodynamics (MHD): a fluid-style model treating the plasma as an electrically conducting fluid interacting with magnetic fields.\n- D-D versus D-T fusion: D-D uses only deuterium (easier fuel), while D-T needs tritium, which is scarce and must be bred.\n- Tritium fraction: the share of tritium-produced fuel that builds up inside the plasma during operation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A simulation study (using the DEGS magnetohydrodynamic code) of a proposed magnetic mirror dipole fusion concept, reporting plasma pressure, temperature, confinement time, and D-D fusion power and gain estimates, with comparison to Kesner's baseline dipole design.",
+    "plain": "This paper proposes a new way to confine very hot fuel for fusion, using a magnetic setup that combines a dipole magnet with mirror-like ends. The authors ran computer simulations rather than experiments, and they report that the design could reach high temperatures and pressures and produce a modest amount of fusion power from deuterium-deuterium reactions. The simulated fusion gain is below 1, so the device would not yet release more energy than it consumes.",
+    "why": "Fusion researchers are looking for confinement designs that avoid some engineering problems of current dipole and tokamak-style machines, and this paper is one proposed option. The results rest only on simulation, and the text gives no experimental check, so the claims about commercial promise should be treated as the authors' own view rather than established."
    },
    "abstract": "Magnetic dipole has long been widely recognized as highly promising confinement platforms for fusion research. Nevertheless, this configuration still encounters a set of persistent, unresolved engineering bottlenecks, including robust superconducting coil levitation, reliable cryogenic cooling, loss of closed flux surfaces, and the requirement for excessively large vacuum vessel volumes. To address these fundamental limitations, we propose an innovative magnetic mirror dipole concept and perform a series of dedicated numerical simulation studies. Here we show, magnetohydrodynamic simulations carried out using the DEGS code yield a peak plasma pressure of 5 MPa, a peak ion temperature of 52.6 keV, an energy confinement time of 56.4 s, and a peak plasma density of 2.97e20/m3. The derived net D-D fusion power reaches 9.4 MW with a fusion gain factor Q of 0.66. With in-plasma accumulation of D-D-produced tritium accounted for, fusion ignition becomes achievable at a tritium fraction above 1.5%. Compared with Kesner's baseline design, the present magnetic mirror dipole scheme exhibits a significant quantitative improvement in fusion performance. This configuration is therefore promising for D-D fusion applications, offering a pathway to bypass the tritium self-sufficiency challenge inherent to D-T systems. The magnetic mirror dipole thus serves as a highly competitive and technically viable candidate for future commercial fusion development.",
    "source": "arxiv"
@@ -40,12 +86,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper introduces a frequency-selective initial-value method (implemented in the KIMEX code) that extracts subdominant discrete Alfvén eigenmodes and continuum-associated quasimodes, including with arbitrary tabulated fast-ion distributions and damping, and demonstrates it on benchmark cases and a tokamak equilibrium with neutral beam injection.",
-    "plain": "In fusion plasmas, fast-moving ions can interact with coherent wave-like ripples in the plasma and move energy and particles around, which can degrade confinement. Standard time-stepping simulations tend to show only the wave pattern that grows fastest, which hides weaker waves that have similar characteristics. The authors built a new time-stepping scheme that lets a chosen weaker wave dominate within a few steps, and they tested it on a benchmark, a strongly damped wave, and a realistic tokamak setup.",
-    "why": "Being able to isolate weaker, closely spaced wave modes matters for predicting how fast ions are lost or redistributed in future fusion devices. The text claims the approach captures both discrete modes and continuum-linked quasimodes in one framework that handles damping consistently, but its broader impact beyond the presented cases is not established in the text.",
+    "ai": true,
     "background": "- Alfvén waves: magnetic-field-guided waves in a plasma, analogous to ripples on a stretched string.\n- Fast ions: high-energy ions, e.g. from neutral beam heating, that can resonate with these waves.\n- Eigenmode vs. quasimode: a discrete, well-defined wave pattern versus a more smeared-out, damped resonance tied to a continuum of frequencies.\n- Initial-value simulation: starting the plasma in a perturbed state and tracking its evolution in time; the fastest-growing mode eventually dominates.\n- Growth rate and damping: how quickly a wave amplitude increases or decreases over time.\n- Toroidicity-induced and beta-induced Alfvén eigenmodes: specific named Alfvén-wave types in tokamaks, with the latter tied to plasma pressure (beta).\n- Tokamak: a doughnut-shaped magnetic confinement device for fusion.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces a frequency-selective initial-value method (implemented in the KIMEX code) that extracts subdominant discrete Alfvén eigenmodes and continuum-associated quasimodes, including with arbitrary tabulated fast-ion distributions and damping, and demonstrates it on benchmark cases and a tokamak equilibrium with neutral beam injection.",
+    "plain": "In fusion plasmas, fast-moving ions can interact with coherent wave-like ripples in the plasma and move energy and particles around, which can degrade confinement. Standard time-stepping simulations tend to show only the wave pattern that grows fastest, which hides weaker waves that have similar characteristics. The authors built a new time-stepping scheme that lets a chosen weaker wave dominate within a few steps, and they tested it on a benchmark, a strongly damped wave, and a realistic tokamak setup.",
+    "why": "Being able to isolate weaker, closely spaced wave modes matters for predicting how fast ions are lost or redistributed in future fusion devices. The text claims the approach captures both discrete modes and continuum-linked quasimodes in one framework that handles damping consistently, but its broader impact beyond the presented cases is not established in the text."
    },
    "abstract": "Coherent Alfv\\'en modes can resonate with fast ions in fusion plasmas and affect their transport. Physical-time initial-value simulations favour the branch with the largest net growth rate, making it difficult to separate subdominant modes with similar mode numbers. Here we construct an alternative discrete evolution in which a selected weaker mode can dominate within a few steps while retaining the complex spatial amplitude excited by the original perturbation. Compared with classical frequency-domain eigenvalue calculations, this alternative initial-value method recovers both discrete eigenmodes and quasimodes associated with the continuum within a single formulation that accounts for damping consistently. Our code KIMEX (Kinetic Initial-value Mode EXtraction) accepts arbitrary tabulated fast-ion distributions and is robust to the levels of numerical noise. We demonstrate the method on a toroidicity-induced Alfv\\'en eigenmode benchmark, a strongly Landau-damped ion-acoustic wave, and a realistic tokamak equilibrium with strong neutral beam injection. In the tokamak case, the method resolves both the dominant beta-induced Alfv\\'en eigenmodes and a candidate subdominant low-frequency mode.",
    "source": "arxiv"

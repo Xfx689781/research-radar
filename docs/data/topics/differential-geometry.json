@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05623",
+   "title": "Local entropy and pseudolocality for complete Ricci flows",
+   "url": "https://arxiv.org/abs/2612.05623",
+   "authors": [
+    "Shaochuang Huang",
+    "Zhuo Peng"
+   ],
+   "label": "arXiv:2612.05623v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper extends Wang's local-entropy pseudolocality theorem to arbitrary complete Ricci flows with no a priori curvature bound, via weighted conjugate-heat-equation estimates and a Harnack inequality for local entropy minimizers.",
+    "plain": "Ricci flow is a way of smoothly reshaping a curved space over time, and pseudolocality results say that if a small region starts out nearly flat in a suitable measured sense, it stays well-behaved for a while. This paper shows such a result holds for any smooth complete flow, without assuming in advance that the curvature is bounded. The authors do this by combining earlier energy and entropy estimates with a local entropy method, and they also prove a local version under Ricci curvature and injectivity radius bounds on an initial ball.",
+    "why": "Pseudolocality is a key tool for controlling singularities in Ricci flow, which was central to Perelman's proof of the Poincaré conjecture. The text states that the removal of the curvature assumption makes the Perelman and Tian–Wang pseudolocality theorems hold in full generality; the wider consequences beyond that are not described in the text.",
+    "background": "- Ricci flow: a process that evolves a metric (a way of measuring distances) on a curved space over time, smoothing out its curvature.\n- Complete flow: a flow on a space with no missing edges or boundary, so distances can be followed everywhere.\n- Pseudolocality: a principle that a small region which is nearly flat at the start keeps good geometry for a short time.\n- Local entropy: a weighted, scale-dependent quantity measuring how spread out the geometry is on a ball; small values indicate near-flatness.\n- Conjugate heat equation: a backward-in-time diffusion equation used as a weighting tool in these arguments.\n- Harnack inequality: a differential inequality bounding how a solution can change in time; here used for local entropy minimizers.\n- Curvature, volume ratio, injectivity radius: standard measures of how bent, how filled, and how \"non-self-overlapping\" a region is.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We extend Wang's pseudolocality theorem to arbitrary smooth complete Ricci flows without any a priori curvature bound on the flow, by combining the energy and entropy estimates from our earlier work on global pseudolocality with his local entropy method. A lower bound sufficiently close to zero for the local entropy of the initial metric on suitable balls and scales gives curvature, volume ratio and injectivity radius estimates on the corresponding evolving balls. The main analytic step is to establish weighted versions of our estimates for the conjugate heat equation and use them to prove Wang's differential Harnack inequality for local entropy minimizers under a scalar curvature lower bound. We remove the scalar curvature assumption by shifting the initial time and comparing local entropies uniformly over the relevant scales. In particular, the pseudolocality theorems of Perelman and of Tian and Wang hold in this generality. We also obtain a local version of our earlier theorem under lower bounds for the Ricci curvature and the injectivity radius on an initial ball.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06089",
+   "title": "Complete post-Lie algebra structures for general $c$-step nilpotent Lie algebras",
+   "url": "https://arxiv.org/abs/2612.06089",
+   "authors": [
+    "Jonas Der\\'e",
+    "Marcos Origlia"
+   ],
+   "label": "arXiv:2612.06089v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper gives an exact determinant criterion for when a post-Lie algebra structure on a pair of Lie algebras (with the second one nilpotent) comes from a simply transitive affine group action, and applies it to classify examples, completing the dimension-4 case.",
+    "plain": "The paper studies a question about how one symmetry group can act on another space in a very orderly way: a rule that moves every point to every other point exactly once, using only straight-line-like \"affine\" motions. Such actions are encoded algebraically by a structure called a post-Lie algebra, but not every such algebraic structure comes from a real action, and those that do are called complete. The authors give a test for completeness, phrased as whether a certain matrix built from the algebra's data has nonzero determinant, and use it to find examples.",
+    "why": "It settles completeness for a broad family of nilpotent Lie algebras and finishes the classification in dimension 4, which makes the picture more definitive. The text does not say how far the criterion reaches beyond these cases, so its wider significance is unclear from the abstract alone.",
+    "background": "- Lie group: a continuous group of symmetries, such as rotations or translations, that is also a smooth manifold.\n- Lie algebra: the linear-algebra object attached to a Lie group, capturing its infinitesimal structure via a bracket operation.\n- Affine action: a group acting on a space by maps that preserve straight lines and ratios (translations plus linear maps).\n- Simply transitive action: the group acts so that any point can be sent to any other by exactly one group element.\n- Post-Lie algebra: an algebraic structure pairing two Lie algebras that encodes such affine actions.\n- Nilpotent Lie algebra: one whose brackets eventually vanish after repeated bracketing; \"c-step\" refers to how many times one must bracket before reaching zero.\n- Determinant: a single number computed from a square array of numbers; it is zero exactly when the array is not invertible.\n- Bernoulli numbers: a classical sequence of rational numbers that appears in the paper's explicit formulas.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A simply transitive affine action $\\rho: G \\to \\Aff(H)$ between connected Lie groups $G$ and $H$ induces a post-Lie algebra structure on the corresponding pair of Lie algebras $(\\ggo,\\hgo)$. As not every post-Lie algebra structure occurs in this way, the ones that do are called complete. In this paper, we characterize completeness in terms of the product itself for post-Lie algebra structures with $\\hgo$ a nilpotent Lie algebra. This extends previous results concerning on the one hand only nilpotent Lie algebras $\\ggo$ and on the other hand only Lie algebras $\\hgo$ of nilpotency class at most two. The exact criterion characterizes completeness in terms of the determinant of an explicit map constructed from the right multiplication maps of the post-Lie algebra structure and the Lie bracket of $\\hgo$, whose coefficients are given by Bernoulli numbers. We then apply this criterion to describe examples of complete post-Lie algebra structures. In particular, we complete the description in dimension $4$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03660",
    "title": "Left-invariant Codazzi tensor fields on solvable Lie groups are parallel",
@@ -15,12 +59,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proves that every left-invariant Codazzi tensor field on a connected solvable Riemannian Lie group is parallel.",
-    "plain": "The paper studies a kind of geometric field on curved spaces that have a lot of built-in symmetry, specifically certain smooth \"solvable\" groups of symmetries. It shows that these fields, which are required to satisfy a particular compatibility condition, never change direction or size as you move through the space: they are \"parallel\" everywhere. The text given is only the stated goal, so the details of the proof are not available here.",
-    "why": "Results of this kind give a clean classification of special tensor fields on a broad family of symmetric spaces, which is the sort of statement researchers use to understand curvature. The abstract alone does not say how it connects to wider applications, so its wider significance is unclear from the text.",
+    "ai": true,
     "background": "- Riemannian manifold: a smooth curved space where lengths and angles are measured locally.\n- Lie group: a space that is also a group of symmetries, such as rotations or translations, with smooth structure.\n- Left-invariant: the object looks the same at every point when viewed through the group's symmetries.\n- Solvable: a group built up step by step from simple abelian pieces, a technical class of groups.\n- Tensor field: an assignment of a multi-dimensional \"measurement\" (like a stress or curvature object) to each point.\n- Codazzi tensor: a tensor satisfying a symmetry condition on its covariant derivative, linked to hypersurface geometry.\n- Parallel: unchanged when transported along the space, i.e. its covariant derivative vanishes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that every left-invariant Codazzi tensor field on a connected solvable Riemannian Lie group is parallel.",
+    "plain": "The paper studies a kind of geometric field on curved spaces that have a lot of built-in symmetry, specifically certain smooth \"solvable\" groups of symmetries. It shows that these fields, which are required to satisfy a particular compatibility condition, never change direction or size as you move through the space: they are \"parallel\" everywhere. The text given is only the stated goal, so the details of the proof are not available here.",
+    "why": "Results of this kind give a clean classification of special tensor fields on a broad family of symmetric spaces, which is the sort of statement researchers use to understand curvature. The abstract alone does not say how it connects to wider applications, so its wider significance is unclear from the text."
    },
    "abstract": "The goal of this paper is to prove that every left-invariant Codazzi tensor field on a connected solvable Riemannian Lie group is parallel.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proves that the K-super Perelman Ricci flow property is equivalent to the Bakry–Ledoux functional form of the extended Lévy–Gromov isoperimetric inequality on time-dependent Riemannian manifolds, and derives Gaussian isoperimetry and concentration consequences.",
-    "plain": "The paper studies shapes that change over time, where distance and volume evolve under a Ricci flow (a process that smooths out a curved space, like heat spreading out a metal sheet). It shows that a certain curvature-type condition on such an evolving space is equivalent to a version of the Lévy–Gromov isoperimetric inequality, which bounds how small the boundary of a region can be for a given volume. The authors then apply this to show that measure concentrates around its starting shape under an explicit assumption about convergence to equilibrium.",
-    "why": "It extends a known result of Bakry and Ledoux from fixed spaces to spaces that evolve under a flow, which is a natural step for geometric analysis. The text does not say how far the results reach beyond this setting, so its wider significance is uncertain from the abstract alone.",
+    "ai": true,
     "background": "- Riemannian manifold: a smooth curved space in which distances and angles are defined.\n- Ricci flow: a process that evolves the metric of a space over time, the tool behind Perelman's proof of the Poincaré conjecture.\n- Isoperimetric inequality: a bound relating the volume enclosed by a region to the size of its boundary; the Lévy–Gromov version compares this to a model space with the same curvature bound.\n- Curvature condition Γ2 ≥ KΓ: a lower bound on curvature in terms of how a diffusion operator (the Laplacian) behaves, used to control spreading of heat or random motion.\n- Concentration of measure: the fact that, in high-dimensional or curved settings, most of a measure sits close to any set of substantial size.\n- Semigroup / Witten Laplacian: operators describing diffusion and heat-type evolution, here adapted to time-dependent metrics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that the K-super Perelman Ricci flow property is equivalent to the Bakry–Ledoux functional form of the extended Lévy–Gromov isoperimetric inequality on time-dependent Riemannian manifolds, and derives Gaussian isoperimetry and concentration consequences.",
+    "plain": "The paper studies shapes that change over time, where distance and volume evolve under a Ricci flow (a process that smooths out a curved space, like heat spreading out a metal sheet). It shows that a certain curvature-type condition on such an evolving space is equivalent to a version of the Lévy–Gromov isoperimetric inequality, which bounds how small the boundary of a region can be for a given volume. The authors then apply this to show that measure concentrates around its starting shape under an explicit assumption about convergence to equilibrium.",
+    "why": "It extends a known result of Bakry and Ledoux from fixed spaces to spaces that evolve under a flow, which is a natural step for geometric analysis. The text does not say how far the results reach beyond this setting, so its wider significance is uncertain from the abstract alone."
    },
    "abstract": "In this paper, we prove the equivalence between the \\(K\\)-super Perelman Ricci flow property and the Bakry--Ledoux functional form of the extended L\\'evy--Gromov isoperimetric inequality on time-dependent Riemannian manifolds. This extends the famous result of Bakry and Ledoux on the L\\'evy--Gromov isoperimetric inequality from static Riemannian manifolds with $\\Gamma_{2}\\geq K\\Gamma$ to time-dependent manifolds with the dynamic \\(K\\)-super Perelman Ricci flow property. As an application, we obtain Gaussian isoperimetry and concentration in the initial metric under a fixed probability measure and an explicit convergence-to-equilibrium assumption. We also discuss stationary one-dimensional models and the limits of frozen-time comparison. The proofs are based on the dynamic Bakry--\\'Emery--Ledoux semigroup approach, the time-dependent Kato inequality, and the dynamic Bochner formula for the time-dependent Witten Laplacian.",
    "source": "arxiv"

@@ -1,7 +1,55 @@
 {
  "slug": "systems",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05126",
+   "title": "Hardware and Software Implementation of Image Security Algorithms With AI-ML Integration : A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/2612.05126",
+   "authors": [
+    "Poulomi Ghosh",
+    "Sudip Ghosh",
+    "Hafizur Rahaman"
+   ],
+   "label": "arXiv:2612.05126v1",
+   "primary_category": "cs.AR",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A survey of hardware (FPGA) and software implementations of image encryption algorithms, and of how AI/ML techniques are being combined with them for image security.",
+    "plain": "This paper is a review of ways to scramble and protect digital images so that others cannot read them. It looks at running the protection in ordinary software and in dedicated hardware chips (FPGAs, which are reconfigurable circuits), and at adding artificial intelligence to spot threats or adjust protection automatically. The abstract describes the review as broad but does not list the individual studies it covers or report any new experimental results.",
+    "why": "Protecting images matters for healthcare records, cloud storage and IoT devices, where speed and power use are real constraints. The text presents combining fast hardware with AI-driven security as a promising direction, but it gives no measured evidence in the excerpt, so the strength of that claim is untested here.",
+    "background": "- Image encryption: converting an image into scrambled data that only a key-holder can restore.\n- Software vs. hardware: software is flexible but can be slow and power-hungry; hardware (such as FPGAs) can process data faster and more efficiently.\n- FPGA: a programmable chip whose internal circuits can be configured for a specific task.\n- Latency and throughput: how quickly one item is handled, and how much can be handled per second.\n- AI/ML in security: machine learning used for anomaly detection (spotting unusual activity), authentication, and adaptive protection.\n- Survey: a review of existing published work rather than a new experiment.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "In the modern digital age, the transmission and storage of secure digital images are essential for digital communication networks, cloud computing, healthcare information systems, and the Internet of Things (IoT). Software-based encryption methods securely protect images with high computational efficiency and flexibility. Still, it can be slow due to operating system overhead, consume more power, and offer limited real-time performance. Hardware implementation with a software-developed algorithm provides FPGA acceleration to achieve higher throughput, lower latency, and improved resource efficiency in power consumption, area utilization, and processing speed, with AI-ML integrated security to better protect images, including automated Adaptive Encryption, smart authentication, and anomaly detection. In this paper, an extensive overview of recent developments in image security is made. The survey highlighting the convergence of FPGA acceleration with software intelligence and AI-driven security mechanisms represents a promising direction for next-generation image protection applications.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06221",
+   "title": "A Model-Guided Testing of Client-Side DNS Resource Record Handling",
+   "url": "https://arxiv.org/abs/2612.06221",
+   "authors": [
+    "Radowan Mahmud Redoy",
+    "Hyeonmin Lee",
+    "Yizhe Zhang",
+    "Wenxi Wang",
+    "Yixin Sun"
+   ],
+   "label": "arXiv:2612.06221v1",
+   "primary_category": "cs.NI",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "DREAM is a model-guided, nondeterministic state-transition testing framework that generates 5.2K test cases from RFC specifications to systematically probe how browser DNS clients handle SVCB/HTTPS records, ECH, and Happy Eyeballs v3 across five operating systems.",
+    "plain": "The Domain Name System is the internet's address book, turning website names into server addresses. Newer features make it more complicated for the programs that read these answers, such as web browsers, to handle them correctly. The authors built an automated testing tool, DREAM, that generates 5,200 test cases from the official standards and ran them against popular browsers on five operating systems.",
+    "why": "The tests found 20 behavioral differences: 4 breaches of the standards, 9 divergent implementation choices, and 7 unsupported features, which the authors say can lead to inconsistent connections and affect security, privacy, and user experience. Ten of the issues were reported to browser engine vendors, but the text does not report whether they have been fixed.",
+    "background": "- DNS: the system that maps website names to IP addresses.\n- DNS resource records: the typed entries in a DNS answer; SVCB/HTTPS records carry extra connection hints.\n- ECH (Encrypted Client Hello): hides the name of the site being visited during the start of a secure connection.\n- Happy Eyeballs: a method for a client to try IPv4 and IPv6 connections in parallel and use whichever works first.\n- RFC: an official internet standard document; \"underspecified\" means the standard leaves some behavior open.\n- Model-based testing: deriving test cases from a formal model of expected behavior.\n- Nondeterministic state transitions: a model where one input may lead to several allowed outcomes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Domain Name System (DNS) is rapidly evolving with new features such as SVCB/HTTPS resource records, Encrypted Client Hello (ECH), and Happy Eyeballs v3. These new features introduce complex behaviors for DNS clients (e.g., browser engines). Consequently, correct and reliable client-side handling of DNS responses has become increasingly critical in ensuring the functionality of the DNS protocol. However, such client-side behavior has not been systematically examined. To address this research gap, we develop DREAM (DNS Resource-record Evaluation through Automated Model-based testing), a model-guided testing framework based on RFC specifications to systematically discover and analyze DNS client behaviors across platforms. Unlike DNS server-side specifications which are generally deterministic and well-specified, client-side specifications involve many optional behaviors and even underspecified behaviors. DREAM tackles these challenges by enumerating underspecified cases and modeling using nondeterministic state transitions. Using DREAM, we generate 5.2K test cases and evaluate popular browsers across five operating systems. We uncover 20 behavioral differences across clients: 4 RFC violations, 9 divergent implementation choices, and 7 unsupported features, leading to inconsistent connection results across clients and negatively affecting security, privacy, and user experience. Among them, we have submitted 10 bug reports involving implementation issues to browser engine vendors.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03911",
    "title": "A Systematization of Synthetic Network Data Augmentation",
@@ -18,12 +66,12 @@
    "primary_category": "cs.NI",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A systematization that classifies synthetic data augmentation for networking by data source and generation target, then benchmarks 7 generative models on 5 network datasets (telemetry, NetFlow, packet captures) across 18,611 downstream training runs.",
-    "plain": "Networking researchers often lack enough labeled data to train good models, so they create artificial data with generative models. This paper sorts the many ways people do this, then tests them side by side on five network datasets. It finds that artificial data helps in some settings and hurts in others, so the right approach depends on the situation.",
-    "why": "Earlier studies reported conflicting results because each used its own setup, so this unified comparison is useful for anyone deciding whether to use synthetic data. The text does not say how broadly the guidelines will transfer beyond the five datasets tested.",
+    "ai": true,
     "background": "- Labeled data: examples with known correct answers, used to train models.\n- Data augmentation: adding extra training examples, here generated synthetically.\n- Generative model: a program that learns the patterns of real data and produces new samples that look similar.\n- Downstream training run: training a predictive model on augmented data and measuring how well it performs on tasks such as classification, anomaly detection, or regression.\n- Network data types: telemetry (periodic device or system measurements), NetFlow (summaries of traffic flows between hosts), and packet captures (raw recorded network packets).\n- Conditional generation: producing samples for a specified category or attribute, such as a particular traffic class.\n- Systematization: an organized review that groups prior work under a common framework.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A systematization that classifies synthetic data augmentation for networking by data source and generation target, then benchmarks 7 generative models on 5 network datasets (telemetry, NetFlow, packet captures) across 18,611 downstream training runs.",
+    "plain": "Networking researchers often lack enough labeled data to train good models, so they create artificial data with generative models. This paper sorts the many ways people do this, then tests them side by side on five network datasets. It finds that artificial data helps in some settings and hurts in others, so the right approach depends on the situation.",
+    "why": "Earlier studies reported conflicting results because each used its own setup, so this unified comparison is useful for anyone deciding whether to use synthetic data. The text does not say how broadly the guidelines will transfer beyond the five datasets tested."
    },
    "abstract": "The scarcity of high-quality labeled data has significantly challenged the training of robust models for networking applications, such as resource optimization, performance prediction, and intrusion detection. However, whether synthetic data improves downstream utility remains debated. Existing studies report both improvements and degradation, each under its own setup and without a unified description of the strategy. We therefore identify the two key design choices that define the augmentation strategy: where to sample (data source) and what to generate (generation target), and use them to taxonomize prior work. We build a unified evaluation framework and benchmark 7 generative models on 5 network datasets spanning telemetry records, NetFlow records, and packet captures, across 18,611 downstream training runs. This systematization reveals several key insights. First, synthetic augmentation does not have a universally effective strategy; its effectiveness depends on the data context. Second, source selection balances gains and losses: historical augmentation leads in average classification gains, while local augmentation limits average losses most in anomaly detection and regression. Third, conditional generation by mixing up data attributes provides the most reliable default, while conditioning on rare classes provides high-risk, high-reward augmentation. Fourth, combining multiple synthesis strategies has strong potential, but selecting effective recipes remains an open problem. We provide practitioners and researchers with guidelines for more reliable data augmentation for networking.",
    "source": "arxiv"
@@ -43,12 +91,12 @@
    "primary_category": "cs.NI",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes a SmartNIC design that moves the full IEEE 1588 PTP clock-synchronization loop (timestamping, packet handling, offset computation, and hardware clock correction) into the network card's dataplane, implemented as a P4 pipeline plus custom RTL on an FPGA and evaluated on a heterogeneous cloud testbed.",
-    "plain": "Computers in data centers need their clocks to agree very closely, and the standard method for doing this (PTP) often loses accuracy because the software that corrects the clock runs with unpredictable delays. This paper moves the whole correction process onto a specialized network card built on an FPGA chip, so the timing steps happen in the card's fast hardware path rather than in software. The authors report large reductions in client-side processing latency and faster convergence, though the text gives limited detail on the test conditions.",
-    "why": "Clock accuracy underpins distributed databases, financial transactions, and telemetry, so reducing delay in the sync loop matters for those systems. The headline figures (up to 99.992% latency reduction, 20.2x faster convergence) come from the authors' own testbed as summarized in the abstract, so they should be read as preliminary until independent evaluation.",
+    "ai": true,
     "background": "- Clock synchronization: keeping many computers' clocks aligned to within very small time differences.\n- PTP (IEEE 1588 Precision Time Protocol): a standard where machines exchange timestamped messages to measure and correct clock offset.\n- Timestamping: recording the exact moment a packet is sent or received; hardware timestamps are more precise than software ones.\n- Offset and convergence: the offset is how far a clock is off; convergence is how quickly the clock settles to the correct value.\n- SmartNIC: a network card with its own processor, here an FPGA (a reprogrammable chip).\n- P4 and RTL: P4 is a language for describing packet-processing pipelines; RTL is hardware description code for custom circuits.\n- Dataplane: the fast path where packets are processed without involving the main CPU.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a SmartNIC design that moves the full IEEE 1588 PTP clock-synchronization loop (timestamping, packet handling, offset computation, and hardware clock correction) into the network card's dataplane, implemented as a P4 pipeline plus custom RTL on an FPGA and evaluated on a heterogeneous cloud testbed.",
+    "plain": "Computers in data centers need their clocks to agree very closely, and the standard method for doing this (PTP) often loses accuracy because the software that corrects the clock runs with unpredictable delays. This paper moves the whole correction process onto a specialized network card built on an FPGA chip, so the timing steps happen in the card's fast hardware path rather than in software. The authors report large reductions in client-side processing latency and faster convergence, though the text gives limited detail on the test conditions.",
+    "why": "Clock accuracy underpins distributed databases, financial transactions, and telemetry, so reducing delay in the sync loop matters for those systems. The headline figures (up to 99.992% latency reduction, 20.2x faster convergence) come from the authors' own testbed as summarized in the abstract, so they should be read as preliminary until independent evaluation."
    },
    "abstract": "Precise time synchronization is critical for dis- tributed cloud systems and data center applications, yet re- mains challenging in heterogeneous environments. Existing IEEE 1588 Precision Time Protocol (PTP) implementations rely on a hybrid architecture that combines hardware timestamping with software-based control loops, introducing non-deterministic delays between when timestamps are generated, offsets computed, and then clock is corrected. These delays can span thousands of clock cycles, causing the computed offset to become stale and limiting achievable synchronization accuracy. Furthermore, this latency is often exacerbated in heterogeneous cloud environments due to additional virtualization and orchestration layers. In this work, we present a SmartNIC architecture for in-network PTP processing, that moves the entire synchronization loop, including timestamping, packet processing, offset computation, and PTP Hardware Clock (PHC) control, into the dataplane. Our design integrates a P4-programmable pipeline with custom RTL modules enabling low-latency and deterministic clock synchronization while remaining compatible with IEEE-1588 PTP. We implement our design on an FPGA-based platform and evaluate it on a heterogeneous cloud testbed; demonstrating up to 99.992% or 12,650x reduction in client-side PTP processing latency, up to 20.2x faster convergence time & improved synchronization accuracy.",
    "source": "arxiv"

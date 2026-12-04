@@ -1,7 +1,50 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.04565",
+   "title": "Photons and Dileptons in Heavy-Ion Collisions: Recent Theoretical Developments",
+   "url": "https://arxiv.org/abs/2612.04565",
+   "authors": [
+    "Xiang-Yu Wu"
+   ],
+   "label": "arXiv:2612.04565v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A conference proceeding reviewing recent theory work on photons and dileptons (lepton pairs) as electromagnetic probes of quark-gluon plasma produced in heavy-ion collisions, covering minijet effects, direct-photon scaling, prompt-photon baselines, intermediate-mass dileptons as thermometers, and dilepton polarization.",
+    "plain": "When heavy nuclei are smashed together at very high energy, they briefly form a very hot soup of quarks and gluons. This short paper is a review of recent theory work using light particles that escape that soup, namely photons (particles of light) and pairs of electrons or muons (dileptons), as messengers that carry information about the soup's properties and how it evolves over time. The text summarizes several topics: extra particle showers called minijets, how the number of photons scales with collision size, uncertainties in a background of photons, using lepton pairs as a kind of thermometer, and the orientation of lepton pairs as a clue to early-stage dynamics.",
+    "why": "Photons and dileptons leave the hot matter without being strongly disturbed by it, so they are one of the few direct windows into its early and hot phases. The text is a review and does not report new measured results, so its value lies in mapping open theory questions rather than settling them.",
+    "background": "- Heavy-ion collisions: experiments that collide large atomic nuclei at near light speed to recreate the quark-gluon plasma, a state of matter thought to have existed in the first microseconds after the Big Bang.\n- Quark-gluon plasma (QGP): a hot, dense soup of free quarks and gluons, the particles that normally bind inside protons and neutrons.\n- Electromagnetic probes: photons and lepton pairs, which interact weakly with the strongly interacting medium and so carry information out of it.\n- Direct photons vs. prompt photons: photons produced directly in the collision, as opposed to those from decays of other particles; the \"baseline\" is the expected background of such photons.\n- Dileptons: pairs of oppositely charged leptons (e.g., electron and positron); their invariant mass is used to infer the temperature of the source.\n- Minijets: low-energy-scale jets of particles from hard scattering events; they can add to photon and dilepton yields.\n- Dilepton polarization: the preferred direction of spin or orientation of the lepton pair, which can reflect the non-equilibrium state of matter just after the collision.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Photons and dileptons are emitted throughout the evolution of relativistic heavy-ion collisions and provide complementary access to the microscopic properties and space-time dynamics of QCD matter. In this proceeding, selected recent theoretical developments in electromagnetic probes are reviewed. We highlight minijet effects on photon and dilepton production, direct-photon multiplicity scaling, and uncertainties in the low-momentum prompt-photon baseline. The use of intermediate-mass dileptons as a thermometer of the quark-gluon plasma is reviewed. Finally, dilepton polarization is introduced as a complementary probe of pre-equilibrium dynamics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05302",
+   "title": "Charged to neutral Kaon imbalance in nuclear collisions",
+   "url": "https://arxiv.org/abs/2612.05302",
+   "authors": [
+    "Martin Rohrmoser",
+    "Francesco Giacosa"
+   ],
+   "label": "arXiv:2612.05302v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A quark-recombination analysis builds a kaon-multiplicity ratio that corrects for the neutron-proton imbalance in colliding nuclei, to test isospin-symmetry violation in heavy-ion collisions and to predict other isospin-imbalance ratios.",
+    "plain": "When heavy atomic nuclei smash into each other at high energy, they produce more charged kaons than neutral kaons, on average. This paper asks how much of that difference comes from the nuclei being unequal in their numbers of protons and neutrons, rather than from a deeper breakdown of isospin symmetry (the rule that protons and neutrons are treated as equivalent by the strong force). The authors use a quark-recombination model and a special ratio of kaon counts that cancels out the known starting imbalance, and report that a real violation remains, at a stated 6-sigma significance.",
+    "why": "A clean test of isospin symmetry in high-energy collisions would matter for understanding how the strong force behaves and how particles form from quarks. The text does not show how the result connects to other measurements or theories, so its wider significance is unclear from this summary alone.",
+    "background": "- Kaons: a type of meson (a particle made of a quark and an antiquark). Charged and neutral kaons are counted separately.\n- Isospin: a bookkeeping quantity that treats protons and neutrons as two states of one particle. Isospin symmetry means the strong force ignores this difference.\n- Heavy-ion collisions: experiments that collide large nuclei such as gold or lead at very high energies to briefly create hot, dense matter.\n- Quark recombination: a model in which particles form when quarks gather together, rather than being produced one at a time.\n- Sigma: a unit of statistical confidence; 6 sigma corresponds to a very small chance that the result is a fluke, under the paper's assumptions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Nuclear collisions exhibit on average a larger production of charged Kaons as compared to neutral Kaons, corresponding to an isospin imbalance. In order to better isolate possible isospin-symmetry violations within a quark-recombination model, we study a function of kaon multiplicities that accounts for the isospin imbalances in the initial state of colliding ions. With this approach, isospin-symmetry violation is confirmed at the 6-sigma level in the case of heavy-ion collisions. Then, we predict ratios of other possible isospin imbalances in nuclear collisions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04065",
    "title": "Quantifying the thermal resonance contribution to the low-pT pion yield in heavy-ion collisions at the LHC",
@@ -18,12 +61,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A sensitivity study of how hadron resonance content and resonance mass and branching-ratio uncertainties affect the low-pT charged pion spectrum in 0-5% central Pb-Pb collisions at 2.76 TeV, using the TRENTo + FluiduM + FastReso framework.",
-    "plain": "Heavy-ion collisions at the Large Hadron Collider smash lead nuclei together and produce a hot, fluid-like state; the particles that fly out are counted by energy. Measurements show slightly more low-energy pions than current computer models predict. This paper checks whether the uncertainties in the known properties of short-lived particles that decay into pions (their masses and decay splits) could explain that extra yield, and finds they explain only part of it.",
-    "why": "The pion excess is a long-standing mismatch between data and the standard hydrodynamic picture of these collisions. The result narrows the search: the hadronic decay sector alone is not enough, so other physics may be needed, though the text does not say what that would be.",
+    "ai": true,
     "background": "- Heavy-ion collisions: lead nuclei collide at very high energy, creating a short-lived hot, dense fluid (quark-gluon plasma).\n- Transverse momentum (pT): the sideways momentum of a particle; \"low pT\" means particles moving slowly sideways.\n- Pions: the lightest particles made of quarks, the most common particles produced.\n- Resonances: short-lived heavier particles that decay quickly, often into pions; they contribute a large share of the pion count.\n- Branching ratios: the fractions of ways a particle decays.\n- Hydrodynamic models: computer simulations that treat the hot fluid as a flowing liquid; TRENTo, FluiduM and FastReso are the specific codes chained together in this work.\n- Centrality 0-5%: the most head-on collisions, selected as the top 5% by collision intensity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A sensitivity study of how hadron resonance content and resonance mass and branching-ratio uncertainties affect the low-pT charged pion spectrum in 0-5% central Pb-Pb collisions at 2.76 TeV, using the TRENTo + FluiduM + FastReso framework.",
+    "plain": "Heavy-ion collisions at the Large Hadron Collider smash lead nuclei together and produce a hot, fluid-like state; the particles that fly out are counted by energy. Measurements show slightly more low-energy pions than current computer models predict. This paper checks whether the uncertainties in the known properties of short-lived particles that decay into pions (their masses and decay splits) could explain that extra yield, and finds they explain only part of it.",
+    "why": "The pion excess is a long-standing mismatch between data and the standard hydrodynamic picture of these collisions. The result narrows the search: the hadronic decay sector alone is not enough, so other physics may be needed, though the text does not say what that would be."
    },
    "abstract": "Experimental measurements of the transverse momentum spectra in heavy-ion collisions at the LHC and top RHIC energies show an excess of low-transverse-momentum pions compared to state-of-the-art hybrid hydrodynamic model calculations. Since resonance decays contribute substantially to the pion yield, an incomplete treatment of the experimental uncertainties of the resonance parameters is a possible source of this discrepancy. In this work, we systematically investigate the sensitivity of the charged pion pT spectra in Pb-Pb collisions at 2.76 TeV in the 0-5% centrality class to the considered hadron resonance`s content and to uncertainties in masses and branching ratios within the TRENTo + FluiduM + FastReso framework. Our results show that resonance-parameter uncertainties can account for only part of the observed pion excess, indicating that the discrepancy between experimental data and hybrid hydrodynamic calculations at low pT cannot be explained solely by uncertainties in the hadronic resonance sector and likely requires additional physical mechanisms.",
    "source": "arxiv"
@@ -39,12 +82,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A dissertation that combines shell-model nuclear structure calculations with statistical reaction codes to test three hypotheses behind the mismatch between models and measurements of beta-delayed neutron emission, using 94Rb as a case study.",
-    "plain": "This is a PhD thesis about a radioactive atomic nucleus that, after beta decay, can throw off a neutron. Predicting how often this happens has been hard, because theoretical models disagree with experiments. The author tests three possible explanations and builds new computer tools that join two kinds of nuclear modeling, using rubidium-94 as the main example.",
-    "why": "Delayed neutron emission matters for how heavy elements form in stars (the r-process) and for the decay of fission products in reactors, so better predictions could matter there. The text does not give specific results, so its actual impact is unclear from this summary alone.",
+    "ai": true,
     "background": "- Beta decay: a nucleus turns one neutron into a proton and emits an electron; sometimes the new nucleus is left with enough energy to emit a neutron right after.\n- Shell model: a method that calculates how protons and neutrons are arranged and move inside a nucleus, somewhat like electron shells in atoms.\n- Statistical reaction codes: software that estimates how a highly excited nucleus breaks apart, treating its many possible outcomes statistically.\n- r-process: rapid neutron capture in stars, which builds many heavy elements.\n- Fission fragments: nuclei produced when heavy atoms split, which often decay by beta emission.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A dissertation that combines shell-model nuclear structure calculations with statistical reaction codes to test three hypotheses behind the mismatch between models and measurements of beta-delayed neutron emission, using 94Rb as a case study.",
+    "plain": "This is a PhD thesis about a radioactive atomic nucleus that, after beta decay, can throw off a neutron. Predicting how often this happens has been hard, because theoretical models disagree with experiments. The author tests three possible explanations and builds new computer tools that join two kinds of nuclear modeling, using rubidium-94 as the main example.",
+    "why": "Delayed neutron emission matters for how heavy elements form in stars (the r-process) and for the decay of fission products in reactors, so better predictions could matter there. The text does not give specific results, so its actual impact is unclear from this summary alone."
    },
    "abstract": "An ongoing problem in nuclear physics is our ability to predict the rate of neutron and gamma emission of short-lived nuclei. This is especially true for beta-delayed neutron emission, an important but understudied reaction relevant to r-process nucleosynthesis and the decay of fission fragments. In this dissertation, I examine three hypotheses to explain this puzzling discrepancy between our models and experimental results. To improve our predictive capabilities, I have developed a suite of new computational tools which combine nuclear structure from the shell model with statistical reaction codes. Finally, I argue in favor of such a unified framework, and I use the beta-delayed neutron emission of 94Rb as a case study.",
    "source": "arxiv"

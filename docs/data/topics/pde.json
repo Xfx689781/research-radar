@@ -1,7 +1,50 @@
 {
  "slug": "pde",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05865",
+   "title": "Blow-up for semiilinear wave equations of spatial derivatives with spatial weights in high dimensions",
+   "url": "https://arxiv.org/abs/2612.05865",
+   "authors": [
+    "Zachary Maeder-Wolland",
+    "Hiroyuki Takamura"
+   ],
+   "label": "arXiv:2612.05865v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper extends a known upper bound on the lifespan of energy solutions to semilinear wave equations with spatial derivatives and spatial weights from one space dimension to higher dimensions, using a test-function method.",
+    "plain": "The paper studies how long a solution to a certain wave-type equation can stay well-behaved before it blows up, meaning it grows without bound in finite time. The equation involves spatial derivatives and spatial weights, and the authors ask how short this lifespan can be. The text says a one-dimensional version was already settled, and this work extends that estimate to spaces of more than one dimension.",
+    "why": "Upper bounds on lifespan show how quickly nonlinear waves can break down, which matters for judging when such models stay meaningful. The text does not say how broad the impact is beyond extending the one-dimensional result, so the wider significance is unclear from this abstract alone.",
+    "background": "- Wave equation: a PDE describing how disturbances propagate, such as vibrations or waves in a medium.\n- Semilinear: the nonlinear term depends on the solution but not on its derivatives in a fully nonlinear way.\n- Blow-up and lifespan: a solution blows up if it becomes unbounded in finite time; the lifespan is the time before this happens.\n- Spatial weights: factors depending on position that modify the size of terms in the equation.\n- Energy solution: a weak solution with finite energy, which is the natural class for these problems.\n- Dimension: the number of spatial coordinates; the paper moves from one dimension to higher ones.\n- Test-function method: a technique that multiplies the equation by a carefully chosen function and integrates to derive a contradiction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper studies the upper bound of the lifespan of energy solutions of the initial value problems for semilinear wave equations with spatial derivatives and spatial weights. Following Rammaha (1995), one-dimensional case was recently obtained by Ren, Lai, Sasaki and Takamura (2026) with its sharpness. Here we extend such a result to higher dimensional case. Our method is based on a special choice of the test function in the weak form of the solution which has been developed by Mitidieri and Pokhozhaev (2001), Yordanov and Zhang (2006), Ikeda, Sobajima and Wakasa (2019).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05261",
+   "title": "Smoothing estimates for hyperbolic partial differential equations with complex characteristics and Fourier integral operators",
+   "url": "https://arxiv.org/abs/2612.05261",
+   "authors": [
+    "Duv\\'an Cardona"
+   ],
+   "label": "arXiv:2612.05261v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper proves local smoothing estimates in the sense of Sogge for hyperbolic PDEs with complex characteristics and for Fourier integral operators with complex-valued phases on 2D (and odd-dimensional) manifolds, using Melin–Sjöstrand calculus, Guth–Wang–Zhang-style L^4 square-function bounds, and a new local-to-global argument.",
+    "plain": "This is a research paper on how waves governed by certain partial differential equations spread out and smooth over space and time. The authors study equations whose \"characteristics\" (the paths along which waves travel) are complex rather than real, which is a harder setting. They prove smoothing bounds, which limit how much the wave's size can concentrate, and extend them from local regions to the whole space.",
+    "why": "Extending local smoothing results from real to complex characteristics broadens a well-studied area of harmonic analysis and wave equations. The text also mentions applications to an oblique derivative problem of Poincaré, but the abstract gives no details on how far these results reach beyond the stated settings.",
+    "background": "- Partial differential equations (PDEs): equations describing how quantities like waves change in space and time.\n- Hyperbolic PDE: a class of wave-type equations; \"characteristics\" are the curves along which information travels.\n- Complex characteristics: travel paths that involve complex numbers, which go beyond ordinary real-valued wave propagation.\n- Fourier integral operators (FIOs): operators that move wave-like functions in a controlled way; \"phases\" are the functions that encode this motion.\n- Local smoothing estimates (Sogge): inequalities bounding how much waves gain smoothness after propagating for a while, measured in L^p norms (a way of measuring the size of a function).\n- Dimension d and parity: results are proven for d=2 and discussed for odd d.\n- Decoupling and square-function estimates: standard harmonic-analysis tools used in the proofs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove {\\it local smoothing estimates} in the sense of Sogge for hyperbolic partial differential equations with complex characteristics on smooth manifolds of dimension \\(d=2\\). The case where $d$ is odd is also discussed. Our results extend to the setting of FIOs with complex-valued phases previous results known for real canonical relations. In both cases, for real-valued and in complex-valued phases, assumptions of compact support on the symbol are not required in space. Our analysis is motivated by fundamental results in the field as the two-dimensional local smoothing estimate of Guth, Wang, and Zhang, together with its variable-coefficient analogue established by Gao, Liu, Miao, and Xi for Fourier integral operators. The analysis is based on the calculus of Fourier integral operators with complex phases developed by Melin and Sj\\\"ostrand. In particular, we obtain local smoothing estimates for parametrices associated with the {\\it oblique derivative problem of Poincar\\'e} and also for hyperbolic partial differential equations having {\\it complex characteristics}. Our method for $d=2$ follows the approach by Guth, Wang, and Zhang of obtaining the corresponding $L^4$-estimate for the {\\it Cordoba square function operator}. For $d$ odd, the analysis is reduced to previous results obtained by Beltr\\'an, Hickman, and Sogge's extension of the {\\it decoupling estimate} due to Bourgain and Demeter. A new {\\it local-to-global} method on Lebesgue spaces $L^p$ to extend these local boundedness properties to global smoothing estimates is introduced in order to remove assumptions of compactness of the spatial support of the symbol. Several examples and applications are consistently discussed.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03687",
    "title": "Smooth convergence of the inverse Monge-Amp\\`ere flow on Fano manifolds",
@@ -13,12 +56,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proves smooth convergence of the inverse Monge–Ampère flow on Fano manifolds to a Kähler–Einstein potential, without assuming anything about holomorphic vector fields, and gives several equivalent convergence criteria.",
-    "plain": "The paper studies a process that gradually reshapes a geometric space, a Fano manifold, step by step over time, so that its shape settles into a special \"perfectly balanced\" form called a Kähler–Einstein metric. The authors show that, when such a balanced form exists, the process settles smoothly into it. They also show that a key quantity in the process, the Ricci potential, stays bounded from above whether or not the process settles.",
-    "why": "Settling a geometric flow smoothly to a canonical shape is a central question in complex geometry, and the paper's main claim is that this works without extra symmetry assumptions. The text does not discuss wider applications, so the connections beyond this area are unclear.",
+    "ai": true,
     "background": "- Fano manifold: a complex geometric space with a positive-curvature-type condition, central to algebraic and complex geometry.\n- Kähler–Einstein metric: a special geometric shape on such a space whose curvature is uniform in a precise sense.\n- Monge–Ampère equation: a nonlinear partial differential equation for a potential function that describes the metric.\n- Gradient flow: a process that moves a function steadily downhill along a chosen energy, here the Ding functional.\n- Ricci potential: a function encoding how the space's curvature differs from the Kähler–Einstein ideal.\n- Holomorphic vector fields: infinitesimal symmetries of the complex structure; the result avoids assuming their existence.\n- Smooth convergence: the flow approaches its limit with all derivatives converging, not just the function values.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves smooth convergence of the inverse Monge–Ampère flow on Fano manifolds to a Kähler–Einstein potential, without assuming anything about holomorphic vector fields, and gives several equivalent convergence criteria.",
+    "plain": "The paper studies a process that gradually reshapes a geometric space, a Fano manifold, step by step over time, so that its shape settles into a special \"perfectly balanced\" form called a Kähler–Einstein metric. The authors show that, when such a balanced form exists, the process settles smoothly into it. They also show that a key quantity in the process, the Ricci potential, stays bounded from above whether or not the process settles.",
+    "why": "Settling a geometric flow smoothly to a canonical shape is a central question in complex geometry, and the paper's main claim is that this works without extra symmetry assumptions. The text does not discuss wider applications, so the connections beyond this area are unclear."
    },
    "abstract": "On Fano manifolds, the inverse Monge--Amp\\`ere flow is the gradient flow of Ding functional. When a Fano manifold admits K\\\"ahler--Einstein metrics, we show that the flow converges smoothly to a K\\\"ahler--Einstein potential, without assumptions on holomorphic vector fields. Several equivalent convergence criteria are also given. Whether or not the flow converges, we show that the Ricci potentials $\\rho_{t}$ are uniformly bounded above. Our proof is based on a new estimate of the Laplacian of $\\exp\\rho_{t}$.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper studies stationary Hamilton–Jacobi equations on infinite, connected, locally finite metric networks under the Siconolfi–Sorrentino vertex condition, characterizing global viscosity solutions via a discrete functional equation, the Aubry set, critical solutions, and a Busemann-function representation.",
-    "plain": "This is a mathematical study of a type of equation that describes the lowest-cost way to travel across a very large (infinite) network of roads joined at junctions. The authors show that solutions of the equation on the whole network can be reduced to a simpler equation that only involves the junction points. They also show that every solution can be written as a pointwise minimum of simpler building blocks, called Busemann functions, built from paths that trace back through the network.",
-    "why": "The results give a fairly complete picture of when global solutions exist and how they are built on infinite networks, which the text presents as an extension of finite-network theory. The text does not state applications, so any wider connection is uncertain from this abstract alone.",
+    "ai": true,
     "background": "- Hamilton–Jacobi equation: a equation describing how a best-possible cost or value changes across a space, often linked to optimal control.\n- Viscosity solution: a generalized, weak notion of solution used when classical solutions may not exist.\n- Metric network: a graph whose edges are line segments with lengths, so points along edges as well as junctions (vertices) matter.\n- Locally finite: every vertex has only finitely many edges meeting it.\n- Aubry set: a special set of points where the cost of returning to the starting point is zero; here defined through a critical action potential.\n- Critical value: the threshold level below which no global solution exists.\n- Busemann function: a function measuring how far one point is from \"infinity\" along a direction, here used as a building block.\n- Calibrated path: a path along which the solution's value changes exactly at the rate the equation allows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies stationary Hamilton–Jacobi equations on infinite, connected, locally finite metric networks under the Siconolfi–Sorrentino vertex condition, characterizing global viscosity solutions via a discrete functional equation, the Aubry set, critical solutions, and a Busemann-function representation.",
+    "plain": "This is a mathematical study of a type of equation that describes the lowest-cost way to travel across a very large (infinite) network of roads joined at junctions. The authors show that solutions of the equation on the whole network can be reduced to a simpler equation that only involves the junction points. They also show that every solution can be written as a pointwise minimum of simpler building blocks, called Busemann functions, built from paths that trace back through the network.",
+    "why": "The results give a fairly complete picture of when global solutions exist and how they are built on infinite networks, which the text presents as an extension of finite-network theory. The text does not state applications, so any wider connection is uncertain from this abstract alone."
    },
    "abstract": "We study stationary Hamilton--Jacobi equations on infinite, connected, locally finite metric networks with the vertex condition of Siconolfi and Sorrentino. Restriction to the vertices identifies global viscosity solutions with solutions of a discrete functional equation, and we prove that global solutions exist precisely at the levels $a\\ge c$, where $c$ is a finite critical value. A vertex $x$ belongs to the Aubry set if the critical action potential satisfies $S_c(x,x)=0$. On an infinite network, this infimum need not be attained by a closed walk. When the Aubry vertex set is nonempty, admissible data on it admit a maximal critical extension. A critical solution coincides with this extension if every vertex is the endpoint of a backward path calibrated by that solution and meeting the Aubry set. An example exhibits two distinct critical solutions with the same Aubry data when this recurrence condition fails for one of them. For every $a\\geq c$, we represent each global viscosity solution on the whole network as a pointwise minimum of additive translates of Busemann functions obtained from its backward calibrated paths. At $a=c$, the Busemann classes in this formula belong to the compact set of extended static classes.",
    "source": "arxiv"

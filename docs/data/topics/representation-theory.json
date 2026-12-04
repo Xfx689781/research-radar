@@ -1,7 +1,51 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.04971",
+   "title": "Construction of solutions to the Yang-Baxter equation and the reflection equation in tensor categories",
+   "url": "https://arxiv.org/abs/2612.04971",
+   "authors": [
+    "Takumi Shuto"
+   ],
+   "label": "arXiv:2612.04971v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper gives new general constructions of set-theoretic-style solutions to the Yang-Baxter equation and the reflection equation inside abstract tensor categories, and illustrates them in the categories of sets and of quivers over a group.",
+    "plain": "The paper is about a family of algebraic equations, the Yang-Baxter equation and the reflection equation, which show up in physics and in the study of symmetries. The authors build new ways to produce solutions to these equations within a broad algebraic framework called tensor categories. They then work out several concrete examples in two settings: plain collections of sets, and quivers (directed graphs whose arrows are labelled by a group).",
+    "why": "Solutions to the Yang-Baxter equation are central to integrable systems and to quantum groups, so general recipes for producing them are useful to specialists. The text is short and gives no claims about wider impact, so the broader connections are not established here.",
+    "background": "- Yang-Baxter equation: a consistency condition on a map that swaps two objects; solutions govern exactly solvable models in physics and braided structures in algebra.\n- Reflection equation: a companion equation for solutions that account for boundaries or reflections.\n- Tensor category: a mathematical setting where objects can be combined (tensored) and the combination is associative, generalising vector spaces and their products.\n- Set and quiver: a set is a plain collection of elements; a quiver is a directed graph, here with arrows labelled by elements of a group.\n- Group: a set with an associative operation, inverses and an identity, such as the integers under addition.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present new constructions of solutions to the Yang-Baxter equation and the reflection equation in tensor categories. Following these constructions, we introduce several examples of these solutions in the tensor categories $\\mathbf{Set}$ of sets and $\\mathbf{Quiv}_\\Lambda$ of quivers over a group $\\Lambda$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04962",
+   "title": "Quadratic elements and Witt classes of rank-one modular tensor categories",
+   "url": "https://arxiv.org/abs/2612.04962",
+   "authors": [
+    "Harshit Yadav",
+    "Xingting Wang",
+    "Qing Zhang"
+   ],
+   "label": "arXiv:2612.04962v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper extends the Eilenberg-Mac Lane classification of braided structures by quadratic forms to finite commutative group schemes in characteristic not two, and applies it to rank-one modular tensor categories in odd characteristic p, including their Witt classes and a classification in dimensions p, p^2 and p^3.",
+    "plain": "The paper studies a classification problem about \"braidings\", which are ways of consistently swapping objects in a mathematical category, here built from finite group-like structures over a field of characteristic p (for example, prime-number arithmetic in place of ordinary numbers). The authors show that these braidings are determined by quadratic elements, extending a known result from finite abelian groups to a wider setting. They then use this to classify rank-one modular tensor categories in dimensions p, p^2 and p^3, and to show which ones are \"Witt trivial\" in a certain equivalence sense.",
+    "why": "The result generalises a classical theorem from finite groups to finite group schemes, which is a natural step for the theory of modular tensor categories, a framework that also appears in quantum topology. The text does not indicate specific applications beyond this classification, so its wider significance is uncertain.",
+    "background": "- Category: a collection of objects and structure-preserving maps between them.\n- Braided structure: a rule for swapping objects that satisfies consistency conditions; modular tensor categories are a special, non-degenerate kind used in quantum topology.\n- Quadratic form: a function on a group that generalises the idea of a squared length; it encodes braidings on graded vector spaces (Eilenberg-Mac Lane theorem).\n- Group scheme: a generalisation of a group that can capture behaviour in positive characteristic, where arithmetic is modulo a prime p.\n- Witt vectors and Frobenius kernels: standard algebraic objects used to build concrete examples of such group schemes.\n- Witt equivalence: a way of grouping categories into classes that are equivalent up to a certain relation.\n- Frobenius-Perron dimension: a generalised notion of the size of a category.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Eilenberg-Mac Lane theorem classifies braided structures on graded vector spaces over a finite abelian group by quadratic forms. We prove this theorem for finite commutative group schemes over an algebraically closed field of characteristic not two: gauge classes of braided structures on the representation category of the coordinate Hopf algebra correspond to its quadratic elements. When this algebra is local and the characteristic is $p>2$, Dieudonn\\'e theory reduces nondegenerate braided structures, up to braided equivalence, to hermitian and skew-hermitian forms over division rings; we use this to classify them on the Frobenius kernels $\\ker(F^n:W_n\\to W_n)$ of the group scheme $W_n$ of truncated Witt vectors. We then study rank-one modular tensor categories in characteristic $p>2$. We show that such a category of Frobenius-Perron dimension $p^n$ is Witt trivial for even $n$ and Witt equivalent to the unique example of dimension $p$ for odd $n$, a class with no semisimple representative. Finally, we classify the prime rank-one modular tensor categories of dimensions $p$, $p^2$ and $p^3$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04165",
    "title": "Quantum determinant, generalized Verma modules and the Grassmanian $O_{q}(Gr(4,2))$",
@@ -14,12 +58,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper builds a quantum deformation of the determinant for the quantum Grassmannian O_q(Gr(4,2)), shows its powers are singular vectors in quantum generalized Verma modules for U_q(sl_4), and uses quantum Weyl algebras and a quantum jet operator to realize associated equivariant quantum differential operators.",
-    "plain": "This is a pure mathematics paper about a \"quantum\" version of the familiar determinant of a 2×2 grid of numbers, set up in the algebra that describes the space of 2-planes in 4-dimensional space. The authors define a quantum determinant and its powers, and show they fit into a specific algebraic structure called quantum generalized Verma modules. When the quantum parameter is set to 1, the construction reduces to the ordinary 2×2 determinant and its powers.",
-    "why": "The work extends classical constructions from conformal and almost quaternion geometry in dimension 4, which is the motivation stated in the text. Its connection to those geometric applications is only suggested by the abstract, so the wider significance is uncertain from this text alone.",
+    "ai": true,
     "background": "- Determinant of a 2×2 matrix: a single number computed from four entries, which measures how a matrix scales area.\n- Grassmannian Gr(k,n): the space of k-dimensional subspaces of an n-dimensional space; here 2-planes in 4-dimensional space.\n- Quantum group U_q(sl_4): a deformed version of the symmetry group of 4-dimensional linear transformations, with a parameter q that equals 1 in the classical case.\n- Quantum (coordinate) algebra: a noncommutative version of polynomial functions on a space, where the order of multiplication matters.\n- Verma module and singular vector: standard representation-theory objects; a singular vector is a special element that is annihilated by the raising operators, roughly a \"highest-weight\" building block.\n- Weyl algebra and differential operators: algebras of operators combining multiplication and differentiation, used here in quantum form.\n- Jet operator: an operator tracking higher-order derivatives of a function at a point.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds a quantum deformation of the determinant for the quantum Grassmannian O_q(Gr(4,2)), shows its powers are singular vectors in quantum generalized Verma modules for U_q(sl_4), and uses quantum Weyl algebras and a quantum jet operator to realize associated equivariant quantum differential operators.",
+    "plain": "This is a pure mathematics paper about a \"quantum\" version of the familiar determinant of a 2×2 grid of numbers, set up in the algebra that describes the space of 2-planes in 4-dimensional space. The authors define a quantum determinant and its powers, and show they fit into a specific algebraic structure called quantum generalized Verma modules. When the quantum parameter is set to 1, the construction reduces to the ordinary 2×2 determinant and its powers.",
+    "why": "The work extends classical constructions from conformal and almost quaternion geometry in dimension 4, which is the motivation stated in the text. Its connection to those geometric applications is only suggested by the abstract, so the wider significance is uncertain from this text alone."
    },
    "abstract": "Motivated by the classical constructions in conformal and almost quaternion geometry in dimension $4$ related to the $(2,2)$-Grassmanian, we study several aspects of its quantum analogue. In particular, we construct explicit quantum deformation of the determinant polynomial associated to the symmetry of the quantum Grassmannian $O_{q}(Gr(4,2))$. The corresponding element $O_{\\det}$, known as the quantum determinant, and its powers are realized in terms of quantized root vectors and shown to form singular vectors in quantum generalized Verma modules of scalar type for $U_q(\\mathfrak{sl}_4)$ and its quantum parabolic subalgebra. The $q$-dependent families specialize to the determinant of $2\\times2$ matrix and its powers in the classical limit $q \\to 1$. The quantum generalized Verma modules are then realized in a family of quantum Weyl algebras $W^q_{O_q(Gr(4,2))}$ on the quantum opposite nilradical, and together with the infinite quantum jet operator allow explicit realization of associated dualized $q$-family in terms of $U_q(\\mathfrak{sl}_4)$-equivariant quantum differential operators.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper computes the Balmer spectrum and support theory of the stable category of the higher Verlinde category Ver_8^+ (and Ver_8), showing via a finite-dimensional special biserial algebra model and its stable AR-quiver that the spectrum is Proj of the cohomology ring, with a comparison to the Klein four group.",
-    "plain": "This paper studies a mathematical category, a collection of algebraic objects with a way of combining them, that arises from quantum-style symmetry. The authors show that this category can be described as the module category of a small finite-dimensional algebra, which is of tame type (its objects fall into manageable families). They use the structure of its stable AR-quiver, a diagram of how objects relate, to build a geometric \"map\" of the category and show it matches the projective spectrum of its cohomology ring.",
-    "why": "It gives a fully worked example of tensor triangular geometry, a framework that treats algebraic categories as if they were spaces, beyond the cases where this was already known. The comparison with the Klein four group offers a concrete reference point, though the text does not say how far this extends to other categories.",
+    "ai": true,
     "background": "- Tensor triangular geometry: a program that assigns a \"space\" (the Balmer spectrum) to a category with a tensor (product-like) operation.\n- Balmer spectrum: the set of prime ideals of the category, which plays the role of points in that space.\n- Module category / finite-dimensional algebra: a category whose objects are representations of a finite set of matrix-like rules.\n- Tame representation type: the objects can be classified in continuous families that are still manageable, sitting between finite and wild types.\n- Special biserial algebra: a particular class of algebras whose representations are built from strings and bands.\n- AR-quiver (Auslander–Reiten quiver): a directed graph whose vertices are indecomposable objects and whose arrows show near-split relations.\n- Cohomology ring and Proj: a graded ring of invariants and its associated geometric space of homogeneous prime ideals.\n- Klein four group: a small finite group of order 4, used here as a standard comparison example.\n- Verlinde category: a category built from quantum group symmetry, with Ver_8^+ a specific member.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper computes the Balmer spectrum and support theory of the stable category of the higher Verlinde category Ver_8^+ (and Ver_8), showing via a finite-dimensional special biserial algebra model and its stable AR-quiver that the spectrum is Proj of the cohomology ring, with a comparison to the Klein four group.",
+    "plain": "This paper studies a mathematical category, a collection of algebraic objects with a way of combining them, that arises from quantum-style symmetry. The authors show that this category can be described as the module category of a small finite-dimensional algebra, which is of tame type (its objects fall into manageable families). They use the structure of its stable AR-quiver, a diagram of how objects relate, to build a geometric \"map\" of the category and show it matches the projective spectrum of its cohomology ring.",
+    "why": "It gives a fully worked example of tensor triangular geometry, a framework that treats algebraic categories as if they were spaces, beyond the cases where this was already known. The comparison with the Klein four group offers a concrete reference point, though the text does not say how far this extends to other categories."
    },
    "abstract": "We study the Balmer spectrum and support theory of the stable category $\\underline{\\mathbf{Ver}}_{8}^+$. We describe $\\mathbf{Ver}_8^+$ as $\\operatorname{mod} \\mathcal{A}$ for $\\mathcal{A}$ a finite-dimensional special biserial algebra, which makes it of tame representation type. We then construct the stable AR-quiver, which provides a rich enough structure that the central cohomological support $\\mathcal{V}(-)$ satisfies the tensor product property. With $\\mathcal{V}(-)$ a support datum, we show that the Balmer spectrum $\\operatorname{Spc} \\underline{\\mathbf{Ver}}_8^+ \\cong \\operatorname{Proj} \\operatorname{H}^*(\\mathbf{Ver}_8^+)$ and extend this to the spectrum of $\\underline{\\textbf{Ver}}_8$. Finally, we provide insight into this result by comparison with the tensor triangular geometry of the Klein four group.",
    "source": "arxiv"

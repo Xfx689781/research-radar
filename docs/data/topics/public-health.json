@@ -1,7 +1,70 @@
 {
  "slug": "public-health",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.02.26369364",
+   "title": "Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369364v1",
+   "authors": [
+    "Gounot, J.-S. E. E.",
+    "On, Y. Y.",
+    "Pohan, C.",
+    "Tin, J. Y.",
+    "Jaffar, F. B. M.",
+    "Chua, J. Y.",
+    "Lim, A. Y.",
+    "Loy, S. Q. D.",
+    "Koh, V.",
+    "Lye, D. C.",
+    "Ng, O. T.",
+    "Marimuthu, K.",
+    "Nagarajan, N."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.02.26369364 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Analysis of about 800 longitudinal stool metagenomes from people colonized with carbapenemase-producing Enterobacterales (CPE) maps successive microbiome recovery states linked to spontaneous CPE clearance, validated across 4,834 global metagenomes.",
+    "plain": "Some people carry drug-resistant gut bacteria that resist last-resort antibiotics, and sometimes these bacteria disappear on their own. This study followed gut bacterial communities over time in people with and without these resistant bacteria and sorted their recovery into a series of distinct stages. It found that the stage a person is in predicts how likely they are to clear the bacteria, and that a group of bacteria including Blautia, linked to lower gut inflammation, is tied to later, more stable recovery.",
+    "why": "Clearing these resistant bacteria from the gut is a hard problem in hospitals, and the work suggests that the state of the whole gut community, not just the target bacteria, shapes whether clearance happens. The link to inflammation and Blautia-associated compounds is a hypothesis the text suggests, not something shown to cause clearance, so its value for treatment design remains to be tested.",
+    "background": "- CPE: gut bacteria (mainly Enterobacterales such as Klebsiella pneumoniae) that make enzymes called carbapenemases, which break down carbapenem antibiotics, the drugs of last resort.\n- Colonization vs. infection: carrying a bacterium in the gut without illness; \"decolonization\" means it is cleared.\n- Metagenomics: sequencing all DNA in a stool sample to identify which microbes are present and what functions they carry.\n- Gut microbiome diversity: the variety of bacterial species in the gut; higher diversity is generally associated with a healthier gut.\n- Gut inflammation: immune activity in the gut lining, measured here as a marker in stool.\n- Polyamines: small molecules made by gut bacteria that can influence host inflammation.\n- Blautia: a genus of gut bacteria commonly found in healthy guts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Carbapenemase-producing Enterobacterales (CPE) are a critical-priority threat to global healthcare, combining increasing resistance to last-resort carbapenem antibiotics with rapid dissemination across gut commensals. Despite intensive efforts to develop decolonization strategies, how CPE carriage resolves spontaneously in the human gut remains undefined, leaving a gap with important translational implications. Using nearly 800 longitudinally sampled stool metagenomes from individuals with well-documented colonization status for CPE, we describe here how CPE clearance tracks gut microbiome recovery. This analysis reveals a microbiome recovery network with distinct trajectories and comprising multiple successive states, each defined by unique microbial compositions, functional profiles, and host-associated signatures. Although high gut microbiome diversity is rapidly re-established during early recovery states, we show that only the stable endpoint states in these trajectories have high CPE decolonization rates. Conversely, intermediate states account for a disproportionate share of samples from individuals with long-term colonization and show significantly elevated gut inflammation levels. Using this framework, we identified a microbial guild associated with K. pneumoniae decolonization and gut microbiome recovery, characterized by a high prevalence of Blautia species. Functional analyses highlighted anti-inflammatory polyamines as a hallmark of later stages of recovery associated with Blautia species, indicative of bacterial contributions to modulating host inflammation and enabling stable states with resistance to CPE colonization. Expanding our recovery trajectories analysis to a global set of 4,834 metagenomes validated the ubiquity of these recovery stages across cohorts and conditions, and further identified microbial taxa and functions associated with stable states. Together, these findings provide a comprehensive view of gut microbiome dynamics and recovery underlying CPE decolonization, underscoring the need to consider both microbial ecology and host factors when designing interventions promoting AMR decolonization.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.11.30.26369261",
+   "title": "Inequities in health service and screening uptake among UK healthcare workers: a cross-sectional analysis",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369261v1",
+   "authors": [
+    "Martin, C. A.",
+    "Owen, J.",
+    "Guyatt, A. L.",
+    "Medisauskaite, A.",
+    "Masood, A.",
+    "Woolf, K.",
+    "Schutte, A. E.",
+    "Sudlow, C. L.",
+    "Khunti, K.",
+    "Pareek, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.30.26369261 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A cross-sectional analysis of UK healthcare workers in the UKREACH cohort (9,118 staff, November 2024 to April 2025) examining how use of occupational health, preventative health and cancer screening services varies by occupation, ethnicity and migration status.",
+    "plain": "This study asks whether healthcare workers in the UK use the health services available to them, such as occupational health and preventative checks, and whether this differs by job, ethnic background, or whether someone was born in the UK or overseas. Using survey responses from over 9,000 staff, the researchers found that overseas-born staff of White, Asian and Black backgrounds were less likely than UK-born White staff to report using any healthcare service. Asian staff, both UK-born and overseas-born, were also less likely to report cervical or bowel cancer screening.",
+    "why": "Healthcare workers are expected to look after their own health, so gaps in their use of services matter for both them and the services that rely on them. The authors say the gaps could reflect differences in need, eligibility, awareness or structural barriers, and the study cannot tell these apart, so it is best read as a prompt for further investigation.",
+    "background": "- UKREACH is a UK study following healthcare workers to understand ethnicity and COVID-19 outcomes; this paper uses its sixth survey wave.\n- Occupational health services: workplace-based support for staff health, such as checks, advice and referrals.\n- Cross-sectional analysis: data collected at one point in time (here, over a six-month window), so it shows associations rather than cause and effect.\n- Odds ratio (aOR, adjusted odds ratio): how much more or less likely a group is to report an outcome compared with a reference group, after accounting for other factors. A value below 1 means lower odds; 95% CI gives the range of likely values.\n- Cervical and bowel cancer screening: routine tests offered by the NHS to detect these cancers early.\n- Median age 39 (IQR 30-52) describes the middle of the age range, with the interquartile range showing the spread of the middle half.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: Occupational and preventative health services can support workforce wellbeing, but there is limited information on whether healthcare workers (HCWs) use these services. We examined whether use of occupational and preventative health services varied by occupation, ethnicity and migration status among UK HCWs. Methods: Cross-sectional analysis of data from the sixth wave of The United Kingdom Research study into Ethnicity and COVID-19 outcomes in Healthcare workers (UKREACH) (November 2024 to April 2025). Findings: Our sample of 9,118 HCWs was predominantly female (73.6%), with a median age of 39 years (IQR: 30-52). Approximately one-third (35.8%) were from an ethnic minority background. White, Asian, and Black overseas-born staff had lower odds than White UK-born staff of reporting having accessed any healthcare services (e.g. Asian overseas-born: aOR 0.54, 95%CI 0.47-0.63). In UK-born groups, Asian staff were less likely to report health service utilisation than White staff (aOR 0.72, 95%CI 0.58-0.90). Odds for reporting having accessed cervical or bowel cancer screening were significantly lower in Asian overseas-born staff than White UK-born staff (Cervical: aOR 0.62, 95%CI 0.50-0.76; Bowel: aOR 0.68, 95%CI 0.48-0.95). Interpretation: Ethnic and occupational inequalities in HCW service access warrant investigation to determine whether they reflect differences in need, eligibility, awareness or structural barriers to service use. Whilst findings suggest that some patterns of access to healthcare services may be similar in HCWs to the general population, access may potentially be lower for some services in the HCW group. Funding: UK-REACH was funded by MRC & NIHR: MR/V027549/1 and by NIHR under the I-CARE study: NIHR157268.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.01.26369361",
    "title": "Community and stakeholder perspectives on the socioecological factors shaping cholera prevention and control in Zambia: A qualitative study",
@@ -27,12 +90,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A qualitative descriptive study of community members, cholera survivors, leaders, health workers and officials in urban Lusaka and rural Monze District, Zambia, examining socioecological factors shaping cholera transmission, prevention and care-seeking.",
-    "plain": "Cholera is a diarrhoeal disease spread through contaminated water and poor sanitation, and it keeps returning in Zambia. The researchers held focus groups, individual interviews and key informant interviews with 56 people in the capital, Lusaka, and a rural district, Monze, to learn how people understand the disease, prevent it and decide where to seek care. The text provided ends before the findings, so what they concluded is not included here.",
-    "why": "Community beliefs and health-system access shape whether outbreak control measures work, so first-hand accounts from both urban and rural settings are useful to people designing prevention programmes. The text does not show what the study found, so its practical impact cannot yet be judged.",
+    "ai": true,
     "background": "- Cholera: an acute diarrhoeal infection caused by Vibrio cholerae bacteria, usually spread by drinking or handling water or food contaminated with human faeces.\n- Socioecological factors: influences at several levels together, such as household habits, community norms, local environment, and health services and policy.\n- Qualitative descriptive study: research that records people's own words and experiences in depth, rather than measuring outcomes with numbers.\n- Focus group discussion: a facilitated group conversation; in-depth interview: a one-to-one conversation; key informant interview: a conversation with people holding specialist or leadership roles.\n- Lusaka is Zambia's capital and largest city; Monze is a rural district in Southern Province.\n- Nyanja and Tonga are major local languages in the study areas; the data were recorded, transcribed and, presumably, translated for analysis.\n- Data were collected in late April to mid-May 2026, so the study is very recent.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A qualitative descriptive study of community members, cholera survivors, leaders, health workers and officials in urban Lusaka and rural Monze District, Zambia, examining socioecological factors shaping cholera transmission, prevention and care-seeking.",
+    "plain": "Cholera is a diarrhoeal disease spread through contaminated water and poor sanitation, and it keeps returning in Zambia. The researchers held focus groups, individual interviews and key informant interviews with 56 people in the capital, Lusaka, and a rural district, Monze, to learn how people understand the disease, prevent it and decide where to seek care. The text provided ends before the findings, so what they concluded is not included here.",
+    "why": "Community beliefs and health-system access shape whether outbreak control measures work, so first-hand accounts from both urban and rural settings are useful to people designing prevention programmes. The text does not show what the study found, so its practical impact cannot yet be judged."
    },
    "abstract": "Cholera remains a recurrent public health threat in Zambia, yet little qualitative evidence integrates community and stakeholder perspectives on the factors shaping its prevention and control. We explored perceptions, beliefs, and practices related to cholera transmission, prevention, and care-seeking. Between 30 April and 18 May 2026, we conducted a qualitative descriptive study in urban Lusaka and rural Monze District, comprising six focus group discussions, six in-depth interviews, and twelve key informant interviews (56 participants: community members, cholera survivors and caregivers, community and traditional leaders, health workers, and public health and humanitarian officials; 16 encounters in Lusaka and 8 in Monze). Encounters were held mainly in Nyanja or Tonga, audio-recorded, transcribed",
    "source": "medrxiv"
@@ -55,12 +118,12 @@
    "primary_category": "health economics",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "This paper describes a microsimulation (computer-based simulated patient cohort) model for non-small cell lung cancer, built in R, that estimates costs, quality-adjusted life years and life-years, and applies it to compare two targeted drug regimens from the FLAURA2 and MARIPOSA trials against published Canadian assessments.",
-    "plain": "Health economists often build a new cost model for each drug decision, which is slow and hard to compare. This paper builds one general computer simulation of lung cancer patients, checks how well it matches real survival data and an existing Canadian report, and then uses it to test two treatment combinations. The authors report that the model's results were somewhat lower than the Canadian agency's figures for the drug comparisons.",
-    "why": "Cost-effectiveness models help decide which expensive cancer drugs public health systems pay for, so a reusable and openly described model could make such reviews more consistent. The text does not show how widely it will be adopted, and the validation is limited to one cohort and one external report.",
+    "ai": true,
     "background": "- Non-small cell lung cancer (NSCLC): the most common type of lung cancer.\n- Microsimulation: a computer method that simulates many individual patients moving through health states over time, then averages the outcomes.\n- QALY (quality-adjusted life year): one extra year of life in full health; years in poorer health count for less.\n- Incremental cost-effectiveness ratio (ICER): extra cost of a new treatment divided by extra health gained compared with the old one.\n- Validation: checking that a model's outputs match real data; R2 and mean absolute percent error (MAPE) are measures of fit, where lower MAPE and higher R2 indicate closer agreement.\n- FLAURA2 and MARIPOSA: clinical trials of targeted lung cancer drug combinations.\n- Health technology assessment: formal review of whether a treatment is worth its cost to a health system.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper describes a microsimulation (computer-based simulated patient cohort) model for non-small cell lung cancer, built in R, that estimates costs, quality-adjusted life years and life-years, and applies it to compare two targeted drug regimens from the FLAURA2 and MARIPOSA trials against published Canadian assessments.",
+    "plain": "Health economists often build a new cost model for each drug decision, which is slow and hard to compare. This paper builds one general computer simulation of lung cancer patients, checks how well it matches real survival data and an existing Canadian report, and then uses it to test two treatment combinations. The authors report that the model's results were somewhat lower than the Canadian agency's figures for the drug comparisons.",
+    "why": "Cost-effectiveness models help decide which expensive cancer drugs public health systems pay for, so a reusable and openly described model could make such reviews more consistent. The text does not show how widely it will be adopted, and the validation is limited to one cohort and one external report."
    },
    "abstract": "ObjectiveLung Cancer is the leading cause of cancer-related death internationally, with Non-Small Cell Lung Cancer (NSCLC) representing more than 85% of diagnoses. Despite the large number of economic evaluations in NSCLC, most utilize decision-problem-specific models. To address this, we developed and validated a microsimulation model for NSCLC and demonstrated it by performing a case study assessing the FLAURA2 and MARIPOSA trials. MethodsUtilizing survival data from a cohort derived from the Glans-Look Lung Cancer Research (GLR) database, publicly available list prices, and relevant literature, a microsimulation with a 25-year time horizon was developed in R that estimates average costs, quality-adjusted life years (QALYs), and life-years (LYs). The model was validated internally and externally through calculated mean absolute percent error (MAPE), mean absolute error (MAE), and R2. Case study results were compared to Canadas Drug Agencys (CDA-AMC) pharmacoeconomic report. ResultsNSCLC was estimated to cost $205,470 (95% CI: $200,950-$209,990) with average QALYs per case of 3.39 (95% CI: 3.31-3.46). Internal validation had an R2 of 0.9721 against the GLR cohort and an R2 of 0.8795 externally, with an MAPE of 13.9%. Incremental costs for osimertinib plus platinum pemetrexed, and amivantamab plus lazertinib against osimertinib were $110,525 (95% CI: $106,969-$114,082) and $186,855 (95% CI: $181,060-192,651), and incremental QALYs were 0.413 (95% CI: 0.389-0.436) and 0.483 (95% CI: 0.461-0.504), slightly lower than the CDA-AMCs deterministic/probabilistic findings. Incremental cost-effectiveness ratios were $267,908 and $387,223. ConclusionsThe model represents a transparent, internally and externally validated foundation for the assessment of preventative and oncology health technology interventions in lung cancer.",
    "source": "medrxiv"

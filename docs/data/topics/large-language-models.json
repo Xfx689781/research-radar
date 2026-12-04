@@ -1,7 +1,55 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06254",
+   "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+   "url": "https://arxiv.org/abs/2612.06254",
+   "authors": [
+    "Michele Papucci",
+    "Felice Dell'Orletta",
+    "Giulia Venturi"
+   ],
+   "label": "arXiv:2612.06254v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Proposes SIMPLE Score, a reference-free learned metric that frames text simplification evaluation as preference learning and jointly predicts a quality score with its uncertainty.",
+    "plain": "This paper is about how to automatically judge whether a rewritten text is actually easier to read than the original. Instead of training a scoring tool to guess an absolute rating for each rewrite, the authors train it to tell which of two versions is simpler, and they report that the resulting metric agrees more closely with human judgments than earlier tools across several test sets.",
+    "why": "Automatic evaluation shapes how simplification systems get built and compared, so a metric that tracks human opinion better matters. The text does not say how large the gains are or what the metric's practical limits are, so its real-world impact is still uncertain.",
+    "background": "- Text simplification: rewriting a sentence or passage to be easier to read while keeping its meaning.\n- Learned evaluation metric: a model trained on human ratings to score outputs automatically, instead of relying on a fixed formula.\n- Reference-free: the metric does not need a human-written \"gold\" simplified version to compare against.\n- Preference learning: training a model on pairs (\"A is better than B\") rather than on exact target scores.\n- Uncertainty: the model also reports how confident it is in a score.\n- Out-of-domain: test data that differs in style or topic from the training data.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly predicts an interpretable quality score and its uncertainty. Experiments across multiple evaluation benchmarks show that SIMPLE consistently outperforms previous metrics, achieving the strongest agreement with human judgments, better capturing human perceptions of simplicity, and generalizing to outof-domain scenarios.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2408.14317",
+   "title": "Claim Verification in the Age of Large Language Models: A Survey",
+   "url": "https://arxiv.org/abs/2408.14317",
+   "authors": [
+    "Alphaeus Dmonte",
+    "Roland Oruche",
+    "Marcos Zampieri",
+    "Prasad Calyam",
+    "Isabelle Augenstein"
+   ],
+   "label": "arXiv:2408.14317v2",
+   "primary_category": "cs.CL",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A survey of recent claim verification frameworks built on large language models, covering their pipeline components (retrieval, prompting, fine-tuning) and the public English datasets used for the task.",
+    "plain": "This paper is a review of how researchers are now using large language models (the AI systems behind chatbots) to check whether factual claims are true. Manually checking the huge volume of online claims is slow, so automated checking is an active area. The authors describe the typical steps these systems use, such as finding relevant evidence, writing instructions for the model, and adjusting the model with extra training, and they list the English datasets available for testing them.",
+    "why": "Automated fact-checking matters for handling misinformation at internet scale, and this survey gives a structured map of a fast-growing field. The abstract does not report new experimental results, so its value lies in organizing existing work rather than in any single finding.",
+    "background": "- Claim verification: deciding whether a statement is supported, refuted, or lacks enough evidence.\n- Large language models (LLMs): AI models trained on large amounts of text to understand and generate language.\n- Retrieval Augmented Generation (RAG): the model first looks up relevant documents, then uses them to write its answer.\n- Prompting: giving the model written instructions or examples to guide its output, without changing its internal training.\n- Fine-tuning: further training a model on task-specific examples to improve it.\n- Benchmark datasets: shared collections of claims with known labels used to compare systems fairly.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The large and ever-increasing amount of data available on the Internet coupled with the laborious task of manual claim and fact verification has sparked the interest in the development of automated claim verification systems. Several deep learning and transformer-based models have been proposed for this task over the years. With the introduction of Large Language Models (LLMs) and their superior performance in several NLP tasks, we have seen a surge of LLM-based approaches to claim verification along with the use of novel methods such as Retrieval Augmented Generation (RAG). In this survey, we present a comprehensive account of recent claim verification frameworks using LLMs. We describe the different components of the claim verification pipeline used in these frameworks in detail including common approaches to retrieval, prompting, and fine-tuning. Finally, we describe publicly available English datasets created for this task.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03002",
    "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
@@ -20,12 +68,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "UnCommit is a post-training method that finds a low-dimensional representation subspace where \"overcommitment\" (confidently giving unsupported answers) can be detected and then trains a lightweight LoRA adapter to steer those representations toward abstention, reportedly cutting false commitment rates by 9.6 percentage points over the strongest baseline across dense and MoE models.",
-    "plain": "Large language models often give fluent but wrong answers instead of admitting they don't know. This paper argues that a persistent habit, which it calls \"overcommitment,\" drives much of this, and proposes a add-on training step that tries to weaken that habit so the model abstains more often when it lacks support. The authors report fewer hallucinated answers on their tests while mostly keeping the model's answers to questions it can legitimately handle.",
-    "why": "Hallucination is a central obstacle to trusting chatbots in factual settings, and this paper targets a specific behavioural tendency rather than only adding more data or retrieval. Whether the approach generalises beyond the reported benchmarks and models is not established by the text alone.",
+    "ai": true,
     "background": "- Hallucination: a language model stating false information fluently, as if it were true.\n- Abstention: the model saying it is unsure or declining to answer.\n- Post-training: extra training applied after a model's main training, often to shape its behaviour.\n- LoRA adapter: a small set of added weights that adjusts a large model cheaply, leaving the original weights mostly intact.\n- Representation subspace: a low-dimensional slice of the model's internal activations used to separate different kinds of behaviour.\n- Mixture-of-Experts (MoE): a model design that routes each input to a subset of specialised sub-networks.\n- Percentage-point reduction: an absolute drop in a rate, e.g. from 30% to 20.4% is 9.6 points.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "UnCommit is a post-training method that finds a low-dimensional representation subspace where \"overcommitment\" (confidently giving unsupported answers) can be detected and then trains a lightweight LoRA adapter to steer those representations toward abstention, reportedly cutting false commitment rates by 9.6 percentage points over the strongest baseline across dense and MoE models.",
+    "plain": "Large language models often give fluent but wrong answers instead of admitting they don't know. This paper argues that a persistent habit, which it calls \"overcommitment,\" drives much of this, and proposes a add-on training step that tries to weaken that habit so the model abstains more often when it lacks support. The authors report fewer hallucinated answers on their tests while mostly keeping the model's answers to questions it can legitimately handle.",
+    "why": "Hallucination is a central obstacle to trusting chatbots in factual settings, and this paper targets a specific behavioural tendency rather than only adding more data or retrieval. Whether the approach generalises beyond the reported benchmarks and models is not established by the text alone."
    },
    "abstract": "Large language models often hallucinate, producing fluent yet incorrect answers rather than acknowledging uncertainty. A large body of prior work mitigates this problem by improving model capability and factual grounding, incorporating external evidence, and encouraging abstention under uncertainty. Despite these efforts, recent research suggests that, even with error-free training data and explicit abstention examples, models retain a persistent tendency to generate plausible but unsupported continuations under common training and evaluation practices. We call this tendency overcommitment. We propose Unlearning Overcommitment (UnCommit), a post-training framework that treats overcommitment as a behavioural tendency to be suppressed, thereby reducing hallucinated answers. UnCommit estimates a low-dimensional representation subspace in which overcommitment is distinguishable from legitimate answering and general instruction-following, then trains a lightweight LoRA adapter to redirect overcommitted representations toward abstention while preserving desired behaviours. Across dense and Mixture-of-Experts (MoE) models and diverse benchmarks, UnCommit reduces hallucinations through appropriate abstention, achieving a 9.6-percentage-point reduction in false commitment rate over the strongest baseline, while also reducing hallucinated responses on unseen factual benchmarks and largely preserving legitimate answering behaviour.",
    "source": "arxiv"
@@ -45,12 +93,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A GermEval 2026 shared-task submission comparing classical ML, a fine-tuned German ModernGBERT-134M encoder, few-shot Qwen2.5-14B prompting, and a majority-vote ensemble for German offensive/harmful social media text across four subtasks.",
-    "plain": "This paper describes one team's entry in a shared competition that asks computer systems to flag harmful German social media posts, such as offensive language and violent content. The authors tried three kinds of systems: simpler traditional classifiers, a small German language model that they trained further on labeled examples, and a large AI model that was only shown a few examples in its prompt. They also combined the three by majority vote.",
-    "why": "The authors report that the fine-tuned small model did best on most subtasks, and that a few-shot large model lagged behind, which suggests that task-specific training can still matter more than model size for specialized text. The text is a competition system report, so its results apply to this shared task and are not a general verdict on large language models.",
+    "ai": true,
     "background": "- Shared task: a common benchmark competition where several teams build systems on the same data and are scored the same way.\n- Offensive/harmful language detection: automatically labeling text as abusive, offensive, or violent.\n- Macro F1 score: a 0 to 1 accuracy-style score that balances precision and recall and averages across classes, so rare classes count as much as common ones.\n- Fine-tuning: continuing to train a pretrained model on labeled examples for a specific task.\n- Few-shot prompting: giving a model a handful of worked examples inside the prompt, with no further training.\n- Majority vote ensemble: combining several classifiers by taking the label most of them agree on.\n- Subtasks named in the abstract (C2A, DBO, DEF, Violence Detection) are defined by the shared-task organizers; the text does not explain them.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A GermEval 2026 shared-task submission comparing classical ML, a fine-tuned German ModernGBERT-134M encoder, few-shot Qwen2.5-14B prompting, and a majority-vote ensemble for German offensive/harmful social media text across four subtasks.",
+    "plain": "This paper describes one team's entry in a shared competition that asks computer systems to flag harmful German social media posts, such as offensive language and violent content. The authors tried three kinds of systems: simpler traditional classifiers, a small German language model that they trained further on labeled examples, and a large AI model that was only shown a few examples in its prompt. They also combined the three by majority vote.",
+    "why": "The authors report that the fine-tuned small model did best on most subtasks, and that a few-shot large model lagged behind, which suggests that task-specific training can still matter more than model size for specialized text. The text is a competition system report, so its results apply to this shared task and are not a general verdict on large language models."
    },
    "abstract": "Detecting harmful content in social media is crucial for maintaining safe online spaces but remains challenging due to the nuanced nature of abusive language. This paper describes our submission to the GermEval 2026 Shared Task on Harmful Content Detection in Social Media, addressing all four subtasks. We explore and compare three approaches: classical machine learning classifiers, the modern transformer-based model ModernGBERT-134M, and a large language model approach using Qwen2.5-14B in a few-shot prompting setup. Additionally, we evaluate an ensemble utilizing a majority vote of all three methods. Our results show that the fine-tuned ModernGBERT appears to consistently perform better than the other standalone approaches, achieving the highest macro f1 scores in C2A ($0.8436$), DBO ($0.5975$) and DEF ($0.7467$). While the few-shot large language model (LLM) approach lags behind, the majority vote ensemble successfully improves robustness on the most challenging subtask, Violence Detection, reaching an f1 score of $0.3831$. Our findings highlight the continued competitiveness of domain-specific fine-tuned transformers over broader few-shot LLMs for highly specialized German text classification.",
    "source": "arxiv"

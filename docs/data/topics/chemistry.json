@@ -1,7 +1,53 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05313",
+   "title": "Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations",
+   "url": "https://arxiv.org/abs/2612.05313",
+   "authors": [
+    "Bohan Zhang",
+    "Hewang Zhao",
+    "Longfei Chang",
+    "Wei-Hai Fang",
+    "Zhendong Li"
+   ],
+   "label": "arXiv:2612.05313v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper extends spin-adapted open-shell time-dependent density functional theory (TDDFT) with spin-orbit state interaction by adding spin-flip-down states from XSF-TDA, so that spin-orbit mixing is treated across all three spin sectors within the Tamm-Dancoff approximation.",
+    "plain": "Computer calculations of how molecules absorb light often miss the effect of spin, the tiny magnetic property of electrons, which matters most for heavy atoms. This paper describes a way to include that effect for excited states of molecules, building on an earlier method that handled two of the three spin cases. The authors report tests on heavy-element energy splittings, molecular spin-orbit coupling constants, and an early application to nitrogen-vacancy clusters, and say some coupling values improve on the standard approximation for selected diradicals and carbonyl compounds.",
+    "why": "Spin-orbit coupling controls how molecules switch between spin states, which underlies phosphorescence and photochemistry, and the text suggests the method may help with spin defects used in quantum information. The text itself is limited to benchmarks and one exploratory application, so its wider usefulness is not yet shown.",
+    "background": "- Time-dependent density functional theory (TDDFT): a standard computational method for calculating electronic excited states, meaning how molecules behave after absorbing light.\n- Spin: electrons carry an intrinsic angular momentum; molecules with unpaired electrons are \"open-shell\" and have spin states (singlet, triplet, and so on).\n- Spin-orbit coupling: the interaction between an electron's spin and its orbital motion; it is stronger in heavy atoms and lets spin states mix, so forbidden transitions become possible.\n- Spin-flip excitations: excitations in which the electron spin is reversed, which are needed to describe some open-shell molecules.\n- Tamm-Dancoff approximation (TDA): a simplification of the full TDDFT equations that is cheaper to compute and often used in practice.\n- Nitrogen-vacancy centers: atomic-scale defects in diamond, studied as spin-based qubits (quantum bits) for quantum information.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a spin-orbit state-interaction approach within spin-adapted open-shell time-dependent density functional theory. Building on our earlier treatment of spin-conserving and spin-flip-up excitations, we extend the framework to include spin-flip-down states obtained from XSF-TDA. Within the Tamm-Dancoff approximation, these low-spin states are combined with X-TDA states from a common high-spin reference, enabling spin-orbit mixing across all three spin sectors. The approach is assessed through excitation energies and fine-structure splittings of heavy-element systems, molecular spin-orbit coupling constants, and an exploratory application to nitrogen-vacancy clusters. The benchmarks demonstrate its applicability to both spin-orbit-coupled spectra and interstate couplings, with improved coupling constants for selected diradicals and carbonyl compounds relative to conventional TDA. The combined X-TDA/XSF-TDA framework thus offers opportunities for studying molecular photophysics and spin defects in quantum information science.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05124",
+   "title": "Electrostatic correlations in electrolytes: Models and approximations",
+   "url": "https://arxiv.org/abs/2612.05124",
+   "authors": [
+    "David Fertig"
+   ],
+   "label": "arXiv:2612.05124v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A perspective that separates the several meanings of \"electrostatic correlations\" in electrolyte theory (Coulomb interactions, ion-ion statistical correlations, and effects omitted by mean-field Poisson-Boltzmann theory) and examines how they appear across Debye-Hückel theory, field theory, modified Poisson-Boltzmann models, density functional theory, and simulations.",
+    "plain": "Salts dissolved in water form ionic liquids whose charges pull on and arrange one another, and theorists use the phrase \"electrostatic correlations\" for this in several different senses. This perspective sorts out those senses and reviews how common models (from the classic Debye-Hückel theory to computer simulations) capture them. Its main point is that matching measured ion density profiles is not enough to tell which of these effects a model actually includes.",
+    "why": "Electrolytes matter for batteries, electrochemistry, colloids and biology, so getting the underlying theory right affects how these systems are modeled. The text argues that some tests beyond density profiles, such as exact screening constraints and mechanical consistency conditions, are needed to judge a model; the broader impact is not established in the text.",
+    "background": "- Electrolyte: a liquid containing mobile positive and negative ions.\n- Mean-field theory: approximates each ion as feeling only an averaged charge cloud, ignoring how specific ions are arranged around one another.\n- Poisson-Boltzmann theory: a standard mean-field model of how ions distribute near a charged surface.\n- Debye screening: the way ion clouds shield a charge, so its pull fades over a characteristic length.\n- Correlation (in this context): how the position of one ion affects where others are likely to be, beyond the average.\n- Excess chemical potential: the extra free energy cost of putting an ion into the liquid compared with an ideal reference, which is the quantity the text says is fixed for a given model and state but split differently depending on the chosen reference.\n- Distribution functions and density functional theory: standard statistical-mechanics tools for describing ion arrangements and their energies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Electrostatic correlations influence the structure, thermodynamics, and response of electrolytes and charged interfaces, yet the term is used for distinct concepts: Coulomb interactions themselves, statistical correlations between ions, and contributions that mean-field Poisson--Boltzmann theory omits. In this perspective, I discuss how these meanings appear in Debye--Huckel theory, statistical field theory, extensions of Poisson--Boltzmann theory, density functional theory, and particle simulations. Debye--Huckel theory illustrates the distinction between linearized mean-field screening and the leading correlation contribution to bulk thermodynamics, while modified mean-field models demonstrate that oscillatory screening can be predicted using a wide variety of approaches, so agreement with density profiles alone does not identify which correlations a model captures. I also discuss the electrochemical potential and its decomposition as well as the connection of the excess chemical potential to the structure of the electrolyte. I distinguish modifications of the physical model from the statistical approximation used to solve it, using the equilibrium hierarchy of distribution functions, and show that for a specified model, state, and ideal reference, the intrinsic excess chemical potential is fixed, while its decomposition depends on the chosen reference. Exact screening constraints and mechanical consistency conditions provide further tests beyond density profiles.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03802",
    "title": "QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions",
@@ -15,12 +61,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes starting density matrix renormalization group (DMRG) calculations from a mix of a random matrix product state and a quantum-selected configuration interaction (QSCI) wave function, and tests it on polycyclic aromatic hydrocarbons and transition-metal complexes with 20 to 34 spatial orbitals using classically simulated sampling.",
-    "plain": "Chemists want to calculate the energy and electron arrangement of molecules, which is very hard for computers. This paper looks at a hybrid approach: a quantum device (here simulated on a classical computer) proposes a rough guess of the electron arrangement, and a established classical method, DMRG, refines it. The authors report that this guess can help DMRG converge without the wrong spin state that random starting points sometimes produce, and it reaches slightly lower energies than a simpler starting guess based only on orbital occupation.",
-    "why": "Near-term quantum hardware is noisy and limited, so using it only to supply good starting states for a proven classical method is a practical route to useful chemistry calculations. The text does not establish that this gives a practical advantage on real quantum hardware, since sampling was simulated classically and the improvements reported are modest.",
+    "ai": true,
     "background": "- Quantum chemistry: computing molecular energies by finding electron arrangements (wave functions).\n- Configuration interaction (CI): a method that expresses the molecular wave function as a sum over electron arrangements; selected CI keeps only the most important ones.\n- QSCI: uses a quantum computer to sample which electron arrangements matter, then diagonalizes the energy within that subset on a classical computer.\n- DMRG: a classical method that handles strongly correlated electrons by compressing the wave function into a chain of linked matrices; its result depends on the starting state.\n- Spin contamination: the calculated state wrongly mixes in a different total electron spin than the true one.\n- Variational energy: an upper bound on the true ground-state energy; lower is better.\n- NEVPT2: a perturbation-theory correction applied after the main calculation to add missing dynamic correlation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes starting density matrix renormalization group (DMRG) calculations from a mix of a random matrix product state and a quantum-selected configuration interaction (QSCI) wave function, and tests it on polycyclic aromatic hydrocarbons and transition-metal complexes with 20 to 34 spatial orbitals using classically simulated sampling.",
+    "plain": "Chemists want to calculate the energy and electron arrangement of molecules, which is very hard for computers. This paper looks at a hybrid approach: a quantum device (here simulated on a classical computer) proposes a rough guess of the electron arrangement, and a established classical method, DMRG, refines it. The authors report that this guess can help DMRG converge without the wrong spin state that random starting points sometimes produce, and it reaches slightly lower energies than a simpler starting guess based only on orbital occupation.",
+    "why": "Near-term quantum hardware is noisy and limited, so using it only to supply good starting states for a proven classical method is a practical route to useful chemistry calculations. The text does not establish that this gives a practical advantage on real quantum hardware, since sampling was simulated classically and the improvements reported are modest."
    },
    "abstract": "Quantum-selected configuration interaction (QSCI) is a promising method for applying noisy intermediate-scale quantum and early fault-tolerant quantum computing devices to quantum chemistry, but its accuracy on near-term hardware is often limited by noise, finite sampling, and the lack of clear guidelines for choosing effective input states. In this study, we propose QSCI-seeded DMRG, which uses a superposition of a random matrix product state and the QSCI wave function as the initial state of the density matrix renormalization group (DMRG), a powerful classical method for quantum chemistry. We evaluate the proposed method for polycyclic aromatic hydrocarbons and transition-metal complexes with 20 to 34 spatial orbitals, using classical selected configuration interaction wave functions and QSCI wave functions with classically simulated sampling. We show that the proposed method can improve convergence by avoiding spin contamination, which can occur with random initial states, and can also achieve slightly lower variational energies than with an initial state based only on orbital occupation numbers. We also demonstrate a workflow that applies $N$-electron valence state second-order perturbation theory to QSCI-seeded DMRG. Our results suggest a promising quantum-classical hybrid strategy that combines near-term quantum devices with established classical methods such as DMRG and subsequent perturbation theory.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes swept (frequency-chirped) observer pulses, with composite-pulse inversion, to broaden the excitation bandwidth in 4-pulse DEER and reports numerically optimized gains for nitroxide and copper spin labels.",
-    "plain": "This work concerns a magnetic-resonance method that measures distances between two labelled spots on a molecule. The authors tried to make one of the two microwave signals cover a wider range of frequencies, so that more of the labelled molecules contribute to the measurement and the signal stands out better from noise. They tested this on computer simulations for two kinds of labels, and found a modest benefit for one and a larger one for copper labels.",
-    "why": "Better signal-to-noise in distance measurements can make it practical to study large biomolecules or weaker samples in their natural state. The text reports only simulated optimisations, so how well the gains hold up in real experiments is not shown here.",
+    "ai": true,
     "background": "- DEER (double electron-electron resonance): a pulsed EPR technique that measures nanometre-scale distances between paramagnetic labels attached to molecules such as proteins.\n- Spin labels: stable unpaired-electron tags, here nitroxide or copper types, attached at chosen sites.\n- Observer and pump pulses: two microwave pulse sets at different frequencies; the observer pulses read out the signal and the pump pulses flip the partner spins.\n- Excitation bandwidth: the range of frequencies a pulse can flip effectively; wider bandwidth means more spins are addressed.\n- Modulation-to-noise ratio: how large the distance-dependent oscillation is compared with random noise.\n- Swept pulses and composite pulses: pulses whose frequency changes over time, and sequences of sub-pulses designed to invert spins robustly; both are techniques for widening bandwidth.\n- Resonator transfer function: how the microwave cavity shapes the pulses it actually delivers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes swept (frequency-chirped) observer pulses, with composite-pulse inversion, to broaden the excitation bandwidth in 4-pulse DEER and reports numerically optimized gains for nitroxide and copper spin labels.",
+    "plain": "This work concerns a magnetic-resonance method that measures distances between two labelled spots on a molecule. The authors tried to make one of the two microwave signals cover a wider range of frequencies, so that more of the labelled molecules contribute to the measurement and the signal stands out better from noise. They tested this on computer simulations for two kinds of labels, and found a modest benefit for one and a larger one for copper labels.",
+    "why": "Better signal-to-noise in distance measurements can make it practical to study large biomolecules or weaker samples in their natural state. The text reports only simulated optimisations, so how well the gains hold up in real experiments is not shown here."
    },
    "abstract": "Increasing the observer excitation bandwidth in double electron-electron resonance (DEER) spectroscopy increases the absolute modulation-to-noise ratio. We show that this bandwidth increase can be achieved using swept observer pulses, with the observer spins inverted by a composite pulse to avoid phase dispersion, an approach we call BERTS (broadband echo refocused by triple sweep) DEER. To compare this with conventional DEER using monochromatic Gaussian observer pulses, we numerically optimize the pulse shapes of both sequences for nitroxide and copper spin labels, accounting for the microwave resonator transfer function and a power constraint. While the benefit for nitroxides is modest, for copper, swept observer pulses increase the modulation-to-noise ratio by 45% compared to Gaussian observer pulses.",
    "source": "arxiv"

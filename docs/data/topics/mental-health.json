@@ -1,7 +1,62 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.01.26369451",
+   "title": "Predicting Post-Stroke Cognition: Factor Analysis of Social Determinants of Health in Stroke Survivors and Caregivers",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369451v1",
+   "authors": [
+    "Blake, J. A.",
+    "Judd, S. E.",
+    "Knight, A. J.",
+    "Goodin, B. R.",
+    "Crowe, M.",
+    "Rhodes, J. D.",
+    "Clay, O."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.01.26369451 v1",
+   "primary_category": "psychiatry and clinical psychology",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "In 154 stroke survivor and caregiver pairs from the REGARDS-CARES cohort, an exploratory factor analysis of social determinants of health grouped measures into composites, and a caregiver social support score was associated with better post-stroke cognition.",
+    "plain": "After a stroke, thinking and memory skills can decline, and a person's living conditions, income, education and support network may affect how well they recover. This study looked at 154 stroke survivors and their caregivers from a large U.S. national study. The researchers combined many social factors into a smaller set of groups and checked whether those groups related to the survivors' later test scores on thinking tasks.",
+    "why": "Of the social factor groups tested, only one, a caregiver's sense of social support, was linked to better cognitive scores, which suggests caregivers may matter in stroke care and in programs for older adults with stroke risk factors. The sample is small and the analysis is observational, so this points to a possible link rather than a cause.",
+    "background": "- Stroke: a loss of blood flow to part of the brain; ischemic strokes are caused by a blocked vessel.\n- Post-stroke cognition: thinking, memory and attention abilities measured after a stroke.\n- Social determinants of health (SDoH): conditions in people's surroundings, such as income, education, neighborhood and social ties, that shape health.\n- Dyad: a pair of linked people, here a survivor and their caregiver.\n- Exploratory factor analysis: a statistical method that groups many related measures into a few underlying composite scores.\n- REGARDS-CARES: a national U.S. cohort study of stroke survivors and caregivers, with repeated phone-based assessments.\n- Healthy People 2030: a U.S. government framework listing health-related social domains.\n- Regression coefficient (b) with 95% CI: the estimated size of an association and the range of values consistent with the data.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: An individual's social determinants of health (SDoH), or the features of their lived environment, have implications for their health outcomes. The aim of this study was to assess the relationship between the SDoH of stroke survivor and caregiver dyads and post-stroke cognition. Methods: Participants included stroke survivor and caregiver dyads from the REGARDS-CARES national cohort study (n = 154). This investigation included SDoH variables in an exploratory factor analysis (EFA) to generate factor composites. These composites were then used to predict performance on cognitive measures in the stroke survivors, and models were adjusted for stroke severity, pre-stroke cognition, and demographic variables. Post-stroke cognition was measured using a computer-assisted telephone assessment administered biennially. SDoH variables included in the EFA were caregiver social network measures, stroke survivor socioeconomic variables, and education levels from both the caregivers and stroke survivors. Results: The mean age of the stroke survivors was 75.6 years, 38% were Black/African American adults, 54% were women, and 84% suffered an ischemic stroke. The EFA generated factors congruent with SDoH domains described in Healthy People 2030, specifically stroke survivor neighborhood and built environment, caregiver social and community context, and a combined factor of dyad educational attainment and economic stability. Of the retained SDoH factors, higher scores in the caregiver Social Support Appraisal factor significantly predicted better post-stroke cognition (b=0.173 [95% CI, 0.02-0.32]; P=0.023). Conclusions: By identifying multiple SDoH factors and their relationship with post-stroke cognition, these findings emphasize the importance of including caregivers in interventions targeting both stroke survivors and older adults with cerebrovascular risk factors.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.01.26369435",
+   "title": "Physiological Factors and Agreement Between Plasma Alzheimer Disease Biomarker Assays: A Within-Sample Comparison Across Six Platforms",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369435v1",
+   "authors": [
+    "Yang, Y.",
+    "Koychev, I.",
+    "Begde, A.",
+    "Rowe, J. B.",
+    "Brohier, R.",
+    "McEwen-Smith, R.",
+    "Raymont, V.",
+    "Alzheimer's Disease Neuroimaging Initiative,"
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.01.26369435 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Within-sample comparison of six blood-test platforms for Alzheimer disease biomarkers (p-tau217, p-tau181, NfL, GFAP) testing whether physiological correction factors (kidney function, body mass index, haemoglobin, creatine kinase) act alike across assays.",
+    "plain": "Blood tests for Alzheimer's disease measure protein levels, and those levels can be shifted by things unrelated to the brain, such as kidney function, body size, anaemia, and muscle enzyme levels. Labs often apply standard adjustments for these factors, assuming they affect every test the same way. This study measured the same blood samples on up to six different test platforms in 393 people to check that assumption.</plain>\n<parameter name=\"why\">The text reports that the creatine kinase link with p-tau217 and p-tau181 differed between some assays, while the markers NfL and GFAP behaved equivalently across platforms. This suggests that a correction validated on one p-tau217 test may not transfer to another, which matters for clinical use and trial screening. The text does not describe clinical outcomes, so its practical impact is not established here.</why>\n<parameter name=\"background\">- Plasma biomarkers: proteins measured in a blood sample that may reflect brain changes in Alzheimer disease.\n- p-tau217 and p-tau181: forms of the tau protein; p-tau217 is currently among the most studied blood markers.\n- NfL (neurofilament light) and GFAP: markers of nerve-cell damage and support-cell activity, respectively.\n- Assay/platform: a specific laboratory test kit or method; different companies' assays can give different numbers from the same sample.\n- eGFR: estimated glomerular filtration rate, a measure of kidney filtering.\n- Creatine kinase (CK): a muscle enzyme in the blood.\n- Log ratio and equivalence testing: comparing platforms on a ratio scale and checking whether differences fall within a small pre-set margin (here 5% per standard deviation).\n- Cohorts: ADNI (Alzheimer's Disease Neuroimaging Initiative) and participants screened for the A4 anti-amyloid trial.</why>\n<difficulty>research-level</difficulty>",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Background Applying corrections for kidney function, body size and anaemia across plasma Alzheimer disease biomarker assays assumes each factor is associated with every assay alike. This cohort study tested that assumption within samples. Methods In 393 Alzheimer's Disease Neuroimaging Initiative participants, 1,179 samples were assayed on up to six platforms for phosphorylated tau 217 (p-tau217), p-tau181, neurofilament light (NfL) and glial fibrillary acidic protein (GFAP). Each platform pair's log ratio was regressed on estimated glomerular filtration rate (eGFR), body mass index (BMI), haemoglobin and creatine kinase (CK), with equivalence tested within 5% per standard deviation (SD). Associations with concentrations were also estimated in up to 1,917 participants screened for the Anti-Amyloid Treatment in Asymptomatic Alzheimer's Disease trial. Results Per SD higher CK, the C2N to ALZpath p-tau217 ratio differed by -7.18% [95% confidence interval: -10.83, -3.38] and the Roche to Quanterix p-tau181 ratio by -7.41% [-10.11, -4.64]. The CK association with p-tau217 was larger on ALZpath and Janssen, which use an N-terminal detection antibody, than on C2N and Fujirebio, by 5.61% [2.22, 9.04] per SD. Higher CK was associated with higher Roche p-tau181 in both cohorts (9.00% [5.09, 13.06] and 9.35% [7.26, 11.47]). For NfL and GFAP, every factor's association was equivalent between platforms. For eGFR, BMI and haemoglobin, two, one and three of six p-tau217 pairs were equivalent, with no difference detected otherwise. Conclusion CK associations with p-tau differed between some assays, whereas NfL and GFAP associations were equivalent. Physiological corrections may need validation on each p-tau217 platform.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.11.30.26369339",
    "title": "Astrocytic and microglial fluid markers at two steps of the Alzheimer's disease cascade: a cohort study",
@@ -15,12 +70,12 @@
    "primary_category": "neurology",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "In the ADNI cohort, plasma GFAP tracked faster memory decline and clinical progression, CSF sTREM2 showed a conditional and non-robust link to slower progression, and CSF GFAP showed no association with either outcome.",
-    "plain": "This study asks whether signs of immune-support cells in the brain, called glia, relate to how fast people with Alzheimer's disease risk factors decline. The researchers measured these markers in spinal fluid and blood from a large research cohort and followed participants' memory and clinical status over time. Blood levels of GFAP, a marker of astrocyte activity, were linked to faster memory decline and progression, while the spinal fluid markers were weaker or not significant.",
-    "why": "It suggests that a simple blood test for glial activity might help flag who declines faster, which matters for research and trial design. The findings are mixed and partly exploratory, so they are better read as hypotheses to test in other cohorts than as established links.",
+    "ai": true,
     "background": "- Alzheimer's disease is thought to unfold in steps: amyloid-beta protein builds up, then tau protein tangles, then memory and thinking decline.\n- Glia are non-neuron brain cells; astrocytes and microglia are two types that respond to injury and disease.\n- GFAP is a protein released by astrocytes; higher levels in blood or spinal fluid are read as astrocyte reactivity.\n- TREM2 and its soluble form (sTREM2) are linked to microglia, the brain's immune cells.\n- Cerebrospinal fluid (CSF) is the fluid around the brain and spinal cord, obtained by lumbar puncture; plasma is blood fluid.\n- PET scans use radioactive tracers to image protein buildup such as tau.\n- Hazard ratio above 1 means a higher chance of progressing at a given time; the study reports results per standard deviation of each marker.\n- The primary analysis was pre-specified; the tau-PET and conditional sTREM2 findings were exploratory or fragile, and the authors say so.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In the ADNI cohort, plasma GFAP tracked faster memory decline and clinical progression, CSF sTREM2 showed a conditional and non-robust link to slower progression, and CSF GFAP showed no association with either outcome.",
+    "plain": "This study asks whether signs of immune-support cells in the brain, called glia, relate to how fast people with Alzheimer's disease risk factors decline. The researchers measured these markers in spinal fluid and blood from a large research cohort and followed participants' memory and clinical status over time. Blood levels of GFAP, a marker of astrocyte activity, were linked to faster memory decline and progression, while the spinal fluid markers were weaker or not significant.",
+    "why": "It suggests that a simple blood test for glial activity might help flag who declines faster, which matters for research and trial design. The findings are mixed and partly exploratory, so they are better read as hypotheses to test in other cohorts than as established links."
    },
    "abstract": "Background: Glial responses may explain why people differ along the Alzheimer's disease cascade: amyloid-beta (Abeta), tau, memory decline. Objective: To determine where along the cascade fluid markers of astrocyte reactivity and microglial response show associations, and their direction. Methods: In the Alzheimer's Disease Neuroimaging Initiative, pre-specified analyses related cerebrospinal fluid (CSF) soluble triggering receptor expressed on myeloid cells 2 (sTREM2) and CSF glial fibrillary acidic protein (GFAP; n=656) to memory decline (primary) and clinical progression (secondary), and plasma GFAP (n=1,254; secondary) to both, per standard deviation. Exploratory analyses added afterwards related plasma GFAP and TREM2 to tau accumulation on positron emission tomography (PET). Results: Neither primary association with memory decline was significant (CSF sTREM2 +0.0106 per year; 95% confidence interval [CI] -0.0013 to 0.0225; CSF GFAP -0.0026; -0.0133 to 0.0080). Higher plasma GFAP was associated with faster memory decline (-0.0160; CI -0.0289 to -0.0030) and progression (hazard ratio 1.27; CI 1.12 to 1.44). Higher CSF sTREM2 was associated with slower progression only at equal CSF Abeta42 and phosphorylated tau (0.86; CI 0.76 to 0.99; 1.00 with demographic covariates; 0.88, 0.77 to 1.01, without laboratory-flagged samples). In cognitively normal participants, tau-PET accumulation rose more steeply with plasma phosphorylated tau at higher plasma GFAP; a second assay panel did not repeat this and showed a less steep rise at higher plasma TREM2. Conclusions: Plasma GFAP was associated with faster clinical decline; CSF sTREM2 with slower progression, conditionally, not robustly; CSF GFAP, the planned astrocytic marker, with neither outcome.",
    "source": "medrxiv"
@@ -55,12 +110,12 @@
    "primary_category": "neurology",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "In patients and a mouse model of Parkinson's disease, the antibiotic rifaximin appears to lower levodopa absorption through gut microbes that raise competing amino acids, linking microbiome amino acid metabolism to a drug-drug interaction.",
-    "plain": "Levodopa is the main drug used to treat Parkinson's disease, but how much of it reaches the blood depends on what else a person takes. This study looked at whether the antibiotic rifaximin changes that by acting on gut bacteria. The authors report that rifaximin shifted the gut microbes in Parkinson's patients and mice, reduced the levodopa reaching the blood, and eased levodopa-related involuntary movements in the mice.",
-    "why": "It suggests that gut bacteria can be a hidden factor in how drugs are absorbed, which could matter for dosing and for drug interactions more broadly. The text does not show how far these findings extend beyond this drug and this group of patients, so the clinical relevance remains to be tested.",
+    "ai": true,
     "background": "- Levodopa is a precursor that the brain converts to dopamine; it is the standard treatment for Parkinson's disease, a condition with loss of dopamine-producing brain cells.\n- Levodopa is absorbed from the gut and competes with other amino acids (protein building blocks) for the same transporters.\n- The gut microbiome is the community of bacteria living in the intestine; antibiotics can change it.\n- Drug-drug interactions (DDIs) are cases where one drug changes how another works in the body.\n- Metagenomics means sequencing the genes of all microbes in a sample to see what they could do.\n- The 6-hydroxydopamine mouse model is a lab animal model that mimics Parkinson's-like dopamine loss.\n- Dyskinesias are involuntary movements, a common side effect of long-term levodopa use.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In patients and a mouse model of Parkinson's disease, the antibiotic rifaximin appears to lower levodopa absorption through gut microbes that raise competing amino acids, linking microbiome amino acid metabolism to a drug-drug interaction.",
+    "plain": "Levodopa is the main drug used to treat Parkinson's disease, but how much of it reaches the blood depends on what else a person takes. This study looked at whether the antibiotic rifaximin changes that by acting on gut bacteria. The authors report that rifaximin shifted the gut microbes in Parkinson's patients and mice, reduced the levodopa reaching the blood, and eased levodopa-related involuntary movements in the mice.",
+    "why": "It suggests that gut bacteria can be a hidden factor in how drugs are absorbed, which could matter for dosing and for drug interactions more broadly. The text does not show how far these findings extend beyond this drug and this group of patients, so the clinical relevance remains to be tested."
    },
    "abstract": "Despite the clinical implications of drug-drug interactions (DDIs), their ability to be influenced by the gut microbiome remains unknown. Here, we describe a microbiome-dependent pathway by which the antibiotic rifaximin reduces levodopa (L-dopa) bioavailability, a cornerstone of Parkinsons disease (PD) treatment. Rifaximin altered the gut microbiota in PD patients and the 6-hydroxydopamine PD mouse model. Rifaximin ameliorated L-dopa-induced dyskinesias, consistent with a microbiota-dependent decrease in circulating L-dopa. Metagenomic and fasting experiments suggest that rifaximin enhances microbial amino acid biosynthesis, thereby increasing amino acids that compete with L-dopa for absorption. Microbial amino acid biosynthesis genes and amino acid levels correspond with increased patient L-dopa dosage. These results link antibiotic-induced shifts in microbial amino acid metabolism to drug absorption, highlighting the microbiome as a consideration in DDIs.",
    "source": "medrxiv"

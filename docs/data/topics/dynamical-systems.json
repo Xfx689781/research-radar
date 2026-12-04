@@ -1,7 +1,53 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06148",
+   "title": "Revisiting Machine Learning for Koopman Operator Methods",
+   "url": "https://arxiv.org/abs/2612.06148",
+   "authors": [
+    "Jo\\~ao B\\\"oger",
+    "Oskar Bohn Lassen",
+    "Niccol\\`o Zagli",
+    "Simon Driscoll",
+    "Francisco Camara Pereira"
+   ],
+   "label": "arXiv:2612.06148v1",
+   "primary_category": "nlin.CD",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper shows that a learned finite-dimensional Koopman matrix can predict well under matrix-power propagation or reprojection while implying different predictors, and compares fixed and learned observable dictionaries on seven dynamical systems under a common selection protocol.",
+    "plain": "Scientists often describe a complicated system that changes over time, such as weather or a swinging pendulum, by finding a set of measurements that evolve in a simpler, linear way. This paper asks whether a method that predicts well is actually using a good version of that simple description. The authors compare two ways of making predictions, and they test several kinds of measurement sets on seven example systems.",
+    "why": "Accurate predictions alone can hide whether the underlying linear model is meaningful, so the paper argues that prediction error should be reported together with the prediction method, closure checks and spectral tests. This matters for anyone who uses learned linear models to interpret or forecast nonlinear dynamics. The text does not show how broadly these findings generalize beyond the seven systems studied.",
+    "background": "- Dynamical system: a rule that describes how a state (a list of numbers) changes over time.\n- Koopman operator: a way to turn a nonlinear system into a linear one acting on functions (\"observables\") of the state.\n- Observables / dictionary: a chosen set of functions of the state, such as polynomials or radial-basis bumps, used as coordinates.\n- Koopman matrix: a finite table of numbers that advances the observables one step in time.\n- Reprojection: mapping a predicted observable vector back to the original state, then stepping forward again, which bypasses the matrix's full structure.\n- Closure: the requirement that the observable space is approximately preserved by the dynamics, so the linear model is self-consistent.\n- Spectrum / eigenvalues: characteristic numbers of the matrix that describe growth, decay and oscillation modes.\n- Lorenz and Rössler systems: standard chaotic test systems from physics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data. Yet low prediction error alone does not establish a useful finite-dimensional Koopman representation. In particular, propagating observables with the Koopman matrix and reprojecting each predicted state back into observable space define different predictors: the latter iterates a nonlinear state-update map and does not use the full matrix. Accurate reprojected predictions can therefore arise without an approximately invariant observable space, while the spectrum of the learned matrix may not characterize the predictor actually used. We formalize this distinction by deriving how the two protocols diverge and separating the roles of state-map regression and observable-space closure in the standard training objective. We compare fixed polynomial and radial-basis dictionaries with learned multilayer-perceptron and mixed-function dictionaries at matched dimensions, with a common validation-based selection on seven dynamical systems. Under matrix-power prediction, the best learned dictionaries (trained with the one-step closure loss) and the best fixed ones perform similarly, with errors differing by less than a factor of two and no family consistently dominant. Under reprojection, rankings vary across systems: learned dictionaries lead in several cases, while a tensor-product polynomial dictionary (up to coordinate degree two) matches the best learned models for the Lorenz and R\\\"ossler systems. Where Koopman eigenvalues are known independently, no dictionary family reproduces them consistently better, emphasizing that prediction errors should be reported alongside the prediction protocol, closure residuals and spectral tests in a stated function space.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05942",
+   "title": "Wasserstein Distance Between Equilibrium States and Dynamical Cohomology",
+   "url": "https://arxiv.org/abs/2612.05942",
+   "authors": [
+    "Thomas Aloysius O'Hare"
+   ],
+   "label": "arXiv:2612.05942v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "For subshifts of finite type and Anosov diffeomorphisms, closeness of equilibrium states in Wasserstein distance is shown to force the underlying potentials to be close to cohomologous modulo constants, and combined with the EKP inequality this gives a quantitative statement about potentials whose equilibrium states have nearly maximal entropy.",
+    "plain": "This paper studies chaotic dynamical systems, where a point moves by fixed rules and its long-run behavior is described by a probability measure called an equilibrium state. It asks how \"close\" two such measures are, measured by the Wasserstein distance (a way of measuring how much work it takes to move one distribution of mass onto another), and relates that closeness to the energy-like function, called a potential, that generated each measure. The main finding, as stated in the text, is that nearby equilibrium states come from potentials that are nearly the same up to a constant shift and a rewriting called cohomology.",
+    "why": "The result gives a quantitative version of a qualitative picture: if a measure has nearly maximal metric entropy (a measure of how unpredictable the system's orbits are), its potential must be close to a constant. The text does not discuss applications beyond this, so the wider significance is unclear from the abstract alone.",
+    "background": "- Dynamical system: a rule that moves points in a space over time.\n- Subshift of finite type: a symbolic model of dynamics, sequences of symbols with forbidden patterns.\n- Anosov diffeomorphism: a smooth chaotic system on a manifold with stable and unstable directions.\n- Equilibrium state: a special invariant probability measure that maximizes a balance of entropy and a potential's average.\n- Potential: a function on the space that weights how favored different behaviors are.\n- Cohomologous: two potentials differ by a coboundary (a telescoping term that does not change long-run averages); \"modulo constants\" allows an extra constant shift.\n- Wasserstein distance: a metric on probability measures based on the cost of transporting mass.\n- Metric entropy: a number measuring the average rate of unpredictability of a measure.\n- EKP inequality: an entropy-related inequality cited in the text; its exact form is not given here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For subshifts of finite type and Anosov diffeomorphisms, we prove that equilibrium states which are close in the Wasserstein sense must correspond to potentials which are close to cohomologous modulo constants. Together with the EKP inequality, this shows that potentials whose equilibrium states have nearly maximal metric entropy are quantitatively close to being cohomologous to constants.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02747",
    "title": "Eliminating Reversible Orbits",
@@ -15,12 +61,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper refines the definitions of reversible Hamiltonians and reversible orbits, following Bernard, and shows that adding a generic magnetic Hamiltonian to a classical Hamiltonian removes all reversible orbits from the perturbed system.",
-    "plain": "This paper is about systems that evolve according to fixed physical rules, such as a pendulum or a particle moving under forces, and about special motions in those systems that look the same run forwards or backwards in time. The authors sharpen the definition of these \"reversible\" motions and show that adding a generic magnetic term to the energy rule of such a system leaves it with no motions of that kind. The provided text is only a short abstract, so the details of the proof and the setting are not visible here.",
-    "why": "Reversible orbits are a classical topic in the study of how mechanical systems behave over long times, and removing them is a structural statement about which motions can exist. The text does not say what applications or follow-up results it connects to, so its wider significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Hamiltonian: an energy function that determines how a mechanical system moves over time.\n- Orbit: the path a system traces through its state space (positions and momenta) as it evolves.\n- Reversibility: a symmetry where a motion, run backwards in time (with momenta flipped), retraces itself or matches another valid motion.\n- Magnetic Hamiltonian: an energy term describing a force like the one a magnetic field exerts on a moving charged particle; \"generic\" means it is not specially tuned.\n- Perturbation: a small added term that changes an existing system.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper refines the definitions of reversible Hamiltonians and reversible orbits, following Bernard, and shows that adding a generic magnetic Hamiltonian to a classical Hamiltonian removes all reversible orbits from the perturbed system.",
+    "plain": "This paper is about systems that evolve according to fixed physical rules, such as a pendulum or a particle moving under forces, and about special motions in those systems that look the same run forwards or backwards in time. The authors sharpen the definition of these \"reversible\" motions and show that adding a generic magnetic term to the energy rule of such a system leaves it with no motions of that kind. The provided text is only a short abstract, so the details of the proof and the setting are not visible here.",
+    "why": "Reversible orbits are a classical topic in the study of how mechanical systems behave over long times, and removing them is a structural statement about which motions can exist. The text does not say what applications or follow-up results it connects to, so its wider significance is unclear from this abstract alone."
    },
    "abstract": "We revisit and refine the concept of reversible Hamiltonians and reversible orbits, inspired by Bernard. Furthermore, we show that by adding a generic magnetic Hamiltonian to a classical Hamiltonian, the resulting perturbed Hamiltonian admits no reversible orbits.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper gives a necessary and sufficient Wiener-norm condition for Lyapunov stability of two-dimensional Fornasini–Marchesini systems with matrix coefficients, and a complete asymptotic/neutral/unstable classification for 2×2 coefficient matrices via det(I − zA − wB).",
-    "plain": "The paper studies a discrete system where each state depends on its neighbours in two directions, a grid-like recursion, and asks whether it stays bounded when the starting values on the edges are bounded. The authors give a general test for this stability in terms of bounds on certain transfer matrices, and for 2×2 matrices they reduce the question to an explicit algebraic check on a characteristic polynomial. The text also reports an example family where the combined matrix zA+wB is unitary for every unit-modulus z and w, a case where the simple linear-algebra picture is not enough to decide stability.",
-    "why": "Two-dimensional recursions appear in image processing, multidimensional filtering and control, so a precise stability test for them is useful to those fields. The abstract only describes the results; I cannot judge from the given text how they compare with existing criteria or how easily the test applies in practice.",
+    "ai": true,
     "background": "- Discrete linear dynamical system: a state updated in steps; stability means it does not blow up.\n- Two-dimensional (grid) recursion: the state at position (i,j) depends on neighbours at (i−1,j) and (i,j−1).\n- Matrix A, B: square arrays of numbers acting on a vector of state values.\n- Characteristic polynomial det(I − zA − wB): a polynomial whose zeros locate where the system's behaviour changes.\n- Eigenvalues: special numbers of a matrix that govern growth or decay.\n- Lyapunov stability: the state stays bounded (no growth) for bounded inputs, though it need not decay to zero; neutral stability sits on the boundary between this and instability.\n- Wiener algebra: a space of functions with absolutely summable Fourier coefficients, used here to measure size of transfer matrices.\n- Unitary matrix: a matrix that preserves vector lengths; the example uses this property.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a necessary and sufficient Wiener-norm condition for Lyapunov stability of two-dimensional Fornasini–Marchesini systems with matrix coefficients, and a complete asymptotic/neutral/unstable classification for 2×2 coefficient matrices via det(I − zA − wB).",
+    "plain": "The paper studies a discrete system where each state depends on its neighbours in two directions, a grid-like recursion, and asks whether it stays bounded when the starting values on the edges are bounded. The authors give a general test for this stability in terms of bounds on certain transfer matrices, and for 2×2 matrices they reduce the question to an explicit algebraic check on a characteristic polynomial. The text also reports an example family where the combined matrix zA+wB is unitary for every unit-modulus z and w, a case where the simple linear-algebra picture is not enough to decide stability.",
+    "why": "Two-dimensional recursions appear in image processing, multidimensional filtering and control, so a precise stability test for them is useful to those fields. The abstract only describes the results; I cannot judge from the given text how they compare with existing criteria or how easily the test applies in practice."
    },
    "abstract": "We study Lyapunov stability of two-dimensional Fornasini--Marchesini systems $$ x_{i,j}=Ax_{i-1,j}+Bx_{i,j-1}, $$ where $A,B\\in\\mathcal{M}_n(\\mathbb{C})$, under arbitrary bounded boundary data. For matrices of any size, we establish a necessary and sufficient condition for Lyapunov stability in terms of uniform Wiener-norm bounds on powers of two associated transfer matrices. We then relate these bounds to the contact order and phase variation of critical eigenvalue branches. For $2\\times 2$ coefficient matrices, we obtain a complete classification of asymptotic stability, neutral stability, and instability, together with an explicit algebraic criterion involving the characteristic polynomial $\\det(I-zA-wB)$. The classification identifies nonlinear phase variation and resonant coupling as distinct mechanisms of instability on the critical spectral boundary. In particular, we exhibit a family of unstable systems for which $zA+wB$ is unitary for every $|z|=|w|=1$.",
    "source": "arxiv"

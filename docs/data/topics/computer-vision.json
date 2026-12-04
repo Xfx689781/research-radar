@@ -1,7 +1,64 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.04927",
+   "title": "Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis",
+   "url": "https://arxiv.org/abs/2612.04927",
+   "authors": [
+    "Jialiang Wang",
+    "Runmin Zhang",
+    "Wuhao Tan",
+    "Zhu Yu",
+    "Qi Zhang",
+    "Ying Feng",
+    "Si-Yuan Cao",
+    "Huaqi Zhang",
+    "Hui-Liang Shen"
+   ],
+   "label": "arXiv:2612.04927v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "GeoSharp is a feed-forward 3D Gaussian Splatting framework that uses coarse low-resolution geometry to place neural Gaussian primitives on shared 3D points and then refines the rendered image with a geometry-aware network, targeting source-consistent 2K novel view synthesis.",
+    "plain": "The paper addresses how to generate new views of a scene at high resolution (2K) from a few input photos, quickly and without expensive 3D reconstruction. The authors use a rough, low-resolution 3D shape to anchor detailed appearance features at shared 3D points, then apply a single-pass refinement network that pulls fine details from the source photos. According to the text, this yields state-of-the-art results on three benchmarks while keeping rendering fast.",
+    "why": "High-resolution, fast view synthesis matters for applications such as virtual scene capture and free-viewpoint video, but the text does not discuss those applications directly. The main contribution is combining geometry guidance with a refinement step to reduce details that do not match the source views; the reported gains are only as strong as the benchmark evidence, which this brief does not assess.",
+    "background": "- Novel view synthesis: generating images of a scene from camera positions not in the input photos.\n- 3D Gaussian Splatting (3DGS): representing a scene as many small, soft 3D blobs (\"Gaussians\") that are projected onto the image to render it quickly.\n- Feed-forward: a trained network produces the 3D representation in one pass, without per-scene optimization.\n- Geometry / depth: estimated 3D shape of surfaces; here only a coarse, low-resolution version is used.\n- Cross-view correspondence: knowing which pixel in one photo shows the same point as a pixel in another photo.\n- Refinement network: a second model that improves a rendered image's sharpness and detail.\n- Deformable feature aggregation: pulling features from nearby source image locations that may shift to match the target view.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "High-resolution feed-forward 3D Gaussian Splatting (3DGS) remains constrained by costly geometric reconstruction and difficulty preserving fine appearance details. Rendering refiners can improve visual quality but may produce source-inconsistent details when cross-view correspondences are learned implicitly. We present GeoSharp, a geometry-aware neural rendering framework that uses reliable coarse geometry to guide high-resolution appearance reconstruction at both the primitive and image levels. Specifically, we construct point-wise neural Gaussian primitives on shared 3D points recovered from low-resolution geometry, encoding high-resolution source appearance in compact features for lightweight image-space decoding. A geometry-aware refinement network then uses Gaussian-derived correspondences and deformable source feature aggregation to recover source-consistent details in a single forward pass. Extensive experiments on three benchmarks demonstrate that GeoSharp achieves state-of-the-art performance in 2K novel view synthesis, while maintaining high rendering and refinement efficiency.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04928",
+   "title": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.04928",
+   "authors": [
+    "Xiaokun Sun",
+    "Shida Wang",
+    "Zhou Tao",
+    "Xiang Chen",
+    "Yalong Guan",
+    "Haoke Xiao",
+    "Xiangyu Wu",
+    "Linli Xu"
+   ],
+   "label": "arXiv:2612.04928v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "MURL trains a lightweight, reinforcement-learned selector that decides which visual tokens to keep when a frozen video-language model recursively compresses its memory over a streaming video.",
+    "plain": "Video AI models that watch a live or very long stream have to throw away most of what they see to stay within memory limits. This paper proposes learning, rather than hand-coding, which visual pieces to keep as new frames arrive, by rewarding the choices that help the model later describe the video accurately. The authors report that learned memory updates are effective on three streaming video benchmarks, using two model sizes.",
+    "why": "Deciding what to remember from a continuous video stream is a practical bottleneck for assistants and monitoring systems that must run for long periods. The approach may be relevant to memory management more broadly, though the text does not show how it compares against the strongest alternatives or how far it generalizes.",
+    "background": "- Streaming video understanding: a model processes video as it arrives and must answer questions without seeing the whole clip at once.\n- Visual tokens: small chunks of numerical representation that a vision-language model uses to represent image or video content.\n- Memory compression: keeping only the most useful tokens so the stored history stays small.\n- KV-cache pruning: a technique that trims the stored attention state of a transformer; the paper notes it fits poorly with linear-attention layers used in some hybrid models.\n- Reinforcement learning: training a policy by trial and reward rather than from labeled examples; here the reward comes from caption quality.\n- Frozen backbone: the main video-language model's weights are not changed; only the small selector is trained.\n- Benchmarks named: StreamingBench, OVO-Bench, Video-MME.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Streaming video understanding requires compact memory that preserves useful information as new observations arrive. Existing training-free methods often compress visual memory using heuristic criteria, while conventional KV-cache pruning has limited applicability to the linear-attention layers of hybrid backbones. We propose MURL (Memory Update Reinforcement Learning), a framework that learns visual-token retention policies for recursive memory updates through reinforcement learning. With the vision-language backbone frozen, a lightweight selector scores tokens from retained history and newly arrived observations. A history gate combines current contextual scores with stored importance estimates to guide repeated compression. We train the policy using video-level caption feedback from a frozen backbone. Experiments with Qwen3.5-4B and Qwen3.5-9B on StreamingBench, OVO-Bench and Video-MME under a streaming protocol demonstrate the effectiveness of learned memory updates for streaming video understanding.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03856",
    "title": "AutoCache: Agent-Designed Caching for Image and Video Generation",
@@ -18,12 +75,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "AutoCache uses an LLM-driven search agent to automatically discover training-free caching policies that decide when diffusion samplers for image and video generation can reuse cached backbone computations instead of recomputing them.",
-    "plain": "Generating images or videos with diffusion models means running a large neural network many times in a row, which is slow. This paper asks whether an AI agent can design the rules for skipping some of those repeated computations, instead of people hand-crafting them. The authors report that one policy found per model gave a 1.99 to 3.14 times speedup over uncached generation on three models, while the text says reference fidelity improved over the caching baselines they compared against.",
-    "why": "Speeding up generation without retraining could matter for making image and video tools cheaper to run. The main idea, letting an LLM search over the design of acceleration rules, may be of wider interest, but the text alone does not show how well it generalizes beyond the three models tested.",
+    "ai": true,
     "background": "- Diffusion models generate images or video by repeatedly refining noise through a large network over many steps.\n- \"Caching\" here means reusing a saved intermediate result from an earlier step instead of recomputing it.\n- A \"policy\" is a rule that looks at the current state of sampling and decides whether to recompute or reuse.\n- \"Training-free\" means the method needs no extra model training.\n- An LLM search agent proposes candidate rules, scores them, and keeps the best ones.\n- \"Reference fidelity\" refers to how closely outputs match a reference, measured by metrics the text does not specify.\n- The abstract gives no detail on the search procedure, metrics, or hardware, so those are unknown from this text alone.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "AutoCache uses an LLM-driven search agent to automatically discover training-free caching policies that decide when diffusion samplers for image and video generation can reuse cached backbone computations instead of recomputing them.",
+    "plain": "Generating images or videos with diffusion models means running a large neural network many times in a row, which is slow. This paper asks whether an AI agent can design the rules for skipping some of those repeated computations, instead of people hand-crafting them. The authors report that one policy found per model gave a 1.99 to 3.14 times speedup over uncached generation on three models, while the text says reference fidelity improved over the caching baselines they compared against.",
+    "why": "Speeding up generation without retraining could matter for making image and video tools cheaper to run. The main idea, letting an LLM search over the design of acceleration rules, may be of wider interest, but the text alone does not show how well it generalizes beyond the three models tested."
    },
    "abstract": "Diffusion sampling is expensive because it repeatedly evaluates a large backbone. Caching accelerates it by reusing computations across steps. Existing methods use hand-designed signals and decision rules to determine when reuse is appropriate. These choices require expertise to develop. We introduce AutoCache, a training-free framework that uses a large language model (LLM) search agent to automatically discover caching policies for image and video generation. Each policy extracts signals from the sampling state and decides whether to compute the full backbone or reuse its cached residual. AutoCache searches these policies through repeated proposal and evaluation. The selected policies run directly during sampling without additional LLM calls. Across Qwen-Image-2.1, FLUX3-Image-Klein-Base, and Wan2.1-T2V-1.3B, one selected policy per backbone achieves 1.99--3.14$\\times$ speedups over uncached inference while improving reference fidelity over the evaluated caching baselines. Our code will be released.",
    "source": "arxiv"
@@ -40,12 +97,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper reports strong value locality in the attention blocks of general-purpose Vision Transformers and proposes using it to build training-free, structurally transformed \"specialized\" ViTs (S=ViTs) for efficiency gains.",
-    "plain": "Vision Transformers are powerful image-recognition models, but they are heavy to run. Many real uses only need the model to handle a narrow set of tasks, so the full general model may be more than necessary. The authors looked at how these general models behave in such narrow settings and found that certain internal values are highly redundant, which they suggest can be exploited to make the model smaller and faster without retraining it.",
-    "why": "Making large vision models cheaper to run matters for deployment on limited hardware. The idea of compressing a model without retraining could be relevant to broader efficiency work, but the abstract alone does not show how large the gains are or how well accuracy is kept, so those claims should be checked in the full paper.",
+    "ai": true,
     "background": "- Transformers: neural network architecture that uses \"attention\" to relate parts of an input to each other.\n- Vision Transformer (ViT): a transformer applied to images, split into patches.\n- Self-attention cost: its compute and memory grow quadratically with the number of patches, making it expensive.\n- Activations: intermediate numbers a network computes and stores while processing an input.\n- Value locality: the observation that the \"value\" vectors in attention are highly similar or redundant (the abstract's term; exact definition is in the full text).\n- Training-free compression: shrinking a trained model without further training, usually by restructuring it.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports strong value locality in the attention blocks of general-purpose Vision Transformers and proposes using it to build training-free, structurally transformed \"specialized\" ViTs (S=ViTs) for efficiency gains.",
+    "plain": "Vision Transformers are powerful image-recognition models, but they are heavy to run. Many real uses only need the model to handle a narrow set of tasks, so the full general model may be more than necessary. The authors looked at how these general models behave in such narrow settings and found that certain internal values are highly redundant, which they suggest can be exploited to make the model smaller and faster without retraining it.",
+    "why": "Making large vision models cheaper to run matters for deployment on limited hardware. The idea of compressing a model without retraining could be relevant to broader efficiency work, but the abstract alone does not show how large the gains are or how well accuracy is kept, so those claims should be checked in the full paper."
    },
    "abstract": "Transformers have achieved remarkable success in computer vision, yet the Vision Transformer (ViT) architecture remains computationally and memory intensive due to the quadratic cost of self-attention and large intermediate activations. Many deployments apply ViTs to specialized tasks, where full model generality is unnecessary. We analyze how general-purpose ViTs behave under such conditions and identify a key property: strong value locality in the attention block. This redundancy enables the construction of Specialized Vision Transformers (S=ViTs) through structural transformations -- without retraining -- paving the way for lightweight, training-free compression techniques that preserve accuracy while significantly improving efficiency.",
    "source": "arxiv"

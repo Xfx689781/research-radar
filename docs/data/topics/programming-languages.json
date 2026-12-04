@@ -1,7 +1,59 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05192",
+   "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
+   "url": "https://arxiv.org/abs/2612.05192",
+   "authors": [
+    "Chaohang Wen",
+    "Zhao Tian",
+    "Shiqi Kuang",
+    "Chaofan Tao",
+    "Shaowei Wang",
+    "Xiaohui Li",
+    "Haoli Bai",
+    "Lifeng Shang",
+    "Junjie Chen"
+   ],
+   "label": "arXiv:2612.05192v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "TCG is a framework that uses automatically generated unit tests and property-based tests, filtered for reliability, to guide, verify, and repair LLM-written code, evaluated on six function- and repository-level benchmarks against nine baselines.",
+    "plain": "Large language models can write code, but the code often has bugs, especially on harder tasks. This paper proposes a method that has the model write its own tests first, checks those tests for quality, and then uses them to shape, check, and fix the code. The authors report that their approach beat the compared methods in all 18 test settings, with average gains in the main success measure (Pass@1) of 6.63% to 25.59%.",
+    "why": "Getting AI-written code to be correct is a central practical problem for software tools, and the paper ties together test generation and code repair in one pipeline. The text does not show how the gains would hold outside the six benchmarks tested, so the practical reach is still open.",
+    "background": "- Large language model (LLM): an AI system trained on large amounts of text, here used to write code.\n- Unit test: a small check that confirms a piece of code gives the expected output for a given input.\n- Property-based test: a check that confirms a rule should hold across many automatically generated inputs, rather than a single example.\n- Pass@1: the share of tasks where the first generated program passes all tests.\n- Function-level vs. repository-level benchmark: tasks that involve one function versus tasks spanning a whole code project.\n- Fault repair: automatically editing code after a test shows it fails.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Large Language Models (LLMs) have made significant progress in code generation, yet the correctness of generated code remains a major challenge, particularly for complex programming tasks. Test-driven code generation offers a promising solution by leveraging automatically generated tests to guide code generation and verification. However, existing approaches often suffer from insufficient test correctness, limited test diversity, and inadequate utilization of test information. To address these limitations, we propose TCG, a test-centric code generation framework comprising three complementary components: Diverse Test Generation, which combines unit tests and property-based tests to improve behavioral coverage; Reliable Test Curation, which employs syntax checking and execution-based cross-validation to identify reliable tests; and Test-Centric Code Generation, which integrates test information into requirement understanding, code verification, and fault repair. We evaluate TCG using three representative LLMs across six function-level and repository-level code generation benchmarks, comparing it with nine representative baselines. Experimental results show that TCG consistently outperforms all applicable baselines across 18 experimental settings, achieving average improvements of 6.63% to 25.59% in Pass@1. These findings demonstrate the effectiveness of leveraging diverse, reliable tests throughout the code generation process.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05632",
+   "title": "A Controlled Experiment on the Effects of Formal Specifications in Software Quality",
+   "url": "https://arxiv.org/abs/2612.05632",
+   "authors": [
+    "Maximiliano Cristi\\'a",
+    "Alfredo Capozucca",
+    "Federico Stizza"
+   ],
+   "label": "arXiv:2612.05632v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A controlled experiment with 28 developers tests whether giving one group a formal specification, versus informal requirements for the same program, measurably improves the quality of the resulting software.",
+    "plain": "Formal methods are mathematically precise ways of writing down what a program should do. This paper reports an experiment in which 28 software developers, split into two groups, built the same program: one group got a formal specification and the other got plain-language requirements. The statistical result was null, meaning the average quality of the two groups' programs could not be told apart.",
+    "why": "It offers direct controlled evidence on a claim the formal methods community has long made, which the authors say is rarely tested this way. The text also says that when other activities such as testing are included, formal methods would \"definitely\" yield better software, but the abstract gives no supporting detail for that stronger statement, so it should be read cautiously.",
+    "background": "- Formal specification: a precise, mathematically written description of what a program must do, as opposed to informal prose requirements.\n- Formal methods (FM): a field that uses such specifications and related mathematical tools to build more reliable software, often for critical systems.\n- Controlled experiment: participants are randomly or deliberately split into a treatment group and a control group, so differences can be attributed to the treatment.\n- Null result: the statistical test found no meaningful difference between groups; this does not prove no effect exists, only that the study did not detect one.\n- Only the abstract-level text was provided, so details such as how quality was measured, the task, and the statistical tests are not known here.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "We report on the results of an experiment involving software developers concerning the effects of formal specifications in software quality. The formal methods (FM) community has advocated for years that the inclusion of formal specifications in the software development process produces better software without incurring in significant delays---particularly when it comes to critical software. There exists a large number of industrial projects and case studies where FM deliver high quality software. Nevertheless, there is only a handful of reports on controlled experiments where the inclusion of FM is tested against the lack of them. Hence, we have conducted a controlled experiment involving 28 software developers divided into two groups who were required to implement the same program. The experimental group is given a formal specification whereas the Control group receives informal requirements. The statistical outcome of the experiment is null: the average quality of the programs delivered by both groups is statistically indistinguishable. However, when other development activities (e.g. testing) are considered the inclusion of FM would definitely yield better software.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02482",
    "title": "RBioBench: an execution-based benchmark for biomedical R code generation",
@@ -24,12 +76,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "RBioBench is a 296-task benchmark that scores AI-generated R code for biomedical analyses against hidden reference outputs, separating code that fails to run from code that runs but gives wrong results.",
-    "plain": "AI tools are increasingly asked to write R code for medical and biology data analysis. This paper introduces a test set of 296 such tasks, checked against known correct answers, to measure whether the code actually produces the right results rather than just running. The authors report that the best model passed 55.4% of tasks when run directly, and that agents which run and revise their code reached up to 82.4%.",
-    "why": "Biomedical results that look plausible but are silently wrong are a real risk if AI-written code is used in research or clinical-trial work, so a benchmark that catches these errors is useful. The text does not show how well the benchmark predicts real-world reliability beyond these tasks.",
+    "ai": true,
     "background": "- R: a programming language widely used for statistics and biology data analysis.\n- Bioconductor and Pharmaverse: collections of R software packages for bioinformatics and pharmaceutical/clinical-trial analysis.\n- Benchmark: a fixed set of test tasks used to compare systems.\n- Interface error: code that crashes, e.g. calling a function or argument that does not exist.\n- Silent error: code that runs without complaint but produces incorrect results.\n- Coding agent: an AI system that writes code, runs it, and revises it based on feedback.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "RBioBench is a 296-task benchmark that scores AI-generated R code for biomedical analyses against hidden reference outputs, separating code that fails to run from code that runs but gives wrong results.",
+    "plain": "AI tools are increasingly asked to write R code for medical and biology data analysis. This paper introduces a test set of 296 such tasks, checked against known correct answers, to measure whether the code actually produces the right results rather than just running. The authors report that the best model passed 55.4% of tasks when run directly, and that agents which run and revise their code reached up to 82.4%.",
+    "why": "Biomedical results that look plausible but are silently wrong are a real risk if AI-written code is used in research or clinical-trial work, so a benchmark that catches these errors is useful. The text does not show how well the benchmark predicts real-world reliability beyond these tasks."
    },
    "abstract": "Language models and coding agents increasingly generate R code for biomedical analyses, but reliable results require more than code that runs. Existing benchmarks rarely compare outputs with reference results or distinguish execution failures from silent errors that produce plausible but incorrect results. We introduce RBioBench, a benchmark of 296 Bioconductor and Pharmaverse tasks with hidden reference outputs and diagnostic tools that separate interface errors, which prevent code from running, from silent errors. Evaluated directly across all tasks, the best-performing model passes 55.4%; most clinical-task crashes stem from nonexistent functions or arguments. Agents that execute and revise code achieve pass rates of up to 82.4%, primarily by correcting interface errors, yet 25% of their error-free runs still generate incorrect outputs. These findings suggest that execution feedback helps agents learn how to use scientific software more than what analyses to perform. RBioBench offers a benchmark and a verifier for self-correcting scientific agents.",
    "source": "arxiv"
@@ -51,12 +103,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "This paper presents an interactive visual analytics framework that ingests transient and structural output from probabilistic model checkers (PRISM, Storm) for Population CTMCs and links it to coordinated views (state-space embeddings, state summaries, parallel coordinates, and a global timeline) to support diagnosis of state-space abstraction refinements.",
-    "plain": "Computer tools can check mathematically how a randomly changing system, such as a population of interacting agents, is likely to behave over time, but their output is mostly tables of numbers that are hard to interpret. This paper describes a visual tool that takes those results and displays them as linked, interactive pictures that move together along a time slider. The authors show three exploratory examples of using it to inspect and debug simplified versions of such models.",
-    "why": "Making verification results easier to read matters for anyone relying on formal checks of complex stochastic systems, since errors in a model are hard to spot in raw numbers. The text does not report user studies or quantitative comparisons, so its practical benefit beyond the three demonstrations is not yet established.",
+    "ai": true,
     "background": "- Continuous-time Markov chain (CTMC): a model where a system hops between states at random times, with rates governing how fast.\n- Population CTMC: a CTMC whose states count how many agents are in each category (for example, infected versus healthy).\n- Probabilistic model checking: automatically computing the probability of properties of such a model, using tools like PRISM or Storm.\n- Transient analysis: computing how the probabilities change over a finite time, rather than in the long run.\n- State-space abstraction: replacing a detailed model with a simpler one that groups states together; refinement makes it more detailed again.\n- Visual analytics: interactive graphics that help people explore and reason about data.\n- Parallel coordinates: a plot where each variable is a vertical axis and each data point is a line across them, useful for filtering many variables at once.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This paper presents an interactive visual analytics framework that ingests transient and structural output from probabilistic model checkers (PRISM, Storm) for Population CTMCs and links it to coordinated views (state-space embeddings, state summaries, parallel coordinates, and a global timeline) to support diagnosis of state-space abstraction refinements.",
+    "plain": "Computer tools can check mathematically how a randomly changing system, such as a population of interacting agents, is likely to behave over time, but their output is mostly tables of numbers that are hard to interpret. This paper describes a visual tool that takes those results and displays them as linked, interactive pictures that move together along a time slider. The authors show three exploratory examples of using it to inspect and debug simplified versions of such models.",
+    "why": "Making verification results easier to read matters for anyone relying on formal checks of complex stochastic systems, since errors in a model are hard to spot in raw numbers. The text does not report user studies or quantitative comparisons, so its practical benefit beyond the three demonstrations is not yet established."
    },
    "abstract": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying spatiotemporal system dynamics. The framework supports coordinated visual views, including low-dimensional state-space embeddings to map topology, visual state-space summaries, and parallel coordinate projections for multivariate filtering. Synchronized by a global timeline controller, these views enable users to track how probabilistic behavior and transition structures evolve continuously over time. We demonstrate the tool's utility through three exploratory use cases, illustrating how time-synchronized, multi-view visualization provides an effective diagnostic environment for evaluating and debugging state-space abstraction refinements in complex stochastic systems.",
    "source": "arxiv"

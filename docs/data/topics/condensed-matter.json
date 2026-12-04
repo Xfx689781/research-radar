@@ -1,7 +1,57 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05923",
+   "title": "Spectral localizer versus winding marker in the disordered Su-Schrieffer-Heeger chain",
+   "url": "https://arxiv.org/abs/2612.05923",
+   "authors": [
+    "Dunkan Mart\\'inez",
+    "Alexander L\\'opez",
+    "Rodrigo P. A. Lima",
+    "Pedro Orellana",
+    "Francisco Dom\\'inguez-Adame",
+    "Rudolf A. R\\\"omer"
+   ],
+   "label": "arXiv:2612.05923v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper compares two real-space topological markers, the spectral localizer and the winding marker, on the disordered Su-Schrieffer-Heeger chain under hopping (chiral-symmetric) and on-site (chiral-breaking) disorder, and proposes a statistical reliability threshold for the localizer gap.",
+    "plain": "The paper looks at a simple model of a one-dimensional chain of atoms with irregular spacing or irregular energies, and asks whether two mathematical tools can correctly tell which \"topological phase\" the chain is in. Topological phases are states of matter whose key property stays put even when the material is messy. The authors found the two tools agree when the disorder is in the bonds between atoms, but the spectral localizer gives wrong whole-number answers once disorder in the atom energies gets too large compared with its own robustness measure.",
+    "why": "Real materials are never perfectly ordered, so tools that work without assuming a repeating pattern are needed; the paper gives a practical guide to when one such tool can be trusted. The text does not establish how this transfers to specific experiments or devices.",
+    "background": "- Topological phase: a property of a material that is robust to small changes, often shown by edge states.\n- Su-Schrieffer-Heeger (SSH) chain: a simple one-dimensional model of atoms alternating weak and strong bonds.\n- Chiral symmetry: a symmetry that the model can have; hopping disorder keeps it, on-site disorder breaks it.\n- Real-space marker: a number computed from the actual positions and couplings in a disordered system, instead of from a repeating crystal momentum.\n- Spectral localizer: a real-space marker built from the Hamiltonian plus a position operator; its \"gap\" measures how robust the result is.\n- Winding marker: an alternative real-space marker tied to the chain's winding number.\n- Signature: an integer computed from the localizer's eigenvalues.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Real-space topological markers are essential to characterize topological phases in systems without translational invariance. We compare two of them, the spectral localizer and the winding marker, in the disordered Su-Schrieffer-Heeger chain, considering both hopping disorder, which preserves chiral symmetry, and on-site disorder, which breaks it. Both diagnostics yield consistent results in the clean limit and in the presence of hopping disorder, including disorder-induced topological phases in the nominally trivial regime. The spectral localizer is computationally less demanding and offers an intrinsic measure of robustness through its localizer gap. For on-site disorder, the localizer signature remains reliable as long as the chirality breaking disorder is small compared with the localizer gap; beyond this point, it returns integer values that do not correspond to any real topological phase. A statistical model of these failures provides a practical reliability threshold for the localizer gap, showing the limitations of applying the spectral localizer beyond its symmetry class.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04489",
+   "title": "Programmable Frustrated XY Magnets on a Superconducting Quantum Processor",
+   "url": "https://arxiv.org/abs/2612.04489",
+   "authors": [
+    "Andreas Feuerpfeil",
+    "Johannes Motruk",
+    "Dmitry Abanin",
+    "Nikita Astrakhantsev"
+   ],
+   "label": "arXiv:2612.04489v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A proposal that uses far-detuned transmons as virtual couplers so square-grid superconducting processors can simulate frustrated XY magnets (square J1-J2, anisotropic triangular, breathing kagome), with quasi-adiabatic ramps and simulated dynamical susceptibilities aimed at three open questions.",
+    "plain": "Quantum spins sitting on a lattice can be frustrated, meaning they cannot all satisfy their preferred alignment at once, which can produce exotic states such as quantum spin liquids. This paper proposes using a superconducting quantum chip, whose qubits are normally wired only to nearest neighbours, to mimic these frustrated magnets by routing interactions through extra, strongly detuned qubits. It describes how to prepare starting states and slowly tune the chip toward several frustrated lattice shapes, then simulate how the system responds to probing.",
+    "why": "It offers a route to study frustrated quantum magnets in a programmable setting, free of the fixed couplings, disorder and phonons that complicate real crystals. The text is a proposal with simulations; it does not report experimental results, so whether the hardware can deliver these answers remains untested.",
+    "background": "- Spin: a tiny quantum magnetic moment; a spin model describes how neighbouring spins interact.\n- XY model: spins that rotate in a plane; a simplified quantum magnet model.\n- Frustration: geometry (triangles, kagome patterns) prevents all neighbour bonds from being satisfied at once.\n- Quantum spin liquid: a magnetic state with no ordered pattern even at very low temperature, with long-range entanglement.\n- Superconducting transmon qubits: microwave circuits used as quantum bits; here they are both the simulated spins and mediators.\n- Quasi-adiabatic ramp: slowly changing a control parameter so the system stays near its ground (lowest-energy) state.\n- Dynamical susceptibility: how a system absorbs and responds to a probe at different energies and frequencies.\n- Tensor networks: classical numerical methods for simulating quantum many-body systems; limited for large two-dimensional systems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Frustrated magnets can host quantum spin liquids, yet observing them in crystals is challenging due to fixed couplings, disorder, and phonons. Superconducting processors can realize spin Hamiltonians, but nearest-neighbor wiring has so far largely limited them to XY models on square lattices. Here we propose far-detuned transmons as virtual interaction mediators, turning square-grid processors into programmable frustrated XY magnets that sweep continuously across square $J_1$--$J_2$, anisotropic triangular, and breathing-kagome lattices. Quasi-adiabatic ramps from digitally prepared singlet dimers reach low-energy states within experimental coherence times. We simulate dynamical susceptibilities along these sweeps, sharpening three open questions: (i) whether the square-to-triangular transition hosts a deconfined quantum critical point, (ii) whether continua above the magnons stem from multi-magnon scattering or 1D spinon remnants in anisotropic triangular systems, and (iii) whether the kagome lattice hosts a gapless or gapped spin liquid. Because ramp duration and conserved magnetization independently set temperature and effective field, $> 200$-transmon processors can distinguish these competing states via finite-temperature dynamics and calorimetry beyond the reach of 1D tensor networks for systems with $\\geq 48$ data qubits.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02586",
    "title": "Fractionalized Excitations in Gapless Topological Phases",
@@ -14,12 +64,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper builds a general theory of fractionalized excitations in gapless (critical) phases in two spatial dimensions using premodular tensor categories, identifying three types of such excitations and classifying their symmetry fractionalization.",
-    "plain": "Physicists have a well-developed account of how particles can split into fractions of themselves in materials with an energy gap, but that account does not cover materials that have no gap. This paper extends the framework to these gapless systems, which sit at critical points between phases of matter. The authors report that there are three kinds of fractional excitations, one of which is gapless and two of which are gapped, and they describe how such excitations can carry fractional values of conserved quantities.",
-    "why": "The text does not give experimental results, so its importance is mainly conceptual: it extends a classification scheme to a class of systems it previously could not describe. The authors also note parallels with mixed-state topological phases, which may be a useful link between two active research areas, though the text does not elaborate on that connection.",
+    "ai": true,
     "background": "- Topological phases of matter: phases whose key properties are robust and set by global structure rather than local details.\n- Gapped vs. gapless: a gapped system has an energy cost to its lowest excitations; a gapless one has excitations of arbitrarily low energy, as at a critical point.\n- Anyons and fractionalization: excitations in two dimensions can behave as fractions of an electron or other basic unit, and can have exotic \"braiding\" statistics when swapped around one another.\n- Fractional quantum numbers: excitations can carry fractions of a conserved charge or symmetry label.\n- Tensor categories: a branch of abstract algebra used to organize the possible anyon types and their fusion rules; \"premodular\" is a looser version of the more common \"modular\" structure.\n- Mixed states: quantum states of open or noisy systems interacting with an environment.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds a general theory of fractionalized excitations in gapless (critical) phases in two spatial dimensions using premodular tensor categories, identifying three types of such excitations and classifying their symmetry fractionalization.",
+    "plain": "Physicists have a well-developed account of how particles can split into fractions of themselves in materials with an energy gap, but that account does not cover materials that have no gap. This paper extends the framework to these gapless systems, which sit at critical points between phases of matter. The authors report that there are three kinds of fractional excitations, one of which is gapless and two of which are gapped, and they describe how such excitations can carry fractional values of conserved quantities.",
+    "why": "The text does not give experimental results, so its importance is mainly conceptual: it extends a classification scheme to a class of systems it previously could not describe. The authors also note parallels with mixed-state topological phases, which may be a useful link between two active research areas, though the text does not elaborate on that connection."
    },
    "abstract": "Both gapped and gapless phases of matter can host fractionalized excitations which can exhibit exotic braiding statistics and fractional quantum numbers. While a general treatment of fractionalization has been developed for gapped topological phases in two spatial dimensions, it does not apply to gapless systems. In this paper, we develop a general theory of fractionalization in gapless phases of matter (or quantum critical points) in two spatial dimensions, based on the mathematical formalism of premodular tensor categories. We find that there can actually be three different classes of fractionalized excitations, which we call types I, II, and III, with type I being gapless, and types II and III being gapped. Only type II exists in gapped topological phases. We show that all three types can carry fractional quantum numbers under microscopic symmetries, and give the general classification of such symmetry fractionalization. Finally, we discuss close parallels with properties of mixed-state topological phases.",
    "source": "arxiv"
@@ -39,12 +89,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes a SymTFT-based framework that classifies mixed-state topological phases (from decoherence and open-system dynamics) in any dimension, including non-invertible symmetries, and argues for a one-to-one correspondence with gapless topological phases via condensable algebras.",
-    "plain": "Quantum systems that are isolated and cold can be sorted into topological phases, and so can systems that are mixed with their environment through noise or decoherence. This paper proposes a single general method for sorting the mixed-state kind, and it claims that these mixed phases correspond one-to-one with a separate known family of gapless phases, which are critical systems without an energy gap. The authors check the framework against known results in one and two spatial dimensions.",
-    "why": "A systematic classification of mixed-state topological phases was described in the text as lacking so far, so a general framework addresses a real gap. The claimed link to gapless phases, if it holds, would let results from one area be carried over to the other; the text itself reports checks only in 1+1d and 2+1d.",
+    "ai": true,
     "background": "- Topological phase: a phase of matter whose key properties are robust to local changes and are not described by a local order parameter.\n- Mixed state: a noisy or open quantum system, described by a density matrix, that is coupled to an environment rather than isolated.\n- Symmetry: a transformation that leaves the system unchanged; \"strong\" symmetry is preserved by the noise as well, \"weak\" symmetry only on average.\n- Gapless phase: a phase with no energy gap between ground and excited states, typically critical.\n- SymTFT (Symmetry Topological Field Theory): an auxiliary higher-dimensional topological theory used to encode a symmetry and classify its phases.\n- Condensable algebra: a mathematical object in that auxiliary theory, used here as the shared classifying data.\n- Non-invertible symmetry: a generalized symmetry whose operations cannot all be undone, as in category-theory-based symmetries.\n- Pre-modular category: an algebraic structure used to classify two-dimensional topological orders.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a SymTFT-based framework that classifies mixed-state topological phases (from decoherence and open-system dynamics) in any dimension, including non-invertible symmetries, and argues for a one-to-one correspondence with gapless topological phases via condensable algebras.",
+    "plain": "Quantum systems that are isolated and cold can be sorted into topological phases, and so can systems that are mixed with their environment through noise or decoherence. This paper proposes a single general method for sorting the mixed-state kind, and it claims that these mixed phases correspond one-to-one with a separate known family of gapless phases, which are critical systems without an energy gap. The authors check the framework against known results in one and two spatial dimensions.",
+    "why": "A systematic classification of mixed-state topological phases was described in the text as lacking so far, so a general framework addresses a real gap. The claimed link to gapless phases, if it holds, would let results from one area be carried over to the other; the text itself reports checks only in 1+1d and 2+1d."
    },
    "abstract": "Topological phases of gapped and gapless quantum many-body systems at zero temperature have been explored extensively, leading to numerous classification results. For mixed states, such as those produced by decoherence and open-system dynamics, a systematic analysis has so far been lacking. In this paper, we propose a general framework from the Symmetry Topological Field Theory (SymTFT) to classify mixed-state topological phases in any spatial dimension, enriched by general, including non-invertible, microscopic symmetries. The crucial feature is that despite their different physical interpretations, both gapless topological phases and topological mixed-state phases are characterized by the same data, namely a condensable algebra in the SymTFT for the microscopic symmetry $\\mathcal{C}$. Consequently, there is a one-to-one correspondence between gapless and mixed-state topological phases. We evidence this proposal concretely in 1+1d, where it agrees with known classifications of mixed topological phases, and 2+1d, where we recover the classification of mixed topological orders in terms of pre-modular categories, and extend it to mixed symmetry-enriched topological orders. Our general results, including the gapless-mixed one-to-one correspondence, are based on enforcing the microscopic symmetry as a strong symmetry of the channels that are used to relate different mixed states. However, in the case of group symmetries, we show that the classification based on weakly symmetric channels can also be derived as a consequence. We furthermore propose that connectivity of mixed phases under strongly symmetric local quantum channels is captured by maps between condensable algebras.",
    "source": "arxiv"

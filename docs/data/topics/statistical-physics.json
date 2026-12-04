@@ -1,7 +1,57 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05105",
+   "title": "Collective motion of active algal rotors yields spin and drift particles",
+   "url": "https://arxiv.org/abs/2612.05105",
+   "authors": [
+    "Shefali Srivastava",
+    "Snigdha Mohanty",
+    "Prince Vibek Baruah",
+    "Aparna Baskaran",
+    "Shibananda Das",
+    "Prerna Sharma"
+   ],
+   "label": "arXiv:2612.05105v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Experiments on the green alga Chlamydomonas reinhardtii show that hydrodynamic coupling between self-spinning cells forms bound pairs, stable rotating hexagonal clusters in dilute suspensions, and transient linear-moving assemblies whose frequency peaks at a particular cell density.",
+    "plain": "Tiny single-celled algae that spin like rotors can stick together through the water they push around. The paper reports that a few nearby cells form pairs and small groups that circle together for long periods, and that six-cell hexagonal clusters can keep their shape while rotating. In denser suspensions the clusters keep forming, breaking apart and swapping members, and long-lived straight-moving groups appear most often at one particular cell concentration.",
+    "why": "It shows how a spinning motion at the scale of one cell can produce moving structures larger than any single cell, which may matter for understanding collective transport in active matter. The text does not establish practical applications, and the broader significance beyond this system is not shown in the abstract.",
+    "background": "- Chlamydomonas reinhardtii: a freshwater green alga; this species has one flagellum (a whip-like tail) that makes the cell spin.\n- Active matter: systems whose units consume energy to move on their own, such as swimming microbes.\n- Hydrodynamic interactions: forces transmitted through the surrounding fluid, so one moving body affects its neighbours.\n- Bound states and clusters: groups of cells that stay together rather than drifting apart.\n- Area fraction: the share of a surface covered by cells, a measure of how crowded the suspension is.\n- The text is an abstract only; quantitative results and methods are not given here.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Uniflagellate Chlamydomonas reinhardtii cells are active rotors that continuously spin due to self-generated torques. When a few such cells come into close proximity, hydrodynamic interactions spontaneously produce bound states consisting of individually spinning rotors that move along circular trajectories over long time scales. Beyond pairs and small clusters, we observe stable hexagonal clusters that rotate collectively and retain their structure in the dilute regime. Dense suspensions show further complexity wherein the hexagonal clusters continuously assemble and disassemble along with continuous exchange of constituent cells. These highly dynamic suspensions surprisingly also host long lived linear trajectories of active rotors whose occurrence is maximal at a well-defined area fraction. Our results demonstrate how hydrodynamic coupling among active biological rotors generates emergent motile structures with properties absent at the single-cell level, providing a route from localized rotational activity to large-scale collective transport in active matter.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06300",
+   "title": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
+   "url": "https://arxiv.org/abs/2612.06300",
+   "authors": [
+    "Zahra Farahmand",
+    "Nicola Togni",
+    "Anna Dawid",
+    "Juan Carrasquilla"
+   ],
+   "label": "arXiv:2612.06300v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper proposes using the Shannon entropy (compressibility) of randomized Pauli measurement records to detect phase transitions and bound entanglement in ground states of transverse-field Ising and XXZ spin chains, with data-driven estimators based on compression and generative neural networks.",
+    "plain": "Physicists often want to know whether a quantum system is entangled or is near a sudden change of phase, such as a material switching from one magnetic state to another, but measuring this directly in large systems is hard. This paper asks what a purely classical property, how compressible a list of random-measurement results is, can reveal about the hidden quantum state. The authors report that this compressibility signals phase transitions in two standard spin models and can be linked to entanglement through lower bounds.",
+    "why": "It offers a way to probe quantum many-body behaviour using only classical data from randomized measurements, which are experimentally accessible. The link between data compression and quantum entanglement is the main conceptual contribution, though the text alone does not show how well the approach performs on real experimental data.",
+    "background": "- Ground state: the lowest-energy state of a quantum system; phase transitions are abrupt changes in its properties as a parameter is tuned.\n- Entanglement: quantum correlations between parts of a system that cannot be described separately.\n- Randomized measurements: measuring a quantum state in randomly chosen bases and collecting the outcomes as a dataset.\n- Shannon entropy: a measure of how unpredictable data is; low entropy means the data can be compressed heavily.\n- Lossless compression and arithmetic coding: methods that shrink data without losing information; their output length approximates the entropy.\n- Transverse-field Ising and Heisenberg XXZ models: standard toy models of magnetism used to test theories of quantum phase transitions.\n- Classical Fisher information: a measure of how sensitive a probability distribution is to a parameter, used here as a diagnostic.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Randomized measurement protocols offer an experimentally accessible route to probing quantum correlations and entanglement measures. Here, we take a complementary perspective and investigate what classical information-theoretic properties of randomized measurement records reveal about the underlying quantum state. We focus on the Shannon entropy of randomized Pauli measurement outcomes, termed the randomized measurement entropy (RME), which is directly linked to the compressibility of the data. We show that the RME of ground states signals phase transitions in transverse-field Ising and Heisenberg XXZ Hamiltonians. We derive lower bounds relating the RME to the entanglement within a quantum state and show that, for pure states, the RME can also certify entanglement. To study the RME directly from measurement records, we propose two data-driven approaches: a proxy based on lossless data compression and an estimator based on generative neural networks, which we connect through arithmetic coding. Finally, we study the classical Fisher information of the randomized measurement records as a complementary diagnostic of phase transitions. Together, these results connect the compressibility of classical measurement records to quantum entanglement, opening new avenues for probing quantum many-body phenomena directly from randomized measurement data.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04236",
    "title": "Efficient ground-state search of fully connected spin glasses with memcomputing",
@@ -15,12 +65,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes a memcomputing dynamical approach that reportedly finds ground states of fully connected Ising spin glasses with planted solutions, claiming median integration steps grow polynomially with spin count while parallel tempering and dynamical Ising machines grow exponentially, over the sizes tested.",
-    "plain": "The paper looks at a classic puzzle from physics: finding the lowest-energy arrangement of many interacting magnetic spins, where the spins pull against each other and the landscape has a huge number of near-equal dead ends. The authors apply a \"memcomputing\" method, which uses dynamics with memory, and report that the number of steps needed to reach the lowest state grows polynomially with system size for the instances tested. They compare this with two other methods, parallel tempering and dynamical Ising machines, whose effort grows exponentially on the same instances.",
-    "why": "If the scaling holds beyond the sizes tested, it would matter for a hard class of optimization problems that appear across physics and computing. The text does not show how far the results extend to other problem types or to real hardware, so that connection remains uncertain.",
+    "ai": true,
     "background": "- Spin glass: a disordered magnetic material whose spins point up or down and interact with random positive and negative couplings, so they cannot all be satisfied at once (frustration).\n- Ground state: the lowest-energy configuration of the spins; finding it is computationally hard as the system grows.\n- Energy landscape: a way of picturing all configurations as hills and valleys; local minima are shallow valleys that trap simple search methods.\n- Planted solution: an instance built so that the answer is known in advance, which lets performance be checked.\n- Polynomial vs. exponential scaling: effort growing like a power of size versus doubling-type growth; the latter quickly becomes impractical.\n- Parallel tempering and dynamical Ising machines: existing computational methods used here as benchmarks.\n- Memcomputing: computing approach that uses dynamics with internal memory variables; the text gives only a brief description.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a memcomputing dynamical approach that reportedly finds ground states of fully connected Ising spin glasses with planted solutions, claiming median integration steps grow polynomially with spin count while parallel tempering and dynamical Ising machines grow exponentially, over the sizes tested.",
+    "plain": "The paper looks at a classic puzzle from physics: finding the lowest-energy arrangement of many interacting magnetic spins, where the spins pull against each other and the landscape has a huge number of near-equal dead ends. The authors apply a \"memcomputing\" method, which uses dynamics with memory, and report that the number of steps needed to reach the lowest state grows polynomially with system size for the instances tested. They compare this with two other methods, parallel tempering and dynamical Ising machines, whose effort grows exponentially on the same instances.",
+    "why": "If the scaling holds beyond the sizes tested, it would matter for a hard class of optimization problems that appear across physics and computing. The text does not show how far the results extend to other problem types or to real hardware, so that connection remains uncertain."
    },
    "abstract": "Finding the ground state(s) of spin glasses is a notoriously difficult problem due to both spin frustration and disorder, which create a nonconvex energy landscape with a massive number of nearly degenerate local minima. Here, we show that the memcomputing approach circumvents this problem by transforming these local minima into saddle points while preserving the global ones, and by creating memory-induced long-range correlations in the spin variables. We apply this approach to finding the ground state of fully connected Ising spin glasses with planted solutions. We find that the median number of integration steps to reach a ground state scales polynomially with the number of spins, up to the sizes tested. For the same instances, both parallel tempering and the dynamical Ising machines tested scale exponentially. These results then provide a blueprint for using memory-driven collective dynamics to navigate efficiently the nonconvex energy landscapes typically encountered in a wide variety of physical systems.",
    "source": "arxiv"
@@ -38,12 +88,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "In the tricritical Ising model, tuning a boundary fugacity produces a non-Markovian boundary transition (a \"special\" boundary point) between ordinary and extraordinary boundary phases, with scale-invariant conditional mutual information, checked against Ising and compact boson predictions.",
-    "plain": "The paper studies a standard model of magnets at their critical temperature, where the material is at a tipping point. A Gibbs state, the usual equilibrium description, is normally \"Markovian\", meaning that once you know the local state, the rest adds no extra memory. The authors show that the edge of such a system can still switch between two Markovian-looking phases, with a sharp boundary point between them where the memory-like correlations, measured by conditional mutual information, look the same at every length scale.",
-    "why": "It connects equilibrium statistical mechanics with the idea of quantum-style information measures such as conditional mutual information, and suggests that boundaries can host transitions invisible to the bulk. The text does not show what practical or wider implications follow, so these links remain unclear.",
+    "ai": true,
     "background": "- Gibbs state: the standard equilibrium probability description of a system at a fixed temperature.\n- Markovian: the system's state depends only on its immediate neighbourhood, with no long-range memory.\n- Critical point: the temperature where a material changes phase, such as a magnet losing magnetisation, and fluctuations occur at all scales.\n- Boundary (surface) phases: the edge of a system can order differently from its interior; \"ordinary\" means no long-range order at the edge, \"extraordinary\" means order persists there.\n- Special transition: the boundary point separating these two edge phases.\n- Conditional mutual information: a measure of how much two regions are correlated beyond what a third region already accounts for.\n- Scale invariance: the quantity looks the same at all length scales.\n- Tricritical Ising model: a specific critical model of magnetism; the Ising and compact boson models are related benchmark theories.\n- Fugacity: a weighting parameter that controls how favourable a boundary state is.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In the tricritical Ising model, tuning a boundary fugacity produces a non-Markovian boundary transition (a \"special\" boundary point) between ordinary and extraordinary boundary phases, with scale-invariant conditional mutual information, checked against Ising and compact boson predictions.",
+    "plain": "The paper studies a standard model of magnets at their critical temperature, where the material is at a tipping point. A Gibbs state, the usual equilibrium description, is normally \"Markovian\", meaning that once you know the local state, the rest adds no extra memory. The authors show that the edge of such a system can still switch between two Markovian-looking phases, with a sharp boundary point between them where the memory-like correlations, measured by conditional mutual information, look the same at every length scale.",
+    "why": "It connects equilibrium statistical mechanics with the idea of quantum-style information measures such as conditional mutual information, and suggests that boundaries can host transitions invisible to the bulk. The text does not show what practical or wider implications follow, so these links remain unclear."
    },
    "abstract": "While a classical Gibbs state is Markovian at every temperature, even at a thermal critical point, we show that its spatial boundary can undergo a non-Markovian transition tuned by a single boundary parameter. Specifically, in the tricritical Ising model, we find that tuning the boundary fugacity drives a transition between two asymptotically Markovian phases, which become local Gibbs states when coarse-grained to a sublinear length. These two phases, one with and one without long-range order (`extraordinary' and `ordinary' boundaries, respectively), are separated by a non-Markovian transition (`special' boundary) in which the conditional mutual information (CMI) is scale invariant. We also find that bulk marginals have scale-invariant CMI, and we verify the scaling and renormalization-group predictions for the CMI in the Ising and compact boson models.",
    "source": "arxiv"

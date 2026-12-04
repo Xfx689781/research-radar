@@ -1,7 +1,51 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06077",
+   "title": "When to Stage? Optimal Contracts and Dynamic Project Organization",
+   "url": "https://arxiv.org/abs/2612.06077",
+   "authors": [
+    "Yonggyun Kim",
+    "Curtis R. Taylor"
+   ],
+   "label": "arXiv:2612.06077v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A principal-agent model in which a principal chooses between a direct route and a staged route with a verifiable milestone, showing the optimal contract switches routes at most twice, with milestone demand that can be nonmonotonic over a project's life.",
+    "plain": "This paper asks how a manager, or \"principal,\" should run a project over time when the worker's effort cannot be seen and the project might not finish. The manager can let the worker go straight for completion, or require a checkpoint that proves effort first, which can earn more time but may slow things down. The authors find the best contract switches between these two setups at most twice: first allowing a direct attempt, then requiring a milestone if that fails, then dropping the milestone for one final chance before a deadline.",
+    "why": "It offers a formal explanation for why demand for project milestones can rise and fall over a project's life rather than staying constant. The text does not show how the model's results would apply to real organizations, so any wider connection is a judgment the reader should make.",
+    "background": "- Principal-agent model: one party (principal) hires another (agent) whose effort it cannot observe, so pay and deadlines must be designed to motivate effort.\n- Optimal contract: the best set of rules, rewards and deadlines the principal can offer, given the agent's incentives.\n- Milestone: a verifiable intermediate result that proves some effort was made.\n- Nonmonotonic: rising and falling over time rather than steadily increasing or decreasing.\n- Endogenous deadline: a deadline the model itself determines as part of the optimal contract, not one fixed in advance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study how a principal optimally manages a project over time when the agent's effort is unobservable and completion is uncertain. The principal can assign a direct route, in which the agent works directly toward completion, or a staged route, in which the agent must first deliver a verifiable intermediate milestone. A milestone is evidence of effort that can be rewarded with more time, but producing it may slow the project. We show that the optimal contract switches between the two routes at most twice. Initially, the principal may allow the agent to pursue completion directly. If completion fails to materialize, she may require an intermediate milestone. If this too fails to arrive, she drops the requirement and gives the agent a final opportunity to complete the project before an endogenously chosen deadline. The demand for milestones can thus be nonmonotonic over a project's life.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04968",
+   "title": "The Limits of Stability under Group Strategy-Proofness",
+   "url": "https://arxiv.org/abs/2612.04968",
+   "authors": [
+    "Keita Kuwahara",
+    "Tohya Sugano"
+   ],
+   "label": "arXiv:2612.04968v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper shows that group strategy-proof two-sided one-to-one matching mechanisms cannot in general be stable, and proposes Serial Pair Dictatorship to minimize blocking pairs under group incentive constraints.",
+    "plain": "The paper studies how to pair workers with firms when the matching procedure must resist people teaming up to game it, and when the result should leave as few unhappy worker-firm pairs as possible. The authors show that full stability cannot be had alongside this kind of group-proof design, so they ask how close to stable a mechanism can get. Their proposed method, Serial Pair Dictatorship, lets successive pairs of workers pick their favorite remaining firms.",
+    "why": "It quantifies a trade-off between resisting group manipulation and avoiding blocking pairs, which matters for designing real matching markets such as job or school assignment. The text does not indicate how it relates to other applications beyond this setting.",
+    "background": "- Two-sided matching: pairing two groups (here workers and firms), each with preferences over the other side.\n- Stability: a matching is stable if no worker and firm both prefer each other to their assigned partners; such a pair is a \"blocking pair.\"\n- Strategy-proofness: participants cannot gain by misreporting their preferences. Group strategy-proofness extends this to coalitions acting together.\n- Individual rationality: no one is assigned to a partner worse than remaining unmatched.\n- Worst-case analysis: the paper measures the largest share of blocking pairs a mechanism can produce across possible preference profiles.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In two-sided one-to-one matching, group strategy-proofness is incompatible with stability in general. How stable can such mechanisms be? We propose Serial Pair Dictatorship, which lets successive pairs of workers choose their favorites among the remaining firms. It satisfies strong group strategy-proofness and minimizes the worst-case number of blocking pairs even under the weaker requirement that no coalition can strictly benefit all its members by misreporting. Requiring individual rationality raises the minimum worst-case share of all worker-firm pairs that block from at most half to nearly one as both sides grow.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04276",
    "title": "Characterizations of Sequential Scoring Rules in Rank Aggregation",
@@ -13,12 +57,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper gives axiomatic characterizations of four sequential social preference functions (Instant Runoff, Sequential Plurality, and their Veto-based analogues) for rank aggregation, using relaxed versions of Young's Kemeny axioms plus new proportionality and stability properties.",
-    "plain": "When several people each rank the same set of options, someone has to combine those rankings into one group ranking. This paper studies four step-by-step methods for doing that, where options are eliminated or favored one round at a time. It shows that each method can be pinned down by a short list of fairness-style rules, and that these rules are close to those used to justify the older Kemeny method.",
-    "why": "The authors argue these sequential methods are serious alternatives to the Kemeny rule, which has known problems with stability and proportionality. The text itself is the only basis for this claim, so its practical weight depends on how well the axioms are received by specialists; it may matter for search ranking, voting design, and group decision tools.",
+    "ai": true,
     "background": "- Rank aggregation: combining several ranked lists into one consensus ranking.\n- Social preference function (SPF): a rule that maps a set of input rankings to one or more allowed output rankings.\n- Axiomatic characterization: showing a method is the only one satisfying a specific list of fair-sounding properties.\n- Kemeny rule: a standard method choosing the ranking that agrees most with the inputs, pairwise.\n- Young (1988): a well-known result characterizing the Kemeny rule through axioms.\n- Sequential scoring rules: methods like Instant Runoff (repeatedly eliminating the lowest-ranked option) and Sequential Plurality, applied round by round.\n- Veto-based variants: versions that count who ranks an option last rather than first.\n- Proportionality and stability: properties about fair representation of groups and robustness of the outcome to small changes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives axiomatic characterizations of four sequential social preference functions (Instant Runoff, Sequential Plurality, and their Veto-based analogues) for rank aggregation, using relaxed versions of Young's Kemeny axioms plus new proportionality and stability properties.",
+    "plain": "When several people each rank the same set of options, someone has to combine those rankings into one group ranking. This paper studies four step-by-step methods for doing that, where options are eliminated or favored one round at a time. It shows that each method can be pinned down by a short list of fairness-style rules, and that these rules are close to those used to justify the older Kemeny method.",
+    "why": "The authors argue these sequential methods are serious alternatives to the Kemeny rule, which has known problems with stability and proportionality. The text itself is the only basis for this claim, so its practical weight depends on how well the axioms are received by specialists; it may matter for search ranking, voting design, and group decision tools."
    },
    "abstract": "In rank aggregation, the goal is to combine multiple input rankings into a single output ranking. In computational social choice, this problem is typically modeled via social preference functions (SPFs), which map profiles of strict and complete input rankings to non-empty sets of output rankings. In this paper, we provide axiomatic characterizations of four sequential SPFs, namely Instant Runoff, Sequential Plurality, and their Veto-based analogues. Our characterizations combine relaxations of the axioms that feature in Young's (1988) influential characterization of the Kemeny rule with novel proportionality and stability properties. These ``Kemeny-style'' characterizations of sequential scoring rules show that they are serious alternatives to the Kemeny rule in rank aggregation, as they share a common normative basis while addressing known stability and proportionality failures of the Kemeny rule.",
    "source": "arxiv"
@@ -34,12 +78,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper studies multidimensional screening, where a principal designs a mechanism without knowing the agent's preferences, using only observed choice data and a worst-case (maximin) payoff criterion over all preference distributions consistent with that data.",
-    "plain": "A seller or regulator often wants to offer options tailored to different types of customers but cannot see what those customers actually prefer. This paper uses records of past choices from a population of decision makers to guide the design, and asks which menu of options does best even when the designer considers every set of preferences that fits the records. The authors report that a designer can sometimes do better than simply copying one of the choice settings already seen in the data.",
-    "why": "The work offers a way to design incentive schemes when the designer's knowledge of preferences is limited to observed behavior, rather than assuming a specific prior distribution. The text suggests links to robust mechanism design and revealed preference analysis, but its wider practical relevance is not evident from the abstract alone.",
+    "ai": true,
     "background": "- Screening: a principal designs a menu of options so that different types of agents self-select, without observing their types directly.\n- Multidimensional screening: agents differ in more than one preference dimension, which makes optimal design much harder than in the one-dimensional case.\n- Revealed preference: inferring what people prefer from the choices they make among available sets.\n- Maximin (worst-case) evaluation: a mechanism is judged by its payoff under the least favorable preference distribution consistent with the data.\n- Vertically differentiated allocations: options that are uniformly better or worse in quality, not just different in kind.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies multidimensional screening, where a principal designs a mechanism without knowing the agent's preferences, using only observed choice data and a worst-case (maximin) payoff criterion over all preference distributions consistent with that data.",
+    "plain": "A seller or regulator often wants to offer options tailored to different types of customers but cannot see what those customers actually prefer. This paper uses records of past choices from a population of decision makers to guide the design, and asks which menu of options does best even when the designer considers every set of preferences that fits the records. The authors report that a designer can sometimes do better than simply copying one of the choice settings already seen in the data.",
+    "why": "The work offers a way to design incentive schemes when the designer's knowledge of preferences is limited to observed behavior, rather than assuming a specific prior distribution. The text suggests links to robust mechanism design and revealed preference analysis, but its wider practical relevance is not evident from the abstract alone."
    },
    "abstract": "This paper develops a data-driven approach to multidimensional screening. The principal observes a population of decision makers each choose from a finite number of exogenously-specified sets of allocations, and her beliefs about the agent's preferences are informed by this data. In our model, there are a multiplicity of preference distributions that are consistent with the principal's observations. Rather than assign privilege to any one distribution, she evaluates mechanisms by computing their worst-case payoff against the set of distributions that are compatible with the choice data. We show that there are circumstances in which the principal can do better than using a mechanism that recreates one of the choice environments in her data set, even if she has no information about the agent's preferences beyond what is implied by the data. More broadly, we allow for arbitrary domains of preferences, and identify conditions under which update mechanisms that use only allocations that are vertically differentiated from the allocations in the principal's data set are optimal.",
    "source": "arxiv"

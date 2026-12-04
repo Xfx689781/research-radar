@@ -1,7 +1,52 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06299",
+   "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
+   "url": "https://arxiv.org/abs/2612.06299",
+   "authors": [
+    "S Abel",
+    "M Spannowsky",
+    "S Williams"
+   ],
+   "label": "arXiv:2612.06299v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper uses tensor network methods to simulate elastic scattering in bi-scalar quantum field theories, comparing weak-coupling results with four-loop perturbation theory and strong-coupling results with a Padé approximant.",
+    "plain": "This paper is about using a numerical technique borrowed from quantum many-body physics, called tensor networks, to study how particles scatter off each other in a simplified quantum field theory. The authors simulate these collisions on a computer and check the results against standard calculation methods. They report that the simulations match known calculations up to a fairly high level of approximation at weak interaction strength, and agree closely with a mathematical extrapolation at strong interaction strength.",
+    "why": "A method that works both where traditional expansions are reliable and where they break down could give an independent check on quantum field theory calculations. The text does not show how far the approach extends to realistic theories such as the Standard Model, so its broader reach is uncertain.",
+    "background": "- Quantum field theory describes elementary particles and their interactions.\n- Perturbation theory expands the answer as a series in the interaction strength; \"loops\" count the successive correction terms, so four-loop means four levels of correction.\n- Coupling strength measures how strongly particles interact; weak coupling is where perturbation series converge well.\n- Bi-scalar theory is a simplified model with two types of spinless particle, used as a testbed.\n- Elastic scattering means colliding particles bounce off each other without changing identity.\n- Tensor networks are a way to compress and compute with very large arrays of numbers, originally developed for quantum many-body systems.\n- Hamiltonian simulation evolves a quantum system forward in time according to its energy rules.\n- A Padé approximant is a rational-function fit used to estimate a series' behaviour beyond where it is directly reliable.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Pad\\'e approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04478",
+   "title": "Gravitational Waves from an Early Matter Era: Into the Nonlinear Regime",
+   "url": "https://arxiv.org/abs/2612.04478",
+   "authors": [
+    "Guillem Dom\\`enech",
+    "Nicholas Leister"
+   ],
+   "label": "arXiv:2612.04478v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper argues that gravitational waves from an early matter-dominated era, computed separately via scalar-induced waves, the Zel'dovich approximation and N-body simulations, are one continuous source whose spectrum scales universally with amplitude at the nonlinear scale.",
+    "plain": "The paper looks at ripples in spacetime (gravitational waves) that could have been produced in the very early universe, during a period when matter, rather than radiation, dominated the expansion. Earlier studies handled this from three different angles that seemed unrelated, and the authors show they describe the same source in different regimes. They also report that, depending on the starting conditions of the universe's density bumps, the strongest signal comes from clumps of matter falling inward, which they say explains slopes seen in earlier simulations.",
+    "why": "The work tries to unify several existing predictions into one benchmark, which could make forecasts for future gravitational-wave detectors more reliable. The text does not say which detectors or observations it targets, so its observational relevance is unclear from this summary alone.",
+    "background": "- Gravitational waves: tiny distortions of spacetime travelling at light speed, detected by instruments such as LIGO.\n- Early matter-dominated era: a hypothetical phase after cosmic inflation in which matter's gravity, not radiation's, set the expansion rate.\n- Scalar-induced gravitational waves: waves generated by density fluctuations (scalar perturbations) acting at second order.\n- Nonlinear regime: when density contrasts become large, so simple linear calculations stop being accurate.\n- Zel'dovich approximation: a standard analytic approximation for how matter moves into clumps as structure forms.\n- N-body simulation: a computer simulation that tracks many gravitating particles to model cosmic structure growth.\n- Spectrum: how the signal's strength varies with wave frequency; slopes refer to its shape on a log plot.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "An early matter-dominated era can produce abundant gravitational waves, especially once perturbations turn nonlinear. Existing estimates, from scalar-induced waves, the Zel'dovich approximation, and N-body simulations, are treated separately. We show they are the same source in different regimes: the spectrum is continuous and scales universally with amplitude at the nonlinear scale. Depending on the primordial spectrum, the first free-fall plunge or infall onto new halos dominates the nonlinear signal, explaining the slopes from simulations. Our work sets a benchmark for robust predictions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04219",
    "title": "v-branes -- vortex-like pre-geometric string theory",
@@ -13,12 +58,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes a \"vortex-like\" pre-geometric string theory, formulated with differential forms, motivated by the Akama-Diakonov-Wetterich pregeometry, Rasetti-Regge dynamics of superfluid vortex lines, and the Hawking 4-form field strength.",
-    "plain": "The paper is about a proposed new kind of string theory in which strings behave like vortex lines, the swirling threads that form in superfluids. The text is only a short abstract, so it states the motivation and the proposal but gives no worked-out equations, results, or tests. It is best read as a stated direction rather than a finished theory.",
-    "why": "It tries to connect ideas from particle physics, gravity, and fluid physics, which may matter for how space-time itself could be built from more basic structures. Whether it leads anywhere is unclear from this text alone, since no predictions or checks are described.",
+    "ai": true,
     "background": "- String theory: a framework in which fundamental particles are modeled as tiny one-dimensional strings rather than points.\n- Differential forms: a mathematical language for describing quantities over surfaces and volumes, widely used in geometry and field theory.\n- Pregeometry: an approach that tries to derive space-time geometry from more basic, not-yet-geometric structures.\n- Vortex lines in superfluids: thread-like whirlpools in frictionless fluids such as superfluid helium; their dynamics are studied by Rasetti and Regge.\n- Hawking radiation: the theoretical prediction that black holes emit radiation; the \"4-form field strength\" refers to a mathematical object in that context.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a \"vortex-like\" pre-geometric string theory, formulated with differential forms, motivated by the Akama-Diakonov-Wetterich pregeometry, Rasetti-Regge dynamics of superfluid vortex lines, and the Hawking 4-form field strength.",
+    "plain": "The paper is about a proposed new kind of string theory in which strings behave like vortex lines, the swirling threads that form in superfluids. The text is only a short abstract, so it states the motivation and the proposal but gives no worked-out equations, results, or tests. It is best read as a stated direction rather than a finished theory.",
+    "why": "It tries to connect ideas from particle physics, gravity, and fluid physics, which may matter for how space-time itself could be built from more basic structures. Whether it leads anywhere is unclear from this text alone, since no predictions or checks are described."
    },
    "abstract": "The Akama-Diakonov-Wetterich pregeometry, the Rasetti-Regge dynamics of vortex lines in superfluids and the Hawking 4-form field strength suggest the vortex-like pre-geometric string theory in terms of the differential forms.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A theoretical study of Hawking evaporation for black holes sitting in a thermal radiation bath instead of cold vacuum, finding a critical mass that separates unbounded growth from eventual evaporation, with implications for primordial black hole lifetimes and possible supermassive black hole seeds.",
-    "plain": "Black holes are usually imagined as slowly leaking away their mass through Hawking radiation, but this paper asks what happens when a black hole sits inside a hot bath of radiation rather than empty space. The authors find a threshold mass: heavier black holes keep growing, lighter ones eventually shrink away. Their argument suggests that tiny black holes formed in the early universe could live much longer than previously expected.",
-    "why": "If primordial black holes last longer and grow first, they could be a route to explaining the very large black holes seen in the early universe, though the text itself only suggests this as a possibility. It matters for how we understand black hole lifetimes and the early universe's cosmic history.",
+    "ai": true,
     "background": "- Hawking radiation: a predicted quantum effect where black holes slowly emit energy and lose mass.\n- Thermal bath: a surrounding gas or radiation at a uniform temperature; here, the hot radiation filling the early universe.\n- Primordial black holes: black holes thought to form in the first moments after the Big Bang, during the radiation-dominated era.\n- Critical mass: a threshold where the balance between absorbing bath energy and emitting Hawking radiation flips direction.\n- Supermassive black holes: million-to-billion solar mass black holes found in galaxy centers; their origin is an open question.\n- Collapse efficiency: the fraction of material in the early universe that actually collapses into a black hole.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical study of Hawking evaporation for black holes sitting in a thermal radiation bath instead of cold vacuum, finding a critical mass that separates unbounded growth from eventual evaporation, with implications for primordial black hole lifetimes and possible supermassive black hole seeds.",
+    "plain": "Black holes are usually imagined as slowly leaking away their mass through Hawking radiation, but this paper asks what happens when a black hole sits inside a hot bath of radiation rather than empty space. The authors find a threshold mass: heavier black holes keep growing, lighter ones eventually shrink away. Their argument suggests that tiny black holes formed in the early universe could live much longer than previously expected.",
+    "why": "If primordial black holes last longer and grow first, they could be a route to explaining the very large black holes seen in the early universe, though the text itself only suggests this as a possibility. It matters for how we understand black hole lifetimes and the early universe's cosmic history."
    },
    "abstract": "We study Hawking evaporation of black holes immersed in a thermal bath rather than in the quantum vacuum. We identify a critical mass above which black holes grow without bound, and below which they eventually evaporate. Primordial black holes formed during the radiation era are born much colder than the bath, but strikingly close to this threshold, by an amount set by the collapse efficiency. Thus, they initially grow, reach a maximum mass, and evaporate only much later. This substantially extends their lifetime and may provide seeds for supermassive black holes.",
    "source": "arxiv"

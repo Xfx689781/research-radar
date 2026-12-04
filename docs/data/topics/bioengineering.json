@@ -1,7 +1,82 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.769473",
+   "title": "Compact synthetic promoters enable autonomous stress-sensing gene therapy circuits",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.769473v1",
+   "authors": [
+    "Guo, L. Y.",
+    "Situ, Y.",
+    "Wen, R.",
+    "Xia, X.",
+    "Gupta, U.",
+    "Huang, H.",
+    "Li, L.",
+    "Poon, C.",
+    "Sayana, R.",
+    "Bell, B. A.",
+    "Castillo, A.",
+    "Peng, I.",
+    "Tsien, C.",
+    "Chang, H. V.",
+    "Adcook, S. C.",
+    "Jamiolkowski, R. M.",
+    "Mitra, E.",
+    "O'Neill, N.",
+    "Passino, R.",
+    "Uyhazi, K. E.",
+    "Anderson, B. D.",
+    "Dunaief, J. L.",
+    "Cui, Q.",
+    "Kapiloff, M. S.",
+    "Chaqour, B.",
+    "Shindler, K. S.",
+    "Ross, A. G.",
+    "Hu, Y.",
+    "Qi, L. S.",
+    "Goldberg, J. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.769473 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The authors engineer compact, shortened versions of the ER-stress-responsive CHOP promoter (synCHOP) to drive therapeutic transgenes only when cells are under injury-related stress, and test them in two mouse models of optic nerve injury, including a stress-inducible CRISPR activation extension.",
+    "plain": "Most gene therapies keep producing their therapeutic protein at a fixed level all the time, whether or not the tissue needs it. This paper builds a gene therapy that switches on only when cells experience stress, using a natural cellular stress-sensing switch. In mice with crushed optic nerves, the shortened switch versions protected nerve cells, with the best version (355 base pairs long) still working at least three months after injury.",
+    "why": "Making a therapy respond to the tissue's own distress signals, rather than running constantly, could reduce unneeded dosing of gene products and suit conditions that change over time. The text reports only mouse models of optic nerve injury, so its relevance to human disease is untested here; the authors describe broader potential but this is not established by the text.",
+    "background": "- Gene therapy: delivering DNA into cells so they produce a useful protein.\n- Promoter: a DNA segment that controls how strongly a gene is switched on.\n- Constitutive expression: a gene that runs at a steady level all the time.\n- Unfolded protein response (UPR): a cell's internal alarm system, triggered when misfolded proteins build up in the endoplasmic reticulum (a cell compartment that makes proteins).\n- CHOP: a stress-linked gene whose promoter is activated by ER stress.\n- Truncation and amplification: shortening a DNA switch and adding copies of its key binding sites to strengthen it.\n- Optic nerve crush: a standard mouse model of traumatic injury to the nerve connecting the eye to the brain.\n- CRISPR activation: using a modified CRISPR system to turn genes on rather than cut DNA; hyperdCas12a is a specific engineered version.\n- Neuroprotection: keeping nerve cells alive after injury.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Conventional gene therapies rely on constitutive transgene expression, limiting their ability to adapt to dynamic disease states. Here, we develop a sense-and-respond gene therapy platform that harnesses the unfolded protein response (UPR) to couple therapeutic gene expression to endogenous cellular stress. Using the ER stress-responsive CHOP promoter, we achieve relatively quiescent basal expression but robust injury-induced transgene expression in vivo. Rational promoter engineering through systematic truncation, amplification of stress-responsive elements, and removal of an inhibitory upstream open reading frame yields compact synthetic CHOP promoters (synCHOP) with enhanced injury-inducible activity. SynCHOP-driven neuroprotection is demonstrated in two mouse models of traumatic optic neuropathy, with the 355-bp synCHOP-E1 variant sustaining therapeutic efficacy for at least three months following optic nerve crush. We extend this platform to stress-inducible CRISPR activation using hyperdCas12a. Together, these findings establish a modular framework for autonomous, disease-responsive gene therapies with potential applicability across disorders associated with UPR dysregulation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.769756",
+   "title": "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.769756v1",
+   "authors": [
+    "Kolcak, O. F.",
+    "Ashley, B.",
+    "Erol, I.",
+    "Kurt, I. C.",
+    "Kocyigit, M. T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.769756 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A family-specific protein language model, fine-tuned on about 47,000 putative PETase-family sequences, generated new PET hydrolase candidates, and one computationally generated enzyme (PETase B8) was shown experimentally to degrade polymeric PET at roughly wild-type IsPETase levels.",
+    "plain": "Plastic bottles are made from a material called PET, and some enzymes can break it down. This paper describes using an AI text-style model, trained on known plastic-eating enzyme sequences, to invent new enzyme sequences. Of the candidates the team selected and tested in the lab, one new enzyme could break down PET plastic, performing about as well as a known natural enzyme, though not as well as heavily engineered versions.",
+    "why": "Finding more plastic-degrading enzymes is a goal in plastic recycling, and this shows that AI-generated sequences can sometimes work, not just look plausible. The result is modest: one working enzyme that is weaker than engineered benchmarks, so it is best read as a proof of concept and a possible starting point for further engineering.",
+    "background": "- PET (polyethylene terephthalate) is the plastic used in many drink bottles and textiles.\n- PET hydrolases (PETases) are enzymes that cut PET into smaller molecules.\n- IsPETase is a well-studied natural PET-degrading enzyme used as a reference point.\n- Protein language models are AI models trained on protein sequences (strings of amino acid letters), analogous to text models trained on words; they can generate new sequences.\n- Fine-tuning means further training a general model on a narrow dataset, here PETase-family sequences.\n- Profile hidden Markov model (HMM) searches are statistical sequence-matching tools used to collect related sequences.\n- The text gives limited detail on testing conditions and the number of candidates tested.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The discovery and engineering of polyethylene terephthalate (PET)-degrading enzymes are constrained by the limited diversity of experimentally characterized PET hydrolases and the vast protein sequence space available for exploration. Here, we present a family-specific protein language model (PLM) framework for generating novel PET hydrolase sequences. We curate a dataset of 47,387 putative PETase-family sequences through profile hidden Markov model searches against CureCraft Atlas v1 and use these sequences to fine-tune the 151-million-parameter ProGen2-small model. A multi-stage computational filtering strategy prioritizes generated candidates for experimental characterization. Experimental characterization identifies a sequence-distinct, computationally generated enzyme capable of hydrolyzing polymeric PET, with activity comparable to wild-type IsPETase under the tested conditions, although lower than that of established engineered PET hydrolases. These findings demonstrate the potential of family-specific generative modeling to produce functional PET-degrading enzymes beyond naturally occurring sequences. Our framework thus offers a complementary strategy for exploring PET hydrolase sequence diversity, with PETase B8 providing an experimentally validated starting point for further enzyme engineering and optimization.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.30.770293",
    "title": "Generalizable biosensor design using multidrug regulators as versatile scaffolds",
@@ -17,12 +92,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper characterizes two bacterial multidrug regulators, RamR and MtrR, as broadly binding, evolvable scaffolds for small-molecule biosensors, profiling responses to over 3,000 drugs and benchmarking computational prediction methods.",
-    "plain": "Biosensors are engineered proteins that switch on a measurable signal when they meet a specific small molecule, such as a drug. Building a new one usually takes long rounds of laboratory evolution, and each one is tailored to a single target. This paper studies two bacterial proteins that already bind many different drugs, and uses them as starting points that can be adjusted to detect a wider range of molecules, including specific mirror-image forms (enantiomers) of chiral drugs.",
-    "why": "The approach aims to cut the time and effort needed to make biosensors for new chemicals, which matters for drug screening and synthetic biology tools. The text reports a single evolution round producing improved sensors for many targets, but whether this generalizes beyond these two proteins and these compounds is not yet shown.",
+    "ai": true,
     "background": "- Biosensor: a protein or cell system that produces a signal (often light or a fluorescent readout) when it binds a target molecule.\n- Transcription regulator: a protein that binds DNA to switch genes on or off; here, binding a drug changes its grip on DNA.\n- Multidrug regulator: a bacterial protein that naturally binds many structurally different compounds, which makes it a flexible starting point.\n- Directed evolution: repeatedly mutating a protein and selecting variants with the desired behavior.\n- Chiral molecule and enantiomer: molecules that exist as mirror-image pairs; enantioselective sensors respond to only one or to one form more strongly.\n- Fingerprint and embedding: numerical encodings of a molecule's structure used by computer models to compare compounds.\n- Co-folding: computational prediction of how a protein and a small molecule fold together.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper characterizes two bacterial multidrug regulators, RamR and MtrR, as broadly binding, evolvable scaffolds for small-molecule biosensors, profiling responses to over 3,000 drugs and benchmarking computational prediction methods.",
+    "plain": "Biosensors are engineered proteins that switch on a measurable signal when they meet a specific small molecule, such as a drug. Building a new one usually takes long rounds of laboratory evolution, and each one is tailored to a single target. This paper studies two bacterial proteins that already bind many different drugs, and uses them as starting points that can be adjusted to detect a wider range of molecules, including specific mirror-image forms (enantiomers) of chiral drugs.",
+    "why": "The approach aims to cut the time and effort needed to make biosensors for new chemicals, which matters for drug screening and synthetic biology tools. The text reports a single evolution round producing improved sensors for many targets, but whether this generalizes beyond these two proteins and these compounds is not yet shown."
    },
    "abstract": "Genetically encoded small-molecule biosensors underpin a wide range of synthetic biology applications. Their applications are limited by the time required for typical evolution campaigns and the lack of generalizability to other chemical targets. Here we characterize two bacterial multidrug regulators, RamR and MtrR, as broadly binding and evolvable biosensor scaffolds. We profiled their response to over 3,000 diverse pharmaceuticals, defining the chemical landscape accessible to each protein. Using this dataset, we benchmarked four classes of computational approaches for predicting compound response from chemical structure: structure-based co-folding, similarity in fingerprint and learned-embedding space, classical supervised learning, and a deep learning model. To map the mutational space available for engineering, we assessed over 10 binding-pocket variants for each regulator and identified the substitutions that disrupt DNA binding. A single round of evolution identified biosensors that improved in sensitivity and/or selectivity for 13 chiral drug targets from RamR, and 8 steroid targets and 1 chiral drug target from MtrR. From RamR, we identified enantioselective biosensors for both enantiomers of praziquantel, bupivacaine, ketamine, and vesamicol and enantioselective sensors for only one enantiomer of citalopram, omeprazole, and tomoxetine. From MtrR, improvements were concentrated in sensitivity towards steroids, with improved variants for formestane, androstenedione, exemestane, boldione, ethinyl estradiol, 16-epiestriol, estradiol, estriol, and an enantioselective biosensor for R-Bay-K-8644. Our methods present RamR and MtrR as two complementary scaffolds for biosensor engineering and establish a route towards a broader panel of promiscuous, highly evolvable scaffolds for chemical-agnostic biosensor design.",
    "source": "biorxiv"
@@ -46,12 +121,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A computational pipeline using protein language models and structure-based methods predicts methionine-to-other substitutions that keep proteins active, enabling compact multi-gene expression circuits in mammalian cells via leaky ribosomal scanning.",
-    "plain": "Cells often read a gene's message and start building a protein at the first start signal, so genes placed together on one message need internal \"start\" amino acids (methionines) removed to work properly. This paper describes a computer method that suggests which methionines can be swapped for other amino acids without breaking the protein, avoiding slow lab screening of many mutant versions. The authors used it to make working versions of a luciferase enzyme and five gas-vesicle proteins, and used them to build gene circuits that produced gas vesicles with about ten times the acoustic contrast of previously reported systems.</plain>\n<parameter name=\"why\">Being able to edit proteins to remove problem amino acids without trial-and-error could make it easier to pack several genes into one compact unit for mammalian synthetic biology. The text reports the order-of-magnitude gain in acoustic contrast for gas vesicles, but it does not say how this would transfer to other proteins or applications.",
-    "why": "",
+    "ai": true,
     "background": "- Ribosome: the cell's machinery that reads messenger RNA and builds proteins.\n- Ribosomal scanning: the ribosome starts at the first start signal it finds; \"leaky\" scanning means some ribosomes skip it and start at later ones, letting one message make several proteins.\n- Polycistronic circuit: a single genetic unit carrying several genes that are expressed together.\n- Methionine: an amino acid that serves as the standard protein start signal; internal copies can cause unwanted extra starts.\n- Protein language model: a machine-learning model trained on protein sequences that scores how plausible a sequence change is, without task-specific training (\"zero-shot\").\n- Gas vesicles: gas-filled protein shells that make cells visible to ultrasound; acoustic contrast is how strongly they show up in ultrasound imaging.\n- Renilla luciferase: a light-producing enzyme often used as a reporter of gene activity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A computational pipeline using protein language models and structure-based methods predicts methionine-to-other substitutions that keep proteins active, enabling compact multi-gene expression circuits in mammalian cells via leaky ribosomal scanning.",
+    "plain": "Cells often read a gene's message and start building a protein at the first start signal, so genes placed together on one message need internal \"start\" amino acids (methionines) removed to work properly. This paper describes a computer method that suggests which methionines can be swapped for other amino acids without breaking the protein, avoiding slow lab screening of many mutant versions. The authors used it to make working versions of a luciferase enzyme and five gas-vesicle proteins, and used them to build gene circuits that produced gas vesicles with about ten times the acoustic contrast of previously reported systems.</plain>\n<parameter name=\"why\">Being able to edit proteins to remove problem amino acids without trial-and-error could make it easier to pack several genes into one compact unit for mammalian synthetic biology. The text reports the order-of-magnitude gain in acoustic contrast for gas vesicles, but it does not say how this would transfer to other proteins or applications.",
+    "why": ""
    },
    "abstract": "Leaky ribosomal scanning (LRS) offers a tunable and compact framework for expressing multi-gene constructs in mammalian cells. Yet the modularity of genetic parts in LRS-based circuits is severely limited for proteins containing internal methionines. Removing such methionines typically requires time-consuming and costly screening of mutant libraries. Here, we introduce a computational pipeline for zero-shot methionine removal and demonstrate its ability to generate methionine-free proteins for tunable polycistronic expression. We implement and compare the effectiveness of several protein language models and structure-based methods to predict successful substitutions and then use our pipeline to generate active methionine-free mutants of Renilla Luciferase and five proteins required for the assembly of gas vesicles. We then use these methionine-less genetic parts to compose LRS-based polycistronic circuits for the expression of gas vesicles, achieving an order of magnitude improvement in acoustic contrast compared to previously reported systems. Our zero-shot mutagenesis pipeline facilitates the implementation of more complex synthetic biology in mammalian cells and provides a broader framework for replacing genetically or chemically undesirable amino acids in proteins while preserving their function.",
    "source": "biorxiv"

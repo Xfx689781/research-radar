@@ -1,7 +1,51 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05283",
+   "title": "Reconstructing the Milky Way's dark matter halo from local dark matter experiments",
+   "url": "https://arxiv.org/abs/2612.05283",
+   "authors": [
+    "Luis Noah Hilgenberg",
+    "Joerg Jaeckel",
+    "Rohan Kulkarni"
+   ],
+   "label": "arXiv:2612.05283v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper uses a local measurement of the dark matter velocity distribution at the Sun's position, as might come from wave-like dark matter detectors, to set up a boundary-value problem for the spherical, isotropic halo outside the Sun's orbit, and finds that several distributions admit more than one solution with positive enclosed mass.",
+    "plain": "Scientists looking for dark matter, the invisible substance thought to make up most of the mass of galaxies, may soon be able to measure how fast dark matter particles move near the Sun. This paper asks what that local measurement can tell us about the dark matter farther out in the Milky Way. The authors solve the underlying mathematical problem for several example speed patterns and find that some of them allow more than one possible outer structure, which differ in how much mass lies inside the Sun's orbit.",
+    "why": "If a local speed measurement can select among possible halo models, it would link lab-style detector results to the large-scale mass of our galaxy, which is otherwise hard to pin down. The text does not show how well this would work with real, noisy data; the authors say they do not aim for a fully realistic treatment and only briefly discuss measurement uncertainties.",
+    "background": "- Dark matter: unseen matter inferred from its gravitational effects; it is thought to form a large roughly spherical halo around the Milky Way.\n- Direct detection: experiments that try to catch dark matter particles hitting detectors on Earth.\n- Wave-like dark matter: a model in which dark matter behaves like a wave (e.g., an ultralight field) rather than as separate particles.\n- Velocity distribution: how many particles move at each speed and direction at a given place.\n- Isotropic, spherical, equilibrium halo: a simplifying model where the halo is round, looks the same in all directions, and is stable.\n- Escape speed: the speed above which a particle leaves the galaxy's gravitational pull.\n- Boundary-value problem: finding a solution to an equation that must satisfy conditions at its edges, here the local density, escape speed, and finite total mass.\n- Circular speed: the speed of a circular orbit at a given radius, which depends on the mass enclosed inside that radius.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Experiments aiming for the direct detection of wave-like dark matter often have the ability to measure the local (at the Sun's position in the Milky Way) dark matter velocity distribution within a relatively short amount of time. We ask what such a measurement implies for the halo outside the solar radius. For a spherical, isotropic halo in equilibrium, the density there depends only on the measured part of the distribution function. The outer halo therefore obeys a boundary-value problem set by that distribution, the local density and escape speed, and the requirement of finite total mass. We solve this problem for several example distributions. We find that depending on the distribution there is more than one solution with positive mass enclosed inside the Sun's orbit around the center of the Milky Way. The solutions differ in the size of the enclosed mass and therefore in the local circular speed around the Galactic center. A measurement of this speed can thus select a solution. While not aiming for a fully realistic treatment, we briefly discuss the influence of measurement uncertainties on the reconstruction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05577",
+   "title": "Cosmic birefringence from oscillating dark matter without washout",
+   "url": "https://arxiv.org/abs/2612.05577",
+   "authors": [
+    "Iman Motie"
+   ],
+   "label": "arXiv:2612.05577v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Proposes that isotropic CMB birefringence (a rotation of light's polarization by about 0.3 degrees) could come from the non-oscillating average of an oscillating dark-matter field squared, sourcing a light axion through a single CP-violating coupling, which the authors argue avoids the washout that plagues ordinary axion dark matter.</one_liner>\n<parameter name=\"plain\">Light from the early universe, the cosmic microwave background (CMB), appears to have its polarization slightly twisted, by about 0.3 degrees. Ordinary axion dark matter struggles to explain this because it wobbles so fast in the early universe that it scrambles the effect. This paper suggests a route around that problem: the average of the squared dark-matter field does not wobble, and it could drive a light particle that twists the light only when it counts.",
+    "plain": "",
+    "why": "If correct, it offers a way for a dark-matter field to explain the observed twist without the usual cancellation, and it makes a testable prediction: the reionization signal should be unrotated, which future LiteBIRD measurements could check. The text is a short abstract only, so the strength of the argument and the viability of the proposed window cannot be judged from it.</why>\n<parameter name=\"background\">- Birefringence: a material or field that rotates the polarization (orientation of the light's wave) of passing light.\n- CMB (cosmic microwave background): faint leftover light from about 380,000 years after the Big Bang; its polarization is measured to test new physics.\n- Recombination and last scattering: the period when the early universe became transparent, and the moment that light was last scattered on its way to us.\n- Axion: a hypothetical very light particle, a candidate for dark matter; CP violation is a asymmetry between matter and its mirror-image behavior.\n- Washout: averaging-out of a signal when a field oscillates rapidly, so its net effect cancels.\n- Reionization: the later epoch when starlight re-ionized gas in the universe.\n- LiteBIRD: a planned satellite mission to measure CMB polarization.\n- Ultralight mass: a particle mass so small that its wavelength is cosmically large.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A hint of isotropic CMB birefringence, $\\beta\\simeq0.3^\\circ$, is hard to attribute to axion dark matter: its oscillations during recombination wash out the polarization. We note that an oscillating dark-matter field $\\phi$ carries a non-oscillating quantity, $\\langle\\phi^2\\rangle=\\rhoDM/m^2$. If $\\phi^2$ sources a light axion through a single CP-violating coupling, the rotation is generated at last scattering with a washout below $\\beta^2\\approx3\\times10^{-5}$ and no variation of $\\alpha$. An ultralight-mass window remains open, and the reionization signal is unrotated, a calibration-insensitive test for LiteBIRD.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02636",
    "title": "Sterile neutrino dark matter and gravitational waves in a supercooled Universe",
@@ -15,12 +59,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A classically conformal U(1)_{B-L} extension of the Standard Model where the electroweak scale arises radiatively, producing a supercooled first-order phase transition, sterile neutrino dark matter via Z'-mediated freeze-in, and a gravitational wave background.",
-    "plain": "This paper proposes an extension of the known laws of particle physics in which the mass scale of the weak force is created by quantum corrections rather than put in by hand. In this picture the early universe cooled below the point where it should have changed phase and stayed in a \"supercooled\" state before a sudden transition. The authors study that transition and check whether the same model can produce the dark matter we observe, in the form of sterile neutrinos, and whether it leaves gravitational waves.",
-    "why": "It links three open questions in one framework: the origin of the electroweak scale, the nature of dark matter, and a possible gravitational wave signal from the early universe. The abstract says only a small part of the viable parameter space is within reach of future gravitational wave detectors, so the test is limited; whether the model is correct is not something this text can establish.",
+    "ai": true,
     "background": "- Standard Model: the current theory of known particles and forces; the electroweak scale sets the masses of the W and Z bosons.\n- Classical conformal symmetry: a scale-invariance property of the equations that forbids explicit mass terms at tree level, so masses must arise from quantum effects.\n- U(1)_{B-L}: an extra force tied to baryon minus lepton number; its breaking can give masses to new particles.\n- Sterile neutrino: a hypothetical neutrino that does not feel the weak force, and a candidate for dark matter.\n- Freeze-in: dark matter produced slowly from particle collisions in the hot plasma, rather than being in thermal equilibrium and then freezing out.\n- First-order phase transition: a sudden change of state, like water boiling, which can emit gravitational waves through bubble collisions and turbulence.\n- Supercooling: a system cooling past its transition temperature before changing phase.\n- Dimensional reduction: a technique for simplifying calculations of thermal effects at high temperature.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A classically conformal U(1)_{B-L} extension of the Standard Model where the electroweak scale arises radiatively, producing a supercooled first-order phase transition, sterile neutrino dark matter via Z'-mediated freeze-in, and a gravitational wave background.",
+    "plain": "This paper proposes an extension of the known laws of particle physics in which the mass scale of the weak force is created by quantum corrections rather than put in by hand. In this picture the early universe cooled below the point where it should have changed phase and stayed in a \"supercooled\" state before a sudden transition. The authors study that transition and check whether the same model can produce the dark matter we observe, in the form of sterile neutrinos, and whether it leaves gravitational waves.",
+    "why": "It links three open questions in one framework: the origin of the electroweak scale, the nature of dark matter, and a possible gravitational wave signal from the early universe. The abstract says only a small part of the viable parameter space is within reach of future gravitational wave detectors, so the test is limited; whether the model is correct is not something this text can establish."
    },
    "abstract": "We show that the classically conformal $U(1)_\\mathrm{B-L}$ extension of the Standard Model yields sterile neutrino dark matter together with a gravitational wave (GW) background. In the absence of tree-level mass terms, the electroweak scale is generated dynamically through radiative $U(1)_\\mathrm{B-L}$ symmetry breaking. This leads to a period of supercooling in the early Universe, which ends in a first-order phase transition. We study the phase transition dynamics employing next-to-leading order high-temperature dimensional reduction. For negligible active-sterile neutrino mixing, we compute the post-reheating freeze-in production of sterile neutrinos via $Z'$-mediated interactions with the primordial plasma. We determine the parameter space consistent with the observed dark matter relic abundance for different sterile neutrino masses. Only a small part of this region is within reach of future GW observatories.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Revisits a mechanism in which a pseudoscalar inflaton coupled to a vector boson via a Chern-Simons term produces dark matter during inflation, using alpha-attractor potentials and showing that production also continues after inflation ends.",
-    "plain": "This paper looks at a theory of how the invisible \"dark matter\" in the universe might have been made. The idea is that a field driving the very fast early expansion of the universe, called inflation, could have produced a new kind of particle, a vector boson, that now makes up dark matter. The authors find that this production is also sensitive to how the expansion rate and the field's motion change over time, and that it keeps happening after inflation ends.",
-    "why": "The text suggests that a dark matter candidate could be produced directly from the inflationary field, and that the allowed particle masses (from 0.1 eV to 0.1 GeV, for inflation scales of 10^10 to 10^13 GeV) are consistent with the cosmic microwave background measurements. Whether this is a realistic account of dark matter is not established by the text; it is a theoretical model without experimental tests described here.",
+    "ai": true,
     "background": "- Inflation: a brief, extremely rapid expansion of the early universe, driven by a field called the inflaton.\n- Dark matter: unseen matter that holds galaxies together and is inferred from gravity; its particle identity is unknown.\n- Vector boson: a force-carrying particle with a direction (spin-1), like a photon.\n- Pseudoscalar field: a spinless field that changes sign under a mirror-like symmetry.\n- Chern-Simons coupling: a specific type of interaction linking the inflaton to the vector field.\n- Tachyonic production: a instability in which a field's modes grow rapidly rather than oscillating, creating particles.\n- Transverse modes: the two perpendicular polarization directions of a vector field.\n- Alpha-attractor potentials: a family of inflation models whose predictions are favored by cosmic microwave background data.\n- Cosmic Microwave Background (CMB): leftover radiation from the early universe, whose measurements constrain inflation models.\n- Backreaction: the feedback of produced particles on the field driving inflation; the authors assume this is negligible.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Revisits a mechanism in which a pseudoscalar inflaton coupled to a vector boson via a Chern-Simons term produces dark matter during inflation, using alpha-attractor potentials and showing that production also continues after inflation ends.",
+    "plain": "This paper looks at a theory of how the invisible \"dark matter\" in the universe might have been made. The idea is that a field driving the very fast early expansion of the universe, called inflation, could have produced a new kind of particle, a vector boson, that now makes up dark matter. The authors find that this production is also sensitive to how the expansion rate and the field's motion change over time, and that it keeps happening after inflation ends.",
+    "why": "The text suggests that a dark matter candidate could be produced directly from the inflationary field, and that the allowed particle masses (from 0.1 eV to 0.1 GeV, for inflation scales of 10^10 to 10^13 GeV) are consistent with the cosmic microwave background measurements. Whether this is a realistic account of dark matter is not established by the text; it is a theoretical model without experimental tests described here."
    },
    "abstract": "In single field inflation, a pseudoscalar inflaton field can couple to a new vector gauge boson through the Chern-Simons coupling. This can lead to tachyonic production of one of the transverse modes of the vector field during inflation, and assuming that it is stable or long-lived enough, can make up the entirety of dark matter. We revisit the previous work by considering $\\alpha$-attractor inflationary potentials and show that the production of the vector field is sensitive to the evolution of Hubble scale as well as the evolution of the inflaton field velocity. We further show that the production continues after inflation, in particular, both transverse modes can experience tachyonic production during the oscillatory periods of the inflaton field after inflation. Considering the parameter space which reproduces the Cosmic Microwave Background observables and where backreaction of vector production on inflationary dynamics is negligible, we show that viable dark matter mass can range from 0.1 eV to 0.1 GeV for inflationary Hubble scale of $10^{10}$ GeV to $10^{13}$ GeV.",
    "source": "arxiv"

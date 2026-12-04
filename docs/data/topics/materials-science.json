@@ -1,7 +1,65 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05818",
+   "title": "Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy",
+   "url": "https://arxiv.org/abs/2612.05818",
+   "authors": [
+    "Olle Heinonen",
+    "Intuon Chatratin",
+    "Sabrine Hachmioune",
+    "Timothy J. Klemmer",
+    "Aneesh Venugopal",
+    "Volker Blum",
+    "Xingtao He"
+   ],
+   "label": "arXiv:2612.05818v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "First-principles density functional theory study of how dilute interstitial B, C, N, and O defects in L1₀ FePt alter local structure, Fe magnetic moments, and magnetocrystalline anisotropy energy (MAE).",
+    "plain": "This paper looks at tiny flaws in a magnetic alloy called FePt, made of iron and platinum atoms. The authors used computer simulations of quantum-level physics to check how small amounts of extra light atoms (boron, carbon, nitrogen, or oxygen) squeezed between the regular atoms change the alloy's magnetism. They report that these impurities can noticeably change how strongly the material prefers to point its magnetism in one direction.",
+    "why": "The direction-preferring strength (anisotropy) is tied to how well recording media keep stored bits stable against heat, so even small impurity levels may matter for such devices. The text only covers simulations in the dilute limit, so how far these results carry over to real, manufactured materials is not established here.",
+    "background": "- L1₀ FePt: an ordered iron-platinum alloy with a layered crystal arrangement that has strong magnetic anisotropy.\n- Magnetic anisotropy energy (MAE): the energy cost of turning a material's magnetization away from its easy direction; higher values help stored magnetic information resist heat-driven flipping.\n- Granular recording medium: a thin film of tiny magnetic grains used to store data in hard drives.\n- Point defect / interstitial: a single atom out of place, sitting in a gap between the regular lattice atoms.\n- Density functional theory (DFT): a quantum-mechanical computer method for predicting material properties from first principles.\n- Spin-orbit coupling: an interaction linking electron spin to its orbital motion, which underlies anisotropy.\n- \"Dilute limit\": the case where defects are rare enough that they do not interact with each other.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We use first-principles density functional theory calculations to study the effect of defects on structure and magnetic moments and magnetic anisotropy energy (MAE) in L1$_0$ FePt in the dilute limit. We find that interstitial B, C, N, and O defects have large effects on the MAE that stem from rather long-range spin density perturbations about the defect. Spin-orbit coupling also introduces a slight canting in Fe moments in the second shell about the interstitial defect. Our results affirm that small densities of interstitial defects in technological applications of L1$_0$ FePt, such as granular recording medium in magnetic recording, can have large effects on the magnetocrystalline anisotropy energy that is crucial to thermal stability of the recorded information.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05270",
+   "title": "Fabrication of NbTiN Thin Films by DC Magnetron Sputtering: Influence of Deposition Pressure on Microstructure, Defects, and Superconductivity",
+   "url": "https://arxiv.org/abs/2612.05270",
+   "authors": [
+    "Bharath Reddy Lakki Reddy Venkata",
+    "Aleksandr Zubtsovskii",
+    "Sebastian Klug",
+    "Maciej Oskar Liedke",
+    "Eric Hirschmann",
+    "Andreas Wagner",
+    "Maik Butterling",
+    "Matteo Lazzari",
+    "Dorothea Fonnesu",
+    "Cristian Pira",
+    "Xin Jiang"
+   ],
+   "label": "arXiv:2612.05270v1",
+   "primary_category": "cond-mat.supr-con",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Reactive DC magnetron sputtering of NbTiN films at varied argon/nitrogen deposition pressures shows that higher pressure shifts texture from (200) to (111), increases positron-probed vacancy-type defects, and lowers the superconducting transition temperature Tc.",
+    "plain": "This paper looks at how the pressure inside the chamber used to coat thin films of a superconducting alloy (niobium titanium nitride) affects the tiny defects in the film and how well it superconducts. The researchers grew films at several pressures, kept everything else the same, and used positron-based measurements to look at the empty spaces (vacancies) in the material. They found that higher pressure made the film's structure more columnar, shifted its crystal orientation, increased the defect signal, and lowered the temperature at which the film becomes superconducting.",
+    "why": "Thin superconducting films like NbTiN are used in electronics and quantum devices, so knowing how deposition conditions set their defects and performance is practically useful. The text reports a link between a defect measure and Tc and says this correlation holds across different sputtering processes, but the summary gives no device-level testing, so its wider significance is still to be shown.",
+    "background": "- NbTiN is a superconducting material: it carries electric current with zero resistance below a critical temperature (Tc).\n- DC magnetron sputtering: a coating method in which atoms knocked off a metal target by plasma settle onto a surface to form a thin film; deposition pressure is the gas pressure during this process.\n- Thin-film texture/orientation: the preferred direction in which the tiny crystal grains line up (here (200) or (111)).\n- Columnar structure: grains grown as tall columns, as opposed to a compact, densely packed film.\n- Positron annihilation lifetime spectroscopy (PALS) and Doppler broadening spectroscopy (DBS): methods that fire positrons (antimatter electrons) into a material; how long they live or how their annihilation signal spreads reveals empty atomic-scale spaces (vacancy-type defects).\n- S-parameter: a number from Doppler broadening that rises with more vacancy-type defects.\n- Inverse relationship: as defects increase, Tc decreases.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "NbTiN thin films were deposited by reactive direct current magnetron sputtering (DCMS) at different deposition pressures while keeping the other process parameters constant. Increasing the deposition pressure changed the film morphology from compact, closely packed columns to a more pronounced columnar structure and caused a texture transition from a dominant (200) to (111) orientation. Positron annihilation lifetime spectroscopy (PALS) and Doppler broadening spectroscopy (DBS) revealed that both the average positron lifetime ({\\tau}av) and S-parameter increase with deposition pressure, indicating the formation of larger or possibly more concentrated vacancy-type defects, which may include defects associated with grain boundaries and their intersections. This defect evolution correlates with a decrease in the superconducting transition temperature (Tc), confirming an inverse relationship between vacancy-type defects and superconducting performance in DCMS-grown NbTiN films. These results show that the correlation between defects ({\\tau}av) and Tc is reproducible across different sputtering processes and highlight the importance of defect control for superconducting and quantum-device applications.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02669",
    "title": "Strain susceptibility of vanadium in silicon carbide",
@@ -22,12 +80,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Experimental study applying controlled variable strain to substitutional V4+ spin defects in 4H and 6H silicon carbide, measuring orbital energy shifts, altered selection rules, and large strain-orbit and inferred spin-strain couplings in line with recent theory.",
-    "plain": "This paper looks at a tiny defect in a silicon crystal-like material (silicon carbide) where a vanadium atom replaces a silicon atom. The defect could be used as a light-and-spin link for quantum communication devices. The researchers squeezed the crystal in controlled amounts and watched how the defect's energy levels and light-absorption rules changed.",
-    "why": "The defect's response to strain is large, which the authors suggest could both correct unwanted stress in devices and be used as a tuning knob. Its links to microwave-frequency vibrations (phonons) and quantum networking are the stated motivation, though the text does not show a working device.",
+    "ai": true,
     "background": "- Silicon carbide (SiC): a hard semiconductor crystal with several stacking forms; 4H and 6H are two of them.\n- Spin defect: an atomic-scale flaw in a crystal whose electron spin can store quantum information and emit light.\n- V4+ substitutional defect: a vanadium atom sitting on a regular lattice site, carrying a specific electric charge state.\n- Telecom wavelength: infrared light used in fiber-optic networks, where signal loss is low.\n- Strain: physical stretching or squeezing of the crystal lattice.\n- Strain-orbit / spin-strain coupling: how strongly strain shifts the electron's orbital energy levels and its spin energy levels; reported in units of frequency per unit strain (PHz and THz).\n- Selection rules: rules governing which light transitions an atom can make.\n- Phonon: a quantum of lattice vibration; microwave-frequency phonons are used to couple to spins.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Experimental study applying controlled variable strain to substitutional V4+ spin defects in 4H and 6H silicon carbide, measuring orbital energy shifts, altered selection rules, and large strain-orbit and inferred spin-strain couplings in line with recent theory.",
+    "plain": "This paper looks at a tiny defect in a silicon crystal-like material (silicon carbide) where a vanadium atom replaces a silicon atom. The defect could be used as a light-and-spin link for quantum communication devices. The researchers squeezed the crystal in controlled amounts and watched how the defect's energy levels and light-absorption rules changed.",
+    "why": "The defect's response to strain is large, which the authors suggest could both correct unwanted stress in devices and be used as a tuning knob. Its links to microwave-frequency vibrations (phonons) and quantum networking are the stated motivation, though the text does not show a working device."
    },
    "abstract": "The substitutional vanadium (V4+) defect in silicon carbide has recently attracted significant attention as a promising spin-photon interface for quantum networking due to its bright telecom wavelength emission and long-lived spin states. Understanding this defect's response to strain is crucial to enable effective use in quantum technologies, both to compensate for the effects of residual strain and as a mechanism to modify spin and optical properties. Here, we apply controlled, variable strain to V4+ defects in 4H and 6H silicon carbide and observe orbital energy shifts and modified selection rules in agreement with recent theoretical predictions. We quantify these effects and find that multiple inequivalent lattice sites of V4+:SiC possess large strain-orbit couplings in the range of 1-3 PHz/strain. Furthermore, analysis of the ground state Hamiltonian indicates these large strain-orbit couplings will likely produce spin-strain couplings on the order of 100 THz/strain, comparable with the highest previously known strain susceptibilities for any optically active spin defect, and 3-4 orders of magnitude stronger than previously studied defects in silicon carbide. Spin-strain couplings of this magnitude indicate that V4+:SiC is a strong candidate for implementing efficient, coherent coupling between optically active spin defects and microwave frequency phonons.",
    "source": "arxiv"
@@ -45,12 +103,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A computational study predicts LiPNOF, a mixed-anion Li-P-N-O-F compound, as a dynamically and thermodynamically stable noncentrosymmetric crystal with a 7.0 eV indirect HSE06 gap, SHG coefficient |d33| of 1.61-1.66 pm/V (about three times KDP in the same scheme), and birefringence of 0.105 at 1064 nm, positioning it on a three-objective Pareto front for deep-UV nonlinear optics.",
-    "plain": "This paper is about a new material that has not been made yet, predicted entirely by computer. The authors used software that searches for likely crystal arrangements of lithium, phosphorus, nitrogen, oxygen and fluorine, then calculated how the predicted crystal would handle light. They report that it could convert light to much shorter wavelengths in the deep ultraviolet, roughly 189.5 nm, which is a range useful for some lasers and optical devices.",
-    "why": "Materials that can shift laser light into the deep ultraviolet are scarce and hard to make, so a stable candidate with good predicted properties is worth noting. The results are only calculated, though, and the paper itself says the compound is predicted, not synthesized, so practical value remains unproven.",
+    "ai": true,
     "background": "- Nonlinear optical (NLO) material: a crystal that changes the color of laser light passing through it, for example doubling its frequency.\n- Second-harmonic generation (SHG): halving the wavelength of light; the d33 coefficient measures how strongly a crystal does this.\n- Deep ultraviolet (DUV): short-wavelength light, below about 200 nm; the band-gap cutoff of 177 nm indicates how short a wavelength the crystal can transmit.\n- Band gap: the energy needed to excite electrons in a material; a large gap means the crystal is transparent to UV light.\n- Birefringence: the difference in refractive index for different light polarizations, needed for phase matching.\n- Noncentrosymmetric: a crystal lacking inversion symmetry, a requirement for SHG.\n- KDP (potassium dihydrogen phosphate): a standard reference NLO crystal used for comparison.\n- Pareto front: the set of designs where improving one property necessarily worsens another.\n- First-principles calculation: quantum-mechanics-based computation with no fitted experimental inputs.\n- Dynamically and thermodynamically stable: predicted to hold together against small vibrations and to be the lowest-energy arrangement, respectively.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A computational study predicts LiPNOF, a mixed-anion Li-P-N-O-F compound, as a dynamically and thermodynamically stable noncentrosymmetric crystal with a 7.0 eV indirect HSE06 gap, SHG coefficient |d33| of 1.61-1.66 pm/V (about three times KDP in the same scheme), and birefringence of 0.105 at 1064 nm, positioning it on a three-objective Pareto front for deep-UV nonlinear optics.",
+    "plain": "This paper is about a new material that has not been made yet, predicted entirely by computer. The authors used software that searches for likely crystal arrangements of lithium, phosphorus, nitrogen, oxygen and fluorine, then calculated how the predicted crystal would handle light. They report that it could convert light to much shorter wavelengths in the deep ultraviolet, roughly 189.5 nm, which is a range useful for some lasers and optical devices.",
+    "why": "Materials that can shift laser light into the deep ultraviolet are scarce and hard to make, so a stable candidate with good predicted properties is worth noting. The results are only calculated, though, and the paper itself says the compound is predicted, not synthesized, so practical value remains unproven."
    },
    "abstract": "We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-anion compound that is predicted to be dynamically and thermodynamically stable and to exhibit promising NLO properties. LiPNOF crystallizes in the noncentrosymmetric monoclinic space group Cc (No. 9) and forms a three-dimensional framework of PN$_2$OF and LiO$_2$FN tetrahedra that share anions and alternate throughout the structure. HSE06 calculations yield an indirect band gap of 7.0 eV and a nearly equal direct gap, corresponding to a band-gap-derived cutoff wavelength of approximately 177 nm. The largest second-harmonic generation coefficient, $|d_{33}|$ = 1.61-1.66 pm V$^{-1}$, is about three times the value obtained for KDP within the same computational scheme, and the maximum birefringence reaches $\\Delta n$ = 0.105 at 1064 nm. The calculated refractive-index dispersion further indicates that phase matching is possible at a fundamental wavelength of 378.9 nm, corresponding to second-harmonic generation at 189.5 nm in the DUV region. Relative to a broad NLO dataset, LiPNOF lies on the three-dimensional Pareto front of cutoff edge, birefringence, and SHG coefficient --- three mutually competing figures of merit, so that no compound in the dataset is simultaneously better in all of them, and data-driven models predict it to be synthesizable. These results indicate that phosphorus-centered P-N-O-F units may serve as building blocks for Be-free non-$\\pi$-conjugated DUV NLO materials.",
    "source": "arxiv"

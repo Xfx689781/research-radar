@@ -1,7 +1,50 @@
 {
  "slug": "quantum",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06245",
+   "title": "Interpretability in Quantum Machine Learning",
+   "url": "https://arxiv.org/abs/2612.06245",
+   "authors": [
+    "Michael Montgomery",
+    "Sonika Johri"
+   ],
+   "label": "arXiv:2612.06245v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper builds circuits that perform Fourier sampling on approximate quantum classifiers for binary-encoded data, derives how the bias and variance of the sampling probabilities depend on feature-register dimension and classifier indecisiveness under a gauge-invariance assumption, and tests this assumption numerically on gene expression models with up to 14 qubits.",
+    "plain": "Machine learning models can predict well but are often hard to explain. This paper looks at quantum machine learning models, which are trained quantum circuits used as classifiers, and asks whether their internal patterns can be read out in a structured way. The authors build circuits that extract these patterns and show, under a stated assumption, how much their readings should vary between separate training runs; they then check that assumption on gene expression models with up to 14 qubits.",
+    "why": "Interpretability is a major concern for predictive models in science, and the text claims these quantum models can be both predictive and interpretable, which could matter for data-driven discovery. The result depends on a gauge-invariance assumption that the authors test only numerically on a limited set of models, so its general reach is not established by the text.",
+    "background": "- Quantum classifier: a parameterized quantum circuit trained to assign inputs to classes.\n- Qubit: the basic unit of quantum information; 14 qubits is a small-scale experiment.\n- Binary strings: data encoded as sequences of 0s and 1s.\n- Fourier sampling: measuring a function's frequency-like components, here used to probe which input patterns the classifier relies on.\n- Hilbert space dimension: the size of the quantum state space, roughly how many distinct configurations the circuit's register can hold.\n- Gauge invariance: the idea that certain changes of representation in the trained unitaries (the quantum operations) do not affect the observable quantities.\n- Variance and bias across training runs: how much the readouts fluctuate between independent trainings and how far they sit from an expected value.\n- Gene expression data: measurements of how strongly genes are active, used here as a real-world dataset.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where both the input and the output are encoded as binary strings. Under a gauge invariance assumption on the distribution of trained unitaries, we show that the bias and variance of Fourier sampling probabilities across independent training runs are governed by the Hilbert space dimension of the feature register and the indecisiveness of the classifier. We then devise and efficient numerical test to check for consistency with the gauge invariance assumption and apply it to several models trained with the Red Cedar quantum machine learning framework on gene expression data using up to 14 qubits. The models satisfy interpretability alongside prediction, thereby expanding the potential uses of quantum computers in data-driven discovery.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06131",
+   "title": "Constructive examples of superadditivity of classical communication via quantum error correcting codes",
+   "url": "https://arxiv.org/abs/2612.06131",
+   "authors": [
+    "Peixue Wu"
+   ],
+   "label": "arXiv:2612.06131v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper gives a deterministic superadditivity example for classical communication over a quantum channel, built from a quantum error-correcting stabilizer code on 50 qubits with five checks and 2^17 unitary errors, where the minimum output entropy fails to be additive under a stated code-rate versus correctability inequality.",
+    "plain": "The paper asks whether sending entangled quantum states through a noisy quantum channel can carry more classical information than sending unentangled ones, which would be a surprising effect. Earlier examples showing this needed enormous systems, so they were hard to pin down concretely. The authors build a new example from quantum error-correcting codes on a 50-qubit system, which is much smaller than the previous known cases.",
+    "why": "Superadditivity of classical capacity is a known open-style question in quantum information theory, and a concrete small example makes the effect checkable and easier to study. The text does not claim wider practical consequences, and its relevance beyond this theoretical question is not stated.",
+    "background": "- Quantum channel: a noisy process that transmits quantum systems (qubits).\n- Qubit: the quantum analogue of a bit, which can be in superpositions and entangled with other qubits.\n- Classical communication rate: how many bits per use of the channel can be reliably sent.\n- Superadditivity: combining channel uses with entangled inputs gives more than the sum of separate uses.\n- Minimum output entropy: a measure of how much randomness the channel output is guaranteed to have; its additivity is tied to capacity.\n- Quantum error correction and stabilizer codes: methods that encode information redundantly so errors can be detected and undone.\n- Quantum Hamming bound: a limit on how densely errors can be packed into a code, used here as a benchmark for code rate.\n- Unitary error: a reversible disturbance to a quantum state, such as a rotation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Entangled inputs can increase the rate of classical communication over a quantum channel, but the deterministic examples known so far require enormous systems. We propose a new construction based on quantum error correction codes. The input is tested via a quantum code, sent through a mixture of unitary errors, and replaced by the maximally mixed state if the test fails. The minimum output entropy of this channel is not additive when the errors are approximately distinguishable on every codeword and the rate of the code is far beyond the quantum Hamming bound, and we express this balance relation by an inequality involving code rate and correctability. As an example, we present a stabilizer code with five checks on 50 qubits and $2^{17}$ deterministic unitary errors that satisfy this inequality, thereby establishing a deterministic construction on a 50-qubit system, significantly improving the previously established system size.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02966",
    "title": "Decoherence-resilient distributed quantum sensing beyond the standard quantum limit",
@@ -20,12 +63,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes and experimentally tests a distributed quantum sensing protocol that uses local Hadamard operations on a four-photon GHZ state to keep a sensing advantage over the standard quantum limit under dephasing, demonstrated over 7 km of optical fiber.",
-    "plain": "Several sensors spread across different locations can work together to measure a shared quantity, such as the average of four phases, more precisely by sharing entangled light. Real environments add noise that erases this advantage and can make the quantum approach worse than ordinary classical measurement. The authors show that a simple local operation at each node keeps a measurable gain: the reported enhancement over the classical limit is about 1.7 to 3.0 dB in their setup.",
-    "why": "Noise is the main obstacle to practical quantum sensor networks, so a protocol that keeps an advantage under dephasing is relevant to that goal. The text reports a laboratory demonstration with specific entangled resources; it does not show how well the approach would scale to more nodes or other noise types.",
+    "ai": true,
     "background": "- Standard quantum limit (SQL): the best precision achievable with unentangled, classical-style measurements; going beyond it requires entanglement.\n- Entanglement: a shared quantum correlation among particles, here photons.\n- GHZ state: a specific multi-particle entangled state in which all particles are correlated together.\n- Dephasing: noise that scrambles the phase relationship between parts of a quantum state, eroding entanglement's advantage.\n- Local Hadamard operation: a single-particle quantum gate applied at each node, without communication of the quantum state between nodes.\n- Decibel (dB): a logarithmic ratio; 3 dB is roughly a factor of two in sensitivity-related power ratio, so the gains reported are modest but measurable.\n- Photonic experiment: uses single photons travelling through optical fiber as the carriers of the quantum information.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes and experimentally tests a distributed quantum sensing protocol that uses local Hadamard operations on a four-photon GHZ state to keep a sensing advantage over the standard quantum limit under dephasing, demonstrated over 7 km of optical fiber.",
+    "plain": "Several sensors spread across different locations can work together to measure a shared quantity, such as the average of four phases, more precisely by sharing entangled light. Real environments add noise that erases this advantage and can make the quantum approach worse than ordinary classical measurement. The authors show that a simple local operation at each node keeps a measurable gain: the reported enhancement over the classical limit is about 1.7 to 3.0 dB in their setup.",
+    "why": "Noise is the main obstacle to practical quantum sensor networks, so a protocol that keeps an advantage under dephasing is relevant to that goal. The text reports a laboratory demonstration with specific entangled resources; it does not show how well the approach would scale to more nodes or other noise types."
    },
    "abstract": "Distributed quantum sensing exploits entangled states to estimate global functions of physical quantities with enhanced sensitivity beyond the standard quantum limit (SQL). In practice, however, unavoidable decoherence degrades quantum coherence and can lead to sensitivities lower than those of classical strategies. Here, we propose and experimentally demonstrate a noise-robust distributed quantum sensing protocol that employs local unitary operations to maintain enhancement beyond the SQL under dephasing. Using a four-photon Greenberger--Horne--Zeilinger state with the local Hadamard operations, we estimate the average of four phases distributed across four nodes via 7 km of optical fiber in a dephasing environment and observe enhancements from $1.72\\pm0.29$ dB to $3.01\\pm0.17$ dB over the SQL. Our results establish a practical route to decoherence-resilient quantum sensor networks with currently available entangled resources.",
    "source": "arxiv"
@@ -43,12 +86,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes a quantum kernel classifier with circuit depth and regularization chosen by cross-validation, then optimizes the circuit parameters, and reports test balanced accuracy on five small real-world datasets against classical baselines.",
-    "plain": "Researchers tested a machine learning method that runs part of its calculation on a quantum computer, aimed at cases where only a small amount of labeled data is available. They built a quantum-based classifier that learns how to sort examples into categories, and compared its accuracy with standard non-quantum methods on five small datasets. The authors report that tuning the quantum circuit itself was the step that mattered most for accuracy.",
-    "why": "Small-data classification is a common practical problem, so a quantum method that beats classical baselines there would be of interest. The text reports wins in most comparisons, but it covers only five datasets and small test sets, so the result is best read as preliminary evidence rather than a general advantage.",
+    "ai": true,
     "background": "- Classifier: a method that assigns inputs to categories after learning from labeled examples.\n- Kernel method: a technique that compares pairs of examples through a similarity score, here computed by a quantum circuit.\n- Quantum circuit: a sequence of operations on quantum bits; \"layers\" are repeated blocks of these operations, and more layers means a more complex circuit.\n- Cross-validation: splitting training data into parts to pick settings without peeking at the test data.\n- Regularization parameter: a setting that controls how much a model is allowed to fit the training data, which helps avoid overfitting.\n- Balanced accuracy: an accuracy score that averages performance across categories, so a majority class does not dominate.\n- Train-test split: dividing data into a portion used for learning and a held-out portion used for evaluation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a quantum kernel classifier with circuit depth and regularization chosen by cross-validation, then optimizes the circuit parameters, and reports test balanced accuracy on five small real-world datasets against classical baselines.",
+    "plain": "Researchers tested a machine learning method that runs part of its calculation on a quantum computer, aimed at cases where only a small amount of labeled data is available. They built a quantum-based classifier that learns how to sort examples into categories, and compared its accuracy with standard non-quantum methods on five small datasets. The authors report that tuning the quantum circuit itself was the step that mattered most for accuracy.",
+    "why": "Small-data classification is a common practical problem, so a quantum method that beats classical baselines there would be of interest. The text reports wins in most comparisons, but it covers only five datasets and small test sets, so the result is best read as preliminary evidence rather than a general advantage."
    },
    "abstract": "In this work, we propose a quantum machine learning approach based on adaptive quantum kernels and evaluate its classification performance on five small, real-world datasets. The training procedure consists of two stages. First, cross-validation selects the number of circuit layers and the regularization parameter. Second, kernel classifier optimization determines the circuit parameters and classifier weights. We show that this second stage is crucial for improving the classification performance. After optimization, the quantum model achieves higher mean test balanced accuracy than the selected classical baseline on four datasets and comparable performance on the remaining dataset. When all classical methods considered are included in the comparison, the quantum model achieves higher test balanced accuracy in 20 of the 25 comparisons across datasets and train-test splits (80% of cases).",
    "source": "arxiv"

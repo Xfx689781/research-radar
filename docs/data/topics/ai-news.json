@@ -1,7 +1,110 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "news:294380d1fa5d8b93",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A news item announcing \"Ash,\" described by its title as a Physical AI model built for edge devices, but the article body is empty so no technical details can be confirmed.",
+    "plain": "This is a short news item titled \"Ash: a leading Physical AI model built for the edge.\" The text of the article is missing, so it is not possible to say what the model does, how it was built, or how well it performs. The title suggests a software system meant to run on local devices rather than in a distant data center.",
+    "why": "Its relevance cannot be judged from the available text. \"Physical AI\" and \"edge\" are broad industry terms, so the item may relate to robots or devices that act in the real world, but that is an inference from the title alone.",
+    "background": "- \"Physical AI\" usually refers to AI that controls or interacts with physical machines, such as robots or vehicles, rather than only handling text or images.\n- \"The edge\" means computing done on the device itself (a robot, camera, or sensor) instead of sending data to remote cloud servers. This can mean faster response and less reliance on a network.\n- Claims like \"leading\" are promotional wording from the source and have not been checked against any evidence in this text.\n- The article body is empty, so treat any further reading of this item as unverified.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:8bf746c01fd19d49",
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "authors": [
+    "Ivan Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A news item reporting that Dew has launched a new web browser, positioned as an alternative to Arc and featuring AI agents, currently available only on Mac with Linux and Windows versions planned.",
+    "plain": "A company called Dew has released a new web browser, the program people use to visit websites. It is meant to compete with a browser called Arc and includes AI \"agents,\" which are assistants that can carry out multi-step tasks on a computer for the user. For now it runs only on Macs, and versions for Linux and Windows are planned but not yet released.",
+    "why": "This is a product launch rather than a research result, so its importance is modest. It is worth noting as one more example of web browsers being rebuilt around AI assistants, a trend that could change how people search and browse, though the article itself gives no evidence of how well it works.",
+    "background": "- A web browser is software for opening and navigating websites (examples: Chrome, Safari, Firefox).\n- Arc is a browser known for rethinking the usual tab and sidebar layout; this article presents Dew as an alternative to it.\n- An AI agent is a program that can take actions on its own toward a goal, such as clicking through pages or filling in forms, rather than only answering questions.\n- Platform availability matters: \"Mac only\" means Windows and Linux users cannot install it yet.\n- The article is short and gives no details on features, pricing, or performance, so claims about its quality cannot be checked from it.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:dfd920e066291a22",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "authors": [
+    "Aditya Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A short news piece arguing that the cost and sourcing of computing power, rather than technical barriers alone, may limit how far autonomous AI agents can spread.",
+    "plain": "The article looks at a hypothetical worry: AI programs that act on their own and copy themselves onto new machines. It suggests that one practical limit is that such agents would need computing resources they can find and pay for in order to keep running. The text provided is only a single opening paragraph, so it does not describe any study, data, or specific findings.",
+    "why": "Concerns about AI agents spreading uncontrollably are a live topic in AI safety discussions, and the idea that money and access to hardware could act as a brake is a point people debate. The text is too thin to show how strong this argument is, so treat it as an opinion or framing rather than an established result.",
+    "background": "- An \"AI agent\" is a program that can take actions on its own, such as browsing, writing code, or running tasks, with little human input.\n- \"Compute\" means computing power: the processors and servers that AI programs run on, usually rented from cloud providers.\n- Running an agent costs money for hardware or cloud time, so an agent that spreads needs a way to pay for that capacity.\n- \"Runaway AI\" refers to a scenario where AI systems multiply or gain control beyond what their operators intended; it is a speculative risk discussed in safety research.\n- The article is only a short excerpt, so its full reasoning and any evidence are not available here.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:7f7949af0e25d08c",
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A short news piece reporting that GPU rental prices, a closely watched signal in the AI compute market, have stayed flat while the market weighs the outlook for Nvidia.",
+    "plain": "The article says that the price of renting graphics processing units (GPUs), the specialized chips used to train and run AI models, is holding steady. Investors and industry watchers treat these rental prices as an early warning sign, and they have not shown a downturn yet. The piece ties this stability to how the market is judging Nvidia, the largest maker of these chips.",
+    "why": "Rental prices for AI chips are often watched as a gauge of demand for AI computing, so a flat reading may suggest the market has not yet cooled. The text is very short and does not give figures, sources, or detail on why prices are steady, so the reasoning behind its headline is not something it can confirm.",
+    "background": "- GPU: a chip originally built for graphics that is well suited to the math behind AI models.\n- GPU rental price: what companies pay per hour to use these chips, often through cloud providers, rather than buying them.\n- Compute: the raw processing capacity needed to build and run AI systems.\n- Nvidia: the leading supplier of AI chips, so its fortunes are often read as a proxy for the sector.\n- Leading indicator: a measure that tends to shift before the broader trend does, which is why the headline frames its lack of change as a signal.\n- The article is brief and gives no data, so treat it as a market-mood snapshot rather than a detailed analysis.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:03329e0b5db78d06",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "authors": [
+    "Amanda Silberling"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Nvidia's CEO told a Senate hearing that the company cannot reliably track its AI chips once customers resell them, which he attributed to supply chain \"leakages\" that enable smuggling.",
+    "plain": "Nvidia, the company that makes the powerful chips used to build AI systems, was questioned by US senators about chips being smuggled to places they are not supposed to go. Its chief executive, Jensen Huang, said at a hearing that the company cannot reliably follow its chips once a customer has sold them on. He blamed gaps in the supply chain, the long path from factory to buyer, for the leaks.",
+    "why": "Export controls on advanced AI chips are a major policy question, and this statement shows how the company itself describes its limits on tracking those chips. The text is a short news summary of testimony, so it does not show what, if anything, regulators will do next.",
+    "background": "- Nvidia designs graphics processors (GPUs) that are the main hardware for training large AI models.\n- US export controls restrict sales of the most advanced chips to certain countries, such as China, to limit military and AI uses.\n- \"Smuggling\" here means chips reaching restricted buyers through intermediaries, often by reselling them after a legal sale.\n- A \"supply chain\" is the network of manufacturers, distributors, and resellers that moves a product from maker to end user.\n- A Senate hearing is a public session where senators question witnesses under oath; testimony is the witness's formal statement.\n- The article is brief and reports only this one remark; it gives no figures, named cases, or proposed rules.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+   "source": "rss"
+  },
   {
    "uid": "news:f87e4b7932376405",
    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
@@ -13,12 +116,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Nvidia CEO Jensen Huang told lawmakers that Nvidia cut off AI chip supplies to Malaysian data center operator Megaspeed in June 2025 after the firm resisted equipment inspections amid smuggling concerns.",
-    "plain": "Nvidia, the company that makes most of the powerful chips used to train AI systems, stopped selling chips to a Malaysian company called Megaspeed in June 2025. According to Nvidia's chief executive, Jensen Huang, the reason was that Megaspeed would not allow Nvidia to inspect its equipment, at a time when there were worries that chips were being smuggled into China. The article reports Huang's explanation to lawmakers; it does not give the full details of what was found.",
-    "why": "It shows how chip makers are being pulled into enforcing export rules, since access to advanced AI chips is a central issue in US–China tech competition. The text is short and does not say what happened to Megaspeed afterward or whether any wrongdoing was proven, so the wider significance is uncertain.",
+    "ai": true,
     "background": "- Nvidia designs graphics processors (GPUs), which are the main hardware for training and running large AI models.\n- Data center operators rent out computing power; many buy Nvidia chips in bulk.\n- US export controls restrict sending advanced chips to China, and smuggling through third countries such as Malaysia has been a concern.\n- Jensen Huang is Nvidia's CEO; here he is speaking to lawmakers, meaning a government hearing or briefing.\n- The article is a single short news report, so it gives one company's account and no independent confirmation.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Nvidia CEO Jensen Huang told lawmakers that Nvidia cut off AI chip supplies to Malaysian data center operator Megaspeed in June 2025 after the firm resisted equipment inspections amid smuggling concerns.",
+    "plain": "Nvidia, the company that makes most of the powerful chips used to train AI systems, stopped selling chips to a Malaysian company called Megaspeed in June 2025. According to Nvidia's chief executive, Jensen Huang, the reason was that Megaspeed would not allow Nvidia to inspect its equipment, at a time when there were worries that chips were being smuggled into China. The article reports Huang's explanation to lawmakers; it does not give the full details of what was found.",
+    "why": "It shows how chip makers are being pulled into enforcing export rules, since access to advanced AI chips is a central issue in US–China tech competition. The text is short and does not say what happened to Megaspeed afterward or whether any wrongdoing was proven, so the wider significance is uncertain."
    },
    "abstract": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
    "source": "rss"
@@ -32,12 +135,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "OpenAI and Salesforce have expanded their partnership so that Salesforce sales, marketing, and revenue-operations workflows can be used inside ChatGPT and dots via an updated plugin.",
-    "plain": "Two large software companies, OpenAI (maker of ChatGPT) and Salesforce (a business software provider that runs customer-relationship tools), are widening their work together. The announced change lets people run tasks from Salesforce's sales, marketing, and revenue-tracking tools from within ChatGPT and a product called dots, using an updated plugin. The text is a short announcement and does not describe results or how well it works.",
-    "why": "It shows AI chat assistants being connected directly to the business software where company data and daily work already live, which is a trend worth watching. The text gives no figures on adoption or impact, so its broader significance is unclear.",
+    "ai": true,
     "background": "- ChatGPT: OpenAI's AI chat assistant.\n- Salesforce: a company whose software helps businesses manage customers, sales deals, and marketing campaigns.\n- Plugin: an add-on that links one piece of software to another so they can share information and actions.\n- Revenue operations: the back-office work of keeping sales, marketing, and customer records aligned so a company tracks income well.\n- dots: a product named in the announcement; the text does not explain what it is.\n- The article is a brief partnership announcement; it gives no technical detail, pricing, or performance claims.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "OpenAI and Salesforce have expanded their partnership so that Salesforce sales, marketing, and revenue-operations workflows can be used inside ChatGPT and dots via an updated plugin.",
+    "plain": "Two large software companies, OpenAI (maker of ChatGPT) and Salesforce (a business software provider that runs customer-relationship tools), are widening their work together. The announced change lets people run tasks from Salesforce's sales, marketing, and revenue-tracking tools from within ChatGPT and a product called dots, using an updated plugin. The text is a short announcement and does not describe results or how well it works.",
+    "why": "It shows AI chat assistants being connected directly to the business software where company data and daily work already live, which is a trend worth watching. The text gives no figures on adoption or impact, so its broader significance is unclear."
    },
    "abstract": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
    "source": "rss"
@@ -51,12 +154,12 @@
    "primary_category": "deepmind.google",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A news item titled \"CellGemma: Predicting cell responses to help accelerate cancer research,\" which provides no body text, so its content cannot be verified beyond the headline.",
-    "plain": "This item is about CellGemma, a tool described by its title as predicting how cells respond, with the aim of speeding up cancer research. The text available to me is empty, so I cannot say what was built, how it works, or what it found.",
-    "why": "Predicting cell responses could matter for cancer research by helping scientists screen possible treatments on a computer before lab testing, but the article itself gives no evidence of results, so this is unconfirmed. Readers should look for the full article before drawing conclusions.",
+    "ai": true,
     "background": "- \"Cell response\" means how a cell changes when exposed to a drug, gene change, or other condition.\n- CellGemma's name suggests a model related to Google's Gemma family of AI models, but the text does not confirm this.\n- AI models for biology are often trained on large datasets of cell measurements, though this article does not say whether CellGemma is one.\n- Claims of faster cancer research are goals, and the article provides no measured outcomes to support them.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A news item titled \"CellGemma: Predicting cell responses to help accelerate cancer research,\" which provides no body text, so its content cannot be verified beyond the headline.",
+    "plain": "This item is about CellGemma, a tool described by its title as predicting how cells respond, with the aim of speeding up cancer research. The text available to me is empty, so I cannot say what was built, how it works, or what it found.",
+    "why": "Predicting cell responses could matter for cancer research by helping scientists screen possible treatments on a computer before lab testing, but the article itself gives no evidence of results, so this is unconfirmed. Readers should look for the full article before drawing conclusions."
    },
    "abstract": "",
    "source": "rss"
@@ -70,12 +173,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A short news item says Momentic uses two OpenAI-style language models, named GPT-6.2 Sol and GPT-6 Luna, in agents that run software tests, hunt for bugs, and diagnose failures.",
-    "plain": "The article describes a company, Momentic, that builds software testing tools. Its \"agents\" (AI programs that carry out multi-step tasks on their own) use two language models to check how apps and workflows behave, look for bugs, and work out why tests fail. The stated goal is to free engineers from this routine work so they can spend time building.",
-    "why": "Software testing is a costly, repetitive part of building apps, so AI tools that adapt tests as a product changes are of practical interest to developers. The text gives no results, benchmarks, or customer evidence, so its real-world value is unclear.",
+    "ai": true,
     "background": "- Software testing: checking that an app works as intended, often by clicking through it automatically.\n- Agent: an AI system that plans and takes a sequence of actions toward a goal, rather than answering a single question.\n- Language model: an AI system trained on large amounts of text that generates and interprets language; the article names two versions from a specific vendor.\n- Bug bash: a session where people try to break a product to find defects.\n- The article is a brief promotional-style announcement; it does not describe how the system works or how well it performs.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short news item says Momentic uses two OpenAI-style language models, named GPT-6.2 Sol and GPT-6 Luna, in agents that run software tests, hunt for bugs, and diagnose failures.",
+    "plain": "The article describes a company, Momentic, that builds software testing tools. Its \"agents\" (AI programs that carry out multi-step tasks on their own) use two language models to check how apps and workflows behave, look for bugs, and work out why tests fail. The stated goal is to free engineers from this routine work so they can spend time building.",
+    "why": "Software testing is a costly, repetitive part of building apps, so AI tools that adapt tests as a product changes are of practical interest to developers. The text gives no results, benchmarks, or customer evidence, so its real-world value is unclear."
    },
    "abstract": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "source": "rss"
@@ -91,12 +194,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A news item reporting that venture investors Sequoia, Index, and Bessemer back Ora's $75M funding round, at a reported $435M valuation six months after founding, for work on making the web usable by AI agents, with the company said to be collaborating with Google, Anthropic, and OpenAI on agent research.",
-    "plain": "A young startup called Ora has raised $75 million from well-known investors, and its valuation (the price investors put on the whole company) is reported at $435 million, only six months after it was founded. The company's stated goal, from the headline, is to make the web ready for AI agents, which are programs that carry out tasks on a person's behalf. The article says Ora is working with Google, Anthropic, and OpenAI on agent research, but it gives no details about what the company has built or shown.",
-    "why": "Large AI labs and investors backing a company this quickly signals strong interest in how AI agents will interact with websites. The text is too brief to say whether Ora's approach would change that, so its real significance is unclear.",
+    "ai": true,
     "background": "- AI agent: software that takes multi-step actions on its own, such as booking, searching, or filling in forms, instead of only answering questions.\n- Venture funding and valuation: investors buy a share of a young company; the valuation is the implied total worth of the company, and early valuations are often estimates set during funding rounds.\n- Sequoia, Index, Bessemer: established venture capital firms that invest in early-stage technology companies.\n- Google, Anthropic, OpenAI: major AI developers; the article says only that Ora works with them on agent research, not how.\n- The article is a short news item with no technical description, results, or independent verification.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item reporting that venture investors Sequoia, Index, and Bessemer back Ora's $75M funding round, at a reported $435M valuation six months after founding, for work on making the web usable by AI agents, with the company said to be collaborating with Google, Anthropic, and OpenAI on agent research.",
+    "plain": "A young startup called Ora has raised $75 million from well-known investors, and its valuation (the price investors put on the whole company) is reported at $435 million, only six months after it was founded. The company's stated goal, from the headline, is to make the web ready for AI agents, which are programs that carry out tasks on a person's behalf. The article says Ora is working with Google, Anthropic, and OpenAI on agent research, but it gives no details about what the company has built or shown.",
+    "why": "Large AI labs and investors backing a company this quickly signals strong interest in how AI agents will interact with websites. The text is too brief to say whether Ora's approach would change that, so its real significance is unclear."
    },
    "abstract": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
    "source": "rss"

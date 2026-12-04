@@ -1,7 +1,56 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06110",
+   "title": "An $\\Omega(n^{7/5})$ Randomized Query Lower Bound for Monotone Graph Properties",
+   "url": "https://arxiv.org/abs/2612.06110",
+   "authors": [
+    "Xiaoming Sun"
+   ],
+   "label": "arXiv:2612.06110v1",
+   "primary_category": "cs.CC",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper proves a randomized query lower bound of Omega(n^{7/5}) for nontrivial monotone graph properties (bounded-error and zero-error), improving the prior Omega(n^{4/3}) bounds, via a bipartite-graph argument lifted to general graphs.",
+    "plain": "The question is how many pieces of information a computer must look at, by asking \"is this edge present?\" queries, to decide whether a graph has a certain property such as being connected or planar. The conjecture is that randomized algorithms need about n^2 such queries for every nontrivial property that stays true when edges are added. This note proves a smaller but better-known-to-be-larger floor of roughly n^{1.4} queries, improving earlier results.",
+    "why": "This narrows the gap between known lower bounds and the conjectured n^2 answer for a classic problem in query complexity, so it is a meaningful step on an open question. The text does not show how far it moves the conjecture beyond the previous bounds, and the full argument was not available to check here.",
+    "background": "- A graph has n vertices; a query asks whether one specific pair of vertices is joined by an edge.\n- Query complexity counts how many such questions an algorithm needs in the worst case.\n- Randomized algorithms may flip coins; bounded-error means they may be wrong with small probability, zero-error means they are never wrong but may run longer on average.\n- A monotone property stays true if edges are added (for example, connectivity).\n- The Aanderaa–Karp–Rosenberg conjecture predicts n^2 queries are needed for nontrivial monotone properties; the randomized version is also called the Yao–Karp conjecture.\n- Lower bounds of the form Omega(n^c) say the query count grows at least proportionally to n^c for some constant c, up to fixed factors.\n- Bipartite graphs split vertices into two groups with edges only between them; \"lifting\" means extending a result from this special case to all graphs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The randomized Aanderaa--Karp--Rosenberg conjecture, also referred to the Yao--Karp conjecture in the literature, asserts that every nontrivial monotone property $f$ of $n$-vertex graphs has bounded-error randomized query complexity $R(f)=\\Omega(n^2)$. In this note we prove that $R(f)=\\Omega(n^{7/5})$, which also gives $R_0(f)=\\Omega(n^{7/5})$ for zero-error randomized algorithms. This improves the prior Hajnal's $\\Omega(n^{4/3})$ lower bound for $R(f)$ and Chakrabarti and Khot's $\\Omega(n^{4/3}(\\log n)^{1/3})$ lower bound for $R_0(f)$. Our argument first establishes the bound for monotone bipartite graph properties with balanced vertex partitions, then lifts the bipartite lower bound to general graphs. The proof relies on a transition between accepting and rejecting matrices to extract a positive certificate supported on low-degree rows, combined with a dual certificate and a probabilistic packing argument.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06127",
+   "title": "Giving Sublinear Matching Algorithms a Reality Check",
+   "url": "https://arxiv.org/abs/2612.06127",
+   "authors": [
+    "Dominick Banasik",
+    "Alexander Bhalla",
+    "Varsha Dani",
+    "Thomas P. Hayes",
+    "Yixiao Huang",
+    "Jimmy Li",
+    "Seth Pettie",
+    "Yongrui Yu"
+   ],
+   "label": "arXiv:2612.06127v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "An experimental benchmark of several well-known maximum cardinality matching algorithms, run on one hardware platform across several graph classes, to test sublinear-time randomized matching methods (Goel–Kapralov–Khanna and Dani–Hayes) against deterministic ones in practice.",
+    "plain": "The paper asks how well recent theoretical shortcuts for pairing up items in a network actually work on real computers. A matching is a way of pairing nodes of a graph so that as many pairs as possible are formed, such as assigning jobs to workers. The authors coded several standard matching methods, ran them on the same machine and on several kinds of graphs, and compared speed and behavior, including whether randomized methods beat deterministic ones.",
+    "why": "Sublinear-time algorithms promise answers without reading the whole input, so checking them against measured performance shows whether the theory translates into practice. The text does not report the specific findings in the excerpt, so its practical conclusions cannot be judged from what is provided here.",
+    "background": "- Graph: nodes joined by edges; a matching is a set of edges with no shared endpoints.\n- Maximum cardinality matching: a matching with as many edges as possible.\n- Sublinear time: running faster than the size of the input, so the algorithm does not read everything.\n- Randomized vs. deterministic: randomized methods use coin flips; deterministic ones always follow the same steps.\n- Regular graph: every node has the same number of connections.\n- Theory vs. experiment: worst-case guarantees versus measured speed on particular graphs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Motivated by recent progress in algorithms for finding large cardinality matchings, particularly the sublinear-time randomized matching algorithm of Goel, Kapralov, and Khanna (arXiv:0909.3346) for bipartite regular graphs and its extension by Dani and Hayes (SODA 2025) to general regular graphs, we implemented several well-known matching algorithms on a single hardware platform and measured their performance on several different classes of graphs. Our goals were to help understand the practical differences between the algorithms in question and to explore the possibility that some of the algorithms outperform their theoretical guarantees on particular classes of graphs. We also explore the degree to which randomized algorithms for maximum cardinality matching outperform deterministic ones and try to identify their current limitations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04240",
    "title": "An Obstruction-Free Implementation of test-and-set from Registers with Constant Solo Step Complexity",
@@ -14,12 +63,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper gives a deterministic obstruction-free leader election (test-and-set) algorithm from read/write registers in which a process running alone from any reachable configuration finishes in a constant number of steps, showing that solo-execution lower bounds cannot be super-constant without assuming bounded contention.",
-    "plain": "Several computers share memory and must agree on one \"leader\" among them, using only simple read and write operations on shared slots. Past proofs that this takes many steps assumed only a few processes compete at once, or looked at a process running entirely alone. This paper shows that, even allowing heavy competition, a lone process can finish in a fixed small number of steps, so those older limits cannot be pushed higher without assuming less contention.",
-    "why": "The expected cost of leader election against a strong adversary is described in the text as one of the few major open problems in asynchronous shared memory. The result suggests that any higher lower bound for randomized algorithms would have to rely on contended executions, not only solo ones, which narrows where future proofs must look; the text does not claim anything beyond this.",
+    "ai": true,
     "background": "- Shared memory: several processes read and write common registers, and their steps can interleave in any order.\n- Leader election / test-and-set: exactly one process is designated the winner.\n- Step complexity: how many basic memory operations a process needs before it finishes.\n- Obstruction-free: a process is guaranteed to finish if it runs without interference for long enough.\n- Solo execution: a process running alone, with no other process taking steps.\n- Contention: how many processes are competing at the same time.\n- Adversary: the scheduler that decides which process moves next; a strong adversary can see past coin flips.\n- Lamport's splitter: a basic building block where one process stops and others are sent onward.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a deterministic obstruction-free leader election (test-and-set) algorithm from read/write registers in which a process running alone from any reachable configuration finishes in a constant number of steps, showing that solo-execution lower bounds cannot be super-constant without assuming bounded contention.",
+    "plain": "Several computers share memory and must agree on one \"leader\" among them, using only simple read and write operations on shared slots. Past proofs that this takes many steps assumed only a few processes compete at once, or looked at a process running entirely alone. This paper shows that, even allowing heavy competition, a lone process can finish in a fixed small number of steps, so those older limits cannot be pushed higher without assuming less contention.",
+    "why": "The expected cost of leader election against a strong adversary is described in the text as one of the few major open problems in asynchronous shared memory. The result suggests that any higher lower bound for randomized algorithms would have to rely on contended executions, not only solo ones, which narrows where future proofs must look; the text does not claim anything beyond this."
    },
    "abstract": "Determining the expected step complexity of Leader Election and test-and-set from read/write registers against a strong adversary is one of the few major open problems in the theory of asynchronous shared memory. All known lower bounds on the step complexity of these problems assume bounded contention and are proved by bounding the length of solo executions. They extend to randomized algorithms because they hold for every outcome of the coin flips: some process takes many steps when it runs alone from the initial configuration. Hence, these bounds hold with probability 1, even against an oblivious adversary. We show that, without restricting contention, no lower bound on the length of solo executions of obstruction-free algorithms can be super-constant, even for solo executions that start from configurations reached by contended executions. Specifically, we give a deterministic obstruction-free Leader Election algorithm from registers in which a process running alone from any reachable configuration terminates within a constant number of steps. The algorithm is a multi-level variant of Lamport's splitter, where two single-bit gates per level coordinate the process that stops at a splitter with the processes that move on to the next level. Our result shows that the contention assumptions in previous lower bounds are necessary, and that any super-constant lower bound for randomized algorithms against a strong adversary must exploit contended executions, not only solo executions.",
    "source": "arxiv"
@@ -35,12 +84,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proves that no randomized online algorithm, even one receiving all clauses containing each arriving variable, can beat a 3/4 competitive ratio for online MAX-SAT against an oblivious adversary, matching known upper bounds and settling the optimal ratio.",
-    "plain": "The paper studies a puzzle where logical rules (clauses) must be decided one variable at a time, without knowing the future, and the goal is to satisfy as many rules as possible. The authors show that even when a decision-maker sees every rule touching each new variable, randomized strategies cannot do better than satisfying about three quarters of the best possible total. Since weaker versions of the problem already reach that level, this closes the question of how good the best strategy can be.",
-    "why": "It gives a precise, tight answer to how much information and randomness can help in an online optimization problem, which matters for the theory of online algorithms. The text does not say how it bears on practical applications, so any wider connection is unclear from the text alone.",
+    "ai": true,
     "background": "- MAX-SAT: given a set of logical clauses (each an OR of true/false literals), find an assignment of true/false to variables that satisfies as many clauses as possible.\n- Online algorithm: variables arrive one at a time and each decision is irrevocable, without knowledge of later input.\n- Competitive ratio: the worst-case fraction of the offline optimum that an online algorithm guarantees; a ratio of 3/4 means it gets at least 75% of the best achievable.\n- Full information model: the algorithm sees all clauses containing each arriving variable.\n- Randomized algorithm vs. oblivious adversary: the algorithm may flip coins, and the adversary chooses the input in advance without seeing those coin flips.\n- Lower bound vs. upper bound: this paper proves an upper bound on what any algorithm can achieve (a barrier), which together with known algorithms fixes the optimal ratio.\n- Exact MAX-2-SAT and Maximum Colored Cut: related combinatorial problems used as stepping stones in the proof.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that no randomized online algorithm, even one receiving all clauses containing each arriving variable, can beat a 3/4 competitive ratio for online MAX-SAT against an oblivious adversary, matching known upper bounds and settling the optimal ratio.",
+    "plain": "The paper studies a puzzle where logical rules (clauses) must be decided one variable at a time, without knowing the future, and the goal is to satisfy as many rules as possible. The authors show that even when a decision-maker sees every rule touching each new variable, randomized strategies cannot do better than satisfying about three quarters of the best possible total. Since weaker versions of the problem already reach that level, this closes the question of how good the best strategy can be.",
+    "why": "It gives a precise, tight answer to how much information and randomness can help in an online optimization problem, which matters for the theory of online algorithms. The text does not say how it bears on practical applications, so any wider connection is unclear from the text alone."
    },
    "abstract": "We study online MAX-SAT in the full information model, where the algorithm receives all clauses containing each incoming variable. We prove that no randomized algorithm in this model can beat $3/4$ against an oblivious adversary. Algorithms given less information already achieve this ratio, so our upper bound settles the optimal competitive ratio. The upper bound holds even if the algorithm knows in advance the total clause weight, the order in which the variables will arrive, and that the formula is satisfiable. Our proof introduces an online version of Soto's Maximum Colored Cut problem and reduces it to online EXACT MAX-2-SAT.",
    "source": "arxiv"

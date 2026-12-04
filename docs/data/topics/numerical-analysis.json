@@ -1,7 +1,54 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06045",
+   "title": "An Elman-type bound for flexible GMRES",
+   "url": "https://arxiv.org/abs/2612.06045",
+   "authors": [
+    "Stefan G\\\"uttel",
+    "Lauri Nyman"
+   ],
+   "label": "arXiv:2612.06045v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper extends Elman's field-of-values convergence bound to flexible GMRES, proving geometric convergence when variable preconditioners stay close to a fixed reference preconditioner, with explicit error tolerances.",
+    "plain": "The paper is about a method for solving large systems of linear equations, the kind that show up in simulations and engineering. The solver speeds up its work with a helper step called a preconditioner, and in the flexible version that helper can change from one iteration to the next. The authors prove that if each helper step is accurate enough, the solver still reliably shrinks its error at a steady rate.",
+    "why": "Flexible GMRES is widely used in practice, but its convergence guarantees have been weaker than those for standard GMRES, so a rigorous bound of this kind fills a real gap. The text does not say how the results would apply to specific real-world problems, so the practical reach is unclear from this text alone.",
+    "background": "- A system of linear equations Ax = b: finding the unknown vector x; large ones are solved iteratively, improving a guess step by step.\n- GMRES: a standard iterative solver that builds its guesses from a growing search space (a Krylov subspace).\n- Preconditioner: a helper operation that transforms the problem so the solver converges faster.\n- Flexible GMRES (FGMRES): a variant that allows the helper to differ between iterations, useful when the helper is itself computed approximately.\n- Field of values: a set of complex numbers tied to a matrix; Elman's classical bound uses it to guarantee how fast GMRES converges.\n- Geometric convergence: the error shrinks by a fixed factor each step, so it falls exponentially fast.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Flexible GMRES (FGMRES) is an iterative solver for systems of linear equations with inexact or iterative preconditioning. Despite its widespread use, rigorous convergence guarantees for FGMRES remain limited compared with those available for standard GMRES. We extend the classical field-of-values convergence bound of Elman to FGMRES when the variable preconditioners approximate a fixed reference preconditioner. We prove that sufficiently accurate applications of the reference preconditioner guarantee geometric convergence of FGMRES. We also provide explicit bounds on the admissible preconditioning errors and characterize the sharpest guaranteed contraction factor obtainable within our framework. Numerical experiments illustrate the theoretical findings and demonstrate the benefits of controlling the variation among the preconditioners.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05980",
+   "title": "Simulation and Inference of Gaussian Whittle--Mat\\'ern Fields with Spatially Varying Smoothness",
+   "url": "https://arxiv.org/abs/2612.05980",
+   "authors": [
+    "Hamza Ruzayqat",
+    "Wenyu Lei",
+    "David Bolin",
+    "George Turkiyyah",
+    "Omar Knio"
+   ],
+   "label": "arXiv:2612.05980v1",
+   "primary_category": "stat.CO",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper analyzes finite element approximation of Whittle–Matérn Gaussian fields whose smoothness varies in space, proves a covariance convergence rate on graded meshes, and uses low-rank matrix compression to make likelihood evaluation scalable for Bayesian spatial models.",
+    "plain": "The paper studies random spatial patterns, such as temperature fields, that are smooth in some regions and rough in others. It shows that a computer approximation of these patterns on a mesh becomes more accurate at a stated rate as the mesh is refined, and it describes ways to store and compute with the resulting large dense matrices efficiently. The authors then apply the method to skin temperature data from ERA5 (a reanalysis climate dataset) over a continent, with about 26,000 observations, estimating how smooth and how correlated the field is in each of eight regions.",
+    "why": "Spatial models that let smoothness change from place to place can fit heterogeneous geophysical or environmental data better than models with one global smoothness. The text reports convergence proofs, numerical tests, and a real climate-data application, but the broader practical impact is not assessed in the text.",
+    "background": "- Gaussian random field: a random function over space where any set of values has a joint normal (bell-curve) distribution, fully described by its mean and covariance.\n- Matérn/Whittle–Matérn field: a standard family of such fields; a smoothness parameter controls how rough the field looks, and a range parameter controls how far correlations extend.\n- Stochastic partial differential equation (SPDE): a differential equation driven by random noise; here, a fractional-order version whose solution is the field.\n- Finite element method: a standard numerical technique that approximates a continuous problem by piecewise polynomials on a mesh; the convergence rate says how fast the error shrinks as the mesh gets finer.\n- Graded mesh: a mesh refined more heavily in certain regions, used to handle sharp features.\n- Low-rank compression (tile low-rank, hierarchical low-rank): ways of approximating large dense matrices by smaller pieces to save memory and computation.\n- Likelihood: the probability of the observed data under a model, used to fit parameters in Bayesian inference.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider Whittle--Mat\\'ern Gaussian fields with spatially varying smoothness. The fields solve a fractional-order stochastic partial differential equation driven by white noise and governed by a variable-order integral operator with a heterogeneous Bessel-type kernel. We prove that, on suitably graded meshes, the finite element covariance kernel converges at the rate $h^{\\min(4\\underline s \\, -d/2,\\,p+1)-\\varepsilon}$, where $\\underline s \\,$ is the minimum fractional order and $p$ is the finite element polynomial degree. To address the computational challenges posed by the dense matrices arising in this formulation, we exploit low-rank structure through tile low-rank and hierarchical low-rank representations of the discretized operator. We also develop a scalable method for evaluating the likelihood when these fields are used as latent spatial processes in Bayesian models for heterogeneous spatial data. Numerical experiments verify the predicted convergence rates and assess the method on irregular geometries and in the presence of sharp changes in smoothness across interfaces. To illustrate the method in practice, we apply the model to ERA5 skin temperature data over a continental-scale domain with $\\sim 26,000$ observations and eight regions, estimating region-dependent smoothness, inverse range, scale, and noise parameters.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03292",
    "title": "A Structure-Preserving ALE Finite Element Method with Exact Volume, Mass, and Charge Conservation for Two-Phase Inductionless MHD Flows",
@@ -16,12 +63,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A structure-preserving ALE finite element scheme for two-phase inductionless MHD flows that is unconditionally energy stable and conserves phase volume, with exactly divergence-free velocity and current density at the discrete level.",
-    "plain": "The paper concerns computer simulation of two electrically conducting fluids that are separated by a moving boundary and interact with a magnetic field. The authors build a numerical method that tracks the moving boundary and keeps key physical quantities, such as the enclosed volume of each fluid and the flow's \"no sources or sinks\" property, exact at every step of the calculation. The text reports that the scheme is energy-stable for any time step and that numerical experiments show its accuracy and its ability to capture complex interface motion.",
-    "why": "Simulations of this kind are used for problems such as liquid metal flows in fusion or metallurgy, where spurious volume loss or unphysical currents can accumulate over long runs. Its relevance beyond this specialist setting is not discussed in the text, so the wider application is uncertain.",
+    "ai": true,
     "background": "- Finite element method: splitting a domain into small pieces and solving approximate equations on them.\n- ALE (arbitrary Lagrangian–Eulerian) framework: a way to compute on a mesh that can move and deform with a boundary.\n- Inductionless MHD: a simplified model of electrically conducting fluids in a magnetic field, where the induced magnetic field is neglected.\n- Divergence-free: a condition that a flow has no local sources or sinks, so fluid is neither created nor destroyed.\n- Energy stability: a guarantee that the numerical scheme does not spuriously gain energy, so it stays well behaved over time.\n- Discontinuous Galerkin (SIPDG): a finite element technique that allows solution pieces to jump across element edges, with a penalty term to control the jumps.\n- Backward Euler: a simple, robust time-stepping rule.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A structure-preserving ALE finite element scheme for two-phase inductionless MHD flows that is unconditionally energy stable and conserves phase volume, with exactly divergence-free velocity and current density at the discrete level.",
+    "plain": "The paper concerns computer simulation of two electrically conducting fluids that are separated by a moving boundary and interact with a magnetic field. The authors build a numerical method that tracks the moving boundary and keeps key physical quantities, such as the enclosed volume of each fluid and the flow's \"no sources or sinks\" property, exact at every step of the calculation. The text reports that the scheme is energy-stable for any time step and that numerical experiments show its accuracy and its ability to capture complex interface motion.",
+    "why": "Simulations of this kind are used for problems such as liquid metal flows in fusion or metallurgy, where spurious volume loss or unphysical currents can accumulate over long runs. Its relevance beyond this specialist setting is not discussed in the text, so the wider application is uncertain."
    },
    "abstract": "This article develops an energy-stable, structure-preserving arbitrary Lagrangian--Eulerian (ALE) finite element method for the two-phase inductionless magnetohydrodynamics (IMHD) system that preserves volumes and yields exactly divergence-free velocity and current density at the discrete level. Within a Piola-type ALE framework, the method combines divergence-conforming element approximations of the velocity and current density, a symmetric interior penalty discontinuous Galerkin (SIPDG) discretization of the viscous term, and a parametric finite element method for the evolving interface. For temporal discretization, we reformulate the Piola-type ALE material derivative together with the associated geometric terms and apply a backward Euler approximation, yielding a linear discretization of these terms compatible with the kinetic-energy balance. We establish unconditional energy stability for fully discrete scheme, together with exact phase-volume conservation and pointwise divergence-free velocity and current density. Numerical experiments demonstrate the accuracy and conservation properties of the proposed method, as well as the ability to capture complex interface evolution.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper analyzes how finite element solutions of the Stokes flow problem change under mesh perturbations, deriving bounds and convergence rates for the discrete material derivatives of velocity and pressure in arbitrary dimension and order, with Taylor-Hood numerical experiments.",
-    "plain": "The paper studies how a computer simulation of slow, viscous fluid flow changes when the grid of points used to compute it is slightly moved. The authors treat the grid movement as a smooth motion described by a vector field, and they work out how the simulated velocity and pressure respond to that motion. They prove bounds for these responses and show, for well-shaped meshes, how quickly the discrete responses approach the exact continuous ones as the mesh gets finer.",
-    "why": "Sensitivity of a simulation to its mesh matters for shape optimization and related design problems, where the mesh must move as the shape changes. The text reports the convergence rates and checks them numerically, but it does not discuss specific applications, so the broader practical impact is unclear from this text alone.",
+    "ai": true,
     "background": "- Stokes problem: equations for slow, viscous (thick, sticky) fluid flow, giving velocity and pressure.\n- Finite element method: approximating a solution by piecewise polynomials on a mesh of small triangles or tetrahedra.\n- Mesh perturbation: moving the mesh vertices, here described by a smooth deformation field.\n- Material derivative: the rate of change of a quantity when the underlying material points (here mesh points) are moved.\n- Convergence order: how fast the error shrinks as mesh size h decreases; first order means error roughly proportional to h.\n- Energy norm and L2 norm: standard ways of measuring the size of an error function.\n- Aspect ratio, inf-sup constant: mesh-quality and stability quantities that enter the bounds.\n- Taylor-Hood elements: a standard pair of finite elements for Stokes flow.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper analyzes how finite element solutions of the Stokes flow problem change under mesh perturbations, deriving bounds and convergence rates for the discrete material derivatives of velocity and pressure in arbitrary dimension and order, with Taylor-Hood numerical experiments.",
+    "plain": "The paper studies how a computer simulation of slow, viscous fluid flow changes when the grid of points used to compute it is slightly moved. The authors treat the grid movement as a smooth motion described by a vector field, and they work out how the simulated velocity and pressure respond to that motion. They prove bounds for these responses and show, for well-shaped meshes, how quickly the discrete responses approach the exact continuous ones as the mesh gets finer.",
+    "why": "Sensitivity of a simulation to its mesh matters for shape optimization and related design problems, where the mesh must move as the shape changes. The text reports the convergence rates and checks them numerically, but it does not discuss specific applications, so the broader practical impact is unclear from this text alone."
    },
    "abstract": "We study the sensitivity of finite element solutions of the Stokes problem to mesh perturbations. Following the analysis of linear elliptic equations by He and Huang (2021), we represent mesh perturbations by smooth vector fields that describe the motion of mesh vertices. We derive the finite element equations satisfied by the material derivatives of the discrete velocity and pressure, and establish bounds for these derivatives in terms of the deformation field and its gradient. These bounds hold in any dimension, for arbitrary-order finite element methods on unstructured simplicial meshes, without requiring shape regularity. The dependence on the mesh enters only through the maximum element aspect ratio (the ratio of the element diameter to its minimum height) and the discrete inf-sup constant. We also establish bounds for the derivatives when the deformation fields are nonsmooth but have bounded velocities at the mesh vertices. For the continuous Stokes solution, differentiability of the resolvent yields bounded material derivatives of the velocity and pressure and characterizes them in terms of the deformation field. For shape-regular meshes and sufficiently regular Stokes solutions, the discrete material derivatives converge to their continuous counterparts at first order in the mesh size in the energy norm. This rate is limited by the gradient approximation error of the piecewise-linear mesh velocity. On convex domains, a duality argument yields second-order convergence of the discrete velocity derivative in the square-integrable norm. This result requires only a second-order pointwise approximation bound for the mesh velocity. Numerical experiments using Taylor-Hood elements and both smooth and nonsmooth deformation fields confirm the predicted rates.",
    "source": "arxiv"

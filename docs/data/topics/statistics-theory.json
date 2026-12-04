@@ -1,7 +1,52 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06230",
+   "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",
+   "url": "https://arxiv.org/abs/2612.06230",
+   "authors": [
+    "Arnab Auddy",
+    "T. Tony Cai",
+    "Abhinav Chakraborty"
+   ],
+   "label": "arXiv:2612.06230v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper gives differentially private estimators and matching minimax risk bounds for vertical federated linear regression, where two servers hold different covariate blocks for the same individuals, comparing non-interactive protocols with two-message interactive ones.",
+    "plain": "Two organizations each hold different measurements about the same people, and want to fit a regression model together without revealing individual records. The paper studies how accurate such a joint model can be under a formal privacy guarantee, and how much accuracy improves when the two sides exchange information over a couple of rounds instead of just once. The authors report that for non-interactive protocols their upper and lower bounds match up to logarithmic factors, and that with balanced settings two-round interaction reduces the dependence on the number of variables from quadratic to linear.",
+    "why": "Privacy-preserving analysis of data split across institutions is an active practical concern, and the paper gives precise limits on what is achievable rather than only proposing methods. The text reports that interaction can make consistent estimation possible in cases where non-interactive protocols cannot; the value of this beyond theory depends on the settings described, which the excerpt only briefly illustrates through simulations and an NHANES blood-pressure example.",
+    "background": "- Linear regression: predicting an outcome as a weighted sum of covariates (variables) and estimating those weights.\n- Vertical federated learning: data split by columns; each party holds different variables for the same individuals, and no party shares raw records.\n- Differential privacy: a formal guarantee that the output reveals little about any single individual's record; a privacy budget measures how much is revealed.\n- Minimax rate: the best worst-case estimation error any method can achieve, together with a matching upper bound from a specific method.\n- Non-interactive vs. interactive protocols: whether the parties send information once or exchange messages over multiple rounds.\n- Cross-covariance: the matrix of correlations between variables held by different parties.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study vertical federated linear regression in which one server holds the response and a covariate block, while a second server holds complementary covariates for the same individuals. We develop estimators and minimax risk bounds under record-level differential privacy, allowing the servers to have different block dimensions and privacy budgets. The estimators release only the cross-block moments needed for gradient updates, avoiding estimation of the full cross-covariance matrix. We compare non-interactive and two-message interactive protocols that use a fresh sample block in each round. For non-interactive protocols, the upper and lower bounds match up to logarithmic factors at every sample size. For interactive protocols, we give upper bounds valid at every sample size and identify the dimensions, budgets, and sample sizes for which the bounds also match up to logarithmic factors. With balanced dimensions and budgets, interaction reduces the leading dimension dependence from quadratic to linear and can permit consistent estimation where non-interactive protocols cannot. Simulations and an NHANES blood-pressure benchmark illustrate the methods and the effects of unequal privacy budgets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06294",
+   "title": "Empirical Influence Function for Nonparametric Regression: The Compositional Covariates Case",
+   "url": "https://arxiv.org/abs/2612.06294",
+   "authors": [
+    "Ana M. Bianco",
+    "Graciela Boente"
+   ],
+   "label": "arXiv:2612.06294v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper derives empirical influence functions for robust M-smoothers, robust local linear M-smoothers, the global M-scale estimator, and a new smoothed local median estimator in homoscedastic nonparametric regression, and illustrates them on synthetic data.",
+    "plain": "The paper studies how much a single unusual data point can shift a curve fitted through scattered measurements, when the fitting method is designed to resist outliers. The authors work out formulas for this sensitivity for several robust smoothing methods and illustrate them with simulated data. A key point is that for these curve-fitting methods, the sensitivity depends on the sensitivity of the auxiliary steps used to estimate the spread of the data and an initial curve, not only on the main fitting step.",
+    "why": "Influence measures show where a fitting procedure is fragile, which matters when data may contain errors or outliers. The text does not say what practical applications it targets beyond the synthetic illustration, so its wider significance is uncertain.",
+    "background": "- Nonparametric regression: fitting a smooth curve to data without assuming a fixed formula.\n- Smoother: a method that averages nearby observations to produce the curve; local linear means fitting straight lines locally.\n- M-estimator: an estimator found by minimizing a loss that down-weights large residuals, making it robust to outliers.\n- Influence function: a measure of how much an estimate changes when one extra data point is added at a given location; the empirical version computes this from the actual sample.\n- Scale estimator: a robust measure of spread used alongside the curve fit.\n- Homoscedastic: the noise level is assumed constant across the data.\n- Hampel's influence function: the standard theoretical sensitivity measure in parametric statistics, which this paper contrasts with.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Empirical influence functions are a useful tool to measure the influence of outlying observations on a given estimator. In this paper, we consider an homoscedastic nonparametric regression model and we obtain an expression for the empirical influence functions of robust $M-$smoothers and robust local linear $M-$smoothers. Unlike the parametric case where usually the Hampel's influence function is computed, the obtained empirical influence functions depend on those of the preliminary scale and initial regression estimators used. For that reason, we also provide an expression for the influence function of the global $M-$scale estimator and we introduce a local median estimator based on a smoothed empirical conditional distribution for which the empirical influence is computed. By means of a synthetic data, we illustrate the behaviour of the empirical influence functions of the classical and robust procedures.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03263",
    "title": "Inference on Winners with Hidden Risk-Taking: Stage Records and Reference Data",
@@ -16,12 +61,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "This paper studies conditional confidence sets for the quality of a winning contestant in a two-stage contest where interim standings may change unrecorded second-stage risk-taking, and gives minimax set-size rates under Gaussian and extended models.",
-    "plain": "The paper looks at contests with two stages, where the leader after stage one may choose a riskier or safer strategy in stage two, and that choice is not recorded. The question is how much the observed scores can tell us about how good the winner really is, with a guaranteed level of confidence whenever a given contestant wins. The authors show, in a Gaussian benchmark with three contestants, how the width of the best possible confidence set scales with how large the winner's quality gap from the best contestant could be.",
-    "why": "The work sets out exact rates for how much information is lost when a hidden strategy change occurs, which matters for ranking and selection problems in sports, competitions, and tournaments. The text does not say how these results apply outside the stated models, so any wider relevance is uncertain.",
+    "ai": true,
     "background": "- Confidence set: a range of plausible values built from data that contains the true value with at least a stated probability (here, conditional on a given contestant winning).\n- Minimax rate: the best worst-case performance any method can achieve; here, how the set's expected length scales with a bound H on the winner's quality shortfall.\n- Gaussian model: errors follow a bell-shaped normal distribution.\n- Response-corrected contrasts: differences between stage scores adjusted for how risk-taking changes outcomes.\n- Reference contests: separate past contests with known contestant qualities used to learn the unknown response behaviour.\n- Mean-preserving variance response: a strategy change that alters spread of outcomes while keeping the average unchanged.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper studies conditional confidence sets for the quality of a winning contestant in a two-stage contest where interim standings may change unrecorded second-stage risk-taking, and gives minimax set-size rates under Gaussian and extended models.",
+    "plain": "The paper looks at contests with two stages, where the leader after stage one may choose a riskier or safer strategy in stage two, and that choice is not recorded. The question is how much the observed scores can tell us about how good the winner really is, with a guaranteed level of confidence whenever a given contestant wins. The authors show, in a Gaussian benchmark with three contestants, how the width of the best possible confidence set scales with how large the winner's quality gap from the best contestant could be.",
+    "why": "The work sets out exact rates for how much information is lost when a hidden strategy change occurs, which matters for ranking and selection problems in sports, competitions, and tournaments. The text does not say how these results apply outside the stated models, so any wider relevance is uncertain."
    },
    "abstract": "Interim standings can change contestants' second-stage risk-taking. When these choices go unrecorded, which scores support inference on the winner's quality? Each contestant's quality is its expected final total before play. We require confidence sets with at least nominal coverage conditional on each contestant winning, uniformly over qualities and admissible mechanisms. Consider a three-contestant Gaussian benchmark with power-law costs, forecast variance $s=3$ and mean-preserving variance responses. Let $H$ bound the winner's quality shortfall from the best. At fixed confidence, exact interim gaps and final totals yield minimax conditional expected Lebesgue measure of order $1+H$ for any number of reference contests. With the benchmark mechanism known, the gaps determine response probabilities, yet adding one contestant's interim score gives constant order. With that score and an unknown mechanism, the order is $1+H/\\sqrt{R+1}$ when $R$ independent reference contests with known zero qualities record gaps, actions and high-action second-stage scores. In the Gaussian model on a specified parameter rectangle, an interval based on response-corrected stage contrasts attains this minimax rate without knowing $H$ for every fixed field size $K\\ge3$. All three-contestant rates extend to a class of dependent actions and non-Gaussian joint errors.",
    "source": "arxiv"
@@ -38,12 +83,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "This paper gives minimax-optimal rates for estimating the number of components of a Gaussian location mixture in the super-resolution regime, via counting eigenvalues of an empirical Toeplitz operator built from the empirical characteristic function.",
-    "plain": "The paper asks how many hidden clusters are behind a set of noisy data points, when the clusters may be very close together. It shows how fast the chance of guessing the count wrong (too many or too few) can shrink as more samples are collected, and that this rate cannot be beaten in general. The estimator counts eigenvalues of a matrix built from the data's characteristic function, using a threshold that balances the two kinds of error.",
-    "why": "Estimating how many components a mixture has is a basic problem in statistics and data analysis, and the paper pins down its best achievable error rates in a hard close-clusters regime. The abstract also says the method recovers and extends recent sample-complexity results, though I cannot judge how large that extension is from this text alone.",
+    "ai": true,
     "background": "- Gaussian location mixture: data drawn from several bell-shaped clusters with different centres, all with the same spread.\n- Order (of a mixture): the number of clusters.\n- Separation: the minimum distance between cluster centres; the \"super-resolution\" regime means centres are closer than the usual noise scale allows resolving.\n- Minimax rate: the best error rate achievable by any method in the worst case over a class of problems.\n- Characteristic function: an average of complex exponentials over the data; it encodes the distribution and is used here in place of the density.\n- Toeplitz operator / eigenvalues: a structured matrix whose eigenvalues (characteristic numbers) reveal how many separate signal components are present.\n- Sample complexity: how many observations are needed for errors to become small.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper gives minimax-optimal rates for estimating the number of components of a Gaussian location mixture in the super-resolution regime, via counting eigenvalues of an empirical Toeplitz operator built from the empirical characteristic function.",
+    "plain": "The paper asks how many hidden clusters are behind a set of noisy data points, when the clusters may be very close together. It shows how fast the chance of guessing the count wrong (too many or too few) can shrink as more samples are collected, and that this rate cannot be beaten in general. The estimator counts eigenvalues of a matrix built from the data's characteristic function, using a threshold that balances the two kinds of error.",
+    "why": "Estimating how many components a mixture has is a basic problem in statistics and data analysis, and the paper pins down its best achievable error rates in a hard close-clusters regime. The abstract also says the method recovers and extends recent sample-complexity results, though I cannot judge how large that extension is from this text alone."
    },
    "abstract": "We study the estimation of the number of components of a Gaussian location mixture with identity covariance in dimension $d$, uniformly over the mixing measures with at most $K$ atoms, weights at least $p_{\\min}$ and separation at least $\\Delta$. We consider the super-resolution regime $\\sqrt K\\Delta\\le1$. We determine the optimal rates of the two possible errors: the probabilities of overestimating and of underestimating the order can both decay like $\\exp(-n\\,p_{\\min}^2(c\\sqrt K\\Delta)^{4K-4})$, and neither can decay faster than $\\exp(-n\\,p_{\\min}^2(C\\sqrt K\\Delta)^{4K-4})$ unless the other is large, for absolute constants $c<C$. The dimension only enters through the number of samples necessary for both errors to be small, of order $d/(p_{\\min}^2\\Delta^4)$, which is also sufficient for these rates to hold. The estimator counts the eigenvalues of an empirical Toeplitz operator, built from the empirical characteristic function of the observations, above a threshold that balances the two errors. With a threshold at the level of the noise it also yields, without the knowledge of $p_{\\min}$ and $\\Delta$, sample complexity bounds that recover and extend recent results. The analysis rests on a lower bound for the smallest eigenvalue of the Gaussian kernel matrix of separated points and on the construction of multivariate interpolating polynomials of small norm. Both are free of the dimension, and may be of independent interest for super-resolution and interpolation.",
    "source": "arxiv"

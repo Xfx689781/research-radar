@@ -1,7 +1,50 @@
 {
  "slug": "topology",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05876",
+   "title": "Lefschetz fibrations from $5$-manifolds to $3$-manifolds",
+   "url": "https://arxiv.org/abs/2612.05876",
+   "authors": [
+    "Koki Iwakura"
+   ],
+   "label": "arXiv:2612.05876v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper studies Lefschetz fibrations from closed, oriented, simply connected 5-manifolds to 3-manifolds (following Zuddas) and proves that such a 5-manifold admits a Lefschetz fibration over S^3 exactly when it admits a spin^c structure.",
+    "plain": "This work is about a way of describing a five-dimensional shape (a 5-manifold) by splitting it into pieces that each look like a simpler three-dimensional space, with a few controlled singular points where the pieces pinch. The author shows that such a splitting over the three-dimensional sphere is possible exactly when the five-dimensional shape has a particular kind of extra structure called a spin^c structure. The text also notes that, combined with earlier work by Geiges, this gives a new way to think about whether these shapes carry contact structures.",
+    "why": "It gives a precise, checkable equivalence between a topological existence question (does a fibration exist) and a structural condition (spin^c). The connection to contact structures, which arise in geometry and physics-adjacent settings, is mentioned in the text, but the abstract does not say how far that link extends.",
+    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, here of dimension 5 or 3.\n- Simply connected: every loop in the space can be shrunk to a point.\n- Fibration: a map whose fibers (preimages of points) form a family of similar pieces; a Lefschetz fibration allows a few isolated, simple singular fibers.\n- S^3: the three-dimensional sphere.\n- Spin^c structure: an extra topological decoration on a manifold that generalizes the notion of spin structure, used to define certain invariants.\n- Contact structure: a smoothly varying field of planes on an odd-dimensional manifold, related to geometry of light rays and to Reeb dynamics.\n- Zuddas and Geiges: the authors of the earlier work that defined these fibrations and studied contact structures.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We focus on Lefschetz fibrations from $5$-manifolds to $3$-manifolds introduced by Zuddas. We prove that a closed, oriented, simply connected $5$-manifold admits a Lefschetz fibration into $S^3$ if and only if it admits a spin$^c$ structure. Together with the work of Geiges, this relation also gives a new perspective on the existence of contact structures on simply connected $5$-manifolds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05455",
+   "title": "Persistent Homology of Full Flood Complexes",
+   "url": "https://arxiv.org/abs/2612.05455",
+   "authors": [
+    "Marco Campos",
+    "William Ott"
+   ],
+   "label": "arXiv:2612.05455v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper studies full Flood filtrations (where every data point is a landmark) on generic finite point clouds in R^d, showing their persistent homology equals Alpha persistence plus relative persistence of the pair, with extra intervals confined to degrees 1 to d-2, and gives a bottleneck bound generalizing the planar landmark-Flood guarantee.",
+    "plain": "This paper is about a way of summarizing the shape of a cloud of points, using a tool called persistent homology, which tracks holes and loops across many scales. The authors compare a version of the method called \"full Flood\" with a more standard one called \"Alpha,\" and they show that in flat two-dimensional settings the two are essentially equivalent but this breaks down in three dimensions. They still find a clean way to split the full Flood summary into the Alpha part plus some extra features, and they show where those extra features can appear.",
+    "why": "Persistent homology is widely used to describe the shape of data, and the Flood complex is a practical approximation for large point clouds. The paper clarifies when that approximation is faithful beyond the plane and gives a quantitative error bound, but the text does not indicate specific applications.",
+    "background": "- Point cloud: a finite set of points in space, such as sampled data.\n- Persistent homology: a method that records holes and loops (in each dimension) as a scale parameter grows, giving intervals of birth and death.\n- Simplicial complex: a combinatorial structure built from points, edges, triangles and higher analogues, used to model shape.\n- Alpha complex: a standard construction based on Delaunay triangulation and balls around points.\n- Flood complex: an approximation built from landmark points and their neighborhoods, useful in low dimensions.\n- Full Flood: the variant where every point of the cloud is used as a landmark.\n- Bottleneck distance: a measure of how far apart two persistence summaries are.\n- Discrete Morse theory: a tool for simplifying a complex while preserving its topology.\n- General position: an assumption that avoids degenerate coincidences among points.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Flood complex was introduced to approximate the persistent homology of large point clouds in low ambient dimension. We study full Flood, where every point is also a landmark, for finite point clouds $X\\subset\\mathbb{R}^d$ in general position, with $d\\ge2$. We give a four-point configuration in $\\mathbb{R}^3$ showing that the planar homotopy equivalence between full Flood and Alpha does not extend to higher dimensions. Nevertheless, we prove that full Flood persistence splits naturally as the direct sum of Alpha persistence and the relative persistence of the pair, accounting for the additional intervals. Using the geometry of Delaunay fibers and discrete Morse theory, we prove that these additional intervals can occur only in degrees $1,\\ldots,d-2$. We also derive a bottleneck bound from the filtration values on Delaunay fibers, together with a geometric upper bound. We use this bound to generalize the planar approximation guarantee for landmark Flood to point clouds of arbitrary dimension.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03919",
    "title": "PL Dowker: Dowker persistent homology of point clouds witnessed by simplicial complexes",
@@ -14,12 +57,12 @@
    "primary_category": "cs.CG",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper introduces PL Dowker, a computational implementation of Dowker persistent homology that pairs a point cloud with a geometric simplicial complex (such as a mesh), computing the filtration via quadratic programs and distance queries, and proves a new stability result.",
-    "plain": "Data often comes as points sampled from shapes like curves or surfaces, and this paper studies how to measure the shape of relationships between a set of points and such a shape. The authors built a tool that works directly with the underlying line-and-mesh shape rather than only with a sample of points taken from it. They report that this is surprisingly efficient compared with methods that first sample points from the shape.",
-    "why": "Many datasets are really higher-dimensional shapes that are only approximated by points, so working with the shape itself could give more faithful topological summaries. The text does not say how it would be applied in practice, and the efficiency claims are given only in general terms.",
+    "ai": true,
     "background": "- Persistent homology: a method that tracks holes and loops in a shape across many scales, summarized as a barcode or diagram.\n- Dowker persistent homology: a variant that studies the shape of a relation between two sets (for example, which points of one set are \"near\" which points of the other), rather than a single point cloud.\n- Point cloud: a finite set of sampled points in space.\n- Simplicial complex: a collection of vertices, edges, triangles and higher analogues glued together, used to represent shapes like meshes.\n- Filtration: a nested family of shapes indexed by a growing scale parameter.\n- Quadratic program: an optimization problem with a quadratic objective and linear constraints, used here as a computational step.\n- Stability result: a guarantee that small changes in the input cause only small changes in the output.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces PL Dowker, a computational implementation of Dowker persistent homology that pairs a point cloud with a geometric simplicial complex (such as a mesh), computing the filtration via quadratic programs and distance queries, and proves a new stability result.",
+    "plain": "Data often comes as points sampled from shapes like curves or surfaces, and this paper studies how to measure the shape of relationships between a set of points and such a shape. The authors built a tool that works directly with the underlying line-and-mesh shape rather than only with a sample of points taken from it. They report that this is surprisingly efficient compared with methods that first sample points from the shape.",
+    "why": "Many datasets are really higher-dimensional shapes that are only approximated by points, so working with the shape itself could give more faithful topological summaries. The text does not say how it would be applied in practice, and the efficiency claims are given only in general terms."
    },
    "abstract": "Dowker persistent homology is a persistent homology (PH) theory of relations, and has emerged as a promising tool to study the shape of interactions of pairs of point clouds. However, modern data is often naturally represented by higher-dimensional structures such as lines and meshes, where point clouds only offer an approximation of the true data. To address this, we introduce PL Dowker: the first implementation of Dowker PH that supports a pair consisting of a point cloud and a geometric simplicial complex. We show that the filtration can be computed by solving a manageable number of quadratic programs and distance queries, and demonstrate that our implementation is surprisingly efficient compared to existing methods which subsample from the geometric simplicial complex. We also prove a new stability result for Dowker PH.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proves weak boundedness of the Euler class, and of the Pontryagin classes, for foliated oriented sphere bundles, which yields hyperbolicity of the Euler class and answers a question of Nariman.",
-    "plain": "The paper studies a geometric \"twist\" number attached to bundles of spheres that are split into leaves of a foliation, a way of slicing a space into parallel surfaces. Earlier work showed some of these twist numbers can grow without bound, and one open question asked whether the Euler class stays controlled in a weaker sense. The authors show it does, in a measured sense, and this also gives the answer to that question.",
-    "why": "It settles an open question posed by Nariman and extends a related result on Pontryagin classes to smooth sphere bundles. The text does not show wider applications, so its reach beyond this line of work is unclear.",
+    "ai": true,
     "background": "- Foliation: a decomposition of a space into families of disjoint sub-surfaces (leaves) that locally look like parallel sheets.\n- Sphere bundle: a family of spheres, one attached to each point of a base space, varying smoothly.\n- Characteristic class: a topological invariant (such as the Euler class or Pontryagin classes) measuring how a bundle twists.\n- Gromov's boundedness: a measure of how large a class can get when computed from geometric cycles; \"bounded\" means it cannot grow without limit, and \"weakly bounded\" is a weaker version of this.\n- Hyperbolicity (Gromov sense): a class is hyperbolic if it stays bounded in a suitable norm on cycles, a condition used to rule out certain large values.\n- Earlier result: Monod and Nariman showed the Euler and first Pontryagin classes can be unbounded for foliated oriented S^3-bundles.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves weak boundedness of the Euler class, and of the Pontryagin classes, for foliated oriented sphere bundles, which yields hyperbolicity of the Euler class and answers a question of Nariman.",
+    "plain": "The paper studies a geometric \"twist\" number attached to bundles of spheres that are split into leaves of a foliation, a way of slicing a space into parallel surfaces. Earlier work showed some of these twist numbers can grow without bound, and one open question asked whether the Euler class stays controlled in a weaker sense. The authors show it does, in a measured sense, and this also gives the answer to that question.",
+    "why": "It settles an open question posed by Nariman and extends a related result on Pontryagin classes to smooth sphere bundles. The text does not show wider applications, so its reach beyond this line of work is unclear."
    },
    "abstract": "Monod and Nariman proved that the Euler class and the first Pontryagin class for foliated oriented $S^3$-bundles are unbounded, and Nariman asked whether the Euler class is hyperbolic in the sense of Gromov. In this paper, we prove the weak boundedness of the Euler class for foliated oriented sphere bundles. As a corollary, we obtain the hyperbolicity of the Euler class, which answers the question of Nariman. We also prove the weak boundedness, and hence the hyperbolicity, of the Pontryagin classes for foliated oriented smooth sphere bundles.",
    "source": "arxiv"

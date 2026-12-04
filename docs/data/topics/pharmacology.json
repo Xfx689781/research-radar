@@ -1,7 +1,35 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770863",
+   "title": "Human Tissue-Informed Physiologically Based Pharmacokinetic Models of Aztreonam and Avibactam: Development and Evaluation Against Systemic and Tissue Data",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770863v1",
+   "authors": [
+    "Han, L.",
+    "Liu, Y.",
+    "Klem, J. F.",
+    "Kapoor, S.",
+    "Tangchittsumran, J.",
+    "Zhu, R.",
+    "Dinardo, S. J.",
+    "Tsuji, B. T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770863 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Develops and tests whole-body physiologically based pharmacokinetic (PBPK) models for the antibiotic combination aztreonam-avibactam, calibrated to human tissue and body-fluid concentrations in addition to plasma data.",
+    "plain": "The paper asks how much of two antibiotics, aztreonam and avibactam, reaches the parts of the body where infections sit, such as lung lining fluid, spinal fluid, and tissues, when human measurements there are scarce. The authors built computer models of how the body absorbs, spreads, and clears each drug, checked them against existing human blood data, and then adjusted them to fit the limited tissue data. The models matched blood levels closely, and most tissue predictions fell within a factor of two of measured values, though bone, fat and liver data were sparse and scattered.",
+    "why": "Doses for hard-to-reach infections are often chosen from blood levels alone, so a model that estimates drug levels at the infection site could help guide dosing for drug-resistant bacteria. The authors themselves note that tissue data were used for fitting rather than independent testing, so predictions for tissues with little human data are only supportive or exploratory.",
+    "background": "- Aztreonam-avibactam is a drug combination for infections caused by Gram-negative bacteria that make metallo-beta-lactamase enzymes, which break down many antibiotics.\n- Pharmacokinetics is the study of how a drug is absorbed, distributed, broken down and cleared by the body.\n- A PBPK model is a computer model that represents the body as linked compartments (organs, tissues, blood) with realistic volumes and flows, so drug levels can be simulated in each one.\n- Fold error compares predicted and measured values; \"within 2-fold\" means the prediction is between half and double the measured value.\n- Fraction unbound is the share of drug in blood not stuck to proteins, and only this free share typically reaches tissues.\n- Epithelial lining fluid (ELF) is the thin layer covering the airways in the lungs; cerebrospinal fluid (CSF) surrounds the brain and spinal cord.\n- Calibration means adjusting model settings to fit data; validation means testing on data not used for fitting.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background/Objectives: Aztreonam-avibactam (ATM-AVI) is used to treat infections caused by metallo-beta-lactamase-producing Gram-negative bacteria, but human data on its exposure at the site of infection are sparse, and no whole-body physiologically based pharmacokinetic (PBPK) model of the combination has been informed by human tissue data. This study aimed to develop human tissue-informed PBPK models of ATM and AVI and to evaluate them against systemic and tissue pharmacokinetic data. Methods: Published pharmacokinetic studies were identified by structured PubMed searches. Whole-body PBPK models were developed in PK-Sim. Plasma data (34 ATM and 45 AVI profiles) were divided into training and test datasets, and renal elimination parameters were fitted using only training profiles; tissue distribution parameters were then calibrated to human tissue and body-fluid data using prespecified matrix-to-model mappings, with all tissue observations used for calibration. Performance was assessed with fold-error metrics against a 2-fold acceptance criterion, and a local sensitivity analysis was performed. Results: Plasma concentrations were predicted with absolute average fold errors (AAFE) of 1.28 (ATM) and 1.23 (AVI), with 94.0% and 97.2% of predictions within 2-fold and similar performance in the training and test datasets. After calibration, 81.4% of 86 ATM observations from 16 tissue or body-fluid datasets were within 2-fold (AAFE 1.62); blister fluid, cerebrospinal fluid (CSF) and bronchial secretions were well described (AAFE 1.06-1.22), whereas sparse bone, fat and liver data showed wide scatter. For AVI, all 20 epithelial lining fluid (ELF) and CSF observations were within 1.5-fold (pooled AAFE 1.20). Exposure was most sensitive to fraction unbound, renal filtration capacity and the tissue-specific partition coefficients and, for the central nervous system outputs, to lipophilicity and blood-brain barrier permeability. Conclusions: The ATM and AVI PBPK models reproduced human systemic data within the prespecified 2-fold criterion and, after calibration, also described the available human tissue data. They therefore provide a basis for predicting site-specific exposure. Because tissue data were used for calibration rather than independent validation, predictions for tissues with few or no human observations should be regarded as supportive or exploratory.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770642",
    "title": "Biological sex and brain region influence the pharmacology of metabotropic glutamate receptor 5 negative allosteric modulators.",
@@ -16,12 +44,12 @@
    "primary_category": "pharmacology and toxicology",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "In vitro study of whether biological sex and brain region alter how twelve mGlu5 negative allosteric modulators (NAMs) act on mouse cortical and hippocampal cultures, measured by calcium-mobilisation assays.",
-    "plain": "Drugs that dampen a brain signalling receptor called mGlu5 have been tested for conditions such as neurodegenerative and psychiatric disorders, but none have passed phase II clinical trials, partly because they often worked poorly. This study asked whether the sex of the animal changes how these drugs behave at the receptor. The researchers grew brain cells from male and female mouse embryos and measured how strongly each drug changed the receptor's response.",
-    "why": "The text reports that the drug basimglurant bound with higher affinity in male than female hippocampal cultures, and in hippocampal than cortical cultures, which suggests sex and brain region may need to be considered in drug design. This is a cell-culture study, so it does not show what happens in living people, and the text does not say how these differences would affect treatment outcomes.",
+    "ai": true,
     "background": "- mGlu5 is a receptor on nerve cells that responds to the chemical glutamate, the brain's main excitatory messenger.\n- A negative allosteric modulator (NAM) binds a different site on the receptor from the natural signal and reduces its activity.\n- Calcium mobilisation assay: a lab method that uses the rise in calcium inside cells as a readout of receptor activity.\n- Affinity: how tightly a drug binds its target; higher affinity means less drug is needed.\n- Primary cultures: brain cells taken from embryos and grown in dishes.\n- Oestrogen receptors: proteins that respond to the sex hormone oestrogen; the study tested whether they interact with mGlu5 function.\n- Phase II trials: the middle stage of human drug testing.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In vitro study of whether biological sex and brain region alter how twelve mGlu5 negative allosteric modulators (NAMs) act on mouse cortical and hippocampal cultures, measured by calcium-mobilisation assays.",
+    "plain": "Drugs that dampen a brain signalling receptor called mGlu5 have been tested for conditions such as neurodegenerative and psychiatric disorders, but none have passed phase II clinical trials, partly because they often worked poorly. This study asked whether the sex of the animal changes how these drugs behave at the receptor. The researchers grew brain cells from male and female mouse embryos and measured how strongly each drug changed the receptor's response.",
+    "why": "The text reports that the drug basimglurant bound with higher affinity in male than female hippocampal cultures, and in hippocampal than cortical cultures, which suggests sex and brain region may need to be considered in drug design. This is a cell-culture study, so it does not show what happens in living people, and the text does not say how these differences would affect treatment outcomes."
    },
    "abstract": "Metabotropic glutamate receptor 5 (mGlu5) negative allosteric modulators (NAMs) are emerging therapeutics for various neurodegenerative and psychiatric disorders. While several chemically diverse mGlu5 NAMs have entered the developmental pipeline, none have progressed beyond phase II clinical trials due to translational issues, including poor efficacy. Biological sex is known to impact mGlu5 NAM efficacy in various rodent disease models, and modifies protein-protein and protein-lipid interactions underlying receptor function. However, whether biological sex influences mGlu5 NAM molecular pharmacology remains unknown. Here, we implemented a visual workflow to accurately assign sex of late-term gestational mice, and established sex-differentiated brain cultures amenable to medium throughput experimentation. Using Ca2+ mobilisation assays, we screened twelve structurally and functionally distinct mGlu5 NAMs in cortical cultures. A smaller subset of six prototypical and clinically relevant NAMs were further evaluated in hippocampal cultures. The mGlu5 surrogate agonist, quisqualate, evoked a comparable response in all culture types. Strikingly, pharmacology differed between sex and brain region for select allosteric ligands, most notably basimglurant, with higher affinity in male versus female hippocampal cultures, and hippocampal versus cortical cultures. Oestrogen receptor activation modulated the quisqualate maximal effect, albeit with equivalent effects between sexes, suggesting functional cross-talk between oestrogen receptors does not influence mGlu5 pharmacology. Overall, this study establishes a useful in vitro model to probe sex differences in receptor pharmacology, which may better inform rational drug discovery of precision medicines for both men and women.",
    "source": "biorxiv"

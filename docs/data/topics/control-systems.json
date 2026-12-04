@@ -1,7 +1,60 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06214",
+   "title": "Learning-based predictive control of the cooling system of a large business center",
+   "url": "https://arxiv.org/abs/2612.06214",
+   "authors": [
+    "Enrico Terzi",
+    "Tommaso Bonetti",
+    "Danilo Saccani",
+    "Marcello Farina",
+    "Lorenzo Fagiano",
+    "Riccardo Scattolini"
+   ],
+   "label": "arXiv:2612.06214v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A learning-based model predictive control scheme is designed for the cooling system of a large commercial centre, using data-driven models (LSTM networks selected over ARX, OE and ESN) and handling on/off cooling units as boolean inputs, and is tested on a grey-box model of the plant.",
+    "plain": "This paper looks at how to control the air-conditioning-style cooling system of a large business and shopping complex, where the building's demand, the water flow through a big pipe network, and cooling equipment added by other parties are hard to describe with exact physics. The authors learn a model of the system from operating data, compare several model types, and pick one based on how well it predicts a validation dataset. They then build a controller that decides when to switch cooling units on or off and test it on a simulated (grey-box) version of the plant, where it shows potential gains over the current baseline controller.",
+    "why": "Cooling large buildings uses a lot of energy, so better control could matter for running costs and efficiency. The text only reports tests on a grey-box simulation rather than the real plant, so the size of the benefit in practice is not yet shown.",
+    "background": "- Model predictive control (MPC): a controller that uses a model of the system to predict future behaviour and choose the best control actions over a short horizon, repeating this at each step.\n- Data-driven model: a model learned from measured data rather than derived from physical equations.\n- ARX / Output Error models: classical linear models that relate past inputs and outputs to future outputs.\n- Echo State Networks and LSTM: types of neural networks for sequences; LSTMs are a common type that can capture longer time patterns.\n- Grey-box model: a model that combines known physical structure with parameters fitted to data.\n- Boolean input: a simple on/off control choice, which makes the control problem harder to solve.\n- Validation dataset: data held back from training to check how well a model predicts new situations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper describes the design of an advanced control algorithm for the cooling system of a large business and commercial center. This complex system comprises phenomena that are difficult to model with physical principles, such as the demand of the users, heat transport phenomena in a large and complex pipe network, and the behaviour of cooling elements installed by third parties. Motivated by these features, a learning-based model predictive control (MPC) approach is proposed in this paper. The data-driven procedure requires only high-level prior information, making it is easy to implement and to replicate on similar systems. Specifically, to derive a dynamic model of the plant, a comparison among AutoRegeressive eXogenous (ARX), Output Error (OE), Echo State Networks (ESN) and Long Short Term Memory (LSTM) neural networks has been performed. The latter have been eventually selected in view of their higher predictive performance on a validation dataset. Then, an output feedback MPC scheme has been designed to cope with the nonlinearity of the model and the presence of boolean control inputs, corresponding to the on/off switching of the cooling units. The resulting MPC algorithm has been tested on a grey-box model of the system, showing significant potential improvements with respect to the baseline controller currently employed.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06244",
+   "title": "How and Why to Train Your Control Barrier-Value Function",
+   "url": "https://arxiv.org/abs/2612.06244",
+   "authors": [
+    "Manuel Hess",
+    "Matthew Kim",
+    "Dylan Hirsch",
+    "Azra Begzadic",
+    "Jorge Cortes",
+    "Soeren Hohmann",
+    "Sylvia Herbert"
+   ],
+   "label": "arXiv:2612.06244v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper proposes learning Control Barrier-Value Functions with finite-horizon reinforcement learning, then freezing them at a chosen time to build a time-invariant safety filter that tolerates learning error and slack.",
+    "plain": "Safety filters are add-on controllers that override a robot's commands when they would lead it into danger, such as hitting an obstacle. The learned safety rules they rely on are never perfect, and loosening them to keep the controller solvable can let the robot drift toward an obstacle. This paper uses reinforcement learning to learn a time-dependent safety value instead, then fixes it at one chosen time so it can be used as a steady rule, and reports that this eases the tradeoff.",
+    "why": "Safety filters that stay solvable under learning errors matter for deploying learned controllers on physical systems. The text reports a simple Dubins car example and experiments on systems with up to 16 states, but it does not say how it compares to every alternative, so its wider significance is for the authors and readers to judge.",
+    "background": "- Safety filter: a layer that modifies a controller's commands only when needed to stay safe.\n- Control barrier function (CBF): a function whose sign separates safe from unsafe states; it is used to enforce safety constraints.\n- Quadratic program (QP): an optimization problem solved at each control step; the filter can become infeasible (no valid command exists) when the learned CBF is inaccurate.\n- Slack: a relaxation that lets the safety constraint be violated a little, restoring feasibility at the cost of possible drift toward obstacles.\n- Hamilton-Jacobi reachability: a method that computes the set of states from which safety can be guaranteed.\n- Reinforcement learning (RL): learning a control policy or value function from trial-and-error reward signals.\n- Bellman equation: the recursive relation that value functions must satisfy; finite-horizon versions cover a fixed time window rather than an infinite one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Approximation errors in learned Control Barrier Functions (CBFs) can make the Quadratic Program (QP) of a safety filter infeasible. Relaxing the barrier condition with a slack improves feasibility, but it can allow the system to drift towards an obstacle. Typical methods combining Hamilton-Jacobi reachability and Reinforcement Learning (RL) produce CBFs that are particularly vulnerable to this tradeoff, as they lack recovery guarantees outside of the certified set. In this work, we propose to use RL to instead learn Control Barrier-Value Functions (CBVFs), which we show are able to ease this trade-off thanks to desirable recovery properties. However, because the Bellman Equation for CBVFs does not contract, we solve it with finite-horizon RL, producing a time-dependent value function. To obtain a time-invariant safety filter, we then freeze the learned value function at a time selected using empirical residuals. We also derive how much padding around the obstacle is needed for safety given some slack and an upper bound on the learning error. We first study a simple Dubins car example to illustrate how learning CBVFs alleviates this slack-drift trade-off. Further experiments on systems with up to 16 states demonstrate scalability and competitive performance compared with existing approaches.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03242",
    "title": "T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics",
@@ -17,12 +70,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "T2S-MPC is a fully online learning-based model predictive control framework that updates a neural residual dynamics model on two timescales (fast output layer, slow hidden layer) and linearizes it for real-time control under continuously changing dynamics.",
-    "plain": "Robots often face conditions that shift during operation, such as gusts of wind or changing ground contact, so the mathematical model the controller uses becomes inaccurate. This paper proposes a controller that keeps correcting its internal model while it runs, updating the most recent parts quickly and the deeper parts more slowly. The authors report tests on simulated quadrotor wind tracking, quadruped walking on changing terrain, and a physical quadrotor in varying wind, where it outperformed learning-based controllers they compared against.",
-    "why": "Keeping a controller's model accurate while conditions keep changing is a core problem for robots working outside the lab, and the two-timescale update is a concrete design choice that others could test. The text does not give enough detail to judge how large the gains are or how it compares with non-learning adaptive controllers.",
+    "ai": true,
     "background": "- Model predictive control (MPC): a controller that repeatedly plans a short future trajectory using a model of the system and applies the first step.\n- Model mismatch: when the real system behaves differently from the model the controller assumes.\n- Residual dynamics model: a learned correction added on top of a basic physics model.\n- Neural network layers: the output layer is the final mapping; hidden layers are the internal feature representation beneath it.\n- Two-timescale updates: different parts of a model are updated at different speeds, fast for quick adaptation and slow for stable learning.\n- Online learning: the model keeps learning from data as the robot runs, not only during an offline training phase.\n- Quadrotor: a small drone with four rotors; quadruped: a four-legged walking robot.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "T2S-MPC is a fully online learning-based model predictive control framework that updates a neural residual dynamics model on two timescales (fast output layer, slow hidden layer) and linearizes it for real-time control under continuously changing dynamics.",
+    "plain": "Robots often face conditions that shift during operation, such as gusts of wind or changing ground contact, so the mathematical model the controller uses becomes inaccurate. This paper proposes a controller that keeps correcting its internal model while it runs, updating the most recent parts quickly and the deeper parts more slowly. The authors report tests on simulated quadrotor wind tracking, quadruped walking on changing terrain, and a physical quadrotor in varying wind, where it outperformed learning-based controllers they compared against.",
+    "why": "Keeping a controller's model accurate while conditions keep changing is a core problem for robots working outside the lab, and the two-timescale update is a concrete design choice that others could test. The text does not give enough detail to judge how large the gains are or how it compares with non-learning adaptive controllers."
    },
    "abstract": "Robots deployed in the physical world often operate under time-varying dynamics, where evolving disturbances, contact conditions, and system properties can cause persistent model mismatch and degrade closed-loop performance. Learning-based model predictive control (MPC) provides a natural framework for addressing this mismatch, but existing online approaches face challenges in continuously adapting ex- pressive dynamics models while meeting tight computational requirements. We propose two-timescale model predictive control (T2S-MPC), a fully online learning-based MPC framework for real-time con- trol under continuously changing dynamics. T2S-MPC learns a neural residual dynamics model using a two-timescale update scheme: the linear output layer adapts rapidly to recent changes, while the hidden- layer representation is refined more slowly using accumulated deployment data. A time-conditioned dy- namics model captures temporal variation over the prediction horizon, while a local linear approxima- tion of the learned residual enables efficient integration with MPC. We evaluate T2S-MPC on quadro- tor tracking under time-varying wind and quadruped locomotion under changing environmental condi- tions, with further hardware validation on a physical quadrotor under dynamically varying wind. Results demonstrate effective online adaptation and real-time closed-loop control under continuously evolving dy- namics, outperforming learning-based MPC baselines. Code and demonstration videos are available at https://github.com/Zeyuu0920/real-time-T2S-MPC.",
    "source": "arxiv"
@@ -41,12 +94,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A prediction-conditioned reach-avoid value function, used as a barrier in a minimal-intervention safety filter with a GPU-parallelized particle-based chance-constrained extension, for safe crowd navigation among stochastic pedestrians.",
-    "plain": "Robots that move among people need to avoid collisions without being so cautious that they barely move. This paper combines two existing styles of safety planning: short-horizon planners that trust predicted human movements, and long-horizon safety guarantees that assume the worst case. The authors report that their method, tested with up to 10 simulated pedestrians, had substantially fewer collisions than the baselines while staying about as efficient as the best-performing baseline.",
-    "why": "Safe yet non-conservative motion around people is a practical bottleneck for mobile robots in crowded spaces such as hospitals, stations, and warehouses. The approach is a possible route to pairing learned predictions with formal safety guarantees, though the text alone does not show how it would perform outside the tested scenarios.",
+    "ai": true,
     "background": "- Model predictive control (MPC): planning a short sequence of actions over a finite time window, then re-planning.\n- Chance-constrained planning: requiring that the probability of collision stays below a set threshold, rather than requiring zero collisions.\n- Hamilton-Jacobi reachability: a method that computes the set of states from which a system can be kept safe forever, assuming worst-case behavior of others; often conservative.\n- Control barrier / value function: a scoring function over states that certifies safety and tells the controller how to stay inside the safe region.\n- Safety filter: a layer that minimally modifies a nominal robot command only when needed to stay safe.\n- Reach-avoid: reaching a goal region while avoiding unsafe regions.\n- Particle-based sampling: representing uncertain future agent positions with many random samples; GPU parallelization runs these computations simultaneously for speed.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A prediction-conditioned reach-avoid value function, used as a barrier in a minimal-intervention safety filter with a GPU-parallelized particle-based chance-constrained extension, for safe crowd navigation among stochastic pedestrians.",
+    "plain": "Robots that move among people need to avoid collisions without being so cautious that they barely move. This paper combines two existing styles of safety planning: short-horizon planners that trust predicted human movements, and long-horizon safety guarantees that assume the worst case. The authors report that their method, tested with up to 10 simulated pedestrians, had substantially fewer collisions than the baselines while staying about as efficient as the best-performing baseline.",
+    "why": "Safe yet non-conservative motion around people is a practical bottleneck for mobile robots in crowded spaces such as hospitals, stations, and warehouses. The approach is a possible route to pairing learned predictions with formal safety guarantees, though the text alone does not show how it would perform outside the tested scenarios."
    },
    "abstract": "Navigating dense, human-populated environments requires autonomous robots to be both safe and non-conservative. Prediction-based planners, such as chance-constrained MPC, enable efficient motion over a finite horizon but can steer into states where future collisions become inevitable beyond the prediction horizon. Meanwhile, Hamilton-Jacobi reachability guarantees infinite-horizon safety under worst-case assumptions, commonly resulting in overly cautious behavior. We resolve this dilemma with a prediction-conditioned reach-avoid framework, in which the robot avoids collisions under predicted agent trajectories while steering out of the worst-case unsafe set within the prediction window. The resulting value function acts as a barrier function in a minimal-intervention safety filter, guaranteeing infinite-horizon safety against the predicted behavior. To handle multiple stochastic agents in real time, we introduce a GPU-parallelized, particle-based chance-constrained extension of the filter, which leverages a learned reach-avoid value function conditioned on forecasted action sequences. Evaluated in multi-pedestrian crowd navigation scenarios with up to 10 agents, our method achieves substantially fewer collisions than standard reachability and chance-constrained MPC baselines, while remaining comparable in efficiency with the most performant baseline.",
    "source": "arxiv"

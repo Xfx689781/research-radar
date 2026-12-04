@@ -1,7 +1,65 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.04543",
+   "title": "Refractory solid condensation detected in an embedded protoplanetary disk",
+   "url": "https://arxiv.org/abs/2612.04543",
+   "authors": [
+    "Melissa K. McClure",
+    "Merel van't Hoff",
+    "Logan Francis",
+    "Edwin Bergin",
+    "Will R. M. Rocha",
+    "J. A. Sturm",
+    "Daniel Harsono",
+    "Ewine F. van Dishoeck",
+    "John H. Black",
+    "Jennifer A. Noble",
+    "Danna Qasim",
+    "Emmanuel Dartois"
+   ],
+   "label": "arXiv:2612.04543v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "JWST infrared and ALMA millimeter observations of the young protostar HOPS-315 report warm SiO gas and crystalline silicate minerals in the inner disk within about 2.2 au, interpreted as refractory solid recondensation comparable in timing to the early Solar System.",
+    "plain": "Planets are thought to start forming when the first hard, high-temperature minerals condense out of hot gas around a young star. This paper reports seeing that early stage around a very young star called HOPS-315, using two telescopes that observe infrared and millimeter light. The authors found warm silicon monoxide gas and crystal-structured mineral dust close to the star, and they argue this is the start of mineral condensation.",
+    "why": "If the interpretation holds, it offers a direct look at the moment rocky building material first forms in a forming planetary system, which the text links to the early Solar System. The text itself is a summary, so the strength of the link to Solar System timing rests on the authors' condensation and disk models, which I could not check here.",
+    "background": "- Protostar: a very young star still gathering material from a surrounding disk of gas and dust.\n- Protoplanetary disk: the rotating disk of gas and dust around a young star, where planets form.\n- Refractory solids: minerals that stay solid at very high temperatures, such as silicates, the rock-like building blocks.\n- Condensation: a gas cooling enough to turn directly into solid grains.\n- Silicon monoxide (SiO): a simple gas molecule that can signal hot, rock-forming conditions.\n- Silicate minerals: crystal-structured rock grains, detected here by their infrared signature.\n- au (astronomical unit): the Earth-Sun distance; 2.2 au is about twice that.\n- JWST and ALMA: NASA/ESA's infrared space telescope and a millimeter radio array in Chile.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Terrestrial planets and small bodies in our Solar System are theorized to have assembled from interstellar solids mixed with rocky solids that precipitated from a hot, cooling gas (McDonough et al. 1995, Lodders 2003). The first high-temperature minerals to re-condense from this gaseous reservoir start the clock on planet formation (Connelly et al. 2012, Lichtenberg et al. 2023). However, the production mechanism of this initial hot gas and its importance to planet formation in other systems are unclear. We report here the astronomical detection of this t=0 moment, capturing the building blocks of a new planetary system beginning its assembly. The young protostar HOPS-315 is observed at infrared and millimeter wavelengths with the James Webb Space Telescope (JWST) and the Atacama Large Millimeter Array (ALMA), revealing a reservoir of warm silicon monoxide gas and crystalline silicate minerals low in the atmosphere of a disk within 2.2 au of the star, physically isolated from the millimeter SiO jet. Comparison with condensation models with rapid grain growth and disk structure models suggests the formation of refractory solids analogous to those in our Solar System. Our results indicate that the environment in the inner disk region is influenced by sublimation of interstellar solids and subsequent refractory solid re-condensation from this gas reservoir on timescales comparable to refractory condensation in our own Solar System.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04525",
+   "title": "Inferring the Size of Directly-Imaged Exoplanets Using Solar System Phase Curves",
+   "url": "https://arxiv.org/abs/2612.04525",
+   "authors": [
+    "Gabrielle Suissa",
+    "Tyler D. Robinson",
+    "Eric Agol",
+    "Mark S. Marley",
+    "L. C. Mayorga",
+    "Daniel D. Wenkert"
+   ],
+   "label": "arXiv:2612.04525v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper builds a statistical prior from phase-dependent reflectance of solar system planets and Titan to reduce the radius-albedo degeneracy when inferring the size of directly imaged exoplanets in reflected light.",
+    "plain": "Telescopes that photograph distant planets can see how bright they are, but not how big they are, because a small bright planet and a large dark planet can look identical. This paper uses measurements of how bright the solar system's planets and Titan appear at different viewing angles to set realistic expectations for what an exoplanet's reflectivity could be. The authors then use these expectations to estimate exoplanet sizes, and report that the estimates are typically within 10% to 40% of the true values in their simulated tests.",
+    "why": "Knowing an exoplanet's size is basic to understanding its composition and nature, and this size-brightness ambiguity is a known obstacle for direct imaging. The approach is a complementary way to constrain size, and the authors suggest it could be built into existing reflected-light retrieval tools. Its practical value depends on how well the solar system data represent exoplanets in general, which the text does not fully address.",
+    "background": "- Direct imaging: photographing a planet separately from its bright host star, usually by blocking the star's light.\n- Reflected light: sunlight (here, starlight) bounced off a planet's atmosphere or surface; brightness depends on size and reflectivity.\n- Albedo (reflectivity): the fraction of incoming light a body reflects.\n- Radius-albedo degeneracy: the problem that a planet's brightness alone cannot separate its size from its reflectivity.\n- Phase curve: how a planet's brightness changes with its viewing angle as it orbits, like the Moon's phases.\n- Prior: a probability distribution of plausible values set before looking at new data; a log-normal distribution is a skewed distribution often used for quantities that are always positive.\n- Retrieval: inferring unknown physical properties from observed data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Inferring an exoplanet's size from direct imaging observations in reflected light can be challenging due to a degeneracy between planetary radius and reflectivity -- small, reflective worlds can appear equally as bright as large, absorptive worlds. However, a retrieved radius need not be fully degenerate with reflectivity due to the physical bounds on, and prior measurements of, planetary reflectance. We explore using a curated dataset of the phase-dependent reflectance of all solar system planets as well as Titan to create a true statistical prior that can be applied when inferring a planetary size from phase-dependent brightness measurements. As a simple test case, we use a median solar system phase curve to show how well the radius of solar system bodies could be inferred from a brightness measurement at a known planet-star separation. As a more robust experiment, we fit the phase-dependent solar system data with a log-normal distribution to generate a statistical prior and, then, use this prior to explore radius inferences for modeled Jupiter- and Neptune-like exoplanets in scenarios where the brightness and orbit measurements are realistically uncertain. We find that the inferred radii are typically 10%-40% within the true value. Furthermore, these experiments show that confidence intervals on the inferred radius are dominated by the solar system prior even when the flux ratio and orbital distance measurements have large (20%) uncertainty. Our solar system phase curve prior could be adopted into reflected light retrieval tools and provides a complementary solution to the challenging \"radius-albedo degeneracy.\"",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02665",
    "title": "Metal-Poor but Water-Rich: The Protoplanetary Disks of $\\alpha$-Enhanced Stars",
@@ -19,12 +77,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Using the DALI thermochemical disk code, this paper finds that alpha-enhanced (high-O, Mg, Si relative to Fe) host stars at [Fe/H] = -0.5 yield protoplanetary disks with about 2.8 times more ice per unit of refractory dust between 2 and 10 au and 30% more solid mass beyond the water snowline, which may help giant planet cores form in metal-poor disks.",
-    "plain": "Some stars are poor in iron but rich in elements like oxygen, magnesium and silicon, and some of these still have giant planets. This paper models the disks of gas and dust around such stars, where planets form, and asks how the extra oxygen changes what solid material is available. The authors find that the extra oxygen ends up locked into water and carbon dioxide ice, so these disks hold more solid material than disks with ordinary chemistry at the same iron level.",
-    "why": "Metal-poor disks were thought to be too thin in solids to build giant planets, so this offers a chemical explanation for why hot Jupiters appear around low-metallicity stars. It is a modeling study with a stated prediction (more giant planets around high-alpha stars at the same [Fe/H]) that the text itself has not tested, so the link to real planet counts remains a hypothesis.",
+    "ai": true,
     "background": "- Metallicity [Fe/H]: how iron-rich a star is compared with the Sun; -0.5 means about a third of the Sun's iron.\n- Alpha elements (O, Mg, Si): elements made in a different way than iron; stars at low metallicity often have more of them relative to iron, described as \"alpha-enhanced.\"\n- Protoplanetary disk: the rotating disk of gas and dust around a young star where planets form.\n- Snowline: the distance from the star beyond which water freezes into ice, which greatly increases the amount of solid material.\n- Refractory dust: the rock-forming solids that do not evaporate easily.\n- Hot Jupiter: a giant gas planet orbiting very close to its star.\n- DALI: a computer code that models the chemistry and temperature of disks together.\n- APOGEE: a large stellar survey that measured star compositions used as inputs here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using the DALI thermochemical disk code, this paper finds that alpha-enhanced (high-O, Mg, Si relative to Fe) host stars at [Fe/H] = -0.5 yield protoplanetary disks with about 2.8 times more ice per unit of refractory dust between 2 and 10 au and 30% more solid mass beyond the water snowline, which may help giant planet cores form in metal-poor disks.",
+    "plain": "Some stars are poor in iron but rich in elements like oxygen, magnesium and silicon, and some of these still have giant planets. This paper models the disks of gas and dust around such stars, where planets form, and asks how the extra oxygen changes what solid material is available. The authors find that the extra oxygen ends up locked into water and carbon dioxide ice, so these disks hold more solid material than disks with ordinary chemistry at the same iron level.",
+    "why": "Metal-poor disks were thought to be too thin in solids to build giant planets, so this offers a chemical explanation for why hot Jupiters appear around low-metallicity stars. It is a modeling study with a stated prediction (more giant planets around high-alpha stars at the same [Fe/H]) that the text itself has not tested, so the link to real planet counts remains a hypothesis."
    },
    "abstract": "Metal-poor disks are thought to lack the inventory of solids needed to form giant planets, yet hot Jupiters have been found around stars with metallicities as low as [Fe/H] = -0.7. Stars at these metallicities tend to be enhanced in the $\\alpha$ elements O, Mg, and Si relative to Fe, and there are hints that the planet hosts tend to have especially high [$\\alpha$/Fe]. We explored how $\\alpha$-enhancement alters the chemistry of the disk material, and whether those changes could affect planet formation. We used the thermochemical code Dust And LInes (DALI) to simulate the evolution of O and C in a protoplanetary disk with a bulk metallicity of [Fe/H] = -0.5. We adopted the median high-$\\alpha$ and low-$\\alpha$ compositions measured by APOGEE and compared them to a scaled-solar disk, in which every element is reduced by the same factor as Fe. In the high-$\\alpha$ disk, the enhanced O was mainly incorporated into water and CO$_2$ ice. The solids between 2 and 10 au carried 2.8$\\times$ as much ice per unit of refractory dust as the scaled-solar disk, whether the O was initially partitioned into water or atoms. The inventory of solids is therefore what changes with $\\alpha$-enhancement. The extra ice raised the solid mass beyond the water snowline by 30%, which may help giant planet cores form in metal-poor disks. If so, giant planets should be more common around high-$\\alpha$ stars than around low-$\\alpha$ stars at the same [Fe/H].",
    "source": "arxiv"
@@ -63,12 +121,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "This paper describes the Gaia DR4 exoplanet pipeline, which fits astrometric (sky-position wobble) orbits to 66 months of Gaia data, producing 150,830 orbit solutions across four archive tables, including unresolved triple-system solutions and the basis for a DR4 exoplanet candidate catalogue.",
-    "plain": "The Gaia space telescope measures the precise sky positions of over a billion stars. When a star is tugged by an orbiting planet, it appears to wobble slightly on the sky, and this paper describes the software pipeline that searches for such wobbles and fits orbits to them. Using 66 months of data, the team produced about 150,800 orbit solutions, and roughly 1% of them look like systems with small companions consistent with planets.",
-    "why": "The orbit catalogue gives the community a large set of candidate planets found by measuring star wobble, a method that can find giant planets on wide, temperate orbits that are hard to detect other ways. The text says it is meant to enable a future census of such planets, but that population study is not yet done here.",
+    "ai": true,
     "background": "- Astrometry: precise measurement of star positions on the sky over time.\n- Astrometric orbit: the star's wobble traces an orbit that reveals an unseen companion's mass and period.\n- Keplerian orbit: the standard elliptical orbit shape used to describe one body circling another.\n- Mass function: a quantity from the orbit that limits the companion's mass; \"small\" values suggest planet-sized companions rather than stars.\n- Unresolved triple system: three bodies that look like a single point, where the wobble needs extra terms to explain it.\n- Gaia DR3 / DR4: successive public data releases from the Gaia mission; DR4 uses more observing time (66 vs 34 months).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper describes the Gaia DR4 exoplanet pipeline, which fits astrometric (sky-position wobble) orbits to 66 months of Gaia data, producing 150,830 orbit solutions across four archive tables, including unresolved triple-system solutions and the basis for a DR4 exoplanet candidate catalogue.",
+    "plain": "The Gaia space telescope measures the precise sky positions of over a billion stars. When a star is tugged by an orbiting planet, it appears to wobble slightly on the sky, and this paper describes the software pipeline that searches for such wobbles and fits orbits to them. Using 66 months of data, the team produced about 150,800 orbit solutions, and roughly 1% of them look like systems with small companions consistent with planets.",
+    "why": "The orbit catalogue gives the community a large set of candidate planets found by measuring star wobble, a method that can find giant planets on wide, temperate orbits that are hard to detect other ways. The text says it is meant to enable a future census of such planets, but that population study is not yet done here."
    },
    "abstract": "The first Gaia astrometric orbits describing the motions of stars orbited by extrasolar planets were published in Gaia DR3. These had been obtained by processing 34 months of Gaia data with an astrometric `exoplanet pipeline`. Here we present the Gaia DR4 exoplanet pipeline that processed the first 66 months of Gaia data. It produced 150830 orbit solutions that are published across four tables in the Gaia DR4 archive. Those contain mostly single-Keplerian orbits but also the only Gaia DR4 astrometric solutions that identify unresolved triple systems, i.e. single-Keplerian orbits combined with accelerations or a second Keplerian. Roughly 1 % of these solutions correspond to systems with small mass functions compatible with exoplanet companions, which include the astrometric orbits of many stars with known giant exoplanets and new orbit discoveries that form the basis of the Gaia DR4 exoplanet candidate catalogue. With the astrometric time series for all sources published in Gaia DR4, this work lays the foundation for subsequent astrometric orbit exploration by the scientific community that will result in the first comprehensive census and population study of temperate giant exoplanets.",
    "source": "arxiv"

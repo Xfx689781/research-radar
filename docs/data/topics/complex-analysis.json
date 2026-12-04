@@ -1,7 +1,51 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05424",
+   "title": "CNED sets and Sobolev removability",
+   "url": "https://arxiv.org/abs/2612.05424",
+   "authors": [
+    "Dimitrios Ntalampekos"
+   ],
+   "label": "arXiv:2612.05424v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper characterizes compact Sobolev-removable sets in R^n as exactly the CNED sets, and uses this with recent OpenAI results to show that conformal removability, CNED, and W^{1,2}-removability coincide for compact planar sets.",
+    "plain": "The paper studies which small sets can be ignored when you are working with smooth-ish functions or shapes on a region. It proves that a compact set is \"removable\" for a certain class of functions exactly when it is \"countably negligible for extremal distances,\" a measurement-based condition. For flat (planar) compact sets, it shows that three related notions of removability all coincide.",
+    "why": "It settles a problem the author had posed and ties together several separate notions of removability in complex analysis. The text does not discuss applications beyond this field, so its wider significance is uncertain.",
+    "background": "- Compact set: a closed, bounded set in R^n (for example a curve or a Cantor-type dust).\n- Removable set: a set that does not affect whether a function's defining property extends across it.\n- Sobolev space W^{1,n}: functions whose values and first derivatives are integrable, with a power-n control on the gradient.\n- Conformal map: a angle-preserving map of the plane, the basic object of complex analysis.\n- Extremal distance: a conformally invariant way of measuring how far apart two sets are, via the best possible \"flow\" between them.\n- Countably negligible: a set that is small in the sense that a countable union of such sets adds no measurable effect for extremal distance.\n- Totally disconnected: a set whose connected pieces are single points.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that a compact set in $\\mathbb R^n$ is removable for continuous $W^{1,n}$ functions if and only if it is countably negligible for extremal distances (CNED). This gives an affirmative answer to a problem posed by the author. Combining this characterization with recent results of OpenAI, we show that for compact sets in the plane, conformal removability, the CNED property, and removability for continuous $W^{1,2}$ functions are equivalent. We also prove that every compact conformally non-removable set contains a compact totally disconnected subset that is itself conformally non-removable. Finally, we show that the union of two compact conformally removable sets is conformally removable and that conformal removability is a local notion.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05858",
+   "title": "Transboundary modulus for general exponents I: potential function",
+   "url": "https://arxiv.org/abs/2612.05858",
+   "authors": [
+    "Susanna Heikkil\\\"a",
+    "Abhishek Pandey",
+    "Kai Rajala"
+   ],
+   "label": "arXiv:2612.05858v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper develops existence, uniqueness, and oscillation results for the transboundary (p,q)-modulus on arbitrary planar domains, extending Schramm's p=q=2 theory with a p-harmonic potential function.",
+    "plain": "The paper studies a way of measuring how \"wide\" or \"easy to cross\" a family of curves is, when the curves run through a planar region and also around the holes or gaps in it. The author-level work generalizes an existing measure, originally set up with a specific pair of exponents, to any pair of exponents above 1. The main findings are that an optimal weighting and an associated potential function exist, and that a key equality holds only for certain ranges of exponents, failing in general.",
+    "why": "This extends a known framework (Schramm's transboundary modulus) to a broader family of nonlinear settings, which matters for the geometry of planar domains and conformal mapping. The text says a follow-up paper will use the potential function to extend Schramm's square uniformization theorem, but beyond that the wider significance is not stated here.",
+    "background": "- Conformal modulus: a number measuring how many curves of a family fit through a region, with weights chosen to minimize the total \"cost.\"\n- Exponents p and q: parameters controlling the energy in the domain and on the complementary pieces; p=q=2 is the classical linear case.\n- p-harmonic function: a generalization of harmonic functions (solutions of a physical equilibrium equation) adapted to a nonlinear energy with exponent p.\n- Complementary components: the pieces of the complement of a domain, such as holes or gaps.\n- Oscillation: the difference between the largest and smallest values a function takes on a set.\n- Capacity: a related measure of how a set holds or resists a potential.\n- Topological square: a domain mapped to a square-like shape, with four marked boundary arcs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the transboundary $(p,q)$-modulus $\\operatorname{mod}_{p,q}(\\Gamma)$, introduced by Schramm when $p=q=2$, in the general setting $1<p,q<\\infty$. Here, $\\Gamma$ is a family of paths in the quotient space associated to a domain $\\Omega \\subset \\mathbb{C}$, and $p,q$ are the exponents in the domain and the complementary component parts of the associated energy, respectively. Given an arbitrary domain $\\Omega \\subset \\mathbb{C}$, we prove the existence of a unique minimizer $\\rho_0$ of the modulus of paths that join opposite sides of the boundary $J \\subset \\Omega$ of a topological square, and of a $p$-harmonic potential function $u$ for which $|\\nabla u|=\\rho_0$ in $\\Omega$. Potential theoretic methods are used to prove continuity results at isolated complementary components. For general complementary components $a$ of countably connected domains, we prove the oscillation identity $\\operatorname{osc} u(a)=\\rho_0(a)$ for exponents $2 \\leq p <\\infty$ and $1<q \\leq 2$, and exhibit its failure for general exponents. When the identity holds, $\\operatorname{mod}_{p,q}$ coincides with the transboundary $(p,q)$-capacity. In a follow-up article, we apply $u$ and a $p'$-harmonic conjugate function $v$ to extend Schramm's square uniformization theorem.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02687",
    "title": "Fueter--Sce mappings and topological isomorphisms for partial-slice monogenic functions",
@@ -15,12 +59,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper introduces a \"twisted\" Fueter--Sce mapping that gives a topological isomorphism between partial-slice monogenic function spaces and monogenic function spaces on balls, spherical shells and exterior domains, and constructs a continuous right inverse for the classical Fueter--Sce mapping when q is odd.",
-    "plain": "This is about a way of turning one family of functions with several variables into another, more rigid family, using rules from Clifford algebra (a generalization of complex and quaternion numbers). The authors define a modified version of a classical transformation, the Fueter--Sce mapping, and show that it matches the two function spaces one-to-one, in a way that keeps their smoothness and topology intact. The classical version of this transformation is generally not one-to-one, so the modified version is a useful alternative.",
-    "why": "The text claims a precise, invertible correspondence with continuous inverse, which is a stronger structural statement than the classical non-injective case and clarifies how slice and axial monogenic theories are related. The text does not discuss applications outside pure analysis, so its wider relevance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Holomorphic (complex-differentiable) functions of one complex variable, the setting of classical complex analysis.\n- Quaternions and Clifford algebras: higher-dimensional number systems where multiplication is non-commutative.\n- Regular / monogenic functions: generalizations of holomorphic functions to Clifford-algebra-valued functions, solving a Dirac-type equation.\n- Slice monogenic functions: quaternion-type functions that are holomorphic along every slice through the real axis.\n- Partial-slice monogenic functions: a recent framework containing both slice and monogenic functions as special cases.\n- Fueter--Sce mapping: a transformation (from 1934 for quaternions, extended by Sce in 1957) that builds regular functions from holomorphic ones.\n- Topology of function spaces: compact-open C-infinity topology measures convergence of functions and their derivatives on compact sets.\n- Taylor expansions and Kelvin transforms: tools for series expansions and for handling behaviour at infinity, relevant to exterior domains.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces a \"twisted\" Fueter--Sce mapping that gives a topological isomorphism between partial-slice monogenic function spaces and monogenic function spaces on balls, spherical shells and exterior domains, and constructs a continuous right inverse for the classical Fueter--Sce mapping when q is odd.",
+    "plain": "This is about a way of turning one family of functions with several variables into another, more rigid family, using rules from Clifford algebra (a generalization of complex and quaternion numbers). The authors define a modified version of a classical transformation, the Fueter--Sce mapping, and show that it matches the two function spaces one-to-one, in a way that keeps their smoothness and topology intact. The classical version of this transformation is generally not one-to-one, so the modified version is a useful alternative.",
+    "why": "The text claims a precise, invertible correspondence with continuous inverse, which is a stronger structural statement than the classical non-injective case and clarifies how slice and axial monogenic theories are related. The text does not discuss applications outside pure analysis, so its wider relevance is unclear from this abstract alone."
    },
    "abstract": "The celebrated Fueter theorem, proved in 1934, constructs axial regular functions of one quaternionic variable from holomorphic functions. This theorem was extended by Sce in 1957 to the case of Clifford algebra valued functions in $\\mathbb{R}^{n+1}$ for odd $n$. This two-step construction yields the Fueter--Sce mapping that can be interpreted, in modern terms, as a bridge between the theories of slice monogenic and monogenic functions. The recent concept of partial-slice monogenic functions encompasses both slice monogenic and monogenic functions as special cases. In this paper, we focus on Fueter--Sce mappings and topological isomorphisms within this new framework. We introduce the so-called twisted Fueter mapping, which induces a topological isomorphism of right Clifford modules between the spaces of partial-slice monogenic functions and monogenic functions with a partial-slice structure on any ball, both equipped with the compact-open $C^\\infty$ topology. In particular, this mapping establishes a topological isomorphism between slice monogenic and axially monogenic functions on balls in arbitrary dimensions. Unlike the classical Fueter--Sce mapping, which is generally non-injective, our twisted counterpart is invertible with a continuous inverse. We further extend this isomorphism to the corresponding function spaces on spherical shells, including exterior domains as a special case. As a byproduct, we construct a continuous right inverse for the Fueter--Sce mapping in this setting when $q$ is odd. Our results rely on new Taylor expansions for both function classes, the construction of Kelvin polynomial bases, and three fundamental estimates.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proves the Craven–Csordas conjecture that the Fox–Wright function f_m has only real negative zeros for m = 3, using an explicit integral representation and Rouché's theorem.",
-    "plain": "The paper studies a special function built from factorials-like terms (Gamma functions) and asks where its zeros, the inputs at which it equals zero, lie. A conjecture from Craven and Csordas says they are always real and negative, and this paper proves that claim for the specific case m = 3. The proof uses a formula that writes the function as an integral and a standard counting tool from complex analysis (Rouché's theorem).",
-    "why": "Settling a named conjecture for one case is a concrete step toward the general statement, which the text says would also show a certain sequence is a Laguerre multiplier sequence. The text does not say how far beyond m = 3 the methods extend, so the wider impact is uncertain.",
+    "ai": true,
     "background": "- Zeros of a function: input values where it equals zero; the question is whether they are all real and negative.\n- Gamma function: a generalization of the factorial to non-integer values.\n- Fox–Wright function: a generalized hypergeometric-type special function, indexed by a positive integer m.\n- Laguerre–Pólya class: a class of functions whose zeros are all real, a property tied to stability and sign patterns of coefficients.\n- Multiplier sequence: a sequence of numbers that preserves real-rootedness when applied to polynomials.\n- Rouché's theorem: a complex-analysis result that counts zeros of a function by comparing it with a simpler one on a closed curve.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves the Craven–Csordas conjecture that the Fox–Wright function f_m has only real negative zeros for m = 3, using an explicit integral representation and Rouché's theorem.",
+    "plain": "The paper studies a special function built from factorials-like terms (Gamma functions) and asks where its zeros, the inputs at which it equals zero, lie. A conjecture from Craven and Csordas says they are always real and negative, and this paper proves that claim for the specific case m = 3. The proof uses a formula that writes the function as an integral and a standard counting tool from complex analysis (Rouché's theorem).",
+    "why": "Settling a named conjecture for one case is a concrete step toward the general statement, which the text says would also show a certain sequence is a Laguerre multiplier sequence. The text does not say how far beyond m = 3 the methods extend, so the wider impact is uncertain."
    },
    "abstract": "Craven and Csordas [3] proposed Conjecture 3.17, which asserts that, for every positive integer $m$, the Fox-Wright function $f_m$ has only real negative zeros, or equivalently, belongs to the Laguerre-P\\'olya class of type I. Consequently, the sequence $\\{\\Gamma(mn+1)/\\Gamma((m+1)n+1)\\}_{n=0}^{\\infty}$ is a meromorphic Laguerre multiplier sequence. In this paper, we prove this conjecture for the case $m=3$. The proof relies on an explicit integral representation of the normalized function and an application of Rouch\\'e's theorem.",
    "source": "arxiv"

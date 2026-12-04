@@ -1,7 +1,53 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05444",
+   "title": "Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression",
+   "url": "https://arxiv.org/abs/2612.05444",
+   "authors": [
+    "Mohamed Cherifi",
+    "Mohammed Nabil El Korso",
+    "Ammar Mesloub",
+    "Laurent Ferro-Famil"
+   ],
+   "label": "arXiv:2612.05444v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper proposes a robust stochastic EM algorithm (SEM-GMM) for fitting generalized linear models, demonstrated on logistic regression, where covariates have missing values and outliers and are modeled as a Gaussian mixture, under ignorable (MCAR/MAR) missingness.",
+    "plain": "When a statistical model uses several input measurements per person, some of those measurements are often missing or contain extreme outliers, which can distort the results. This paper builds a method that treats the inputs as coming from a mix of bell-shaped groups, fills in the gaps as it fits the model, and is designed to resist the effect of outliers. The authors report through simulations that the approach estimates model parameters and supports statistical inference across several missing-data setups.",
+    "why": "Missing and outlying inputs are common in real data, so a method that handles both within a standard model family such as logistic regression is of practical interest. The text reports only simulation evidence and does not compare against named competing methods, so its advantage over existing approaches is not established here.",
+    "background": "- Generalized linear model (GLM): a framework that extends ordinary regression to outcomes such as yes/no answers, using a link function.\n- Logistic regression: a GLM for binary outcomes that models the probability of a yes/no event from predictors.\n- Covariates: the input variables used as predictors.\n- Gaussian mixture: a way of describing data as coming from several overlapping bell-shaped (normal) clusters.\n- Expectation-Maximization (EM): an iterative procedure that alternates between estimating missing pieces and re-fitting parameters; the stochastic version adds random draws.\n- MCAR / MAR: missing completely at random / missing at random, meaning missingness does not depend on the unobserved values themselves (MNAR, the harder case, is excluded).\n- IRLS (iteratively reweighted least squares): a standard numerical method for fitting GLMs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper explores inference techniques within the framework of generalized linear models, where covariates are subject to missing data and outliers and are modeled as a Gaussian mixture. The study extends traditional methodologies for handling missing data by incorporating the structure of Gaussian mixture covariates. Specifically, we propose a robust stochastic Expectation-Maximization algorithm tailored for logistic regression (SEM-GMM), which enhances the model's resilience to both missing values and outliers. Through extensive simulations, we assess the performance of our approach in the logistic-regression setting across various missing data scenarios and model specifications. The derivations are presented for a generic canonical-link GLM, and the algorithm extends to other canonical links with a straightforward IRLS update of the regression coefficients. The results demonstrate the robustness and effectiveness of our approach in estimating model parameters and producing accurate statistical inferences. Throughout the paper, the missing-data mechanism is assumed ignorable, i.e., MCAR or MAR; the MNAR setting, which would require an explicit model of the missingness process, is left for future work.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04553",
+   "title": "Bayesian Imputation for Conditional Average Treatment Effect Estimation with Missing Binary Treatments",
+   "url": "https://arxiv.org/abs/2612.04553",
+   "authors": [
+    "Joshua Lim",
+    "Jerome P. Reiter"
+   ],
+   "label": "arXiv:2612.04553v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "A Bayesian model for conditional average treatment effects that handles missing binary treatment indicators alongside missing outcomes and covariates, using Bayesian additive regression trees, a probit propensity score model, and Gibbs sampling.",
+    "plain": "Studies that compare a treatment with no treatment often lose track of whether some people received it. This paper proposes a statistical model that estimates how the treatment effect differs across subgroups while also filling in the missing treatment, outcome, and covariate values. The authors report simulation tests showing the model can perform well compared with standard off-the-shelf methods, and they illustrate it on data from the National Longitudinal Survey of Youth.",
+    "why": "Missing treatment information is a practical problem in observational research such as social and health surveys, where the results shape conclusions about who benefits from an intervention. The text does not say how large the advantage is or how broadly the method applies beyond the simulations and one dataset shown.",
+    "background": "- Observational study: researchers observe what people chose or received, rather than randomly assigning it.\n- Treatment effect: the difference in outcome caused by a treatment (for example, a program or exposure) compared with none.\n- Conditional average treatment effect: the average effect for a subgroup defined by characteristics such as age or income.\n- Covariates: other recorded characteristics of each person used to adjust comparisons.\n- Propensity score: the estimated probability that a person receives the treatment, given their covariates.\n- Missing data and multiple imputation: filling in unknown values several times to reflect uncertainty about them.\n- Bayesian methods: combining prior assumptions with data to get probability-based estimates; credible intervals are the Bayesian analogue of confidence intervals.\n- Gibbs sampler: an iterative computer procedure that draws samples from a complex probability model.\n- Bayesian additive regression trees: a flexible method that sums many small decision trees to model outcomes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In observational studies, sometimes values of the treatment itself can be missing. This can complicate estimation of treatment effects, especially for subgroups defined by combinations of the covariates. We present a Bayesian model for estimating such heterogeneous treatment effects in the presence of missing treatments as well as missing outcomes and covariates. The model combines a flexible, Bayesian additive regression tree for the outcome surface with a probit propensity score model, along with a model for the missing covariates. The Gibbs sampler provides estimates with credible intervals that reflect uncertainty from both the observed and missing data; it also can be used to generate completed datasets for multiple imputation. Using repeated sampling simulations, we show that the model can perform well relative to off-the-shelf applications of other procedures. We illustrate the model in an analysis of data from the National Longitudinal Survey of Youth.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:1707.04306",
    "title": "A Scalable Algorithm for Gaussian Graphical Models with Change-Points",
@@ -14,12 +60,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes an approximate majorize-minimize algorithm, plus an MCMC variant, for locating change-points in Gaussian graphical models with many nodes and observation times, with a convergence guarantee under regularity conditions and an application to S&P 500 data from 2000 to 2016.",
-    "plain": "The paper looks at data recorded over time, such as stock prices, where the web of relationships among many variables can shift at some unknown moment. Finding that moment by checking every possibility is slow when there are many variables and time points. The authors develop a faster approximate method for this search, and report that it is about ten times faster than brute force on synthetic data and was used to study structural changes in S&P 500 stocks from 2000 to 2016.",
-    "why": "Many fields, including finance, genomics and neuroscience, need to detect when relationships between many measured quantities change, so a faster search could make such analyses practical at larger scale. The text reports a theoretical guarantee that the method lands close to the true change-point with high probability, but the size of the speedup and the strength of the guarantee depend on conditions the summary does not spell out, so readers should check the full paper.",
+    "ai": true,
     "background": "- Graphical model: a way to represent which variables are related to which, usually as a network; for Gaussian models, relationships are summarized by a correlation-like matrix.\n- Change-point: a time at which the statistical behavior of the data shifts abruptly.\n- Majorize-minimize (MM): an optimization strategy that repeatedly replaces a hard problem with an easier upper-bounding problem and minimizes that.\n- Brute force search: testing every candidate change-point in turn; accurate but slow.\n- Markov Chain Monte Carlo (MCMC): a sampling method that explores possible answers randomly to estimate them.\n- \"High probability\" and \"statistical error\": the result holds for most random data sets, and the estimate is only as precise as the noise in the data allows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes an approximate majorize-minimize algorithm, plus an MCMC variant, for locating change-points in Gaussian graphical models with many nodes and observation times, with a convergence guarantee under regularity conditions and an application to S&P 500 data from 2000 to 2016.",
+    "plain": "The paper looks at data recorded over time, such as stock prices, where the web of relationships among many variables can shift at some unknown moment. Finding that moment by checking every possibility is slow when there are many variables and time points. The authors develop a faster approximate method for this search, and report that it is about ten times faster than brute force on synthetic data and was used to study structural changes in S&P 500 stocks from 2000 to 2016.",
+    "why": "Many fields, including finance, genomics and neuroscience, need to detect when relationships between many measured quantities change, so a faster search could make such analyses practical at larger scale. The text reports a theoretical guarantee that the method lands close to the true change-point with high probability, but the size of the speedup and the strength of the guarantee depend on conditions the summary does not spell out, so readers should check the full paper."
    },
    "abstract": "Graphical models with change-points are computationally challenging to fit, particularly in cases where the number of observation points and the number of nodes in the graph are large. Focusing on Gaussian graphical models, we introduce an approximate majorize-minimize (MM) algorithm that can be useful for computing change-points in large graphical models. The proposed algorithm is an order of magnitude faster than a brute force search. Under some regularity conditions on the data generating process, we show that with high probability, the algorithm converges to a value that is within statistical error of the true change-point. A fast implementation of the algorithm using Markov Chain Monte Carlo is also introduced. The performances of the proposed algorithms are evaluated on synthetic data sets and the algorithm is also used to analyze structural changes in the S&P 500 over the period 2000-2016.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper shows that a broad class of multivariate locally stationary time series can be approximated by a time-varying vector autoregressive model, proposes sieve estimators for its coefficients with a consistency result, and uses features from those coefficients to classify seizure versus non-seizure EEG segments.",
-    "plain": "The paper looks at brain recordings from many scalp electrodes at once, where the links between signals can shift over short stretches of time, and the task is to tell seizure periods from normal ones. The authors give a mathematical justification that such signals can be approximated by a model whose connection strengths change smoothly over time, then build a way to estimate those strengths and turn changes in them into features for classification. On the Siena Scalp EEG Database, they report the highest accuracy, F1 score, and seizure sensitivity among the methods they compared.",
-    "why": "Seizure detection is a practical problem where labeled events are scarce and classes are unbalanced, and the paper addresses both through a theory-backed approach. The text does not say how the method compares with current clinical or widely used detectors beyond the listed methods, so its practical value is not yet established.",
+    "ai": true,
     "background": "- Time series: data recorded in sequence over time, such as EEG voltage readings.\n- Stationarity: a signal whose statistical behaviour does not change over time; \"locally stationary\" means it changes slowly enough to look stationary over short windows.\n- Vector autoregression (VAR): a model that predicts each signal from its own and other signals' recent past values, with coefficient matrices describing those links.\n- Time-varying coefficients: the strength of these links is allowed to change smoothly over time.\n- Sieve estimation: estimating a flexible function by fitting it with a growing set of simple basis functions.\n- Consistency: as more data arrives, the estimate converges to the true value.\n- Class imbalance, sensitivity, F1 score: seizures are rare, so accuracy alone can mislead; sensitivity measures the share of true seizures detected, and F1 balances precision and recall.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that a broad class of multivariate locally stationary time series can be approximated by a time-varying vector autoregressive model, proposes sieve estimators for its coefficients with a consistency result, and uses features from those coefficients to classify seizure versus non-seizure EEG segments.",
+    "plain": "The paper looks at brain recordings from many scalp electrodes at once, where the links between signals can shift over short stretches of time, and the task is to tell seizure periods from normal ones. The authors give a mathematical justification that such signals can be approximated by a model whose connection strengths change smoothly over time, then build a way to estimate those strengths and turn changes in them into features for classification. On the Siena Scalp EEG Database, they report the highest accuracy, F1 score, and seizure sensitivity among the methods they compared.",
+    "why": "Seizure detection is a practical problem where labeled events are scarce and classes are unbalanced, and the paper addresses both through a theory-backed approach. The text does not say how the method compares with current clinical or widely used detectors beyond the listed methods, so its practical value is not yet established."
    },
    "abstract": "Distinguishing seizure from non-seizure events in multichannel scalp electroencephalography (EEG) requires methods that capture evolving relationships within and across channels. These relationships can change over short intervals, while limited labeled events and unequal class sizes complicate classification. Motivated by this problem, we develop a framework that connects multivariate time series approximation, coefficient estimation, and feature-based classification. We first establish that a general class of multivariate locally stationary processes admits a time-varying vector autoregressive (VAR) approximation with smoothly varying coefficient matrices and a lag order that grows logarithmically with the series length. We then develop sieve-based estimators for the VAR coefficient matrices and establish their consistency. Building on these results, we construct discriminative classification features that summarize temporal changes in the estimated coefficient matrices, with the matrix norm and classification threshold selected from labeled training data. Numerical simulations demonstrate strong performance under class imbalance and temporally localized differences in dependence, together with robustness over the noise levels considered. In the analysis of the Siena Scalp EEG Database, the proposed method achieves the highest accuracy, F1 score, and seizure sensitivity among the methods compared.",
    "source": "arxiv"

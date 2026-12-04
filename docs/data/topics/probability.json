@@ -1,7 +1,51 @@
 {
  "slug": "probability",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05303",
+   "title": "Tractable Schr\\\"odinger equations for sparse bicausal optimal transport",
+   "url": "https://arxiv.org/abs/2612.05303",
+   "authors": [
+    "Linn Engstr\\\"om",
+    "Sigrid K\\\"allblad"
+   ],
+   "label": "arXiv:2612.05303v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper gives a low-dimensional form of the Schrödinger equations for entropy-regularized bicausal optimal transport, shows a Markovization-type reduction to a sparse family of entropic problems, and derives a matching entropic dual whose optimizers satisfy these reduced equations.",
+    "plain": "The paper studies a way of moving probability mass from one multi-step process to another while respecting timing rules, where the information available at each step cannot depend on the future. Such multi-period problems become very hard to compute as the number of steps grows, which is the \"curse of dimensionality.\" The authors show that, with an added entropy penalty, these problems can be rewritten as a sparser family of problems with simpler equations.",
+    "why": "The text claims a reduction from high-dimensional to low-dimensional equations for a computationally hard class of problems, which may matter for applications that need to model time-ordered information, such as stochastic control or mathematical finance. The text does not report numerical experiments or computational benchmarks, so the practical gain is not shown here.",
+    "background": "- Optimal transport: finding the cheapest way to reshape one probability distribution into another.\n- Causal / bicausal constraints: the coupling must respect time order, so information at each step cannot depend on later outcomes; \"bi\" means this holds in both directions.\n- Entropy regularization: adding a penalty for spreading probability out, which makes the problem smoother and easier to solve numerically.\n- Schrödinger equations (here): the equations characterizing optimal solutions of entropy-regularized transport, analogous to a system of coupled functions that encode the answer.\n- Markovization: showing that a non-Markov problem can be replaced by one where only the current state matters.\n- Duality: a companion optimization problem whose value matches the original; its solutions reveal the structure of the original.\n- Sparsity: most possible transitions are excluded, so the problem involves far fewer variables.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider a class of entropy regularized bicausal optimal transport problems and give a low-dimensional version of their Schr\\\"odinger equations. Such multiperiod problems typically suffers from the curse of dimensionality, but by providing a Markovization-type of result we show how they can be identified with a new family of entropy regularized problems, which are sparse. By modifying the classical duality arguments for constrained optimal transport to suit our sparse setting, we show how these structures translate to the dual side, giving rise to a novel entropic dual problem whose optimal solutions are characterized by low-dimensional bicausal Schr\\\"odinger equations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05077",
+   "title": "Quantitative Kac's particle approximation for the Landau equation with Coulomb interactions",
+   "url": "https://arxiv.org/abs/2612.05077",
+   "authors": [
+    "Xuanrui Feng",
+    "Zhenfu Wang"
+   ],
+   "label": "arXiv:2612.05077v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper proves quantitative propagation of chaos, via relative entropy estimates and a new coercivity bound on the dissipation functional, for Kac's conservative N-particle system approximating the 3D spatially homogeneous Landau equation with Coulomb interactions, both on finite time intervals and uniformly in time.",
+    "plain": "This paper is about a large system of randomly colliding particles, such as gas molecules, and whether its overall behaviour matches a smooth continuum equation as the number of particles grows. The authors give a quantitative measure of how close the two are, for particles that interact through Coulomb (electric-charge-like) forces. They also extend this to long times, not just a fixed window.",
+    "why": "Deriving a continuum kinetic equation from particle dynamics with Coulomb forces was previously not done quantitatively, according to the authors, so the result fills a known gap in the mathematical theory of plasmas and gases. It may matter for future work on numerical particle simulations of such systems, though the text does not say so directly.",
+    "background": "- Propagation of chaos: the idea that in a large system of interacting particles, any small group of particles behaves almost independently, with the same law as a single particle in a mean-field limit.\n- Kac's particle system: a simple random model of pairwise collisions between many particles, used as a stand-in for a gas.\n- Landau equation: a continuum equation describing how the velocity distribution of charged particles in a plasma evolves through many small (grazing) Coulomb collisions.\n- Coulomb interaction: a long-range inverse-square force, like electrostatic attraction or repulsion.\n- Relative entropy: a measure of how different two probability distributions are; smaller means closer.\n- Fisher information and dissipation: quantities measuring how fast entropy decreases; coercivity means the dissipation is bounded below in a useful way.\n- Quantitative vs qualitative: quantitative results give explicit rates or bounds on the error, not just that it goes to zero.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove quantitative propagation of chaos for Kac's conservative particle approximation of the three-dimensional spatially homogeneous Landau equation with Coulomb interactions. This is the first quantitative mean-field derivation of the Landau equation with Coulomb interactions from stochastic particle systems. We estimate the relative entropy of the joint law of Kac's system with respect to the tensorized Landau solution on any finite time interval. Combining this estimate with a relaxation-to-Maxwellian result, we also obtain uniform-in-time quantitative propagation of chaos. The main novelty is a new coercivity estimate for the relative entropy dissipation functional. On configurations whose empirical moments are close to those of the Landau solution, the dissipation functional controls a weighted projected Fisher information functional. This enables us to use the dissipation to control the singular correlation terms. For the large-velocity estimates, we also derive uniform-in-time logarithmic derivative estimates for the Landau equation using the Bernstein method.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03975",
    "title": "Likelihood-based Inference for Multi-species Stochastic Interacting Particle Systems",
@@ -15,12 +59,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Develops likelihood-based inference for multi-species interacting particle systems with species-dependent confining potentials and superlinear, non-symmetric self- and cross-interactions, covering well-posedness, propagation of chaos, identifiability, and asymptotic efficiency of the maximum likelihood estimator in the large-population limit.",
-    "plain": "This paper studies systems where many particles move randomly while being pulled toward a centre and pushed or pulled by one another, with several groups of particles behaving differently. The authors ask when the rules governing these movements can be estimated from full observations of every particle over a fixed time window. They show that the estimation problem is well defined, that large systems behave like a simpler averaged model, and that some parameter combinations cannot be recovered at all, including in some stationary situations.",
-    "why": "Estimating interaction rules from observed particle trajectories is a basic problem in statistics of stochastic models, with possible links to modelling of crowds, flocking, or many-agent systems. The text reports theoretical results and numerical illustrations only; any applied relevance beyond that is not stated in the text.",
+    "ai": true,
     "background": "- Stochastic differential equations: equations describing motion with random noise.\n- Interacting particle systems: many particles whose motion depends on each other.\n- Mean-field limit: as the number of particles grows, each particle behaves like one independent particle driven by the average population.\n- Propagation of chaos: in that limit, particles become approximately independent.\n- Relative entropy: a measure of how different two probability distributions are.\n- Likelihood and maximum likelihood estimation: choosing parameters that make the observed data most probable.\n- Fisher information: a measure of how much data reveals about a parameter; identifiability asks whether parameters can be uniquely recovered.\n- Asymptotic efficiency: the estimator is as precise as theoretically possible for large samples.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Develops likelihood-based inference for multi-species interacting particle systems with species-dependent confining potentials and superlinear, non-symmetric self- and cross-interactions, covering well-posedness, propagation of chaos, identifiability, and asymptotic efficiency of the maximum likelihood estimator in the large-population limit.",
+    "plain": "This paper studies systems where many particles move randomly while being pulled toward a centre and pushed or pulled by one another, with several groups of particles behaving differently. The authors ask when the rules governing these movements can be estimated from full observations of every particle over a fixed time window. They show that the estimation problem is well defined, that large systems behave like a simpler averaged model, and that some parameter combinations cannot be recovered at all, including in some stationary situations.",
+    "why": "Estimating interaction rules from observed particle trajectories is a basic problem in statistics of stochastic models, with possible links to modelling of crowds, flocking, or many-agent systems. The text reports theoretical results and numerical illustrations only; any applied relevance beyond that is not stated in the text."
    },
    "abstract": "We study parametric inference for multi-species stochastic interacting particle systems, in which several populations of particles evolve under species-dependent confining potentials, self-interactions and cross-interactions. We allow superlinear self-interactions and non-symmetric cross-interactions, and assume that all particles are observed continuously on a fixed time interval. We first prove well-posedness and propagation of chaos at a dimension-free rate, and bound the relative entropy between the interacting system and its mean-field limit uniformly in the number of particles. We then characterise local identifiability through a Schur complement of the Fisher information, which identifies exactly the parameter directions that cannot be recovered, and show that identifiability can fail at stationarity. In the large-population limit, we prove local asymptotic normality of the statistical experiment, and consistency, asymptotic normality and efficiency of the maximum likelihood estimator; the limiting Fisher information is that of independent mean-field particles with the law frozen at the true parameter. Numerical experiments illustrate our results.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper studies how large Markov equivalence classes (sets of causal DAGs indistinguishable from observational data) get in random affine preferential attachment graphs, proving bounded exponential moments under uniform attachment and a phase transition in the expected class size under preferential attachment.",
-    "plain": "In causal inference, a causal map drawn as a network of arrows often cannot be pinned down exactly from data; many different maps fit equally well, and they form a group called a Markov equivalence class. This paper studies how big such groups are when the networks are grown randomly, with new nodes attaching to existing ones either at random or preferentially toward well-connected nodes.",
-    "why": "The text shows that for uniform attachment the size of these groups stays controlled in a strong sense, while for preferential attachment the expected size changes behaviour sharply at a threshold. This matters for understanding how much causal structure can be recovered from data in random network models, though the text alone does not say how the results would be used in practice.",
+    "ai": true,
     "background": "- Directed acyclic graph (DAG): a network of one-way arrows with no cycles, used to represent cause and effect.\n- Markov equivalence: two DAGs are equivalent if they imply the same conditional independence relations, so data cannot distinguish them.\n- Equivalence class size: how many DAGs share the same observational fingerprint.\n- Preferential attachment: a growth rule where new nodes are more likely to link to nodes that already have many links, producing hub-heavy networks.\n- Affine preferential attachment: a family of such rules where the attachment probability is a linear function of degree.\n- Exponential moment: the expected value of an exponential of a random quantity; if bounded, the quantity has very light tails.\n- Phase transition: a sudden change in behaviour as a parameter crosses a critical value.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies how large Markov equivalence classes (sets of causal DAGs indistinguishable from observational data) get in random affine preferential attachment graphs, proving bounded exponential moments under uniform attachment and a phase transition in the expected class size under preferential attachment.",
+    "plain": "In causal inference, a causal map drawn as a network of arrows often cannot be pinned down exactly from data; many different maps fit equally well, and they form a group called a Markov equivalence class. This paper studies how big such groups are when the networks are grown randomly, with new nodes attaching to existing ones either at random or preferentially toward well-connected nodes.",
+    "why": "The text shows that for uniform attachment the size of these groups stays controlled in a strong sense, while for preferential attachment the expected size changes behaviour sharply at a threshold. This matters for understanding how much causal structure can be recovered from data in random network models, though the text alone does not say how the results would be used in practice."
    },
    "abstract": "In causal inference, directed acyclic graphs are generally only identified up to Markov equivalence. We study Markov equivalence class sizes for a family of random graphs generated by an affine preferential attachment mechanism. We show that all exponential moments of the Markov equivalence class size remain bounded for a uniform attachment mechanism. For preferential attachment, we establish a phase transition in the asymptotic order of the expected Markov equivalence class size.",
    "source": "arxiv"

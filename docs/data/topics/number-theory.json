@@ -1,7 +1,52 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.06222",
+   "title": "Perfect powers with bases up to \\(10^4\\) in the Perrin and Padovan sequences",
+   "url": "https://arxiv.org/abs/2612.06222",
+   "authors": [
+    "Youba Bagayoko",
+    "Cherif B. Deme",
+    "Bernadette Faye"
+   ],
+   "label": "arXiv:2612.06222v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper solves the perfect-power equation U_n = y^k for the Padovan and Perrin sequences with bases 2 ≤ y ≤ 10^4 and exponents k ≥ 2, finding no Perrin solutions and only the values 4, 9, 16 and 49 for Padovan.",
+    "plain": "This paper asks which numbers in two famous recurrence sequences, the Padovan and Perrin sequences, are perfect powers, meaning squares, cubes, or higher powers of a whole number. The authors check all bases up to 10,000 and report that the Perrin sequence has no such terms, while the Padovan sequence has only 4, 9, 16 and 49 among them. The abstract states these results; the text given does not describe the proof method.",
+    "why": "Questions about which terms of a sequence are perfect powers belong to classical Diophantine equation work, which connects to the deeper study of whole-number solutions to polynomial-type equations. The text does not say how the result connects to wider applications, so its broader significance is uncertain from this excerpt alone.",
+    "background": "- A recurrence sequence is a list where each term is computed from earlier terms (Padovan and Perrin are both of this kind).\n- A perfect power is a number of the form y^k, such as 9 = 3^2 or 49 = 7^2.\n- A Diophantine equation is an equation whose solutions are required to be whole numbers.\n- The restriction 2 ≤ y ≤ 10^4 means the search covers only bases up to ten thousand, so the result is a bounded search rather than a complete classification for all y.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let \\((P_n)_{n \\geq 0}\\) be the sequence of Padovan numbers and \\((R_n)_{n \\geq 0}\\) the sequence of Perrin numbers. In this article, we solve the Diophantine equation \\(U_n = y^k\\), where \\(U_n \\in \\{P_n, R_n\\}\\), \\(k \\geq 2\\) and \\(2 \\leq y \\leq 10^4\\). We show that there are no solutions for the Perrin sequence, and the only solutions for the Padovan sequence are \\(4, 9, 16\\), and \\(49\\).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04977",
+   "title": "Rational Hodge splitting and Galois uniqueness for a Hulek-Verrill threefold",
+   "url": "https://arxiv.org/abs/2612.04977",
+   "authors": [
+    "Yan Xiao",
+    "Zongai Wu"
+   ],
+   "label": "arXiv:2612.04977v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper proves that the Calabi-Yau threefold in a quotient of the Hulek-Verrill family at modulus -1/7 splits rationally into two Hodge planes whose Galois representations match level-14 modular forms, confirming Dummigan's conjecture, and shows this splitting is isolated at the prime 31.",
+    "plain": "The paper studies a specific shape of a six-dimensional geometric object, a Calabi-Yau threefold, from a family indexed by a single parameter. At one special parameter value, -1/7, the object's internal structure splits cleanly into two pieces that can be described by known modular forms, which are objects from number theory. The authors prove this splitting happens and show that -1/7 is the only smooth parameter value with this kind of splitting when checked modulo the prime 31.",
+    "why": "It settles a conjecture by Dummigan for this model and removes an extra assumption from an earlier theorem of Fu, so it is a concrete resolution rather than a broad claim. The link between string-theory \"attractor points\" and modular forms is the motivation, but the text does not show how far the result extends beyond this single family.",
+    "background": "- Calabi-Yau threefold: a special shape of higher-dimensional geometry used in string theory and algebraic geometry.\n- Middle cohomology: a collection of invariants that records the holes and loops of the shape; here it is split into pieces.\n- Hodge plane: a two-dimensional piece of these invariants, tied to how the shape's complex structure varies.\n- Rational (over Q) splitting: the pieces can be separated using only ordinary fractions, which is a strong algebraic condition.\n- Modular form and Galois representation: a symmetric function from number theory, and the way it encodes symmetries of equations over the rationals.\n- Newform, level and weight: labels identifying a particular modular form (here level 14, weights 4 and 2).\n- LMFDB: an online database of L-functions and modular forms.\n- p-adic (31-adic) cohomology: a version of the invariants using a different way of measuring size, here tested at the prime 31.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Calabi-Yau threefolds with (3,0) and (0,3) parts of the middle cohomology spanning a plane over $\\mathbb{Q}$ are special. In string theory they give rank-two attractor points, which are expected to be rare and to be governed by modular forms. In a quotient of the Hulek-Verrill family, numerical evidence singles out the fiber at $\\varphi=-1/7$, and Dummigan conjectured its modularity. We prove that for complex modulus $\\varphi=-1/7$ the middle cohomology splits over $\\mathbb{Q}$ into two orthogonal Hodge planes. Their Galois representations are those of the level-14 newforms of weights four and two (14.4.a.a and 14.2.a.a in L-functions and modular forms database (LMFDB), the latter with a Tate twist). The splitting has a geometric origin: it comes from a transverse crossing of two curves in a larger family of Hulek-Verrill threefolds. This proves Dummigan's conjecture for this model, and it removes the modularity assumption from a theorem of Fu. We then show that the splitting is isolated at the prime 31. At most one smooth 31-adic parameter carries a Galois-stable splitting of this kind, so $-1/7$ is the only one. At every other smooth rational parameter, the 31-adic cohomology is absolutely irreducible.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04287",
    "title": "Universal modularity conjectures for elliptic modular forms: obstructions",
@@ -15,12 +60,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper formulates a universal modularity conjecture for p-adic Hecke algebras of weight k≥2 elliptic modular forms at squarefree levels N (with Γ1(N) structure), stated as an isomorphism from a Galois-representation moduli ring up to specified obstructions tied to the fundamental class of the modular curve, and develops ramified local deformation theories plus a moduli stack of Galois representations.",
-    "plain": "This is a research paper in number theory about the link between two ways of describing symmetric functions on curves: modular forms, and the Galois representations (symmetry actions on equations' solutions) attached to them. The authors propose a general conjecture that these two descriptions match exactly, except for a few specified exceptions, and they build the mathematical tools needed to state it. The text presented here is only the abstract, so it does not show any proofs or verified results.",
-    "why": "Modularity results connecting modular forms and Galois representations have been central to modern number theory, and a conjecture that holds without excluded cases would be a notable framework. The stated obstructions and the construction of a moduli stack are the parts that could matter for later work, but the abstract alone does not show how much of the conjecture is proven.",
+    "ai": true,
     "background": "- Modular forms: highly symmetric complex functions with rich arithmetic structure; \"weight\" and \"level\" describe their symmetry type and complexity.\n- Hecke algebra: a ring of operators acting on modular forms; its \"eigensystems\" are the numerical signatures a form leaves behind.\n- Galois representations: ways the symmetry group of number fields acts on vector spaces, encoding solutions of polynomial equations.\n- p-adic numbers (Z_p): a number system that measures divisibility by a prime p; used to study congruences modulo powers of p.\n- Deformation theory: the study of how a mathematical object can be varied in families; a moduli ring/stack parametrizes such families.\n- Modular curve: the geometric space on which modular forms live.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper formulates a universal modularity conjecture for p-adic Hecke algebras of weight k≥2 elliptic modular forms at squarefree levels N (with Γ1(N) structure), stated as an isomorphism from a Galois-representation moduli ring up to specified obstructions tied to the fundamental class of the modular curve, and develops ramified local deformation theories plus a moduli stack of Galois representations.",
+    "plain": "This is a research paper in number theory about the link between two ways of describing symmetric functions on curves: modular forms, and the Galois representations (symmetry actions on equations' solutions) attached to them. The authors propose a general conjecture that these two descriptions match exactly, except for a few specified exceptions, and they build the mathematical tools needed to state it. The text presented here is only the abstract, so it does not show any proofs or verified results.",
+    "why": "Modularity results connecting modular forms and Galois representations have been central to modern number theory, and a conjecture that holds without excluded cases would be a notable framework. The stated obstructions and the construction of a moduli stack are the parts that could matter for later work, but the abstract alone does not show how much of the conjecture is proven."
    },
    "abstract": "We formulate a modularity conjecture for Hecke algebras $\\mathbf{T}$ over $\\mathbf{Z}_p$ of elliptic modular forms of weight $k\\geq 2$ and levels as deep as $\\Gamma_1(N)$, where $N$ is a squarefree positive integer relatively prime to $p$. The conjecture proposes that a surjective map from $R$ to $\\mathbf{T}$ is an isomorphism, up to specified obstructions, where $R$ is a moduli ring for Galois representations. The conjecture is said to be \"universal\" in the sense that there are no excluded congruence classes of Galois representations or Hecke eigensystems. The obstructions are related to the absence of the Hecke eigensystem of the fundamental class of the modular curve among eigensystems realized by modular forms. The key technical development is the formulation of $\\ell$-local deformation theories for two choices of a ramified Hecke operator at each prime $\\ell \\mid N$. A byproduct of this development is the construction of a moduli stack of Galois representations corresponding to weight $k$ and level $\\Gamma_1(N)$ modular forms.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper derives Hasse principles for Kummer surfaces and quartic del Pezzo surfaces over Q of Picard rank 1, using Swinnerton-Dyer's method and conditional results that the abstract says became unconditional after a claimed proof of the Birch and Swinnerton-Dyer conjecture for small Selmer corank curves.",
-    "plain": "The paper is about whether certain geometric shapes defined by polynomial equations have a rational solution anywhere, checked locally in every number system and then globally. Earlier results of this kind depended on an unproven conjecture about elliptic curves; the abstract says that conjecture was settled for the relevant cases, which removes that dependence. The authors then establish the check for explicit families of two kinds of surfaces, including an obstruction known as the Brauer-Manin obstruction.",
-    "why": "Whether a polynomial equation has rational solutions is a central question in number theory, and the abstract ties the paper to a famous open problem. The abstract's claim that the conjecture was proved by OpenAI is unusual and should be checked against the source, since the text alone does not explain the proof or its verification.",
+    "ai": true,
     "background": "- Rational numbers (Q): fractions of whole numbers; the question is whether an equation has solutions in them.\n- Hasse principle: a global solution exists if solutions exist locally in every completion of Q (the real numbers and the p-adic numbers).\n- Elliptic curve and its Selmer group: a curve's rational points are controlled by a finite-looking group whose size (the \"corank\") measures how many free directions it has.\n- Birch and Swinnerton-Dyer (BSD) conjecture: a famous unproven link between the rank of an elliptic curve and a value of its L-function.\n- Brauer-Manin obstruction: an extra arithmetic test that can rule out rational points even when local solutions exist.\n- Kummer surfaces and del Pezzo surfaces: classes of algebraic surfaces given by polynomial equations of low degree.\n- Picard rank: a count of independent curves on a surface; rank 1 is the simplest case.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives Hasse principles for Kummer surfaces and quartic del Pezzo surfaces over Q of Picard rank 1, using Swinnerton-Dyer's method and conditional results that the abstract says became unconditional after a claimed proof of the Birch and Swinnerton-Dyer conjecture for small Selmer corank curves.",
+    "plain": "The paper is about whether certain geometric shapes defined by polynomial equations have a rational solution anywhere, checked locally in every number system and then globally. Earlier results of this kind depended on an unproven conjecture about elliptic curves; the abstract says that conjecture was settled for the relevant cases, which removes that dependence. The authors then establish the check for explicit families of two kinds of surfaces, including an obstruction known as the Brauer-Manin obstruction.",
+    "why": "Whether a polynomial equation has rational solutions is a central question in number theory, and the abstract ties the paper to a famous open problem. The abstract's claim that the conjecture was proved by OpenAI is unusual and should be checked against the source, since the text alone does not explain the proof or its verification."
    },
    "abstract": "We discuss conditional results on the Hasse principle obtained by Swinnerton-Dyer's method that became unconditional after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1. The Hasse principle with the Brauer--Manin obstruction is established for explicit families of Kummer surfaces and quartic del Pezzo surfaces of Picard rank 1 over Q.",
    "source": "arxiv"

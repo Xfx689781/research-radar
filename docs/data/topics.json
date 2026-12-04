@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "language": "en",
  "fields": [
   "Mathematics",
@@ -535,7 +535,7 @@
    "categories": [
     "physics.bio-ph"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "climate-earth",
@@ -857,7 +857,7 @@
    "categories": [
     "oncology"
    ],
-   "new_today": 0
+   "new_today": 1
   },
   {
    "slug": "health-informatics",

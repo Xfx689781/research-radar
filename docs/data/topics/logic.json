@@ -1,7 +1,50 @@
 {
  "slug": "logic",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.05405",
+   "title": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus",
+   "url": "https://arxiv.org/abs/2612.05405",
+   "authors": [
+    "Ren-June Wang"
+   ],
+   "label": "arXiv:2612.05405v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper introduces LGP(S4), a version of Artemov's Logic of Proofs whose proof terms encode Gentzen-style sequent proofs rather than Hilbert-style ones, with a cut-free sequent calculus, subformula and subterm properties, decidability, and a rule-by-rule realization of cut-free S4 sequent proofs.</one_liner>\n<parameter name=\"plain\">This paper is about formal logic, the study of what can be proven and how proofs are written down. It builds a new formal system in which the \"names\" for proofs record the step-by-step shape of a proof written in a particular style (Gentzen-style sequent proofs). The authors show the system has several well-behaved properties, including that its questions can be settled by a mechanical procedure, and that it can represent its own proofs inside itself.",
+    "plain": "",
+    "why": "The work extends an existing line of research (Artemov's Logic of Proofs) by changing the proof style that the proof-names follow, which may give a more direct link between proof terms and the structure of proofs. The text does not say how it will be used beyond logic, so its wider significance is uncertain.",
+    "background": "- Proof theory: studying the structure of formal proofs themselves.\n- Modal logic S4: a logic of necessity and possibility, here read as \"provable\" in some sense.\n- Hilbert-style vs Gentzen-style proofs: two standard ways of writing formal proofs; Gentzen-style sequent calculi organize proofs as trees of rule applications.\n- Cut-free: a proof system without the \"cut\" rule, which is often shown to be eliminable and which makes proofs easier to analyze.\n- Subformula/subterm property: every formula or proof-term appearing in a proof is built from pieces of the conclusion.\n- Decidability: there is an algorithm that always answers whether a formula is derivable.\n- Realization: translating proofs in one system into proofs with explicit evidence terms in another.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce $\\mathsf{LGP(S4)}$, in which proof terms correspond to Gentzen-style sequent proofs, in contrast to Artemov's Logic of Proofs $\\mathsf{LP}$, whose proof terms we read as reflecting the structure of Hilbert-style proofs. Our proof system, $\\mathcal{G}\\mathsf{LGP(S4)}$, is a cut-free Gentzen-style sequent system, consisting of rules operating on sequents carrying terms that encode the structure of their proofs. We show that $\\mathcal{G}\\mathsf{LGP(S4)}$ enjoys the subformula and subterm properties, and prove the decidability of $\\mathsf{LGP(S4)}$. Furthermore, $\\mathsf{LGP(S4)}$, like $\\mathsf{LP}$, internalizes its own proofs and realizes $\\mathsf{S4}$, both in strengthened forms. In particular, we demonstrate that cut-free $\\mathsf{S4}$ sequent proofs can be realized directly, rule by rule, by proofs in $\\mathcal{G}\\mathsf{LGP(S4)}$. This realization process readily extends to $\\mathsf{LGP}$ counterparts of other modal logics and their sublogics, including their intuitionistic and substructural variants.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04782",
+   "title": "Feasible Proofs of the Lov\\'asz Local Lemma",
+   "url": "https://arxiv.org/abs/2612.04782",
+   "authors": [
+    "Om Swostik Mishra",
+    "Dimitrios Tsintsilidas"
+   ],
+   "label": "arXiv:2612.04782v1",
+   "primary_category": "cs.CC",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "The paper formalises several versions of the Lovász Local Lemma and the Moser-Tardos algorithm inside weak fragments of bounded arithmetic (APC_1, APC_2, PV_1, VNC^2), mapping how randomness, slack, and algorithmic structure affect the proof-theoretic strength needed.",
+    "plain": "The Lovász Local Lemma is a probability tool for showing that a collection of \"bad\" events, each only loosely dependent on others, can all be avoided at once. This paper asks how hard it is to prove the lemma and its algorithmic versions inside formal systems that only allow limited reasoning about feasible computation. It shows which versions can be proved in which systems, including a reduction of the search for a good assignment to a single instance of a known problem.",
+    "why": "It gives a logic-based measure of how much reasoning different constructive proofs of the lemma require, comparing randomised, deterministic, and parallel versions. The text does not say how far these results reach beyond proof complexity, so wider connections are uncertain.",
+    "background": "- Lovász Local Lemma: a probabilistic condition guaranteeing that none of many weakly dependent bad events occurs.\n- Moser-Tardos algorithm: a simple randomised procedure that finds an assignment avoiding all bad events under the lemma's condition.\n- Bounded arithmetic: a family of formal theories restricting induction and quantifiers, used to classify which mathematical proofs are \"feasible\" (polynomial-time provable).\n- Theories named here (APC_1, APC_2, PV_1, VNC^2) are increasingly weak or restricted systems; LossyCode is a known complete-type search problem.\n- k-CNF formulas: Boolean formulas in conjunctive normal form with clauses of at most k literals, a standard source of LLL instances.\n- Slack: extra margin in the LLL condition beyond the bare minimum, which the paper shows affects proof strength.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study feasible proofs of the Lov\\'asz Local Lemma (LLL) in the framework of Bounded Arithmetic. Our main result resolves an open problem of L\\^e by formalising the Moser-Tardos theorem in the theory $\\mathsf{APC}_1$, under the standard LLL condition, for instances in which the conditional probabilities of the bad events can be computed efficiently, such as those arising from $k$-CNF formulas. For such instances, our proof moreover yields a deterministic polynomial-time many-one reduction of the LLL good-assignment search problem to a single instance of $\\mathsf{LossyCode}$. For bad events given only by their indicator circuits, we formalise the general Moser-Tardos theorem in $\\mathsf{APC}_2$, using Je\\v{r}\\'abek's approximate counting by hashing. We also formalise several variants of the LLL under stronger hypotheses or in more restricted settings within weaker theories. In $\\mathsf{PV}_1$, we formalise the Chandrasekaran-Goyal-Haeupler algorithm under constant exponent slack, as well as the deterministic Moser-Tardos construction for fixed dependency degree and fixed multiplicative slack. In $\\mathsf{VNC}^2$, we formalise the Haeupler-Harris parallel construction with a single maximal-independent-set computation in the symmetric atomic-event setting. Together, these results give a proof-theoretic comparison of randomised, deterministic, and parallel forms of the LLL, and show how slack and algorithmic structure affect the strength of the theory needed to prove them.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.02977",
    "title": "Nielsen-Schreier implies choice",
@@ -13,12 +56,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "Working in Zermelo-Fraenkel set theory, the paper uses first cohomology of discrete sets to quantify the axiom of choice, proving that vanishing of abelian cohomology is equivalent to choice (with projectivity of Z[X]), and that the Nielsen-Schreier theorem implies choice.",
-    "plain": "This paper is about the axiom of choice, a standard principle in set theory that lets you pick one element from each set in a collection even when no rule for picking is given. The authors link that principle to a topological-style measurement (first cohomology) of sets viewed as discrete spaces. They report that a certain vanishing condition on this measurement is equivalent to choice, and that a classic group-theory result, the Nielsen-Schreier theorem, implies choice.",
-    "why": "The paper claims to settle two older open questions: a conjecture of Blass is disproved, and a problem dating to 1930 is resolved. Its importance rests on whether these claims hold up under expert checking; the text itself does not say how the results have been received. It may connect set theory with algebraic topology and group theory.",
+    "ai": true,
     "background": "- Zermelo-Fraenkel set theory (ZF): the standard foundation of mathematics, without the axiom of choice.\n- Axiom of choice: the principle that a choice of one element from each set in a family is always possible; it is independent of ZF.\n- Discrete space: a set where every point is isolated, with no nearby-point structure.\n- First cohomology H^1: an algebraic invariant that measures certain kinds of loops or twisting in a space; here it is computed for discrete sets.\n- Abelian group: a group whose operation commutes; Z[X] is the free abelian group on the set X.\n- Projective module: an algebraic object with a lifting property, analogous to a free object.\n- Free group and Nielsen-Schreier theorem: every subgroup of a free group is itself free.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Working in Zermelo-Fraenkel set theory, the paper uses first cohomology of discrete sets to quantify the axiom of choice, proving that vanishing of abelian cohomology is equivalent to choice (with projectivity of Z[X]), and that the Nielsen-Schreier theorem implies choice.",
+    "plain": "This paper is about the axiom of choice, a standard principle in set theory that lets you pick one element from each set in a collection even when no rule for picking is given. The authors link that principle to a topological-style measurement (first cohomology) of sets viewed as discrete spaces. They report that a certain vanishing condition on this measurement is equivalent to choice, and that a classic group-theory result, the Nielsen-Schreier theorem, implies choice.",
+    "why": "The paper claims to settle two older open questions: a conjecture of Blass is disproved, and a problem dating to 1930 is resolved. Its importance rests on whether these claims hold up under expert checking; the text itself does not say how the results have been received. It may connect set theory with algebraic topology and group theory."
    },
    "abstract": "In Zermelo-Fraenkel set theory, a set $X$ regarded as a discrete space may possess nontrivial first cohomology. Building on the work of Blass and Diaconescu, we develop elementary techniques to quantify the axiom of choice in $H^1$ and \"embed\" choice problems into an algebro-topological context. We apply this perspective to settle two old problems. First, we prove that abelian cohomology effectively measures choice over $X$: the vanishing $H^1(X;A) =0 $ for all abelian groups $A$ is equivalent to (1) the axiom of choice over $X$ and (2) projectivity of the abelian group $\\mathbb{Z}[X]$. This disproves a conjecture of Blass and recovers his characterizations of choice. Second, we prove that the Nielsen-Schreier theorem (that every subgroup of a free group is free) implies abelian vanishing, hence the axiom of choice. This settles an open problem dating back to 1930.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proves a definability principle in the internal logic of the classifying topos of a coherent theory, and applies it to arithmetic to get Church's thesis for a generic natural-number object, a Lawvere fixed-point object Σ, and an internal second incompleteness theorem.",
-    "plain": "This paper is about a way of doing mathematics in which \"every statement is definable\" is built into the logic, so that the usual notions of computable and provable can be studied inside that logic. The authors prove such a principle for a broad class of logical theories (\"coherent\" theories) and apply it to theories of arithmetic. From this they derive, within that setting, versions of Church's thesis (the claim that everything computable is computable by the formal model), Gödel's fixed-point construction, and Gödel's second incompleteness theorem.",
-    "why": "The work extends earlier duality axioms for Horn theories used in synthetic computability, and it suggests a structural analogy between synthetic computability and arithmetic. Its relevance to wider logic or computing is not stated in the text, so the significance beyond this framework is unclear.",
+    "ai": true,
     "background": "- Coherent theory: a logical theory whose axioms use only certain basic logical operations (finite conjunction, disjunction, existential quantification), used here as a general framework.\n- Topos: a mathematical universe with its own internal logic, in which sets and functions can be reasoned about.\n- Classifying topos: a topos built so that its internal models of a theory correspond to the theory's models.\n- Synthetic computability: an approach that treats computable functions axiomatically inside a logic, rather than through explicit machine models.\n- Church's thesis: the claim that every intuitively computable function is computable by a formal model such as a Turing machine.\n- Lawvere fixed-point object: an abstract categorical form of the diagonal argument behind Gödel's incompleteness results.\n- Löb induction: a principle about provability that underlies the second incompleteness theorem; the \"strong\" version is a more demanding form.\n- Semi-decidable: a property that can be confirmed by a procedure that halts when the property holds, but need not halt otherwise.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a definability principle in the internal logic of the classifying topos of a coherent theory, and applies it to arithmetic to get Church's thesis for a generic natural-number object, a Lawvere fixed-point object Σ, and an internal second incompleteness theorem.",
+    "plain": "This paper is about a way of doing mathematics in which \"every statement is definable\" is built into the logic, so that the usual notions of computable and provable can be studied inside that logic. The authors prove such a principle for a broad class of logical theories (\"coherent\" theories) and apply it to theories of arithmetic. From this they derive, within that setting, versions of Church's thesis (the claim that everything computable is computable by the formal model), Gödel's fixed-point construction, and Gödel's second incompleteness theorem.",
+    "why": "The work extends earlier duality axioms for Horn theories used in synthetic computability, and it suggests a structural analogy between synthetic computability and arithmetic. Its relevance to wider logic or computing is not stated in the text, so the significance beyond this framework is unclear."
    },
    "abstract": "We prove a synthetic definability principle that holds in the internal logic of the classifying topos of any coherent theory, generalising the related duality axioms for Horn theories that have seen recent use in synthetic mathematics. In the case of the classifying topos of a coherent theory of arithmetic, the definability principle substantiates a new analogy between synthetic computability and arithmetic. In particular, we show that its generic model $\\mathsf{N}$ in its classifying topos satisfies Church's thesis; we also have a dominance $\\Sigma$ of definable propositions, equivalently $\\mathsf{N}$-semi-decidable propositions, which satisfies the enumerability axiom $\\mathsf{N} \\twoheadrightarrow \\Sigma^{\\mathsf{N}}$ from synthetic computability. This makes $\\Sigma$ a Lawvere fixed-point object, corresponding to G\\\"odel's fixed-point construction. We also prove the second incompleteness theorem for coherent arithmetic via the definability principle, by constructing the internal provability predicate $\\square \\colon \\Sigma \\to \\Sigma$ and showing it has strong L\\\"ob induction.",
    "source": "arxiv"

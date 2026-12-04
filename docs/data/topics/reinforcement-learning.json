@@ -1,7 +1,55 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "papers": [
+  {
+   "uid": "arxiv:2612.04716",
+   "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.04716",
+   "authors": [
+    "Junseo Lee",
+    "Hyeokjin Kwon",
+    "Songhwai Oh"
+   ],
+   "label": "arXiv:2612.04716v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "AEGIS is an offline safe reinforcement learning framework that uses an epigraph-based feasibility critic, trained with worst-case backups and implicit Q-learning, to steer a diffusion policy toward actions that satisfy almost-sure safety constraints across a range of budgets.",
+    "plain": "This paper is about teaching a robot or software agent to make good decisions from a fixed log of past experience, while keeping safety rules that must essentially never be broken. The authors propose a method that learns a single general policy which can respect many different safety limits without being retuned for each one. They report that on a standard offline safety benchmark and on humanoid walking tasks, the method stays feasible (within safety limits) while earning competitive rewards.</plain>\n<parameter name=\"why\">Safety guarantees that hold with probability one, and policies that adapt to a range of safety thresholds without retraining, are both practical concerns for deploying learned controllers. The text does not show how far the approach would extend beyond the benchmarks it tested, so its wider impact is uncertain.</plain>\n<parameter name=\"background\">- Offline reinforcement learning: learning a policy only from a pre-recorded dataset, with no new interaction with the environment.\n- Constrained/safe RL: maximizing reward while keeping a cost (for example, unsafe events) under a threshold, called a budget.\n- \"Almost surely\" safe: the constraint must hold with probability one, not just on average.\n- Epigraph: the set of all (state, budget) pairs that are feasible, viewed as the region above a value function's graph.\n- Implicit Q-learning (IQL): an offline method that learns value estimates without querying actions outside the data.\n- Diffusion policy: a generative model that produces actions by iteratively refining noise; here it is guided by critics that score value and feasibility.\n- DSRL benchmark: a published suite of safe offline RL tasks used for comparison.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Ensuring safety guarantees in offline reinforcement learning remains challenging, especially when safety constraints must hold almost surely. Moreover, as pre-specifying a single safety budget (constraint threshold) is often challenging, it is desirable to learn a foundation policy that can be deployed across a broad range of budgets. We introduce AEGIS (Almost-sure Epigraph-Guided Implicit Safety), a safe offline RL framework that can guide diffusion policy training via critics that account for almost-sure constraints across various feasible budgets. AEGIS characterizes the feasible set of initial state-budget pairs as the epigraph of a feasibility critic updated via the worst-case backup. Building on the proposed characterization, we extend implicit Q-learning (IQL) to train both feasibility and reward critics. We use these critics to bias a diffusion policy toward high-value feasible actions. Consequently, AEGIS turns diffusion from a generative prior into a safety-aware controller, enabling a single general policy to respect various budgets without further tuning. Empirical results on the DSRL benchmark and humanoid locomotion tasks show that AEGIS achieves high feasibility with competitive returns, generalizing across feasible constraint thresholds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04462",
+   "title": "LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization",
+   "url": "https://arxiv.org/abs/2612.04462",
+   "authors": [
+    "Yingxiao Huo",
+    "Yihe Zhou",
+    "Adrian Mircea Nenu",
+    "Wendelin B\\\"ohmer",
+    "Mingfei Sun"
+   ],
+   "label": "arXiv:2612.04462v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "LOCAL is a policy-optimization method for softmax policies that analytically removes a redundant state-wise logit offset before regressing onto policy-relevant relative logit changes, with a local-curvature (Fisher) justification, a first-order implementation, and a Top-K approximation for large action spaces.",
+    "plain": "The paper looks at how an AI agent's decision rules (its policy) should be updated during training. In simple tables the extra freedom in how the scores for actions are shifted does not matter, but the authors argue it does matter when a neural network is used to represent the policy. They propose LOCAL, which ignores that shift and fits only the changes in the relative scores between actions, and report results on Atari and Procgen games and on LLM fine-tuning.",
+    "why": "It offers a principled reason for a detail that common methods usually ignore, and it claims to scale to very large action spaces such as those in language models. The text reports that it outperforms baselines on Atari and Procgen and performs comparably to PPO and GRPO on LLM post-training; the size of these gains and how general they are cannot be judged from the abstract alone.",
+    "background": "- Policy: a rule that gives the probability of each action in each situation.\n- Softmax policy: turns a set of action scores (logits) into probabilities; adding the same constant to all scores changes nothing.\n- Natural policy gradient (NPG) and policy mirror descent (PMD): update rules that measure step size by how much the action probabilities change, not by raw parameter changes.\n- Fisher curvature: a local measure of how sensitive the probabilities are to parameter changes.\n- Function approximation: using a neural network instead of a lookup table to represent the policy.\n- PPO and GRPO: widely used policy-optimization algorithms; RLHF and RLVR are ways of training language models with reward signals.\n- Top-K approximation: restricting computation to the K most likely actions to handle huge action sets.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Policy optimization should account for how parameter updates change the policy distribution rather than their magnitude in parameter space. Natural policy gradient (NPG) and policy mirror descent (PMD) achieve this through parameter-space and state-wise curvature, respectively, and yield the same Boltzmann policy update for tabular softmax policies. This update determines the target logits only up to a state-dependent offset (SDO), since adding a common constant to all logits leaves the policy unchanged. While therefore negligible in the tabular setting, we show that the SDO becomes consequential under function approximation: fixing it during target fitting alters the curvature beyond the local Fisher geometry. We introduce LOCAL (Local-Curvature Advantage Logit Regression), which analytically profiles out the SDO and regresses only the policy-relevant relative logit changes. We show that the resulting objective preserves the local Fisher curvature in logit space and that its local linearization recovers NPG. We further derive a first-order implementation and a Top-$K$ approximation that makes the method practical for very large action spaces. LOCAL outperforms strong baselines on Atari and Procgen and performs comparably to PPO and GRPO in LLM post-training with RLHF and RLVR, showing that properly handling this seemingly redundant degree of freedom is important for policy learning with function approximation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.03981",
    "title": "From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation",
@@ -17,12 +65,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "A two-stage reinforcement learning framework (TVRPO) that first trains a stronger math-solving model and then uses it as a reward signal to train a math word problem generator that produces more solvable problems.",
-    "plain": "This paper is about getting AI language models to write math word problems that actually have a correct answer. Many generated problems look fine but cannot be solved, so the authors first train a model to become a better problem solver, then use that solver to grade and steer a second model that writes the problems. The text reports that this approach consistently produced more solvable problems than strong baselines across several model backbones.",
-    "why": "Reliable generated exercises could help with education and with building training data for math-capable AI, where unsolvable or wrong problems are a real cost. The text does not say how large the gains were or how well the approach would transfer beyond the tested settings, so its practical reach is uncertain.",
+    "ai": true,
     "background": "- Large language models (LLMs): AI systems trained on text that can generate and reason about language.\n- Reinforcement learning (RL): training by trial and error, where a model is rewarded for good outputs.\n- Policy optimization: a family of RL methods that adjusts a model's behavior to earn higher rewards.\n- Verifiable reward: a reward computed by an automatic check (for example, whether a final answer matches), rather than by a human.\n- Solvability: whether a problem has a well-defined answer that can be derived from the information given.\n- Reward model: a model used to score outputs so another model can be trained toward higher scores.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A two-stage reinforcement learning framework (TVRPO) that first trains a stronger math-solving model and then uses it as a reward signal to train a math word problem generator that produces more solvable problems.",
+    "plain": "This paper is about getting AI language models to write math word problems that actually have a correct answer. Many generated problems look fine but cannot be solved, so the authors first train a model to become a better problem solver, then use that solver to grade and steer a second model that writes the problems. The text reports that this approach consistently produced more solvable problems than strong baselines across several model backbones.",
+    "why": "Reliable generated exercises could help with education and with building training data for math-capable AI, where unsolvable or wrong problems are a real cost. The text does not say how large the gains were or how well the approach would transfer beyond the tested settings, so its practical reach is uncertain."
    },
    "abstract": "Automatically generating reliable math word problems (MWPs) is both important and challenging. Although recent approaches based on large language models (LLMs) have shown promising progress, they still struggle to guarantee the solvability of generated problems. In this paper, we investigate how the intrinsic problem-solving capabilities of LLMs affect solvability in MWP generation and propose a novel Two-stage Verifiable Reward-based Policy Optimization framework (TVRPO) for training a more reliable problem generation model. In Stage 1, we introduce Solver-Enhanced Policy Optimization (SEPO) to train a Problem Solver Model, termed ProSolver, with substantially enhanced problem-solving ability. In Stage 2, ProSolver is repurposed as a calibration reward model to guide the training of a Problem Generator Model, termed ProGenerator, through our proposed Generation-Calibrated Policy Optimization (GCPO) method. For both stages, we design new verifiable reward functions and use carefully curated small-scale datasets to guide the training process. Extensive experiments using various LLM backbones demonstrate that TVRPO consistently improves the generation of solvable MWPs compared with strong baselines. Our work highlights the promising potential of explicitly incorporating problem-solving ability into the generation of mathematically rigorous content.",
    "source": "arxiv"
@@ -41,12 +89,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-03",
    "summary": {
-    "one_liner": "The paper proposes MLRB, an online learning algorithm that learns to follow the myopic (greedy, belief-based) policy for restless multi-armed bandits with unknown Markovian arm dynamics and partial observability, and gives a finite-time logarithmic regret bound relative to a myopic genie.",
-    "plain": "The paper studies a decision problem where someone repeatedly picks one of several options (arms) that each change over time in hidden ways, and only sees part of their state. Instead of comparing against the best single fixed option, the authors compare against an ideal strategy that knows the underlying rules and always picks greedily based on current beliefs. They describe an algorithm that learns those rules while acting, and they report that simulations show it beats existing methods.",
-    "why": "Restless bandits model practical settings such as wireless channel access, federated learning client selection, and recommendations, where options change even when not chosen. The shift from a weak, fixed-arm benchmark to a dynamic, belief-based benchmark is the paper's main conceptual move; its practical impact beyond the simulations is not established by the text.",
+    "ai": true,
     "background": "- Multi-armed bandit: repeatedly choosing among options with unknown rewards, balancing trying new options against using known good ones.\n- Restless bandit: the options (arms) keep changing state even when they are not picked.\n- Markovian dynamics: the next state depends only on the current state, plus transition probabilities.\n- Partial observability and belief state: only some state information is seen, so the agent keeps a probability estimate of the hidden state.\n- Myopic policy: a greedy rule that picks the option with the best immediate expected reward given current beliefs, ignoring future effects.\n- Regret: the total reward lost compared with a benchmark strategy; logarithmic regret grows slowly over time.\n- Genie: an idealized benchmark that knows the true system dynamics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes MLRB, an online learning algorithm that learns to follow the myopic (greedy, belief-based) policy for restless multi-armed bandits with unknown Markovian arm dynamics and partial observability, and gives a finite-time logarithmic regret bound relative to a myopic genie.",
+    "plain": "The paper studies a decision problem where someone repeatedly picks one of several options (arms) that each change over time in hidden ways, and only sees part of their state. Instead of comparing against the best single fixed option, the authors compare against an ideal strategy that knows the underlying rules and always picks greedily based on current beliefs. They describe an algorithm that learns those rules while acting, and they report that simulations show it beats existing methods.",
+    "why": "Restless bandits model practical settings such as wireless channel access, federated learning client selection, and recommendations, where options change even when not chosen. The shift from a weak, fixed-arm benchmark to a dynamic, belief-based benchmark is the paper's main conceptual move; its practical impact beyond the simulations is not established by the text."
    },
    "abstract": "We study the restless multi-armed bandit (RMAB) problem, where at each time a player chooses one of K arms, observes its state, and receives a reward, while all arms evolve according to unknown Markovian dynamics. This problem class has been applied to a variety of problems, including spectrum access with time-varying channels, federated learning with client selection over unreliable links, and recommendation systems with evolving user preferences. Solving the RMAB problem is mathematically intractable even when the arm dynamics are known, making it particularly challenging in the unknown dynamics setting. Existing approaches for unknown dynamics typically employ weak regret benchmarks, comparing performance against the best fixed arm selected in hindsight. In this work, we move beyond the conventional weak regret framework by establishing a learning framework centered on the myopic policy, a dynamic, belief-dependent strategy. We introduce a regret criterion relative to a myopic genie with full knowledge of the underlying dynamics and develop the Myopic Learning for Restless Bandits (MLRB) algorithm to learn this policy under unknown dynamics and partial observability. The algorithm integrates adaptive exploration, online estimation of Markovian dynamics, and belief-state tracking to enable dynamic arm selection. We establish a finite-time regret bound and show that MLRB achieves logarithmic regret with respect to the myopic genie under appropriate conditions. Simulation results show that MLRB significantly outperforms state-of-the-art methods, validating the effectiveness of our approach.",
    "source": "arxiv"
