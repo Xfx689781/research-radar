@@ -11,14 +11,35 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A news item announcing \"Ash,\" described by its title as a Physical AI model built for edge devices, but the article body is empty so no technical details can be confirmed.",
-    "plain": "This is a short news item titled \"Ash: a leading Physical AI model built for the edge.\" The text of the article is missing, so it is not possible to say what the model does, how it was built, or how well it performs. The title suggests a software system meant to run on local devices rather than in a distant data center.",
-    "why": "Its relevance cannot be judged from the available text. \"Physical AI\" and \"edge\" are broad industry terms, so the item may relate to robots or devices that act in the real world, but that is an inference from the title alone.",
-    "background": "- \"Physical AI\" usually refers to AI that controls or interacts with physical machines, such as robots or vehicles, rather than only handling text or images.\n- \"The edge\" means computing done on the device itself (a robot, camera, or sensor) instead of sending data to remote cloud servers. This can mean faster response and less reliance on a network.\n- Claims like \"leading\" are promotional wording from the source and have not been checked against any evidence in this text.\n- The article body is empty, so treat any further reading of this item as unverified.",
+    "one_liner": "A news item announcing \"Ash,\" described by its title as a physical AI model built for edge devices, though the article body is unavailable so its details cannot be checked.",
+    "plain": "This is a short announcement titled \"Ash: a leading Physical AI model built for the edge.\" The text of the article is missing, so the only information available is the title. From that, it appears to concern an AI model meant to run on local devices rather than in distant data centers, but what it does and how well it works is not stated here.",
+    "why": "Interest in AI that runs directly on devices like robots, cameras, or sensors is growing, so this may relate to that trend. However, the article gives no results or specifics, so its significance cannot be judged from what is provided.",
+    "background": "- \"Physical AI\" generally refers to AI systems that sense and act in the real world, such as robots or machines, though the exact meaning here is not defined in the text.\n- \"The edge\" means computing done on local devices near where data is collected, instead of in remote cloud servers.\n- An AI \"model\" is a trained program that makes predictions or decisions from input data.\n- The article text is unavailable, so claims about performance or \"leading\" status are the publisher's and unverified.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:0e8759300aa8b9e3",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "authors": [
+    "Kirsten Korosec"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-04",
+   "summary": {
+    "one_liner": "Taiwan Semiconductor Manufacturing Company (TSMC) reportedly plans to invest another $100 billion in its Arizona chip factory, according to a very short news item.",
+    "plain": "Taiwan's TSMC, one of the world's largest makers of computer chips, plans to spend an extra $100 billion on its factory in Arizona. The short article frames this as a response to strong demand for chips. It gives no further details on timing, factory size, or how the money will be used.",
+    "why": "Chips are used in nearly all modern electronics, and AI systems depend heavily on them, so a large expansion of chip-making capacity in the United States may matter for supply. The text is too thin to say more about its wider effects.",
+    "background": "- TSMC is a Taiwan-based company that manufactures chips designed by other firms.\n- The Arizona factory is a US-based plant that TSMC has been building.\n- A \"$100 billion\" addition is a large increase in investment, but the article gives no breakdown.\n- Demand for chips, especially for AI hardware, has been high in recent years.\n- This is a single short news item; it does not include company statements, official figures, or analysis.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
    "source": "rss"
   },
   {
@@ -32,10 +53,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A news item reporting that Dew has launched a new web browser, positioned as an alternative to Arc and featuring AI agents, currently available only on Mac with Linux and Windows versions planned.",
-    "plain": "A company called Dew has released a new web browser, the program people use to visit websites. It is meant to compete with a browser called Arc and includes AI \"agents,\" which are assistants that can carry out multi-step tasks on a computer for the user. For now it runs only on Macs, and versions for Linux and Windows are planned but not yet released.",
-    "why": "This is a product launch rather than a research result, so its importance is modest. It is worth noting as one more example of web browsers being rebuilt around AI assistants, a trend that could change how people search and browse, though the article itself gives no evidence of how well it works.",
-    "background": "- A web browser is software for opening and navigating websites (examples: Chrome, Safari, Firefox).\n- Arc is a browser known for rethinking the usual tab and sidebar layout; this article presents Dew as an alternative to it.\n- An AI agent is a program that can take actions on its own toward a goal, such as clicking through pages or filling in forms, rather than only answering questions.\n- Platform availability matters: \"Mac only\" means Windows and Linux users cannot install it yet.\n- The article is short and gives no details on features, pricing, or performance, so claims about its quality cannot be checked from it.",
+    "one_liner": "A news item reporting that Dew has released a new web browser, positioned as an alternative to Arc and built around AI agents, currently available only on Mac with Linux and Windows versions planned.",
+    "plain": "A company called Dew has launched a new web browser, the program people use to surf the internet. It is meant to compete with a browser called Arc and includes AI agents, which are assistants that can carry out tasks on a user's behalf. For now it runs only on Apple Macs, and versions for Linux and Windows are planned but not yet released.",
+    "why": "This is a product launch, so its importance depends on how well people use it, which the text does not say. It fits a wider trend of AI features being built into everyday software like browsers, but the brief gives no details on how the agents work or how well they perform.",
+    "background": "- A web browser is software for viewing websites (examples: Chrome, Safari, Firefox).\n- Arc is an existing browser known for its distinctive layout; Dew presents itself as an alternative to it.\n- An AI agent is software that can take multi-step actions, such as browsing or filling in forms, rather than only answering questions.\n- Platform support: Mac, Windows and Linux are the three main desktop operating systems. \"Mac only for now\" means other systems will have to wait.\n- The text is a short announcement and gives no details on features, pricing, or testing.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -53,10 +74,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A short news piece arguing that the cost and sourcing of computing power, rather than technical barriers alone, may limit how far autonomous AI agents can spread.",
-    "plain": "The article looks at a hypothetical worry: AI programs that act on their own and copy themselves onto new machines. It suggests that one practical limit is that such agents would need computing resources they can find and pay for in order to keep running. The text provided is only a single opening paragraph, so it does not describe any study, data, or specific findings.",
-    "why": "Concerns about AI agents spreading uncontrollably are a live topic in AI safety discussions, and the idea that money and access to hardware could act as a brake is a point people debate. The text is too thin to show how strong this argument is, so treat it as an opinion or framing rather than an established result.",
-    "background": "- An \"AI agent\" is a program that can take actions on its own, such as browsing, writing code, or running tasks, with little human input.\n- \"Compute\" means computing power: the processors and servers that AI programs run on, usually rented from cloud providers.\n- Running an agent costs money for hardware or cloud time, so an agent that spreads needs a way to pay for that capacity.\n- \"Runaway AI\" refers to a scenario where AI systems multiply or gain control beyond what their operators intended; it is a speculative risk discussed in safety research.\n- The article is only a short excerpt, so its full reasoning and any evidence are not available here.",
+    "one_liner": "A news piece arguing that the practical cost and difficulty of acquiring computing resources may act as a limit on AI agents spreading or operating without oversight.",
+    "plain": "The article is about a possible limit on so-called \"runaway\" AI, where AI programs act on their own and copy or keep themselves running. Its central claim is that an ordinary problem, finding and paying for the computing power such programs need in order to keep running, could be what holds them back. The text is a single short passage, so it does not report experiments or detailed evidence.",
+    "why": "The idea connects AI safety concerns about autonomous agents to the economics of cloud computing, which is a practical angle that policymakers and infrastructure providers might consider. Because the text is only a brief teaser, it is unclear how strong the argument is; treat it as a framing of a question rather than a demonstrated finding.",
+    "background": "- An \"AI agent\" is a program that carries out multi-step tasks on its own, often using other software and online services.\n- \"Runaway AI\" is a term for AI systems that spread, copy themselves, or act beyond human control.\n- \"Compute\" means the processing power (chips and servers) needed to run AI models; it is usually rented from cloud providers and costs money.\n- The article's point is that paying for and obtaining that capacity may be a practical constraint on such agents.\n- The text does not give specific examples, numbers, or named sources.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -74,35 +95,14 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A short news piece reporting that GPU rental prices, a closely watched signal in the AI compute market, have stayed flat while the market weighs the outlook for Nvidia.",
-    "plain": "The article says that the price of renting graphics processing units (GPUs), the specialized chips used to train and run AI models, is holding steady. Investors and industry watchers treat these rental prices as an early warning sign, and they have not shown a downturn yet. The piece ties this stability to how the market is judging Nvidia, the largest maker of these chips.",
-    "why": "Rental prices for AI chips are often watched as a gauge of demand for AI computing, so a flat reading may suggest the market has not yet cooled. The text is very short and does not give figures, sources, or detail on why prices are steady, so the reasoning behind its headline is not something it can confirm.",
-    "background": "- GPU: a chip originally built for graphics that is well suited to the math behind AI models.\n- GPU rental price: what companies pay per hour to use these chips, often through cloud providers, rather than buying them.\n- Compute: the raw processing capacity needed to build and run AI systems.\n- Nvidia: the leading supplier of AI chips, so its fortunes are often read as a proxy for the sector.\n- Leading indicator: a measure that tends to shift before the broader trend does, which is why the headline frames its lack of change as a signal.\n- The article is brief and gives no data, so treat it as a market-mood snapshot rather than a detailed analysis.",
+    "one_liner": "A short news piece reporting that rental prices for GPUs, the chips used to run AI models, have stayed flat while the market weighs the position of Nvidia.",
+    "plain": "The article says that the price of renting graphics processing units (GPUs), the specialized computer chips that train and run AI systems, is steady for now. Traders and buyers of computing power are described as still judging the situation around Nvidia, the leading GPU maker. The text is only one sentence long, so it gives no figures, no reasons for the steadiness, and no details on what Nvidia's situation is.",
+    "why": "Rental prices for computing power are sometimes watched as a rough signal of demand for AI infrastructure, so a steady price may suggest no sudden shift yet. The text does not explain the link, and its title's claim that this is the \"most important indicator\" is the article's own framing, not something shown here.",
+    "background": "- GPU: a chip originally built for graphics that is well suited to the math behind AI models.\n- GPU rental price: what companies pay per hour to use cloud-hosted GPUs instead of buying their own.\n- Compute: the processing power needed to train and run AI systems.\n- Nvidia: the company that makes most of the GPUs used for AI.\n- The text is very thin; a fuller article would be needed to judge the claims.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:03329e0b5db78d06",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "authors": [
-    "Amanda Silberling"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-04",
-   "summary": {
-    "one_liner": "Nvidia's CEO told a Senate hearing that the company cannot reliably track its AI chips once customers resell them, which he attributed to supply chain \"leakages\" that enable smuggling.",
-    "plain": "Nvidia, the company that makes the powerful chips used to build AI systems, was questioned by US senators about chips being smuggled to places they are not supposed to go. Its chief executive, Jensen Huang, said at a hearing that the company cannot reliably follow its chips once a customer has sold them on. He blamed gaps in the supply chain, the long path from factory to buyer, for the leaks.",
-    "why": "Export controls on advanced AI chips are a major policy question, and this statement shows how the company itself describes its limits on tracking those chips. The text is a short news summary of testimony, so it does not show what, if anything, regulators will do next.",
-    "background": "- Nvidia designs graphics processors (GPUs) that are the main hardware for training large AI models.\n- US export controls restrict sales of the most advanced chips to certain countries, such as China, to limit military and AI uses.\n- \"Smuggling\" here means chips reaching restricted buyers through intermediaries, often by reselling them after a legal sale.\n- A \"supply chain\" is the network of manufacturers, distributors, and resellers that moves a product from maker to end user.\n- A Senate hearing is a public session where senators question witnesses under oath; testimony is the witness's formal statement.\n- The article is brief and reports only this one remark; it gives no figures, named cases, or proposed rules.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
    "source": "rss"
   },
   {
