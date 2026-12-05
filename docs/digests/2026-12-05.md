@@ -7,9 +7,9 @@ New papers posted from about 2026-12-04 to 2026-12-05 (UTC).
 
 ## Highlights
 
-- **[Plasticity in Musical Beat Processing Driven by Body Movement and Culture](https://www.biorxiv.org/content/10.64898/2026.12.03.771026v1)** (Neuroscience): People tend to hear a steady beat in music, and this study asks whether that internal "beat grouping" is hard-wired or shaped by a person's musical culture and by learning. Listeners from West/Central African and Western European backgrounds heard an African-derived rhythm while their brain activity (EEG) and clapping were recorded, before and after stepping and clapping to it under a cued three- or four-beat pattern. European-background listeners leaned toward a three-beat reading at baseline, while African-background listeners were more evenly split between the two readings.
-- **[Single-cell analysis reveals multidimensional fidelity across human cardiac organoid models](https://www.biorxiv.org/content/10.64898/2026.11.29.770044v1)** (Computational and systems biology): Lab-grown mini-hearts (human cardiac organoids) are increasingly used to study heart biology and disease, but it is unclear how closely different growing methods copy a real human heart. This paper re-examined existing gene-activity measurements from many single-cell studies and compared them with real heart tissue. It found that heart muscle cells were fairly well represented and relatively mature, while several other cell types lagged behind.
-- **[MetaClock unifies epigenetic aging clocks for improved prediction of chronological and biological age](https://www.biorxiv.org/content/10.64898/2026.12.01.770688v1)** (Computational and systems biology): Scientists have built many "epigenetic clocks," which estimate a person's age from chemical marks on DNA, but different clocks often disagree. This paper introduces MetaClock, which merges many of these clocks into one combined estimate. The authors report that it predicts age more consistently, works better on new kinds of data such as new lab platforms, tissues, or species, and tracks mortality and disease-related accelerated aging better than individual clocks.
+- **[Plasticity in Musical Beat Processing Driven by Body Movement and Culture](https://www.biorxiv.org/content/10.64898/2026.12.03.771026v1)** (Neuroscience): People tend to hear a repeating beat as grouped in threes or fours, and this study asks whether that habit is fixed by the brain's wiring or shaped by upbringing and practice. Participants from West/Central African or Western European backgrounds listened to an African-derived rhythm, clapped along, and then stepped and clapped to it while following a cued grouping, while their brain activity was recorded. European-background listeners leaned toward hearing three beats, while African-background listeners were more evenly split; African-background listeners also showed more behavioural learning of their less familiar grouping after the movement session, though the brain recordings did not show this.
+- **[Single-cell analysis reveals multidimensional fidelity across human cardiac organoid models](https://www.biorxiv.org/content/10.64898/2026.11.29.770044v1)** (Computational and systems biology): Scientists grow small, simplified 3D clusters of heart cells in the lab, called cardiac organoids, to study heart health and disease. This paper checks how closely these lab-grown clusters match real human hearts by comparing gene-activity profiles of individual cells from many published studies against reference data from real hearts. The authors report that heart muscle cells were generally among the more mature cells in these models, while several other cell types lagged well behind, and that a cell's type and its maturity did not always go together.
+- **[MetaClock unifies epigenetic aging clocks for improved prediction of chronological and biological age](https://www.biorxiv.org/content/10.64898/2026.12.01.770688v1)** (Computational and systems biology): Scientists have built many tools that estimate a person's age from chemical marks on their DNA, called methylation, but these tools often disagree with each other. This paper introduces MetaClock, which combines a large collection of these existing tools into one estimate. The authors report that it predicts age more consistently, works better on new kinds of data such as other tissues or animal species, and tracks mortality and disease-related accelerated aging better than individual clocks.
 
 ## Probability
 
@@ -92,13 +92,14 @@ Nothing notable this time.
 ### [Introducing MedGemma 2: Our most capable open model for health AI developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)
 ** · `research.google` · The latest research from Google · relevance 0.09
 
-- **In one sentence**: A news post announcing MedGemma 2, presented by its maker as their most capable open model for health AI developers, though the text provided contains only the title and a section label.
-- **In plain words**: The article announces a new version of MedGemma, an AI model aimed at people building health-related software. "Open" means developers can download and adapt it rather than only use it through a company's service. The text supplied is just the headline and a category label, so it does not say what the model can do or how it was tested.
-- **Why it matters**: It may matter to developers and health researchers who look for freely available AI tools, but the supplied text gives no performance details, so its real significance cannot be judged from this item alone. It connects to the broader trend of companies releasing AI models for medical uses.
-- **Background needed**: - A "model" here is an AI system trained on large amounts of data, which can read, write, or analyze content.
-- "Open model" means the model's files are publicly released so others can run and modify them.
-- MedGemma is a health-focused model family; the "2" indicates a newer version than an earlier release.
-- Medical AI tools generally need careful testing before any clinical use, and a headline alone does not show how well a model performs. · level: introductory
+- **In one sentence**: A news item announcing MedGemma 2, presented by its developer as an open model for health AI developers, though the supplied text contains only the title and a section label.
+- **In plain words**: The item announces a new version of MedGemma, described in its title as the developer's most capable open model for building health-related AI tools. The text we were given is only the title and the word "Generative AI," so it does not explain what the model can do, how it was built, or how well it performs.
+- **Why it matters**: A new open model aimed at health developers may matter to people building medical software, but the supplied text gives no evidence of its results, so its significance cannot be judged from this item alone. It may connect to the wider push to make AI tools for medicine more widely available, but that is unconfirmed here.
+- **Background needed**: - "Open model" usually means the trained AI model's files are published so outside developers can download and adapt them, rather than being available only through a company's paid service.
+- MedGemma is a name suggesting a family of models built on Google's Gemma line, tuned for medical content; the text does not confirm the details.
+- "Health AI developers" refers to software builders creating AI for medical or health uses.
+- Claims about a model's capability normally need benchmarks or evaluation results, which are absent from this text.
+- A press announcement describes a developer's own claims and should be read with that in mind. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -109,14 +110,14 @@ Generative AI
 ### [Building for two complementary modes of AI work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)
 *MIT Technology Review Insights* · `technologyreview.com` · Artificial intelligence – MIT Technology Review · relevance 0.08
 
-- **In one sentence**: An industry article arguing that companies should decide how much autonomy to give AI systems by first asking whether a human in the loop would actually improve the outcome, citing a Gartner forecast about AI resolving customer service issues.
-- **In plain words**: The article is about how businesses should decide how much independent control to give AI software, such as whether it should only suggest actions or also carry them out on its own. Its core advice is to first ask whether a person checking the AI's work would really make the result better. It opens by citing a research firm's prediction that AI will handle 80% of common customer service problems by 2029. The text provided is only the opening paragraph, so it does not show the full argument or any examples.
-- **Why it matters**: Many organizations are now deciding how far to trust AI agents with real tasks, so a practical rule for where human oversight adds value is relevant to that choice. The text is too short to tell how strong or well-supported its recommendations are.
-- **Background needed**: - "Human in the loop" means a person reviews or approves what an automated system does before or after it acts.
-- "AI assistance" means the AI helps a person, who makes the final decision; "AI autonomy" means the AI acts on its own.
-- Gartner is a technology research and advisory firm; its forecasts are predictions, not measured outcomes.
-- Customer service "issues" here means routine customer requests, such as questions or simple problems.
-- The article is a short industry opinion or guidance piece, not a research study. · level: introductory
+- **In one sentence**: A news piece arguing that companies deploying AI should decide case by case whether a human needs to review the AI's work, citing a Gartner forecast about AI handling customer service issues.
+- **In plain words**: The article is about how much freedom to give an AI system: whether a person should check its work or whether it can act on its own. It opens with a forecast from the research firm Gartner that AI will resolve 80% of common customer service issues by 2029, and suggests companies first ask whether a human reviewer would actually make the result better. The text provided is cut off, so the specific examples and recommendations it goes on to make are not visible here.
+- **Why it matters**: Deciding where people stay involved in AI decisions is a practical question for many businesses and affects customers directly. The excerpt is too short to show the article's full argument, so its strength cannot be judged from this text alone.
+- **Background needed**: - "Human in the loop" means a person reviews or approves an AI system's output before it takes effect.
+- "AI autonomy" means the system acts without that step.
+- Gartner is a technology research and advisory firm; its forecasts are predictions, not measured results.
+- Customer service automation (chatbots and similar tools) is the example used in the excerpt.
+- The excerpt is truncated, so only the opening framing is available. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -127,14 +128,14 @@ To decide how much authority to grant an AI system, first ask whether having a h
 ### [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
 *Amanda Silberling* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.08
 
-- **In one sentence**: Nvidia CEO Jensen Huang told a Senate hearing that the company cannot reliably track its chips once customers resell them, which he blamed on supply chain "leakages" tied to chip smuggling.
-- **In plain words**: Nvidia, the company that makes many of the computer chips used to train AI systems, was questioned by U.S. senators about chips reaching buyers it did not intend. Its chief executive, Jensen Huang, said at a Thursday hearing that Nvidia could not reliably follow its chips after customers sold them on. He put the blame on gaps in the supply chain, the network of companies that move products from factory to buyer.
-- **Why it matters**: Export controls limit which advanced AI chips can be sold to certain countries, so chips leaking through resellers bears directly on whether those rules work. The short text does not say what policy changes, if any, followed, so the wider impact is uncertain.
-- **Background needed**: - Nvidia designs high-end graphics processors (GPUs) that are widely used to build and run AI models.
-- Chip smuggling means moving restricted chips to places or buyers that U.S. export rules are meant to block.
-- A "supply chain" is the chain of manufacturers, distributors and resellers between the chip maker and the end user.
-- A Senate hearing is a public session where lawmakers question witnesses, often to inform legislation or oversight.
-- The article is brief and reports only one testimony point; it gives no details on specific cases, numbers or proposed rules. · level: introductory
+- **In one sentence**: Nvidia CEO Jensen Huang told a Senate hearing that the company cannot reliably track its chips once customers resell them, attributing diversion to supply chain "leakages."
+- **In plain words**: The article reports on testimony by the head of Nvidia, a major maker of AI computer chips, before a US Senate committee. He said the company cannot reliably follow its chips after customers sell them, which he linked to chips being smuggled. The text is a short news item, so it gives little detail beyond that statement.
+- **Why it matters**: Chips are central to US export controls that limit which AI hardware can reach certain countries, so an admission that tracking is hard bears on whether those controls can be enforced. The text does not say what lawmakers did or proposed in response, so the wider effect is unclear.
+- **Background needed**: - Nvidia designs graphics processors (GPUs) that are widely used to train and run AI systems.
+- Export controls are US rules restricting sales of advanced chips to some countries, mainly China.
+- "Smuggling" here means chips reaching restricted buyers through resellers or third parties, not through the company directly.
+- A "supply chain" is the chain of manufacturers, distributors, and resellers that moves a product from factory to end user; "leakage" means goods slipping out of the intended path.
+- A Senate hearing is a public session where senators question witnesses, often to inform legislation or oversight. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -145,14 +146,15 @@ Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't 
 ### [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
 *Julie Bort* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.08
 
-- **In one sentence**: A news report says OpenAI's annualized revenue is holding near $50 billion, with flat quarterly revenue, a billing problem tied to two new frontier models, and possible improvement in advertising revenue.
-- **In plain words**: This is a short business news item about OpenAI, the company behind ChatGPT. According to the report, the company's yearly revenue pace is about $50 billion, but its income did not grow over the last quarter. The report also mentions a billing issue with two of its newest AI models and hints that money from ads may be picking up.
-- **Why it matters**: Revenue trends at large AI companies are a useful signal of how well the business of selling AI tools is working, which matters to investors, customers and rivals. The text is brief and gives no detail on the cause of the billing issue or the size of the ad revenue, so it is hard to judge how significant these points are.
-- **Background needed**: - "Annualized revenue" means the revenue for one period (often a month or quarter) multiplied to show a full-year pace, not actual income for a full year.
-- "Frontier models" are the most advanced AI systems a company builds at a given time.
-- A "billing issue" usually means customers were charged incorrectly or not charged, which can affect reported income.
-- Revenue for AI firms often comes from subscriptions, paid access for developers and businesses, and, increasingly, advertising.
-- The report is based on unnamed or secondhand sourcing as described in the headline ("reportedly"), so figures may change once the company confirms them. · level: introductory
+- **In one sentence**: A report says OpenAI's annualized revenue is holding near $50 billion, with flat quarterly revenue, a billing problem tied to two new frontier models, and possible early gains in advertising revenue.
+- **In plain words**: This is a short news item about the money OpenAI, the company behind ChatGPT, is bringing in. According to the report, its yearly revenue pace is around $50 billion, but sales were flat for the most recent quarter. The company also reportedly had a billing issue with two of its newest large AI models, and advertising income may be starting to rise.
+- **Why it matters**: Revenue trends are a rough signal of how well a large AI company is turning its technology into paying customers, which matters to investors and to the wider AI market. The text is thin, though, and does not explain the size of the billing problem or the ad figures, so it is hard to judge how significant these points are.
+- **Background needed**: - "Annualized revenue" means the revenue from a recent period (often a month or quarter) scaled up to a full year, so $50B is an estimate of yearly income at that pace, not total income earned.
+- "Stagnant for the quarter" means revenue did not grow over a three-month period.
+- "Frontier models" are the most advanced large AI systems a company offers.
+- A "billing issue" means a problem with how customers were charged for those models; the article does not say what went wrong.
+- The report is described as "reportedly," meaning the figures come from sources rather than an official company filing in this text.
+- The article is brief, so details such as the source, exact figures, and the size of the ad business are not available here. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -163,14 +165,14 @@ Revenue was reportedly stagnant for the quarter, but the company also had a bill
 ### [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
 ** · `huggingface.co` · Hugging Face - Blog · relevance 0.07
 
-- **In one sentence**: A news item announcing Molmo 3, an open vision-language model extended to handle 3D understanding and grounding, though the article text itself is unavailable so details cannot be confirmed.
-- **In plain words**: This item is about Molmo 3, a new version of an AI model that works with both images and language, described as an "open" model, meaning its developers make it available for others to use. The title says it adds 3D understanding and grounding, which means linking words to specific objects and locations in a scene. The article body is empty, so I cannot say what was tested or how well it works.
-- **Why it matters**: Open models that can relate language to 3D space could be useful for robotics, augmented reality and tools that describe physical environments. Beyond the title, the text gives no evidence of results, so its significance is unclear.
+- **In one sentence**: A news item announcing Molmo 3, an open vision-language model that adds 3D understanding and grounding, though the article body itself is empty so details cannot be checked.
+- **In plain words**: This item introduces Molmo 3, an AI model that works with both images and text, and says it can handle 3D understanding and grounding. Grounding means tying words to specific parts of what the model sees, such as pointing to an object. The article text is missing, so I cannot say how well it works or how it was built.
+- **Why it matters**: Open models that can link language to 3D scenes may be useful for robotics, augmented reality, and visual assistants, but the text provided does not show any results, so its significance is unclear. Readers should look for the full announcement or the accompanying paper for specifics.
 - **Background needed**: - Vision-language model: an AI system that takes in both pictures (or video) and text, and can answer questions or describe what it sees.
-- Open model: one whose trained weights are publicly released, so outside researchers and companies can download and adapt it.
-- Grounding: tying a word or answer to a specific part of an image, such as pointing to the object a phrase refers to.
-- 3D understanding: interpreting depth, shape and spatial layout, not just flat pictures.
-- Note: the source text is missing, so this brief relies only on the title. · level: intermediate
+- Open model: one whose trained weights and often code are publicly released, so others can use and study it, unlike closed commercial models.
+- 3D understanding: recognizing the shape, depth, and spatial layout of objects, not just flat 2D pixels.
+- Grounding: linking a word or phrase to a specific location in an image or scene, for example drawing a box around "the red cup."
+- Note: the source text is empty, so this brief relies only on the title. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -319,16 +321,16 @@ Nothing notable this time.
 ### [A CHIP-CHMP2B E3 ligase complex ubiquitinates CHMP4B and regulates endo-lysosomal morphology](https://www.biorxiv.org/content/10.64898/2026.12.02.770527v1)
 *Rodriguez, R.; Tremolet de Villers, J.-Y.; Wallace, G. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.02.770527 v1 · relevance 0.06
 
-- **In one sentence**: Shows that the E3 ligase CHIP, working with the C-terminal-aspartate-binding protein CHMP2B as a substrate adaptor, ubiquitinates CHMP4B to regulate ESCRT-III and endo-lysosomal morphology, and that FTD/ALS-linked CHMP2B and SCA48-linked CHIP mutations disrupt this complex.
-- **In plain words**: Cells use small chemical tags, called ubiquitin, to mark proteins for recycling or for other jobs. This paper studies an enzyme called CHIP that normally tags damaged proteins that are held by helper proteins. The authors found that CHIP also binds another protein, CHMP2B, which steers CHIP toward a different target, CHMP4B. When the genetic mutations seen in certain brain diseases disrupt this pairing, the tagging fails and abnormal membrane compartments build up inside cells.
-- **Why it matters**: It suggests that CHIP does more than its known role in clearing misfolded proteins, and it offers a possible molecular link between two neurodegenerative conditions (a spinocerebellar ataxia and frontotemporal dementia/ALS) and faulty cell-membrane trafficking. The text does not show whether these defects drive disease in patients, so that link remains a hypothesis to test.
-- **Background needed**: - E3 ligase: an enzyme that attaches ubiquitin tags to specific target proteins, marking them for fate decisions such as degradation.
-- CHIP: a quality-control E3 ligase that counters aging and neurodegeneration; it normally works with chaperones (helper proteins that fold other proteins).
-- C-terminal aspartate (CAspR): the last amino acid of a protein chain; CHIP's TPR domain (a protein-binding pocket) recognizes this end.
-- Substrate adaptor: a protein that brings a target to the enzyme.
-- ESCRT-III: a cellular machinery that reshapes and cuts membranes, including in endosomes and lysosomes (the cell's recycling and degradation compartments).
-- FTD/ALS and SCA48: frontotemporal dementia/amyotrophic lateral sclerosis, and spinocerebellar ataxia type 48, inherited neurological disorders.
-- Proximity-labeling screen: a method that tags proteins lying close to a chosen protein, used to find binding partners. · level: research-level
+- **In one sentence**: A proximity-labeling screen identifies CHMP2B as a C-terminal-aspartate-binding substrate adaptor that links the E3 ligase CHIP to ubiquitination of ESCRT-III subunit CHMP4B, with disruption by FTD/ALS and SCA48 mutations correlating with aberrant endo-lysosomes.
+- **In plain words**: Cells use a protein called CHIP to tag other proteins with a small label (ubiquitin) that marks them for recycling or disposal. This paper finds that CHIP can also work with a partner protein, CHMP2B, which steers CHIP toward another protein, CHMP4B. When CHMP2B or CHIP carry mutations linked to frontotemporal dementia/ALS or the ataxia SCA48, this pairing weakens, and the cell's endo-lysosomal compartments become abnormal. Restoring the CHIP-CHMP2B link reportedly restores the tagging and partly corrects those compartment defects.</plain>
+<parameter name="why">It suggests that a disease-linked mutation can hurt a disease-relevant pathway by breaking a protein partnership rather than simply removing a protein, which may matter for how CHIP and CHMP2B mutations cause neurological disease. The text is a summary only, so the strength of the disease link and whether this applies in patients are not established here.
+- **Background needed**: - E3 ligase: an enzyme that attaches ubiquitin tags to specific proteins, marking them for processing.
+- CHIP: a ubiquitin ligase that helps clear misfolded proteins, usually by recognizing chaperone helper proteins.
+- C-terminal aspartate (CAspR): a specific amino acid at the very end of a protein chain that CHIP's TPR binding region can recognize.
+- Proximity labeling: a method that tags proteins lying physically close to a bait protein, used here to find CHIP's binding partners.
+- ESCRT-III: a machinery of protein filaments that reshapes membranes, involved in endosome and lysosome function; CHMP2B and CHMP4B are components.
+- Endo-lysosomes: membrane-bound compartments that sort and break down cellular material.
+- FTD/ALS: frontotemporal dementia and amyotrophic lateral sclerosis; SCA48 is a spinocerebellar ataxia linked to CHIP mutations. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -339,14 +341,16 @@ CHIP is a key E3 ligase that counters aging and neurodegeneration. Canonically, 
 ### [IHO1 stimulates meiotic recombination initiation by SPO11-TOP6BL complexes](https://www.biorxiv.org/content/10.64898/2026.12.02.770630v1)
 *Zheng, L.; Li, T.; Wang, Y. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.02.770630 v1 · relevance 0.05
 
-- **In one sentence**: Biochemical study showing that purified mouse IHO1 stimulates DNA cleavage by SPO11-TOP6BL complexes in vitro via TOP6BL-dependent interactions that favor the catalytically competent SPO11 dimer, plus cryo-EM structures of SPO11-TOP6BL bound to DNA.
-- **In plain words**: During the formation of sperm and egg cells, chromosomes deliberately break in order to swap DNA with their partners. This paper examines the protein machinery that makes these breaks. The authors used purified mouse proteins in a test tube and found that IHO1, a partner protein, speeds up cutting by the SPO11 enzyme, and that a second partner, TOP6BL, is needed for this boost and also helps SPO11 grip DNA more tightly. They also report 3D structures of the complex sitting on DNA.
-- **Why it matters**: Controlling where and when these breaks happen matters for fertility and for how chromosomes are shared between generations, so a clearer mechanism for turning the break machine on is useful. The text does not show direct links to disease or clinical applications, so those connections remain speculative.
-- **Background needed**: - Meiosis is the cell division that produces sperm and eggs; it deliberately creates DNA double-strand breaks to allow chromosome exchange.
-- SPO11 is the enzyme that makes these breaks; it works like a topoisomerase (an enzyme that cuts DNA and reseals it) and must pair up into a dimer to be active.
-- IHO1, TOP6BL and other accessory proteins help SPO11 work in living cells; their exact biochemical roles were previously unclear.
-- In vitro means in a test tube with purified components; cryo-EM is electron microscopy of frozen samples used to build 3D molecular structures.
-- A "kinetic DNA-binding trap" means SPO11 binds DNA in a way that slows its activity unless other factors release it. · level: research-level
+- **In one sentence**: Biochemical study showing that purified mouse IHO1 stimulates DNA cutting by the SPO11–TOP6BL complex in vitro via TOP6BL-dependent interactions that favor the catalytically active SPO11 dimer, plus cryo-EM structures of SPO11–TOP6BL bound to DNA.
+- **In plain words**: During sperm and egg formation, cells deliberately cut their own DNA so chromosomes can swap segments. This paper asks how the cutting enzyme SPO11 is switched on, using purified mouse proteins in a test tube. The authors found that the partner protein IHO1 boosts SPO11's cutting, but only when another partner, TOP6BL, is present, and that TOP6BL also makes SPO11 hold onto DNA more tightly. They also report 3D molecular structures of the enzyme bound to DNA.
+- **Why it matters**: Controlling where and when DNA breaks form matters for fertility and for how chromosomes are shuffled into eggs and sperm, so understanding the switch that activates SPO11 is useful. The text does not make clinical claims, so any link to human infertility is a possibility rather than a demonstrated result.
+- **Background needed**: - Meiosis is the special cell division that makes eggs and sperm; chromosomes exchange pieces (recombination) during it.
+- Recombination starts when SPO11 makes deliberate double-strand breaks in DNA.
+- SPO11 is related to topoisomerases, enzymes that cut and rejoin DNA during normal cell work.
+- SPO11 must pair up (dimerize) to be active, and in living cells it relies on several accessory proteins.
+- IHO1 and TOP6BL are such accessory proteins; IHO1 is conserved across species and essential.
+- In vitro means in a test tube with purified proteins, not in a living organism.
+- Cryo-EM is a method that images frozen molecules to build 3D structures at near-atomic detail. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -359,18 +363,17 @@ Meiotic recombination is initiated by SPO11, which generates DNA double-strand b
 ### [Covalent modification of a conserved cysteine for inhibition of Plasmodium PI4K enhances antimalarial profile](https://www.biorxiv.org/content/10.64898/2026.12.04.771448v1)
 *Osei, S. A.; Frederique, I. T.; Morato, N. M. et al.* · `pharmacology and toxicology` · bioRxiv doi:10.64898/2026.12.04.771448 v1 · relevance 0.08
 
-- **In one sentence**: The paper reports that covalent (irreversible) binding to a conserved cysteine near the ATP site of Plasmodium falciparum PI4K inhibits the enzyme and appears to improve resistance and killing-speed profiles over reversible inhibitors.
-- **In plain words**: Malaria parasites are becoming harder to treat, and one drug target, an enzyme in the parasite called PI4K, was set aside because existing blockers that stick to it only briefly tended to let resistance develop and kill parasites slowly. This paper describes compounds that instead attach permanently to one specific amino acid (a cysteine) on the enzyme. The authors report that this permanent binding seems to make resistance harder to develop, speeds up parasite killing, and still works against artemisinin-resistant parasites even after the drug is washed away.
-- **Why it matters**: The target had been deprioritized because of two specific weaknesses, so a way around them could matter for antimalarial development. The text is an abstract only, so the strength of the evidence, the compounds' safety, and whether this carries over to patients cannot be judged from it.
+- **In one sentence**: The paper reports that a new class of inhibitors covalently binds a conserved cysteine near the ATP-binding site of Plasmodium falciparum PI4K, and argues this irreversible mode of action may overcome resistance and slow-killing liabilities of reversible PfPI4K inhibitors.
+- **In plain words**: Malaria parasites rely on an enzyme called PI4K to survive, and drugs that block it work in animals, but earlier versions of these drugs had problems: parasites could become resistant to them, and they killed parasites too slowly. This paper describes compounds that attach permanently to one specific amino acid in the enzyme, instead of binding and letting go. The authors report that this permanent binding appears to reduce resistance and speed up killing, and that the compounds still work against artemisinin-resistant parasites and remain active after the drug is washed out.
+- **Why it matters**: Malaria drug development has been constrained by resistance, and the Malaria Drug Accelerator had deprioritized this target because of these liabilities, so a way to address them could matter for reviving it. The text does not show how far the approach has progressed beyond laboratory and parasite studies, so its practical value remains to be tested.
 - **Background needed**: - Malaria is caused by Plasmodium parasites; P. falciparum is the most lethal species.
-- Artemisinin-resistant parasites respond poorly to a leading class of antimalarial drugs, making new mechanisms valuable.
-- PI4K is a lipid-modifying enzyme the parasite needs; it is a drug target that has been validated in clinical studies.
-- Reversible inhibitors bind and release the enzyme; covalent (irreversible) inhibitors form a lasting chemical bond with it.
-- Cysteine is an amino acid whose sulfur-containing side chain can react with certain drug chemistries.
-- ATP-binding site: the pocket where the enzyme normally grips its energy molecule ATP; many kinase drugs target this pocket.
-- Resistance barrier: how many genetic changes a parasite needs to escape a drug.
-- Rate of killing: how quickly a drug clears parasites from the body.
-- Malaria Drug Accelerator: a public-private initiative that prioritizes antimalarial targets. · level: research-level
+- Artemisinin is a leading antimalarial; artemisinin-resistant parasites respond poorly to it.
+- PI4K is a lipid-modifying enzyme in the parasite; PfPI4K is its version in P. falciparum.
+- Reversible inhibitors bind a target and then dissociate; covalent (irreversible) inhibitors form a stable chemical bond with the target.
+- ATP-binding site: the pocket where the enzyme normally binds its energy molecule ATP; inhibitors often sit here.
+- Cysteine: an amino acid with a reactive sulfur group that can form covalent bonds.
+- Rate of killing: how quickly a drug clears parasites; resistance barrier: how hard it is for parasites to evolve resistance.
+- Washout: removing the drug to see whether its effect persists. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -383,16 +386,17 @@ The Plasmodium falciparum lipid kinase phosphatidylinositol-4-OH kinase type III
 ### [Single-cell analysis reveals multidimensional fidelity across human cardiac organoid models](https://www.biorxiv.org/content/10.64898/2026.11.29.770044v1)
 *Fredericks, A.; Zyner, K.; Long, S. et al.* · `bioinformatics` · bioRxiv doi:10.64898/2026.11.29.770044 v1 · relevance 0.10
 
-- **In one sentence**: A systematic re-analysis of published single-cell and single-nucleus transcriptomic datasets compares how closely different human cardiac organoid protocols match in vivo heart references in cell composition, maturity, identity, adult-heart assignment, and ventricular versus atrial chamber identity.
-- **In plain words**: Lab-grown mini-hearts (human cardiac organoids) are increasingly used to study heart biology and disease, but it is unclear how closely different growing methods copy a real human heart. This paper re-examined existing gene-activity measurements from many single-cell studies and compared them with real heart tissue. It found that heart muscle cells were fairly well represented and relatively mature, while several other cell types lagged behind.
-- **Why it matters**: Choosing the right model matters for anyone using organoids to test drugs or study disease, and the paper argues that fidelity has several separate dimensions rather than one overall score. The text does not show how these findings translate to specific experiments, so their practical impact is a matter for the field to assess.
-- **Background needed**: - Organoids: small lab-grown tissue clusters made from stem cells that imitate parts of an organ.
-- Single-cell transcriptomics: measuring which genes are active in each individual cell, used to identify cell types and their states.
-- Single-nucleus sequencing: a similar method that reads genes from cell nuclei, useful when cells are hard to isolate intact.
-- Maturity: how adult-like a cell's gene activity pattern is, versus an immature fetal-like pattern.
-- Cardiomyocytes: the heart's contracting muscle cells.
-- Chamber identity: whether a heart muscle cell resembles an atrial (upper) or ventricular (lower) chamber cell.
-- In vivo reference: data from real human hearts used as the benchmark. · level: research-level
+- **In one sentence**: A systematic re-analysis of published single-cell and single-nucleus transcriptomic datasets from human cardiac organoids, benchmarked against in vivo heart references, assessing cell composition, maturity, identity, adult-heart assignment, and ventricular/atrial chamber identity across protocols.
+- **In plain words**: Scientists grow small, simplified 3D clusters of heart cells in the lab, called cardiac organoids, to study heart health and disease. This paper checks how closely these lab-grown clusters match real human hearts by comparing gene-activity profiles of individual cells from many published studies against reference data from real hearts. The authors report that heart muscle cells were generally among the more mature cells in these models, while several other cell types lagged well behind, and that a cell's type and its maturity did not always go together.
+- **Why it matters**: Organoids are used in place of human tissue for studying heart disease and testing drugs, so knowing which cell types they reproduce well matters for choosing a model. The text reports a recurring bias toward ventricular (lower-chamber) identity in models without explicit atrial patterning, which is useful guidance for protocol design; its broader impact beyond these datasets is not established in the text.</why>
+<parameter name="background">- Organoid: a small, lab-grown 3D tissue made from stem cells that imitates some features of an organ.
+- Single-cell / single-nucleus transcriptomics: methods that measure which genes are active in each individual cell, giving a cell-by-cell profile.
+- Maturity: how closely a cell's gene activity resembles that of an adult cell rather than an immature (fetal-like) one.
+- Cardiomyocyte: a heart muscle cell that drives the heartbeat.
+- Chamber identity: whether a heart muscle cell behaves like an atrial (upper) or ventricular (lower) chamber cell.
+- Adult-heart assignment: checking whether a lab cell's profile matches a cell type found in the adult heart reference.
+- In vivo reference: data from real tissue in living organisms, used as the benchmark.
+- **Background needed**:  · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -403,15 +407,15 @@ Human cardiac organoids (hCOs) are increasingly used to model human cardiac biol
 ### [MetaClock unifies epigenetic aging clocks for improved prediction of chronological and biological age](https://www.biorxiv.org/content/10.64898/2026.12.01.770688v1)
 *Cheng, Y.; Sun, E.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.01.770688 v1 · relevance 0.10
 
-- **In one sentence**: MetaClock is an ensemble meta-learning framework that combines many published DNA-methylation-based epigenetic aging clocks to predict chronological and physiological age, with claimed gains in consistency, generalization, and mortality prediction.
-- **In plain words**: Scientists have built many "epigenetic clocks," which estimate a person's age from chemical marks on DNA, but different clocks often disagree. This paper introduces MetaClock, which merges many of these clocks into one combined estimate. The authors report that it predicts age more consistently, works better on new kinds of data such as new lab platforms, tissues, or species, and tracks mortality and disease-related accelerated aging better than individual clocks.
-- **Why it matters**: Aging biomarkers are used to study health and to evaluate interventions, so a more reliable way to combine existing clocks could matter for that research. The text presents these advantages as the authors' findings; the size and independence of the reported gains are not visible from this abstract alone.
-- **Background needed**: - DNA methylation: chemical tags on DNA that change with age and can be measured with lab arrays.
-- Epigenetic clock: a machine learning model that maps methylation patterns to an age estimate.
-- Chronological age is the actual years lived; biological (physiological) age reflects health and body condition.
-- Ensemble / meta-learning: combining several models' predictions into one, rather than relying on a single model.
-- Generalization: how well a model works on data unlike what it was trained on.
-- Mortality prediction and age acceleration: whether an age estimate runs ahead of a person's real age and forecasts death or disease. · level: research-level
+- **In one sentence**: MetaClock is an ensemble meta-learning framework that combines many published DNA-methylation-based epigenetic aging clocks to predict chronological and physiological age, claimed to generalize better to new platforms, tissues, and species.
+- **In plain words**: Scientists have built many tools that estimate a person's age from chemical marks on their DNA, called methylation, but these tools often disagree with each other. This paper introduces MetaClock, which combines a large collection of these existing tools into one estimate. The authors report that it predicts age more consistently, works better on new kinds of data such as other tissues or animal species, and tracks mortality and disease-related accelerated aging better than individual clocks.
+- **Why it matters**: Aging biomarkers are widely used in research, so a more reliable way to reconcile conflicting clocks could matter for studies of aging and disease. The abstract also mentions large-scale analyses of exposures and interventions, but the text provided gives no details on those results, so their strength is unclear from this text alone.
+- **Background needed**: - DNA methylation: chemical tags added to DNA that change with age and can be measured on arrays.
+- Epigenetic aging clock: a machine learning model that turns methylation patterns into an age estimate.
+- Chronological age is actual years lived; biological (or physiological) age reflects health and functional state.
+- Ensemble meta-learning: combining several models' predictions into one, often to improve accuracy and stability.
+- Generalization: how well a model performs on data unlike what it was trained on, such as a new tissue or species.
+- Mortality prediction and accelerated aging are common ways to test whether a clock captures health, not just years. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -424,15 +428,15 @@ Aging is a complex and multi-factorial process, making it challenging to reliabl
 ### [Plasticity in Musical Beat Processing Driven by Body Movement and Culture](https://www.biorxiv.org/content/10.64898/2026.12.03.771026v1)
 *Coulon, E.; Guerin, S. M. R.; Lenc, T. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.03.771026 v1 · relevance 0.12
 
-- **In one sentence**: EEG and hand-clapping study testing whether culture and a step-and-clap body movement session shape how listeners of West/Central African versus Western European backgrounds internally organise a rhythm into three- or four-beat metre, before and after movement.
-- **In plain words**: People tend to hear a steady beat in music, and this study asks whether that internal "beat grouping" is hard-wired or shaped by a person's musical culture and by learning. Listeners from West/Central African and Western European backgrounds heard an African-derived rhythm while their brain activity (EEG) and clapping were recorded, before and after stepping and clapping to it under a cued three- or four-beat pattern. European-background listeners leaned toward a three-beat reading at baseline, while African-background listeners were more evenly split between the two readings.
-- **Why it matters**: It bears on the long-running debate over whether a universal bias or learning and experience determines how we perceive musical metre, and it adds evidence that culture and movement may both matter. The text does not show how far these findings generalise, and the neural results did not show the same learning effect as the behavioural ones.
-- **Background needed**: - Metre: the regular pattern of strong and weak beats a listener mentally imposes on music, such as groups of three or four.
-- EEG (electroencephalography): recording electrical brain activity through electrodes on the scalp.
-- Enculturation: the process by which everyday exposure to a culture's music shapes perception.
-- Binary vs. ternary bias: a tendency to group beats in twos or fours (binary) versus threes (ternary).
-- Plasticity: the brain's capacity to change with experience and learning.
-- Behavioural vs. neural responses: what people do (such as clapping) versus what the brain measurably shows. · level: intermediate
+- **In one sentence**: EEG and hand-clapping study testing whether culturally shaped metre preferences for an West/Central African-derived rhythm, and the ability to learn an alternative metre after stepping and clapping, differ between African- and European-enculturated listeners.
+- **In plain words**: People tend to hear a repeating beat as grouped in threes or fours, and this study asks whether that habit is fixed by the brain's wiring or shaped by upbringing and practice. Participants from West/Central African or Western European backgrounds listened to an African-derived rhythm, clapped along, and then stepped and clapped to it while following a cued grouping, while their brain activity was recorded. European-background listeners leaned toward hearing three beats, while African-background listeners were more evenly split; African-background listeners also showed more behavioural learning of their less familiar grouping after the movement session, though the brain recordings did not show this.
+- **Why it matters**: It bears on the long-running debate over whether rhythm perception is universal or learned, and it adds evidence that culture and movement may change how the brain groups beats. The text does not show how large or durable these effects are, and the neural null result limits how far the conclusions can be pushed.
+- **Background needed**: - Metre: the internal pattern of strong and weak beats that listeners impose on a rhythm, often grouped in twos, threes or fours.
+- EEG (electroencephalography): recording electrical brain activity through scalp electrodes.
+- Enculturation: the process by which a person absorbs the musical habits of their cultural environment.
+- Binary vs. ternary bias: a proposed universal tendency to group beats in twos or threes; this study focuses on three- vs. four-beat grouping.
+- Plasticity: the brain's capacity to change with experience.
+- Behavioural vs. neural responses: what people do (clapping) versus what their brain signals show. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -443,15 +447,15 @@ Music is a ubiquitous collective practice across human cultures, often involving
 ### [Arousal-associated astrocytic signaling regulates entorhinal coding and spatial learning](https://www.biorxiv.org/content/10.64898/2026.12.01.770617v1)
 *Zhang, K.; Ma, Y.; Nguyen, M.-Q. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.01.770617 v1 · relevance 0.06
 
-- **In one sentence**: In the medial entorhinal cortex, astrocytic calcium activity tracks arousal rather than spatial information, and disrupting it impairs neuronal speed coding, experience-dependent refinement of spatial representations, and spatial learning.
-- **In plain words**: This paper looks at star-shaped support cells in the brain, called astrocytes, in a region that helps map where an animal is in space. The researchers found that these cells' internal calcium signals rise and fall with how alert or aroused the animal is, not with where it is or what it has experienced. When they interfered with those calcium signals, the nearby nerve cells adjusted their firing to running speed less well, and the animals learned spatial tasks less effectively.
-- **Why it matters**: It suggests that support cells may help link the brain's general state of alertness to how spatial maps are formed and learned, a role that has been less studied than neurons. The text does not show how broadly these findings apply beyond this setup, so the connection to memory more generally remains a hypothesis to test.
-- **Background needed**: - Astrocytes: non-neuron brain cells that surround and interact with nerve cells; they can respond to and influence neural activity.
-- Calcium signaling: changes in calcium concentration inside cells, often used as a readout of cell activity (here, measured in astrocytes).
-- Medial entorhinal cortex (MEC): a brain region that feeds into the hippocampus and contains grid-like spatial cells that help track position.
-- Arousal: the level of alertness or physiological activation of an animal.
-- Speed modulation: how a neuron's firing rate changes with the animal's movement speed.
-- Spatial learning: learning and remembering locations in an environment. · level: research-level
+- **In one sentence**: In mouse medial entorhinal cortex, astrocytic calcium activity tracks arousal rather than spatial information, and disrupting it impairs neuronal speed coding, experience-dependent refinement of spatial representations, and spatial learning.
+- **In plain words**: The paper asks whether star-shaped support cells in the brain, called astrocytes, help shape the brain's map-making circuits in a region involved in spatial memory. The authors report that the calcium signals inside these cells rise and fall with how alert the animal is, not with where it is or what it has experienced. When they disrupted those signals, neurons changed how they encoded running speed, spatial maps became less refined with experience, and learning in space got worse.
+- **Why it matters**: It suggests that non-neuron cells may be part of how arousal state gets built into spatial memory circuits, which bears on how the brain links alertness to learning. The summary alone does not show how broadly the effects generalize beyond the conditions tested, so this is best treated as a preliminary, specific finding.
+- **Background needed**: - Astrocytes: non-neuronal brain cells that sense and respond to nearby neural activity, and can influence it.
+- Medial entorhinal cortex (MEC): a brain region that feeds spatial information into the hippocampus and contains grid-like spatial maps.
+- Calcium imaging: measuring calcium levels inside cells as a proxy for their activity.
+- Arousal: the general level of alertness or physiological activation, often linked to movement and attention.
+- Speed modulation: how neuron firing changes with the animal's running speed, a component of spatial navigation coding.
+- Representation refinement: spatial maps becoming more precise as the animal gains experience in an environment. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -464,16 +468,16 @@ Astrocytes actively regulate neural circuits, yet their role in the medial entor
 ### [CARVE: State-Aware Single-Cell eQTL Mapping Guides Cell-Type Resolution in the Human Prefrontal Cortex](https://www.biorxiv.org/content/10.64898/2026.11.30.770350v1)
 *Chu, Z.; Song, Y.; Gerstein, M.* · `genomics` · bioRxiv doi:10.64898/2026.11.30.770350 v1 · relevance 0.09
 
-- **In one sentence**: CARVE is a Poisson mixed-effects framework for single-cell eQTL mapping that models genotype effects at single-cell resolution, uses batched score tests for cis-variant screening, and adds genotype-by-state interactions to study continuous cell states in the human prefrontal cortex.
-- **In plain words**: Genes are switched on and off to different degrees depending on a person's DNA, and researchers want to know which genetic variants do this in which cell types. This paper introduces CARVE, a statistical method that looks at each individual cell rather than first grouping cells into fixed clusters and averaging them. Applied to 21 cell types from adult human prefrontal cortex, the authors report that it found 27.3% more genes linked to genetic variants than the standard averaging approach.
-- **Why it matters**: Brain disease genetics studies, such as those for Alzheimer's, schizophrenia and bipolar disorder, often point to variants whose cell-type context is unclear, so better mapping could sharpen those links. The paper also raises a practical question of how finely to split cell types, which matters for any single-cell study; the reported gains are from the authors' own analyses and have not been independently checked.
-- **Background needed**: - eQTL (expression quantitative trait locus): a genetic variant that shifts how strongly a nearby gene is expressed (made into RNA).
-- Single-cell genomics: measuring gene activity in individual cells rather than in mixed tissue samples.
-- Pseudobulk: summing or averaging the cells of one predefined cluster into a single profile before analysis; this loses detail and power when cells are few.
-- GWAS (genome-wide association study): scans of genetic variants across many people to find those linked to a disease.
-- Cell types and states: the prefrontal cortex contains many neuron and glia types, and some form continuous gradients rather than distinct groups.
-- Poisson mixed-effects model: a statistical model for count data (such as RNA molecule counts) that accounts for repeated measures from the same donor.
-- Genotype-by-state interaction: testing whether a variant's effect changes depending on a cell's position along a continuous state. · level: research-level
+- **In one sentence**: CARVE is a Poisson mixed-effects framework that maps single-cell eQTLs without first pooling cells into clusters, uses batched score tests for cis-variant screening, and adds genotype-by-state interactions to study continuous cell states in the human prefrontal cortex.
+- **In plain words**: The paper asks how finely genetic effects on gene activity should be sorted by cell type in brain tissue, since many brain cell types form smooth gradients rather than sharp groups. The authors built a statistical method, CARVE, that tests genetic variants against individual cells instead of averaged clusters. In 21 adult prefrontal cortex cell types, it found 27.3% more genes linked to nearby variants than the standard pooled approach, and it reported extra links to Alzheimer's, schizophrenia and bipolar disorder risk loci.
+- **Why it matters**: Genetic studies of brain disease often rely on averaged data that can hide cell-level effects, so a method that keeps single-cell detail may help pinpoint which genes and cell types matter. The text reports these gains as results from the authors' analyses; how much they translate to disease biology is not established here.
+- **Background needed**: - eQTL (expression quantitative trait locus): a genetic variant that changes how much a gene is switched on or off.
+- Single-cell genomics: measuring gene activity in each cell separately, rather than in a mixed sample of tissue.
+- Pseudobulk: summing or averaging cells within a predefined cluster before analysis; loses detail and power when cells are few.
+- Cell types and states: discrete categories (e.g., a neuron class) versus continuous changes within them, such as maturation.
+- GWAS (genome-wide association study): large studies that link genetic variants to diseases; "loci" are chromosome regions containing such variants.
+- Mixed-effects model: a statistical model that accounts for both shared and individual-level sources of variation, such as donor differences.
+- Poisson model: a model for count data, here the number of gene transcripts detected per cell. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -484,18 +488,17 @@ Expression quantitative trait locus (eQTL) mapping provides critical insights in
 ### [Breeding value theory with genetically differentiated mate pools and imprinting](https://www.biorxiv.org/content/10.64898/2026.11.23.767970v1)
 *Lopez-Carbonell, D.; Varona, L.; Gaynor, R. C. et al.* · `genetics` · bioRxiv doi:10.64898/2026.11.23.767970 v1 · relevance 0.08
 
-- **In one sentence**: A theoretical paper that separates additive genetic value from breeding value, and general combining ability from breeding value, for one-locus models with dominance, imprinting, and female and male mate pools that differ in allele frequency.
-- **In plain words**: Breeders often treat an animal's genetic merit as a single number, but that number can mean different things depending on which animals are the reference group and whether the parent is a mother or a father. This paper reviews the standard single-gene model and extends it to cases where mothers and fathers come from groups with different gene frequencies, and where genes from one parent are expressed differently from the other. The authors show how the definitions relate, and they illustrate this with a simple example, a multi-gene simulation, and a analysis of Rubia Gallega cattle data.
-- **Why it matters**: Choosing the wrong definition of genetic merit can mislead selection decisions in livestock and plant breeding, so clarifying the definitions is useful for practitioners. The text does not indicate impact beyond this theoretical clarification, and its applied relevance rests on the cattle example it describes.
-- **Background needed**: - Allele: one of several versions of a gene; allele frequency is how common a version is in a population.
-- Additive genetic value: the part of an individual's genetic merit that adds up across gene copies.
-- Dominance: interaction between the two copies of a gene at one location, so the heterozygote is not simply the average of the two versions.
-- Imprinting: genes whose effect depends on whether they came from the mother or the father.
-- Breeding value: a measure of how well an individual's genes are expected to pass on to offspring's performance.
-- General combining ability: an effect of a parent's genes in crosses with a set of partners, often used in plant and animal breeding.
-- Hardy-Weinberg: the expected pattern of genotype frequencies in a large random-mating population with no evolutionary forces acting.
-- Price equation: a bookkeeping equation that splits the change in a trait's average across generations into selection and transmission parts.
-- Regression slope: how much one quantity changes on average per unit change in another. · level: research-level
+- **In one sentence**: A theoretical treatment of how breeding value should be defined when female and male parent groups differ in allele frequency and when imprinting (parent-of-origin effects) is present, linking breeding value, additive genetic value, general combining ability and the Price equation in a one-locus framework.
+- **In plain words**: Breeders often judge animals by their genetic merit, but that merit can be measured in more than one way. This paper looks at what "breeding value" should mean when mothers and fathers in a breeding program come from groups with different gene frequencies, and when a gene's effect depends on which parent passed it on. The authors work through a one-gene model, a multi-gene simulation, and an analysis of Rubia Gallega cattle, where female and male groups were found to differ in allele frequency.
+- **Why it matters**: Selection decisions in livestock and crop breeding rely on estimates of genetic merit, so a clear definition affects how parents are chosen and how progress is judged. The text does not show direct impact on practice beyond the cattle example, so the practical consequences are a matter for specialists to assess.
+- **Background needed**: - Allele: one of the alternative versions of a gene; allele frequency is how common a version is in a group.
+- Additive genetic value: the part of an individual's genetic merit that adds up gene by gene.
+- Dominance: interaction between the two copies of a gene within one individual.
+- Imprinting: a gene's effect depends on whether it came from the mother or father.
+- Hardy-Weinberg: the standard expected pattern of gene-copy combinations in a stable, randomly mating population.
+- General combining ability: how well an animal's genes perform on average when crossed with a range of mates.
+- Regression slope: how much one quantity changes, on average, per unit change in another.
+- Price equation: a bookkeeping identity that splits the change in a population's average trait into selection and transmission parts. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -508,16 +511,16 @@ Breeding value is commonly identified with additive genetic value. These measure
 ### [Ribosomal protein genes reinforce their own transcription through their nascent RNA](https://www.biorxiv.org/content/10.64898/2026.12.01.770449v1)
 *Sabath, K.; Vojtek, M.; Nemcko, F. et al.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.01.770449 v1 · relevance 0.09
 
-- **In one sentence**: PPRC1 is identified as a coactivator that binds nascent 5' TOP RNA together with the cap-binding complex (CBC) to drive transcription of TCT-promoter ribosomal protein genes in mammals, with a 2.6 Å cryo-EM structure of the PPRC1–CBC–RNA complex.
-- **In plain words**: Cells make ribosomes, the machinery that builds proteins, using a set of ribosomal protein genes that share a distinctive start signature in their DNA and RNA. This paper asks how the genes themselves are switched on in the cell nucleus, not just how their messages are controlled later. The authors find a protein, PPRC1, that reads the start of the newly made RNA and helps boost transcription of these genes.
-- **Why it matters**: The same short stretch of RNA that is known for controlling protein production after the message leaves the nucleus also appears to feed back on the gene's own activity, which is an unusual two-step role for one sequence. The text does not establish how broadly this applies beyond ribosomal protein genes, so its wider significance is unclear from this abstract alone.
-- **Background needed**: - Ribosomal protein genes are switched on by "TCT promoters": DNA start sites where transcription begins with a cytosine (C) followed by pyrimidines (C or U).
-- The 5' TOP tract is the matching run of pyrimidines at the start of the mRNA; it is known mainly for controlling how efficiently the message is translated into protein.
-- Transcription is the copying of DNA into RNA by RNA polymerase; a coactivator is a protein that helps turn that copying up.
-- The nuclear cap-binding complex (CBC) is a pair of proteins that binds the chemical cap on the front end of newly made RNA.
-- Nascent RNA means RNA still being made and not yet released; a degron is a tag that lets researchers rapidly destroy a protein to test whether it is needed.
-- Cryo-EM is a method that images molecules frozen in ice to reveal their 3D shape; 2.6 Å resolution is near-atomic detail.
-- HCFC1 and KAT2A are proteins that help regulate gene activity; KAT2A is an acetyltransferase that chemically marks chromatin. · level: research-level
+- **In one sentence**: PPRC1 is identified as a coactivator that binds nascent 5' TOP RNA together with the cap-binding complex (CBC) to drive transcription of TCT-promoter ribosomal protein genes in mammals, with a 2.6 Å cryo-EM structure of the complex and links to HCFC1 and KAT2A.
+- **In plain words**: Cells must make large amounts of ribosomes, the machines that build proteins, and the genes for their parts share a special switch called a TCT promoter. This paper shows that a protein called PPRC1 helps switch these genes on by reading the start of the RNA copy as it is being made, working together with a cap-binding complex. The authors also show, with a structure and experiments, which parts of the RNA and protein matter, and that breaking this link slows cell growth.
+- **Why it matters**: The study adds a nuclear role to a stretch of RNA long known only for controlling protein production in the cytoplasm, suggesting the same element acts twice on the same genes. This may matter for understanding how cells scale ribosome production and for cancer, since a companion preprint is cited as linking PPRC1 to cancer; the text does not itself establish clinical relevance.
+- **Background needed**: - Ribosomes are the cell's protein-building machines; ribosomal protein genes encode their parts.
+- A TCT promoter is a DNA control region where transcription (copying DNA into RNA) starts with a cytosine followed by pyrimidines (C or T nucleotides).
+- The 5' TOP tract is the matching run of pyrimidines at the start of the mRNA; it is known for controlling translation (protein making) in the cytoplasm.
+- The nuclear cap-binding complex (CBC) binds the protective cap at the front end of new RNA inside the nucleus.
+- Coactivators are proteins that boost gene switching; cryo-EM is a method for determining 3D molecular structures from frozen samples.
+- HCFC1 and KAT2A are regulators that help control gene activity, including by chemically modifying histones.
+- A degron-based screen uses tags that rapidly destroy a protein, to test which proteins are needed for a process. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -528,16 +531,16 @@ Ribosomal protein genes are driven by TCT promoters, where transcription initiat
 ### [RNase κ-dependent piRNA biogenesis connects transposable element regulation to EMT during neural crest to melanocyte progression](https://www.biorxiv.org/content/10.64898/2026.12.03.771032v1)
 *Rengaraju, J.; Aswin, K.; Nasreen, A. et al.* · `developmental biology` · bioRxiv doi:10.64898/2026.12.03.771032 v1 · relevance 0.09
 
-- **In one sentence**: In zebrafish and human iPSC-derived melanocyte models, loss of RNase K impairs melanocyte development, retains hybrid epithelial-mesenchymal neural crest states, and shifts the piRNA repertoire together with transposable element and EMT-gene expression.
-- **In plain words**: Neural crest cells are an embryonic cell population that changes identity and migrates to form many tissues, including the pigment-making cells called melanocytes. This paper looks at RNase K, a protein found by analysing single-cell gene activity in zebrafish, and reports that removing it disrupts melanocyte formation and makes neural crest cells move less well. The authors also found that RNase K changes a class of small RNAs (piRNAs) that help control mobile, repetitive DNA sequences called transposable elements, which may in turn affect genes involved in cell migration.
-- **Why it matters**: It links a small-RNA pathway, usually studied in germ cells, to the cell-identity switch that neural crest cells make during development, which is a new angle if it holds up. The text does not show how directly RNase K acts on the piRNAs or transposable elements, so the causal chain is still an open question.
-- **Background needed**: - Neural crest cells: a transient embryonic cell population that migrates through the body and forms pigment cells, nerves and other tissues.
-- Melanocytes: pigment-producing cells, the subject of the study's differentiation work.
-- Epithelial-mesenchymal transition (EMT): a process where tightly joined, sheet-like cells loosen and become migratory; partial or "hybrid" states are intermediate.
-- piRNAs (Piwi-interacting RNAs): short RNA molecules, best known for silencing mobile DNA in germ cells; this paper proposes a role in somatic (body) cells.
-- Transposable elements: repetitive DNA sequences that can move or copy themselves within the genome.
-- RNase K: an enzyme that cuts RNA; its exact role here is what the study investigates.
-- hiPSC: human induced pluripotent stem cells, adult cells reprogrammed to an embryonic-like state and then guided to form specific cell types in a dish. · level: research-level
+- **In one sentence**: In zebrafish and human iPSC-derived melanocyte models, loss of RNase K impairs melanocyte development, alters the somatic piRNA repertoire, and shifts transposable element and EMT-associated gene expression in neural crest cells.
+- **In plain words**: Neural crest cells are an embryonic cell population that can become pigment cells (melanocytes), among other cell types. This paper looks at a gene called RNase K, which was picked out from zebrafish single-cell data as a possible regulator of melanocyte formation. The authors report that losing RNase K keeps cells stuck in an in-between, partly migratory state, slows their movement, and reduces their progress toward becoming melanocytes.
+- **Why it matters**: It suggests a link between small RNAs called piRNAs, the "jumping gene" elements they help control, and the epithelial-to-mesenchymal transition that lets cells detach and migrate. The text presents this as an underappreciated role for somatic piRNAs in neural crest cells, but how broadly it applies beyond these models is not shown in the summary provided.
+- **Background needed**: - Neural crest cells: a transient embryonic population that migrates through the body and gives rise to many tissues, including pigment cells (melanocytes).
+- Melanocytes: cells that make melanin pigment.
+- EMT (epithelial-to-mesenchymal transition): a change in which tightly connected cells loosen their junctions and become motile; "hybrid" means cells sit partly between the two states.
+- piRNAs (PIWI-interacting RNAs): short RNA molecules best known for silencing transposable elements, DNA sequences that can move around the genome.
+- RNase K: a ribonuclease, an enzyme that cuts RNA; its precise mechanism in this context is not described in the text.
+- Model systems: zebrafish embryos and human induced pluripotent stem cells (iPSCs) coaxed into becoming pigment progenitors.
+- Only the abstract-level text was provided, so methods and effect sizes are not available here. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -550,17 +553,16 @@ Neural crest cells (NCCs) undergo profound changes in cellular identity, epithel
 ### [Prebiotic composition shapes taxonomic and functional remodeling of older-adult gut microbiomes](https://www.biorxiv.org/content/10.64898/2026.12.03.771285v1)
 *Zhang, A.; Figeys, D.* · `microbiology` · bioRxiv doi:10.64898/2026.12.03.771285 v1 · relevance 0.11
 
-- **In one sentence**: Ex vivo fermentation of 16 older adults' gut microbiomes (10 with mild cognitive impairment, 6 without) with three prebiotic ingredients and four formulations, profiled by DIA metaproteomics and targeted metabolite measurements, to compare taxonomic, functional and metabolic responses.
-- **In plain words**: Researchers grew samples of gut bacteria from older adults in lab vessels, feeding them different fiber-like supplements (prebiotics), alone or mixed. They then measured which bacteria were active, which proteins they made, and which chemical products they released. The study tested whether people with mild memory and thinking problems responded differently from those without.
-- **Why it matters**: It suggests that the same prebiotic can change who is in the gut community, what that community is doing, and what chemicals it produces, and that these views give different information. The cognitive-status differences were exploratory and not statistically robust in the text, so any link to cognitive decline is unproven here.
+- **In one sentence**: Ex vivo fermentation of 16 older adults' gut microbiomes (10 with mild cognitive impairment, 6 without) with three prebiotic ingredients and four formulations, profiled by DIA metaproteomics and targeted metabolite assays, to compare taxonomic, functional and metabolic responses.
+- **In plain words**: Researchers grew gut bacteria taken from older adults in lab tubes, feeding them different fiber-like supplements (prebiotics), alone or in mixtures. They then measured which bacteria were active, which proteins they made, and which chemical byproducts appeared. The prebiotic mix changed each of these in different ways, and differences between people with and without mild memory or thinking problems were small and tentative.
+- **Why it matters**: It suggests that counting which microbes are present, which functions they carry out, and what chemicals they produce can give different information, which matters for designing prebiotics for older adults. The link to cognition is only exploratory in this small sample, so it should not be read as evidence of a cognitive benefit.
 - **Background needed**: - Gut microbiome: the community of bacteria living in the intestine.
-- Prebiotics: non-digestible food ingredients (often fibers) that feed certain gut bacteria.
-- Ex vivo fermentation: growing a sample from the gut outside the body in a lab vessel to see how it responds.
-- Metaproteomics: measuring the proteins present in a mixed microbial community to infer what the microbes are doing.
-- Data-independent acquisition (DIA): a mass-spectrometry method for measuring many proteins at once.
-- Functional redundancy: when many different microbes can perform the same job, so losing one does not stop the function.
-- Mild cognitive impairment (MCI): a condition of noticeable memory or thinking decline that is milder than dementia.
-- Small sample: only 16 participants, so results are preliminary. · level: research-level
+- Prebiotic: a food ingredient, usually a fiber, that feeds certain gut bacteria.
+- Ex vivo fermentation: growing a sample of gut bacteria in a lab vessel outside the body.
+- Metaproteomics: measuring the proteins made by a whole community to see what it is actively doing.
+- Functional redundancy: how many different microbes can perform the same job, so losing one does not stop the function.
+- Mild cognitive impairment (MCI): a condition with noticeable memory or thinking decline that is not severe enough to be dementia.
+- Small sample (16 people) and exploratory comparisons limit how far results generalize. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -572,16 +574,16 @@ Fermentable substrates can reshape older-adult gut microbiomes, but taxonomic, f
 *Dias, L. M.; E Gonzalez, K.; Patel, A. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.11.30.770414 v1 · relevance 0.10
 
 - **In one sentence**: Ex vivo supragingival plaque biofilms from 28 healthy children were challenged with five antimicrobials, showing strong donor-to-donor variation in tolerance and resistance genes that did not track clinical caries-risk category or age.
-- **In plain words**: Tooth decay starts in the sticky bacterial film (plaque) on teeth, and dentists sort children into caries-risk groups to plan prevention. This study grew plaque samples from 28 healthy children in the lab and tested how they responded to common antimicrobials, such as chlorhexidine and fluoride. The plaque responded very differently from child to child, and those differences did not line up with the risk group each child had been given.
-- **Why it matters**: The results suggest that the standard risk label may not say much about how a child's plaque will withstand treatment, which bears on how preventive dental care is planned. The text reports associations in a small group of 28 donors in lab conditions, so it is unclear how these findings would carry over to real mouths or to clinical outcomes.
-- **Background needed**: - Dental plaque: a layered community of bacteria stuck to teeth; it is the main driver of cavities.
-- Biofilm: a bacterial community growing on a surface and protected by a slimy matrix, which makes it harder to kill than loose bacteria.
-- Caries-risk category: a clinical rating of how likely a person is to develop cavities.
-- Minimum biofilm inhibitory concentration (BIC): the lowest drug concentration that stops biofilm biomass from building up.
-- CFU/mL: colony-forming units per millilitre, a count of living bacteria.
-- 16S rRNA sequencing: reading a standard gene to identify which bacterial types are present.
-- Resistome: the full set of antibiotic resistance genes in a community; qPCR is a method to measure how many copies of specific genes are present.
-- Streptococcus mutans: a bacterium strongly linked to cavities. · level: research-level
+- **In plain words**: Tooth decay starts in the sticky layer of bacteria that builds up on teeth, called plaque. Dentists sort children into high or low caries risk, but this study asked whether that label predicts how a child's plaque responds to antimicrobials. The researchers grew plaque samples from 28 children in the lab, exposed them to different drugs and chemicals, and measured how much of the film survived and what bacteria and resistance genes were present.
+- **Why it matters**: The results suggest that the standard caries-risk label does not reliably indicate how resistant a child's plaque is, which bears on how preventive treatment is chosen. Because the work uses only lab-grown samples from 28 donors, its reach to real mouths and to clinical practice is still uncertain.
+- **Background needed**: - Dental plaque is a biofilm: a community of many bacterial species stuck to a surface, which is harder to kill than loose bacteria.
+- Caries (tooth decay) is driven largely by acid-producing bacteria such as Streptococcus mutans.
+- Caries-risk category is a clinical rating given to children to guide preventive care.
+- Biofilm inhibitory concentration (BIC) is the lowest drug concentration that prevents or clears biofilm growth.
+- CFU/mL (colony-forming units) is a count of living bacteria, used to measure viability.
+- Resistome means the full set of antibiotic resistance genes in a community; qPCR is a method that counts specific DNA sequences.
+- 16S rRNA sequencing identifies which bacteria are present by reading a conserved gene; long-read versions read the whole gene.
+- Tested agents: sodium fluoride, chlorhexidine (an antiseptic mouthwash ingredient), and the antibiotics tetracycline, vancomycin and erythromycin. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -594,16 +596,16 @@ Dental caries develops within complex supragingival plaque biofilms. Children ar
 ### [Organ-Specific Melanoma Adaptations Promote Immune Evasion and Reveal Site-Informed Therapeutic Strategies](https://www.biorxiv.org/content/10.64898/2026.12.01.770320v1)
 *Ibrahim, M.; Simic, M. K.; Annuar, D. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.01.770320 v1 · relevance 0.05
 
-- **In one sentence**: Spatial multi-omics of 50 melanoma specimens from 43 patients shows that bone metastases form an immunosuppressive niche, with tumor cells and endothelial (blood vessel) cells remodeled toward angiogenic, immune-attenuated states, and that VEGFR targeting enhanced anti-PD-1 efficacy in syngeneic mouse models of bone metastasis.
-- **In plain words**: Melanoma that spreads to different parts of the body can respond differently to immunotherapy, even within the same patient. This study examined tumor samples from 43 patients, mapping which cells sit where and what they are doing, and found that tumors in bone are especially good at shutting down immune attack. In mouse models, drugs that target blood-vessel growth signaling (VEGFR) made the vessels change and improved the effect of an anti-PD-1 immunotherapy against bone tumors.
-- **Why it matters**: Immunotherapy response varies by metastatic site, and this work offers a possible explanation: the local tissue and its blood vessels help hide tumors from immune cells. The findings are from patient specimens and mouse models, so whether combining VEGFR-targeting drugs with immunotherapy helps patients with bone metastases remains to be tested in clinical trials.
-- **Background needed**: - Metastasis: cancer cells spreading from the original tumor to distant organs; here, melanoma spreading to sites such as bone.
-- Immunotherapy (anti-PD-1): drugs that release the brakes on T cells (immune killer cells) so they can attack tumors.
-- CD8+ T cells: the immune cells that directly kill cancer cells; "exclusion" means they are kept out of the tumor.
-- Spatial multi-omics: measuring many molecular features (genes, proteins) while keeping track of where each cell is in the tissue.
-- Angiogenesis and VEGFR: formation of new blood vessels, driven partly by the VEGF receptor signaling pathway.
-- Syngeneic models: mice with immune systems grown with matched tumor cells, used to test immunotherapy in living animals.
-- Endothelial cells: the cells lining blood vessels. · level: research-level
+- **In one sentence**: Spatial multi-omics of 50 melanoma specimens from 43 patients shows bone metastases carry an immunosuppressive, angiogenic tumor-vascular niche, and VEGFR targeting enhanced anti-PD-1 response in syngeneic mouse models of bone metastasis.
+- **In plain words**: Melanoma that spreads to different parts of the body can respond differently to immunotherapy, even within the same patient. This study compared tumor samples from different sites, with a focus on bone, and found that cancer cells and nearby blood vessels in bone appear to shield tumors from the immune system. In mice with melanoma in bone, blocking a blood-vessel growth signal (VEGFR) made the immune checkpoint drug anti-PD-1 work better.
+- **Why it matters**: Immunotherapy often fails in some metastatic sites, and this paper suggests the tissue location itself shapes the tumor's immune defenses, which could point toward site-specific combination treatments. The evidence here is from mouse models and a set of patient specimens, so whether the VEGFR approach helps patients with bone metastases is not yet shown.
+- **Background needed**: - Metastasis: cancer cells spreading from the original tumor to distant organs.
+- Immunotherapy (anti-PD-1): drugs that release the brakes on T cells, the immune system's killer cells, so they can attack tumors.
+- Spatial multi-omics: measuring many kinds of molecules (genes, proteins) while keeping track of where each cell sits in the tissue.
+- Angiogenesis: growth of new blood vessels; VEGFR is a receptor that drives this process.
+- Endothelial cells: the cells lining blood vessels.
+- Syngeneic model: mice with a tumor from the same genetic background, allowing study of the immune system's role.
+- CD8+ T-cell exclusion: immune killer cells being kept out of the tumor core. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -614,16 +616,17 @@ Immunotherapy has transformed the treatment of metastatic melanoma, yet response
 ### [A somatic model of IDH-mutant astrocytoma reveals spatially organized tumor states conserved in human disease](https://www.biorxiv.org/content/10.64898/2026.12.02.770562v1)
 *Shroff, A.; Ho, Y.-J.; Celik, C. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.02.770562 v1 · relevance 0.05
 
-- **In one sentence**: A somatic, immunocompetent mouse model of IDH-mutant astrocytoma (made by IDH1R132H expression with Trp53 loss and Atrx knockdown) reveals two spatially segregated tumor states, Neuro and TiME, that are also found in human IDH-mutant gliomas and track with survival.
-- **In plain words**: Gliomas with an IDH gene mutation are brain cancers that are currently incurable, and scientists have lacked good laboratory models of them. The authors built a mouse model that develops tumors resembling the human disease, then mapped the tumors region by region to see how their cells differ across space. They report two tumor "states" that sit side by side in separate zones within the same tumor, and they say these states also appear in human patient tumors.
-- **Why it matters**: Better animal models could make it easier to study this cancer and test treatments, and the link to survival in patient data suggests the findings may matter clinically. The text does not show any treatment results, so its direct impact on therapy is still unknown.
-- **Background needed**: - IDH-mutant gliomas: brain tumors that carry a mutation in the IDH enzyme gene; astrocytoma and oligodendroglioma are two subtypes.
-- Somatic model: the tumor is caused by genetic changes made in cells of an adult animal, rather than by breeding animals that carry the mutation from birth.
-- Immunocompetent: the mouse has a working immune system, so immune cells in the tumor environment can be studied.
-- Trp53 and Atrx: genes often lost in these tumors; here they were switched off to help the tumor form.
-- Multiregional and spatial transcriptomics: measuring which genes are active in different pieces of a tumor, and where those pieces sit.
-- Intratumoral heterogeneity: the fact that different parts of one tumor can behave differently.
-- Overall survival: how long patients live after diagnosis, used here as the clinical measure. · level: research-level
+- **In one sentence**: A somatic, immunocompetent mouse model of IDH-mutant astrocytoma (IDHmut glioma) reveals two spatially segregated tumor states, Neuro and TiME, that also appear in human IDHmut gliomas and track with survival.
+- **In plain words**: Gliomas with a mutation in a gene called IDH are brain tumors that are still incurable, and good lab models of them have been scarce. The authors built a mouse model by introducing the IDH mutation together with loss of two tumor-suppressor genes, then studied how the tumors were organized in space. They found two tumor "states" that sit side by side in different regions of the same tumor, and the same patterns showed up in human patient tumors.
+- **Why it matters**: The model may give researchers a way to test new treatments in an immune-intact animal, and the link to patient survival suggests the tumor states could matter clinically. The text reports these associations but does not test treatments, so its therapeutic value remains to be shown.
+- **Background needed**: - IDH mutation: a change in the IDH1 enzyme gene that is common in certain slower-growing brain tumors (astrocytomas and oligodendrogliomas).
+- Glioma: a tumor arising from supportive brain cells called glia.
+- Somatic model: the mutations are added to cells in an adult animal, rather than bred into every cell from birth.
+- Immunocompetent: the mouse has a working immune system, so immune interactions with the tumor can be studied.
+- Spatial transcriptomics: measuring which genes are active at different locations within a tissue slice.
+- Multiregional sampling: taking samples from different parts of one tumor to see variation within it.
+- Tumor state: a distinct pattern of gene activity that a tumor cell population adopts.
+- Overall survival: how long patients live after diagnosis, used as a measure of clinical outcome. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -636,15 +639,15 @@ IDH-mutant (IDHmut) gliomas are incurable brain malignancies whose biology remai
 ### [Assembling the ant tree of life through scalable phylogenetic synthesis](https://www.biorxiv.org/content/10.64898/2026.11.30.768892v1)
 *Perochon, E.; Bertelsmeier, C.; Borowiec, M. L.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.11.30.768892 v1 · relevance 0.11
 
-- **In one sentence**: The paper builds a genus-level chronogram for ants and combines it with species-level studies, using a grafting-plus-supertree strategy, into a 4,345-tip ant phylogeny with an online, updatable release and an R pipeline (MacroPhyloMaker).
-- **In plain words**: Scientists who study how ant species are related need a family tree that covers as many species as possible and stays current as new DNA data arrive. This paper describes a new tree that includes 4,345 ant species, about 29.9% of all known ants. The authors also used it to look at which ant groups and regions have been studied most, and they released the tree online along with software tools so others can rebuild or update it.
-- **Why it matters**: A large, regularly updated tree gives ecologists and evolutionary biologists a shared base for comparing traits such as behavior, body form, and habitat across many species. The text does not show how much this will change specific findings, so its impact remains to be seen.
-- **Background needed**: - Phylogeny: a branching diagram showing how species are evolutionarily related, like a family tree.
-- Chronogram: a phylogeny where branch lengths represent time, so you can estimate when lineages split.
-- Tips: the end points of the tree, each standing for a species (or genus here).
-- Grafting and supertree methods: ways of combining separate trees into one larger tree, when no single dataset covers every species.
-- Macrophylogeny: a very large tree spanning a whole group, used for broad comparative studies.
-- Taxonomic and geographic bias: uneven coverage, where some groups or regions are studied far more than others. · level: intermediate
+- **In one sentence**: The authors build a genus-level ant family tree (chronogram) and graft species-level studies onto it, producing a 4,345-tip ant phylogeny using a combined grafting and supertree strategy, with R tools (MacroPhyloMaker) and an online, updatable resource.
+- **In plain words**: Scientists studying how species evolved need family trees that show how all the species are related and when they split apart. For ants, existing trees are becoming outdated as new genetic data pile up. This paper assembles a new, larger ant family tree covering about 30% of known ant species, and it also provides software and an online version that can be updated over time.
+- **Why it matters**: A current, broad tree lets researchers test questions about why ants are so diverse and how traits such as behavior and diet evolved across the group. The authors also note that the workflow is meant for other organisms, though its usefulness beyond ants is their claim rather than something the text demonstrates.
+- **Background needed**: - Phylogeny: a family tree showing how species or groups are related by descent.
+- Chronogram: a phylogeny where branch lengths represent time, so you can see when lineages split.
+- Genus and species: genus is a group of closely related species; a "tip" is one end point of the tree, usually one species or genus.
+- Grafting and supertree methods: ways of combining many smaller trees into one large tree, when no single dataset covers every species.
+- Macrophylogeny: a very large tree covering a whole group, used for broad comparative studies.
+- Ants: a highly diverse insect family where traits like social behavior and nesting have evolved repeatedly. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -655,16 +658,16 @@ Understanding the history of biological diversification requires comprehensive a
 ### [Ecological memory generates transient dynamics that bias empirical estimates of demographic parameters](https://www.biorxiv.org/content/10.64898/2026.11.25.769264v1)
 *Ou, W. J.-A.; Laver, C.; Perez, S. et al.* · `ecology` · bioRxiv doi:10.64898/2026.11.25.769264 v1 · relevance 0.10
 
-- **In one sentence**: The paper introduces an "eta-Ricker" competition model in which a history-weighted crowding state, rather than current density alone, drives population growth, and tests it against a multi-generation Tribolium beetle competition experiment.
-- **In plain words**: Animal populations often feel the effects of crowding long after the crowding happens, for example through depleted food or chemical changes in the environment. This paper builds a simple mathematical model that lets a population's past crowding influence its growth, and compares it with the classic model that only looks at current numbers. The authors fit both models to data from flour beetle competition experiments and report that the memory-based model fits much better and avoids some biased estimates the classic model produces.
-- **Why it matters**: It offers a way to detect ecological memory from ordinary population data, and the text reports that ignoring memory can distort estimates of growth rates and competition strength, which matters for how competition and coexistence are measured. The text does not say how widely this applies beyond the one beetle system studied.
-- **Background needed**: - Ricker model: a standard discrete-time population model where growth falls as density rises.
-- Density dependence: how crowding slows growth or survival.
-- Intrinsic growth rate: how fast a population would grow when uncrowded.
-- Competitive effect and stabilising niche differences: terms from coexistence theory describing how strongly species hold back each other and how much they differ in their niches.
-- Chaos onset threshold: the point at which population cycles become irregular and unpredictable.
-- Delay-differential models: models in which past states affect present growth; the paper contrasts its memory mechanism with these.
-- Tribolium: flour beetles, a common lab organism for population experiments. · level: research-level
+- **In one sentence**: The paper introduces an "eta-Ricker" competition model in which a history-weighted, backward-decaying crowding state replaces current density, and fits it to a multi-generation Tribolium beetle competition experiment to show that ecological memory stabilises equilibria, induces transient dynamics, and biases estimates of growth and competition parameters.
+- **In plain words**: Population models usually assume that how crowded a population is affects its growth only right now. This paper asks what happens when the effects of crowding linger over several generations, for example through depleted food or chemical changes in the environment. The authors build a simple model with such a memory term, test it on data from two flour beetle species competing over multiple generations, and report that it fits much better than the standard model.
+- **Why it matters**: Ignoring lingering crowding effects may distort the parameters ecologists estimate, such as growth rates and how strongly species compete, which in turn affects conclusions about whether species can coexist. The text does not go beyond its own model and single experiment, so the broader significance for other systems is untested here.
+- **Background needed**: - Ricker model: a standard discrete-time equation for how a population grows and is limited by its own density from one generation to the next.
+- Density dependence: the idea that crowding slows growth, for example through competition for food.
+- Chaos onset threshold: the point at which a population's cycling becomes unpredictable and irregular.
+- Equilibrium: a stable population size the system settles toward over time.
+- Transient dynamics: temporary fluctuations seen before a system settles, which can matter in short-term observations.
+- Niche differences: ways species differ in resource use that reduce their competition with each other, allowing coexistence.
+- Tribolium: flour beetles, a common lab organism for studying population dynamics. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -677,16 +680,15 @@ Density-dependent regulation is central to population dynamics, yet classic comp
 ### [Single-gene immune receptors confer made-to-order plant disease resistance](https://www.biorxiv.org/content/10.64898/2026.12.01.770624v1)
 *Azcue, J. M.; Posbeyikian, A.; Toghani, A. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.01.770624 v1 · relevance 0.07
 
-- **In one sentence**: The paper reports SOLO1, a conserved grass NLR immune receptor clade that can trigger cell death alone in a eudicot, and shows that swapping its integrated domain for binders of a fluorescent protein or fungal effector yields receptors with ligand-specific immunity and pathogen resistance.
-- **In plain words**: Plants have internal immune sensors that detect signs of invading microbes and then trigger a self-destruct response that walls off the infection. Crop breeders would like to redirect these sensors to recognize new targets, but current engineered versions need two cooperating proteins. This study found a single-protein sensor, SOLO1, that can both detect a target and trigger cell death on its own, and it was rewired to recognize a chosen molecule.
-- **Why it matters**: If a single gene can be rebuilt to recognize a chosen pathogen molecule, it could make disease-resistance engineering simpler than two-gene systems and point to crop-native genes to use. The text does not show field performance, so practical value remains to be tested.
-- **Background needed**: - NLR (nucleotide-binding leucine-rich repeat) proteins: intracellular immune receptors in plants that sense pathogen proteins and trigger defense.
-- Integrated domain model: the idea that some NLRs carry an extra domain that acts as a decoy or bait to catch pathogen effectors (virulence proteins).
-- Sensor/helper pairs: many known NLRs work in pairs, with one detecting and another executing cell death.
-- Eudicot vs grass: two major groups of flowering plants; grasses include cereal crops.
-- Cell death as immunity: a deliberate local death of infected cells that limits spread.
-- AlphaFold 3: an AI tool that predicts protein 3D structure, used here to guide the search.
-- Binders: engineered protein parts that bind a specific target molecule. · level: research-level
+- **In one sentence**: The paper describes SOLO1, a grass-conserved single-gene NLR immune receptor that can trigger cell death without a partner receptor, and shows that swapping its integrated binding domain yields engineered receptors with ligand-specific immunity and pathogen resistance.
+- **In plain words**: Plants have internal immune sensors that detect invaders and set off a self-destruct response to contain infection. Engineers want to repurpose these sensors to recognize new threats, but existing designs usually need two cooperating genes. This work reports a single-gene sensor, SOLO1, found in grasses, that can both detect a target and trigger the defense response on its own, and that can be re-tooled to recognize a fluorescent marker or a fungal protein.
+- **Why it matters**: If single genes can be reliably re-targeted, crop disease resistance could be designed with fewer genetic parts, which may be simpler to breed or deploy. The text does not show field performance in crops, so practical impact remains to be tested.
+- **Background needed**: - NLR (nucleotide-binding leucine-rich repeat) proteins are intracellular plant immune receptors.
+- "Integrated domain" means an extra protein module fused onto an immune receptor that binds a pathogen molecule (an effector).
+- Many known engineered receptors are pairs: a sensor plus a helper that executes the response.
+- Eudicots are one major group of flowering plants; grasses (such as cereals) are another. Here SOLO1 works in a distant eudicot without its partner.
+- AlphaFold 3 is an AI tool that predicts 3D protein structures, used here to guide discovery.
+- Cell death is a deliberate self-destruct response that limits pathogen spread. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -697,17 +699,18 @@ Engineering plant intracellular immune receptors with custom binding domains off
 ### [Low Temperature and Long Photoperiod Coordinate Corm Development in Saffron through a Conserved FLOWERING LOCUS T Homolog](https://www.biorxiv.org/content/10.64898/2026.12.03.771023v1)
 *Jose-Santhi, J.; Kalia, D.; Sheikh, F. R. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.03.771023 v1 · relevance 0.06
 
-- **In one sentence**: In saffron (Crocus sativus), long days and low temperature favour corm (underground storage organ) formation, with a FLOWERING LOCUS T homolog, CsatFT2, shown to be needed for corm formation by virus-induced silencing and partly functional in Arabidopsis flowering.
-- **In plain words**: Saffron is a spice grown from corms, which are swollen underground stems that store food and regrow each year. This study asks what environmental signals, such as day length and temperature, make saffron form good new corms. The authors report that long days and cool conditions help corm growth, that warm conditions during the growing phase cut short the period when leaves make food, and that a gene related to a known flowering signal, CsatFT2, is needed for corms to form.
-- **Why it matters**: Corm size directly affects saffron yield and propagation, so the agronomic findings are practical for growers. The gene link may matter for understanding how underground storage organs form in monocots more broadly, though the text does not show how far this extends beyond saffron and Arabidopsis.
-- **Background needed**: - Corms: swollen underground stem bases that store starch and produce new plants; saffron is sterile and can only be propagated through corms.
-- Photoperiod: the length of daylight in a day; it controls when many plants flower and store resources.
-- Source and sink: the "source" is tissue that makes or supplies sugar (here the mother corm and leaves); the "sink" is tissue that receives and stores it (the new daughter corm).
-- Starch hydrolysis: breaking stored starch into sugars that can be moved to growing tissue.
-- FLOWERING LOCUS T (FT): a plant signalling protein that triggers flowering; homologs are related genes in other species.
-- Arabidopsis: a small model plant often used to test gene function; ft-1 is a mutant with delayed flowering.
-- Virus-induced gene silencing: a method that uses a modified virus to switch off a target gene so its role can be tested.
-- Transcriptomics: measuring which genes are active under different conditions. · level: research-level
+- **In one sentence**: Study of how photoperiod, temperature, and source-sink carbon supply regulate corm (underground storage organ) formation in saffron, and of a FLOWERING LOCUS T homolog, CsatFT2, that is linked to corm development.
+- **In plain words**: Saffron is a spice crop that grows from underground storage bulbs called corms, and it reproduces only this way. This paper asks how day length, temperature, and stored starch in the parent corm affect the formation of new daughter corms. The authors report that long days and cool temperatures favored larger, earlier corms, while warm conditions caused early leaf aging and less growth.
+- **Why it matters**: Corm size directly affects saffron yield, so the agronomic findings may matter to growers. The gene CsatFT2 is a candidate target for future breeding or biotechnology, and the authors suggest it may connect to storage-organ formation in other monocots, though the text only shows partial evidence for that wider link.</why>
+<parameter name="background">- Corm: a swollen underground stem that stores food, similar to a bulb or tuber.
+- Photoperiod: the length of daylight in a day, which plants use as a seasonal timing cue.
+- Source-sink: the flow of sugars from leaves or parent organs (sources) to growing storage organs (sinks).
+- Starch hydrolysis: breaking stored starch into sugars that can be moved and used.
+- FLOWERING LOCUS T (FT): a plant gene family that signals flowering; some relatives also control storage-organ growth.
+- Transcriptomics: measuring which genes are active under different conditions.
+- Overexpression and virus-induced gene silencing: ways to increase or reduce a gene's activity to test its role. Arabidopsis is a small model plant used for the overexpression test.
+- Monocots: a plant group that includes grasses, lilies, and orchids.</background>
+<parameter name="difficulty">research-level
 
 <details><summary>Original abstract</summary>
 
@@ -720,16 +723,16 @@ Saffron (Crocus sativus L.) is a sterile triploid geophytic spice crop that prop
 ### [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://www.biorxiv.org/content/10.64898/2026.12.01.769756v1)
 *Kolcak, O. F.; Ashley, B.; Erol, I. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.01.769756 v1 · relevance 0.07
 
-- **In one sentence**: A family-specific protein language model, fine-tuned on about 47,000 putative PETase-family sequences, generated novel PET hydrolase candidates, and one computationally generated enzyme (PETase B8) showed PET-degrading activity comparable to wild-type IsPETase under the tested conditions.
-- **In plain words**: Plastic bottles are made of PET, and some natural enzymes can break it down, but only a limited number of these enzymes have been studied. This work used an AI text-style model trained on protein sequences, tuned specifically on known plastic-degrading enzyme sequences, to write new candidate enzyme sequences. One of the lab-tested candidates, called B8, could break down PET plastic, roughly as well as a known natural enzyme (IsPETase) under the conditions tested, though worse than already-engineered versions.
-- **Why it matters**: It shows that a generative model focused on one enzyme family can produce working enzymes that differ in sequence from anything found in nature, which may help widen the search for plastic-recycling enzymes. The text does not report how far B8 is from practical use, so its value as a starting point for engineering is still to be tested.
-- **Background needed**: - PET is a common plastic (e.g., drink bottles); PET hydrolases are enzymes that cut its chemical bonds, breaking it into smaller pieces.
-- IsPETase is a well-known natural PET-degrading enzyme from a bacterium, used here as a benchmark.
-- A protein language model is an AI model trained on huge numbers of protein sequences, similar to how text models learn language; "fine-tuning" means further training it on a narrower set of examples.
-- ProGen2-small is a specific, relatively small such model (about 151 million parameters).
-- Profile hidden Markov model (HMM) searches are statistical sequence-matching tools used to find family members in a database (here CureCraft Atlas v1).
-- "Generated" sequences are designed by the model, then filtered computationally before lab testing; the text describes this filtering only briefly.
-- Wild-type means the natural, unmodified form of an enzyme. · level: research-level
+- **In one sentence**: A family-specific protein language model, fine-tuned on about 47,000 putative PETase-family sequences, generated novel PET-hydrolase candidates, and one computationally designed enzyme (PETase B8) showed measurable activity on polymeric PET.
+- **In plain words**: Plastic bottles are made from a material called PET, and some enzymes can break it down, but only a small number of such enzymes have been studied so far. This paper describes an AI text-style model trained on known plastic-degrading enzyme sequences to write new candidate sequences. One of the computer-generated enzymes, called B8, was tested in the lab and was able to break down PET, though it was not better than the natural enzyme IsPETase under the conditions tested and was weaker than established engineered versions.
+- **Why it matters**: It offers one way to explore enzyme sequence space beyond what nature has produced, which could matter for plastic recycling research. The text reports a single active generated enzyme under limited test conditions, so it is an early proof of concept rather than a ready solution.
+- **Background needed**: - PET is a common plastic used in bottles and textiles; PET hydrolases are enzymes that cut its chemical bonds.
+- IsPETase is a natural PET-degrading enzyme from a bacterium and serves as a common reference point.
+- A protein language model is an AI model trained on protein sequences (strings of amino acid letters) that can generate new sequences, similar to how text models generate sentences.
+- Fine-tuning means further training a general model on a narrower set of data, here sequences from one enzyme family.
+- Profile hidden Markov model (HMM) searches are statistical methods for finding sequences that belong to a protein family.
+- ProGen2-small is a 151-million-parameter model; the paper uses it as the base for fine-tuning.
+- The generated candidates were filtered computationally before lab testing. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -740,16 +743,16 @@ The discovery and engineering of polyethylene terephthalate (PET)-degrading enzy
 ### [Rational Design and Machine Learning-Guided Engineering of a Hypercompact, PAM-Independent TIGR-Tas For Versatile Genome Engineering and Gene Regulation](https://www.biorxiv.org/content/10.64898/2026.12.02.770881v1)
 *Nguyen, L. T.; Issa, E.; Cao, Q. et al.* · `bioengineering` · bioRxiv doi:10.64898/2026.12.02.770881 v1 · relevance 0.06
 
-- **In one sentence**: The paper engineers a hypercompact, PAM-independent TIGR-Tas DNA-targeting system (TIGR-ParTasR) for genome editing and transcriptional control, using structure-guided design, machine learning-assisted evolution, and high-throughput screening of about 12,000 guide-target pairs.
-- **In plain words**: Researchers worked on a small, programmable molecular tool that can be aimed at a chosen spot in a cell's DNA to cut it or to turn a nearby gene up or down. They modified it with computer-guided design and machine learning, and reported gains such as more than twofold average improvements in cutting efficiency for one version and in gene activation for another. Because the tool is small, it can be packaged into adeno-associated virus (AAV), a common delivery vehicle, and the authors tested it in mammalian cells.
-- **Why it matters**: Many gene-editing tools are limited by the sequence they can target and by how much genetic cargo fits into a delivery vector, so a compact system without the usual targeting rule could widen what is editable. The text links this to therapeutic use, but it reports only cell-level work, so clinical relevance is still an open question.
-- **Background needed**: - Genome editing: changing DNA at a chosen location, for example by cutting it so the cell repairs it imperfectly ("indel" = small insertion or deletion).
-- Guide RNA: a short RNA sequence that tells a DNA-targeting protein where to bind.
-- PAM (protospacer adjacent motif): a short DNA sequence many editing tools require next to the target; "PAM-independent" means this requirement is removed.
-- Transcriptional control: raising or lowering how much a gene is read into RNA, without necessarily changing the DNA sequence.
-- AAV (adeno-associated virus): a small, widely used virus-based delivery vehicle that has limited cargo capacity, which favors compact tools.
-- Machine learning-assisted evolution: using models trained on screening data to pick improved protein variants to test next.
-- Biochemical characterization: lab measurements of how tightly the protein binds DNA and how fast it cuts it. · level: research-level
+- **In one sentence**: The paper engineers a compact, PAM-independent TIGR-Tas DNA-targeting system (TIGR-ParTasR) into variants for genome editing (eTasR), transcriptional repression (eTIGRi), and transcriptional activation (eTIGRa), using structure-guided design and machine-learning-assisted evolution.
+- **In plain words**: Scientists want tools that can be aimed at almost any spot in a cell's DNA and used to cut or switch genes, but current tools are limited in where they can aim, how easily they fit into delivery vehicles, and what they can do. This paper takes a small DNA-targeting protein and its short guide RNA and improves it for three jobs: cutting DNA, turning genes down, and turning genes up. The authors report modest gains in each (over twofold average improvements for cutting and for activation, per the summary) and a screen of about 12,000 guide-target pairs to learn which sequence patterns help it work.
+- **Why it matters**: The protein is small enough to fit in adeno-associated virus (AAV) vectors, a common delivery route for gene therapies, and it does not need the specific short sequence motif (PAM) that limits many CRISPR tools, which could widen targeting options. The text does not show in vivo therapeutic outcomes, so its practical value for therapy remains to be tested.
+- **Background needed**: - Genome editing: tools that cut or modify specific DNA sequences in cells.
+- Guide RNA: a short RNA molecule that tells a DNA-binding protein where to bind.
+- PAM (protospacer adjacent motif): a short DNA sequence some CRISPR-type tools require next to the target; it limits where they can aim.
+- Indel: a small insertion or deletion of DNA created when a cut is repaired, used as a measure of editing efficiency.
+- Transcriptional activation/repression: turning a gene's expression up or down without changing its DNA sequence.
+- AAV (adeno-associated virus): a small virus widely used to deliver genetic cargo, which favors small tools.
+- Machine-learning-assisted evolution: using computer models to guide which protein variants to create and test. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -767,15 +770,16 @@ Nothing notable this time.
 *sahlu, d.; Bekele, D.; Gebremedhin, S. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.01.26369411 v1 · relevance 0.05
 
 - **In one sentence**: A pooled analysis of five Ethiopian Demographic and Health Surveys (2000 to 2024/25) that estimates trends in primary and secondary infertility among married women and tests individual and community factors using multilevel logistic regression.
-- **In plain words**: This study looks at how often women in Ethiopia have been unable to conceive a child, and whether that has changed over the past 25 years. The researchers pooled five national health surveys and examined which personal and neighbourhood-level factors go along with infertility. They found that primary infertility (never having a child) appeared lower in 2024/25 than in 2000, while secondary infertility (being unable to have another child after one or more) appeared higher, though neither change was statistically significant.
-- **Why it matters**: Infertility is a health and social issue that is less studied in low-income countries, and the paper points to contextual factors such as region and community, not only biology. The text does not establish causes, and the trend results are described as non-significant, so the findings are best read as descriptive.
-- **Background needed**: - Infertility: inability to become pregnant or carry a pregnancy after at least a year of trying (the paper's exact definitions are not given in the text).
-- Primary vs secondary infertility: never having a birth vs being unable to have a further birth after an earlier one.
-- Demographic and Health Survey (DHS): standardised nationally representative household surveys run in many countries.
-- Multilevel logistic regression: a statistical model that accounts for individuals being grouped within communities or regions, estimating the odds of an outcome.
-- Adjusted odds ratio (AOR): the odds of an outcome for one group relative to another, after accounting for other factors; values above 1 mean higher odds, below 1 lower odds.
+- **In plain words**: This study looks at how often women in Ethiopia have been unable to have children, and whether that has changed over about 25 years. The researchers used five national household health surveys and checked which personal and community factors went along with infertility. They found that primary infertility (never having a child) fell slightly but not in a statistically clear way, while secondary infertility (being unable to have another child after a previous one) rose slightly, also not clearly.
+- **Why it matters**: Infertility is a health and social issue, and little is known about it in low-income countries, so this country-level survey analysis adds useful local evidence. The reported trends are not statistically significant, so they should be read as uncertain rather than as a clear change.
+- **Background needed**: - Infertility: being unable to become pregnant or carry a pregnancy after a set period of trying.
+- Primary infertility: never having had a child; secondary infertility: having had a child before but being unable to have another.
+- Demographic and Health Surveys (DHS): standardized national household surveys run in many countries, used here as the data source.
+- Multilevel model: a statistical method that accounts for people being grouped within communities or regions.
+- Adjusted odds ratio (AOR): a measure of how much a factor is linked to an outcome after accounting for other factors; values above 1 mean higher odds, below 1 mean lower odds.
 - Mann-Kendall test: a statistical test for whether a value tends to rise or fall over time.
-- Pooled prevalence: a single combined estimate across several surveys. · level: research-level
+- Confidence interval (CI): the range of values the true figure plausibly falls within.
+- The abstract has some reporting inconsistencies: the husband's age AOR and its confidence interval appear to be the same as the wife's, and the region AOR of 19 looks unusually large. Those figures should be checked against the full paper. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -786,16 +790,15 @@ BackgroundInfertility is one of the most important worldwide public health probl
 ### [The long-term health impact of air pollution exposure on the London Underground](https://www.medrxiv.org/content/10.64898/2026.12.01.26369419v1)
 *Thies, S.; Kennedy, C.; Stockton, J. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.01.26369419 v1 · relevance 0.04
 
-- **In one sentence**: A study pairing route-level simulations of fine particulate exposure on London's rail network with a large UK cohort, finding suggestive but not causally attributable links between Underground commuting and mortality.
-- **In plain words**: Commuters on London's Underground breathe in more tiny airborne particles than people who travel above ground, and this paper asks whether that matters for long-term health. The authors used computer simulations of exposure along each route and linked them to a large UK health cohort. They found that Underground commuting may be linked to higher death risk, but no clear link to cancer, and they say it is hard to prove the particles themselves are the cause.
-- **Why it matters**: Millions of people use metro systems daily, so even small long-term health effects could matter at population scale. The paper also points to a practical gap: better measurement of individual exposure underground could make future dose-response estimates more precise.
-- **Background needed**: - PM2.5: fine particles under 2.5 micrometres wide, small enough to reach deep into the lungs.
-- Dose: the amount of a pollutant actually taken in, here estimated for the whole day and for transit time.
-- Cohort study: following a large group of people over time to see who develops disease or dies, and relating that to their exposures.
-- Mortality and cancer incidence: death rate and new cancer diagnoses, the two health outcomes examined.
-- Dose-response analysis: checking how health outcomes change as exposure increases.
-- Confounding: other differences between Underground and above-ground commuters that could explain results, which the abstract hints is a difficulty.
-- The abstract reports a hypothetical 30% reduction in exposure showed no clear survival benefit in the data; details of methods and effect sizes are not in the text provided. · level: research-level
+- **In one sentence**: A study pairing route-level simulations of fine particulate exposure on London's transit network with a large UK cohort, reporting a possible mortality association for Underground commuting that the authors say is hard to attribute causally to PM2.5.
+- **In plain words**: Riders of the London Underground breathe in more tiny airborne particles than people who travel above ground, and this paper asks whether that matters for long-term health. The authors simulated particle exposure along each route and linked it to a large UK health study. They report that commuting on the Underground may be linked to higher mortality, but found no clear link to cancer and no evidence that cutting particle exposure by 30% improved survival.
+- **Why it matters**: Millions of people use metro systems daily, so even small long-term health effects could matter for public health. The paper is also candid that the mortality signal may reflect other differences between Underground and above-ground commuters rather than the particles themselves, so it is best read as a question for better exposure measurement rather than a settled finding.
+- **Background needed**: - PM2.5: fine particles under 2.5 micrometres wide, small enough to reach deep into the lungs; a common marker of air pollution.
+- Exposure simulation: estimating how much particulate a person would inhale along a specific route, using modelling rather than direct personal measurement.
+- Cohort study: following a large group of people over time to see who develops illness or dies, and relating that to their exposures.
+- Dose-response analysis: checking how health outcomes change as exposure rises or falls.
+- Causal vs. associated: a link between two things does not prove one causes the other; confounding factors (such as who chooses to commute underground) can produce the pattern.
+- The abstract gives no effect sizes, confidence intervals or cohort details, so the strength of the mortality finding cannot be judged from this text alone. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -808,17 +811,10 @@ Metro systems are vital for urban mobility. However, users are often exposed to 
 ### [Anti-rotavirus antibody before and after ROTARIX associated with risk of severe rotavirus gastroenteritis in infants](https://www.medrxiv.org/content/10.64898/2026.11.30.26369299v1)
 *Lemire, G.; Brackett, C.; Woodyear, S. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.11.30.26369299 v1 · relevance 0.05
 
-- **In one sentence**: Analysis of pre- and post-vaccination serum from infants in a Phase 3 trial, comparing antibody markers that track with risk of severe rotavirus gastroenteritis after oral ROTARIX or an injectable trivalent P2-VP8 candidate.
-- **In plain words**: Rotavirus is a common cause of severe diarrhea in infants, and vaccines against it do not work equally well everywhere. This study looked at blood samples from babies given either the oral ROTARIX vaccine or an experimental injected vaccine, to find immune markers that might predict which babies were better protected from severe illness. Among ROTARIX recipients, higher levels of one antibody type (IgA) after vaccination went along with lower risk, while some markers measured before vaccination were linked to higher risk.
-- **Why it matters**: Knowing which antibody measures predict protection could help judge vaccines and guide strategies, and the authors suggest that antibodies a baby receives from its mother may blunt ROTARIX's effect. This is a association study, so it shows links rather than proof of cause, and the text does not give the sample sizes or effect sizes needed to judge how strong the findings are.
-- **Background needed**: - Rotavirus: a virus that causes severe diarrhea and dehydration, mainly in young children.
-- ROTARIX: an oral live rotavirus vaccine given to infants.
-- P2-VP8 vaccine candidate: an experimental injected vaccine targeting a rotavirus surface protein; this paper refers to a trivalent version.
-- Antibodies: immune proteins that bind to germs. IgA and IgG are classes; IgG3 is one subclass.
-- Neutralization: an antibody blocking a virus from infecting cells. Intracellular and extracellular refer to where the virus is blocked.
-- ADCP (antibody-dependent cellular phagocytosis): immune cells engulfing virus-coated targets, aided by antibodies.
-- Maternally derived antibody: antibodies passed from mother to baby before birth, which may interfere with vaccine responses.
-- Biomarker / correlate: a measurable sign associated with protection; association does not prove cause. · level: research-level
+- **In one sentence**: In a Phase 3 efficacy trial, post-vaccination and baseline anti-rotavirus antibody profiles (IgA, IgG subclasses, neutralization, ADCP, proteome specificity) were tested as correlates of severe rotavirus gastroenteritis risk in ROTARIX and experimental TV P2-VP8 recipients.
+- **In plain words**: Rotavirus causes severe diarrhea in infants, and the oral ROTARIX vaccine does not protect every child equally. This study looked at blood samples from infants given either ROTARIX or an experimental injected vaccine, to find antibody measurements that go along with who later got severe disease. In ROTARIX recipients, higher IgA antibody after vaccination was linked to lower risk, while some antibodies present before vaccination were linked to higher risk.
+- **Why it matters**: Understanding which antibody measures track with protection could help explain why the vaccine works less well in some infants and guide better vaccine strategies. The text suggests the baseline findings fit the idea that antibodies passed from mother to baby may interfere with ROTARIX, but this is a hypothesis the authors cite, not something the text establishes.
+- **Background needed**: Rotavirus is a common virus causing severe diarrhea and vomiting in infants and young children. ROTARIX is a live oral vaccine. Antibodies are immune proteins; IgA and IgG are classes, and IgG3 is one subclass. Neutralization assays test whether antibodies block the virus from infecting cells. ADCP (antibody-dependent cellular phagocytosis) measures whether antibodies help immune cells engulf virus. "Correlate" means a measurable marker associated with outcome, not necessarily its cause. Maternal antibodies are those a mother passes to her baby, which can last for months. The text is only an abstract, so methods, sample sizes and effect sizes are not available here. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -829,15 +825,15 @@ Serum samples obtained from infants pre-and post-immunization with either oral R
 ### [Co-occurrence of COVID-19, influenza, and respiratory syncytial virus in the United States, 2022-2026](https://www.medrxiv.org/content/10.64898/2026.11.30.26369320v1)
 *Chan, L. Y. H.; Morris, S. E.; Couture, A. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.11.30.26369320 v1 · relevance 0.05
 
-- **In one sentence**: Analysis of 2022-2026 US emergency department visits for COVID-19, influenza, and RSV using lagged cross-correlations and Bayesian hierarchical models to separate persistence, geography, shared seasonality, and cross-virus dependence.
-- **In plain words**: This paper looks at how COVID-19, flu, and RSV (a common respiratory virus, especially in young children and older adults) rise and fall in the same winters across the United States. The researchers tracked weekly emergency room visits for each virus from 2022 to 2026, checking which virus tends to peak first and how that differs between states. They found that RSV usually rose earlier than flu and COVID-19, though the order changed in the 2025-2026 season.
-- **Why it matters**: Knowing which virus tends to lead and which follow helps hospitals and public health teams plan staffing and warnings. The authors conclude that virus-to-virus interactions explained little of the pattern, while shared seasonal trends and a virus's own recent history explained most of it; the text does not establish why the timing shifted.
-- **Background needed**: - Emergency department (ED) visit data: weekly counts of visits where a doctor coded COVID-19, flu, or RSV as a diagnosis, collected by the National Syndromic Surveillance Program (NSSP).
-- Winter respiratory season: analysis focused on October to May.
-- Lagged cross-correlation: a measure of how strongly one weekly series matches another shifted by some number of weeks; a positive lag means one series follows the other.
-- Bayesian hierarchical models: statistical models that share information across states and time, with uncertainty expressed through probability.
-- WAIC (widely applicable information criterion): a model-comparison score; the paper splits its improvement into parts using a Shapley-style decomposition.
-- Observational surveillance data: these show timing and association, not cause. · level: research-level
+- **In one sentence**: Analysis of 2022–2026 US emergency department visits for COVID-19, influenza, and RSV, using lagged cross-correlations and Bayesian hierarchical models with Shapley-based decomposition of WAIC to apportion how much each disease's weekly pattern is explained by its own past, shared seasonality, geography, or other viruses.
+- **In plain words**: Three common respiratory viruses often peak in the same winter months, and this paper asks how their timing relates to one another across the United States. Using weekly emergency room visit counts from 2022 to 2026, the authors measured which virus tends to rise first in each season and how this differs between states. Their statistical model suggests that each virus's weekly pattern is mostly explained by its own recent activity and by a shared seasonal rhythm, with little direct effect from the other viruses.
+- **Why it matters**: Knowing whether these viruses drive each other's rise or simply follow a common seasonal cycle affects how hospitals and public health agencies forecast demand. The text does not establish causes, and the conclusion that virus-to-virus interactions contribute little rests on one modelling approach applied to emergency visit data, so it should be read as a measured finding rather than settled.
+- **Background needed**: - Emergency department (ED) visit data: counts of visits with a discharge diagnosis of a given virus, collected through the National Syndromic Surveillance Program (NSSP).
+- Respiratory season: analysis focused on October to May.
+- Lagged cross-correlation: a measure of how well one time series matches another shifted by some number of weeks; a positive lag means one series trails the other.
+- Bayesian hierarchical generalized linear mixed model (GLMM): a statistical model that accounts for nested groups (here, states and weeks) and random variation between them.
+- WAIC (widely applicable information criterion): a score for comparing models, where lower is better in standard use; the paper reports how much each component improves it.
+- Shapley decomposition: a method from game theory that splits a total improvement fairly among contributing factors. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -851,15 +847,15 @@ Background Respiratory virus activity in the United States commonly overlaps, an
 *Nouhi, M.; Bijlmakers, L.; Baltussen, R.* · `health economics` · medRxiv doi:10.64898/2026.12.03.26369477 v1 · relevance 0.04
 
 - **In one sentence**: This paper describes the design and first test of a routine monitoring and evaluation framework, with 36 indicators across five themes, for revisions to Iran's health benefit package, using the 2021 multiple sclerosis service package as the test case.
-- **In plain words**: Governments often decide which health services are covered by public insurance, and then rarely check whether those changes work as intended. This paper reports on a monitoring toolkit built in Iran to track one such change, the 2021 expansion of services for people with multiple sclerosis, a long-term nerve disease. The authors report that the toolkit scored the package at 76% overall, with the weakest area being disease control and the strongest being stakeholder involvement.
-- **Why it matters**: Few countries have a standing system for checking whether changes to covered services achieve their goals, and this paper offers one worked example from a middle-income country. It may matter for efforts to expand health coverage, though the text describes only a single test case and early results, so its broader usefulness is not yet shown.
-- **Background needed**: - A "health benefit package" is the list of services a public health system covers, such as treatments or medicines.
-- "Monitoring and evaluation" (M&E) means regularly measuring whether a program is being carried out and whether it produces results.
-- A "logic model" is a diagram linking resources, activities, outputs, and eventual outcomes, used to plan what to measure.
-- "Performance indicators" are specific measurable signals, such as a count or percentage, used to judge progress.
-- "Universal health coverage" means everyone can get needed health services without financial hardship.
-- Multiple sclerosis is a chronic disease of the brain and spinal cord that affects nerve signaling.
-- The paper's scores are summary percentages from its own framework; the text does not explain how each score was calculated. · level: intermediate
+- **In plain words**: Health benefit packages are the list of services a public health system agrees to cover. This paper reports on a tracking system Iran built to check whether changes to that list are carried out and actually help patients. The team tested it on a 2021 expansion of care for multiple sclerosis, a long-term nerve disease, and reported an overall performance score of 76%.
+- **Why it matters**: Few countries have a standing system for checking whether changes to covered services work as intended, so a working example is useful to health planners. It connects to the push toward universal health coverage, though the paper reports only one service and early results, so its broader lessons remain untested.
+- **Background needed**: - A health benefit package is the defined set of services a public or insurance system pays for.
+- Monitoring and evaluation (M&E) means routinely measuring what is done (inputs, activities, outputs) and whether it changes outcomes.
+- A logic model is a diagram linking resources and activities to intended results.
+- Performance indicators are measurable signs of progress, here scored as percentages.
+- Universal health coverage means everyone can get needed health services without financial hardship.
+- Multiple sclerosis is a chronic disease of the brain and spinal cord that affects nerve signalling.
+- The paper's abstract gives no detail on how each score was calculated or on the indicators themselves. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -870,16 +866,15 @@ Introduction: Monitoring and evaluation (M&E) of health benefit package revision
 ### [Immunization coverage among Indigenous children in Chile: a record linkage approach](https://www.medrxiv.org/content/10.64898/2026.12.02.26369546v1)
 *Flores-Penailillo, C. L.; Maass-Olea, M. J.; Bertoglia-Arredondo, M. P. et al.* · `health policy` · medRxiv doi:10.64898/2026.12.02.26369546 v1 · relevance 0.04
 
-- **In one sentence**: A population-based retrospective cohort of 994,278 Chilean births (2018–2022) reconstructs Indigenous status in the National Immunization Registry via deterministic record linkage and compares first-dose coverage (BCG, hexavalent, MMR), milestone timeliness (WLW marginal Cox model), and macrozone gaps between Indigenous and non-Indigenous children.
-- **In plain words**: Chile's vaccination records rarely say whether a child is Indigenous, so it is hard to tell whether programs reach Indigenous families equally. The authors matched immunization and birth records against other government databases to fill in that missing information, then compared vaccine coverage and timing between the two groups. They found Indigenous children were similar or slightly ahead on the vaccines studied, while measles-mumps-rubella (MMR) coverage fell after 2018 in both groups and the Far North region lagged.
-- **Why it matters**: Recovering Indigenous status raised identification from 1.77% in the registry to 14.34%, which matters for any equity monitoring that depends on those records. The finding that Indigenous children did not lag, contrary to international evidence, and the MMR decline are worth follow-up, though the text does not explain why the pattern differs from other countries.
-- **Background needed**: - Vaccine coverage: the share of children who receive a given vaccine dose.
-- BCG (tuberculosis), hexavalent (six-in-one infant vaccine), MMR (measles, mumps, rubella).
-- Timeliness: whether children receive scheduled doses on time, not just at all.
-- Record linkage: matching records about the same person across different databases; deterministic linkage uses exact matching rules.
-- Cox model: a statistical method for how quickly an event (here, completing a milestone) happens between groups; HR below 1 means slower.
-- Macrozone: a broad geographic region of Chile.
-- Indigenous status here is partly based on maternal descent criteria, as defined by the authors. · level: intermediate
+- **In one sentence**: A population-based retrospective cohort of 994,278 Chilean births (2018–2022) that reconstructs Indigenous status in the National Immunization Registry via deterministic record linkage and compares first-dose BCG, hexavalent and MMR coverage and milestone timeliness (WLW marginal Cox model) between Indigenous and non-Indigenous children.
+- **In plain words**: Chile's vaccination registry rarely records whether a child is Indigenous, so it is hard to tell whether programs reach these children. The authors matched the vaccine records with birth and other government records to fill in that missing information, then compared vaccination rates and timing between Indigenous and non-Indigenous children. They found Indigenous children were vaccinated at similar or higher rates and slightly earlier, while measles-mumps-rubella (MMR) coverage fell after 2018, and the Far North region showed the largest gaps.
+- **Why it matters**: Vaccination equity data for Indigenous groups are often incomplete, and the paper shows how much identification can improve through linkage (from 1.77% to 14.34% of records). The finding that Indigenous children did no worse, contrary to international evidence, and the MMR decline are worth monitoring, though the text does not show why the advantage exists.
+- **Background needed**: - Record linkage: combining separate databases by matching records on shared identifiers; "deterministic" means matching on exact agreement rules rather than probability scores.
+- Indigenous status in Chilean health records is often missing or inconsistent, so it was reconstructed using administrative registries and maternal descent criteria.
+- Vaccines named: BCG (tuberculosis), hexavalent (six-in-one infant combination), MMR (measles, mumps, rubella).
+- "Coverage" means the share of children who received a dose; "timeliness" means how quickly milestones in the schedule were completed.
+- Macrozones are large geographic regions of Chile; Far North is one of them.
+- Cox model: a survival-style statistic; a hazard ratio (HR) below 1 means slower completion. WLW is a method for handling repeated events over time. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -892,16 +887,16 @@ Introduction: Ethnicity-disaggregated data are essential for reducing gaps in he
 ### [Plasma pTau217 predicts cognitive decline in de novo Parkinson's disease](https://www.medrxiv.org/content/10.64898/2026.12.01.26369396v1)
 *Kazemi, E.; Fiorenzato, E.; Antonini, A. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.01.26369396 v1 · relevance 0.13
 
-- **In one sentence**: In 323 newly diagnosed, untreated Parkinson's patients followed for a median of 9 years, higher baseline plasma pTau217 was associated with faster cognitive decline and a higher hazard of cognitive progression, with the link stronger in amyloid-positive participants.
-- **In plain words**: This study asks whether a blood test measuring a protein called tau (specifically a form called pTau217) can warn early on which people with Parkinson's disease will later have thinking and memory problems. Researchers followed 323 people who had just been diagnosed and had not yet started medication, for about nine years. People with higher levels at the start tended to lose thinking ability faster and were about twice as likely to show cognitive progression, though the blood level did not predict initial test scores.
-- **Why it matters**: If confirmed, a simple blood marker could help doctors identify early which Parkinson's patients are at higher risk of cognitive decline, which matters for planning and for selecting people for future trials. The text is an observational cohort analysis and does not show that the marker itself causes decline or that it works as a clinical tool in other settings.
-- **Background needed**: - Parkinson's disease is mainly known for movement problems, but many patients later develop thinking and memory difficulties.
-- Tau is a protein in brain cells; abnormal, phosphorylated forms are linked to Alzheimer's-type brain changes. pTau217 is a specific form measurable in blood.
-- Amyloid is another protein linked to Alzheimer's; "amyloid-positive" means a brain-amyloid marker was abnormal.
-- MoCA (Montreal Cognitive Assessment) is a brief screening test of thinking, scored out of 30; here, a score of 21 or below defined progression.
-- Hazard ratio (HR) of 2.02 means roughly double the rate of an event at each standard-deviation increase in the marker.
-- Linear mixed-effects models track change over repeated visits; Cox models estimate time-to-event risk.
-- Hippocampal volume is a brain MRI measure of the memory-related hippocampus. · level: research-level
+- **In one sentence**: In 323 untreated, newly diagnosed Parkinson's patients followed for a median of 9 years, higher baseline plasma pTau217 was associated with faster MoCA cognitive decline and roughly twice the hazard of cognitive progression, with the association stronger in amyloid-positive participants.
+- **In plain words**: This study asks whether a blood test for a protein linked to brain changes can flag which people with newly diagnosed Parkinson's disease are likely to lose thinking and memory skills later. Researchers followed 323 people who had not yet started treatment for about nine years and measured a protein called pTau217 in their blood at the start. People with higher levels tended to see faster declines on a standard cognitive screening test and were more likely to develop cognitive progression.
+- **Why it matters**: A simple blood test that predicts later thinking problems could help doctors identify early risk and plan monitoring or enrolment in trials. The authors say only that the findings support further evaluation, and the text does not show that the test is ready for clinical use.
+- **Background needed**: - Parkinson's disease is best known for movement problems, but many patients later develop cognitive decline (thinking and memory problems).
+- pTau217 is a form of the tau protein; tau clumps are a feature of Alzheimer's-type brain changes, and blood levels are being studied as a marker of them.
+- Amyloid is another protein linked to Alzheimer's; "amyloid-positive" means a biomarker test showed it was present.
+- MoCA (Montreal Cognitive Assessment) is a short screening test scored out of 30; here a score of 21 or lower counted toward progression.
+- Hazard ratio (HR) of 2.02 means the rate of progression events was about twice as high per standard deviation increase in pTau217.
+- Linear mixed-effects models track repeated measurements over time; Cox models estimate time-to-event risk.
+- "De novo" means newly diagnosed, and "untreated" means no Parkinson's medication at baseline. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -912,17 +907,17 @@ Background: Plasma phosphorylated tau 217 (pTau217) is a potential prognostic bi
 ### [Automated kinematic scoring of tool-use pantomime gestures in limb apraxia](https://www.medrxiv.org/content/10.64898/2026.12.01.26369437v1)
 *Mulla, D. M.; Buxbaum, L. J.; Wong, A. L. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.01.26369437 v1 · relevance 0.12
 
-- **In one sentence**: A machine learning model trained on 3D hand and arm motion from sensors during tool pantomime predicted manually coded praxis scores and separated stroke patients with and without apraxia in a small held-out test sample (n = 12).
-- **In plain words**: After a stroke on the left side of the brain, some people struggle to use everyday tools, a condition called limb apraxia. Clinicians often test this by asking patients to mime using a tool without holding it, and then have trained raters score the video, which is slow. This study attached motion sensors to patients' arms and hands, recorded them miming 39 tools, and trained a computer model to reproduce the human scores from the movement data.
-- **Why it matters**: Automating scoring could make apraxia assessment faster and more objective than manual video coding, which the authors describe as too labor-intensive for routine care. The work is a validation study in a small sample, so its clinical usefulness remains to be shown in larger and more varied groups.
-- **Background needed**: - Limb apraxia: a disorder of planning and performing skilled movements, not explained by weakness or confusion alone, common after left-hemisphere stroke.
-- Tool pantomime: miming how to use an object (for example, a hammer) with an empty hand; used as a clinical test.
-- Kinematics: the measured geometry of movement over time (positions, speeds, paths).
-- Electromagnetic sensors: small trackers that record 3D position of body parts.
-- Ridge model: a regression method that handles many correlated input measures by shrinking their weights.
-- Cross-validation and held-out test: ways of checking a model on data it was not fitted to.
-- r, MAE, AUC: correlation with human scores, average error, and ability to tell two groups apart (1.0 is perfect, 0.5 is chance).
-- Sample: 43 stroke patients (17 with apraxia) and 10 healthy controls; training n = 41, test n = 12. · level: research-level
+- **In one sentence**: A machine learning model trained on 3D upper-limb motion-sensor data predicts manually coded tool-pantomime praxis scores and flags apraxia in left-hemisphere stroke patients, with a small held-out test sample (n = 12).
+- **In plain words**: After a stroke on the left side of the brain, some people lose the ability to use everyday tools skillfully, a condition called apraxia. Doctors usually test this by asking patients to mime using a tool without holding it, and then trained raters score videos of the movement, which is slow and coarse. This study attached motion sensors to the arm and hand, recorded 43 stroke patients and 10 healthy people miming 39 tools, and trained a model to predict the human-given scores from the movement data.
+- **Why it matters**: Objective, automatic scoring could make apraxia testing faster and more consistent in routine care. The text reports good agreement with manual scores in both training and a small test group, but the test group had only 12 people (3 with apraxia), so the results need confirmation in larger samples.
+- **Background needed**: - Apraxia: a disorder of skilled movement (not weakness) that often follows left-hemisphere stroke.
+- Tool pantomime: miming how to use an object (e.g., a hammer) without holding it; a standard bedside-style test.
+- Electromagnetic sensors: small trackers that record the 3D position of body parts over time.
+- Kinematic features: measures of how movement unfolds (speed, path, timing), here scaled so they do not depend on body size.
+- Ridge model: a regression method that predicts a score from many correlated inputs while limiting overfitting.
+- Cross-validation: testing a model on data held out from its training, to estimate how well it generalizes.
+- AUC: a 0 to 1 measure of how well a test separates two groups (1 is perfect, 0.5 is chance).
+- Manual scores were given by trained human coders; the model's predictions are compared against them. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -939,16 +934,16 @@ Nothing notable this time.
 ### [Exploring semantic alignment and faithfulness of small language models in retrieval-augmented generation for patient-informed hearing health questions in Brazilian Portuguese](https://www.medrxiv.org/content/10.64898/2026.12.02.26369313v1)
 *Corrale de Matos, H. G.; Pereira, L. D. C.; Alvarenga, K. d. F. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.02.26369313 v1 · relevance 0.06
 
-- **In one sentence**: An exploratory paired study testing whether retrieval-augmented generation (adding Wikipedia or Wikidata text to a small language model's prompt) improves semantic alignment, contextual faithfulness, and human-rated validity of hearing-health answers in Brazilian Portuguese.
-- **In plain words**: Researchers asked whether a small, computationally light AI chatbot can give reliable hearing-health answers in Brazilian Portuguese if it is first given reference text from Wikipedia or Wikidata. They wrote 60 patient-inspired questions and compared answers with and without that added material. The results were mixed: no clear overall benefit from retrieval, and the value depended on which source was used and what was measured.
-- **Why it matters**: Small models that can run on modest hardware could make health information more accessible, but the text suggests retrieval does not automatically make answers better. The paper's point that different measures can give different answers is useful for anyone evaluating health chatbots; its scope is a small, exploratory study, so the findings are not general proof.
-- **Background needed**: - Small language model (SLM): an AI text generator smaller than the large commercial systems, so it can run on less powerful computers.
-- Retrieval-augmented generation (RAG): the system first looks up relevant documents and includes them when writing an answer, rather than relying only on what it learned in training.
-- Wikipedia and Wikidata: two public knowledge sources; Wikidata is a structured database of facts, Wikipedia is written articles.
-- Semantic alignment: how well the answer's meaning matches the question and the expected answer.
-- Faithfulness: whether the answer sticks to the retrieved text rather than adding unsupported claims.
-- Bayesian paired comparison: a statistical method comparing the same questions under two conditions and estimating how likely one is better.
-- Brazilian Portuguese: the language used for all questions and answers. · level: research-level
+- **In one sentence**: An exploratory paired study testing whether retrieval-augmented generation (drawing on Wikipedia and/or Wikidata) improves a small open language model's answers to patient-informed hearing-health questions in Brazilian Portuguese, across semantic alignment, faithfulness, retrieval, and human ratings.
+- **In plain words**: Small AI language models can answer health questions on a laptop-sized budget, but their answers may be vague or unsupported. This study asked whether letting the model look up information first (from Wikipedia, Wikidata, or both) makes its answers about hearing loss better, using 60 questions in Brazilian Portuguese written by an audiologist. The results were mixed: no single setup won on every measure, and the benefit depended on which source was used and what was being judged.
+- **Why it matters**: Hearing-health information is often hard for patients to find in their own language, and cheaper local models could matter where cloud tools are costly or unavailable. The paper is useful mainly as a sign that evaluation should combine several kinds of measures, since one metric can point in a different direction from another; its small, single-model scope limits how far the findings reach.
+- **Background needed**: - Language model: an AI system that generates text from a prompt.
+- Small language model (SLM): a smaller, cheaper-to-run version of such a model.
+- Retrieval-augmented generation (RAG): the model first searches a set of documents and uses them when writing its answer.
+- Wikipedia and Wikidata: open encyclopedia text and open structured facts, respectively.
+- Faithfulness: whether the answer sticks to the retrieved source rather than adding unsupported claims.
+- Bayesian comparison: a statistical method that estimates how likely one condition is better than another, rather than giving a simple yes/no test.
+- Masked human rating: people judged answers without knowing which setup produced them. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -959,10 +954,15 @@ Small language models (SLMs) may offer a computationally accessible approach to 
 ### [Whose Voice Is the History? Ambient AI Scribes and the Framing of Emergency Department Histories](https://www.medrxiv.org/content/10.64898/2026.11.30.26369324v1)
 *Preiksaitis, C. M.; Schoeffler, A.; Morey, J. et al.* · `health informatics` · medRxiv doi:10.64898/2026.11.30.26369324 v1 · relevance 0.03
 
-- **In one sentence**: A retrospective Stanford emergency department study finds that ambient AI scribes shifted how patient histories of present illness are worded, mainly replacing "denies" with "reports no" and experience/attribution framing, with partial replication at Mayo Clinic using other scribes.
-- **In plain words**: Doctors increasingly use AI tools that listen to visits and draft the clinical note. This study looked at over 100,000 emergency room patient histories at Stanford and found that notes written with the AI's help more often said things like "patient reports no fever" and less often said "patient denies fever." A check at Mayo Clinic, which uses different AI scribes, found some of the same shifts but not the "reports no" wording.
-- **Why it matters**: Wording in a medical record shapes how later clinicians read a patient's account, so a systematic change in phrasing from AI drafts matters for documentation quality and oversight. The text does not show downstream effects on patient care, so that link remains untested here.
-- **Background needed**: A "history of present illness" is the part of a medical note describing the patient's current complaint in their own account. "Ambient AI scribes" are tools that record a clinical conversation and automatically draft the note. "Denies" versus "reports no" are two ways of recording a negative finding (for example, no chest pain). "Fixed-effects models" are statistical methods that compare the same clinician with and without AI use, to reduce individual differences. A "retrospective study" analyzes existing records rather than running a trial. · level: intermediate
+- **In one sentence**: A retrospective study at Stanford's emergency department, with a replication at Mayo Clinic, finds that ambient AI scribes shift the wording of patient history notes, especially how negative findings are phrased, and that clinicians tend to keep the AI's wording in signed notes.
+- **In plain words**: Some hospitals now use AI tools that listen to doctor-patient visits and draft the medical note. This study checked whether those drafts change how the patient's story is written down. It found that AI-assisted notes often used different phrasing for symptoms the patient did not have, and that doctors usually left that phrasing in the final note.
+- **Why it matters**: Medical notes shape later care, billing and legal records, so small wording changes can matter. The paper also suggests that clinicians may not catch changes made by the software, though the text does not show how much this affects patient outcomes.
+- **Background needed**: - Ambient AI scribe: software that records a clinical visit and drafts the clinical note automatically.
+- History of present illness (HPI): the part of an emergency note describing the patient's current complaint in their own account.
+- Negation phrasing: how a note records a symptom the patient does not have, such as "reports no chest pain" versus "denies chest pain."
+- Clinician fixed-effects model: a statistical method that compares notes within the same doctor, so differences between doctors do not drive the results.
+- Adjusted difference in percentage points: how much the share of notes using a phrase changed, after statistical adjustment.
+- Retrospective study: an analysis of records that already exist, rather than a trial that assigns interventions. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
