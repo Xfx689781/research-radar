@@ -1,7 +1,54 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04500",
+   "title": "Gravitational ringdown of slowly rotating black holes in matter halos: Fluid response, redshift and parity splitting",
+   "url": "https://arxiv.org/abs/2612.04500",
+   "authors": [
+    "Kyriakos Destounis"
+   ],
+   "label": "arXiv:2612.04500v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Perturbative calculation of how a slowly rotating black hole embedded in a Hernquist or Dehnen dark matter halo shifts and splits the two quadrupole ringdown modes that are degenerate in vacuum Kerr spacetime, including fluid response and redshift effects.",
+    "plain": "When a black hole settles down after being disturbed, it rings like a bell at specific frequencies. In empty space, two distinct vibration patterns ring at exactly the same pitch and fade at the same rate. This paper asks what happens when the black hole sits inside a cloud of dark matter, and the authors compute how the surrounding matter changes those two patterns. They find the two patterns separate slightly, and that the size of the separation depends on the black hole's spin and on how the surrounding matter responds.",
+    "why": "If the surrounding matter shifts the two modes differently, the gap between them could in principle carry information about the matter near a black hole, which is a possible route for future gravitational-wave observations. The text does not show that such signals are detectable, so that connection remains speculative.",
+    "background": "- Ringdown: the decaying gravitational-wave signal emitted as a black hole settles after a merger or perturbation.\n- Quasinormal modes: characteristic frequencies and damping rates of that ringing; each is set by a complex number, with the real part giving pitch and the imaginary part the decay rate.\n- Kerr black hole: a rotating black hole in vacuum, described by general relativity.\n- Degeneracy: two distinct modes sharing the same frequency and damping; here it holds in vacuum Kerr.\n- Dark matter halo: a diffuse, extended mass distribution around a galaxy; Hernquist and Dehnen are standard model density profiles, with Hernquist having a central cusp and Dehnen a core.\n- Perturbation theory in spin: the calculation treats the black hole's rotation as a small correction, expanded to fourth order.\n- Fluid response and sound speed: how the halo matter moves and pushes back when disturbed; the sound speed sets how quickly that pressure signal travels.\n- Parity: the two modes are distinguished by whether their pattern is \"polar\" or \"axial\" under reflection.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two families of gravitational ringdown modes have identical oscillation frequencies and damping rates in vacuum Kerr. We follow the corresponding fundamental quadrupole modes for slowly rotating black holes in two dark matter halos, a Hernquist cusp and a Dehnen core. We perturb the metric and halo together through fourth order in spin. The redshift of the spherical halo predicts the shift shared by both modes when it rescales both the Kerr frequency and the spin. A smaller difference between the modes survives. For compact halos ten times the black hole mass, increasing the spin from zero to $0.25$ widens the splitting in Hernquist and narrows it in cored Dehnen. Lowering the radial sound speed at fixed geometry changes mainly the polar-led mode in both halos. The separation between two modes that coincide in vacuum thus carries information about how the surrounding matter responds to a gravitational perturbation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04898",
+   "title": "Relativistic electron acceleration at the bow shock of Jupiter and beyond",
+   "url": "https://arxiv.org/abs/2612.04898",
+   "authors": [
+    "Savvas Raptis",
+    "Drew L. Turner",
+    "Damiano Caprioli",
+    "Jamey R. Szalay",
+    "George Clark",
+    "Colby C. Haggerty"
+   ],
+   "label": "arXiv:2612.04898v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Using Juno spacecraft data, the authors report relativistic electron acceleration upstream of Jupiter's bow shock linked to a large foreshock transient, and propose an empirical scaling law for the Hillas limit that links a transient's observable size to maximum particle energy.",
+    "plain": "Shock fronts, where fast flows of charged gas slam into a surrounding medium, are thought to be major sites where cosmic rays get their energy. This paper looks at Jupiter's bow shock, the boundary where the solar wind meets Jupiter's magnetic field, and reports spacecraft measurements of electrons accelerated to at least 1 million electron volts just ahead of it. The authors then use a simple size-to-energy relation to estimate maximum particle energies for other environments, from planetary shocks to jets and supernova remnants.",
+    "why": "The work tries to tie a directly observed acceleration event to a predictive rule for how energetic particles can get at many astrophysical shocks, which are otherwise hard to observe directly. Its reach beyond the Solar System rests on extrapolating one planetary case with a scaling law, so the cosmic-scale estimates should be read as model predictions rather than confirmed results.",
+    "background": "- Collisionless shock: a shock wave in a very thin plasma (ionized gas) where particles interact through electromagnetic fields rather than collisions.\n- Bow shock: the curved shock formed where the solar wind meets a planet's magnetosphere.\n- Foreshock: the region upstream of a shock, where particles reflected or accelerated by the shock can travel ahead of it.\n- Diffusive shock acceleration: the leading theory in which particles gain energy by repeatedly crossing a shock front.\n- Hillas criterion: a rough rule that a particle's maximum energy is limited by the size of the accelerating region and the strength of its magnetic field.\n- Cosmic rays: high-energy particles from space; electron volt (eV) is a unit of energy, with MeV and GeV/TeV being millions, billions and trillions of eV.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Collisionless shocks are ubiquitous in space plasmas throughout the Universe and are widely believed to be primary sites of cosmic ray acceleration. The prevailing mechanism, diffusive shock acceleration, requires particles to repeatedly cross the shock front, gaining energy with each crossing. The maximum achievable energy is fundamentally constrained by the Hillas criterion, which relates the accelerator's physical scale to the maximum particle energy. However, the scarcity of direct observational constraints for acceleration sites limits our ability to predict maximum particle energies across most astrophysical systems. Using data from NASA's Juno spacecraft, we show the first direct evidence of relativistic electron acceleration ($\\geq 1$ MeV) upstream of Jupiter's bow shock, powered by a large-scale foreshock transient. Leveraging these and complementary Solar System observations, we propose a universal scaling law for the Hillas limit that empirically connects a transient's observable size to maximum particle energy. Applying this scaling to various environments, from planetary bow shocks to protostellar jets and supernova remnants, yields a simple model of maximum obtainable particle energies ranging from MeV scales up to $\\sim$10s of GeV, and $\\sim$10s of TeV, respectively, providing an observationally-grounded method for constraining maximum cosmic ray energies at astrophysical shocks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04749",
    "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
@@ -17,12 +64,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A proposed model in which fast radio bursts (FRBs) come from a \"QCD magnetar,\" a neutron star whose core has turned into a ferromagnetic quark phase long after birth, tested against CHIME/FRB Catalog 2 energies and widths and FAST bursts from FRB 20240114A.",
-    "plain": "Fast radio bursts are millisecond flashes of radio waves from distant galaxies, and their origin is still debated. This paper proposes that some of them come from old neutron stars whose cores later change into a magnetized form of quark matter, which releases magnetic bubbles that surface at the star's pole and ring together to produce the burst. The authors say that, with five adjustable parameters, the model reproduces the energies and brightest fluences in CHIME's catalog and the burst durations of one repeating source within about a factor of three.",
-    "why": "The model tries to explain three puzzling features at once: repeaters with no detectable spin period, bursts with a energy ceiling, and sources far from star formation. Whether it is right depends on the fit to data and on the untested predictions the authors list (such as bursts without bright X-rays, and spin periods of 0.4 to 2 s), so it should be read as a proposal to be checked, not an established result.",
+    "ai": true,
     "background": "- Fast radio bursts (FRBs): brief, very bright radio flashes from outside our galaxy; some repeat.\n- Neutron star: the collapsed core of a massive star, extremely dense and strongly magnetized.\n- Magnetar: a neutron star with an exceptionally strong magnetic field, around 10^14 to 10^15 gauss in ordinary models; this paper invokes about 10^17 G in the core.\n- Quark matter: matter in which quarks, the particles inside protons and neutrons, are no longer bound into separate hadrons; a hybrid star has a quark core inside a normal neutron-star shell.\n- Erg: a unit of energy; 10^42 erg is roughly the energy scale of a very large solar flare over short times.\n- Fluence: the total energy received per unit area from a burst; CHIME is a Canadian radio telescope and FAST is a large Chinese radio dish.\n- Polar cap: the small region around a magnetic pole where radio emission is thought to be launched.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A proposed model in which fast radio bursts (FRBs) come from a \"QCD magnetar,\" a neutron star whose core has turned into a ferromagnetic quark phase long after birth, tested against CHIME/FRB Catalog 2 energies and widths and FAST bursts from FRB 20240114A.",
+    "plain": "Fast radio bursts are millisecond flashes of radio waves from distant galaxies, and their origin is still debated. This paper proposes that some of them come from old neutron stars whose cores later change into a magnetized form of quark matter, which releases magnetic bubbles that surface at the star's pole and ring together to produce the burst. The authors say that, with five adjustable parameters, the model reproduces the energies and brightest fluences in CHIME's catalog and the burst durations of one repeating source within about a factor of three.",
+    "why": "The model tries to explain three puzzling features at once: repeaters with no detectable spin period, bursts with a energy ceiling, and sources far from star formation. Whether it is right depends on the fit to data and on the untested predictions the authors list (such as bursts without bright X-rays, and spin periods of 0.4 to 2 s), so it should be read as a proposal to be checked, not an established result."
    },
    "abstract": "The most active repeating fast radio bursts (FRBs) show no spin period, burst energies rarely exceed 10^42 erg, and some sources lie far from star formation. We trace all three to a QCD magnetar: the hybrid star left when a massive neutron star's core converts to quark matter, up to tens of millions of years after birth. Classical magnetars get their field when the neutron star forms, in a supernova or a merger; here an isolated neutron star gains one long after its birth, when its core converts to a ferromagnetic quark phase. That core has a ~10^17 G field and holds ~10^49 erg, shed as magnetic bubbles. These surface in the polar cap with radii near 15 cm, and a group ringing together yields the FRB. Bubble size sets the frequency and bubble number the energy, so energies have a ceiling, a few times 10^41 erg near 1 GHz, at all durations. In some stars internal dissipation aligns magnetic and spin axes, and an observer on that axis sees bursts at every rotational phase, with no spin period in arrival times or, mostly, position angles. With five parameters the model reproduces the energies and brightest fluences of CHIME/FRB Catalog 2, and its median width within 30%. If the bubbles that surface together ring in step, like an antenna array, distances match, 5.6% of sources repeat (2.3% observed), and durations fit 11,553 FAST bursts of FRB 20240114A within a factor of three. A discharge cycle of the core surface can give FRB 20180916B's windows. Once the crust seals the polar cap, the star is an X-ray-bright magnetar like SGR 1935+2154 (FRB 200428). We predict bursts without bright X-rays, spin periods of 0.4-2 s in ordinary repeaters, and windows that open first at high frequency.",
    "source": "arxiv"
@@ -39,12 +86,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Analysis of where radio pulsars with detected high-energy (gamma-ray) emission sit on the period–period-derivative diagram relative to the gamma-ray pulsar death line, and whether dipole spin-down or additional ohmic losses explain their slowdown.",
-    "plain": "Pulsars are spinning neutron stars that sweep out beams of radio waves and, in some cases, high-energy radiation. This paper looks at a sample of such pulsars on a standard chart that plots how fast each one spins against how quickly it is slowing down. Most of them sit in the region the simplest theory predicts, except seven that behave unusually.",
-    "why": "The chart position of a pulsar is a rough guide to its age and its energy loss, so checking which objects fall outside the expected region tests the basic models of how these stars emit. The text suggests that the slowdown of very fast (millisecond) and very slow pulsars may need extra energy-loss processes beyond the standard model, but the abstract gives no full details of how strong this conclusion is.",
+    "ai": true,
     "background": "- Pulsar: a rapidly rotating neutron star, the collapsed core of a massive star, that emits beams of radiation.\n- Period P: time for one rotation. Period derivative (P-dot): how much the period lengthens each second, a measure of slowdown.\n- P-dot–P diagram: a chart of these two quantities used to compare pulsars and estimate their ages and magnetic fields.\n- Death line: the boundary on the chart below which a pulsar is assumed to be too weak to produce gamma rays.\n- Magnetic dipole radiation model: the standard picture in which a spinning magnetized star loses energy as a rotating magnetic dipole emitting electromagnetic waves.\n- Ohmic losses: energy lost as electric currents flow through a resistive plasma in the magnetosphere, the region of charged particles around the star.\n- Millisecond pulsars: pulsars spinning very fast, with periods of a few milliseconds.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Analysis of where radio pulsars with detected high-energy (gamma-ray) emission sit on the period–period-derivative diagram relative to the gamma-ray pulsar death line, and whether dipole spin-down or additional ohmic losses explain their slowdown.",
+    "plain": "Pulsars are spinning neutron stars that sweep out beams of radio waves and, in some cases, high-energy radiation. This paper looks at a sample of such pulsars on a standard chart that plots how fast each one spins against how quickly it is slowing down. Most of them sit in the region the simplest theory predicts, except seven that behave unusually.",
+    "why": "The chart position of a pulsar is a rough guide to its age and its energy loss, so checking which objects fall outside the expected region tests the basic models of how these stars emit. The text suggests that the slowdown of very fast (millisecond) and very slow pulsars may need extra energy-loss processes beyond the standard model, but the abstract gives no full details of how strong this conclusion is."
    },
    "abstract": "The positions of radio pulsars with detected high-energy emission in the $\\dot{P}$--$P$ diagram have been analyzed. With the exception of seven objects exhibiting presumably anomalous evolutionary behavior, all pulsars in the sample lie above the death line calculated for gamma-ray pulsars. It is shown that the rotational spin-down of pulsars with periods $30\\,\\mathrm{ms} < P < 100\\,\\mathrm{ms}$ can be described within the conventional magnetic dipole radiation model. To explain the spin-down of millisecond and long-period pulsars, ohmic losses associated with electromagnetic fields and currents in the neutron star magnetosphere must be taken into account.",
    "source": "arxiv"

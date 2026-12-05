@@ -1,7 +1,57 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770617",
+   "title": "Arousal-associated astrocytic signaling regulates entorhinal coding and spatial learning",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770617v1",
+   "authors": [
+    "Zhang, K.",
+    "Ma, Y.",
+    "Nguyen, M.-Q.",
+    "Malone, T.",
+    "Gu, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770617 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "In mouse medial entorhinal cortex, astrocytic calcium activity tracks arousal rather than spatial information, and disrupting it impairs neuronal speed coding, experience-dependent refinement of spatial representations, and spatial learning.",
+    "plain": "Star-shaped support cells in the brain, called astrocytes, were studied in a region that helps animals keep track of where they are. The authors found that these cells' electrical-style chemical signals (calcium activity) rise and fall with how alert the animal is, not with where it is or what it has experienced. When they blocked this astrocyte signaling, the animals' brain cells were worse at adjusting to running speed, sharpening their spatial maps with experience, and learning spatial tasks.",
+    "why": "It suggests that non-neuron cells may help set how the brain's navigation circuits respond to arousal, a link that is not usually part of models of spatial memory. The text does not show how far these findings extend beyond this brain region or to other species, so that remains open.",
+    "background": "- Astrocytes: non-neuronal brain cells that surround and support neurons; they can sense and modulate neural activity.\n- Calcium signaling: changes in calcium levels inside cells, used here as a readout of astrocyte activity.\n- Medial entorhinal cortex (MEC): a brain region that feeds spatial information into the hippocampus; it contains grid cells that map position.\n- Arousal: general state of alertness or activation, often tied to movement and running.\n- Speed modulation: how neuron firing changes with the animal's running speed.\n- Representation refinement: how neural maps of an environment become more precise with repeated exposure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Astrocytes actively regulate neural circuits, yet their role in the medial entorhinal cortex (MEC), a key region supporting spatial memory, remains unclear. We show that MEC astrocytic calcium activity is coupled to arousal rather than spatial information or experience, while local excitatory activity shapes its temporal dynamics. Disrupting astrocytic calcium signaling impairs neuronal speed modulation, experience-dependent representation refinement, and spatial learning, implicating arousal-associated astrocytic signaling in regulating MEC circuit function.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770354",
+   "title": "Advancing neuroprosthetic speech decoding from electrocorticographic recordings",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770354v1",
+   "authors": [
+    "Morozova, E.",
+    "Li, Z.",
+    "Kumar, A.",
+    "Moses, D.",
+    "Chang, E. F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770354 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Offline study showing that an improved ECoG-based speech decoder (wider frequency range, conformer layers, and LLM-based sentence selection) reduces word error rate about five-fold versus the prior study on one clinical-trial participant with brainstem stroke.",
+    "plain": "This paper is about devices that read brain signals to help people who cannot speak or move communicate. The researchers reanalyzed recordings from one paralyzed volunteer and changed how the signals were processed and decoded into text. The result was a median word error rate of 5.0% over a vocabulary of more than 1,000 words, at about 82 words per minute, which the authors say is far better than earlier work with the same kind of recordings.",
+    "why": "It suggests that more information about speech may be present in brain-surface recordings than earlier methods extracted, which bears on whether this recording approach is clinically viable. The evidence is limited to offline analysis of a single participant's previously recorded data, so it does not yet show how the system performs in real-time use or in other people.",
+    "background": "- ECoG (electrocorticography): electrodes placed on the surface of the brain, under the skull, recording electrical activity.\n- Speech neuroprosthesis: a brain-computer interface that turns neural activity into speech or text.\n- High-gamma band: a range of fast brain-signal oscillations (here 70-150 Hz); the paper extends analysis up to 300 Hz.\n- Word error rate: the share of words decoded incorrectly; lower is better.\n- Phonemes: the basic speech sounds that words are built from.\n- Conformer layers: a neural-network component that combines local and long-range patterns in sequential data.\n- Large language model (LLM): a text-prediction model used here to pick the most likely sentence from candidate decodings.\n- Offline analysis: results computed on saved data, not live with the participant.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Speech neuroprostheses have the potential to restore naturalistic communication for individuals living with severe disabilities by decoding brain activity into speech or text. Despite the use of electrocorticographic (ECoG) recordings for initial proof-of-concept demonstrations, the upper bound on speech-neuroprosthetic performance attainable with ECoG signals has remained relatively underexplored. Here, we describe an improved framework for decoding text from ECoG signals at significantly higher performance levels than prior approaches, using previously recorded data from a clinical-trial participant with severe limb and vocal paralysis due to brainstem stroke. We show that performance improvements are attributed to three key modifications to the decoding framework: 1) extending beyond canonical high-gamma range (70-150 Hz) during feature preprocessing to include spectral content up to 300 Hz, 2) using conformer layers to jointly capture local and long-range temporal patterns in the data, and 3) fine-tuning a large language model (LLM) to determine the most likely sentence given the decoded greedy phoneme sequence and decoded sentence candidates from an ensemble of conformer-based decoders. In offline analyses with the new framework, we achieve a median word error rate of 5.0% (a five-fold reduction in error relative to the prior study), with an average decoding rate of 82 words per minute and a vocabulary of over 1000 words. Notably, these improvements were entirely algorithmic and did not arise from the inclusion of any new data. Overall, this work demonstrates that improved feature engineering and modern machine learning approaches can unlock additional information present in ECoG signals, suggesting that the upper bound of speech decoding from ECoG has not yet been observed and further illustrating the clinical viability of ECoG for high-performance speech-neuroprosthetic applications.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.27.769766",
    "title": "Novelty Reveals Functionally Distinct Hippocampal Inhibitory Populations",
@@ -15,12 +65,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Two-photon imaging of hippocampal PV+ interneurons in mice moving from a familiar to a novel virtual track finds that their novelty responses split into highly suppressed and less suppressed groups, with the highly suppressed cells already forming a correlated subnetwork in the familiar environment.",
-    "plain": "The brain has to learn new places while keeping old memories intact, and this study looks at a type of inhibitory brain cell in the hippocampus, a region involved in memory and navigation. When mice were moved from a familiar virtual track to a new one, these cells on average became less active, but the amount varied a lot from cell to cell. The researchers found two groups, and the cells that were strongly suppressed had already been firing together in the familiar setting.",
-    "why": "It suggests the brain may split a single inhibitory cell type into separate groups with different jobs during learning, with one group possibly easing the brakes on main neurons to allow new learning. This is a proposal from the authors' data, and how directly it explains plasticity versus stability is not shown in the text.",
+    "ai": true,
     "background": "- Hippocampus: a brain region important for forming and recalling spatial memories.\n- Pyramidal neurons: the main excitatory cells that carry most of the hippocampus's output.\n- Interneurons: inhibitory cells that dampen activity in other neurons; parvalbumin-expressing (PV+) interneurons provide strong inhibition close to the cell body.\n- Two-photon calcium imaging: a microscope method that tracks activity of many individual cells in living animals by their fluorescence.\n- Place cells and track position: neurons that respond to where an animal is in its environment; the \"track end\" and \"backward shifting\" refer to how these tuning fields are positioned along the track.\n- Plasticity vs. stability: the trade-off between changing to learn new information and keeping existing knowledge stable.\n- Correlation: how similarly two cells' activity rises and falls over time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Two-photon imaging of hippocampal PV+ interneurons in mice moving from a familiar to a novel virtual track finds that their novelty responses split into highly suppressed and less suppressed groups, with the highly suppressed cells already forming a correlated subnetwork in the familiar environment.",
+    "plain": "The brain has to learn new places while keeping old memories intact, and this study looks at a type of inhibitory brain cell in the hippocampus, a region involved in memory and navigation. When mice were moved from a familiar virtual track to a new one, these cells on average became less active, but the amount varied a lot from cell to cell. The researchers found two groups, and the cells that were strongly suppressed had already been firing together in the familiar setting.",
+    "why": "It suggests the brain may split a single inhibitory cell type into separate groups with different jobs during learning, with one group possibly easing the brakes on main neurons to allow new learning. This is a proposal from the authors' data, and how directly it explains plasticity versus stability is not shown in the text."
    },
    "abstract": "Systems that integrate new information with existing knowledge must balance plasticity and stability. One solution may be segregated circuits specialized for either stability or plasticity. To probe circuit structure during learning, we imaged neuronal activity as mice moved from a familiar virtual environment to a new one, focusing on parvalbumin-expressing (PV+) interneurons, which provide powerful somatic inhibition. Average PV+ activity decreased on first exposure to the new environment, but modulation varied widely across cells. We split the population into \"highly suppressed\" and \"less suppressed\" cells. Strikingly, cells that would become highly suppressed were already strongly correlated with each other in the familiar environment, forming a shared subnetwork. Both classes were similarly distributed across hippocampal layers, suggesting they do not align with classic PV+ subclasses. Their coding properties differed: highly suppressed neurons were biased toward the track end in the familiar environment, whereas less suppressed neurons showed backward shifting, like some pyramidal neurons. Familiar environment properties predicted cell class and, in highly suppressed cells, the magnitude of suppression. These results reveal two functional PV+ networks, suggesting complementary roles in novelty where strong suppression of one may disinhibit pyramidal neurons to promote plasticity, while intact activity in the other may maintain stability.",
    "source": "biorxiv"
@@ -42,12 +92,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A knock-in mouse with a Pro217Phe mutation in ARC's peptide-binding pocket shows that disrupting ARC's protein interactions leaves basal synaptic transmission and classic LTP/LTD intact while impairing long-term contextual fear memory, learning-induced CA3-CA1 strengthening, and hippocampal metaplasticity.",
-    "plain": "Neurons use a protein called ARC to help store memories, and this study asked whether ARC's ability to physically bind partner proteins matters, or only how much ARC is present. The researchers engineered mice with a single amino acid change that blocks one of ARC's binding pockets. The mutant mice had more ARC protein but lost its interactions with key synaptic proteins, and they showed weaker long-term fear memory while learning, short-term memory, movement, and anxiety-like behavior looked normal.",
-    "why": "It suggests that ARC's job in memory depends on forming working protein complexes, not simply on how much ARC is made, and that learning-related plasticity can be separated from the standard lab measures of LTP and LTD. This may matter for understanding memory disorders where ARC is involved, but the text alone does not establish any clinical link.",
+    "ai": true,
     "background": "- ARC (activity-regulated cytoskeleton-associated protein) is a gene product made quickly when neurons are active, and it helps adjust the strength of connections between neurons.\n- Synaptic plasticity: changes in how strongly neurons connect; LTP (long-term potentiation) strengthens connections and LTD (long-term depression) weakens them. These are common lab models of learning.\n- Binding pocket: a groove in a protein where another protein or peptide docks; mutating one residue (Pro217Phe) can block that docking.\n- Partner proteins named here include glutamate receptor subunits, PSD-95 (a scaffold at synapses) and CaMKII alpha (a kinase important for memory).\n- Knock-in mouse: a mouse genetically engineered to carry a specific DNA change at its normal gene location.\n- Contextual fear memory: learning to associate a place with a mild shock, tested by freezing when returned to that place.\n- Metaplasticity: changes in how easily synapses can be potentiated or depressed in the future, based on prior activity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A knock-in mouse with a Pro217Phe mutation in ARC's peptide-binding pocket shows that disrupting ARC's protein interactions leaves basal synaptic transmission and classic LTP/LTD intact while impairing long-term contextual fear memory, learning-induced CA3-CA1 strengthening, and hippocampal metaplasticity.",
+    "plain": "Neurons use a protein called ARC to help store memories, and this study asked whether ARC's ability to physically bind partner proteins matters, or only how much ARC is present. The researchers engineered mice with a single amino acid change that blocks one of ARC's binding pockets. The mutant mice had more ARC protein but lost its interactions with key synaptic proteins, and they showed weaker long-term fear memory while learning, short-term memory, movement, and anxiety-like behavior looked normal.",
+    "why": "It suggests that ARC's job in memory depends on forming working protein complexes, not simply on how much ARC is made, and that learning-related plasticity can be separated from the standard lab measures of LTP and LTD. This may matter for understanding memory disorders where ARC is involved, but the text alone does not establish any clinical link."
    },
    "abstract": "ABSTRACT Activity-regulated cytoskeleton-associated protein (ARC) is a key mediator of synaptic plasticity and memory formation. Structural studies have identified a peptide-binding pocket within the N-lobe of the ARC capsid-like domain that mediates interactions with multiple postsynaptic proteins, yet the physiological significance of this interaction interface remains unclear. Here, we used the CRISPR/Cas9 system to generate a knock-in mouse carrying a Pro217Phe substitution (ARCP217F) within the ARC peptide-binding pocket and examined its effects on synaptic function, circuit dynamics, and memory. The P217F mutation disrupted ARC interactions with glutamate receptor subunits, PSD-95, and CaMKII alpha in vivo, despite elevated ARC protein levels. Surprisingly, ARCP217F mice exhibited normal basal synaptic transmission, mGluR-dependent long-term depression, and high-frequency or theta-burst stimulation-induced long-term potentiation. In contrast, the mutation impaired long-term contextual fear memory while sparing learning, short-term memory, locomotor activity, and anxiety-like behavior. These behavioral deficits were accompanied by reduced training-induced hippocampal cFos expression, altered large-scale functional network organization, impaired learning-induced strengthening of CA3 to CA1 synapses, and disrupted hippocampal metaplasticity. Together, these findings identify the ARC peptide-binding pocket as a critical molecular interface linking neuronal activity to experience-dependent synaptic and circuit remodeling. Our results demonstrate that ARC-dependent memory mechanisms rely on the assembly of functional protein complexes rather than ARC abundance alone and reveal that learning-induced plasticity can be dissociated from canonical forms of hippocampal LTP and LTD.",
    "source": "biorxiv"

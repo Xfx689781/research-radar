@@ -1,7 +1,53 @@
 {
  "slug": "pde",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05669",
+   "title": "On problems governed by the one-dimensional space fractional diffusion equation with Caputo flux",
+   "url": "https://arxiv.org/abs/2612.05669",
+   "authors": [
+    "Sabrina Roscani",
+    "Piotr Rybka",
+    "Lucas Venturato"
+   ],
+   "label": "arXiv:2612.05669v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "An overview and review of the one-dimensional space-fractional diffusion equation with Caputo flux, covering boundary conditions, well-posedness approaches, the associated fractional Stefan problem, and self-similar solutions.",
+    "plain": "This paper is a survey of a type of spreading equation in which the flow of a substance depends on its history and on distant points, not just its immediate neighbourhood, as in ordinary diffusion. It reviews what is known about the right boundary conditions, how to show such problems have well-behaved solutions, and a melting-type problem where the boundary moves. It also describes some explicit solutions and asks when two different boundary setups give the same solutions.",
+    "why": "The text presents this as a review of the state of the art, so its main value is organising the existing theory and marking where each method works and where it stops. Its connection to applications is not stated in the text, so I cannot say more about its wider impact.",
+    "background": "- Diffusion equation: a rule describing how heat or a substance spreads out over time.\n- Fractional derivative: a generalised derivative that uses information from a whole range of points, not only nearby ones, so it captures long-range effects.\n- Caputo flux: a specific fractional-type definition of the flow rate at a boundary, using the past history of the function.\n- Boundary conditions: rules imposed at the edges of the domain that determine the solution.\n- Well-posedness (existence and uniqueness): showing a solution exists and is the only one.\n- Stefan problem: a model of melting or freezing where the interface between phases moves and is part of the answer.\n- Self-similar solution: a solution that keeps the same shape when rescaled in space and time, here with the free boundary scaling as t to the power 1/(1+alpha).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give an overview of the space-fractional diffusion equation with Caputo flux in the one-dimensional space and review the state of the art. We discuss suitable boundary conditions, showing that high regularity at the left endpoint forces the fractional flux to vanish there. We discuss the scope and limitations of three approaches to existence and uniqueness: integral representation formulas, viscosity solutions, and dissipative operator theory. We consider the associated fractional Stefan problem, reviewing existence and uniqueness results and describing explicit self-similar solutions whose free boundaries are proportional to $t^{1/(1+\\alpha)}$. Finally, we discover when self-similar solutions to the Dirichlet and fixed flux/fractional Neumann problems coincide.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05988",
+   "title": "Nonlinear instability of internal waves in the two-dimensional Boussinesq equations",
+   "url": "https://arxiv.org/abs/2612.05988",
+   "authors": [
+    "Roberta Bianchini",
+    "Luca Franzoi",
+    "Alberto Maspero"
+   ],
+   "label": "arXiv:2612.05988v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proves nonlinear instability of small-amplitude plane internal gravity waves for the 2D viscous Boussinesq equations, with viscosity comparable to wave amplitude, via spectral analysis near triadic resonances and construction of a solution in the wave's unstable set.",
+    "plain": "Internal waves are waves that travel through fluid layers of different density, such as the ocean's stratified water. This paper studies whether a simple, regular wave of this kind can break down on its own, where a main wave passes energy to two smaller waves. The authors show that, for viscous (friction-affected) fluid, small perturbations can grow to a noticeably larger size in finite time.",
+    "why": "Wave-to-wave energy transfer of this kind is thought to matter for how ocean waves lose energy and mix water, so a rigorous proof helps check that the mechanism is real rather than only seen in numerics or experiments. The text does not itself discuss oceanographic applications, so the connection to real ocean mixing is a plausible context rather than a result shown here.",
+    "background": "- Boussinesq equations: a simplified model of fluid flow where density differences matter only through buoyancy, used for stratified fluids.\n- Internal gravity waves: waves inside a fluid that is layered by density, restored by gravity.\n- Triadic resonant instability: a process where one wave (the primary) transfers energy to two secondary waves whose frequencies and wavenumbers add up correctly.\n- Viscosity: the internal friction of a fluid, which damps small motions.\n- Spectral instability: growth of perturbations detected from eigenvalues of the linearized operator.\n- Schur complement and Rouché's theorem: standard tools for locating roots of equations, used here to count unstable modes.\n- Nonlinear instability and unstable sets: the solution is shown to leave a neighborhood of the wave, not just grow in the linear approximation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Stable stratification supports exact plane-wave solutions of the two-dimensional Boussinesq equations, known as internal gravity waves, which are observed both in laboratory experiments and in the ocean. These waves may themselves be unstable: through the Triadic Resonant Instability (TRI), a primary wave transfers energy to a pair of secondary waves. In this work we prove the nonlinear instability of small-amplitude plane internal waves for the two-dimensional viscous Boussinesq equations, for viscosities comparable to the wave amplitude. We first show spectral instability near triadic resonances, via a Schur complement reduction and Rouch\\'e's theorem, with an explicit viscous threshold. We then construct a solution which emanates, as $t\\to-\\infty$, from the internal wave seen in its moving frame, and which lies in its unstable set. As a consequence, perturbations of arbitrarily small energy norm reach a larger size in finite time.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05865",
    "title": "Blow-up for semiilinear wave equations of spatial derivatives with spatial weights in high dimensions",
@@ -14,12 +60,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper extends a known upper bound on the lifespan of energy solutions to semilinear wave equations with spatial derivatives and spatial weights from one space dimension to higher dimensions, using a test-function method.",
-    "plain": "The paper studies how long solutions to a certain class of wave equations can stay well-behaved before they blow up, meaning grow without bound in finite time. A one-dimensional version of this result was recently proved by other authors, and this work extends it to higher-dimensional space. The authors use a carefully chosen test function, a standard tool for proving such bounds, to obtain the extension.",
-    "why": "Knowing how quickly nonlinear wave equations can blow up is a basic question in the theory of partial differential equations, and it describes when a model of wave-like physical behavior breaks down. The text presents this as a generalization of a prior one-dimensional result, so its value lies in extending that result rather than in a new kind of finding; the text does not say how the bound is used in applications.",
+    "ai": true,
     "background": "- Wave equation: a PDE describing waves moving through a medium, such as sound or vibrations.\n- Semilinear: the equation has a nonlinear term that is simple enough to be treated as a power of the unknown function.\n- Blow-up: the solution becomes unbounded in finite time.\n- Lifespan: the time up to which a solution exists before blowing up; an upper bound on it says blow-up happens no later than some time.\n- Energy solution: a solution with finite energy, a standard weak notion of solution.\n- Spatial weights: factors depending on position in space that multiply terms in the equation.\n- Test function: a smooth auxiliary function used in the weak form of the equation to derive integral inequalities that force blow-up.\n- Dimension: the number of spatial coordinates; the paper moves from one dimension to higher ones.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends a known upper bound on the lifespan of energy solutions to semilinear wave equations with spatial derivatives and spatial weights from one space dimension to higher dimensions, using a test-function method.",
+    "plain": "The paper studies how long solutions to a certain class of wave equations can stay well-behaved before they blow up, meaning grow without bound in finite time. A one-dimensional version of this result was recently proved by other authors, and this work extends it to higher-dimensional space. The authors use a carefully chosen test function, a standard tool for proving such bounds, to obtain the extension.",
+    "why": "Knowing how quickly nonlinear wave equations can blow up is a basic question in the theory of partial differential equations, and it describes when a model of wave-like physical behavior breaks down. The text presents this as a generalization of a prior one-dimensional result, so its value lies in extending that result rather than in a new kind of finding; the text does not say how the bound is used in applications."
    },
    "abstract": "This paper studies the upper bound of the lifespan of energy solutions of the initial value problems for semilinear wave equations with spatial derivatives and spatial weights. Following Rammaha (1995), one-dimensional case was recently obtained by Ren, Lai, Sasaki and Takamura (2026) with its sharpness. Here we extend such a result to higher dimensional case. Our method is based on a special choice of the test function in the weak form of the solution which has been developed by Mitidieri and Pokhozhaev (2001), Yordanov and Zhang (2006), Ikeda, Sobajima and Wakasa (2019).",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper proves local smoothing estimates (in Sogge's sense) for hyperbolic PDEs with complex characteristics and for Fourier integral operators with complex-valued phases on 2D (and odd-dimensional) manifolds, using Melin–Sjöstrand calculus, a Guth–Wang–Zhang-style L^4 square-function argument, and a new local-to-global method.",
-    "plain": "The paper studies how waves governed by certain wave-type equations spread out and \"smooth\" over time, a question about how much energy stays concentrated in space. It extends known results, which applied to ordinary real-valued wave behaviour, to a harder setting where the governing equations have complex characteristics, including an oblique-derivative problem of Poincaré. The authors also remove the assumption that the disturbance is confined to a bounded region of space.",
-    "why": "It extends a recent line of results on wave smoothing (Guth–Wang–Zhang in 2D and Gao–Liu–Miao–Xi for variable coefficients) to equations outside the classical real setting, and the text says it covers several examples and applications. The text does not show how broad the practical impact is, so its significance beyond the specialist community is uncertain.",
+    "ai": true,
     "background": "- Hyperbolic PDEs: equations describing waves (sound, light, vibrations) propagating in time.\n- Characteristics: curves along which information travels; \"complex\" characteristics mean these paths are not real-valued, which makes the problem much harder.\n- Fourier integral operators (FIOs): operators that transform waves between times or positions, with a \"phase\" that encodes how they move.\n- Local smoothing estimates: bounds saying wave solutions become smoother (less concentrated) when averaged locally in space and time, measured in L^p norms (a way of measuring the size of a function).\n- Square function and decoupling estimates: harmonic-analysis tools for controlling sums of wave pieces, used here as the main technical engines.\n- Manifolds: curved spaces; dimension d=2 is the main case treated.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves local smoothing estimates (in Sogge's sense) for hyperbolic PDEs with complex characteristics and for Fourier integral operators with complex-valued phases on 2D (and odd-dimensional) manifolds, using Melin–Sjöstrand calculus, a Guth–Wang–Zhang-style L^4 square-function argument, and a new local-to-global method.",
+    "plain": "The paper studies how waves governed by certain wave-type equations spread out and \"smooth\" over time, a question about how much energy stays concentrated in space. It extends known results, which applied to ordinary real-valued wave behaviour, to a harder setting where the governing equations have complex characteristics, including an oblique-derivative problem of Poincaré. The authors also remove the assumption that the disturbance is confined to a bounded region of space.",
+    "why": "It extends a recent line of results on wave smoothing (Guth–Wang–Zhang in 2D and Gao–Liu–Miao–Xi for variable coefficients) to equations outside the classical real setting, and the text says it covers several examples and applications. The text does not show how broad the practical impact is, so its significance beyond the specialist community is uncertain."
    },
    "abstract": "We prove {\\it local smoothing estimates} in the sense of Sogge for hyperbolic partial differential equations with complex characteristics on smooth manifolds of dimension \\(d=2\\). The case where $d$ is odd is also discussed. Our results extend to the setting of FIOs with complex-valued phases previous results known for real canonical relations. In both cases, for real-valued and in complex-valued phases, assumptions of compact support on the symbol are not required in space. Our analysis is motivated by fundamental results in the field as the two-dimensional local smoothing estimate of Guth, Wang, and Zhang, together with its variable-coefficient analogue established by Gao, Liu, Miao, and Xi for Fourier integral operators. The analysis is based on the calculus of Fourier integral operators with complex phases developed by Melin and Sj\\\"ostrand. In particular, we obtain local smoothing estimates for parametrices associated with the {\\it oblique derivative problem of Poincar\\'e} and also for hyperbolic partial differential equations having {\\it complex characteristics}. Our method for $d=2$ follows the approach by Guth, Wang, and Zhang of obtaining the corresponding $L^4$-estimate for the {\\it Cordoba square function operator}. For $d$ odd, the analysis is reduced to previous results obtained by Beltr\\'an, Hickman, and Sogge's extension of the {\\it decoupling estimate} due to Bourgain and Demeter. A new {\\it local-to-global} method on Lebesgue spaces $L^p$ to extend these local boundedness properties to global smoothing estimates is introduced in order to remove assumptions of compactness of the spatial support of the symbol. Several examples and applications are consistently discussed.",
    "source": "arxiv"

@@ -1,7 +1,52 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04952",
+   "title": "The Corrected BMV Conjecture and Centrality in Finite von Neumann Algebras",
+   "url": "https://arxiv.org/abs/2612.04952",
+   "authors": [
+    "Trung Hoa Dinh",
+    "Cong Trinh Le",
+    "Minh Toan HO"
+   ],
+   "label": "arXiv:2612.04952v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proves a corrected version of the Bessis–Moussa–Villani trace-positivity conjecture in finite von Neumann algebras, builds a positive planar measure via spectral pinching and Herglotz measures, and characterizes which directions give positivity via centrality.",
+    "plain": "The paper studies a question about when certain averaged \"trace\" quantities of matrices-like objects (operators on infinite-dimensional spaces) stay nonnegative. The authors prove a corrected form of a long-standing conjecture in this setting, using a construction that turns the quantities into a positive measure on the plane. They also show which directions make this positivity hold for every perturbation: exactly those that are central on the part of the algebra not absorbed by the expectation.",
+    "why": "The Bessis–Moussa–Villani conjecture is a well-known inequality in matrix analysis and quantum statistical mechanics, so a proof of its corrected form in a broad operator-algebra setting is a substantive result within that area. Its links to quantum physics and to free probability are plausible but the text does not spell out applications.",
+    "background": "- Trace: a generalized \"sum of diagonal entries\" that assigns a number to an operator; a tracial state is a normalized, well-behaved version of it.\n- Von Neumann algebra: a large algebra of bounded operators, the infinite-dimensional analogue of matrix algebras; \"finite\" means it has a faithful trace.\n- Conditional expectation: a projection-like map that averages an algebra onto a smaller subalgebra while preserving the trace.\n- Central element: an operator that commutes with everything in the algebra.\n- Bessis–Moussa–Villani (BMV) conjecture: a positivity inequality for traces of exponentials of matrix sums, here studied in a corrected form.\n- Herglotz measure: a measure on the plane tied to positive-real-part analytic functions, used as a tool.\n- Planar measure / Dirichlet averages: a measure on the complex plane and averaging technique used to encode the inequalities.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove the corrected Bessis--Moussa--Villani conjecture in finite von Neumann algebras with a faithful normal tracial state by constructing a positive planar measure for the second-order trace defect under spectral pinching. The construction uses the scalar Herglotz measures of P\\u{a}unescu, R\\u{a}dulescu and Thom, an atomic domination estimate and finite-spectrum approximation. For an arbitrary trace-preserving conditional expectation, we obtain a unique compactly supported signed planar measure whose linear projections are positive. We characterize those selfadjoint directions in the target algebra for which the planar measure is positive for every selfadjoint perturbation: precisely the directions central on the complement of the largest central summand on which the expectation is the identity. The necessity of centrality is proved independently of the measure construction through localization of polarized quartic trace moments and Dirichlet averages. We also give bounds on the negative part of the signed measure, characterize equality in the corrected BMV inequalities and obtain an extension to tracial $C^*$-algebras.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04945",
+   "title": "A locally reflexive and nonexact reduced group $\\boldsymbol{C^*}$-algebra",
+   "url": "https://arxiv.org/abs/2612.04945",
+   "authors": [
+    "Yafei Zhao",
+    "Zhe Dong"
+   ],
+   "label": "arXiv:2612.04945v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper constructs a finitely presented group whose reduced group C*-algebra is locally reflexive but not exact, answering two of Kirchberg's questions in the negative.",
+    "plain": "This is a result in abstract operator algebra, the study of collections of bounded operators on spaces, which are used to model quantum systems and symmetries. The author builds a specific kind of group, defined by a finite list of generators and rules, whose associated algebra has two structural properties that were previously thought to be linked. The paper reports that this algebra is locally reflexive but not exact, which settles two open questions posed by Kirchberg.",
+    "why": "Kirchberg's questions asked whether local reflexivity forces exactness and whether Gromov's special groups must lose local reflexivity; the paper answers both in the negative, which clarifies how these properties relate. The text does not discuss applications beyond this theory.",
+    "background": "- C*-algebra: a algebra of bounded operators on a Hilbert space, closed under adjoints and norm limits, used as a mathematical model for quantum observables.\n- Discrete group and word metric: a group with generators, where distance between elements is the minimum number of generators needed to connect them.\n- Reduced group C*-algebra: the C*-algebra generated by the group's action on a Hilbert space via the left regular representation.\n- Coarse embedding into Hilbert space: a distance-preserving-up-to-scale map of the group into a Hilbert space; Gromov's examples are groups that admit no such map.\n- Exactness: a technical property of C*-algebras that is preserved under many constructions; nonexact algebras are an extreme failure of tractability.\n- Local reflexivity: a property about how an algebra interacts with its bidual, weaker than injectivity-type conditions.\n- Kirchberg's questions: open problems from the theory of exact and locally reflexive C*-algebras.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct a finitely presented discrete group $\\Gamma$ whose word metric admits no coarse embedding into a Hilbert space and whose reduced group $C^*$-algebra $C_r^*(\\Gamma)$ is locally reflexive and nonexact. Thus $C_r^*(\\Gamma)$ answers in the negative both Kirchberg's question (a), whether every locally reflexive $C^*$-algebra is exact, and his special question whether the reduced group algebra of every such Gromov example fails local reflexivity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04792",
    "title": "Optimal Control of the Liouville-von Neumann Equation in Tracial von Neumann Algebras via Relaxation",
@@ -14,12 +59,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper proves well-posedness of the Liouville–von Neumann equation with time-dependent Hamiltonian controls in tracial von Neumann algebras (with and without multiplicative noise), and establishes existence of optimal controls via a relaxation based on convergence in law, with an example on the hyperfinite II₁ factor showing relaxation is needed.",
-    "plain": "The paper studies how to steer a quantum-like system, described by operators rather than ordinary numbers, so that a cost is minimized. In infinite dimensions the usual method for proving that a best choice exists fails, so the authors enlarge the problem by allowing a weaker notion of convergence (convergence in law). They show that optimal solutions exist in a larger algebra with the same best cost, and that in one concrete example no optimal solution exists in the original setting.",
-    "why": "It addresses a genuine obstacle: the standard existence argument breaks down in infinite dimensions, and the paper shows that enlarging the problem is not just a technicality, since the example demonstrates that minimizers can fail to exist without it. Its connection to quantum control and to the geometry of the unitary group is suggested by the abstract, but the wider practical impact is not something the text itself assesses.",
+    "ai": true,
     "background": "- Von Neumann algebra: an infinite-dimensional generalization of the algebra of matrices, used as the setting for quantum systems.\n- Tracial: equipped with a trace, a way of assigning a \"size\" or average to operators, similar to averaging over states.\n- Hyperfinite II₁ factor: a specific, canonical infinite-dimensional tracial algebra.\n- Liouville–von Neumann equation: the equation governing how a quantum state (density operator) evolves under a Hamiltonian (energy operator).\n- Hamiltonian as control: the time-varying energy operator is chosen to steer the system toward a goal.\n- Multiplicative noise: random fluctuations that act on the system multiplicatively, as in stochastic differential equations.\n- Relaxation / convergence in law: enlarging the set of admissible controls so that minimizing sequences have limits, judged by their statistical distribution rather than pointwise.\n- Calculus of variations: the general field of finding functions that minimize a cost functional.\n- Unitary group: the group of norm-preserving operators, whose geodesics (shortest paths) are characterized here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves well-posedness of the Liouville–von Neumann equation with time-dependent Hamiltonian controls in tracial von Neumann algebras (with and without multiplicative noise), and establishes existence of optimal controls via a relaxation based on convergence in law, with an example on the hyperfinite II₁ factor showing relaxation is needed.",
+    "plain": "The paper studies how to steer a quantum-like system, described by operators rather than ordinary numbers, so that a cost is minimized. In infinite dimensions the usual method for proving that a best choice exists fails, so the authors enlarge the problem by allowing a weaker notion of convergence (convergence in law). They show that optimal solutions exist in a larger algebra with the same best cost, and that in one concrete example no optimal solution exists in the original setting.",
+    "why": "It addresses a genuine obstacle: the standard existence argument breaks down in infinite dimensions, and the paper shows that enlarging the problem is not just a technicality, since the example demonstrates that minimizers can fail to exist without it. Its connection to quantum control and to the geometry of the unitary group is suggested by the abstract, but the wider practical impact is not something the text itself assesses."
    },
    "abstract": "We study optimal control of the Liouville--von Neumann equation in tracial von Neumann algebras, with a time-dependent Hamiltonian as the control. We prove that the equation is well-posed, both with and without free multiplicative noise, for controls that are square-integrable in time and take values in unbounded operators. In infinite dimensions, the direct method of the calculus of variations fails; we instead use a relaxation based on convergence in law. For running costs $\\mathscr{F}(X, U)+\\frac12\\|\\alpha-\\gamma\\|^2_2$ and final costs $\\mathscr{G}(X, U)$ that are continuous with respect to the joint law of the variables and data, minimizers exist in a larger von Neumann algebra, with no change in the value. This result holds with ambient noise and, for bounded, time-regularized controls, with regulator noise. As applications, we characterize geodesics on the unitary group of a tracial von Neumann algebra and show that, without noise and for smooth costs, relaxed minimizers lie in the original algebra either at all times or at no time. Finally, we give an example on the hyperfinite II$_1$ factor with convex costs in which no minimizer exists in the original algebra, showing that the relaxation cannot be avoided.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math-ph",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper introduces IRIS, a choice-free relative information measure for normal states on arbitrary von Neumann algebras, shows that a family of state distinguishability measures aligned with quantum hypothesis testing are exactly scalar evaluations of IRIS (the definite quantum f-divergences, including Araki's relative entropy), and gives a separate axiomatic characterisation of Araki's relative entropy.",
-    "plain": "The paper studies how to measure how easily two quantum states can be told apart, in the setting of very general quantum systems (von Neumann algebras). For each pair of states it builds a compact region in the plane, made of the pairs of outcome probabilities that simple yes/no tests can produce, and uses this region to define a measure called IRIS that depends only on the algebra. The authors show that a family of distinguishability measures satisfying four natural axioms are all simple readings of this region, and they identify this family with known quantum divergences.",
-    "why": "It gives a geometric, choice-free description of relative entropy for the most general quantum settings, where many standard tools are unavailable. The axiomatic characterisations may help clarify which properties force a measure to be Araki's relative entropy, though the text does not show specific applications beyond this.",
+    "ai": true,
     "background": "- Quantum states: mathematical descriptions of quantum systems, with \"normal\" states being the well-behaved kind.\n- Von Neumann algebras: the operator-algebra framework that generalises quantum observables beyond standard matrices.\n- Relative entropy: a measure of how much one state differs from or is informative about another (Kullback-Leibler divergence in classical settings).\n- f-divergences: a broad class of measures comparing two probability distributions via a convex function f.\n- Quantum hypothesis testing: deciding between two candidate states using a yes/no measurement, with errors trading off against each other.\n- Modular theory: Tomita-Takesaki theory, the structure underlying Araki's relative entropy.\n- Axioms such as data processing (information cannot increase under valid operations), additivity under direct sums, and lower semicontinuity (a mild continuity condition).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces IRIS, a choice-free relative information measure for normal states on arbitrary von Neumann algebras, shows that a family of state distinguishability measures aligned with quantum hypothesis testing are exactly scalar evaluations of IRIS (the definite quantum f-divergences, including Araki's relative entropy), and gives a separate axiomatic characterisation of Araki's relative entropy.",
+    "plain": "The paper studies how to measure how easily two quantum states can be told apart, in the setting of very general quantum systems (von Neumann algebras). For each pair of states it builds a compact region in the plane, made of the pairs of outcome probabilities that simple yes/no tests can produce, and uses this region to define a measure called IRIS that depends only on the algebra. The authors show that a family of distinguishability measures satisfying four natural axioms are all simple readings of this region, and they identify this family with known quantum divergences.",
+    "why": "It gives a geometric, choice-free description of relative entropy for the most general quantum settings, where many standard tools are unavailable. The axiomatic characterisations may help clarify which properties force a measure to be Araki's relative entropy, though the text does not show specific applications beyond this."
    },
    "abstract": "IRIS, the intrinsic relative information of states on arbitrary von Neumann algebras, assigns to each pair of normal states a compact convex region in the plane, consisting of pairs of expectation values. These comparison regions lie in a common metric space, and the IRIS map gives a canonical geometric description of relative information through the attainable outcomes of binary tests. It therefore is a relative entropy/information function that depends only on its von Neumann algebra and is free of choices. It is shown that every state distinguishability measure that aligns with quantum hypothesis testing (satisfying four natural axioms: monotonicity in the comparison region, definiteness and finiteness, affinity under direct sums, and lower semicontinuity) is a scalar evaluation of IRIS. We classify all of them, including Araki's relative entropy. The resulting family turns out to consist exactly of the definite quantum $f$-divergences, and the precise connection between state distinguishability measures and relative modular theory is established. Independently of IRIS and $f$-divergences, we also characterise Araki's relative entropy on arbitrary von Neumann algebras axiomatically, that is, by data processing, two asymptotic tensor-power conditions, and a binary normalisation.",
    "source": "arxiv"

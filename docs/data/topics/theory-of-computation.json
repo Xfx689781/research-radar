@@ -1,7 +1,49 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04558",
+   "title": "Constant-Factor Hardness of Treewidth and Related Parameters",
+   "url": "https://arxiv.org/abs/2612.04558",
+   "authors": [
+    "\\'Edouard Bonnet"
+   ],
+   "label": "arXiv:2612.04558v1",
+   "primary_category": "cs.CC",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proves that, for every fixed constant r>1, distinguishing cubic bipartite graphs with treedepth and cutwidth at most k from those with treewidth above rk is NP-hard, ruling out constant-factor polynomial-time approximations for a long list of graph width parameters under P ≠ NP.",
+    "plain": "The paper is about measures of how \"tree-like\" or \"well-ordered\" a network is, such as treewidth, which are used to decide whether hard computational problems become easy on certain graphs. The authors show that even getting a rough answer, within any fixed constant factor, is computationally hard, using a single reduction from a known hardness result for the Sparsest Cut problem. The text states this rules out constant-factor approximation for about ten such parameters, assuming P ≠ NP.",
+    "why": "Many algorithms that use these parameters only run quickly when the parameter is small, so knowing that even rough estimates are hard tells researchers that approximation cannot be a general workaround. The text does not discuss wider applications, so any further connections would be speculative.",
+    "background": "- Graph: a set of nodes joined by edges (like a road map or social network).\n- Treewidth and related parameters: numbers measuring how close a graph is to a tree; small values often make hard problems tractable.\n- Approximation algorithm: a fast method that gives an answer guaranteed to be within a set factor of the best possible value.\n- NP-hard: a problem for which no known fast exact method exists, and which is believed (under P ≠ NP) to have no fast method at all.\n- Cubic bipartite graph: every node has exactly three edges, and nodes split into two groups with edges only between groups.\n- Sparsest Cut: splitting a network into two parts while cutting as few edges as possible relative to part sizes; the paper relies on a hardness result for its uniform version.\n- Reduction: a method of transforming one problem into another to transfer hardness proofs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that for every fixed $r>1$, it is NP-hard to distinguish cubic bipartite graphs with treedepth and cutwidth at most $k$ from those with treewidth greater than $rk$. With a single reduction, we thus rule out a polynomial-time approximation algorithm within any constant factor for treewidth, pathwidth, treedepth, cutwidth, clique-width, rank-width, mim-width, sim-width, Minimum Linear Arrangement and Minimum Bisection, under P $\\neq$ NP alone. The proof leverages OpenAI's hardness result for Uniform Sparsest Cut.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04427",
+   "title": "Deterministic Exact Matching in Subexponential Time",
+   "url": "https://arxiv.org/abs/2612.04427",
+   "authors": [
+    "Dave Goel"
+   ],
+   "label": "arXiv:2612.04427v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper gives a deterministic algorithm for Exact Matching (and related weighted and group-labelled variants) and for low-degree integer polynomial identity testing, running in time 2^{n^{o(1)}}, conditional on cited permanent lower bounds.",
+    "plain": "The paper asks whether a graph whose edges are coloured red and blue has a perfect matching (a way to pair up all vertices) that uses exactly k red edges. The authors give a deterministic method for this that runs in time 2^{n^{o(1)}}, which is faster than 2^{o(n)}-type bounds that were not previously known deterministically, but it depends on a recent claimed lower bound on the permanent (a hard-to-compute polynomial) that the text attributes to Anthropic and OpenAI. The text also says Lean was used to verify parts of the correctness argument, though not the running-time bounds.",
+    "why": "Exact Matching has been open since 1982 and was known to be in randomized polynomial time, so a deterministic subexponential bound is a notable step if it holds. Its value rests entirely on the cited permanent lower bounds, which this brief does not independently assess, and the text's own dates and attributions should be checked against the original sources.",
+    "background": "- Perfect matching: pairing every vertex of a graph with a neighbour, with no vertex used twice.\n- Exact Matching: asks for a perfect matching with exactly k edges of a given colour.\n- Randomized vs deterministic algorithms: randomized ones use coin flips; deterministic ones always give the same answer by a fixed procedure.\n- Subexponential time: growing slower than 2^n for input size n; 2^{n^{o(1)}} is a specific, very slowly growing subexponential form.\n- Permanent: a function like the determinant but without signs, believed hard to compute; lower bounds on it are a central open topic.\n- Polynomial identity testing (PIT): deciding whether a polynomial given by a formula is identically zero.\n- Pfaffian and group ring: algebraic tools for encoding matchings as polynomials.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In 1982 Papadimitriou and Yannakakis posed the Exact Matching problem: given a graph with red and blue edges and an integer $k$, decide whether it has a perfect matching with exactly $k$ red edges. Mulmuley, Vazirani, and Vazirani (1987) placed Exact Matching in $\\mathrm{RNC} \\subseteq \\mathrm{RP}$, yet on general $n$-vertex graphs no deterministic $2^{o(n)}$-time algorithm was known before the November 2026 permanent lower bounds. On such graphs ($n \\ge 2$) we give a deterministic algorithm running in time $2^{2^{K'(\\log_2 n)^{3/4}}} = 2^{n^{o(1)}}$ ($K'>0$) for Exact Matching (with witness recovery), and likewise (with $K'$ depending on $C$) for prescribed total weight with edge weights in $[-n^C, n^C]$ or prescribed label sum in any finite abelian group of order at most $n^C$ ($C>0$). For low-degree integer polynomial identity testing (PIT) on arithmetic circuits over $\\mathbb{Z}$ of encoding length at most $s \\ge 2$ computing polynomials of total degree and coefficient bit-length at most $s$, the same method runs in deterministic time $2^{2^{K(\\log_2 s)^{3/4}}} = 2^{s^{o(1)}}$ ($K>0$). These bounds are based on the November 2026 permanent lower bound of Anthropic (formalized in Lean 4), or independently OpenAI; OpenAI's stronger bound sharpens the Exact Matching time to $2^{2^{O((\\log_2 n)^{1/2}\\log_2\\log_2(n+2))}}$. Whereas Kabanets and Impagliazzo (2004) with division-free Pfaffians give deterministic time $2^{n^\\varepsilon}$ per fixed $\\varepsilon>0$ from any superpolynomial permanent lower bound, our quantitative tradeoff and integral group-ring Pfaffian circuit sharpen this uniformly to $2^{n^{o(1)}}$ and extend it to arbitrary polynomial-order finite abelian groups. Taking the cited permanent lower bounds as input, Lean verifies test correctness, the matching reductions, witness recovery and the evaluation count; the running-time bounds are outside this verification.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06110",
    "title": "An $\\Omega(n^{7/5})$ Randomized Query Lower Bound for Monotone Graph Properties",
@@ -13,12 +55,12 @@
    "primary_category": "cs.CC",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper proves a randomized query lower bound of Ω(n^{7/5}) for nontrivial monotone graph properties (bounded-error and zero-error), improving the previous Ω(n^{4/3}) and Ω(n^{4/3}(log n)^{1/3}) bounds, via a bipartite-graph case lifted to general graphs.",
-    "plain": "The question is how many pieces of information a randomized algorithm must check, by asking about individual pairs of vertices, before it can decide whether a graph has a given property that stays true when edges are added. The conjectured answer is that almost every pair must be checked, but the best known lower bounds have been much weaker. This note improves the known lower bound from roughly n^{4/3} to n^{7/5}, still well short of the conjectured n^2.",
-    "why": "This is a measured step on a long-standing open conjecture (the randomized Aanderaa–Karp–Rosenberg conjecture), not a resolution of it. Its value lies in the new technique: reducing to bipartite graphs with balanced partitions and using a certificate argument on low-degree rows. Whether the method can reach n^2 is not addressed in the text.",
+    "ai": true,
     "background": "- Query complexity: the number of questions (here, \"is this edge present?\") an algorithm must ask in the worst case.\n- Graph property: a yes/no question about a graph, such as connectivity or containing a triangle.\n- Monotone: if a graph has the property, adding edges keeps it true.\n- Bounded-error vs zero-error randomized algorithms: the former may give a wrong answer with small probability; the latter never errs but may take random time.\n- Aanderaa–Karp–Rosenberg conjecture: the deterministic version (complexity Θ(n^2) for nontrivial monotone properties) and its randomized analogue, the Yao–Karp conjecture.\n- Lower bound: a proof that no algorithm can do better than a given amount of work.\n- Bipartite graph: a graph whose vertices split into two groups with edges only across groups.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a randomized query lower bound of Ω(n^{7/5}) for nontrivial monotone graph properties (bounded-error and zero-error), improving the previous Ω(n^{4/3}) and Ω(n^{4/3}(log n)^{1/3}) bounds, via a bipartite-graph case lifted to general graphs.",
+    "plain": "The question is how many pieces of information a randomized algorithm must check, by asking about individual pairs of vertices, before it can decide whether a graph has a given property that stays true when edges are added. The conjectured answer is that almost every pair must be checked, but the best known lower bounds have been much weaker. This note improves the known lower bound from roughly n^{4/3} to n^{7/5}, still well short of the conjectured n^2.",
+    "why": "This is a measured step on a long-standing open conjecture (the randomized Aanderaa–Karp–Rosenberg conjecture), not a resolution of it. Its value lies in the new technique: reducing to bipartite graphs with balanced partitions and using a certificate argument on low-degree rows. Whether the method can reach n^2 is not addressed in the text."
    },
    "abstract": "The randomized Aanderaa--Karp--Rosenberg conjecture, also referred to the Yao--Karp conjecture in the literature, asserts that every nontrivial monotone property $f$ of $n$-vertex graphs has bounded-error randomized query complexity $R(f)=\\Omega(n^2)$. In this note we prove that $R(f)=\\Omega(n^{7/5})$, which also gives $R_0(f)=\\Omega(n^{7/5})$ for zero-error randomized algorithms. This improves the prior Hajnal's $\\Omega(n^{4/3})$ lower bound for $R(f)$ and Chakrabarti and Khot's $\\Omega(n^{4/3}(\\log n)^{1/3})$ lower bound for $R_0(f)$. Our argument first establishes the bound for monotone bipartite graph properties with balanced vertex partitions, then lifts the bipartite lower bound to general graphs. The proof relies on a transition between accepting and rejecting matrices to extract a positive certificate supported on low-degree rows, combined with a dual certificate and a probabilistic packing argument.",
    "source": "arxiv"
@@ -41,12 +83,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "An experimental benchmark of several well-known maximum cardinality matching algorithms, run on one hardware platform across multiple graph classes, motivated by recent sublinear-time randomized matching results for regular graphs.",
-    "plain": "This paper asks how well a set of recent and classic methods for pairing up items in networks actually work in practice. The authors wrote and ran several well-known matching algorithms on the same computer and tested them on different kinds of graphs. The text describes the goals of the comparison, but it does not give the measured results, so this summary cannot say which methods did best.",
-    "why": "Recent theory has produced matching algorithms that run in less time than reading the whole graph, and this paper checks whether such guarantees show up in real experiments. It is unclear from the text how large the practical impact will be; the findings themselves are not given here.",
+    "ai": true,
     "background": "- A matching is a set of edges in a graph where no two edges share an endpoint; a maximum cardinality matching has as many edges as possible.\n- A graph is a set of nodes joined by edges; a bipartite graph splits nodes into two groups with edges only between groups; a regular graph has the same number of edges at every node.\n- Sublinear-time means the algorithm runs in less time than it takes to read all the input.\n- Randomized algorithms make random choices and are typically correct with high probability; deterministic ones always follow the same steps.\n- Theoretical guarantees are worst-case bounds on running time, which may differ from typical practice.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An experimental benchmark of several well-known maximum cardinality matching algorithms, run on one hardware platform across multiple graph classes, motivated by recent sublinear-time randomized matching results for regular graphs.",
+    "plain": "This paper asks how well a set of recent and classic methods for pairing up items in networks actually work in practice. The authors wrote and ran several well-known matching algorithms on the same computer and tested them on different kinds of graphs. The text describes the goals of the comparison, but it does not give the measured results, so this summary cannot say which methods did best.",
+    "why": "Recent theory has produced matching algorithms that run in less time than reading the whole graph, and this paper checks whether such guarantees show up in real experiments. It is unclear from the text how large the practical impact will be; the findings themselves are not given here."
    },
    "abstract": "Motivated by recent progress in algorithms for finding large cardinality matchings, particularly the sublinear-time randomized matching algorithm of Goel, Kapralov, and Khanna (arXiv:0909.3346) for bipartite regular graphs and its extension by Dani and Hayes (SODA 2025) to general regular graphs, we implemented several well-known matching algorithms on a single hardware platform and measured their performance on several different classes of graphs. Our goals were to help understand the practical differences between the algorithms in question and to explore the possibility that some of the algorithms outperform their theoretical guarantees on particular classes of graphs. We also explore the degree to which randomized algorithms for maximum cardinality matching outperform deterministic ones and try to identify their current limitations.",
    "source": "arxiv"

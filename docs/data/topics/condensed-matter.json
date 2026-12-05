@@ -1,7 +1,57 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05679",
+   "title": "Neural Quantum States for Strongly Correlated Systems",
+   "url": "https://arxiv.org/abs/2612.05679",
+   "authors": [
+    "Annabelle Bohrdt"
+   ],
+   "label": "arXiv:2612.05679v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Lecture notes introducing neural quantum states as variational representations of strongly correlated many-body quantum systems, covering architectures, training, optimization, and fermionic (determinant and pairing) constructions.",
+    "plain": "These are teaching notes for newcomers to a method that uses neural networks to describe the complicated behavior of many interacting quantum particles, such as electrons in a solid. The notes explain why such networks can capture these states, how they are common designed, and how they are trained. They are meant as an introduction rather than a survey of results.",
+    "why": "Describing many strongly interacting quantum particles is a central difficulty in condensed matter physics, and the notes offer an accessible entry point to a growing approach. The text itself does not report new results or quantify how well the method performs, so its value is mainly educational.",
+    "background": "- Quantum many-body state: the full description of many particles together, whose size grows very quickly with the number of particles.\n- Strongly correlated system: particles whose behavior cannot be treated independently, so simple approximations fail.\n- Variational method: approximating a state with a flexible family of functions and tuning its parameters to lower the energy.\n- Neural network: a flexible function with adjustable weights, here used to assign a number to each possible configuration of particles.\n- Sampling and optimization: estimating quantities by random sampling of configurations and adjusting weights with gradient-based methods.\n- Fermions and determinants: particles obeying the Pauli exclusion principle, whose wavefunctions are often built from determinants.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "These lecture notes provide an introduction to neural quantum states, in particular as variational representations of strongly correlated quantum systems. We develop intuition for their ability to represent quantum many-body states and discuss common neural-network architectures. We explain the basic principles of training neural quantum states and provide a brief overview of optimization methods. We also motivate fermionic constructions based on determinants and pairing wavefunctions. The emphasis is on physical intuition, illustrative examples, and the interplay between expressivity, sampling, and optimization. These notes are intended as an introduction for newcomers to the field rather than an exhaustive review of the literature.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04514",
+   "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
+   "url": "https://arxiv.org/abs/2612.04514",
+   "authors": [
+    "Andrew Jreissaty",
+    "Tommaso Bonaccorsi",
+    "Jannes Nys",
+    "Yaakov Yudkin",
+    "Michael M\\\"uhlematter",
+    "Simon Wili",
+    "Meng-Zi Huang",
+    "Juan Carrasquilla",
+    "Tilman Esslinger"
+   ],
+   "label": "arXiv:2612.04514v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper trains a machine-learning \"digital twin\" on experimental data from a strongly interacting unitary Fermi gas flowing through a channel between two reservoirs, and uses it to reproduce and predict non-equilibrium transport.",
+    "plain": "The authors study how a cloud of ultracold atoms flows between two connected reservoirs when the atoms interact very strongly, a regime where standard theory struggles. They built a data-driven model, a \"digital twin,\" trained on measurements from a quantum simulator, and it reproduced the observed flow, including unusually fast entropy transport and unusual steady states. It also made accurate predictions for experiments it had not been trained on.",
+    "why": "Strongly interacting quantum matter is hard to predict with existing numerical tools, so a model that learns from experiment and generalizes to new settings could be a useful route forward. The text itself does not establish how far the approach extends beyond this specific setup; the authors only suggest it could be extended to other channel shapes, disordered potentials and experiments.",
+    "background": "- Ultracold atoms: atoms cooled to near absolute zero and held by lasers or magnetic fields, used as controllable \"quantum simulators.\"\n- Fermi gas: a gas of fermions (particles such as electrons or certain atoms that obey the Pauli exclusion principle).\n- Unitary Fermi gas: a Fermi gas tuned so that its interactions are as strong as quantum mechanics allows, yet its equilibrium properties are well understood.\n- Two-terminal transport: a setup where particles flow from one reservoir to another through a narrow channel, similar to electrical conduction in a wire.\n- Non-equilibrium dynamics: how a system evolves while it is not in a settled, balanced state.\n- Entropy flow: the transport of disorder or \"heat-like\" information through the system.\n- Digital twin: a model that is calibrated against a real physical system so it can mimic and forecast its behavior.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Describing the non-equilibrium dynamics of strongly interacting quantum matter is a fundamental challenge across many areas of modern physics. The breakdown of the conventional quasiparticle picture makes it prohibitively complex to predict the dynamics of strongly correlated systems, even with state-of-the-art numerical tools. A powerful alternative comes in the form of ultracold atomic quantum simulators, which provide a highly controlled environment for investigating quantum many-body systems and generating data at the boundaries of our current theoretical understanding. In this context, the unitary Fermi gas stands out as an intrinsically strongly correlated system with well-understood equilibrium properties, opening the door to capturing its non-equilibrium dynamics through a data-driven predictive approach that learns directly from experiment. Here, we train a digital twin on quantum simulation data of the transport dynamics of a strongly correlated unitary Fermi gas in a two-terminal setup, where two reservoirs are connected by a channel of tunable width. Our model reliably reproduces the observed dynamics including unusually fast entropy flow and exotic non-equilibrium steady states, while accurately predicting the behavior of previously unseen experiments. With the potential to extend to broader classes of channel geometries, disordered potentials, and experimental setups, this framework bridges analog quantum simulation and deep learning for the study and autonomous exploration of strongly correlated quantum matter.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05923",
    "title": "Spectral localizer versus winding marker in the disordered Su-Schrieffer-Heeger chain",
@@ -18,12 +68,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper compares two real-space topological markers, the spectral localizer and the winding marker, in a disordered Su-Schrieffer-Heeger chain under hopping (chiral-symmetric) and on-site (chiral-breaking) disorder, and proposes a statistical reliability threshold for the localizer gap.",
-    "plain": "Topological phases are special states of matter whose properties are protected even when a material is messy, but standard tests assume a neat, repeating crystal. This paper tests two methods for labeling these phases in a simple one-dimensional chain with random imperfections. The two methods agree when the disorder keeps a certain symmetry, but the spectral localizer gives wrong integer answers once the symmetry-breaking disorder grows past its own robustness gap.",
-    "why": "Real materials are never perfectly ordered, so tools that work without assuming a perfect crystal are useful. The paper also shows a concrete limit on where one such tool can be trusted, which matters for anyone applying it outside the symmetry class it was designed for; the text does not go beyond this one model.",
+    "ai": true,
     "background": "- Topological phase: a property of a material's electronic structure that stays fixed under small changes, often seen as protected edge behavior.\n- Su-Schrieffer-Heeger (SSH) chain: a simple one-dimensional model of atoms in a line with alternating bond strengths, a standard toy model for topology.\n- Disorder: random variation in bond strengths (hopping) or on-site energies.\n- Chiral symmetry: a mathematical symmetry of the model; hopping disorder keeps it, on-site disorder breaks it.\n- Winding marker and spectral localizer: two real-space numbers that act as topological labels without needing a repeating crystal.\n- Localizer gap: a measure of how far the system is from a change in the marker, used as a robustness indicator.\n- Signature: an integer computed from the localizer matrix that is used as the topological label.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper compares two real-space topological markers, the spectral localizer and the winding marker, in a disordered Su-Schrieffer-Heeger chain under hopping (chiral-symmetric) and on-site (chiral-breaking) disorder, and proposes a statistical reliability threshold for the localizer gap.",
+    "plain": "Topological phases are special states of matter whose properties are protected even when a material is messy, but standard tests assume a neat, repeating crystal. This paper tests two methods for labeling these phases in a simple one-dimensional chain with random imperfections. The two methods agree when the disorder keeps a certain symmetry, but the spectral localizer gives wrong integer answers once the symmetry-breaking disorder grows past its own robustness gap.",
+    "why": "Real materials are never perfectly ordered, so tools that work without assuming a perfect crystal are useful. The paper also shows a concrete limit on where one such tool can be trusted, which matters for anyone applying it outside the symmetry class it was designed for; the text does not go beyond this one model."
    },
    "abstract": "Real-space topological markers are essential to characterize topological phases in systems without translational invariance. We compare two of them, the spectral localizer and the winding marker, in the disordered Su-Schrieffer-Heeger chain, considering both hopping disorder, which preserves chiral symmetry, and on-site disorder, which breaks it. Both diagnostics yield consistent results in the clean limit and in the presence of hopping disorder, including disorder-induced topological phases in the nominally trivial regime. The spectral localizer is computationally less demanding and offers an intrinsic measure of robustness through its localizer gap. For on-site disorder, the localizer signature remains reliable as long as the chirality breaking disorder is small compared with the localizer gap; beyond this point, it returns integer values that do not correspond to any real topological phase. A statistical model of these failures provides a practical reliability threshold for the localizer gap, showing the limitations of applying the spectral localizer beyond its symmetry class.",
    "source": "arxiv"
@@ -42,12 +92,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A proposal that uses far-detuned transmons as virtual couplers so square-grid superconducting processors can simulate frustrated XY magnets on square J1-J2, anisotropic triangular, and breathing-kagome lattices, with quasi-adiabatic ramps to reach low-energy states.",
-    "plain": "Frustrated magnets are materials whose magnetic spins cannot all settle into a simple arrangement, which can give rise to exotic states such as quantum spin liquids. This paper proposes using a superconducting quantum chip, whose qubits sit on a square grid, to mimic several such magnets by tuning the interactions between qubits. The authors describe how to prepare starting states, slowly sweep between lattice geometries, and simulate how the system responds, aiming to probe three open questions about these states.",
-    "why": "It offers a way to study frustrated quantum magnets that is not limited by fixed couplings, disorder, or phonons found in real crystals, and it points to where quantum processors might exceed classical tensor-network methods. The text is a proposal with simulations described only in outline, so whether these questions can actually be resolved on hardware remains unverified.",
+    "ai": true,
     "background": "- Spin: a quantum magnetic moment; an XY magnet has spins confined to rotate in a plane.\n- Frustration: competing interactions that prevent a simple ordered pattern, as with spins on a triangle.\n- Quantum spin liquid: a disordered, highly entangled magnetic state with no ordinary magnetic order.\n- Lattice geometries: square, triangular, and kagome (a corner-sharing triangle pattern); J1 and J2 are nearest- and next-nearest-neighbour couplings.\n- Transmon: a superconducting circuit used as a qubit; \"far-detuned\" means its frequency is kept well away from the qubits it couples, so it acts only as a virtual intermediary.\n- Quasi-adiabatic ramp: slowly changing a control parameter so the system stays near its lowest-energy state.\n- Tensor networks: classical numerical methods for quantum many-body systems, which become hard for large or two-dimensional cases.\n- Deconfined quantum critical point: a special transition between magnetic phases that is not described by ordinary theory.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A proposal that uses far-detuned transmons as virtual couplers so square-grid superconducting processors can simulate frustrated XY magnets on square J1-J2, anisotropic triangular, and breathing-kagome lattices, with quasi-adiabatic ramps to reach low-energy states.",
+    "plain": "Frustrated magnets are materials whose magnetic spins cannot all settle into a simple arrangement, which can give rise to exotic states such as quantum spin liquids. This paper proposes using a superconducting quantum chip, whose qubits sit on a square grid, to mimic several such magnets by tuning the interactions between qubits. The authors describe how to prepare starting states, slowly sweep between lattice geometries, and simulate how the system responds, aiming to probe three open questions about these states.",
+    "why": "It offers a way to study frustrated quantum magnets that is not limited by fixed couplings, disorder, or phonons found in real crystals, and it points to where quantum processors might exceed classical tensor-network methods. The text is a proposal with simulations described only in outline, so whether these questions can actually be resolved on hardware remains unverified."
    },
    "abstract": "Frustrated magnets can host quantum spin liquids, yet observing them in crystals is challenging due to fixed couplings, disorder, and phonons. Superconducting processors can realize spin Hamiltonians, but nearest-neighbor wiring has so far largely limited them to XY models on square lattices. Here we propose far-detuned transmons as virtual interaction mediators, turning square-grid processors into programmable frustrated XY magnets that sweep continuously across square $J_1$--$J_2$, anisotropic triangular, and breathing-kagome lattices. Quasi-adiabatic ramps from digitally prepared singlet dimers reach low-energy states within experimental coherence times. We simulate dynamical susceptibilities along these sweeps, sharpening three open questions: (i) whether the square-to-triangular transition hosts a deconfined quantum critical point, (ii) whether continua above the magnons stem from multi-magnon scattering or 1D spinon remnants in anisotropic triangular systems, and (iii) whether the kagome lattice hosts a gapless or gapped spin liquid. Because ramp duration and conserved magnetization independently set temperature and effective field, $> 200$-transmon processors can distinguish these competing states via finite-temperature dynamics and calorimetry beyond the reach of 1D tensor networks for systems with $\\geq 48$ data qubits.",
    "source": "arxiv"

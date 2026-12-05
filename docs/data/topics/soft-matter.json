@@ -1,7 +1,57 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05425",
+   "title": "Flicker Spectroscopy of Soft Biopolymer Assemblies by Liquid Transmission Electron Microscopy",
+   "url": "https://arxiv.org/abs/2612.05425",
+   "authors": [
+    "Nisha Pawar",
+    "Zahra Saeidikia",
+    "Juan Escudero Gonz\\'alez",
+    "Peifeng Xu",
+    "Michele Vendruscolo",
+    "Giuseppe Battaglia",
+    "Lorena Ruiz-P\\'erez"
+   ],
+   "label": "arXiv:2612.05425v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper couples liquid-phase transmission electron microscopy with Helfrich fluctuation analysis to measure bending rigidity of individual nanoscale soft assemblies (amyloid oligomers, polymer micelles) from their thermal shape fluctuations, benchmarked on liposomes.",
+    "plain": "Soft particles such as fat-bubble-like liposomes, protein clumps and polymer micelles are constantly jiggling from heat, and how they jiggle reveals how stiff or floppy they are. Until now this \"flicker\" measurement was limited to objects large enough for ordinary light microscopes to see. The authors used a liquid electron microscope to watch much smaller objects, 10 to 200 nanometres across, and measured their stiffness.",
+    "why": "It extends a established mechanical test to much smaller individual particles, which could help study disease-linked protein oligomers and drug-delivery carriers. The text reports that bending stiffness of amyloid-beta 42 oligomers rises with size while polymer micelles stay roughly constant, but the scope of these findings beyond the samples studied is not established here.",
+    "background": "- Bending rigidity (kappa): the resistance of a thin membrane or sheet to bending, often measured in units of thermal energy (k_BT).\n- Flicker spectroscopy: inferring stiffness by tracking the random thermal shape fluctuations of an object over time.\n- Helfrich analysis: a theory describing how membrane shape fluctuations depend on bending rigidity and wavelength.\n- Wavevector: how fine a shape ripple is; higher values mean shorter wavelengths. Optical microscopes are limited by light diffraction, so electron microscopy reaches finer detail.\n- Liquid-phase TEM: electron microscopy performed on samples kept in a thin liquid layer rather than dried or frozen.\n- Amyloid-beta, tau: proteins that aggregate into oligomers associated with Alzheimer's and related diseases.\n- Liposomes, PEG-PLA micelles: synthetic lipid vesicles and self-assembled block-polymer particles used as model soft objects and drug carriers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Flicker spectroscopy is a widely used approach to characterise the mechanical properties of soft biomolecular assemblies from their thermal shape fluctuations, but its application at the nanoscale has been limited by the spatial resolution of optical microscopy. Here, we couple Liquid-phase Transmission Electron Microscopy (LTEM) with Helfrich fluctuation analysis to extend flicker spectroscopy to individual assemblies in the 10-200 nm range. Access to wavevectors up to about 6 nm$^{-1}$, approximately 200-fold beyond the optical diffraction limit, enables direct extraction of bending rigidity $\\kappa$ from short-wavelength shape fluctuations. After benchmarking the method against phosphatidylcholine liposomes ($\\kappa \\approx 10\\,k_BT$), we investigated the mechanical properties of amyloidogenic oligomers (A$\\beta$42, A$\\beta$40, tau) and PEG-PLA polymer micelles. We found that the bending rigidity of A$\\beta$42 oligomers increases with their size, whereas that of polymer micelles is largely size-independent. These results illustrate the potential of LTEM-based flicker spectroscopy to characterise the mechanical properties of individual nanoscale assemblies and their dependence on molecular composition, size and environment.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05723",
+   "title": "The Role of Confinement and Persistence on the Fluidization of Active Amorphous Solids",
+   "url": "https://arxiv.org/abs/2612.05723",
+   "authors": [
+    "Shiv Prakash Mishra",
+    "Rituparno Mandal",
+    "Srikanth Sastry"
+   ],
+   "label": "arXiv:2612.05723v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Computer simulations of a model active amorphous solid show how confinement size, shape, and the persistence time of self-propelled forces together control when the material starts to flow (fluidize).",
+    "plain": "The paper studies when a solid-like material made of self-driven particles begins to flow, using computer simulations. The researchers placed the material in different container shapes and sizes and varied how long each push of activity lasts. They report that for long push times, the activity needed to make it flow changes non-monotonically with container size and shape, and that the size at which flow is easiest follows a power law with persistence time.",
+    "why": "The work suggests that a container's size and shape can matter as much as the material's own properties for whether an active solid flows, which may be relevant to biological assemblies in confined spaces. The text does not establish specific biological applications, so the link is a suggestion rather than a demonstrated result.",
+    "background": "- Amorphous solid: a disordered solid with no crystal lattice, such as glass or a dense granular pile.\n- Fluidization: the transition from solid-like, jammed behavior to flowing behavior.\n- Active forces: forces that the constituent particles generate themselves (for example, from metabolism), so energy is continuously injected.\n- Persistence time: how long a particle keeps pushing in a single direction before its direction randomizes.\n- Confinement: restricting the material inside a boundary, which can change its flow behavior, similar to how thin films or pores alter glass-like liquids.\n- Power law with exponent: a relationship where one quantity scales as a fixed power of another; here, the optimal system size grows roughly as persistence time to the 0.6 power.\n- Dynamical length scale: a characteristic size over which motions become correlated, which can grow near a jamming transition.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate, through computer simulations, the fluidization of a model active amorphous solid in a range of confinement geometries, focusing on how confinement size, shape, and persistence time of active forces jointly govern fluidization. Whereas for small persistence times, fluidization is suppressed analogously to the glass transition in confined liquids, for large persistence times the active force required for fluidization becomes strikingly non-monotonic with system size, as well as the anisotropy of the confinement geometry, suggesting the emergence of a dynamical length scale that competes with the confinement size. The system size at which fluidization is most facile scales with persistence time as a power law with exponent ~ 0.6, at variance with expectations based on earlier work. These results highlight the role of confinement size and geometry in determining fluidization of active solids, with implications, e.g., for biological assemblies in confined spaces.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06001",
    "title": "Competing Chirality and Alignment Generate Active Turbulence",
@@ -16,12 +66,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A simulated binary mixture of oppositely spinning polar active particles, whose alignment competes with intrinsic chirality, shows a route to active turbulence without solvent-mediated momentum transport.",
-    "plain": "The paper studies swarms of self-propelled particles that each push themselves forward and also tend to spin, with two populations spinning in opposite directions. Particles that try to line up with their neighbours compete with the spin, and the authors report that this competition produces swirling, multiscale vortices even though the motion happens at very low Reynolds number (where viscosity dominates and inertia is negligible). The abstract describes the sequence as flocking, then separation into layers of opposite spin, then vortices that interact and rearrange.",
-    "why": "It suggests that chaotic, turbulent-looking flow can arise in active matter where momentum is lost to a surrounding substrate rather than carried by a fluid, which is a different route from known active turbulence. The text does not show how far the result generalizes beyond the model studied, so its relevance to real biological or synthetic systems is uncertain.",
+    "ai": true,
     "background": "- Active matter: systems whose units consume energy to move themselves, such as bacteria, cells, or self-propelled colloids.\n- Active turbulence: chaotic, multiscale swirling motion driven by these self-propelled units, not by inertia.\n- Low Reynolds number: a regime where viscous forces dominate, so flows are smooth and do not build up momentum the way large-scale fluid flows do.\n- Polar alignment: neighbouring particles tend to point in the same direction, as in flocking.\n- Chirality: an intrinsic handedness, here a tendency to rotate one way; the mixture contains particles rotating clockwise and counterclockwise.\n- Substrate friction: momentum is dissipated into the surface the particles move on, rather than being shared through a fluid.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A simulated binary mixture of oppositely spinning polar active particles, whose alignment competes with intrinsic chirality, shows a route to active turbulence without solvent-mediated momentum transport.",
+    "plain": "The paper studies swarms of self-propelled particles that each push themselves forward and also tend to spin, with two populations spinning in opposite directions. Particles that try to line up with their neighbours compete with the spin, and the authors report that this competition produces swirling, multiscale vortices even though the motion happens at very low Reynolds number (where viscosity dominates and inertia is negligible). The abstract describes the sequence as flocking, then separation into layers of opposite spin, then vortices that interact and rearrange.",
+    "why": "It suggests that chaotic, turbulent-looking flow can arise in active matter where momentum is lost to a surrounding substrate rather than carried by a fluid, which is a different route from known active turbulence. The text does not show how far the result generalizes beyond the model studied, so its relevance to real biological or synthetic systems is uncertain."
    },
    "abstract": "Active turbulence describes chaotic, multiscale flows generated by self-driven constituents despite negligible inertia. Its known realizations typically rely on hydrodynamic interactions, active stresses, or momentum-conserving fluids. Whether comparable turbulent dynamics can emerge in active matter, where momentum is dissipated to a substrate, remains unclear. We show that a binary mixture of oppositely rotating polar active particles provides a minimal model that displays a route to active turbulence without solvent-mediated momentum transport. The competition between polar alignment and intrinsic chirality produces a hierarchy of collective processes: coherent flocking generates density inhomogeneities, dynamic segregation creates interfaces between oppositely rotating populations, and interfacial shear nucleates vortices that continually interact and reorganize into a multiscale turbulent state. Distinct dynamical regimes ranging from coherent flocking through strong and weak turbulence to a weakly segregated homogeneous state arise from the competition between self-propulsion and chirality. Despite its persistent multiscale vortical motion, the turbulent state occurs at low Reynolds numbers, demonstrating a route to turbulence that is fundamentally different from inertial or hydrodynamic instabilities. Our results establish that chiral-active mixtures provide a simple setting in which polar order, density transport, and intrinsic rotation combine to generate active turbulence through dynamically evolving structures.",
    "source": "arxiv"
@@ -44,12 +94,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Using linear stability analysis and large-scale direct numerical simulations of a model polymer solution, this paper reports axisymmetric nonlinear traveling waves (\"narwhals\") as coherent structures in viscoelastic pipe flow at vanishingly small Reynolds number, including localized and three-dimensionally stable states in long pipes.</one_liner>\n<parameter name=\"plain\">The paper studies how a dilute polymer solution flowing through a pipe can behave chaotically even when the flow is very slow and smooth in the ordinary sense. The authors simulate this on a computer and find that the flow is organized into stable, repeating wave patterns they call \"narwhals.\" They suggest these patterns could be seen in pipe experiments and may underlie the chaotic motion of this kind of flow.",
-    "plain": "",
-    "why": "It offers a concrete candidate for the structure behind \"purely elastic turbulence,\" a chaotic state driven by the stretchiness of the fluid rather than by inertia. The authors say the waves should be observable in experiments, which would allow the claim to be tested; the text does not show how widely the picture applies beyond this model and set of conditions.",
+    "ai": true,
     "background": "- Reynolds number: a ratio comparing inertia to viscous friction; near zero means flow is dominated by friction, not by momentum.\n- Viscoelastic fluid: a fluid that both flows like a liquid and stores stretch like a spring, due to long polymer molecules.\n- Purely elastic turbulence: chaotic flow driven by the fluid's elasticity with no inertial instability involved.\n- Linear stability analysis: a test of whether small disturbances to a flow grow or decay.\n- Traveling wave / coherent structure: a stable, organized flow pattern that moves steadily along the pipe and keeps its shape.\n- Shear thinning: a fluid that becomes less viscous when sheared harder.\n- Direct numerical simulation: solving the governing equations on a computer without turbulence models.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using linear stability analysis and large-scale direct numerical simulations of a model polymer solution, this paper reports axisymmetric nonlinear traveling waves (\"narwhals\") as coherent structures in viscoelastic pipe flow at vanishingly small Reynolds number, including localized and three-dimensionally stable states in long pipes.</one_liner>\n<parameter name=\"plain\">The paper studies how a dilute polymer solution flowing through a pipe can behave chaotically even when the flow is very slow and smooth in the ordinary sense. The authors simulate this on a computer and find that the flow is organized into stable, repeating wave patterns they call \"narwhals.\" They suggest these patterns could be seen in pipe experiments and may underlie the chaotic motion of this kind of flow.",
+    "plain": "",
+    "why": "It offers a concrete candidate for the structure behind \"purely elastic turbulence,\" a chaotic state driven by the stretchiness of the fluid rather than by inertia. The authors say the waves should be observable in experiments, which would allow the claim to be tested; the text does not show how widely the picture applies beyond this model and set of conditions."
    },
    "abstract": "We report coherent structures in viscoelastic pipe flow at vanishingly small Reynolds number. Using linear stability analysis and large-scale direct numerical simulations of a model polymer solution, we show that the flow organizes into axisymmetric nonlinear traveling waves known as \"narwhals\". These states emerge regardless of whether the laminar flow is linearly stable or subject to a weak, purely elastic center-mode instability promoted by shear thinning. In sufficiently long pipes, narwhals become localized and, in contrast to their planar counterparts, remain stable against fully three-dimensional perturbations. Our results indicate that these robust traveling waves should be directly observable in pipe-flow experiments using dilute polymer solutions. We hypothesize that purely elastic turbulence in a pipe is organized around such persistent coherent structures, with chaotic dynamics arising from their relative collective motion rather than from an instability of the individual structures.",
    "source": "arxiv"

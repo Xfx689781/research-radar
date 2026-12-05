@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05909",
+   "title": "Scalar Curvature Estimates for Noncollapsed Gradient Steady Ricci Solitons with $O(n-1)$-symmetry",
+   "url": "https://arxiv.org/abs/2612.05909",
+   "authors": [
+    "Yifan Xiao"
+   ],
+   "label": "arXiv:2612.05909v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "For complete O(n-1)-symmetric, noncollapsed, nonnegatively curved gradient steady Ricci solitons in dimension n≥4 whose potential has a critical point and with a tangent flow S^{n-2}×R², the paper proves scalar curvature R=O(r^{-1} log r), partially confirming the Zhao–Zhu curvature decay conjecture, and shows this bound is sharp with ray-shaped asymptotic cones.",
+    "plain": "This paper studies a special class of smooth shapes that evolve under Ricci flow (a process that smooths a surface's geometry, somewhat like heat spreading out) and stay unchanged in shape over time, called steady solitons. It shows that for a particular symmetric family of these shapes, the curvature fades away at a controlled rate as you move farther from a chosen central point. The authors also show that this rate of fading cannot be improved in general.",
+    "why": "The result gives a concrete, sharp decay estimate in a case where a conjecture by Zhao and Zhu predicted such behaviour, which helps map out what steady solitons can look like at infinity. The text does not say how far the methods extend beyond this symmetric setting, so wider implications are uncertain.",
+    "background": "- Riemannian manifold: a smooth curved space of some dimension n.\n- Sectional and Ricci curvature: measures of how a space bends in different directions; here both are assumed nonnegative or positive.\n- Ricci flow: an evolution of a metric that tends to smooth out curvature; a gradient steady soliton is a solution that keeps its shape while moving only by symmetries, governed by a potential function.\n- Noncollapsed: the volume around points does not shrink too fast at large scales.\n- O(n-1)-symmetry: the shape is invariant under rotations acting on n-1 of its coordinate directions.\n- Tangent flow at infinity: a limiting model shape seen when zooming out far from the center; here S^{n-2}×R² (a sphere times a plane).\n- Scalar curvature R: a single number summarising overall curvature at a point; O(r^{-1} log r) means it shrinks roughly like (log r)/r as distance r grows.\n- Asymptotic cone: the limiting shape of the space when scaled down by distance from a point.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we establish a scalar curvature bound $R=O(r^{-1}\\log r)$ as $r\\to\\infty$ for complete $O(n-1)$-symmetric noncollapsed gradient steady Ricci solitons of dimension $n\\geq4$ with nonnegative sectional curvature and positive Ricci curvature, whose potential function has a critical point and one of whose tangent flows at infinity is $\\mathbb{S}^{n-2}\\times\\mathbb{R}^{2}$, where $r$ is the distance from the critical point. This partially confirms the curvature decay conjecture of Zhao--Zhu and implies $R\\to 0$ when $r\\to \\infty$. Moreover, we show that this upper bound is sharp for every soliton satisfying conditions above, and the asymptotic cones of these solitons are rays.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05395",
+   "title": "Stratified singular symplectic reduction",
+   "url": "https://arxiv.org/abs/2612.05395",
+   "authors": [
+    "Juan Brieva",
+    "Andrew Dancer",
+    "Eva Miranda"
+   ],
+   "label": "arXiv:2612.05395v1",
+   "primary_category": "math.SG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper extends b^m-symplectic reduction to Hamiltonian actions of compact connected Lie groups that are not free, producing stratified singular symplectic quotients on the critical hypersurface.",
+    "plain": "The paper studies a way of simplifying a geometric space that has symmetry: you divide out the symmetry to get a smaller space. Here the space is a special kind of \"singular\" symplectic manifold, where a hidden structure degenerates along a hypersurface, and the symmetry may fix some points rather than moving them freely. The authors show how this reduction still works in that harder case and describe what the resulting smaller spaces look like.",
+    "why": "Symplectic reduction is a central tool for turning symmetric systems into lower-dimensional ones, so handling non-free symmetries on singular spaces widens where the method applies. The text does not say what applications it may feed into, so any wider connections are unclear from this text alone.",
+    "background": "- Symplectic manifold: a smooth space with a closed nondegenerate 2-form, the setting of classical mechanics' phase space.\n- Hamiltonian action: a symmetry group acting while preserving this structure, with a conserved \"moment map\" attached to it.\n- Reduction (symplectic quotient): fixing the moment map at zero and dividing out the symmetry to get a smaller symplectic space.\n- Free action: the symmetry moves every point; non-free means some points are fixed by part of the group (their \"stabiliser\").\n- b^m-symplectic: a singular version where the form degenerates in a controlled way along a critical hypersurface Z, with \"modular weights\" measuring that degeneration.\n- Stratified space: a space built from pieces (strata) of different types glued together.\n- Compact connected Lie group: a bounded, connected continuous symmetry group such as rotations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We extend the theory of b^m -symplectic reduction to the situation where the group action is not free. For a b^m -Hamiltonian action of a compact connected Lie group on a compact connected b^m -symplectic manifold without boundary and with nonempty critical hypersurface Z, either the highest modular weight is nonzero on each connected component of Z or all modular weights vanish on every component of Z. In the first case, reduction on a compact critical component with a compact leaf gives the stratified symplectic quotient of that leaf by its full stabiliser. In the second, each component of the ordinary zero quotient meeting the critical set is stratified b^m -symplectic if the action is free on the intersection of the critical set with the zero level. The reduction statements themselves require no compactness of the ambient manifold.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05623",
    "title": "Local entropy and pseudolocality for complete Ricci flows",
@@ -14,12 +58,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper extends Wang's local-entropy pseudolocality theorem to arbitrary complete Ricci flows with no a priori curvature bound, using weighted conjugate-heat-equation estimates and a shifted-initial-time argument to remove the scalar curvature assumption.",
-    "plain": "Ricci flow is a way of smoothly reshaping a curved space over time, and pseudolocality results say that if a space starts out nearly flat in a small region, it stays well-behaved there for a while. This paper proves that such a statement holds for any smooth complete flow, without assuming in advance that curvature is bounded. The argument works by combining earlier energy and entropy estimates with a local entropy method, which is a measure of how spread out the geometry is on a ball.",
-    "why": "The text states that the pseudolocality theorems of Perelman and of Tian and Wang hold in this more general setting, which removes a restriction those results carried. It is a technical advance within geometric analysis; the text does not say what wider applications it may have.",
+    "ai": true,
     "background": "- Ricci flow: a process that evolves a metric (the way distances are measured) on a space, smoothing out its curvature over time, similar in spirit to heat spreading out.\n- Complete metric: a space with no missing points or edges, so geodesics can be extended indefinitely.\n- Pseudolocality: a principle that a small region which is almost flat initially remains controlled locally for a short time.\n- Local entropy: a quantity built from a heat-type kernel that measures how concentrated the geometry is on a ball; a small value forces good curvature control.\n- Conjugate heat equation: a time-reversed heat equation used as a weighting tool in the analysis.\n- Injectivity radius and volume ratio: measures of how well-behaved the local shape is (no short loops, no unusual volume growth).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends Wang's local-entropy pseudolocality theorem to arbitrary complete Ricci flows with no a priori curvature bound, using weighted conjugate-heat-equation estimates and a shifted-initial-time argument to remove the scalar curvature assumption.",
+    "plain": "Ricci flow is a way of smoothly reshaping a curved space over time, and pseudolocality results say that if a space starts out nearly flat in a small region, it stays well-behaved there for a while. This paper proves that such a statement holds for any smooth complete flow, without assuming in advance that curvature is bounded. The argument works by combining earlier energy and entropy estimates with a local entropy method, which is a measure of how spread out the geometry is on a ball.",
+    "why": "The text states that the pseudolocality theorems of Perelman and of Tian and Wang hold in this more general setting, which removes a restriction those results carried. It is a technical advance within geometric analysis; the text does not say what wider applications it may have."
    },
    "abstract": "We extend Wang's pseudolocality theorem to arbitrary smooth complete Ricci flows without any a priori curvature bound on the flow, by combining the energy and entropy estimates from our earlier work on global pseudolocality with his local entropy method. A lower bound sufficiently close to zero for the local entropy of the initial metric on suitable balls and scales gives curvature, volume ratio and injectivity radius estimates on the corresponding evolving balls. The main analytic step is to establish weighted versions of our estimates for the conjugate heat equation and use them to prove Wang's differential Harnack inequality for local entropy minimizers under a scalar curvature lower bound. We remove the scalar curvature assumption by shifting the initial time and comparing local entropies uniformly over the relevant scales. In particular, the pseudolocality theorems of Perelman and of Tian and Wang hold in this generality. We also obtain a local version of our earlier theorem under lower bounds for the Ricci curvature and the injectivity radius on an initial ball.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper gives an exact determinant-based criterion for when a post-Lie algebra structure on a pair of Lie algebras, with the second one nilpotent, comes from a simply transitive affine group action, extending earlier results and completing the dimension-4 classification.",
-    "plain": "The paper studies a way of pairing two mathematical objects called Lie algebras, which describe continuous symmetries. Some such pairings arise from a concrete action of one symmetry group on the other, and these are called \"complete.\" The authors find a test, phrased in terms of the pairing's own formula, that decides when a pairing is complete, and they apply it to list examples.",
-    "why": "The text presents this as a generalization of earlier partial results, with a complete description in dimension 4. Its wider relevance (for example to geometry of groups acting on spaces) is not spelled out in the text, so I cannot say more with confidence.",
+    "ai": true,
     "background": "- Lie group: a continuous group of symmetries, such as rotations, which is also a smooth space.\n- Lie algebra: the linearized version of a Lie group, with a bracket operation capturing how symmetries fail to commute.\n- Nilpotent (step c): a Lie algebra whose repeated brackets eventually vanish; \"c-step\" measures how many brackets deep this goes.\n- Affine action: a group acting on a space by maps that preserve straight lines, such as moving and stretching; \"simply transitive\" means the group can reach every point in exactly one way.\n- Post-Lie algebra structure: an extra product on a pair of Lie algebras that records such an action at the linear level.\n- Determinant: a single number computed from a matrix, here used as the test quantity; Bernoulli numbers are coefficients from a standard series that appear in the test map.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives an exact determinant-based criterion for when a post-Lie algebra structure on a pair of Lie algebras, with the second one nilpotent, comes from a simply transitive affine group action, extending earlier results and completing the dimension-4 classification.",
+    "plain": "The paper studies a way of pairing two mathematical objects called Lie algebras, which describe continuous symmetries. Some such pairings arise from a concrete action of one symmetry group on the other, and these are called \"complete.\" The authors find a test, phrased in terms of the pairing's own formula, that decides when a pairing is complete, and they apply it to list examples.",
+    "why": "The text presents this as a generalization of earlier partial results, with a complete description in dimension 4. Its wider relevance (for example to geometry of groups acting on spaces) is not spelled out in the text, so I cannot say more with confidence."
    },
    "abstract": "A simply transitive affine action $\\rho: G \\to \\Aff(H)$ between connected Lie groups $G$ and $H$ induces a post-Lie algebra structure on the corresponding pair of Lie algebras $(\\ggo,\\hgo)$. As not every post-Lie algebra structure occurs in this way, the ones that do are called complete. In this paper, we characterize completeness in terms of the product itself for post-Lie algebra structures with $\\hgo$ a nilpotent Lie algebra. This extends previous results concerning on the one hand only nilpotent Lie algebras $\\ggo$ and on the other hand only Lie algebras $\\hgo$ of nilpotency class at most two. The exact criterion characterizes completeness in terms of the determinant of an explicit map constructed from the right multiplication maps of the post-Lie algebra structure and the Lie bracket of $\\hgo$, whose coefficients are given by Bernoulli numbers. We then apply this criterion to describe examples of complete post-Lie algebra structures. In particular, we complete the description in dimension $4$.",
    "source": "arxiv"

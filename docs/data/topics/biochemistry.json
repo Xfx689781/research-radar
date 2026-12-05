@@ -1,7 +1,63 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770527",
+   "title": "A CHIP-CHMP2B E3 ligase complex ubiquitinates CHMP4B and regulates endo-lysosomal morphology",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770527v1",
+   "authors": [
+    "Rodriguez, R.",
+    "Tremolet de Villers, J.-Y.",
+    "Wallace, G.",
+    "Ming, R.",
+    "Haver, H.",
+    "Scaglione, J.",
+    "Soderblom, E. J.",
+    "Scaglione, K. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770527 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A proximity-labeling screen shows that the E3 ligase CHIP recruits the C-terminal-aspartate-binding protein CHMP2B as a substrate adaptor to ubiquitinate CHMP4B, and that disease mutations in either protein disrupt this complex and correlate with aberrant endo-lysosomes.",
+    "plain": "Cells use small tags called ubiquitin to mark proteins for recycling or disposal, and an enzyme called CHIP does much of this tagging. This paper finds that CHIP works with a partner protein, CHMP2B, which helps steer it to a third protein, CHMP4B. When the genes for either CHIP or CHMP2B carry mutations linked to a spinocerebellar ataxia and to frontotemporal dementia/ALS, this pairing breaks down, and the cell's endo-lysosome compartments look abnormal.",
+    "why": "It widens the known job of CHIP beyond helping chaperone-bound misfolded proteins, and it links two inherited neurodegenerative diseases to a shared trafficking defect. The text does not show whether this mechanism drives disease in patients, so the link to SCA48 and FTD/ALS remains a correlation in the study's experiments.",
+    "background": "- E3 ligase: an enzyme that attaches ubiquitin tags to specific target proteins, marking them for fate decisions such as degradation.\n- CHIP: a quality-control E3 ligase that counters aging and neurodegeneration; it normally binds the C-terminal aspartate (last amino acid) of chaperone proteins.\n- TPR domain: a protein-binding module on CHIP that recognizes the C-terminal ends of partner proteins.\n- CAspR protein: a protein whose C-terminal aspartate can bind the CHIP TPR domain.\n- ESCRT-III: a machinery of protein subunits (including CHMP2B and CHMP4B) that reshapes membranes, used in endosomal sorting and membrane repair.\n- Endo-lysosome: a membrane-bound compartment in the cell that sorts and breaks down material taken in from outside or recycled inside.\n- Proximity labeling: a method that tags proteins lying close to a chosen \"bait\" protein, revealing likely partners.\n- SCA48 and FTD/ALS: a hereditary ataxia and a neurodegenerative disease affecting the brain and motor neurons, respectively.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "CHIP is a key E3 ligase that counters aging and neurodegeneration. Canonically, CHIP functions by binding the C-terminal aspartate of chaperones and ubiquitinating chaperone-bound misfolded proteins targeting them for degradation. Other proteins also bind the CHIP TPR domain, but their roles are unclear. Using a proximity-labeling screen, we find that CHIP binds additional C-terminal aspartate residue (CAspR) proteins and show that one, CHMP2B, functions as a substrate adaptor. CHMP2B binds the CHIP TPR domain, and the CHIP-CHMP2B complex ubiquitinates CHMP4B. Mutations in CHMP2B that cause FTD/ALS and mutations in CHIP that cause SCA48 disrupt the CHIP-CHMP2B complex and impair CHMP4B ubiquitination, correlating with the accumulation of aberrant endo-lysosomes. Restoring the targeting of FTD/ALS-mutant CHMP2B to CHIP restores CHMP4B ubiquitination and ameliorates these endo-lysosomal defects. Together, our studies identify CHIP as the catalytic component of a multi-subunit E3 ligase that uses the CAspR protein CHMP2B as a substrate adaptor to ubiquitinate CHMP4B and regulate ESCRT-III function, and provide insight into how CHIP and CHMP2B mutations contribute to SCA48 and FTD/ALS.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770630",
+   "title": "IHO1 stimulates meiotic recombination initiation by SPO11-TOP6BL complexes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770630v1",
+   "authors": [
+    "Zheng, L.",
+    "Li, T.",
+    "Wang, Y.",
+    "Zheng, Z.",
+    "Azad, R.",
+    "Alsomali, A.",
+    "Patel, D. J.",
+    "Keeney, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770630 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Biochemical study showing that purified mouse IHO1 stimulates DNA cleavage by SPO11-TOP6BL complexes in vitro via TOP6BL-dependent interactions that promote the catalytically competent SPO11 dimer, plus cryo-EM structures of SPO11-TOP6BL bound to DNA.",
+    "plain": "During the formation of sperm and eggs, cells deliberately cut their own DNA so that chromosomes can swap pieces. This paper looks at the protein SPO11, which makes these cuts, and at a partner called IHO1 whose job was not well understood. Using purified proteins in a test tube, the authors found that IHO1 speeds up SPO11's cutting, and that a second partner, TOP6BL, both helps IHO1 do this and makes SPO11 hold onto DNA more tightly. They also report 3D structural snapshots of the complex sitting on DNA.",
+    "why": "It explains how the cell's DNA-cutting machinery is assembled and kept under control, which matters for understanding fertility and chromosome errors in eggs and sperm. The text itself does not go further into disease links, so any clinical relevance is not established here.",
+    "background": "- Meiotic recombination: a special cell division in germ cells (sperm and egg precursors) where paired chromosomes exchange segments, which shuffles genes and ensures proper chromosome separation.\n- Double-strand break (DSB): a cut through both strands of the DNA helix; SPO11 creates these deliberately to start recombination.\n- SPO11 is related to topoisomerases, enzymes that cut and rejoin DNA to relieve tangles; it works as a dimer (a pair of copies), and TOP6BL is a related partner protein.\n- IHO1 is a conserved protein that is essential for SPO11 to act in vivo; its biochemical role was previously unclear.\n- In vitro means in a test tube with purified components; cryo-EM is electron microscopy of frozen samples used to determine 3D molecular structures.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Meiotic recombination is initiated by SPO11, which generates DNA double-strand breaks (DSBs) via a topoisomerase-like mechanism that requires SPO11 dimerization and the support of multiple accessory proteins in vivo. Among these supports, IHO1 (Interactor of HORMAD1) is a conserved, essential SPO11 partner whose biochemical functions have remained obscure. Here we report that purified full-length mouse IHO1 stimulates DNA cleavage by SPO11-TOP6BL complexes in vitro. Multiple lines of evidence indicate that stimulation occurs through direct, TOP6BL-dependent physical interactions that promote formation of the catalytically competent SPO11 dimer, rather than by enhancing the intrinsic activity of pre-formed dimers. We further show that TOP6BL has two distinct biochemical roles: it enables IHO1-dependent stimulation, and it independently enhances SPO11 affinity for DNA, thereby enforcing a kinetic DNA-binding trap that restrains SPO11 activity in the absence of other accessory factors. We also present cryo-EM structures of mammalian SPO11-TOP6BL bound to DNA, providing a detailed blueprint of SPO11-DNA interactions. These findings illuminate the mechanistic framework behind assembly and control of the meiotic DSB-forming machinery.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.27.769765",
    "title": "AlphaFold3 prediction of sweet protein binding to the human sweet taste receptor TAS1R2/TAS1R3",
@@ -14,12 +70,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A test of whether AlphaFold3 co-folding predictions can locate where sweet proteins (monellin, thaumatin, brazzein) bind the human TAS1R2/TAS1R3 sweet taste receptor, using 19 ligands (15 without reported sweet activity as controls) with three seeds each.",
-    "plain": "Sweet-tasting proteins bind to a receptor on the tongue, but no experimental structure of one of these proteins sitting on the receptor has been determined. The authors asked an AI structure-prediction tool, AlphaFold3, to model these pairings and checked whether the predicted binding spots looked consistent and matched earlier lab mutation studies. For monellin the predicted complexes were similar to each other and matched existing data, but for thaumatin and brazzein the predictions were no more consistent than those for non-sweet control molecules.",
-    "why": "It shows where AI structure prediction may be useful for taste-receptor design and where it currently is not, since the authors say only the monellin model may be close enough to guide experiments. The text does not establish how accurate the monellin model is beyond consistency with existing mutagenesis data.",
+    "ai": true,
     "background": "- Sweet proteins are unusually large proteins that trigger sweetness at very low (nanomolar) concentrations.\n- TAS1R2/TAS1R3 is the receptor pair on the tongue that detects sweetness; TAS1R1/TAS1R3 is the umami (savory) receptor.\n- AlphaFold3 predicts the 3D shape of molecules and how they might fit together (\"co-folding\").\n- Mutagenesis means altering specific amino acids and seeing how function changes; it is used to map binding sites.\n- A \"seed\" is a random starting point for the prediction; running several seeds tests whether results are stable.\n- Consistency across seeds is used here as a rough sign of reliability, not as proof of the real structure.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A test of whether AlphaFold3 co-folding predictions can locate where sweet proteins (monellin, thaumatin, brazzein) bind the human TAS1R2/TAS1R3 sweet taste receptor, using 19 ligands (15 without reported sweet activity as controls) with three seeds each.",
+    "plain": "Sweet-tasting proteins bind to a receptor on the tongue, but no experimental structure of one of these proteins sitting on the receptor has been determined. The authors asked an AI structure-prediction tool, AlphaFold3, to model these pairings and checked whether the predicted binding spots looked consistent and matched earlier lab mutation studies. For monellin the predicted complexes were similar to each other and matched existing data, but for thaumatin and brazzein the predictions were no more consistent than those for non-sweet control molecules.",
+    "why": "It shows where AI structure prediction may be useful for taste-receptor design and where it currently is not, since the authors say only the monellin model may be close enough to guide experiments. The text does not establish how accurate the monellin model is beyond consistency with existing mutagenesis data."
    },
    "abstract": "The extraction of meaningful information about functional macromolecular complexes from three-dimensional structure predictions represents a great opportunity and a challenge. Sweet proteins activate the human sweet taste receptor TAS1R2/TAS1R3 at nanomolar concentrations. No structure of a complex between a sweet protein and a receptor has been determined, and only limited information is available, from receptor and ligand mutagenesis. We asked whether co-folding prediction could locate the relevant interfaces, using AlphaFold3 to predict complexes of the full-length heterodimer with nineteen ligands at three independent seeds each, giving 285 models. Fifteen of the ligands have no reported sweet taste activity at this receptor and serve as controls. For the sweet protein monellin, the predicted complex structures were quite similar to one another, and the predicted interfaces were consistent with extant mutagenesis data. This consistency did not occur when TAS1R2 was replaced by TAS1R1, corresponding to the umami receptor. Two other sweet proteins, thaumatin and brazzein, did not yield consistent predicted structures and the characteristics of the family of predicted structures were not substantially different from those for the control proteins. Taken together, these results suggest that the predicted structures of the monellin-sweet receptor complex may be sufficiently close to reality to serve as the basis for further analysis and experimental design whereas the structures of the other complexes and the features that distinguish sweet from non-sweet proteins remain elusive through these methods.",
    "source": "biorxiv"
@@ -38,12 +94,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Cryo-EM structures of Helicobacter pylori CTP synthase show horizontally oriented filaments stabilized by GAT-domain contacts, and compare its tetramer and filament states with human CTPS1 to suggest selective antibacterial targeting.",
-    "plain": "This paper looks at an enzyme from Helicobacter pylori, the bacterium that can cause stomach ulcers and stomach cancer. The enzyme, CTP synthase, makes a building block needed for DNA and RNA, and it can link together into long chains called filaments. The authors used cryo-EM, a method that images molecules frozen in ice, to see how the bacterial version packs together and how it differs from the human version.",
-    "why": "Bacterial enzymes that differ in shape from human ones could in principle be targeted by drugs that hit the bacterium without harming human cells. The paper proposes this as a structural starting point, but the text does not report any drug tests, so this remains a possibility rather than a demonstrated result.",
+    "ai": true,
     "background": "- CTP synthase (CTPS) is an enzyme that makes CTP, one of the four basic building blocks of RNA and DNA.\n- Many enzymes form higher-order assemblies; CTPS can stack into filaments, which may change how active it is.\n- Helicobacter pylori is a stomach bacterium linked to ulcers and gastric cancer.\n- Cryo-EM is an imaging technique that determines 3D molecular structures from flash-frozen samples.\n- A tetramer is a complex of four identical protein subunits; GAT domain is one structural module of the enzyme.\n- Structural differences between bacterial and human versions of a protein are often the basis for selective antibacterial drug design.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Cryo-EM structures of Helicobacter pylori CTP synthase show horizontally oriented filaments stabilized by GAT-domain contacts, and compare its tetramer and filament states with human CTPS1 to suggest selective antibacterial targeting.",
+    "plain": "This paper looks at an enzyme from Helicobacter pylori, the bacterium that can cause stomach ulcers and stomach cancer. The enzyme, CTP synthase, makes a building block needed for DNA and RNA, and it can link together into long chains called filaments. The authors used cryo-EM, a method that images molecules frozen in ice, to see how the bacterial version packs together and how it differs from the human version.",
+    "why": "Bacterial enzymes that differ in shape from human ones could in principle be targeted by drugs that hit the bacterium without harming human cells. The paper proposes this as a structural starting point, but the text does not report any drug tests, so this remains a possibility rather than a demonstrated result."
    },
    "abstract": "CTP synthase (CTPS) polymerizes into filaments across species, yet the structural diversity of this higher-order assembly during pathogen-host adaptation remains poorly understood. Here, cryo-EM structures of Helicobacter pylori CTPS (HpCTPS) from East Asian isolates reveal horizontally oriented filaments stabilized by GAT domain residues through disulfide and {pi}-{pi} interactions. Protruding residues His423 and Cys407 anchor the filament architecture, while regulatory substrate-binding modes mirror eukaryotic traits. In the CTP-bound state at suboptimal pH, HpCTPS tetramers adopt both diagonal and filament architectures, diverging from eukaryotic CTPS in lacking the non-canonical CTP site. Comparative analysis with human CTPS1 (hCTPS1) identifies a flexible GAT-domain \"wing\" suitable for selective targeting. These findings establish HpCTPS as an evolutionary intermediate that reconciles bacterial enzymatic efficiency with host-adaptive metabolic regulation, offering a structural framework for antibacterial drug design.",
    "source": "biorxiv"

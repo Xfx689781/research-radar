@@ -1,7 +1,53 @@
 {
  "slug": "model-architectures",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04818",
+   "title": "Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid",
+   "url": "https://arxiv.org/abs/2612.04818",
+   "authors": [
+    "Chaoquan Lin",
+    "Peixiang Tan",
+    "Yihua Yu",
+    "Meiqing Zhang"
+   ],
+   "label": "arXiv:2612.04818v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Hybrid-Recast converts the pretrained Qwen3-8B Transformer into a hybrid model that swaps 17 of its 36 grouped-query attention layers for Mamba2 state-space layers, then recovers performance with a four-stage training run and a cheaper distillation communication scheme.",
+    "plain": "Large language models usually process text with attention, which needs a memory cache that grows with every token in a conversation. This paper takes an existing 8-billion-parameter model and replaces about half of its attention layers with Mamba2 layers, a different design that keeps a small fixed-size memory, then retrains it to win back lost accuracy. According to the text, the converted model keeps about 97.5% of the original's GSM8K score and 97.7% of its MMLU-Redux score, using roughly 15 billion training tokens.",
+    "why": "It suggests a way to reuse an already trained Transformer rather than training a hybrid from scratch, and it reports lower cache memory per request (35.0% at 1,024 tokens and 45.7% at 8,192). Whether this holds across other models and tasks is not shown in the text, which reports results under the authors' own evaluation protocol.",
+    "background": "- Transformer attention: the mechanism in most language models; it stores a key-value cache that grows with input length.\n- Grouped-query attention (GQA): a variant that shares key-value heads to shrink that cache.\n- State-space models (Mamba2): sequence models that compress past context into a fixed-size state, so memory does not grow with length.\n- Hybrid model: a network that mixes attention layers with state-space layers.\n- Distillation: training a smaller or altered student model to match a teacher model's outputs or hidden states.\n- Benchmarks: GSM8K (grade-school math) and MMLU-Redux (multi-subject knowledge questions) are standard tests.\n- BF16: a 16-bit number format used to store model tensors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Hybrid-Recast converts a pretrained Transformer into a hybrid attention and state-space model. Starting from Qwen3-8B, we replace grouped-query attention (GQA) with Mamba2 in 17 of its 36 decoder layers and retain GQA in the other 19. We transfer pretrained weights and train the resulting Qwen3-Hybrid-Mamba2-8B model in four stages to recover performance after conversion. The four stages use approximately 15 billion tokens in total, equivalent to 0.042% of the 36 trillion pretraining tokens reported for Qwen3. The hybrid model scores 93.48 on GSM8K and 90.70 on MMLU-Redux under our evaluation protocol, retaining 97.5% and 97.7% of the corresponding Qwen3-8B scores. Including the fixed Mamba2 states, the hybrid model requires 35.0% less cache memory per request at 1,024 cached tokens and 45.7% less at 8,192, calculated from BF16 tensor sizes. We also reduce communication during distillation by transferring teacher hidden states and applying the teacher's output projection on the student side. At the same global batch size and sequence length, this change reduces the measured time per distillation step from 394.8 s to 9.3 s.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05048",
+   "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+   "url": "https://arxiv.org/abs/2612.05048",
+   "authors": [
+    "Haoyang Su",
+    "Weiran Huang"
+   ],
+   "label": "arXiv:2612.05048v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Proposes Spancast, a non-Transformer draft model for speculative decoding that uses grouped state channels, null-key attention, and masked parallel tree decoding to speed up code generation while matching target-model outputs.",
+    "plain": "Large AI models write code one small piece at a time, which is slow when the code is long. This paper describes a faster helper that guesses several upcoming pieces at once, and the main model checks those guesses in parallel so the final output stays the same. The authors report that their helper accepts longer stretches of guesses on average, cuts the delay per token, and works with main models it was not trained on.",
+    "why": "Faster code generation matters for AI coding agents that repeatedly write and edit code, where waiting on each token adds up. The text reports results only in summary form, so how large the gains are and how well they hold up outside the paper's own tests cannot be judged from this text alone.",
+    "background": "- Autoregressive decoding: language models generate output one token (word fragment) at a time, which is slow.\n- Speculative decoding: a small, fast draft model proposes several tokens, and the large target model verifies them in one pass; accepted tokens keep the target's output unchanged.\n- Acceptance length: the average number of drafted tokens the target model keeps per step; higher means more speedup.\n- Transformer: the dominant neural network design, built from attention layers; the paper replaces these in its drafter with a stateful recurrent-style design.\n- Retrieval-based drafting: guessing by copying exact earlier text from the context, as opposed to learned prediction.\n- Zero-shot transfer: working with a target model without extra training on it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Modern AI increasingly relies on language model agents that solve tasks by iteratively generating and editing code. Repeatedly producing long code blocks makes token-by-token decoding a major latency bottleneck. Speculative decoding accelerates generation while preserving model outputs by combining a fast draft model with parallel target verification. Unlike natural language, executable code consists largely of predictable syntax and repeated identifiers broken by occasional branching points. However, existing speculative decoding methods fail to exploit the distinct structure of code. Learned drafters rely on stateless Transformer blocks designed for single-step text prediction, while retrieval methods stop at exact substring copies. We introduce Spancast, a native non-Transformer draft architecture with Masked Parallel Tree Decoding. Spancast replaces Transformer layers with Grouped State Channel for stateful recurrence across tokens and Null-Key Attention to skip the prefix via a zero-value key. Masked Parallel Tree Decoding drafts spans in parallel and expands likely branches in constant steps. Spancast surpasses existing learned and retrieval baselines in average acceptance length, lowers inter-token latency across target models, and transfers zero-shot to unseen target models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06223",
    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
@@ -21,12 +67,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper derives empirical scaling laws for end-to-end pretraining of LeVJEPA, a video Joint-Embedding Predictive Architecture, across encoders of 5.5M to 1.01B parameters trained on about 170,000 hours of video, and relates test loss to downstream performance and compute-optimal data-versus-model allocation.",
-    "plain": "The paper asks how a type of self-learning AI model, one that learns to predict in a summarized \"representation\" space instead of raw pixels, improves as you give it more model size, more compute, and more video. The authors trained encoders of different sizes on a large video collection and fit mathematical rules describing how the training loss falls with scale. They also report that lower test loss tracks better results on image, video, and robot-manipulation tasks.",
-    "why": "Scaling laws help decide how to spend compute and data when training large models, and the text says no systematic study of JEPA scaling existed before this one. The suggestion that model size should grow faster than data, especially when fresh data is scarce, is a planning question that may matter for future training, though the text alone does not show how broadly it applies beyond this model family.",
+    "ai": true,
     "background": "- Self-supervised learning: a model learns from unlabeled data by predicting parts of its input, with no human labels.\n- JEPA: a design that predicts the representation (a compact numerical summary) of hidden parts of the input rather than the raw input itself.\n- Encoder: the network that turns raw input such as video into these representations.\n- Scaling law: an empirical formula showing how performance changes predictably with model size, data, or compute.\n- Test loss: a measure of prediction error on held-out data; lower is better.\n- Compute-optimal: the split of a fixed compute budget between model size and data that gives the best result.\n- Multiple passes versus fresh data: reusing the same data several times versus seeing new examples, which the paper studies separately.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives empirical scaling laws for end-to-end pretraining of LeVJEPA, a video Joint-Embedding Predictive Architecture, across encoders of 5.5M to 1.01B parameters trained on about 170,000 hours of video, and relates test loss to downstream performance and compute-optimal data-versus-model allocation.",
+    "plain": "The paper asks how a type of self-learning AI model, one that learns to predict in a summarized \"representation\" space instead of raw pixels, improves as you give it more model size, more compute, and more video. The authors trained encoders of different sizes on a large video collection and fit mathematical rules describing how the training loss falls with scale. They also report that lower test loss tracks better results on image, video, and robot-manipulation tasks.",
+    "why": "Scaling laws help decide how to spend compute and data when training large models, and the text says no systematic study of JEPA scaling existed before this one. The suggestion that model size should grow faster than data, especially when fresh data is scarce, is a planning question that may matter for future training, though the text alone does not show how broadly it applies beyond this model family."
    },
    "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
    "source": "arxiv"
@@ -50,12 +96,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Attention Routing Kernels (Ark) lets a learned router assign each token, per layer and per KV group, either to an exponential-kernel KV cache (softmax-style) or to a fixed-size linear recurrent state, with every query reading both memories.",
-    "plain": "Language models that read long texts must remember earlier words, and the usual method stores every word, which takes up a lot of memory. A faster alternative squeezes the past into a small fixed summary, but it recalls specific details less well. This paper proposes Ark, which learns to decide for each word which of the two memory styles it should use, so the model keeps exact copies only where they seem needed.",
-    "why": "Reported results at 400M to 2B parameters claim accuracy competitive with Transformers and hybrid models while storing about 90% less memory than Transformers and 25-53% less than hybrids, and decoding at 64K context up to 3.8x faster than FlashAttention-4. These are the paper's own claims from the abstract; the broader value depends on how these results hold at larger scales and on other tasks.",
+    "ai": true,
     "background": "- Attention: a mechanism where each word looks back at earlier words to decide what matters.\n- KV cache: stored copies of past words' keys and values, so the model does not recompute them; it grows with text length.\n- Softmax attention: exact attention that caches every token; memory grows linearly with length.\n- Linear attention: a cheaper variant that compresses the past into a fixed-size running state, at some cost in recall.\n- Hybrid models: architectures that mix softmax and linear layers.\n- Router: a small learned component that picks which path each token takes.\n- Context length (e.g., 64K): how many tokens of text the model handles at once.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Attention Routing Kernels (Ark) lets a learned router assign each token, per layer and per KV group, either to an exponential-kernel KV cache (softmax-style) or to a fixed-size linear recurrent state, with every query reading both memories.",
+    "plain": "Language models that read long texts must remember earlier words, and the usual method stores every word, which takes up a lot of memory. A faster alternative squeezes the past into a small fixed summary, but it recalls specific details less well. This paper proposes Ark, which learns to decide for each word which of the two memory styles it should use, so the model keeps exact copies only where they seem needed.",
+    "why": "Reported results at 400M to 2B parameters claim accuracy competitive with Transformers and hybrid models while storing about 90% less memory than Transformers and 25-53% less than hybrids, and decoding at 64K context up to 3.8x faster than FlashAttention-4. These are the paper's own claims from the abstract; the broader value depends on how these results hold at larger scales and on other tasks."
    },
    "abstract": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M--2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25--53% less memory, respectively. Ark's smaller memory thus speeds up long-context decoding: at 64K, the 2B model is $1.8\\times$ faster than a GLA hybrid and $3.8\\times$ faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark.",
    "source": "arxiv"

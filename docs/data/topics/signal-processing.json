@@ -1,7 +1,52 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.06126",
+   "title": "Constant-Modulus Phased-Array Transmit Beamformer Design for Beampattern Matching",
+   "url": "https://arxiv.org/abs/2612.06126",
+   "authors": [
+    "Berkan Kilic",
+    "Kenan Turbic",
+    "Slawomir Stanczak"
+   ],
+   "label": "arXiv:2612.06126v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proposes an iterative algorithm for designing constant-modulus transmit beamformers (phase-only weights) for magnitude-only beampattern matching in phased-array systems, with a claimed guarantee that the whole generated sequence converges to a critical point.",
+    "plain": "Antenna arrays steer radio energy by giving each antenna a particular phase and strength, and designers want the resulting pattern of where energy goes to match a target shape. This paper looks at the practical case where each antenna can only change its phase, not its power level, and where only the overall power pattern matters rather than the exact phases. The authors report an algorithm for this hard problem whose full sequence of steps is shown to settle on a critical point, and say it does much better than a simpler phase-aligned method and comes close to a fully digital multi-antenna benchmark.",
+    "why": "Phased arrays are used in radar and wireless communication, and cheap hardware that only sets phases makes this constraint realistic, so better designs there matter. The text does not give the size of the performance gains or the computational cost, so the practical significance beyond the stated comparisons is unclear.",
+    "background": "- Phased array: many antennas whose signal phases are adjusted to aim energy in chosen directions.\n- Beampattern: the map of how much power is radiated in each direction.\n- Transmit (Tx) beamformer: the set of phase and amplitude weights applied to the antennas.\n- Constant-modulus constraint: each antenna's amplitude is fixed, so only its phase can be chosen.\n- Non-convex problem: has many local best points, so standard optimization tools may get stuck.\n- Critical point: a point where the optimization has stopped improving locally; it is not guaranteed to be the global best.\n- Fully digital MIMO: a benchmark where every antenna has its own independent control, which is more flexible but costlier.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We address constant-modulus transmit (Tx) beamformer design for magnitude-only beampattern matching in phased-array radar and wireless communication systems. The magnitude-only objective is motivated by the fact that the beampattern synthesis performance depends on the spatial power distribution rather than the phases of the radiated field. The constant-modulus constraint arises in most practical phased-array architectures that implement the Tx beamformer using phase shifters. Together, these features render the problem highly non-convex. Despite the non-convexity, we propose, to the best of our knowledge, the first algorithm whose whole generated sequence provably converges to a critical point of this problem. Numerical results show that the proposed method significantly outperforms a phase-aligned phased-array method in terms of power concentration toward the desired mainlobe regions, while achieving performance close to that of a fully digital multiple-input multiple-output benchmark.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04901",
+   "title": "WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model",
+   "url": "https://arxiv.org/abs/2612.04901",
+   "authors": [
+    "Xuanyu Liu",
+    "Xiang Cheng"
+   ],
+   "label": "arXiv:2612.04901v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "WiFo-MiWorld is a multimodal world model that combines a pre-trained wireless foundation model with a dynamics backbone, adapted via low-rank updates, to jointly predict RGB images, wireless channel evolution, and embodied trajectories in a shared predictive state space.",
+    "plain": "The paper addresses how a machine might build one internal picture of the physical world from both radio signals and camera images, and use it to predict what happens next. Most existing world models rely mainly on vision and ignore wireless data. The authors pre-train on masked reconstruction and cross-modal alignment, then lightly adapt a dynamics model, and report better multi-task prediction, few-shot generalization, and efficiency.",
+    "why": "Joint sensing and communication is a stated goal for next-generation wireless networks and embodied robots, so a model that treats radio channels as part of a world model may be relevant to that area. The text gives only the abstract, so the strength of the reported gains cannot be judged here.",
+    "background": "- World model: a learned model that predicts how a scene or system will evolve over time.\n- Wireless channel: how radio signals change as they travel and reflect, carrying information about the environment.\n- Foundation model: a large model pre-trained on broad data and then adapted to specific tasks.\n- Masked reconstruction: hiding parts of the input and training the model to fill them in.\n- Low-rank updates: a cheap way to adjust a large model by changing only a small number of parameters.\n- Few-shot generalization: performing well on new tasks with very few training examples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Next-generation wireless networks and embodied intelligent systems increasingly demand deeply integrated sensing and communication to form a unified understanding of the physical world, anticipate its evolution, and support more informed planning and action. However, existing sensing--communication approaches mainly target task-specific fusion or generalizable representation learning, while prevailing world models remain largely vision-centric, overlooking wireless observations and channel dynamics. To bridge this gap, we propose WiFo-MiWorld, a multimodal sensing--communication world model that integrates wireless foundation model priors with a pre-trained dynamics backbone in a shared predictive state space. WiFo-MiWorld first learns predictive multimodal representations through spatiotemporal masked reconstruction and cross-modal alignment, and then adapts the dynamics backbone via parameter-efficient low-rank updates. It learns a predictive world state that supports RGB generation, wireless channel evolution modeling, and embodied trajectory planning. Experiments demonstrate improved multi-task prediction, cross-modal complementarity, few-shot generalization, and transfer across dynamics backbones with favorable computational efficiency.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05135",
    "title": "Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC",
@@ -16,12 +61,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper designs constant-modulus MIMO waveforms, using complementary sets of sequences, that jointly minimize radar peak sidelobe level while meeting symbol-level constructive interference constraints for multiuser downlink communication in an ISAC system.",
-    "plain": "The paper looks at a single set of radio signals that must do two jobs at once: detect objects by radar and carry data to several users. It aims to make the radar's unwanted echo \"side ripples\" as small as possible, while keeping the communication signal strong enough for each user to decode reliably. The authors report that using complementary sets of sequences reduces these side ripples substantially, and they describe the trade-off between radar clarity and communication reliability.",
-    "why": "Sharing one transmission between radar sensing and communication is a central idea for future wireless systems, so cleaner radar output without hurting data delivery is a practical concern. The text gives only the high-level claims, so its significance beyond this specific design method is not established here.",
+    "ai": true,
     "background": "- ISAC (integrated sensing and communication): one hardware signal used for both radar and wireless data.\n- MIMO: multiple antennas transmitting and receiving at once, allowing spatial beam shaping.\n- Peak sidelobe level (PSL): the largest unwanted secondary peak in a radar's correlation output; lower means fewer false targets from weak echoes.\n- Complementary sets of sequences: groups of coded signals whose side ripples cancel when summed, lowering overall sidelobes.\n- Constant modulus: each transmitted signal element has the same power, as required by many amplifiers.\n- Constructive interference: designing transmitted signals so that interference between symbols helps, not hurts, the receiver's decision.\n- Majorization-minimization (MM): an iterative optimization method that repeatedly minimizes a simpler upper-bound function.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper designs constant-modulus MIMO waveforms, using complementary sets of sequences, that jointly minimize radar peak sidelobe level while meeting symbol-level constructive interference constraints for multiuser downlink communication in an ISAC system.",
+    "plain": "The paper looks at a single set of radio signals that must do two jobs at once: detect objects by radar and carry data to several users. It aims to make the radar's unwanted echo \"side ripples\" as small as possible, while keeping the communication signal strong enough for each user to decode reliably. The authors report that using complementary sets of sequences reduces these side ripples substantially, and they describe the trade-off between radar clarity and communication reliability.",
+    "why": "Sharing one transmission between radar sensing and communication is a central idea for future wireless systems, so cleaner radar output without hurting data delivery is a practical concern. The text gives only the high-level claims, so its significance beyond this specific design method is not established here."
    },
    "abstract": "This paper investigates peak sidelobe level (PSL) minimization for multiuser multiple-input multiple-output (MIMO) integrated sensing and communication (ISAC) systems using complementary sets of sequences (CSS). A set of constant-modulus MIMO waveforms is jointly designed for radar sensing and downlink data transmission. Specifically, the radar criterion combines the aperiodic correlation functions across consecutive pulses to exploit complementary sidelobe cancellation while accounting for both auto- and cross-correlations among the transmitted waveforms. Meanwhile, symbol-level constructive interference (CI) is incorporated to satisfy the communication requirements of multiple users. These requirements are jointly captured in a nonconvex waveform-design problem, which is addressed using an $\\ell_p$-norm approximation of the complementary PSL, a squared-hinge penalty for CI constraint violations, and a majorization-minimization (MM) algorithm with closed-form updates of the unimodular waveform elements. Numerical results demonstrate substantial PSL reduction through complementary sidelobe cancellation and characterize the trade-off between radar sidelobe suppression and communication reliability.",
    "source": "arxiv"
@@ -39,12 +84,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A detection-aware Whittle-index policy for single-beam phased-array radar dwell scheduling, with a permutation-equivariant set-attention scheduler initialized by imitation of the index and refined by PPO, evaluated in two simulated multi-target tracking scenarios.",
-    "plain": "A radar with one steerable beam has to keep several moving objects in track, but it can only look at one at a time, and a look can fail if the object is weakly lit by the beam, far away, or only roughly located. This paper models choosing which object to look at next as a scheduling problem and compares a calculated priority rule against a learned scheduler. In the simulations reported, the learned scheduler lost about 20% fewer tracks than the calculated rule with 16 targets, and it held more targets in track across all 15 trained policies tested.",
-    "why": "Radar resource scheduling is a practical problem with direct consequences for losing track of targets, and the paper reports that the learned gain appears to come from interactions among tracks rather than from each track alone. The results are simulation-only, so how far they transfer to real hardware is not established by the text.",
+    "ai": true,
     "background": "- Phased-array radar: an antenna that steers its beam electronically, without moving parts.\n- Dwell: one short period in which the beam looks at one target.\n- Track: the running estimate of a target's position and velocity, with an uncertainty (covariance).\n- Multi-armed bandit: a decision problem where one picks one of several options each step; \"restless\" means the options change even when not chosen.\n- Whittle index: a per-item priority score used to approximate the best schedule for restless bandits.\n- Monopulse: a method that estimates a target's direction from the difference between antenna signals; its pointing error is what the paper accounts for.\n- Reinforcement learning and PPO (proximal policy optimization): training a policy by trial and reward; PPO is a standard, stable training method.\n- Imitation initialization: first training the network to copy the index's choices, then refining it.\n- Indexability: a technical condition under which Whittle indices are well defined; here checked numerically only.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A detection-aware Whittle-index policy for single-beam phased-array radar dwell scheduling, with a permutation-equivariant set-attention scheduler initialized by imitation of the index and refined by PPO, evaluated in two simulated multi-target tracking scenarios.",
+    "plain": "A radar with one steerable beam has to keep several moving objects in track, but it can only look at one at a time, and a look can fail if the object is weakly lit by the beam, far away, or only roughly located. This paper models choosing which object to look at next as a scheduling problem and compares a calculated priority rule against a learned scheduler. In the simulations reported, the learned scheduler lost about 20% fewer tracks than the calculated rule with 16 targets, and it held more targets in track across all 15 trained policies tested.",
+    "why": "Radar resource scheduling is a practical problem with direct consequences for losing track of targets, and the paper reports that the learned gain appears to come from interactions among tracks rather than from each track alone. The results are simulation-only, so how far they transfer to real hardware is not established by the text."
    },
    "abstract": "A single-beam phased-array radar that tracks multiple targets must select one track to update at each dwell. A dwell may fail when the target lies in a low-gain direction, is at long range, or is poorly localized by its track, and repeated failures cause the track to be lost. We formulate dwell scheduling as a restless multi-armed bandit and derive a detection-aware Whittle index, in which the success probability of each dwell is computed from the element pattern, the radar equation, the monopulse pointing error implied by the track covariance, and the detector; indexability is verified numerically. We then initialize a permutation-equivariant set-attention scheduler by imitation of the index and refine it with proximal policy optimization (PPO). All schedulers are evaluated in a receiver-level simulation with in-phase and quadrature (I/Q) monopulse measurements, and in a second scenario that adds range-Doppler processing, clutter, data association, Swerling I targets, and mutual coupling. With 16 targets, the set-attention scheduler loses 20% fewer tracks than the detection-aware index, and all 15 policies trained for 12-20 targets hold more targets in track than the index. In the second scenario with 16 targets, it holds 0.25 more targets than the index. Neither per-track networks nor rollout on the index reproduces this gain, which indicates that it arises from interactions between tracks.",
    "source": "arxiv"

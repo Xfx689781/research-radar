@@ -1,7 +1,68 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770449",
+   "title": "Ribosomal protein genes reinforce their own transcription through their nascent RNA",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770449v1",
+   "authors": [
+    "Sabath, K.",
+    "Vojtek, M.",
+    "Nemcko, F.",
+    "Vorländer, M. K.",
+    "Weykopf, G.",
+    "Pagani, M.",
+    "Bergauer, K.",
+    "Fin, L.",
+    "Plaschka, C.",
+    "Stark, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770449 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "PPRC1 is identified as a coactivator that binds nascent 5' TOP RNA together with the cap-binding complex (CBC) to drive transcription of mammalian ribosomal protein genes, with a 2.6 Å cryo-EM structure of the complex and links to HCFC1 and KAT2A.",
+    "plain": "Cells must make large amounts of ribosomes, the protein-making machines, and the genes for their parts share a special start sequence. This paper finds a protein called PPRC1 that reads the first RNA letters made from these genes and helps switch the genes on more strongly. The authors show this by genetic screening, genome-wide binding maps, a detailed 3D structure, and tests in which changing the first letter stops PPRC1 from being needed.",
+    "why": "It suggests that the sequence known for controlling how ribosomal protein mRNAs are translated in the cytoplasm also acts in the nucleus to boost its own gene's transcription, a feedback loop that may matter for cell growth. The text also links PPRC1 to cancer through a related preprint, but the summary gives no detail on that link, so its relevance there is uncertain.",
+    "background": "- Genes are copied into RNA by a enzyme called RNA polymerase; the start site and the nearby sequence help set how strongly a gene is turned on.\n- TCT promoters: gene start regions where transcription begins with a cytosine (C) followed by pyrimidines (C or U/T).\n- 5' TOP tract: the run of pyrimidines at the very start of an mRNA; it is known to control whether the message is translated into protein in the cytoplasm.\n- Nascent RNA: the RNA being made right now, still attached to the gene, before it is finished and exported.\n- Cap-binding complex (CBC): proteins that bind the chemical cap at the front end of new RNA molecules.\n- Coactivator: a protein that helps other factors switch a gene on, without binding DNA by itself in a simple way.\n- Cryo-EM structure: a 3D atomic model made by freezing molecules and imaging them with electron microscopy; 2.6 Å means very fine detail.\n- Degron screen: a method that rapidly destroys a target protein to see which genes depend on it.\n- HCFC1 and KAT2A: partner proteins involved in gene regulation; KAT2A is an acetyltransferase that modifies chromatin.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Ribosomal protein genes are driven by TCT promoters, where transcription initiates with a cytosine followed by pyrimidines. These nucleotides also form the characteristic 5' terminal oligopyrimidine (5' TOP) tract of the mRNA, long studied for its role in translation control. Nevertheless, how TCT promoters are specifically regulated has remained unclear. Here, we identify PPRC1 as a coactivator that recognizes nascent 5' TOP mRNA alongside the nuclear cap-binding complex (CBC) to activate transcription of ribosomal protein genes in mammals. A degron-based genetic screen establishes PPRC1 as required for TCT-driven expression, and PPRC1 is enriched at TCT promoters genome-wide, dependent on nascent RNA. A 2.6 [A] cryo-EM structure of the C-terminal region of PPRC1 bound to CBC and 5' TOP RNA reveals contacts with both CBC subunits and base-specific recognition of the initiating +1 cytosine and of positions +3 and +4. Distinct PPRC1 domains engage HCFC1 and the ATAC acetyltransferase subunit KAT2A to stimulate transcription. Replacing the promoter's initiating cytosine with adenine abolishes PPRC1 dependence and suppresses ribosomal protein gene expression, and mutating PPRC1's 5' TOP-recognition interfaces impairs cell growth. The 5' TOP element therefore acts twice on its own genes: in the cytoplasm, it controls translation, and in the nucleus, it reinforces cis-acting transcription at TCT promoters. See also the preprint Sur et al., bioRxiv 2026 by the Taipale group for PPRC1's role in cancer.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771032",
+   "title": "RNase κ-dependent piRNA biogenesis connects transposable element regulation to EMT during neural crest to melanocyte progression",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771032v1",
+   "authors": [
+    "Rengaraju, J.",
+    "Aswin, K.",
+    "Nasreen, A.",
+    "Sharma, B.",
+    "Alagar Selvam, D.",
+    "Aggarwal, A.",
+    "Saravanakumar, V.",
+    "Ramalingam, S.",
+    "Pandey, R.",
+    "Dhamija, S.",
+    "Natarajan, v. T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771032 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "In zebrafish and human iPSC-derived melanocyte models, loss of the RNase K enzyme impairs neural crest migration and melanocyte maturation, alters the piRNA repertoire, and shifts transposable element and EMT-associated gene expression.",
+    "plain": "Neural crest cells are embryonic cells that migrate through the body and become many tissues, including the pigment-making melanocytes. This study looks at an enzyme called RNase K, which was picked out from single-cell gene data in zebrafish, and finds that without it, melanocyte development is impaired and cells stay stuck in a half-changed, partly epithelial and partly mobile state. The authors also report that RNase K changes a class of small RNAs called piRNAs, which are linked to controlling mobile, repetitive DNA elements.",
+    "why": "It proposes a link between small RNA control of repetitive DNA and the cell-shape change (EMT) that lets neural crest cells move and specialise, which may matter for developmental biology and pigment-cell disorders. The text does not establish how general this mechanism is, and the abstract alone gives no detail on the size or strength of the effects.",
+    "background": "- Neural crest cells: a migratory embryonic cell population that forms pigment cells, nerves and other tissues.\n- Melanocytes: pigment-producing cells.\n- EMT (epithelial-mesenchymal transition): a switch in which cells loosen their tight attachments and become able to move; \"hybrid\" means a partial, intermediate state.\n- piRNAs (Piwi-interacting RNAs): short RNA molecules, best known for silencing transposable elements, which are mobile, repetitive DNA sequences.\n- RNase K: an enzyme that cuts RNA; its precise role here is not described in the text.\n- hiPSC: human induced pluripotent stem cells, adult cells reprogrammed to an embryonic-like state and then coaxed into specific cell types.\n- Single-cell RNA sequencing: measuring gene activity in individual cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Neural crest cells (NCCs) undergo profound changes in cellular identity, epithelial mesenchymal properties, and migratory behaviour to form differentiated lineages, including melanocytes. RNase K emerged as a candidate regulator of melanocyte lineage specification, identified from zebrafish single-cell RNA-sequencing. Functional studies in zebrafish and human induced pluripotent stem cell (hiPSC) derived melanocyte differentiation models revealed that RNase K deficiency impairs melanocyte development and maturation. RNase K loss was associated with the persistence of epithelial and premigratory neural crest cell states exhibiting hybrid epithelial mesenchymal (EMT) characteristics, accompanied by impaired neural crest cell migration and reduced progression toward the melanocyte lineage. RNase K altered the piRNA (Piwi interacting RNA) repertoire, accompanied by regulation of transposable element (TE) expression and altered expression of EMT-associated genes located in the vicinity of TEs during hiPSC differentiation toward pigment progenitors. Thus our findings reveal an underappreciated role for somatic piRNAs in neural crest cells, linking transposable element regulation to the control of EMT-associated gene expression across vertebrate NCCs.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.30.770183",
    "title": "Cross-species axial trunk organoids reveal non-cell-autonomous regulation of developmental timing",
@@ -14,12 +75,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Using a human MEOX1 reporter in a somitoid model, the authors map how FGF2 and WNT signaling set the timing of somite fate commitment, then build human-porcine chimeric trunk organoids showing that faster porcine neighbors accelerate the human somite program via NOTCH signaling, independently of the human segmentation clock.",
-    "plain": "The body's backbone forms in segments called somites, and each species builds them on its own schedule: pig embryos, for example, move through this stage about twice as fast as human ones. This paper grows small 3D clusters of stem cells that mimic early trunk development, in both human and pig versions. The authors found that cells in human clusters start committing to the somite fate sooner when they are grown next to faster pig cells, and that this effect depends on NOTCH, a cell-to-cell signaling pathway.",
-    "why": "It suggests that developmental timing can be set by neighboring cells, not only by a cell's own internal clock, which matters for understanding how species differ in body-plan formation. The text does not show how far these findings extend beyond these organoid models, so their relevance to whole embryos remains to be tested.",
+    "ai": true,
     "background": "- Somitogenesis: the rhythmic splitting of embryonic tissue into repeating blocks (somites) that become vertebrae and muscle.\n- Segmentation clock: an internal oscillating gene program (here HES7) that paces somite formation.\n- Pluripotent stem cells (PSCs): cells that can become many cell types; used to grow organoids (3D self-organized tissue models).\n- Somitoid / trunk-like structure (TLS): stem-cell-derived models of early trunk tissue.\n- MEOX1 reporter: a fluorescent marker that lights up when cells adopt the somite fate, allowing real-time tracking.\n- Developmental allochrony: differences in the speed of developmental timing between species.\n- Chimeric organoid: an organoid made from cells of two species together.\n- Signaling pathways: FGF2, WNT and NOTCH are molecular messages cells send to coordinate growth and fate.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using a human MEOX1 reporter in a somitoid model, the authors map how FGF2 and WNT signaling set the timing of somite fate commitment, then build human-porcine chimeric trunk organoids showing that faster porcine neighbors accelerate the human somite program via NOTCH signaling, independently of the human segmentation clock.",
+    "plain": "The body's backbone forms in segments called somites, and each species builds them on its own schedule: pig embryos, for example, move through this stage about twice as fast as human ones. This paper grows small 3D clusters of stem cells that mimic early trunk development, in both human and pig versions. The authors found that cells in human clusters start committing to the somite fate sooner when they are grown next to faster pig cells, and that this effect depends on NOTCH, a cell-to-cell signaling pathway.",
+    "why": "It suggests that developmental timing can be set by neighboring cells, not only by a cell's own internal clock, which matters for understanding how species differ in body-plan formation. The text does not show how far these findings extend beyond these organoid models, so their relevance to whole embryos remains to be tested."
    },
    "abstract": "Axial trunk development proceeds according to a species-specific temporal program. While several cell-autonomous regulators of this program have been described, it remains unclear whether non-cell- autonomous cues can also influence developmental timing. Pluripotent stem cell (PSC)-derived models of trunk development, including somitoids and trunk-like structures (TLSs), provide powerful systems for addressing this question, given their ability to self-organize, break symmetry, and commit to gastrulating cell fates. However, substantial variation in signaling requirements and differentiation strategies across existing models limits cross-species generalizability and obscures the conserved signaling logic underlying trunk development. To decode this logic, we used a human MEOX1 reporter to track somite fate commitment in real-time in a highly tractable somitoid model system. We identified opposing effects of FGF2 and WNT signaling on the spatiotemporal onset of somite fate commitment and defined a signaling balance that coordinates somite segmentation with axial elongation. This signaling logic reproducibly generated somitoids across seven independent human PSC lines and, following species- specific tuning of the same logic, enabled generation of the first porcine PSC-derived TLSs. Porcine organoids underwent symmetry breaking and trunk morphogenesis approximately twice as rapidly as their human counterparts, establishing a 3D in vitro platform that preserves developmental allochrony associated with somitogenesis. Leveraging this platform, we generated human-porcine chimeric trunk organoids and found that co-development with faster porcine neighbors significantly accelerated the onset of the human MEOX1+ somite program independently of the human HES7 segmentation clock timing. NOTCH signaling inhibition attenuated this acceleration, which was restored upon NOTCH over- activation in the surrounding porcine cells. Together, our work uncovers a previously unrecognized non- cell-autonomous mechanism regulating species-specific developmental timing and provides a cross- species platform for defining the conserved and species-adapted mechanisms governing early body axis formation.",
    "source": "biorxiv"
@@ -39,12 +100,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "This study maps embryonic expression of the juvenile hormone genes Tc-jhamt and Tc-epox, the ecdysone receptor Tc-EcR, and the micropeptide gene mille-pattes (Tc-mlpt) in Tribolium castaneum, and reports parental and larval RNAi knockdown phenotypes for each.",
-    "plain": "Insects grow by shedding their skin, and hormones control when that happens. This paper looks at where several hormone-related genes are switched on in the developing embryo of the red flour beetle, and what happens when each gene is silenced. The authors found that silencing the micropeptide gene mille-pattes (Tc-mlpt) and the ecdysone receptor (Tc-EcR) strongly reduced hatching, and that larvae lacking Tc-mlpt or Tc-EcR often could not shed their old skin.",
-    "why": "The paper adds a spatial map of juvenile hormone gene activity at early embryonic stages, and links a small peptide gene to larval molting in beetles. The text does not say how these findings bear on pest control or other applications, so any such connection would be speculative.",
+    "ai": true,
     "background": "- Juvenile hormone (JH) and ecdysteroids (such as ecdysone) are hormones that regulate molting and metamorphosis in insects.\n- Tc-jhamt and Tc-epox are genes involved in making juvenile hormone; Tc-EcR encodes a receptor that responds to ecdysone.\n- Mille-pattes (Tc-mlpt) is a gene that produces a very small signaling peptide (\"micropeptide\").\n- Whole-mount in situ hybridization is a method for showing where a gene's RNA is active across an intact embryo.\n- Parental RNAi: injecting the mother so that gene silencing reaches her offspring; larval RNAi silences genes in larvae directly.\n- Holometabolous insects undergo complete metamorphosis (egg, larva, pupa, adult), as beetles do.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This study maps embryonic expression of the juvenile hormone genes Tc-jhamt and Tc-epox, the ecdysone receptor Tc-EcR, and the micropeptide gene mille-pattes (Tc-mlpt) in Tribolium castaneum, and reports parental and larval RNAi knockdown phenotypes for each.",
+    "plain": "Insects grow by shedding their skin, and hormones control when that happens. This paper looks at where several hormone-related genes are switched on in the developing embryo of the red flour beetle, and what happens when each gene is silenced. The authors found that silencing the micropeptide gene mille-pattes (Tc-mlpt) and the ecdysone receptor (Tc-EcR) strongly reduced hatching, and that larvae lacking Tc-mlpt or Tc-EcR often could not shed their old skin.",
+    "why": "The paper adds a spatial map of juvenile hormone gene activity at early embryonic stages, and links a small peptide gene to larval molting in beetles. The text does not say how these findings bear on pest control or other applications, so any such connection would be speculative."
    },
    "abstract": "Juvenile hormone (JH) and ecdysteroids coordinate insect molting and metamorphosis, but the embryonic deployment of genes associated with these pathways remains incompletely characterized. We examined the JH biosynthetic genes Tc-jhamt and Tc-epox (CYP15A1), the ecdysone receptor gene Tc-EcR and the micropeptide gene mille-pattes (Tc-mlpt) in the red flour beetle Tribolium castaneum. Whole-mount in situ hybridization revealed a discrete Tc-epox domain in the differentiated blastoderm followed by bilateral domains in the early germ rudiment, paired Tc-jhamt domains in three consecutive trunk segments of the extended germ band, patterned Tc-mlpt expression and weak, broad Tc-EcR signal. After parental RNAi, mean hatching was 9.0% for Tc-mlpt and 26.0% for Tc-EcR, compared with 74.0% in water controls, whereas hatching after Tc-epox and Tc-jhamt RNAi (74.5% and 73.0%) was close to control values. Offspring of Tc-epox- and Tc-jhamt-injected females nevertheless included embryos with anterior or germ-band defects and unhatched larvae with malformed cuticles, and unhatched Tc-EcR offspring showed sparse or fragmented cuticle. After larval RNAi, mean mortality by day 18 was 98.8% for Tc-mlpt and 91.3% for Tc-EcR (controls, 8.8%), and affected larvae failed to shed the old cuticle. These results extend the spatial map of JH biosynthetic gene expression to early stages of a holometabolous embryo and identify a role for Tc-mlpt in larval ecdysis in beetles.",
    "source": "biorxiv"

@@ -1,7 +1,51 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05267",
+   "title": "Understanding Gradient Dynamics of Restricted Boltzmann Machines for Variational Inference",
+   "url": "https://arxiv.org/abs/2612.05267",
+   "authors": [
+    "Yuehaw Khoo",
+    "Jingbin Pan"
+   ],
+   "label": "arXiv:2612.05267v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper analyzes gradient and natural-gradient training dynamics of restricted Boltzmann machines used for variational inference on spin distributions, showing one gradient step suffices for a class including the Curie-Weiss model and that natural gradient descent can fit more general high-temperature distributions.",
+    "plain": "Restricted Boltzmann machines are simple neural networks that learn probability distributions over many on/off variables, such as magnetic \"spins\" in a physics model. This paper studies how the training steps of these networks evolve over time for such spin systems. The authors report that, for a natural family of spin models including the Curie-Weiss model, a single gradient step is enough to learn the distribution, and that a related method, natural gradient descent, can handle a wider set of high-temperature cases.",
+    "why": "Training dynamics of neural networks are less well understood than their practical success suggests, so a theoretical account of what one update step achieves is of interest to statisticians and machine learning theorists. The text does not say how far these results extend beyond the spin models studied, and the claims rest on the stated model class and on numerical checks reported by the authors.",
+    "background": "- Probability distribution over binary variables: a rule giving how likely each on/off configuration is.\n- Ising / spin model: a physics model where each variable is a spin pointing up or down, with pairwise interactions.\n- Curie-Weiss model: an Ising model where every spin interacts equally with every other spin.\n- Restricted Boltzmann machine (RBM): a two-layer neural network with visible and hidden units, used to model distributions.\n- Variational inference: approximating a hard-to-compute distribution with a simpler, tractable one by optimization.\n- Gradient descent: repeatedly adjusting parameters in the direction that reduces a loss; natural gradient rescales this direction using the geometry of the model's probabilities.\n- High-temperature regime: a physics setting where interactions are weak relative to randomness, usually easier to analyze.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Restricted Boltzmann Machines (RBMs) are among the most celebrated neural-network probabilistic models for inference, yet their training dynamics are still not as well understood as those of standard feedforward networks. We analyze gradient-type dynamics of RBMs in variational inference tasks for spin distributions. Our first result shows that for a natural class of spin models that includes the Ising model with homogeneous all-to-all interactions (i.e. the Curie-Weiss model), one step of gradient descent on the RBM learns the distribution. To go beyond these models, we further analyze the dynamics of natural gradient descent and show that it can fit more general high-temperature distributions. Numerical experiments are conducted to validate our theory.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04938",
+   "title": "Finite-Sample Valid and Asymptotically Efficient Simulation-Based Inference",
+   "url": "https://arxiv.org/abs/2612.04938",
+   "authors": [
+    "Behrooz Moosavi Ramezanzadeh",
+    "Jordan Awan"
+   ],
+   "label": "arXiv:2612.04938v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Builds on the finite-sample simulation-based inference method of Awan et al. by showing, under a local elliptical limit, that a projected Mahalanobis statistic is optimal for joint confidence regions while a proposed Penalized Wald statistic gives better intervals for subsets of parameters, with validity in finite samples.",
+    "plain": "Scientists often want to estimate model parameters from data that has been deliberately noised for privacy, where the likelihood is too hard to compute. A simulation-based method can produce confidence sets that are guaranteed valid for small samples, as long as data can be simulated from the model, but the choice of test statistic controls how wide those sets are. This paper argues that a standard choice (projected Mahalanobis) is best for joint regions, but for single parameters a different statistic, called Penalized Wald, gives narrower intervals.",
+    "why": "Privacy-protected data is increasingly common, and this work gives a principled way to choose the statistic that sets interval width while keeping finite-sample validity. The text reports demonstrations in privatized location-scale, linear regression and logistic regression models, where the proposed statistic gives shorter intervals and more powerful tests than Mahalanobis; the broader impact beyond these settings is not established in the text.",
+    "background": "- Confidence set: a range or region that should contain the true parameter with a stated probability.\n- Finite-sample validity: the coverage guarantee holds for the actual sample size, not only as data grows large.\n- Asymptotic efficiency: how narrow a method's intervals are when samples are large.\n- Test statistic: a summary of data used to decide whether a hypothesised parameter value is consistent with the data.\n- Mahalanobis statistic: a distance measure that accounts for correlations between parameter estimates.\n- Wald statistic: a standard test based on an estimate divided by its estimated uncertainty.\n- Differential privacy: a framework that adds calibrated random noise to data to protect individuals; the noise makes exact likelihoods hard to work with.\n- Local elliptical limit: an approximation in which the estimates behave like a multivariate normal distribution near the truth.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The simulation-based inference method of Awan et al. gives confidence sets and tests that are valid in finite samples whenever data can be simulated from a parametric model, which makes it well suited to privatized data with intractable likelihoods. Validity holds for any test statistic that treats the observed and simulated data symmetrically, but the statistic determines the size of the confidence sets. Under a local elliptical limit, we show that the projected Mahalanobis statistic gives the smallest joint confidence regions within natural classes of procedures, while intervals for subsets of the parameters obtained from these regions are wider than necessary. For such subsets, we propose the Penalized Wald statistic, whose confidence sets are valid in finite samples, and asymptotically have the smallest first-order size within analogous classes. We demonstrate our results in three problems motivated by differential privacy: in privatized location--scale, linear regression and logistic regression models, the Penalized Wald statistic gives shorter intervals and more powerful tests than Mahalanobis.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06230",
    "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",
@@ -15,12 +59,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper gives differentially private estimators and matching minimax risk bounds for vertical federated linear regression across two servers, comparing non-interactive and two-message interactive protocols with unequal block dimensions and privacy budgets.",
-    "plain": "The paper studies how two organizations can jointly fit a linear regression model when each holds different information about the same people, and neither wants to reveal individual records. One server holds the outcome and some predictors, the other holds the remaining predictors, and privacy protection is applied to each person's record. The authors design estimators, prove how accurate they can be at best, and show that letting the two sides exchange messages in two rounds can reduce how much accuracy depends on the number of variables.",
-    "why": "Privacy-preserving analysis of data split across institutions is a practical concern in health and other fields, and the paper's claim that interaction can make consistent estimation possible where one-shot protocols cannot is a specific, checkable statement. The text does not indicate how the results compare with existing practice beyond these comparisons, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Linear regression: predicting an outcome as a weighted sum of predictors (covariates); the weights are estimated from data.\n- Vertical federated learning: several parties hold different features about the same individuals and jointly compute a model without pooling raw data.\n- Differential privacy: a guarantee that the output of an analysis changes little whether or not any one person's record is included, usually achieved by adding calibrated noise.\n- Privacy budget: a number quantifying how much privacy loss is allowed; smaller means stronger privacy and noisier results.\n- Minimax rate: the best worst-case error that any method could achieve, used to judge whether an estimator is optimal.\n- Cross-covariance: the matrix of correlations between predictors held by one party and those held by the other.\n- Non-interactive vs. interactive protocols: in the first, each party sends one message; in the second, they exchange messages over two rounds.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives differentially private estimators and matching minimax risk bounds for vertical federated linear regression across two servers, comparing non-interactive and two-message interactive protocols with unequal block dimensions and privacy budgets.",
+    "plain": "The paper studies how two organizations can jointly fit a linear regression model when each holds different information about the same people, and neither wants to reveal individual records. One server holds the outcome and some predictors, the other holds the remaining predictors, and privacy protection is applied to each person's record. The authors design estimators, prove how accurate they can be at best, and show that letting the two sides exchange messages in two rounds can reduce how much accuracy depends on the number of variables.",
+    "why": "Privacy-preserving analysis of data split across institutions is a practical concern in health and other fields, and the paper's claim that interaction can make consistent estimation possible where one-shot protocols cannot is a specific, checkable statement. The text does not indicate how the results compare with existing practice beyond these comparisons, so its wider significance is uncertain."
    },
    "abstract": "We study vertical federated linear regression in which one server holds the response and a covariate block, while a second server holds complementary covariates for the same individuals. We develop estimators and minimax risk bounds under record-level differential privacy, allowing the servers to have different block dimensions and privacy budgets. The estimators release only the cross-block moments needed for gradient updates, avoiding estimation of the full cross-covariance matrix. We compare non-interactive and two-message interactive protocols that use a fresh sample block in each round. For non-interactive protocols, the upper and lower bounds match up to logarithmic factors at every sample size. For interactive protocols, we give upper bounds valid at every sample size and identify the dimensions, budgets, and sample sizes for which the bounds also match up to logarithmic factors. With balanced dimensions and budgets, interaction reduces the leading dimension dependence from quadratic to linear and can permit consistent estimation where non-interactive protocols cannot. Simulations and an NHANES blood-pressure benchmark illustrate the methods and the effects of unequal privacy budgets.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper derives empirical influence functions for robust M-smoothers, robust local linear M-smoothers, the global M-scale estimator, and a new smoothed local median estimator in homoscedastic nonparametric regression, and illustrates them on synthetic data.",
-    "plain": "This paper studies how much a single unusual data point can shift a curve fitted to noisy data, when the curve is estimated without assuming a fixed formula. The authors work out formulas that measure this influence for several robust fitting methods and illustrate them with simulated data. They note that, unlike in standard parametric models, the influence depends also on the preliminary scale and initial regression estimates used.",
-    "why": "Robust smoothing matters wherever outliers can distort a fitted trend, so knowing how sensitive an estimator is to one bad observation is a basic check on its reliability. The text does not say how the results would be used in applications, so the practical reach is unclear from this text alone.",
+    "ai": true,
     "background": "- Nonparametric regression: estimating a smooth curve relating an input to an output without assuming a specific formula.\n- Homoscedastic: the noise has the same spread everywhere along the curve.\n- M-estimator: an estimator found by minimizing a chosen loss function that down-weights extreme values; M-smoothers apply this idea to local curve fitting.\n- Local linear smoother: fits a straight line within a small window around each point and slides it along the data.\n- M-scale estimator: a robust measure of spread that resists outliers.\n- Empirical influence function: a data-based measure of how much one observation, placed at a chosen location, changes an estimate.\n- Hampel influence function: the classical theoretical version of this measure, mostly used for parametric models.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives empirical influence functions for robust M-smoothers, robust local linear M-smoothers, the global M-scale estimator, and a new smoothed local median estimator in homoscedastic nonparametric regression, and illustrates them on synthetic data.",
+    "plain": "This paper studies how much a single unusual data point can shift a curve fitted to noisy data, when the curve is estimated without assuming a fixed formula. The authors work out formulas that measure this influence for several robust fitting methods and illustrate them with simulated data. They note that, unlike in standard parametric models, the influence depends also on the preliminary scale and initial regression estimates used.",
+    "why": "Robust smoothing matters wherever outliers can distort a fitted trend, so knowing how sensitive an estimator is to one bad observation is a basic check on its reliability. The text does not say how the results would be used in applications, so the practical reach is unclear from this text alone."
    },
    "abstract": "Empirical influence functions are a useful tool to measure the influence of outlying observations on a given estimator. In this paper, we consider an homoscedastic nonparametric regression model and we obtain an expression for the empirical influence functions of robust $M-$smoothers and robust local linear $M-$smoothers. Unlike the parametric case where usually the Hampel's influence function is computed, the obtained empirical influence functions depend on those of the preliminary scale and initial regression estimators used. For that reason, we also provide an expression for the influence function of the global $M-$scale estimator and we introduce a local median estimator based on a smoothed empirical conditional distribution for which the empirical influence is computed. By means of a synthetic data, we illustrate the behaviour of the empirical influence functions of the classical and robust procedures.",
    "source": "arxiv"

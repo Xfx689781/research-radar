@@ -1,7 +1,58 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.06316",
+   "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+   "url": "https://arxiv.org/abs/2612.06316",
+   "authors": [
+    "Haodi Weng",
+    "Bohan Li",
+    "Tong Zhao",
+    "Dongcheng Luo",
+    "Zhenxin Diao",
+    "Xiwu Chen",
+    "Feiyang Tan",
+    "Hangning Zhou",
+    "Hao Zhao"
+   ],
+   "label": "arXiv:2612.06316v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper studies whether looped Transformers (reusing a small set of blocks across several computation passes) can shrink an end-to-end autonomous driving model, finding that looping helps perception and trajectory generation but not trajectory scoring, and proposes LoopDrive with a two-stage distillation-then-LoRA training recipe.",
+    "plain": "Self-driving systems that learn everything in one large neural network are getting too big and slow for real-time use in a car. This paper asks whether a model can reuse the same small set of building blocks several times in a row, instead of stacking many different ones, and still drive well. The authors found that this reuse works for seeing the road and for planning routes, but not for the part that rates candidate paths, where it slightly hurt driving quality.",
+    "why": "Smaller, cheaper driving models matter for running on onboard hardware in real time, and the finding that reuse suits some modules but not others gives a practical design rule. The text reports the trade-off only in general terms, so its size of benefit in real vehicles is not established here.",
+    "background": "- End-to-end driving: a single neural network maps camera input directly to a planned path, rather than using separate hand-built modules.\n- Transformer: a common neural network architecture built from repeated blocks that process sets of tokens (chunks of input) using attention.\n- Looped Transformer: the same block(s) are applied repeatedly, so parameter count stays small while computation grows with the number of loops.\n- Trajectory scorer: the part that ranks candidate driving paths by judged quality.\n- DINOv2: a large pretrained image feature model; distillation transfers its knowledge into a smaller network.\n- LoRA: a method that trains only a small set of added parameters while the main network stays frozen.\n- Model-size-compute-performance trade-off: balancing how many parameters, how much computation, and how well the system drives.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, trajectory generation, and trajectory scoring modules. We find that looping is effective for perception and trajectory generation, reducing model size and computation while retaining competitive driving performance. Surprisingly, the same strategy does not help the trajectory scorer and slightly lowers driving performance. This asymmetry may reflect the nature of the underlying computation: perception and trajectory generation iteratively refine representations, whereas scoring involves several different judgments that a single shared block may not serve equally well. We further find that directly adapting a pretrained vision backbone to a looped architecture yields worse driving performance than distilling it first. We therefore adopt a two-stage training strategy: first distilling pretrained DINOv2 features into the looped encoder, then adapting it to driving with lightweight LoRA parameters while keeping the distilled backbone frozen. Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off. Beyond model compression, our study reveals that the benefit of looping depends on each module's computational role, providing a practical principle for designing compact autonomous driving models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06032",
+   "title": "Autonomous Archery with a Humanoid Robot",
+   "url": "https://arxiv.org/abs/2612.06032",
+   "authors": [
+    "Brooke Zita Vrbanic",
+    "MengCheng Lau"
+   ],
+   "label": "arXiv:2612.06032v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A physical demonstration of a humanoid robot (Polaris) autonomously shooting a bow at a rotating target, using YOLOv9 vision, ROS1, Dynamixel actuators, and time-based release timing, with accuracy and latency measured across target speeds.",
+    "plain": "This paper describes a humanoid robot that learns to shoot an arrow at a target on its own, using a camera to find the target and a set of pre-programmed body movements to aim and release. The team tested it indoors at several speeds of a rotating target. The robot hit the target reliably at moderate speeds, and accuracy dropped as the target moved faster.",
+    "why": "Archery combines balance, body coordination, vision and timing in one repeatable task, so it works as a test of how well a humanoid robot can handle precise physical skills. The text does not show a wider application beyond this demonstration, and the reported setup is fairly simple (predefined motions, lightweight control), so its broader significance is modest.",
+    "background": "- Humanoid robot: a human-shaped robot with arms, legs and a body that must stay balanced.\n- Dynamixel actuators: small programmable motors that drive the robot's joints.\n- ROS1 (Robot Operating System): commonly used software framework for organising robot components.\n- YOLOv9: a neural-network object detector that finds objects in camera images in real time.\n- Kinematics: the geometry of how joint angles set the position of limbs.\n- Latency: the delay between seeing something and acting on it.\n- Repeatability: how consistently the robot produces the same result under the same conditions.\n- The paper relies on predefined joint motion sequences and timed release, not on learned control of the whole task.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "This paper presents the development and evaluation of an autonomous archery system for humanoid robots. The purpose of the project was to evaluate how effectively a humanoid robot can perform a precision sports task that requires coordinated biomechanics, reliable perception, and consistent autonomous decision-making. Archery was selected because it integrates key components of humanoid robotics, such as kinematics, balance, vision, and timing, within a single repeatable activity. The robot operated in ROS1 using Dynamixel actuators and a custom bow and arrow setup. A YOLOv9 vision system was implemented to detect the target in real time and provide accurate positions. The logic combined perception, planned alignment, predefined joint motion sequences, and time-based synchronisation for arrow release. All experiments were carried out physically in a controlled indoor environment. The robot, Polaris, was tested multiple times at varying target rotation speeds, and performance was evaluated through accuracy, repeatability, latency, and overall stability of the system. The results showed that Polaris could consistently hit the target at moderate rotation speeds, with performance decreasing as the target speed increased. The system demonstrated reliable integration of perception and motion control, with successful hits achieved. Key limitations included occasional actuator torque issues, vision latency after extended operation, and sensitivity to battery voltage during movement. Despite these constraints, the project achieved its primary objective of demonstrating that a humanoid robot can autonomously perform archery with measurable accuracy using lightweight control methods and real-time visual feedback.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06153",
    "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
@@ -30,12 +81,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Proposes Self-Imagination Post-Training (SIP), which fine-tunes a World Action Model's video-prediction world model on the futures it imagined in successful rollouts, while keeping the inverse-dynamics action expert frozen.",
-    "plain": "Robots that learn by first imagining what will happen next, then working out the motions to get there, can drift into imagined futures that look realistic but cannot actually be carried out. This paper proposes a training fix: the robot's imagination model is retrained only on imagined futures from attempts that succeeded at the task. The authors report high task success in simulation and real-world tests, with robustness to perturbations.",
-    "why": "Post-training that uses the robot's own successful attempts, rather than only recorded demonstrations, could make robot world models more useful for control. The text does not show how broadly the approach transfers beyond the tested benchmarks and robots, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- World Action Model (WAM): a robot policy with two parts: a world model that predicts future video frames, and an action expert that infers the motor commands that would produce that future.\n- Inverse dynamics: working backward from a predicted future state to the actions that cause it.\n- Post-training: further training of an already-trained model, here on the model's own data.\n- Flow matching: a generative training method that learns to transform noise into realistic outputs such as video frames.\n- Offline training vs. rollouts: learning from fixed recorded data versus learning from the robot's own attempts in simulation or the real world.\n- Binary success label: each attempt is simply marked as succeeded or failed.\n- Distribution mismatch: the gap between what a model is trained to imitate (recorded observations) and what it must produce to act well.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes Self-Imagination Post-Training (SIP), which fine-tunes a World Action Model's video-prediction world model on the futures it imagined in successful rollouts, while keeping the inverse-dynamics action expert frozen.",
+    "plain": "Robots that learn by first imagining what will happen next, then working out the motions to get there, can drift into imagined futures that look realistic but cannot actually be carried out. This paper proposes a training fix: the robot's imagination model is retrained only on imagined futures from attempts that succeeded at the task. The authors report high task success in simulation and real-world tests, with robustness to perturbations.",
+    "why": "Post-training that uses the robot's own successful attempts, rather than only recorded demonstrations, could make robot world models more useful for control. The text does not show how broadly the approach transfers beyond the tested benchmarks and robots, so its wider significance is uncertain."
    },
    "abstract": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. Such supervision makes the imagined future similar to the recorded observation but does not tell the world model whether the action expert can execute this future. To address this supervision mismatch, we propose Self-Imagination Post-Training (SIP), which aligns imagination to action by supervising the world model with the futures it imagined in successful rollouts. The action expert has already decoded these futures into actions that completed the task, so they give the world model direct feedback on its own imagination. SIP selects them with one binary success label per rollout, fits the world model to them with its native flow-matching objective, and keeps the action expert frozen. We evaluate SIP on both simulation benchmarks and real-world scenarios, where it achieves high task success, generalizes across diverse perturbations, and supports reliable deployment on real robots.",
    "source": "arxiv"
@@ -53,12 +104,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A lightweight hybrid vision system for a small autonomous robot in the FIRA Urban Challenge combines classical lane and obstacle detection with a YOLOv8n traffic-sign detector, coordinated by a state machine and a PD steering controller, and compares YOLO against AprilTag markers for sign recognition.",
-    "plain": "This paper describes how a small wheeled robot was built to drive itself along lanes, handle road junctions, read traffic signs, and avoid obstacles in a miniature urban course. The authors ran it on the robot's onboard CPU only, without a GPU. They also compared two ways of recognizing signs: printed square patterns called AprilTags, which were more geometrically precise, and a trained image-recognition model (YOLO), which held up better when signs were partly hidden, poorly lit, or seen at odd angles.",
-    "why": "It shows a practical trade-off for embedded robots: a modest learned detector can be more reliable than precise fiducial markers in messy real conditions, while still running in real time on modest hardware. The text does not give detailed quantitative results, so the strength of the comparison should be checked in the full paper.",
+    "ai": true,
     "background": "- Embedded robotics: robots with limited onboard computing, here a CPU-only platform (AGILEX LIMO).\n- Line following and PD control: steering that corrects the robot's error from a lane line using a proportional term and a derivative term that damps oscillation.\n- Finite state machine: a control design where the robot switches between modes (e.g., line following, junction, obstacle avoidance).\n- Classical computer vision: hand-designed image methods (edges, colour thresholds) as opposed to learned models.\n- YOLOv8n: a small, fast neural-network object detector; \"n\" means the nano, smallest variant.\n- AprilTag: a printed black-and-white marker that a camera can detect and locate precisely.\n- FIRA Urban Challenge: a robotics competition with miniature road-driving tasks.\n- RGB-D camera: a camera that gives colour images plus depth; only the colour stream was used here.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A lightweight hybrid vision system for a small autonomous robot in the FIRA Urban Challenge combines classical lane and obstacle detection with a YOLOv8n traffic-sign detector, coordinated by a state machine and a PD steering controller, and compares YOLO against AprilTag markers for sign recognition.",
+    "plain": "This paper describes how a small wheeled robot was built to drive itself along lanes, handle road junctions, read traffic signs, and avoid obstacles in a miniature urban course. The authors ran it on the robot's onboard CPU only, without a GPU. They also compared two ways of recognizing signs: printed square patterns called AprilTags, which were more geometrically precise, and a trained image-recognition model (YOLO), which held up better when signs were partly hidden, poorly lit, or seen at odd angles.",
+    "why": "It shows a practical trade-off for embedded robots: a modest learned detector can be more reliable than precise fiducial markers in messy real conditions, while still running in real time on modest hardware. The text does not give detailed quantitative results, so the strength of the comparison should be checked in the full paper."
    },
    "abstract": "Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving in the FIRA Urban Challenge using the AGILEX LIMO platform. The proposed system combines classical computer vision techniques for lane and obstacle detection with a YOLOv8n-based traffic sign recognition module. A hierarchical finite state machine architecture coordinates line following, junction handling, traffic sign interpretation, and obstacle avoidance, while a proportional-derivative controller generates real-time steering commands. To evaluate the suitability of learning-based perception for embedded robotic platforms, a comparative study between AprilTag and YOLO-based traffic sign recognition was conducted. Experimental results demonstrate that although AprilTags provide superior geometric accuracy, the YOLO-based approach offers greater robustness under partial occlusion, varying illumination conditions, and non-ideal viewing angles. Operating entirely on onboard CPU resources using only the RGB stream from an RGB-D camera, the proposed framework achieved an average processing rate of 14.5 FPS while successfully performing autonomous navigation tasks in FIRA-style environments. The results demonstrate that combining lightweight deep learning with classical vision methods provides an effective solution for embedded autonomous driving applications.",
    "source": "arxiv"

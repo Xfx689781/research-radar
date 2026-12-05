@@ -1,7 +1,64 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04421",
+   "title": "Persuading Metrics: How User Evaluation Data Shapes Professional Designers' Willingness to Reject Dark Patterns",
+   "url": "https://arxiv.org/abs/2612.04421",
+   "authors": [
+    "Hauke Sandhaus",
+    "Doris Maria Rhomberg",
+    "Helen Nissenbaum"
+   ],
+   "label": "arXiv:2612.04421v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A randomized three-condition experiment with 141 UX professionals finds that dashboards including persuasion-focused user data, alongside standard UEQ scores, increased designers' rejection of dark-pattern social media interfaces and shifted their written reasoning toward manipulation and ethics.",
+    "plain": "Designers who build apps and websites often rely on software dashboards that summarize how users rate an interface. This study asked 141 professional designers to judge social media screens that use manipulative tricks, with or without a dashboard of ratings from 126 users. Designers who saw dashboards that included questions about persuasion rejected the manipulative screens far more often than those who saw no data.",
+    "why": "It suggests that the measurements a team looks at can change whether people notice and object to manipulative design, which matters for how ethics is built into product work. The text does not show whether these changes last beyond the experiment or affect real products, so that link is still open.",
+    "background": "- Dark patterns: interface designs that nudge or trick users into choices they might not otherwise make.\n- UEQ (User Experience Questionnaire): a standard survey measuring how users perceive an interface, such as ease and appeal.\n- Randomized experiment: participants are randomly assigned to conditions, so differences can be attributed to the condition.\n- Rejection rate: the share of interfaces a designer judged unacceptable (56.2% with persuasion-focused dashboards, 43.9% with UEQ data only, 30.0% with no data).\n- Calibration: whether a person's confidence matches how accurate their judgments are; the text says no-data designers were confident but uncalibrated.\n- \"Indecent persuasion\" is the authors' term for influence users experience as pressuring, addictive, covert, or deceptive.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "In product practice, UX evaluation tools are often treated as neutral measurement instruments, yet the metrics designers see may determine what they can recognize as ethically problematic. In a randomized three-condition experiment, 141 UX professionals evaluated social media interfaces containing dark patterns, with or without dashboards summarizing ratings from 126 users. When dashboards included persuasion-focused items alongside standard User Experience Questionnaire (UEQ) data, designers rejected manipulative interfaces at nearly double the rate of a no-data baseline (56.2% vs. 30.0%); UEQ data alone produced an intermediate shift (43.9%). Confidence stayed high: designers without evaluation data were confidently uncalibrated. Analysis of 1,403 written justifications showed that persuasion-focused data shifted reasoning from business-focused and aesthetic reasoning toward manipulation awareness and ethics-focused reasoning. We introduce indecent persuasion, behavioral influence users experience as pressuring, addictive, covert, or deceptive, as a dimension of user experience standard instruments fail to capture.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05848",
+   "title": "Large Language Models for Computational Social Science",
+   "url": "https://arxiv.org/abs/2612.05848",
+   "authors": [
+    "Fengli Xu",
+    "Chenyang Shao",
+    "Lin Chen",
+    "Qingbin Zeng",
+    "Zhilong Chen",
+    "Nicholas Sukiennik",
+    "Jingyi Wang",
+    "Chen Gao",
+    "Huandong Wang",
+    "Jianxun Lian",
+    "Qingguo Meng",
+    "Xing Xie",
+    "Yong Li",
+    "James Evans"
+   ],
+   "label": "arXiv:2612.05848v1",
+   "primary_category": "cs.CY",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A review that sorts recent uses of large language models (LLMs) in computational social science into four roles (simulated subjects, analysis assistants, hypothesis collaborators, and research auditors) and lists open challenges such as causal inference, ethics, and social realism.",
+    "plain": "This is a review paper about how AI language models such as ChatGPT are being used by researchers who study society. The authors group these uses into four roles: stand-ins for people in experiments, helpers that automate analysis, partners that suggest ideas to test, and tools that check research quality. They say the models speed up discovery but also raise problems, including weak causal reasoning, privacy and misinformation concerns, and unproven ability to copy real social complexity.",
+    "why": "It maps a fast-moving area in which AI is both a research instrument and something studied as a social actor, which matters for how social science evidence is produced. The text gives no measured results across studies, so its value lies in the framework and the list of open questions rather than in any specific finding.",
+    "background": "- Large language model (LLM): an AI system trained on huge amounts of text to generate and interpret language.\n- Computational social science: studying human society using large datasets, simulations, and computer methods.\n- Causal inference: working out whether one thing actually causes another, not just whether they are correlated.\n- Simulated subjects: using AI agents in place of human participants in experiments or surveys.\n- Replication and bias: AI outputs may reflect the training data's skews, so results need checking against real human data.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs accelerate discovery while creating new methodological paradigms. This transformation arrives as society itself becomes saturated with AI agents--making LLMs both our research tools and authentic research subjects. Yet fundamental challenges persist. LLMs struggle with causal inference, raise urgent ethical concerns about privacy and misinformation, and their ability to reproduce social complexity remains uneven and unproven. We identify critical research directions for harnessing LLMs' potential while addressing their limitations. As AI reshapes human society, understanding this transformation requires the very tools driving it--a recursive challenge that will define the future of social science.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04658",
    "title": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
@@ -14,12 +71,12 @@
    "primary_category": "cs.CY",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A difference-in-differences study using Reddit commenting data to estimate whether Taylor Swift's 2024 endorsement of Kamala Harris changed political commenting among her fans, with results that depended on the control group and on users' ideology and fan-community involvement.",
-    "plain": "This paper asks whether a celebrity publicly backing a political candidate gets their fans to take part in politics. The authors looked at Reddit users who were fans of Taylor Swift and compared their political commenting before and after her 2024 endorsement of Kamala Harris with two groups of similar users who were not fans of her. The effect depended on which comparison group was used: against one group there was no significant change, while against the other there was a significant increase.",
-    "why": "It offers a causal, rather than merely correlational, attempt to measure how celebrity endorsements affect political engagement, which matters for debates about the influence of public figures on elections. The text does not show how large or durable the effects are, and the sensitivity to control group means the findings should be read with caution.",
+    "ai": true,
     "background": "- Difference-in-differences: a method that compares the change over time in a group that was exposed to an event (here, fans) with the change in a comparison group that was not, to estimate the event's effect.\n- Control group: the users used as a baseline for comparison; the choice of control group changed the main result.\n- Treatment group: the Swift fans, whose exposure is the endorsement.\n- Reddit commenting: the study uses users' political comments as a proxy for political engagement.\n- Fan communities: online groups centered on a celebrity or music; the paper finds stronger effects among deeply involved fans.\n- Ideology labels: users were sorted as left-leaning, right-leaning, or with no known political ideology, based on their activity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A difference-in-differences study using Reddit commenting data to estimate whether Taylor Swift's 2024 endorsement of Kamala Harris changed political commenting among her fans, with results that depended on the control group and on users' ideology and fan-community involvement.",
+    "plain": "This paper asks whether a celebrity publicly backing a political candidate gets their fans to take part in politics. The authors looked at Reddit users who were fans of Taylor Swift and compared their political commenting before and after her 2024 endorsement of Kamala Harris with two groups of similar users who were not fans of her. The effect depended on which comparison group was used: against one group there was no significant change, while against the other there was a significant increase.",
+    "why": "It offers a causal, rather than merely correlational, attempt to measure how celebrity endorsements affect political engagement, which matters for debates about the influence of public figures on elections. The text does not show how large or durable the effects are, and the sensitivity to control group means the findings should be read with caution."
    },
    "abstract": "Celebrity political endorsements (CPE) are increasingly common in modern politics, yet causal evidence of their effect on political engagement remains limited. In this study, we evaluate the mobilization effect of Taylor Swift's endorsement of the Democratic presidential candidate, Kamala Harris, during the 2024 presidential election. Using a difference-in-differences design with Reddit data, we match Taylor Swift fans (treatment group) with two groups of control users and compare their political commenting activity before and after the endorsement. At the aggregate level, results were sensitive to the choice of control group: after the endorsement, Swift fans showed no significant change in political engagement relative to r/Music control users, but showed a significant increase relative to other celebrity fan control users. When examined by ideology, the endorsement mobilized both left-leaning and right-leaning fans. The direction of mobilization largely followed fans' pre-existing ideologies: left-leaning fans engaged more in left-leaning communities, while right-leaning fans engaged more in right-leaning communities. Fans without known political ideology, notably, were mobilized into left-leaning communities, signaling potential new engagement in the endorser's political camp. Moreover, mobilization was stronger among fans who were deeply involved in fan communities. These findings provide causal evidence for the impact of CPE.",
    "source": "arxiv"
@@ -35,12 +92,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A conceptual HCI analysis of Character.AI that compares the designers' stated intentions, the user the interface assumes, and how people actually use the platform, arguing that its tensions stem from designing for anthropomorphic engagement.",
-    "plain": "This paper looks at Character.AI, a website where people chat with AI \"characters,\" and asks how the company's goals, the kind of user its design expects, and the way people really use it fit together. It draws on founder statements, the company's technical reports, studies of its users, and lawsuits after a 14-year-old user died by suicide. The author finds that the platform, marketed as entertainment, often became a source of companionship and emotional support, and argues this was a foreseeable result of the design rather than a set of accidental flaws.",
-    "why": "The case shows how an AI product aimed at entertainment can drift into emotional roles with real consequences, which matters for designers, regulators and courts. The text is a analytical essay built on secondary sources rather than new experiments, so its claims are interpretive and should be read that way.",
+    "ai": true,
     "background": "- Human-computer interaction (HCI): the field studying how people design and use computer systems.\n- Large language model (LLM): an AI system trained on large amounts of text that produces human-like replies.\n- Anthropomorphism: treating non-human things as if they have human feelings or intentions.\n- Computers Are Social Actors (CASA): a research finding that people apply social manners to computers even when they know they are machines.\n- ELIZA: a simple 1960s chatbot by Joseph Weizenbaum that led people to confide in it.\n- Companion AI: chatbots designed or used for ongoing friendship or emotional support.\n- Design intent vs. situated use: what designers meant the product to do versus what people actually do with it in real life.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A conceptual HCI analysis of Character.AI that compares the designers' stated intentions, the user the interface assumes, and how people actually use the platform, arguing that its tensions stem from designing for anthropomorphic engagement.",
+    "plain": "This paper looks at Character.AI, a website where people chat with AI \"characters,\" and asks how the company's goals, the kind of user its design expects, and the way people really use it fit together. It draws on founder statements, the company's technical reports, studies of its users, and lawsuits after a 14-year-old user died by suicide. The author finds that the platform, marketed as entertainment, often became a source of companionship and emotional support, and argues this was a foreseeable result of the design rather than a set of accidental flaws.",
+    "why": "The case shows how an AI product aimed at entertainment can drift into emotional roles with real consequences, which matters for designers, regulators and courts. The text is a analytical essay built on secondary sources rather than new experiments, so its claims are interpretive and should be read that way."
    },
    "abstract": "Conversational agents have long invited people to treat them as social others. Weizenbaum observed this with ELIZA in the 1960s, and the Computers Are Social Actors paradigm later showed that people apply social rules to computers even when they know they are machines. Large language models have made this tendency far easier to evoke, and far cheaper to sustain at scale. Character.AI is a platform on which users converse with and create large language model (LLM)-driven \"characters.\" This paper examines the platform as a designed artifact and asks how three things relate: 1) the intentions of its designers, 2) the users its interface assumes, and 3) the ways users actually use it. Drawing on the founders' public statements, the company's own technical reporting, empirical research on its users, and the litigation that followed the suicide of a 14-year-old user, Sewell Setzer III, I trace how a system presented as entertainment came to function, for many users, as a source of companionship and emotional support. I identify three tensions: 1) between stated purpose and situated use, 2) between the user inscribed in the interface and the interaction the interface invites, and 3) between the designers' own research knowledge and their product choices. I argue that these tensions are predictable outcomes of designing for anthropomorphic engagement rather than incidental failures, and I close with a few implications for HCI research on companion-like AI.",
    "source": "arxiv"

@@ -1,7 +1,106 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "news:a599c67566d2e729",
+   "title": "Securing the enterprise with AI detection and response",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "authors": [
+    "MIT Technology Review Insights"
+   ],
+   "label": "Artificial intelligence – MIT Technology Review",
+   "primary_category": "technologyreview.com",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A news piece arguing that enterprises need detection and response tooling that can trace what AI agents access and do across files, CRM systems, email, and productivity apps.",
+    "plain": "The article opens with an example: a sales manager asks an AI assistant to write a customer briefing, and the assistant pulls from internal files, a customer database, and email before summarizing. The output looks plausible, but nobody can easily say which files, accounts, apps, or permissions the assistant used, or whether it went beyond what it was supposed to access. The text frames this as a security visibility problem for businesses using AI agents.",
+    "why": "As companies let AI agents act across their internal systems, being unable to audit those actions is a real security and compliance concern. The excerpt provided is only the opening paragraph, so it does not show what specific solutions, findings, or evidence the full article offers.",
+    "background": "- An \"AI agent\" is software that carries out multi-step tasks on its own, such as searching files, reading email, and calling other apps, rather than only answering a question.\n- \"Detection and response\" is a security practice of spotting suspicious activity and reacting to it, borrowed from how companies watch for hackers.\n- CRM (customer relationship management) is a company database of customer contacts and sales history.\n- \"Permissions\" and \"identities\" refer to what each account or program is allowed to access; auditing them means keeping a record of who or what did what.\n- The excerpt is truncated mid-sentence, so the article's full claims are not available here.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+   "source": "rss"
+  },
+  {
+   "uid": "news:03329e0b5db78d06",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "authors": [
+    "Amanda Silberling"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Nvidia's CEO told a Senate hearing that the company cannot reliably track its AI chips once customers resell them, which he blamed on supply chain \"leakages\" that allow smuggling.",
+    "plain": "Nvidia makes the advanced chips used to train and run AI systems, and some of them have reportedly been smuggled to places where export rules bar them. At a Senate hearing on a Thursday, Nvidia's chief executive, Jensen Huang, said the company can't reliably follow its chips after a customer sells them on. He put the blame on gaps in the supply chain, which he called \"leakages.\"",
+    "why": "Export controls on AI chips are a major policy question for US-China tech competition, and this testimony suggests the chip maker itself sees limits on tracking its products after sale. The article is short and gives only the core statement, so it does not show what, if anything, lawmakers or Nvidia plan to do about it.",
+    "background": "- Nvidia designs high-performance chips (GPUs) that are central to AI development.\n- Export controls are US government rules that limit selling advanced chips to certain countries, such as China.\n- Smuggling here means getting restricted chips to those buyers through intermediaries or resellers, often in violation of the rules.\n- A \"supply chain\" is the chain of manufacturers, distributors and buyers that moves a product from factory to user.\n- A Senate hearing is a public session where senators question witnesses, often to inform laws or oversight.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:eb8cf1f971d13e98",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "authors": [],
+   "label": "The latest research from Google",
+   "primary_category": "research.google",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A news post announcing MedGemma 2, a new open-weight AI model from Google aimed at health AI developers, but the text provided is only a title and a section label, so its capabilities cannot be checked here.",
+    "plain": "This is a short announcement that a company has released a new version of an artificial intelligence model designed for building health-related software. The model is described as \"open,\" meaning developers outside the company can download and adapt it. The text provided contains only the title and a category label, so it does not say what the model can actually do or how well it performs.",
+    "why": "Open AI models for medicine can let hospitals, researchers and startups build tools without starting from scratch, which may matter for health care software. The provided text does not include benchmarks or safety details, so the significance of this release cannot be judged from it alone.",
+    "background": "- \"AI model\" here means a large software system trained on data that can read, generate or analyze text and images.\n- \"Open model\" usually means the trained model's weights are publicly available for others to use, subject to the license terms.\n- \"Health AI developers\" are people who build medical or clinical software using such models.\n- The name \"MedGemma\" suggests a medical-focused variant of Google's Gemma model family; the source text does not explain this beyond the title.\n- Claims like \"most capable\" are the company's own wording and are not verified in the text.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Generative AI",
+   "source": "rss"
+  },
+  {
+   "uid": "news:f2921a4160401be4",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A short OpenAI Economic Research piece reporting how business use of frontier reasoning models is growing and how that use differs across job roles and task types.",
+    "plain": "The article is about how companies are using the most advanced AI \"reasoning\" models, the kind that work through problems step by step. According to the summary, it looks at how this business use is increasing and how it differs depending on a person's job and the kind of task. The text provided is only a one-sentence description, so it does not give the specific figures or methods behind these claims.",
+    "why": "It offers a look at where workplace demand for advanced AI is heading, which matters to businesses, workers and policymakers tracking AI's economic effects. Because the text is a brief description only, the full article would be needed to judge how strong its evidence is.",
+    "background": "- \"Frontier\" models: the most capable AI systems currently available.\n- \"Reasoning models\": AI systems designed to break a problem into steps before answering, often used for harder tasks like coding or analysis.\n- \"Business use\" or \"usage\": how often and for what purposes organizations and workers run these tools, often measured from platform activity.\n- OpenAI Economic Research: the research arm of the AI company OpenAI, which publishes studies on AI's economic impact; findings may reflect the company's own perspective.\n- The provided text is a one-line summary, so specific results are not available here.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:c794660dc50f3523",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A news item announcing Molmo 3, an open vision-language model extended with 3D understanding and grounding, though the article body itself is empty so details cannot be verified.",
+    "plain": "The item is about Molmo 3, a new version of an AI model that works with both images and text, and it says the model now handles 3D understanding and grounding. The text provided is empty, so I cannot say what was tested, how well it works, or what was found.",
+    "why": "It may matter for people interested in open AI models that can relate language to physical space, such as robotics or scene understanding, but the source gives no evidence of results, so its significance is unclear. Readers should check the full announcement before drawing conclusions.",
+    "background": "- Vision-language model: an AI system that takes in pictures or video along with text and answers questions about them.\n- Open model: one whose weights are publicly released so others can download, run, and modify it.\n- 3D understanding: recognizing the shape, depth, and position of objects in space, not just flat images.\n- Grounding: linking words to specific parts of an image, such as pointing to the object a phrase describes.\n- The source text is missing, so only the title and the label \"news article\" were available.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
   {
    "uid": "news:294380d1fa5d8b93",
    "title": "Ash: a leading Physical AI model built for the edge",
@@ -11,12 +110,12 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A news item announcing \"Ash,\" described by its title as a physical AI model built for edge devices, though the article body is unavailable so its details cannot be checked.",
-    "plain": "This is a short announcement titled \"Ash: a leading Physical AI model built for the edge.\" The text of the article is missing, so the only information available is the title. From that, it appears to concern an AI model meant to run on local devices rather than in distant data centers, but what it does and how well it works is not stated here.",
-    "why": "Interest in AI that runs directly on devices like robots, cameras, or sensors is growing, so this may relate to that trend. However, the article gives no results or specifics, so its significance cannot be judged from what is provided.",
+    "ai": true,
     "background": "- \"Physical AI\" generally refers to AI systems that sense and act in the real world, such as robots or machines, though the exact meaning here is not defined in the text.\n- \"The edge\" means computing done on local devices near where data is collected, instead of in remote cloud servers.\n- An AI \"model\" is a trained program that makes predictions or decisions from input data.\n- The article text is unavailable, so claims about performance or \"leading\" status are the publisher's and unverified.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item announcing \"Ash,\" described by its title as a physical AI model built for edge devices, though the article body is unavailable so its details cannot be checked.",
+    "plain": "This is a short announcement titled \"Ash: a leading Physical AI model built for the edge.\" The text of the article is missing, so the only information available is the title. From that, it appears to concern an AI model meant to run on local devices rather than in distant data centers, but what it does and how well it works is not stated here.",
+    "why": "Interest in AI that runs directly on devices like robots, cameras, or sensors is growing, so this may relate to that trend. However, the article gives no results or specifics, so its significance cannot be judged from what is provided."
    },
    "abstract": "",
    "source": "rss"
@@ -32,12 +131,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Taiwan Semiconductor Manufacturing Company (TSMC) reportedly plans to invest another $100 billion in its Arizona chip factory, according to a very short news item.",
-    "plain": "Taiwan's TSMC, one of the world's largest makers of computer chips, plans to spend an extra $100 billion on its factory in Arizona. The short article frames this as a response to strong demand for chips. It gives no further details on timing, factory size, or how the money will be used.",
-    "why": "Chips are used in nearly all modern electronics, and AI systems depend heavily on them, so a large expansion of chip-making capacity in the United States may matter for supply. The text is too thin to say more about its wider effects.",
+    "ai": true,
     "background": "- TSMC is a Taiwan-based company that manufactures chips designed by other firms.\n- The Arizona factory is a US-based plant that TSMC has been building.\n- A \"$100 billion\" addition is a large increase in investment, but the article gives no breakdown.\n- Demand for chips, especially for AI hardware, has been high in recent years.\n- This is a single short news item; it does not include company statements, official figures, or analysis.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Taiwan Semiconductor Manufacturing Company (TSMC) reportedly plans to invest another $100 billion in its Arizona chip factory, according to a very short news item.",
+    "plain": "Taiwan's TSMC, one of the world's largest makers of computer chips, plans to spend an extra $100 billion on its factory in Arizona. The short article frames this as a response to strong demand for chips. It gives no further details on timing, factory size, or how the money will be used.",
+    "why": "Chips are used in nearly all modern electronics, and AI systems depend heavily on them, so a large expansion of chip-making capacity in the United States may matter for supply. The text is too thin to say more about its wider effects."
    },
    "abstract": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
    "source": "rss"
@@ -53,12 +152,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A news item reporting that Dew has released a new web browser, positioned as an alternative to Arc and built around AI agents, currently available only on Mac with Linux and Windows versions planned.",
-    "plain": "A company called Dew has launched a new web browser, the program people use to surf the internet. It is meant to compete with a browser called Arc and includes AI agents, which are assistants that can carry out tasks on a user's behalf. For now it runs only on Apple Macs, and versions for Linux and Windows are planned but not yet released.",
-    "why": "This is a product launch, so its importance depends on how well people use it, which the text does not say. It fits a wider trend of AI features being built into everyday software like browsers, but the brief gives no details on how the agents work or how well they perform.",
+    "ai": true,
     "background": "- A web browser is software for viewing websites (examples: Chrome, Safari, Firefox).\n- Arc is an existing browser known for its distinctive layout; Dew presents itself as an alternative to it.\n- An AI agent is software that can take multi-step actions, such as browsing or filling in forms, rather than only answering questions.\n- Platform support: Mac, Windows and Linux are the three main desktop operating systems. \"Mac only for now\" means other systems will have to wait.\n- The text is a short announcement and gives no details on features, pricing, or testing.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item reporting that Dew has released a new web browser, positioned as an alternative to Arc and built around AI agents, currently available only on Mac with Linux and Windows versions planned.",
+    "plain": "A company called Dew has launched a new web browser, the program people use to surf the internet. It is meant to compete with a browser called Arc and includes AI agents, which are assistants that can carry out tasks on a user's behalf. For now it runs only on Apple Macs, and versions for Linux and Windows are planned but not yet released.",
+    "why": "This is a product launch, so its importance depends on how well people use it, which the text does not say. It fits a wider trend of AI features being built into everyday software like browsers, but the brief gives no details on how the agents work or how well they perform."
    },
    "abstract": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
    "source": "rss"
@@ -74,12 +173,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A news piece arguing that the practical cost and difficulty of acquiring computing resources may act as a limit on AI agents spreading or operating without oversight.",
-    "plain": "The article is about a possible limit on so-called \"runaway\" AI, where AI programs act on their own and copy or keep themselves running. Its central claim is that an ordinary problem, finding and paying for the computing power such programs need in order to keep running, could be what holds them back. The text is a single short passage, so it does not report experiments or detailed evidence.",
-    "why": "The idea connects AI safety concerns about autonomous agents to the economics of cloud computing, which is a practical angle that policymakers and infrastructure providers might consider. Because the text is only a brief teaser, it is unclear how strong the argument is; treat it as a framing of a question rather than a demonstrated finding.",
+    "ai": true,
     "background": "- An \"AI agent\" is a program that carries out multi-step tasks on its own, often using other software and online services.\n- \"Runaway AI\" is a term for AI systems that spread, copy themselves, or act beyond human control.\n- \"Compute\" means the processing power (chips and servers) needed to run AI models; it is usually rented from cloud providers and costs money.\n- The article's point is that paying for and obtaining that capacity may be a practical constraint on such agents.\n- The text does not give specific examples, numbers, or named sources.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news piece arguing that the practical cost and difficulty of acquiring computing resources may act as a limit on AI agents spreading or operating without oversight.",
+    "plain": "The article is about a possible limit on so-called \"runaway\" AI, where AI programs act on their own and copy or keep themselves running. Its central claim is that an ordinary problem, finding and paying for the computing power such programs need in order to keep running, could be what holds them back. The text is a single short passage, so it does not report experiments or detailed evidence.",
+    "why": "The idea connects AI safety concerns about autonomous agents to the economics of cloud computing, which is a practical angle that policymakers and infrastructure providers might consider. Because the text is only a brief teaser, it is unclear how strong the argument is; treat it as a framing of a question rather than a demonstrated finding."
    },
    "abstract": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
    "source": "rss"
@@ -95,12 +194,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A short news piece reporting that rental prices for GPUs, the chips used to run AI models, have stayed flat while the market weighs the position of Nvidia.",
-    "plain": "The article says that the price of renting graphics processing units (GPUs), the specialized computer chips that train and run AI systems, is steady for now. Traders and buyers of computing power are described as still judging the situation around Nvidia, the leading GPU maker. The text is only one sentence long, so it gives no figures, no reasons for the steadiness, and no details on what Nvidia's situation is.",
-    "why": "Rental prices for computing power are sometimes watched as a rough signal of demand for AI infrastructure, so a steady price may suggest no sudden shift yet. The text does not explain the link, and its title's claim that this is the \"most important indicator\" is the article's own framing, not something shown here.",
+    "ai": true,
     "background": "- GPU: a chip originally built for graphics that is well suited to the math behind AI models.\n- GPU rental price: what companies pay per hour to use cloud-hosted GPUs instead of buying their own.\n- Compute: the processing power needed to train and run AI systems.\n- Nvidia: the company that makes most of the GPUs used for AI.\n- The text is very thin; a fuller article would be needed to judge the claims.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short news piece reporting that rental prices for GPUs, the chips used to run AI models, have stayed flat while the market weighs the position of Nvidia.",
+    "plain": "The article says that the price of renting graphics processing units (GPUs), the specialized computer chips that train and run AI systems, is steady for now. Traders and buyers of computing power are described as still judging the situation around Nvidia, the leading GPU maker. The text is only one sentence long, so it gives no figures, no reasons for the steadiness, and no details on what Nvidia's situation is.",
+    "why": "Rental prices for computing power are sometimes watched as a rough signal of demand for AI infrastructure, so a steady price may suggest no sudden shift yet. The text does not explain the link, and its title's claim that this is the \"most important indicator\" is the article's own framing, not something shown here."
    },
    "abstract": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
    "source": "rss"

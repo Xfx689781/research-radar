@@ -1,7 +1,55 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05316",
+   "title": "Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion",
+   "url": "https://arxiv.org/abs/2612.05316",
+   "authors": [
+    "Erik Jansson",
+    "James Rowbottom",
+    "Chris Budd",
+    "Carola-Bibiane Sch\\\"onlieb",
+    "Georg Maierhofer"
+   ],
+   "label": "arXiv:2612.05316v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proposes an amortized, graph-neural-network-driven mesh relocation method for surface finite element computations on level set surfaces, using attention-weighted diffusion with a projection-retraction step to keep nodes on the surface and a no-tangling condition, trained on FEM error via adjoint calculations on simple elliptic problems.",
+    "plain": "Scientists simulate physical processes on curved surfaces, such as the globe in weather models or cell membranes in biology, by splitting the surface into a mesh of small pieces. Where the mesh is placed strongly affects both accuracy and cost, and older methods for moving mesh points are slow and limited to certain shapes. This paper trains a neural network to move the mesh points so that they keep to the surface and reduce simulation error, and reports that the trained network carries over to different mesh sizes, shapes, and problem types.",
+    "why": "Automatically placing mesh points well could make surface simulations cheaper for the same accuracy, which matters for weather and biological modelling. The text reports tests on learned and time-evolving surfaces, but it does not give comparison numbers in the abstract, so the size of any practical gain is unclear.",
+    "background": "- Finite element method (FEM): a standard way to approximate solutions of partial differential equations by splitting a domain into small mesh elements.\n- Surface FEM: the same idea applied to curved surfaces rather than flat regions.\n- Mesh relocation (adaptivity): moving mesh nodes, without changing their number, to concentrate them where errors are large.\n- Level set surface: a surface described as the zero set of a function, a common way to represent shapes implicitly.\n- Graph neural network: a neural network operating on nodes and edges of a mesh-like graph.\n- Diffusion step: smoothing node positions by repeatedly averaging with neighbours, here weighted by attention.\n- Adjoint calculation: a technique for computing how an output error depends on inputs, used here to train the network on the actual FEM error.\n- Elliptic problem: a class of steady-state equations, such as those for heat distribution, used as training examples.\n- Amortized: the cost of training is paid once and then reused for new problems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Many important challenges in modern scientific computing involve simulations on surfaces, including atmospheric fluid dynamics on a sphere in weather forecasting and membrane simulations in computational biology. Surface finite element methods (SFEM) are widely used to solve partial differential equations in these settings. However, balancing computational cost and accuracy remains challenging, with the choice of computational mesh playing a central role in this trade-off. Classical surface mesh relocation methods are restricted by their cost and by the surfaces they apply to. We provide an amortized mesh relocation algorithm for level set surfaces that adapts the computational mesh based on a graph neural network moving the nodes via attention-weighted diffusion, combined with a projection-retraction scheme to guarantee that the nodes remain on the surface. It is trained on the FEM error itself via adjoint calculations. The network is trained on simple constructed elliptic problems only. We supplement our methodology with a condition that guarantees that a diffusion step cannot tangle the mesh, and numerical experiments demonstrating performance, including transfer and generalisation across mesh sizes, geometries, topologies, and problem types, including learned surfaces and time-evolving surfaces.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05598",
+   "title": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
+   "url": "https://arxiv.org/abs/2612.05598",
+   "authors": [
+    "Chiheb Ben Hammouda",
+    "Maksim Chupin",
+    "Raul Tempone"
+   ],
+   "label": "arXiv:2612.05598v1",
+   "primary_category": "stat.ML",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper builds near-optimal importance sampling propensities for rare-event estimation in stochastic reaction networks by approximating a backward Kolmogorov value function in tensor train format, keeping the estimator unbiased.",
+    "plain": "The paper looks at estimating how likely an unusual event is in systems where chemical reactions happen randomly, such as molecules changing counts inside a cell. Plain random simulation needs a huge number of runs to see such rare events, so the authors instead tilt the simulation toward them and correct for the tilt afterward. They compute the tilt offline using a compressed mathematical representation (tensor train format) and report large reductions in variance and computing time compared with standard Monte Carlo.",
+    "why": "Rare-event estimation in reaction networks matters for areas such as systems biology and chemical kinetics, where rare outcomes can be important but costly to simulate. The text says the final estimator stays unbiased even though the tensor train approximation is imperfect, and it gives an error analysis linking approximation accuracy to variance; the broader practical reach beyond the reported numerical tests is not established in the text.",
+    "background": "- Rare-event probability: the chance of an unlikely outcome, estimated by simulation.\n- Monte Carlo simulation: estimating a quantity by averaging many random simulated runs.\n- Importance sampling: simulating from a modified distribution that favors the rare event, then reweighting results with a likelihood ratio so the estimate is still correct on average.\n- Stochastic reaction network: a model of random chemical reactions with discrete molecule counts, simulated with the stochastic simulation algorithm.\n- Propensity: the rate at which a reaction fires in the current state.\n- Stochastic optimal control and the Kolmogorov backward equation: a way to derive the best tilt by solving a high-dimensional equation for a value function.\n- Tensor train format: a compressed representation of high-dimensional arrays that keeps computation feasible.\n- Unbiased estimator: one whose average equals the true value, regardless of approximation error in the tilt.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider rare-event estimation for stochastic reaction networks, where standard Monte Carlo simulation becomes inefficient due to high relative variance of the underlying random variable. We formulate variance reduction as a stochastic optimal control problem and use its linear Kolmogorov backward equation representation to construct near-optimal importance sampling propensities. The high-dimensional value function is approximated offline in low-rank tensor train format on a truncated state space, while the forward trajectories are simulated with the stochastic simulation algorithm under the same controlled propensities used in the likelihood ratio. Consequently, tensor train truncation affects the efficiency of the change of measure, but the final importance sampling estimator remains unbiased. We provide an error analysis relating the accuracy of the backward equation solution with the resulting variance. Numerical results show substantial variance and CPU-time reductions compared with standard Monte Carlo.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06045",
    "title": "An Elman-type bound for flexible GMRES",
@@ -14,12 +62,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper extends Elman's field-of-values convergence bound to flexible GMRES, showing geometric convergence when variable preconditioners stay close to a fixed reference preconditioner, with explicit error tolerances.",
-    "plain": "Large systems of linear equations, the kind that arise in simulations, are often solved by an iterative method that improves a guess step by step. This paper studies a version of such a method (FGMRES) that allows the helper step used at each iteration to vary slightly, which is common in practice but has had weaker mathematical guarantees. The authors show that if each helper step is applied accurately enough to a fixed reference helper, the method still shrinks its error at a steady geometric rate.",
-    "why": "Practitioners use FGMRES widely, so having provable convergence guarantees when the helper step is inexact is useful for trusting such solvers. The text does not indicate applications beyond the numerical experiments it reports, so the practical reach is unclear from this summary alone.",
+    "ai": true,
     "background": "- Linear systems Ax = b: the problem of finding unknowns that satisfy a set of linear equations.\n- Iterative solvers: methods that start from a guess and refine it repeatedly, rather than solving directly.\n- GMRES: a standard iterative solver for non-symmetric systems that builds its answer from a growing search space.\n- Preconditioner: a helper operation that transforms the system so the solver converges faster.\n- Flexible GMRES (FGMRES): a GMRES variant that lets the preconditioner change from step to step.\n- Field of values and Elman's bound: a classical way to bound how fast GMRES converges, using a geometric region associated with the matrix.\n- Geometric convergence: the error shrinks by a fixed fraction each iteration.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends Elman's field-of-values convergence bound to flexible GMRES, showing geometric convergence when variable preconditioners stay close to a fixed reference preconditioner, with explicit error tolerances.",
+    "plain": "Large systems of linear equations, the kind that arise in simulations, are often solved by an iterative method that improves a guess step by step. This paper studies a version of such a method (FGMRES) that allows the helper step used at each iteration to vary slightly, which is common in practice but has had weaker mathematical guarantees. The authors show that if each helper step is applied accurately enough to a fixed reference helper, the method still shrinks its error at a steady geometric rate.",
+    "why": "Practitioners use FGMRES widely, so having provable convergence guarantees when the helper step is inexact is useful for trusting such solvers. The text does not indicate applications beyond the numerical experiments it reports, so the practical reach is unclear from this summary alone."
    },
    "abstract": "Flexible GMRES (FGMRES) is an iterative solver for systems of linear equations with inexact or iterative preconditioning. Despite its widespread use, rigorous convergence guarantees for FGMRES remain limited compared with those available for standard GMRES. We extend the classical field-of-values convergence bound of Elman to FGMRES when the variable preconditioners approximate a fixed reference preconditioner. We prove that sufficiently accurate applications of the reference preconditioner guarantee geometric convergence of FGMRES. We also provide explicit bounds on the admissible preconditioning errors and characterize the sharpest guaranteed contraction factor obtainable within our framework. Numerical experiments illustrate the theoretical findings and demonstrate the benefits of controlling the variation among the preconditioners.",
    "source": "arxiv"
@@ -39,12 +87,12 @@
    "primary_category": "stat.CO",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper analyzes finite element approximations of Whittle–Matérn Gaussian fields whose smoothness varies in space, proves a covariance convergence rate on graded meshes, and uses tile and hierarchical low-rank matrix methods to make likelihood evaluation scalable for Bayesian spatial models.",
-    "plain": "The paper studies random spatial patterns, such as temperature across a map, where how smooth the pattern is can change from place to place. The authors build a numerical model of these patterns, prove how accurate their computational approximation becomes as the mesh is refined, and use compressed matrix methods so the calculations stay feasible on large data. They test the method on synthetic examples with irregular shapes and sharp smoothness changes, then apply it to ERA5 skin temperature data with about 26,000 observations across eight regions.",
-    "why": "Spatial statistics often assumes smoothness is the same everywhere, which can be unrealistic for geophysical data. The text shows a theoretical convergence result plus a real-data application, but its practical impact beyond the reported experiments is not something the text establishes.",
+    "ai": true,
     "background": "- Gaussian field: a random function over space where any set of values follows a bell-shaped joint distribution.\n- Matérn/Whittle field: a common family of such fields, where a smoothness parameter controls how rough or smooth the pattern looks.\n- Stochastic PDE: a differential equation with random noise driving it; here the fractional order sets smoothness.\n- Finite element method: approximating a continuous problem by piecewise polynomials on a mesh; accuracy improves as the mesh is refined.\n- Covariance kernel: a function describing how correlated values are at two locations.\n- Low-rank matrix compression: approximating large dense matrices with simpler pieces to save memory and time.\n- Likelihood: the probability of observed data under a model, used to fit parameters.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper analyzes finite element approximations of Whittle–Matérn Gaussian fields whose smoothness varies in space, proves a covariance convergence rate on graded meshes, and uses tile and hierarchical low-rank matrix methods to make likelihood evaluation scalable for Bayesian spatial models.",
+    "plain": "The paper studies random spatial patterns, such as temperature across a map, where how smooth the pattern is can change from place to place. The authors build a numerical model of these patterns, prove how accurate their computational approximation becomes as the mesh is refined, and use compressed matrix methods so the calculations stay feasible on large data. They test the method on synthetic examples with irregular shapes and sharp smoothness changes, then apply it to ERA5 skin temperature data with about 26,000 observations across eight regions.",
+    "why": "Spatial statistics often assumes smoothness is the same everywhere, which can be unrealistic for geophysical data. The text shows a theoretical convergence result plus a real-data application, but its practical impact beyond the reported experiments is not something the text establishes."
    },
    "abstract": "We consider Whittle--Mat\\'ern Gaussian fields with spatially varying smoothness. The fields solve a fractional-order stochastic partial differential equation driven by white noise and governed by a variable-order integral operator with a heterogeneous Bessel-type kernel. We prove that, on suitably graded meshes, the finite element covariance kernel converges at the rate $h^{\\min(4\\underline s \\, -d/2,\\,p+1)-\\varepsilon}$, where $\\underline s \\,$ is the minimum fractional order and $p$ is the finite element polynomial degree. To address the computational challenges posed by the dense matrices arising in this formulation, we exploit low-rank structure through tile low-rank and hierarchical low-rank representations of the discretized operator. We also develop a scalable method for evaluating the likelihood when these fields are used as latent spatial processes in Bayesian models for heterogeneous spatial data. Numerical experiments verify the predicted convergence rates and assess the method on irregular geometries and in the presence of sharp changes in smoothness across interfaces. To illustrate the method in practice, we apply the model to ERA5 skin temperature data over a continental-scale domain with $\\sim 26,000$ observations and eight regions, estimating region-dependent smoothness, inverse range, scale, and noise parameters.",
    "source": "arxiv"

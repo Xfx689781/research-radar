@@ -1,7 +1,52 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.06174",
+   "title": "Exact Realization and Fiber Geometry of Polynomial Neural Networks for $A_n$ and $D_n$ Singularities",
+   "url": "https://arxiv.org/abs/2612.06174",
+   "authors": [
+    "O. R. Akkol",
+    "A. B. Softa",
+    "N. E. Sengezer",
+    "M. Tosun"
+   ],
+   "label": "arXiv:2612.06174v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper realizes ADE (A_n and D_n) singularities exactly as outputs of polynomial neural networks with monomial activations, and computes fiber dimension excess formulas δ_W(A_n)=2μ−2 and δ_W(D_n)=4μ−18 at specified strata, with μ the Milnor number.",
+    "plain": "The paper looks at a class of shapes defined by polynomial equations, called singularities, and asks whether simple neural networks whose activations are powers of their inputs can produce them exactly. The authors build a version of such networks made of separate branches, each computing one part of a polynomial, and study the set of network settings that give the same output. They report formulas linking the size of that set (the excess dimension) to a standard measure of how complicated each singularity is, the Milnor number.",
+    "why": "It connects a question about how well small networks can represent specific polynomials to classical invariants from algebraic geometry, which may be of interest to people studying the structure of zero-loss solution sets in network training. The text does not show how far these results extend beyond the specific families and strata it treats, so the broader significance is uncertain.",
+    "background": "- Polynomial: a sum of powers of variables, such as x^2 + xy.\n- Singularity: a point where a curve or surface defined by a polynomial is not smooth (e.g., a cusp or a pinch point).\n- ADE singularities: a standard classification of simple singularities, named after Dynkin diagram types A, D, E.\n- Milnor number μ: a integer measuring how complicated a singularity is.\n- Monomial activation: a neuron that raises its input to a fixed power instead of using a usual nonlinearity like ReLU.\n- Waring map: a map sending a polynomial to a decomposition as sums of powers of linear forms; here it is used to study which network parameters realize a given polynomial.\n- Fiber: the set of all parameter settings that map to the same output polynomial.\n- Zariski-open subset: a large, generic region in parameter space defined by polynomial inequalities; \"nonempty\" means it exists.\n- Excess dimension: how much larger the fiber is than the naive count of parameters minus outputs predicts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the homogeneous components of a polynomial, yielding explicit representations of ADE singularities. For shallow homogeneous networks, we analyze realization fibers under the Waring map. For the homogenized $A_n$-singularity $f_n=z^{n+1}-s^{n-1}xy$, we compute the differential along a distinguished block-structured stratum at minimal width $2n+1$ and establish, modulo neuron-rescaling symmetries, the excess-dimension formula $\\delta_W(A_n)=2\\mu(A_n)-2$ where $\\mu $ denotes the Milnor number. For the homogenized $D_n$-singularities, we similarly obtain $\\delta_W(D_n)=4\\mu(D_n)-18$ on a nonempty Zariski-open subset of an explicit four-block stratum of width $4n-12$ for $n\\geq 8$. These formulas connect the geometry of realization fibers with classical singularity invariants and the structure of zero-loss sets in neural network optimization.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06115",
+   "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
+   "url": "https://arxiv.org/abs/2612.06115",
+   "authors": [
+    "Sergey Mozgovoy"
+   ],
+   "label": "arXiv:2612.06115v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper studies equivariant intersection theory of Hilbert schemes of points on the affine plane, formulating and proving integrality for two-parameter positivity conjectures that refine the matching-Jack and b-conjectures, and realizes weighted b-Hurwitz numbers as matrix coefficients of tautological cup-product operators.",
+    "plain": "The paper is about a family of geometric spaces, called Hilbert schemes, that parametrize collections of points on a plane, and how their internal structure relates to certain families of polynomials (Jack symmetric functions) and to counting problems about branched covers of surfaces (Hurwitz theory). The authors state two-parameter versions of positivity conjectures, which are claims that certain counts or coefficients are never negative, and they prove that these quantities have whole-number (integrality) values. They also express a weighted version of a known counting quantity as coefficients of certain algebraic operators.",
+    "why": "The work links three areas, namely algebraic geometry, combinatorics of polynomials, and enumerative counting of covers, and it claims to refine earlier conjectures in this circle of ideas. The text does not say what broader consequences follow, so its wider significance is unclear from this abstract alone.",
+    "background": "- Hilbert scheme of points: a geometric space whose points are subsets of n points in the plane; it is a central object in modern algebraic geometry.\n- Intersection theory: a way of counting how geometric objects meet, producing numbers that encode shape.\n- Equivariant: taking into account a symmetry (here, a group acting on the plane), which refines the counts.\n- Jack symmetric functions: families of polynomials in several variables, with a parameter, that appear in combinatorics and representation theory.\n- Hurwitz numbers: counts of ways a surface can be covered by another surface with prescribed branching; they are classical enumerative invariants.\n- Positivity and integrality: the properties that certain numbers are nonnegative and whole numbers, often conjectured and then proven.\n- Cup product and matrix coefficients: operations on the cohomology (algebraic invariants) of these spaces, expressed as entries of matrices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures. We also realize weighted $b$-Hurwitz numbers as matrix coefficients of tautological cup-product operators.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06085",
    "title": "From 5d Coulomb branch to isolated singularities: rank two and three SCFTs",
@@ -13,12 +58,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper presents an algorithm that reconstructs the defining equations of isolated canonical threefold singularities from the Coulomb branch data (triple intersection numbers, divisor topology and gluing curves) of rank-two and rank-three 5d N=1 SCFTs arising from M-theory, and applies it to 64 rank-two and 264 rank-three cases.",
-    "plain": "This paper is about a link between certain physics theories in five dimensions and the shapes of geometric singularities, meaning points where a space is pinched or non-smooth. The authors give a step-by-step recipe that takes counting data from a resolved version of the space and works out the equations describing the pinched shape. They applied the recipe to 64 two-parameter and 264 three-parameter cases.",
-    "why": "Writing explicit equations for these singularities goes beyond the simple families that were previously handled (complete intersections and toric shapes), which may help link physical Coulomb branches to concrete algebraic objects. The text also mentions a partial analysis of Higgs branch dimensions, but how far this connects to wider results is not stated in the given text.",
+    "ai": true,
     "background": "- SCFT: a quantum field theory with scale invariance and supersymmetry, here in five dimensions.\n- M-theory: an eleven-dimensional theory whose geometric setups encode 5d field theories.\n- Coulomb branch: the space of vacuum states of a gauge theory, here described geometrically.\n- Canonical threefold singularity: a mild pinch point in a complex three-dimensional space.\n- Crepant resolution: a smoothing-like replacement of the singularity that does not change its canonical class.\n- Divisor, intersection numbers, gluing curves: surfaces inside the resolved space, counts of how they meet, and the curves where they join.\n- Hilbert series: a generating function that counts independent polynomial functions by degree.\n- Isolated singularity: one where the singular point is the only non-smooth point nearby.\n- Higgs branch: another moduli space of the same physical theory.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper presents an algorithm that reconstructs the defining equations of isolated canonical threefold singularities from the Coulomb branch data (triple intersection numbers, divisor topology and gluing curves) of rank-two and rank-three 5d N=1 SCFTs arising from M-theory, and applies it to 64 rank-two and 264 rank-three cases.",
+    "plain": "This paper is about a link between certain physics theories in five dimensions and the shapes of geometric singularities, meaning points where a space is pinched or non-smooth. The authors give a step-by-step recipe that takes counting data from a resolved version of the space and works out the equations describing the pinched shape. They applied the recipe to 64 two-parameter and 264 three-parameter cases.",
+    "why": "Writing explicit equations for these singularities goes beyond the simple families that were previously handled (complete intersections and toric shapes), which may help link physical Coulomb branches to concrete algebraic objects. The text also mentions a partial analysis of Higgs branch dimensions, but how far this connects to wider results is not stated in the given text."
    },
    "abstract": "In this paper, we present an algorithm that derives, case by case, the equations of the isolated canonical threefold singularity of a 5d $\\mathcal{N}=1$ superconformal field theory (SCFT) in M-theory from its Coulomb branch data, i.e. the triple intersection numbers and the topology of the compact divisors and their gluing curves of a crepant resolution. After flopping to a phase at zero mass, we choose a ray of its closed chamber on which a single divisor survives. Along this ray, the singularity degenerates to a cone over this divisor, whose Hilbert series follows from the triple intersection numbers and whose equations follow from the positions of the gluing curves and blown-up points. When no such ray is suitable, we instead use the diagonal ray, along which the singularity degenerates to the cone over the anticanonical model of the union of all compact divisors. If the resulting cone is not isolated, we deform it by higher-weight terms constrained by its blow-up to obtain an isolated singularity. Applying the algorithm to 5d SCFTs of rank two and three, we obtain explicit isolated singularity equations for 64 rank-two and 264 rank-three SCFTs, far beyond the cases of complete intersection and toric singularities. The crepant resolutions of these singularities do not have any compact 3-cycles, hence they correspond to actual 5d Coulomb branches. We give the flavor symmetries of the 5d SCFTs, as well as a partial analysis of Higgs branch dimensions of these SCFTs from the deformation of the isolated singularities.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper proves that minimal surfaces of general type with p_g = 2q - 3 and q ≥ 6 contain an irrational pencil of genus at least two and satisfy K_S^2 = 8χ(O_S), and combined with earlier work by Mendes Lopes and Pardini, completes their classification.",
-    "plain": "This paper is about a particular family of shapes studied in algebraic geometry: smooth complex surfaces described by polynomial equations, sorted by a few numerical \"invariants\" that count their holes and independent functions. The authors show that surfaces in this family, when the irregularity is at least 6, must contain a special family of curves that vary continuously, and that their basic size measure is forced to a fixed value. Together with earlier results, this gives a complete list of such surfaces.",
-    "why": "Classifying surfaces by their invariants is a central goal of the field, and a complete answer for one family is a concrete step toward understanding the whole landscape. The text itself does not say which wider open problems this closes, so its broader significance is beyond what is stated here.",
+    "ai": true,
     "background": "- Algebraic surface: a complex-dimension-two solution set of polynomial equations, viewed as a smooth geometric object.\n- General type: a surface whose canonical bundle is \"very positive\"; these are the most complicated class of surfaces in the classification.\n- Minimal surface: one with no (-1)-curves that could be contracted, i.e. a canonical representative of its birational class.\n- Invariants: p_g (geometric genus, counting independent holomorphic 2-forms), q (irregularity, counting independent 1-forms), χ(O_S) (holomorphic Euler characteristic), K_S^2 (self-intersection of the canonical class).\n- Noether-type inequalities relate these invariants; equality cases are the focus here.\n- Pencil: a family of curves parametrized by a projective line; \"irrational\" means the base of the family is not a rational line, and \"genus at least two\" means the fibers are curves with at least two holes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that minimal surfaces of general type with p_g = 2q - 3 and q ≥ 6 contain an irrational pencil of genus at least two and satisfy K_S^2 = 8χ(O_S), and combined with earlier work by Mendes Lopes and Pardini, completes their classification.",
+    "plain": "This paper is about a particular family of shapes studied in algebraic geometry: smooth complex surfaces described by polynomial equations, sorted by a few numerical \"invariants\" that count their holes and independent functions. The authors show that surfaces in this family, when the irregularity is at least 6, must contain a special family of curves that vary continuously, and that their basic size measure is forced to a fixed value. Together with earlier results, this gives a complete list of such surfaces.",
+    "why": "Classifying surfaces by their invariants is a central goal of the field, and a complete answer for one family is a concrete step toward understanding the whole landscape. The text itself does not say which wider open problems this closes, so its broader significance is beyond what is stated here."
    },
    "abstract": "We prove that every minimal surface $S$ of general type with $p_g(S)=2q(S)-3$ and $q(S)\\geq 6$ admits an irrational pencil of genus at least two and satisfies $K_S^2=8\\chi(\\mathcal{O}_S)$. Together with the work of Mendes Lopes and Pardini, we give a complete classification of minimal surfaces of general type with $p_g(S)=2q(S)-3$ and $q(S)\\geq 6$.",
    "source": "arxiv"

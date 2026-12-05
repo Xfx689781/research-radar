@@ -1,7 +1,49 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.02565",
+   "title": "A KSW Bound on Quantum Field Theory in de Sitter",
+   "url": "https://arxiv.org/abs/2612.02565",
+   "authors": [
+    "Dong-Gang Wang"
+   ],
+   "label": "arXiv:2612.02565v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper derives the no-boundary (Hartle-Hawking) instanton for a simple de Sitter quantum field setup and applies the Kontsevich-Segal-Witten criterion to bound the zero-mode size and the length of de Sitter expansion.",
+    "plain": "Physicists model the early universe as a quantum field sitting in a fixed expanding (de Sitter) background, while ignoring gravity's own quantum fluctuations. This paper asks how that simplified description follows from the full gravitational path integral, and checks the assumptions behind the Hartle-Hawking way of preparing the starting state. The authors find that even tiny gravitational corrections, which they say are small but complex-valued, can matter, and that an infinitely long Hartle-Hawking saddle may not be allowed.",
+    "why": "The result suggests that gravitational back-reaction may become important earlier than the simplified picture assumes, which bears on how we justify cosmological calculations. The text does not show how far the bound extends beyond the simple case studied, so its wider significance is uncertain.",
+    "background": "- de Sitter space: a model of a universe with constant positive vacuum energy that expands exponentially, often used for the early universe or inflation.\n- Quantum field theory in a fixed background: treating matter fields quantum-mechanically while holding spacetime geometry classical and fixed.\n- Path integral: summing over all possible histories to get a quantum amplitude; the gravitational version sums over spacetime geometries.\n- No-boundary / Hartle-Hawking prescription: a proposal that the universe's state comes from a smooth Euclidean (imaginary-time) geometry with no sharp starting boundary.\n- Instanton / saddle: a dominant geometry in the path integral, here complex-valued in general.\n- Zero mode: a special low-energy fluctuation mode whose size affects the result.\n- Kontsevich-Segal-Witten (KSW) criterion: a mathematical condition on whether complex geometries are acceptable in the path integral.\n- Spectator limit: the case where the vacuum energy dominates and the matter fields contribute little to the geometry.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantum field theory in de Sitter spacetime plays a central role in modern studies of theoretical cosmology. It is normally formulated in terms of a field-theoretic wavefunctional in the fixed background, with dynamical gravity turned off. In this paper, we will investigate how this QFT wavefunction is deduced from the gravitational path integral, and reexamine the assumptions underlying the Hartle-Hawking prescription for Euclidean state preparation. Focusing on a simple case study, we will derive an analytic description of the corresponding no-boundary instanton. Counterintuitively, even in the spectator limit where the vacuum energy is much more dominant than the energy of quantum fields, the small but complex corrections to the de Sitter metric can lead to non-negligible consequences. Applying the Kontsevich-Segal-Witten (KSW) criterion, we find a new bound on the size of the zero-mode and the duration of de Sitter expansion. Our result shows that gravitational backreactions kick in much earlier than expected and an infinitely long Hartle-Hawking saddle may not be allowed.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06116",
+   "title": "From Scattering Amplitudes to Geometry: Periods and Feynman Integrals in Classical Gravity",
+   "url": "https://arxiv.org/abs/2612.06116",
+   "authors": [
+    "Pierre Vanhove"
+   ],
+   "label": "arXiv:2612.06116v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A review-style paper that reviews how classical gravity observables are extracted from scattering amplitudes and proposes a geometric (periods, K3 and Calabi-Yau structures, twisted cohomology) view of the Feynman integrals behind post-Minkowskian expansions through fifth order.",
+    "plain": "The paper looks at how to predict how two massive objects, such as black holes, deflect each other when they pass close by, using approximations in powers of their gravitational interaction. The calculations involve many mathematical integrals, and the authors argue that these integrals fall into a small number of families with known shapes from algebraic geometry. The text only sketches this, so it does not give new numerical results beyond what it describes.",
+    "why": "Gravitational-wave modelling needs these high-order predictions, so a clearer mathematical structure could help make such calculations more systematic. Whether the geometric viewpoint will lead to practical gains is not shown in the text, so that remains an open question.",
+    "background": "- Post-Minkowskian expansion: approximating gravity as a series in how strong the gravitational field is, with each order adding a correction.\n- Scattering amplitudes: a method from particle physics that encodes how particles interact, here reused for classical gravity.\n- Feynman integrals: mathematical integrals attached to diagrams of particle interactions; they are the hard part of the calculation.\n- Impulse: the change in momentum of a body during a close pass, a measurable observable.\n- Periods and polylogarithms: families of special numbers and functions that appear in these integrals; polylogarithms are the simpler, well-understood class.\n- K3 surfaces and Calabi-Yau threefolds: shapes studied in algebraic geometry, more complex than the simpler functions usually seen in these calculations.\n- Motivic periods and twisted cohomology: algebraic tools for classifying and reducing such integrals.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The post-Minkowskian expansion of classical gravity observables has become a natural meeting point for scattering amplitudes, effective field theory and gravitational-wave physics. After reviewing how classical observables are extracted from amplitudes in Einstein gravity, we develop a geometric perspective on the Feynman integrals underlying post-Minkowskian observables. The impulse through fifth post-Minkowskian order provides the central example: although many graph topologies contribute, their integral sectors are governed by only a handful of inequivalent period geometries, among them K3 surfaces and Calabi--Yau threefolds beyond the polylogarithmic sectors. We review these structures and discuss how motivic periods, twisted cohomology and geometry-adapted master-integral bases can make algebraic geometry predictive in high-order classical gravity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06299",
    "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
@@ -15,12 +57,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper uses tensor network methods to simulate elastic scattering in bi-scalar quantum field theories, comparing weak-coupling results with four-loop perturbation theory and strong-coupling results with a Padé approximant.",
-    "plain": "This paper is about a numerical technique for studying quantum field theory, the mathematical framework behind particle physics. The authors use tensor networks, a method borrowed from quantum many-body physics, to simulate how particles scatter off one another in a simplified model. They report that their results agree with standard calculation methods in the weak-interaction regime and with a mathematical approximation in the strong-interaction regime.",
-    "why": "The text reports close agreement with known calculations, including at strong coupling where the usual fixed-order expansion stops being reliable, which suggests the method is a useful check. Its broader significance for realistic theories is not established in the text, which only covers simplified bi-scalar models.",
+    "ai": true,
     "background": "- Quantum field theory describes elementary particles and their interactions.\n- \"Coupling\" is the strength of an interaction; \"weak\" and \"strong\" coupling are the two regimes.\n- Perturbation theory approximates results as a series of terms, each computed by counting \"loops\" (quantum correction layers); four loops means four such correction layers.\n- A Padé approximant is a standard mathematical technique for estimating a function beyond where a truncated series is trustworthy.\n- Tensor networks are a way of representing and computing with very large arrays of numbers, widely used in quantum many-body physics.\n- Elastic scattering means colliding particles keep the same kinds and energies after the collision.\n- Bi-scalar theories are simplified models with two types of spinless particles.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper uses tensor network methods to simulate elastic scattering in bi-scalar quantum field theories, comparing weak-coupling results with four-loop perturbation theory and strong-coupling results with a Padé approximant.",
+    "plain": "This paper is about a numerical technique for studying quantum field theory, the mathematical framework behind particle physics. The authors use tensor networks, a method borrowed from quantum many-body physics, to simulate how particles scatter off one another in a simplified model. They report that their results agree with standard calculation methods in the weak-interaction regime and with a mathematical approximation in the strong-interaction regime.",
+    "why": "The text reports close agreement with known calculations, including at strong coupling where the usual fixed-order expansion stops being reliable, which suggests the method is a useful check. Its broader significance for realistic theories is not established in the text, which only covers simplified bi-scalar models."
    },
    "abstract": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Pad\\'e approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper argues that gravitational waves from an early matter-dominated era, computed separately via scalar-induced waves, the Zel'dovich approximation, and N-body simulations, form one continuous spectrum that scales universally with amplitude at the nonlinear scale, with the dominant nonlinear contribution depending on the primordial spectrum.",
-    "plain": "Gravitational waves are ripples in spacetime, and this paper looks at how many of them could be produced if the early universe went through a phase where matter, not radiation, dominated its expansion. Earlier studies estimated this signal using three different tools that were not connected, so the paper shows they describe the same source in different regimes. It reports that the signal varies smoothly across frequencies and that, depending on the starting conditions of density ripples, the strongest nonlinear part comes from matter collapsing into bound clumps or falling onto new halos.",
-    "why": "The work aims to put the predictions for this signal on a unified footing, which the authors present as a benchmark for robust predictions. Its relevance to future gravitational-wave detectors is implied by the topic but the text does not show any direct observational comparison, so that connection is uncertain.",
+    "ai": true,
     "background": "- Gravitational waves: tiny distortions of spacetime that travel outward from accelerating masses.\n- Early matter era: a period after the Big Bang in which matter, rather than radiation, controlled how the universe expanded.\n- Primordial density perturbations: small early unevenness in matter density that later grows into galaxies and clusters.\n- Scalar-induced gravitational waves: waves generated by the nonlinear interaction of those density ripples.\n- Nonlinear regime: the stage where density contrasts are large and simple linear equations no longer hold.\n- Zel'dovich approximation and N-body simulations: analytic and computer methods for following how clumps of matter form and move.\n- Halo: a dense, gravitationally bound clump of dark matter.\n- Power spectrum: how the strength of signal is distributed across frequencies or length scales.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues that gravitational waves from an early matter-dominated era, computed separately via scalar-induced waves, the Zel'dovich approximation, and N-body simulations, form one continuous spectrum that scales universally with amplitude at the nonlinear scale, with the dominant nonlinear contribution depending on the primordial spectrum.",
+    "plain": "Gravitational waves are ripples in spacetime, and this paper looks at how many of them could be produced if the early universe went through a phase where matter, not radiation, dominated its expansion. Earlier studies estimated this signal using three different tools that were not connected, so the paper shows they describe the same source in different regimes. It reports that the signal varies smoothly across frequencies and that, depending on the starting conditions of density ripples, the strongest nonlinear part comes from matter collapsing into bound clumps or falling onto new halos.",
+    "why": "The work aims to put the predictions for this signal on a unified footing, which the authors present as a benchmark for robust predictions. Its relevance to future gravitational-wave detectors is implied by the topic but the text does not show any direct observational comparison, so that connection is uncertain."
    },
    "abstract": "An early matter-dominated era can produce abundant gravitational waves, especially once perturbations turn nonlinear. Existing estimates, from scalar-induced waves, the Zel'dovich approximation, and N-body simulations, are treated separately. We show they are the same source in different regimes: the spectrum is continuous and scales universally with amplitude at the nonlinear scale. Depending on the primordial spectrum, the first free-fall plunge or infall onto new halos dominates the nonlinear signal, explaining the slopes from simulations. Our work sets a benchmark for robust predictions.",
    "source": "arxiv"

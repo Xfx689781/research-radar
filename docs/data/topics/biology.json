@@ -1,7 +1,55 @@
 {
  "slug": "biology",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.29.770044",
+   "title": "Single-cell analysis reveals multidimensional fidelity across human cardiac organoid models",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770044v1",
+   "authors": [
+    "Fredericks, A.",
+    "Zyner, K.",
+    "Long, S.",
+    "Wahlich, C.",
+    "Gonzalez Cordero, A.",
+    "Yang, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.29.770044 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A systematic re-analysis of published single-cell and single-nucleus transcriptomic datasets from human cardiac organoids, benchmarked against in vivo heart references, assessing cell composition, maturity, identity, adult-heart assignment, and ventricular versus atrial chamber identity.",
+    "plain": "Scientists grow small three-dimensional clusters of heart cells in the lab, called cardiac organoids, to study human heart biology and disease. This paper compares many published versions of these models against real heart cell data to see how closely each one resembles a human heart. The authors found that heart muscle cells are fairly well represented and relatively mature, while several other heart cell types lag behind, and that the models often make ventricle-type muscle cells when atrial-type cells would be expected.",
+    "why": "Organoid models are increasingly used in place of animal or tissue studies, so knowing where each protocol falls short helps researchers choose the right model. The paper's framing, that fidelity has several separate dimensions rather than one overall score, may guide how future protocols are judged and improved; the text does not show how directly this will change practice.",
+    "background": "- Organoid: a small lab-grown tissue made from stem cells that mimics some features of an organ.\n- Single-cell / single-nucleus transcriptomics: methods that measure which genes are active in each individual cell, giving a \"fingerprint\" of cell type and state.\n- Maturity: how far a cell has developed toward the adult form; lab-grown cells are often more like fetal cells.\n- Cardiomyocyte: a heart muscle cell that makes the heart beat.\n- Ventricle vs atrium: the heart's main pumping chamber versus its upper chambers; they have distinct cell identities.\n- Adult-heart assignment: checking whether a lab cell matches any known adult heart cell type.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Human cardiac organoids (hCOs) are increasingly used to model human cardiac biology and disease, yet how faithfully different protocols reproduce the cellular properties of the human heart remains unclear. We systematically evaluated published single-cell and single-nucleus transcriptomic datasets against in vivo heart references to compare cellular composition, maturity, transcriptional identity, adult-heart assignment, and cardiomyocyte chamber identity across models. Cardiomyocytes were consistently represented and were among the more mature organoid-derived populations, whereas several non-cardiomyocyte populations remained substantially less mature. Cell identity varied across cell types and protocols and was largely uncoupled from maturity within individual cell types. Adult-heart-unassigned cells included fetal cardiac-compatible, extra-cardiac, and unresolved populations, while cardiomyocytes showed a recurring ventricular bias in models lacking explicit atrial patterning. Together, these findings demonstrate that hCO fidelity is multidimensional, with distinct limitations across cardiac cell populations and biological properties that should inform model selection and optimisation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770688",
+   "title": "MetaClock unifies epigenetic aging clocks for improved prediction of chronological and biological age",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770688v1",
+   "authors": [
+    "Cheng, Y.",
+    "Sun, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770688 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "MetaClock is an ensemble meta-learning framework that combines many published DNA-methylation-based epigenetic aging clocks to improve prediction of chronological and physiological age, with claimed gains in generalization to new array platforms, tissues, and species.",
+    "plain": "Researchers built a tool that takes the predictions from many existing \"epigenetic clocks,\" which estimate a person's age from chemical marks on their DNA, and combines them into one estimate. The abstract says this combined estimate agrees more consistently across methods, works better when data are scarce (new measurement platforms, less-studied tissues, or other species), and predicts mortality and disease-related accelerated aging better than individual clocks. The text also mentions applying it at large scale to look for exposures and interventions with possible effects on aging, but gives no details of those findings here.",
+    "why": "Different aging clocks often give conflicting answers, so a method that reconciles them could make aging biomarkers more reliable for research and possibly for health studies. Its practical value depends on the benchmark results, which the abstract summarizes but does not show in detail.",
+    "background": "- DNA methylation: chemical tags on DNA that change with age and can be measured on microarrays.\n- Epigenetic aging clock: a machine learning model that maps methylation patterns to an age estimate.\n- Chronological age is the actual years lived; biological (physiological) age reflects health and body condition.\n- Ensemble / meta-learning: combining several models' predictions into one, often to improve accuracy and stability.\n- Generalization: how well a model works on data unlike what it was trained on, such as new tissues or species.\n- Mortality prediction and accelerated aging are standard ways to test whether an age estimate is biologically meaningful.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Aging is a complex and multi-factorial process, making it challenging to reliably measure and track. Epigenetic aging clocks, which are machine learning models trained on DNA methylation features to predict chronological or biological age, have become an increasingly popular approach for developing biomarkers of aging. Over the past decade, many independent epigenetic aging clocks have been proposed and evaluated in both biomedical and biological contexts. However, since different epigenetic aging clocks can often produce very different and even contradictory outputs, there is a need for robust frameworks to integrate outputs from multiple different epigenetic aging clocks. Here we introduce MetaClock, an ensemble meta-learning framework that unifies a large compendium of state-of-the-art epigenetic aging clocks to achieve improved prediction of both chronological age and functionally meaningful physiological age with enhanced consistency and interpretability. We further show that MetaClock provides substantial improvements for generalization of epigenetic aging clocks to new contexts, particularly in settings where existing data are scarce such as for new DNA methylation array platforms, less profiled tissue types, or understudied biological species. MetaClock is also more predictive of mortality and better reflects accelerated aging in age-associated disease conditions. Finally, large-scale application of MetaClock reveals interventions and exposures with putative effects on human aging in different contexts. MetaClock presents a lightweight but highly generalizable machine learning framework that can serve to elevate the accuracy and reliability of aging clocks and accelerate biomedical and biological advances in aging research.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770639",
    "title": "A heart cell atlas reveals cell-type diversity enabling prediction of disease severity and drug response",
@@ -26,12 +74,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The authors integrate many public single-cell and single-nucleus heart transcriptomic datasets into one large cross-disease human cardiac atlas, then use it for disease-severity prediction, gene regulatory network analysis, and computational drug repositioning targeting cardiac fibrosis.",
-    "plain": "Heart disease is a leading cause of death, but it is still unclear how the heart changes as diseases progress. The researchers pooled many existing studies that measured gene activity in individual heart cells from people with different cardiovascular diseases, creating one combined map of heart cell types. They report that this map can predict how severe a disease is and can be used to search for existing drugs that might counter scarring of heart tissue, with the strongest search results coming from combining several kinds of data.",
-    "why": "Most single-cell heart studies have been small and narrow, so a larger cross-disease resource could make comparisons between diseases more reliable. The drug-search approach may point toward anti-scarring treatments, though the text itself does not show that any predicted compound has been tested in patients or in new experiments.",
+    "ai": true,
     "background": "- Single-cell / single-nucleus transcriptomics: measuring which genes are active in each individual cell (or nucleus), giving a cell-by-cell picture of tissue.\n- Cell atlas: a reference map listing the cell types in a tissue and their molecular profiles.\n- Cardiac fibrosis: excess stiff scar-like tissue that builds up in the heart after injury and disease.\n- Gene regulatory network: a map of which genes control the activity of other genes.\n- Computational drug repositioning: searching existing approved or known compounds for new uses by matching their effects to a disease's molecular signature, rather than discovering drugs from scratch.\n- Multilayer integration: combining several types of data or analysis layers to make predictions.\n- Source text is an abstract only; sample sizes, methods details, and validation results are not given here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The authors integrate many public single-cell and single-nucleus heart transcriptomic datasets into one large cross-disease human cardiac atlas, then use it for disease-severity prediction, gene regulatory network analysis, and computational drug repositioning targeting cardiac fibrosis.",
+    "plain": "Heart disease is a leading cause of death, but it is still unclear how the heart changes as diseases progress. The researchers pooled many existing studies that measured gene activity in individual heart cells from people with different cardiovascular diseases, creating one combined map of heart cell types. They report that this map can predict how severe a disease is and can be used to search for existing drugs that might counter scarring of heart tissue, with the strongest search results coming from combining several kinds of data.",
+    "why": "Most single-cell heart studies have been small and narrow, so a larger cross-disease resource could make comparisons between diseases more reliable. The drug-search approach may point toward anti-scarring treatments, though the text itself does not show that any predicted compound has been tested in patients or in new experiments."
    },
    "abstract": "Cardiovascular diseases remain a leading cause of mortality worldwide, but the mechanisms underlying disease progression are incompletely understood. Although numerous public single-cell and single-nucleus transcriptomic datasets are available, most studies are limited by small sample sizes and insufficient disease diversity, making comprehensive cross-disease analyses challenging. Here, we constructed a large-scale integrated human cardiac single-cell atlas across diverse cardiovascular diseases to characterize disease-associated cardiac remodeling. The cell-type-resolved cardiac atlas provides not only high-performance predictive molecular signatures for disease severity but also gene regulatory networks underlying disease-associated cellular state transitions. Furthermore, using diverse gene signatures derived from the cardiac atlas, we performed computational drug repositioning focused on cardiac fibrosis, a common pathological process across cardiovascular diseases. Multilayer integration achieved the strongest drug prediction performance and consistently recovered known anti-fibrotic and cardioprotective compounds. This study provides mechanistic insights into cardiovascular disease progression and offers a foundation for the development of novel therapeutic strategies.",
    "source": "biorxiv"
@@ -50,12 +98,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A 3D multiscale agent-based model that couples a minimal stochastic gene regulatory network for cell fate with germ-soma interactions in a germ cyst, to study oocyte selection and cytoplasmic transfer during ovarian development.",
-    "plain": "Female mammals are born with a fixed set of eggs, the ovarian reserve, and many of the germ cells that start out in clusters never become eggs. This paper builds a computer simulation of that selection process inside a cluster of cells, tracking each cell as it moves toward becoming either a selected egg or a cell that dies. The authors use it to test how the shape of the cluster and the sharing of cell contents between neighbours affect which cells are chosen.",
-    "why": "Understanding how the size of the ovarian reserve is set matters for reproductive biology and fertility research. The text does not report comparisons with experimental data beyond saying parameters were calibrated from biological specifications, so its predictive value is not yet shown here.",
+    "ai": true,
     "background": "- Ovarian reserve: the finite pool of eggs (oocytes) a female is born with; it cannot be replenished.\n- Germ cyst: a cluster of germ cells that stay connected by bridges during development, in which selection happens.\n- Somatic cells: the supporting non-egg cells that surround and interact with germ cells.\n- Agent-based model: a simulation in which each cell is an individual \"agent\" following rules, rather than a single average equation.\n- Gene regulatory network: a set of genes that switch each other on or off; here a simple, randomness-including version determines cell fate.\n- Stochastic: involving random variation, so outcomes differ between runs.\n- Cytoplasmic transfer: passing cell contents from non-selected cells to selected ones, which changes the selected cell's volume.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A 3D multiscale agent-based model that couples a minimal stochastic gene regulatory network for cell fate with germ-soma interactions in a germ cyst, to study oocyte selection and cytoplasmic transfer during ovarian development.",
+    "plain": "Female mammals are born with a fixed set of eggs, the ovarian reserve, and many of the germ cells that start out in clusters never become eggs. This paper builds a computer simulation of that selection process inside a cluster of cells, tracking each cell as it moves toward becoming either a selected egg or a cell that dies. The authors use it to test how the shape of the cluster and the sharing of cell contents between neighbours affect which cells are chosen.",
+    "why": "Understanding how the size of the ovarian reserve is set matters for reproductive biology and fertility research. The text does not report comparisons with experimental data beyond saying parameters were calibrated from biological specifications, so its predictive value is not yet shown here."
    },
    "abstract": "Female mammals are born with a non-renewable pool of oocytes building the ovarian reserve. The reserve size ensues partly from a selection process occurring within multicellular germ cysts during ovarian development, and involving complex interactions between germ and somatic cells. We introduce a multiscale agent-based model for oocyte selection that embeds a minimal stochastic gene regulatory network for fate determination. The model accounts for the interactions between the germ cells and their neighbouring somatic cells within a spatially explicit 3D framework describing the structure of a germ cyst. We investigate how the germ cyst geometry affects the oocyte selection outcome and associated changes in germ cell volume resulting from cytoplasmic transfer from non-selected germ cells. The model parameters are calibrated from biological specifications. Altogether, the model generates 3D spatiotemporal distributions of germ-cell fate and monitors the stepwise commitment of germ cells into either selected oocytes or dying non-selected cells. Results provide insight into how only a selected subset of germ cells contributes to establishing the ovarian reserve.",
    "source": "biorxiv"

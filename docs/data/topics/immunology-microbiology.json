@@ -1,7 +1,64 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770414",
+   "title": "Patient-specific antimicrobial tolerance and resistome diversity in pediatric dental biofilms",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770414v1",
+   "authors": [
+    "Dias, L. M.",
+    "E Gonzalez, K.",
+    "Patel, A.",
+    "Wallet, S. M.",
+    "McLellan, L. K.",
+    "Shields, R. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770414 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Ex vivo supragingival biofilms from 28 healthy children were tested against five antimicrobials, showing patient-to-patient variation in antibiofilm tolerance and resistance-gene carriage that did not track clinical caries-risk category.",
+    "plain": "Tooth decay starts in the sticky bacterial film on teeth, called plaque. Dentists sort children into high or low caries-risk groups to guide preventive care, but this study asked whether that label reflects how a child's plaque responds to antimicrobial agents. Plaque samples from 28 healthy children were grown in the lab and exposed to five agents, and the researchers found that responses varied widely from child to child and did not line up with the risk label.",
+    "why": "The result suggests that a standard risk category may not predict how hard a child's plaque is to treat, which bears on how preventive dental care is planned. The text reports only one cohort of 28 donors ex vivo, so how far these findings apply to real mouths or to wider populations is not established.",
+    "background": "- Dental plaque: a biofilm, a community of bacteria embedded in a sticky film on teeth.\n- Caries (tooth decay): damage caused partly by acid-producing bacteria such as Streptococcus mutans.\n- Caries-risk category: a clinical rating of how likely a child is to develop cavities.\n- Ex vivo biofilm: a plaque community collected from a person and grown in the lab.\n- Antimicrobials tested: sodium fluoride and chlorhexidine (used in dental care), plus tetracycline, vancomycin and erythromycin (antibiotics).\n- Biofilm inhibitory concentration: the lowest drug dose that prevents the film from forming or clears it substantially.\n- Resistome: the full set of antibiotic resistance genes in a microbial community; 16S rRNA sequencing identifies which bacteria are present.\n- Bactericidal: kills bacteria, as opposed to only stopping growth or removing biomass.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Dental caries develops within complex supragingival plaque biofilms. Children are routinely assigned a clinical caries-risk category to guide preventive care, but whether that category reflects how their plaque communities respond to antimicrobial challenge remains unknown. Supragingival plaque samples from 28 systemically healthy pediatric donors were used to establish ex vivo biofilms and challenged with serial dilutions (2-1024 {micro}g/mL) of sodium fluoride (NaF), chlorhexidine (CHX), tetracycline, vancomycin, and erythromycin. Biofilm inhibitory concentrations (BIC) and cell viability (CFU/mL) were evaluated. Community composition was profiled by full-length 16S rRNA long-read sequencing, while 12 antimicrobial resistance genes (ARGs) were quantified by absolute qPCR. Responses of biofilms to these agents exhibited pronounced patient-to-patient heterogeneity uncoupled from clinical caries-risk status or age. CHX exhibited the highest antibiofilm potency (11/28 biofilms inhibited at 2-4 {micro}g/mL), whereas NaF (24/28) and erythromycin (18/28) frequently failed to achieve 50% biomass reduction. Biomass clearing correlated with bactericidal killing for CHX, vancomycin, and tetracycline but not for NaF, where biomass loss occurred without a corresponding loss of viability. Overall microbiome composition showed marked overlap between both high caries and low caries risk cohorts, despite enrichment of Streptococcus mutans and five other taxa in high-risk patients. The pediatric resistome was characterized by high carriage of tetM, ermB, and qacJ, but individual antibiotic-resistant gene presence did not predict functional biofilm tolerance. These findings demonstrate that conventional caries-risk classification does not reflect biofilm recalcitrance or genetic resistance profiles, underscoring the need for individualized, microbiome-informed strategies in pediatric dental care.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.769182",
+   "title": "Gut Commensal Pathobionts Determine Colitis Response to Dietary Arginine",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769182v1",
+   "authors": [
+    "Yan, C.",
+    "Dong, W.",
+    "Korwin-Mihavics, B.",
+    "Hughes, G.",
+    "Stack, K.",
+    "Schwartz, K. J.",
+    "Shi, Z. J.",
+    "Bandyopadhyay, P.",
+    "Devkota, S.",
+    "Sperandio, V.",
+    "Alexander, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.769182 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "In mouse colitis models, a previously uncultivated gut bacterium (Clostridium muricolitidis) that carries the arginine-decarboxylase gene speA worsens colitis by translocating into inflamed mucosa, where macrophage phagocytosis triggers NF-κB-driven Thbs1 expression, latent TGF-β activation, and impaired epithelial regeneration, with the effect dependent on dietary arginine.",
+    "plain": "Inflammatory bowel disease (IBD) is a long-lasting condition in which the gut lining becomes inflamed, and studies disagree on whether the amino acid arginine in food makes it better or worse. This paper reports that the answer depends on which gut bacteria are present. The authors isolated a bacterium that can break down arginine, showed it can worsen colitis on its own, and traced how it drives damage through immune cells and repair signals in the gut lining.",
+    "why": "It offers a possible explanation for the conflicting results on dietary arginine in IBD and suggests that a patient's gut microbes might predict who benefits from such diets. The text reports that arginine-metabolizing bacteria are found across people and are enriched in IBD patients, but the evidence here is from the abstract alone, so how far it applies to human treatment is unclear.",
+    "background": "- Inflammatory bowel disease (IBD): chronic inflammation of the intestine, such as Crohn's disease and ulcerative colitis.\n- Colitis: inflammation of the colon, often studied in mice.\n- Commensal: a microbe that normally lives in the gut without harm; a pathobiont is one that can cause harm under certain conditions.\n- Arginine: an amino acid from food; some gut bacteria break it down using enzymes such as arginine decarboxylase.\n- Macrophage: an immune cell that engulfs (phagocytoses) microbes and debris.\n- NF-κB: a signaling pathway that switches on inflammatory genes.\n- TGF-β: a signaling protein that, when activated, can slow tissue repair; Thbs1 (thrombospondin-1) is one protein that helps activate it.\n- Epithelial regeneration: the renewal of the cells lining the gut.\n- Uncultivated: a microbe that had not previously been grown in the lab.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The role of dietary arginine (Arg) in inflammatory bowel disease (IBD) remains controversial, where studies have yielded contradictory results, with elevated Arg reported to both worsen and ameliorate disease. The precise mechanism underlying these conflicting findings remains unclear. Here, we demonstrate that the disease implications of dietary Arg are dictated by both the metabolic capacity of gut microbes and the downstream immune consequences they provoke. We isolated a previously uncultivated commensal pathobiont, Clostridium muricolitidis, which alone can worsen colitis. C. muricolitidis harbors the Arg catabolism gene speA (encoding Arg decarboxylase), and exogenous Arg enhances its oxidative stress resistance and contributes to its expansion during colitis. Upon inflammation-induced barrier disruption, C. muricolitidis translocates into the damaged mucosa and drives colitis severity in a macrophage-dependent manner. Mechanistically, phagocytosis of C. muricolitidis stimulates NF-{kappa}B signaling to promote thrombospondin-1 (Thbs1) expression, which subsequently activates latent TGF-{beta} and ultimately impairs epithelial regeneration. In humans, Arg-metabolizing pathobionts are distributed across individuals; yet, overall enriched in IBD patients. Together, our findings reveal that the impact of dietary Arg hinges on the interplay between microbial metabolic capacity and host immune responses, laying the groundwork for future microbiota-informed precision nutrition in IBD, in which gut microbiota metabolic profiles and the immune modulatory potential of these microbes may help identify patients most likely to benefit from dietary Arg interventions.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771095",
    "title": "A novel approach to identify aquatic pollutants that could select for antimicrobial resistance: compound prioritisation for environmental risk assessment research",
@@ -20,12 +77,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A computational prioritisation framework that uses antibiotic-derived physicochemical properties and Gram-negative membrane permeability rules to screen 100 aquatic pollutants and flag 18 for experimental follow-up on antimicrobial activity and resistance selection.",
-    "plain": "Many chemicals from medicines, household products and farms end up in rivers and lakes, where bacteria are exposed to them, but scientists have data on only a small fraction of them. This paper proposes a way to sort these chemicals by how easily they could get into and build up inside the kind of bacteria that have a tough outer wall. Using this approach on 100 pollutants, the authors shortlisted 18 for further lab testing, mostly non-antibiotic drugs and their breakdown products.",
-    "why": "Chemicals in water could push bacteria toward antimicrobial resistance, a serious health concern, yet most of them have never been tested for this. A screening method that narrows the list to a manageable set could help direct future testing, though the text only proposes candidates and does not show that any of them actually select for resistance.",
+    "ai": true,
     "background": "- Antimicrobial resistance (AMR): bacteria evolving to survive drugs meant to kill them.\n- Gram-negative bacteria: a group with a second, outer membrane that acts as a selective barrier; many harmful species are in this group.\n- Porins: small channels in that outer membrane through which small molecules can enter.\n- Physicochemical properties: measurable traits of a molecule such as size, charge and how well it dissolves in fat versus water.\n- Intracellular accumulation: a substance building up inside a cell.\n- Co-selection: one exposure (such as a pollutant) keeping resistance genes alive alongside the drug resistance it is not directly causing.\n- Environmental risk assessment: judging how harmful a chemical is to ecosystems and people.\n- The paper is a screening proposal based on rules and properties; it reports candidates, not confirmed effects.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A computational prioritisation framework that uses antibiotic-derived physicochemical properties and Gram-negative membrane permeability rules to screen 100 aquatic pollutants and flag 18 for experimental follow-up on antimicrobial activity and resistance selection.",
+    "plain": "Many chemicals from medicines, household products and farms end up in rivers and lakes, where bacteria are exposed to them, but scientists have data on only a small fraction of them. This paper proposes a way to sort these chemicals by how easily they could get into and build up inside the kind of bacteria that have a tough outer wall. Using this approach on 100 pollutants, the authors shortlisted 18 for further lab testing, mostly non-antibiotic drugs and their breakdown products.",
+    "why": "Chemicals in water could push bacteria toward antimicrobial resistance, a serious health concern, yet most of them have never been tested for this. A screening method that narrows the list to a manageable set could help direct future testing, though the text only proposes candidates and does not show that any of them actually select for resistance."
    },
    "abstract": "The rapid introduction of chemicals into the environment has exceeded the proposed planetary boundary for novel entities, meaning that pollution is occurring at a rate beyond our capacity to monitor and manage. Bacteria in aquatic environments encounter a plethora of chemicals, yet experimental data on their biological effects, including their potential to select for antimicrobial resistance (AMR), are limited. This prevents their comprehensive environmental risk assessment. We propose that insights from antibiotic physicochemical properties and Gram-negative bacterial membrane permeability can be used to identify and prioritise pollutants for future study. We used physicochemical properties associated with Gram-negative bacteria uptake and intracellular accumulation to evaluate a diverse set of 100 pollutants. Our goal was not to ascribe co-selective activity, but to identify pollutants with the potential for uptake and accumulation, and hence potential antimicrobial activity, to be prioritised for further study. We grouped pollutants into three prioritisation categories: 1) favourable for both porin-mediated uptake and intracellular accumulation, 2) favourable for porin-mediated uptake, and 3) accumulation potential. This framework highlighted 18 compounds, notably non-antibiotic drugs and metabolites, including: metformin, guanylurea, sitagliptin, amphetamine, gabapentin, ketamine, and sertraline, for further investigation for antimicrobial activity and potential AMR selection at environmentally relevant concentrations.",
    "source": "biorxiv"
@@ -45,12 +102,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Profiles gut, mouthpart, and polyethylene-associated bacterial communities from superworm (Zophobas atratus) larvae and ex vivo enrichment cultures, reporting diversity differences by anatomical site and compositional differences between plastic-attached and planktonic communities.",
-    "plain": "Some insect larvae can eat plastic, and their gut and mouth carry communities of microbes that may help with that. This study sampled the guts and mouthparts of superworm larvae under three feeding conditions, and also grew microbes from the larvae on polyethylene plastic in lab cultures. It found that the mouthparts usually hosted a more varied mix of bacteria than the gut, and that a few bacterial genera made up most of the overlap between the two sites.",
-    "why": "It suggests that where you sample an insect's microbes, and the conditions you grow them in, can change what you conclude about them, which matters for research on plastic-degrading insects. The text does not show whether these microbes actually break down plastic, so any link to waste treatment is still speculative.",
+    "ai": true,
     "background": "- Superworms (Zophobas atratus) are beetle larvae that can feed on polyethylene plastic.\n- Microbiome: the community of bacteria living in or on an organism or surface.\n- Shannon diversity: a measure combining how many kinds of bacteria are present and how evenly they are spread.\n- Relative abundance: the share of all sampled bacteria belonging to a given group.\n- Genus: a grouping of closely related bacteria (e.g., Lactococcus, Enterococcus, Pediococcus, which are common lactic acid bacteria).\n- Bray-Curtis dissimilarity: a 0-to-1 score of how different two communities are, where higher means more different.\n- LLDPE (linear low-density polyethylene): a common plastic used in films and bags.\n- Enrichment culture: a lab culture grown from a sample under chosen conditions to favor certain microbes.\n- Limits: the larval experiment used 18 matched pools, and the culture experiment came from only three source pools, so generality is uncertain.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Profiles gut, mouthpart, and polyethylene-associated bacterial communities from superworm (Zophobas atratus) larvae and ex vivo enrichment cultures, reporting diversity differences by anatomical site and compositional differences between plastic-attached and planktonic communities.",
+    "plain": "Some insect larvae can eat plastic, and their gut and mouth carry communities of microbes that may help with that. This study sampled the guts and mouthparts of superworm larvae under three feeding conditions, and also grew microbes from the larvae on polyethylene plastic in lab cultures. It found that the mouthparts usually hosted a more varied mix of bacteria than the gut, and that a few bacterial genera made up most of the overlap between the two sites.",
+    "why": "It suggests that where you sample an insect's microbes, and the conditions you grow them in, can change what you conclude about them, which matters for research on plastic-degrading insects. The text does not show whether these microbes actually break down plastic, so any link to waste treatment is still speculative."
    },
    "abstract": "Plastic-feeding insect larvae harbor microbial communities across distinct anatomical sites, while cultures derived from these insects provide an additional setting for examining bacterial communities associated with plastic surfaces and the surrounding medium. However, the extent and nature of compositional differences across these environments remain incompletely characterized. We profiled matched gut and mouthpart microbiomes of superworm (Zophobas atratus) larvae maintained under three feeding conditions and, independently, planktonic and linear low-density polyethylene (LLDPE)-associated communities from ex vivo enrichment cultures. The larval experiment yielded 36 microbiome profiles from 18 matched pools. Mouthpart communities exhibited higher effective Shannon diversity than paired gut communities in nearly all matched larval pools. Three genera, Lactococcus, Enterococcus, and Pediococcus, accounted for 62.9-88.6% of the shared gut-mouthpart relative-abundance mass across feeding conditions. In a separate experiment, six 37-day enrichment cultures derived from three matched larval source pools yielded 12 planktonic and LLDPE-associated endpoint profiles. All six cultures showed planktonic-LLDPE compositional differences (Bray-Curtis, 0.290-0.482), with greater directional agreement among gut-origin cultures, although generality remains uncertain with three source pools. Together, these findings show that a few dominant bacterial genera can account for much of the apparent similarity between gut and mouthpart microbiomes, while bacterial communities recovered from polyethylene surfaces can differ from those in the surrounding culture medium. These observations highlight the importance of sampling location and experimental context when studying insect-associated microbiomes.",
    "source": "biorxiv"

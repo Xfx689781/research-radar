@@ -1,7 +1,50 @@
 {
  "slug": "algebra",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05881",
+   "title": "Lie Metabelian Skew-Symmetric Elements in Group Algebras",
+   "url": "https://arxiv.org/abs/2612.05881",
+   "authors": [
+    "Zsolt Adam Balogh"
+   ],
+   "label": "arXiv:2612.05881v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper shows that Lie identities (polynomial relations under commutator brackets) satisfied by the symmetric or skew-symmetric elements of a group algebra with the classical involution are inherited by the full group algebra, and characterizes when the skew-symmetric elements are Lie metabelian for groups without elements of order 2.",
+    "plain": "This paper studies a structured algebra built from a group: the algebra of formal combinations of group elements, where a built-in \"flip\" operation splits elements into symmetric and skew-symmetric parts. The authors ask whether rules that hold for one of these parts also hold for the whole algebra. They show that, under a condition on the group's center, they do, and for groups with no elements of order 2 they show that the skew part is \"Lie metabelian\" exactly when the whole algebra is, and they give a group-theoretic description of when this happens.",
+    "why": "It settles a question about how algebraic rules pass between a whole object and its symmetric and skew parts, which is a recurring theme in the study of group algebras. The text does not indicate wider applications, so its reach beyond this area is unclear.",
+    "background": "- Group: a set with an operation (like multiplication) that is associative, has an identity, and inverses.\n- Group algebra FG: formal linear combinations of group elements with coefficients from a field F, multiplied in the natural way.\n- Classical involution: a flip operation sending each group element to its inverse; it splits the algebra into symmetric and skew-symmetric elements.\n- Lie algebra: an algebra whose product is the commutator xy - yx, with the usual rules.\n- Lie identity: a polynomial relation that holds for all elements in the Lie structure.\n- Lie metabelian: the commutators of commutators vanish, a mild form of solvability.\n- Center of a group: elements commuting with all others; \"infinite order\" means powers never return to the identity.\n- Characteristic p: arithmetic in which adding 1 to itself p times gives zero.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the relationship between the Lie identities satisfied by the symmetric and skew-symmetric elements of group algebras endowed with the classical involution and those satisfied by the entire group algebra. We first establish a general theorem showing that, over a field of arbitrary characteristic, every multilinear Lie identity satisfied by either the symmetric or the skew-symmetric elements of a group algebra is inherited by the entire group algebra, provided that the center of the underlying group contains an element of infinite order. We then focus on the Lie-metabelian property of skew-symmetric elements. Let $G$ be a group containing no elements of order $2$ and $FG$ its group algebra over a field $F$ of characteristic $p\\ne 2$. We prove that the Lie algebra of skew-symmetric elements is Lie metabelian if and only if the entire group algebra is Lie metabelian. Furthermore, we provide a complete group-theoretical characterization of this property.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05162",
+   "title": "Finite groups with p-nilpotent second maximal subgroup",
+   "url": "https://arxiv.org/abs/2612.05162",
+   "authors": [
+    "Wei Meng",
+    "Zhennan Hu"
+   ],
+   "label": "arXiv:2612.05162v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper classifies finite groups that are not p-nilpotent but whose second maximal subgroups are all p-nilpotent, giving structure theorems for the solvable case (two or three prime divisors) and a classification of minimal nonsolvable SM_3-groups.",
+    "plain": "The paper studies a class of finite groups, which are collections of symmetries with a finite number of elements, defined by a condition on their \"second-largest\" subgroups. The authors show that solvable groups in this class involve only two or three prime numbers, and they give a full structural description for each of those two cases. They also show that non-solvable groups in the class cannot be p-closed, and they identify the smallest non-solvable examples for the prime 3.",
+    "why": "This extends earlier work that handled the prime 2 case, so it adds to the known catalogue of group families defined by conditions on subgroups. The text does not describe wider applications, so its reach beyond group theory is unclear.",
+    "background": "- Finite group: a group with finitely many elements, such as the symmetries of a shape.\n- Prime divisors of |G|: the prime numbers that divide the order (element count) of the group.\n- Subgroup: a subset of a group that is itself a group under the same operation.\n- Maximal and second maximal subgroup: subgroups that are as large as possible, and those one step smaller in the chain of containment.\n- p-nilpotent: a group that has a normal subgroup of p-power index with a complement, a structural property that says the Sylow p-part behaves cleanly.\n- Solvable: a group built from abelian pieces in layers; nonsolvable groups are more complex.\n- p-closed: the Sylow p-subgroup is normal.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $G$ be a finite group and $\\pi(G)$ denote the set of primes dividing $|G|$. In this paper, $G$ is said to be an $\\mathcal{SM}_p$-group if $G$ is non-$p$-nilpotent, but every second maximal subgroup of $G$ is $p$-nilpotent for some $p\\in\\pi(G)$. We prove that each solvable $\\mathcal{SM}_p$-group has precisely two or three distinct prime divisors, and we give a full structural classification for solvable $\\mathcal{SM}_p$-groups by distinguishing the cases $\\pi(G)=\\{p,q\\}$ and $\\pi(G)=\\{p,q,r\\}$. In the non-solvable setting, we show that any non-solvable $\\mathcal{SM}_p$-group is not $p$-closed. Motivated by existing results for $p=2$, we also classify the minimal nonsolvable $\\mathcal{SM}_3$-groups.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06253",
    "title": "Pointed Hopf algebras over non-abelian groups with decomposable braidings, II",
@@ -14,12 +57,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Classifies finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding splits as a sum of two simple Yetter-Drinfeld modules (one attached to the transpositions of S_3, one two-dimensional), gives a minimal presentation of the associated Nichols algebras (dimension 2304), verifies the Andruskiewitsch-Schneider Conjecture for them, and shows all liftings are cocycle deformations of bosonizations.",
-    "plain": "This is a pure mathematics paper about a family of algebraic structures built from symmetries of objects, here the permutations of three items. The author finds every such structure of one specific kind, writes down a compact set of generating rules for the core building block (a Nichols algebra of dimension 2304), and checks that a long-standing expected pattern holds for these cases. The paper also shows that all the ways of extending these structures are obtained by a standard kind of twisting.",
-    "why": "The work completes a classification in a line of research on Hopf algebras over non-abelian groups, a subject tied to quantum groups and the theory of symmetries. The text itself does not say how far the methods reach beyond this specific case, so its wider significance is uncertain from the abstract alone.",
+    "ai": true,
     "background": "- Hopf algebra: an algebraic structure combining multiplication and a compatible way of splitting elements, used to describe symmetries.\n- Pointed Hopf algebra: one whose simple pieces are all built from group elements.\n- Non-abelian group: a group of symmetries where the order of operations matters (S_3, the permutations of three items, is the standard example here).\n- Yetter-Drinfeld module: a representation carrying both group action and algebra action that fit together consistently; the \"braiding\" describes how these pieces swap past one another.\n- Nichols algebra: a canonical finite-dimensional building block attached to a braiding, which the full Hopf algebra is built from.\n- Andruskiewitsch-Schneider Conjecture: a published expectation about the dimensions of these Nichols algebras; the paper states it holds in these cases.\n- Lifting and cocycle deformation: ways of extending or twisting a structure to get new ones of the same type.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Classifies finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding splits as a sum of two simple Yetter-Drinfeld modules (one attached to the transpositions of S_3, one two-dimensional), gives a minimal presentation of the associated Nichols algebras (dimension 2304), verifies the Andruskiewitsch-Schneider Conjecture for them, and shows all liftings are cocycle deformations of bosonizations.",
+    "plain": "This is a pure mathematics paper about a family of algebraic structures built from symmetries of objects, here the permutations of three items. The author finds every such structure of one specific kind, writes down a compact set of generating rules for the core building block (a Nichols algebra of dimension 2304), and checks that a long-standing expected pattern holds for these cases. The paper also shows that all the ways of extending these structures are obtained by a standard kind of twisting.",
+    "why": "The work completes a classification in a line of research on Hopf algebras over non-abelian groups, a subject tied to quantum groups and the theory of symmetries. The text itself does not say how far the methods reach beyond this specific case, so its wider significance is uncertain from the abstract alone."
    },
    "abstract": "We describe all finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding is one of two Yetter-Drinfeld modules related by the Weyl groupoid; each of them decomposes as the sum of two simple objects, the one attached to the transpositions of $\\mathbb{S}_3$ and a two-dimensional one, and its Nichols algebra has dimension $2304$. We give a minimal presentation by generators and relations of the corresponding Nichols algebras and show that the Andruskiewitsch-Schneider Conjecture holds for these pointed Hopf algebras. Finally, we compute all the liftings, and prove that all of them are cocycle deformations of the corresponding bosonizations.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper tests the Sierra–Walton conjecture in positive characteristic, showing that for certain graded Lie algebras with a finite-dimensional degree-0 part and a graded subalgebra of nonzero polylogarithmic growth, the enveloping algebra is Noetherian only when the Lie algebra is finite-dimensional, without requiring simplicity or perfectness.",
-    "plain": "The paper concerns a conjecture about when a algebraic structure built from a Lie algebra (a mathematical object describing symmetries) is \"Noetherian,\" meaning every chain of its substructures eventually stops growing. The conjecture says this happens exactly when the Lie algebra has finite size, and it has been studied mainly over fields of characteristic zero. The author extends the question to positive characteristic and proves it in a specific class of cases.",
-    "why": "It extends a known conjecture to a setting where arithmetic behaves differently, and it removes the assumption that the Lie algebra is simple or perfect, which earlier characteristic-zero results needed. The text does not say how broadly the result applies beyond the stated class, so its wider significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Lie algebra: a vector space with a bracket operation, used to describe continuous symmetries.\n- Enveloping algebra U(L): a standard ring built from a Lie algebra L that keeps its algebraic structure.\n- Noetherian ring: a ring in which every increasing chain of ideals (or one-sided ideals) stabilizes; a finiteness condition.\n- Field and characteristic: the number system used; characteristic zero means adding 1 to itself never gives zero, while positive characteristic (e.g., mod p arithmetic) does.\n- Graded Lie algebra: one split into pieces indexed by degrees, with the bracket respecting the degrees.\n- Polylogarithmic growth: a measure of how quickly a subspace's dimension grows, slower than exponential but possibly unbounded.\n- Simple / perfect Lie algebra: technical conditions on the algebra's internal structure that earlier results required.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper tests the Sierra–Walton conjecture in positive characteristic, showing that for certain graded Lie algebras with a finite-dimensional degree-0 part and a graded subalgebra of nonzero polylogarithmic growth, the enveloping algebra is Noetherian only when the Lie algebra is finite-dimensional, without requiring simplicity or perfectness.",
+    "plain": "The paper concerns a conjecture about when a algebraic structure built from a Lie algebra (a mathematical object describing symmetries) is \"Noetherian,\" meaning every chain of its substructures eventually stops growing. The conjecture says this happens exactly when the Lie algebra has finite size, and it has been studied mainly over fields of characteristic zero. The author extends the question to positive characteristic and proves it in a specific class of cases.",
+    "why": "It extends a known conjecture to a setting where arithmetic behaves differently, and it removes the assumption that the Lie algebra is simple or perfect, which earlier characteristic-zero results needed. The text does not say how broadly the result applies beyond the stated class, so its wider significance is unclear from this abstract alone."
    },
    "abstract": "The Sierra--Walton conjecture posits that if $L$ is a Lie algebra over a field of characteristic zero then the enveloping algebra $U(L)$ is Noetherian if and only if $L$ is finite-dimensional. The purpose of this article is to attack the conjecture over a field of positive characteristic. We demonstrate that the conjecture holds for graded Lie algebras whose homogeneous component of degree $0$ is finite-dimensional and which contain an $\\mathbb{N}$-graded Lie subalgebra of non-zero polylogarithmic growth. In contrast to existing characteristic zero results, we do not have to assume that our Lie algebra is simple or perfect.",
    "source": "arxiv"

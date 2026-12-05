@@ -1,7 +1,57 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05546",
+   "title": "Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses",
+   "url": "https://arxiv.org/abs/2612.05546",
+   "authors": [
+    "Donghyeon Choi",
+    "Hyunmin Cho",
+    "Byeonghun Lee",
+    "Jee Eun Kim",
+    "Kyong Hwan Jin"
+   ],
+   "label": "arXiv:2612.05546v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper defines a constrained search space of executable skill graphs around a frozen vision-language model, where a proposer edits graph connections, activation conditions, and skill parameters under fixed visual budgets, and reports gains over a uniform 64-frame baseline on video question answering.",
+    "plain": "Video AI systems can only look at so much footage before they run out of budget, so they must choose what to look at, what to remember, and what to revisit. This work sets up a fixed set of allowed building blocks and lets an automated search rearrange how they are connected, without changing the underlying AI model's weights. On four benchmarks with about 15,000 questions, the best arrangement scored 0.96 points above a simple baseline that samples 64 evenly spaced frames, at about the same estimated compute.",
+    "why": "The reported gains are modest (under one point for the main model, 1.52 points for a smaller one), and the text does not show how well they hold beyond the tested benchmarks. The idea of searching over budget-limited processing pipelines may be relevant to making video AI cheaper to run, but that link is my inference rather than something the paper establishes.",
+    "background": "- Vision-language model (VLM): an AI model that takes images or video frames plus text and produces text answers.\n- Frozen model: the underlying AI model's internal weights are not retrained; only the surrounding process is changed.\n- Harness: the scaffolding of code and steps that decides how the model is fed inputs and how its outputs are used.\n- Skill graph: a set of small processing steps wired together as a network, with outputs of one step feeding others.\n- Visual budget: a cap on how much visual input (here, equivalent to 64 standard-resolution frames) the system may use.\n- Uniform-64: a baseline that simply picks 64 evenly spaced frames from the video.\n- Program search: an automated process that proposes and tests variations of a program to find better ones.\n- Benchmark: a standard test set used to compare systems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Under a fixed visual budget, video harnesses have to decide what to observe, retain, and revisit. We introduce VideoHarness-SPACE, a search space of executable skill graphs around a frozen vision-language model (VLM). Human-specified skill implementations, input categories, and resource limits define the space; a proposer edits graph connections, activation conditions, and skill parameters. Typed outputs support reuse, while static and runtime checks enforce budgets for every input. With Qwen3.6-27B and a visual budget equivalent to 64 standard-resolution frames, the selected harness achieves 76.14% on 15,072 questions across four benchmarks, exceeding Uniform-64 by 0.96 points at nearly unchanged estimated base model computation. The same graph improves Qwen3-VL-8B-Instruct over Uniform-64 by 1.52 points without further search. Constrained program search improves video understanding while enforcing fixed visual budgets, without updating model weights.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06302",
+   "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+   "url": "https://arxiv.org/abs/2612.06302",
+   "authors": [
+    "Maya Vishnevsky",
+    "Shelly Golan",
+    "Guy Ohayon",
+    "Daniel Cohen-Or",
+    "Or Patashnik"
+   ],
+   "label": "arXiv:2612.06302v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper fine-tunes a pretrained diffusion image generator with KL-regularized reinforcement learning, rewarding samples that are perceptually far from the model's own typical outputs, using a distance measure derived from the model itself.",
+    "plain": "Image generators like Stable Diffusion tend to produce images that look like what they were trained on. This paper proposes a way to nudge such a generator toward outputs that are unusual but still coherent, by rewarding it for producing images that differ from its usual ones. A penalty keeps the model close to its original behavior so quality is not lost.",
+    "why": "It offers a route to more novel generation without external labels or reward models, and without extra work at sampling time. The text reports results on a toy 2D distribution, unconditional MNIST, and a large text-to-image model, but the abstract gives no quantitative comparisons, so how much the novelty gain matters in practice is unclear.",
+    "background": "- Diffusion model: a generator that starts from random noise and gradually denoises it into an image.\n- Fine-tuning: further training a pretrained model on a new objective.\n- Reinforcement learning (RL): training by rewarding outputs that score well on a chosen measure.\n- KL penalty: a term that keeps the new model's output distribution statistically close to the original one.\n- Perceptual distance: a measure of how different two images look to a viewer, computed here from the model itself.\n- Mode collapse / typical outputs: generators tending to repeat common patterns from their training data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04927",
    "title": "Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis",
@@ -21,12 +71,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "GeoSharp is a feed-forward 3D Gaussian Splatting framework that uses coarse low-resolution geometry to guide point-wise neural Gaussian primitives and a single-pass geometry-aware refiner for source-consistent 2K novel view synthesis.",
-    "plain": "The paper addresses how to generate new views of a 3D scene at high resolution (2K) from a few input photos, quickly and without losing fine detail. The authors use a rough, low-resolution 3D shape to place points in space, attach compact features that carry the high-resolution appearance from the input images, and then run a refinement network that pulls details from the source views. They report state-of-the-art results on three benchmarks, according to the abstract.",
-    "why": "Faster, detail-preserving view synthesis matters for applications like virtual tours and 3D content capture. The abstract's claims rest on benchmark experiments, and the text does not give the size of any gains, so the practical impact is unclear from this summary alone.",
+    "ai": true,
     "background": "- Novel view synthesis: generating images of a scene from camera positions not in the input photos.\n- 3D Gaussian Splatting (3DGS): a scene representation made of many small, semi-transparent blobs (\"Gaussians\") that can be drawn quickly.\n- Feed-forward: a single neural network pass predicts the scene, with no per-scene optimization.\n- Cross-view correspondence: knowing which pixel or point in one photo matches a point in another.\n- Rendering refiner: a network that sharpens or corrects an image after the initial rendering.\n- Deformable feature aggregation: gathering features from nearby source-image locations that are adjusted to fit the geometry.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "GeoSharp is a feed-forward 3D Gaussian Splatting framework that uses coarse low-resolution geometry to guide point-wise neural Gaussian primitives and a single-pass geometry-aware refiner for source-consistent 2K novel view synthesis.",
+    "plain": "The paper addresses how to generate new views of a 3D scene at high resolution (2K) from a few input photos, quickly and without losing fine detail. The authors use a rough, low-resolution 3D shape to place points in space, attach compact features that carry the high-resolution appearance from the input images, and then run a refinement network that pulls details from the source views. They report state-of-the-art results on three benchmarks, according to the abstract.",
+    "why": "Faster, detail-preserving view synthesis matters for applications like virtual tours and 3D content capture. The abstract's claims rest on benchmark experiments, and the text does not give the size of any gains, so the practical impact is unclear from this summary alone."
    },
    "abstract": "High-resolution feed-forward 3D Gaussian Splatting (3DGS) remains constrained by costly geometric reconstruction and difficulty preserving fine appearance details. Rendering refiners can improve visual quality but may produce source-inconsistent details when cross-view correspondences are learned implicitly. We present GeoSharp, a geometry-aware neural rendering framework that uses reliable coarse geometry to guide high-resolution appearance reconstruction at both the primitive and image levels. Specifically, we construct point-wise neural Gaussian primitives on shared 3D points recovered from low-resolution geometry, encoding high-resolution source appearance in compact features for lightweight image-space decoding. A geometry-aware refinement network then uses Gaussian-derived correspondences and deformable source feature aggregation to recover source-consistent details in a single forward pass. Extensive experiments on three benchmarks demonstrate that GeoSharp achieves state-of-the-art performance in 2K novel view synthesis, while maintaining high rendering and refinement efficiency.",
    "source": "arxiv"
@@ -49,12 +99,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "MURL trains a lightweight, reinforcement-learned selector that decides which visual tokens to keep when a frozen vision-language model recursively compresses its memory over a streaming video, with a history gate that blends current scores with stored importance estimates.",
-    "plain": "The paper addresses how an AI system that watches a long, continuous video can keep only the most useful visual information in a limited memory as new frames arrive. Instead of relying on hand-written rules for what to discard, the authors train a small selector with reinforcement learning, using feedback from how well the frozen model's video captions turn out. The abstract reports that this learned approach works with two model sizes on three streaming video benchmarks, but the summary text gives no specific numbers.",
-    "why": "Streaming video is hard for AI because memory grows without bound, so better rules for what to forget could matter for assistants that watch live video. The text does not compare against specific baselines or give effect sizes, so the size of the gain is unclear from this summary alone.",
+    "ai": true,
     "background": "- Streaming video understanding: a model must answer questions or describe events while frames keep arriving, not after seeing the whole clip.\n- Memory compression: storing visual \"tokens\" (small chunks of image information) takes space, so some must be dropped or merged.\n- Heuristic vs learned policy: a heuristic is a fixed hand-written rule; a learned policy is a decision rule tuned from data.\n- Reinforcement learning: a training method that adjusts a decision-maker based on reward signals, here caption quality.\n- KV-cache pruning: a technique that trims stored attention memory in standard transformers; the authors say it fits poorly with linear-attention layers used in hybrid models.\n- Frozen backbone: the main vision-language model's weights are not changed; only the small selector is trained.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MURL trains a lightweight, reinforcement-learned selector that decides which visual tokens to keep when a frozen vision-language model recursively compresses its memory over a streaming video, with a history gate that blends current scores with stored importance estimates.",
+    "plain": "The paper addresses how an AI system that watches a long, continuous video can keep only the most useful visual information in a limited memory as new frames arrive. Instead of relying on hand-written rules for what to discard, the authors train a small selector with reinforcement learning, using feedback from how well the frozen model's video captions turn out. The abstract reports that this learned approach works with two model sizes on three streaming video benchmarks, but the summary text gives no specific numbers.",
+    "why": "Streaming video is hard for AI because memory grows without bound, so better rules for what to forget could matter for assistants that watch live video. The text does not compare against specific baselines or give effect sizes, so the size of the gain is unclear from this summary alone."
    },
    "abstract": "Streaming video understanding requires compact memory that preserves useful information as new observations arrive. Existing training-free methods often compress visual memory using heuristic criteria, while conventional KV-cache pruning has limited applicability to the linear-attention layers of hybrid backbones. We propose MURL (Memory Update Reinforcement Learning), a framework that learns visual-token retention policies for recursive memory updates through reinforcement learning. With the vision-language backbone frozen, a lightweight selector scores tokens from retained history and newly arrived observations. A history gate combines current contextual scores with stored importance estimates to guide repeated compression. We train the policy using video-level caption feedback from a frozen backbone. Experiments with Qwen3.5-4B and Qwen3.5-9B on StreamingBench, OVO-Bench and Video-MME under a streaming protocol demonstrate the effectiveness of learned memory updates for streaming video understanding.",
    "source": "arxiv"

@@ -1,7 +1,53 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04733",
+   "title": "PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation",
+   "url": "https://arxiv.org/abs/2612.04733",
+   "authors": [
+    "Nergiz Yuca",
+    "Nikolay Matyunin",
+    "Stefan Katzenbeisser"
+   ],
+   "label": "arXiv:2612.04733v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "PriVELA is a benchmarking framework that compares how the choice of trajectory data representation affects the cost of running secure multi-party computation over five classes of vehicular location queries.",
+    "plain": "Apps like ride matching and navigation rely on location tracks, which are very sensitive. This paper looks at how to analyze such data while keeping it hidden from the parties doing the computing, using a technique called secure multi-party computation. The authors built a benchmark that tests many location functions under three different ways of storing trajectories.",
+    "why": "Privacy-preserving analytics for connected vehicles is a practical concern, and the paper's main point is that how data is represented can change which secure operations dominate the cost. The text does not report specific numbers, so the size of the effect in practice is unclear from this summary alone.",
+    "background": "- Trajectory data: a record of where a vehicle or person was over time.\n- Secure multi-party computation (MPC): a set of protocols that let several parties compute a result from their combined data without any party seeing the others' raw inputs.\n- Representation: the way trajectories are encoded for computation (the text does not specify the three formats).\n- Secure primitive: a basic building block inside MPC (for example, comparisons or multiplications) whose cost dominates overall running time.\n- Benchmarking: systematically measuring performance across many tasks to compare options.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Vehicular and location-based services rely heavily on trajectory and location data analytics (e.g., ride matching, navigation, and collision avoidance). However, the underlying data is highly privacy-sensitive. Secure Multi-Party Computation (MPC) offers a promising approach for privacy-preserving vehicular data processing. Existing work mainly evaluates MPC-based solutions within a single application setting or fixed trajectory data representation, and lacks a unified performance comparison that reveals how representation choices affect the practicality of MPC for vehicular location analytics. To close this gap, we present PriVELA, a representation-aware benchmarking framework that systematically evaluates various location-based functions across five query classes under three trajectory representations. Our results show that the choice of representation often changes the dominant secure primitive which determines MPC computation and communication overhead. Based on our findings, we derive design guidelines for selecting representations, functions, and MPC protocols, providing a foundation for building practical privacy-preserving vehicular analytics systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05222",
+   "title": "PerturbationCity: Privacy-Preserving Synthetic Video",
+   "url": "https://arxiv.org/abs/2612.05222",
+   "authors": [
+    "Mebae Ushida",
+    "Yoshihiro Matsuyama",
+    "Hiroaki Kikuchi"
+   ],
+   "label": "arXiv:2612.05222v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proposes Video-Indistinguishability, a video-specific form of differential privacy, and a synthetic video system (PerturbationCity) that randomly swaps person skeletons with those of other people from the same video to release privacy-protected surveillance-style footage.",
+    "plain": "Surveillance videos used to track people are supposed to be deleted, but organizations often want to keep parts of them for later studies of how people behave. This paper proposes a way to release such footage in which each person's stick-figure motion skeleton is sometimes replaced with another person's skeleton from the same video, so a viewer cannot be sure who was really at a given spot. The authors report that accuracy of person counts on the PRW dataset improves as the privacy setting is loosened, with relative errors falling from about 22–65% to below 8%.",
+    "why": "Releasing video for secondary analysis while limiting what can be learned about individuals is a practical privacy problem for cities and researchers. The approach ties the privacy guarantee to a formal definition from differential privacy, which gives it a measurable basis that blurring lacks, though the text does not show how it performs in real deployments.",
+    "background": "- Skeletonization: reducing a person in video to a stick-figure of joint positions, which keeps motion but removes appearance.\n- Gait recognition: identifying people by how they walk, so skeletons alone may still reveal identity.\n- Differential privacy: a formal guarantee that an output reveals little about any single individual's presence in the data; the parameter epsilon sets the privacy strength (smaller is stronger).\n- Plausible deniability: the released data is consistent with many possible people having been present.\n- Laplace mechanism: a standard method that adds calibrated random noise to published numbers.\n- Relative error: the size of an error as a fraction of the true value.\n- PRW dataset: a public benchmark of video used for person detection and re-identification.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For privacy, videos used for person tracking should be deleted after use, yet there is demand to retain parts of them for secondary purposes such as behavior analysis. However, the privacy provided by blurring or skeletonization is hard to quantify, and gait recognition can identify individuals even from skeletons. We introduce Video-Indistinguishability, a video-specific instance of differential privacy, and propose a method that, with a fixed probability, replaces each person skeleton in a released video segment with that of a person sampled uniformly at random from the entire video. Thus, even if an individual is identified from a skeleton, they can plausibly deny having been at the location at the time of recording, while the motion of each skeleton is preserved. We implement the method in \\textsc{PerturbationCity}, a synthetic video generation system, and prove that it satisfies $\\epsilon$-Video-Indistinguishability. Experiments on the PRW dataset show that the relative errors in person counts decrease from about 22--65\\% at $\\epsilon = 1$ to below 8\\% at $\\epsilon = 8$. Compared with releasing counts by the Laplace mechanism under the same guarantee, the synthetic video is less accurate for a few pre-specified aggregates but more accurate for per-frame counts, and it also supports behavior analysis.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06106",
    "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
@@ -16,12 +62,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "PQCMigrate-Bench is a benchmark of 22 tasks drawn from real post-quantum cryptography migrations in 17 open-source repositories, used to test whether LLM agents can carry out such migrations and graded with hidden tests.",
-    "plain": "Software that protects data with today's public-key encryption will need to switch to new encryption methods designed to resist future quantum computers. This paper builds a test set of 22 such upgrade tasks taken from real open-source projects and checks how well two AI coding agents can complete them. One agent resolved 50% of the tasks and the other 55%, and the authors also break each task into parts to see where the agents fail.",
-    "why": "Moving software to quantum-resistant cryptography is a large, real maintenance job, so knowing whether AI agents can help with it is practically relevant. The paper's component-level breakdown points to where agents are weakest, which is useful for future work, though the text gives no detail on the agents' setup beyond a ReAct-style harness.",
+    "ai": true,
     "background": "- Public-key cryptography: methods that let strangers agree on secret keys and verify signatures; today's versions could be broken by large quantum computers.\n- Post-quantum cryptography (PQC): newer algorithms designed to resist quantum attacks.\n- Migration: changing existing software to use these algorithms, while staying compatible with peers still using older ones.\n- Key encapsulation/decapsulation: a method where one party wraps a shared secret for another, who unwraps it.\n- Handshake: the initial message exchange in which two programs agree on algorithms and keys.\n- LLM agent: an AI language model that edits code, runs tools, and iterates toward a goal.\n- Hidden tests: unseen automated tests used to grade whether a task was truly solved.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "PQCMigrate-Bench is a benchmark of 22 tasks drawn from real post-quantum cryptography migrations in 17 open-source repositories, used to test whether LLM agents can carry out such migrations and graded with hidden tests.",
+    "plain": "Software that protects data with today's public-key encryption will need to switch to new encryption methods designed to resist future quantum computers. This paper builds a test set of 22 such upgrade tasks taken from real open-source projects and checks how well two AI coding agents can complete them. One agent resolved 50% of the tasks and the other 55%, and the authors also break each task into parts to see where the agents fail.",
+    "why": "Moving software to quantum-resistant cryptography is a large, real maintenance job, so knowing whether AI agents can help with it is practically relevant. The paper's component-level breakdown points to where agents are weakest, which is useful for future work, though the text gives no detail on the agents' setup beyond a ReAct-style harness."
    },
    "abstract": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how software generates and encodes keys, which algorithms it offers to peers, and how it derives shared secrets and produces signatures. Because systems upgrade at different times, migrated software must remain compatible with peers that still use classical algorithms. We present PQCMigrate-Bench, a benchmark of 22 tasks built from real-world PQC changes in 17 open-source repositories spanning nine programming languages. The tasks include bindings to existing PQC libraries, extensions of protocols and key formats, and protocol redesigns. We evaluate GLM 5.3 Flash and GPT-6.2 Sol under a ReAct-style agentic setup, with hidden tests for grading. GLM 5.3 Flash resolved 50% of the tasks and GPT-6.2 Sol resolved 55%. Each migration task involves several components, such as key generation, key encoding, encapsulation, and protocol handshakes. For error analysis, we evaluate each component separately. GPT-6.2 Sol passed all tests for 67% of the components and GLM 5.3 Flash passed for 57%, and most of this difference lies in key encapsulation and decapsulation. We release the benchmark and agentic harness for future research.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A conceptual proposal for \"generative cryptography,\" in which AI agent systems help generate candidate cryptographic algorithms, their hardness assumptions, and the hard mathematical problems behind them, with validation by testing, theorem proving and human experts.",
-    "plain": "The paper looks at how new encryption methods are designed, a process that is currently slow and depends heavily on experts. It proposes a pipeline in which several cooperating AI agent systems propose candidate algorithms for a stated security goal, such as resistance to future quantum computers, and then test and check them, with humans in the loop. It is an idea and framework paper; it does not report a working implementation.</plain>\n<parameter name=\"why\">Designing post-quantum encryption is a pressing real-world task, so tools that speed it up could matter if they work. The text does not show any results, however, so its practical value is still unproven, and it is unclear how far the approach will succeed.</plain>\n<parameter name=\"background\">- Cryptography: methods for keeping information secret or verifiable.\n- Hardness assumption: a belief that a certain mathematical problem is too hard to solve efficiently, on which security rests.\n- Post-quantum / quantum-safe cryptography: encryption designed to resist attacks from future quantum computers.\n- Cryptanalysis: the study of breaking or weakening encryption.\n- AI agents / multi-agent systems: software components that take actions and cooperate on tasks.\n- Hallucination: when an AI model produces confident but false output.\n- Formal theorem proving: automated checking of mathematical proofs.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A conceptual proposal for \"generative cryptography,\" in which AI agent systems help generate candidate cryptographic algorithms, their hardness assumptions, and the hard mathematical problems behind them, with validation by testing, theorem proving and human experts.",
+    "plain": "The paper looks at how new encryption methods are designed, a process that is currently slow and depends heavily on experts. It proposes a pipeline in which several cooperating AI agent systems propose candidate algorithms for a stated security goal, such as resistance to future quantum computers, and then test and check them, with humans in the loop. It is an idea and framework paper; it does not report a working implementation.</plain>\n<parameter name=\"why\">Designing post-quantum encryption is a pressing real-world task, so tools that speed it up could matter if they work. The text does not show any results, however, so its practical value is still unproven, and it is unclear how far the approach will succeed.</plain>\n<parameter name=\"background\">- Cryptography: methods for keeping information secret or verifiable.\n- Hardness assumption: a belief that a certain mathematical problem is too hard to solve efficiently, on which security rests.\n- Post-quantum / quantum-safe cryptography: encryption designed to resist attacks from future quantum computers.\n- Cryptanalysis: the study of breaking or weakening encryption.\n- AI agents / multi-agent systems: software components that take actions and cooperate on tasks.\n- Hallucination: when an AI model produces confident but false output.\n- Formal theorem proving: automated checking of mathematical proofs.",
+    "why": ""
    },
    "abstract": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography artifact and describe a discovery pipeline in which assumptions, problems and algorithms are determined or generated and then validated using agentic frameworks, retrieval-augmented generation, fine-tuned models, automated testing, automated theorem proving, adversarial AI agents and human experts. We describe the generation as nineteen steps, from the interpretation of a request to the packaging and documentation of the algorithm, carried out by three cooperating multi-agent systems for generation, for testing and validation, and for patching. Each generated algorithm is represented according to a model of cryptography artifacts, with goals, assumptions and hard problems as graphs. We describe two methods of generative mathematics for finding hard problems, the second based on a problem graph and a partially ordered lattice of problems. We treat quantum-safe cryptography and AI-safe cryptography as separate requirements that depend on the threat model, and we survey machine-learning-based cryptanalysis from 1991 to November 2026. We discuss hallucination and bias as risks at every step. The paper is conceptual: it presents the idea, its structure and its open issues, and does not report an implementation.",
    "source": "arxiv"

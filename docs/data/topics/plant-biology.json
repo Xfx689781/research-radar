@@ -1,7 +1,63 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770624",
+   "title": "Single-gene immune receptors confer made-to-order plant disease resistance",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770624v1",
+   "authors": [
+    "Azcue, J. M.",
+    "Posbeyikian, A.",
+    "Toghani, A.",
+    "Chiang, B.-J.",
+    "Youles, M.",
+    "Lüdke, D.",
+    "Xi, Y.",
+    "Kamoun, S.",
+    "Sugihara, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770624 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper reports SOLO1, a conserved grass NLR immune receptor clade that can trigger cell death alone in a eudicot, and shows that swapping its integrated domain for custom binders yields single-gene receptors that confer ligand-specific immunity and pathogen resistance.",
+    "plain": "Plants have immune sensors inside their cells that detect invaders and trigger self-destruction of infected cells to stop the spread of disease. Engineers want to repurpose these sensors so a crop can recognize a chosen threat, but past designs needed two cooperating proteins. This paper describes a single protein, SOLO1, found in grasses, that can both sense a target and set off the cell-death response by itself.",
+    "why": "Needing only one gene instead of a matched pair could make custom disease resistance easier to build and to move into crops, though the text does not show how well this works outside the lab or across many crops. It connects to the integrated domain model, in which sensor domains are fused into immune receptors.",
+    "background": "- Plants use intracellular immune receptors (NLRs) that watch for pathogen molecules and trigger cell death to limit infection.\n- \"Integrated domain\" means an extra sensing piece attached to the receptor, which can be swapped to change what it detects.\n- Effectors are proteins that pathogens (such as fungi) release to suppress plant defenses; detecting them signals an attack.\n- A \"singleton\" here means one gene working alone, versus a receptor pair where a sensor and a helper must cooperate.\n- Eudicots are one major group of flowering plants; grasses (monocots) include cereals like wheat, rice and maize.\n- AlphaFold 3 is an AI tool that predicts 3D protein structures from sequence, used here to guide design.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Engineering plant intracellular immune receptors with custom binding domains offers a route to made-to-order crop disease resistance. However, existing fusions rely on receptor pairs: a sensor detecting pathogen effectors and a compatible helper executing immunity. We combined AlphaFold 3 modeling with functional screening to discover SOLO1, a conserved grass nucleotide-binding leucine-rich repeat (NLR) clade with diverse integrated domains. SOLO1 can trigger cell death in a divergent eudicot without a partner NLR. Swapping its integrated domain for binders targeting a fluorescent protein or fungal effector yielded new-to-nature receptors conferring ligand-specific immunity and pathogen resistance. Thus, SOLO1 likely acts as a singleton that can sense effectors and execute immune cell death, extending the integrated domain model beyond receptor pairs and guiding discovery of crop-native single-gene scaffolds.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771023",
+   "title": "Low Temperature and Long Photoperiod Coordinate Corm Development in Saffron through a Conserved FLOWERING LOCUS T Homolog",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771023v1",
+   "authors": [
+    "Jose-Santhi, J.",
+    "Kalia, D.",
+    "Sheikh, F. R.",
+    "Kumari, N.",
+    "Manhas, S. K.",
+    "Sukriti, S.",
+    "Singh, R. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771023 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "In saffron (Crocus sativus), long days and low temperatures favor daughter corm formation, and a FLOWERING LOCUS T homolog, CsatFT2, is shown to be needed for corm formation and partly able to rescue flowering in Arabidopsis ft-1 mutants.",
+    "plain": "Saffron is a spice whose plants reproduce mainly through corms, which are underground storage bulbs that also feed the next season's growth. This study tested how day length, temperature, and cold affect how well new corms form, and found that long days and low temperatures help, while warm conditions cut short the leaf period that builds stored sugar. The authors also identified a gene, CsatFT2, that appears to be needed for corm formation.",
+    "why": "Corm size largely sets saffron yield, so the environmental findings may guide growers, and the gene may be a target for future breeding or biotechnology. The text does not show how far these results extend to other storage-organ crops, though the authors suggest a wider relevance to monocots.",
+    "background": "- Saffron is a sterile triploid plant, so it spreads only by corms, not seeds.\n- A corm is a swollen underground stem that stores starch and sugar.\n- Photoperiod means the length of daylight in a day, which plants use as a timing signal.\n- FLOWERING LOCUS T (FT) is a known plant signal protein that triggers flowering; homologs are related genes found in other species.\n- Arabidopsis is a small model plant often used to test genes; ft-1 mutants flower late because they lack a working FT gene.\n- Virus-induced gene silencing temporarily switches off a target gene to see what it does.\n- Transcriptomic analysis measures which genes are active under different conditions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Saffron (Crocus sativus L.) is a sterile triploid geophytic spice crop that propagates exclusively through corms, which are essential for survival, vegetative growth, and flowering. Despite their critical role, the molecular and physiological mechanisms underlying corm formation and their regulation by environmental cues and source sink dynamics remain poorly understood. In this study, we investigated the influence of photoperiod, thermo-period, and low temperature on corm development. Long photoperiod promoted earlier and better corm development, whereas shortened photoperiod delayed development and resulted in lesser size corm. Elevated temperatures during vegetative phase accelerated early senescence, reducing the duration of active carbon assimilation and consequently limiting corm biomass accumulation. Our results further highlight the pivotal role of the mother corm as the primary source supporting the initiation of the daughter corm, a process strongly enhanced by low-temperature-mediated hydrolysis and mobilization of stored starch reserves. Transcriptomic analyses comparing corm-promoting and non-promoting conditions revealed coordinated changes in carbohydrate metabolism, circadian regulation, sugar transport, and photoperiodic signaling. A FLOWERING LOCUS T homolog, CsatFT2, was identified and showed similarities to previously characterized FT proteins involved in underground storage organ development. Overexpression of CsatFT2 in Arabidopsis partly rescued the delayed-flowering phenotype of ft-1 mutants, suggesting that flowering promotion is not its primary function. Further virus induced gene silencing in saffron confirmed that knockdown of CsatFT2 impaired corm formation. Together, these findings offer agro-technological insights into optimizing corm size, identify molecular targets for biotechnological manipulation, and contribute to a broader understanding of storage-organ formation in saffron and other monocots",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.02.770810",
    "title": "HSFA1-mediated polyprenol accumulation affects thylakoid membrane organization and plant tolerance to prolonged heat stress",
@@ -33,12 +89,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "In Arabidopsis, heat stress raises expression of the CPT7 gene and polyprenol levels via HSFA1 transcription factors, and polyprenols help shape thylakoid membranes and photosynthetic performance during prolonged moderate heat.",
-    "plain": "Plants exposed to prolonged moderately high temperatures face damage to their chloroplasts, the structures that capture light for photosynthesis. This study reports that the model plant Arabidopsis responds to heat by making more of a family of fatty, membrane-associated compounds called polyprenols, and that this response helps the plant cope with long heat exposure. The authors also found that polyprenols are among the major components of the internal membranes of chloroplasts under heat, and that changing their levels alters the chloroplast structures and photosynthesis.",
-    "why": "Heat is a growing threat to crops, and this work links a specific lipid pathway to how chloroplast membranes hold together under heat. The text does not show how far these findings extend beyond Arabidopsis or to crop plants, so any practical application remains unclear.",
+    "ai": true,
     "background": "- Chloroplasts: organelles in plant cells that carry out photosynthesis.\n- Thylakoid membranes: stacked internal membranes inside chloroplasts where light-capturing protein complexes sit.\n- Polyprenols: long chain lipid-like molecules made by plants; here they are produced by the enzyme CPT7.\n- Heat Shock Transcription Factors (HSFA1): proteins that switch genes on in response to heat; they are considered master regulators of the heat response.\n- Plastoglobules: small lipid droplets within chloroplasts.\n- Thermotolerance: a plant's ability to survive high temperature.\n- Arabidopsis: a small flowering plant widely used as a laboratory model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In Arabidopsis, heat stress raises expression of the CPT7 gene and polyprenol levels via HSFA1 transcription factors, and polyprenols help shape thylakoid membranes and photosynthetic performance during prolonged moderate heat.",
+    "plain": "Plants exposed to prolonged moderately high temperatures face damage to their chloroplasts, the structures that capture light for photosynthesis. This study reports that the model plant Arabidopsis responds to heat by making more of a family of fatty, membrane-associated compounds called polyprenols, and that this response helps the plant cope with long heat exposure. The authors also found that polyprenols are among the major components of the internal membranes of chloroplasts under heat, and that changing their levels alters the chloroplast structures and photosynthesis.",
+    "why": "Heat is a growing threat to crops, and this work links a specific lipid pathway to how chloroplast membranes hold together under heat. The text does not show how far these findings extend beyond Arabidopsis or to crop plants, so any practical application remains unclear."
    },
    "abstract": "Polyprenols are ubiquitous isoprenoid compounds that accumulate in large quantities in plant photosynthetic tissues. In Arabidopsis, the polyprenols Pren-9, -10 and -11 - which are synthesized exclusively by cis-prenyltransferase 7 (CPT7) - are localized in plastidial membranes and affect the photosynthetic performance of chloroplasts. We find that Arabidopsis responds to high temperatures by upregulating the expression of CPT7 and increasing accumulation of its products, and that these responses are important for plant adaptation to prolonged exposure to moderately high temperatures. Heat-induced changes in polyprenol biosynthesis are mediated by Heat Shock Transcription Factors of the HSFA1 family, the master regulators of heat stress response. We also show that in heat stress plastidial polyprenols are among the major constituents of thylakoid membranes. Disturbances in polyprenol levels modulate chloroplast response to high temperature, visible as changes in the size and number of plastoglobules, altered organization of photosynthetic complexes, disturbed thylakoid membrane fluidity, and photosynthetic performance. This report comprehensively describes a novel mechanism by which polyprenols affect plant physiology and contribute to thermotolerance diversity.",
    "source": "biorxiv"
@@ -59,12 +115,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "MYB87, a previously uncharacterised transcription factor induced by cell wall-derived oligosaccharides, is shown to regulate lignin, ROS and defence genes in Arabidopsis-type plant roots and to contribute to resistance against the vascular wilt bacterium Ralstonia solanacearum.",
-    "plain": "Plant cell walls break down into small sugar fragments when a plant is damaged or attacked, and these fragments act as alarm signals. This study looks at a gene-switching protein, MYB87, that these sugar fragments turn on. The authors found that MYB87 helps plants strengthen their cell walls and make defence chemicals, and that plants with more MYB87 resisted a bacterial wilt disease better than plants lacking it.",
-    "why": "It links a known damage signal (cell wall sugar fragments) to a specific gene regulator and to disease resistance, which may help explain how plants respond to infection. The text does not show whether these findings would carry over to crop plants, so that remains open.",
+    "ai": true,
     "background": "- Cell walls are the rigid outer layers of plant cells, made mainly of polysaccharides (long sugar chains).\n- Oligosaccharides are short chains of sugars; here, xylooligosaccharides come from the xylose-based part of the wall.\n- Damage-associated molecular patterns (DAMPs) are signals released by a plant's own damaged tissue that trigger defence.\n- Transcription factors are proteins that switch genes on or off; MYB is a large family of them.\n- Lignin is a tough compound that stiffens cell walls; reactive oxygen species (ROS) are reactive molecules involved in defence.\n- Ralstonia solanacearum is a soil bacterium that causes bacterial wilt by colonising the plant's water-conducting vessels.\n- Overexpression means boosting a gene's activity; a mutant lacks the gene's function.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MYB87, a previously uncharacterised transcription factor induced by cell wall-derived oligosaccharides, is shown to regulate lignin, ROS and defence genes in Arabidopsis-type plant roots and to contribute to resistance against the vascular wilt bacterium Ralstonia solanacearum.",
+    "plain": "Plant cell walls break down into small sugar fragments when a plant is damaged or attacked, and these fragments act as alarm signals. This study looks at a gene-switching protein, MYB87, that these sugar fragments turn on. The authors found that MYB87 helps plants strengthen their cell walls and make defence chemicals, and that plants with more MYB87 resisted a bacterial wilt disease better than plants lacking it.",
+    "why": "It links a known damage signal (cell wall sugar fragments) to a specific gene regulator and to disease resistance, which may help explain how plants respond to infection. The text does not show whether these findings would carry over to crop plants, so that remains open."
    },
    "abstract": "Cell wall-derived oligosaccharides (OS) act as damage-associated molecular patterns (DAMPs) that trigger transcriptional reprogramming of cell wall- and defence-related responses. However, the transcriptional regulators linking OS signalling to these processes remain poorly characterised. Here, we investigated the previously uncharacterised OS-inducible transcription factor MYB87 and established its role in cell wall remodelling and immunity. Xylooligosaccharides (XOS) with varying degrees of polymerisation activated the MYB87 promoter and induced MYB87 expression. MYB87 was preferentially expressed in vascular tissues, particularly the xylem, and in developing lateral root primordia. MYB87 localised to the nucleus, and modulation of its activity influenced root and root hair development. Transcriptomic analyses of MYB87-overexpressing and myb87 plants indicated that MYB87 regulates genes involved in lignin polymerisation, reactive oxygen species (ROS) metabolism, and immunity. Transactivation, molecular docking, and electrophoretic mobility shift assays demonstrated that MYB87 directly regulates cell wall- and defence-associated genes. Consistent with these molecular changes, MYB87 overexpression enhanced ROS accumulation, lignification, and resistance to the vascular pathogen R. solanacearum, whereas myb87 mutants showed reduced ROS accumulation and lignification and increased susceptibility. In addition, during infection, matrix polysaccharide integrity was better maintained in MYB87-overexpressing lines than in myb87 mutants as revealed by immunolabeling with glycan specific antibodies. Elicitors derived from plants with altered MYB87 expression, both before and after infection, dynamically modulated MYB87 promoter activity. Overall, our findings identify oligosaccharide-dependent regulation of MYB87 and its downstream targets as a mechanism that maintains cell wall integrity, modulates ROS metabolism, and potentially regulates plant immunity.",
    "source": "biorxiv"

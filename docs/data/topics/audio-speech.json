@@ -1,7 +1,62 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05689",
+   "title": "Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing",
+   "url": "https://arxiv.org/abs/2612.05689",
+   "authors": [
+    "Sen Yan",
+    "\\'Eva Sz\\'ekely",
+    "Jonas Beskow",
+    "Gustav Eje Henter"
+   ],
+   "label": "arXiv:2612.05689v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Mahjong is a unified flow-matching model that jointly generates long-form speech audio and 3D hand-and-body gestures from text, using a three-tier noise schedule inspired by Diffusion Forcing for stable chunk-wise autoregressive continuation.",
+    "plain": "People use both their voices and their hand and body movements when they talk face to face. This paper presents Mahjong, a system that creates speech sound and matching 3D body gestures together from written text, and aims to keep both coherent over long stretches rather than only short clips. The authors report high speech quality and competitive gesture results in comparisons against other systems, plus consistency across segment boundaries in long outputs.",
+    "why": "Long-form, synchronized speech and gesture generation is a hard problem for virtual avatars, digital humans and conversational agents, so the work is relevant to those areas. The text gives no detail on how large the practical gain is, so its significance beyond the reported evaluations is uncertain.",
+    "background": "- Text-to-speech (TTS): software that turns written text into spoken audio.\n- Gesture generation: producing 3D hand and body motion that matches speech.\n- Flow matching: a generative modeling method that learns to transform random noise into realistic output.\n- Diffusion Forcing: a technique where parts of a sequence receive different amounts of noise, so the model can generate in pieces while staying consistent.\n- Autoregressive, chunk-wise generation: producing a long output piece by piece, with each new piece conditioned on earlier ones.\n- Style imitation: copying a particular voice or gesture manner from a reference example.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Humans engaged in face-to-face conversation utilize both speech and gesture for communication, motivating recent research into systems that jointly synthesize speech audio and 3D hand-and-body gesture motion from input text. However, maintaining coherent multimodal generation over extended durations remains challenging. In response, we present Mahjong, a unified flow-matching framework for jointly generating long-form speech and 3D gestures directly from text. We develop a three-tier noise schedule inspired by Diffusion Forcing to enable stable chunk-wise autoregressive continuation. Mahjong also supports voice and gesture-style imitation. Extensive evaluations against nine speech-driven gesture-generation (SDG) systems and two text-conditioned joint speech-and-gesture-generation (TTSG) systems demonstrate high speech quality, strong gesture-generation performance relative to TTSG systems, and competitive gesture synthesis quality and cross-modal alignment compared with SDG systems. Further results show effective voice and gesture-style imitation, stable per-segment generation quality, and temporal continuity at segment boundaries in long-form synthesis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06192",
+   "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+   "url": "https://arxiv.org/abs/2612.06192",
+   "authors": [
+    "Haoning Xu",
+    "Zhaoqing Li",
+    "Shuang Liu",
+    "Huimeng Wang",
+    "Youjun Chen",
+    "Wenqian Cui",
+    "Jiajun Deng",
+    "Tianzi Wang",
+    "Wang Geng",
+    "Xiang Wen",
+    "Xunying Liu"
+   ],
+   "label": "arXiv:2612.06192v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "MSMTP trains a speech language model to predict several acoustic tokens per forward pass by masking spans of speech tokens in place, reporting 1.34-1.77x faster waveform synthesis on SEED-TTS with small word/character error increases on CosyVoice 2 and 3.",
+    "plain": "Speech models that talk by producing audio as a long string of small coded pieces are slow, because they generate one piece at a time. This paper proposes a training method that hides parts of the speech during training so the model learns to guess several upcoming pieces at once. In the authors' tests, this made speech generation about 1.3 to 1.8 times faster, with small increases in mispronounced words and characters.",
+    "why": "Faster text-to-speech without a separate helper model could matter for real-time voice assistants and cheaper speech services. The paper's reported gains are measured on specific models and benchmarks, so how well they carry over elsewhere is not established by the text.",
+    "background": "- Speech language models turn text or context into audio by predicting a sequence of discrete acoustic tokens, each a short code for a tiny slice of sound.\n- Autoregressive generation produces one token at a time, so long audio takes many sequential steps.\n- Multi-token prediction means having the model output several future tokens in one step, trading some accuracy for speed.\n- Speculative or draft-based decoding uses a helper model to propose tokens that the main model then checks; MSMTP claims to avoid this.\n- Word error rate and character error rate measure how often a transcript of the generated speech differs from the intended text; lower is better.\n- Naturalness scores come from human listeners rating speech quality on a 1-5 scale.\n- GPU-hours measure training compute cost.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions. The decoder learns to predict the next real token even where part of its acoustic history is missing. At inference, its native output head predicts up to K+1 tokens from the final real position and K appended masks. The decoder commits those predictions directly and removes the masks from its cache. On VocalNet-8B, four epochs took 116 GPU-hours for MSMTP, 161 for the TiDAR speech adaptation and 467 for the YLKF adaptation (seed 2026). On SEED-TTS English and Chinese, generating up to three speech tokens per forward pass (K=2) accelerated waveform synthesis by 1.34-1.77x over matched autoregressive baselines on an NVIDIA H800. English word and Chinese character error rates rose by 0.25 and 0.10 percentage points on CosyVoice 2, respectively, and by 1.23 and 1.38 points on CosyVoice 3. Mean naturalness scores from five listeners ranged from 4.40 to 4.95 out of five at this setting. MSMTP thus combines lower training cost with faster speech generation in a single model, without a separate draft model or verification stage.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05123",
    "title": "EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation",
@@ -18,12 +73,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "EduCS is a 1,456-hour Mandarin-English code-switched educational speech corpus with IPA phonetic annotations, built via a multimodal LLM-assisted pipeline and used to fine-tune two speech generation models (CosyVoice3 and dots.tts-soar) against TALCS.",
-    "plain": "Many people speak languages that mix Chinese and English within one sentence, and text-to-speech systems often struggle with that mixing. This paper releases a large set of recorded classroom-style lectures in which speakers switch between Mandarin and English, along with transcripts that include punctuation, spoken forms, and phonetic spellings of pronunciations. The authors report that training speech models on this data gave lower word error rates and higher naturalness ratings than training on a comparable existing dataset, TALCS, under matched data size and training budget.",
-    "why": "Code-switched speech is common in education and everyday life, yet few training resources cover it, so a corpus targeted at it could help speech generation for these settings. The text does not show how large the gains are or how the results hold beyond the authors' own evaluation sets, so the claims should be read as preliminary until independently checked.",
+    "ai": true,
     "background": "- Text-to-speech (TTS): systems that turn written text into spoken audio.\n- Code-switching: alternating between two languages within a conversation or sentence.\n- Corpus: a large organized collection of recordings and transcripts used for training and testing.\n- Speaker diarization: automatically working out who is speaking when in a recording.\n- Automatic speech recognition (ASR): software that converts speech to text; used here to filter transcripts.\n- IPA (International Phonetic Alphabet): a standard set of symbols for writing how words are pronounced.\n- Word error rate (WER): share of words a recognizer gets wrong; lower is better.\n- Fine-tuning: further training an existing model on a specific dataset.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "EduCS is a 1,456-hour Mandarin-English code-switched educational speech corpus with IPA phonetic annotations, built via a multimodal LLM-assisted pipeline and used to fine-tune two speech generation models (CosyVoice3 and dots.tts-soar) against TALCS.",
+    "plain": "Many people speak languages that mix Chinese and English within one sentence, and text-to-speech systems often struggle with that mixing. This paper releases a large set of recorded classroom-style lectures in which speakers switch between Mandarin and English, along with transcripts that include punctuation, spoken forms, and phonetic spellings of pronunciations. The authors report that training speech models on this data gave lower word error rates and higher naturalness ratings than training on a comparable existing dataset, TALCS, under matched data size and training budget.",
+    "why": "Code-switched speech is common in education and everyday life, yet few training resources cover it, so a corpus targeted at it could help speech generation for these settings. The text does not show how large the gains are or how the results hold beyond the authors' own evaluation sets, so the claims should be read as preliminary until independently checked."
    },
    "abstract": "This paper presents EduCS, a 1,456-hour Mandarin-English code-switched educational corpus for speech generation. To process long-form teaching recordings, we develop a pipeline that combines vocal extraction, speaker diarization, context-aware annotation with a multimodal large language model, and transcript filtering based on automatic speech recognition (ASR). The resulting transcripts preserve rich punctuation, actual spoken forms, and phonetic demonstrations using International Phonetic Alphabet (IPA) annotations. Moreover, we construct EduCS-eval and EduCS-eval-IPA to assess code-switched speech generation and IPA pronunciation accuracy, respectively. To evaluate EduCS, we fine-tune CosyVoice3 with discrete speech tokens and dots.tts-soar with continuous speech representations. Experimental results show improved code-switched intelligibility and naturalness on EduCS-eval. Under matched data duration and training budgets, fine-tuning on a subset of EduCS yields lower word error rates and higher naturalness preference than fine-tuning on TALCS. Besides, models fine-tuned on EduCS achieve substantially higher IPA pronunciation accuracy on EduCS-eval-IPA than the evaluated open-source TTS models that support English phoneme input.",
    "source": "arxiv"
@@ -42,12 +97,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A streaming generative target speaker extraction system that first transcribes the target speaker chunk by chunk with target-speaker ASR, then resynthesizes that speaker's speech with a codec language model conditioned on the recognized text and semantic features.",
-    "plain": "The paper tackles pulling one person's voice out of a recording where several people talk at once, doing so live as audio arrives rather than after the whole recording is available. The approach first transcribes the chosen speaker in small time slices, then regenerates that speaker's speech from the transcript and related features. On the Libri2Mix benchmark, the authors report better intelligibility than prior streaming generative methods at every chunk size tested, with perceptual quality they describe as comparable to offline generative models.",
-    "why": "Live separation of a single speaker matters for hearing aids, calls, and voice interfaces where delay must stay low. The text suggests the value lies in keeping speech understandable when only short audio context is available, though the summary does not establish real-world performance beyond the one benchmark.",
+    "ai": true,
     "background": "- Target speaker extraction (TSE): isolating one known speaker's voice from a mix of voices, usually given a short enrollment clip.\n- Streaming: processing audio in consecutive small chunks as it arrives, rather than the full recording at once.\n- Chunk size: the length of each audio slice processed at a time (here 80 ms to 2 s); smaller chunks mean lower delay but less context.\n- Automatic speech recognition (ASR): software that converts speech into text; target-speaker ASR transcribes only the chosen speaker.\n- Codec language model: a model that generates compressed audio tokens, similar to how language models generate text tokens, which are then decoded back to sound.\n- Generative vs. discriminative: generative models synthesize new speech rather than masking the mixture.\n- Libri2Mix: a standard benchmark of two-speaker mixtures built from LibriSpeech audiobook recordings.\n- First-packet latency: the delay before the first output audio appears.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A streaming generative target speaker extraction system that first transcribes the target speaker chunk by chunk with target-speaker ASR, then resynthesizes that speaker's speech with a codec language model conditioned on the recognized text and semantic features.",
+    "plain": "The paper tackles pulling one person's voice out of a recording where several people talk at once, doing so live as audio arrives rather than after the whole recording is available. The approach first transcribes the chosen speaker in small time slices, then regenerates that speaker's speech from the transcript and related features. On the Libri2Mix benchmark, the authors report better intelligibility than prior streaming generative methods at every chunk size tested, with perceptual quality they describe as comparable to offline generative models.",
+    "why": "Live separation of a single speaker matters for hearing aids, calls, and voice interfaces where delay must stay low. The text suggests the value lies in keeping speech understandable when only short audio context is available, though the summary does not establish real-world performance beyond the one benchmark."
    },
    "abstract": "Generative models have advanced target speaker extraction (TSE), but most condition on the entire input speech and are unsuitable for streaming. With limited context, existing streaming TSE models lose intelligibility and perceptual quality as the chunk shrinks. We propose a streaming generative TSE architecture that integrates target-speaker automatic speech recognition (TS-ASR) to provide reliable semantic conditioning. A TS-ASR model transcribes the target speaker chunk by chunk, and a codec language model generates the target speech frame by frame from the recognized text, target-aware semantic features of the TS-ASR model, and mixture codec tokens. A single model supports chunk sizes from 80 ms to 2 s and offline inference. On Libri2Mix, it outperforms prior streaming generative TSE in intelligibility at every chunk size, with perceptual quality comparable to offline generative models, and runs in real time with low first-packet latency on one GPU. Our code and models are available at https://github.com/AmphionTeam/Listen-Then-Resynthesize.",
    "source": "arxiv"

@@ -1,7 +1,66 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04732",
+   "title": "The distribution of mass-density-gradients in compressible magnetohydrodynamic turbulence: implications for refraction in laboratory and astrophysical plasmas",
+   "url": "https://arxiv.org/abs/2612.04732",
+   "authors": [
+    "Daniel Hagyard",
+    "James R. Beattie",
+    "Stefano Merlini",
+    "Vicente Valenzuela-Villaseca",
+    "Bart Ripperda"
+   ],
+   "label": "arXiv:2612.04732v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A three-parameter Fokker–Planck model for the one-point PDFs of mass-density gradients in isothermal compressible MHD turbulence, calibrated against 32 driven simulations and applied to refraction and extreme scattering events in plasmas.",
+    "plain": "Gas and plasma in space, such as the interstellar medium, is turbulent, and sharp changes in its density can bend radio waves passing through it. This paper builds a statistical model for how often such steep density changes occur, and checks it against 32 computer simulations of turbulent magnetized gas. The model matches the simulated gradient distributions well, but overestimates the largest gradients in very fast (strongly supersonic) turbulence by a factor of a few.",
+    "why": "Extreme scattering events, where a radio source briefly brightens or dims, are thought to need unusually steep electron-density gradients, so estimating how likely those gradients are helps test that explanation. The text does not establish whether the modelled probabilities actually account for observed events, and the exceedance estimates rest on simplifying assumptions.",
+    "background": "- Density gradient: how quickly density changes with distance; steep gradients bend light more.\n- Probability density function (PDF): a curve giving how likely each value of a quantity is.\n- Magnetohydrodynamics (MHD): the physics of electrically conducting fluids interacting with magnetic fields.\n- Isothermal: the gas is assumed to keep a uniform temperature.\n- Mach number: ratio of flow speed to sound speed; supersonic means faster than sound. Alfvénic Mach number compares flow speed to magnetic wave speed.\n- Fokker–Planck model: a standard way to describe how a random quantity drifts and spreads over time.\n- Extreme scattering event (ESE): a sudden, temporary brightening or dimming of a distant radio source, likely caused by plasma structures in the interstellar medium.\n- Interstellar medium: the thin gas and dust between stars.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Electron-density gradients produce refractive-index gradients in laboratory and astrophysical plasmas, influencing light propagation and potentially producing extreme scattering events (ESEs). We derive a three-parameter analytical model for the one-point probability density functions (PDFs) of mass-density gradients in isothermal magnetohydrodynamic turbulence. Spatially varying compression and stretching in the exact evolution equation for $\\nabla\\log\\rho$ motivate a Fokker--Planck model with linear drift and quadratic diffusion. We transform its stationary conditional PDF and integrate over a Gaussian log-density distribution to obtain PDFs and moments of $\\nabla\\rho$. We calibrate the model using 32 driven, statistically stationary turbulence simulations spanning sonic Mach numbers $0.5\\leq\\mathcal{M}\\leq10$ and mean-field Alfv\\'enic Mach numbers $0.1\\leq\\mathcal{M}_{A0}\\leq10$, covering regimes relevant to the warm ionized and cold molecular interstellar medium. Our fits reproduce the gradient-component PDFs, and an isotropic joint model predicts the gradient-magnitude PDFs without independent fitting. The measured gradient-magnitude variance increases by approximately four orders of magnitude between $\\mathcal{M}=0.5$ and $10$. The model follows this trend but overestimates strongly supersonic values by a factor of a few. Magnetic fields and currents preferentially lie tangent to density isosurfaces, consistent with force-balance geometry and supporting the connection between current sheets and $\\nabla\\rho$ structures. Under simplifying assumptions, we estimate exceedance probabilities for transverse electron-column gradients of $10^1$--$10^5\\,\\mathrm{cm}^{-3}$, quantifying the likelihood of the large $\\nabla\\rho$ required for ESEs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04673",
+   "title": "Numerical benchmarking of the sloshing regimes found in a horizontal cylindrical tank under lateral excitation",
+   "url": "https://arxiv.org/abs/2612.04673",
+   "authors": [
+    "Pavan Kumar Kirar",
+    "Gioele Ruffini",
+    "Ignacio S\\'anchez-Ojeda",
+    "Maxwell Bischof",
+    "Mohamad Amin Ghazi",
+    "Leo Gonzalez",
+    "Cristian Flores",
+    "Adrian Krieger",
+    "Omar Ahmed Mahfoze",
+    "Wendi Liu",
+    "Arnaud G. Malan",
+    "Jacob Maarek",
+    "Edoardo Cipriano",
+    "St\\'ephane Zaleski"
+   ],
+   "label": "arXiv:2612.04673v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A benchmark comparing four finite-volume Volume-of-Fluid and two Smoothed Particle Hydrodynamics numerical codes against experiments on lateral sloshing in a partially filled horizontal cylindrical tank, focusing on the first two natural slosh modes.",
+    "plain": "When a partly full tank is shaken sideways, the liquid sloshes back and forth and pushes on the walls. This study checks whether several computer simulation methods can reproduce a set of lab measurements of that sloshing in a horizontal cylinder. The simulations matched the measured side force well when the shaking frequency was away from the liquid's natural rocking frequencies. Near those natural frequencies the results were harder to predict and varied more between methods.",
+    "why": "Interest in moving liquid hydrogen and other clean fuels by tank makes sloshing loads a practical safety and design concern. The paper is useful as a guide to which simulation approaches are trustworthy and where they disagree, though the text does not say how the findings would transfer to other tank designs or fluids.",
+    "background": "- Sloshing: liquid moving inside a container, which can create large forces on the walls.\n- Natural frequency: the rate at which a liquid naturally rocks; shaking near it makes the motion much larger.\n- Slosh modes: the basic shapes of the liquid's back-and-forth motion; the first two are studied here.\n- Volume-of-Fluid (VOF): a simulation method that tracks the boundary between liquid and gas on a grid.\n- Smoothed Particle Hydrodynamics (SPH): a simulation method that represents the liquid as moving particles.\n- Benchmarking: comparing several codes against the same experimental data to measure their accuracy.\n- Numerical dispersion: spread in results caused by the simulation method itself, not by the physics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The increased interest in the transport of clean fuels, such as liquid hydrogen, is bringing into focus tank storage and slosh in cylindrical tanks. In this article we benchmark the performance of different computational fluid dynamics approaches to model an experimental campaign involving the excitation of a horizontal cylindrical tank. The experiment was previously carried out at the Universidad Polit\\'ecnica de Madrid and involved a tank partially filled with water at different volumetric fill levels and excited at a range of frequencies which included the first two natural slosh modes. We model the resulting slosh using four finite-volume Volume-of-Fluid (VOF) and two Smoothed Particle Hydrodynamics (SPH) formulations as provided by the participating institutions. Benchmarking involved comparing predicted and measured lateral force and its frequency spectrum, the maximum free-surface elevation, the horizontal displacement of the liquid centre of mass, and selected free-surface snapshots. The results show that the lateral force is reproduced with good agreement for frequencies away from the natural frequencies. Cases close to the first and second natural frequencies are more demanding: the force signals exhibit violent sloshing features and larger numerical dispersion. The free-surface elevation, being a more sensitive local quantity than the integral force, presents larger dispersion of results, while the centre-of-mass displacement shows closer agreement among the numerical predictions. Snapshot comparisons confirm good agreement for compact free surfaces and reveal that, during impact and splashing events, the numerical interfaces tend to remain more intact than in the experiments.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05258",
    "title": "Closures for drag, lift, and torque for dynamic arrays of spherocylinders using an Immersed Boundary Method",
@@ -15,12 +74,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Particle-resolved simulations of freely moving spherocylinders (aspect ratio 4) in suspensions at solid fractions 0.1–0.4 and Reynolds numbers 5–500, deriving closures for drag, lift, and torque using an immersed boundary method.",
-    "plain": "This paper looks at how fluid pushes on elongated, capsule-shaped particles, the kind found in granulation, conveying, and fluidization. The authors simulated many such particles moving freely in a fluid and measured the forces and torques on them. They report that the particles settle into a fairly random orientation with a slight preference of about 60 degrees to the flow, and that the main forces and torque grow with flow speed and particle crowding.",
-    "why": "Engineers modelling industrial particle processes often rely on force formulas derived for spheres or for fixed particles, so simple correlations for moving non-spherical particles could feed into larger process models. The text does not show how these correlations perform against experiments or in real plants, so their practical reach is unclear.",
+    "ai": true,
     "background": "- Drag: the fluid resistance that slows a particle moving through it.\n- Lift and torque: sideways force and turning effort on a particle; pitching torque tends to rotate it.\n- Reynolds number: a ratio of inertial to viscous effects; low values mean slow, syrupy flow, high values mean more turbulent-like flow.\n- Solid fraction: the share of the volume occupied by particles.\n- Spherocylinder: a cylinder with hemispherical caps; aspect ratio is its length relative to its width.\n- Immersed boundary method: a simulation technique that represents solid bodies inside a fluid grid without fitting the grid to their shape.\n- Closure: an empirical formula that stands in for detailed physics in a larger model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Particle-resolved simulations of freely moving spherocylinders (aspect ratio 4) in suspensions at solid fractions 0.1–0.4 and Reynolds numbers 5–500, deriving closures for drag, lift, and torque using an immersed boundary method.",
+    "plain": "This paper looks at how fluid pushes on elongated, capsule-shaped particles, the kind found in granulation, conveying, and fluidization. The authors simulated many such particles moving freely in a fluid and measured the forces and torques on them. They report that the particles settle into a fairly random orientation with a slight preference of about 60 degrees to the flow, and that the main forces and torque grow with flow speed and particle crowding.",
+    "why": "Engineers modelling industrial particle processes often rely on force formulas derived for spheres or for fixed particles, so simple correlations for moving non-spherical particles could feed into larger process models. The text does not show how these correlations perform against experiments or in real plants, so their practical reach is unclear."
    },
    "abstract": "Non-spherical particles are frequently encountered in industrial particle-processing applications, including granulation, conveying, and fluidization. Understanding the hydrodynamic forces acting on these particles is essential for optimizing these processes. Although previous studies have derived hydrodynamic correlations from static configurations, this work presents the first particle-resolved computational fluid dynamics simulations to determine the drag force and hydrodynamic torque of freely moving spherocylinders with an aspect ratio of 4. The suspensions have solid fractions of $\\phi = 0.1- 0.4$ and Reynolds numbers of $Re = 5 - 500$. Independent of initial configuration, the particles adopt a random orientation distribution with a slight preferred orientation of $60\\degree$ relative to the flow direction. The drag force scales with the sine-squared of the orientation angle, whereas the lift and pitching torque scale with a combination of the sine and cosine of the orientation angle. Drag force, lift and pitching torque all increase with increasing Reynolds number and solid fraction, whilethe lateral drag and other torque components are not significant. As the random particle motion introduces substantial variability in these quantities, the mean and standard deviation of the significant forces and torque are correlated across the investigated flow conditions. Besides these correlations, the moving particle simulations also provide an integral timescale for the fluctuations. All these correlations combined model the full dynamics of moving particles using a stochastic model to describe the full dynamics of processes such as fluidization.",
    "source": "arxiv"
@@ -38,12 +97,12 @@
    "primary_category": "cond-mat.quant-gas",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper recasts two-dimensional superfluid turbulence as a dual theory in which point vortices source an emergent 2+1D U(1) gauge field, and numerically reports an inverse energy cascade with Kolmogorov-like incompressible kinetic energy spectra.",
-    "plain": "The paper studies swirling, chaotic flow in a superfluid (a fluid with no viscosity) confined to two dimensions. Instead of tracking the fluid directly, the authors rewrite the problem so that the tiny whirlpools, called vortices, act as sources for an artificial field from a different mathematical framework. They then simulate the equations on a computer with energy being pumped in and drained away. The simulated flow settles into a steady turbulent state in which like-signed vortices cluster and energy moves toward larger scales.",
-    "why": "Two-dimensional turbulence behaves differently from ordinary three-dimensional turbulence, with energy flowing upward to large scales, and this paper offers a new way to model it through a dual gauge description. The text reports the match with Kolmogorov's scaling law as closer when only clustered vortices are counted, but it does not establish broader implications, so the wider significance is uncertain.",
+    "ai": true,
     "background": "- Superfluid: a fluid that flows with zero viscosity; its motion is organized around quantized vortices (whirlpools of fixed circulation).\n- Turbulence: chaotic, multi-scale flow in which energy moves between sizes of eddies.\n- Energy cascade: energy passing from one scale to another; in 2D turbulence, an inverse cascade sends energy toward large scales, while in 3D it runs toward small scales.\n- Kolmogorov scaling: a predicted power-law shape for how kinetic energy is spread across eddy sizes in turbulence.\n- Gauge field: a field from electromagnetism-like theories; here an emergent one that encodes the vortices and fluid motion through duality (rewriting one problem as another).\n- Duality: a mathematical correspondence in which one description of a system is exchanged for an equivalent one, here vortices and gauge fields instead of fluid velocity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper recasts two-dimensional superfluid turbulence as a dual theory in which point vortices source an emergent 2+1D U(1) gauge field, and numerically reports an inverse energy cascade with Kolmogorov-like incompressible kinetic energy spectra.",
+    "plain": "The paper studies swirling, chaotic flow in a superfluid (a fluid with no viscosity) confined to two dimensions. Instead of tracking the fluid directly, the authors rewrite the problem so that the tiny whirlpools, called vortices, act as sources for an artificial field from a different mathematical framework. They then simulate the equations on a computer with energy being pumped in and drained away. The simulated flow settles into a steady turbulent state in which like-signed vortices cluster and energy moves toward larger scales.",
+    "why": "Two-dimensional turbulence behaves differently from ordinary three-dimensional turbulence, with energy flowing upward to large scales, and this paper offers a new way to model it through a dual gauge description. The text reports the match with Kolmogorov's scaling law as closer when only clustered vortices are counted, but it does not establish broader implications, so the wider significance is uncertain."
    },
    "abstract": "We describe turbulent hydrodynamics of superfluids in two spatial dimensions through a dual formulation, in which point-like vortices are coupled to an emergent 2+1 dimensional $U(1)$ gauge field. The turbulent cascade of superfluid kinetic energy manifests as transfer between modes of the dual electric field. The dual equations of motion directly yield superfluid hydrodynamics. We numerically evolve these in the presence of forcing and dissipation and find that the system approaches a turbulent statistical steady state. In the nearly incompressible regime, we observe clustering of like-signed vortices and an approximately constant negative incompressible energy flux over a broad wavenumber range, signalling the presence of an inverse energy cascade. The incompressible kinetic energy spectrum is consistent with Kolmogorov's scaling law for two-dimensional fluid turbulence, with closer agreement when only the energy contribution from clustered vortices is considered.",
    "source": "arxiv"

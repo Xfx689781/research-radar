@@ -1,7 +1,59 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.06188",
+   "title": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
+   "url": "https://arxiv.org/abs/2612.06188",
+   "authors": [
+    "Michele Bolognini",
+    "Danilo Saccani",
+    "Fabrizio Cirillo",
+    "Lorenzo Fagiano"
+   ],
+   "label": "arXiv:2612.06188v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proposes a two-stage scheme for steering a group of tethered multicopters, combining offline optimal configuration planning with real-time Model Predictive Control that avoids unexpected static obstacles and tether collisions, validated in simulation.",
+    "plain": "Drones linked to each other by a physical cable can stay airborne longer and get power from the ground, but the cable also limits how far they can spread and makes them harder to steer. This paper describes a method that first plans a good formation for the drones in a mapped environment, then uses a fast, constantly recalculating controller to guide them into that formation while avoiding surprise obstacles and keeping both the drones and the cable clear of collisions. The results reported come from computer simulations using realistic drone and cable models.",
+    "why": "Tethered drone teams could support longer missions such as monitoring or relaying communication, so safe navigation around unmapped obstacles is a practical problem. The text does not report real-world flight tests, so how well the approach transfers to hardware is not shown here.",
+    "background": "- Multicopter: a drone with several rotors, like a quadcopter.\n- Tether: a cable that carries electrical power and data between drones or from the ground.\n- Offline mission planning: computing a plan in advance, before flying, using a known map.\n- Model Predictive Control (MPC): a control method that repeatedly predicts the near future from a model of the system and picks the best short sequence of actions, updating as it goes.\n- Collision avoidance: keeping drones and the cable away from obstacles and from each other.\n- Simulation validation: testing the method in a computer model rather than on physical aircraft.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication. They are capturing the interest of researchers and industry due to their versatility and prolonged flight time. The tether enables continuous power supply from ground and fast, reliable, all-to-all communication. Nevertheless, it couples the vehicles, introducing range limitations and challenging control and navigation problems, in particular in presence of obstacles that are not fully known a-priori. To solve these challenges, a new approach based on a combination of off-line and real-time optimization is proposed. An off-line mission planning method is used to find optimal configurations for these peculiar systems in the nominal environment, guaranteeing safety with regards to the presence of the tether and obstacles. Furthermore, an on-line, real-time, reactive tracking algorithm based on Model Predictive Control is presented to bring the system to the aforementioned optimal configuration, coping with the presence of unexpected static obstacles. Such procedure also ensures collision avoidance, both for the vehicles and for the tether connecting them. The mentioned contributions are validated through simulation with realistic models of the drones and tethers.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04603",
+   "title": "GridKit: Practical Modeling of Large Power Systems for Adaptive Time Step Integration",
+   "url": "https://arxiv.org/abs/2612.04603",
+   "authors": [
+    "Luke Lowery",
+    "Bart Szymanowski",
+    "Jongoh Baek",
+    "Nicholson Koukpaizan",
+    "Kaleb Brunhoeber",
+    "Philip Fackler",
+    "Adam Birchfield",
+    "Slaven Peles"
+   ],
+   "label": "arXiv:2612.04603v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper shows that an off-the-shelf adaptive-timestep integrator (IDA from SUNDIALS) can speed up phasor-dynamics simulations of large power grids, using smoothed component models validated against PowerWorld on WECC240 and ACTIVSg2000 test cases.",
+    "plain": "Power grids are simulated on computers to predict how voltages and frequencies move after changes such as big new loads or fast-acting electronic controllers. Standard simulators advance time in fixed small steps, which becomes slow when the grid has many fast-changing parts. This paper reports an approach that lets a general-purpose adaptive solver take larger or smaller steps as needed, and says it matches a commercial tool (PowerWorld) on two test grids while running significantly faster.",
+    "why": "Simulation speed determines how much of a grid can be studied and how quickly planners can test new loads and inverter controls, which matters as large loads such as data centers grow. The text supports the speed and validation claims only at the level of the abstract; the size of the speedup and the scope of the tests are not given here, so the practical impact is best judged after reading the full paper.",
+    "background": "- Phasor dynamics: a simplified way to model slow-to-medium power grid behavior by tracking the amplitude and phase of AC waveforms rather than every cycle.\n- Inverter-based controls: electronic converters (solar, batteries, some loads) whose fast control loops act on shorter timescales than traditional generators.\n- Fixed vs. adaptive time stepping: fixed steps use one size throughout; adaptive methods change step size to match how fast things are changing, saving work when the system is calm.\n- Numerical integrator: the software routine that advances a simulation through time; IDA is a solver from the SUNDIALS library, widely used in scientific computing.\n- Smoothing: replacing abrupt, switch-like model equations with continuous ones so that adaptive solvers can handle them reliably.\n- WECC240 and ACTIVSg2000: standard synthetic test grids used to benchmark power system software.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Transients on the time scale of inverter-based controls are of interest as the grid experiences a rapid growth of large loads. As a consequence, the wider frequency bandwidth in transient simulations exposes a broad range of dynamics that scale poorly with fixed timestep integration methods. In this work, we demonstrate that off-the-shelf numerical integrators, such as IDA from SUNDIALS high performance computing (HPC) library, can accelerate phasor dynamics simulations for large power systems using the proposed methods. We develop a practical, scalable approach to adaptive timestep simulation via smoothed phasor dynamics models compatible with continuous nonlinear numerical integrators. Validation against PowerWorld on synthetic test cases such as WECC240 and ACTIVSg2000 confirms the correctness of the implementation. Using a solver-agnostic system model and an extensible, component-based approach, we demonstrate that the proposed methods achieve significant performance gains compared to commercial tools.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06214",
    "title": "Learning-based predictive control of the cooling system of a large business center",
@@ -18,12 +70,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A learning-based model predictive control scheme is designed for the cooling plant of a large commercial center, using neural-network and classical dynamic models identified from data and tested on a grey-box simulation of the plant against the current baseline controller.",
-    "plain": "This paper looks at how to control the cooling system of a big business and shopping complex, where demand, water flow through a large pipe network, and cooling units added by outside parties are hard to describe with physics equations alone. The authors learned a model of the system from operating data, comparing several model types and picking the neural networks that predicted best on held-out data. They then built a controller that decides when to switch each cooling unit on or off, and tested it on a partly physics-based simulation of the plant, where it showed significant potential improvements over the existing controller.",
-    "why": "Cooling large buildings uses a lot of energy, so better control can matter in practice. The approach is meant to need only high-level prior knowledge, so it may be replicable on similar systems, but the evidence here is a simulation test, not a deployment on the real plant, so the size of the gains in practice is uncertain.",
+    "ai": true,
     "background": "- Model predictive control (MPC): a controller that repeatedly uses a model of the system to forecast its behaviour and choose the best control actions over a short horizon.\n- System identification: building a mathematical model of a system from measured input and output data rather than from physical laws.\n- ARX and Output Error models: classical linear models that relate past inputs and outputs to future outputs.\n- Neural networks (ESN, LSTM): flexible learned models; echo state networks use a fixed random internal network, while LSTMs are trained recurrent networks designed to capture longer-term patterns in sequences.\n- Grey-box model: a model that combines physics-based structure with parts fitted from data.\n- Boolean inputs: on/off control decisions, which make the optimisation harder than continuous adjustments.\n- Validation dataset: data held back from model fitting to test how well the model predicts new situations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A learning-based model predictive control scheme is designed for the cooling plant of a large commercial center, using neural-network and classical dynamic models identified from data and tested on a grey-box simulation of the plant against the current baseline controller.",
+    "plain": "This paper looks at how to control the cooling system of a big business and shopping complex, where demand, water flow through a large pipe network, and cooling units added by outside parties are hard to describe with physics equations alone. The authors learned a model of the system from operating data, comparing several model types and picking the neural networks that predicted best on held-out data. They then built a controller that decides when to switch each cooling unit on or off, and tested it on a partly physics-based simulation of the plant, where it showed significant potential improvements over the existing controller.",
+    "why": "Cooling large buildings uses a lot of energy, so better control can matter in practice. The approach is meant to need only high-level prior knowledge, so it may be replicable on similar systems, but the evidence here is a simulation test, not a deployment on the real plant, so the size of the gains in practice is uncertain."
    },
    "abstract": "This paper describes the design of an advanced control algorithm for the cooling system of a large business and commercial center. This complex system comprises phenomena that are difficult to model with physical principles, such as the demand of the users, heat transport phenomena in a large and complex pipe network, and the behaviour of cooling elements installed by third parties. Motivated by these features, a learning-based model predictive control (MPC) approach is proposed in this paper. The data-driven procedure requires only high-level prior information, making it is easy to implement and to replicate on similar systems. Specifically, to derive a dynamic model of the plant, a comparison among AutoRegeressive eXogenous (ARX), Output Error (OE), Echo State Networks (ESN) and Long Short Term Memory (LSTM) neural networks has been performed. The latter have been eventually selected in view of their higher predictive performance on a validation dataset. Then, an output feedback MPC scheme has been designed to cope with the nonlinearity of the model and the presence of boolean control inputs, corresponding to the on/off switching of the cooling units. The resulting MPC algorithm has been tested on a grey-box model of the system, showing significant potential improvements with respect to the baseline controller currently employed.",
    "source": "arxiv"
@@ -45,12 +97,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper proposes learning Control Barrier-Value Functions (CBVFs) with finite-horizon reinforcement learning, then freezing them at a chosen time to build a time-invariant safety filter that tolerates learning errors and slack relaxation.",
-    "plain": "Safety filters are add-ons that override a robot's commands when they would lead to a collision. Learned versions of these filters can fail to find a valid command when the learned safety function is slightly wrong, and loosening the rules to avoid this can let the system drift toward an obstacle. This paper proposes learning a richer safety function, a Control Barrier-Value Function, with reinforcement learning, and then fixing it at a chosen time so it can be used as a steady filter.",
-    "why": "Safety filters are a common way to add guarantees on top of learned controllers, so reducing the trade-off between feasibility and safety matters for them. The text reports a simple Dubins car example and experiments on systems with up to 16 states, but it does not establish how the method compares beyond those tests, so its broader significance is uncertain.",
+    "ai": true,
     "background": "- Safety filter: a layer that minimally changes a controller's commands to keep a system safe.\n- Control Barrier Function (CBF): a function whose sign indicates whether the system is in the safe region; keeping it nonnegative keeps the system safe.\n- Quadratic Program (QP): an optimization problem solved at each moment to pick the closest safe command; it can have no solution (be infeasible).\n- Slack: a tolerance added to a safety rule so the optimization always has a solution, at the cost of possibly weaker safety.\n- Hamilton-Jacobi reachability: a method that computes the set of states from which safety can be guaranteed.\n- Reinforcement learning (RL): learning control behavior by trial and reward.\n- Finite-horizon vs. time-invariant: a value computed over a fixed time window yields time-dependent results; freezing it at one time gives a fixed function usable at all times.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes learning Control Barrier-Value Functions (CBVFs) with finite-horizon reinforcement learning, then freezing them at a chosen time to build a time-invariant safety filter that tolerates learning errors and slack relaxation.",
+    "plain": "Safety filters are add-ons that override a robot's commands when they would lead to a collision. Learned versions of these filters can fail to find a valid command when the learned safety function is slightly wrong, and loosening the rules to avoid this can let the system drift toward an obstacle. This paper proposes learning a richer safety function, a Control Barrier-Value Function, with reinforcement learning, and then fixing it at a chosen time so it can be used as a steady filter.",
+    "why": "Safety filters are a common way to add guarantees on top of learned controllers, so reducing the trade-off between feasibility and safety matters for them. The text reports a simple Dubins car example and experiments on systems with up to 16 states, but it does not establish how the method compares beyond those tests, so its broader significance is uncertain."
    },
    "abstract": "Approximation errors in learned Control Barrier Functions (CBFs) can make the Quadratic Program (QP) of a safety filter infeasible. Relaxing the barrier condition with a slack improves feasibility, but it can allow the system to drift towards an obstacle. Typical methods combining Hamilton-Jacobi reachability and Reinforcement Learning (RL) produce CBFs that are particularly vulnerable to this tradeoff, as they lack recovery guarantees outside of the certified set. In this work, we propose to use RL to instead learn Control Barrier-Value Functions (CBVFs), which we show are able to ease this trade-off thanks to desirable recovery properties. However, because the Bellman Equation for CBVFs does not contract, we solve it with finite-horizon RL, producing a time-dependent value function. To obtain a time-invariant safety filter, we then freeze the learned value function at a time selected using empirical residuals. We also derive how much padding around the obstacle is needed for safety given some slack and an upper bound on the learning error. We first study a simple Dubins car example to illustrate how learning CBVFs alleviates this slack-drift trade-off. Further experiments on systems with up to 16 states demonstrate scalability and competitive performance compared with existing approaches.",
    "source": "arxiv"

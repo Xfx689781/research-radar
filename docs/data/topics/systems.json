@@ -1,7 +1,57 @@
 {
  "slug": "systems",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04637",
+   "title": "Private and Fast Distributed MIS",
+   "url": "https://arxiv.org/abs/2612.04637",
+   "authors": [
+    "Fabien Dufoulon",
+    "Juan Garay",
+    "Connor Neibert",
+    "Gopal Pandurangan",
+    "Peter Robinson",
+    "Michele Scquizzato",
+    "Tzu Shen Wang"
+   ],
+   "label": "arXiv:2612.04637v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper introduces \"local privacy\" for distributed network algorithms and gives a locally private distributed Maximal Independent Set algorithm that runs in polylogarithmic rounds in the LOCAL model, versus the non-private Luby baseline.",
+    "plain": "Many computers in a network need to agree on a set of nodes where no two neighbours are both chosen, such as picking a set of cluster leaders. The usual method, Luby's algorithm, leaks information: each node ends up learning whether its neighbours were chosen and something about the network's layout. This paper defines a privacy goal where each node learns only its own result, and shows an algorithm that reaches it with only a slight slowdown.</plain>\n<parameter name=\"why\">Privacy is rarely built into the basic building blocks of distributed computing, so a method that keeps each node's view limited to its own answer is a useful idea. The text does not say how it would be used in practice, and the approach is shown only for this one problem so far, though the authors say the techniques are general.</why>\n<parameter name=\"background\">- Distributed graph algorithm: nodes of a network each run the same procedure, talking only to direct neighbours.\n- LOCAL model: a synchronous model where each round, nodes exchange messages with neighbours; the cost measure is the number of rounds.\n- Maximal Independent Set (MIS): a set of nodes with no two adjacent, where every other node touches at least one member.\n- Luby's algorithm: a classic randomized method for finding an MIS in roughly logarithmic rounds.\n- Polylog(n): a running time that grows like a power of log n, which is small compared with n.\n- Honest-but-curious: participants follow the protocol correctly but try to learn extra information from what they see.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "We study distributed network algorithms that guarantee privacy. We focus on the Maximal Independent Set (MIS) problem, one of the fundamental problems in the area. For the distributed MIS problem, each node starts with only local knowledge ---i.e., its own ID, degree, and possibly the number of nodes $n$---and the goal is for each node to know whether it belongs to the MIS. All known distributed MIS algorithms, including Luby's classical algorithm [STOC 1985, SICOMP 1986], do not ensure privacy in the sense that nodes end up with more knowledge than their initial local knowledge and their final MIS status. In particular, upon completion of Luby's algorithm, a node learns the MIS status of all of its neighbors and possibly information about the network's (local) topology. In this work, we introduce the notion of Local Privacy for distributed network algorithms, whereby each node learns nothing about its neighbors or the rest of the network, except what is implied by its local initial knowledge and its own output. Our main result is a locally private distributed MIS algorithm, which guarantees that each node learns only its own MIS status and nothing else, except for what is implied by its initial knowledge and its own status, at the expense of a slight running-time slowdown with respect to Luby's. We assume that each node is honest-but-curious (i.e., no actively malicious behavior), is computationally bounded, and does not collude with any other nodes. Our algorithm runs in $O(\\polylog(n))$ rounds in the LOCAL model of computation. While we focus on MIS, our privacy-preserving techniques are generic and can be extended to design fast and locally private distributed algorithms for other graph problems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05877",
+   "title": "Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI",
+   "url": "https://arxiv.org/abs/2612.05877",
+   "authors": [
+    "Fathima Nuzla Ismail",
+    "Shanika Amarasoma",
+    "Abira Sengupta"
+   ],
+   "label": "arXiv:2612.05877v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A reference architecture for big data platforms in large organisations that adds an agentic AI layer (multi-agent orchestration, MCP-based tool registries, agent memory, human-in-the-loop controls) and an expanded AI infrastructure tier, with cloud implementations on Google Cloud, AWS, and Azure discussed.",
+    "plain": "This paper proposes a blueprint for how a large company should organise its data systems so that it can store, manage, and analyse very large and varied data. The main change is adding a layer where groups of AI \"agents\" (programs that can take actions and use tools on their own) work together, with people able to step in and check their work. The authors also describe how this would be built on the major cloud providers.",
+    "why": "Companies are actively trying to fit AI agents and large language models into existing data platforms, so a concrete architecture covering governance and audit is relevant to that work. The text is a design proposal; it does not report measured performance, so how well it works in practice is not shown here.",
+    "background": "- Big data architecture: the layered design of systems that collect, store, process, and analyse large datasets.\n- MLOps and LLMOps: practices for deploying and maintaining machine learning models and large language models (LLMs) reliably.\n- AI agents: software that uses an AI model to plan and carry out multi-step tasks, often by calling tools.\n- Model Context Protocol (MCP): a standard way for AI agents to connect to external tools and data sources.\n- Human-in-the-loop (HITL): designs where a person reviews or approves automated decisions.\n- Data contracts: formal agreements about the format, quality, and ownership of a dataset shared between teams.\n- Vector stores: databases that store data as numerical embeddings so AI systems can search by meaning.\n- Data governance and audit trails: rules and logs that record who did what with data, and why.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The exponential growth of big data continues to transform how large organisations leverage information to drive innovation, optimise processes, and preserve competitive advantage. Managing and extracting insights from vast, heterogeneous data sources requires a scalable, secure, and well-integrated architecture. This paper presents a state-of-the-art big data framework that corresponds to organisational objectives while ensuring flexibility, scalability, and governance. The architecture introduces two foundational advances over prior work: a dedicated Agentic AI layer supporting multi-agent orchestration, tool registries based on the Model Context Protocol (MCP), agent memory systems, and Human-In-The-Loop (HITL) controls; and an expanded AI infrastructure tier that unifies classical Machine Learning Operations (MLOps) with Large Language Model Operations (LLMOps), vector and knowledge stores, and a multi-provider AI gateway. Additional updates include formal Data Contracts within the Data Ocean layer, a restructured AI Trust, Governance and Security layer with agent audit trails and responsible AI dashboards, and a consolidated Analytics and Business Intelligence tier augmented by agentic analytics capabilities. Cloud-based implementations across Google Cloud, AWS, and Microsoft Azure are analysed.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05126",
    "title": "Hardware and Software Implementation of Image Security Algorithms With AI-ML Integration : A Comprehensive Survey",
@@ -15,12 +65,12 @@
    "primary_category": "cs.AR",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A survey of hardware (FPGA-based) and software implementations of image encryption algorithms, with a look at how AI and machine learning could be added for adaptive encryption, authentication, and anomaly detection.",
-    "plain": "This paper is a review of methods for keeping digital pictures secret and unaltered as they are sent or stored. It compares software approaches, which are flexible but can be slow and power-hungry, with dedicated hardware chips that can run the same kind of scrambling faster and more efficiently. It also discusses using artificial intelligence to adjust protection automatically, check identities, and spot unusual activity.",
-    "why": "Images are sent constantly through cloud services, medical systems, and IoT devices, where speed and power limits matter. The text presents combining fast hardware with AI-based security as a promising direction, though the abstract alone does not show specific results or how well it works in practice.",
+    "ai": true,
     "background": "- Image encryption: scrambling pixel data so only someone with the key can view it.\n- Software vs. hardware: software runs on general computers and is flexible; hardware (here, FPGAs, reconfigurable chips) can process data in parallel for higher speed and lower power.\n- Throughput and latency: how much data per second can be processed, and how long one item takes.\n- AI/ML security: machine learning models used to adapt protection, verify users, or flag abnormal behaviour.\n- Survey: a review of existing literature rather than a new experiment.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A survey of hardware (FPGA-based) and software implementations of image encryption algorithms, with a look at how AI and machine learning could be added for adaptive encryption, authentication, and anomaly detection.",
+    "plain": "This paper is a review of methods for keeping digital pictures secret and unaltered as they are sent or stored. It compares software approaches, which are flexible but can be slow and power-hungry, with dedicated hardware chips that can run the same kind of scrambling faster and more efficiently. It also discusses using artificial intelligence to adjust protection automatically, check identities, and spot unusual activity.",
+    "why": "Images are sent constantly through cloud services, medical systems, and IoT devices, where speed and power limits matter. The text presents combining fast hardware with AI-based security as a promising direction, though the abstract alone does not show specific results or how well it works in practice."
    },
    "abstract": "In the modern digital age, the transmission and storage of secure digital images are essential for digital communication networks, cloud computing, healthcare information systems, and the Internet of Things (IoT). Software-based encryption methods securely protect images with high computational efficiency and flexibility. Still, it can be slow due to operating system overhead, consume more power, and offer limited real-time performance. Hardware implementation with a software-developed algorithm provides FPGA acceleration to achieve higher throughput, lower latency, and improved resource efficiency in power consumption, area utilization, and processing speed, with AI-ML integrated security to better protect images, including automated Adaptive Encryption, smart authentication, and anomaly detection. In this paper, an extensive overview of recent developments in image security is made. The survey highlighting the convergence of FPGA acceleration with software intelligence and AI-driven security mechanisms represents a promising direction for next-generation image protection applications.",
    "source": "arxiv"
@@ -40,12 +90,12 @@
    "primary_category": "cs.NI",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "DREAM is a model-guided testing framework that systematically probes how DNS clients (such as browser engines) handle newer DNS record types (SVCB/HTTPS), Encrypted Client Hello, and Happy Eyeballs v3, using nondeterministic state-transition models built from RFC specifications.",
-    "plain": "The Domain Name System is the internet's address book, turning website names into server addresses. Newer features make the client side, such as a web browser reading those answers, much more complicated, and this paper checks how different browsers and operating systems actually handle them. The authors generated 5,200 test cases and found 20 behavioral differences across clients, including 4 cases that break the official rules, 9 divergent choices, and 7 unsupported features, with 10 bug reports sent to browser engine vendors.",
-    "why": "When clients disagree on how to read the same DNS answer, connections can differ or fail, which may affect security, privacy, and user experience. The work is a measured, systematic look at client behavior, which the text notes has been largely unexamined; its broader impact beyond the reported findings is not established in the text.",
+    "ai": true,
     "background": "- DNS: the system that maps website names to IP addresses.\n- DNS resource records: the typed entries in a DNS answer; SVCB/HTTPS records tell a client about connection options for a site.\n- RFC: an Internet Engineering Task Force specification that defines how internet protocols should work.\n- Client-side vs server-side: the client (e.g., a browser) asks and interprets answers; the server supplies them. The paper argues client rules are looser and less deterministic.\n- Encrypted Client Hello (ECH): a TLS feature that hides the site name being contacted during connection setup.\n- Happy Eyeballs: a method for quickly choosing between IPv4 and IPv6 connections.\n- Model-based testing: generating test cases from a formal model of expected behavior; \"nondeterministic\" means the model allows several valid next steps.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "DREAM is a model-guided testing framework that systematically probes how DNS clients (such as browser engines) handle newer DNS record types (SVCB/HTTPS), Encrypted Client Hello, and Happy Eyeballs v3, using nondeterministic state-transition models built from RFC specifications.",
+    "plain": "The Domain Name System is the internet's address book, turning website names into server addresses. Newer features make the client side, such as a web browser reading those answers, much more complicated, and this paper checks how different browsers and operating systems actually handle them. The authors generated 5,200 test cases and found 20 behavioral differences across clients, including 4 cases that break the official rules, 9 divergent choices, and 7 unsupported features, with 10 bug reports sent to browser engine vendors.",
+    "why": "When clients disagree on how to read the same DNS answer, connections can differ or fail, which may affect security, privacy, and user experience. The work is a measured, systematic look at client behavior, which the text notes has been largely unexamined; its broader impact beyond the reported findings is not established in the text."
    },
    "abstract": "The Domain Name System (DNS) is rapidly evolving with new features such as SVCB/HTTPS resource records, Encrypted Client Hello (ECH), and Happy Eyeballs v3. These new features introduce complex behaviors for DNS clients (e.g., browser engines). Consequently, correct and reliable client-side handling of DNS responses has become increasingly critical in ensuring the functionality of the DNS protocol. However, such client-side behavior has not been systematically examined. To address this research gap, we develop DREAM (DNS Resource-record Evaluation through Automated Model-based testing), a model-guided testing framework based on RFC specifications to systematically discover and analyze DNS client behaviors across platforms. Unlike DNS server-side specifications which are generally deterministic and well-specified, client-side specifications involve many optional behaviors and even underspecified behaviors. DREAM tackles these challenges by enumerating underspecified cases and modeling using nondeterministic state transitions. Using DREAM, we generate 5.2K test cases and evaluate popular browsers across five operating systems. We uncover 20 behavioral differences across clients: 4 RFC violations, 9 divergent implementation choices, and 7 unsupported features, leading to inconsistent connection results across clients and negatively affecting security, privacy, and user experience. Among them, we have submitted 10 bug reports involving implementation issues to browser engine vendors.",
    "source": "arxiv"

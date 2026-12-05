@@ -1,7 +1,62 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05379",
+   "title": "Inference of Dominance effects from Evolving Diploid Populations",
+   "url": "https://arxiv.org/abs/2612.05379",
+   "authors": [
+    "Hong-Li Zeng",
+    "Erik Aurell"
+   ],
+   "label": "arXiv:2612.05379v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A diploid quasi-linkage-equilibrium framework, using an Ising-model representation of the gamete pool, that jointly infers additive, dominance, and pairwise epistatic fitness effects from time-resolved genetic data, validated on diploid Wright-Fisher simulations.",
+    "plain": "This paper asks how to work out, from genetic data collected over time, how much each gene variant helps or harms an organism, when genes interact and when a variant's effect depends on having one or two copies. The authors build a mathematical model for populations of paired (diploid) chromosomes, estimate interactions between gene sites from how gene combinations change over time, and then separate simple per-copy effects from dominance effects. They test the method on computer simulations and report how its accuracy changes with population size, observation time, interaction strength, recombination, and mutation.",
+    "why": "Telling apart additive, dominance and interaction effects is a long-standing problem in population genetics and in reading fitness from genomic data. The text reports that correcting for interactions improves dominance estimates and that strong interactions with weak recombination make errors worse, but it is a simulation study and its relevance to real populations is not shown here.",
+    "background": "- Diploid: organisms carry two copies of each chromosome, one from each parent.\n- Fitness landscape: a map of how fitness depends on combinations of gene variants at several sites.\n- Additive vs dominance effect: additive effects add up per copy; dominance effects depend on whether the two copies differ.\n- Epistasis: when the effect of one site depends on the state of another site.\n- Linkage disequilibrium: non-random association of variants at different sites; quasi-linkage equilibrium is an approximation for weak selection.\n- Recombination: shuffling of chromosome segments during reproduction, which breaks up associations.\n- Ising model: a model from statistical physics, here used to describe couplings among gene sites in the gamete pool.\n- Wright-Fisher model: a standard simulation of how populations change generation to generation through reproduction and drift.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Inferring multilocus fitness landscapes in diploid populations requires disentangling additive, dominance, and epistatic effects, yet many approaches in current use are commonly formulated in terms of gametic associations. Here we develop a diploid quasi-linkage equilibrium (QLE) framework incorporating additive effects, dominance, pairwise epistasis, recombination, and symmetric mutation. Using an Ising representation of the gamete pool, we reconstruct pairwise epistatic coefficients from stationary and time-dependent gametic couplings. After correcting for the inferred epistatic background, we separate additive and dominance effects through the frequency dependence of the single-locus dynamics. We validate the framework using diploid Wright-Fisher simulations with fully connected Gaussian epistasis and examine reconstruction accuracy across different population sizes, observation times, epistatic strengths, recombination probabilities, and mutation rates. The results demonstrate that epistatic correction substantially improves of dominance, while strong epistasis combined with weak recombination increases reconstruction errors. Our findings establish a framework for jointly inferring additive, dominance, and epistatic fitness effects from time-resolved genetic data in diploid populations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05765",
+   "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+   "url": "https://arxiv.org/abs/2612.05765",
+   "authors": [
+    "Jia Li",
+    "Bin Min",
+    "Zhouyu Ji",
+    "Kai Liu",
+    "Ke Qin",
+    "Junxian Li",
+    "Shurui Li",
+    "Zhengze Wang",
+    "Tianmeng He",
+    "Andrzej Cichocki",
+    "Chengyu Li",
+    "Tzyy-Ping Jung",
+    "Jing Jin"
+   ],
+   "label": "arXiv:2612.05765v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A two-stage trajectory-conditioned diffusion distillation framework is proposed to restore degraded chronic intracortical spike recordings from macaque motor cortex and improve continuous movement trajectory decoding, evaluated offline on a center-out reaching task and in a neural simulation.",
+    "plain": "Brain-computer interfaces try to read intended arm movement from electrical activity in the brain. This paper studies recordings from monkeys made over about a year with very thin, flexible electrodes, where the signals get partly degraded over time. The authors use a generative AI method (diffusion models, which learn to produce realistic data) to restore that activity and report that it decodes movement paths more accurately than the comparison methods.",
+    "why": "Signal degradation is a practical obstacle for long-term brain-computer interfaces, so a way to recover usable movement information from aging recordings is relevant to that field. The text reports offline results and a simulation only, so how well this carries over to live use or to other animals and tasks is not shown here.",
+    "background": "- Intracortical recording: electrodes placed in the brain pick up spikes (firing events) from nearby neurons.\n- Brain-computer interface (BCI): a system that decodes intended movement from neural activity to control a device.\n- Decoding: mapping neural activity to a movement variable, here a continuous trajectory.\n- Center-out reaching task: the monkey moves its hand from a central point toward one of eight target directions.\n- Diffusion model: a generative AI method that learns to create realistic data by reversing a gradual noising process; distillation compresses it into a faster model.\n- Offline evaluation: testing on previously recorded data rather than in a live closed-loop experiment.\n- Correlation: a score of how closely decoded and actual trajectories match.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogeneity and the dynamical relationships between high-dimensional neural population activity and motor behaviour. Here we propose a two-stage trajectory-conditioned diffusion distillation framework for decoding movement trajectories from intracortical neural signals. Using 512-channel MERF ultraflexible microelectrode arrays, we collected neural spike data from the motor cortex of non-human primate rhesus macaque over a period of approximately one year. Through an eight-direction center-out reaching task, we found that partially degraded neural activity retains behaviour-related information available for motor decoding, and that trajectory-conditioned diffusion preserves population activity statistics, direction tuning of recorded neural units and direction-dependent population response patterns. Our offline evaluation demonstrated high trajectory-decoding correlations for the diffusion distillation framework, outperforming the other evaluated decoding models and diffusion methods. Trajectory-conditioned diffusion distillation exhibited particularly favourable decoding performance in challenging trajectory regions, such as movement endpoints. Experiments using a controlled neural simulation system showed that the diffusion distillation framework could recover behaviour-related neural structures and preserve more movement-related information. Our study highlights the potential of diffusion distillation to exploit high-dimensional neural-behavioural dynamics retained in degraded neural activity for improving motor decoding in intracortical brain-computer interfaces.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05471",
    "title": "A Biological Reinterpretation of Next-Generation Elasticity: The Most Frequent Life Histories in Generational Cycles",
@@ -13,12 +68,12 @@
    "primary_category": "q-bio.PE",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper gives a genealogical (family-tree) interpretation of the elasticity of the spectral radius of the next-generation matrix, showing it equals the expected number of occurrences of a given life history per generational cycle divided by the mean recurrence generation, and applies this to internal migration across Japan's 47 prefectures in 2010, 2015 and 2020.",
-    "plain": "The paper asks how the individual life paths of people shape the long-run structure of a population, here applied to people moving between regions. The authors show that a standard sensitivity measure from population models can be read as how often a particular \"life history\" (a chain of moves between places across generations) occurs within a typical cycle of generations. Applied to internal migration among Japan's 47 prefectures over three census years, they find that the region with the largest stable population, the region with the shortest average cycle, and the region whose life history is most frequent are not necessarily the same.",
-    "why": "It offers a way to interpret a mathematical sensitivity measure in terms of concrete ancestry-like pathways, which may be useful for population and migration analysis. The text is a theoretical paper with one applied example, so its broader practical impact is not yet shown.",
+    "ai": true,
     "background": "- Population matrix models: populations are described by counts in states (here, regions) and transitions between them each generation.\n- Next-generation matrix: a table recording how individuals in one state produce offspring that enter each state in the next generation.\n- Spectral radius: the dominant growth-rate-type number of such a matrix; a value of 1 means the population is stable.\n- Elasticity: how much the growth rate changes when a given transition becomes slightly more or less likely.\n- Stable population distribution and reproductive value: long-run share of individuals in each state, and each state's contribution to future offspring.\n- First-return decomposition: splitting a cycle into pieces that start and end at a reference state.\n- Mean recurrence generation: the average number of generations before a lineage returns to a given state.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a genealogical (family-tree) interpretation of the elasticity of the spectral radius of the next-generation matrix, showing it equals the expected number of occurrences of a given life history per generational cycle divided by the mean recurrence generation, and applies this to internal migration across Japan's 47 prefectures in 2010, 2015 and 2020.",
+    "plain": "The paper asks how the individual life paths of people shape the long-run structure of a population, here applied to people moving between regions. The authors show that a standard sensitivity measure from population models can be read as how often a particular \"life history\" (a chain of moves between places across generations) occurs within a typical cycle of generations. Applied to internal migration among Japan's 47 prefectures over three census years, they find that the region with the largest stable population, the region with the shortest average cycle, and the region whose life history is most frequent are not necessarily the same.",
+    "why": "It offers a way to interpret a mathematical sensitivity measure in terms of concrete ancestry-like pathways, which may be useful for population and migration analysis. The text is a theoretical paper with one applied example, so its broader practical impact is not yet shown."
    },
    "abstract": "Understanding how individual life histories collectively shape the long-term structure of populations is a fundamental problem in population biology. In this study, we establish a biological interpretation of the elasticity of the spectral radius of the next-generation matrix through the genealogical structure of stable populations. Each element of the next-generation matrix characterizes a life history connecting the initial states of two successive generations. By combining genealogical representations of the stable population distribution and reproductive values with the first-return decomposition, we demonstrate that next-generation elasticity equals the expected number of occurrences of a life history within a generational cycle divided by the mean recurrence generation. Although the expected number of occurrences depends on the reference state, this relative frequency is independent of that state, allowing us to identify the most frequent life histories constituting generational cycles. An application to internal migration among the 47 prefectures of Japan in 2010, 2015, and 2020 reveals that the state with the largest stable population, the state with the shortest mean recurrence generation, and the state associated with the most frequent life history need not coincide. Furthermore, differences in mean recurrence generations give rise to substantial differences in the expected extent of genealogical connections across regions. These findings provide a theoretical basis for understanding population dynamics not only in terms of the abundance and distribution of individuals but also in terms of the frequencies of the life histories through which populations are reproduced across generations.",
    "source": "arxiv"
@@ -34,12 +89,12 @@
    "primary_category": "q-bio.PE",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A spatial stochastic SEI agent-based model, driven by 2020–2024 station temperature and humidity records, is used to compare exploratory Puccinia menthae epidemic scenarios across three oregano-growing localities in northern Chile, with sensitivity sweeps and Monte Carlo convergence checks.",
-    "plain": "Oregano crops in northern Chile may be hit by a rust fungus, but it is unclear how local weather affects how fast it would spread. The authors built a computer simulation of plants on a grid, where infection moves between neighbours depending on temperature, humidity and distance. They used it to compare three villages, and found the rankings were sensitive to how many simulation runs were used and to how strongly the disease spreads.",
-    "why": "It offers a transparent way to explore how weather could shape crop disease risk in a dry, high-altitude farming region, which may matter for growers and plant-health planners. The authors stress that these are scenario comparisons, not forecasts, and that the fungus has not been confirmed in Chile, so its practical value depends on future field validation.",
+    "ai": true,
     "background": "- Rust fungi are plant pathogens that form spore-producing pustules on leaves; Puccinia menthae infects mints and related plants such as oregano.\n- An SEI model splits a population into susceptible, exposed (infected but not yet infectious) and infectious groups; \"latency\" is the exposed delay.\n- An agent-based model simulates each individual plant as a separate agent following simple rules, rather than solving equations for the whole population.\n- Monte Carlo replicates are repeated random runs of a simulation; averaging them gives a sp",
     "difficulty": "",
-    "ai": true
+    "one_liner": "A spatial stochastic SEI agent-based model, driven by 2020–2024 station temperature and humidity records, is used to compare exploratory Puccinia menthae epidemic scenarios across three oregano-growing localities in northern Chile, with sensitivity sweeps and Monte Carlo convergence checks.",
+    "plain": "Oregano crops in northern Chile may be hit by a rust fungus, but it is unclear how local weather affects how fast it would spread. The authors built a computer simulation of plants on a grid, where infection moves between neighbours depending on temperature, humidity and distance. They used it to compare three villages, and found the rankings were sensitive to how many simulation runs were used and to how strongly the disease spreads.",
+    "why": "It offers a transparent way to explore how weather could shape crop disease risk in a dry, high-altitude farming region, which may matter for growers and plant-health planners. The authors stress that these are scenario comparisons, not forecasts, and that the fungus has not been confirmed in Chile, so its practical value depends on future field validation."
    },
    "abstract": "Rust fungi may affect oregano (Origanum vulgare) production in northern Chile, but climatic influences on local epidemic spread remain uncertain. We present a spatial stochastic susceptible-exposed-infectious agent-based model for exploratory Puccinia menthae scenarios in Socoroma, Ticnamar, and Chapiquina. Daily observations from the Chilean Meteorological Directorate (2020-2024) yielded 1,672 days with simultaneous quality-controlled temperature and relative-humidity records at all three stations (91.5% coverage). The model represents plants on a 50 x 50 lattice and combines temperature suitability, meteorological moisture proxies, distance-weighted infectious exposure, and temperature-dependent latency. In a 100-day 2021 benchmark (100 Monte Carlo replicates per locality), mean infectious plants on day 100 were 74.8 in Chapiquina, 71.4 in Socoroma, and 66.4 in Ticnamar, with overlapping simulation intervals. A 36-setting sensitivity sweep (2,160 simulations) identified transmission intensity and dispersal scale as major drivers of cumulative incidence. Chapiquina had the highest mean cumulative incidence in 30 of 36 settings, but paired bootstrap supported its lead at the 95% level in only 18 settings (7 under independent resampling). A separate Monte Carlo convergence study comprised 10,500 simulations across seven representative settings and indicated that 20 replicates may be insufficient for stable locality rankings. These outputs are scenario comparisons, not calibrated disease forecasts or evidence of confirmed P. menthae occurrence in Chile. Field confirmation of pathogen identity and measurements of leaf wetness, transmission, and dispersal are needed for validation.",
    "source": "arxiv"

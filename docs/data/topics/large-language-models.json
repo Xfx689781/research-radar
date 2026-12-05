@@ -1,7 +1,51 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05728",
+   "title": "Enhanced Two-Phase Membership Inference Attacks on Large Language Models",
+   "url": "https://arxiv.org/abs/2612.05728",
+   "authors": [
+    "Ahmad Mohammadi",
+    "Ivan Habernal"
+   ],
+   "label": "arXiv:2612.05728v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proposes ETP-MIA, a two-phase membership inference attack that outperforms prior methods on LLMs with short target texts, and uses it to audit whether LLaMA3-70B was trained on copyrighted books.",
+    "plain": "Large language models are trained on huge collections of text, and some of that text may be private or copyrighted. This paper asks whether you can tell, from the model's behavior alone, that a particular passage was in its training data. The authors report a new method that does this better than earlier approaches, even with short pieces of text, and use it to check several books against Meta's LLaMA3-70B model.",
+    "why": "Whether a model has memorized copyrighted or private material matters for privacy and copyright disputes, so a more reliable audit tool could be useful to researchers and regulators. The text does not show how the method would hold up in legal settings, and the book results are described only as signals consistent with membership, not proof.",
+    "background": "- Large language model (LLM): an AI system trained on large amounts of text to predict and generate language.\n- Training data: the text the model learned from; a model can reproduce parts of it, which is called memorization.\n- Membership inference attack (MIA): a test that guesses whether a specific document was part of a model's training data, by looking at how the model responds to it.\n- Signal: a measurable difference in the model's behavior (for example, how confidently it predicts the text) that hints at memorization.\n- Two-phase attack: the summary does not describe the two phases in detail, so the exact design should be checked in the full paper.\n- Control experiments: tests that rule out other explanations, such as the text being old or having unusual properties, for the observed signals.\n- Pre-training: the initial large-scale training stage of an LLM.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Membership inference attacks (MIAs) on large language models (LLMs) compromise privacy by identifying whether a specific data sample was included in the model's training dataset, exploiting the empirical observation that LLMs remember the data they were trained on. The goal of MIA is to detect a signal during the inference phase that indicates whether the data were memorized. However, existing research doubts that MIA works reliably on LLMs, and if so, it requires a large number of documents. In this work, we address two open questions. First, by proposing ETP-MIA which significantly outperforms the existing state of the art, we demonstrate that the MIA works on LLMs even on short lengths of target text. Second, we test ETP-MIA in a challenging real-world scenario by auditing LLaMA3-70B for the use of copyrighted books. We identify several books whose memorization signals are consistent with membership in the pre-training data, and we show with additional control experiments that these signals cannot be explained by the age of the text or other properties unrelated to membership, offering a valuable method for real-world privacy auditing.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05007",
+   "title": "Semantic irreversibility: how language models learn the arrow of time from syntax to reasoning",
+   "url": "https://arxiv.org/abs/2612.05007",
+   "authors": [
+    "Junang Li",
+    "Weishun Zhong"
+   ],
+   "label": "arXiv:2612.05007v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proposes \"semantic irreversibility,\" a measure of how much a language model prefers text in its original order over text whose intact chunks are shuffled into reverse order, and tracks how it scales with chunk size, training stage, and reasoning ability.",
+    "plain": "Language runs forward: a story makes sense in its order and falls apart when its pieces are reversed. The authors built a score for how strongly a language model can tell the correct order from the reversed one, and they used it to ask how models learn this direction during training. Based on the abstract, they report that the score follows a predictable power-law pattern across different text collections and that it rises with reasoning skill after training.",
+    "why": "It offers a way to measure whether a model understands larger-scale text structure, not just next-word prediction, which may help explain how reasoning abilities develop. The abstract reports that the measure tracks task performance more closely than next-token loss does, but the details of that comparison are not given in the text provided, so the strength of the claim is hard to judge from here.",
+    "background": "- Large language model (LLM): a neural network trained to predict the next word in text.\n- Pre-training vs. post-training: the first is the large initial learning phase on raw text; the second is later tuning, such as teaching the model to follow instructions or reason.\n- Next-token prediction loss: a number measuring how well the model guesses the next word; lower is better.\n- Power-law scaling: a relationship where one quantity falls or rises as a fixed power of another, appearing as a straight line on a log-log plot.\n- Arrow of time: the one-way direction in which events and language unfold, which reversed text violates.\n- Chunk: a contiguous block of text; the measure compares intact chunks in forward versus reversed arrangement.\n- Coherence / discourse structure: how sentences and ideas connect across longer passages.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Natural language has an arrow of time at every scale, from the ordering of words to the causal progression of ideas. How large language models (LLMs) acquire this directionality during training remains poorly understood. Here we introduce semantic irreversibility, a measure of how strongly a language model favors a text in its original order over one whose intact chunks are arranged in reverse. We find that semantic irreversibility exhibits universal power-law scaling across corpora, decreasing as the size of the preserved chunks increases. During pre-training, language models progressively acquire coherence over larger text spans, suggesting a learning trajectory from local syntax to global discourse structure. During post-training, semantic irreversibility increases with reasoning capability and aligns more closely with task performance than next-token prediction loss does. Together, these findings establish semantic irreversibility as a scale-resolved probe of LLM learning that links the acquisition of linguistic order to the development of reasoning capabilities.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06254",
    "title": "Rethinking Text Simplification Evaluation as Preference Learning",
@@ -15,12 +59,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Proposes SIMPLE Score, a reference-free learned metric that evaluates text simplification by learning from pairwise preferences and predicts both a quality score and its uncertainty.",
-    "plain": "Simplifying text means rewriting it to be easier to read, and judging how well a rewrite does this is hard. Existing automatic graders try to predict a single absolute number for each rewrite. This paper instead trains a grader to decide which of two rewrites is simpler, and turns that into a score along with a measure of how sure it is.",
-    "why": "Automatic graders are cheap substitutes for slow human ratings, so better ones can speed up work on simplification tools. The text reports that the metric agrees more closely with human judgments than earlier metrics and transfers to out-of-domain data, though the summary gives no numbers to judge the size of the gain.",
+    "ai": true,
     "background": "- Text simplification: rewriting text to be easier to understand while keeping its meaning.\n- Learned evaluation metric: a model trained on human judgments to score outputs automatically, as opposed to hand-written rules.\n- Reference-free: scores the rewrite on its own, without needing a human-written target version to compare against.\n- Preference learning: training a model on pairs (\"A is better than B\") rather than on absolute scores; a common approach in training AI systems to match human choices.\n- Uncertainty estimate: a companion number indicating how confident the metric is in its score.\n- Agreement with human judgments: how closely the metric's rankings or scores match people's, typically measured with a correlation statistic.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Proposes SIMPLE Score, a reference-free learned metric that evaluates text simplification by learning from pairwise preferences and predicts both a quality score and its uncertainty.",
+    "plain": "Simplifying text means rewriting it to be easier to read, and judging how well a rewrite does this is hard. Existing automatic graders try to predict a single absolute number for each rewrite. This paper instead trains a grader to decide which of two rewrites is simpler, and turns that into a score along with a measure of how sure it is.",
+    "why": "Automatic graders are cheap substitutes for slow human ratings, so better ones can speed up work on simplification tools. The text reports that the metric agrees more closely with human judgments than earlier metrics and transfers to out-of-domain data, though the summary gives no numbers to judge the size of the gain."
    },
    "abstract": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly predicts an interpretable quality score and its uncertainty. Experiments across multiple evaluation benchmarks show that SIMPLE consistently outperforms previous metrics, achieving the strongest agreement with human judgments, better capturing human perceptions of simplicity, and generalizing to outof-domain scenarios.",
    "source": "arxiv"
@@ -40,12 +84,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A survey of recent LLM-based claim verification frameworks, covering their retrieval, prompting and fine-tuning components and the public English datasets built for the task.",
-    "plain": "This paper is a review of how large AI language models are being used to check whether claims found online are true. Automated fact-checking is needed because there is far more online content than people can verify by hand. The authors describe the typical steps these systems follow, such as finding relevant evidence, how the model is instructed, and how it is further trained, and they list English datasets that researchers use to test them.",
-    "why": "Misinformation at scale is a practical concern for journalists, platforms and the public, so a structured overview of how these systems are built is useful for newcomers and researchers. The text does not report new experimental results, so its value lies in organizing existing work rather than in any new performance claim.",
+    "ai": true,
     "background": "- Claim verification: deciding whether a statement is supported, refuted, or not enough information, usually by checking evidence.\n- Large Language Models (LLMs): AI systems trained on huge amounts of text to generate and understand language.\n- Retrieval Augmented Generation (RAG): the model first searches a document collection for relevant passages and then uses them to write its answer.\n- Prompting: giving the model written instructions or examples to guide its output, without changing its internal training.\n- Fine-tuning: further training a model on task-specific examples to improve performance.\n- Datasets: collections of labelled claims and evidence used to train and benchmark systems.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A survey of recent LLM-based claim verification frameworks, covering their retrieval, prompting and fine-tuning components and the public English datasets built for the task.",
+    "plain": "This paper is a review of how large AI language models are being used to check whether claims found online are true. Automated fact-checking is needed because there is far more online content than people can verify by hand. The authors describe the typical steps these systems follow, such as finding relevant evidence, how the model is instructed, and how it is further trained, and they list English datasets that researchers use to test them.",
+    "why": "Misinformation at scale is a practical concern for journalists, platforms and the public, so a structured overview of how these systems are built is useful for newcomers and researchers. The text does not report new experimental results, so its value lies in organizing existing work rather than in any new performance claim."
    },
    "abstract": "The large and ever-increasing amount of data available on the Internet coupled with the laborious task of manual claim and fact verification has sparked the interest in the development of automated claim verification systems. Several deep learning and transformer-based models have been proposed for this task over the years. With the introduction of Large Language Models (LLMs) and their superior performance in several NLP tasks, we have seen a surge of LLM-based approaches to claim verification along with the use of novel methods such as Retrieval Augmented Generation (RAG). In this survey, we present a comprehensive account of recent claim verification frameworks using LLMs. We describe the different components of the claim verification pipeline used in these frameworks in detail including common approaches to retrieval, prompting, and fine-tuning. Finally, we describe publicly available English datasets created for this task.",
    "source": "arxiv"

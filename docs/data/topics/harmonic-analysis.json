@@ -1,7 +1,50 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05926",
+   "title": "On the complexity of complementably containing a given subspace",
+   "url": "https://arxiv.org/abs/2612.05926",
+   "authors": [
+    "Bruno de Meondon\\c{c}a Braga",
+    "Kevin Beanland"
+   ],
+   "label": "arXiv:2612.05926v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper shows that, for a separable Banach space E without the approximation property, the class of separable Banach spaces containing E as a complemented subspace is complete analytic, and it gives a tree-based construction that also yields an alternative proof of R. Smith's result that the approximation property class is complete coanalytic.",
+    "plain": "The paper studies how hard it is, in the logical sense of set-theoretic complexity, to describe the collection of all spaces (infinite-dimensional spaces of functions or vectors, with a notion of length) that contain a fixed space as a neatly separable piece. It shows that for a certain class of fixed spaces, this collection is as complicated as possible for its level, and that the same holds for a broader family of properties. The method builds spaces from trees (branching structures of numbers) so that well-founded trees give spaces with the property and ill-founded trees give spaces containing the fixed space.",
+    "why": "It sharpens our understanding of which structural properties of infinite-dimensional spaces are simple to describe and which are not, and it recovers a recent result of R. Smith by a different route. The text does not indicate applications beyond this descriptive set theory setting.",
+    "background": "- Banach space: a complete normed vector space, the standard setting for infinite-dimensional analysis.\n- Separable: has a countable dense subset, so it is \"small\" in a precise sense.\n- Isomorphic / isomorphically invariant: two spaces are treated as the same if one can be mapped onto the other with bounded distortion of distances.\n- Complemented subspace: a subspace that can be split off so the whole space is the subspace plus another piece, via a bounded projection.\n- Approximation property: a property saying finite-rank operators approximate the identity map uniformly on compact sets; it holds for most familiar spaces but fails for some.\n- Descriptive set theory: classifies sets of spaces by definability complexity (Borel, analytic, coanalytic, complete versions); \"complete analytic\" means as complicated as an analytic set can be.\n- Trees of natural numbers: a combinatorial device; a tree is well-founded if it has no infinite branch, which is the standard tool for showing a set is complete analytic or coanalytic.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that if $E$ is a separable Banach space without the approximation property, then the class of all separable Banach spaces which contain $E$ isomorphically as a complemented subspace is complete analytic. This was known before only for infinite dimensional Banach spaces with the bounded approximation property. Moreover, our result applies beyond the approximation property: it can be replaced by any isomorphically invariant Banach space property which holds for the reals, is stable under $\\ell_1$-sums, and passes to complemented subspaces. As a corollary, we obtain an alternative proof of a recent result of R.\\ Smith which says that the class of separable Banach spaces with the approximation property is complete coanalytic. The novelty of our methods is the following: if $\\mathcal C$ is the collection of all isomorphically invariant Banach space properties which are satisfied by the zero vector space, the reals and stable under $\\ell_1$-sums, and $E$ is a separable Banach space, we construct a Borel function on the space of trees of natural numbers which takes well-founded trees to separable Banach spaces satisfying all properties in $\\mathcal C$ and the ill-founded trees to separable Banach spaces containing a complemented copy of $E$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06220",
+   "title": "Further results on everywhere divergent Fourier series",
+   "url": "https://arxiv.org/abs/2612.06220",
+   "authors": [
+    "Mikhail R. Gabdullin"
+   ],
+   "label": "arXiv:2612.06220v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper constructs an integrable function whose Fourier partial sums are unboundedly large (after normalization by a growth rate) at every point, under a sharp-looking growth condition linking an Orlicz-type integrability functional to the partial-sum growth.",
+    "plain": "A Fourier series breaks a periodic signal into pure waves, and its partial sums are running approximations of the signal. This paper asks how badly these approximations can behave: it builds a function that is integrable in a specified averaged sense, yet whose partial sums grow without bound at every single point on the circle, relative to a chosen growth rate. The text states this improves on several earlier results.",
+    "why": "Results of this kind mark the limits of convergence for Fourier series, a classical question in harmonic analysis. The abstract only states the construction and its claimed improvement over earlier work; it does not show the wider consequences, so the broader significance is unclear from this text alone.",
+    "background": "- Fourier series: writing a periodic function as a sum of sines and cosines; the m-th partial sum keeps only the terms up to frequency m.\n- Divergence \"everywhere\": the partial sums fail to converge at every point, here in the strong sense that they are unbounded.\n- L(T): integrable functions on the circle T, meaning the average of |f| is finite.\n- Orlicz-type integral: the integral of phi(|f|) for a growth function phi; finiteness is a stronger condition than plain integrability when phi grows faster than linearly.\n- The condition phi(u)/u nondecreasing is a mild regularity assumption on the growth function.\n- Little-o notation: the hypothesis says phi(m)psi(m) grows strictly slower than m times sqrt(log m).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let a function $\\varphi\\colon[0,\\infty)\\to[0,\\infty)$ and a sequence $\\psi(m)$ be such that $\\varphi(u)/u$ is nondecreasing, $\\psi(m)\\geq1$ and $\\varphi(m)\\psi(m)=o(m\\sqrt{\\log m})$ as $m\\to\\infty$. We show that there exists $f\\in L(\\mathbb T)$ such that $$ \\int_{\\mathbb T}\\phi(|f(x)|)dx <\\infty $$ and $\\varlimsup_{m\\to\\infty}S_m(f,x)/\\psi(m)=+\\infty$ for every $x\\in\\mathbb T$, where $S_m(f,x)$ is the $m$-th partial sum of the Fourier series of $f$. This improves upon several previously known results.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04924",
    "title": "Sharp Herz conditions and optimal weight dependence for Fourier multipliers on matrix-weighted Besov spaces",
@@ -15,12 +58,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper gives sharp Herz-space conditions on the inverse Fourier transform of a bounded symbol that guarantee boundedness of the associated Fourier multiplier on matrix-weighted homogeneous Besov spaces, and identifies optimal powers of the weight's A_p constant.",
-    "plain": "The paper studies when a standard operation on signals (a Fourier multiplier, which reweights frequencies) keeps a certain family of function spaces under control, where the spaces are weighted by a matrix rather than a single number. The authors state conditions in terms of how fast a kernel decays and how it is summed over rings, and claim these conditions are sharp. They also report how the bound depends on the size of the weight, with specific exponents given for different ranges of p.",
-    "why": "The text presents the decay thresholds and the optimal exponents on the weight constant as sharp results, which matters for anyone tracking how Fourier multiplier bounds scale in weighted settings. The abstract alone does not show the broader applications, so any connection to other areas is unclear from the text.",
+    "ai": true,
     "background": "- Fourier multiplier: an operator that multiplies a signal's frequency content by a fixed function (the symbol m) and transforms back.\n- Besov space: a family of function spaces that measure smoothness and size of a function across frequency scales.\n- Matrix weight in the A_p class: a matrix-valued weight that controls how the space is measured; the A_p constant [W] quantifies how well-behaved it is.\n- Herz space: a space of functions defined by their size on dyadic annuli around the origin; parameters u, s, t control integrability, decay, and summability.\n- Sharp / optimal: the stated exponent or threshold cannot be improved in general.\n- Reverse Hölder exponent: a regularity index for weights, used to determine the decay threshold.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives sharp Herz-space conditions on the inverse Fourier transform of a bounded symbol that guarantee boundedness of the associated Fourier multiplier on matrix-weighted homogeneous Besov spaces, and identifies optimal powers of the weight's A_p constant.",
+    "plain": "The paper studies when a standard operation on signals (a Fourier multiplier, which reweights frequencies) keeps a certain family of function spaces under control, where the spaces are weighted by a matrix rather than a single number. The authors state conditions in terms of how fast a kernel decays and how it is summed over rings, and claim these conditions are sharp. They also report how the bound depends on the size of the weight, with specific exponents given for different ranges of p.",
+    "why": "The text presents the decay thresholds and the optimal exponents on the weight constant as sharp results, which matters for anyone tracking how Fourier multiplier bounds scale in weighted settings. The abstract alone does not show the broader applications, so any connection to other areas is unclear from the text."
    },
    "abstract": "We establish boundedness of Fourier multipliers $T_m\\vec f=(m\\widehat{\\vec f})^\\vee$, with bounded scalar symbols $m$, on homogeneous matrix-weighted Besov spaces $\\dot B_p^{\\alpha,q}(W)$, where $0<p<\\infty$, $0<q\\leq\\infty$, $\\alpha\\in\\mathbb R$ and $W\\in\\mathcal A_p$. Our conditions measure the localized inverse Fourier transforms of $m$ in Herz spaces $K_u^{s,t}$, where $u$ measures kernel integrability, $s$ measures decay, and $t$ measures summability over annuli. We determine the sharp decay threshold $s$ in terms of $u$ and the dimensions and directional reverse H\\\"older exponents of the weight. At critical decay, we determine the optimal range of $t$. We also determine the optimal dependence on $[W]_{\\mathcal A_p}$. For $0<p<\\infty$, we obtain the power $1/p$, sharp for matrix sizes at least three, under $\\mathcal K_\\infty^{n/\\min\\{1,p\\},\\min\\{1,p\\}}[m]<\\infty$, and the optimal power $2/p$ under $\\mathcal K_u^{n/\\min\\{1,p\\},\\infty}[m]<\\infty$ for finite $u$.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper resolves the Goebel–Kirk problem by showing that a uniform Lipschitz bound below π/2 on all iterates forces a fixed point in bounded closed convex subsets of real Hilbert spaces, sharp via Baillon's example, and extends metric versions to CAT(0) spaces and mean nonexpansive maps.",
-    "plain": "The paper studies when a map that moves points around a bounded, closed, convex region must leave at least one point where it is. It shows that if the map and all its repeated applications stretch distances by a factor below a specific cutoff (π/2), a fixed point always exists, and that this cutoff cannot be raised because of a known counterexample. It also extends related results to more general curved spaces and to a class of averaged maps.",
-    "why": "The text claims to settle a long-standing open question about the exact threshold, which matters for fixed-point theory and its use in optimization and nonlinear analysis. The reach beyond Hilbert spaces (CAT(0) spaces, mean nonexpansive maps) is stated in the abstract, but I have not checked how these connect to applications.",
+    "ai": true,
     "background": "- Fixed point: a point x with T(x) = x; fixed-point theorems say such points exist under conditions.\n- Lipschitz constant: the largest factor by which a map stretches distances; below 1 means contraction.\n- Iterates T^n: the map applied n times in a row; the condition bounds the stretch over all n.\n- Hilbert space: a complete inner-product space, the infinite-dimensional analogue of Euclidean space.\n- Banach space / uniform convexity: normed spaces with geometric rounding properties that help guarantee fixed points.\n- CAT(0) space: a metric space with non-positive curvature in a comparison sense, generalizing Hilbert space geometry.\n- Invariant mean: an averaging functional on bounded functions that is unchanged by shifting; used to build fixed points.\n- Nonexpansive retraction: a distance-non-increasing map onto a subset that fixes that subset pointwise.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper resolves the Goebel–Kirk problem by showing that a uniform Lipschitz bound below π/2 on all iterates forces a fixed point in bounded closed convex subsets of real Hilbert spaces, sharp via Baillon's example, and extends metric versions to CAT(0) spaces and mean nonexpansive maps.",
+    "plain": "The paper studies when a map that moves points around a bounded, closed, convex region must leave at least one point where it is. It shows that if the map and all its repeated applications stretch distances by a factor below a specific cutoff (π/2), a fixed point always exists, and that this cutoff cannot be raised because of a known counterexample. It also extends related results to more general curved spaces and to a class of averaged maps.",
+    "why": "The text claims to settle a long-standing open question about the exact threshold, which matters for fixed-point theory and its use in optimization and nonlinear analysis. The reach beyond Hilbert spaces (CAT(0) spaces, mean nonexpansive maps) is stated in the abstract, but I have not checked how these connect to applications."
    },
    "abstract": "We resolve the Goebel--Kirk problem of determining the sharp fixed-point threshold for uniformly Lipschitzian mappings in real Hilbert spaces. Every self-map $T$ of a nonempty bounded closed convex subset of such a space has a fixed point if $\\sup_{n\\geq 1}\\operatorname{Lip}(T^n)<\\pi/2$. Baillon's fixed-point-free example attains the threshold. The proof uses an angular estimate to decrease the variance of invariant means. Its metric form gives the same threshold for semigroup actions on bounded complete CAT(0) spaces when the semigroup admits a left invariant mean on all bounded functions. We construct a H\\\"older retraction onto the common fixed-point set and bound the distance to that set by the root-mean-square displacement of an orbit. We also prove fixed-point existence for mean nonexpansive mappings with any positive first weight on bounded closed convex subsets of uniformly convex Banach spaces or of complete CAT(0) spaces. In the CAT(0) case the orbit barycenter defines a nonexpansive retraction.",
    "source": "arxiv"

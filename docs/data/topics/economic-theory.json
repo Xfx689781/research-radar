@@ -1,7 +1,29 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.06193",
+   "title": "Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies",
+   "url": "https://arxiv.org/abs/2612.06193",
+   "authors": [
+    "Fabian H\\\"{o}fer",
+    "Felix H\\\"{o}fer"
+   ],
+   "label": "arXiv:2612.06193v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper proves existence of time-dependent equilibria, for arbitrary initial wealth distributions over an infinite horizon, in a continuous-time single-asset heterogeneous-agent model without aggregate uncertainty, and illustrates this with fixed-asset supply, fiscal, and production examples.",
+    "plain": "This paper is about economies made up of many households that differ in their wealth and income and can save in one asset, with time modeled as a smooth continuum rather than discrete steps. The authors show that, for a broad class of such models without shocks common to everyone, a consistent path of prices and distributions over time exists, starting from any initial spread of wealth. They test this idea on several standard example economies.",
+    "why": "Existence results tell us that the models are well posed, so that the equilibrium predictions used for policy analysis are not empty. The text does not say how this compares with prior discrete-time results, so the wider significance is uncertain from the abstract alone.",
+    "background": "- Heterogeneous-agent model: many households differing in wealth, income and patience, interacting through prices.\n- Aiyagari-Bewley-Huggett framework: standard setup where households face idiosyncratic income risk and can save in a single asset, often used in macroeconomics.\n- Equilibrium: a set of prices and behaviours where markets clear and households act optimally.\n- Cross-sectional distribution: how households are spread across wealth levels at a point in time.\n- Continuous time: changes happen smoothly over time, described with differential equations.\n- Aggregate uncertainty: economy-wide shocks; the paper excludes these.\n- Existence proof: showing that a solution exists, not how to compute it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present an Aiyagari-Bewley-Huggett framework to study single-asset heterogeneous-agent economies in continuous time. For a general class of models without aggregate uncertainty, we establish the existence of time-dependent equilibria for arbitrary initial cross-sectional distributions over an infinite time horizon. We showcase our existence result in examples that include standard fixed-asset supply, fiscal, and production economies.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06077",
    "title": "When to Stage? Optimal Contracts and Dynamic Project Organization",
@@ -14,12 +36,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A principal-agent model of project management in which the principal chooses between a direct route and a staged route with verifiable milestones, showing the optimal contract switches routes at most twice over the project's life.",
-    "plain": "This paper looks at how a manager (the principal) should run a project over time when the worker's effort cannot be seen directly and finishing is uncertain. The manager can either let the worker aim straight for completion or require a checkpoint, called a milestone, that proves effort was made and can earn more time. The authors find that the best arrangement changes route at most twice: first direct, then staged if completion does not arrive, and finally a last chance without the milestone requirement before a deadline.",
-    "why": "It explains why the need for milestones can rise and fall over a project's life rather than staying fixed, which matters for how organizations design checkpoints. The text does not say how the results compare with empirical evidence or other models, so its wider relevance is unclear from this summary alone.",
+    "ai": true,
     "background": "- Principal-agent model: a principal hires an agent whose effort is hidden, so pay and time limits must be set to motivate effort.\n- Optimal contract: the best set of rules the principal can commit to, given the agent's incentives.\n- Milestone: a verifiable intermediate result that shows effort was made, but that may slow progress toward completion.\n- Staged versus direct route: whether the agent must first hit a milestone or can pursue completion immediately.\n- Endogenous deadline: a time cutoff the model itself chooses, rather than one fixed in advance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A principal-agent model of project management in which the principal chooses between a direct route and a staged route with verifiable milestones, showing the optimal contract switches routes at most twice over the project's life.",
+    "plain": "This paper looks at how a manager (the principal) should run a project over time when the worker's effort cannot be seen directly and finishing is uncertain. The manager can either let the worker aim straight for completion or require a checkpoint, called a milestone, that proves effort was made and can earn more time. The authors find that the best arrangement changes route at most twice: first direct, then staged if completion does not arrive, and finally a last chance without the milestone requirement before a deadline.",
+    "why": "It explains why the need for milestones can rise and fall over a project's life rather than staying fixed, which matters for how organizations design checkpoints. The text does not say how the results compare with empirical evidence or other models, so its wider relevance is unclear from this summary alone."
    },
    "abstract": "We study how a principal optimally manages a project over time when the agent's effort is unobservable and completion is uncertain. The principal can assign a direct route, in which the agent works directly toward completion, or a staged route, in which the agent must first deliver a verifiable intermediate milestone. A milestone is evidence of effort that can be rewarded with more time, but producing it may slow the project. We show that the optimal contract switches between the two routes at most twice. Initially, the principal may allow the agent to pursue completion directly. If completion fails to materialize, she may require an intermediate milestone. If this too fails to arrive, she drops the requirement and gives the agent a final opportunity to complete the project before an endogenously chosen deadline. The demand for milestones can thus be nonmonotonic over a project's life.",
    "source": "arxiv"
@@ -36,12 +58,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper shows that group strategy-proof two-sided one-to-one matching mechanisms cannot in general be stable, and proposes Serial Pair Dictatorship to study how close to stable such mechanisms can get.",
-    "plain": "The paper looks at matching markets, such as workers and firms who each want a good partner, and asks how fair a matching can be when no group of participants can profitably lie about their preferences. It proposes a procedure, Serial Pair Dictatorship, in which pairs of workers take turns choosing their favorite remaining firms. The authors measure how many worker-firm pairs could still break away to form a better match, and how that number grows as the market gets bigger.",
-    "why": "Stability and resistance to manipulation are both central goals in designing real matching systems, and this work quantifies the tradeoff between them rather than just stating that they conflict. The text reports that the worst-case share of blocking pairs rises to nearly one when individual rationality is also required; the broader connections to real-world markets are not discussed in the text.",
+    "ai": true,
     "background": "- Two-sided matching: pairing two distinct groups (e.g., workers and firms), one partner each.\n- Stability: no worker and firm both prefer each other to their assigned partners (a \"blocking pair\" is such a pair).\n- Strategy-proofness: participants cannot gain by misreporting their preferences.\n- Group strategy-proofness: no coalition can gain by jointly misreporting; strong version adds further conditions on coalitions.\n- Individual rationality: no participant ends up worse off than being unmatched.\n- Worst-case analysis: measuring the bad outcome over all possible preference profiles.\n- Dictatorship mechanisms: a fixed rule where one agent's choice is decisive, used as a benchmark for manipulation-resistant designs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that group strategy-proof two-sided one-to-one matching mechanisms cannot in general be stable, and proposes Serial Pair Dictatorship to study how close to stable such mechanisms can get.",
+    "plain": "The paper looks at matching markets, such as workers and firms who each want a good partner, and asks how fair a matching can be when no group of participants can profitably lie about their preferences. It proposes a procedure, Serial Pair Dictatorship, in which pairs of workers take turns choosing their favorite remaining firms. The authors measure how many worker-firm pairs could still break away to form a better match, and how that number grows as the market gets bigger.",
+    "why": "Stability and resistance to manipulation are both central goals in designing real matching systems, and this work quantifies the tradeoff between them rather than just stating that they conflict. The text reports that the worst-case share of blocking pairs rises to nearly one when individual rationality is also required; the broader connections to real-world markets are not discussed in the text."
    },
    "abstract": "In two-sided one-to-one matching, group strategy-proofness is incompatible with stability in general. How stable can such mechanisms be? We propose Serial Pair Dictatorship, which lets successive pairs of workers choose their favorites among the remaining firms. It satisfies strong group strategy-proofness and minimizes the worst-case number of blocking pairs even under the weaker requirement that no coalition can strictly benefit all its members by misreporting. Requiring individual rationality raises the minimum worst-case share of all worker-firm pairs that block from at most half to nearly one as both sides grow.",
    "source": "arxiv"

@@ -1,7 +1,49 @@
 {
  "slug": "probability",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.04912",
+   "title": "Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains",
+   "url": "https://arxiv.org/abs/2612.04912",
+   "authors": [
+    "Yani Feng"
+   ],
+   "label": "arXiv:2612.04912v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Born-FTT proposes a continuous-variable generative density estimator that represents a wavefunction as a neural functional tensor train and obtains the density by Born's rule (square, then normalize), with a Jensen-Shannon divergence bound tied to tensor rank, dimension, smoothness and network approximation error.",
+    "plain": "The paper tackles the task of learning a probability distribution over many continuous variables from sample data, a core problem in generative modeling. The authors extend earlier tensor-train methods, which worked mainly for discrete values, by using small neural networks as the building blocks of a tensor-train representation of a wavefunction. The density is then the square of that wavefunction, rescaled to sum to one, which automatically keeps it nonnegative and easy to normalize and sample from.",
+    "why": "The work offers a theoretical error bound that links approximation quality to model rank, dimension and smoothness, and reports competitive results against related generative models on density estimation, real data, PDEs and statistical mechanics examples. Its broader significance is uncertain from the abstract alone, since the comparisons are described only as competitive and the text gives no detailed numbers.",
+    "background": "- Probability density: a function giving how likely different values are; generative models learn it so they can produce new samples.\n- Tensor train (TT): a way to write a high-dimensional array as a chain of small pieces, keeping storage and computation manageable.\n- Wavefunction and Born's rule: in quantum physics, the probability of an outcome is the squared magnitude of a wavefunction; here that idea is borrowed as a modeling recipe.\n- Normalization: rescaling so total probability sums (or integrates) to one.\n- Jensen-Shannon divergence: a symmetric measure of how different two distributions are.\n- Neural network approximation: using a trained network to represent an unknown function to any desired accuracy.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Generative modeling aims to learn high-dimensional probability distributions. Tensor train (TT) representations provide an efficient low-rank framework for modeling such distributions. Building on the probabilistic interpretation of quantum states, discrete TT-based generative models have been developed for high-dimensional discrete distributions, while their extension to continuous distributions remains less explored. We propose Born-FTT, a continuous quantum-inspired density estimation framework that represents a wavefunction as a neural functional tensor train (FTT), whose TT-core functions are parameterized by neural networks. The density is obtained by Born's rule: squaring the FTT representation and dividing by a normalization factor. This guarantees nonnegativity, tractable normalization, direct sampling and calculations of marginal distributions. We establish a Jensen-Shannon divergence bound that explicitly captures the dependence on the FTT rank, dimension, and smoothness through its TT-truncation term, along with an arbitrarily small network-approximation term. Experiments on density estimation, real-world data, PDEs, and statistical mechanics show that Born-FTT achieves competitive performance compared against related generative models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05658",
+   "title": "Partially state-dependent generalized Jackson network and its heavy traffic limit: Nonstandard semimartingale approaches",
+   "url": "https://arxiv.org/abs/2612.05658",
+   "authors": [
+    "Masakiyo Miyazawa"
+   ],
+   "label": "arXiv:2612.05658v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Heavy-traffic diffusion limit of a generalized Jackson queueing network whose arrival and service speeds depend on the queue lengths, with state-independent routing, via the nonstandard semimartingale approach; the state-dependent routing case is left as a conjecture.",
+    "plain": "This paper studies a model of a network of waiting lines, like several checkout queues where customers move between them, in which how fast things arrive and get served depends on how long the lines currently are. When the system is run near its capacity, the authors show that the scaled line lengths behave like a reflected random diffusion, a continuous random process kept nonnegative. They do this for the case where customers choose their next line independently of the current queue lengths; the harder case where routing also depends on queue lengths is only conjectured to have the same limit.",
+    "why": "Heavy-traffic limits give simple approximations for complex queueing networks that are hard to analyze directly, so extending them to state-dependent rates is a useful step. The text does not report applications or numerical checks, so its practical reach is unclear from the abstract alone.</why>\n<parameter name=\"background\">- Queueing network: jobs or customers waiting at several connected service stations.\n- Jackson network: a standard model where arrivals and services are random and customers move between stations.\n- Heavy traffic: the system runs close to full capacity, so queues are long and scaled behavior has a clean limit.\n- Semimartingale: a random process decomposed into a predictable drift plus a random fluctuation (martingale) part.\n- Reflected diffusion: a continuous random motion that is pushed back when it hits the boundary (here, zero queue length).\n- Martingale problem: a way to characterize a random process by requiring certain functions of it to have zero expected drift.\n- Nonstandard semimartingale approach: a method by Atar and Miyazawa that handles the boundary terms of queue processes in a new way.</background>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Stimulated by the nonstandard semi-martingale approach by Atar and Miyazawa (Math of OR to appear), we incorporate state-dependent dynamics into the generalized Jackson network, GJN for short, and study its heavy-traffic limit. It assumes that the time speeds of exogenous arrival and service processes are functions of the queue-length vector and routing transitions at each station are functions of the queue-length vector just before service completion. We consider what can be obtained about the heavy-traffic limit of the state-dependent GJN by the nonstandard semimartingale approach. It turns out that it does not work well when its routing transitions are state-dependent. So, we focus on the state-dependent GJN in which the routing transitions are state-independent, which is called a partially state-dependent GJN. We derive the heavy-traffic limit of its queue length vector as the solution of a stochastic differential equation, which is a semimartingale reflecting diffusion on the nonnegative orthant. This is a main result of this paper. For the case of the state-dependent routing transitions, we take an alternative semi-martingale approach which derives the heavy-traffic limit as the solution of a constrained martingale problem. This is much harder problem, and we conjecture its heavy-traffic limit similar to the main result.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05303",
    "title": "Tractable Schr\\\"odinger equations for sparse bicausal optimal transport",
@@ -14,12 +56,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper derives a low-dimensional, sparse family of entropy-regularized bicausal optimal transport problems via a Markovization-type result, and a matching entropic dual whose optimizers satisfy low-dimensional bicausal Schrödinger equations.",
-    "plain": "The paper studies a way of moving one probability distribution over several time steps into another while respecting that information only flows forward in time, a setup called bicausal optimal transport. Such multi-step problems become very hard to compute as the number of steps grows, the so-called curse of dimensionality. The authors show that, under a Markov-type simplification, these problems can be rewritten as a sparser family of smoothed problems with a lower-dimensional form of their governing equations.",
-    "why": "The main contribution is making a computationally expensive class of multi-period transport problems more tractable, which may matter for applications in stochastic control and mathematical finance where such problems arise. The text does not report numerical experiments or computational timings, so the practical payoff is not shown here.",
+    "ai": true,
     "background": "- Optimal transport: finding the cheapest way to reshape one probability distribution into another.\n- Causality constraint: in the multi-period version, a decision at a given time may depend only on information available up to that time.\n- Entropy regularization: adding a penalty for randomness so the problem becomes smoother and easier to solve numerically; this leads to Schrödinger equations.\n- Markovization: a reduction showing that a complicated dependence on history can be replaced by a simpler dependence on the current state.\n- Duality: a companion optimization problem whose solution certifies the original one.\n- Curse of dimensionality: computational cost that grows exponentially with the number of variables or time steps.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives a low-dimensional, sparse family of entropy-regularized bicausal optimal transport problems via a Markovization-type result, and a matching entropic dual whose optimizers satisfy low-dimensional bicausal Schrödinger equations.",
+    "plain": "The paper studies a way of moving one probability distribution over several time steps into another while respecting that information only flows forward in time, a setup called bicausal optimal transport. Such multi-step problems become very hard to compute as the number of steps grows, the so-called curse of dimensionality. The authors show that, under a Markov-type simplification, these problems can be rewritten as a sparser family of smoothed problems with a lower-dimensional form of their governing equations.",
+    "why": "The main contribution is making a computationally expensive class of multi-period transport problems more tractable, which may matter for applications in stochastic control and mathematical finance where such problems arise. The text does not report numerical experiments or computational timings, so the practical payoff is not shown here."
    },
    "abstract": "We consider a class of entropy regularized bicausal optimal transport problems and give a low-dimensional version of their Schr\\\"odinger equations. Such multiperiod problems typically suffers from the curse of dimensionality, but by providing a Markovization-type of result we show how they can be identified with a new family of entropy regularized problems, which are sparse. By modifying the classical duality arguments for constrained optimal transport to suit our sparse setting, we show how these structures translate to the dual side, giving rise to a novel entropic dual problem whose optimal solutions are characterized by low-dimensional bicausal Schr\\\"odinger equations.",
    "source": "arxiv"
@@ -36,12 +78,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper proves quantitative propagation of chaos for Kac's conservative N-particle system approximating the 3D spatially homogeneous Landau equation with Coulomb interactions, via a relative-entropy estimate, a new coercivity bound on the entropy dissipation controlling a weighted projected Fisher information, and uniform-in-time logarithmic derivative estimates from the Bernstein method.",
-    "plain": "The paper studies whether a large system of randomly colliding particles, with Coulomb-type forces, behaves like a smooth averaged description (a kinetic equation for the velocity distribution). The authors give a quantitative bound on how close the particle system's joint law stays to the limiting description over any finite time, and also over unbounded time once combined with a relaxation result. The text presents this as the first quantitative mean-field derivation of this kind for the Landau equation with Coulomb interactions.",
-    "why": "Deriving a continuum kinetic equation rigorously from microscopic particle dynamics, with explicit error rates, is a central question in mathematical physics, and the Coulomb case is the physically relevant but hardest one. The main technical advance, a coercivity estimate for the relative entropy dissipation, is what makes the bound work; its broader reach beyond this model is not stated in the text.",
+    "ai": true,
     "background": "- Propagation of chaos: particles become statistically independent in the large-number limit, so one particle's law approximates a single limiting law.\n- Kac's model: a stochastic system of particles that randomly collide and exchange velocities while conserving momentum and energy.\n- Landau equation: a kinetic equation describing velocity distributions in plasmas, with long-range Coulomb collisions.\n- Relative entropy: a measure of how different two probability distributions are; smaller means closer.\n- Fisher information and dissipation: quantities measuring how fast entropy decreases; coercivity means the dissipation is bounded below by a useful norm.\n- Relaxation to Maxwellian: the solution converges to an equilibrium Gaussian-type velocity distribution over time.\n- Bernstein method: a technique for deriving bounds on derivatives of solutions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves quantitative propagation of chaos for Kac's conservative N-particle system approximating the 3D spatially homogeneous Landau equation with Coulomb interactions, via a relative-entropy estimate, a new coercivity bound on the entropy dissipation controlling a weighted projected Fisher information, and uniform-in-time logarithmic derivative estimates from the Bernstein method.",
+    "plain": "The paper studies whether a large system of randomly colliding particles, with Coulomb-type forces, behaves like a smooth averaged description (a kinetic equation for the velocity distribution). The authors give a quantitative bound on how close the particle system's joint law stays to the limiting description over any finite time, and also over unbounded time once combined with a relaxation result. The text presents this as the first quantitative mean-field derivation of this kind for the Landau equation with Coulomb interactions.",
+    "why": "Deriving a continuum kinetic equation rigorously from microscopic particle dynamics, with explicit error rates, is a central question in mathematical physics, and the Coulomb case is the physically relevant but hardest one. The main technical advance, a coercivity estimate for the relative entropy dissipation, is what makes the bound work; its broader reach beyond this model is not stated in the text."
    },
    "abstract": "We prove quantitative propagation of chaos for Kac's conservative particle approximation of the three-dimensional spatially homogeneous Landau equation with Coulomb interactions. This is the first quantitative mean-field derivation of the Landau equation with Coulomb interactions from stochastic particle systems. We estimate the relative entropy of the joint law of Kac's system with respect to the tensorized Landau solution on any finite time interval. Combining this estimate with a relaxation-to-Maxwellian result, we also obtain uniform-in-time quantitative propagation of chaos. The main novelty is a new coercivity estimate for the relative entropy dissipation functional. On configurations whose empirical moments are close to those of the Landau solution, the dissipation functional controls a weighted projected Fisher information functional. This enables us to use the dissipation to control the singular correlation terms. For the large-velocity estimates, we also derive uniform-in-time logarithmic derivative estimates for the Landau equation using the Bernstein method.",
    "source": "arxiv"

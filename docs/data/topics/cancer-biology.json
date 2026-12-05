@@ -1,7 +1,91 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770320",
+   "title": "Organ-Specific Melanoma Adaptations Promote Immune Evasion and Reveal Site-Informed Therapeutic Strategies",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770320v1",
+   "authors": [
+    "Ibrahim, M.",
+    "Simic, M. K.",
+    "Annuar, D.",
+    "IllaBochaca, I.",
+    "Bayraktar, E.",
+    "Jour, G.",
+    "Qiu, S.",
+    "Radic, Z.",
+    "Dutt, A.",
+    "Friedman, E.",
+    "Shapiro, R.",
+    "Fabri, N.",
+    "Schober, M.",
+    "Ruggles, K.",
+    "Hernando, E.",
+    "Osman, I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770320 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Spatial multi-omics profiling of 50 melanoma specimens from 43 patients shows bone metastases form an immunosuppressive, angiogenic tumor-vascular niche, and that VEGFR targeting enhanced anti-PD-1 efficacy in syngeneic mouse models of bone metastasis.",
+    "plain": "Melanoma is a skin cancer, and immunotherapy helps many patients, but the response can differ even between tumors in different parts of the same body. This study looked at tumor samples taken from different organs, with a focus on cancer that had spread to bone, and mapped which cell types were present and where they sat relative to each other. The authors report that bone tumors had fewer of the immune-attacking signals and fewer killer T-cells inside the tumor, and that blood vessel cells near the tumor were changed in ways that may help the cancer hide from the immune system.",
+    "why": "Explaining why the same cancer responds differently by location could help guide treatment choices for patients with bone spread. The mouse experiments suggest that blocking the VEGFR blood-vessel signaling pathway alongside anti-PD-1 immunotherapy might be worth testing further, but the text reports only preclinical work, so clinical relevance is not yet shown.",
+    "background": "- Metastasis: cancer that has spread from its original site to another organ.\n- Immunotherapy (anti-PD-1): drugs that release the brakes on immune T-cells so they can attack cancer.\n- CD8+ T-cells: immune cells that kill cancer cells directly; \"exclusion\" means they fail to enter the tumor.\n- Spatial multi-omics: measuring many molecular features (genes, proteins) while keeping track of where each cell sits in the tissue slice.\n- Angiogenesis: growth of new blood vessels; VEGFR is a receptor that drives this process.\n- Endothelial cells: the cells lining blood vessels.\n- Syngeneic models: mice with an immune system matched to the tumor cells, used to test immune treatments before human trials.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Immunotherapy has transformed the treatment of metastatic melanoma, yet responses remain heterogeneous, even across metastatic sites within the same patient. How anatomical location shapes tumor biology and immune evasion remains poorly understood. Using spatial multi-omics profiling of 50 specimens from 43 melanoma patients, we identified conserved and site-specific adaptations across tumor, immune, stromal, and vascular compartments, with bone metastases harboring a distinctly immunosuppressive ecosystem. Melanoma cells in bone acquire an intermediate developmental state characterized by enhanced angiogenic signaling and diminished immune programs, accompanied by CD8+ T-cell exclusion and impaired cytotoxic activity. Endothelial cells in metastasis-bearing bones undergo coordinated remodeling toward angiogenic, immune-attenuated states and exhibit increased spatial proximity to melanoma cells, revealing a tumor-vascular axis associated with immune evasion. Targeting VEGFR remodeled the vasculature and enhanced anti-PD-1 therapeutic efficacy in syngeneic models of melanoma bone metastasis. Together, our findings reveal how anatomical context shapes multicellular ecosystems and identify site-specific therapeutic vulnerabilities in metastatic melanoma.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770562",
+   "title": "A somatic model of IDH-mutant astrocytoma reveals spatially organized tumor states conserved in human disease",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770562v1",
+   "authors": [
+    "Shroff, A.",
+    "Ho, Y.-J.",
+    "Celik, C.",
+    "Bzura, A.",
+    "Malagoli Tagliazucchi, G.",
+    "Fourli, E.",
+    "Wakid, M.",
+    "Montinaro, A.",
+    "Lu, P.",
+    "Clements, M.",
+    "Beattie, G.",
+    "Galvez-Cancino, F.",
+    "Kendall, J.",
+    "Thrussell, C.",
+    "Shi, Q.",
+    "Su, Y.",
+    "Tian, S.",
+    "Ebrahimi, A.",
+    "Jacques, T. S.",
+    "Quezada, S. A.",
+    "Jabado, N.",
+    "Baslan, T.",
+    "Kocakavuk, E.",
+    "Parrinello, S.",
+    "Salomoni, P.",
+    "Secrier, M.",
+    "Lowe, S. W.",
+    "Walczak, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770562 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A somatic, immunocompetent mouse model of IDH-mutant astrocytoma (IDHmut glioma) using IDH1R132H, Trp53 loss and Atrx knockdown reveals two spatially segregated tumor states, Neuro and TiME, that are also found in human IDHmut gliomas and track with survival.",
+    "plain": "Gliomas with a mutation in the IDH gene are slow-growing but still incurable brain tumors, and scientists have lacked good laboratory models of them. The authors built a mouse model by switching on a mutant IDH1 gene and knocking down or removing two other tumor-related genes directly in the mouse brain. The tumors looked like human disease, and analysis of different regions and spatial gene activity maps showed two distinct tumor states sitting side by side in separate zones within the same tumor.",
+    "why": "A model that mirrors human IDH-mutant glioma could make it easier to study the biology and test treatments for a disease with few options. The reported link between these tumor states and survival in patient data suggests they may matter clinically, though the text alone does not show whether they would guide treatment.",
+    "background": "- IDH mutations are genetic changes in a metabolic enzyme (isocitrate dehydrogenase) that are common in certain brain tumors, especially astrocytomas and oligodendrogliomas.\n- Astrocytoma and oligodendroglioma are types of glioma, tumors arising from support cells of the brain.\n- Somatic model: tumors induced by altering genes in cells of a living adult animal, rather than by breeding animals that carry the change from birth.\n- Immunocompetent: the mouse has a working immune system, so immune-tumor interactions can be studied.\n- Multiregional and spatial transcriptomics: measuring which genes are active in different parts of a tumor, and where, to map its internal structure.\n- Genetic clones: groups of cancer cells that share a common set of inherited mutations within one tumor.\n- Overall survival: how long patients live after diagnosis, used as a measure of how serious a disease is.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "IDH-mutant (IDHmut) gliomas are incurable brain malignancies whose biology remains poorly understood because faithful models are limited. We established a somatic, immunocompetent mouse model of IDHmut astrocytoma (IDH-A) by combining IDH1R132H expression with Trp53 loss and Atrx knockdown. Resulting tumors recapitulated histologic, genomic, epigenetic, and transcriptional features of human IDH-A. Multiregional and spatial transcriptomic analyses identified two previously unrecognized tumor states, neuro-developmental (Neuro) and tumor-immune microenvironmental (TiME), that coexisted within individual tumors in spatially segregated domains. Neuro and TiME were not uniquely associated with inferred genetic clones and were conserved in human IDHmut gliomas, where low Neuro in IDH-A and high TiME in IDHmut oligodendroglioma were independently associated with shorter overall survival. Thus, this model recapitulates key features of human disease while revealing conserved, clinically relevant intratumoral heterogeneity, providing a platform for discovering new biology and therapeutic vulnerabilities in IDHmut glioma.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.770939",
    "title": "Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis",
@@ -19,12 +103,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "Single-cell and TCR sequencing of colorectal liver metastases plus mouse lineage tracing show that tumor-infiltrating innate-like T cells lose Znf683 (Hobit) and dedifferentiate toward a naive-like state, and that IL-7/IL-15 treatment restores Znf683 and ILTC differentiation to restrict liver metastasis.",
-    "plain": "Some immune cells in the body act as a fast-response layer, somewhat like first responders, rather than waiting for a specific threat. This study looked at these cells inside liver tumors that had spread from colon cancer, in both patient samples and mice. The authors found that these cells tend to lose a key regulating protein, Znf683, and revert to a more immature state, and that giving the immune signaling molecules IL-7 and IL-15 brings back that protein and helps the cells mature and limit the spread.",
-    "why": "It suggests a possible new angle for cancer immunotherapy: rather than only reviving exhausted conventional T cells, restoring a specific regulator in innate-like T cells might help control metastasis. The text reports mouse experiments and patient data but does not show clinical outcomes, so whether this translates to patients is unknown.",
+    "ai": true,
     "background": "- T cells are immune cells that recognize and kill threats; conventional T cells are the best-studied type.\n- Innate-like T cells (ILTCs) are a specialized group that responds quickly, bridging the fast innate immune system and the targeted adaptive one.\n- T cell \"exhaustion\" is a state in which cells stop working well under chronic stimulation, such as in tumors.\n- Transcription factors are proteins that switch sets of genes on or off; Znf683 (Hobit) is one such factor important for ILTCs in the liver.\n- Single-cell RNA-seq measures gene activity in individual cells; TCR-seq tracks the unique receptor sequences of T cell clones.\n- Chromatin accessibility and enhancers describe how tightly DNA is packed and which regulatory regions are open for gene control.\n- IL-7 and IL-15 are signaling proteins (cytokines) that support T cell survival and development.\n- Liver metastasis means cancer that has spread from its original site to the liver.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Single-cell and TCR sequencing of colorectal liver metastases plus mouse lineage tracing show that tumor-infiltrating innate-like T cells lose Znf683 (Hobit) and dedifferentiate toward a naive-like state, and that IL-7/IL-15 treatment restores Znf683 and ILTC differentiation to restrict liver metastasis.",
+    "plain": "Some immune cells in the body act as a fast-response layer, somewhat like first responders, rather than waiting for a specific threat. This study looked at these cells inside liver tumors that had spread from colon cancer, in both patient samples and mice. The authors found that these cells tend to lose a key regulating protein, Znf683, and revert to a more immature state, and that giving the immune signaling molecules IL-7 and IL-15 brings back that protein and helps the cells mature and limit the spread.",
+    "why": "It suggests a possible new angle for cancer immunotherapy: rather than only reviving exhausted conventional T cells, restoring a specific regulator in innate-like T cells might help control metastasis. The text reports mouse experiments and patient data but does not show clinical outcomes, so whether this translates to patients is unknown."
    },
    "abstract": "Innate-like T cells (ILTCs) are specialized T cell subsets that bridge innate and adaptive immunity, yet their therapeutic potential in cancer immunotherapy remains largely unexplored compared with conventional T cells. By integrating single-cell RNA-seq and TCR-seq data from liver metastases (LvMet) of patients with colorectal cancer, we show that tumor-infiltrating ILTCs deviate from the classical exhaustion paradigm of conventional T cells: rather than becoming exhausted, they adopt a naive-like phenotype. Differential gene expression analysis, combined with fluorescent lineage tracing in a mouse model of LvMet, identified Znf683 (Hobit), a zinc-finger transcription factor essential for liver ILTC differentiation, whose downregulation is associated with ILTC dedifferentiation in the metastatic microenvironment. Mechanistically, Znf683 remodels the enhancer landscape and restricts chromatin accessibility at naive-associated loci, thereby enforcing ILTC differentiation and tissue residency. We further show that in vivo administration of IL-7 and IL-15 markedly restores Znf683 expression in LvMet-infiltrating ILTCs, whereas genetic ablation of Znf683 largely abolishes the ability of IL-7/IL-15 to promote ILTC differentiation. Collectively, our findings identify Znf683 downregulation as a central defect in tumor-infiltrating ILTCs and demonstrate that restoring Znf683 through IL-7/IL-15 therapy couples ILTC differentiation with immune surveillance to restrict LvMet.",
    "source": "biorxiv"
@@ -51,12 +135,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "ChIP-seq profiling of the active enhancer mark H3K27ac in osteosarcoma samples groups tumours into two clusters that track metastatic capacity, and combined knockdown of three super-enhancer-associated genes is reported to impair metastatic behaviour in vitro.",
-    "plain": "This study looks at osteosarcoma, a bone cancer, and asks why some tumours spread to other parts of the body while others do not. The researchers mapped \"switched-on\" regulatory regions of the genome in several tumour samples and found that these patterns split the samples into two groups matching how metastatic they were. Three genes linked to those regions were picked out, and turning all three down together, but not any one alone, reduced the cancer cells' ability to spread in laboratory tests.</plain>\n<parameter name=\"why\">Spreading (metastasis) is the main reason osteosarcoma is dangerous, so candidate targets that control it could matter for treatment. The text presents these three genes as possible therapeutic targets, but this is an early, laboratory-only finding, and the text gives no evidence yet that targeting them would work in patients.</plain>\n<parameter name=\"background\">Background needed:\n- Genome regulation: DNA is packed in chromatin; marks such as H3K27ac show which regulatory regions (enhancers) are active.\n- Enhancers and super-enhancers: clusters of very active enhancers that drive strong expression of nearby genes, and that can help set a cell's identity and behaviour.\n- ChIP-seq: a method that finds where a given chemical mark sits along the genome; RNA-seq measures which genes are switched on and how strongly.\n- Topologically associated domains (TADs): neighbourhoods of the genome within which enhancers usually act on genes.\n- Metastasis: spread of cancer from its original site to other organs.\n- Knockdown: reducing a gene's activity experimentally to test its role.\n- Osteosarcoma: the most common primary malignant bone tumour.\n- Limits: the abstract gives no sample numbers, statistics, or names of the three genes.",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "ChIP-seq profiling of the active enhancer mark H3K27ac in osteosarcoma samples groups tumours into two clusters that track metastatic capacity, and combined knockdown of three super-enhancer-associated genes is reported to impair metastatic behaviour in vitro.",
+    "plain": "This study looks at osteosarcoma, a bone cancer, and asks why some tumours spread to other parts of the body while others do not. The researchers mapped \"switched-on\" regulatory regions of the genome in several tumour samples and found that these patterns split the samples into two groups matching how metastatic they were. Three genes linked to those regions were picked out, and turning all three down together, but not any one alone, reduced the cancer cells' ability to spread in laboratory tests.</plain>\n<parameter name=\"why\">Spreading (metastasis) is the main reason osteosarcoma is dangerous, so candidate targets that control it could matter for treatment. The text presents these three genes as possible therapeutic targets, but this is an early, laboratory-only finding, and the text gives no evidence yet that targeting them would work in patients.</plain>\n<parameter name=\"background\">Background needed:\n- Genome regulation: DNA is packed in chromatin; marks such as H3K27ac show which regulatory regions (enhancers) are active.\n- Enhancers and super-enhancers: clusters of very active enhancers that drive strong expression of nearby genes, and that can help set a cell's identity and behaviour.\n- ChIP-seq: a method that finds where a given chemical mark sits along the genome; RNA-seq measures which genes are switched on and how strongly.\n- Topologically associated domains (TADs): neighbourhoods of the genome within which enhancers usually act on genes.\n- Metastasis: spread of cancer from its original site to other organs.\n- Knockdown: reducing a gene's activity experimentally to test its role.\n- Osteosarcoma: the most common primary malignant bone tumour.\n- Limits: the abstract gives no sample numbers, statistics, or names of the three genes.",
+    "why": ""
    },
    "abstract": "We performed chromatin-immunoprecipitation coupled with sequencing (ChIP-Seq) against H3K27ac, a hallmark of active enhancers, on different osteosarcoma samples. Analysis of these generated datasets highlights distinct profiles of active super-enhancers (SEs), separating the osteosarcoma samples into two groups. This clustering of samples coincides with their metastatic capacities. Through RNA-Sequencing (RNA-Seq) data sets, we identified overexpressed target genes of active SEs, enclosed in their domains of action (Topologically Associated Domains), in metastatic samples. With the support of the literature, we highlight three genes that may play a crucial role in osteosarcoma metastatic evolution. Individual down expressions of these genes do not impair metastatic capacities of osteosarcoma cell lines in vitro, as opposed to the inhibition of the three identified genes simultaneously. Thus, through the study of the epigenome of various osteosarcoma samples, we highlighted that active SEs related genes can dictate tumour cells behaviour like their metastatic capacities. This is consistent with the observations of our peers demonstrating a crucial function of SEs in influencing cells fate, whether physiological or pathological. With this strategy, we dust off new robust therapeutic targets to fight against osteosarcoma, the most frequent malignant primary bone tumour.",
    "source": "biorxiv"

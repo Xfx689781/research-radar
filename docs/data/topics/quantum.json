@@ -1,7 +1,65 @@
 {
  "slug": "quantum",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.06205",
+   "title": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
+   "url": "https://arxiv.org/abs/2612.06205",
+   "authors": [
+    "Sridhar Prabhu",
+    "Saeed A. Khan",
+    "Mandar M. Sohoni",
+    "Ishaan Kannan",
+    "Xingrui Song",
+    "Mathieu Ouellet",
+    "Ryotatsu Yanagimoto",
+    "Saswata Roy",
+    "Alen Senanian",
+    "Jordan Cotler",
+    "Valla Fatemi",
+    "Peter L. McMahon"
+   ],
+   "label": "arXiv:2612.06205v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Experimental demonstration that a transmon ancilla qubit, initialized in its ground state, can perform quantum-enhanced displacement sensing of a thermally populated superconducting microwave cavity mode (mean thermal photon number up to about 1400) while the mode stays coupled to a bath.",
+    "plain": "Sensors built from quantum circuits usually need their signal mode to be nearly empty and isolated from heat, but at low frequencies that mode is often full of thermal noise. This paper shows that a single helper qubit, kept in its ground state, can still detect small shifts in a noisy microwave cavity even when it holds about 1400 thermal photons and is connected to its surroundings. The authors report three sensing tasks, each beating a standard baseline protocol by the amounts stated in the text.",
+    "why": "Most quantum sensing proposals assume a clean, cold starting state, which is hard to achieve for some low-frequency systems. The text suggests the approach could make quantum displacement sensing practical where isolating the sensor from heat is impractical, but the stated gains are relative to chosen baselines in a specific setup, so their wider significance is not established from this text alone.",
+    "background": "- Thermal photons: at a given temperature, a microwave mode holds on average a certain number of photons; low-frequency modes hold many even when cold.\n- Bosonic mode: a resonator (here a superconducting microwave cavity) whose excitations are photons.\n- Displacement: a shift of the mode's state in phase space, roughly a small coherent signal added to the mode.\n- Transmon: a superconducting qubit used as the helper (ancilla) that interacts with the cavity and is read out.\n- Homodyne and heterodyne measurements: standard ways of reading out one or both components of a microwave signal; the paper compares against ideal versions of these.\n- Sensing rounds: repeated measurement attempts; \"130 times more rounds\" is an equivalence statement about sensitivity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "At thermal equilibrium, a bosonic mode coupled to a bath is in a mixed thermal state whose average photon number $n_{\\rm th}$ is determined by the bath temperature. Even at cryogenic temperatures, $n_{\\rm th}$ can be large for low-frequency modes, posing a fundamental challenge for many quantum sensing protocols that assume the sensor is initialized in a pure state and is not coupled to a thermal bath during sensing. In this work, we consider a family of quantum sensing protocols that address this challenge by using a single ancilla qubit initialized in its ground state. We report experimental demonstrations of these protocols, in which we sensed coherent displacements of a thermal bosonic mode in a superconducting microwave cavity coupled to a bath, with a transmon serving as the ancilla qubit. Our protocols are robust to the initial thermal state of the bosonic sensing mode and remained effective in experiment for $n_{\\rm th}$ up to approximately $1400$, corresponding to a noise temperature larger than $300$ K, while the bosonic mode was continuously coupled to a bath. We demonstrated three distinct displacement-sensing tasks; for each, our protocol achieves a substantial advantage over a conventional baseline protocol. First, for single-quadrature estimation, we achieved a sensitivity equivalent to that of ideal homodyne measurement that has access to $130$ times more sensing rounds. Second, for intensity estimation, we achieved a sensitivity equivalent to that of ideal heterodyne measurement that has access to $200$ times more sensing rounds. Finally, for single-shot intensity threshold detection, we achieved an accuracy equivalent to that of ideal heterodyne measurement but at a signal strength $5$ times weaker. Our work provides a path for quantum displacement sensing to be performed in settings where isolating the sensor from thermal baths is impractical or even infeasible.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.04505",
+   "title": "Quantum metrology with states adaptively driven out of equilibrium",
+   "url": "https://arxiv.org/abs/2612.04505",
+   "authors": [
+    "Takanao Ishii",
+    "Hari Kumar Yadalam",
+    "Mark T. Mitchison",
+    "Masahito Ueda",
+    "Janet Anders",
+    "Jes\\'us Rubio"
+   ],
+   "label": "arXiv:2612.04505v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper derives the supremum of quantum Fisher information for Hamiltonian parameter estimation with states driven out of equilibrium by optimised unitary control, shows an instantaneous kick followed by a quench to the thermal state is optimal, and proposes an adaptive Bayesian protocol that numerically reaches Heisenberg scaling in total driving time.",
+    "plain": "The paper asks whether a sensor can measure an unknown physical parameter more precisely than it could if it were simply left to settle at a fixed temperature. The authors show that briefly \"kicking\" the system out of equilibrium and then letting it relax back to its starting thermal state can beat that limit, and they describe an adaptive method that updates its guesses as it goes. Their simulations suggest this adaptive method reaches the best scaling with total measurement time, though the text is a theoretical study and does not report experimental tests.",
+    "why": "It challenges the common assumption that thermal equilibrium sets the ultimate precision for quantum sensing, and it offers a simple control recipe that could be easier to implement than complex time-varying control. Its practical impact depends on whether the kick-and-quench scheme can be realised in real devices, which the text does not establish.",
+    "background": "- Quantum metrology: using quantum systems to measure a physical parameter as precisely as possible.\n- Quantum Fisher information: a standard measure of how much information a quantum state carries about a parameter; a higher value allows better precision.\n- Thermal equilibrium: the stable state a system settles into at a given temperature, which is the usual starting point for sensing.\n- Unitary control: reversible manipulation of a quantum system by external fields, with no loss of information.\n- Heisenberg scaling: precision improving in proportion to the total evolution time, faster than the standard limit that scales with the square root of the number of measurements.\n- Bayesian estimation: updating a probability distribution over possible parameter values as measurement data arrive.\n- Quench: a sudden change in the system's Hamiltonian; a \"kick\" is a brief strong pulse.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Thermal equilibrium metrology offers a robust quantum sensing strategy, yet its precision is fundamentally constrained by the equilibrium state at a given temperature. Here, we show that this limit can be substantially surpassed by adaptively driving the system out of equilibrium. While such enhancements have been demonstrated in thermometry and other specific models, we establish a general result for Hamiltonian parameter estimation, namely the supremum of the quantum Fisher information for states driven out of equilibrium by unitary control, optimised over time-dependent control Hamiltonians. The optimal control protocol is an instantaneous kick followed by a quench to the initial thermal equilibrium state, obviating the need for complex time-dependent control. To extend this advantage to broad prior distributions, we further develop an adaptive Bayesian protocol that integrates iterative prior updates with the kick-and-quench scheme. Numerical simulations indicate that this adaptive protocol achieves Heisenberg scaling with respect to the total driving time. These results pave the way for the experimental realisation of out-of-equilibrium quantum sensing with dramatically enhanced precision.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06245",
    "title": "Interpretability in Quantum Machine Learning",
@@ -14,12 +72,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper builds circuits that Fourier-sample approximate quantum classifiers on binary-encoded data, derives how the bias and variance of those sampling probabilities across training runs depend on feature-register dimension and classifier indecisiveness under a gauge-invariance assumption, and applies a numerical consistency test to Red Cedar models on gene expression data with up to 14 qubits.",
-    "plain": "Machine learning models can predict well but are often hard to understand, meaning it is unclear which inputs drive their answers. This paper proposes a way to read out structure from trained quantum classifiers, which are models that run on quantum computers, and tests it on gene expression data. The authors report that the models they tested can be interpreted while still making predictions.",
-    "why": "Interpretability matters if quantum models are to be used for scientific discovery rather than prediction alone. The work is a specific technical proposal, and its value depends on the gauge-invariance assumption and on how far the tests on 14-qubit models generalize; the text does not show that.",
+    "ai": true,
     "background": "- Quantum bits (qubits): the basic units of quantum computers; a register of n qubits has a Hilbert space dimension of 2^n.\n- Quantum classifier: a parameterized quantum circuit (a unitary operation with trainable settings) that outputs a label for an input.\n- Binary strings: data encoded as sequences of 0s and 1s.\n- Fourier sampling: measuring the circuit in a way that reveals how the model's output depends on combinations of input bits, giving an interpretable breakdown.\n- Bias and variance: bias is the systematic offset of an average result; variance is how much results scatter across repeated training runs.\n- Gauge invariance: a symmetry assumption saying that certain equivalent re-parameterizations of the trained unitaries do not change the observable outcome; the paper assumes this for the distribution of trained models.\n- Indecisiveness: how evenly a classifier splits its output between labels (the paper's term, not defined in the excerpt).\n- Red Cedar: a quantum machine learning framework used to train the models.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds circuits that Fourier-sample approximate quantum classifiers on binary-encoded data, derives how the bias and variance of those sampling probabilities across training runs depend on feature-register dimension and classifier indecisiveness under a gauge-invariance assumption, and applies a numerical consistency test to Red Cedar models on gene expression data with up to 14 qubits.",
+    "plain": "Machine learning models can predict well but are often hard to understand, meaning it is unclear which inputs drive their answers. This paper proposes a way to read out structure from trained quantum classifiers, which are models that run on quantum computers, and tests it on gene expression data. The authors report that the models they tested can be interpreted while still making predictions.",
+    "why": "Interpretability matters if quantum models are to be used for scientific discovery rather than prediction alone. The work is a specific technical proposal, and its value depends on the gauge-invariance assumption and on how far the tests on 14-qubit models generalize; the text does not show that."
    },
    "abstract": "Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where both the input and the output are encoded as binary strings. Under a gauge invariance assumption on the distribution of trained unitaries, we show that the bias and variance of Fourier sampling probabilities across independent training runs are governed by the Hilbert space dimension of the feature register and the indecisiveness of the classifier. We then devise and efficient numerical test to check for consistency with the gauge invariance assumption and apply it to several models trained with the Red Cedar quantum machine learning framework on gene expression data using up to 14 qubits. The models satisfy interpretability alongside prediction, thereby expanding the potential uses of quantum computers in data-driven discovery.",
    "source": "arxiv"
@@ -35,12 +93,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "The paper gives a deterministic superadditivity example for classical communication over a quantum channel, built from a quantum error-correcting stabilizer code on 50 qubits, where the minimum output entropy fails to be additive under an inequality linking code rate and error correctability.",
-    "plain": "The paper asks whether sending entangled quantum states can carry more classical information than sending them one at a time, a effect called superadditivity. Earlier deterministic examples needed very large systems, so this work builds a new one using quantum error-correction codes. The authors report a 50-qubit example, which they say is a significant reduction in system size compared with earlier constructions.",
-    "why": "Superadditivity is central to understanding the ultimate limits of communication over quantum channels, so shrinking the system size needed to show it is a useful step. The text does not say how this bears on practical communication or hardware, so its wider impact is uncertain.",
+    "ai": true,
     "background": "- Quantum channel: a noisy physical link that carries quantum states (qubits).\n- Qubit: a quantum bit; a system that can be in superpositions and entangled with others.\n- Entangled input: several qubits whose states are linked so they cannot be described separately.\n- Superadditivity: the total performance of a combined use of a channel exceeds the sum of separate uses.\n- Minimum output entropy: a measure of how much randomness the channel's output must have in the worst case; additivity of it is what would rule out superadditivity.\n- Quantum error-correcting code: a scheme that spreads information over several qubits so errors can be detected and fixed.\n- Stabilizer code: a common family of quantum codes defined by repeated parity checks (here five checks).\n- Quantum Hamming bound: a counting limit on how many errors a code of a given size can correct.\n- Maximally mixed state: a state with no preferred direction, equivalent to pure randomness.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a deterministic superadditivity example for classical communication over a quantum channel, built from a quantum error-correcting stabilizer code on 50 qubits, where the minimum output entropy fails to be additive under an inequality linking code rate and error correctability.",
+    "plain": "The paper asks whether sending entangled quantum states can carry more classical information than sending them one at a time, a effect called superadditivity. Earlier deterministic examples needed very large systems, so this work builds a new one using quantum error-correction codes. The authors report a 50-qubit example, which they say is a significant reduction in system size compared with earlier constructions.",
+    "why": "Superadditivity is central to understanding the ultimate limits of communication over quantum channels, so shrinking the system size needed to show it is a useful step. The text does not say how this bears on practical communication or hardware, so its wider impact is uncertain."
    },
    "abstract": "Entangled inputs can increase the rate of classical communication over a quantum channel, but the deterministic examples known so far require enormous systems. We propose a new construction based on quantum error correction codes. The input is tested via a quantum code, sent through a mixture of unitary errors, and replaced by the maximally mixed state if the test fails. The minimum output entropy of this channel is not additive when the errors are approximately distinguishable on every codeword and the rate of the code is far beyond the quantum Hamming bound, and we express this balance relation by an inequality involving code rate and correctability. As an example, we present a stabilizer code with five checks on 50 qubits and $2^{17}$ deterministic unitary errors that satisfy this inequality, thereby establishing a deterministic construction on a 50-qubit system, significantly improving the previously established system size.",
    "source": "arxiv"

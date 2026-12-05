@@ -1,7 +1,55 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "arxiv:2612.05253",
+   "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+   "url": "https://arxiv.org/abs/2612.05253",
+   "authors": [
+    "Jack Hsieh",
+    "Neil Band",
+    "Tengyu Ma",
+    "Tatsunori Hashimoto"
+   ],
+   "label": "arXiv:2612.05253v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "TRIP proposes alternating reasoning reinforcement learning with continued pretraining, using generated \"thoughts\" to improve how language models compress a fixed corpus of text under data constraints.",
+    "plain": "Language models learn by repeatedly guessing the next word in a text, and the supply of good human-written text is finite. This paper asks how to squeeze more learning out of the same documents. The authors have a model write short reasoning \"thoughts\" before predicting upcoming text, train those thoughts with a reward for predicting well, and then alternate this with ordinary training on the text.",
+    "why": "Running out of new text is a growing concern for scaling AI training, so methods that learn more per document are of interest. The reported gains are on a single corpus of machine learning papers, so how far they generalize is not shown by this text alone.</why>\n<parameter name=\"background\">- Language model pretraining: training a model by predicting the next token (a word or word-piece) in text.\n- Continued pretraining (CPT): further training of a model on a new body of text.\n- Reinforcement learning (RL): training by rewarding good outcomes, here rewarding thoughts that help predict the next token.\n- Chain-of-thought: a model writing out intermediate reasoning steps before its answer.\n- Data-constrained setting: the amount of unique text is the bottleneck, so more compute cannot simply be spent on more data.\n- \"1.94x more tokens\" means the method matched standard training while using about 1.94 times as many training tokens.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing documents through next-token prediction has been highly successful, but makes each prediction with a fixed amount of computation. Prior works have considered applying reasoning reinforcement learning (RL) to pretraining as a data efficiency intervention, optimizing chain-of-thought to unroll challenging next-token predictions and hence learn more from a given document. However, these methods have required complex interventions to combat instability in text prediction rewards and have not outperformed standard continued pretraining (CPT) in compressing text. We introduce TRIP (Thoughtful ReInforcement Pretraining), which first warmstarts a text prediction reward model with CPT, teaching it to robustly condition on thoughts. This enables a simple, stable pretraining algorithm that alternates between reasoning RL and CPT using thoughts. In data-constrained CPT on a corpus of machine learning papers, TRIP matches standard CPT given $1.94\\times$ more tokens. We observe favorable scaling along the axes of unique token count, parameter count, and optimization steps, matching standard CPT given $3\\times$ more unique tokens at 8B parameters. Our results suggest a path to scaling data-constrained pretraining by directly optimizing reasoning for compression.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.05757",
+   "title": "CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative Policy Optimization",
+   "url": "https://arxiv.org/abs/2612.05757",
+   "authors": [
+    "Caleb Nguyen",
+    "Meilin Chen",
+    "Nadia Kowalski",
+    "Arjun Subramanian"
+   ],
+   "label": "arXiv:2612.05757v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "CARAT is a multi-wave rollout allocator for GRPO-style reinforcement learning with verifiable rewards that prices rollouts by generated tokens and scores groups by a continuous gradient-contrast measure, with reported gains over GRPO and two 2026 baselines on math benchmarks.",
+    "plain": "Training AI models to reason with trial-and-error often means generating many answer attempts per question, and much of that effort is wasted on questions where every attempt is right or every attempt is wrong, so they teach the model nothing. This paper proposes a way to decide which questions get more attempts, counting the cost in words generated rather than in number of attempts. The authors report that this improves accuracy on six math benchmarks across four model sizes and reaches the baseline's accuracy with fewer generated tokens.",
+    "why": "Generation cost dominates compute in this style of training, so better allocation could make reasoning-model training cheaper. The text reports results only on math benchmarks with four backbones, and the theoretical claims are stated in the abstract without the full derivations, so the generality of the gains is not yet established.",
+    "background": "- Reinforcement learning with verifiable rewards: a model is scored by checking whether its final answer is correct, not by a learned judge.\n- GRPO (Group Relative Policy Optimization): for each question, the model generates a group of attempts, and each attempt is scored relative to the group average.\n- Zero-gradient group: if all attempts in a group succeed or all fail, the group gives no learning signal.\n- Rollout: one complete generated attempt at answering a question.\n- Token: a small unit of text; the cost of generation is roughly proportional to tokens produced.\n- Beta-Binomial model: a standard probability model for counts of successes when the success rate varies across questions.\n- Water-filling: a resource-allocation method that repeatedly gives the next unit of budget to whichever option currently offers the most benefit.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Group Relative Policy Optimization (GRPO) drives modern reinforcement learning with verifiable rewards (RLVR), yet rollout generation dominates training compute while spending a large share of tokens on zero-gradient groups. Recent prompt selectors and adaptive rollout allocators reduce this waste by targeting non-degenerate prompts, but retain two structural mismatches: they price cost in rollouts rather than generated tokens---ignoring that failing reasoning traces are often $2\\times$--$3\\times$ longer than successful ones---and they treat group informativeness as a binary non-degeneracy event rather than a continuous gradient-contrast quantity. We introduce CARAT (Contrast-Aware Rollout Allocation per Token), a multi-wave rollout allocator built on within-group effective contrast $C(n,k)=k(n{-}k)/n$. We derive an exact closed-form Beta--Binomial decomposition of the expected marginal contrast gain into aleatoric frontier variance and an imbalance-rescue term, couple it with a concave signal-to-noise utility $U(C)=C/(C{+}\\tau)$ and a lightweight dual-head conjugate predictor of outcome probabilities and conditional success/failure lengths, and dispatch variable-size rollout waves by water-filling over marginal utility per expected token. We prove that token-weighted water-filling strictly dominates unit-cost allocators by an exact factor $1+CV_w^2(\\sqrt{\\ell})$, and introduce a wave-causal baseline that eliminates optional-stopping gradient bias. Across four backbones (1.5B--7B) and six math benchmarks, CARAT surpasses GRPO by $+5.0$ to $+6.1$ average points and outperforms the strongest 2026 baselines (VIGOR, DUET) by $+1.6$ to $+2.1$ points at matched compute while reaching GRPO's accuracy $2.4\\times$--$3.0\\times$ faster.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04716",
    "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
@@ -15,12 +63,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "AEGIS is an offline safe reinforcement learning framework that uses an epigraph-based feasibility critic, trained with worst-case backups and implicit Q-learning, to steer a diffusion policy toward actions that satisfy almost-sure safety constraints across a range of budgets.",
-    "plain": "This paper is about teaching a robot or software agent to make good decisions from a fixed log of past experience while never (or almost never) breaking a safety limit, and to do so for many different safety limits at once. The authors build a learned \"feasibility\" score that tells the agent which starting situations and safety budgets can be handled safely, and use it to nudge a generative action model toward high-reward, safe choices. The text reports that this approach achieves high feasibility with competitive returns on a standard benchmark (DSRL) and on humanoid locomotion tasks.",
-    "why": "Offline learning from logged data is common where live trial and error is risky, so a single policy that respects a range of safety limits without retuning could be useful. The text gives benchmark results but does not say how it compares with other safe offline methods in detail, so its practical significance is still open.",
+    "ai": true,
     "background": "- Reinforcement learning: an agent learns by choosing actions to maximize accumulated reward.\n- Offline RL: learning only from a fixed dataset of past interactions, with no new exploration.\n- Safety constraint and budget: a cap on how much unsafe cost is allowed; the \"budget\" is that cap's threshold.\n- \"Almost surely\" safe: the constraint must hold with probability one, not just on average.\n- Epigraph: the set of pairs (state, budget) where a problem is feasible, described by a value function's level set.\n- Implicit Q-learning (IQL): a method for learning value estimates from offline data without querying actions outside the dataset.\n- Diffusion policy: a generative model that produces actions by iteratively denoising random noise, here guided by critic scores.\n- DSRL: a benchmark suite for safe offline RL.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "AEGIS is an offline safe reinforcement learning framework that uses an epigraph-based feasibility critic, trained with worst-case backups and implicit Q-learning, to steer a diffusion policy toward actions that satisfy almost-sure safety constraints across a range of budgets.",
+    "plain": "This paper is about teaching a robot or software agent to make good decisions from a fixed log of past experience while never (or almost never) breaking a safety limit, and to do so for many different safety limits at once. The authors build a learned \"feasibility\" score that tells the agent which starting situations and safety budgets can be handled safely, and use it to nudge a generative action model toward high-reward, safe choices. The text reports that this approach achieves high feasibility with competitive returns on a standard benchmark (DSRL) and on humanoid locomotion tasks.",
+    "why": "Offline learning from logged data is common where live trial and error is risky, so a single policy that respects a range of safety limits without retuning could be useful. The text gives benchmark results but does not say how it compares with other safe offline methods in detail, so its practical significance is still open."
    },
    "abstract": "Ensuring safety guarantees in offline reinforcement learning remains challenging, especially when safety constraints must hold almost surely. Moreover, as pre-specifying a single safety budget (constraint threshold) is often challenging, it is desirable to learn a foundation policy that can be deployed across a broad range of budgets. We introduce AEGIS (Almost-sure Epigraph-Guided Implicit Safety), a safe offline RL framework that can guide diffusion policy training via critics that account for almost-sure constraints across various feasible budgets. AEGIS characterizes the feasible set of initial state-budget pairs as the epigraph of a feasibility critic updated via the worst-case backup. Building on the proposed characterization, we extend implicit Q-learning (IQL) to train both feasibility and reward critics. We use these critics to bias a diffusion policy toward high-value feasible actions. Consequently, AEGIS turns diffusion from a generative prior into a safety-aware controller, enabling a single general policy to respect various budgets without further tuning. Empirical results on the DSRL benchmark and humanoid locomotion tasks show that AEGIS achieves high feasibility with competitive returns, generalizing across feasible constraint thresholds.",
    "source": "arxiv"
@@ -40,12 +88,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "LOCAL is a policy-optimization method for softmax policies that analytically removes a redundant state-dependent offset from the target logits and regresses only the relative logit changes, aiming to preserve local Fisher curvature under function approximation.",
-    "plain": "The paper looks at how reinforcement learning agents should update their action preferences when a neural network represents the policy. It points out that a common shift applied to all of an agent's action scores changes nothing about its behavior, yet that shift matters once a neural network is fitting the updates. The authors propose a method, LOCAL, that mathematically drops this redundant freedom and fits only the meaningful differences between action scores.",
-    "why": "Policy optimization is central to training agents and fine-tuning large language models, so a cleaner update rule could matter if the claims hold. The text reports results on Atari and Procgen games and comparisons with PPO and GRPO in LLM post-training, but I have only the abstract, so the strength of those results cannot be judged here.",
+    "ai": true,
     "background": "- Policy: the rule an agent uses to pick actions, here a softmax distribution over actions.\n- Logits: raw action scores before normalization into probabilities; adding the same constant to all of them leaves probabilities unchanged.\n- Natural policy gradient (NPG) and policy mirror descent (PMD): update methods that account for how a policy's probabilities change, not just how parameters change.\n- Fisher curvature: a measure of how sensitive the policy distribution is to small parameter changes.\n- Function approximation: representing the policy with a neural network instead of a lookup table.\n- PPO, GRPO, RLHF, RLVR: standard policy-gradient and fine-tuning methods used in games and language-model training.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "LOCAL is a policy-optimization method for softmax policies that analytically removes a redundant state-dependent offset from the target logits and regresses only the relative logit changes, aiming to preserve local Fisher curvature under function approximation.",
+    "plain": "The paper looks at how reinforcement learning agents should update their action preferences when a neural network represents the policy. It points out that a common shift applied to all of an agent's action scores changes nothing about its behavior, yet that shift matters once a neural network is fitting the updates. The authors propose a method, LOCAL, that mathematically drops this redundant freedom and fits only the meaningful differences between action scores.",
+    "why": "Policy optimization is central to training agents and fine-tuning large language models, so a cleaner update rule could matter if the claims hold. The text reports results on Atari and Procgen games and comparisons with PPO and GRPO in LLM post-training, but I have only the abstract, so the strength of those results cannot be judged here."
    },
    "abstract": "Policy optimization should account for how parameter updates change the policy distribution rather than their magnitude in parameter space. Natural policy gradient (NPG) and policy mirror descent (PMD) achieve this through parameter-space and state-wise curvature, respectively, and yield the same Boltzmann policy update for tabular softmax policies. This update determines the target logits only up to a state-dependent offset (SDO), since adding a common constant to all logits leaves the policy unchanged. While therefore negligible in the tabular setting, we show that the SDO becomes consequential under function approximation: fixing it during target fitting alters the curvature beyond the local Fisher geometry. We introduce LOCAL (Local-Curvature Advantage Logit Regression), which analytically profiles out the SDO and regresses only the policy-relevant relative logit changes. We show that the resulting objective preserves the local Fisher curvature in logit space and that its local linearization recovers NPG. We further derive a first-order implementation and a Top-$K$ approximation that makes the method practical for very large action spaces. LOCAL outperforms strong baselines on Atari and Procgen and performs comparably to PPO and GRPO in LLM post-training with RLHF and RLVR, showing that properly handling this seemingly redundant degree of freedom is important for policy learning with function approximation.",
    "source": "arxiv"

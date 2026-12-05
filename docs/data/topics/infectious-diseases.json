@@ -1,7 +1,94 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.11.30.26369299",
+   "title": "Anti-rotavirus antibody before and after ROTARIX associated with risk of severe rotavirus gastroenteritis in infants",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369299v1",
+   "authors": [
+    "Lemire, G.",
+    "Brackett, C.",
+    "Woodyear, S.",
+    "Seaton, K. E.",
+    "Sawant, S.",
+    "Wilson, E.",
+    "Pablo, J. V.",
+    "Robles, J. M.",
+    "Teng, A. A.",
+    "Shandling, A. D.",
+    "Edgar, J. M.",
+    "Hu, K.",
+    "Oberai, A.",
+    "Yee, A.",
+    "Liang, X.",
+    "Huffer, B.",
+    "Quigley, C.",
+    "Carnacchi, A.",
+    "Do, B.",
+    "Goodman, D.",
+    "Qureshi, M. U.",
+    "Slager, D. L.",
+    "Beatman, E.",
+    "Hyrien, O.",
+    "Cryz, S.",
+    "Gast, C.",
+    "Campo, J. J.",
+    "Kwatra, G.",
+    "Caddy, S. L.",
+    "Tomaras, G.",
+    "Fiore-Gartland, A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.30.26369299 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "In serum from infants in a Phase 3 trial, this study links post-vaccination anti-rotavirus IgA and other antibody features after oral ROTARIX (or an injectable P2-VP8 candidate) to the later risk of severe rotavirus gastroenteritis, and proposes maternal antibody interference as one explanation.",
+    "plain": "Rotavirus is a common virus that causes severe diarrhea in babies, and ROTARIX is an oral vaccine given against it. Researchers measured different kinds of antibodies in blood samples from infants before and after vaccination, then checked which features went along with a lower or higher chance of severe illness later. In the ROTARIX group, higher IgA after vaccination was tied to fewer severe cases, while higher neutralizing activity before vaccination was tied to more severe cases.",
+    "why": "Knowing which immune measurements predict protection could help judge future rotavirus vaccines and why some infants respond less well. The authors say the baseline findings fit the idea that antibodies passed from mother to infant may blunt the vaccine's effect, but this is a hypothesis the summary presents as consistent with the data, not proven.",
+    "background": "- Rotavirus: a virus that is a leading cause of severe diarrhea and dehydration in young children.\n- ROTARIX: an oral live rotavirus vaccine already in use.\n- P2-VP8: an injectable experimental rotavirus vaccine candidate, tested here in a trivalent form (TV P2-VP8).\n- Phase 3 trial: a large late-stage trial measuring whether a vaccine works in people.\n- Antibodies: immune proteins; IgA and IgG are classes (IgG has subclasses such as IgG3).\n- Neutralization: an antibody test of whether antibodies block the virus from infecting cells.\n- ADCP (antibody-dependent cellular phagocytosis): immune cells engulfing virus-coated targets, helped by antibodies.\n- Biomarker/correlate: a measurable sign associated with protection; association does not prove cause.\n- Maternally derived antibody: antibody passed from mother to infant, which may affect how the infant responds to vaccines.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Serum samples obtained from infants pre-and post-immunization with either oral ROTARIX or an experimental, injectable trivalent P2-VP8 vaccine candidate (TV P2-VP8) in a Phase 3 efficacy trial were evaluated for anti-rotavirus antibody to identify prospective biomarkers associated with risk of severe rotavirus gastroenteritis (SRVGE). Assays assessed binding antibodies, intracellular and extracellular neutralization of rotavirus, antibody-dependent cellular phagocytosis (ADCP), and full proteome antibody specificities. Among ROTARIX recipients, higher post-vaccination anti-rotavirus IgA was associated with reduced risk of SRVGE, while no such association was observed for the TV P2-VP8 group. Additional post-ROTARIX correlates of reduced risk included FcR engagement and anti-VP6 and anti-VP8 IgG3. At baseline, elevated extracellular neutralization was associated with increased risk of SRVGE in the ROTARIX group. Intracellular neutralization was also associated with increased risk, with infants in the highest tertile having a significantly higher risk of SRVGE than infants in the lowest tertile. These results are consistent with published hypotheses that maternally derived antibody interferes with the ability of ROTARIX to engender a protective immune response. Taken together, this study expands our understanding of anti-rotavirus immunity and helps to inform improvement of rotavirus vaccination strategies.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.11.30.26369320",
+   "title": "Co-occurrence of COVID-19, influenza, and respiratory syncytial virus in the United States, 2022-2026",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369320v1",
+   "authors": [
+    "Chan, L. Y. H.",
+    "Morris, S. E.",
+    "Couture, A.",
+    "Zhao, X.",
+    "Derado, G.",
+    "Khan, D.",
+    "Salvatore, P. P.",
+    "Silk, B. J.",
+    "Sheppard, M.",
+    "Grohskopf, L. A.",
+    "Reed, C.",
+    "Budd, A.",
+    "Reinhart, K.",
+    "Hawkins, D.",
+    "Biggerstaff, M.",
+    "Borchering, R. K."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.30.26369320 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Analysis of 2022-2026 US emergency department visits for COVID-19, influenza, and RSV, using lagged cross-correlations and Bayesian hierarchical models with Shapley-based decomposition of WAIC to apportion how much each factor explains weekly patterns.",
+    "plain": "Several respiratory viruses often circulate at the same time in the United States, and it is unclear how closely their rises and falls are linked. This study looked at weekly emergency room visits for COVID-19, flu, and RSV over winter seasons from 2022 to 2026, both nationally and state by state. The authors found that RSV usually rose first, but the order changed in the 2025-2026 season, and that each virus's own recent trend explained most of the weekly pattern.",
+    "why": "Knowing whether viruses directly influence one another, or simply share seasonal timing, matters for forecasting and for planning hospital capacity. The paper's modeling suggests that interactions between viruses contribute little, but this is a statistical attribution from surveillance data, not a direct test of biological interaction.",
+    "background": "- Emergency department (ED) visit data: counts of visits where a diagnosis was recorded, drawn from the National Syndromic Surveillance Program (NSSP).\n- Winter respiratory season: the October to May period analyzed here.\n- Lagged cross-correlation: a measure of how well one time series matches another shifted by some number of weeks; a \"lag\" shows which virus tends to peak first.\n- Bayesian hierarchical model (GLMM): a statistical model that estimates effects while allowing variation across states and time, with random effects for grouping.\n- WAIC (widely applicable information criterion): a score for comparing models' predictive fit; higher improvement means better fit.\n- Shapley decomposition: a way of splitting the total improvement in fit among candidate explanatory factors fairly.\n- Persistence: the tendency of a value to stay similar from one week to the next.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background Respiratory virus activity in the United States commonly overlaps, and the statistical associations among these surveillance trends remain unclear. We characterized the co-occurrence of COVID-19, influenza, and respiratory syncytial virus (RSV) in the United States. Methods We analyzed weekly emergency department (ED) visit data with a discharge diagnosis of COVID-19, influenza, or RSV from the National Syndromic Surveillance Program (NSSP) from 2022 to 2026. Primary analyses focused on winter respiratory seasons (October-May). We used national and state-level lagged cross-correlations between disease-associated ED visits to characterize temporal and geographic variation. We then fitted Bayesian hierarchical generalized linear mixed models (GLMMs) and used Shapley-based decomposition of widely applicable information criterion (WAIC) improvement to quantify the relative contributions of week-to-week persistence of the same disease, persistence of geographic differences, shared seasonality and dependence on other diseases (as a metric for incremental predictive association across virus activities) in the best-fitting models. Results During the 2022-2023, 2023-2024, and 2024-2025 seasons, ED visits associated with RSV generally occurred earlier than ED visits associated with influenza and COVID-19 at the national level. Specifically, influenza lagged RSV by 3-5 weeks and COVID-19 lagged RSV by 1-7 weeks. COVID-19 timing relative to influenza varied. In the 2025-2026 season, this pattern changed, with RSV lagging influenza by 1 week and COVID-19 by 3 weeks, while influenza and COVID-19 were closely synchronized. State-level analyses revealed substantial temporal and spatial heterogeneity, including regional clustering with opposing relative timing patterns (e.g., whether COVID-19 tended to precede influenza or vice-versa). Model decomposition suggested that weekly ED visit patterns for each disease were mainly explained by recent ED visits associated with the same disease (53.5%-77.2% of WAIC improvement), with additional influence from seasonal trends shared across states (19.0%-35.6% of WAIC improvement). In general, direct dependence across different diseases and persistent geographic differences across states contributed comparatively little, typically less than 10% of WAIC improvement. Conclusions Co-occurrence of COVID-19, influenza, and RSV showed substantial temporal and spatial heterogeneity. Model-based decomposition indicated that interactions among viruses contributed little to the observed surveillance trends.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.01.26369399",
    "title": "Determining the antiviral effect of combination therapy for chronic hepatitis B virus infection from clinical data",
@@ -17,12 +104,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "A multiscale viral dynamics model shows how circulating HBV RNA and DNA declines during combination therapy (a nucleos(t)ide analogue plus a pgRNA-targeting drug) reflect each drug's antiviral effect, including under drug-drug interactions, and how a simple phenomenological model can estimate effectiveness.",
-    "plain": "Chronic hepatitis B is a long-term liver infection that current drugs keep under control but rarely cure, so patients usually take treatment for life. This paper uses a mathematical model of how the virus multiplies inside liver cells to ask what blood measurements can reveal about how well a combination of drugs is working. The authors report that the early drop in viral RNA mainly reflects the newer drug type's effect, while the drop in viral DNA reflects the combined effect of both drugs.",
-    "why": "Knowing which blood markers track which drug's effect could help judge new combination treatments faster and more cheaply in trials, which matters given the need for options beyond lifelong therapy. The text only describes modelling and simulated trials, so its value for real patients depends on validation not described here.",
+    "ai": true,
     "background": "- Chronic hepatitis B (HBV): a long-lasting viral liver infection that can lead to cirrhosis and liver cancer.\n- Nucleos(t)ide analogues (NAs): current standard antiviral drugs that block viral DNA production but usually do not clear virus from infected cells.\n- pgRNA (pregenomic RNA): an intermediate viral RNA molecule used as the template to make new viral DNA; drugs targeting it are candidate combination partners.\n- Viral RNA vs. DNA in blood: circulating levels of these two forms are biomarkers that drop during treatment and can be measured over time.\n- Viral dynamics model: a set of equations describing how virus is produced, infects cells and is cleared, used to interpret how biomarkers change.\n- Drug-drug interaction: when two drugs together act more or less strongly than the sum of their separate effects.\n- Clinical trial simulation: computer runs of virtual patients used to test whether model conclusions hold.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A multiscale viral dynamics model shows how circulating HBV RNA and DNA declines during combination therapy (a nucleos(t)ide analogue plus a pgRNA-targeting drug) reflect each drug's antiviral effect, including under drug-drug interactions, and how a simple phenomenological model can estimate effectiveness.",
+    "plain": "Chronic hepatitis B is a long-term liver infection that current drugs keep under control but rarely cure, so patients usually take treatment for life. This paper uses a mathematical model of how the virus multiplies inside liver cells to ask what blood measurements can reveal about how well a combination of drugs is working. The authors report that the early drop in viral RNA mainly reflects the newer drug type's effect, while the drop in viral DNA reflects the combined effect of both drugs.",
+    "why": "Knowing which blood markers track which drug's effect could help judge new combination treatments faster and more cheaply in trials, which matters given the need for options beyond lifelong therapy. The text only describes modelling and simulated trials, so its value for real patients depends on validation not described here."
    },
    "abstract": "Chronic hepatitis B virus (HBV) infection is a leading cause of liver cirrhosis and hepatocellular carcinoma. While existing treatments inhibit virus production and drive viral decline, usually they do not clear the viral genomic template from infected cells and viral rebound typically occurs following treatment interruption. As a result, treatment for chronic HBV is currently lifelong and there is a need for new treatment options. Many of these treatment modalities disrupt the production of encapsidated pregenomic RNA (pgRNA) and are natural combination partners for clinically approved nucleos(t)ide analogues (NAs). Here, we use a multiscale viral dynamics model to determine how circulating HBV RNA and HBV DNA dynamics reflect the antiviral effects of combination treatment with an NA and a pgRNA-targeting treatment. We show with analytical approximations that the decline in HBV RNA before the final phase of decay reflects the pgRNA-targeting effectiveness while the corresponding decline in HBV DNA reflects the combined antiviral effects. We next obtain equivalent results for combination therapies that exhibit drug-drug interactions. We verify these results with extensive clinical trial simulations and leverage this mechanistic understanding using a simple phenomenological model to efficiently estimate the effectiveness of both treatment modalities. These results illustrate how different circulating biomarkers can give complementary insight into combination antiviral therapy.",
    "source": "medrxiv"
@@ -40,12 +127,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-04",
    "summary": {
-    "one_liner": "In two full-scale anaerobic digesters treating hospital-influenced sewage sludge, a shift from oxygen-using to methane-producing conditions removed antibiotic resistance genes mainly through replacement of host bacterial lineages, not through mobile genetic element association, and the surviving van-cluster residue is largely non-functional for glycopeptide resistance.</one_liner>\n<parameter name=\"plain\">Sewage sludge is treated in large tanks without oxygen before it is spread on farmland, and this step is meant to reduce the antibiotic resistance genes it carries. The authors asked why these genes fall: whether it is because the bacteria carrying them are replaced, or because the genes travel on mobile DNA that is itself removed. They sampled four stages in two full-scale plants and found that most of the loss came from the bacterial groups carrying the genes being washed out and replaced, while the mobile-DNA link did not predict removal.",
-    "plain": "",
-    "why": "It bears on whether treated sludge is safe to spread on land and on how antibiotic resistance is monitored, since the authors argue that some surviving genes are non-functional and would be miscounted as retained resistance. The text is limited to two plants and a single set of measurements, so how far these findings generalise is not established from the text alone.",
+    "ai": true,
     "background": "- Antibiotic resistance genes (ARGs): DNA sequences that let bacteria resist drugs; CARD is a curated reference database of them.\n- Anaerobic digestion: treating sludge in sealed tanks without oxygen, using microbes that produce methane and carbon dioxide.\n- Terminal electron acceptor: the molecule microbes use to release energy when breathing; oxygen is the most energy-yielding, and methanogenesis is the low-energy route used when oxygen and other options are gone.\n- Shotgun metagenomics: sequencing all DNA in a sample to identify which organisms and genes are present.\n- Lineage replacement / host turnover: one group of bacterial genera being replaced by another.\n- Mobile genetic elements: pieces of DNA such as plasmids that can move genes between bacteria.\n- Van gene cluster: genes that confer vancomycin-type (glycopeptide) resistance only when a complete multi-gene operon is present.\n- 16S rRNA gene copies: a standard marker used to normalise gene counts to the number of bacterial cells.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In two full-scale anaerobic digesters treating hospital-influenced sewage sludge, a shift from oxygen-using to methane-producing conditions removed antibiotic resistance genes mainly through replacement of host bacterial lineages, not through mobile genetic element association, and the surviving van-cluster residue is largely non-functional for glycopeptide resistance.</one_liner>\n<parameter name=\"plain\">Sewage sludge is treated in large tanks without oxygen before it is spread on farmland, and this step is meant to reduce the antibiotic resistance genes it carries. The authors asked why these genes fall: whether it is because the bacteria carrying them are replaced, or because the genes travel on mobile DNA that is itself removed. They sampled four stages in two full-scale plants and found that most of the loss came from the bacterial groups carrying the genes being washed out and replaced, while the mobile-DNA link did not predict removal.",
+    "plain": "",
+    "why": "It bears on whether treated sludge is safe to spread on land and on how antibiotic resistance is monitored, since the authors argue that some surviving genes are non-functional and would be miscounted as retained resistance. The text is limited to two plants and a single set of measurements, so how far these findings generalise is not established from the text alone."
    },
    "abstract": "Anaerobic digestion is the last biological barrier before sewage sludge reaches farmland, so how completely it removes antibiotic resistance genes (ARGs) determines what that land receives. Digestion lowers ARG abundance, but earlier work linked community change to resistome loss by correlation, so host-community turnover and mobile genetic element association have never been separated. Because the available terminal electron acceptor decides which organisms can conserve energy, we treated the oxic-to-methanogenic transition as a filter on host physiology, predicting that resistance genes leave as passengers on the organisms it excludes. Across four stages in two full-scale plants receiving hospital effluent, we tracked electron acceptors, community composition, ARGs against CARD and mobile context in shotgun metagenomes. Redox fell as a step change in both plants, oxygen respiration dropping from about one third upstream to 12.6 and 14.4% as the methanogenic tier rose above 70%. Lineage replacement accounted for roughly two thirds of that shift, and 88 to 95% of the host-assignable resistome sat in washed-out genera, led by Acinetobacter, Escherichia, Aeromonas and Pseudomonas. Mobile context predicted removal in neither plant, the association disappearing under abundance matching and changing sign under restriction. ARG abundance fell to under a third of its hospital-effluent value, yet per 16S rRNA gene copy only the non-van resistome declined, because van cluster genes in the surviving anaerobes are three quarters of the residue and confer no glycopeptide resistance without the complete operon. Surveillance that counts them as retained resistance will report persistence in sludge the digester has cleared.",
    "source": "medrxiv"
