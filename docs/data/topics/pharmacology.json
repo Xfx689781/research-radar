@@ -3,6 +3,44 @@
  "updated": "2026-12-05",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.04.771448",
+   "title": "Covalent modification of a conserved cysteine for inhibition of Plasmodium PI4K enhances antimalarial profile",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771448v1",
+   "authors": [
+    "Osei, S. A.",
+    "Frederique, I. T.",
+    "Morato, N. M.",
+    "Feng, Y.",
+    "Pazicky, S.",
+    "Lark, Z. A.",
+    "Beeralingappa, N. C.",
+    "Thirumalaikumar, V. P.",
+    "Yu, Y.",
+    "Poly, I.",
+    "Imhoff, R. D.",
+    "Rosenthal, M. R.",
+    "Mann, A. M.",
+    "Marapaka, A. K.",
+    "Tharra, P. R.",
+    "Bozdech, Z.",
+    "Flaherty, D. P.",
+    "Ng, C. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771448 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "The paper reports that covalent (irreversible) binding to a conserved cysteine near the ATP site of Plasmodium falciparum PI4K inhibits the enzyme and appears to improve resistance and killing-speed profiles over reversible inhibitors.",
+    "plain": "Malaria parasites are becoming harder to treat, and one drug target, an enzyme in the parasite called PI4K, was set aside because existing blockers that stick to it only briefly tended to let resistance develop and kill parasites slowly. This paper describes compounds that instead attach permanently to one specific amino acid (a cysteine) on the enzyme. The authors report that this permanent binding seems to make resistance harder to develop, speeds up parasite killing, and still works against artemisinin-resistant parasites even after the drug is washed away.",
+    "why": "The target had been deprioritized because of two specific weaknesses, so a way around them could matter for antimalarial development. The text is an abstract only, so the strength of the evidence, the compounds' safety, and whether this carries over to patients cannot be judged from it.",
+    "background": "- Malaria is caused by Plasmodium parasites; P. falciparum is the most lethal species.\n- Artemisinin-resistant parasites respond poorly to a leading class of antimalarial drugs, making new mechanisms valuable.\n- PI4K is a lipid-modifying enzyme the parasite needs; it is a drug target that has been validated in clinical studies.\n- Reversible inhibitors bind and release the enzyme; covalent (irreversible) inhibitors form a lasting chemical bond with it.\n- Cysteine is an amino acid whose sulfur-containing side chain can react with certain drug chemistries.\n- ATP-binding site: the pocket where the enzyme normally grips its energy molecule ATP; many kinase drugs target this pocket.\n- Resistance barrier: how many genetic changes a parasite needs to escape a drug.\n- Rate of killing: how quickly a drug clears parasites from the body.\n- Malaria Drug Accelerator: a public-private initiative that prioritizes antimalarial targets.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Plasmodium falciparum lipid kinase phosphatidylinositol-4-OH kinase type III{beta} (PfPI4K) is a clinically validated antimalarial target. Reversible PfPI4K inhibitors show in vivo efficacy but suffer from high risk of resistance and slow rate of killing, two liabilities that led to the target being deprioritized by the Malaria Drug Accelerator. Here, we report a new mechanism of action, with covalent modification of a highly conserved cysteine residue on the outer rim of the ATP-binding site. Data support the hypothesis that an irreversible mechanism of action alters the pharmacological profile of PfPI4K inhibition, yielding a higher barrier to resistance and enhanced rate-of-killing compared to known reversible inhibitors. Importantly, these compounds are effective against artemisinin-resistant parasites and remain effective after washout. These data support a previously unreported mechanism that mitigates both liabilities for reversible inhibitors responsible for the targets deprioritization and provide structural and mechanistic basis for future development of covalent PfPI4K inhibitors.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.02.770863",
    "title": "Human Tissue-Informed Physiologically Based Pharmacokinetic Models of Aztreonam and Avibactam: Development and Evaluation Against Systemic and Tissue Data",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770863v1",

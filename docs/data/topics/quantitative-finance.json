@@ -3,28 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04902",
-   "title": "Optimal Reinsurance Premium Differentiation with Endogenous Classification among Competing Insurers",
-   "url": "https://arxiv.org/abs/2612.04902",
-   "authors": [
-    "Ruimeng Hu",
-    "Byungdoo Kong"
-   ],
-   "label": "arXiv:2612.04902v1",
-   "primary_category": "q-fin.RM",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A Stackelberg reinsurance-investment game with relative performance concerns studies how a reinsurer should set class-specific premium rates, when maintaining extra pricing classes is costly, and proves finite-population-to-mean-field convergence of optimal pricing policies.",
-    "plain": "This paper looks at how a reinsurer (an insurer of insurance companies) should price its coverage when it can offer only a limited number of price tiers, since each extra tier costs something to run. The reinsurer moves first and the competing insurers respond, with each insurer caring about how it performs relative to the others. The authors show how to compute the best pricing for a finite group of insurers, and that as the group grows large, the answer approaches a simpler limiting version.",
-    "why": "The text shows a concrete tradeoff: in a six-insurer example, three price classes capture about 91% of the gain from fully individualized rates, and the best groupings are not always nested as the number of classes grows. This is relevant to how insurers and reinsurers design tiered pricing, though the text does not say how well the model matches real markets.",
-    "background": "- Reinsurance: an insurer buying insurance for its own risks from another insurer.\n- Stackelberg game: a leader (here the reinsurer) commits to a strategy, and followers (insurers) best-respond.\n- Relative performance concerns: each insurer's payoff depends on how it compares with peers, not just its absolute result.\n- Mean-field limit: an approximation for very large populations in which each player responds to an average behaviour instead of each individual.\n- Fixed point: a value that a rule maps back to itself; used here to pin down the average exposure.\n- Polyhedral regions and hyperplanes: pieces of the premium space cut out by linear boundaries, over which the objective is a simple quadratic.\n- Nonconcave objective: a function that may have several local peaks, so standard optimization can miss the best point.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study the optimal degree and structure of reinsurance premium differentiation when maintaining additional pricing classes is costly. In finite-player and mean-field Stackelberg reinsurance--investment games, the reinsurer chooses a pricing policy, consisting of a class capacity (the number of available pricing classes), a classification rule, and class-specific premium rates, anticipating insurers' decisions under relative performance concerns and common claim shocks. We establish constant Stackelberg equilibrium existence under suitable assumptions. For each pricing policy, the follower equilibrium is unique and determined by a scalar fixed point for the average common-insurance exposure, but a change in one class's rate can shift other classes' retentions, so the reinsurer's premium problem is multidimensional, implicitly defined, and potentially nonconcave. For fixed class capacity and classification rule, treating this exposure as an independent coordinate yields a switching-hyperplane arrangement and a covering of a compact premium domain by polyhedral regions with at most quadratic objectives. Recursive facewise optimization computes all maximizing premium-rate vectors on this domain, with arithmetic complexity polynomial in the number of insurers. Under compactness and uniformity conditions, we prove convergence of optimal values and subsequential convergence of optimal pricing policies and associated equilibrium distributions to their mean-field counterparts. This approximation remains valid when class capacity, classification, and premium rates are reoptimized as the population grows, without requiring uniqueness of the mean-field optimizer. In a six-insurer example, three classes capture about 91% of the gain from moving from a common rate to insurer-specific rates, and optimal classifications need not be nested as class capacity increases.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05905",
    "title": "On propagation of (strong-)convexity by real martingale diffusions",
    "url": "https://arxiv.org/abs/2612.05905",

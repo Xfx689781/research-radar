@@ -3,65 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04732",
-   "title": "The distribution of mass-density-gradients in compressible magnetohydrodynamic turbulence: implications for refraction in laboratory and astrophysical plasmas",
-   "url": "https://arxiv.org/abs/2612.04732",
-   "authors": [
-    "Daniel Hagyard",
-    "James R. Beattie",
-    "Stefano Merlini",
-    "Vicente Valenzuela-Villaseca",
-    "Bart Ripperda"
-   ],
-   "label": "arXiv:2612.04732v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A three-parameter Fokker–Planck model for the one-point PDFs of mass-density gradients in isothermal compressible MHD turbulence, calibrated against 32 driven simulations and applied to refraction and extreme scattering events in plasmas.",
-    "plain": "Gas and plasma in space, such as the interstellar medium, is turbulent, and sharp changes in its density can bend radio waves passing through it. This paper builds a statistical model for how often such steep density changes occur, and checks it against 32 computer simulations of turbulent magnetized gas. The model matches the simulated gradient distributions well, but overestimates the largest gradients in very fast (strongly supersonic) turbulence by a factor of a few.",
-    "why": "Extreme scattering events, where a radio source briefly brightens or dims, are thought to need unusually steep electron-density gradients, so estimating how likely those gradients are helps test that explanation. The text does not establish whether the modelled probabilities actually account for observed events, and the exceedance estimates rest on simplifying assumptions.",
-    "background": "- Density gradient: how quickly density changes with distance; steep gradients bend light more.\n- Probability density function (PDF): a curve giving how likely each value of a quantity is.\n- Magnetohydrodynamics (MHD): the physics of electrically conducting fluids interacting with magnetic fields.\n- Isothermal: the gas is assumed to keep a uniform temperature.\n- Mach number: ratio of flow speed to sound speed; supersonic means faster than sound. Alfvénic Mach number compares flow speed to magnetic wave speed.\n- Fokker–Planck model: a standard way to describe how a random quantity drifts and spreads over time.\n- Extreme scattering event (ESE): a sudden, temporary brightening or dimming of a distant radio source, likely caused by plasma structures in the interstellar medium.\n- Interstellar medium: the thin gas and dust between stars.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Electron-density gradients produce refractive-index gradients in laboratory and astrophysical plasmas, influencing light propagation and potentially producing extreme scattering events (ESEs). We derive a three-parameter analytical model for the one-point probability density functions (PDFs) of mass-density gradients in isothermal magnetohydrodynamic turbulence. Spatially varying compression and stretching in the exact evolution equation for $\\nabla\\log\\rho$ motivate a Fokker--Planck model with linear drift and quadratic diffusion. We transform its stationary conditional PDF and integrate over a Gaussian log-density distribution to obtain PDFs and moments of $\\nabla\\rho$. We calibrate the model using 32 driven, statistically stationary turbulence simulations spanning sonic Mach numbers $0.5\\leq\\mathcal{M}\\leq10$ and mean-field Alfv\\'enic Mach numbers $0.1\\leq\\mathcal{M}_{A0}\\leq10$, covering regimes relevant to the warm ionized and cold molecular interstellar medium. Our fits reproduce the gradient-component PDFs, and an isotropic joint model predicts the gradient-magnitude PDFs without independent fitting. The measured gradient-magnitude variance increases by approximately four orders of magnitude between $\\mathcal{M}=0.5$ and $10$. The model follows this trend but overestimates strongly supersonic values by a factor of a few. Magnetic fields and currents preferentially lie tangent to density isosurfaces, consistent with force-balance geometry and supporting the connection between current sheets and $\\nabla\\rho$ structures. Under simplifying assumptions, we estimate exceedance probabilities for transverse electron-column gradients of $10^1$--$10^5\\,\\mathrm{cm}^{-3}$, quantifying the likelihood of the large $\\nabla\\rho$ required for ESEs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04673",
-   "title": "Numerical benchmarking of the sloshing regimes found in a horizontal cylindrical tank under lateral excitation",
-   "url": "https://arxiv.org/abs/2612.04673",
-   "authors": [
-    "Pavan Kumar Kirar",
-    "Gioele Ruffini",
-    "Ignacio S\\'anchez-Ojeda",
-    "Maxwell Bischof",
-    "Mohamad Amin Ghazi",
-    "Leo Gonzalez",
-    "Cristian Flores",
-    "Adrian Krieger",
-    "Omar Ahmed Mahfoze",
-    "Wendi Liu",
-    "Arnaud G. Malan",
-    "Jacob Maarek",
-    "Edoardo Cipriano",
-    "St\\'ephane Zaleski"
-   ],
-   "label": "arXiv:2612.04673v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A benchmark comparing four finite-volume Volume-of-Fluid and two Smoothed Particle Hydrodynamics numerical codes against experiments on lateral sloshing in a partially filled horizontal cylindrical tank, focusing on the first two natural slosh modes.",
-    "plain": "When a partly full tank is shaken sideways, the liquid sloshes back and forth and pushes on the walls. This study checks whether several computer simulation methods can reproduce a set of lab measurements of that sloshing in a horizontal cylinder. The simulations matched the measured side force well when the shaking frequency was away from the liquid's natural rocking frequencies. Near those natural frequencies the results were harder to predict and varied more between methods.",
-    "why": "Interest in moving liquid hydrogen and other clean fuels by tank makes sloshing loads a practical safety and design concern. The paper is useful as a guide to which simulation approaches are trustworthy and where they disagree, though the text does not say how the findings would transfer to other tank designs or fluids.",
-    "background": "- Sloshing: liquid moving inside a container, which can create large forces on the walls.\n- Natural frequency: the rate at which a liquid naturally rocks; shaking near it makes the motion much larger.\n- Slosh modes: the basic shapes of the liquid's back-and-forth motion; the first two are studied here.\n- Volume-of-Fluid (VOF): a simulation method that tracks the boundary between liquid and gas on a grid.\n- Smoothed Particle Hydrodynamics (SPH): a simulation method that represents the liquid as moving particles.\n- Benchmarking: comparing several codes against the same experimental data to measure their accuracy.\n- Numerical dispersion: spread in results caused by the simulation method itself, not by the physics.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The increased interest in the transport of clean fuels, such as liquid hydrogen, is bringing into focus tank storage and slosh in cylindrical tanks. In this article we benchmark the performance of different computational fluid dynamics approaches to model an experimental campaign involving the excitation of a horizontal cylindrical tank. The experiment was previously carried out at the Universidad Polit\\'ecnica de Madrid and involved a tank partially filled with water at different volumetric fill levels and excited at a range of frequencies which included the first two natural slosh modes. We model the resulting slosh using four finite-volume Volume-of-Fluid (VOF) and two Smoothed Particle Hydrodynamics (SPH) formulations as provided by the participating institutions. Benchmarking involved comparing predicted and measured lateral force and its frequency spectrum, the maximum free-surface elevation, the horizontal displacement of the liquid centre of mass, and selected free-surface snapshots. The results show that the lateral force is reproduced with good agreement for frequencies away from the natural frequencies. Cases close to the first and second natural frequencies are more demanding: the force signals exhibit violent sloshing features and larger numerical dispersion. The free-surface elevation, being a more sensitive local quantity than the integral force, presents larger dispersion of results, while the centre-of-mass displacement shows closer agreement among the numerical predictions. Snapshot comparisons confirm good agreement for compact free surfaces and reveal that, during impact and splashing events, the numerical interfaces tend to remain more intact than in the experiments.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05258",
    "title": "Closures for drag, lift, and torque for dynamic arrays of spherocylinders using an Immersed Boundary Method",
    "url": "https://arxiv.org/abs/2612.05258",

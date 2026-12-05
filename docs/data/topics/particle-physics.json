@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05035",
-   "title": "Slow modulation of pulsar timing signals from interacting ultralight dark matter fields",
-   "url": "https://arxiv.org/abs/2612.05035",
-   "authors": [
-    "Doyoung Kim",
-    "Yechan Kim",
-    "Hye-Sung Lee"
-   ],
-   "label": "arXiv:2612.05035v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A theoretical study of two ultralight scalar dark matter fields coupled by a quartic mixing interaction, showing that the exchange of amplitude between them produces a slow envelope that could imprint itself on pulsar timing residuals.",
-    "plain": "The paper asks whether dark matter made of extremely light wave-like fields could leave a visible signature in the timing of pulsars, which are rapidly spinning dead stars that tick very regularly. The authors model two such fields that interact with each other, so energy slowly passes back and forth between them. They find this produces a slow rise and fall in the signal that is not just a simple beat between two independent waves, and that it could show up over years to decades, comparable to how long pulsar timing data have been collected.",
-    "why": "If real, a slow, interaction-driven modulation in pulsar timing would be a way to test the internal structure of ultralight dark matter rather than only its existence. The text is limited to the theoretical model and its implications; it does not show an observed signal, so the practical detectability is unsettled.",
-    "background": "- Dark matter: unseen matter that makes up most of the matter in the universe, inferred from gravity.\n- Ultralight scalar field: a hypothetical very light particle-like field that behaves as a wave, oscillating over time, rather than as hard particles.\n- Mixing interaction: a coupling that lets two fields exchange energy or amplitude, so each one's strength rises and falls over time.\n- Envelope and beating: a slow overall rise and fall riding on a fast oscillation, like the wobble heard when two close musical notes are played together.\n- Pulsar timing: measuring the arrival times of radio pulses from spinning neutron stars; tiny deviations (timing residuals) can reveal gravitational effects, including from dark matter.\n- Degenerate masses: the two fields have the same mass, a case where simple beating would normally vanish.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Interactions among multiple ultralight wave dark matter fields can leave distinctive imprints on their gravitational signals. We investigate a system of two ultralight scalar fields coupled through a quartic mixing interaction and its implications for pulsar timing signals, based on their local dynamics at the present epoch. The mixing induces a slow exchange of amplitudes between the fields, generating a wave envelope with a slow timescale well separated from the field oscillation period. Unlike beating between independent oscillations, this envelope arises from the interaction itself and persists even for degenerate masses when the initial amplitudes differ, with a period set by the mixing strength. The resulting oscillating gravitational potential imprints the envelope on pulsar timing residuals, together with a slowly varying center of the oscillations that is enhanced as the timing residual accumulates the frequency shift. This slow modulation can lie on year-to-decade timescales comparable to pulsar timing observation spans.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04501",
-   "title": "Generic Constraints on Post-Inflationary Varying-Mass Solutions to Axion Isocurvature",
-   "url": "https://arxiv.org/abs/2612.04501",
-   "authors": [
-    "Junyi Cheng",
-    "Huangyu Xiao"
-   ],
-   "label": "arXiv:2612.04501v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Re-examines whether a mass for the axion that switches on and then off after inflation can suppress isocurvature perturbations in pre-inflationary axion dark matter, finding that residual field velocity limits how much suppression is possible.",
-    "plain": "The paper looks at a hypothetical light particle called the axion, which could make up dark matter. One known difficulty is that if the axion existed during the early rapid expansion of the universe, it would leave uneven patches that current observations appear to rule out. A proposed fix is to give the axion a temporary mass after that expansion, which can reduce these patches. The authors find that the axion keeps moving after the mass disappears, which can shift its value substantially and so limits how much the fix can actually help.",
-    "why": "It tests a specific class of proposed escape routes from a tension between axion dark matter and early-universe observations, and suggests these routes are more tightly constrained than they might appear. The text does not indicate how the conclusions bear on particular experiments or models beyond this framework.",
-    "background": "- Axion: a hypothetical very light particle proposed to solve a problem in particle physics and a candidate for dark matter.\n- Inflation: a brief, extremely rapid expansion of the early universe.\n- Isocurvature: fluctuations in the ratio between particle types (here, axion density) rather than in total density; observations limit their size.\n- Field displacement: how far the axion's value moves from its starting point.\n- Varying mass: the axion's mass changes over time, so the field's potential energy changes shape; the paper considers a mass that appears and then vanishes.\n- Residual velocity: the axion keeps moving after the restoring force is removed, so it can travel further than expected.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Axion dark matter in pre-inflationary scenarios generally suffers from the so-called isocurvature problem: the axion is light during inflation and acquires an uncorrelated, nearly scale-invariant perturbation. Therefore, in the minimal setup, pre-inflationary axion dark matter, high-scale inflation and the observational bound on large-scale isocurvature cannot all hold at once. A varying axion mass generated after inflation can relax isocurvature constraints by damping the axion field displacement. We revisit this generic class of mechanisms by following the axion evolution with the varying potential. We find that the residual axion velocity can produce a substantial field displacement after the potential vanishes. This severely constrains the amount of suppression one can obtain in these models. We discuss the dependence on the mass-removal history and the additional constraints associated with the energy density of the sector generating the temporary potential. These effects can substantially restrict post-inflationary varying mass solutions to axion isocurvature and require a consistent treatment of the axion field, its velocity, and the cosmological background throughout the transition.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05283",
    "title": "Reconstructing the Milky Way's dark matter halo from local dark matter experiments",
    "url": "https://arxiv.org/abs/2612.05283",

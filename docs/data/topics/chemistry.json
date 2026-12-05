@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04798",
-   "title": "The Promise and Challenges of Quantum Computing Potential Energy Surfaces",
-   "url": "https://arxiv.org/abs/2612.04798",
-   "authors": [
-    "Bryan Clark",
-    "Lucas K. Wagner",
-    "Brenda M. Rubenstein"
-   ],
-   "label": "arXiv:2612.04798v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A commentary framing quantum computers as a possible source of more accurate training data for machine-learned interatomic potentials, judged through an error budget that combines basis-set, statistical, and hardware errors against the best affordable classical methods.",
-    "plain": "Computer models that predict how atoms push and pull on each other, called machine-learned potentials, need training data from quantum calculations. This commentary asks whether quantum computers could supply better data for them. The authors conclude that the machine-learning side is ready, but current quantum hardware is not yet competitive, since the test systems so far are ones that ordinary computers already solve almost exactly.",
-    "why": "It gives a clear, measured test for when quantum hardware would actually help chemistry simulations, rather than hyping it. The text does not report new experiments of its own, so its value lies in the framework it proposes.",
-    "background": "- Interatomic potential: a formula that gives the energy of a set of atoms from their positions, used to run molecular simulations quickly.\n- Machine-learned potential (MLIP): such a formula fitted by machine learning to reference calculations.\n- Density functional theory (DFT): a standard, approximate quantum-chemistry method that is the usual source of training data.\n- Basis set: the set of mathematical building blocks used to represent electrons; larger sets are more accurate but costlier.\n- Error budget: adding up all sources of error (method, sampling noise, hardware noise) to see which one dominates.\n- Transfer learning: reusing a model trained on one dataset to improve learning on another.\n- Current quantum hardware is noisy, so results carry hardware errors that must be small enough to beat classical methods.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Machine learned interatomic potentials (MLIPs) are now accurate enough that their errors are often smaller than those of the density functional theory data used to train them. Further progress requires more accurate reference data, and quantum computers have been proposed as a source. We frame this proposal as an error budget: quantum data offer advantage for generating potentials only if their total error, including basis set, statistical, and hardware errors, is smaller than that of the best classical method affordable for the same system, and only if enough data can be produced. We review the main quantum algorithms and recent demonstrations of potentials trained on quantum data in this light. The machine learning side of the workflow is ready: sparse, noisy data combined with transfer learning yield usable potentials. The electronic structure side - quantum data produced by quantum hardware - is not yet competitive, since current hardware demonstrations treat systems that classical methods already solve virtually exactly, in basis sets too small to be useful at this time. Nevertheless, we write this commentary so that researchers can evaluate the use of quantum data for MLIPs as quantum hardware continues to improve, hopefully to the point of advantage.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04618",
-   "title": "Trial by Hund's Rule: Appraisal of the Skala Neural Exchange--Correlation Functional in Inverted Singlet--Triplet Systems",
-   "url": "https://arxiv.org/abs/2612.04618",
-   "authors": [
-    "Atreyee Majumdar",
-    "Raghunathan Ramakrishnan"
-   ],
-   "label": "arXiv:2612.04618v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "This paper tests the machine-learned Skala-1.1 exchange-correlation functional on inverted singlet-triplet (INVEST) gaps across 363 molecules, comparing frozen and relaxed-orbital ΔSCF calculations against conventional functionals and double-hybrid TD-DFT.",
-    "plain": "Some molecules have a counterintuitive energy ordering in which their excited singlet state sits below the triplet state, which is unusual because Hund's rule would normally put the triplet lower. The authors checked whether Skala, a machine-learned approximation used in computing electron energies, can reproduce this inversion across a set of 363 molecules. They found it does so on frozen ground-state orbitals where standard functionals fail, though its energy values are often far off.",
-    "why": "Getting these small singlet-triplet energy differences right is a hard test for the approximations used in quantum chemistry, which matter for designing light-emitting or light-harvesting molecules. The text reports a classification accuracy of 69.4% (83.6% with orbital relaxation), which is a modest result, and the authors note weak correlation with reference gaps, so its practical value is unclear from this text alone.",
-    "background": "- Singlet and triplet states: electron-spin arrangements of an excited molecule; the triplet is normally lower in energy (Hund's rule).\n- INVEST: \"inverted singlet-triplet\" gap, where the singlet ends up lower, a rare and subtle effect.\n- Exchange-correlation (XC) functional: the approximate term in density functional theory (DFT) that accounts for how electrons interact; its quality limits accuracy.\n- Machine-learned functional: an XC term fitted to data by a neural network, here Skala-1.1.\n- ΔSCF: estimating an excited-state energy by a separate self-consistent calculation with one electron moved between orbitals; \"frozen\" means orbitals are not re-optimised, \"relaxed\" means they are.\n- HOMO→LUMO: the move of an electron from the highest occupied to the lowest unoccupied orbital.\n- Double-hybrid TD-DFT and L-CC2: higher-level reference methods used for comparison.\n- Azaphenalenes, BN-substituted PAHs: flat ring molecules with nitrogen or boron-nitrogen units replacing carbon.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Inverted singlet--triplet (INVEST) gaps provide a stringent test of exchange--correlation (XC) functionals owing to the competition between exchange and differential electron correlation. We assess the machine-learned Skala-1.1 functional across 363 molecules comprising azaphenalenes, boron--nitrogen-substituted polycyclic aromatic hydrocarbons, and non-alternant hydrocarbons, of which 99 exhibit inversion at the L-CC2 level. We compare frozen- and relaxed-orbital $\\Delta$SCF calculations targeting HOMO$\\rightarrow$LUMO excitations with conventional functionals and double-hybrid time-dependent density functional theory. Among the functionals investigated, Skala uniquely recovers inversion on frozen ground-state orbitals, yielding a balanced classification accuracy of 69.4%, which increases to 83.6% upon orbital relaxation. Despite large errors in individual frozen-orbital excitation energies and weak correlation with reference INVEST gaps, the predictions exhibit structural and topological selectivity. All seven reference INVEST non-alternant hydrocarbons are recovered, whereas inversion in azaphenalenes is confined to molecules without nitrogen at topologically charge-destabilizing positions. Representative boron--nitrogen-substituted molecules exhibit contrasting behaviour between azaphenalene-like and helical motifs. Evaluating Skala on frozen PBE orbitals yields a balanced classification accuracy of 68.4% for a common subset of 359 molecules, despite PBE failing to predict inversion on the same orbitals. These findings suggest that machine-learned XC functionals can exploit latent electronic-structure information encoded in conventional ground-state densities and orbitals that the parent functionals fail to translate into appropriate spin-dependent energetics.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05313",
    "title": "Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations",
    "url": "https://arxiv.org/abs/2612.05313",

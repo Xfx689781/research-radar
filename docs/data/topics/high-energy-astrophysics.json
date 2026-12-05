@@ -3,53 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04500",
-   "title": "Gravitational ringdown of slowly rotating black holes in matter halos: Fluid response, redshift and parity splitting",
-   "url": "https://arxiv.org/abs/2612.04500",
-   "authors": [
-    "Kyriakos Destounis"
-   ],
-   "label": "arXiv:2612.04500v1",
-   "primary_category": "gr-qc",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Perturbative calculation of how a slowly rotating black hole embedded in a Hernquist or Dehnen dark matter halo shifts and splits the two quadrupole ringdown modes that are degenerate in vacuum Kerr spacetime, including fluid response and redshift effects.",
-    "plain": "When a black hole settles down after being disturbed, it rings like a bell at specific frequencies. In empty space, two distinct vibration patterns ring at exactly the same pitch and fade at the same rate. This paper asks what happens when the black hole sits inside a cloud of dark matter, and the authors compute how the surrounding matter changes those two patterns. They find the two patterns separate slightly, and that the size of the separation depends on the black hole's spin and on how the surrounding matter responds.",
-    "why": "If the surrounding matter shifts the two modes differently, the gap between them could in principle carry information about the matter near a black hole, which is a possible route for future gravitational-wave observations. The text does not show that such signals are detectable, so that connection remains speculative.",
-    "background": "- Ringdown: the decaying gravitational-wave signal emitted as a black hole settles after a merger or perturbation.\n- Quasinormal modes: characteristic frequencies and damping rates of that ringing; each is set by a complex number, with the real part giving pitch and the imaginary part the decay rate.\n- Kerr black hole: a rotating black hole in vacuum, described by general relativity.\n- Degeneracy: two distinct modes sharing the same frequency and damping; here it holds in vacuum Kerr.\n- Dark matter halo: a diffuse, extended mass distribution around a galaxy; Hernquist and Dehnen are standard model density profiles, with Hernquist having a central cusp and Dehnen a core.\n- Perturbation theory in spin: the calculation treats the black hole's rotation as a small correction, expanded to fourth order.\n- Fluid response and sound speed: how the halo matter moves and pushes back when disturbed; the sound speed sets how quickly that pressure signal travels.\n- Parity: the two modes are distinguished by whether their pattern is \"polar\" or \"axial\" under reflection.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Two families of gravitational ringdown modes have identical oscillation frequencies and damping rates in vacuum Kerr. We follow the corresponding fundamental quadrupole modes for slowly rotating black holes in two dark matter halos, a Hernquist cusp and a Dehnen core. We perturb the metric and halo together through fourth order in spin. The redshift of the spherical halo predicts the shift shared by both modes when it rescales both the Kerr frequency and the spin. A smaller difference between the modes survives. For compact halos ten times the black hole mass, increasing the spin from zero to $0.25$ widens the splitting in Hernquist and narrows it in cored Dehnen. Lowering the radial sound speed at fixed geometry changes mainly the polar-led mode in both halos. The separation between two modes that coincide in vacuum thus carries information about how the surrounding matter responds to a gravitational perturbation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04898",
-   "title": "Relativistic electron acceleration at the bow shock of Jupiter and beyond",
-   "url": "https://arxiv.org/abs/2612.04898",
-   "authors": [
-    "Savvas Raptis",
-    "Drew L. Turner",
-    "Damiano Caprioli",
-    "Jamey R. Szalay",
-    "George Clark",
-    "Colby C. Haggerty"
-   ],
-   "label": "arXiv:2612.04898v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Using Juno spacecraft data, the authors report relativistic electron acceleration upstream of Jupiter's bow shock linked to a large foreshock transient, and propose an empirical scaling law for the Hillas limit that links a transient's observable size to maximum particle energy.",
-    "plain": "Shock fronts, where fast flows of charged gas slam into a surrounding medium, are thought to be major sites where cosmic rays get their energy. This paper looks at Jupiter's bow shock, the boundary where the solar wind meets Jupiter's magnetic field, and reports spacecraft measurements of electrons accelerated to at least 1 million electron volts just ahead of it. The authors then use a simple size-to-energy relation to estimate maximum particle energies for other environments, from planetary shocks to jets and supernova remnants.",
-    "why": "The work tries to tie a directly observed acceleration event to a predictive rule for how energetic particles can get at many astrophysical shocks, which are otherwise hard to observe directly. Its reach beyond the Solar System rests on extrapolating one planetary case with a scaling law, so the cosmic-scale estimates should be read as model predictions rather than confirmed results.",
-    "background": "- Collisionless shock: a shock wave in a very thin plasma (ionized gas) where particles interact through electromagnetic fields rather than collisions.\n- Bow shock: the curved shock formed where the solar wind meets a planet's magnetosphere.\n- Foreshock: the region upstream of a shock, where particles reflected or accelerated by the shock can travel ahead of it.\n- Diffusive shock acceleration: the leading theory in which particles gain energy by repeatedly crossing a shock front.\n- Hillas criterion: a rough rule that a particle's maximum energy is limited by the size of the accelerating region and the strength of its magnetic field.\n- Cosmic rays: high-energy particles from space; electron volt (eV) is a unit of energy, with MeV and GeV/TeV being millions, billions and trillions of eV.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Collisionless shocks are ubiquitous in space plasmas throughout the Universe and are widely believed to be primary sites of cosmic ray acceleration. The prevailing mechanism, diffusive shock acceleration, requires particles to repeatedly cross the shock front, gaining energy with each crossing. The maximum achievable energy is fundamentally constrained by the Hillas criterion, which relates the accelerator's physical scale to the maximum particle energy. However, the scarcity of direct observational constraints for acceleration sites limits our ability to predict maximum particle energies across most astrophysical systems. Using data from NASA's Juno spacecraft, we show the first direct evidence of relativistic electron acceleration ($\\geq 1$ MeV) upstream of Jupiter's bow shock, powered by a large-scale foreshock transient. Leveraging these and complementary Solar System observations, we propose a universal scaling law for the Hillas limit that empirically connects a transient's observable size to maximum particle energy. Applying this scaling to various environments, from planetary bow shocks to protostellar jets and supernova remnants, yields a simple model of maximum obtainable particle energies ranging from MeV scales up to $\\sim$10s of GeV, and $\\sim$10s of TeV, respectively, providing an observationally-grounded method for constraining maximum cosmic ray energies at astrophysical shocks.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04749",
    "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
    "url": "https://arxiv.org/abs/2612.04749",

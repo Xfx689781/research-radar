@@ -3,56 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05679",
-   "title": "Neural Quantum States for Strongly Correlated Systems",
-   "url": "https://arxiv.org/abs/2612.05679",
-   "authors": [
-    "Annabelle Bohrdt"
-   ],
-   "label": "arXiv:2612.05679v1",
-   "primary_category": "cond-mat.str-el",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Lecture notes introducing neural quantum states as variational representations of strongly correlated many-body quantum systems, covering architectures, training, optimization, and fermionic (determinant and pairing) constructions.",
-    "plain": "These are teaching notes for newcomers to a method that uses neural networks to describe the complicated behavior of many interacting quantum particles, such as electrons in a solid. The notes explain why such networks can capture these states, how they are common designed, and how they are trained. They are meant as an introduction rather than a survey of results.",
-    "why": "Describing many strongly interacting quantum particles is a central difficulty in condensed matter physics, and the notes offer an accessible entry point to a growing approach. The text itself does not report new results or quantify how well the method performs, so its value is mainly educational.",
-    "background": "- Quantum many-body state: the full description of many particles together, whose size grows very quickly with the number of particles.\n- Strongly correlated system: particles whose behavior cannot be treated independently, so simple approximations fail.\n- Variational method: approximating a state with a flexible family of functions and tuning its parameters to lower the energy.\n- Neural network: a flexible function with adjustable weights, here used to assign a number to each possible configuration of particles.\n- Sampling and optimization: estimating quantities by random sampling of configurations and adjusting weights with gradient-based methods.\n- Fermions and determinants: particles obeying the Pauli exclusion principle, whose wavefunctions are often built from determinants.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "These lecture notes provide an introduction to neural quantum states, in particular as variational representations of strongly correlated quantum systems. We develop intuition for their ability to represent quantum many-body states and discuss common neural-network architectures. We explain the basic principles of training neural quantum states and provide a brief overview of optimization methods. We also motivate fermionic constructions based on determinants and pairing wavefunctions. The emphasis is on physical intuition, illustrative examples, and the interplay between expressivity, sampling, and optimization. These notes are intended as an introduction for newcomers to the field rather than an exhaustive review of the literature.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04514",
-   "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
-   "url": "https://arxiv.org/abs/2612.04514",
-   "authors": [
-    "Andrew Jreissaty",
-    "Tommaso Bonaccorsi",
-    "Jannes Nys",
-    "Yaakov Yudkin",
-    "Michael M\\\"uhlematter",
-    "Simon Wili",
-    "Meng-Zi Huang",
-    "Juan Carrasquilla",
-    "Tilman Esslinger"
-   ],
-   "label": "arXiv:2612.04514v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper trains a machine-learning \"digital twin\" on experimental data from a strongly interacting unitary Fermi gas flowing through a channel between two reservoirs, and uses it to reproduce and predict non-equilibrium transport.",
-    "plain": "The authors study how a cloud of ultracold atoms flows between two connected reservoirs when the atoms interact very strongly, a regime where standard theory struggles. They built a data-driven model, a \"digital twin,\" trained on measurements from a quantum simulator, and it reproduced the observed flow, including unusually fast entropy transport and unusual steady states. It also made accurate predictions for experiments it had not been trained on.",
-    "why": "Strongly interacting quantum matter is hard to predict with existing numerical tools, so a model that learns from experiment and generalizes to new settings could be a useful route forward. The text itself does not establish how far the approach extends beyond this specific setup; the authors only suggest it could be extended to other channel shapes, disordered potentials and experiments.",
-    "background": "- Ultracold atoms: atoms cooled to near absolute zero and held by lasers or magnetic fields, used as controllable \"quantum simulators.\"\n- Fermi gas: a gas of fermions (particles such as electrons or certain atoms that obey the Pauli exclusion principle).\n- Unitary Fermi gas: a Fermi gas tuned so that its interactions are as strong as quantum mechanics allows, yet its equilibrium properties are well understood.\n- Two-terminal transport: a setup where particles flow from one reservoir to another through a narrow channel, similar to electrical conduction in a wire.\n- Non-equilibrium dynamics: how a system evolves while it is not in a settled, balanced state.\n- Entropy flow: the transport of disorder or \"heat-like\" information through the system.\n- Digital twin: a model that is calibrated against a real physical system so it can mimic and forecast its behavior.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Describing the non-equilibrium dynamics of strongly interacting quantum matter is a fundamental challenge across many areas of modern physics. The breakdown of the conventional quasiparticle picture makes it prohibitively complex to predict the dynamics of strongly correlated systems, even with state-of-the-art numerical tools. A powerful alternative comes in the form of ultracold atomic quantum simulators, which provide a highly controlled environment for investigating quantum many-body systems and generating data at the boundaries of our current theoretical understanding. In this context, the unitary Fermi gas stands out as an intrinsically strongly correlated system with well-understood equilibrium properties, opening the door to capturing its non-equilibrium dynamics through a data-driven predictive approach that learns directly from experiment. Here, we train a digital twin on quantum simulation data of the transport dynamics of a strongly correlated unitary Fermi gas in a two-terminal setup, where two reservoirs are connected by a channel of tunable width. Our model reliably reproduces the observed dynamics including unusually fast entropy flow and exotic non-equilibrium steady states, while accurately predicting the behavior of previously unseen experiments. With the potential to extend to broader classes of channel geometries, disordered potentials, and experimental setups, this framework bridges analog quantum simulation and deep learning for the study and autonomous exploration of strongly correlated quantum matter.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05923",
    "title": "Spectral localizer versus winding marker in the disordered Su-Schrieffer-Heeger chain",
    "url": "https://arxiv.org/abs/2612.05923",

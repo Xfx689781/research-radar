@@ -3,50 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05824",
-   "title": "The Settle proof assistant: we can formalise every lecture",
-   "url": "https://arxiv.org/abs/2612.05824",
-   "authors": [
-    "Alexei Vernitski"
-   ],
-   "label": "arXiv:2612.05824v1",
-   "primary_category": "math.LO",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper introduces Settle, a proof assistant that takes Python-style input, checks proofs step by step, and outputs LaTeX-rendered mathematical text, and tests its power through lecture-length case studies including both versions of Menger's theorem on graphs.",
-    "plain": "This paper presents a new computer tool called Settle, which lets a person write a mathematical proof in a programming-style language and have the computer check every step. The tool also produces a readable, textbook-style version of the proof as it checks, so what a reader sees is what was verified. The authors tested it by writing sample lectures on vector spaces and a full term's worth of lectures on Menger's theorem about graphs, which took about 3,200 checked steps.",
-    "why": "Tools that let mathematicians write lecture material that a computer can verify could make teaching notes more reliable and easier to check. Whether Settle scales to harder mathematics beyond these case studies is not shown in the text.",
-    "background": "- A proof assistant is software that checks each logical step of a proof, so that errors cannot slip through.\n- Formalising a proof means writing it in a precise, machine-checkable language rather than ordinary prose.\n- LaTeX is a standard typesetting system used to print mathematical formulas.\n- A graph is a set of points (vertices) joined by lines (edges); a path is a route along those edges.\n- Menger's theorem is a classical result in graph theory relating the number of separate paths between two points to the smallest set of points whose removal disconnects them.\n- Vector spaces are the basic algebraic structures of linear algebra.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We present case studies including sample lectures on vector spaces and a term's worth of lectures proving both versions of Menger's theorem from the definitions of graphs and paths, in about 3,200 checked steps.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05899",
-   "title": "A categorical relationship between McCarthy algebras and Kleene lattices",
-   "url": "https://arxiv.org/abs/2612.05899",
-   "authors": [
-    "Davide Fazio",
-    "Francesco Paoli",
-    "Gavin St. John"
-   ],
-   "label": "arXiv:2612.05899v1",
-   "primary_category": "math.LO",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper builds maps between the varieties of Kleene lattices and McCarthy algebras, showing the Kleene category embeds as a subcategory of the McCarthy category and that ordered McCarthy-based objects are colimits of substructures from the Kleene-based category.",
-    "plain": "The paper compares two algebraic systems that underlie three-valued logics, which handle statements that can be true, false, or undefined. These logics are used to reason about partial recursive predicates, meaning rules whose outcome may not be settled. The authors build partial translations between the two systems in both directions and report structural results about how they relate.",
-    "why": "The text says the relationships between these two algebraic structures have been relatively underexplored, so the paper fills a gap in comparing two widely used logics. Its results are category-theoretic statements about how the two classes of structures relate; the text does not indicate practical applications, so the wider significance is unclear from the abstract alone.",
-    "background": "- Three-valued logic: statements can be true, false, or undefined (neither), rather than just true or false.\n- Kleene and McCarthy logics: two well-known three-valued logics that differ in how they treat undefined values, especially in conditional expressions.\n- Algebraic logic: studying logics by the algebraic structures (sets with operations satisfying equations) that model them; a \"variety\" is a class of such structures defined by equations.\n- Category theory: a framework for studying mathematical structures through maps between them (morphisms) rather than their internal elements.\n- Subcategory, equivalence, colimit: ways of saying one collection of structures sits inside another, corresponds to it exactly, or is assembled from pieces glued together.\n- Partial recursive predicates: properties computed by programs that may run forever, so their value may be undefined.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The 3-valued logics of Kleene and McCarthy are among the most widely used frameworks for reasoning about partial recursive predicates in theoretical computer science. From the perspective of algebraic logic, these logics correspond to the varieties of Kleene lattices and Mc-Carthy algebras, respectively. However, the relationships between these algebraic structures have remained relatively underexplored. In this paper, we provide constructions that yield (partial) mappings from the variety of Kleene lattices to the variety of McCarthy algebras, and back. In particular, we show that the algebraic category of Kleene lattices is equivalent to a subcategory of the category of McCarthy algebras, and that every object of a category of ordered algebras based on McCarthy algebras is a colimit of its substructures from a corresponding category based on Kleene lattices.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05405",
    "title": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus",
    "url": "https://arxiv.org/abs/2612.05405",

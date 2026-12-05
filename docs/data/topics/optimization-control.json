@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05969",
-   "title": "Rare Chance-Constrained Freeway Traffic Control via Large Deviation Approximations",
-   "url": "https://arxiv.org/abs/2612.05969",
-   "authors": [
-    "Rui Xu",
-    "Shanyin Tong",
-    "Xuan Di"
-   ],
-   "label": "arXiv:2612.05969v1",
-   "primary_category": "math.OC",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper formulates freeway ramp metering and mixed-traffic autonomous-vehicle speed control as a rare chance-constrained optimal control problem, using large deviation approximations (FORM/SORM) in place of sampling to turn the chance constraints into a deterministic nonlinear program.",
-    "plain": "Highway traffic is hard to control reliably because demand on the main lanes and at on-ramps is uncertain. This paper sets up a way to pick traffic-control settings that keep the chance of bad events (overly dense traffic, ramp queues spilling onto surface streets, large speed differences between vehicles) very small, without having to simulate many random scenarios. The authors report that their method met the safety limits at risk levels of 0.5% and 5% on every test seed for human-driven traffic, and gave higher throughput and lower ramp delay than two comparison methods in mixed traffic with autonomous vehicles.",
-    "why": "Controlling rare but harmful events under uncertainty is a practical concern for transport and other networked systems, and avoiding repeated sampling could make such constraints cheaper to enforce. The text gives only simulation experiments and a sufficiency result for feasibility; how well this carries over to real freeways is not shown here.",
-    "background": "- Optimal control: choosing control inputs (here, ramp metering rates and vehicle speeds) to optimize a system's behavior over time.\n- Chance constraint: a requirement that a bad event happen with probability no higher than a set threshold (the \"risk threshold\").\n- Second-order traffic PDE: a partial differential equation describing how traffic density and speed evolve along a road.\n- Ramp metering: traffic lights on on-ramps that limit how many cars enter the freeway.\n- Large deviation theory: a probability tool for estimating how unlikely rare events are, here used as an approximation.\n- FORM/SORM: first- and second-order reliability methods, standard approximations for the probability of failure from a linear or quadratic fit near the most likely failure point.\n- CVaR (conditional value-at-risk): a common risk measure that averages the worst outcomes, used here as a comparison method.\n- Mixed traffic: a road shared by human-driven and autonomous vehicles.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We develop a rare chance-constrained optimal control framework for freeway traffic modeled by a second-order partial differential equation coupled with a ramp queue. The framework maximizes traffic efficiency under uncertain mainline inflow and ramp demand, while joint or individual chance constraints limit the probabilities of excessive mainline density, ramp queue spillover, and large speed differences. To enforce them without sampling, we approximate these probabilities by large deviation theory with first- and second-order reliability methods (FORM and SORM). These approximations convert the chance-constrained problem into a tractable deterministic nonlinear optimization problem, whose size is independent of the risk threshold. We establish sufficient conditions under which its solution is feasible for the original problem. Experiments cover ramp metering in human-driven traffic and its combination with autonomous vehicle velocity control in mixed traffic. In human-driven traffic, our method satisfies the chance constraint for risk thresholds of 0.5% and 5% on every seed without weight tuning, unlike conditional value-at-risk (CVaR) and scenario-based min-max control. In mixed traffic, it has higher throughput and smaller ramp delay than CVaR and feedback ramp metering.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05120",
-   "title": "Optimality of Affine Policies in Distributionally Robust Constrained Linear Control",
-   "url": "https://arxiv.org/abs/2612.05120",
-   "authors": [
-    "Karthyek Murthy",
-    "Divya Padmanabhan"
-   ],
-   "label": "arXiv:2612.05120v1",
-   "primary_category": "math.OC",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper gives conditions under which optimal policies for multistage distributionally robust linear control with state-dependent action constraints can be taken to be affine, combining column-wise decomposable ambiguity sets with the coordinate-wise decomposable action spaces of Ning and Sobel (2019).",
-    "plain": "The paper looks at how to choose controls for a system that changes over time in a linear way, when the randomness driving it is only known to lie within a set of possible probability distributions, and the allowed actions depend on the current state. It asks when the best strategy can be a simple \"affine\" rule, meaning a straight-line function of the current state. The authors show that a particular structural condition on the ambiguity sets, together with a known condition on the action space, guarantees such a simple optimal rule exists.",
-    "why": "Simple, computable control rules are valuable when problems are hard to solve in full generality, so a sufficient condition for their optimality matters for robust decision-making under uncertainty. The text claims this is the first general result of this kind for the multistage setting with state-constrained actions, but the wider significance and practical reach are not assessed in the text.",
-    "background": "- Linear dynamics: the next system state is a linear function of the current state, action and noise.\n- Policy: a rule that maps observed state to an action.\n- Affine policy: a rule of the form \"matrix times state plus a constant\".\n- Distributional robustness: planning against the worst case over a set of plausible probability distributions rather than one assumed distribution.\n- Ambiguity set: the collection of distributions considered plausible (examples named: moment-based, Wasserstein, Kullback–Leibler).\n- Multistage / finite-horizon: decisions are made repeatedly over a fixed number of time steps.\n- Coordinate-wise decomposable action space: the constraints on actions can be handled one component at a time (from prior work by Ning and Sobel, 2019).\n- Dual reformulation: an equivalent, often easier-to-solve optimization problem derived from the original.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "This paper studies when affine policies are optimal in distributionally robust control problems with linear system dynamics and constrained action spaces. We identify column-wise decomposability of the distributional ambiguity sets as a transparent condition that ensures the worst-case continuation operator is affinity-preserving. We demonstrate that this structural property, when combined with the coordinate-wise decomposable action spaces of [Ning and Sobel,2019], guarantees the existence of an optimal affine policy. The coefficients of this optimal policy can be computed through explicit lower-dimensional recursions in finite-horizon problems. To the best of our knowledge, this is the first general affine-optimality result for multistage distributionally robust control when actions are constrained by the system state. We illustrate the framework's applicability with dual reformulations for moment-based, Wasserstein, and Kullback--Leibler ambiguity sets.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05493",
    "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
    "url": "https://arxiv.org/abs/2612.05493",

@@ -3,49 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05866",
-   "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
-   "url": "https://arxiv.org/abs/2612.05866",
-   "authors": [
-    "Yiyao Yang"
-   ],
-   "label": "arXiv:2612.05866v1",
-   "primary_category": "stat.AP",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A difference-in-differences style study using the GPT-4 launch as a shock to 20 crypto assets, finding that LLM-driven trading is associated with tighter spreads but higher flash-crash tail risk, partly mediated by cross-asset algorithmic crowding.",
-    "plain": "The paper asks whether AI language models used by trading firms make markets more fragile. It treats the public release of GPT-4 as a sudden event and compares heavily news-driven digital assets (cryptocurrencies) with less news-driven ones, across 24/7 markets that never halt trading. The authors report that spreads narrowed and prices adjusted faster during news, but sudden crashes became more likely, which they link to many algorithms acting alike.",
-    "why": "It speaks to a live policy question about whether widely shared AI models could make markets move in sync and amplify shocks, and it suggests crowding signals could inform risk controls. The text does not show how well the causal design holds up outside this crypto setting, so the findings should be read as a single-market study.",
-    "background": "- Algorithmic trading: computer programs that buy and sell automatically, often in milliseconds.\n- Bid-ask spread: the gap between the best buy and sell prices; narrower usually means cheaper trading.\n- Flash crash: a sudden, steep price drop that often recovers quickly.\n- Tail risk: the chance of rare, extreme losses.\n- Difference-in-differences (triple-difference): a method comparing changes over time between treated and untreated groups to isolate an event's effect.\n- Mediation analysis: testing whether one factor (here, algorithmic crowding) explains part of an effect.\n- XGBoost and SHAP: a machine-learning model and a tool for explaining which inputs drive its predictions.\n- Regime switching and co-crash: statistical states of market stress, and many assets falling together.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04867",
-   "title": "Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus",
-   "url": "https://arxiv.org/abs/2612.04867",
-   "authors": [
-    "Tumendelger Lkhagvasuren",
-    "Khorloo Yundendorj"
-   ],
-   "label": "arXiv:2612.04867v1",
-   "primary_category": "econ.GN",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Using block bootstrap coherence tests, gravity models, product-level complementarity indices, permutation tests and an ex ante simulation, this paper assesses whether landlocked Mongolia is less economically aligned with Caucasus and Central Asian (CCA) economies than they are with each other, separating true regional alignment from shared exposure to global shocks.",
-    "plain": "Small, landlocked Mongolia has to decide whether to deepen ties with its neighbours in the Caucasus and Central Asia, and whether joining a bloc such as the Eurasian Economic Union (EAEU) would help. The paper separates two things that are easy to confuse: economies moving together because they trade with each other, and economies moving together because they are hit by the same outside forces, such as commodity prices. Using trade and economic data from 1990 to 2025, the authors find that Mongolia's business cycles are about as closely aligned with the region as the other members' are with one another, but roughly half of that alignment seems to come from shared commodity and trading-partner exposure.",
-    "why": "It offers a more careful way to judge whether a small economy is \"ready\" for regional integration, by checking whether apparent similarity reflects real regional links or just common shocks. The text does not show how far the findings apply beyond Mongolia and the CCA region, so their wider relevance is uncertain.",
-    "background": "- Business cycle: the short-term rise and fall of economic activity such as output and employment.\n- Co-movement / coherence: how closely two economies' cycles move together over time.\n- Gravity model: a standard trade model in which trade between two countries is predicted by their size and distance, and by trade barriers; the paper compares actual trade with this prediction.\n- Trade complementarity: how well one country's exports match another country's import needs.\n- Commodity dependence: reliance on a few raw-material exports; here mineral fuels, ores and gold make up 91% of Mongolia's exports.\n- EAEU (Eurasian Economic Union): a customs and economic bloc of several former Soviet states; Mongolia's 2026 interim agreement with it is simulated.\n- Bootstrap and permutation tests: statistical methods that estimate how likely an observed result is by resampling the data.\n- Landlocked economy: a country with no sea coast, which makes trade costs and transport routes important.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Small landlocked economies must decide whether and how to integrate with regional blocs. However, readiness assessments rarely distinguish regional economic alignment from shared exposure to global shocks. This study examines this distinction using Mongolia and eight economies in the Caucasus and Central Asia (CCA). Using IMF, World Bank, and UN Comtrade data for 1990-2025, it combines block bootstrap coherence tests across six business cycle measures, controlling for global and neighboring-country shocks; Poisson pseudo-maximum-likelihood gravity estimation; product-level trade complementarity indices; permutation tests across 36 country pairs; and an ex ante simulation of Mongolia's 2026 interim agreement with the Eurasian Economic Union (EAEU). The results show that Mongolia is not significantly less aligned with the CCA than CCA members are with one another. However, approximately half of this alignment reflects common exposure to commodity prices and major trading partners. Mongolia's exports to the region reach only about one-sixth of the gravity-predicted level, as mineral fuels, ores, and gold, accounting for 91% of its exports, have limited overlap with CCA import demand. Across all 36 country pairs, business cycle co-movement is unrelated to bilateral trade, while trade complementarity declines with commodity dependence. Even preferences comparable to EAEU membership would close only about 18% of Mongolia's export gap. The findings suggest that trade facilitation, standards cooperation, and transport corridors may offer greater benefits to small commodity exporters than customs or monetary union.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05850",
    "title": "From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data",
    "url": "https://arxiv.org/abs/2612.05850",

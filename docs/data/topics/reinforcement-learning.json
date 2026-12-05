@@ -3,54 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05253",
-   "title": "Thoughtful Prediction for Data-Efficient Pretraining",
-   "url": "https://arxiv.org/abs/2612.05253",
-   "authors": [
-    "Jack Hsieh",
-    "Neil Band",
-    "Tengyu Ma",
-    "Tatsunori Hashimoto"
-   ],
-   "label": "arXiv:2612.05253v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "TRIP proposes alternating reasoning reinforcement learning with continued pretraining, using generated \"thoughts\" to improve how language models compress a fixed corpus of text under data constraints.",
-    "plain": "Language models learn by repeatedly guessing the next word in a text, and the supply of good human-written text is finite. This paper asks how to squeeze more learning out of the same documents. The authors have a model write short reasoning \"thoughts\" before predicting upcoming text, train those thoughts with a reward for predicting well, and then alternate this with ordinary training on the text.",
-    "why": "Running out of new text is a growing concern for scaling AI training, so methods that learn more per document are of interest. The reported gains are on a single corpus of machine learning papers, so how far they generalize is not shown by this text alone.</why>\n<parameter name=\"background\">- Language model pretraining: training a model by predicting the next token (a word or word-piece) in text.\n- Continued pretraining (CPT): further training of a model on a new body of text.\n- Reinforcement learning (RL): training by rewarding good outcomes, here rewarding thoughts that help predict the next token.\n- Chain-of-thought: a model writing out intermediate reasoning steps before its answer.\n- Data-constrained setting: the amount of unique text is the bottleneck, so more compute cannot simply be spent on more data.\n- \"1.94x more tokens\" means the method matched standard training while using about 1.94 times as many training tokens.",
-    "background": "",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing documents through next-token prediction has been highly successful, but makes each prediction with a fixed amount of computation. Prior works have considered applying reasoning reinforcement learning (RL) to pretraining as a data efficiency intervention, optimizing chain-of-thought to unroll challenging next-token predictions and hence learn more from a given document. However, these methods have required complex interventions to combat instability in text prediction rewards and have not outperformed standard continued pretraining (CPT) in compressing text. We introduce TRIP (Thoughtful ReInforcement Pretraining), which first warmstarts a text prediction reward model with CPT, teaching it to robustly condition on thoughts. This enables a simple, stable pretraining algorithm that alternates between reasoning RL and CPT using thoughts. In data-constrained CPT on a corpus of machine learning papers, TRIP matches standard CPT given $1.94\\times$ more tokens. We observe favorable scaling along the axes of unique token count, parameter count, and optimization steps, matching standard CPT given $3\\times$ more unique tokens at 8B parameters. Our results suggest a path to scaling data-constrained pretraining by directly optimizing reasoning for compression.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05757",
-   "title": "CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative Policy Optimization",
-   "url": "https://arxiv.org/abs/2612.05757",
-   "authors": [
-    "Caleb Nguyen",
-    "Meilin Chen",
-    "Nadia Kowalski",
-    "Arjun Subramanian"
-   ],
-   "label": "arXiv:2612.05757v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "CARAT is a multi-wave rollout allocator for GRPO-style reinforcement learning with verifiable rewards that prices rollouts by generated tokens and scores groups by a continuous gradient-contrast measure, with reported gains over GRPO and two 2026 baselines on math benchmarks.",
-    "plain": "Training AI models to reason with trial-and-error often means generating many answer attempts per question, and much of that effort is wasted on questions where every attempt is right or every attempt is wrong, so they teach the model nothing. This paper proposes a way to decide which questions get more attempts, counting the cost in words generated rather than in number of attempts. The authors report that this improves accuracy on six math benchmarks across four model sizes and reaches the baseline's accuracy with fewer generated tokens.",
-    "why": "Generation cost dominates compute in this style of training, so better allocation could make reasoning-model training cheaper. The text reports results only on math benchmarks with four backbones, and the theoretical claims are stated in the abstract without the full derivations, so the generality of the gains is not yet established.",
-    "background": "- Reinforcement learning with verifiable rewards: a model is scored by checking whether its final answer is correct, not by a learned judge.\n- GRPO (Group Relative Policy Optimization): for each question, the model generates a group of attempts, and each attempt is scored relative to the group average.\n- Zero-gradient group: if all attempts in a group succeed or all fail, the group gives no learning signal.\n- Rollout: one complete generated attempt at answering a question.\n- Token: a small unit of text; the cost of generation is roughly proportional to tokens produced.\n- Beta-Binomial model: a standard probability model for counts of successes when the success rate varies across questions.\n- Water-filling: a resource-allocation method that repeatedly gives the next unit of budget to whichever option currently offers the most benefit.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Group Relative Policy Optimization (GRPO) drives modern reinforcement learning with verifiable rewards (RLVR), yet rollout generation dominates training compute while spending a large share of tokens on zero-gradient groups. Recent prompt selectors and adaptive rollout allocators reduce this waste by targeting non-degenerate prompts, but retain two structural mismatches: they price cost in rollouts rather than generated tokens---ignoring that failing reasoning traces are often $2\\times$--$3\\times$ longer than successful ones---and they treat group informativeness as a binary non-degeneracy event rather than a continuous gradient-contrast quantity. We introduce CARAT (Contrast-Aware Rollout Allocation per Token), a multi-wave rollout allocator built on within-group effective contrast $C(n,k)=k(n{-}k)/n$. We derive an exact closed-form Beta--Binomial decomposition of the expected marginal contrast gain into aleatoric frontier variance and an imbalance-rescue term, couple it with a concave signal-to-noise utility $U(C)=C/(C{+}\\tau)$ and a lightweight dual-head conjugate predictor of outcome probabilities and conditional success/failure lengths, and dispatch variable-size rollout waves by water-filling over marginal utility per expected token. We prove that token-weighted water-filling strictly dominates unit-cost allocators by an exact factor $1+CV_w^2(\\sqrt{\\ell})$, and introduce a wave-causal baseline that eliminates optional-stopping gradient bias. Across four backbones (1.5B--7B) and six math benchmarks, CARAT surpasses GRPO by $+5.0$ to $+6.1$ average points and outperforms the strongest 2026 baselines (VIGOR, DUET) by $+1.6$ to $+2.1$ points at matched compute while reaching GRPO's accuracy $2.4\\times$--$3.0\\times$ faster.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04716",
    "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
    "url": "https://arxiv.org/abs/2612.04716",

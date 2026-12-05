@@ -3,54 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05316",
-   "title": "Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion",
-   "url": "https://arxiv.org/abs/2612.05316",
-   "authors": [
-    "Erik Jansson",
-    "James Rowbottom",
-    "Chris Budd",
-    "Carola-Bibiane Sch\\\"onlieb",
-    "Georg Maierhofer"
-   ],
-   "label": "arXiv:2612.05316v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proposes an amortized, graph-neural-network-driven mesh relocation method for surface finite element computations on level set surfaces, using attention-weighted diffusion with a projection-retraction step to keep nodes on the surface and a no-tangling condition, trained on FEM error via adjoint calculations on simple elliptic problems.",
-    "plain": "Scientists simulate physical processes on curved surfaces, such as the globe in weather models or cell membranes in biology, by splitting the surface into a mesh of small pieces. Where the mesh is placed strongly affects both accuracy and cost, and older methods for moving mesh points are slow and limited to certain shapes. This paper trains a neural network to move the mesh points so that they keep to the surface and reduce simulation error, and reports that the trained network carries over to different mesh sizes, shapes, and problem types.",
-    "why": "Automatically placing mesh points well could make surface simulations cheaper for the same accuracy, which matters for weather and biological modelling. The text reports tests on learned and time-evolving surfaces, but it does not give comparison numbers in the abstract, so the size of any practical gain is unclear.",
-    "background": "- Finite element method (FEM): a standard way to approximate solutions of partial differential equations by splitting a domain into small mesh elements.\n- Surface FEM: the same idea applied to curved surfaces rather than flat regions.\n- Mesh relocation (adaptivity): moving mesh nodes, without changing their number, to concentrate them where errors are large.\n- Level set surface: a surface described as the zero set of a function, a common way to represent shapes implicitly.\n- Graph neural network: a neural network operating on nodes and edges of a mesh-like graph.\n- Diffusion step: smoothing node positions by repeatedly averaging with neighbours, here weighted by attention.\n- Adjoint calculation: a technique for computing how an output error depends on inputs, used here to train the network on the actual FEM error.\n- Elliptic problem: a class of steady-state equations, such as those for heat distribution, used as training examples.\n- Amortized: the cost of training is paid once and then reused for new problems.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Many important challenges in modern scientific computing involve simulations on surfaces, including atmospheric fluid dynamics on a sphere in weather forecasting and membrane simulations in computational biology. Surface finite element methods (SFEM) are widely used to solve partial differential equations in these settings. However, balancing computational cost and accuracy remains challenging, with the choice of computational mesh playing a central role in this trade-off. Classical surface mesh relocation methods are restricted by their cost and by the surfaces they apply to. We provide an amortized mesh relocation algorithm for level set surfaces that adapts the computational mesh based on a graph neural network moving the nodes via attention-weighted diffusion, combined with a projection-retraction scheme to guarantee that the nodes remain on the surface. It is trained on the FEM error itself via adjoint calculations. The network is trained on simple constructed elliptic problems only. We supplement our methodology with a condition that guarantees that a diffusion step cannot tangle the mesh, and numerical experiments demonstrating performance, including transfer and generalisation across mesh sizes, geometries, topologies, and problem types, including learned surfaces and time-evolving surfaces.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05598",
-   "title": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
-   "url": "https://arxiv.org/abs/2612.05598",
-   "authors": [
-    "Chiheb Ben Hammouda",
-    "Maksim Chupin",
-    "Raul Tempone"
-   ],
-   "label": "arXiv:2612.05598v1",
-   "primary_category": "stat.ML",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper builds near-optimal importance sampling propensities for rare-event estimation in stochastic reaction networks by approximating a backward Kolmogorov value function in tensor train format, keeping the estimator unbiased.",
-    "plain": "The paper looks at estimating how likely an unusual event is in systems where chemical reactions happen randomly, such as molecules changing counts inside a cell. Plain random simulation needs a huge number of runs to see such rare events, so the authors instead tilt the simulation toward them and correct for the tilt afterward. They compute the tilt offline using a compressed mathematical representation (tensor train format) and report large reductions in variance and computing time compared with standard Monte Carlo.",
-    "why": "Rare-event estimation in reaction networks matters for areas such as systems biology and chemical kinetics, where rare outcomes can be important but costly to simulate. The text says the final estimator stays unbiased even though the tensor train approximation is imperfect, and it gives an error analysis linking approximation accuracy to variance; the broader practical reach beyond the reported numerical tests is not established in the text.",
-    "background": "- Rare-event probability: the chance of an unlikely outcome, estimated by simulation.\n- Monte Carlo simulation: estimating a quantity by averaging many random simulated runs.\n- Importance sampling: simulating from a modified distribution that favors the rare event, then reweighting results with a likelihood ratio so the estimate is still correct on average.\n- Stochastic reaction network: a model of random chemical reactions with discrete molecule counts, simulated with the stochastic simulation algorithm.\n- Propensity: the rate at which a reaction fires in the current state.\n- Stochastic optimal control and the Kolmogorov backward equation: a way to derive the best tilt by solving a high-dimensional equation for a value function.\n- Tensor train format: a compressed representation of high-dimensional arrays that keeps computation feasible.\n- Unbiased estimator: one whose average equals the true value, regardless of approximation error in the tilt.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We consider rare-event estimation for stochastic reaction networks, where standard Monte Carlo simulation becomes inefficient due to high relative variance of the underlying random variable. We formulate variance reduction as a stochastic optimal control problem and use its linear Kolmogorov backward equation representation to construct near-optimal importance sampling propensities. The high-dimensional value function is approximated offline in low-rank tensor train format on a truncated state space, while the forward trajectories are simulated with the stochastic simulation algorithm under the same controlled propensities used in the likelihood ratio. Consequently, tensor train truncation affects the efficiency of the change of measure, but the final importance sampling estimator remains unbiased. We provide an error analysis relating the accuracy of the backward equation solution with the resulting variance. Numerical results show substantial variance and CPU-time reductions compared with standard Monte Carlo.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06045",
    "title": "An Elman-type bound for flexible GMRES",
    "url": "https://arxiv.org/abs/2612.06045",

@@ -3,57 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05832",
-   "title": "The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering",
-   "url": "https://arxiv.org/abs/2612.05832",
-   "authors": [
-    "Yujia Fan",
-    "Zhengdong Huang",
-    "Jieming Zheng",
-    "Xiangyu Yan",
-    "Sinan Wang",
-    "Jie Zhang",
-    "Yepang Liu"
-   ],
-   "label": "arXiv:2612.05832v1",
-   "primary_category": "cs.SE",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A systematic literature review of 146 studies (2006 to June 2025) that organizes reinforcement learning (RL) applications in software engineering by task, and examines how each task is framed as an RL problem (state, action, reward design, and algorithm choice).",
-    "plain": "This paper is a survey of research that uses trial-and-error learning, where a program learns from rewards and penalties, to help build and check software. The authors gathered 146 studies and sorted them by the software job they address. They report that most work focuses on quality checking, especially testing apps' user interfaces, generating tests, ordering test cases, and testing robustness.",
-    "why": "It gives a map of a fairly scattered research area, showing where RL has been tried and where it has not. The text names recurring difficulties, such as balancing detail in the states and actions against rapid growth in possibilities, and designing rewards that work. It is a literature overview rather than a new method, so its value depends on how useful readers find its organization.",
-    "background": "- Reinforcement learning: an agent takes actions in an environment and adjusts its behavior to maximize a reward signal over time.\n- Markov decision process (MDP): the standard mathematical setup for such problems, defined by states, actions, and rewards.\n- Software engineering (SE) lifecycle: the stages software goes through, from requirements and design to coding, testing, and maintenance.\n- Test case prioritization: ordering tests so the ones most likely to catch faults run first.\n- GUI testing: automatically exploring a program's graphical interface to find bugs.\n- Systematic literature review: a structured, reproducible method for collecting and summarizing published studies.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Reinforcement Learning (RL) has emerged as a promising paradigm for addressing complex decision-making challenges in software engineering (SE). As RL is increasingly applied to SE tasks, existing RL4SE studies exhibit substantial diversity in problem formulations, algorithm usage, and MDP modeling. In response, this systematic literature review surveys and synthesizes 146 studies published between 2006 and June 2025 on RL for SE, providing a task-oriented perspective on how RL techniques have been applied across SE domains. We categorize existing work according to core SE tasks and analyze their distribution across the software lifecycle, revealing a strong concentration on quality assurance tasks, particularly GUI exploration and testing, test generation, test case prioritization, and robustness testing. We further examine how SE problems are formulated as RL tasks, focusing on state, action, and reward design as well as the adoption of RL algorithms. In addition, we identify persistent challenges shared across SE subtasks, such as balancing state-action granularity with combinatorial growth and designing effective rewards, while also highlighting emerging research opportunities. By organizing existing studies in a task-oriented manner, this survey aims to guide researchers in better aligning RL techniques with practical SE needs and making informed design choices for specific SE tasks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05735",
-   "title": "An Integration of Axiomatic Set Theory with ACL2",
-   "url": "https://arxiv.org/abs/2612.05735",
-   "authors": [
-    "Matt Kaufmann (The University of Texas at Austin",
-    "Austin",
-    "TX",
-    "USA)"
-   ],
-   "label": "arXiv:2612.05735v1",
-   "primary_category": "cs.LO",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper describes ACL2(zfc), an extension of the ACL2 theorem prover that brings first-order axiomatic set theory (ZFC) into its logic.",
-    "plain": "ACL2 is a computer system that helps people write mathematical proofs and check that software behaves correctly. This paper describes a version called ACL2(zfc) that adds the standard foundation of modern mathematics, set theory, to the system. The text is a short abstract, so it does not say in detail how this was done or what results were obtained.",
-    "why": "Making a proof assistant able to use the standard language of sets could let it reason about more kinds of mathematics and software without leaving its framework. The abstract alone does not show how well it works, so its practical reach is unclear.",
-    "background": "- Theorem prover: software that checks logical proofs mechanically.\n- ACL2: a theorem prover that works in a subset of Lisp and is often used to verify hardware and software.\n- Set theory (ZFC): the standard axioms on which most of mathematics is built, dealing with collections of objects.\n- First-order logic: a formal logic where statements quantify over individual objects, not over sets of objects.\n- Formal verification: proving mathematically that a program or circuit meets its specification.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We discuss ACL2(zfc), which integrates first-order set theory with ACL2.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05192",
    "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
    "url": "https://arxiv.org/abs/2612.05192",

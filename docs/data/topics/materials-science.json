@@ -3,53 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.06242",
-   "title": "Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids",
-   "url": "https://arxiv.org/abs/2612.06242",
-   "authors": [
-    "Shanshan Wang",
-    "Junjie Zhou",
-    "Menglin Huang",
-    "Shiyou Chen"
-   ],
-   "label": "arXiv:2612.06242v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Shows that sampling only the Brillouin-zone center (Γ-only) in supercell defect calculations can misrepresent potential-energy surfaces and electronic occupations of defects in solids, via two mechanisms identified with a k-resolved two-state Hamiltonian, illustrated for electron capture at the Se vacancy in Sb2Se3 and the neutral N vacancy in GaN.",
-    "plain": "Computer simulations of defects in crystals (imperfect spots where an atom is missing or misplaced) depend on how the calculation samples the crystal's repeating electronic structure. This paper explains two ways that choice can change the results: it can alter how steeply the energy changes as atoms move, and it can change how many electrons sit in the defect state. The authors illustrate these effects in two specific materials, Sb2Se3 and GaN.",
-    "why": "Predicting how fast defects trap or release electrons depends on these energy landscapes, so a sampling choice that shifts the result by orders of magnitude matters for computational materials design. The text reports a capture coefficient difference of 3-4 orders of magnitude for Sb2Se3, but it does not say how broadly these effects apply across other materials or how they compare with experiment.",
-    "background": "- Defect in a solid: a missing or swapped atom that can trap electrons and affect a material's electronic and optical behavior.\n- Potential-energy surface (PES): how a system's energy changes as its atoms are displaced; its slope drives atomic motion.\n- Supercell: a finite repeating block of the crystal used in simulations, with a net charge.\n- Brillouin zone and k-points: the set of wave-direction samples used to represent a crystal's electron states; Γ is the single central point, and using more k-points gives a fuller picture.\n- Conduction band: the range of energies where electrons can move freely through the crystal.\n- Capture coefficient: a rate describing how readily a defect captures a carrier (electron).\n- Ab initio molecular dynamics: simulations of atomic motion computed from quantum-mechanical electronic structure, with no fitted parameters.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "First-principles calculations of defect dynamics in solids rely on accurate potential-energy surfaces (PESs) of defects away from equilibrium. Lattice displacements can change the relative energies of localized defect states and extended conduction-band (CB) states, making the electronic structure and PES sensitive to Brillouin-zone (BZ) sampling. Here, using a $k$-resolved two-state Hamiltonian, we identify two mechanisms underlying this sampling sensitivity. First, in the presence of finite coupling between the defect and CB states, lattice displacements that bring the defect level closer to the CB reduce the localization of the defect state and cause it to inherit the CB dispersion. This leads to substantial differences in the calculated PES even when the electronic occupations remain unchanged. In this regime, the widely used $\\Gamma$-only sampling in regular defect calculations underestimates the gradient of the PES. We demonstrate this mechanism for electron capture at the selenium vacancy in Sb$_2$Se$_3$, where the underestimation of the PES by $\\Gamma$-only sampling removes the intersection of the two PESs in the configuration-coordinate diagram, yielding a capture coefficient 3-4 orders of magnitude lower than that obtained using an off-center $k$-point. Second, in the weak-coupling regime, the defect level crosses the CB at different lattice configurations at different $k$ points. Different BZ samplings can thus lead to different electronic occupations despite the same nominal supercell charge. For the neutral nitrogen vacancy in GaN, we show that such occupation changes are accompanied by pronounced differences in the local lattice dynamics obtained from ab initio molecular dynamics simulations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06019",
-   "title": "BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations",
-   "url": "https://arxiv.org/abs/2612.06019",
-   "authors": [
-    "Andres F. Gomez-Bastidas",
-    "Peter Blaha",
-    "Oleg Rubel"
-   ],
-   "label": "arXiv:2612.06019v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "BerryCPT is an open-source post-processing code that computes band- and k-resolved Berry curvature and orbital angular momentum of Bloch states from WIEN2k and VASP density functional theory calculations, using degenerate perturbation theory without Wannier functions.",
-    "plain": "This paper presents a software tool that takes the results of standard computer simulations of electron behavior in crystals and calculates two hidden quantities: the Berry curvature, which acts like an internal \"twist\" of electron wavefunctions, and the orbital angular momentum, a measure of how electrons circulate around atoms. The authors apply it to several materials, including topological insulators, a chiral semimetal and a monolayer of WSe2, and compare the results with measured circular dichroism signals from photoemission experiments. They report that orbital angular momentum is not a reliable stand-in for Berry curvature, and that a good fit to the band structure does not guarantee an accurate orbital angular momentum.",
-    "why": "Berry curvature and orbital angular momentum help explain topological and chiral electronic behavior, and the tool lets researchers compute them directly from first-principles calculations rather than through a fitted model. The text suggests the work sets limits on how far measured dichroism can be read as a direct measure of Berry curvature, though the broader impact beyond these examples is not assessed here.",
-    "background": "- Density functional theory (DFT): a standard computer method for estimating electronic structure of materials.\n- Bloch states: electron wavefunctions in a repeating crystal, labeled by momentum (k).\n- Band structure: how electron energy depends on momentum; a \"band inversion\" is a key signature of topological insulators.\n- Berry curvature: a geometric property of electron wavefunctions that shapes how electrons respond to fields and carries topological information.\n- Orbital angular momentum: the circulating motion of electrons' orbitals around atoms.\n- Circular dichroism (ARPES): difference in photoemission signal for left- versus right-circularly polarized light, used to probe chirality and these quantities.\n- Wannier functions/interpolation: a localized-orbital model fitted to DFT bands, used to compute quantities on dense k-meshes.\n- Chiral semimetal and enantiomers: materials whose crystal structure is mirror-image pairs; the two versions show opposite responses.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We present BerryCPT, an open-source post-processing code that computes the band- and $k$-resolved Berry curvature (BC) and orbital angular momentum (OAM) of Bloch states from WIEN2k and VASP density functional theory calculations. The WIEN2k implementation also allows computing of the spin BC and the spin-projected OAM. These quantities are evaluated within degenerate perturbation theory from the interband velocity matrix elements of the Bloch states, directly from the first-principles calculation and without constructing Wannier functions. As illustrative applications, the band-resolved spin BC locates the band inversion in the topological insulator Bi$_2$Se$_3$, while the total BC of the occupied states plays this role in the noncentrosymmetric topological insulator Sb$_2$TeSe$_2$. The computed OAM reproduces the sign pattern of the circular dichroism measured by angle-resolved photoemission spectroscopy for the WSe$_2$ monolayer and its reversal between the two enantiomers of the chiral semimetal CoSi. The spin-projected OAM of the kagome metal CoSn follows the momentum dependence of the measured spin-resolved circular dichroism. The OAM is not a universal proxy for the BC, and we quantify how far the two differ, which sets the limits of what the measured dichroism can tell about the BC. Wannier interpolation reproduces the BC, but a close fit to the first-principles band structure does not ensure an accurate OAM, since its intra-atomic part requires couplings to states far above the Wannier window.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05818",
    "title": "Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy",
    "url": "https://arxiv.org/abs/2612.05818",

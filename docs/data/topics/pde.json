@@ -3,52 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05669",
-   "title": "On problems governed by the one-dimensional space fractional diffusion equation with Caputo flux",
-   "url": "https://arxiv.org/abs/2612.05669",
-   "authors": [
-    "Sabrina Roscani",
-    "Piotr Rybka",
-    "Lucas Venturato"
-   ],
-   "label": "arXiv:2612.05669v1",
-   "primary_category": "math.AP",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "An overview and review of the one-dimensional space-fractional diffusion equation with Caputo flux, covering boundary conditions, well-posedness approaches, the associated fractional Stefan problem, and self-similar solutions.",
-    "plain": "This paper is a survey of a type of spreading equation in which the flow of a substance depends on its history and on distant points, not just its immediate neighbourhood, as in ordinary diffusion. It reviews what is known about the right boundary conditions, how to show such problems have well-behaved solutions, and a melting-type problem where the boundary moves. It also describes some explicit solutions and asks when two different boundary setups give the same solutions.",
-    "why": "The text presents this as a review of the state of the art, so its main value is organising the existing theory and marking where each method works and where it stops. Its connection to applications is not stated in the text, so I cannot say more about its wider impact.",
-    "background": "- Diffusion equation: a rule describing how heat or a substance spreads out over time.\n- Fractional derivative: a generalised derivative that uses information from a whole range of points, not only nearby ones, so it captures long-range effects.\n- Caputo flux: a specific fractional-type definition of the flow rate at a boundary, using the past history of the function.\n- Boundary conditions: rules imposed at the edges of the domain that determine the solution.\n- Well-posedness (existence and uniqueness): showing a solution exists and is the only one.\n- Stefan problem: a model of melting or freezing where the interface between phases moves and is part of the answer.\n- Self-similar solution: a solution that keeps the same shape when rescaled in space and time, here with the free boundary scaling as t to the power 1/(1+alpha).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We give an overview of the space-fractional diffusion equation with Caputo flux in the one-dimensional space and review the state of the art. We discuss suitable boundary conditions, showing that high regularity at the left endpoint forces the fractional flux to vanish there. We discuss the scope and limitations of three approaches to existence and uniqueness: integral representation formulas, viscosity solutions, and dissipative operator theory. We consider the associated fractional Stefan problem, reviewing existence and uniqueness results and describing explicit self-similar solutions whose free boundaries are proportional to $t^{1/(1+\\alpha)}$. Finally, we discover when self-similar solutions to the Dirichlet and fixed flux/fractional Neumann problems coincide.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05988",
-   "title": "Nonlinear instability of internal waves in the two-dimensional Boussinesq equations",
-   "url": "https://arxiv.org/abs/2612.05988",
-   "authors": [
-    "Roberta Bianchini",
-    "Luca Franzoi",
-    "Alberto Maspero"
-   ],
-   "label": "arXiv:2612.05988v1",
-   "primary_category": "math.AP",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proves nonlinear instability of small-amplitude plane internal gravity waves for the 2D viscous Boussinesq equations, with viscosity comparable to wave amplitude, via spectral analysis near triadic resonances and construction of a solution in the wave's unstable set.",
-    "plain": "Internal waves are waves that travel through fluid layers of different density, such as the ocean's stratified water. This paper studies whether a simple, regular wave of this kind can break down on its own, where a main wave passes energy to two smaller waves. The authors show that, for viscous (friction-affected) fluid, small perturbations can grow to a noticeably larger size in finite time.",
-    "why": "Wave-to-wave energy transfer of this kind is thought to matter for how ocean waves lose energy and mix water, so a rigorous proof helps check that the mechanism is real rather than only seen in numerics or experiments. The text does not itself discuss oceanographic applications, so the connection to real ocean mixing is a plausible context rather than a result shown here.",
-    "background": "- Boussinesq equations: a simplified model of fluid flow where density differences matter only through buoyancy, used for stratified fluids.\n- Internal gravity waves: waves inside a fluid that is layered by density, restored by gravity.\n- Triadic resonant instability: a process where one wave (the primary) transfers energy to two secondary waves whose frequencies and wavenumbers add up correctly.\n- Viscosity: the internal friction of a fluid, which damps small motions.\n- Spectral instability: growth of perturbations detected from eigenvalues of the linearized operator.\n- Schur complement and Rouché's theorem: standard tools for locating roots of equations, used here to count unstable modes.\n- Nonlinear instability and unstable sets: the solution is shown to leave a neighborhood of the wave, not just grow in the linear approximation.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Stable stratification supports exact plane-wave solutions of the two-dimensional Boussinesq equations, known as internal gravity waves, which are observed both in laboratory experiments and in the ocean. These waves may themselves be unstable: through the Triadic Resonant Instability (TRI), a primary wave transfers energy to a pair of secondary waves. In this work we prove the nonlinear instability of small-amplitude plane internal waves for the two-dimensional viscous Boussinesq equations, for viscosities comparable to the wave amplitude. We first show spectral instability near triadic resonances, via a Schur complement reduction and Rouch\\'e's theorem, with an explicit viscous threshold. We then construct a solution which emanates, as $t\\to-\\infty$, from the internal wave seen in its moving frame, and which lies in its unstable set. As a consequence, perturbations of arbitrarily small energy norm reach a larger size in finite time.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05865",
    "title": "Blow-up for semiilinear wave equations of spatial derivatives with spatial weights in high dimensions",
    "url": "https://arxiv.org/abs/2612.05865",

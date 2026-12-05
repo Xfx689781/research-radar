@@ -3,6 +3,28 @@
  "updated": "2026-12-05",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.03.771285",
+   "title": "Prebiotic composition shapes taxonomic and functional remodeling of older-adult gut microbiomes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771285v1",
+   "authors": [
+    "Zhang, A.",
+    "Figeys, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771285 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "Ex vivo fermentation of 16 older adults' gut microbiomes (10 with mild cognitive impairment, 6 without) with three prebiotic ingredients and four formulations, profiled by DIA metaproteomics and targeted metabolite measurements, to compare taxonomic, functional and metabolic responses.",
+    "plain": "Researchers grew samples of gut bacteria from older adults in lab vessels, feeding them different fiber-like supplements (prebiotics), alone or mixed. They then measured which bacteria were active, which proteins they made, and which chemical products they released. The study tested whether people with mild memory and thinking problems responded differently from those without.",
+    "why": "It suggests that the same prebiotic can change who is in the gut community, what that community is doing, and what chemicals it produces, and that these views give different information. The cognitive-status differences were exploratory and not statistically robust in the text, so any link to cognitive decline is unproven here.",
+    "background": "- Gut microbiome: the community of bacteria living in the intestine.\n- Prebiotics: non-digestible food ingredients (often fibers) that feed certain gut bacteria.\n- Ex vivo fermentation: growing a sample from the gut outside the body in a lab vessel to see how it responds.\n- Metaproteomics: measuring the proteins present in a mixed microbial community to infer what the microbes are doing.\n- Data-independent acquisition (DIA): a mass-spectrometry method for measuring many proteins at once.\n- Functional redundancy: when many different microbes can perform the same job, so losing one does not stop the function.\n- Mild cognitive impairment (MCI): a condition of noticeable memory or thinking decline that is milder than dementia.\n- Small sample: only 16 participants, so results are preliminary.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fermentable substrates can reshape older-adult gut microbiomes, but taxonomic, functional and metabolic responses may diverge. We combined ex vivo fermentation, data-independent acquisition metaproteomics and targeted metabolite profiling to assess responses of microbiomes from 16 older adults (10 with mild cognitive impairment, 6 without) to three prebiotic ingredients, tested individually and in four formulations. Treatment composition generated distinct taxonomic, functional and metabolic responses. Microbiome-level functional redundancy increased under all treatments, while taxon-resolved analyses revealed treatment-dependent changes in the microbial contributors supporting expressed functions. Overall responsiveness and PBS-cultured community profiles did not differ significantly by cognitive status, but selected formulations showed exploratory MCI-associated differences in response organization. Together, these findings highlight the distinct but complementary information provided by functional abundance, contributor organization and metabolite responses.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.11.30.770414",
    "title": "Patient-specific antimicrobial tolerance and resistome diversity in pediatric dental biofilms",
    "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770414v1",
@@ -18,45 +40,14 @@
    "primary_category": "microbiology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "Ex vivo supragingival biofilms from 28 healthy children were tested against five antimicrobials, showing patient-to-patient variation in antibiofilm tolerance and resistance-gene carriage that did not track clinical caries-risk category.",
-    "plain": "Tooth decay starts in the sticky bacterial film on teeth, called plaque. Dentists sort children into high or low caries-risk groups to guide preventive care, but this study asked whether that label reflects how a child's plaque responds to antimicrobial agents. Plaque samples from 28 healthy children were grown in the lab and exposed to five agents, and the researchers found that responses varied widely from child to child and did not line up with the risk label.",
-    "why": "The result suggests that a standard risk category may not predict how hard a child's plaque is to treat, which bears on how preventive dental care is planned. The text reports only one cohort of 28 donors ex vivo, so how far these findings apply to real mouths or to wider populations is not established.",
-    "background": "- Dental plaque: a biofilm, a community of bacteria embedded in a sticky film on teeth.\n- Caries (tooth decay): damage caused partly by acid-producing bacteria such as Streptococcus mutans.\n- Caries-risk category: a clinical rating of how likely a child is to develop cavities.\n- Ex vivo biofilm: a plaque community collected from a person and grown in the lab.\n- Antimicrobials tested: sodium fluoride and chlorhexidine (used in dental care), plus tetracycline, vancomycin and erythromycin (antibiotics).\n- Biofilm inhibitory concentration: the lowest drug dose that prevents the film from forming or clears it substantially.\n- Resistome: the full set of antibiotic resistance genes in a microbial community; 16S rRNA sequencing identifies which bacteria are present.\n- Bactericidal: kills bacteria, as opposed to only stopping growth or removing biomass.",
+    "one_liner": "Ex vivo supragingival plaque biofilms from 28 healthy children were challenged with five antimicrobials, showing strong donor-to-donor variation in tolerance and resistance genes that did not track clinical caries-risk category or age.",
+    "plain": "Tooth decay starts in the sticky bacterial film (plaque) on teeth, and dentists sort children into caries-risk groups to plan prevention. This study grew plaque samples from 28 healthy children in the lab and tested how they responded to common antimicrobials, such as chlorhexidine and fluoride. The plaque responded very differently from child to child, and those differences did not line up with the risk group each child had been given.",
+    "why": "The results suggest that the standard risk label may not say much about how a child's plaque will withstand treatment, which bears on how preventive dental care is planned. The text reports associations in a small group of 28 donors in lab conditions, so it is unclear how these findings would carry over to real mouths or to clinical outcomes.",
+    "background": "- Dental plaque: a layered community of bacteria stuck to teeth; it is the main driver of cavities.\n- Biofilm: a bacterial community growing on a surface and protected by a slimy matrix, which makes it harder to kill than loose bacteria.\n- Caries-risk category: a clinical rating of how likely a person is to develop cavities.\n- Minimum biofilm inhibitory concentration (BIC): the lowest drug concentration that stops biofilm biomass from building up.\n- CFU/mL: colony-forming units per millilitre, a count of living bacteria.\n- 16S rRNA sequencing: reading a standard gene to identify which bacterial types are present.\n- Resistome: the full set of antibiotic resistance genes in a community; qPCR is a method to measure how many copies of specific genes are present.\n- Streptococcus mutans: a bacterium strongly linked to cavities.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Dental caries develops within complex supragingival plaque biofilms. Children are routinely assigned a clinical caries-risk category to guide preventive care, but whether that category reflects how their plaque communities respond to antimicrobial challenge remains unknown. Supragingival plaque samples from 28 systemically healthy pediatric donors were used to establish ex vivo biofilms and challenged with serial dilutions (2-1024 {micro}g/mL) of sodium fluoride (NaF), chlorhexidine (CHX), tetracycline, vancomycin, and erythromycin. Biofilm inhibitory concentrations (BIC) and cell viability (CFU/mL) were evaluated. Community composition was profiled by full-length 16S rRNA long-read sequencing, while 12 antimicrobial resistance genes (ARGs) were quantified by absolute qPCR. Responses of biofilms to these agents exhibited pronounced patient-to-patient heterogeneity uncoupled from clinical caries-risk status or age. CHX exhibited the highest antibiofilm potency (11/28 biofilms inhibited at 2-4 {micro}g/mL), whereas NaF (24/28) and erythromycin (18/28) frequently failed to achieve 50% biomass reduction. Biomass clearing correlated with bactericidal killing for CHX, vancomycin, and tetracycline but not for NaF, where biomass loss occurred without a corresponding loss of viability. Overall microbiome composition showed marked overlap between both high caries and low caries risk cohorts, despite enrichment of Streptococcus mutans and five other taxa in high-risk patients. The pediatric resistome was characterized by high carriage of tetM, ermB, and qacJ, but individual antibiotic-resistant gene presence did not predict functional biofilm tolerance. These findings demonstrate that conventional caries-risk classification does not reflect biofilm recalcitrance or genetic resistance profiles, underscoring the need for individualized, microbiome-informed strategies in pediatric dental care.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.769182",
-   "title": "Gut Commensal Pathobionts Determine Colitis Response to Dietary Arginine",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769182v1",
-   "authors": [
-    "Yan, C.",
-    "Dong, W.",
-    "Korwin-Mihavics, B.",
-    "Hughes, G.",
-    "Stack, K.",
-    "Schwartz, K. J.",
-    "Shi, Z. J.",
-    "Bandyopadhyay, P.",
-    "Devkota, S.",
-    "Sperandio, V.",
-    "Alexander, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.769182 v1",
-   "primary_category": "microbiology",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "In mouse colitis models, a previously uncultivated gut bacterium (Clostridium muricolitidis) that carries the arginine-decarboxylase gene speA worsens colitis by translocating into inflamed mucosa, where macrophage phagocytosis triggers NF-κB-driven Thbs1 expression, latent TGF-β activation, and impaired epithelial regeneration, with the effect dependent on dietary arginine.",
-    "plain": "Inflammatory bowel disease (IBD) is a long-lasting condition in which the gut lining becomes inflamed, and studies disagree on whether the amino acid arginine in food makes it better or worse. This paper reports that the answer depends on which gut bacteria are present. The authors isolated a bacterium that can break down arginine, showed it can worsen colitis on its own, and traced how it drives damage through immune cells and repair signals in the gut lining.",
-    "why": "It offers a possible explanation for the conflicting results on dietary arginine in IBD and suggests that a patient's gut microbes might predict who benefits from such diets. The text reports that arginine-metabolizing bacteria are found across people and are enriched in IBD patients, but the evidence here is from the abstract alone, so how far it applies to human treatment is unclear.",
-    "background": "- Inflammatory bowel disease (IBD): chronic inflammation of the intestine, such as Crohn's disease and ulcerative colitis.\n- Colitis: inflammation of the colon, often studied in mice.\n- Commensal: a microbe that normally lives in the gut without harm; a pathobiont is one that can cause harm under certain conditions.\n- Arginine: an amino acid from food; some gut bacteria break it down using enzymes such as arginine decarboxylase.\n- Macrophage: an immune cell that engulfs (phagocytoses) microbes and debris.\n- NF-κB: a signaling pathway that switches on inflammatory genes.\n- TGF-β: a signaling protein that, when activated, can slow tissue repair; Thbs1 (thrombospondin-1) is one protein that helps activate it.\n- Epithelial regeneration: the renewal of the cells lining the gut.\n- Uncultivated: a microbe that had not previously been grown in the lab.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The role of dietary arginine (Arg) in inflammatory bowel disease (IBD) remains controversial, where studies have yielded contradictory results, with elevated Arg reported to both worsen and ameliorate disease. The precise mechanism underlying these conflicting findings remains unclear. Here, we demonstrate that the disease implications of dietary Arg are dictated by both the metabolic capacity of gut microbes and the downstream immune consequences they provoke. We isolated a previously uncultivated commensal pathobiont, Clostridium muricolitidis, which alone can worsen colitis. C. muricolitidis harbors the Arg catabolism gene speA (encoding Arg decarboxylase), and exogenous Arg enhances its oxidative stress resistance and contributes to its expansion during colitis. Upon inflammation-induced barrier disruption, C. muricolitidis translocates into the damaged mucosa and drives colitis severity in a macrophage-dependent manner. Mechanistically, phagocytosis of C. muricolitidis stimulates NF-{kappa}B signaling to promote thrombospondin-1 (Thbs1) expression, which subsequently activates latent TGF-{beta} and ultimately impairs epithelial regeneration. In humans, Arg-metabolizing pathobionts are distributed across individuals; yet, overall enriched in IBD patients. Together, our findings reveal that the impact of dietary Arg hinges on the interplay between microbial metabolic capacity and host immune responses, laying the groundwork for future microbiota-informed precision nutrition in IBD, in which gut microbiota metabolic profiles and the immune modulatory potential of these microbes may help identify patients most likely to benefit from dietary Arg interventions.",
    "source": "biorxiv"
   },
   {

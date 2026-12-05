@@ -3,28 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.06193",
-   "title": "Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies",
-   "url": "https://arxiv.org/abs/2612.06193",
-   "authors": [
-    "Fabian H\\\"{o}fer",
-    "Felix H\\\"{o}fer"
-   ],
-   "label": "arXiv:2612.06193v1",
-   "primary_category": "econ.TH",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proves existence of time-dependent equilibria, for arbitrary initial wealth distributions over an infinite horizon, in a continuous-time single-asset heterogeneous-agent model without aggregate uncertainty, and illustrates this with fixed-asset supply, fiscal, and production examples.",
-    "plain": "This paper is about economies made up of many households that differ in their wealth and income and can save in one asset, with time modeled as a smooth continuum rather than discrete steps. The authors show that, for a broad class of such models without shocks common to everyone, a consistent path of prices and distributions over time exists, starting from any initial spread of wealth. They test this idea on several standard example economies.",
-    "why": "Existence results tell us that the models are well posed, so that the equilibrium predictions used for policy analysis are not empty. The text does not say how this compares with prior discrete-time results, so the wider significance is uncertain from the abstract alone.",
-    "background": "- Heterogeneous-agent model: many households differing in wealth, income and patience, interacting through prices.\n- Aiyagari-Bewley-Huggett framework: standard setup where households face idiosyncratic income risk and can save in a single asset, often used in macroeconomics.\n- Equilibrium: a set of prices and behaviours where markets clear and households act optimally.\n- Cross-sectional distribution: how households are spread across wealth levels at a point in time.\n- Continuous time: changes happen smoothly over time, described with differential equations.\n- Aggregate uncertainty: economy-wide shocks; the paper excludes these.\n- Existence proof: showing that a solution exists, not how to compute it.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We present an Aiyagari-Bewley-Huggett framework to study single-asset heterogeneous-agent economies in continuous time. For a general class of models without aggregate uncertainty, we establish the existence of time-dependent equilibria for arbitrary initial cross-sectional distributions over an infinite time horizon. We showcase our existence result in examples that include standard fixed-asset supply, fiscal, and production economies.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06077",
    "title": "When to Stage? Optimal Contracts and Dynamic Project Organization",
    "url": "https://arxiv.org/abs/2612.06077",

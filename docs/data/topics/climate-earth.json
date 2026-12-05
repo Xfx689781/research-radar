@@ -3,54 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05112",
-   "title": "First Operational Verification of a Kilometre-Scale Regional Forecasting System for India: The WeatherEx Forecasting System (WFS), 2018-2026",
-   "url": "https://arxiv.org/abs/2612.05112",
-   "authors": [
-    "Akshay Sunil",
-    "Rashad P. E"
-   ],
-   "label": "arXiv:2612.05112v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A multi-case operational verification of the WeatherEx Forecasting System, a 3–9 km regional weather model with in-house data assimilation and India-tuned physics, against dense state and municipal rain-gauge networks and solar-park irradiance data during the 2026 monsoon and two past extremes.",
-    "plain": "The paper checks how accurately a high-resolution, India-focused weather forecasting system predicted heavy rain and sunshine during real events. The events include Mumbai and Kerala rainfall in 2026, floods in Kerala in 2018 and Himachal Pradesh in 2023, and solar output at two solar parks. The authors compare the system with a global forecast and report that it did better on several rain and flood measures, while still showing errors in rain amounts and in where storms were placed.",
-    "why": "Forecasts for heavy monsoon rain in Indian cities and hill states affect flood warnings and planning, and day-ahead solar forecasts affect grid operation. The authors argue that local physics and initial conditions, not resolution alone, explain the gain over global guidance; that claim rests on the cases shown here and would need wider testing to be generalised.",
-    "background": "- Numerical weather prediction: computer models that simulate the atmosphere forward in time from current observations.\n- Kilometre-scale (convection-permitting) model: a regional model with grid cells of a few km, fine enough to resolve individual storms rather than estimate them with rules.\n- Data assimilation: merging observations into a model's starting state.\n- Global guidance: forecasts from a worldwide model (here ECMWF and GFS) used as a benchmark.\n- Verification metrics: RMSE (typical size of error), POD (share of observed heavy-rain events caught), CSI (overall hit score for a threshold), bias (tendency to over- or under-predict), correlation r and NSE (agreement with observed time series, where 1 is perfect).\n- IMD rainfall categories: India Meteorological Department bands for rain intensity, used to judge how far off a forecast is.\n- Irradiance: incoming sunlight power per square metre, here used to forecast solar output.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We present, to our knowledge, the first multi-case operational verification of a kilometre-scale regional forecasting system for India against dense state and municipal observation networks. The WeatherEx Forecasting System (WFS) couples in-house data assimilation with a regionally customised physics suite and issues 3-9 km forecasts four times daily. The evaluation centres on real-time operational forecasts issued during the 2026 monsoon for Mumbai (5-10 July), the Palghar-Mumbai Metropolitan Region (22-23 July) and Kerala (June-August), complemented by two retrospective extremes (Kerala, August 2018; Himachal Pradesh, July 2023) and solar irradiance verification at the Pavagada and Noorsar solar parks. For the Kerala extreme of 31 July - 2 August 2026, the operational 6 km product gave RMSE 72.7 mm at 108 KSDMA stations, POD 0.83 at 100 mm with no false alarms, and CSI 0.44 at 150 mm. Against the KSDMA analysis, WFS outperformed the ECMWF global forecast at warning thresholds: CSI 0.59 versus 0.48 at 64.5 mm and 0.38 versus 0.05 at 115.6 mm, with a 25 km fractions skill score of 0.69 versus 0.14 for very heavy rainfall. For the Kerala floods of August 2018, WFS achieved r = 0.72, NSE = 0.52 and bias +8 per cent against gauges, versus r = 0.38, NSE = -0.08 and -34 per cent for GFS. Over Mumbai the forecast 24-h maximum on 5 July 2026 was within 3 per cent of the highest gauge, and the Palghar extreme of 22-23 July was located one day ahead. Day-ahead irradiance MAE was 23-24 W m^-2 (R^2 >= 0.97) in the dry season. The results indicate that customised physics and regional initial conditions, not resolution alone, deliver the gain over global guidance; the residual errors are a regime-dependent amount bias of about one IMD rainfall category and core displacement of 30-80 km.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05137",
-   "title": "From Fluxes to Traits: Uncertainty-aware one-point estimation of ecosystem-scale maximum carboxylation rate",
-   "url": "https://arxiv.org/abs/2612.05137",
-   "authors": [
-    "Jisu Han",
-    "Weiwei Zhan",
-    "Jiangong Liu",
-    "Youngryel Ryu",
-    "Francesco Giardina",
-    "Pierre Gentine"
-   ],
-   "label": "arXiv:2612.05137v1",
-   "primary_category": "physics.geo-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper builds a weighted ensemble of \"one-point method\" estimates to infer daily leaf- and ecosystem-level maximum carboxylation rate (Vcmax25) from eddy-covariance flux data across 135 sites, and compares the results with TRY trait data and an optimality-based p-model.",
-    "plain": "Plants take up carbon dioxide through a key enzyme whose maximum activity, called Vcmax, is hard to measure across whole landscapes. This study estimates it day by day at many flux-tower sites from routine air-flux measurements, using an ensemble of model settings to reduce the effect of method choices. The authors report that the estimates are sensitive to modeling choices, that the weighted ensemble gives a more robust result, and that the site-level values can differ from an optimality-based model, especially during dry periods.",
-    "why": "Vcmax is a central plant trait in models of the carbon and water cycle, and current land models mostly use fixed values per plant type; the paper argues for site-specific, dynamic values. The text does not show how much this would change model projections, so the practical impact is still to be tested.",
-    "background": "- Vcmax25: the maximum speed of the enzyme (Rubisco) that fixes CO2 in photosynthesis, standardized to 25 °C so sites can be compared.\n- Plant functional trait: a measurable property of plants (here, photosynthetic capacity) that shapes how ecosystems exchange carbon and water with the air.\n- Eddy covariance (EC): a tower-based method that measures the net exchange of CO2, water vapor and energy between an ecosystem and the atmosphere.\n- One-point method: estimating Vcmax from a single set of measured conditions (one point on the photosynthesis response) instead of a full curve.\n- Ensemble: running several slightly different model versions and combining them, here with weights based on local quality checks.\n- TRY database: a global collection of plant trait measurements, used here as a reference.\n- p-model: an optimality-based model that predicts photosynthesis from assumptions about how plants optimize water and carbon use.\n- Plant functional types (PFTs): groups of plants (such as forests or grasslands) used to assign common trait values in models.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The maximum carboxylation rate ($V_{cmax}$) is a key plant functional trait for modeling terrestrial carbon and water cycling. Eddy-covariance (EC) networks provide opportunities to estimate its spatiotemporal variability at ecosystem scale, but such estimates are sensitive to methodological uncertainties and measurement errors. We propose an ensemble framework to estimate daily leaf- and ecosystem-level $V_{cmax25}$ (standardized at $25\\,^\\circ\\mathrm{C}$) using the \"one-point method\". We tested out various modeling options associated with the cross-scale (leaf to ecosystem) application of the one-point method. $V_{cmax25}$ estimates could be highly sensitive to model configurations. The proposed weighted ensemble framework provides a robust final estimate through local quality evaluation of individual ensemble estimates. We estimated 1328 site-years of $V_{cmax25}$ across 135 EC sites. Ensemble one-point estimates reproduce patterns across plant functional types (PFTs) observed from the TRY database. Comparison with an optimality-based model (p-model) showed that the estimates can differ in both peak magnitude and seasonal dynamics, particularly under water stress. Our results highlight the need to move beyond static, PFT-based global $V_{cmax}$ scaling toward harnessing dynamic, site-level trait estimates in land surface models. The proposed uncertainty-aware framework provides a parsimonious tool for process-based trait inversion, with potential extensions to other ecophysiological traits.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04572",
    "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
    "url": "https://arxiv.org/abs/2612.04572",

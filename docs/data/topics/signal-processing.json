@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.06126",
-   "title": "Constant-Modulus Phased-Array Transmit Beamformer Design for Beampattern Matching",
-   "url": "https://arxiv.org/abs/2612.06126",
-   "authors": [
-    "Berkan Kilic",
-    "Kenan Turbic",
-    "Slawomir Stanczak"
-   ],
-   "label": "arXiv:2612.06126v1",
-   "primary_category": "eess.SP",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proposes an iterative algorithm for designing constant-modulus transmit beamformers (phase-only weights) for magnitude-only beampattern matching in phased-array systems, with a claimed guarantee that the whole generated sequence converges to a critical point.",
-    "plain": "Antenna arrays steer radio energy by giving each antenna a particular phase and strength, and designers want the resulting pattern of where energy goes to match a target shape. This paper looks at the practical case where each antenna can only change its phase, not its power level, and where only the overall power pattern matters rather than the exact phases. The authors report an algorithm for this hard problem whose full sequence of steps is shown to settle on a critical point, and say it does much better than a simpler phase-aligned method and comes close to a fully digital multi-antenna benchmark.",
-    "why": "Phased arrays are used in radar and wireless communication, and cheap hardware that only sets phases makes this constraint realistic, so better designs there matter. The text does not give the size of the performance gains or the computational cost, so the practical significance beyond the stated comparisons is unclear.",
-    "background": "- Phased array: many antennas whose signal phases are adjusted to aim energy in chosen directions.\n- Beampattern: the map of how much power is radiated in each direction.\n- Transmit (Tx) beamformer: the set of phase and amplitude weights applied to the antennas.\n- Constant-modulus constraint: each antenna's amplitude is fixed, so only its phase can be chosen.\n- Non-convex problem: has many local best points, so standard optimization tools may get stuck.\n- Critical point: a point where the optimization has stopped improving locally; it is not guaranteed to be the global best.\n- Fully digital MIMO: a benchmark where every antenna has its own independent control, which is more flexible but costlier.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We address constant-modulus transmit (Tx) beamformer design for magnitude-only beampattern matching in phased-array radar and wireless communication systems. The magnitude-only objective is motivated by the fact that the beampattern synthesis performance depends on the spatial power distribution rather than the phases of the radiated field. The constant-modulus constraint arises in most practical phased-array architectures that implement the Tx beamformer using phase shifters. Together, these features render the problem highly non-convex. Despite the non-convexity, we propose, to the best of our knowledge, the first algorithm whose whole generated sequence provably converges to a critical point of this problem. Numerical results show that the proposed method significantly outperforms a phase-aligned phased-array method in terms of power concentration toward the desired mainlobe regions, while achieving performance close to that of a fully digital multiple-input multiple-output benchmark.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04901",
-   "title": "WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model",
-   "url": "https://arxiv.org/abs/2612.04901",
-   "authors": [
-    "Xuanyu Liu",
-    "Xiang Cheng"
-   ],
-   "label": "arXiv:2612.04901v1",
-   "primary_category": "eess.SP",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "WiFo-MiWorld is a multimodal world model that combines a pre-trained wireless foundation model with a dynamics backbone, adapted via low-rank updates, to jointly predict RGB images, wireless channel evolution, and embodied trajectories in a shared predictive state space.",
-    "plain": "The paper addresses how a machine might build one internal picture of the physical world from both radio signals and camera images, and use it to predict what happens next. Most existing world models rely mainly on vision and ignore wireless data. The authors pre-train on masked reconstruction and cross-modal alignment, then lightly adapt a dynamics model, and report better multi-task prediction, few-shot generalization, and efficiency.",
-    "why": "Joint sensing and communication is a stated goal for next-generation wireless networks and embodied robots, so a model that treats radio channels as part of a world model may be relevant to that area. The text gives only the abstract, so the strength of the reported gains cannot be judged here.",
-    "background": "- World model: a learned model that predicts how a scene or system will evolve over time.\n- Wireless channel: how radio signals change as they travel and reflect, carrying information about the environment.\n- Foundation model: a large model pre-trained on broad data and then adapted to specific tasks.\n- Masked reconstruction: hiding parts of the input and training the model to fill them in.\n- Low-rank updates: a cheap way to adjust a large model by changing only a small number of parameters.\n- Few-shot generalization: performing well on new tasks with very few training examples.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Next-generation wireless networks and embodied intelligent systems increasingly demand deeply integrated sensing and communication to form a unified understanding of the physical world, anticipate its evolution, and support more informed planning and action. However, existing sensing--communication approaches mainly target task-specific fusion or generalizable representation learning, while prevailing world models remain largely vision-centric, overlooking wireless observations and channel dynamics. To bridge this gap, we propose WiFo-MiWorld, a multimodal sensing--communication world model that integrates wireless foundation model priors with a pre-trained dynamics backbone in a shared predictive state space. WiFo-MiWorld first learns predictive multimodal representations through spatiotemporal masked reconstruction and cross-modal alignment, and then adapts the dynamics backbone via parameter-efficient low-rank updates. It learns a predictive world state that supports RGB generation, wireless channel evolution modeling, and embodied trajectory planning. Experiments demonstrate improved multi-task prediction, cross-modal complementarity, few-shot generalization, and transfer across dynamics backbones with favorable computational efficiency.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05135",
    "title": "Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC",
    "url": "https://arxiv.org/abs/2612.05135",

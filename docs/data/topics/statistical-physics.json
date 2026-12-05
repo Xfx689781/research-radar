@@ -3,55 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05849",
-   "title": "Field-theoretic Description of Emergent Criticality around Quantum Spinodal Points",
-   "url": "https://arxiv.org/abs/2612.05849",
-   "authors": [
-    "Chiao Wang",
-    "Fan Zhang",
-    "H. T. Quan"
-   ],
-   "label": "arXiv:2612.05849v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper builds a field-theory description (two coupled order parameters in a Ginzburg-Landau functional) for critical behavior near quantum spinodal points, the edges of metastability in first-order quantum phase transitions, and tests it on three spin models using finite-size and finite-time scaling.",
-    "plain": "The paper studies quantum systems of many interacting spins that can get stuck in a metastable state before switching abruptly to a different phase, a process called a first-order transition. The authors describe the behavior near the edge of that stuck region with a simplified mathematical model that tracks two quantities, one fast and one slow. They say they checked their predictions numerically on three example spin models.",
-    "why": "Critical behavior near the limit of metastability in quantum systems is a hard problem, and a general framework that links microscopic lattice rules to universal scaling could be useful for understanding how such systems switch phases. The text does not show how far the approach extends beyond the three models tested, so its wider reach is unclear.",
-    "background": "- Phase transition: a sudden change in a material's state, such as water freezing.\n- First-order transition: an abrupt switch, with a jump in the system's properties, that can be delayed by metastability.\n- Spinodal point: the limit where a metastable state stops being stable and collapses.\n- Quantum phase transition: a change of state driven by quantum fluctuations at very low temperature rather than by heat.\n- Order parameter: a number that measures how ordered a system is.\n- Ginzburg-Landau functional: a standard energy-like function used to describe phase transitions with an order parameter.\n- Finite-size and finite-time scaling: ways of checking theory against simulations of finite systems or finite-duration sweeps.\n- Ising model: a simple lattice model of spins pointing up or down.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "While recent theoretical advancements have shed light on the dynamics of first-order quantum phase transitions, linking microscopic lattice constraints to universal scaling behaviors remains a significant challenge. In this paper, we present a generalized field-theoretic approach to analyze emergent criticality near quantum spinodal points. By applying a continuum limit to microscopic models and dynamical constraints, we systematically construct effective two-order parameter Ginzburg-Landau density functionals. Our formalism relates dynamically restricted Hilbert subspaces to the static free-energy landscape. Near the spinodal point, adiabatic elimination of the fast primary order parameter exposes the critical behavior of the secondary order parameter. Multiple models are studied, including the one-dimensional tilted Ising model, the next-nearest-neighbor Ising model, and the Blume-Capel model. We use a combination of static (finite-size scaling) and dynamical (finite-time scaling) methods to test our predictions numerically. Our theory provides a powerful, dimension-independent toolkit for investigating metastability and critical phenomena in first-order quantum phase transitions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05072",
-   "title": "Reorganization of the Subleading Spectrum of Collective Fluctuations across Thermal Phase Transitions",
-   "url": "https://arxiv.org/abs/2612.05072",
-   "authors": [
-    "Wei Liu",
-    "Fangfang Wang",
-    "Jiashun Ji",
-    "Kai Qi",
-    "Ying Tang",
-    "Zengru Di"
-   ],
-   "label": "arXiv:2612.05072v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Using site-resolved Fisher information matrices, the paper reports a band-like structure in the subleading spectrum of the 2D Ising model that opens below and closes above the critical temperature, with comparisons across Potts models and the 3D Ising model.",
-    "plain": "The paper studies how the collective fluctuations of a magnetic-style lattice model rearrange as it passes through a phase transition, such as a material losing or gaining magnetism. The authors use a statistical measure called the Fisher information matrix to track how weight is spread across fluctuation modes. They report that a band-like pattern in the secondary modes appears below the critical temperature and fades well above it, and that the spread is narrower and more abrupt in a first-order eight-state Potts model.",
-    "why": "It offers a new way to look at critical behavior beyond the single dominant mode and the correlation length, which may matter for understanding phase transitions generally. The text does not show how this connects to experiments or other systems, so its wider significance is uncertain.",
-    "background": "- Phase transition: a sudden change in a system's collective state, such as magnetization, at a critical temperature.\n- Correlation length: how far apart in a lattice two parts still influence each other; it diverges near a continuous transition.\n- Ising model: a simple lattice model of spins that each point up or down; Potts models generalize this to more states per site.\n- Fisher information matrix: a statistical tool measuring how sensitive a model's probabilities are to its parameters; its eigenvalues (spectrum) show which collective directions carry the most information.\n- Subleading spectrum: the eigenvalues after the largest one, describing secondary fluctuation modes.\n- First-order vs. continuous transition: first-order transitions have a jump; continuous ones change smoothly.\n- Finite-size extrapolation: estimating infinite-system behavior from simulations of several lattice sizes.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The divergence of the correlation length and the associated critical scaling near continuous phase transitions are well established; however, how collective fluctuations reorganize across the critical region remains less understood. Using the site resolved Fisher information matrix, we show that the subleading spectrum of the two dimensional Ising model develops a band like structure that opens below and closes well above the critical temperature. Baseline referenced spectral gaps and finite size extrapolations locate its boundaries, while two extrema in the gap entropy derivative reveal successive stages of internal redistribution that remain separated in the thermodynamic limit. Two point correlations and lattice symmetry explain key features of the spectral banding, while finite sample effects affect its visibility. Applying the same scale dependent reconstruction measure, we find that reconstruction extends over a broad temperature range in the Ising and four state Potts models, but is compressed and nearly synchronized in the first order eight state Potts model. The 3D Ising model exhibits analogous opening closure reorganization. These findings reveal how collective statistical weight reorganizes beyond principal mode condensation.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05105",
    "title": "Collective motion of active algal rotors yields spin and drift particles",
    "url": "https://arxiv.org/abs/2612.05105",

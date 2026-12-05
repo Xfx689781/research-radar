@@ -3,50 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05267",
-   "title": "Understanding Gradient Dynamics of Restricted Boltzmann Machines for Variational Inference",
-   "url": "https://arxiv.org/abs/2612.05267",
-   "authors": [
-    "Yuehaw Khoo",
-    "Jingbin Pan"
-   ],
-   "label": "arXiv:2612.05267v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper analyzes gradient and natural-gradient training dynamics of restricted Boltzmann machines used for variational inference on spin distributions, showing one gradient step suffices for a class including the Curie-Weiss model and that natural gradient descent can fit more general high-temperature distributions.",
-    "plain": "Restricted Boltzmann machines are simple neural networks that learn probability distributions over many on/off variables, such as magnetic \"spins\" in a physics model. This paper studies how the training steps of these networks evolve over time for such spin systems. The authors report that, for a natural family of spin models including the Curie-Weiss model, a single gradient step is enough to learn the distribution, and that a related method, natural gradient descent, can handle a wider set of high-temperature cases.",
-    "why": "Training dynamics of neural networks are less well understood than their practical success suggests, so a theoretical account of what one update step achieves is of interest to statisticians and machine learning theorists. The text does not say how far these results extend beyond the spin models studied, and the claims rest on the stated model class and on numerical checks reported by the authors.",
-    "background": "- Probability distribution over binary variables: a rule giving how likely each on/off configuration is.\n- Ising / spin model: a physics model where each variable is a spin pointing up or down, with pairwise interactions.\n- Curie-Weiss model: an Ising model where every spin interacts equally with every other spin.\n- Restricted Boltzmann machine (RBM): a two-layer neural network with visible and hidden units, used to model distributions.\n- Variational inference: approximating a hard-to-compute distribution with a simpler, tractable one by optimization.\n- Gradient descent: repeatedly adjusting parameters in the direction that reduces a loss; natural gradient rescales this direction using the geometry of the model's probabilities.\n- High-temperature regime: a physics setting where interactions are weak relative to randomness, usually easier to analyze.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Restricted Boltzmann Machines (RBMs) are among the most celebrated neural-network probabilistic models for inference, yet their training dynamics are still not as well understood as those of standard feedforward networks. We analyze gradient-type dynamics of RBMs in variational inference tasks for spin distributions. Our first result shows that for a natural class of spin models that includes the Ising model with homogeneous all-to-all interactions (i.e. the Curie-Weiss model), one step of gradient descent on the RBM learns the distribution. To go beyond these models, we further analyze the dynamics of natural gradient descent and show that it can fit more general high-temperature distributions. Numerical experiments are conducted to validate our theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04938",
-   "title": "Finite-Sample Valid and Asymptotically Efficient Simulation-Based Inference",
-   "url": "https://arxiv.org/abs/2612.04938",
-   "authors": [
-    "Behrooz Moosavi Ramezanzadeh",
-    "Jordan Awan"
-   ],
-   "label": "arXiv:2612.04938v1",
-   "primary_category": "math.ST",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Builds on the finite-sample simulation-based inference method of Awan et al. by showing, under a local elliptical limit, that a projected Mahalanobis statistic is optimal for joint confidence regions while a proposed Penalized Wald statistic gives better intervals for subsets of parameters, with validity in finite samples.",
-    "plain": "Scientists often want to estimate model parameters from data that has been deliberately noised for privacy, where the likelihood is too hard to compute. A simulation-based method can produce confidence sets that are guaranteed valid for small samples, as long as data can be simulated from the model, but the choice of test statistic controls how wide those sets are. This paper argues that a standard choice (projected Mahalanobis) is best for joint regions, but for single parameters a different statistic, called Penalized Wald, gives narrower intervals.",
-    "why": "Privacy-protected data is increasingly common, and this work gives a principled way to choose the statistic that sets interval width while keeping finite-sample validity. The text reports demonstrations in privatized location-scale, linear regression and logistic regression models, where the proposed statistic gives shorter intervals and more powerful tests than Mahalanobis; the broader impact beyond these settings is not established in the text.",
-    "background": "- Confidence set: a range or region that should contain the true parameter with a stated probability.\n- Finite-sample validity: the coverage guarantee holds for the actual sample size, not only as data grows large.\n- Asymptotic efficiency: how narrow a method's intervals are when samples are large.\n- Test statistic: a summary of data used to decide whether a hypothesised parameter value is consistent with the data.\n- Mahalanobis statistic: a distance measure that accounts for correlations between parameter estimates.\n- Wald statistic: a standard test based on an estimate divided by its estimated uncertainty.\n- Differential privacy: a framework that adds calibrated random noise to data to protect individuals; the noise makes exact likelihoods hard to work with.\n- Local elliptical limit: an approximation in which the estimates behave like a multivariate normal distribution near the truth.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The simulation-based inference method of Awan et al. gives confidence sets and tests that are valid in finite samples whenever data can be simulated from a parametric model, which makes it well suited to privatized data with intractable likelihoods. Validity holds for any test statistic that treats the observed and simulated data symmetrically, but the statistic determines the size of the confidence sets. Under a local elliptical limit, we show that the projected Mahalanobis statistic gives the smallest joint confidence regions within natural classes of procedures, while intervals for subsets of the parameters obtained from these regions are wider than necessary. For such subsets, we propose the Penalized Wald statistic, whose confidence sets are valid in finite samples, and asymptotically have the smallest first-order size within analogous classes. We demonstrate our results in three problems motivated by differential privacy: in privatized location--scale, linear regression and logistic regression models, the Penalized Wald statistic gives shorter intervals and more powerful tests than Mahalanobis.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06230",
    "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",
    "url": "https://arxiv.org/abs/2612.06230",

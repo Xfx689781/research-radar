@@ -3,56 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04637",
-   "title": "Private and Fast Distributed MIS",
-   "url": "https://arxiv.org/abs/2612.04637",
-   "authors": [
-    "Fabien Dufoulon",
-    "Juan Garay",
-    "Connor Neibert",
-    "Gopal Pandurangan",
-    "Peter Robinson",
-    "Michele Scquizzato",
-    "Tzu Shen Wang"
-   ],
-   "label": "arXiv:2612.04637v1",
-   "primary_category": "cs.DC",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper introduces \"local privacy\" for distributed network algorithms and gives a locally private distributed Maximal Independent Set algorithm that runs in polylogarithmic rounds in the LOCAL model, versus the non-private Luby baseline.",
-    "plain": "Many computers in a network need to agree on a set of nodes where no two neighbours are both chosen, such as picking a set of cluster leaders. The usual method, Luby's algorithm, leaks information: each node ends up learning whether its neighbours were chosen and something about the network's layout. This paper defines a privacy goal where each node learns only its own result, and shows an algorithm that reaches it with only a slight slowdown.</plain>\n<parameter name=\"why\">Privacy is rarely built into the basic building blocks of distributed computing, so a method that keeps each node's view limited to its own answer is a useful idea. The text does not say how it would be used in practice, and the approach is shown only for this one problem so far, though the authors say the techniques are general.</why>\n<parameter name=\"background\">- Distributed graph algorithm: nodes of a network each run the same procedure, talking only to direct neighbours.\n- LOCAL model: a synchronous model where each round, nodes exchange messages with neighbours; the cost measure is the number of rounds.\n- Maximal Independent Set (MIS): a set of nodes with no two adjacent, where every other node touches at least one member.\n- Luby's algorithm: a classic randomized method for finding an MIS in roughly logarithmic rounds.\n- Polylog(n): a running time that grows like a power of log n, which is small compared with n.\n- Honest-but-curious: participants follow the protocol correctly but try to learn extra information from what they see.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": true
-   },
-   "abstract": "We study distributed network algorithms that guarantee privacy. We focus on the Maximal Independent Set (MIS) problem, one of the fundamental problems in the area. For the distributed MIS problem, each node starts with only local knowledge ---i.e., its own ID, degree, and possibly the number of nodes $n$---and the goal is for each node to know whether it belongs to the MIS. All known distributed MIS algorithms, including Luby's classical algorithm [STOC 1985, SICOMP 1986], do not ensure privacy in the sense that nodes end up with more knowledge than their initial local knowledge and their final MIS status. In particular, upon completion of Luby's algorithm, a node learns the MIS status of all of its neighbors and possibly information about the network's (local) topology. In this work, we introduce the notion of Local Privacy for distributed network algorithms, whereby each node learns nothing about its neighbors or the rest of the network, except what is implied by its local initial knowledge and its own output. Our main result is a locally private distributed MIS algorithm, which guarantees that each node learns only its own MIS status and nothing else, except for what is implied by its initial knowledge and its own status, at the expense of a slight running-time slowdown with respect to Luby's. We assume that each node is honest-but-curious (i.e., no actively malicious behavior), is computationally bounded, and does not collude with any other nodes. Our algorithm runs in $O(\\polylog(n))$ rounds in the LOCAL model of computation. While we focus on MIS, our privacy-preserving techniques are generic and can be extended to design fast and locally private distributed algorithms for other graph problems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05877",
-   "title": "Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI",
-   "url": "https://arxiv.org/abs/2612.05877",
-   "authors": [
-    "Fathima Nuzla Ismail",
-    "Shanika Amarasoma",
-    "Abira Sengupta"
-   ],
-   "label": "arXiv:2612.05877v1",
-   "primary_category": "cs.DC",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A reference architecture for big data platforms in large organisations that adds an agentic AI layer (multi-agent orchestration, MCP-based tool registries, agent memory, human-in-the-loop controls) and an expanded AI infrastructure tier, with cloud implementations on Google Cloud, AWS, and Azure discussed.",
-    "plain": "This paper proposes a blueprint for how a large company should organise its data systems so that it can store, manage, and analyse very large and varied data. The main change is adding a layer where groups of AI \"agents\" (programs that can take actions and use tools on their own) work together, with people able to step in and check their work. The authors also describe how this would be built on the major cloud providers.",
-    "why": "Companies are actively trying to fit AI agents and large language models into existing data platforms, so a concrete architecture covering governance and audit is relevant to that work. The text is a design proposal; it does not report measured performance, so how well it works in practice is not shown here.",
-    "background": "- Big data architecture: the layered design of systems that collect, store, process, and analyse large datasets.\n- MLOps and LLMOps: practices for deploying and maintaining machine learning models and large language models (LLMs) reliably.\n- AI agents: software that uses an AI model to plan and carry out multi-step tasks, often by calling tools.\n- Model Context Protocol (MCP): a standard way for AI agents to connect to external tools and data sources.\n- Human-in-the-loop (HITL): designs where a person reviews or approves automated decisions.\n- Data contracts: formal agreements about the format, quality, and ownership of a dataset shared between teams.\n- Vector stores: databases that store data as numerical embeddings so AI systems can search by meaning.\n- Data governance and audit trails: rules and logs that record who did what with data, and why.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "The exponential growth of big data continues to transform how large organisations leverage information to drive innovation, optimise processes, and preserve competitive advantage. Managing and extracting insights from vast, heterogeneous data sources requires a scalable, secure, and well-integrated architecture. This paper presents a state-of-the-art big data framework that corresponds to organisational objectives while ensuring flexibility, scalability, and governance. The architecture introduces two foundational advances over prior work: a dedicated Agentic AI layer supporting multi-agent orchestration, tool registries based on the Model Context Protocol (MCP), agent memory systems, and Human-In-The-Loop (HITL) controls; and an expanded AI infrastructure tier that unifies classical Machine Learning Operations (MLOps) with Large Language Model Operations (LLMOps), vector and knowledge stores, and a multi-provider AI gateway. Additional updates include formal Data Contracts within the Data Ocean layer, a restructured AI Trust, Governance and Security layer with agent audit trails and responsible AI dashboards, and a consolidated Analytics and Business Intelligence tier augmented by agentic analytics capabilities. Cloud-based implementations across Google Cloud, AWS, and Microsoft Azure are analysed.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05126",
    "title": "Hardware and Software Implementation of Image Security Algorithms With AI-ML Integration : A Comprehensive Survey",
    "url": "https://arxiv.org/abs/2612.05126",

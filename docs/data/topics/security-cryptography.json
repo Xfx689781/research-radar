@@ -3,52 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04733",
-   "title": "PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation",
-   "url": "https://arxiv.org/abs/2612.04733",
-   "authors": [
-    "Nergiz Yuca",
-    "Nikolay Matyunin",
-    "Stefan Katzenbeisser"
-   ],
-   "label": "arXiv:2612.04733v1",
-   "primary_category": "cs.CR",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "PriVELA is a benchmarking framework that compares how the choice of trajectory data representation affects the cost of running secure multi-party computation over five classes of vehicular location queries.",
-    "plain": "Apps like ride matching and navigation rely on location tracks, which are very sensitive. This paper looks at how to analyze such data while keeping it hidden from the parties doing the computing, using a technique called secure multi-party computation. The authors built a benchmark that tests many location functions under three different ways of storing trajectories.",
-    "why": "Privacy-preserving analytics for connected vehicles is a practical concern, and the paper's main point is that how data is represented can change which secure operations dominate the cost. The text does not report specific numbers, so the size of the effect in practice is unclear from this summary alone.",
-    "background": "- Trajectory data: a record of where a vehicle or person was over time.\n- Secure multi-party computation (MPC): a set of protocols that let several parties compute a result from their combined data without any party seeing the others' raw inputs.\n- Representation: the way trajectories are encoded for computation (the text does not specify the three formats).\n- Secure primitive: a basic building block inside MPC (for example, comparisons or multiplications) whose cost dominates overall running time.\n- Benchmarking: systematically measuring performance across many tasks to compare options.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Vehicular and location-based services rely heavily on trajectory and location data analytics (e.g., ride matching, navigation, and collision avoidance). However, the underlying data is highly privacy-sensitive. Secure Multi-Party Computation (MPC) offers a promising approach for privacy-preserving vehicular data processing. Existing work mainly evaluates MPC-based solutions within a single application setting or fixed trajectory data representation, and lacks a unified performance comparison that reveals how representation choices affect the practicality of MPC for vehicular location analytics. To close this gap, we present PriVELA, a representation-aware benchmarking framework that systematically evaluates various location-based functions across five query classes under three trajectory representations. Our results show that the choice of representation often changes the dominant secure primitive which determines MPC computation and communication overhead. Based on our findings, we derive design guidelines for selecting representations, functions, and MPC protocols, providing a foundation for building practical privacy-preserving vehicular analytics systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05222",
-   "title": "PerturbationCity: Privacy-Preserving Synthetic Video",
-   "url": "https://arxiv.org/abs/2612.05222",
-   "authors": [
-    "Mebae Ushida",
-    "Yoshihiro Matsuyama",
-    "Hiroaki Kikuchi"
-   ],
-   "label": "arXiv:2612.05222v1",
-   "primary_category": "cs.CR",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proposes Video-Indistinguishability, a video-specific form of differential privacy, and a synthetic video system (PerturbationCity) that randomly swaps person skeletons with those of other people from the same video to release privacy-protected surveillance-style footage.",
-    "plain": "Surveillance videos used to track people are supposed to be deleted, but organizations often want to keep parts of them for later studies of how people behave. This paper proposes a way to release such footage in which each person's stick-figure motion skeleton is sometimes replaced with another person's skeleton from the same video, so a viewer cannot be sure who was really at a given spot. The authors report that accuracy of person counts on the PRW dataset improves as the privacy setting is loosened, with relative errors falling from about 22–65% to below 8%.",
-    "why": "Releasing video for secondary analysis while limiting what can be learned about individuals is a practical privacy problem for cities and researchers. The approach ties the privacy guarantee to a formal definition from differential privacy, which gives it a measurable basis that blurring lacks, though the text does not show how it performs in real deployments.",
-    "background": "- Skeletonization: reducing a person in video to a stick-figure of joint positions, which keeps motion but removes appearance.\n- Gait recognition: identifying people by how they walk, so skeletons alone may still reveal identity.\n- Differential privacy: a formal guarantee that an output reveals little about any single individual's presence in the data; the parameter epsilon sets the privacy strength (smaller is stronger).\n- Plausible deniability: the released data is consistent with many possible people having been present.\n- Laplace mechanism: a standard method that adds calibrated random noise to published numbers.\n- Relative error: the size of an error as a fraction of the true value.\n- PRW dataset: a public benchmark of video used for person detection and re-identification.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "For privacy, videos used for person tracking should be deleted after use, yet there is demand to retain parts of them for secondary purposes such as behavior analysis. However, the privacy provided by blurring or skeletonization is hard to quantify, and gait recognition can identify individuals even from skeletons. We introduce Video-Indistinguishability, a video-specific instance of differential privacy, and propose a method that, with a fixed probability, replaces each person skeleton in a released video segment with that of a person sampled uniformly at random from the entire video. Thus, even if an individual is identified from a skeleton, they can plausibly deny having been at the location at the time of recording, while the motion of each skeleton is preserved. We implement the method in \\textsc{PerturbationCity}, a synthetic video generation system, and prove that it satisfies $\\epsilon$-Video-Indistinguishability. Experiments on the PRW dataset show that the relative errors in person counts decrease from about 22--65\\% at $\\epsilon = 1$ to below 8\\% at $\\epsilon = 8$. Compared with releasing counts by the Laplace mechanism under the same guarantee, the synthetic video is less accurate for a few pre-specified aggregates but more accurate for per-frame counts, and it also supports behavior analysis.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06106",
    "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
    "url": "https://arxiv.org/abs/2612.06106",

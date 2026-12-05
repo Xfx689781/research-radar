@@ -3,56 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05546",
-   "title": "Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses",
-   "url": "https://arxiv.org/abs/2612.05546",
-   "authors": [
-    "Donghyeon Choi",
-    "Hyunmin Cho",
-    "Byeonghun Lee",
-    "Jee Eun Kim",
-    "Kyong Hwan Jin"
-   ],
-   "label": "arXiv:2612.05546v1",
-   "primary_category": "cs.CV",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper defines a constrained search space of executable skill graphs around a frozen vision-language model, where a proposer edits graph connections, activation conditions, and skill parameters under fixed visual budgets, and reports gains over a uniform 64-frame baseline on video question answering.",
-    "plain": "Video AI systems can only look at so much footage before they run out of budget, so they must choose what to look at, what to remember, and what to revisit. This work sets up a fixed set of allowed building blocks and lets an automated search rearrange how they are connected, without changing the underlying AI model's weights. On four benchmarks with about 15,000 questions, the best arrangement scored 0.96 points above a simple baseline that samples 64 evenly spaced frames, at about the same estimated compute.",
-    "why": "The reported gains are modest (under one point for the main model, 1.52 points for a smaller one), and the text does not show how well they hold beyond the tested benchmarks. The idea of searching over budget-limited processing pipelines may be relevant to making video AI cheaper to run, but that link is my inference rather than something the paper establishes.",
-    "background": "- Vision-language model (VLM): an AI model that takes images or video frames plus text and produces text answers.\n- Frozen model: the underlying AI model's internal weights are not retrained; only the surrounding process is changed.\n- Harness: the scaffolding of code and steps that decides how the model is fed inputs and how its outputs are used.\n- Skill graph: a set of small processing steps wired together as a network, with outputs of one step feeding others.\n- Visual budget: a cap on how much visual input (here, equivalent to 64 standard-resolution frames) the system may use.\n- Uniform-64: a baseline that simply picks 64 evenly spaced frames from the video.\n- Program search: an automated process that proposes and tests variations of a program to find better ones.\n- Benchmark: a standard test set used to compare systems.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Under a fixed visual budget, video harnesses have to decide what to observe, retain, and revisit. We introduce VideoHarness-SPACE, a search space of executable skill graphs around a frozen vision-language model (VLM). Human-specified skill implementations, input categories, and resource limits define the space; a proposer edits graph connections, activation conditions, and skill parameters. Typed outputs support reuse, while static and runtime checks enforce budgets for every input. With Qwen3.6-27B and a visual budget equivalent to 64 standard-resolution frames, the selected harness achieves 76.14% on 15,072 questions across four benchmarks, exceeding Uniform-64 by 0.96 points at nearly unchanged estimated base model computation. The same graph improves Qwen3-VL-8B-Instruct over Uniform-64 by 1.52 points without further search. Constrained program search improves video understanding while enforcing fixed visual budgets, without updating model weights.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06302",
-   "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-   "url": "https://arxiv.org/abs/2612.06302",
-   "authors": [
-    "Maya Vishnevsky",
-    "Shelly Golan",
-    "Guy Ohayon",
-    "Daniel Cohen-Or",
-    "Or Patashnik"
-   ],
-   "label": "arXiv:2612.06302v1",
-   "primary_category": "cs.CV",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper fine-tunes a pretrained diffusion image generator with KL-regularized reinforcement learning, rewarding samples that are perceptually far from the model's own typical outputs, using a distance measure derived from the model itself.",
-    "plain": "Image generators like Stable Diffusion tend to produce images that look like what they were trained on. This paper proposes a way to nudge such a generator toward outputs that are unusual but still coherent, by rewarding it for producing images that differ from its usual ones. A penalty keeps the model close to its original behavior so quality is not lost.",
-    "why": "It offers a route to more novel generation without external labels or reward models, and without extra work at sampling time. The text reports results on a toy 2D distribution, unconditional MNIST, and a large text-to-image model, but the abstract gives no quantitative comparisons, so how much the novelty gain matters in practice is unclear.",
-    "background": "- Diffusion model: a generator that starts from random noise and gradually denoises it into an image.\n- Fine-tuning: further training a pretrained model on a new objective.\n- Reinforcement learning (RL): training by rewarding outputs that score well on a chosen measure.\n- KL penalty: a term that keeps the new model's output distribution statistically close to the original one.\n- Perceptual distance: a measure of how different two images look to a viewer, computed here from the model itself.\n- Mode collapse / typical outputs: generators tending to repeat common patterns from their training data.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04927",
    "title": "Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis",
    "url": "https://arxiv.org/abs/2612.04927",

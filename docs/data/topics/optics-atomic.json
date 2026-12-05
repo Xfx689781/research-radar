@@ -3,58 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04771",
-   "title": "Single-mode vacuum squeezing with an integrated photonic Fabry-Perot Bragg-grating microresonator",
-   "url": "https://arxiv.org/abs/2612.04771",
-   "authors": [
-    "Ruijian Wang",
-    "Yang Zhang",
-    "Chengdao Yu",
-    "Masoud Heidari Khouzani",
-    "Shadrach Sarpong",
-    "Steven Bowers",
-    "Olivier Pfister",
-    "Xu Yi",
-    "Mario Dagenais",
-    "Scott A. Diddams"
-   ],
-   "label": "arXiv:2612.04771v1",
-   "primary_category": "physics.optics",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper reports single-mode vacuum squeezing (0.61 ± 0.10 dB, with 19 dB of anti-squeezed variance) from a linear Fabry-Perot microcavity built from waveguide Bragg-grating mirrors in low-loss silicon nitride, rather than the traveling-wave microring designs used in prior work.",
-    "plain": "Researchers built a tiny on-chip light resonator out of silicon nitride, with mirrors made from patterned waveguide gratings, and used the Kerr effect (a light-intensity-dependent change in material refractive index) to make light whose noise is reduced in one direction. The reported squeezing is modest, about 0.61 dB, and the paper says the design is flexible enough to reduce unwanted losses and tune how light leaks out of the cavity.",
-    "why": "Squeezed light is a useful resource for quantum sensing and quantum information, and generating it on a chip could make such devices more compact. The text presents the Fabry-Perot Bragg-grating design as a new architecture with tunable features, but it does not show that it outperforms existing approaches, so its broader impact remains to be tested.",
-    "background": "- Squeezed light: light whose quantum noise is reduced in one measured property (one \"quadrature\") at the cost of increased noise in the other.\n- Vacuum squeezing: squeezing of the quantum fluctuations present even with no light input.\n- Anti-squeezed quadrature: the direction in which the noise is increased.\n- Decibel (dB): a logarithmic scale for ratios; 0.61 dB is a small noise reduction.\n- Kerr nonlinearity: a material response where refractive index changes with light intensity, used here to create squeezing.\n- Microring vs. Fabry-Perot cavity: a microring lets light circulate in a loop, while a Fabry-Perot cavity bounces light between two mirrors.\n- Bragg grating: a periodic pattern in a waveguide that reflects light at chosen wavelengths, acting as a mirror.\n- Silicon nitride: a low-loss material used to make photonic chips.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Photonic integrated circuits open new opportunities to use the Kerr nonlinearity for generating non-classical states of light in nanophotonic waveguides, addressing impactful applications in quantum computing and metrology. Previous work has exclusively used traveling-wave microring designs to generate and study vacuum and bright quadrature squeezing. Instead, we introduce an integrated linear Fabry-Perot microcavity architecture in 300 nm low-loss silicon nitride that has the benefits of bandgap and dispersion engineering with waveguide Bragg-grating mirrors. With such Fabry-Perot Bragg grating (FPBG) cavities we demonstrate single-mode quadrature squeezing of 0.61 $\\pm$ 0.10 dB, and further show 19 dB of variance in the anti-squeezed quadrature. The design flexibility of the FPBG offers new approaches to minimize nonlinear parasitic loss channels and engineer the cavity escape efficiency, thereby broadening the range of nonlinear integrated circuits for quantum photonic applications.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05706",
-   "title": "3D Printing of Crystalline Silicon Nanostructures",
-   "url": "https://arxiv.org/abs/2612.05706",
-   "authors": [
-    "M. G. Mikulicz",
-    "E. Semenova"
-   ],
-   "label": "arXiv:2612.05706v1",
-   "primary_category": "physics.optics",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper presents a method that builds 3D crystalline silicon nanostructures from patterned 2D layers transferred and stacked, with features down to 20 nm, and demonstrates a 3D photonic crystal, a metalens and calibration structures.",
-    "plain": "Engineers who want to control light in three dimensions need tiny structures made from a material that bends light strongly, and building them in 3D is hard. This paper describes a way to make such structures from silicon by cutting thin slices of it with an electron beam, then stacking those slices like a printed object. The authors report a six-layer example that turns up to nearly half of transmitted light into the perpendicular polarization, about seven times more than a single layer.",
-    "why": "The method offers a general platform for 3D nanophotonic devices, which the text presents as versatile rather than as a finished application. Its relevance to practical devices such as optical chips or flat lenses is suggested by the demonstrations, but the text does not establish that.",
-    "background": "- Photonic crystal: a structure with a repeating pattern that controls how light travels through it.\n- Refractive-index contrast: how strongly a material bends light compared with its surroundings; higher contrast gives more control.\n- Crystalline silicon (c-Si): ordered silicon, the same basic material used in computer chips.\n- Silicon-on-insulator (SOI): a thin silicon layer on an insulating base, common in chip manufacturing.\n- Electron-beam lithography: writing patterns with a focused electron beam at very fine scale.\n- Transfer printing: picking up a finished piece and placing it onto another surface.\n- Metalens: a flat, nanostructured lens that focuses light instead of using curved glass.\n- Polarization: the orientation of light's oscillation; converting it to the perpendicular orientation is one way to test a structure's optical effect.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Devices based on three-dimensional light-matter interaction require control of light at the nanoscale in all spatial dimensions, in a material with a high refractive-index contrast. Here, we introduce a method for 3D printing of crystalline silicon with features down to 20 nm. Individual cross-section layers are patterned in silicon-on-insulator by electron-beam lithography and assembled into 3D structures by transfer printing. We use this method to fabricate a 3D c-Si photonic crystal with an air fraction of 46%, a metalens and calibration structures. The devices were printed on SOI chips, glass, silicon waveguides and single-mode fibres. A 3D printed six-layer photonic crystal converts up to nearly half of transmitted light into the orthogonal polarization, about seven times more than for a single layer. This method provides a versatile fabrication and research platform for 3D nanophotonic devices.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05760",
    "title": "Magnetic-octupole hyperfine structure along isoelectronic sequences: prospects for quantum logic spectroscopy",
    "url": "https://arxiv.org/abs/2612.05760",

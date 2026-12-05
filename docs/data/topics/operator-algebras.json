@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04952",
-   "title": "The Corrected BMV Conjecture and Centrality in Finite von Neumann Algebras",
-   "url": "https://arxiv.org/abs/2612.04952",
-   "authors": [
-    "Trung Hoa Dinh",
-    "Cong Trinh Le",
-    "Minh Toan HO"
-   ],
-   "label": "arXiv:2612.04952v1",
-   "primary_category": "math.OA",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proves a corrected version of the Bessis–Moussa–Villani trace-positivity conjecture in finite von Neumann algebras, builds a positive planar measure via spectral pinching and Herglotz measures, and characterizes which directions give positivity via centrality.",
-    "plain": "The paper studies a question about when certain averaged \"trace\" quantities of matrices-like objects (operators on infinite-dimensional spaces) stay nonnegative. The authors prove a corrected form of a long-standing conjecture in this setting, using a construction that turns the quantities into a positive measure on the plane. They also show which directions make this positivity hold for every perturbation: exactly those that are central on the part of the algebra not absorbed by the expectation.",
-    "why": "The Bessis–Moussa–Villani conjecture is a well-known inequality in matrix analysis and quantum statistical mechanics, so a proof of its corrected form in a broad operator-algebra setting is a substantive result within that area. Its links to quantum physics and to free probability are plausible but the text does not spell out applications.",
-    "background": "- Trace: a generalized \"sum of diagonal entries\" that assigns a number to an operator; a tracial state is a normalized, well-behaved version of it.\n- Von Neumann algebra: a large algebra of bounded operators, the infinite-dimensional analogue of matrix algebras; \"finite\" means it has a faithful trace.\n- Conditional expectation: a projection-like map that averages an algebra onto a smaller subalgebra while preserving the trace.\n- Central element: an operator that commutes with everything in the algebra.\n- Bessis–Moussa–Villani (BMV) conjecture: a positivity inequality for traces of exponentials of matrix sums, here studied in a corrected form.\n- Herglotz measure: a measure on the plane tied to positive-real-part analytic functions, used as a tool.\n- Planar measure / Dirichlet averages: a measure on the complex plane and averaging technique used to encode the inequalities.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We prove the corrected Bessis--Moussa--Villani conjecture in finite von Neumann algebras with a faithful normal tracial state by constructing a positive planar measure for the second-order trace defect under spectral pinching. The construction uses the scalar Herglotz measures of P\\u{a}unescu, R\\u{a}dulescu and Thom, an atomic domination estimate and finite-spectrum approximation. For an arbitrary trace-preserving conditional expectation, we obtain a unique compactly supported signed planar measure whose linear projections are positive. We characterize those selfadjoint directions in the target algebra for which the planar measure is positive for every selfadjoint perturbation: precisely the directions central on the complement of the largest central summand on which the expectation is the identity. The necessity of centrality is proved independently of the measure construction through localization of polarized quartic trace moments and Dirichlet averages. We also give bounds on the negative part of the signed measure, characterize equality in the corrected BMV inequalities and obtain an extension to tracial $C^*$-algebras.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04945",
-   "title": "A locally reflexive and nonexact reduced group $\\boldsymbol{C^*}$-algebra",
-   "url": "https://arxiv.org/abs/2612.04945",
-   "authors": [
-    "Yafei Zhao",
-    "Zhe Dong"
-   ],
-   "label": "arXiv:2612.04945v1",
-   "primary_category": "math.OA",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper constructs a finitely presented group whose reduced group C*-algebra is locally reflexive but not exact, answering two of Kirchberg's questions in the negative.",
-    "plain": "This is a result in abstract operator algebra, the study of collections of bounded operators on spaces, which are used to model quantum systems and symmetries. The author builds a specific kind of group, defined by a finite list of generators and rules, whose associated algebra has two structural properties that were previously thought to be linked. The paper reports that this algebra is locally reflexive but not exact, which settles two open questions posed by Kirchberg.",
-    "why": "Kirchberg's questions asked whether local reflexivity forces exactness and whether Gromov's special groups must lose local reflexivity; the paper answers both in the negative, which clarifies how these properties relate. The text does not discuss applications beyond this theory.",
-    "background": "- C*-algebra: a algebra of bounded operators on a Hilbert space, closed under adjoints and norm limits, used as a mathematical model for quantum observables.\n- Discrete group and word metric: a group with generators, where distance between elements is the minimum number of generators needed to connect them.\n- Reduced group C*-algebra: the C*-algebra generated by the group's action on a Hilbert space via the left regular representation.\n- Coarse embedding into Hilbert space: a distance-preserving-up-to-scale map of the group into a Hilbert space; Gromov's examples are groups that admit no such map.\n- Exactness: a technical property of C*-algebras that is preserved under many constructions; nonexact algebras are an extreme failure of tractability.\n- Local reflexivity: a property about how an algebra interacts with its bidual, weaker than injectivity-type conditions.\n- Kirchberg's questions: open problems from the theory of exact and locally reflexive C*-algebras.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We construct a finitely presented discrete group $\\Gamma$ whose word metric admits no coarse embedding into a Hilbert space and whose reduced group $C^*$-algebra $C_r^*(\\Gamma)$ is locally reflexive and nonexact. Thus $C_r^*(\\Gamma)$ answers in the negative both Kirchberg's question (a), whether every locally reflexive $C^*$-algebra is exact, and his special question whether the reduced group algebra of every such Gromov example fails local reflexivity.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04792",
    "title": "Optimal Control of the Liouville-von Neumann Equation in Tracial von Neumann Algebras via Relaxation",
    "url": "https://arxiv.org/abs/2612.04792",

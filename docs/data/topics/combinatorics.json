@@ -3,55 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04784",
-   "title": "Iterated Treewidth",
-   "url": "https://arxiv.org/abs/2612.04784",
-   "authors": [
-    "Freddie Illingworth",
-    "Nikolai Karol",
-    "Chun-Hung Liu",
-    "Piotr Micek",
-    "Bojan Mohar",
-    "Sergey Norin",
-    "Raphael Steiner",
-    "David R. Wood"
-   ],
-   "label": "arXiv:2612.04784v1",
-   "primary_category": "math.CO",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper introduces \"iterated treewidth\" and related recursive parameters (iterated pathwidth, layering-based and BFS-layering-based variants), bounds them for many graph classes, and determines for most pairs whether they are tied or separated.",
-    "plain": "This is a mathematics paper about networks of nodes and links (graphs). It defines a new way to score how \"tree-like\" a network is, by repeatedly breaking it into tree-shaped pieces and scoring the pieces the same way. The authors then work out how this score behaves on many families of graphs and compare it with related scores.",
-    "why": "The text shows the authors studying how a new recursive measure relates to existing ones, and it notes a link to chordal graphs, which measure how far a graph is from having no long empty cycles. Its wider significance beyond combinatorics is not stated in the text, so I am unsure how far it reaches.",
-    "background": "- A graph is a set of vertices (nodes) joined by edges (links).\n- A tree-decomposition splits a graph into overlapping \"bags\" of vertices arranged in a tree; treewidth is a score for how tree-like that split can be.\n- Pathwidth is a similar score where the arrangement must be a path, not a branching tree.\n- A complete graph has every vertex joined to every other; a chordal graph has no induced cycle of length four or more without a shortcut edge.\n- A minor is a graph obtained from another by deleting or contracting edges; \"excluding a minor\" means forbidding it as a pattern.\n- Chromatic number is the fewest colours needed so that no two adjacent vertices share one.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We introduce and study a recursive variant of treewidth called `iterated treewidth'. A graph has iterated treewidth at most $k$ if it is a complete graph on at most $k$ vertices, or has a tree-decomposition in which every bag induces a subgraph of iterated treewidth at most $k-1$. In a variant in which complete graphs have value $0$, the graphs of value at most $1$ are exactly the chordal graphs, so iterated treewidth measures how far a graph is from being chordal. We also consider iterated pathwidth, and iterated parameters based on layerings and BFS layerings. We bound these parameters for many graph classes, including graphs with given chromatic number, graphs with given maximum degree, graphs with given treewidth, graphs excluding a minor, and random graphs. We also determine, for most pairs of these parameters, whether they are tied or separated.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04750",
-   "title": "Edge Deletion in Multicolor Ramsey Problems for Stars and Complete Graphs",
-   "url": "https://arxiv.org/abs/2612.04750",
-   "authors": [
-    "Richard M. Low"
-   ],
-   "label": "arXiv:2612.04750v1",
-   "primary_category": "math.CO",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper determines the minimum number of edges whose removal from a complete graph at its multicolor Ramsey threshold destroys the Ramsey property for star and complete-graph targets, characterizes the optimal deletion patterns, and identifies when a single deleted edge suffices.",
-    "plain": "The question is how many connections must be cut from a fully connected network before a guaranteed pattern disappears. Ramsey problems ask when some order must appear once enough items are colored in several colors. The authors give an exact count for the cases involving stars and complete graphs, describe every cheapest way to cut, and note that adding new complete-graph targets in new colors does not change the answer.",
-    "why": "The summary text gives only the abstract, so the wider significance is unclear from it. It concerns the sensitivity of Ramsey properties to small changes, a topic in extremal combinatorics; the abstract notes that a standard vertex-duplication argument fails in some cases, which is the main technical point of interest.",
-    "background": "- Complete graph: a set of points (vertices) with a link (edge) between every pair.\n- Edge coloring: assigning each link one of several colors.\n- Ramsey property: any coloring of a large enough complete graph contains a monochromatic copy of a target pattern.\n- Ramsey threshold: the smallest size at which this guaranteed pattern is forced.\n- Star: one central vertex joined to several leaves; a complete graph is the fully linked pattern.\n- Edge deletion: removing links to see whether the guaranteed pattern can still be forced.\n- Vertex-duplication argument: a standard proof technique that copies a vertex to build a counterexample; the paper says it does not work in some cases.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "How many edges must be removed from a complete graph at its Ramsey threshold to destroy the Ramsey property? For multicolor Ramsey problems involving stars and complete graphs, we determine this number and characterize all optimal deletion patterns. Adjoining complete graph targets in new colors changes neither answer. We also identify when deleting one edge suffices, even though the classical vertex-duplication argument fails.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05315",
    "title": "A proof of the Ota-Sanka conjecture on Hamilton cycles",
    "url": "https://arxiv.org/abs/2612.05315",

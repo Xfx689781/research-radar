@@ -3,50 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04694",
-   "title": "Computing Optimal Persistent Volumes: Algorithms via Search and NP-hardness in General",
-   "url": "https://arxiv.org/abs/2612.04694",
-   "authors": [
-    "Tao Hou",
-    "Amir Nayyeri",
-    "Yiyang Zhang"
-   ],
-   "label": "arXiv:2612.04694v1",
-   "primary_category": "cs.CG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper studies the computational complexity of optimal persistent volumes (killing chains for persistent homology classes), showing NP-hardness for p ≥ 2 and giving a near-linear-time algorithm for p-manifolds and an FPT algorithm for general filtrations parameterized by solution size and maximum coface degree.",
-    "plain": "The paper looks at a way of describing how a shape's holes appear and disappear as it is built up step by step. Along with the usual \"cycle\" that marks when a hole is born, it considers a larger \"volume\" that shows how the hole gets filled in at its death. The authors show that finding the best such volumes is computationally hard in general, and then give faster methods that work for certain well-behaved shapes and, more broadly, for inputs where a chosen size measure is small.",
-    "why": "Persistence representatives are used to make topological data analysis easier to interpret, and this work clarifies which versions of that task are tractable. The text does not show how these results will be used in practice; it mentions that a linear-program-based software has computed such volumes, so the hardness and algorithmic results may bear on that tool, but this is not evaluated in the text.",
-    "background": "- Persistent homology: a method that tracks holes (loops, voids) in a shape as it grows through a sequence of stages (a filtration), recording when each is born and when it dies.\n- Bar / barcode: a pair of birth and death times for one hole, drawn as an interval.\n- Chain and cycle: chains are sums of simplices (vertices, edges, triangles, and higher analogues); a cycle is a chain with no boundary.\n- Persistent volume: a chain whose boundary is the persistent cycle, sitting at the death time of the feature.\n- Optimal representative: the cycle or volume that minimizes some cost, such as size or weight.\n- NP-hard: a problem for which no known efficient algorithm exists in general.\n- Near-linear time and FPT (fixed-parameter tractable): ways of stating that an algorithm is fast, the first in input size, the second when a chosen parameter is small.\n- p-manifold: a well-behaved shape locally like flat p-dimensional space.\n- Coface degree: how many higher-dimensional simplices a given simplex can be part of.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Persistence representatives, especially the optimal ones, have been important augmentations to the persistence barcodes. Traditionally, one often computes optimal cycle representatives for persistence, also called persistent cycles, which represent the homology classes born and dying with the bars. In this paper, we study the computational complexity of another type of optimal persistence representatives, the optimal persistent volumes. Persistent volumes have been considered in a linear-program-based software (Obayashi, 2018), which is frequently used for computing persistence representatives of good quality in practice. For a $p$-dimensional bar, a persistent $(p+1)$-volume is a $(p+1)$-chain formed by the death time that kills the homology class, whose boundary gives a persistent $p$-cycle. Taking the killing chain not only reveals what happens at the birth of the feature, but also provides insight into how the feature dies from the formation of the killing chain. We first show that computing optimal persistent $p$-volumes is NP-hard for $p\\geq 2$. We then propose two algorithmic results: (1) a near-linear-time algorithm for computing optimal persistent $p$-volumes for $p$-manifolds, and (2) a fixed-parameter tractable (FPT) algorithm for arbitrary filtrations parameterized by the solution size and the maximum coface degree.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04865",
-   "title": "The distribution of Kameko isomorphisms, complete computation of the fourth algebraic transfer, and a second counterexample to Singer's conjecture",
-   "url": "https://arxiv.org/abs/2612.04865",
-   "authors": [
-    "Dang Vo Phuc"
-   ],
-   "label": "arXiv:2612.04865v1",
-   "primary_category": "math.AT",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper gives density estimates for degrees where Kameko's squaring isomorphisms apply in the Peterson hit problem, and uses them with explicit computations to settle Singer's injectivity conjecture for the algebraic transfer in rank four and to give a second counterexample in rank six.",
-    "plain": "This is about a question in algebraic topology concerning certain polynomial algebras and a map called the algebraic transfer, which links them to the structure of the Steenrod algebra. The authors show that, as numbers get large, almost all the relevant degrees are covered by a reduction tool called Kameko's squaring operation, leaving a sparser set of hard cases. They then work out the hard cases explicitly in four and six variables.",
-    "why": "The text says that, combined with earlier work, the rank-four computations completely verify Singer's injectivity conjecture in that rank, and that the rank-six computation gives a second counterexample to the conjecture. Whether the conjecture fails in general is not addressed by this text, and its wider significance beyond these specific cases is not stated here.",
-    "background": "- Polynomial algebra: algebra of polynomials in several variables over the two-element field (mod 2 arithmetic).\n- Steenrod algebra: a family of operations on polynomials (and on topological spaces) that respect degree; its action defines the \"hit\" elements.\n- Peterson hit problem: finding a minimal set of generators for polynomials modulo elements hit by these operations; open for five or more variables in general.\n- Rank (k): the number of variables.\n- Kameko's squaring operation: a degree-reducing map that is an isomorphism in degrees meeting a numerical condition.\n- Algebraic transfer: a map from a dual of invariant-theoretic objects into the cohomology of the Steenrod algebra; Singer conjectured it is injective (one-to-one).\n- Lambda algebra: a combinatorial tool used to compute the cohomology of the Steenrod algebra.\n- Asymptotic density: the proportion of degrees up to N with a given property, as N grows.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In algebraic topology, the Peterson hit problem seeks minimal homogeneous generators of polynomial algebras as modules over the mod-two Steenrod algebra $\\mathscr{A}$ and remains open in general for five or more variables. Singer's algebraic transfer maps the graded dual of the general linear invariants in the polynomial indecomposables to the cohomology of $\\mathscr{A}$ and was conjectured to be injective. A standard approach to both problems uses Kameko's squaring operation, which induces degree-reducing isomorphisms under a classical numerical condition, leaving a sparser set of residual boundary degrees. In this work, we combine an asymptotic density analysis of this reduction mechanism with explicit calculations in residual degrees. First, for each fixed rank $k\\geq 1$, we determine the asymptotic distribution of degrees where the polynomial indecomposables are nonzero and where Kameko's isomorphism criterion holds. Both counting functions have leading term $(\\log_2 N)^k/k!$, with the proportion of nonzero degrees outside the criterion being $k/\\log_2 N + O_k((\\log N)^{-2})$. Thus, any fixed number of successive Kameko isomorphisms is available on a subset of relative density one in the Peterson--Wood range, reducing the transfer domains to residual degrees. Second, using invariant and lambda-algebra calculations in selected families of residual degrees, we obtain explicit results in ranks four and six. Combined with earlier work, our rank-four computations completely verify Singer's injectivity conjecture in rank four. For the sixth transfer, we compute homology degrees $17$ and $40$, showing that it is an isomorphism in bidegree $(6,23)$ but neither injective nor surjective in bidegree $(6,46)$, thereby providing a second counterexample to Singer's conjecture.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05876",
    "title": "Lefschetz fibrations from $5$-manifolds to $3$-manifolds",
    "url": "https://arxiv.org/abs/2612.05876",

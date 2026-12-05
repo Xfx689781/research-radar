@@ -3,49 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.06211",
-   "title": "Real-time Identification of Space Weather Important Events",
-   "url": "https://arxiv.org/abs/2612.06211",
-   "authors": [
-    "P K Manoharan"
-   ],
-   "label": "arXiv:2612.06211v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A review-style study of how magnetic non-potentiality signatures in low-coronal active regions, tracked with MDI/HMI flux and RSTN 5–10 GHz radio data, relate to the onset of powerful eruptions from two super-active regions (October–November 2003 and May 2024).",
-    "plain": "The paper looks at how giant eruptions on the Sun, which can send fast clouds of charged particles toward Earth, might be spotted before they happen. The authors examine several complex sunspot groups, including two especially active ones from 2003 and 2024, using magnetic and radio measurements. They report that a strongly twisted or non-potential magnetic field, together with very high temperatures in the region's atmosphere, appears to go along with the most powerful eruptions.",
-    "why": "Better timing and location forecasts for solar eruptions would help warn of disturbances that can affect satellites, power grids and radio communication. The text does not show how well these signatures predict events in practice, so its predictive value remains unclear from this summary alone.",
-    "background": "- Active regions are complex clusters of sunspots where solar eruptions often start.\n- Magnetic non-potentiality means the magnetic field is strongly twisted or sheared, storing energy that can be released in an eruption.\n- Coronal mass ejections (CMEs) are huge clouds of plasma (electrified gas) thrown out from the Sun; solar energetic particle (SEP) events are bursts of fast particles that can reach Earth.\n- Unsigned magnetic flux is a measure of the total strength of magnetic field in a region, regardless of polarity.\n- MDI (on SOHO) and HMI (on SDO) are solar magnetic instruments; RSTN is a network of ground-based radio telescopes measuring microwave emission, which is sensitive to temperature in the atmosphere.\n- The central meridian is the line across the Sun's disk facing Earth, where regions are best viewed.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "A key challenge in heliophysics is accurately predicting the timing and location of powerful solar eruptions that propagate high-impact space weather disturbances throughout the heliosphere. This paper reviews methods for locating magnetic non-potentiality signatures within active regions---specifically at the low-coronal heights where eruptions originate---to enhance predictive capabilities for intense eruptive events. We present the magnetic characteristics linked to the eruptive behaviors of several complex active regions, including the super-active regions of October--November 2003 and May 2024. Continuous measurements of unsigned magnetic flux from the Michelson Doppler Imager (MDI) onboard SOHO and the Helioseismic and Magnetic Imager (HMI) aboard SDO provided critical datasets for identifying the onset signatures of impactful solar eruptions. Additionally, radio probing at 5--10~GHz from the USAF Radio Solar Telescope Network (RSTN) enabled the inference of thermal conditions within the active region atmosphere. We highlight that a routine co-observing framework is particularly effective for identifying intense eruption sites as they approach the solar central meridian. Our results demonstrate that a highly non-potential magnetic field within the active region atmosphere, combined with severely elevated plasma temperatures, forms the necessary condition for producing the most powerful eruptions, including high-speed coronal mass ejections (CMEs) and intense solar energetic particle (SEP) events.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04510",
-   "title": "Could all long-period radio transients be white dwarf binaries?",
-   "url": "https://arxiv.org/abs/2612.04510",
-   "authors": [
-    "Ingrid Pelisoli",
-    "Natasha Hurley-Walker"
-   ],
-   "label": "arXiv:2612.04510v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper tests whether all 19 published long-period radio transients (LPTs) can be explained as close white dwarf binaries, by comparing their periods, X-ray fluxes, and optical and near-infrared brightness with theoretical and observed populations of such systems.",
-    "plain": "Some objects in the sky send out radio pulses only every few minutes to hours, or even days, which is far too slow for a normal spinning neutron star. This paper asks whether a single explanation, a pair of stars where a white dwarf (a dense, burnt-out star) orbits a companion, could account for all of these known objects. The authors find the observed timings, X-ray levels and brightness limits are generally compatible with that picture, with one exception that has a tentative period.",
-    "why": "Long-period radio transients are puzzling, and the answer affects how we understand a new class of radio sources and the stellar systems behind them. The result is a proposal supported by consistency checks, not a confirmed identification, so it is worth watching for further observations that test it.",
-    "background": "- Radio transients: brief, repeating radio pulses from space. Here the pulses repeat on timescales of minutes to days.\n- Neutron star / magnetar: a very dense collapsed star. A normal spinning one cannot produce pulses this slow; a slowly spinning magnetar (a neutron star with an extremely strong magnetic field) is one rival explanation.\n- White dwarf: the dense core left after a Sun-like star runs out of fuel. In a binary, it orbits a companion star.\n- Roche lobe filling: when a star in a close orbit swells to fill the region around it where its gravity dominates. The filling factor measures how closely the companion matches this limit.\n- Reddening: dust between us and a source that dims and colours its light, so optical brightness is hard to interpret.\n- Optical and near-infrared magnitudes: brightness measured in visible and infrared light; used to infer what kind of companion star could be present.\n- X-ray flux: the amount of X-ray light received, compared here with known populations of white dwarf binaries.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Long-period radio transients (LPTs) are a phenomenon characterised by radio pulses displaying periods in the range of minutes to hours or even days, too long to be explained as rotationally-powered neutron stars. Their nature is an ongoing dilemma, with slow spinning magnetars and binary white dwarf stars emerging as the leading scenarios. Recent optical confirmation that some LPTs are white dwarf binaries, combined with the growing number of sources pointing at an abundant type of system as their origin, favour the latter scenario. To investigate the feasibility of explaining all known LPTs as white dwarf binaries, we compare their observed periods with theoretical expectations for close white dwarf binaries, compare their X-ray fluxes to known populations, and test whether their optical and near-infrared magnitudes are consistent with hosting a white dwarf binary. We find that the observed periods of LPTs are generally compatible with near Roche lobe filling companions to white dwarfs, and in particular all systems where the companion is detected are consistent with a filling factor > 70%. The X-ray fluxes match the range for populations of white dwarf binaries, and optical magnitudes cannot rule out a white dwarf given the high reddening experienced by most LPTs. Near-infrared limits generally rule out early-type companions, but are consistent with the late-type companions that would be Roche-lobe filling at the observed periods. We propose a white dwarf binary framework that can explain all 19 published LPTs except ASKAP J075024-205945, assuming its tentative 14.5 day period is real and orbital.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06268",
    "title": "The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun",
    "url": "https://arxiv.org/abs/2612.06268",

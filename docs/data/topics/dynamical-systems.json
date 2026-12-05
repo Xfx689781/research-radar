@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.06281",
-   "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
-   "url": "https://arxiv.org/abs/2612.06281",
-   "authors": [
-    "Dimitra Maoutsa"
-   ],
-   "label": "arXiv:2612.06281v1",
-   "primary_category": "q-bio.NC",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A high-dimensional teacher-student analysis of how recurrent connectivity shapes escape from sparse-reward plateaus when linear recurrent networks are trained with a linearised REINFORCE rule.",
-    "plain": "This paper studies how a network that has feedback loops, so its past activity feeds back into its present, learns from rewards that arrive only rarely. The authors model learning with a teacher and a student network and describe how their activity over time is statistically linked. They find that feedback can make rewards more or less likely to occur, depending on how the teacher's and student's time patterns line up, which in turn speeds up or slows the escape from long stretches with no learning progress.",
-    "why": "Sparse-reward learning is a practical problem in reinforcement learning, and the paper offers an analytical account of how network recurrence affects it rather than only empirical observations. The text does not make broader claims, and its relevance beyond the linear, high-dimensional setting studied here is not established by the excerpt.",
-    "background": "- Recurrent network: a neural network whose units feed back on themselves over time, so it has memory of past inputs.\n- Sparse reward: feedback that arrives only rarely, so most trials give no learning signal.\n- REINFORCE: a standard reinforcement-learning rule that adjusts parameters in proportion to reward-weighted activity; here a linearised version is used.\n- Teacher-student setting: a fixed \"teacher\" network defines the target, and a \"student\" network learns to match it; a common tool for analysing learning theory.\n- Gaussian statistics: the activity is treated as following bell-curve-shaped (normal) distributions, which makes the analysis tractable.\n- Transfer operator and dominant eigenvalue: a mathematical object whose largest eigenvalue sets the rate of exponential decay of the reward probability with episode length.\n- Plateau: a long period during which learning makes little visible progress before it suddenly improves.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05700",
-   "title": "Modeling Higher Nonlinear Modes From Data Using Spectral Submanifolds",
-   "url": "https://arxiv.org/abs/2612.05700",
-   "authors": [
-    "Ahmed Amr Morsy",
-    "Larissa Richter",
-    "Kerstin Avila",
-    "George Haller"
-   ],
-   "label": "arXiv:2612.05700v1",
-   "primary_category": "math.DS",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper introduces a data-driven method for identifying Spectral Submanifold (SSM) reduced-order models that capture higher vibration modes of nonlinear mechanical systems, and predicts their resonant periodic and quasi-periodic responses.",
-    "plain": "Engineered structures such as beams and fluid tanks vibrate in several characteristic patterns, and their behavior becomes complicated when the vibrations are large. This paper describes a way to build a simplified mathematical model of those vibrations directly from measured motion data, and extends an earlier approach so it works for the higher patterns, not just the lowest one. The authors test the method on simulated nonlinear beam vibrations and on experimental data from a sloshing water tank.",
-    "why": "Earlier versions of this approach only worked for the lowest vibration mode, which is usually the one that matters most; extending it to higher modes could help predict how structures respond to periodic forcing at those frequencies. The text does not say how widely the method has been adopted or how it compares with other system-identification tools, so its broader impact is uncertain.",
-    "background": "- Nonlinear system: output is not simply proportional to input, so responses can change shape or frequency with amplitude.\n- Fixed point / equilibrium: a state where the system stays still; attracting means nearby motions settle toward it.\n- Mode (natural mode): a characteristic vibration pattern and frequency of a structure; the lowest is the slowest and most dominant.\n- Invariant manifold: a curved surface in the state space that trajectories starting on it remain on.\n- Spectral subspace: the set of motions associated with a chosen group of modes; a spectral submanifold is its nonlinear, curved counterpart.\n- Reduced-order model: a simpler set of equations that captures the main behavior with fewer variables.\n- Resonance: when a periodic forcing frequency matches a natural frequency, producing large responses.\n- Quasi-periodic response: motion built from two or more incommensurate frequencies that never exactly repeats.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Spectral Submanifolds (SSMs) are invariant manifolds tangent to spectral subspaces at attracting fixed points of autonomous nonlinear mechanical systems. The dominant dynamics near such a fixed point are captured by the slowest SSM, whose internal dynamics act as a reduced-order model with which decaying trajectories synchronize exponentially fast. These internal dynamics can be inferred from decaying trajectories and used to predict the forced response near a 1:1 resonance between periodic forcing and the lowest natural frequency of the system. The same approach, however, does not extend to higher modes of the system. Here we close this gap by introducing a data-driven SSM identification method that enables two advances: identification of nonlinear modal characteristics of higher modes and prediction of their resonant periodic and quasi-periodic responses. We demonstrate our method by applying it to examples including nonlinear beam vibrations and experimental nonlinear tank sloshing.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06148",
    "title": "Revisiting Machine Learning for Koopman Operator Methods",
    "url": "https://arxiv.org/abs/2612.06148",

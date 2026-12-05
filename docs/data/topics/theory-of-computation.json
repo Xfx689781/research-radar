@@ -3,48 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04558",
-   "title": "Constant-Factor Hardness of Treewidth and Related Parameters",
-   "url": "https://arxiv.org/abs/2612.04558",
-   "authors": [
-    "\\'Edouard Bonnet"
-   ],
-   "label": "arXiv:2612.04558v1",
-   "primary_category": "cs.CC",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proves that, for every fixed constant r>1, distinguishing cubic bipartite graphs with treedepth and cutwidth at most k from those with treewidth above rk is NP-hard, ruling out constant-factor polynomial-time approximations for a long list of graph width parameters under P ≠ NP.",
-    "plain": "The paper is about measures of how \"tree-like\" or \"well-ordered\" a network is, such as treewidth, which are used to decide whether hard computational problems become easy on certain graphs. The authors show that even getting a rough answer, within any fixed constant factor, is computationally hard, using a single reduction from a known hardness result for the Sparsest Cut problem. The text states this rules out constant-factor approximation for about ten such parameters, assuming P ≠ NP.",
-    "why": "Many algorithms that use these parameters only run quickly when the parameter is small, so knowing that even rough estimates are hard tells researchers that approximation cannot be a general workaround. The text does not discuss wider applications, so any further connections would be speculative.",
-    "background": "- Graph: a set of nodes joined by edges (like a road map or social network).\n- Treewidth and related parameters: numbers measuring how close a graph is to a tree; small values often make hard problems tractable.\n- Approximation algorithm: a fast method that gives an answer guaranteed to be within a set factor of the best possible value.\n- NP-hard: a problem for which no known fast exact method exists, and which is believed (under P ≠ NP) to have no fast method at all.\n- Cubic bipartite graph: every node has exactly three edges, and nodes split into two groups with edges only between groups.\n- Sparsest Cut: splitting a network into two parts while cutting as few edges as possible relative to part sizes; the paper relies on a hardness result for its uniform version.\n- Reduction: a method of transforming one problem into another to transfer hardness proofs.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We show that for every fixed $r>1$, it is NP-hard to distinguish cubic bipartite graphs with treedepth and cutwidth at most $k$ from those with treewidth greater than $rk$. With a single reduction, we thus rule out a polynomial-time approximation algorithm within any constant factor for treewidth, pathwidth, treedepth, cutwidth, clique-width, rank-width, mim-width, sim-width, Minimum Linear Arrangement and Minimum Bisection, under P $\\neq$ NP alone. The proof leverages OpenAI's hardness result for Uniform Sparsest Cut.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04427",
-   "title": "Deterministic Exact Matching in Subexponential Time",
-   "url": "https://arxiv.org/abs/2612.04427",
-   "authors": [
-    "Dave Goel"
-   ],
-   "label": "arXiv:2612.04427v1",
-   "primary_category": "cs.DS",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper gives a deterministic algorithm for Exact Matching (and related weighted and group-labelled variants) and for low-degree integer polynomial identity testing, running in time 2^{n^{o(1)}}, conditional on cited permanent lower bounds.",
-    "plain": "The paper asks whether a graph whose edges are coloured red and blue has a perfect matching (a way to pair up all vertices) that uses exactly k red edges. The authors give a deterministic method for this that runs in time 2^{n^{o(1)}}, which is faster than 2^{o(n)}-type bounds that were not previously known deterministically, but it depends on a recent claimed lower bound on the permanent (a hard-to-compute polynomial) that the text attributes to Anthropic and OpenAI. The text also says Lean was used to verify parts of the correctness argument, though not the running-time bounds.",
-    "why": "Exact Matching has been open since 1982 and was known to be in randomized polynomial time, so a deterministic subexponential bound is a notable step if it holds. Its value rests entirely on the cited permanent lower bounds, which this brief does not independently assess, and the text's own dates and attributions should be checked against the original sources.",
-    "background": "- Perfect matching: pairing every vertex of a graph with a neighbour, with no vertex used twice.\n- Exact Matching: asks for a perfect matching with exactly k edges of a given colour.\n- Randomized vs deterministic algorithms: randomized ones use coin flips; deterministic ones always give the same answer by a fixed procedure.\n- Subexponential time: growing slower than 2^n for input size n; 2^{n^{o(1)}} is a specific, very slowly growing subexponential form.\n- Permanent: a function like the determinant but without signs, believed hard to compute; lower bounds on it are a central open topic.\n- Polynomial identity testing (PIT): deciding whether a polynomial given by a formula is identically zero.\n- Pfaffian and group ring: algebraic tools for encoding matchings as polynomials.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In 1982 Papadimitriou and Yannakakis posed the Exact Matching problem: given a graph with red and blue edges and an integer $k$, decide whether it has a perfect matching with exactly $k$ red edges. Mulmuley, Vazirani, and Vazirani (1987) placed Exact Matching in $\\mathrm{RNC} \\subseteq \\mathrm{RP}$, yet on general $n$-vertex graphs no deterministic $2^{o(n)}$-time algorithm was known before the November 2026 permanent lower bounds. On such graphs ($n \\ge 2$) we give a deterministic algorithm running in time $2^{2^{K'(\\log_2 n)^{3/4}}} = 2^{n^{o(1)}}$ ($K'>0$) for Exact Matching (with witness recovery), and likewise (with $K'$ depending on $C$) for prescribed total weight with edge weights in $[-n^C, n^C]$ or prescribed label sum in any finite abelian group of order at most $n^C$ ($C>0$). For low-degree integer polynomial identity testing (PIT) on arithmetic circuits over $\\mathbb{Z}$ of encoding length at most $s \\ge 2$ computing polynomials of total degree and coefficient bit-length at most $s$, the same method runs in deterministic time $2^{2^{K(\\log_2 s)^{3/4}}} = 2^{s^{o(1)}}$ ($K>0$). These bounds are based on the November 2026 permanent lower bound of Anthropic (formalized in Lean 4), or independently OpenAI; OpenAI's stronger bound sharpens the Exact Matching time to $2^{2^{O((\\log_2 n)^{1/2}\\log_2\\log_2(n+2))}}$. Whereas Kabanets and Impagliazzo (2004) with division-free Pfaffians give deterministic time $2^{n^\\varepsilon}$ per fixed $\\varepsilon>0$ from any superpolynomial permanent lower bound, our quantitative tradeoff and integral group-ring Pfaffian circuit sharpen this uniformly to $2^{n^{o(1)}}$ and extend it to arbitrary polynomial-order finite abelian groups. Taking the cited permanent lower bounds as input, Lean verifies test correctness, the matching reductions, witness recovery and the evaluation count; the running-time bounds are outside this verification.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06110",
    "title": "An $\\Omega(n^{7/5})$ Randomized Query Lower Bound for Monotone Graph Properties",
    "url": "https://arxiv.org/abs/2612.06110",

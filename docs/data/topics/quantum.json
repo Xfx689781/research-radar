@@ -3,64 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.06205",
-   "title": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
-   "url": "https://arxiv.org/abs/2612.06205",
-   "authors": [
-    "Sridhar Prabhu",
-    "Saeed A. Khan",
-    "Mandar M. Sohoni",
-    "Ishaan Kannan",
-    "Xingrui Song",
-    "Mathieu Ouellet",
-    "Ryotatsu Yanagimoto",
-    "Saswata Roy",
-    "Alen Senanian",
-    "Jordan Cotler",
-    "Valla Fatemi",
-    "Peter L. McMahon"
-   ],
-   "label": "arXiv:2612.06205v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Experimental demonstration that a transmon ancilla qubit, initialized in its ground state, can perform quantum-enhanced displacement sensing of a thermally populated superconducting microwave cavity mode (mean thermal photon number up to about 1400) while the mode stays coupled to a bath.",
-    "plain": "Sensors built from quantum circuits usually need their signal mode to be nearly empty and isolated from heat, but at low frequencies that mode is often full of thermal noise. This paper shows that a single helper qubit, kept in its ground state, can still detect small shifts in a noisy microwave cavity even when it holds about 1400 thermal photons and is connected to its surroundings. The authors report three sensing tasks, each beating a standard baseline protocol by the amounts stated in the text.",
-    "why": "Most quantum sensing proposals assume a clean, cold starting state, which is hard to achieve for some low-frequency systems. The text suggests the approach could make quantum displacement sensing practical where isolating the sensor from heat is impractical, but the stated gains are relative to chosen baselines in a specific setup, so their wider significance is not established from this text alone.",
-    "background": "- Thermal photons: at a given temperature, a microwave mode holds on average a certain number of photons; low-frequency modes hold many even when cold.\n- Bosonic mode: a resonator (here a superconducting microwave cavity) whose excitations are photons.\n- Displacement: a shift of the mode's state in phase space, roughly a small coherent signal added to the mode.\n- Transmon: a superconducting qubit used as the helper (ancilla) that interacts with the cavity and is read out.\n- Homodyne and heterodyne measurements: standard ways of reading out one or both components of a microwave signal; the paper compares against ideal versions of these.\n- Sensing rounds: repeated measurement attempts; \"130 times more rounds\" is an equivalence statement about sensitivity.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "At thermal equilibrium, a bosonic mode coupled to a bath is in a mixed thermal state whose average photon number $n_{\\rm th}$ is determined by the bath temperature. Even at cryogenic temperatures, $n_{\\rm th}$ can be large for low-frequency modes, posing a fundamental challenge for many quantum sensing protocols that assume the sensor is initialized in a pure state and is not coupled to a thermal bath during sensing. In this work, we consider a family of quantum sensing protocols that address this challenge by using a single ancilla qubit initialized in its ground state. We report experimental demonstrations of these protocols, in which we sensed coherent displacements of a thermal bosonic mode in a superconducting microwave cavity coupled to a bath, with a transmon serving as the ancilla qubit. Our protocols are robust to the initial thermal state of the bosonic sensing mode and remained effective in experiment for $n_{\\rm th}$ up to approximately $1400$, corresponding to a noise temperature larger than $300$ K, while the bosonic mode was continuously coupled to a bath. We demonstrated three distinct displacement-sensing tasks; for each, our protocol achieves a substantial advantage over a conventional baseline protocol. First, for single-quadrature estimation, we achieved a sensitivity equivalent to that of ideal homodyne measurement that has access to $130$ times more sensing rounds. Second, for intensity estimation, we achieved a sensitivity equivalent to that of ideal heterodyne measurement that has access to $200$ times more sensing rounds. Finally, for single-shot intensity threshold detection, we achieved an accuracy equivalent to that of ideal heterodyne measurement but at a signal strength $5$ times weaker. Our work provides a path for quantum displacement sensing to be performed in settings where isolating the sensor from thermal baths is impractical or even infeasible.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04505",
-   "title": "Quantum metrology with states adaptively driven out of equilibrium",
-   "url": "https://arxiv.org/abs/2612.04505",
-   "authors": [
-    "Takanao Ishii",
-    "Hari Kumar Yadalam",
-    "Mark T. Mitchison",
-    "Masahito Ueda",
-    "Janet Anders",
-    "Jes\\'us Rubio"
-   ],
-   "label": "arXiv:2612.04505v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper derives the supremum of quantum Fisher information for Hamiltonian parameter estimation with states driven out of equilibrium by optimised unitary control, shows an instantaneous kick followed by a quench to the thermal state is optimal, and proposes an adaptive Bayesian protocol that numerically reaches Heisenberg scaling in total driving time.",
-    "plain": "The paper asks whether a sensor can measure an unknown physical parameter more precisely than it could if it were simply left to settle at a fixed temperature. The authors show that briefly \"kicking\" the system out of equilibrium and then letting it relax back to its starting thermal state can beat that limit, and they describe an adaptive method that updates its guesses as it goes. Their simulations suggest this adaptive method reaches the best scaling with total measurement time, though the text is a theoretical study and does not report experimental tests.",
-    "why": "It challenges the common assumption that thermal equilibrium sets the ultimate precision for quantum sensing, and it offers a simple control recipe that could be easier to implement than complex time-varying control. Its practical impact depends on whether the kick-and-quench scheme can be realised in real devices, which the text does not establish.",
-    "background": "- Quantum metrology: using quantum systems to measure a physical parameter as precisely as possible.\n- Quantum Fisher information: a standard measure of how much information a quantum state carries about a parameter; a higher value allows better precision.\n- Thermal equilibrium: the stable state a system settles into at a given temperature, which is the usual starting point for sensing.\n- Unitary control: reversible manipulation of a quantum system by external fields, with no loss of information.\n- Heisenberg scaling: precision improving in proportion to the total evolution time, faster than the standard limit that scales with the square root of the number of measurements.\n- Bayesian estimation: updating a probability distribution over possible parameter values as measurement data arrive.\n- Quench: a sudden change in the system's Hamiltonian; a \"kick\" is a brief strong pulse.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Thermal equilibrium metrology offers a robust quantum sensing strategy, yet its precision is fundamentally constrained by the equilibrium state at a given temperature. Here, we show that this limit can be substantially surpassed by adaptively driving the system out of equilibrium. While such enhancements have been demonstrated in thermometry and other specific models, we establish a general result for Hamiltonian parameter estimation, namely the supremum of the quantum Fisher information for states driven out of equilibrium by unitary control, optimised over time-dependent control Hamiltonians. The optimal control protocol is an instantaneous kick followed by a quench to the initial thermal equilibrium state, obviating the need for complex time-dependent control. To extend this advantage to broad prior distributions, we further develop an adaptive Bayesian protocol that integrates iterative prior updates with the kick-and-quench scheme. Numerical simulations indicate that this adaptive protocol achieves Heisenberg scaling with respect to the total driving time. These results pave the way for the experimental realisation of out-of-equilibrium quantum sensing with dramatically enhanced precision.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06245",
    "title": "Interpretability in Quantum Machine Learning",
    "url": "https://arxiv.org/abs/2612.06245",

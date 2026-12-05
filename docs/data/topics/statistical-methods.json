@@ -3,50 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04858",
-   "title": "Dependence Maps for Time Series",
-   "url": "https://arxiv.org/abs/2612.04858",
-   "authors": [
-    "Ivan Medovikov"
-   ],
-   "label": "arXiv:2612.04858v1",
-   "primary_category": "stat.ME",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "This paper extends dependence maps, which show where in the joint distribution of two variables they are related, to stationary time series, deriving a Gaussian limit and a long-run variance estimator with a lag rule of order n^(2/3), plus a seasonal-adjustment approach for shared deterministic cycles.",
-    "plain": "Researchers often want to know not just whether two quantities move together, but in which situations (for example, high prices versus low prices) they move together. A \"dependence map\" is a picture that shows this, but the existing statistical tools for it assume each observation is independent of the last, which is rarely true for data recorded over time. This paper adapts the method to time series, offers guidance on how to estimate the uncertainty, and applies it to electricity prices in New York.",
-    "why": "Many fields, including energy markets, finance, and climate, track variables over time and care about dependence in extremes or specific regimes, so valid uncertainty bands for such maps matter. The text reports simulation results showing better family-wise error control with the proposed lag choice and a Python package, but it does not establish how the method performs beyond the cases studied.",
-    "background": "- Copula: a function that captures how two variables are linked, separate from their individual distributions.\n- Dependence map: a plot of how far the observed copula departs from what independence would produce, cell by cell.\n- Stationary time series: data whose statistical properties do not shift over time.\n- Autocorrelation: how strongly a series correlates with its own past values at a given lag.\n- Long-run variance (Bartlett-type sum): an estimate of uncertainty that accounts for correlation across time by summing weighted autocorrelations up to a chosen lag.\n- Family-wise error rate: the chance of falsely flagging at least one cell as significant when many cells are tested together.\n- Seasonal adjustment: removing repeating calendar patterns (such as daily or yearly cycles) before analysis.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "A dependence map gives a visual description of where in their joint distribution two variables are related by graphing the standardized deviation of their empirical copula from independence. Existing inference for such maps assumes independent observations. Here, we extend dependence maps to time series. We show that, for two independent stationary series, the variance of each cell is a Bartlett-type sum of products of the autocorrelations of two indicator series, and derive the joint Gaussian limit of the map. Since this long-run variance factorizes, a first-order approximation to the mean squared error of its estimator is minimized by a lag that grows like $n^{2/3}$ rather than $n^{1/3}$, and in simulations simultaneous critical values based on this lag control the family-wise error rate much better than a standard plug-in rule. When the series share deterministic cycles the long-run variance cannot be estimated, and seasonal adjustment then gives rejection rates of 4\\% to 8\\% in simulations if the seasonal model captures the shared cycles, yet can bias the map significantly if it does not. As an application, we use the maps to study price formation in the wholesale electricity market in New York, and make them available as a Python package.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05868",
-   "title": "Prediction Intervals with Missing Covariates through Multiple Imputation",
-   "url": "https://arxiv.org/abs/2612.05868",
-   "authors": [
-    "Florian D. van Leeuwen",
-    "Thom B. Volker",
-    "Stef van Buuren"
-   ],
-   "label": "arXiv:2612.05868v1",
-   "primary_category": "stat.ME",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proposes a workflow for prediction models with missing covariates in which imputation models are fitted on development data and shipped with the model, and pools multiple-imputation predictions by modelling the posterior predictive distribution as a mixture, with quantiles found by bisection, so that prediction intervals keep nominal coverage where Rubin's rules do not.",
-    "plain": "Prediction models often need input values that are sometimes missing, and filling them in (imputation) can either give good single guesses or honest uncertainty, but not an easy way to get both. This paper describes a way to fill in missing inputs using several imputations, combine the resulting predictions into one distribution, and produce prediction intervals whose width grows when more information is missing. In simulations, the intervals reached the intended coverage, provided the data are missing at random and the models are roughly correct.",
-    "why": "Prediction intervals that are too narrow can mislead people who rely on them, and the paper shows that a standard pooling rule (Rubin's rules) gives miscalibrated intervals even in large samples when covariates are missing. The method is implemented in the R package mice, which may make it usable by applied researchers, though the evidence here is limited to simulations under stated assumptions.",
-    "background": "- Missing data: values absent for some cases; \"missing at random\" means missingness depends only on observed data.\n- Imputation: filling in missing values; single imputation uses one fill-in, multiple imputation uses several to reflect uncertainty.\n- Covariates/predictors: the input variables a prediction model uses.\n- Prediction interval: a range expected to contain a future outcome with a stated probability (e.g., 95%).\n- Nominal coverage: whether intervals contain the true value as often as their stated level claims.\n- Rubin's rules: the standard way to combine estimates across multiple imputations, which assumes approximately normal distributions.\n- Posterior predictive distribution: the full distribution of a new outcome given the data, averaging over uncertainty in missing values and model parameters.\n- Mixture distribution: a weighted combination of several distributions; quantiles are the cut-off points of a distribution.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Missing predictor values complicate both the development and deployment of prediction models. Imputation can offer a solution, but then a choice has to be made between single and multiple imputation. Single imputation suffices if only accurate point predictions are needed, but ignores uncertainty about the missing values such that uncertainty estimates around the predictions (prediction intervals) are miscalibrated. Multiple imputation does capture this uncertainty, but it is unclear how to pool the resulting predictions. We describe a workflow in which imputation models are trained on the development data and shipped with the prediction model, such that deployment cases are imputed consistently with the development data. To pool the predictions, we offer a method to model the posterior predictive distribution directly as a mixture over the imputations, and obtain its quantiles with a fast bisection algorithm. Such an approach is needed, since the often used Rubin's rules yield miscalibrated prediction intervals when covariates are missing, even in large samples, because the predictive distribution is generally non-normal. In simulations, the resulting intervals attain nominal coverage both marginally and conditionally on the missing data pattern, provided that the data are missing at random and the imputation and analysis models are approximately correct. This approach automatically widens the prediction intervals with the amount of missing information in each case, without requiring that the missingness mechanism is the same in development and deployment data. The pooling procedure is implemented in the \\texttt{R}-package \\texttt{mice}.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05444",
    "title": "Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression",
    "url": "https://arxiv.org/abs/2612.05444",

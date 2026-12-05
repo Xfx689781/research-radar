@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.06123",
-   "title": "Uniform Subexponential $\\mathsf{TC}^0$-Frege Refutations of CNFs",
-   "url": "https://arxiv.org/abs/2612.06123",
-   "authors": [
-    "Yuya Uezato",
-    "Sho Sonoda"
-   ],
-   "label": "arXiv:2612.06123v1",
-   "primary_category": "cs.LO",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A deterministic subexponential-time algorithm writes bounded-depth threshold Frege (TC^0-Frege) refutations of every unsatisfiable CNF, with applications to 3-CNF proof size, Hitting, and random 3-CNF MaxSAT-type upper bounds, formalized in Lean 4.",
-    "plain": "The paper studies whether a logical formula that cannot be satisfied can always be shown impossible by a proof written in a restricted, fairly weak style of reasoning. The authors give a method that, for any such formula, produces a proof in subexponential time, meaning the running time and proof length grow more slowly than any exponential in the number of variables. They also check the proof of the method itself in the Lean 4 proof assistant, and derive three consequences about specific kinds of formulas.",
-    "why": "Proof complexity asks how long proofs must be, and results like these bear on the limits of automated reasoning and SAT solvers. The text reports a formal verification in Lean 4 and answers a question of Szeider and one of Filmus et al. as stated by the authors; I have not checked the technical details, and the connections beyond the paper's own claims are unclear to me.",
-    "background": "- CNF: a logical formula written as an AND of clauses, each clause an OR of literals (a variable or its negation).\n- Unsatisfiable: no true/false assignment to the variables makes the formula true; a refutation is a proof of this.\n- Frege systems: standard formal proof systems built from logical rules; Extended Frege adds the ability to name subformulas.\n- TC^0 (threshold circuits of constant depth): a small class of fast parallel circuits that can count and compare, used here as the reasoning power of the proof system.\n- Subexponential: grows slower than 2^(cn) for any constant c, so 2^(o(n)) is much smaller than 2^n.\n- Sum-of-squares and Hitting: algebraic and combinatorial proof systems/problems referenced in the applications.\n- Lean 4 / Mathlib: a proof assistant used to machine-check mathematical proofs.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We give a deterministic algorithm that writes a bounded-depth threshold Frege ($\\mathsf{TC}^0$-Frege) refutation of every unsatisfiable CNF in subexponential time. Up to polynomial factors in the input length, both the running time and the proof size are $2^{o(n)}$ for fixed-width CNFs on $n$ variables and $2^{O(m/\\log\\log m)}$ for arbitrary CNFs with $m$ literal occurrences. The refutations use only the input variables. We use a determinant to express the satisfaction test as a signed sum. We sum the squared values of the current expression over one block of bits at a time and prove each identity in constant depth. A sum of integer squares is zero only if every term is zero. Working backward from the final zero, we prove that the satisfaction test vanishes on every assignment. We formalize the algorithm and prove these bounds in Lean 4 with Mathlib. We also obtain three applications. (1) Every unsatisfiable $3$-CNF on $n$ variables has an ordinary Frege refutation of size $2^{o(n)}$. On inputs of length polynomial in $n$, we can write it in $2^{o(n)}$ time. The size bound also holds for Extended Frege, answering a question of Szeider unconditionally. (2) $\\mathsf{TC}^0$-Frege simulates Hitting in polynomial time. Filmus et al. proved this for Extended Frege and asked how weak a proof system would suffice. (3) Fix $0<\\varepsilon<1/8$ and take a random $3$-CNF at a suitable constant density. With high probability, we can write in $2^{o(n)}$ time a $\\mathsf{TC}^0$-Frege proof that every assignment satisfies at most a $7/8+\\varepsilon$ fraction of its clauses. On the same instances, Atserias and Hakoniemi showed that any sum-of-squares proof of an upper bound below $1$ requires $2^{\\Omega(n)}$ monomials.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05561",
-   "title": "Insertable Tensor Representations for Trees in PyTorch",
-   "url": "https://arxiv.org/abs/2612.05561",
-   "authors": [
-    "Dhyan Aranha",
-    "J\\'er\\'emie Marques",
-    "Carlos Simpson"
-   ],
-   "label": "arXiv:2612.05561v1",
-   "primary_category": "cs.LO",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proposes InserTable Tensor Representations (ITTR), a PyTorch tensor encoding of first-order logic formulas as trees, with a vectorized API that avoids Python loops, and sketches its use in saturation-based theorem proving.",
-    "plain": "Logical statements can be stored as tree-shaped structures, which are awkward for the array-based math that modern machine-learning software runs on. This paper describes a way to store such formulas as grids of numbers (tensors) in PyTorch, a common machine-learning library, so they can be processed in bulk. The authors also sketch how this could be used in automated proof search.",
-    "why": "Connecting formal logic to tensor-based machine learning is a live interest in AI for mathematics, since it could let learning systems work directly on proof-related objects. The text is a short abstract-level description, so it is unclear how well the approach performs; no results are reported in the given text.",
-    "background": "- First-order formulas: statements built from variables, predicates, and quantifiers like \"for all\" and \"there exists\".\n- Tree representation: a formula is naturally a tree whose nodes are operators and whose leaves are variables or constants.\n- Tensors: multi-dimensional arrays of numbers, the basic data type in PyTorch.\n- Vectorization: replacing slow step-by-step loops with whole-array operations, which is what the paper's API aims to do.\n- Saturation-based theorem proving: an automated method that repeatedly derives new consequences from clauses until a contradiction or a fixed point is reached.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We propose InserTable Tensor Representations (ITTR) for Trees, which are a representation of first-order formulas in terms of PyTorch tensors. We take advantage of PyTorch to develop our own API for ITTR objects which avoids the use of pythonic loops. We sketch an application of ITTR to saturation based theorem proving.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04372",
    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
    "url": "https://arxiv.org/abs/2612.04372",

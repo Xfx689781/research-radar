@@ -3,49 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05926",
-   "title": "On the complexity of complementably containing a given subspace",
-   "url": "https://arxiv.org/abs/2612.05926",
-   "authors": [
-    "Bruno de Meondon\\c{c}a Braga",
-    "Kevin Beanland"
-   ],
-   "label": "arXiv:2612.05926v1",
-   "primary_category": "math.FA",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper shows that, for a separable Banach space E without the approximation property, the class of separable Banach spaces containing E as a complemented subspace is complete analytic, and it gives a tree-based construction that also yields an alternative proof of R. Smith's result that the approximation property class is complete coanalytic.",
-    "plain": "The paper studies how hard it is, in the logical sense of set-theoretic complexity, to describe the collection of all spaces (infinite-dimensional spaces of functions or vectors, with a notion of length) that contain a fixed space as a neatly separable piece. It shows that for a certain class of fixed spaces, this collection is as complicated as possible for its level, and that the same holds for a broader family of properties. The method builds spaces from trees (branching structures of numbers) so that well-founded trees give spaces with the property and ill-founded trees give spaces containing the fixed space.",
-    "why": "It sharpens our understanding of which structural properties of infinite-dimensional spaces are simple to describe and which are not, and it recovers a recent result of R. Smith by a different route. The text does not indicate applications beyond this descriptive set theory setting.",
-    "background": "- Banach space: a complete normed vector space, the standard setting for infinite-dimensional analysis.\n- Separable: has a countable dense subset, so it is \"small\" in a precise sense.\n- Isomorphic / isomorphically invariant: two spaces are treated as the same if one can be mapped onto the other with bounded distortion of distances.\n- Complemented subspace: a subspace that can be split off so the whole space is the subspace plus another piece, via a bounded projection.\n- Approximation property: a property saying finite-rank operators approximate the identity map uniformly on compact sets; it holds for most familiar spaces but fails for some.\n- Descriptive set theory: classifies sets of spaces by definability complexity (Borel, analytic, coanalytic, complete versions); \"complete analytic\" means as complicated as an analytic set can be.\n- Trees of natural numbers: a combinatorial device; a tree is well-founded if it has no infinite branch, which is the standard tool for showing a set is complete analytic or coanalytic.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We show that if $E$ is a separable Banach space without the approximation property, then the class of all separable Banach spaces which contain $E$ isomorphically as a complemented subspace is complete analytic. This was known before only for infinite dimensional Banach spaces with the bounded approximation property. Moreover, our result applies beyond the approximation property: it can be replaced by any isomorphically invariant Banach space property which holds for the reals, is stable under $\\ell_1$-sums, and passes to complemented subspaces. As a corollary, we obtain an alternative proof of a recent result of R.\\ Smith which says that the class of separable Banach spaces with the approximation property is complete coanalytic. The novelty of our methods is the following: if $\\mathcal C$ is the collection of all isomorphically invariant Banach space properties which are satisfied by the zero vector space, the reals and stable under $\\ell_1$-sums, and $E$ is a separable Banach space, we construct a Borel function on the space of trees of natural numbers which takes well-founded trees to separable Banach spaces satisfying all properties in $\\mathcal C$ and the ill-founded trees to separable Banach spaces containing a complemented copy of $E$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06220",
-   "title": "Further results on everywhere divergent Fourier series",
-   "url": "https://arxiv.org/abs/2612.06220",
-   "authors": [
-    "Mikhail R. Gabdullin"
-   ],
-   "label": "arXiv:2612.06220v1",
-   "primary_category": "math.CA",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper constructs an integrable function whose Fourier partial sums are unboundedly large (after normalization by a growth rate) at every point, under a sharp-looking growth condition linking an Orlicz-type integrability functional to the partial-sum growth.",
-    "plain": "A Fourier series breaks a periodic signal into pure waves, and its partial sums are running approximations of the signal. This paper asks how badly these approximations can behave: it builds a function that is integrable in a specified averaged sense, yet whose partial sums grow without bound at every single point on the circle, relative to a chosen growth rate. The text states this improves on several earlier results.",
-    "why": "Results of this kind mark the limits of convergence for Fourier series, a classical question in harmonic analysis. The abstract only states the construction and its claimed improvement over earlier work; it does not show the wider consequences, so the broader significance is unclear from this text alone.",
-    "background": "- Fourier series: writing a periodic function as a sum of sines and cosines; the m-th partial sum keeps only the terms up to frequency m.\n- Divergence \"everywhere\": the partial sums fail to converge at every point, here in the strong sense that they are unbounded.\n- L(T): integrable functions on the circle T, meaning the average of |f| is finite.\n- Orlicz-type integral: the integral of phi(|f|) for a growth function phi; finiteness is a stronger condition than plain integrability when phi grows faster than linearly.\n- The condition phi(u)/u nondecreasing is a mild regularity assumption on the growth function.\n- Little-o notation: the hypothesis says phi(m)psi(m) grows strictly slower than m times sqrt(log m).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Let a function $\\varphi\\colon[0,\\infty)\\to[0,\\infty)$ and a sequence $\\psi(m)$ be such that $\\varphi(u)/u$ is nondecreasing, $\\psi(m)\\geq1$ and $\\varphi(m)\\psi(m)=o(m\\sqrt{\\log m})$ as $m\\to\\infty$. We show that there exists $f\\in L(\\mathbb T)$ such that $$ \\int_{\\mathbb T}\\phi(|f(x)|)dx <\\infty $$ and $\\varlimsup_{m\\to\\infty}S_m(f,x)/\\psi(m)=+\\infty$ for every $x\\in\\mathbb T$, where $S_m(f,x)$ is the $m$-th partial sum of the Fourier series of $f$. This improves upon several previously known results.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04924",
    "title": "Sharp Herz conditions and optimal weight dependence for Fourier multipliers on matrix-weighted Besov spaces",
    "url": "https://arxiv.org/abs/2612.04924",

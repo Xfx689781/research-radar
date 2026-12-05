@@ -3,63 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04421",
-   "title": "Persuading Metrics: How User Evaluation Data Shapes Professional Designers' Willingness to Reject Dark Patterns",
-   "url": "https://arxiv.org/abs/2612.04421",
-   "authors": [
-    "Hauke Sandhaus",
-    "Doris Maria Rhomberg",
-    "Helen Nissenbaum"
-   ],
-   "label": "arXiv:2612.04421v1",
-   "primary_category": "cs.HC",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A randomized three-condition experiment with 141 UX professionals finds that dashboards including persuasion-focused user data, alongside standard UEQ scores, increased designers' rejection of dark-pattern social media interfaces and shifted their written reasoning toward manipulation and ethics.",
-    "plain": "Designers who build apps and websites often rely on software dashboards that summarize how users rate an interface. This study asked 141 professional designers to judge social media screens that use manipulative tricks, with or without a dashboard of ratings from 126 users. Designers who saw dashboards that included questions about persuasion rejected the manipulative screens far more often than those who saw no data.",
-    "why": "It suggests that the measurements a team looks at can change whether people notice and object to manipulative design, which matters for how ethics is built into product work. The text does not show whether these changes last beyond the experiment or affect real products, so that link is still open.",
-    "background": "- Dark patterns: interface designs that nudge or trick users into choices they might not otherwise make.\n- UEQ (User Experience Questionnaire): a standard survey measuring how users perceive an interface, such as ease and appeal.\n- Randomized experiment: participants are randomly assigned to conditions, so differences can be attributed to the condition.\n- Rejection rate: the share of interfaces a designer judged unacceptable (56.2% with persuasion-focused dashboards, 43.9% with UEQ data only, 30.0% with no data).\n- Calibration: whether a person's confidence matches how accurate their judgments are; the text says no-data designers were confident but uncalibrated.\n- \"Indecent persuasion\" is the authors' term for influence users experience as pressuring, addictive, covert, or deceptive.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "In product practice, UX evaluation tools are often treated as neutral measurement instruments, yet the metrics designers see may determine what they can recognize as ethically problematic. In a randomized three-condition experiment, 141 UX professionals evaluated social media interfaces containing dark patterns, with or without dashboards summarizing ratings from 126 users. When dashboards included persuasion-focused items alongside standard User Experience Questionnaire (UEQ) data, designers rejected manipulative interfaces at nearly double the rate of a no-data baseline (56.2% vs. 30.0%); UEQ data alone produced an intermediate shift (43.9%). Confidence stayed high: designers without evaluation data were confidently uncalibrated. Analysis of 1,403 written justifications showed that persuasion-focused data shifted reasoning from business-focused and aesthetic reasoning toward manipulation awareness and ethics-focused reasoning. We introduce indecent persuasion, behavioral influence users experience as pressuring, addictive, covert, or deceptive, as a dimension of user experience standard instruments fail to capture.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05848",
-   "title": "Large Language Models for Computational Social Science",
-   "url": "https://arxiv.org/abs/2612.05848",
-   "authors": [
-    "Fengli Xu",
-    "Chenyang Shao",
-    "Lin Chen",
-    "Qingbin Zeng",
-    "Zhilong Chen",
-    "Nicholas Sukiennik",
-    "Jingyi Wang",
-    "Chen Gao",
-    "Huandong Wang",
-    "Jianxun Lian",
-    "Qingguo Meng",
-    "Xing Xie",
-    "Yong Li",
-    "James Evans"
-   ],
-   "label": "arXiv:2612.05848v1",
-   "primary_category": "cs.CY",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A review that sorts recent uses of large language models (LLMs) in computational social science into four roles (simulated subjects, analysis assistants, hypothesis collaborators, and research auditors) and lists open challenges such as causal inference, ethics, and social realism.",
-    "plain": "This is a review paper about how AI language models such as ChatGPT are being used by researchers who study society. The authors group these uses into four roles: stand-ins for people in experiments, helpers that automate analysis, partners that suggest ideas to test, and tools that check research quality. They say the models speed up discovery but also raise problems, including weak causal reasoning, privacy and misinformation concerns, and unproven ability to copy real social complexity.",
-    "why": "It maps a fast-moving area in which AI is both a research instrument and something studied as a social actor, which matters for how social science evidence is produced. The text gives no measured results across studies, so its value lies in the framework and the list of open questions rather than in any specific finding.",
-    "background": "- Large language model (LLM): an AI system trained on huge amounts of text to generate and interpret language.\n- Computational social science: studying human society using large datasets, simulations, and computer methods.\n- Causal inference: working out whether one thing actually causes another, not just whether they are correlated.\n- Simulated subjects: using AI agents in place of human participants in experiments or surveys.\n- Replication and bias: AI outputs may reflect the training data's skews, so results need checking against real human data.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs accelerate discovery while creating new methodological paradigms. This transformation arrives as society itself becomes saturated with AI agents--making LLMs both our research tools and authentic research subjects. Yet fundamental challenges persist. LLMs struggle with causal inference, raise urgent ethical concerns about privacy and misinformation, and their ability to reproduce social complexity remains uneven and unproven. We identify critical research directions for harnessing LLMs' potential while addressing their limitations. As AI reshapes human society, understanding this transformation requires the very tools driving it--a recursive challenge that will define the future of social science.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04658",
    "title": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "url": "https://arxiv.org/abs/2612.04658",

@@ -3,55 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04393",
-   "title": "Particle Production and Characteristic Energy Scales of Dynamical Dark Energy in Unimodular Gravity with Implications for Primordial Black Holes Evaporation",
-   "url": "https://arxiv.org/abs/2612.04393",
-   "authors": [
-    "Miguel A. Garc\\'ia-Aspeitia",
-    "Aurora L. Galeana-Mu\\~noz",
-    "A. Hern\\'andez-Almada",
-    "H. Mart\\'inez-Huerta"
-   ],
-   "label": "arXiv:2612.04393v1",
-   "primary_category": "gr-qc",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Within unimodular gravity, the authors extend a sudden-transfer model of dark energy as a gas of emitted bosons, fit its free parameters to cosmological data, and examine Hawking evaporation of primordial black holes as a possible source of the proposed particle production.",
-    "plain": "This paper asks whether dark energy, the unknown cause of the universe's accelerating expansion, could be made of particles that are continually produced. It builds on an earlier study suggesting these particles would have a temperature around a million electron-volts (MeV), and it extends that idea to a version where dark energy changes over time. The authors also check whether black holes that are very small and ancient, evaporating by Hawking radiation, could plausibly produce such particles.",
-    "why": "Dark energy is one of the largest open questions in cosmology, so any concrete, testable mechanism for it draws interest. The text reports that fitting to cosmological data places the emission scale near GeV, about two orders of magnitude above the constant-case value, and it offers a quantitative target for astrophysical searches. Whether this framework holds up is uncertain, since the text provides only the abstract-level description and does not show how strongly the data constrain it.",
-    "background": "- Dark energy: the unknown component driving the universe's accelerated expansion.\n- Unimodular gravity: a variant of Einstein's general relativity in which the cosmological constant arises as an integration constant rather than being fixed by hand.\n- Sudden-transfer model: a simplified scenario in which energy is moved from one component to another at an instant, here used to describe particle emission.\n- Bosons: a class of particles (such as photons) that can share the same quantum state freely.\n- Temperature in MeV/GeV: energy scales, where MeV is a million electron-volts and GeV is a billion.\n- Cosmological diffusion term: a term describing a slow exchange of energy between dark energy and matter in the expanding universe.\n- Primordial black holes: hypothetical black holes formed in the early universe; small ones lose mass through Hawking radiation.\n- Monochromatic population: a population in which all black holes share the same mass.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "A recent study \\cite{Alcantara-Perez:2023jbv} proposes that dark energy could be composed of bosonic particles with a fingerprint temperature on the order of MeV. In this vein, this paper explores this idea and extends the results. First, we use a compatible theory for a constant emission, which in this case is unimodular gravity. Thus, we use the sudden-transfer model, and following the same steps as in \\cite{Alcantara-Perez:2023jbv}, we deduce the temperature of the emitted bosons, which again lies in the MeV region and coincides with the previous result. Hereafter, using unimodular gravity, we construct a generalization of the sudden-transfer model that describes dynamical dark energy and allows for particle production. To estimate the energy value, we constrain the free parameters of a generalization of the sudden-transfer model using cosmological data, concluding that the emission region is on the GeV scale, two orders of magnitude different from the constant case. Finally, we explore Hawking evaporation of primordial black holes as a possible astrophysical realization of the proposed particle-production mechanism. Assuming a monochromatic population, we estimate the characteristic properties of primordial black holes and estimate the conditions required to match the present-day particle-production rate inferred from the cosmological diffusion term, providing a quantitative target for future astrophysical investigations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04498",
-   "title": "Cosmological Implications of the LUX-ZEPLIN Event for Boosted Dark Matter",
-   "url": "https://arxiv.org/abs/2612.04498",
-   "authors": [
-    "Rouzbeh Rouzbehi",
-    "Min Sub Lee",
-    "Jeong Han Kim",
-    "Kyoungchul Kong",
-    "Jong-Chul Park"
-   ],
-   "label": "arXiv:2612.04498v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A two-component boosted dark matter model, fitted to a high-energy nuclear recoil reported by LUX-ZEPLIN, is tested for cosmological effects on small-scale structure and the cosmic dawn 21-cm signal, focusing on a scalar-pseudoscalar interaction.",
-    "plain": "A detector deep underground in South Dakota (LUX-ZEPLIN) recorded one unusually energetic jolt, which might have come from dark matter. This paper asks whether a dark matter explanation for that jolt would leave a visible mark on how the early universe formed clumps of matter. The authors find that the parameter values that could explain the event do suppress the growth of small-scale structure, which can delay the first galaxies, but this shift is only distinguishable from the standard model in part of the allowed range.",
-    "why": "If the single LZ event reflects a real signal, this work suggests a way to test it with cosmological observations such as the 21-cm signal from cosmic dawn. The text does not establish that the event is real; it is a 2.6-sigma background-only result, which is weak evidence by itself, so the link is speculative.",
-    "background": "- Dark matter: unseen matter that makes up most of the mass in galaxies; it has been detected only through gravity so far.\n- Direct detection: experiments that wait for dark matter particles to bump into atomic nuclei in a tank of liquid xenon.\n- Boosted dark matter: dark matter particles that are made fast-moving by an interaction with a heavier dark particle, so they can cause higher-energy recoils.\n- Sigma significance: how unlikely a result would be by chance alone; 2.6 sigma is a modest level and not a confirmed discovery.\n- Linear matter power spectrum: a measure of how much matter is clumped at each size scale in the early universe.\n- Cosmic dawn 21-cm signal: faint radio emission from neutral hydrogen during the epoch when the first stars and galaxies formed.\n- Lambda CDM: the standard model of cosmology, used as the baseline for comparison.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The recent observation of a nuclear recoil event at $248\\pm23_{\\rm stat}\\pm23_{\\rm sys}\\,\\mathrm{keV}$ by the LUX-ZEPLIN (LZ) experiment, with a global background-only significance of $2.6\\sigma$, has motivated renewed interest in alternative dark matter (DM) interpretations. We investigate a two-component boosted DM (BDM) interpretation of this high-energy recoil and study the cosmological evolution of LZ-motivated parameter sets satisfying the relic abundance requirements of the two-component system. We consider the conversion process $\\chi_2\\bar{\\chi}_2\\rightarrow\\chi_1\\bar{\\chi}_1$, which produces relativistic particles of the lighter component capable of scattering off xenon nuclei. In our previous work, we showed that energy transfer between the two components can suppress small-scale structures and produce a 21-cm signal distinguishable from that of $\\Lambda$CDM. Here, we examine whether this signature persists for parameter choices that could accommodate the LZ recoil. We focus on the scalar-pseudoscalar interaction, which gives the smallest ratio of low- to high-energy xenon recoils among the cases studied. We find that the LZ-motivated parameter space produces the suppression of the linear matter power spectrum on small scales, which can delay the formation of the first galaxies, shifting features in the cosmic dawn 21-cm power spectrum to lower redshifts. Only in part of the parameter space, this shift may be distinguishable from $\\Lambda$CDM. These results highlight the complementarity of direct detection and 21-cm cosmology in probing the scattering interactions and cosmological evolution of the BDM model.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04453",
    "title": "Massive neutrinos meet emergent dark energy in light of DESI DR2",
    "url": "https://arxiv.org/abs/2612.04453",

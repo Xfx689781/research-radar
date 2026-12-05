@@ -3,59 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05372",
-   "title": "Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy",
-   "url": "https://arxiv.org/abs/2612.05372",
-   "authors": [
-    "Xinyi Wu",
-    "Xiao Liu",
-    "Martin Head-Gordon",
-    "Lixue Cheng",
-    "Zhilong Song"
-   ],
-   "label": "arXiv:2612.05372v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "PARC is an interatomic potential fine-tuned from the pretrained UMA model on CCSD(T)-F12a energies of 9,534 small gas-phase reactions, aiming to predict barriers and pathway rankings at coupled-cluster accuracy at much lower cost.",
-    "plain": "The paper tries to predict how fast chemical reactions run and which of several possible routes a reaction will take, both of which depend on tiny differences in energy. The most accurate standard method for these energies is far too slow to run on many reactions or large molecules. The authors trained a fast machine-learning model on highly accurate calculations for small reactions, and report that it ranks competing routes well and runs thousands of times faster than a common density-functional method.",
-    "why": "Reliable barrier and selectivity predictions could help chemists screen reactions computationally before running experiments. The reported comparisons (external barriers, solution-phase activation free energies, and one Diels-Alder endo fraction) are the paper's own, and their generality beyond the tested cases is not established by the text.",
-    "background": "- Reaction barrier (transition-state energy): the energy hump a reaction must climb; small errors in it change predicted rates a lot.\n- Pathway ranking / selectivity: which of several competing products forms preferentially.\n- Coupled-cluster CCSD(T): a very accurate but computationally expensive quantum chemistry method, used here as the reference.\n- Density functional theory (DFT): a cheaper quantum method that is less accurate for these energies; used here as the comparison.\n- Interatomic potential / machine-learning potential: a fast learned model that estimates atomic energies and forces in place of a full quantum calculation.\n- Fine-tuning: adapting a large pretrained model to a narrower dataset.\n- kcal/mol: a unit of energy; 1 kcal/mol is about the scale of a modest change in reaction rate at room temperature.\n- Diels-Alder endo fraction: the share of one stereochemical product among two possible ones.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Predicting kinetics and selectivity across competing reaction pathways demands accurate relative transition-state energies, as small barrier errors can invert pathway ordering and shift rate constants by orders of magnitude. Coupled-cluster theory delivers the required accuracy, yet its steep computational cost prohibits routine evaluation across reaction networks and large organic molecules. Here we present PARC (Pathway Ranking at Coupled-Cluster Accuracy), an interatomic potential fine-tuned from the pretrained UMA model solely on CCSD(T)-F12a total energies of 9,534 small gas-phase reactions from the revisited RDB7 dataset. PARC predicts thermodynamically consistent forward barriers, backward barriers, and reaction energies, achieving mean absolute errors (MAEs) below 1 and 0.3 kcal/mol for barriers and reaction energies, respectively. For reactants excluded from training, PARC correctly ranks 97% of competing pathway pairs separated by 2-5 kcal/mol. Moreover, the signed barrier difference between pretrained UMA and PARC provides a reference-free diagnostic that identifies transition states with difficult electronic structure from geometries alone. Despite training exclusively on reactions with at most seven heavy atoms, PARC transfers to 224 external barriers with transition states of up to 63 atoms, outperforming {\\omega}B97M-V/def2-TZVPD while running up to 5,900 times faster. Paired with published thermal and solvent corrections, PARC reproduces experimental solution-phase activation free energies with an MAE of 1.92 kcal/mol (vs 2.97-4.47 kcal/mol for four density functionals) and predicts an 81% Diels-Alder endo fraction (vs 51% for B3LYP), closely matching experiment (79%). PARC thus breaks the density-functional accuracy ceiling of foundation interatomic potentials, making coupled-cluster-level reaction kinetics and selectivity practical across realistic molecular scales.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05361",
-   "title": "GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors",
-   "url": "https://arxiv.org/abs/2612.05361",
-   "authors": [
-    "Jianyu Yang",
-    "Yuzhe Zhou",
-    "Rujuan Ti",
-    "Kun Xi",
-    "Chuhao Wu",
-    "Zhen Li",
-    "Hao Wu",
-    "Lizhe Zhu"
-   ],
-   "label": "arXiv:2612.05361v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "GPCRproc is a proof-of-concept pipeline that pairs pre-trained generative models with a small set of reference transition-state structures from path simulations to generate and rank candidate activation transition states for ligand-bound GPCRs, tested on S1PR1.",
-    "plain": "Proteins switch between shapes, and the brief, unstable in-between shapes they pass through during the switch are hard to observe or predict. This paper proposes a method that uses AI models to generate possible in-between shapes for G-protein-coupled receptors, a large family of drug targets, and then ranks them using a small set of reference examples. On the S1PR1 receptor, the best of the top 5 candidates came within about 4 Å (heavy-atom RMSD, a measure of how far atoms sit from the reference structure) of the reference, for both training and separate test cases.",
-    "why": "Transition states control how fast a drug-target interaction switches on, so better predictions could eventually help drug design, though the text itself frames this only as an early proof of concept. The reported error of about 4 Å is fairly large, and the training set is very small (22 path simulations), so the practical value is still unclear.",
-    "background": "- Proteins change shape; stable states are the resting shapes, and transition states are the brief, unstable shapes between them.\n- G-protein-coupled receptors (GPCRs) are cell-surface proteins that many drugs target; S1PR1 is one example.\n- Ligand: a small molecule that binds to a protein and can switch its activity.\n- Generative models: AI models that produce new structures resembling those they were trained on.\n- Molecular dynamics and path-searching: computer simulations that trace how a molecule moves between states; they are expensive, which is why reference data is scarce.\n- RMSD (root-mean-square deviation): an average distance between matched atoms of two structures; lower means more similar.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Biomolecular function depends on how rapidly they interconvert among the stable states during their interactions with other molecules, whose underlying mechanism is encoded in transition-state (TS) structures of the molecular complexes. Yet due to the intrinsic instability, scarce population and therefore little supply of TS structures for training, structure prediction has been forced to focus only on the stable states. Here we introduce GPCRproc, which combines small-scale transition-state references with pre-trained generative models to generate and prioritize candidate transition-state complexes for ligand-dependent activation of G-Protein-Coupled-Receptors - the largest drug target superfamily. Pre-trained models are first used to generate an ensemble of transition-state-like backbone conformation. These backbones are then classified by tens of reference transition-state structures obtained from automated path searching and atomistic molecular dynamics simulations. Based on the same reference training data, ligand-conditioned selection is further performed to identify transition-state candidates using a reference-defined pocket setting and all-atom reconstruction. We show that, for the S1PR1 receptor, the best among top 5 candidate from our ranker trained on a small set with 22 path simulation data reached reasonable agreement with reference data: heavy atom RMSD to ground truth transition-state structures are 3.985 $\\mathring{\\mathrm{A}}$ and 4.028 $\\mathring{\\mathrm{A}}$ respectively for the training set and an independent testing set. Given the steady advancements in hardware and algorithms that will keep boosting the supply throughput of kinetic simulation data, this proof-of-concept warrants a promising path towards accurate and efficient predictions of transition-state structures for industrial applications.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05888",
    "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
    "url": "https://arxiv.org/abs/2612.05888",

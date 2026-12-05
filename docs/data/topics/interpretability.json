@@ -3,54 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05078",
-   "title": "Fast and Interpretable Sequence Classification through Lazy Rule Learning",
-   "url": "https://arxiv.org/abs/2612.05078",
-   "authors": [
-    "Pengju Li",
-    "Xinying Liu",
-    "Mudi Jiang",
-    "Lianyu Hu",
-    "Zengyou He"
-   ],
-   "label": "arXiv:2612.05078v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proposes a fast, interpretable sequence classifier that uses lazy learning to build a separate single-subsequence rule for each test sequence, and reports competitive accuracy with better efficiency and conciser explanations on real datasets.",
-    "plain": "The paper is about teaching computers to sort ordered data, such as a series of events or symbols, into categories while still explaining why they made each choice. Existing methods tend to be either accurate but hard to interpret, or slow to build. The authors instead make a fresh, small rule for each item being classified, where each rule is just one short, telling fragment of the sequence plus a label.",
-    "why": "Explanations that point to a specific short pattern for each individual case may help people check and trust automated decisions. The text reports competitive accuracy and speed on real datasets, but it gives no detailed figures, so the strength of these claims cannot be judged from the abstract alone.",
-    "background": "- Sequence classification: assigning a label to an ordered series (like text, DNA, or clickstreams).\n- Interpretability: how easily a person can understand why a model made its decision.\n- Rule learning: building simple \"if this pattern appears, then this label\" statements.\n- Subsequence: a run of items taken in order from a sequence, not necessarily contiguous.\n- Lazy learning: deferring model building until a specific test case arrives, then building a tailored model for it.\n- Discriminative: a pattern that helps distinguish one class from another.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Sequence classification is a crucial pattern recognition issue with many applications in various domains. However, existing methods primarily focus on improving the predictive accuracy, with only a few attempts to enhance interpretability. These approaches are often hindered by high computational cost in classifier construction, difficulty in providing precise explanations for each individual sequence, etc. To address these issues, we propose a fast and interpretable sequence classification method that independently learns the local optimal rule for each test sequence using a lazy learning strategy. Each rule is only made up of one short and discriminative subsequence and its corresponding class label, offering a more accurate and transparent classification decision. Extensive experiments on real-world data sets demonstrate that our method achieves competitive predictive performance while offering more concise explanations and favorable computational efficiency compared with existing interpretable sequence classification approaches.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05954",
-   "title": "HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification",
-   "url": "https://arxiv.org/abs/2612.05954",
-   "authors": [
-    "Beno\\^it Ronval",
-    "Pierre Dupont",
-    "Siegfried Nijssen"
-   ],
-   "label": "arXiv:2612.05954v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "HypOC proposes conditioning an LLM on each possible outcome separately, then using simple external classifiers and rankings to select a small set of texts, evaluated mainly on AI conference paper submissions.",
-    "plain": "The paper looks at how to pick a small number of items from a large pile of written submissions, such as research papers for an AI conference. Instead of asking a large language model (LLM) for one overall verdict, the method asks it about each possible outcome separately, then relies on simple, easy-to-inspect classifiers and a ranking to make the final choice. The authors report that this performs strongly on their selection metrics, beating standard LLM approaches and simpler versions of the method.",
-    "why": "Selection decisions affect people, so being able to explain a ranking and reduce an AI model's tendency to flatter or be swayed by injected text matters. The text does not say how far the approach would generalise beyond conference reviewing, so its wider applicability is unclear.",
-    "background": "- Large language model (LLM): an AI system that generates and judges text based on patterns learned from large amounts of data.\n- Prompt: the instructions or input text given to an LLM to direct its output.\n- Prompt injection: hidden or adversarial text inside input that tries to hijack an LLM's behaviour.\n- Sycophancy: an AI tendency to give answers that please the user rather than being accurate.\n- Interpretability: how easily a human can understand why a system made a decision.\n- Ranking-based classification: ordering candidates by score and selecting the top ones, rather than labelling each one in isolation.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Selecting a limited number of instances from a large set of candidate texts is challenging. Approaches based on LLMs have weaknesses for such tasks: LLMs are not interpretable, an important requirement when the decisions impact humans; LLMs may display sycophancy, where the LLM is overly positive to seek human approval; and LLMs may be sensitive to prompt injection. In this paper, we introduce the HypOC method to evaluate and classify texts in this setting. The approach conditions an LLM on the possible outcomes, running them independently, before relying on external, simple classification models, enabling interpretability and limiting sycophancy. HypOC relies on ranking to produce the final selection, as rankings are often used in these tasks and help in providing interpretable decisions. As a primary test case, we use the evaluation of submissions to AI conferences. HypOC achieves strong performance on metrics for the paper selection task, outperforming standard LLM approaches and simpler versions of our framework, while being interpretable and sycophancy-aware.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06321",
    "title": "Linear? Representation? Hypothesis?",
    "url": "https://arxiv.org/abs/2612.06321",

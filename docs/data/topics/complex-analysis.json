@@ -3,49 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04746",
-   "title": "Plurisubharmonic functions and pseudoconcavity on complex solvmanifolds",
-   "url": "https://arxiv.org/abs/2612.04746",
-   "authors": [
-    "Raheel Farooki",
-    "Bruce Gilligan"
-   ],
-   "label": "arXiv:2612.04746v1",
-   "primary_category": "math.CV",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper studies plurisubharmonic functions and Andreotti pseudoconcavity on compact quotients X = G/Γ of simply connected complex solvable Lie groups, giving criteria for their existence in terms of weights of a representation on an abelian quotient of the nilpotent part.",
-    "plain": "The paper looks at a family of geometric spaces built by taking a symmetric-looking group of complex transformations and quotienting by a discrete set of symmetries. It asks when such a space carries a special kind of function (a \"plurisubharmonic\" one) that behaves like a bowl shape in complex directions, and when the space is \"pseudoconcave,\" a notion about how far it can be filled by complex hypersurfaces. The authors find that, under stated conditions, having a non-constant plurisubharmonic function is equivalent to having a non-constant pluriharmonic one, and both hold exactly when a particular number (0) appears as a weight of a representation on an explicit abelian quotient.",
-    "why": "The results give exact, checkable criteria in a setting where previous work needed extra assumptions, and the paper also gives examples (Heisenberg groups over integer rings) showing that a compactness hypothesis from the authors' earlier work cannot be dropped. The connection to broader theory is described in the text only in terms of these pseudoconcavity and fibration results; wider implications are not stated.",
-    "background": "- Complex manifold: a space locally looking like complex n-dimensional space, with complex-analytic structure.\n- Lie group and Lie algebra: continuous symmetry groups and their infinitesimal (linearized) version; solvable and nilpotent are increasingly restricted classes of such groups.\n- Discrete subgroup Γ and quotient G/Γ: identifying points related by a lattice of symmetries, producing a compact-type space.\n- Plurisubharmonic / pluriharmonic functions: functions that are subharmonic (resp. harmonic) when restricted to every complex line; the \"bowl\" analogy.\n- Pseudoconcavity (Andreotti sense): a notion of how a complex space can be exhausted by complex-analytic pieces; roughly, the opposite of pseudoconvexity.\n- Weight of a representation: an eigenvalue-type number describing how a group acts on a vector space; here whether 0 occurs.\n- Malcev hull, Zariski density, fibration with abelian fiber: technical structures used in the hypotheses.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Let $\\Gamma$ be a discrete subgroup of a simply connected complex solvable Lie group $G$, and put $X=G/\\Gamma$. We study plurisubharmonic functions and pseudoconcavity in the sense of Andreotti on $X$. We consider $G=\\C^k\\ltimes_\\rho N$ with $N$ nilpotent and the image of $\\Gamma$ in $\\C^k$ a lattice, under a mild condition on the real Malcev hull of $\\Gamma\\cap N$ that holds, for instance, when $\\Gamma\\cap N$ is Zariski dense in $N$. If $\\Gamma$ is the semidirect product of this image and $\\Gamma\\cap N$, or if $N$ has step at most two, then $X$ carries a non-constant plurisubharmonic function if and only if it carries a non-constant pluriharmonic one, and this happens exactly when $0$ is a weight of $\\rho$ on an explicit abelian quotient of the Lie algebra of $N$. No density condition on the Malcev hull of $\\Gamma\\cap N$ and no non-resonance condition is needed. When $N$ has step at most two, these conditions are also equivalent to the pseudoconcavity of $X$. We also prove a going-up theorem for pseudoconcavity along fibrations with abelian fiber over non-compact pseudoconcave bases. Heisenberg groups over rings of integers give non-compact pseudoconcave examples in which the second derived group has non-compact orbits. These examples show that a compactness hypothesis in our earlier work is necessary.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06113",
-   "title": "On Gabriel's convexity theorem and zeros in the extended Selberg class",
-   "url": "https://arxiv.org/abs/2612.06113",
-   "authors": [
-    "Kevin Smith"
-   ],
-   "label": "arXiv:2612.06113v1",
-   "primary_category": "math.NT",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper proves a weighted version of Gabriel's convexity theorem and derives consequences for the extended Selberg class of L-functions, linking power-saving bounds on large values on the critical line with short intervals containing many zeros off the line, in connection with the Lindelöf hypothesis.",
-    "plain": "This is a pure mathematics paper about the zeros and sizes of a family of special functions (L-functions) that appear throughout number theory. The authors prove a generalized form of a classical convexity result (Gabriel's theorem), then use it to relate two questions about these functions. Under an assumed bound on how many zeros can lie off the central line, they show that two kinds of \"power-saving\" estimates are equivalent.",
-    "why": "The Lindelöf hypothesis is a well-known conjecture that controls how large these functions can get, and it has many consequences for prime numbers. The text only states the main results at a high level, so its wider connections are not something I can confirm from the abstract alone.",
-    "background": "- L-functions: analytic functions generalising the Riemann zeta function, whose zeros encode arithmetic information.\n- Critical line: the vertical line Re(s) = 1/2 where the Riemann hypothesis places all nontrivial zeros.\n- Extended Selberg class: a broad axiomatic family of L-functions studied as a unit.\n- Lindelöf hypothesis: a conjecture bounding how slowly zeta-type functions can grow on the critical line.\n- Gabriel's convexity theorem: a classical result about how the logarithm of the size of such a function behaves, here extended with weights.\n- Zero-density hypothesis (Bombieri–Friedlander): an assumed limit on how many zeros lie far off the critical line.\n- Power savings: error terms reduced by a fixed power of the main size, a standard way of quantifying precision.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We prove a weighted analogue of Gabriel's convexity theorem and some consequences for the extended Selberg class in connection with the Lindel\\\"of hypothesis. In particular, under the zero-density hypothesis of Bombieri and Friedlander, we show that power savings for the frequencies of polynomially large values on the critical line and of short intervals containing $\\gg \\log T$ zeros off the line are equivalent.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05424",
    "title": "CNED sets and Sobolev removability",
    "url": "https://arxiv.org/abs/2612.05424",

@@ -3,9 +3,28 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "news:a599c67566d2e729",
-   "title": "Securing the enterprise with AI detection and response",
-   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "uid": "news:eb8cf1f971d13e98",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "authors": [],
+   "label": "The latest research from Google",
+   "primary_category": "research.google",
+   "date": "2026-12-05",
+   "summary": {
+    "one_liner": "A news post announcing MedGemma 2, presented by its maker as their most capable open model for health AI developers, though the text provided contains only the title and a section label.",
+    "plain": "The article announces a new version of MedGemma, an AI model aimed at people building health-related software. \"Open\" means developers can download and adapt it rather than only use it through a company's service. The text supplied is just the headline and a category label, so it does not say what the model can do or how it was tested.",
+    "why": "It may matter to developers and health researchers who look for freely available AI tools, but the supplied text gives no performance details, so its real significance cannot be judged from this item alone. It connects to the broader trend of companies releasing AI models for medical uses.",
+    "background": "- A \"model\" here is an AI system trained on large amounts of data, which can read, write, or analyze content.\n- \"Open model\" means the model's files are publicly released so others can run and modify them.\n- MedGemma is a health-focused model family; the \"2\" indicates a newer version than an earlier release.\n- Medical AI tools generally need careful testing before any clinical use, and a headline alone does not show how well a model performs.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Generative AI",
+   "source": "rss"
+  },
+  {
+   "uid": "news:9f8537e6809ccea1",
+   "title": "Building for two complementary modes of AI work",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
    "authors": [
     "MIT Technology Review Insights"
    ],
@@ -13,14 +32,14 @@
    "primary_category": "technologyreview.com",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A news piece arguing that enterprises need detection and response tooling that can trace what AI agents access and do across files, CRM systems, email, and productivity apps.",
-    "plain": "The article opens with an example: a sales manager asks an AI assistant to write a customer briefing, and the assistant pulls from internal files, a customer database, and email before summarizing. The output looks plausible, but nobody can easily say which files, accounts, apps, or permissions the assistant used, or whether it went beyond what it was supposed to access. The text frames this as a security visibility problem for businesses using AI agents.",
-    "why": "As companies let AI agents act across their internal systems, being unable to audit those actions is a real security and compliance concern. The excerpt provided is only the opening paragraph, so it does not show what specific solutions, findings, or evidence the full article offers.",
-    "background": "- An \"AI agent\" is software that carries out multi-step tasks on its own, such as searching files, reading email, and calling other apps, rather than only answering a question.\n- \"Detection and response\" is a security practice of spotting suspicious activity and reacting to it, borrowed from how companies watch for hackers.\n- CRM (customer relationship management) is a company database of customer contacts and sales history.\n- \"Permissions\" and \"identities\" refer to what each account or program is allowed to access; auditing them means keeping a record of who or what did what.\n- The excerpt is truncated mid-sentence, so the article's full claims are not available here.",
+    "one_liner": "An industry article arguing that companies should decide how much autonomy to give AI systems by first asking whether a human in the loop would actually improve the outcome, citing a Gartner forecast about AI resolving customer service issues.",
+    "plain": "The article is about how businesses should decide how much independent control to give AI software, such as whether it should only suggest actions or also carry them out on its own. Its core advice is to first ask whether a person checking the AI's work would really make the result better. It opens by citing a research firm's prediction that AI will handle 80% of common customer service problems by 2029. The text provided is only the opening paragraph, so it does not show the full argument or any examples.",
+    "why": "Many organizations are now deciding how far to trust AI agents with real tasks, so a practical rule for where human oversight adds value is relevant to that choice. The text is too short to tell how strong or well-supported its recommendations are.",
+    "background": "- \"Human in the loop\" means a person reviews or approves what an automated system does before or after it acts.\n- \"AI assistance\" means the AI helps a person, who makes the final decision; \"AI autonomy\" means the AI acts on its own.\n- Gartner is a technology research and advisory firm; its forecasts are predictions, not measured outcomes.\n- Customer service \"issues\" here means routine customer requests, such as questions or simple problems.\n- The article is a short industry opinion or guidance piece, not a research study.",
     "difficulty": "introductory",
     "ai": true
    },
-   "abstract": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+   "abstract": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
    "source": "rss"
   },
   {
@@ -34,10 +53,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "Nvidia's CEO told a Senate hearing that the company cannot reliably track its AI chips once customers resell them, which he blamed on supply chain \"leakages\" that allow smuggling.",
-    "plain": "Nvidia makes the advanced chips used to train and run AI systems, and some of them have reportedly been smuggled to places where export rules bar them. At a Senate hearing on a Thursday, Nvidia's chief executive, Jensen Huang, said the company can't reliably follow its chips after a customer sells them on. He put the blame on gaps in the supply chain, which he called \"leakages.\"",
-    "why": "Export controls on AI chips are a major policy question for US-China tech competition, and this testimony suggests the chip maker itself sees limits on tracking its products after sale. The article is short and gives only the core statement, so it does not show what, if anything, lawmakers or Nvidia plan to do about it.",
-    "background": "- Nvidia designs high-performance chips (GPUs) that are central to AI development.\n- Export controls are US government rules that limit selling advanced chips to certain countries, such as China.\n- Smuggling here means getting restricted chips to those buyers through intermediaries or resellers, often in violation of the rules.\n- A \"supply chain\" is the chain of manufacturers, distributors and buyers that moves a product from factory to user.\n- A Senate hearing is a public session where senators question witnesses, often to inform laws or oversight.",
+    "one_liner": "Nvidia CEO Jensen Huang told a Senate hearing that the company cannot reliably track its chips once customers resell them, which he blamed on supply chain \"leakages\" tied to chip smuggling.",
+    "plain": "Nvidia, the company that makes many of the computer chips used to train AI systems, was questioned by U.S. senators about chips reaching buyers it did not intend. Its chief executive, Jensen Huang, said at a Thursday hearing that Nvidia could not reliably follow its chips after customers sold them on. He put the blame on gaps in the supply chain, the network of companies that move products from factory to buyer.",
+    "why": "Export controls limit which advanced AI chips can be sold to certain countries, so chips leaking through resellers bears directly on whether those rules work. The short text does not say what policy changes, if any, followed, so the wider impact is uncertain.",
+    "background": "- Nvidia designs high-end graphics processors (GPUs) that are widely used to build and run AI models.\n- Chip smuggling means moving restricted chips to places or buyers that U.S. export rules are meant to block.\n- A \"supply chain\" is the chain of manufacturers, distributors and resellers between the chip maker and the end user.\n- A Senate hearing is a public session where lawmakers question witnesses, often to inform legislation or oversight.\n- The article is brief and reports only one testimony point; it gives no details on specific cases, numbers or proposed rules.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -45,41 +64,24 @@
    "source": "rss"
   },
   {
-   "uid": "news:eb8cf1f971d13e98",
-   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-   "authors": [],
-   "label": "The latest research from Google",
-   "primary_category": "research.google",
+   "uid": "news:dde2fffd59d46fa3",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "authors": [
+    "Julie Bort"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A news post announcing MedGemma 2, a new open-weight AI model from Google aimed at health AI developers, but the text provided is only a title and a section label, so its capabilities cannot be checked here.",
-    "plain": "This is a short announcement that a company has released a new version of an artificial intelligence model designed for building health-related software. The model is described as \"open,\" meaning developers outside the company can download and adapt it. The text provided contains only the title and a category label, so it does not say what the model can actually do or how well it performs.",
-    "why": "Open AI models for medicine can let hospitals, researchers and startups build tools without starting from scratch, which may matter for health care software. The provided text does not include benchmarks or safety details, so the significance of this release cannot be judged from it alone.",
-    "background": "- \"AI model\" here means a large software system trained on data that can read, generate or analyze text and images.\n- \"Open model\" usually means the trained model's weights are publicly available for others to use, subject to the license terms.\n- \"Health AI developers\" are people who build medical or clinical software using such models.\n- The name \"MedGemma\" suggests a medical-focused variant of Google's Gemma model family; the source text does not explain this beyond the title.\n- Claims like \"most capable\" are the company's own wording and are not verified in the text.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Generative AI",
-   "source": "rss"
-  },
-  {
-   "uid": "news:f2921a4160401be4",
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A short OpenAI Economic Research piece reporting how business use of frontier reasoning models is growing and how that use differs across job roles and task types.",
-    "plain": "The article is about how companies are using the most advanced AI \"reasoning\" models, the kind that work through problems step by step. According to the summary, it looks at how this business use is increasing and how it differs depending on a person's job and the kind of task. The text provided is only a one-sentence description, so it does not give the specific figures or methods behind these claims.",
-    "why": "It offers a look at where workplace demand for advanced AI is heading, which matters to businesses, workers and policymakers tracking AI's economic effects. Because the text is a brief description only, the full article would be needed to judge how strong its evidence is.",
-    "background": "- \"Frontier\" models: the most capable AI systems currently available.\n- \"Reasoning models\": AI systems designed to break a problem into steps before answering, often used for harder tasks like coding or analysis.\n- \"Business use\" or \"usage\": how often and for what purposes organizations and workers run these tools, often measured from platform activity.\n- OpenAI Economic Research: the research arm of the AI company OpenAI, which publishes studies on AI's economic impact; findings may reflect the company's own perspective.\n- The provided text is a one-line summary, so specific results are not available here.",
+    "one_liner": "A news report says OpenAI's annualized revenue is holding near $50 billion, with flat quarterly revenue, a billing problem tied to two new frontier models, and possible improvement in advertising revenue.",
+    "plain": "This is a short business news item about OpenAI, the company behind ChatGPT. According to the report, the company's yearly revenue pace is about $50 billion, but its income did not grow over the last quarter. The report also mentions a billing issue with two of its newest AI models and hints that money from ads may be picking up.",
+    "why": "Revenue trends at large AI companies are a useful signal of how well the business of selling AI tools is working, which matters to investors, customers and rivals. The text is brief and gives no detail on the cause of the billing issue or the size of the ad revenue, so it is hard to judge how significant these points are.",
+    "background": "- \"Annualized revenue\" means the revenue for one period (often a month or quarter) multiplied to show a full-year pace, not actual income for a full year.\n- \"Frontier models\" are the most advanced AI systems a company builds at a given time.\n- A \"billing issue\" usually means customers were charged incorrectly or not charged, which can affect reported income.\n- Revenue for AI firms often comes from subscriptions, paid access for developers and businesses, and, increasingly, advertising.\n- The report is based on unnamed or secondhand sourcing as described in the headline (\"reportedly\"), so figures may change once the company confirms them.",
     "difficulty": "introductory",
     "ai": true
    },
-   "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "abstract": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
    "source": "rss"
   },
   {
@@ -91,10 +93,10 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A news item announcing Molmo 3, an open vision-language model extended with 3D understanding and grounding, though the article body itself is empty so details cannot be verified.",
-    "plain": "The item is about Molmo 3, a new version of an AI model that works with both images and text, and it says the model now handles 3D understanding and grounding. The text provided is empty, so I cannot say what was tested, how well it works, or what was found.",
-    "why": "It may matter for people interested in open AI models that can relate language to physical space, such as robotics or scene understanding, but the source gives no evidence of results, so its significance is unclear. Readers should check the full announcement before drawing conclusions.",
-    "background": "- Vision-language model: an AI system that takes in pictures or video along with text and answers questions about them.\n- Open model: one whose weights are publicly released so others can download, run, and modify it.\n- 3D understanding: recognizing the shape, depth, and position of objects in space, not just flat images.\n- Grounding: linking words to specific parts of an image, such as pointing to the object a phrase describes.\n- The source text is missing, so only the title and the label \"news article\" were available.",
+    "one_liner": "A news item announcing Molmo 3, an open vision-language model extended to handle 3D understanding and grounding, though the article text itself is unavailable so details cannot be confirmed.",
+    "plain": "This item is about Molmo 3, a new version of an AI model that works with both images and language, described as an \"open\" model, meaning its developers make it available for others to use. The title says it adds 3D understanding and grounding, which means linking words to specific objects and locations in a scene. The article body is empty, so I cannot say what was tested or how well it works.",
+    "why": "Open models that can relate language to 3D space could be useful for robotics, augmented reality and tools that describe physical environments. Beyond the title, the text gives no evidence of results, so its significance is unclear.",
+    "background": "- Vision-language model: an AI system that takes in both pictures (or video) and text, and can answer questions or describe what it sees.\n- Open model: one whose trained weights are publicly released, so outside researchers and companies can download and adapt it.\n- Grounding: tying a word or answer to a specific part of an image, such as pointing to the object a phrase refers to.\n- 3D understanding: interpreting depth, shape and spatial layout, not just flat pictures.\n- Note: the source text is missing, so this brief relies only on the title.",
     "difficulty": "intermediate",
     "ai": true
    },

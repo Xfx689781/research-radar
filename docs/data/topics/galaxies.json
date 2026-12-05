@@ -3,61 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04516",
-   "title": "Hunt for a robust kinematic diagnostic to constrain the bar properties in the Milky Way",
-   "url": "https://arxiv.org/abs/2612.04516",
-   "authors": [
-    "Shivani Pandey",
-    "Soumavo Ghosh",
-    "Tanisha Chanani",
-    "Paola Di Matteo",
-    "David Katz"
-   ],
-   "label": "arXiv:2612.04516v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Studies whether the dipole pattern in mean radial velocities caused by a stellar bar can serve as a robust kinematic diagnostic of bar properties, using isolated N-body bar models and Milky Way-like barred galaxies from TNG50, and how Gaia-like errors and dust affect it.",
-    "plain": "Many galaxies, including our own Milky Way, have a central bar of stars. This paper asks whether the way the bar tugs on stellar motions leaves a pattern in the speeds of stars along our line of sight that could reveal the bar's size and orientation. In computer simulations, the pattern tracks the bar well, but when realistic measurement errors and dust are added, as in Gaia survey data, the inferred pattern is systematically too large or too small.",
-    "why": "Pinning down the Milky Way's bar is useful for understanding how galaxies evolve, and this offers a possible kinematic route to it. The text attributes most of the distortion mainly to dust extinction and parallax uncertainty, and suggests that improvements expected in Gaia DR4 may help, though the text does not show that this will be enough.",
-    "background": "- A galactic bar is an elongated concentration of stars at the centre of some spiral-type galaxies.\n- Kinematics means the study of how stars move; the radial velocity is the speed toward or away from the observer.\n- A dipole is a pattern with two opposite lobes, here in the normalised mean radial velocity map.\n- N-body simulations model galaxies as many gravitating particles; \"isolated\" means no outside influences.\n- TNG50 is a cosmological simulation of galaxy formation; \"Milky Way-like\" refers to selected analogues within it.\n- Gaia is a European space observatory measuring star positions, motions and distances; DR4 is a future data release.\n- Parallax is the apparent shift of a star's position used to estimate its distance; dust extinction dims and reddens starlight, biasing measurements.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The presence of a stellar bar leaves its imprint on stellar kinematics by exciting a dipole feature in the mean radial velocity field (normalised by the total stellar velocity). However, a systematic study investigating the co-evolution of bar and dipole structure is largely missing till date. Additionally, whether this dipole feature can be used as a robust kinematic diagnostic to constrain bar properties, particularly for the Milky Way, is still not well understood. Here, we investigate the bar-induced dipole feature and its associated temporal evolution by making use of a suite of isolated N-body bar models and a sample of Milky Way-like barred galaxies from the TNG50 cosmological simulation. We show that, in absence of Gaia-like uncertainties and dust extinction, that the properties of the dipole (strength, length, and orientation) robustly trace the bar properties, regardless of the choice of the stellar tracer population; thereby making the dipole feature an excellent kinematic diagnostic for constraining the bar properties. When Gaia-like uncertainties and dust extinction are included in mock datasets, the properties of the dipole get systematically over- or underestimated when compared with their true values. We checked that the majority of this effect is due to the dust extinction and the uncertainty in parallax measurement. The proposed improvement in the systematics and the parallax measurement in the upcoming Gaia DR4 may potentially mitigate the current limitations in using the dipole feature for constraining the bar properties in the Milky Way.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05975",
-   "title": "The mass and position of the intermediate-mass black hole in $\\omega$ Centauri from orbit modeling of fast-moving stars",
-   "url": "https://arxiv.org/abs/2612.05975",
-   "authors": [
-    "Vincent H\\'enault-Brunet (Saint Mary's University",
-    "Halifax",
-    "Canada)",
-    "Mackenzie Hayduk (Saint Mary's University",
-    "Halifax",
-    "Canada)",
-    "William Thompson (NRC Herzberg Astronomy",
-    "Astrophysics",
-    "Victoria",
-    "Canada)"
-   ],
-   "label": "arXiv:2612.05975v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Orbit fits to the five best-measured fast-moving stars near the centre of omega Centauri infer an intermediate-mass black hole of about 4.5 x 10^4 solar masses, localized to roughly 0.5 arcseconds, with a 99% lower limit of 3.2 x 10^4 solar masses.",
-    "plain": "Astronomers have suspected a medium-sized black hole hides at the core of the star cluster omega Centauri, because some stars there move faster than the cluster's own gravity should allow. This paper traces likely orbits for five of these fast stars around a central black hole and finds it weighs roughly 45,000 times the Sun, and sits in a tightly pinned-down spot. The accelerations of the stars are not yet strong enough to confirm this, but the authors expect them to become measurable within about ten years.",
-    "why": "Black holes of this intermediate size are hard to find, and few convincing examples exist, so a well-measured candidate in a nearby cluster is worth watching. The result depends on assuming the stars are bound to the black hole, so it is a modelling estimate that future measurements are meant to test rather than a confirmed detection.",
-    "background": "- Black holes come in rough size classes: stellar-mass (a few to tens of Suns), intermediate-mass (about 100 to 100,000 Suns), and supermassive (millions to billions of Suns).\n- Globular clusters are dense, old balls of hundreds of thousands of stars; omega Centauri is one of the largest in the Milky Way.\n- Escape velocity is the speed needed to break free from a body's gravity; stars moving faster than the cluster's escape speed suggest an extra mass in the centre.\n- Proper motion is the apparent sideways drift of a star across the sky; line-of-sight velocity is motion toward or away from us, measured from spectra.\n- Acceleration here means how fast a star's motion changes over time, which the authors say is not yet significant.\n- Marginalizing means averaging over quantities that are unknown (such as distance) rather than fixing them.\n- A prior is an assumed starting belief about a parameter before the data are considered; the authors checked how much the result shifts under different priors.\n- Credibility intervals are the statistical range in which the true value is judged likely to lie.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Intermediate-mass black holes (IMBHs), with masses $\\sim10^2$-$10^5$ M$_\\odot$, may represent a missing link between stellar-mass and supermassive black holes, yet few compelling candidates are known. In the Milky Way globular cluster $\\omega$ Cen, H\\\"aberle et al. (2024) recently identified several stars near the cluster center with projected velocities exceeding the escape velocity of the cluster alone, implying the presence of a central compact object with a mass $M_\\bullet \\gtrsim 8\\times10^3$ M$_\\odot$ and making it a strong IMBH candidate. We follow up on this work by simultaneously fitting bound Keplerian orbits around an IMBH to the five most reliably measured fast-moving stars, using their sky positions, proper motions, accelerations, and, for two stars, line-of-sight velocities, while marginalizing over the unmeasured line-of-sight distances and velocities. Assuming these stars are among the fastest members of a population orbiting the IMBH, we infer an IMBH mass of $M_\\bullet = 4.5^{+1.2}_{-0.7}\\times10^4$ M$_\\odot$ and localize it on the sky to within about $0.5''$ (68% credibility). We find a lower limit of $M_\\bullet > 3.2\\times10^4$ M$_\\odot$ at 99% credibility, which changes by at most 4% across the priors we tested and remains at $2.8\\times10^4$ M$_\\odot$ or above when any single star is excluded. The measured accelerations are not yet significant, but our fits indicate that the fastest stars will likely show detectable accelerations within the next decade. The framework presented here yields orbital solutions with testable predictions for confirming the IMBH and determining its properties with greater precision in the near future.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06229",
    "title": "The vertex deviation of young giants with Gaia DR4: Two types of spiral arm in the Milky Way disc?",
    "url": "https://arxiv.org/abs/2612.06229",

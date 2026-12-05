@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.06174",
-   "title": "Exact Realization and Fiber Geometry of Polynomial Neural Networks for $A_n$ and $D_n$ Singularities",
-   "url": "https://arxiv.org/abs/2612.06174",
-   "authors": [
-    "O. R. Akkol",
-    "A. B. Softa",
-    "N. E. Sengezer",
-    "M. Tosun"
-   ],
-   "label": "arXiv:2612.06174v1",
-   "primary_category": "math.AG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper realizes ADE (A_n and D_n) singularities exactly as outputs of polynomial neural networks with monomial activations, and computes fiber dimension excess formulas δ_W(A_n)=2μ−2 and δ_W(D_n)=4μ−18 at specified strata, with μ the Milnor number.",
-    "plain": "The paper looks at a class of shapes defined by polynomial equations, called singularities, and asks whether simple neural networks whose activations are powers of their inputs can produce them exactly. The authors build a version of such networks made of separate branches, each computing one part of a polynomial, and study the set of network settings that give the same output. They report formulas linking the size of that set (the excess dimension) to a standard measure of how complicated each singularity is, the Milnor number.",
-    "why": "It connects a question about how well small networks can represent specific polynomials to classical invariants from algebraic geometry, which may be of interest to people studying the structure of zero-loss solution sets in network training. The text does not show how far these results extend beyond the specific families and strata it treats, so the broader significance is uncertain.",
-    "background": "- Polynomial: a sum of powers of variables, such as x^2 + xy.\n- Singularity: a point where a curve or surface defined by a polynomial is not smooth (e.g., a cusp or a pinch point).\n- ADE singularities: a standard classification of simple singularities, named after Dynkin diagram types A, D, E.\n- Milnor number μ: a integer measuring how complicated a singularity is.\n- Monomial activation: a neuron that raises its input to a fixed power instead of using a usual nonlinearity like ReLU.\n- Waring map: a map sending a polynomial to a decomposition as sums of powers of linear forms; here it is used to study which network parameters realize a given polynomial.\n- Fiber: the set of all parameter settings that map to the same output polynomial.\n- Zariski-open subset: a large, generic region in parameter space defined by polynomial inequalities; \"nonempty\" means it exists.\n- Excess dimension: how much larger the fiber is than the naive count of parameters minus outputs predicts.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the homogeneous components of a polynomial, yielding explicit representations of ADE singularities. For shallow homogeneous networks, we analyze realization fibers under the Waring map. For the homogenized $A_n$-singularity $f_n=z^{n+1}-s^{n-1}xy$, we compute the differential along a distinguished block-structured stratum at minimal width $2n+1$ and establish, modulo neuron-rescaling symmetries, the excess-dimension formula $\\delta_W(A_n)=2\\mu(A_n)-2$ where $\\mu $ denotes the Milnor number. For the homogenized $D_n$-singularities, we similarly obtain $\\delta_W(D_n)=4\\mu(D_n)-18$ on a nonempty Zariski-open subset of an explicit four-block stratum of width $4n-12$ for $n\\geq 8$. These formulas connect the geometry of realization fibers with classical singularity invariants and the structure of zero-loss sets in neural network optimization.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06115",
-   "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
-   "url": "https://arxiv.org/abs/2612.06115",
-   "authors": [
-    "Sergey Mozgovoy"
-   ],
-   "label": "arXiv:2612.06115v1",
-   "primary_category": "math.AG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper studies equivariant intersection theory of Hilbert schemes of points on the affine plane, formulating and proving integrality for two-parameter positivity conjectures that refine the matching-Jack and b-conjectures, and realizes weighted b-Hurwitz numbers as matrix coefficients of tautological cup-product operators.",
-    "plain": "The paper is about a family of geometric spaces, called Hilbert schemes, that parametrize collections of points on a plane, and how their internal structure relates to certain families of polynomials (Jack symmetric functions) and to counting problems about branched covers of surfaces (Hurwitz theory). The authors state two-parameter versions of positivity conjectures, which are claims that certain counts or coefficients are never negative, and they prove that these quantities have whole-number (integrality) values. They also express a weighted version of a known counting quantity as coefficients of certain algebraic operators.",
-    "why": "The work links three areas, namely algebraic geometry, combinatorics of polynomials, and enumerative counting of covers, and it claims to refine earlier conjectures in this circle of ideas. The text does not say what broader consequences follow, so its wider significance is unclear from this abstract alone.",
-    "background": "- Hilbert scheme of points: a geometric space whose points are subsets of n points in the plane; it is a central object in modern algebraic geometry.\n- Intersection theory: a way of counting how geometric objects meet, producing numbers that encode shape.\n- Equivariant: taking into account a symmetry (here, a group acting on the plane), which refines the counts.\n- Jack symmetric functions: families of polynomials in several variables, with a parameter, that appear in combinatorics and representation theory.\n- Hurwitz numbers: counts of ways a surface can be covered by another surface with prescribed branching; they are classical enumerative invariants.\n- Positivity and integrality: the properties that certain numbers are nonnegative and whole numbers, often conjectured and then proven.\n- Cup product and matrix coefficients: operations on the cohomology (algebraic invariants) of these spaces, expressed as entries of matrices.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures. We also realize weighted $b$-Hurwitz numbers as matrix coefficients of tautological cup-product operators.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06085",
    "title": "From 5d Coulomb branch to isolated singularities: rank two and three SCFTs",
    "url": "https://arxiv.org/abs/2612.06085",

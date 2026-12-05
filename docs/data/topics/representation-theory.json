@@ -3,48 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05138",
-   "title": "Critical $K$-theory, snake modules, and minimal affinizations",
-   "url": "https://arxiv.org/abs/2612.05138",
-   "authors": [
-    "Katsuyuki Naoi"
-   ],
-   "label": "arXiv:2612.05138v1",
-   "primary_category": "math.RT",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper realizes finite-dimensional simple modules over quantum loop algebras as critical K-groups of triple quiver varieties with suitable potentials, giving a sufficient condition via generalized preprojective algebras and applying it to snake modules (types A and B), certain minimal affinizations (types C, F4, G2), and a criterion for specialness.",
-    "plain": "This is a research paper in pure mathematics about symmetry-related objects called quantum loop algebras and their finite-dimensional building blocks, called simple modules. The authors build these building blocks geometrically, from spaces studied by algebraic geometers, and measure them with a tool from K-theory (a way of counting and classifying geometric pieces). The text reports a sufficient condition under which this geometric construction works, and uses it for several named families of modules.",
-    "why": "It extends an earlier geometric construction by Varagnolo and Vasserot to a wider family of spaces and covers several classes of modules that were not previously realized this way, per the abstract. Its connection to broader questions in representation theory and mathematical physics is not spelled out in the text, so the wider significance is unclear from this abstract alone.",
-    "background": "- Representation theory: studying algebraic structures through how they act on vector spaces (\"modules\").\n- Quantum loop algebra: a deformed, infinite-dimensional symmetry algebra arising from Lie algebras, with simple modules as its irreducible building blocks.\n- Quiver: a directed graph used to encode linear algebra data; quiver varieties are geometric spaces built from such graphs.\n- Preprojective algebra: an algebra attached to a quiver, here generalized to a wider setting.\n- K-theory: a tool that assigns algebraic invariants to geometric spaces; critical K-theory uses a function (a \"potential\") to pick out special pieces.\n- Snake modules, minimal affinizations, special modules: named classes of finite-dimensional modules with particular combinatorial structure.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In this paper, we study geometric realizations of finite-dimensional simple modules over quantum loop algebras via critical $K$-theory. Extending the construction of Varagnolo and Vasserot, we introduce a family of potentials on triple quiver varieties and establish a sufficient condition, formulated in terms of generalized preprojective algebras, for simple modules to be realized as the corresponding critical $K$-groups. As applications, we obtain geometric realizations of all snake modules of types $A$ and $B$, as well as certain minimal affinizations of types $C$, $F_4$, and $G_2$. As a byproduct, we obtain a sufficient condition for a finite-dimensional simple module to be special.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05987",
-   "title": "Cohomology and quantization of Lagrangian multiforms for the KdV hierarchy",
-   "url": "https://arxiv.org/abs/2612.05987",
-   "authors": [
-    "Shintarou Yanagida"
-   ],
-   "label": "arXiv:2612.05987v1",
-   "primary_category": "math-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper studies horizontal cohomology of the quantum KdV hierarchy, building a closed 2-form with values in a Heisenberg vertex algebra whose classical limit matches the Lagrangian multiform of the potential mKdV hierarchy, and compares quantum and classical cohomology in low weights.",
-    "plain": "The paper is about a family of equations (the KdV hierarchy) that describe waves, and about the quantum version of their conserved quantities. The authors build a mathematical object, a closed 2-form, from these quantum quantities and show that when the quantum effects are removed it matches a known classical object up to a trivial part. They also count the essentially different versions of this object in certain settings and compare quantum and classical versions.",
-    "why": "It links a quantization question (how classical conserved quantities become quantum ones) with a geometric structure (Lagrangian multiforms) and follows the cohomological approach of Feigin and Frenkel. The text itself does not say what wider applications this has, so the broader significance is uncertain from the abstract alone.",
-    "background": "- KdV hierarchy: an infinite family of nonlinear wave equations, each with its own conserved quantities.\n- Cohomology: a way of counting the independent 'holes' or non-trivial classes of a mathematical structure; 'exact' forms are the trivial ones.\n- Horizontal cohomology: a variant that tracks how forms change along the flows of the hierarchy.\n- Vertex algebra (Heisenberg): an algebraic structure used in quantum field theory and conformal symmetry; here the coefficients live in it.\n- Quantization: passing from classical physics to quantum physics, with corrections that vanish in the classical limit.\n- Lagrangian multiform: a multi-time generalization of the Lagrangian formalism for integrable systems.\n- Rank one: the relevant group is generated by a single independent element.\n- Formal power series: infinite series in a small parameter, used to make the quantum corrections precise.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Motivated by Feigin and Frenkel's cohomological construction of quantum integrals of motion, we study the horizontal cohomology of the KdV hierarchy. Using the quantum Hamiltonian densities and their derivatives with respect to the background charge, we construct a closed $2$-form with coefficients in a Heisenberg vertex algebra. After rescaling, its classical limit agrees, up to an exact form, with the Lagrangian multiform for the potential mKdV hierarchy restricted to solutions. We determine the ambiguity of the quantum corrections under normalization. For subfamilies containing the flow associated with $I_3$, the quotient of the second horizontal cohomology in weight zero by the Hamiltonian classes is free of rank one, generated by the Lagrangian multiform. In this weight, specialization of quantum cohomology over the formal power series ring recovers classical cohomology. For subfamilies containing the flows associated with $I_3$ and $I_5$, we establish an analogous comparison in odd horizontal weights at least three, where the cohomology is of rank one.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04971",
    "title": "Construction of solutions to the Yang-Baxter equation and the reflection equation in tensor categories",
    "url": "https://arxiv.org/abs/2612.04971",

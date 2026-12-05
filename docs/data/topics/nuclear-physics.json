@@ -3,51 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.05846",
-   "title": "Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching",
-   "url": "https://arxiv.org/abs/2612.05846",
-   "authors": [
-    "Wen-Jing Xing",
-    "Shanshan Cao",
-    "Guang-You Qin"
-   ],
-   "label": "arXiv:2612.05846v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper refines the linear Boltzmann transport (LBT) jet-quenching model by matching vacuum parton showers to in-medium transport at a medium scale of 2 GeV, and uses it to describe the measured nuclear modification of jet energy-energy correlators (EECs) in heavy-ion collisions and to predict D- and B-tagged jet EECs.",
-    "plain": "When heavy nuclei collide at the LHC, they briefly form a hot soup of quarks and gluons, and the sprays of particles called jets passing through it change shape. This paper uses a computer model of how jets lose energy and interact with that soup, and checks how the spread of energy inside jets (the energy-energy correlator) compares with data from the CMS and ALICE experiments. The authors report that their refined model gives a good match to those measurements.",
-    "why": "Jet energy-energy correlators are a way to see how the quark-gluon plasma affects jets at different angular scales, so a model that matches the data at several cone sizes and momentum ranges is a useful check on our understanding of that medium. The predictions for heavy-flavor (charm and bottom) tagged jets, which the authors say should be modified less because of quark mass effects, could be tested by future measurements; the text does not say how these predictions compare with any data.",
-    "background": "- Quark-gluon plasma (QGP): an extremely hot, dense state of matter made of unbound quarks and gluons, briefly produced in heavy-ion collisions.\n- Jet: a narrow spray of particles produced when a high-energy quark or gluon is knocked out and fragments.\n- Energy-energy correlator (EEC): a histogram of how much energy-weighted pair separation occurs inside a jet; it shows how energy is distributed across angles.\n- Nuclear modification: the ratio of a quantity measured in heavy-ion collisions to the same quantity in proton-proton collisions; values away from one indicate medium effects.\n- Linear Boltzmann transport (LBT): a model that treats energetic partons as particles scattering and radiating inside the medium, like balls bouncing through a crowd.\n- Parton shower and medium scale: the cascade of splittings a parton undergoes in vacuum, and a chosen energy scale where the vacuum description is joined to the in-medium one.\n- Heavy-flavor (D and B) tagged jets: jets identified as originating from charm or bottom quarks, whose larger mass changes how they lose energy.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Significant nuclear modification of jet energy-energy correlator (EEC) has been observed in heavy-ion collisions relative to proton-proton collisions at the LHC, offering great potential to unveil interactions between jets and quark-gluon plasma (QGP) across different scales. However, challenges remain in a quantitative description of the jet EEC data in heavy-ion collisions. We refine the linear Boltzmann transport (LBT) model for jet-QGP interactions by matching vacuum parton shower to in-medium parton transport at a medium scale of $Q_{\\mathrm{M}} = 2$~GeV. Within this framework, we present numerical results for the nuclear modification of the jet EEC for various jet cone sizes and transverse momentum intervals, which provide a good description of the experimental data from both the CMS and ALICE collaborations. Our study indicates that the small-angle enhancement is mainly driven by the jet selection bias, the intermediate-angle suppression by parton energy loss, and the large-angle enhancement by medium-induced radiation and medium response. We further predict the nuclear modification of the $D$-tagged and $B$-tagged jet EECs, finding that both their intermediate-angle suppression and large-angle enhancement are weaker than those of light-flavor jets, owing to mass effects in jet-QGP interactions. These results confirm the jet EEC as a differential probe of jet modification in the QGP.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05690",
-   "title": "Elastic energy and torsional oscillations in strongly magnetized neutron star crusts with superheavy nuclei",
-   "url": "https://arxiv.org/abs/2612.05690",
-   "authors": [
-    "Bin Hong",
-    "ZhongZhou Ren"
-   ],
-   "label": "arXiv:2612.05690v1",
-   "primary_category": "nucl-th",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Using liquid-drop nuclear masses and Landau-quantized electron states, this paper compares outer-crust equilibrium sequences of a strongly magnetized neutron star with and without a superheavy-nucleus layer, and computes purely elastic torsional modes under a shared Coulomb-crystal elastic law.",
-    "plain": "A neutron star is an extremely dense stellar remnant, and its outer crust is a solid lattice of atomic nuclei. This paper asks whether a layer of very heavy, \"superheavy\" nuclei that may form in a strong magnetic field stores a meaningful share of the crust's elastic (spring-like) energy and changes how the crust vibrates. The authors compare models with and without that layer and report that the layer holds about 67% of the crust's elastic energy while occupying about 30% of its thickness.",
-    "why": "Crustal vibrations of neutron stars can in principle be linked to observed oscillations in magnetar flares, so a shift in the vibration frequencies of about 54% would matter if it holds. The text is a calculation-based study without observational comparison, so how far these results connect to real observations remains unclear.",
-    "background": "- Neutron star: a collapsed star roughly 1.4 times the Sun's mass packed into about 12 km of radius.\n- Outer crust: the solid, outermost layer, made of atomic nuclei in a lattice, with electrons flowing through it.\n- Neutron drip: the density at which free neutrons start leaking out of nuclei; the superheavy layer is said to sit near here.\n- Superheavy nuclei: nuclei with very large numbers of protons, which the model predicts can form under strong magnetism.\n- Landau quantization: in a strong magnetic field, electron energy levels bunch into discrete rings, changing the equilibrium composition.\n- Liquid drop model: a simple model treating a nucleus like a charged droplet to estimate its mass.\n- Torsional oscillations: twisting vibrations of the crust, like a solid shell wobbling in place; the fundamental frequency is the lowest such mode.\n- Elastic energy: energy stored when the crust is strained, like a compressed spring.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Superheavy nuclei (SHN) may form a layer near neutron drip in a strongly magnetized neutron star. How much of the outer crust elastic energy capacity resides in this layer, and how does the resulting rigidity profile affect torsional oscillations? Using liquid drop nuclear masses and Landau quantized electron states, we calculate equilibrium sequences with SHN composition (SHN-full) and without it (No-SHN). We apply the same Coulomb crystal elastic law to both sequences and solve for purely elastic torsional modes confined to the outer crust. We find that an SHN layer leads to a substantial elastic energy storage and torsional frequency enhancement. For a 1.4M neutron star of radius 12km at 4.4x10^18G, the SHN layer occupies 29.5% of the outer crust thickness but accounts for 66.9% of its elastic energy capacity. The torsional fundamental frequency increases from f_20=81.13Hz and f_30=128.28Hz to 125.10Hz and 197.82Hz, both with about 54.2% relative enhancement. These results suggest that magnetically induced SHN layers are not merely compositional features, but may affect elastic energy storage and torsional oscillation spectrum.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04565",
    "title": "Photons and Dileptons in Heavy-Ion Collisions: Recent Theoretical Developments",
    "url": "https://arxiv.org/abs/2612.04565",

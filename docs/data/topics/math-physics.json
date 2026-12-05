@@ -3,49 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04819",
-   "title": "Komaba Lectures on Chern-Simons Theory with Complex Gauge Groups",
-   "url": "https://arxiv.org/abs/2612.04819",
-   "authors": [
-    "Masahito Yamazaki"
-   ],
-   "label": "arXiv:2612.04819v1",
-   "primary_category": "hep-th",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "A pedagogical set of lecture notes introducing three-dimensional Chern-Simons theory with complex gauge groups, emphasizing the role of integration contours in the path integral, and briefly surveying related topics such as the Kapustin-Witten equation, 4d N=4 super Yang-Mills, the 3d-3d correspondence, and Teichmüller and Virasoro TQFTs.",
-    "plain": "This is a write-up of lectures meant to teach a quantum field theory from the ground up: a three-dimensional theory built from a \"Chern-Simons\" action, here using complex rather than the usual real symmetry groups. The author explains the classical and quantum sides of the theory and stresses how the choice of paths of integration (the contours used in the path integral, a way of summing over possible configurations) matters. The text also gives brief pointers to several neighboring topics.",
-    "why": "The text is a teaching resource rather than a report of new results, so its value is in making a subtle area accessible. It connects to active research areas in mathematical physics, including links between three-dimensional and four-dimensional gauge theories and certain topological field theories, though the text itself only mentions these links briefly.",
-    "background": "- Gauge theory: physical theories built on symmetry groups acting on fields, such as the groups that describe forces in particle physics.\n- Path integral: a quantum method that sums over all possible field configurations, weighted by their action.\n- Chern-Simons theory: a theory in three dimensions whose action depends on a connection and is topological, so it does not depend on the shape of space or distances.\n- Complex gauge group: a symmetry group with complex-number parameters, which requires choosing integration contours in new ways.\n- Topological quantum field theory (TQFT): a theory whose predictions depend only on the overall shape (topology) of space, not on measurements.\n- Supersymmetry: a symmetry relating particles of different spin; N=4 refers to a particular amount of it.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "This is a pedagogical introduction to the subject of the three-dimensional Chern-Simons theory with complex gauge groups, without assuming any prior familiarity with the subject. We explain from scratch the classical and quantum aspects of the theory, highlighting the role of the integration contours in the path integral. We also briefly comment on several related topics, such as the Kapustin-Witten equation, 4d $\\mathcal{N}=4$ supersymmetric Yang-Mills theory, the 3d-3d correspondence, Teichm\\\"uller and Virasoro TQFTs, and the 4d Chern-Simons theory. This is a write-up of the lectures for the mathematical physics summer school, Komaba, University of Tokyo, August 2018.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.04624",
-   "title": "Classification and explicit construction of crossed modules",
-   "url": "https://arxiv.org/abs/2612.04624",
-   "authors": [
-    "Petar Petrasinovic",
-    "Marko Vojinovic"
-   ],
-   "label": "arXiv:2612.04624v1",
-   "primary_category": "hep-th",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "The paper classifies and explicitly constructs differential (linearized) crossed modules of Lie algebras, using a singular value decomposition in a chosen basis and the Moore-Penrose inverse to solve the axioms, and gives a rank-based classification.",
-    "plain": "The paper studies a mathematical structure called a Lie crossed module, which is a pair of symmetry-like groups linked by a map and an action, and which underlies some approaches to higher gauge theory and quantum gravity. The authors work with the simpler linearized version (differential crossed modules), find necessary conditions the pieces must satisfy, and give a general algorithm for building examples. They also use the rank of a key matrix to sort the cases and build a new family whose two component algebras are non-Abelian and linked by a nontrivial map and action.",
-    "why": "Most known examples of these structures are restricted (Abelian components or trivial links), so a general construction method and classification could widen the set of examples available to higher gauge theory. The text does not show any direct physical application or consequence for quantum gravity, so that connection remains speculative here.",
-    "background": "- Lie algebra: the linearized version of a continuous symmetry group, described by vectors and a bracket operation.\n- Abelian vs non-Abelian: Abelian means the operations commute (order does not matter); non-Abelian means they do not.\n- Crossed module: a algebraic structure of two groups with a homomorphism (structure-preserving map) and an action of one group on the other, satisfying consistency axioms.\n- Higher gauge theory: a generalization of gauge theory in which symmetries are described by higher-dimensional algebraic objects such as 2-groups.\n- Singular value decomposition: a standard matrix factorization that splits a matrix into orthogonal directions and scaling factors.\n- Moore-Penrose inverse: a generalized matrix inverse that works even when a matrix is not square or not invertible.\n- Rank: the number of independent directions in a matrix, used here to sort cases.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Strict Lie 2-groups, equivalently described as Lie crossed modules, form the algebraic foundation of higher gauge theory framework, which is used in some approaches to quantum gravity. Due to their restrictive axioms, most known examples feature either Abelian component groups or a trivial homomorphism or action between component groups. In this paper, we analyze their linearized structures, differential crossed modules, to address both their classification and explicit construction. We first establish necessary conditions on the component Lie algebras and their action. Then, working in a basis where the homomorphism takes a pseudo-diagonal unit form obtained via singular value decomposition, we solve the system of axioms using the Moore-Penrose inverse, thereby obtaining a general construction algorithm and a rank-based classification. Finally, we illustrate our method by constructing a new class of differential crossed modules with distinct non-Abelian Lie algebras, and nontrivial homomorphism and action.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04424",
    "title": "Torsion, quadratic refinements and covers in four-dimensional gauge theory II: Crane--Yetter invariants of pointed categories and torsion backgrounds",
    "url": "https://arxiv.org/abs/2612.04424",

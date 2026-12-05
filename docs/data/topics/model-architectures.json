@@ -3,52 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04818",
-   "title": "Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid",
-   "url": "https://arxiv.org/abs/2612.04818",
-   "authors": [
-    "Chaoquan Lin",
-    "Peixiang Tan",
-    "Yihua Yu",
-    "Meiqing Zhang"
-   ],
-   "label": "arXiv:2612.04818v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Hybrid-Recast converts the pretrained Qwen3-8B Transformer into a hybrid model that swaps 17 of its 36 grouped-query attention layers for Mamba2 state-space layers, then recovers performance with a four-stage training run and a cheaper distillation communication scheme.",
-    "plain": "Large language models usually process text with attention, which needs a memory cache that grows with every token in a conversation. This paper takes an existing 8-billion-parameter model and replaces about half of its attention layers with Mamba2 layers, a different design that keeps a small fixed-size memory, then retrains it to win back lost accuracy. According to the text, the converted model keeps about 97.5% of the original's GSM8K score and 97.7% of its MMLU-Redux score, using roughly 15 billion training tokens.",
-    "why": "It suggests a way to reuse an already trained Transformer rather than training a hybrid from scratch, and it reports lower cache memory per request (35.0% at 1,024 tokens and 45.7% at 8,192). Whether this holds across other models and tasks is not shown in the text, which reports results under the authors' own evaluation protocol.",
-    "background": "- Transformer attention: the mechanism in most language models; it stores a key-value cache that grows with input length.\n- Grouped-query attention (GQA): a variant that shares key-value heads to shrink that cache.\n- State-space models (Mamba2): sequence models that compress past context into a fixed-size state, so memory does not grow with length.\n- Hybrid model: a network that mixes attention layers with state-space layers.\n- Distillation: training a smaller or altered student model to match a teacher model's outputs or hidden states.\n- Benchmarks: GSM8K (grade-school math) and MMLU-Redux (multi-subject knowledge questions) are standard tests.\n- BF16: a 16-bit number format used to store model tensors.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Hybrid-Recast converts a pretrained Transformer into a hybrid attention and state-space model. Starting from Qwen3-8B, we replace grouped-query attention (GQA) with Mamba2 in 17 of its 36 decoder layers and retain GQA in the other 19. We transfer pretrained weights and train the resulting Qwen3-Hybrid-Mamba2-8B model in four stages to recover performance after conversion. The four stages use approximately 15 billion tokens in total, equivalent to 0.042% of the 36 trillion pretraining tokens reported for Qwen3. The hybrid model scores 93.48 on GSM8K and 90.70 on MMLU-Redux under our evaluation protocol, retaining 97.5% and 97.7% of the corresponding Qwen3-8B scores. Including the fixed Mamba2 states, the hybrid model requires 35.0% less cache memory per request at 1,024 cached tokens and 45.7% less at 8,192, calculated from BF16 tensor sizes. We also reduce communication during distillation by transferring teacher hidden states and applying the teacher's output projection on the student side. At the same global batch size and sequence length, this change reduces the measured time per distillation step from 394.8 s to 9.3 s.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05048",
-   "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
-   "url": "https://arxiv.org/abs/2612.05048",
-   "authors": [
-    "Haoyang Su",
-    "Weiran Huang"
-   ],
-   "label": "arXiv:2612.05048v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Proposes Spancast, a non-Transformer draft model for speculative decoding that uses grouped state channels, null-key attention, and masked parallel tree decoding to speed up code generation while matching target-model outputs.",
-    "plain": "Large AI models write code one small piece at a time, which is slow when the code is long. This paper describes a faster helper that guesses several upcoming pieces at once, and the main model checks those guesses in parallel so the final output stays the same. The authors report that their helper accepts longer stretches of guesses on average, cuts the delay per token, and works with main models it was not trained on.",
-    "why": "Faster code generation matters for AI coding agents that repeatedly write and edit code, where waiting on each token adds up. The text reports results only in summary form, so how large the gains are and how well they hold up outside the paper's own tests cannot be judged from this text alone.",
-    "background": "- Autoregressive decoding: language models generate output one token (word fragment) at a time, which is slow.\n- Speculative decoding: a small, fast draft model proposes several tokens, and the large target model verifies them in one pass; accepted tokens keep the target's output unchanged.\n- Acceptance length: the average number of drafted tokens the target model keeps per step; higher means more speedup.\n- Transformer: the dominant neural network design, built from attention layers; the paper replaces these in its drafter with a stateful recurrent-style design.\n- Retrieval-based drafting: guessing by copying exact earlier text from the context, as opposed to learned prediction.\n- Zero-shot transfer: working with a target model without extra training on it.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Modern AI increasingly relies on language model agents that solve tasks by iteratively generating and editing code. Repeatedly producing long code blocks makes token-by-token decoding a major latency bottleneck. Speculative decoding accelerates generation while preserving model outputs by combining a fast draft model with parallel target verification. Unlike natural language, executable code consists largely of predictable syntax and repeated identifiers broken by occasional branching points. However, existing speculative decoding methods fail to exploit the distinct structure of code. Learned drafters rely on stateless Transformer blocks designed for single-step text prediction, while retrieval methods stop at exact substring copies. We introduce Spancast, a native non-Transformer draft architecture with Masked Parallel Tree Decoding. Spancast replaces Transformer layers with Grouped State Channel for stateful recurrence across tokens and Null-Key Attention to skip the prefix via a zero-value key. Masked Parallel Tree Decoding drafts spans in parallel and expands likely branches in constant steps. Spancast surpasses existing learned and retrieval baselines in average acceptance length, lowers inter-token latency across target models, and transfers zero-shot to unseen target models.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06223",
    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
    "url": "https://arxiv.org/abs/2612.06223",

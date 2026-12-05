@@ -3,52 +3,6 @@
  "updated": "2026-12-05",
  "papers": [
   {
-   "uid": "arxiv:2612.04366",
-   "title": "Equilibrium or Retrieval? Do LLM Agents Derive or Recall Game-Theoretic Equilibria, and What That Means for Mechanism Design",
-   "url": "https://arxiv.org/abs/2612.04366",
-   "authors": [
-    "Meet Mehta"
-   ],
-   "label": "arXiv:2612.04366v1",
-   "primary_category": "cs.GT",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "Using \"isomorphic twin\" versions of classic games (standard wording versus disguised wording with identical numbers and rules), the paper tests whether four LLMs derive game-theoretic equilibria or recall them from familiar game names, and then derives QRE-based mechanisms, including a cooperation subsidy with a proven ceiling, and checks them in a pre-registered test.",
-    "plain": "Large language models can often give the textbook answer to classic strategy games, but it is unclear whether they worked it out from the rules or simply remembered the answer because the game looked familiar. The authors asked the same problems in standard and disguised wording, across four models and about 20,000 questions, and found the models differ: some keep solving when the game is no longer recognisable, while others lose the answer as familiarity drops. The paper also designs a payment scheme for players modelled with a noisy-choice theory (quantal response equilibrium) and reports that this model fits the data poorly, with the scheme overpaying by up to twenty times.",
-    "why": "It bears on whether LLM agents can be trusted to reason about incentives in auctions and markets, and on how to design rules for them, which matters if such agents are deployed in those settings. The text reports results from pre-registered studies, but I have only the abstract-level summary, so the strength of the evidence beyond that is not something I can judge here.",
-    "background": "- Equilibrium: a set of strategies where no player gains by switching alone.\n- Vickrey auction: a sealed-bid auction where the winner pays the second-highest bid.\n- Cournot duopoly: two firms choosing output quantities at the same time.\n- Prisoner's dilemma: a game where individually rational choices can lead to a worse joint outcome; finitely repeated means it is played a fixed number of times.\n- Public goods game: players contribute to a shared pot that benefits everyone.\n- Quantal response equilibrium (QRE): a model where players make noisy, error-prone choices that are more likely to be better responses; a \"precision\" parameter measures how sharp that noise is.\n- Mechanism design: designing rules or incentives so that players' self-interest produces a desired outcome, such as a subsidy for cooperation.\n- Pre-registered: the analysis plan was fixed and published before the data were collected.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Large language models (LLMs) play textbook games well, but a model can reach the textbook answer in two ways: by deriving it from the rules, or by recognising a famous game and recalling its answer. We separate the two with isomorphic twins. Each question is asked in its standard wording and in disguised wordings with identical numbers, rules and information but no game vocabulary, and every answer is paired with a competence check in the same wording. In four pre-registered studies, four models from four developers answer 20,368 questions about a Vickrey auction, a Cournot duopoly, a finitely repeated prisoner's dilemma and a public goods game. The answer differs by model. Two models solve a Cournot game they no longer recognise and are not fooled by traps that make the textbook answer wrong. A third loses the equilibrium step by step as recognition falls, and gives the textbook answer about five times as often in its standard wording. A fourth loses it as soon as the game's familiar vocabulary goes. In the prisoner's dilemma, recognition retrieves a script of cooperation rather than the equilibrium, and logit quantal response equilibrium (QRE) fails pre-registered calibration for every model. We then derive mechanisms for QRE agents, including a closed-form cooperation subsidy, and prove a ceiling: below the subsidy's halfway point, no regular QRE produces cooperation above one half, at any precision. In a pre-registered test, the subsidy derived from fitted QRE reaches its target in every model but overpays by up to twenty times, and classical theory predicts the response better. The low fitted precision reflected cooperation that QRE cannot represent, not insensitivity to incentives.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.05186",
-   "title": "GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games",
-   "url": "https://arxiv.org/abs/2612.05186",
-   "authors": [
-    "Qixiu Li",
-    "Xiaoyong Li",
-    "Xiang Zhu",
-    "ZhongZhi He",
-    "Yuehua Zhang"
-   ],
-   "label": "arXiv:2612.05186v1",
-   "primary_category": "cs.GT",
-   "date": "2026-12-05",
-   "summary": {
-    "one_liner": "GrassmannMP applies per-action SVD-based Grassmann projector features and a linear optimistic (OFUL-style) learner to online learning in multi-follower Stackelberg games, with a high-probability regret bound stated in terms of the feature dimension d_ψ.",
-    "plain": "This paper looks at a leader who must set one strategy against several different followers at once, and who learns over repeated rounds how they will respond. The authors group the followers' responses into a single matrix and compress it onto a low-rank subspace, then run a standard linear learning method on the result. Under several stated assumptions, they prove a performance guarantee and report a 38.05% reduction in cumulative-regret AUC on one pricing game versus the baselines they compared against.",
-    "why": "Multi-leader or multi-follower pricing and commitment problems appear in markets and operations, so a way to share structure across followers could matter. The gains are reported only on a small set of simulated games with strong assumptions (exact oracle, exact feature realizability), so the practical reach is uncertain.",
-    "background": "- Stackelberg game: a leader commits to a strategy first; followers respond optimally to it.\n- Online learning and regret: the leader learns over rounds; regret measures how much worse it did than the best fixed choice in hindsight.\n- Optimistic linear bandits (OFUL): a standard algorithm that assumes rewards are linear in known features and balances exploring and exploiting.\n- Singular value decomposition (SVD): a matrix factorization that finds its most important directions; keeping rank-k means keeping only the top k.\n- Grassmann manifold: the space of all k-dimensional subspaces, used here to describe the compressed response structure.\n- Sub-Gaussian noise: random noise whose tails decay fast, a common assumption for concentration bounds.\n- Newsvendor pricing game: a stylized inventory and pricing market model used as the test case.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Online learning in Stackelberg games admits near-optimal regret bounds when a single leader interacts with one follower per round. In the multi-player setting, where a leader simultaneously commits against $K$ heterogeneous followers in every round, existing methods typically treat each response in isolation rather than exploiting coalition structure shared across responses. We propose GrassmannMP, which projects the stacked follower-response matrix onto a rank-$k$ subspace via per-action singular value decomposition and runs a linear optimistic learner on the resulting Grassmann projector. Let $d_\\psi$ be the dimension of the linear span of the projector features, bounded above by $d_\\psi\\le n(n+1)/2$ due to their symmetry. Under an exact off-policy response oracle, exact projector-feature realizability, a uniform spectral gap, sub-Gaussian noise, and controlled action-optimization error, we prove a high-probability OFUL guarantee expressed in $d_\\psi$, with worst-case dependence $\\widetilde O(d_\\psi\\sqrt{T})$ for fixed problem scales. The Grassmannian intrinsic dimension $k(n-k)$ describes local geometry but does not by itself bound the lifted linear-design rank. Empirically, we evaluate GrassmannMP on the multi-player Newsvendor Pricing Game (NPG) and a one-dimensional Stackelberg game. On the multi-player NPG, GrassmannMP reduces cumulative-regret AUC by $38.05\\%$ relative to the baselines, while its per-follower reward variance indicates stable performance across heterogeneous followers. Code is available at https://github.com/TechCloud-x/GrassmannMP.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05266",
    "title": "Online Fair Division with Maximin Share Information",
    "url": "https://arxiv.org/abs/2612.05266",
