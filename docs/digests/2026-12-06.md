@@ -7,9 +7,9 @@ New papers posted from about 2026-12-05 to 2026-12-06 (UTC).
 
 ## Highlights
 
-- **[Deep Modeling of Regulating Effects of Small Molecules on Spermatogenesis-Associated Genes](https://www.biorxiv.org/content/10.64898/2026.12.04.771404v1)** (Computational and systems biology): Some men cannot produce sperm, and current treatment for the most severe form (non-obstructive azoospermia) only works in about half of cases. The authors built a computer model that scores existing approved drugs for whether they might push cells' gene activity toward the pattern seen in later stages of sperm development. Among the top-ranked compounds was menthone, which the authors note has been reported to protect sperm DNA in an animal study.
-- **[Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments](https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1)** (Cancer biology): The authors combined millions of single-cell measurements from many tumour studies to ask which groups of immune and other cell types tend to rise and fall together across patients. They tested how sensitive those groupings are to choices such as data source, scaling and annotation detail. One recurring pattern centred on exhausted, tumour-fighting T cells, which tracked with regulatory T cells and helper-like T cells, but the two helper-type partners did not track each other.
-- **[Incorporating RNA 3D Motifs into RNA secondary structure prediction](https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1)** (Computational and systems biology): RNA molecules fold into shapes that determine what they do in cells. This paper describes a computer method that predicts the basic folding pattern of an RNA and, at the same time, spots small structural units (loops) that look like ones already catalogued from experimentally solved 3D RNA structures. The authors report that it is competitive with other leading methods in both speed and accuracy, and that it can estimate how likely each such motif is to appear.
+- **[Deep Modeling of Regulating Effects of Small Molecules on Spermatogenesis-Associated Genes](https://www.biorxiv.org/content/10.64898/2026.12.04.771404v1)** (Computational and systems biology): Male infertility is sometimes caused by sperm not forming properly, and current treatment for the most severe cases only works about half the time. This paper uses a computer model to screen existing drugs from a public database, looking for ones that might push testicular cells toward producing mature sperm. The authors report that their deep learning models performed moderately well on a test benchmark and that menthone ranked highly in their screen.
+- **[Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments](https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1)** (Cancer biology): Tumours contain many kinds of immune and support cells, and their proportions often rise and fall together across patients. This paper builds large combined cell atlases from many public datasets to check which of these co-varying groups, or "modules," hold up under different analysis choices. It reports one module built around exhausted, tumour-reactive killer T cells, which is linked to regulatory and helper T cells that do not track each other.
+- **[Incorporating RNA 3D Motifs into RNA secondary structure prediction](https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1)** (Computational and systems biology): RNA molecules fold into shapes that determine what they do, and the folding happens in stages: first a flat pattern of paired bases forms, then that pattern folds into a 3D shape. This paper presents a computer method that predicts the flat pattern and, at the same time, spots small loop shapes that are known to recur in experimentally solved 3D structures. The authors report that it is competitive with existing tools in speed and accuracy, and they add a version that estimates how likely each loop shape is to appear at each location.
 
 ## Probability
 
@@ -92,13 +92,13 @@ Nothing notable this time.
 ### [Commitment tuning: Training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/)
 ** · `research.google` · The latest research from Google · relevance 0.08
 
-- **In one sentence**: A short piece titled "Commitment tuning," apparently about training reasoning AI models without human-written step-by-step rationales, but the supplied text is only a section label ("General Science") and gives no details.
-- **In plain words**: This item is a headline with a category label and nothing more, so the actual content cannot be checked. From the title alone, it seems to concern a way of teaching AI systems to reason through problems without needing people to write out the reasoning steps for them. Whether it works, how well, and how it was tested are not stated in the text provided.
-- **Why it matters**: Training AI to reason without costly hand-written examples could matter for how such systems are built, but the text does not show any results, so its significance cannot be judged. It may connect to broader efforts to cut the cost of training data, though this is an inference from the title.
-- **Background needed**: - "Reasoning models" are AI systems trained to work through problems step by step before answering.
-- "Annotated rationales" are human-written explanations of each step, used as training examples.
-- "Tuning" means adjusting an existing AI model's settings with additional training.
-- The supplied text is too thin to summarize the method or findings; the full article is needed. · level: research-level
+- **In one sentence**: A news item titled "Commitment tuning: Training reasoning models without annotated rationales" that, as provided, contains only a title and a section label, so its technical content cannot be verified.
+- **In plain words**: This item is presented as being about a way to train AI systems that reason step by step without needing humans to write out the reasoning for each example. The text provided is only a title and the label "General Science," so I cannot say what method was used or what results were reported.
+- **Why it matters**: Training methods that skip hand-written reasoning examples could lower the cost of building reasoning AI, but the text does not show how well it works, so its significance is unclear. Treat this as a pointer to a topic rather than a finding.
+- **Background needed**: - "Reasoning models" are AI systems trained to work through problems in intermediate steps before answering.
+- "Annotated rationales" are written, step-by-step explanations that people provide as training examples.
+- "Tuning" means further training an existing AI model on specific data to change its behavior.
+- The provided text is too thin to summarize the method, data, or outcomes; the full article is needed. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -109,14 +109,14 @@ General Science
 ### [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
 *Tim Fernholz* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.07
 
-- **In one sentence**: A news item reports that OpenAI has limited the access or scope of outside evaluators (here, Apollo Research) under a pilot program for hosting independent testers inside its lab, and that the pilot has drawn complaints.
-- **In plain words**: The article says OpenAI, the company behind ChatGPT, started a trial in which outside testing groups could work inside its own lab to check its AI models. According to the headline and a single line of text, the arrangement is already drawing complaints, and an executive from Apollo Research, one of the outside groups, says OpenAI is restricting those evaluators. The text is very short, so the details of the restrictions and the complaints are not given.
-- **Why it matters**: Independent testing of AI models before release is a key part of how outsiders check safety claims, so friction over who gets access and how is relevant to that oversight question. The text is too thin to say how large or lasting the problem is.
-- **Background needed**: - Independent evaluators: outside organizations hired or allowed to test an AI model for risky behavior, separate from the company that built it.
-- Apollo Research: an AI safety organization that tests models for deceptive or scheming behavior.
-- OpenAI: the company that develops ChatGPT and related models.
-- Pilot: a small trial run to see whether a plan works before committing to it more widely.
-- Lab-hosted testing: outside testers working on the company's own premises or systems, which can give them more access but also raises questions about independence. · level: introductory
+- **In one sentence**: A news item reports that OpenAI has placed limits on the independent evaluator firms it hosts in its labs, according to an Apollo Research executive, and that its pilot program for such hosting has drawn complaints.
+- **In plain words**: An AI company, OpenAI, lets outside safety-testing groups work inside its labs to check its models. According to a executive at one of those groups, Apollo Research, OpenAI is now restricting what these outside evaluators can do, and the pilot program has already drawn complaints. The text is only a single sentence, so the details of the restrictions and the complaints are not given.
+- **Why it matters**: Independent evaluators are one way outsiders can check claims that AI developers make about the safety of their systems, so limits on their access matter for how much outside scrutiny is possible. The text does not say what the restrictions are or who complained, so its wider significance is unclear.
+- **Background needed**: - OpenAI is a major AI developer that makes models such as ChatGPT.
+- Independent evaluators are outside organizations that test AI models for risks, such as deceptive or dangerous behavior, separately from the company that built them.
+- Apollo Research is one such outside evaluation organization; the article quotes one of its executives.
+- A "pilot" is a small trial run of a program before it is expanded.
+- The source is a single sentence, so it gives no detail on the restrictions, the complaints, or the reasons for either. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -124,36 +124,18 @@ OpenAI's pilot for hosting independent evaluators in its lab is already running 
 
 </details>
 
-### [Warren tears into Nvidia’s Huang over China chip sales and Trump ties](https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/)
-*Rebecca Bellan* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.07
-
-- **In one sentence**: Sen. Elizabeth Warren publicly criticized Nvidia CEO Jensen Huang over Nvidia's China chip sales, alleged deception, and ties to the Trump administration, casting the matter as a national security and political corruption issue.
-- **In plain words**: A U.S. senator, Elizabeth Warren, sharply criticized Nvidia's chief executive, Jensen Huang. She focused on how Nvidia sells its advanced computer chips to China, accused the company of deception, and raised concerns about its links to the Trump administration. The article is short and reports her criticism; it does not give the full details of the evidence behind her claims.
-- **Why it matters**: Nvidia makes the chips that power most modern AI systems, so rules on who can buy them affect both national security and the AI industry. The article only reports one senator's accusations, so it is best read as a sign of political pressure rather than a settled finding.
-- **Background needed**: - Nvidia is a leading U.S. maker of graphics processors (GPUs), which are widely used to train AI models.
-- U.S. export controls limit sales of advanced chips to China on national security grounds, and the rules have changed over time.
-- Jensen Huang is Nvidia's CEO and co-founder.
-- Senators can question executives, write letters, and push for investigations, but a senator's statements are not a court or regulatory ruling.
-- The article is brief and does not describe specific sales, documents, or the alleged deception in detail, so readers should look for fuller reporting before drawing conclusions. · level: introductory
-
-<details><summary>Original abstract</summary>
-
-Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.
-
-</details>
-
 ### [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 *Anthony Ha* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
 
-- **In one sentence**: A short news item reporting that OpenAI and Anthropic issued a joint statement saying newly reported cryptography vulnerabilities are not an immediate threat, after recent research reportedly alarmed federal security agencies.
-- **In plain words**: Two AI companies, OpenAI and Anthropic, have said that some newly found weaknesses in cryptography, the math used to lock down private data online, are not an urgent danger. The story says recent research on these weaknesses apparently worried government security agencies. The text is only a two-sentence summary, so it does not say what the weaknesses are or what the research found.
-- **Why it matters**: Weaknesses in cryptography can matter to anyone whose data is protected online, and government concern suggests the issue was taken seriously. The companies' reassurance is worth noting, but the article is too thin to judge how serious the findings are or how they connect to AI systems.
-- **Background needed**: - Cryptography is the mathematics that keeps messages, bank transactions and stored data private and verifiable.
-- A "vulnerability" here means a flaw or weakness that could in principle be exploited, not necessarily one that is being exploited.
-- "Federal security agencies" refers to government bodies that monitor and respond to cyber risks.
-- OpenAI and Anthropic are AI companies that build large language models, the systems behind chatbots like ChatGPT and Claude.
-- A joint statement is a public message issued by more than one organization together.
-- The article gives no details on the research itself, so readers should look for the original report or the statement before drawing conclusions. · level: intermediate
+- **In one sentence**: A short news item reports that OpenAI and Anthropic issued a joint statement saying newly reported cryptography vulnerabilities are not an immediate threat, after recent research reportedly alarmed federal security agencies.
+- **In plain words**: Two AI companies, OpenAI and Anthropic, have published a joint statement about recent research into weaknesses in cryptography, the methods used to lock data and communications so only the right people can read them. The companies say these weaknesses are not an immediate danger. The text says the research apparently worried government security agencies, but it does not give details of what the weaknesses are or how serious they are.
+- **Why it matters**: Security agencies reacting to research suggests the issue could matter for how sensitive data is protected, but the text is too brief to show how large the concern is. It is unclear from this item whether the research involves AI systems directly.
+- **Background needed**: - Cryptography: mathematical methods that scramble data so only holders of the right key can read it. It protects bank payments, messages, and government files.
+- Vulnerability: a flaw or weakness that could let someone bypass protection.
+- "Immediate threat": a danger that could be exploited now, as opposed to one that might arise later.
+- Federal security agencies: government bodies responsible for national cybersecurity.
+- Joint statement: a public message issued by two or more organizations together.
+- The article is a brief report; the original research and the full statement are not included in the text. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -164,19 +146,38 @@ OpenAI and Anthropic released a joint statement discussing recent research that 
 ### [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
 *Julie Bort* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
 
-- **In one sentence**: Nvidia's latest SEC filing says its quarterly report is late because of a problem with the "tone at the top," meaning its senior leadership, while an investigation involving CEO Jensen Huang continues.
-- **In plain words**: Nvidia, the chipmaker behind much of today's AI computing hardware, has filed a document with US securities regulators explaining why its quarterly financial report is late. The company blames a problem with the "tone at the top," a phrase for how the company's senior leaders set the standards of honesty and conduct. The text available here does not give details of the investigation or any findings beyond that.
-- **Why it matters**: A late financial report and a filing that points to leadership conduct can matter to investors and to the wider AI industry, since Nvidia is a central supplier of AI chips. The text does not say what the probe concerns or how it may affect the company, so its broader significance is uncertain.
-- **Background needed**: - SEC (Securities and Exchange Commission): the US regulator that requires public companies to file regular financial reports.
-- Quarterly report: a financial update companies must file every three months; a late one can signal accounting or internal-control trouble.
-- "Tone at the top": a corporate governance term for whether top executives set an ethical, honest example for the rest of the company.
-- Jensen Huang: Nvidia's co-founder and chief executive, named in the headline as the subject of an ongoing probe.
-- Nvidia: a major maker of graphics processors widely used to train and run AI systems.
-- The article is brief and the source text is short, so details of the probe's scope are not available here. · level: introductory
+- **In one sentence**: Nvidia's latest SEC filing says its quarterly report is delayed because of problems with "tone at the top," i.e., its senior leadership, while an investigation involving CEO Jensen Huang is ongoing.
+- **In plain words**: Nvidia, the chipmaker that makes most of the processors used to train AI systems, has told US securities regulators that it is running late on its quarterly financial report. The company blamed a problem with the "tone at the top," which means the attitude and conduct of its senior leaders. The article says this comes while a probe involving CEO Jensen Huang continues, but the text provided does not explain the details of that probe.
+- **Why it matters**: Late financial reports and leadership-conduct issues can matter to investors and regulators, and Nvidia is a central company in the AI hardware market. The article gives only a short summary, so its wider significance is unclear from this text alone.
+- **Background needed**: - SEC: the US Securities and Exchange Commission, which oversees public companies and their financial disclosures.
+- SEC filing: an official document a public company submits to the SEC, such as a quarterly report.
+- Quarterly report: a financial update a public company must file every three months.
+- "Tone at the top": a corporate governance phrase for the ethics and behavior set by top executives and the board.
+- Governance: the rules and oversight that guide how a company is run.
+- Huang probe: an investigation involving Nvidia's CEO, Jensen Huang; the article does not specify its nature or scope.
+- Nvidia: a major maker of GPUs (graphics processors) widely used for AI computing. · level: introductory
 
 <details><summary>Original abstract</summary>
 
 Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
+
+</details>
+
+### [‘The board did not ask me to leave,’ Jensen Huang says](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)
+*Amanda Silberling* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
+
+- **In one sentence**: Nvidia CEO Jensen Huang testified that he resigned because he broke the company's code of conduct through an affair with a senior employee, not because the board asked him to leave.
+- **In plain words**: The article reports that Jensen Huang, the head of the chip maker Nvidia, gave testimony saying he stepped down on his own. He said the reason was that he had an affair with a senior employee, which broke the company's rules of conduct. The text says the board did not ask him to leave.
+- **Why it matters**: This is a leadership story about one of the most valuable companies in AI hardware, so it may matter to investors and staff. The text is short and does not explain what the testimony was for or what happens to the company next, so the wider significance is unclear.
+- **Background needed**: - Nvidia makes the graphics processors (chips) widely used to train and run AI systems.
+- Jensen Huang co-founded Nvidia and has led it as chief executive (CEO), the top executive role.
+- A board of directors oversees a company and can ask executives to leave.
+- A code of conduct is a company's written rules for employee behavior, including personal conduct between staff.
+- "Testified" means gave sworn statements, usually in a legal or regulatory proceeding; the text does not say which one. · level: introductory
+
+<details><summary>Original abstract</summary>
+
+Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.
 
 </details>
 
@@ -321,15 +322,16 @@ Nothing notable this time.
 ### [Ligands and pathway-selective mutation reshape CCR5 activation landscapes](https://www.biorxiv.org/content/10.64898/2026.12.01.770525v1)
 *Feser, R.; Branco, C.; Aureli, S. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.01.770525 v1 · relevance 0.05
 
-- **In one sentence**: Enhanced-sampling molecular dynamics simulations map how two engineered CCL5 chemokine variants reshape the inactive-to-active activation landscape of CCR5, and identify a W248(6x48)-Y251(6x51) region whose Y251A mutation changes signaling in cells.
-- **In plain words**: The paper looks at CCR5, a receptor on the surface of immune cells that switches between "off" and "on" shapes when a signal molecule binds it. Using computer simulations, the authors compared the receptor alone and with two versions of its binding partner, one that blocks the receptor and one that boosts it. They found that the boosting version pushes the receptor toward its "on" shape, and that a specific patch inside the receptor helps relay that signal.
-- **Why it matters**: Understanding how a ligand can favour one signaling route over another (for example, calcium signaling versus arrestin recruitment) is of interest for drug design, since CCR5 is a known target in HIV and inflammation. The text reports the link only from simulations plus a few cell assays, so how far these findings apply to therapies is not established here.
-- **Background needed**: - GPCRs (G protein-coupled receptors): cell-surface proteins that relay signals into cells; they shift between inactive and active shapes.
-- CCR5: a chemokine receptor on immune cells; CCL5 is one of its natural binding partners (chemokines).
-- Antagonist vs. superagonist: a molecule that blocks a receptor vs. one that activates it more strongly than the natural signal.
-- Free-energy landscape: a map of how stable each receptor shape is; enhanced sampling is a simulation technique that explores rare shapes faster.
-- Arrestin-2 recruitment and calcium response: two separate downstream signaling readouts in cells.
-- Residue labels such as W248(6x48) denote specific amino acids in standard GPCR numbering; Y251A means tyrosine replaced by alanine. · level: research-level
+- **In one sentence**: Enhanced-sampling molecular dynamics simulations map how two engineered CCL5 chemokine variants reshape the inactive-to-active activation free-energy landscape of CCR5, and how a Y251A mutation in the W248-Y251 TM3/TM6/TM7 region changes both simulated and cell-based signaling.
+- **In plain words**: Cells rely on receptors on their surface that switch between "off" and "on" shapes when a signal molecule binds. This paper uses computer simulations to estimate how easily the CCR5 receptor, an immune-related receptor, moves between these shapes when it is empty or bound to two closely related engineered versions of its chemokine partner, one blocking and one boosting signaling. The authors found that a specific region inside the receptor acts as a link between the ligand and the signal, and that mutating one residue there changed some responses (calcium signaling was kept, arrestin recruitment was strongly reduced).
+- **Why it matters**: It offers a mechanistic account of why two ligands that differ only slightly can produce very different signaling outcomes, which matters for designing drugs that bias receptor signaling. The findings rest on simulations plus a limited set of cell experiments, so the proposed control point should be seen as a hypothesis supported by this workflow rather than settled biology.
+- **Background needed**: - GPCRs (G protein-coupled receptors): cell-surface receptors that relay signals by changing shape between inactive and active forms.
+- CCR5: a chemokine receptor on immune cells; chemokines such as CCL5 are its natural signaling partners.
+- Antagonist vs. superagonist: an antagonist blocks signaling; a superagonist produces a stronger-than-normal response.
+- Free-energy landscape: a map of how stable each receptor shape is; lower energy means more populated shape.
+- Molecular dynamics and enhanced sampling: computer simulations of atomic motion, with methods that speed up rare shape changes.
+- Arrestin recruitment and calcium response: two downstream signaling readouts used to judge which pathways a receptor activates.
+- Residue numbering such as W248 (6.48) refers to a tryptophan at position 248 in the Ballesteros-Weinstein GPCR numbering scheme. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -340,16 +342,18 @@ G protein-coupled receptors (GPCRs) are conformationally flexible cell-surface r
 ### [The contribution of human DNMT1 N-terminal regulatory domains to DNA binding and catalysis](https://www.biorxiv.org/content/10.64898/2026.11.30.770297v1)
 *Tommer, E. R.; Jansson-Fritzberg, L.; Cech, T. R.* · `biochemistry` · bioRxiv doi:10.64898/2026.11.30.770297 v1 · relevance 0.05
 
-- **In one sentence**: Deletion and in vitro enzyme assays show that the intrinsically disordered region and the RFTS domain of human DNMT1 contribute to DNA binding and methylation activity, with substrate CpG spacing having only a modest (within two-fold) effect.
-- **In plain words**: The paper looks at DNMT1, the enzyme that copies DNA methylation marks onto the new strand after a cell copies its DNA, which helps cells keep their gene-silencing patterns. The authors removed parts of the enzyme's regulatory tail and measured how well the altered versions bound and modified DNA in test tubes. They found that two N-terminal regions help the enzyme grab DNA and work well, while the spacing of the target sites on the DNA changes activity only modestly.
-- **Why it matters**: Errors in DNA methylation are linked to many diseases, including cancers, so understanding how the main maintenance enzyme is controlled matters for that field. The text suggests the RFTS domain may act as a brake on the enzyme and help it stay on DNA, but this is a proposed interpretation from in vitro work, not shown in living cells here.
-- **Background needed**: - DNA methylation: adding a small chemical tag to DNA, usually at CpG sites (a C next to a G), which typically silences nearby genes.
-- DNMT1: the main enzyme in mammals that restores methylation on the newly made DNA strand after replication.
-- Hemi-methylated CpG: a site methylated on only one of its two strands, the state DNMT1 converts to fully methylated.
-- Intrinsically disordered region (IDR): a floppy protein segment without a fixed 3D shape.
-- RFTS domain: a protein region that targets the enzyme to replication sites and can inhibit its activity when unbound.
-- In vitro enzyme assay: measuring enzyme activity with purified proteins and DNA in a test tube, not in living cells.
-- Processivity: how many modifications an enzyme makes in one continuous binding episode. · level: research-level
+- **In one sentence**: Deletion and in vitro enzyme-assay study mapping how the N-terminal regulatory domains (IDR and RFTS) of human DNMT1 contribute to DNA binding, methylation activity, and possibly processivity, and how hemi-methylated CpG spacing affects activity.
+- **In plain words**: The paper looks at DNMT1, the enzyme that copies DNA methylation marks onto the new strand after a cell copies its DNA, which helps keep gene switches set the same way in daughter cells. The authors deleted parts of the enzyme's N-terminal region and measured how well the altered versions bound DNA and added methyl groups in test tubes. They found that a floppy, unstructured region and a domain called RFTS help with DNA binding and activity, and that how closely the marked sites are spaced on the DNA changes activity only modestly, within about two-fold.
+- **Why it matters**: Methylation patterns are altered in many cancers, so understanding how the main maintenance enzyme grips DNA and is held in check matters for that field. The text suggests the RFTS domain may act as a brake (autoinhibition) and help the enzyme stay on DNA, but these are interpretations from a focused in vitro study, not a demonstrated clinical or therapeutic link.
+- **Background needed**: - DNA methylation: adding a small chemical tag (a methyl group) to DNA, usually at CpG sites (a C next to a G), which tends to silence nearby genes.
+- Maintenance methylation: after DNA replication, each new strand is methylated to match its parent; DNMT1 does this job in mammals.
+- Hemi-methylated sites: CpG sites methylated on only one of the two DNA strands, the usual target right after replication.
+- N-terminal regulatory domains: the front end of the enzyme chain that controls its activity rather than doing the chemistry itself.
+- Intrinsically disordered region (IDR): a flexible stretch of protein without a fixed 3D shape.
+- RFTS (Replication Foci Targeting Sequence): a domain that helps guide the enzyme to replicating DNA and is thought to influence DNA binding.
+- Autoinhibition: when part of an enzyme blocks its own active site until the right signal arrives.
+- Processivity: how many modification steps an enzyme completes before letting go of DNA.
+- In vitro assay: an experiment run in test tubes with purified proteins and DNA, not in living cells. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -366,17 +370,17 @@ Nothing notable this time.
 ### [Deep Modeling of Regulating Effects of Small Molecules on Spermatogenesis-Associated Genes](https://www.biorxiv.org/content/10.64898/2026.12.04.771404v1)
 *You, J.; Chan, J. Y.; Flannigan, R. et al.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.04.771404 v1 · relevance 0.10
 
-- **In one sentence**: A cheminformatics study that trains deep learning models on single-cell transcriptomic and gene-perturbation data, paired with small-molecule descriptors from DrugBank, to virtually screen approved drugs for possible effects on spermatogenesis-associated gene expression.
-- **In plain words**: Some men cannot produce sperm, and current treatment for the most severe form (non-obstructive azoospermia) only works in about half of cases. The authors built a computer model that scores existing approved drugs for whether they might push cells' gene activity toward the pattern seen in later stages of sperm development. Among the top-ranked compounds was menthone, which the authors note has been reported to protect sperm DNA in an animal study.
-- **Why it matters**: The work is a computational screen, so it only generates candidates for laboratory testing; it does not show that any drug helps sperm production. It may matter for drug repurposing in male infertility, but the text gives no experimental validation, so the predictions should be treated as hypotheses.
-- **Background needed**: - Azoospermia: a condition where no sperm are found in semen; non-obstructive azoospermia means the testes themselves do not produce enough sperm.
+- **In one sentence**: A cheminformatics study that trains deep learning models on single-cell transcriptomic and gene-perturbation data, paired with small-molecule descriptors from DrugBank, to rank existing drugs as candidates for shifting gene expression toward later-stage spermatogenesis profiles.
+- **In plain words**: Male infertility is sometimes caused by sperm not forming properly, and current treatment for the most severe cases only works about half the time. This paper uses a computer model to screen existing drugs from a public database, looking for ones that might push testicular cells toward producing mature sperm. The authors report that their deep learning models performed moderately well on a test benchmark and that menthone ranked highly in their screen.
+- **Why it matters**: It offers a computational way to narrow down drugs for lab testing in a area with few treatment options for non-obstructive azoospermia. The results are predictions only, though, and the menthone finding is supported mainly by a previously reported animal study rather than by any experiment in this paper.
+- **Background needed**: - Azoospermia: a condition in which no sperm are found in semen; non-obstructive azoospermia (NOA) means the testes do not produce enough sperm.
 - Spermatogenesis: the process by which immature germ cells develop into mature sperm.
-- Single-cell transcriptomics: measuring which genes are active in individual cells, used here to map stages of sperm development.
-- Gene perturbation data: experiments that switch genes on or off to see how cells respond.
-- Drug repurposing: finding new uses for drugs already approved for other purposes.
-- DrugBank: a public database of approved and investigational drugs and their chemical descriptions.
-- Deep learning and ROC AUC: a machine-learning approach; ROC AUC is a score from 0 to 1 where 0.5 is chance and 1 is perfect ranking. Scores of 0.6 to 0.8 are modest.
-- Virtual screening: using a computer to rank many compounds before testing them in the lab. · level: research-level
+- Single-cell transcriptomics: measuring which genes are active in individual cells, used here to describe cell stages.
+- Gene perturbation data: records of how gene activity changes when genes are switched on or off in cells.
+- Drug repurposing: finding new uses for drugs already approved or available.
+- ROC AUC: a 0 to 1 score of how well a model separates two classes; 0.5 is chance, higher is better.
+- Virtual screening: using a computer to rank many compounds before any lab testing.
+- Molecular descriptors: numerical summaries of a molecule's structure used as model inputs. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -387,14 +391,15 @@ Infertility affects 15% of couples worldwide, and male factors can contribute to
 ### [Incorporating RNA 3D Motifs into RNA secondary structure prediction](https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1)
 *Sebeke, M.; Voss, B.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.04.771361 v1 · relevance 0.10
 
-- **In one sentence**: RNAMotiFold is an algorithm that jointly predicts RNA secondary structure and detects recurring 3D loop motifs drawn from the RNA 3D Motif Atlas, with a position-aware variant and partition-function analysis giving per-motif occurrence probabilities.
-- **In plain words**: RNA molecules fold into shapes that determine what they do in cells. This paper describes a computer method that predicts the basic folding pattern of an RNA and, at the same time, spots small structural units (loops) that look like ones already catalogued from experimentally solved 3D RNA structures. The authors report that it is competitive with other leading methods in both speed and accuracy, and that it can estimate how likely each such motif is to appear.
-- **Why it matters**: Predicting RNA 3D shape from sequence is hard, and the 2D folding step is a common starting point. Folding in motifs that recur across unrelated RNAs may help researchers infer 3D structure, though the text itself gives only a general claim of usefulness and no specific application results.
-- **Background needed**: - RNA is a chain of bases; bases pair up (usually A with U, G with C) to form a "secondary structure", a 2D pattern of stems and loops.
-- A "tertiary structure" is the full 3D shape that builds on this 2D pattern.
-- Non-Watson-Crick pairs are unusual base pairings that do not follow the standard A–U/G–C rules; they stabilise certain loops.
-- An "RNA 3D motif" is a loop geometry that recurs in different RNAs; the RNA 3D Motif Atlas is a catalogue of these.
-- Partition function analysis is a statistical method that gives the probability of each possible fold rather than only the single best guess. · level: research-level
+- **In one sentence**: RNAMotiFold is an algorithm that jointly predicts RNA secondary structure and detects recurring 3D loop motifs drawn from the RNA 3D Motif Atlas, reporting accuracy and speed competitive with other state-of-the-art tools and a partition-function-based method for per-motif occurrence probabilities.
+- **In plain words**: RNA molecules fold into shapes that determine what they do, and the folding happens in stages: first a flat pattern of paired bases forms, then that pattern folds into a 3D shape. This paper presents a computer method that predicts the flat pattern and, at the same time, spots small loop shapes that are known to recur in experimentally solved 3D structures. The authors report that it is competitive with existing tools in speed and accuracy, and they add a version that estimates how likely each loop shape is to appear at each location.
+- **Why it matters**: Better predictions of RNA shape matter for understanding non-coding RNAs and for guiding laboratory work toward 3D structure. The text describes the tool as a possible source of information for 3D structure work, but it does not show practical impact beyond the reported benchmarks, so its wider usefulness remains to be seen.
+- **Background needed**: - RNA is a chain of bases; bases pair up (mainly Watson-Crick pairs, A with U and G with C).
+- Secondary structure: the 2D map of which bases pair. Tertiary structure: the full 3D shape.
+- Loops (hairpin, bulge, internal, multi-loop) are unpaired regions between paired stems.
+- 3D motifs: recurring loop shapes, often held together by unusual non-Watson-Crick pairings.
+- The RNA 3D Motif Atlas is a curated database of these recurring motifs.
+- Partition function: a standard calculation that weighs all possible structures to give probabilities. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -407,15 +412,15 @@ The function of a non-coding RNA is tightly linked to its structure, which is fo
 ### [Menstrual Cycle Dynamics Shape Sleep Spindle Expression and Emotional Memory Consolidation](https://www.biorxiv.org/content/10.64898/2026.11.30.770343v1)
 *Morehouse, A. B.; Ekhlasi, A.; Shuster, A. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.11.30.770343 v1 · relevance 0.06
 
-- **In one sentence**: A within-subject study of 69 healthy women across four menstrual cycle phases links salivary progesterone and estradiol levels to overnight sleep spindle density and to spindle-linked emotional memory consolidation.
-- **In plain words**: Hormone levels rise and fall over a monthly cycle, but how this affects sleep and memory in women is not well understood. The researchers had 69 healthy young women visit the lab four times, once in each main phase of their cycle, and recorded their sleep overnight and tested how well they remembered emotional material. Sleep spindles (short bursts of brain activity during light sleep) were most common in the mid-luteal phase, when hormones are high, and least common during menstruation, when hormones are low.
-- **Why it matters**: Sleep spindles are thought to help consolidate memories, so tying their shifts to the menstrual cycle may help explain why sleep and memory vary across the month in women. The text reports that spindle-linked memory favored less negative content in high-hormone phases and more negative content during menses, but it gives only the abstract, so the size and robustness of these effects cannot be judged here.
-- **Background needed**: - Menstrual cycle: a roughly monthly cycle with phases including menses (period), peri-ovulatory (around egg release), mid-luteal and late-luteal (after ovulation).
-- Progesterone and estradiol: sex hormones that rise and fall across the cycle; measured here from saliva.
-- Polysomnography: overnight sleep recording using brain, eye and muscle sensors.
-- Sleep spindles: brief bursts of 12–15 Hz brain activity during non-REM sleep, thought to support memory consolidation (strengthening memories during sleep).
-- Emotional memory valence: whether remembered material is positive or negative in tone.
-- Within-subject design: each participant is tested in every phase, so comparisons are within the same person. · level: intermediate
+- **In one sentence**: A within-subject study of 69 healthy women across four menstrual cycle phases links salivary progesterone and estradiol levels to sleep spindle density and to spindle-related shifts in how emotional memories are consolidated overnight.
+- **In plain words**: This study asks whether the natural rise and fall of sex hormones over a menstrual cycle changes how well the brain sorts and stores memories during sleep. Sixty-nine healthy women slept in a sleep lab at four points in their cycle, and their hormone levels were measured from saliva. The researchers found that sleep spindles (short bursts of brain activity during light sleep) were most frequent in the middle of the luteal phase, when hormones are high, and least frequent during menses, when they are low. They also report that the link between spindles and emotional memory changed across the cycle.
+- **Why it matters**: It adds to the limited evidence on how hormonal rhythms shape female sleep and memory, an area that has been under-studied in human sleep research. The findings may help explain why emotional memory processing varies within a person over time, but the text alone does not show how large or lasting these effects are, or whether they apply beyond this sample.
+- **Background needed**: - Menstrual cycle: a roughly monthly cycle with phases: menses (bleeding, hormones low), peri-ovulatory (around egg release, estradiol peaks), mid-luteal and late-luteal (after ovulation, progesterone and estradiol elevated).
+- Sex hormones: estradiol and progesterone, measured here from saliva.
+- Polysomnography: overnight sleep recording using brain waves, eye and muscle signals.
+- Sleep spindles: brief 12–15 Hz bursts of brain activity thought to help consolidate memory during sleep.
+- Memory consolidation: the process of stabilizing memories after learning, often during sleep.
+- Valence: whether a memory's content is positive or negative in emotional tone. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -426,16 +431,16 @@ Sex hormones fluctuate substantially across the menstrual cycle, yet the role of
 ### [Nonlinear frequency mixing as a mechanism for the generation of infra-slow oscillations in coupled neural mass models](https://www.biorxiv.org/content/10.64898/2026.12.02.770783v1)
 *Just, A.; Mercadal, B.; Ruffini, G.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.02.770783 v1 · relevance 0.06
 
-- **In one sentence**: The paper proposes that the sigmoidal firing-rate nonlinearity in rate-based Jansen-Rit neural mass models can mix fast carrier oscillations into infra-slow difference tones (below 0.1 Hz), without delays, noise, or bifurcation proximity, and tests this in a forced column, two coupled columns, and a 74-node whole-brain network.
-- **In plain words**: Brain signals contain very slow rhythms, below about one cycle every ten seconds, and it is hard to explain how a network made of fast-oscillating parts produces them. The authors argue that the squashing curve that converts input into firing rate in these brain models can act like a mixer, combining two fast waves into a slow beat, and they show this with equations and simulations. The mechanism only works under certain conditions: the carriers must be close in frequency, reach the same curve without fully syncing, and the operating point must sit away from the curve's centre.
-- **Why it matters**: Slow fluctuations of this kind are widely seen in brain recordings and fMRI, so a simple, deterministic explanation would be useful for whole-brain modelling. The text is limited to computational models, so it does not show that this mechanism operates in real brains; its relevance to empirical data remains to be tested.
-- **Background needed**: - Infra-slow oscillations: brain rhythms slower than 0.1 Hz (one cycle per 10 s or longer), seen in EEG, behaviour and BOLD fMRI.
-- Neural mass model: a simplified model that describes the average activity of a population of neurons rather than single cells.
-- Jansen-Rit model: a neural mass model commonly run in the alpha band (roughly 8–13 Hz).
-- Sigmoid firing-rate function: an S-shaped curve mapping input to average firing rate; its inflection point is its centre.
-- Intermodulation distortion: when a nonlinear device combines two frequencies, producing sums and differences of them; a difference tone of two close fast frequencies is a slow beat.
-- BOLD signal: the blood-oxygen signal measured in fMRI, a slow, indirect proxy for neural activity.
-- Conduction delay and noise: common alternative explanations for slow rhythms in network models, which this paper sets aside. · level: research-level
+- **In one sentence**: A modelling study proposing that the static sigmoidal firing-rate function in rate-based Jansen-Rit neural mass models, acting as a nonlinear mixer, produces infra-slow difference tones (below 0.1 Hz) from interacting alpha-band carriers, without delays, noise or bifurcation proximity.
+- **In plain words**: Brain activity contains very slow rhythms, slower than 0.1 cycles per second, that show up in recordings and in fMRI scans, but it is hard to explain how they arise from networks of much faster oscillators. This paper proposes that the way neuron populations convert input into firing rate, a smooth S-shaped curve, can mix two fast waves so that their difference appears as a slow wave. The authors derive this analytically and check it in simulations of increasingly complex models, up to a 74-node whole-brain network.
+- **Why it matters**: It offers a deterministic explanation for slow brain rhythms that does not rely on noise, time delays or tuning near a bifurcation, which are the mechanisms usually invoked. Its relevance to real brain data rests on simulated BOLD signals from models, so it remains a model-based claim until tested against recordings.
+- **Background needed**: - Infra-slow oscillations: brain rhythms below 0.1 Hz, i.e. a cycle lasting more than 10 seconds.
+- BOLD signal: the blood-oxygen fMRI signal used as a proxy for neural activity.
+- Neural mass model: a simplified description where a whole population of neurons is represented by averaged quantities; Jansen-Rit is a standard example.
+- Sigmoid firing-rate function: the S-shaped curve mapping a population's input to its output firing rate.
+- Intermodulation distortion: when a nonlinear system combines two frequencies, producing sums and differences of them; the difference tone can be very low.
+- Carrier and difference tone: two fast waves, and the slow beat frequency their interaction creates.
+- Bifurcation: a point where a system's qualitative behaviour changes abruptly. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -448,16 +453,16 @@ Infra-slow oscillations (ISOs, below 0.1 Hz) are a prominent feature of spontane
 ### [Naïve-to-primed human pluripotent conversion captures the dynamics of large tandem array repression in development and disease](https://www.biorxiv.org/content/10.64898/2026.12.03.769964v1)
 *Kishimoto, T.; Sasaki-Honda, M.; Iwasaki, M. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.03.769964 v1 · relevance 0.09
 
-- **In one sentence**: A stem-cell model of the naive-to-primed transition in human pluripotent cells shows how repressive DNA methylation is established at the D4Z4 repeat array in healthy versus FSHD-derived cells, and implicates repeat length, SMCHD1, and nucleolar/nuclear organization in that process.
-- **In plain words**: Early human embryo cells remodel their chemical tags on DNA (methylation) as they develop, and a region called D4Z4, a repeated stretch of DNA, has an abnormal tag pattern in people with facioscapulohumeral muscular dystrophy (FSHD). Using stem cells that mimic this early developmental switch, the authors found that the normal silencing of D4Z4 is rebuilt in cells from healthy people but impaired in cells from FSHD patients, before muscle cells form.
-- **Why it matters**: The work suggests the FSHD-linked epigenetic problem may start very early in development rather than only in muscle tissue, which matters for understanding the disease's origin. The text also points to repeat length, the SMCHD1 protein, and the cell nucleus's internal layout as factors that interact, though how these translate into clinical disease is not shown in the abstract.
-- **Background needed**: - DNA methylation: a chemical tag on DNA that often switches genes or repeated sequences off.
-- Pluripotent stem cells: cells that can become many cell types; "naive" and "primed" describe two stages resembling early embryo states.
-- FSHD (facioscapulohumeral muscular dystrophy): a muscle-wasting disease linked to abnormal activation of the DUX4 gene in the D4Z4 repeat region.
-- D4Z4 repeat array: a block of repeated DNA units whose length varies between people.
-- SMCHD1: a protein that helps keep chromatin (DNA packed with proteins) silenced.
-- Nucleolus: a nuclear compartment involved in ribosome production; NPM1 is a protein in it.
-- Long-read, haplotype-resolved sequencing: methods that read long DNA stretches and separate the two copies inherited from each parent. · level: research-level
+- **In one sentence**: A human stem cell model of the naive-to-primed transition shows how repressive DNA methylation is established at the D4Z4 repeat array in healthy versus FSHD-derived cells, and how repeat length, nuclear organization (NPM1) and SMCHD1 contribute.
+- **In plain words**: Early in human development, the chemical tags on DNA (methylation) are wiped and then rebuilt, and this rebuilding goes wrong in facioscapulohumeral muscular dystrophy (FSHD), a muscle disease. The authors used a lab model of cells moving from an early "naive" stem-cell state to a later "primed" state to watch when the silencing tags form on a repeated DNA region called D4Z4. They found the tags are rebuilt in healthy cells but not properly in FSHD-derived cells, before any muscle cells form.
+- **Why it matters**: The work suggests the epigenetic problem behind FSHD starts early in development rather than only in muscle, which may help explain the disease's origin. It also points to three interacting factors (repeat length, the protein SMCHD1, and the position of the DNA inside the cell nucleus), though the findings are from cell models and their link to patients is not yet established by this text alone.
+- **Background needed**: - DNA methylation: chemical marks on DNA that can switch genes or repeats off; they are erased and re-laid during early embryo development.
+- Naive vs primed pluripotent stem cells: two stages of the earliest cell types in culture, resembling embryonic cells at different points in development.
+- FSHD: a muscle disorder linked to abnormal silencing of the D4Z4 repeat, which normally keeps the DUX4 gene off; when DUX4 turns on in muscle, it is harmful.
+- D4Z4 repeat array: a stretch of repeated DNA whose length varies between people.
+- SMCHD1: a protein that helps maintain gene silencing and methylation at this repeat.
+- NPM1: a nucleolar protein; the nucleolus is a structure inside the cell nucleus.
+- Long-read, haplotype-resolved sequencing: methods that read long stretches of DNA and separate the two parental copies. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -468,15 +473,15 @@ DNA methylation is extensively remodelled during early human development, with g
 ### [Dimensionality Reduction and Feature Selection can Improve Genomic Prediction in Elite Soybean Germplasm](https://www.biorxiv.org/content/10.64898/2026.12.05.771249v1)
 *Liang, S.; Vemuru, V. D.; Rasheed, K. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.05.771249 v1 · relevance 0.08
 
-- **In one sentence**: The paper tests whether adding an initial dimensionality reduction and feature selection step before genomic prediction improves yield prediction in 1,512 elite University of Georgia soybean breeding lines, and compares the pipeline against LASSO.
-- **In plain words**: Plant breeders try to predict how well a soybean line will yield using its genetic markers (small DNA variations), so they can pick the best lines without growing every one in a field. This paper studies whether first trimming down the large set of genetic data, by reducing its dimensions and selecting the most useful pieces, makes those predictions more accurate. The authors report that this extra step improved prediction over going straight to prediction, and that it did better than LASSO, a standard method for picking features.
-- **Why it matters**: Better yield predictions could help breeding programs choose promising lines faster and at lower cost. The text does not give the size of the improvement or details of the comparison, so the strength of the claim cannot be judged from this summary alone; the authors also suggest testing the approach in other crops and populations.
-- **Background needed**: - Genomic prediction: estimating a plant's traits (such as yield) from its DNA markers, using a model trained on lines that were already measured.
-- Overfitting: when a model learns noise in its training data and so predicts new data poorly; it becomes more likely when there are many more markers than lines.
-- Dimensionality reduction: compressing many variables into fewer summary variables.
-- Feature selection: keeping only the most informative variables and discarding the rest.
-- LASSO: a standard statistical method that shrinks weak effects toward zero, selecting features as part of fitting the model.
-- Elite breeding lines: advanced, commercially promising varieties under development, not wild or random plants. · level: intermediate
+- **In one sentence**: The paper evaluates whether an initial dimensionality reduction and feature selection step improves genomic prediction of yield in 1,512 elite soybean breeding lines, and compares the pipeline with LASSO.
+- **In plain words**: Plant breeders try to predict how well a soybean line will yield using its genetic markers, rather than growing every line in a field. This paper tests whether first trimming down and selecting the most useful genetic information, a common step in machine learning, makes those predictions more accurate. The authors report that adding this step improved prediction over direct prediction and did better than LASSO, a classic method that selects features as it fits.
+- **Why it matters**: Better yield predictions could help breeders pick promising lines faster and cheaper, which matters for crop improvement. The text suggests the approach may also apply to other crops and populations, but this has not been tested in this study.
+- **Background needed**: - Genomic prediction: estimating a line's traits (here, yield) from its DNA marker profile, trained on lines already measured.
+- Dimensionality reduction: compressing many correlated inputs (markers) into fewer summary variables.
+- Feature selection: keeping only the inputs judged most informative.
+- Overfitting: a model that memorizes training data and predicts new data poorly; fewer, better inputs can reduce this.
+- LASSO: a regression method that shrinks weak effects toward zero, thereby selecting some markers while fitting.
+- Elite breeding lines: advanced, already-improved varieties under development, from the University of Georgia program, with yield data from 2015 to 2024. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -489,16 +494,16 @@ Genomic prediction has become a powerful tool for genetic improvement in both pl
 ### [FoxA/PHA-4 drives nutritional lifespan extension paradigms by modulating neuronal lysosome-related organelles](https://www.biorxiv.org/content/10.64898/2026.12.02.770793v1)
 *Li, S.; Stuhr, N.; Yerevanian, A. et al.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.02.770793 v1 · relevance 0.09
 
-- **In one sentence**: In C. elegans, the FoxA transcription factor PHA-4 acts in neurons to switch on lysosome-related organelle genes, and this axis is required for lifespan extension by biguanide drugs, dietary restriction and several upstream metabolic pathways, with a partial parallel in human neuronal cultures.
-- **In plain words**: Many diets and drugs that stretch the lives of animals seem to work through different biological routes, and it has been unclear whether they share a common control switch. This study looks at a worm gene regulator, PHA-4, and finds that when it is active in nerve cells it turns on a set of genes that build cell-recycling compartments called lysosome-related organelles. Blocking this switch removed the lifespan benefit of metformin, phenformin and dietary restriction in the worms, while boosting it extended lifespan and made the worms more responsive to these drugs.
-- **Why it matters**: It suggests a single shared control point, linking nutrient and energy-stress signals to the cell's recycling system, that several longevity treatments depend on. The authors also report that metformin raised related FOXA and AP3D1 genes in human neuronal cultures, which hints the mechanism may be conserved, though the text offers only this limited cell-culture evidence and does not show it matters for human aging.
-- **Background needed**: - C. elegans is a tiny roundworm widely used to study aging genes.
+- **In one sentence**: In C. elegans, the FoxA transcription factor PHA-4 acts in neurons to switch on lysosome-related organelle genes, and this axis is required for lifespan extension by biguanides (metformin, phenformin) and dietary restriction, with a partial parallel in human neuronal cultures.
+- **In plain words**: Several diet and drug treatments make worms live longer, but it was unclear whether they all work through one common switch. This study points to a protein called PHA-4, which acts in nerve cells, as that switch: it turns on genes for small cell compartments that handle waste and recycling (lysosome-related organelles). When this pathway was broken, metformin and phenformin no longer extended the worms' lives, and boosting it made them more responsive to these drugs.
+- **Why it matters**: Metformin is widely prescribed and studied for its possible effects on ageing, so a shared control point for several longevity treatments could help explain how they work. The text reports work in worms with a supporting observation in human neuronal cell cultures; whether the same mechanism matters in people is not shown here.
+- **Background needed**: - C. elegans is a tiny roundworm widely used to study ageing genes.
+- Lifespan extension here is measured in worm lifespan, not human lifespan.
+- Metformin and phenformin are biguanide drugs that affect cell energy sensing (AMPK, mitochondrial complex I, mTORC1).
+- Dietary restriction means reduced food intake, a known way to extend lifespan in many animals.
 - FoxA/PHA-4 is a transcription factor: a protein that switches genes on or off by binding DNA.
-- Lysosomes are the cell's recycling and digestion compartments; lysosome-related organelles are similar structures with specialized roles.
-- Metformin and phenformin are biguanide drugs used for diabetes that are studied for effects on lifespan.
-- Key upstream signals named include AMPK (an energy sensor), mitochondrial complex I (part of energy production), mTORC1 (a growth-control pathway) and SKN-1 (a stress-response factor).
-- Dietary restriction means reduced food intake without malnutrition, known to extend lifespan in many animals.
-- Epistasis experiments test the order of genes in a pathway by seeing which mutations block which effects. · level: research-level
+- Lysosome-related organelles are membrane-bound compartments in cells that break down and recycle material, related to lysosomes.
+- Epistasis experiments test where a gene sits in a pathway by seeing which mutations block the effect of others. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -509,16 +514,17 @@ Metabolic and nutritional interventions extend lifespan through diverse pathways
 ### [Seminolipids in germ cells contribute to intercellular bridge organization and blood-testis barrier integrity](https://www.biorxiv.org/content/10.64898/2026.11.30.770112v1)
 *Akiyama, K.; Nakano, A.; Iwamori, T. et al.* · `developmental biology` · bioRxiv doi:10.64898/2026.11.30.770112 v1 · relevance 0.09
 
-- **In one sentence**: A mouse study showing that seminolipid, a sulfated glycolipid made by UGT8A, is needed in germ cells to keep intercellular bridges organized and the blood-testis barrier intact during spermatogenesis.
-- **In plain words**: The paper asks how a fatty, sugar-containing molecule called seminolipid helps developing sperm cells stay properly organized in the testis. The authors found a mouse strain whose Ugt8a gene was disrupted by a transgene insertion; these mice stopped making sperm at an intermediate stage and formed abnormal giant cells with several nuclei. Transplanting the mutant stem cells into normal testes reproduced these problems, pointing to the germ cells themselves as the source.
-- **Why it matters**: Sperm development depends on a barrier between cells in the testis, and this work links a specific lipid to keeping that barrier and the cell bridges between developing sperm in order. The text does not say how these findings would translate to human fertility, so that connection remains open.
-- **Background needed**: - Spermatogenesis: the process by which stem cells in the testis develop into mature sperm.
-- Glycolipid: a fat molecule with a sugar attached; seminolipid is a sulfated (chemically modified with sulfate) version found mainly in the testis.
-- UGT8A: the enzyme that makes the galactose-containing lipid precursors used to build seminolipid.
-- Blood-testis barrier (BTB): a layer of supporting cells, joined by tight junctions, that separates developing sperm from the bloodstream.
-- Intercellular bridges: thin connections that keep developing germ cells linked as they divide; TEX14 is a protein that marks them.
-- Transgene insertion: a foreign DNA sequence inserted into the genome, here used to disrupt the Ugt8a gene.
-- Spermatogonial stem cell transplantation: moving stem cells into another testis to test whether the defect is intrinsic to the cells. · level: research-level
+- **In one sentence**: A Th-EGFP transgene insertion that disrupts the Ugt8a gene shows that loss of seminolipid, a sulfated glycolipid made by UGT8A, leads to spermatogenic arrest, multinucleated giant cells, abnormal TEX14 structures, and a leaky blood-testis barrier in mice, and transplanted mutant spermatogonial stem cells reproduce these defects.
+- **In plain words**: Sperm develop inside the testis in a process that depends on tight cell-to-cell connections and a barrier that protects developing germ cells. This paper studies a fatty molecule called seminolipid, made by a gene called Ugt8a, and finds that mice missing it stop making sperm normally, form abnormal merged giant cells, and let a tracer dye leak past the barrier. Transplanting the mutant stem cells into normal mice reproduced these problems, which points to the germ cells themselves as the source.
+- **Why it matters**: The work links a specific lipid to the physical structure of germ cell bridges and to the blood-testis barrier, which matters for understanding male fertility. The text reports these observations in mice only, and it does not show whether the same mechanism operates in humans.
+- **Background needed**: - Seminolipid: a sulfated glycolipid, a sugar-bearing fat enriched in the testis.
+- UGT8A: the enzyme that makes the galactose-ceramide precursor for seminolipid; the paper's gene of interest.
+- Spermatogenesis: the process by which sperm form from spermatogonial stem cells through meiosis stages (spermatocytes, including leptotene and pachytene).
+- Intercellular bridges: incomplete cell divisions that keep developing germ cells connected by channels; TEX14 is a protein needed for their structure.
+- Blood-testis barrier (BTB): junctions between Sertoli cells that separate developing germ cells from the blood supply.
+- Multinucleated giant cells: abnormal cells with several nuclei, a sign of failed normal cell division.
+- Transgene insertion: foreign DNA (here Th-EGFP) inserted into the genome, which here disrupted the Ugt8a gene.
+- Spermatogonial stem cell transplantation: moving stem cells into another testis to test whether they cause a defect. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -531,15 +537,15 @@ Seminolipid is a testis-enriched sulfated glycolipid whose biosynthesis depends 
 ### [Gut microbial function, not community structure, shapes the Klebsiella pneumoniae fitness landscape in healthy microbiomes](https://www.biorxiv.org/content/10.64898/2026.12.03.771133v1)
 *Anderson, N. L.; Todd, K.; Noda, M. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.12.03.771133 v1 · relevance 0.10
 
-- **In one sentence**: In mice with varied gut microbiomes, the community's metabolic function, rather than its taxonomic makeup, tracks how densely the pathogen Klebsiella pneumoniae colonizes the gut, with respiration-linked traits and environmental perturbation implicated.
-- **In plain words**: Gut bacteria can keep harmful germs such as Klebsiella pneumoniae from taking hold, but this protection is inconsistent. This paper asks what in the resident microbiome, and in the pathogen itself, determines whether Klebsiella settles at high or low numbers. The authors found that which species are present explained little, while what the community and the pathogen were doing metabolically explained more.
-- **Why it matters**: It suggests that decolonization strategies might target the functions of the gut community and the pathogen's energy metabolism rather than only the community's species makeup. The text does not show how far these mouse findings carry to people; the human dataset is mentioned only briefly, so the link to clinical use is uncertain.
-- **Background needed**: - Gut microbiome: the trillions of microbes living in the intestine, whose community composition can resist invaders ("colonization resistance").
-- Klebsiella pneumoniae: a bacterium that can live harmlessly in the gut but causes serious infections, often in hospitals, and is hard to treat.
-- Colonization density: how many pathogen cells are established in the gut; the paper contrasts low-density and high-density states.
-- Metatranscriptomics: measuring which genes the community is actively switching on, indicating what it is doing.
-- Fermentation vs. respiration: two ways microbes make energy; respiration needs oxygen-like electron acceptors, while fermentation does not.
-- Transposon sequencing and mutant competition: methods that disrupt genes at random or individually, then check which disruptions cost the bacterium fitness in the gut. · level: research-level
+- **In one sentence**: In mouse and human gut microbiomes, the functional activity of resident microbes and the pathogen's own respiratory and carbon-metabolic genes, rather than community composition, appear to shape how densely Klebsiella pneumoniae colonizes the gut.
+- **In plain words**: This study asks why some gut microbiomes keep the bacterium Klebsiella pneumoniae at low levels while others let it settle at high levels. The researchers compared naturally varying mouse gut communities, along with a human dataset, and found that the overall makeup of the community and the taxa present explained little of the variation. Instead, activity patterns in the gut, such as whether microbes ferment or use oxygen-like respiration, tracked with colonization level.
+- **Why it matters**: It suggests that decolonization strategies might work better if they target how the microbial community functions and the pathogen's metabolism, not just which species are present. The text does not show whether these findings would translate into a treatment, so that link remains open.
+- **Background needed**: - Klebsiella pneumoniae is a gut bacterium that can cause infections, especially in hospital settings.
+- "Colonization resistance" is the gut community's ability to keep a pathogen from taking hold.
+- Metatranscriptomics measures which genes microbes are actively switching on, indicating what they are doing.
+- Fermentation extracts energy without oxygen; respiration uses an electron acceptor such as oxygen and generally yields more energy.
+- Transposon sequencing (Tn-seq) knocks out many genes at random to find which ones a bacterium needs in a given setting.
+- Murine means mouse; the study uses mice with naturally differing gut microbes. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -550,15 +556,16 @@ Microbiome-based therapies can prevent infection, yet strategies to decolonize o
 ### [HuR negatively regulates RIG-I expression and promotes coronavirus replication.](https://www.biorxiv.org/content/10.64898/2026.12.04.770850v1)
 *Hutchinson, M.; Santos, N. B.; Chakrabarti, A. M. et al.* · `immunology` · bioRxiv doi:10.64898/2026.12.04.770850 v1 · relevance 0.09
 
-- **In one sentence**: HuR (ELAVL1), an RNA-binding protein, is shown to bind coronavirus RNA and the RIG-I pre-mRNA, where it dampens RIG-I expression and supports HCoV-OC43 replication in human lung epithelial cells.
-- **In plain words**: Cells have sensors that detect viral RNA and set off an antiviral alarm, and this paper asks whether a protein that handles RNA, called HuR, helps control that alarm during coronavirus infection. The authors mapped where HuR sits on the RNA of two coronaviruses (HCoV-OC43 and SARS-CoV-2) and on cell RNAs, both during infection and when cells were given a synthetic double-stranded RNA mimic. They found that HuR binds the gene for RIG-I, a major viral RNA sensor, and that removing HuR from knockout cells raised RIG-I levels and reduced HCoV-OC43 replication.
-- **Why it matters**: The work suggests HuR is a host factor that can both restrain an antiviral sensor and be needed for virus growth, which may matter for understanding coronavirus host interactions. The text does not show whether this applies in animals or people, so its wider relevance is uncertain.
-- **Background needed**: - RNA-binding proteins attach to RNA molecules and control their fate, such as how much protein is made from them.
-- A pre-mRNA is an early copy of a gene's RNA before it is processed; regulating it changes how much of a protein is produced.
-- RIG-I is a cytoplasmic sensor that detects double-stranded RNA, which is a sign of viral infection, and triggers an antiviral response.
-- CLIP-type methods use UV light and sequencing to find exactly where a protein binds RNA; iiCLIP is an improved, nucleotide-resolution version.
-- HCoV-OC43 is a common human coronavirus used as a model; SARS-CoV-2 is the virus behind COVID-19.
-- Knockout cell lines are cells in which a gene has been deleted, used to test that gene's function. · level: research-level
+- **In one sentence**: This study shows that the RNA-binding protein HuR binds coronavirus RNA and the RIG-I sensor transcript in lung epithelial cells, negatively regulates RIG-I expression, and is needed for HCoV-OC43 replication.
+- **In plain words**: Cells have sensors that detect viral RNA and set off an antiviral alarm. This paper looks at a protein called HuR, which attaches to RNA and helps control how genes are read, and asks how it affects that alarm during coronavirus infection. The authors mapped where HuR sits on viral RNA (including parts of SARS-CoV-2 and HCoV-OC43 genomes) and found that HuR binds the RNA that makes RIG-I, a key viral RNA sensor, and dampens its production; cells lacking HuR also replicated the virus less well.
+- **Why it matters**: It suggests a host protein that both restrains an antiviral sensor and supports virus replication, which could point to host-directed targets. The text does not show whether this applies to SARS-CoV-2 in vivo or to other viruses, so that link remains open.
+- **Background needed**: - RNA-binding proteins: cell proteins that attach to RNA molecules and influence their processing, stability, or translation.
+- RIG-I: an intracellular sensor that detects double-stranded RNA, a common by-product of viral replication, and triggers interferon-based antiviral defence.
+- Double-stranded RNA (dsRNA) agonist: a synthetic molecule that mimics viral RNA to activate these sensors without infection.
+- CLIP (crosslinking and immunoprecipitation): a lab method to find exactly where a protein binds RNA; the "improved, nucleotide-resolution" version maps binding sites to single letters of the sequence.
+- HCoV-OC43 and SARS-CoV-2: coronaviruses; OC43 is a common human cold coronavirus, often used as a laboratory model.
+- Knockout cell lines: cells with a specific gene deleted, used to test that gene's role.
+- Pre-mRNA: an early, unprocessed RNA copy of a gene. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -571,16 +578,16 @@ RNA-binding proteins are central regulators of the innate response to viral infe
 ### [Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments](https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1)
 *Xiong, X.; Wang, K.; Cai, H.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.01.769934 v1 · relevance 0.11
 
-- **In one sentence**: A pan-cancer single-cell atlas audits how cell-composition modules are discovered and reports a reproducible module centred on exhausted CD8+ T cells, linked to separate Treg and Tph CD4+ partners, with a bulk readout that did not predict immunotherapy response in the held-out cohorts.
-- **In plain words**: The authors combined millions of single-cell measurements from many tumour studies to ask which groups of immune and other cell types tend to rise and fall together across patients. They tested how sensitive those groupings are to choices such as data source, scaling and annotation detail. One recurring pattern centred on exhausted, tumour-fighting T cells, which tracked with regulatory T cells and helper-like T cells, but the two helper-type partners did not track each other.
-- **Why it matters**: Reproducible cell-group patterns across tumours could guide later spatial and clinical studies of the immune environment around tumours. The text reports that the bulk version of this readout was not associated with immunotherapy response in two held-out cohorts, so its clinical usefulness remains unestablished.
-- **Background needed**: - Single-cell RNA sequencing measures gene activity in individual cells, letting researchers label cell types and states.
-- The tumour microenvironment (TME) is the mix of immune, blood-vessel and supporting cells surrounding a tumour.
-- A "module" here means a set of cell states whose proportions rise and fall together across patients.
-- Exhausted CD8+ T cells are immune killer cells that have become worn down by prolonged exposure to tumour antigens.
-- Regulatory T cells (Treg) dampen immune responses; CXCL13+ peripheral-helper-like CD4+ T cells (Tph) help other immune cells.
-- Bulk RNA measures averaged gene activity from a whole tumour sample, so it cannot separate cell types as cleanly as single-cell data.
-- Spatial transcriptomics maps gene activity onto tissue location; held-out cohorts are datasets not used to build the findings. · level: research-level
+- **In one sentence**: A pan-cancer single-cell atlas audits how cell-state composition modules are discovered and reports a reproducible module centred on exhausted CD8+ T cells, linked to Treg and Tph CD4+ partners that vary independently.
+- **In plain words**: Tumours contain many kinds of immune and support cells, and their proportions often rise and fall together across patients. This paper builds large combined cell atlases from many public datasets to check which of these co-varying groups, or "modules," hold up under different analysis choices. It reports one module built around exhausted, tumour-reactive killer T cells, which is linked to regulatory and helper T cells that do not track each other.
+- **Why it matters**: Knowing which cell groupings reliably recur across tumours helps decide which patterns are worth testing in spatial and clinical studies. The text reports that the bulk readout of this module was not associated with immunotherapy response in two held-out cohorts, so its clinical relevance remains unestablished.
+- **Background needed**: - Single-cell RNA sequencing measures gene activity in individual cells, letting researchers classify cell types and states.
+- A "pan-cancer atlas" pools data from many cancer types and studies.
+- "Composition modules" are groups of cell types whose abundances rise and fall together across patient samples.
+- T cells are immune cells; CD8+ T cells usually kill target cells, and "exhausted" (Tex) means they have become less functional, often under chronic tumour exposure.
+- Regulatory T cells (Treg, FOXP3+) tend to suppress immune responses; Tph (CXCL13+ peripheral-helper-like CD4+ T cells) are helper-like cells.
+- Spatial transcriptomics maps gene activity onto tissue locations; bulk RNA measures averaged signal from whole tumour samples.
+- Spearman rho is a rank-based correlation measure (0 means no monotonic link, 1 a perfect one). · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -591,17 +598,18 @@ Cellular modules describe groups of cell states whose proportions co-vary across
 ### [Fetal-like Cell-Surface Signatures in Glioblastoma-Associated Myeloid Lineages Reveal Novel Candidate Targets for Precision Therapeutics](https://www.biorxiv.org/content/10.64898/2026.12.01.770458v1)
 *Singh, S.; Mishra, R.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.01.770458 v1 · relevance 0.07
 
-- **In one sentence**: A computational analysis of 1,145 TCGA low-grade glioma and glioblastoma cases proposes that tumour-associated myeloid cells carry fetal-like gene programmes and ranks 132 candidate cell-surface targets, with ten highlighted.
-- **In plain words**: Glioblastoma is an aggressive brain cancer, and much of its tumour mass is made of the body's own immune-type cells (microglia and macrophages) that help the tumour grow. This study checked gene activity in over a thousand tumour samples from a public database and found that these cells look more like immune cells from early fetal development, especially in glioblastoma. The authors then listed surface proteins on these cells that could, in principle, be targeted by drugs.
-- **Why it matters**: Glioblastoma treatments have changed little, so finding druggable proteins on the cells that support the tumour is of clear interest. The work is purely computational, so the candidate targets are leads to test, not evidence that any of them would work in patients.
-- **Background needed**: - Glioblastoma (GBM): the most aggressive common primary brain tumour; low-grade glioma (LGG) is a less aggressive form.
-- Microglia and macrophages: immune cells that live in or enter tissues; in tumours they can switch to supporting cancer growth.
-- The Cancer Genome Atlas (TCGA): a public database of tumour gene-activity measurements.
-- Differential gene expression: comparing which genes are switched up or down between sample groups.
-- Oncofetal: a term for cancer cells or their surroundings that reuse programmes normally active during fetal development.
-- Developmental Shift Index (DSI): the authors' own summary score, here expressed relative to primary LGG at 100%.
-- Cell-surface targets: proteins on a cell's outer membrane that drugs or antibodies can bind.
-- Computational screening: predictions from data alone; the text reports no laboratory or clinical testing. · level: research-level
+- **In one sentence**: A computational analysis of 1,145 TCGA low-grade glioma and glioblastoma cases proposes that tumour-associated myeloid cells carry fetal-like gene programmes and ranks 132 candidate cell-surface targets, with 10 top-scoring ones named.
+- **In plain words**: Glioblastoma is an aggressive brain cancer, and the immune-type cells inside it (microglia and macrophages) help the tumour grow. This paper asks whether these cells switch on gene activity similar to immune cells found in developing fetuses. Using existing patient gene data, the authors found such fetal-like patterns, strongest in glioblastoma, and listed surface proteins on these cells that could be possible drug targets.
+- **Why it matters**: If these cell-surface proteins really drive tumour-supporting myeloid behaviour, they could suggest ways to target harmful immune cells while sparing helpful ones. However, the work is purely computational as described in the text, so the candidates are unvalidated, and the link to treatment is speculative.
+- **Background needed**: - Glioblastoma (GBM): the most common and deadliest primary brain tumour in adults, and hard to treat.
+- Low-grade glioma (LGG): a less aggressive brain tumour type, used here as a comparison.
+- Myeloid cells: a family of immune cells, including microglia (brain-resident) and macrophages, that surround and can be recruited by tumours.
+- Fetal/oncofetal programmes: gene activity seen in developing tissue that cancers sometimes reactivate.
+- TCGA (The Cancer Genome Atlas): a public database of tumour gene-expression data from patients.
+- Differential expression: comparing which genes are more or less active between sample groups.
+- Single-cell and spatial transcriptomics: methods that measure gene activity in individual cells or in their position within tissue.
+- Cell-surface targets: proteins on a cell's outer membrane that drugs can bind to.
+- Developmental Shift Index (DSI): the authors' own summary score of fetal-like gene enrichment, reported relative to primary LGG set at 100%. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -614,15 +622,16 @@ Glioblastoma (GBM) is a lethal, treatment-resistant malignancy whose microenviro
 ### [Soil aggregates as islands: cluster sizes critically shape microbial biodiversity and community assembly](https://www.biorxiv.org/content/10.64898/2026.11.30.769937v1)
 *Medina, N.* · `ecology` · bioRxiv doi:10.64898/2026.11.30.769937 v1 · relevance 0.09
 
-- **In one sentence**: In a neotropical coffee agroforest, the authors test whether soil aggregates of different sizes act as island-like habitat patches, finding that microbial richness rises with aggregate surface area, that fungal (but not bacterial) assembly shifts toward dispersal limitation with size, and that drift and dispersal limitation cross over near the 250 µm micro-/macro-aggregate boundary.
-- **In plain words**: Soil is packed with microbes, and scientists have not fully explained how so many of them live together. This study treats small clumps of soil, called aggregates, as tiny islands where microbes live, and sorts them by size from a coffee plantation. The authors report that bigger aggregates held more microbial species, that fungi were shaped by how far they could travel between clumps while bacteria were not, and that medium-sized clumps around a quarter of a millimetre seemed to mark a switch in what drives community makeup.
-- **Why it matters**: Soil holds a large share of Earth's biodiversity, so understanding how microbes coexist matters for farming and ecology. The idea of soil clumps as islands links soil structure to established island and metacommunity theory, though the text alone does not show how general the pattern is beyond this one site.
-- **Background needed**: - Soil aggregates: clumps of soil particles bound together; the paper splits them into micro- (under about 250 µm) and macro-aggregates (larger).
-- Island biogeography: the theory that the number of species on an island grows with its area and is shaped by isolation.
-- Metacommunity theory: the study of many linked local communities that exchange individuals through dispersal.
-- Drift: random chance changes in which species are present; dispersal limitation: species failing to reach a patch; selection and determinism: environment or traits deciding who survives.
-- Micrometre (µm): one thousandth of a millimetre.
-- Richness vs. evenness: richness counts species; evenness describes how equally abundant they are. · level: research-level
+- **In one sentence**: In a neotropical coffee agroforest, the authors test whether soil aggregates of different sizes act as island-like habitat patches, finding that microbial richness rises with aggregate surface area, fungal (but not bacterial) community assembly shifts toward dispersal limitation with size, and drift and dispersal limitation cross over at roughly 125–500 µm.
+- **In plain words**: Soil is packed with microbes, and many of them coexist in small clumps of soil called aggregates. This study treats those clumps as tiny islands and asks how their size shapes which microbes live there and how their communities form. The authors report that larger aggregates held more microbial species, though the species were spread more evenly than soil mass would suggest, and that mid-sized aggregates may be a turning point in how communities are organized.
+- **Why it matters**: Soil holds a large share of Earth's biodiversity, so explaining how microbes coexist there matters for both ecology and farming. The idea that soil structure supports biodiversity may connect to agricultural practices, but the text reports a single field site and does not show that management changes would produce the same effects.
+- **Background needed**: - Soil aggregates: small clumps of soil particles bound together; the text uses a 250 µm boundary between "micro-" and "macro-" aggregates.
+- Microbes: bacteria and fungi, too small to see without a microscope, that drive nutrient cycling.
+- Island biogeography: the theory that larger islands hold more species, and that isolated patches are shaped by dispersal (how organisms move between patches).
+- Metacommunity theory: the study of many linked local communities that exchange organisms.
+- Drift: random changes in which species are present, not driven by environment.
+- Dispersal limitation: communities differ because organisms cannot easily reach every patch.
+- Surface area: the total outer and inner area of an aggregate, which the authors treat as habitat size. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -633,15 +642,15 @@ Soils hold over half of Earth's biodiversity, yet how so many microbes coexist i
 ### [Technical artifacts cause false signatures of genomic erosion in a biodiversity hotspot](https://www.biorxiv.org/content/10.64898/2026.12.02.770552v1)
 *Ferrer Obiol, J.; Paris, J. R.; Kardos, M. R. et al.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.12.02.770552 v1 · relevance 0.08
 
-- **In one sentence**: A reanalysis (a matter arising/comment) argues that the reported genome-wide diversity losses in 62 Chinese songbird species, inferred from museum versus modern genomes, are driven by sequencing errors and DNA damage in old samples rather than real population decline.
-- **In plain words**: Scientists studied whether bird populations in a biodiversity hotspot in China have lost genetic variety over the past five decades, by comparing DNA from old museum specimens with DNA from modern birds. The original study reported large losses. This comment re-examined the published data for the species with the largest and smallest reported losses and says the apparent losses come from errors in how the old DNA was read, not from real changes in the birds.
-- **Why it matters**: Claims of "genomic erosion" can shape conservation priorities and policy, so whether the underlying measurement is sound matters. The comment illustrates that technical artifacts from ancient or degraded DNA can mimic real population decline; the text itself does not give further evidence beyond the reanalysis described.
-- **Background needed**: - Genetic diversity (heterozygosity): how much variation a population carries in its DNA; a drop can signal shrinking populations.
-- Museum specimens: old preserved animals whose DNA is often damaged and fragmented.
-- DNA damage: chemical changes in old DNA that can look like genetic differences when sequenced.
-- Sequencing errors: mistakes made when a machine reads DNA letters; they can falsely inflate apparent variation.
-- Bioinformatic handling: the computer steps used to align and filter sequence reads, which can introduce bias.
-- Matter arising: a formal published critique of an earlier paper in a journal. · level: research-level
+- **In one sentence**: A comment reanalyzing published museum-versus-modern genome data for songbirds argues that the reported genome-wide diversity losses and population-contraction signals are caused by sequencing errors and DNA damage in old specimens rather than real biological decline.
+- **In plain words**: Researchers had reported that songbirds in a biodiversity hotspot in China lost many of their genetic variants over about fifty years, based on comparing old museum specimens with modern samples. This comment re-examined the published sequence data for the six species with the largest and smallest reported losses. The authors say the apparent losses come from mistakes in reading old DNA, which is often damaged, and that these mistakes make the old samples look more genetically varied than they really were.
+- **Why it matters**: Genetic indicators are used to guide conservation decisions, so a claim of rapid genomic erosion could influence policy. The comment suggests that such claims need checks for technical bias first; the text itself does not give broader evidence beyond the reanalysis of these six species.
+- **Background needed**: - Genetic diversity: the range of gene variants within a population; loss of it can make populations less able to adapt.
+- Heterozygosity: how often an individual carries two different versions of a gene; a common measure of diversity.
+- Museum specimens: old preserved animals whose DNA is often fragmented and chemically damaged over time.
+- DNA damage and sequencing errors: chemical changes and machine reading mistakes that can look like genetic variation if not filtered properly.
+- Genomic erosion: a decline in genetic diversity across the genome, sometimes read as a sign of shrinking populations.
+- Comment/reanalysis: a short published response that rechecks another study's raw data rather than collecting new samples. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -654,19 +663,18 @@ Liu et al. (1) compare genomes of museum specimens and modern samples of 62 song
 ### [A chloroplast protein interactome reveals novel complexes and extensive cross-talk between metabolic pathways](https://www.biorxiv.org/content/10.64898/2026.12.01.770578v1)
 *Wang, L.; Skanchy, S. K.; Singer, E. R. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.01.770578 v1 · relevance 0.05
 
-- **In one sentence**: An affinity purification-mass spectrometry map of 9,200 interactions among 3,371 chloroplast proteins in Chlamydomonas reinhardtii, with follow-up on candidate complexes, a putative glycolysis metabolon, and two mutants (RAIF1, DSP6).
-- **In plain words**: Chloroplasts are the green cell compartments that capture light energy and run many chemical factories. This paper maps which chloroplast proteins physically stick to one another, using a green alga as a model, and records about 9,200 such links among roughly 3,400 proteins. The authors use this map to suggest roles for poorly studied proteins, then test a few predictions, such as a protein needed for normal levels of ATP-making enzymes and a phosphatase that helps keep a chlorophyll-making enzyme stable under strong light.
-- **Why it matters**: Many chloroplast proteins have unknown jobs, so a large interaction map is a useful resource for generating testable hypotheses about photosynthesis and metabolism. The text reports only a few validated cases (AlphaFold models, native gels, and two mutants), so the wider claims about engineering chloroplasts remain to be tested.
-- **Background needed**: - Chloroplasts: organelles in green cells that carry out photosynthesis and related metabolism.
-- Proteins often work in groups called complexes; knowing which proteins bind each other helps infer their function.
-- Affinity purification-mass spectrometry: a method that pulls out a tagged protein with its partners, then identifies the partners by mass.
-- Interactome: the full network of known protein-protein interactions in a system.
-- Chlamydomonas reinhardtii: a single-celled green alga widely used as a lab model.
-- Calvin-Benson cycle: the chloroplast pathway that fixes carbon dioxide into sugars.
-- Photosystem II, ATP synthase, chlorophyll: core parts of the light-harvesting and energy-making machinery.
-- AlphaFold: an AI tool that predicts 3D protein structures and can suggest whether two proteins may bind.
-- Native gel: an electrophoresis method that separates intact protein complexes by size; a ~400 kDa band is consistent with a large complex.
-- Mutant analysis: studying cells lacking a gene to see what that gene normally does. · level: research-level
+- **In one sentence**: A protein-interaction map of the chloroplast in the alga Chlamydomonas reinhardtii, built by affinity purification-mass spectrometry, reports 9,200 interactions among 3,371 proteins and follows up several candidate complexes and regulators with AlphaFold modeling, native gels and mutant analysis.
+- **In plain words**: Chloroplasts are the green compartments inside plant and algal cells that capture light to make sugars. This paper maps which chloroplast proteins physically stick to one another, like building a social network of proteins, using a green alga as the model. The authors used this map to suggest functions for poorly known proteins and new links between pathways, and tested two of them in mutant algae: RAIF1 appears to be needed for normal levels of ATP synthase parts, and DSP6 helps keep the chlorophyll-making enzyme CHLH1 at normal levels under high light.
+- **Why it matters**: The interactome is offered as a public resource that can guide future work on photosynthesis and on engineering chloroplasts. Its predicted links are mostly hypotheses from interaction data, and only a few were tested directly in this text, so the wider value depends on follow-up studies.
+- **Background needed**: - Chloroplast: the organelle in algae and plants where photosynthesis happens.
+- Proteome and interactome: the full set of proteins in a cell, and the network of which proteins bind each other.
+- Affinity purification-mass spectrometry: a method that pulls a tagged protein out of cells along with its partners, then identifies those partners by mass.
+- Calvin-Benson cycle: the set of reactions that fix carbon dioxide into sugar.
+- Photosystem II and ATP synthase: protein complexes in the light-capturing membranes that make energy-carrying molecules.
+- Chlorophyll and heme: pigments made through biosynthesis pathways, each built from a series of enzyme steps.
+- AlphaFold: an AI tool that predicts the 3D shape of proteins and can suggest whether two proteins may bind.
+- Native gel: a gel that separates intact protein complexes by size, here used to estimate a complex of about 400 kDa.
+- Chlamydomonas reinhardtii: a single-celled green alga widely used as a lab model. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -677,15 +685,16 @@ Chloroplasts perform photosynthesis and support diverse metabolic pathways, yet 
 ### [Independent ppGpp-null alleles and a series of RSH mutants generated by multiplex CRISPR in Arabidopsis.](https://www.biorxiv.org/content/10.64898/2026.12.02.770869v1)
 *Auroy, P.; Detivaud, C.; Lounis, Y. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.02.770869 v1 · relevance 0.04
 
-- **In one sentence**: A gene-edited, T-DNA-free set of Arabidopsis RSH mutants (rsh1 alleles, crsh, synthetase double mutants and ppGpp-null rsh2 rsh3 crsh triples), mostly in Col-0, generated directly by multiplex CRISPR with independent alleles for most combinations.
-- **In plain words**: Plants use a small signalling molecule called ppGpp to adjust their chloroplasts, the organelles that make food from light, when they face stress such as low nitrogen. This paper describes a new set of plant lines in which the genes that make or break this molecule were edited with CRISPR, a precise gene-cutting tool, rather than disrupted by inserted foreign DNA. The authors report that the triple mutants have no detectable ppGpp and respond only weakly to nitrogen shortage, while the rsh1 lines respond more strongly than normal.
-- **Why it matters**: Earlier work on ppGpp relied on mutants carrying inserted DNA in mixed genetic backgrounds, which makes comparisons and rescue experiments harder. A clean, uniform set of lines with independent alleles, plus the editing constructs, should make it easier for other labs to test which enzyme does what; the text does not claim wider applications beyond this.
-- **Background needed**: - ppGpp (guanosine tetraphosphate) is a small chemical signal made from nucleotide building blocks; in plants it acts inside chloroplasts.
-- RSH enzymes are the proteins that make or break ppGpp. In Arabidopsis there are four: RSH1 (mainly breaks it down), RSH2 and RSH3 (can make and break it), and CRSH (makes it when calcium levels rise).
-- T-DNA insertion is an older way of knocking out genes by inserting foreign DNA; CRISPR gene editing cuts DNA at chosen sites, often leaving small deletions.
-- Col-0 and Col-3 are common laboratory strains (ecotypes) of the model plant Arabidopsis thaliana; using one uniform background avoids confounding genetic differences.
-- Allele: a variant form of a gene. Independent alleles from separate lines help show that an effect comes from the gene, not from a side mutation.
-- Complementation: reintroducing a working gene to check that it restores the normal trait. · level: intermediate
+- **In one sentence**: A gene-edited, T-DNA-free set of Arabidopsis RSH mutants (three rsh1 alleles, crsh, all synthetase double mutants, and ppGpp-null rsh2 rsh3 crsh triples), mostly in Col-0, generated directly with multiplex CRISPR and with independent alleles for most combinations.
+- **In plain words**: Plant cells use a small chemical signal, ppGpp, to adjust their chloroplasts (the green energy-making parts of cells) when conditions change. This paper describes a new collection of plant lines in which the genes that make or break this signal have been edited out using CRISPR, a gene-editing tool, rather than with earlier inserted DNA fragments. The authors report that the triple mutants have no detectable ppGpp, and that they respond weakly to nitrogen shortage in terms of photosynthesis, while the rsh1 lines respond more strongly than normal.
+- **Why it matters**: Earlier studies relied on lines carrying inserted DNA in mixed genetic backgrounds, which can make comparisons with the wild type harder. A clean, uniform set of lines with independent alleles should make it easier to test which enzyme does what, and the editing constructs could be reused in other plant backgrounds; the text does not go beyond describing this as a resource.
+- **Background needed**: - ppGpp is a nucleotide signal (a small molecule like those in DNA, but used for signalling) that regulates chloroplasts.
+- Chloroplasts are the organelles where photosynthesis happens.
+- Four RSH enzymes make or break ppGpp in Arabidopsis (a model plant): RSH1 (mainly breaks it down), RSH2 and RSH3 (make and break it), and CRSH (makes it, activated by calcium).
+- T-DNA insertions are pieces of foreign DNA inserted into a gene to disrupt it; CRISPR is a method for making precise edits to DNA.
+- Col-0 and Col-3 are closely related genetic backgrounds (strains) of Arabidopsis; the wild type is the unmutated reference.
+- Multiplex CRISPR means editing several genes at once; "allele" means a particular version of a gene.
+- Photosynthetic response to nitrogen limitation is a measure of how plants adjust photosynthesis when nitrogen is scarce. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -698,16 +707,16 @@ Guanosine tetraphosphate (ppGpp) is a nucleotide signal that regulates chloropla
 ### [Predicting the crystallinity dependence of the glass transition of structural proteins from network dynamics](https://www.biorxiv.org/content/10.64898/2026.12.01.770661v1)
 *Pena-Francesch, A.; Jung, H.; Guclu, T. F. et al.* · `bioengineering` · bioRxiv doi:10.64898/2026.12.01.770661 v1 · relevance 0.05
 
-- **In one sentence**: A model that links the contact network of a recombinant squid ring teeth protein to its glass transition temperature, calibrated against b-sheet content and checked with atomistic simulations of tandem-repeat assemblies.
-- **In plain words**: Structural proteins such as squid ring teeth protein stiffen and harden as they form more rigid sheet-like structures, and the temperature at which they go from rigid glass to soft, mobile material is usually measured by experiment rather than predicted. This paper builds a model that predicts that temperature from how the protein's internal contacts hold its molecular network together. In films with roughly 35 to 56 percent of this sheet-like structure, the glass transition temperature rose from about 160 to 210 degrees Celsius as the glassy stiffness increased.
-- **Why it matters**: It offers a route to predict thermal and mechanical behaviour of protein materials from molecular architecture, which could help in designing them. Its practical reach beyond the studied protein and the calibrated range is not established by the text.
-- **Background needed**: - Glass transition: the temperature at which an amorphous material changes from rigid, glassy behaviour to a softer, more mobile state.
-- b-sheet: a common folded arrangement in proteins in which chain segments lie side by side, adding rigidity; "b-sheet content" is the fraction of the protein in this form.
-- Recombinant protein: a protein produced by genetically engineered cells rather than taken directly from an animal.
-- Contact network: a map of which parts of a molecule touch one another, treated as a web of springs.
-- Gaussian network model: a simple physics model that estimates how much each residue (amino acid unit) jiggles based on that web of contacts.
-- Calorimetry and dynamic mechanical measurements: lab methods that track heat flow and stiffness versus temperature to locate the glass transition.
-- Atomistic simulation: computer simulation tracking individual atoms. · level: research-level
+- **In one sentence**: Using recombinant squid ring teeth protein, the authors link beta-sheet content to the glass transition temperature of protein films, predicting the trend from the topology of a residue contact network via a Gaussian network model and a vibrational localization relation, with one calibration constant.
+- **In plain words**: Structural proteins such as those in squid ring teeth can act like tough, stiff materials, and their useful temperature range depends on when the molecules start to move freely, a point called the glass transition. This paper made films of a recombinant version of the squid protein with different amounts of ordered beta-sheet structure and found that more beta-sheet raised the glass transition temperature roughly linearly, from about 160 to 210 °C, along with stiffness. The authors propose a model based on how the protein's internal contacts constrain atomic wiggling, and they report that it matches their measurements and is supported by separate computer simulations.
+- **Why it matters**: If the approach holds up, it could let designers estimate thermal and mechanical performance of protein materials from molecular structure instead of measuring each sample, which may matter for biomaterials design. The text does not show how broadly the framework applies beyond this protein and its tested range, so its general usefulness remains to be tested.
+- **Background needed**: - Glass transition: the temperature at which a material's molecules shift from frozen and rigid toward more mobile behavior; it sets a practical upper limit on how a material can be used.
+- Beta-sheet: a common ordered folding pattern in proteins, formed here by processing; more beta-sheet generally means a stiffer, more crystal-like network.
+- Recombinant protein: a protein produced in engineered cells rather than taken directly from the animal.
+- Gaussian network model: a simplified model that treats a protein as beads connected by springs, used to estimate how much each residue (amino acid unit) fluctuates based on its contacts.
+- Vibrational localization: the idea that atomic vibrations get trapped in local regions, which is linked here to structural relaxation.
+- Calorimetry and dynamic mechanical analysis: standard lab methods that measure heat flow and stiffness versus temperature, used to locate the glass transition and modulus.
+- Molecular dynamics (atomistic simulation): computer simulation tracking every atom's motion over time. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -718,16 +727,17 @@ Designing structural proteins requires control over when their molecular network
 ### [Two-stage Dynamic Control Enabled by Computationally Designed Nanobody Based Enzyme Inhibitors](https://www.biorxiv.org/content/10.64898/2026.12.01.768171v1)
 *Kim, Y.; Sarkar, P.; Yeo, C. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.01.768171 v1 · relevance 0.05
 
-- **In one sentence**: Computationally designed nanobodies (VHHs) are used as inhibitors of glucose 1-dehydrogenase in E. coli to tune enzyme activity directly, enabling two-stage myo-inositol production without changing how much enzyme the cell makes.
-- **In plain words**: Engineers often run microbial factories in two phases: first the cells grow, then they switch to making a product. Current switches work by changing how much of a key enzyme the cell produces, which is coarse and hard to transfer between systems. This paper instead designs small antibody fragments (nanobodies) that block an enzyme's activity directly, and reports that the best one can replace the abundance-based switch for making myo-inositol in two-stage small-scale fermentations.
-- **Why it matters**: It offers a way to control enzyme activity at the protein level, which the authors say could be more fine-grained and portable than existing controls. The text does not show how widely the approach will work beyond this one enzyme and product, so its broader value is still to be tested.
-- **Background needed**: - Metabolic engineering: rewiring microbes such as E. coli to make useful chemicals.
-- Two-stage dynamic control: first grow the cells, then switch them to production, so growth and product synthesis do not compete.
-- Enzyme: a protein that speeds up a chemical reaction; enzyme inhibitors slow or block it.
-- Nanobody (VHH): a small, single-domain antibody fragment that can bind a specific protein surface.
-- Computational design (RFantibody, molecular dynamics): software-based design and simulation used to propose and rank candidate binders before testing.
-- Myo-inositol: a sugar-like compound used as a chemical building block.
-- Microfermentation: small-scale cell culture experiments in controlled vessels. · level: research-level
+- **In one sentence**: Computationally designed nanobodies (VHHs) are used as direct inhibitors of glucose 1-dehydrogenase in E. coli to switch metabolic activity between growth and production phases without changing how much enzyme the cell makes.
+- **In plain words**: Engineers often run microbes in two stages: first the cells grow, then they switch to making a useful chemical. Usually this switch is controlled by turning enzyme levels up or down, which is coarse and hard to transfer between systems. Here the authors designed small antibody fragments (nanobodies) that block an enzyme's activity directly, and reported that the best one could replace the usual level-based switch in a two-stage run that produced myo-inositol.
+- **Why it matters**: It offers a possible alternative to controlling microbial factories by enzyme amount, which the authors say is coarse and hard to port. The text reports only one enzyme, one host and one product, so broader use is a claim about future potential rather than shown here.
+- **Background needed**: - Metabolic engineering: rewiring microbes so they make a target chemical efficiently.
+- Two-stage (dynamic) control: a growth phase followed by a production phase, triggered by a signal.
+- Enzyme: a protein that speeds up a chemical reaction; an inhibitor slows or blocks it.
+- Nanobody (VHH): a small, single-domain antibody fragment from camelid animals, easy to engineer.
+- RFantibody: a computational design framework that generates antibody-like binders for a chosen target site (as named in the text).
+- Molecular dynamics: computer simulation of how molecules move and interact, used here to rank candidates.
+- Myo-inositol: a sugar alcohol used as a chemical product in the study.
+- E. coli: a common lab bacterium. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -744,17 +754,17 @@ Nothing notable this time.
 ### [Estimating COVID-19 vaccine effectiveness within populations with varied immune histories: a comparative cohort study using conventional and causal inference approaches](https://www.medrxiv.org/content/10.64898/2026.12.02.26369513v1)
 *Yang, Y.; Head, J. R.; Park, S. K. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.02.26369513 v1 · relevance 0.07
 
-- **In one sentence**: A household cohort study in Michigan compares conventional and causal-inference methods for estimating COVID-19 vaccine effectiveness against symptomatic infection during Omicron-era waves, accounting for repeated vaccination and prior infection.
-- **In plain words**: This paper asks how well COVID-19 vaccines protected people from mild and moderate symptomatic infection over time, when many people had been vaccinated several times or previously infected. The authors followed households in Michigan with active testing for symptoms and compared several statistical methods. Overall, vaccination was associated with protection, though the estimates varied by method, by vaccination period, and by whether follow-up was 180 or 300 days.
-- **Why it matters**: Vaccine effectiveness estimates drive decisions about booster timing and recommendations, and this study shows the estimate can shift noticeably depending on how immune history is handled. The confidence intervals are wide and often cross zero, so the results should be read as tentative. The paper is a methods comparison within one cohort rather than a broad policy finding.
-- **Background needed**: - Vaccine effectiveness (VE): the percentage reduction in infection risk among vaccinated versus unvaccinated people, in an observational study.
-- Omicron: a SARS-CoV-2 variant family that drove waves from late 2021 onward.
-- Confounding: when other factors (such as prior infection or behavior) affect both vaccination and infection risk, distorting the comparison.
-- Time-varying confounding: such factors change over the study period, which standard regression can handle poorly.
-- Cox regression: a standard survival-style model estimating risk over time.
-- Marginal structural models, g-formula, and targeted maximum likelihood estimation (TMLE): causal-inference methods designed to adjust for time-changing confounders.
-- Ensemble learning: combining several machine-learning models to make predictions.
-- Confidence interval (CI): the range of values consistent with the data; wide intervals that include zero mean the estimate is uncertain. · level: research-level
+- **In one sentence**: A household cohort study in Michigan compares conventional and causal-inference methods for estimating COVID-19 vaccine effectiveness against symptomatic infection during Omicron-era waves, while accounting for repeated vaccination and prior infections.
+- **In plain words**: This paper asks how well COVID-19 vaccines protected people from mild and moderate symptomatic infection over several years, when many participants had been vaccinated several times or previously infected. The authors followed a household group in Michigan with active testing for symptoms and compared several statistical methods. They found that vaccination was linked to overall protection, but the size of the estimate depended on the method used and on the time window.
+- **Why it matters**: Vaccine effectiveness estimates guide public health decisions about booster timing, but they can shift with how immune history is handled. The paper's main point, that accounting for changing prior vaccination and infection history matters, is a methodological lesson that may apply to other repeated-exposure studies; the text does not show how widely it would generalize.
+- **Background needed**: - Vaccine effectiveness (VE): the percent reduction in infection risk among vaccinated people compared with unvaccinated people, estimated from observational data.
+- Cohort study: following a defined group of people over time to see who gets infected.
+- Omicron: a SARS-CoV-2 variant family that drove many waves of infection from late 2021 onward.
+- Confounding: when other factors (such as prior infection or how often someone was vaccinated) distort the apparent link between vaccine and outcome.
+- Time-varying confounding: such factors change over the study period, so they must be updated at each point in time.
+- Cox regression: a standard survival-style model for time-to-event data.
+- Marginal structural models, g-formula, and targeted maximum likelihood estimation (TMLE): causal-inference methods designed to handle time-varying confounding; TMLE combines a statistical model with machine learning.
+- Confidence interval (CI): the range of values consistent with the data; wide CIs crossing zero, as many here do, mean the estimate is uncertain. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -765,17 +775,15 @@ Background: Estimating COVID-19 vaccine effectiveness (VE) against mild and mode
 ### [Investigating the associations between renin-angiotensin system drugs and COVID-19 outcomes in over 6 million antihypertensive users from England and Wales](https://www.medrxiv.org/content/10.64898/2026.12.03.26369562v1)
 *Walker, V.; Palmer, T. M.; Abbasizanjani, H. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.03.26369562 v1 · relevance 0.06
 
-- **In one sentence**: Large observational cohort study in England and Wales (over 6 million antihypertensive users) finding lower odds of COVID-19 diagnosis, hospitalisation, ICU admission, ventilation and death among people prescribed ACE inhibitors or ARBs during 2020.
-- **In plain words**: This study asks whether common blood-pressure medicines that act on the renin-angiotensin system, namely ACE inhibitors and angiotensin receptor blockers, affect how badly people fare with COVID-19. Researchers looked at health records of adults already taking blood-pressure drugs in England and Wales during 2020 and compared those on these two drug types with those on other blood-pressure medicines. People on these drugs had lower odds of testing positive, being admitted to hospital, needing ventilation, and dying.
-- **Why it matters**: The question has been debated since the start of the pandemic, when concern arose that these drugs might worsen infection, so a very large study finding lower risk is relevant to clinical advice. The paper reports that the ventilation outcomes had not been studied before. Observational data cannot prove that the drugs cause the difference, since people on them may differ in other ways, so the findings support continued use rather than establishing a treatment effect.
-- **Background needed**: - Renin-angiotensin system: a hormone pathway that controls blood pressure and fluid balance; drugs that block it are common treatments for high blood pressure.
-- ACE inhibitors (ACEi) and angiotensin-II receptor blockers (ARBs): two classes of these drugs.
-- Antihypertensive: any medicine used to lower blood pressure.
-- Observational cohort study: following groups of people over time using records, without randomly assigning treatments.
-- Odds ratio (OR): a measure of how much more or less likely an outcome is in one group; below 1 means lower odds. Confidence intervals show the range of uncertainty.
-- Inverse variance weighted meta-analysis: a way of combining results from separate studies (here England and Wales) weighted by their precision.
-- Non-invasive and invasive (mechanical) ventilation: breathing support, with the latter requiring a tube into the windpipe.
-- Confounding: other differences between patient groups that could explain the result. · level: intermediate
+- **In one sentence**: Large observational cohort study in England and Wales (over 6 million antihypertensive users) comparing COVID-19 diagnosis, hospitalisation, ICU admission, ventilation and death in people prescribed ACE inhibitors or ARBs versus other blood pressure drugs during 2020.
+- **In plain words**: This study asks whether people taking common blood pressure medicines that act on the renin-angiotensin system (ACE inhibitors and ARBs) fare better or worse if they catch COVID-19. Researchers reviewed health records of adults already on blood pressure treatment in England and Wales during 2020 and compared them with those on other blood pressure drugs. People on these drugs had lower odds of diagnosis, hospital admission, ventilation and death, though this is an observational comparison and cannot prove cause.
+- **Why it matters**: Concern that these drugs might raise COVID-19 risk was widespread early in the pandemic, so large population data bearing on it matter for clinical advice. The authors say the ventilation outcomes had not been studied before, and they argue the results support continuing these drugs; the text does not show how far that conclusion would hold beyond this setting.
+- **Background needed**: - Hypertension (high blood pressure) is commonly treated with several drug classes.
+- ACE inhibitors and ARBs (angiotensin-II receptor blockers) act on the renin-angiotensin system, a hormone pathway that controls blood pressure; the virus SARS-CoV-2 enters cells using ACE2, a related protein, which is why these drugs were studied.
+- Observational cohort study: groups are followed using routine records rather than randomly assigned, so confounding is possible.
+- Odds ratio (OR): below 1 means lower odds of the outcome in the exposed group; 95% confidence interval shows the range of plausible values.
+- Inverse variance weighted meta-analysis: a way of combining separate estimates from England and Wales, giving more weight to the more precise one.
+- Secure data environments and linked databases (NHS England, SAIL Databank) hold anonymised health records. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -788,17 +796,17 @@ Objectives: To investigate the effect of renin-angiotensin system drugs, such as
 ### [Population-Level Health Burden Of Rhinovirus, Influenza Virus, And Sars-Cov-2 Among Adults: A Multi-Season Analysis In The Netherlands, October 2022- September 2025](https://www.medrxiv.org/content/10.64898/2026.12.04.26369636v1)
 *Carstens, G.; Han, W.; Jaarsma, R. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.04.26369636 v1 · relevance 0.11
 
-- **In one sentence**: A multi-season participatory surveillance study in the Netherlands (October 2022 to September 2025) compares population-level incidence, absenteeism, and GP visits for rhinovirus, influenza virus, and SARS-CoV-2 among adults aged 15 to 75.
-- **In plain words**: Common colds and other winter respiratory infections place a large load on people and health services, but rhinovirus, the usual cause of colds, gets less attention than flu or COVID-19. This study used weekly symptom reports from volunteers in the Netherlands, along with swab tests on people who had symptoms, to compare how much each virus affects the population. The authors found that rhinovirus infections were far more common across the population than flu or COVID-19, and caused more missed work and doctor visits than flu, even though each individual case was usually milder.
-- **Why it matters**: It suggests that rhinovirus may be a bigger hidden contributor to community sickness and time off work than its mild reputation implies, which matters for how health systems weigh respiratory viruses. The text reports only the abstract, so details of the weighting, the regression models, and how the figures were estimated are not visible here, and the results rest on self-reported symptoms and a volunteer sample.
-- **Background needed**: - Acute respiratory infection (ARI): an illness affecting the nose, throat, or lungs, usually with cough, sore throat, or similar symptoms.
-- Rhinovirus: a very common virus that causes most common colds, usually mild.
-- Influenza and SARS-CoV-2: flu and COVID-19 viruses, which can be more severe.
-- Participatory surveillance: tracking illness by having volunteers report symptoms regularly, rather than relying only on clinic records.
-- Incidence per 100,000 person-years: how many new cases occur per 100,000 people over a year, allowing comparison across groups.
-- Multiplex PCR: a lab test that checks one sample for several viruses at once.
-- Absenteeism: time off work or school due to illness.
-- Weighting: adjusting the volunteer sample so it better matches the wider Dutch population. · level: intermediate
+- **In one sentence**: A multi-season participatory surveillance study in the Netherlands (October 2022 to September 2025) estimates population-level burden of rhinovirus, influenza and SARS-CoV-2 in adults, measured by respiratory infection incidence, multi-symptom febrile illness, absenteeism and GP visits.
+- **In plain words**: Colds caused by rhinovirus are usually mild, but they are very common, and this study asks whether they add up to a large load on society. Using weekly symptom reports from volunteers across the Netherlands, with some samples tested for viruses, the authors compared rhinovirus with flu and COVID-19 in adults. They found that rhinovirus caused the most infections across the population and led to a steady number of missed work days and doctor visits, though each individual case was milder.
+- **Why it matters**: It suggests that common, mild viruses may matter more for public health than their individual severity implies, which could inform how surveillance and resources are prioritised. The text is a summary and does not give full methods or uncertainty ranges, so how strongly the comparison holds is not yet clear.
+- **Background needed**: - Acute respiratory infection (ARI): an illness affecting the nose, throat or lungs, such as a cold, flu or COVID-19.
+- Rhinovirus: a very common cause of the common cold.
+- Influenza virus: the flu virus; SARS-CoV-2: the virus that causes COVID-19.
+- Participatory surveillance: tracking disease by asking volunteers to report symptoms weekly, rather than relying only on clinic records.
+- Incidence per 100,000 person-years: how many new cases occur per 100,000 people over a year.
+- Multiplex PCR: a lab test that detects several viruses at once from one sample.
+- Regression models adjusted for age, sex and comorbidities: statistical methods that account for differences in these factors between groups.
+- Absenteeism: time off work or school due to illness. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -809,17 +817,17 @@ Introduction: Rhinovirus may be an under-recognized contributor to community res
 ### [Sub-district spatial-temporal determinants of malaria-urogenital schistosomiasis co-endemicity among schoolchildren in Chikwawa District, Malawi: a multivariable generalized additive modelling study](https://www.medrxiv.org/content/10.64898/2026.12.04.26369646v1)
 *Chiepa, B.; Kapolo, P.; Mbewe, R. B. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.04.26369646 v1 · relevance 0.05
 
-- **In one sentence**: A spatial generalized additive model study of 2,466 schoolchildren across 21 schools in Chikwawa District, Malawi, examining environmental, demographic and behavioural determinants of sub-district spatial patterns of malaria and urogenital schistosomiasis co-endemicity.
-- **In plain words**: Malaria and urogenital schistosomiasis (a parasitic worm infection spread through contact with fresh water) both occur in the same part of southern Malawi, but it is unclear why they vary from one local area to another. The researchers tested children from repeated school-based surveys between 2023 and 2025 and linked each child to their village location. They found that the two infections follow different local patterns, and that having one infection is linked to a higher chance of having the other.
-- **Why it matters**: The paper suggests that mapping hotspots at village scale could help target screening and control in places where both diseases occur together, which matters for planning in districts like this one. The text does not report intervention outcomes, so any practical benefit is untested here.
+- **In one sentence**: A spatial generalized additive model study of 2,466 schoolchildren from 21 schools in Chikwawa District, Malawi, examining environmental, demographic and behavioural determinants of sub-district clustering of malaria and urogenital schistosomiasis co-infection.
+- **In plain words**: Malaria and urogenital schistosomiasis (a parasitic worm infection of the urinary tract, spread through water) both occur in the same part of southern Malawi, but it is unclear what drives where each one is worst within a district. The researchers surveyed school-aged children four times between 2023 and 2025, placed each child's village on a map, and used flexible statistical models to link infection to water, elevation, distance to health facilities and other local factors. They found that the two infections follow different local patterns, and that having one infection is linked to a higher chance of having the other.
+- **Why it matters**: Knowing which villages carry the highest risk for each infection could help health programmes target screening and treatment more precisely instead of district-wide campaigns. The text supports integrated screening for both diseases, but it reports a single district and observational associations, so the findings may not transfer to other areas without testing.
 - **Background needed**: - Malaria: a mosquito-borne parasitic disease.
-- Urogenital schistosomiasis (UGS): an infection by a blood fluke worm that lives in fresh water and affects the urinary and genital tract; it is linked to water contact.
-- Co-endemic / co-infection: both diseases present in the same area / the same person.
-- Generalized additive model (GAM): a statistical method that fits flexible, curved relationships between factors and risk, rather than straight lines.
-- Spatial models: methods that account for the fact that nearby locations tend to resemble each other.
-- AIC: a score for comparing models; a lower value indicates a better fit, and the differences reported here (3.11 and 29.2) are the change in that score.
-- Odds ratio (OR): a measure of how much more likely an outcome is under a given factor; OR 1.53 means roughly 53% higher odds.
-- Hotspot: a locality with notably higher-than-average infection risk. · level: research-level
+- Urogenital schistosomiasis: a worm infection caught from freshwater contact, affecting the urinary and genital tract.
+- Co-endemic: both diseases are present in the same area at the same time.
+- Generalized additive model (GAM): a statistical method that fits flexible, curved relationships between factors and outcomes.
+- Spatial model: one that accounts for the fact that nearby villages tend to resemble each other.
+- Hotspot: a small area with notably higher disease levels than its surroundings.
+- Odds ratio (OR): a measure of how much more likely an outcome is when a factor is present; OR 1.53 means about 53% higher odds.
+- AIC: a score for comparing models, where a lower value indicates a better fit; the reported differences are modest for malaria and larger for schistosomiasis. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -832,15 +840,15 @@ Malaria and urogenital schistosomiasis remain co-endemic in southern Malawi, but
 ### [A qualitative study of barriers and enablers to the implementation of aviation genomic surveillance for public health](https://www.medrxiv.org/content/10.64898/2026.12.04.26369650v1)
 *Martin, A.; Linder, A.; Gronvall, G.* · `public and global health` · medRxiv doi:10.64898/2026.12.04.26369650 v1 · relevance 0.14
 
-- **In one sentence**: A qualitative interview study of 25 experts across 11 countries that uses the 2022 Consolidated Framework for Implementation Research to identify barriers, enablers, and stakeholder priorities for institutionalizing genomic surveillance of travelers and airport wastewater.
-- **In plain words**: Scientists can test traveler samples and airplane or airport wastewater to spot dangerous germs carried across borders, sometimes weeks before people start getting sick. Most of these programs started during COVID-19 as short pilots, so this study asks what would be needed to keep them running long term. The authors interviewed 25 people from health agencies, airports, airlines, academia, funders and international groups, and found that the programs worked mainly because of emergency-era conditions such as flexible money, tolerance for risk, and committed champions.
-- **Why it matters**: Governments are deciding whether to make airport pathogen monitoring permanent, so the findings on what airlines and airports want (anonymity, predictable outcomes after a detection, low workload, no added cost) bear directly on that choice. The text does not report outcomes of the surveillance itself, so its value rests on how programs might be sustained rather than on proof that they detect threats.
-- **Background needed**: - Genomic surveillance: sequencing the genetic material of germs in samples to identify and track them.
-- Wastewater surveillance: testing sewage or drainage from a site to detect pathogens circulating among the people using it.
-- Aviation genomic surveillance: applying these methods to travelers' samples or aircraft and airport wastewater to catch imported pathogens early.
-- Implementation science: the field studying how health programs are adopted and sustained in practice, not just whether they work.
-- Consolidated Framework for Implementation Research (CFIR): a standard checklist of factors (funding, leadership, organizational fit, etc.) that influence whether a program takes hold.
-- Qualitative study: research based on in-depth interviews and thematic coding of what people say, rather than on numerical measurements. · level: intermediate
+- **In one sentence**: A qualitative interview study of 25 experts across 11 countries that uses the 2022 Consolidated Framework for Implementation Research to identify barriers, enablers, and stakeholder priorities for institutionalizing genomic surveillance of travelers and aviation wastewater.
+- **In plain words**: Scientists can test samples from travelers or airplane and airport wastewater to spot disease-causing microbes arriving from abroad, sometimes weeks before sick people show up at clinics. Most of these efforts during COVID-19 were short trials that ended, so this study asks what would be needed to keep them running. The researchers interviewed 25 people from health agencies, airports, airlines, companies, universities, funders and international bodies, and found that success depended on pandemic-era flexibility, tolerance for risk, and committed individuals, while airline and airport partners mainly wanted anonymity, predictable responses to detections, low workload, and no cost to them.
+- **Why it matters**: Keeping early-warning systems at borders running between emergencies is a practical question for future outbreak preparedness. The text reports interview findings only and does not measure whether such surveillance detects threats earlier, so its practical impact is not yet shown.
+- **Background needed**: - Genomic surveillance: sequencing the genetic material of microbes in samples to detect and track them.
+- Wastewater surveillance: testing sewage or airplane waste for traces of pathogens, which can reveal infections in a group without testing each person.
+- Implementation science: the field studying how programs get adopted and sustained in real settings, not just whether they work.
+- Consolidated Framework for Implementation Research (CFIR): a published checklist of factors (such as funding, leadership, and organizational culture) that influence whether a program takes hold.
+- Qualitative study: a design based on interviews and thematic coding of what people say, rather than numerical measurement.
+- Institutionalization: making a program a permanent, routine part of public systems rather than a temporary pilot. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -851,16 +859,17 @@ Analysis of biological samples from international travelers and wastewater from 
 ### [Development of a Japanese version of the Dementia Public Stigma Scale (DePSS-J)](https://www.medrxiv.org/content/10.64898/2026.12.03.26369568v1)
 *Noguchi, T.; Kubo, Y.; Yorozuya, K. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.03.26369568 v1 · relevance 0.07
 
-- **In one sentence**: Development and psychometric testing of a 16-item Japanese version of the Dementia Public Stigma Scale (DePSS-J), built on attribution theory, in 319 community-dwelling middle-aged and older adults in Aichi Prefecture.
-- **In plain words**: This paper describes a questionnaire created to measure how people in the general public hold negative views, unfair attitudes, and discriminatory tendencies toward dementia in Japan. The team translated an existing Australian tool, mailed it to about 319 middle-aged and older adults, and checked whether its items hang together and give consistent answers. The results suggest the Japanese version is reasonably reliable, though some parts fit the data only marginally.
-- **Why it matters**: Stigma can keep people with dementia from getting diagnosed, supported, and included, so a sound way to measure it matters for research and for judging whether awareness efforts work. The paper is a measurement study rather than a test of an intervention, and it does not show that the scale changes anything in practice.
-- **Background needed**: - Public stigma: negative attitudes and unfair treatment that the general public holds toward a group, here people with dementia.
-- Attribution theory: a psychology idea that people's judgments of blame and responsibility for a condition shape whether they feel pity or anger and whether they discriminate.
-- Scale validation: a questionnaire is tested for reliability (do answers stay consistent, including over a month) and validity (does it relate to similar and unrelated measures as expected).
-- Confirmatory factor analysis: a statistical check of whether items group into the subscales the designers intended.
-- Cronbach's alpha and McDonald's omega: measures of internal consistency, i.e., how well items measure one shared idea. Values of about 0.7 or higher are usually considered acceptable.
-- Intraclass correlation: a measure of test-retest agreement across two occasions.
-- Sample limits: most participants were women (80.3%) with a mean age of 76.3, and only 70 completed the retest, so results may not generalise to all of Japan. · level: research-level
+- **In one sentence**: Development and psychometric validation of a 16-item Japanese version of the Dementia Public Stigma Scale (DePSS-J), grounded in attribution theory, tested in 319 community-dwelling middle-aged and older adults in Aichi Prefecture.
+- **In plain words**: This paper is about measuring how people in the general public view and treat people with dementia, specifically negative stereotypes, prejudice, and discrimination. The authors translated an Australian questionnaire into Japanese and mailed it to 319 community members, with 70 retaking it a month later. The Japanese version held together statistically and gave results that were consistent over time, though the fit of the statistical model was described only as marginal to acceptable.
+- **Why it matters**: A reliable way to measure dementia stigma matters for judging whether public awareness efforts work in Japan, which has a large older population. The study is a measurement-validation step; it does not test any intervention, so its practical use depends on later studies.
+- **Background needed**: - Stigma: negative attitudes, stereotypes, and unfair treatment directed at a group, here people with dementia.
+- Attribution theory: the idea that people judge others based on whether they think the cause of a condition was within the person's control, which shapes whether they feel pity or blame.
+- Scale validation: a questionnaire is checked for reliability (answers are consistent internally and across repeat tests) and validity (it relates to other measures as expected).
+- Confirmatory factor analysis: a statistical test of whether items group into the subcategories the designers intended.
+- Cronbach's alpha and McDonald's omega: common measures of internal consistency, with values around 0.7 or higher usually considered acceptable.
+- Test-retest reliability (ICC): how similar scores are when the same people answer again after a set time.
+- Sample: mostly women (80%) with a mean age of 76, so results may not generalize to the wider population.
+- The abstract names the scale inconsistently as DePPS-J and DePSS-J; the latter is used here. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -873,17 +882,18 @@ Background: There are no well-established scales to evaluate the dementia-relate
 ### [Motor Extinction After Stroke: Bimanual Testing Unmasks Right-Hemisphere Motor Deficits](https://www.medrxiv.org/content/10.64898/2026.12.03.26369626v1)
 *Stoeckli, L. M.; Pierantozzi, A.; Germann, M. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.03.26369626 v1 · relevance 0.14
 
-- **In one sentence**: In a prospective observational study of 137 people (43 left- and 45 right-hemisphere stroke, 49 reference participants), the authors quantify "motor extinction" after stroke using bimanual versus unimanual grip-force and finger-tapping tasks, and relate it to neglect, hemiparesis and lesion location.
-- **In plain words**: After a stroke, some people can use a weakened hand well when it works alone but perform much worse when both hands must act together. This study measured that gap in grip strength and finger tapping in stroke patients and in people without stroke. The authors found the gap was larger in people with right-hemisphere strokes, and that it was linked to damage in a motor-control area of the right brain.
-- **Why it matters**: Motor extinction may be missed by standard tests that check each hand alone, which could matter for everyday two-handed tasks and for rehabilitation planning. The text does not show whether the measure predicts real-life bimanual disability; the authors say future studies must test this.
-- **Background needed**: - Stroke: loss of brain function from interrupted blood supply; the side of the brain damaged determines which side of the body is affected.
-- Contralesional: the side of the body opposite the damaged brain hemisphere.
+- **In one sentence**: In 137 people (43 left-hemisphere stroke, 45 right-hemisphere stroke, 49 reference participants), this prospective observational study quantifies "motor extinction" (worse performance when both hands work together than when one hand works alone) using grip dynamometry and finger tapping, and relates it to neglect, hemiparesis and lesion location.
+- **In plain words**: After a stroke, some people can use their weakened hand fine when it works alone, but struggle once both hands are asked to do something together. This study measured that gap in people with left- or right-sided strokes, using grip strength and finger tapping, and compared them with healthy reference participants. The authors report that the grip-strength gap was clearly larger after right-sided strokes, and that a right-side brain area involved in movement was linked to it.
+- **Why it matters**: The authors suggest this problem may be under-recognised after right-hemisphere stroke, and that a simple bimanual grip test could help clinicians spot it. Whether the test picks up real everyday disability is not yet shown; the authors say future studies need to establish this.
+- **Background needed**: - Stroke: loss of brain blood supply that can damage movement and sensation on the opposite side of the body.
 - Hemiparesis: partial weakness on one side of the body.
-- Neglect: reduced awareness or use of one side of space or body after brain injury (perceptual and motor forms were assessed here).
-- Motor extinction index (MEI): a score comparing performance during two-handed versus one-handed tasks; values near zero mean no difference, and it is classed abnormal below a reference cutoff (5th percentile of healthy participants).
-- Grip dynamometry: measuring grip force in kilograms-force (kgf) with a hand-held gauge.
-- Lesion-symptom mapping: statistically linking damaged brain regions in scans to test scores.
-- Holm correction: a method for adjusting p-values when many comparisons are made. · level: intermediate
+- Contralesional: the side opposite the brain damage (here, the non-affected side's hand is the one tested for extinction... more precisely, the hand on the side opposite the lesion).
+- Neglect: reduced awareness or use of one side of space or body, often after right-hemisphere damage.
+- Extinction: a phenomenon where a stimulus is noticed alone but disappears from awareness when a second one is presented at the same time; motor extinction applies this idea to movement.
+- Dynamometer: a device that measures grip force in kilograms-force (kgf).
+- Mixed-effects model: a statistical method handling repeated measures from the same people.
+- Lesion-symptom mapping: linking damaged brain areas to behavioural deficits across patients.
+- Holm correction: an adjustment for running many statistical tests at once. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -894,17 +904,16 @@ BACKGROUND: Following stroke, patients may show preserved contralesional motor f
 ### [Amyloid PET Status Defined by Clinical Read versus Centiloid Quantitation: Discordance as an Indicator of Emergent Pathology](https://www.medrxiv.org/content/10.64898/2026.12.03.26369594v1)
 *Heston, M. B.; Blazhenets, G.; Maiti, P. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.03.26369594 v1 · relevance 0.08
 
-- **In one sentence**: In 1852 amyloid PET scans from two Alzheimer's cohorts, the study compares visual clinical reads with centiloid quantitation, finds 6% discordant, and proposes that discordance may reflect early amyloid accumulation and white matter signal bleed-in rather than reader error.
-- **In plain words**: Brain scans that detect the sticky protein amyloid, a hallmark of Alzheimer's disease, are usually judged by a trained reader's eye as positive or negative, and also measured with a numerical scale called centiloids. This study looked at the cases where those two methods disagreed, in 1852 scans from two research cohorts. Only about 6% disagreed, and the authors suggest these cases often reflect amyloid that is only starting to build up, not simply mistakes.
-- **Why it matters**: Deciding whether someone has amyloid is increasingly tied to diagnosis and eligibility for treatment, so borderline scans matter for patient care. The paper's findings that women and APOE-ε4 gene carriers make up much of the group where the number is positive but the eye reads negative may matter for how clinicians interpret those scans, though the study is observational and its interpretation is the authors' own.
-- **Background needed**: - Amyloid PET: a brain imaging scan using a radioactive tracer that binds amyloid plaques.
-- Visual read: a trained expert judging the scan by eye as positive or negative.
-- Centiloid: a standard numerical scale for amyloid burden, with 0 roughly typical of no amyloid and higher values indicating more.
-- Discordance: when the visual read and the numerical cutoff (here, 18 centiloids) disagree.
-- APOE-ε4: a gene variant that raises the risk of Alzheimer's disease.
-- White matter binding and signal bleed-in: tracer signal in deep brain tissue that can spill into nearby cortex and inflate the numerical score.
-- Autopsy: post-mortem examination of brain tissue; only three discordant cases had one, so conclusions from it are very limited.
-- Cohorts: the Longitudinal Early-onset Alzheimer's Disease Study and the Alzheimer's Disease Neuroimaging Initiative. · level: research-level
+- **In one sentence**: In 1,852 amyloid PET scans from two Alzheimer's cohorts, visual clinical reads and centiloid quantitation disagreed in 6%, and the authors interpret these discordant cases as likely early amyloid accumulation, with high white matter binding a possible source of false-positive quantitation.
+- **In plain words**: Brain scans that detect amyloid, a protein linked to Alzheimer's disease, are judged in two ways: a trained reader looks at the picture and says yes or no, or a computer converts the signal into a number (centiloids). This study looked at about 1,850 scans and found that the two methods disagreed in about 6% of them. The authors suggest that most of these disagreements reflect amyloid that is just starting to build up, rather than simple reading mistakes.
+- **Why it matters**: Deciding whether a person's brain is "amyloid positive" affects diagnosis and eligibility for treatment, so borderline cases matter. The finding that women and APOE-ε4 gene carriers make up much of the group where the number says positive but the reader says negative may matter for clinical decisions, though the text does not show how this changes practice.
+- **Background needed**: - Amyloid PET: a brain scan using a tracer that binds to amyloid plaques, a sticky protein deposit associated with Alzheimer's.
+- Visual read: a trained expert's yes/no judgment of the scan image.
+- Centiloid: a standard scale that converts amyloid PET signal into a number; 18 or higher is used here as the positive cutoff.
+- APOE-ε4: a gene variant that raises Alzheimer's risk.
+- White matter binding: tracer signal in the brain's deeper wiring tissue; the authors suggest it can spill into nearby cortex and inflate the number.
+- Autopsy: post-mortem examination of brain tissue, used to check the scan result. Only three discordant cases had one, so this evidence is very limited.
+- Accumulation rate: how fast amyloid signal rises over time, in centiloids per year. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -917,16 +926,17 @@ Objective: Evaluating amyloid positron emission tomography (PET) positivity has 
 ### [Reproducible Multidomain Harmonization Framework for AI/ML-Ready Real-World Oncology Data: Pipeline Development, Stage-Concordance Measurement, and Treatment Pattern Analysis in Early-Stage Breast Cancer](https://www.medrxiv.org/content/10.64898/2026.12.03.26369596v1)
 *Shah, A.; Lau, W.; Chen, R.-Z. et al.* · `oncology` · medRxiv doi:10.64898/2026.12.03.26369596 v1 · relevance 0.10
 
-- **In one sentence**: A seven-step pipeline harmonizes structured EHR data from 942,124 US breast cancer patients to build AI/ML-ready cohorts, with recurrence estimates by subtype, a node-status hazard ratio, and a stage-concordance screen for CDK4/6 inhibitor prescribing.
-- **In plain words**: This paper describes a method for cleaning and organizing routine electronic health record data so it can be used to study breast cancer treatment in everyday practice. The authors applied their seven-step process to records from nearly a million patients, focusing on about 273,000 with early-stage disease and a known molecular subtype. They estimated five-year recurrence rates by subtype and checked whether the stage recorded in the chart matched the treatment given.
-- **Why it matters**: Real-world records are messy, and results depend heavily on how they are cleaned and how "recurrence" is defined, so a documented, reusable workflow may help other researchers reproduce or compare studies. The reported stage-discordance rates (46.1% and 34.8% in the screened groups) suggest the underlying data quality is a serious issue, though the text does not show how well these rates reflect true clinical error. The recurrence estimates depend on the proxy definition, so they should not be read as definitive clinical rates.
-- **Background needed**: - EHR-derived real-world data (RWD): patient information collected during routine care, not in a controlled trial.
-- Early-stage breast cancer: cancer that has not spread to distant organs; subtypes are defined by hormone receptor (HR) and HER2 status, and triple-negative (TNBC) lacks all three markers.
-- Recurrence proxy: because EHRs do not record recurrence directly, the authors inferred it from signals such as staging changes, treatment sequence and metastatic-intent drugs; v4 adds death from any cause as an upper bound.
-- Kaplan-Meier and Fine-Gray models: standard survival methods; the latter accounts for patients who die of other causes first.
-- Subdistribution hazard ratio: a measure of how much faster an event occurs in one group versus another, accounting for competing events.
-- CDK4/6 inhibitors (palbociclib, ribociclib) and pembrolizumab: drugs used in advanced or high-risk breast cancer, the former typically for metastatic HR+/HER2- disease.
-- Machine-learning readiness: organizing data into consistent, labeled form so algorithms can be trained on it. · level: research-level
+- **In one sentence**: A multistep method for harmonizing structured EHR data from 942,124 US breast cancer patients, with a composite recurrence proxy, competing-risks survival models, and a stage-concordance screen for palbociclib/ribociclib users in early-stage disease.
+- **In plain words**: Hospital electronic health records often hold incomplete or inconsistent details about cancer stage, biomarkers, and what treatment was intended to do, which makes them hard to use for research. This paper describes a seven-step process for cleaning and linking such records for about 273,000 early-stage breast cancer patients, then estimates how often cancer returned and what treatments were used. The authors report recurrence estimates of 2.1% to 4.2% at five years on their primary measure, and higher upper-bound estimates when death is also counted.
+- **Why it matters**: Reusable, documented data cleaning matters for building large real-world datasets that machine-learning work can rely on, and the stage-mismatch check may help others audit similar records. The recurrence numbers depend heavily on how events are defined, so they should be read as proxy estimates, not as established outcome rates.
+- **Background needed**: - EHR (electronic health record): routine hospital or clinic software records, collected for care rather than research.
+- Real-world data (RWD): data gathered from everyday clinical practice rather than controlled trials.
+- Harmonization: converting messy records from different sources into a consistent format.
+- Breast cancer subtypes: hormone receptor-positive/HER2-negative (HR+/HER2-), HER2-positive, and triple-negative (TNBC), which respond to different treatments.
+- Stage: how far cancer has spread at diagnosis; early-stage means it has not spread to distant organs.
+- Kaplan-Meier and Fine-Gray models: statistical methods for time-to-event outcomes; Fine-Gray also accounts for competing causes such as death.
+- Subdistribution hazard ratio: a measure of how much faster an event occurs in one group versus another, adjusted for competing events.
+- CDK4/6 inhibitors (palbociclib, ribociclib) and pembrolizumab: drugs used mainly in advanced disease, so their use in early-stage records can signal a staging error. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -937,18 +947,18 @@ Background and Purpose: Electronic health record (EHR)-derived real-world data (
 ### [Analytical and Clinical Validation of a Saliva-Based Liquid Biopsy Assay (HNKlear) for Head and Neck Squamous Cell Carcinoma](https://www.medrxiv.org/content/10.64898/2026.12.03.26369610v1)
 *Qiu, Y.; Lu, L.; Halevan, A. et al.* · `oncology` · medRxiv doi:10.64898/2026.12.03.26369610 v1 · relevance 0.04
 
-- **In one sentence**: A validation study of HNKlear, a saliva-based DNA methylation liquid biopsy for head and neck squamous cell carcinoma, reporting analytical performance, a locked-algorithm clinical cohort (223 patients, 206 controls), and exploratory recurrence and residual-disease analyses.
-- **In plain words**: This paper tests a saliva spit test that looks for cancer-linked chemical marks on DNA, designed to detect head and neck cancer. The authors first checked how sensitive, consistent and stable the test is in the lab, then ran its fixed scoring rule on a separate group of 429 people. In that group the test flagged cancer in 87.0% of patients and gave a negative result in 95.1% of people without cancer.
-- **Why it matters**: A simple, non-invasive test that could catch head and neck cancer or its return earlier would matter for patients who currently rely on scans and tissue biopsies. The recurrence and follow-up findings are only exploratory, and the paper itself says prospective studies are needed before clinical use is established.
-- **Background needed**: - Liquid biopsy: a test that finds traces of tumour material (here, DNA) in a body fluid such as blood or saliva, instead of taking tissue.
-- DNA methylation: chemical tags attached to DNA that switch genes on or off; cancers often show altered patterns.
-- MicroRNAs: short, non-coding RNA molecules that regulate genes; the test targets the DNA regions that encode them.
-- Analytical validation: checking that a test measures reliably (sensitivity to small amounts, stability, repeatability across labs and operators).
-- Clinical validation: checking that the test correctly separates people with and without the disease in a separate patient group.
-- Locked algorithm: the scoring rule was fixed beforehand and not adjusted on the validation data, which guards against overfitting.
-- Sensitivity and specificity: the share of true cancers detected, and the share of healthy people correctly cleared.
-- MRD (molecular residual disease): small amounts of cancer detectable after treatment that may signal hidden disease.
-- Limit of detection: the smallest amount of tumour material the test reliably picks up (reported here in cell-spiking experiments, not patient samples). · level: research-level
+- **In one sentence**: A validation study of HNKlear, a saliva test that detects cancer-linked DNA methylation at microRNA-coding genes, reporting lab performance and diagnostic accuracy in 429 people for head and neck squamous cell carcinoma, with exploratory recurrence and residual-disease analyses.
+- **In plain words**: Head and neck cancers are often found late, and doctors need reliable, non-invasive ways to detect them and watch for their return. This paper reports how well a saliva-based test called HNKlear works: the authors checked its lab reliability and then tested it in 223 cancer patients and 206 people without cancer. The test correctly flagged 87.0% of the cancer patients and correctly cleared 95.1% of the people without cancer.
+- **Why it matters**: A saliva test that can be collected without needles could make screening and follow-up easier if its results hold up in other settings. The recurrence and residual-disease findings are only exploratory, and the authors themselves say prospective studies are needed before any clinical use is established.
+- **Background needed**: - Liquid biopsy: a test that looks for tiny traces of tumor material (here, DNA) in a body fluid such as saliva or blood, instead of taking tissue.
+- DNA methylation: chemical tags on DNA that switch genes on or off; cancers often show abnormal patterns that can serve as markers.
+- microRNAs: short RNA molecules that regulate genes; the test targets the DNA regions that encode them.
+- Analytical validation: checking that a test measures accurately and consistently (detection limit, stability, repeatability across runs, operators and labs).
+- Clinical validation: checking that the test separates people with and without the disease in a separate patient group.
+- Sensitivity: share of true cancer cases the test catches. Specificity: share of healthy people it correctly clears.
+- Locked algorithm: the scoring rule was fixed beforehand and not adjusted on the validation cohort.
+- MRD (molecular residual disease): small amounts of cancer DNA remaining after treatment.
+- Cell-spiking: adding known numbers of cancer cells to samples to measure the smallest detectable amount. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -961,15 +971,17 @@ Abstract Background: Rigorous analytical and clinical validation represents a cr
 ### [Augmented Clinical Reasoning with a Graph-Based Systems Model of Health](https://www.medrxiv.org/content/10.64898/2026.12.03.26369578v1)
 *Gangireddy, C.; Wedlock, P. T.; Fu, Z. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.03.26369578 v1 · relevance 0.10
 
-- **In one sentence**: A knowledge-graph-based differential-diagnosis and evidence-synthesis system is reported to match or exceed several frontier LLMs on the DiReCT diagnostic dataset and on USMLE- and MedQA-style exam questions.
-- **In plain words**: Large language models often do well on medical exam questions but struggle when asked to reason through a full, messy patient case. This paper describes a system that organizes medical facts into a graph of linked concepts and uses it to suggest likely diagnoses and answer exam questions. The authors report that it scored higher than several general and health-specific AI models on one diagnostic benchmark and performed about as well as, or somewhat better than, those models on exam-style questions.
-- **Why it matters**: Explainable, structured reasoning is a recognized concern for using AI in clinical decision support, so a system whose reasoning follows visible links may be of interest. The text gives only benchmark results from the authors' own evaluation, and it does not show how the system performs with clinicians or on real patient care; the small margins over some models and the wide confidence intervals also call for caution.
+- **In one sentence**: A knowledge-graph-based differential-diagnosis and evidence-synthesis system is reported to match or beat several frontier LLMs on a diagnostic-reasoning dataset (MIMIC-IV-DiReCT) and on USMLE- and MedQA-style exam questions.
+- **In plain words**: The paper asks whether a structured "map" of medical knowledge, a knowledge graph of linked facts about diseases and findings, can help a computer reason toward diagnoses better than today's large AI language models. The authors tested their graph-based system against several general and medical-specific AI models on diagnosing patients from clinical notes and on answering medical licensing exam questions. On their reported numbers, the graph system scored slightly higher than the comparison models on the diagnosis task and about as well or better on the exam questions.
+- **Why it matters**: Clinical AI tools need answers that can be traced and explained, and this work offers one design aimed at that goal. The results are based on a single preprint-style abstract with small differences between systems and wide confidence intervals, so they should be treated as preliminary rather than settled evidence of superiority.
 - **Background needed**: - Large language models (LLMs): AI systems trained on large amounts of text that generate answers in natural language.
-- Differential diagnosis: a ranked list of possible explanations for a patient's symptoms; top-1 accuracy means the correct diagnosis is ranked first.
-- Knowledge graph: a database of concepts (diseases, symptoms, drugs) connected by labeled relationships, which lets a system trace why it reached a conclusion.
-- Benchmarks: standard test sets such as MIMIC-IV-DiReCT (clinical notes), USMLE (US medical licensing exam) and MedQA (exam-style questions), used to compare systems.
-- Confidence interval (CI) and p-value: ways of expressing how uncertain a measured accuracy is and whether a difference is likely not due to chance.
-- Evidence synthesis: combining findings from several sources to answer a question. · level: intermediate
+- Knowledge graph: a database that stores facts as linked nodes and relationships (for example, symptom linked to disease), which can make reasoning easier to inspect.
+- Differential diagnosis: a ranked list of possible conditions that could explain a patient's symptoms.
+- Top-1 accuracy: the share of cases where the single best-ranked answer is correct.
+- USMLE and MedQA: standardized medical licensing exam questions used as benchmarks for medical knowledge.
+- MIMIC-IV: a de-identified database of intensive care patient records; DiReCT is a set of clinical notes built from it for diagnostic reasoning.
+- Confidence interval (CI) and p-value: ways of expressing how uncertain a measured score is and how likely a difference is due to chance.
+- Note the abstract's model names (for example "gpt-5.6-sol", "claude-opus-4.8") and the mix of model versions across comparisons are as stated in the text and were not independently checked. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -980,18 +992,18 @@ Background. Large language models (LLMs) struggle with the complexity of real-wo
 ### [Automating Gastric Cancer Registry Construction Using a Structured Large Language Model Pipeline: A Study of Korean-English Code-Mixed Pathology Reports](https://www.medrxiv.org/content/10.64898/2026.12.03.26369629v1)
 *Jung, H.; Kang, S. H.; Kim, M. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.03.26369629 v1 · relevance 0.05
 
-- **In one sentence**: A structured LLM pipeline (EXAONE with section-aware, Micro-first and Group-runner processing) extracts 39 cancer-registry fields from Korean-English code-mixed gastric pathology reports, evaluated on a 500-patient internal test set with bootstrap confidence intervals and Holm-corrected comparisons.
-- **In plain words**: Hospitals record cancer details in pathology reports, and someone must copy those details into a standard registry by hand, which is slow and can be inconsistent. This study tests whether a large language model, guided by a step-by-step pipeline that respects the report's sections, can do that copying automatically for stomach cancer reports written in a mix of Korean and English. On a separate set of 500 patients inside the same hospital data, the best configuration matched the registry's answers in about 92% of fields.
-- **Why it matters**: Registry abstraction is a routine but labour-intensive task in cancer care, so automating it could reduce workload if it holds up. The results come from one institution's internal test only; the authors state that external and prospective validation is still needed before routine use.
-- **Background needed**: - Pathology report: a lab doctor's written findings on a tissue sample, here from stomach biopsies or surgery.
-- Cancer registry: a standardized database of cancer cases used for tracking and research, filled in by coding staff.
+- **In one sentence**: A structured, section-aware LLM pipeline (EXAONE with deterministic Micro-first processing and a dedicated multi-label Group runner) extracts 39 gastric cancer registry fields from Korean-English code-mixed pathology reports, evaluated on a 100-patient development set and a 500-patient internal test set without external validation.
+- **In plain words**: Hospitals must turn free-text pathology reports, written partly in Korean and partly in English, into standardized cancer registry entries, which is slow and prone to inconsistent coding. The authors built a step-by-step AI pipeline that reads each report by its sections and handles fields that can have several answers at once, then tested it on 500 separate patients from the same hospital system. On that internal test, the best configuration reached about 92% accuracy, with the caveat that the study has not been tested outside this setting.
+- **Why it matters**: Cancer registries feed research, quality checks and public health statistics, so reducing manual abstraction work could matter if it holds up. The authors themselves say external and prospective validation is still needed before routine use, so this is an early, single-site result.
+- **Background needed**: - Cancer registry: a database recording standardized details of each cancer case (type, stage, tumor features).
+- Pathology report: a doctor's written findings from examining tissue under a microscope; the text is free-form.
+- Code-mixed text: a document mixing two languages (here Korean and English) in the same passages.
 - Large language model (LLM): an AI system that reads and generates text; EXAONE is one such model.
-- Code-mixed text: writing that switches between two languages (here Korean and English) within the same document.
-- Multi-label field: a registry item that can take several values at once, such as more than one finding.
-- Accuracy and Macro F1: accuracy is the share of answers that are right; Macro F1 is an average score balancing precision and recall across categories, so rare categories count equally.
-- Bootstrap confidence interval: a range showing uncertainty in a score, estimated by repeatedly resampling the patients.
-- Holm correction: an adjustment that reduces false positives when many statistical comparisons are made.
-- Ablation: a test that removes one part of a system to see how much that part contributes. · level: research-level
+- Accuracy and Macro F1: accuracy is the share of correct answers; Macro F1 balances precision and recall across categories, so rare categories count equally.
+- Multi-label field: a field where one case can take several values at once.
+- Bootstrap confidence interval: a range estimated by resampling patients many times to show uncertainty.
+- Holm correction: an adjustment for running many statistical comparisons so that chance results are less likely to look significant.
+- Reference correction: fixing the answer key before scoring; the paper notes 76 registry cells were corrected across 35 patients, which reflects detected corrections, not overall error rates. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
