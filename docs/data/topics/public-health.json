@@ -3,29 +3,51 @@
  "updated": "2026-12-06",
  "papers": [
   {
-   "uid": "medrxiv:10.64898/2026.12.01.26369405",
-   "title": "Disruption of household drinking water and sanitation during natural hazards in Bangladesh: a nationally representative cross-sectional analysis of the 2025 Multiple Indicator Cluster Survey",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369405v1",
+   "uid": "medrxiv:10.64898/2026.12.04.26369650",
+   "title": "A qualitative study of barriers and enablers to the implementation of aviation genomic surveillance for public health",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369650v1",
    "authors": [
-    "Hasan, M. K.",
-    "Sultana, A.",
-    "Haque, S. M. A.",
-    "Ahmed, T.",
-    "Galib, R. K.",
-    "Baset, K. u."
+    "Martin, A.",
+    "Linder, A.",
+    "Gronvall, G."
    ],
-   "label": "medRxiv doi:10.64898/2026.12.01.26369405 v1",
-   "primary_category": "health policy",
+   "label": "medRxiv doi:10.64898/2026.12.04.26369650 v1",
+   "primary_category": "public and global health",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A cross-sectional analysis of the 2025 Bangladesh Multiple Indicator Cluster Survey (61,207 households) using survey-weighted logistic regression examines how natural hazards disrupt household drinking water and sanitation, and what households switch to when services are lost.",
-    "plain": "This study looks at what happens to household water and toilets in Bangladesh after floods, droughts, cyclones, and similar events. Using a large national household survey, the authors found that about 27% of households had been hit by at least one natural hazard in the previous year, and about 27% of those exposed could no longer use their main drinking water source. The main safeguard was whether the water source was already \"improved\" (a safer type of source), which the authors say lowered the adjusted risk of losing it by 27.1 percentage points.",
-    "why": "The study pairs disruption with what households switch to, which matters because a substitute source can be much riskier than the original, and that is a direct route to illness. The authors' policy argument (protect improved water sources and plan a fallback for sanitation) follows from their data, though the text does not show whether it would work in practice.",
-    "background": "- Multiple Indicator Cluster Survey (MICS): a large, standardised household survey run by UNICEF and national governments; \"nationally representative\" means its sample is designed to reflect the whole country.\n- \"Improved\" water or sanitation: a WHO/UNICEF category for facilities considered better protected from contamination (for example, piped or protected wells versus open ponds or open defecation).\n- Open defecation: going to the toilet in the open rather than in a facility.\n- Survey-weighted logistic regression: a statistical method for estimating how factors change the odds of an outcome, adjusted for the survey's sampling design.\n- Percentage points: the absolute difference between two percentages (e.g., 40% vs 30% is 10 points).\n- Cross-sectional: data collected at one point in time, so it shows associations rather than cause and effect.",
+    "one_liner": "A qualitative interview study of 25 experts across 11 countries that uses the 2022 Consolidated Framework for Implementation Research to identify barriers, enablers, and stakeholder priorities for institutionalizing genomic surveillance of travelers and airport wastewater.",
+    "plain": "Scientists can test traveler samples and airplane or airport wastewater to spot dangerous germs carried across borders, sometimes weeks before people start getting sick. Most of these programs started during COVID-19 as short pilots, so this study asks what would be needed to keep them running long term. The authors interviewed 25 people from health agencies, airports, airlines, academia, funders and international groups, and found that the programs worked mainly because of emergency-era conditions such as flexible money, tolerance for risk, and committed champions.",
+    "why": "Governments are deciding whether to make airport pathogen monitoring permanent, so the findings on what airlines and airports want (anonymity, predictable outcomes after a detection, low workload, no added cost) bear directly on that choice. The text does not report outcomes of the surveillance itself, so its value rests on how programs might be sustained rather than on proof that they detect threats.",
+    "background": "- Genomic surveillance: sequencing the genetic material of germs in samples to identify and track them.\n- Wastewater surveillance: testing sewage or drainage from a site to detect pathogens circulating among the people using it.\n- Aviation genomic surveillance: applying these methods to travelers' samples or aircraft and airport wastewater to catch imported pathogens early.\n- Implementation science: the field studying how health programs are adopted and sustained in practice, not just whether they work.\n- Consolidated Framework for Implementation Research (CFIR): a standard checklist of factors (funding, leadership, organizational fit, etc.) that influence whether a program takes hold.\n- Qualitative study: research based on in-depth interviews and thematic coding of what people say, rather than on numerical measurements.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Analysis of biological samples from international travelers and wastewater from airplanes or airports can enable the detection of imported pathogens of concern, sometimes weeks before clinical surveillance. However, most initiatives implemented during the COVID-19 pandemic remained short-lived pilots. As countries seek to institutionalize these systems, empirical evidence on implementation barriers, enablers, incentives, and stakeholder perspectives in aviation settings remains limited. We conducted semi-structured interviews with 25 experts across public health agencies, airports, airlines, private implementers, academia, funders and international organizations, spanning 11 countries. Transcripts were thematically analyzed using an implementation science approach informed by the 2022 Consolidated Framework for Implementation Research. Programs were established under conditions specific to the COVID-19 pandemic period, facilitated by flexible funding options, institutional tolerance for risk, and individual champions able to advocate for the value of these programs. Participants from public health agencies demonstrated a good understanding of aviation partner priorities, which centered on anonymity, predictability of consequences following a detection, minimal operational burden, and the absence of imposed cost. Looking ahead, participants described international coordination and data sharing as unresolved, and maintaining workflows, relationships and know-how between emergencies as a condition for future preparedness. To our knowledge, this study offers the first cross-sector synthesis of determinants shaping institutionalization of genomic surveillance in airports.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.03.26369568",
+   "title": "Development of a Japanese version of the Dementia Public Stigma Scale (DePSS-J)",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369568v1",
+   "authors": [
+    "Noguchi, T.",
+    "Kubo, Y.",
+    "Yorozuya, K.",
+    "Hayashi, T.",
+    "Shang, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.03.26369568 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "Development and psychometric testing of a 16-item Japanese version of the Dementia Public Stigma Scale (DePSS-J), built on attribution theory, in 319 community-dwelling middle-aged and older adults in Aichi Prefecture.",
+    "plain": "This paper describes a questionnaire created to measure how people in the general public hold negative views, unfair attitudes, and discriminatory tendencies toward dementia in Japan. The team translated an existing Australian tool, mailed it to about 319 middle-aged and older adults, and checked whether its items hang together and give consistent answers. The results suggest the Japanese version is reasonably reliable, though some parts fit the data only marginally.",
+    "why": "Stigma can keep people with dementia from getting diagnosed, supported, and included, so a sound way to measure it matters for research and for judging whether awareness efforts work. The paper is a measurement study rather than a test of an intervention, and it does not show that the scale changes anything in practice.",
+    "background": "- Public stigma: negative attitudes and unfair treatment that the general public holds toward a group, here people with dementia.\n- Attribution theory: a psychology idea that people's judgments of blame and responsibility for a condition shape whether they feel pity or anger and whether they discriminate.\n- Scale validation: a questionnaire is tested for reliability (do answers stay consistent, including over a month) and validity (does it relate to similar and unrelated measures as expected).\n- Confirmatory factor analysis: a statistical check of whether items group into the subscales the designers intended.\n- Cronbach's alpha and McDonald's omega: measures of internal consistency, i.e., how well items measure one shared idea. Values of about 0.7 or higher are usually considered acceptable.\n- Intraclass correlation: a measure of test-retest agreement across two occasions.\n- Sample limits: most participants were women (80.3%) with a mean age of 76.3, and only 70 completed the retest, so results may not generalise to all of Japan.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Natural hazards interrupt household water and sanitation services, but the health risk depends on what households use instead. We analysed 61,207 households in the nationally representative 2025 Bangladesh Multiple Indicator Cluster Survey, the first round to record both disruption and substitution in the same households, using survey-weighted logistic regression. At least one natural hazard in the previous year was reported by 27.6% of households. Among those exposed, 27.2% could not continue using their main drinking water source. Tidal surge, drought and flood raised the odds of this loss, and windstorm or cyclone lowered them, but the strongest factor was the source itself: an improved source reduced the adjusted risk by 27.1 percentage points. Only 2.8% of households that replaced a water source used an unimproved alternative, compared with 41.0% of households that replaced a toilet, who moved to an unimproved facility or to open defecation. In 1,279 households that lost both services, this within-household difference was 36.2 percentage points. Fewer than one household in ten had taken measures to protect its water source. Water supply in Bangladesh has alternatives within reach and household sanitation does not; climate-resilient policy should protect improved water sources and provide a planned fallback for sanitation.",
+   "abstract": "Background: There are no well-established scales to evaluate the dementia-related public stigma based on stigma theory. This study aimed to develop a Japanese version of the Dementia Public Stigma Scale (DePPS-J), which was based on attribution theory. Methods: This study involved 319 community-dwelling middle-aged and older adults without self-reported dementia (mean age = 76.3 years; 80.3% women), who completed a mailed questionnaire in Aichi Prefecture in Japan. Of them, 70 individuals also completed the one-month retest survey. Participants completed the DePSS-J, a 16-item instrument originally developed in Australia, which consists of five factors across three dimensions of dementia-related stereotypes, prejudice, and discrimination based on attributable theory, with forward and back translations. Results: Confirmatory factor analysis showed that all items loaded on their hypothesized five factors, with standardized loadings ranging from 0.410 to 0.955, and the model showed marginal to acceptable fit. Most subscales and the overall showed acceptable to good internal consistency (Cronbach's alpha = 0.72 to 0.86; McDonald's omega = 0.72 to 0.86; Spearman-Brown = 0.56 to 0.84 for two-item subscales) and moderate to good test-retest reliability (intraclass correlation coefficients = 0.55 to 0.79). DePSS-J correlated moderately with other measures of dementia-related public stigma (r = 0.314 to 0.554), while it correlated weakly with mental health indicators (r = -0.181 to -0.050 for subjective well-being; 0.102 to 0.181 for psychological distress). Conclusions: The study provides a theory-based measure of dementia-related public stigma, thereby helping to deepen understanding and reduce it in Japanese society.",
    "source": "medrxiv"
   },
   {

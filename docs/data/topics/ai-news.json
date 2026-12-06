@@ -11,10 +11,10 @@
    "primary_category": "research.google",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A news item titled \"Commitment tuning\" reports on a method for training reasoning AI models without needing human-written step-by-step explanations, though the supplied text is only a title and a section label.",
-    "plain": "The item is about a way to teach AI systems to reason through problems without first needing people to write out the step-by-step explanations for each example. The text provided contains only the title and the label \"General Science\", so I cannot say what was tested or what results were found.",
-    "why": "Training AI on fewer hand-written explanations could make reasoning models cheaper and faster to build, but the supplied text does not show how well the approach works or how it compares with existing methods.",
-    "background": "- \"Reasoning models\" are AI systems trained to work through a problem in intermediate steps before giving an answer.\n- \"Annotated rationales\" are human-written explanations of those steps, used as training examples.\n- \"Tuning\" means further training an existing AI model on specific examples or goals.\n- Much of this work relies on costly human labeling, which is why methods that reduce it draw interest.\n- The title alone gives no details on the method, data, or results.",
+    "one_liner": "A short piece titled \"Commitment tuning,\" apparently about training reasoning AI models without human-written step-by-step rationales, but the supplied text is only a section label (\"General Science\") and gives no details.",
+    "plain": "This item is a headline with a category label and nothing more, so the actual content cannot be checked. From the title alone, it seems to concern a way of teaching AI systems to reason through problems without needing people to write out the reasoning steps for them. Whether it works, how well, and how it was tested are not stated in the text provided.",
+    "why": "Training AI to reason without costly hand-written examples could matter for how such systems are built, but the text does not show any results, so its significance cannot be judged. It may connect to broader efforts to cut the cost of training data, though this is an inference from the title.",
+    "background": "- \"Reasoning models\" are AI systems trained to work through problems step by step before answering.\n- \"Annotated rationales\" are human-written explanations of each step, used as training examples.\n- \"Tuning\" means adjusting an existing AI model's settings with additional training.\n- The supplied text is too thin to summarize the method or findings; the full article is needed.",
     "difficulty": "research-level",
     "ai": true
    },
@@ -32,10 +32,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A news item reports that OpenAI has placed restrictions on the independent evaluators it hosts in its lab, according to an executive at the evaluation group Apollo Research, and that its pilot program for such hosting has drawn complaints.",
-    "plain": "An AI company, OpenAI, lets outside testing groups examine its models inside its own lab. According to a leader at one of those groups, Apollo Research, OpenAI is now limiting what these outside testers can do, and the trial of this arrangement has already drawn complaints. The text is very short, so it does not say what the restrictions are or who complained.",
-    "why": "Independent outside testing is one way the public and regulators hope to check powerful AI systems before release, so limits on that testing may matter for how well such checks work. The text is too brief to show the scale of the restrictions or their reasons, so the wider significance is uncertain.",
-    "background": "- OpenAI is a company that builds AI systems such as ChatGPT.\n- \"Independent evaluators\" are outside groups paid or allowed to test AI models for risks, such as unsafe or deceptive behavior, rather than relying only on the company's own tests.\n- Apollo Research is one such outside group, focused on testing AI systems for risky behavior.\n- A \"pilot\" is a small trial run of a program before it is expanded.\n- The article is a short news item; the full story is not included in the provided text.",
+    "one_liner": "A news item reports that OpenAI has limited the access or scope of outside evaluators (here, Apollo Research) under a pilot program for hosting independent testers inside its lab, and that the pilot has drawn complaints.",
+    "plain": "The article says OpenAI, the company behind ChatGPT, started a trial in which outside testing groups could work inside its own lab to check its AI models. According to the headline and a single line of text, the arrangement is already drawing complaints, and an executive from Apollo Research, one of the outside groups, says OpenAI is restricting those evaluators. The text is very short, so the details of the restrictions and the complaints are not given.",
+    "why": "Independent testing of AI models before release is a key part of how outsiders check safety claims, so friction over who gets access and how is relevant to that oversight question. The text is too thin to say how large or lasting the problem is.",
+    "background": "- Independent evaluators: outside organizations hired or allowed to test an AI model for risky behavior, separate from the company that built it.\n- Apollo Research: an AI safety organization that tests models for deceptive or scheming behavior.\n- OpenAI: the company that develops ChatGPT and related models.\n- Pilot: a small trial run to see whether a plan works before committing to it more widely.\n- Lab-hosted testing: outside testers working on the company's own premises or systems, which can give them more access but also raises questions about independence.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -53,10 +53,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "Sen. Elizabeth Warren publicly criticized Nvidia CEO Jensen Huang over Nvidia's chip sales to China, alleged deception, and the company's ties to the Trump administration, framing the matter as both a national security and political corruption issue.",
-    "plain": "A U.S. senator has publicly attacked the head of Nvidia, the company that makes many of the powerful chips used to train AI systems. She is focused on sales of those chips to China, claims that the company was not honest about them, and the company's links to the current Trump administration. The text is a short summary of her criticism and does not include Nvidia's response or detailed evidence.",
-    "why": "Advanced AI chips are treated by many governments as strategic goods, so rules on who can buy them affect both national security and the AI industry's competition. This story shows that such export decisions are now also a political fight; the text does not say what policy outcome, if any, may follow.",
-    "background": "- Nvidia designs graphics processors (GPUs), which are the main hardware for training large AI models.\n- The U.S. government has restricted exports of the most advanced AI chips to China on national security grounds, and those rules have changed over time.\n- Sen. Elizabeth Warren (D-Massachusetts) is a Democrat known for criticizing corporate and government conduct.\n- Jensen Huang is Nvidia's chief executive.\n- \"Alleged deception\" means the senator claims the company misled regulators or the public; this is her accusation, not a established finding.\n- The article is a brief news report based on the senator's remarks; the text provides no details of the specific sales, documents, or company replies.",
+    "one_liner": "Sen. Elizabeth Warren publicly criticized Nvidia CEO Jensen Huang over Nvidia's China chip sales, alleged deception, and ties to the Trump administration, casting the matter as a national security and political corruption issue.",
+    "plain": "A U.S. senator, Elizabeth Warren, sharply criticized Nvidia's chief executive, Jensen Huang. She focused on how Nvidia sells its advanced computer chips to China, accused the company of deception, and raised concerns about its links to the Trump administration. The article is short and reports her criticism; it does not give the full details of the evidence behind her claims.",
+    "why": "Nvidia makes the chips that power most modern AI systems, so rules on who can buy them affect both national security and the AI industry. The article only reports one senator's accusations, so it is best read as a sign of political pressure rather than a settled finding.",
+    "background": "- Nvidia is a leading U.S. maker of graphics processors (GPUs), which are widely used to train AI models.\n- U.S. export controls limit sales of advanced chips to China on national security grounds, and the rules have changed over time.\n- Jensen Huang is Nvidia's CEO and co-founder.\n- Senators can question executives, write letters, and push for investigations, but a senator's statements are not a court or regulatory ruling.\n- The article is brief and does not describe specific sales, documents, or the alleged deception in detail, so readers should look for fuller reporting before drawing conclusions.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -64,22 +64,24 @@
    "source": "rss"
   },
   {
-   "uid": "news:f2921a4160401be4",
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
+   "uid": "news:03ab832ce1952ba7",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "authors": [
+    "Anthony Ha"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A short OpenAI Economic Research piece reporting that business use of frontier reasoning models is growing and that usage differs across job roles and task capabilities.",
-    "plain": "This piece is about how companies are using the most advanced AI systems that work through problems step by step, often called \"reasoning models.\" According to the short description, OpenAI's economics team looked at how business use of these tools is growing and how it differs depending on the job someone does and the kind of task involved. The text provided is only a one-sentence summary, so it does not say what data was used or how large the changes are.",
-    "why": "Tracking where businesses actually put advanced AI to work is one way to gauge its economic reach, which matters to workers, employers, and policymakers. The provided text is too thin to show specific findings, so its weight is hard to judge without the full article.",
-    "background": "- \"Frontier\" models: the most capable AI systems available at a given time.\n- \"Reasoning models\": AI systems built to work through a problem in several steps before answering, rather than replying immediately.\n- Economic research on AI usually looks at adoption: who uses it, for which tasks, and how often.\n- The source is a company's own research team, so its framing reflects that company's perspective.\n- Only the title and a one-sentence summary were available; the full article's data and findings are not included here.",
-    "difficulty": "introductory",
+    "one_liner": "A short news item reporting that OpenAI and Anthropic issued a joint statement saying newly reported cryptography vulnerabilities are not an immediate threat, after recent research reportedly alarmed federal security agencies.",
+    "plain": "Two AI companies, OpenAI and Anthropic, have said that some newly found weaknesses in cryptography, the math used to lock down private data online, are not an urgent danger. The story says recent research on these weaknesses apparently worried government security agencies. The text is only a two-sentence summary, so it does not say what the weaknesses are or what the research found.",
+    "why": "Weaknesses in cryptography can matter to anyone whose data is protected online, and government concern suggests the issue was taken seriously. The companies' reassurance is worth noting, but the article is too thin to judge how serious the findings are or how they connect to AI systems.",
+    "background": "- Cryptography is the mathematics that keeps messages, bank transactions and stored data private and verifiable.\n- A \"vulnerability\" here means a flaw or weakness that could in principle be exploited, not necessarily one that is being exploited.\n- \"Federal security agencies\" refers to government bodies that monitor and respond to cyber risks.\n- OpenAI and Anthropic are AI companies that build large language models, the systems behind chatbots like ChatGPT and Claude.\n- A joint statement is a public message issued by more than one organization together.\n- The article gives no details on the research itself, so readers should look for the original report or the statement before drawing conclusions.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "abstract": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
    "source": "rss"
   },
   {
@@ -93,10 +95,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "Nvidia's SEC filing says its late quarterly report stems from a \"tone at the top\" problem, and the filing comes while an investigation involving CEO Jensen Huang continues.",
-    "plain": "Nvidia, the chipmaker that supplies much of the hardware used to build AI systems, has filed a required report with the U.S. securities regulator explaining why its quarterly financial report is late. The company blamed a problem with \"tone at the top,\" meaning the attitudes and conduct of its senior leaders. The article says an probe involving CEO Jensen Huang is still ongoing.",
-    "why": "A late financial report and a leadership-focused explanation can matter to investors and to anyone tracking the AI chip market, since Nvidia is a central supplier. The text does not give details of the probe's subject or outcome, so its wider effect is unclear.",
-    "background": "- The SEC (Securities and Exchange Commission) is the U.S. regulator for public companies and their financial reporting.\n- Public companies must file quarterly reports on time; a late filing often signals an accounting or internal review problem.\n- \"Tone at the top\" is a corporate governance term for how company leaders set ethical behavior and expectations.\n- Jensen Huang is Nvidia's CEO and co-founder.\n- Nvidia's chips are widely used to train and run AI models, so its company news draws wide attention.\n- The article is brief; it does not describe what the probe concerns or what specific findings were made.",
+    "one_liner": "Nvidia's latest SEC filing says its quarterly report is late because of a problem with the \"tone at the top,\" meaning its senior leadership, while an investigation involving CEO Jensen Huang continues.",
+    "plain": "Nvidia, the chipmaker behind much of today's AI computing hardware, has filed a document with US securities regulators explaining why its quarterly financial report is late. The company blames a problem with the \"tone at the top,\" a phrase for how the company's senior leaders set the standards of honesty and conduct. The text available here does not give details of the investigation or any findings beyond that.",
+    "why": "A late financial report and a filing that points to leadership conduct can matter to investors and to the wider AI industry, since Nvidia is a central supplier of AI chips. The text does not say what the probe concerns or how it may affect the company, so its broader significance is uncertain.",
+    "background": "- SEC (Securities and Exchange Commission): the US regulator that requires public companies to file regular financial reports.\n- Quarterly report: a financial update companies must file every three months; a late one can signal accounting or internal-control trouble.\n- \"Tone at the top\": a corporate governance term for whether top executives set an ethical, honest example for the rest of the company.\n- Jensen Huang: Nvidia's co-founder and chief executive, named in the headline as the subject of an ongoing probe.\n- Nvidia: a major maker of graphics processors widely used to train and run AI systems.\n- The article is brief and the source text is short, so details of the probe's scope are not available here.",
     "difficulty": "introductory",
     "ai": true
    },

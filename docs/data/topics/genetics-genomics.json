@@ -3,6 +3,33 @@
  "updated": "2026-12-06",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.03.769964",
+   "title": "Naïve-to-primed human pluripotent conversion captures the dynamics of large tandem array repression in development and disease",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.769964v1",
+   "authors": [
+    "Kishimoto, T.",
+    "Sasaki-Honda, M.",
+    "Iwasaki, M.",
+    "Tsujimura, T.",
+    "Yamamoto, T.",
+    "Takashima, Y.",
+    "Sakurai, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.769964 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A stem-cell model of the naive-to-primed transition in human pluripotent cells shows how repressive DNA methylation is established at the D4Z4 repeat array in healthy versus FSHD-derived cells, and implicates repeat length, SMCHD1, and nucleolar/nuclear organization in that process.",
+    "plain": "Early human embryo cells remodel their chemical tags on DNA (methylation) as they develop, and a region called D4Z4, a repeated stretch of DNA, has an abnormal tag pattern in people with facioscapulohumeral muscular dystrophy (FSHD). Using stem cells that mimic this early developmental switch, the authors found that the normal silencing of D4Z4 is rebuilt in cells from healthy people but impaired in cells from FSHD patients, before muscle cells form.",
+    "why": "The work suggests the FSHD-linked epigenetic problem may start very early in development rather than only in muscle tissue, which matters for understanding the disease's origin. The text also points to repeat length, the SMCHD1 protein, and the cell nucleus's internal layout as factors that interact, though how these translate into clinical disease is not shown in the abstract.",
+    "background": "- DNA methylation: a chemical tag on DNA that often switches genes or repeated sequences off.\n- Pluripotent stem cells: cells that can become many cell types; \"naive\" and \"primed\" describe two stages resembling early embryo states.\n- FSHD (facioscapulohumeral muscular dystrophy): a muscle-wasting disease linked to abnormal activation of the DUX4 gene in the D4Z4 repeat region.\n- D4Z4 repeat array: a block of repeated DNA units whose length varies between people.\n- SMCHD1: a protein that helps keep chromatin (DNA packed with proteins) silenced.\n- Nucleolus: a nuclear compartment involved in ribosome production; NPM1 is a protein in it.\n- Long-read, haplotype-resolved sequencing: methods that read long DNA stretches and separate the two copies inherited from each parent.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "DNA methylation is extensively remodelled during early human development, with genome-wide demethylation after fertilization followed by de novo methylation post-implantation. Facioscapulohumeral muscular dystrophy (FSHD) shows an abnormal epigenetic state in the D4Z4 repeat array, but when and how it arises during development remain unclear. We describe a human pluripotent stem cell model of naive-to-reprimed transition that reconstructs repressive epigenome establishment at D4Z4. D4Z4 repression is re-established in non-FSHD- but impaired in FSHD-derived iPSCs, revealing how disease-associated epigenetic abnormalities emerge before skeletal muscle differentiation and pathological DUX4 activation. Haplotype-resolved long-read analysis reveals distinct DNA methylation dynamics among D4Z4 arrays of different repeat lengths within the same genetic background, implicating repeat architecture in the efficiency of repression establishment. D4Z4 locus-specific proteomics and spatial analyses identify nuclear organization as an additional regulatory layer. Depleting the nucleolar protein NPM1 reduces D4Z4 nucleolar association and delays DNA methylation. In contrast, loss of SMCHD1 strongly impairs DNA methylation across D4Z4 arrays but has limited effect on other repetitive regions, revealing a critical role for SMCHD1. Our findings identify an early developmental origin of FSHD-associated epigenetic dysregulation and suggest that D4Z4 repeat architecture, SMCHD1 function, and nuclear organization constitute distinct but interacting layers shaping D4Z4 repression.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.05.771249",
    "title": "Dimensionality Reduction and Feature Selection can Improve Genomic Prediction in Elite Soybean Germplasm",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771249v1",
@@ -18,36 +45,14 @@
    "primary_category": "genomics",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "The paper evaluates whether an initial dimensionality reduction and feature selection step improves genomic prediction of yield in 1,512 elite soybean breeding lines, and compares the pipeline against LASSO.",
-    "plain": "Plant breeders try to predict how well a soybean line will yield using its genetic code, so they can pick promising lines without growing every one in a field. This study tests whether first trimming down the large set of genetic markers, using techniques borrowed from machine learning, makes those predictions more accurate. The authors report that this extra step improved predictions over direct prediction and beat a standard method called LASSO on their data.",
-    "why": "Better genomic prediction could help breeding programs choose parents and lines faster and more cheaply. The work is limited to one crop and one breeding program, and the text does not give the size of the gains, so its wider value for other crops is still to be tested, as the authors themselves note.",
-    "background": "- Genomic prediction: estimating a trait (here, yield) from thousands of DNA markers across many lines, then testing on lines not used for training.\n- Dimensionality reduction: compressing many input variables into fewer summary variables.\n- Feature selection: keeping only the most useful input variables and discarding the rest.\n- Overfitting: a model that fits its training data too closely and predicts new data poorly.\n- LASSO: a standard statistical method that shrinks weak variable effects toward zero, doing some feature selection along the way.\n- Elite breeding lines: advanced varieties already selected by a breeding program, so they are genetically related and more similar to each other.",
+    "one_liner": "The paper tests whether adding an initial dimensionality reduction and feature selection step before genomic prediction improves yield prediction in 1,512 elite University of Georgia soybean breeding lines, and compares the pipeline against LASSO.",
+    "plain": "Plant breeders try to predict how well a soybean line will yield using its genetic markers (small DNA variations), so they can pick the best lines without growing every one in a field. This paper studies whether first trimming down the large set of genetic data, by reducing its dimensions and selecting the most useful pieces, makes those predictions more accurate. The authors report that this extra step improved prediction over going straight to prediction, and that it did better than LASSO, a standard method for picking features.",
+    "why": "Better yield predictions could help breeding programs choose promising lines faster and at lower cost. The text does not give the size of the improvement or details of the comparison, so the strength of the claim cannot be judged from this summary alone; the authors also suggest testing the approach in other crops and populations.",
+    "background": "- Genomic prediction: estimating a plant's traits (such as yield) from its DNA markers, using a model trained on lines that were already measured.\n- Overfitting: when a model learns noise in its training data and so predicts new data poorly; it becomes more likely when there are many more markers than lines.\n- Dimensionality reduction: compressing many variables into fewer summary variables.\n- Feature selection: keeping only the most informative variables and discarding the rest.\n- LASSO: a standard statistical method that shrinks weak effects toward zero, selecting features as part of fitting the model.\n- Elite breeding lines: advanced, commercially promising varieties under development, not wild or random plants.",
     "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "Genomic prediction has become a powerful tool for genetic improvement in both plant and animal breeding, particularly for complex quantitative traits. While recent studies have incorporated advanced computation methods such as machine learning into genomic prediction frameworks, the role of dimensionality reduction and feature selection, both being feature engineering techniques from machine learning literature, remains relatively underexplored. With dimensionality reduction and feature selection, overfitting induced by high dimensionality can be mitigated, thereby improving prediction performance on unseen test data. In this study, we systematically evaluated a pipeline that combines an initial feature engineering step with downstream genomic prediction. Our experiments were conducted on 1,512 elite soybean breeding lines with yield data collected from 2015 to 2024 by the University of Georgia soybean breeding program. We demonstrated that adding the initial dimensionality reduction and feature selection step can improve prediction performance over direct genomic prediction. We also compared our pipeline with the least absolute shrinkage and selection operator (LASSO), a classical method with embedded feature selection capability, and demonstrated the advantages of our approach. The results demonstrate that dimensionality reduction and feature selection can substantially improve soybean genomic prediction for elite soybean breeding lines. These findings suggest that feature engineering deserves greater attention in soybean genomic prediction pipelines and warrant evaluation in other crops and populations. By adopting modern machine learning terminology and standardized pipeline development practices, we further aim for this study to serve as a bridge, attracting researchers from the computational sciences to genomic prediction research.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.02.770952",
-   "title": "Advancing gene regulatory network inference with a lightweight genomic foundation model",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770952v1",
-   "authors": [
-    "Li, B.",
-    "Zhang, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.02.770952 v1",
-   "primary_category": "genomics",
-   "date": "2026-12-06",
-   "summary": {
-    "one_liner": "The paper introduces RegBench, a standardized benchmark for genomic foundation models, reports that sequence-to-function models outperform DNA language models, and presents AlphaGemini, a distilled compact model used in a gene regulatory network inference workflow (s2fgrn) applied to a human retinal single-cell atlas.",
-    "plain": "Researchers built a common testing framework for AI models that read DNA and predict how genes are switched on or off. Using it, they found that one type of model, which predicts biological activity directly from DNA sequence, generally beat the language-style models they were compared against, with AlphaGenome doing best overall. They also shrank that top model into a smaller version, AlphaGemini, which keeps about 92% of its accuracy and runs faster with less memory, and used it to map which regulators control genes in different retinal cell types.",
-    "why": "Fair, standardized comparisons are needed before people can tell which DNA-reading AI tools are worth using, and a lighter model makes such tools practical for ordinary labs. The retinal application is a demonstration of biological use; the text does not show how well the predicted regulators hold up experimentally.",
-    "background": "- Genomic foundation model: a large AI model trained on DNA sequence data that can be reused for many prediction tasks.\n- Regulatory function: how DNA controls when and where genes are turned on or off.\n- Sequence-to-function (S2F) model: a model that takes a DNA sequence as input and predicts measured biological signals, such as accessibility of DNA or gene activity.\n- DNA language model (DLM): a model that learns patterns in DNA the way text models learn language, without necessarily predicting specific measurements.\n- Distillation: training a smaller model to mimic a larger one so it runs faster with less memory.\n- Gene regulatory network: a map of which regulatory factors influence which genes.\n- Single-cell ATAC-seq and RNA-seq: lab methods that measure, per cell, which DNA regions are open (ATAC) or which genes are active (RNA).\n- Retinal single-cell atlas: a reference dataset cataloguing cell types in the human retina.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Genomic foundation models offer a powerful approach for predicting regulatory function from DNA sequence, but their comparative performance and practical utility remain difficult to assess because existing evaluations lack standardized datasets, interfaces and protocols. Here we develop RegBench, a unified framework for benchmarking and deploying genomic foundation models across diverse regulatory genomics tasks. Using RegBench, we systematically compare sequence-to-function (S2F) models with DNA language models (DLMs) and find that S2F models generally achieve higher performance, with AlphaGenome performing best overall. We further develop AlphaGemini, a compact model distilled from AlphaGenome that retains ~92% of the its predictive performance while requiring 10 times less inference time and 6.6 times less memory. We then apply AlphaGemini to develop s2fgrn, a workflow for cell-type-resolved gene regulatory network inference from single-cell ATAC-seq or RNA-seq data. Applied to a human retinal single-cell atlas, s2fgrn reconstructs cell-type-specific regulatory networks, identifies distinct regulatory programs across retinal cell types and prioritizes candidate transcriptional regulators. Together, RegBench and AlphaGemini provide a unified and scalable framework for evaluating genomic foundation models and applying them to biological discovery.",
    "source": "biorxiv"
   },
   {
