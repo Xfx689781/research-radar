@@ -1,7 +1,58 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771133",
+   "title": "Gut microbial function, not community structure, shapes the Klebsiella pneumoniae fitness landscape in healthy microbiomes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771133v1",
+   "authors": [
+    "Anderson, N. L.",
+    "Todd, K.",
+    "Noda, M.",
+    "Whidbey, C.",
+    "Ropa, J. P.",
+    "Vornhagen, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771133 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "In mouse and human gut microbiomes, the metabolic functions of resident microbes and Klebsiella pneumoniae's respiratory and carbon-metabolism genes, rather than community composition, appear to shape how densely the pathogen colonizes the gut.",
+    "plain": "Gut bacteria can keep harmful species such as Klebsiella pneumoniae from taking hold, but decolonization treatments often work unevenly. This study asked why, using mice with naturally varying gut microbes and a human dataset. The authors found that which species were present explained little about how many Klebsiella cells settled in the gut, while the gut community's activity pattern, especially whether it favored fermentation or allowed the pathogen to use respiration, tracked with colonization level.",
+    "why": "It suggests that decolonization strategies might target what the microbes do and the gut's conditions, not just which microbes are present. The text does not show whether these findings translate to treatments in people, so that link remains open.",
+    "background": "- Klebsiella pneumoniae: a bacterium that can cause serious infections, especially in hospitals, and can live quietly in the gut.\n- Colonization resistance: the protective effect of the resident gut microbiome that keeps newcomers from establishing themselves.\n- Metatranscriptomics: measuring which genes the gut bacteria are actively switching on, as a readout of their activity.\n- Fermentation vs. respiration: two ways microbes get energy; respiration needs oxygen-like electron acceptors that the gut environment may or may not supply.\n- Transposon sequencing and mutant competitions: methods that test which bacterial genes are needed for survival in the gut by knocking genes out and seeing which versions lose out.\n- Higher-order pattern: an effect that depends on combinations of several factors at once rather than on any single one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Microbiome-based therapies can prevent infection, yet strategies to decolonize opportunistic gut pathogens remain variably effective. Here, we investigated how resident microbiome properties and Klebsiella pneumoniae (Kp) physiology jointly influence gut colonization. Across naturally varying murine microbiomes, community structure and taxonomic predictors poorly explained Kp density, a higher-order pattern also evident in a human dataset. In contrast, metatranscriptomics associated low-density colonization with fermentative metabolism and high-density colonization with a respiration-permissive functional signature. Transposon sequencing and in vivo mutant competitions revealed context-dependent requirements for respiratory and carbon-metabolic functions. Finally, gut environmental perturbation that increased Kp respiratory opportunity increased the likelihood of sustained high-density colonization, accompanied by fewer transitions back to low density. Together, our findings show that colonization resistance depends on interactions between microbial community function, intestinal environmental conditions, and pathogen fitness, highlighting functional ecology and colonization-state stability as targets for decolonization strategies.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.770850",
+   "title": "HuR negatively regulates RIG-I expression and promotes coronavirus replication.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770850v1",
+   "authors": [
+    "Hutchinson, M.",
+    "Santos, N. B.",
+    "Chakrabarti, A. M.",
+    "Mears, H. V.",
+    "Bauer, D. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.770850 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "HuR (ELAVL1), an RNA-binding protein, maps onto HCoV-OC43 and SARS-CoV-2 RNA, reshapes its RNA interactions during antiviral sensing, and negatively regulates RIG-I mRNA expression while being required for HCoV-OC43 replication in human lung epithelial cells.",
+    "plain": "Cells use sensor proteins to detect viral RNA and switch on an immune alarm. This study looks at a protein called HuR, which attaches to RNA and influences how much of other genes' messages get made. The authors found that HuR binds to specific parts of coronavirus RNA, and that it dampens production of RIG-I, a sensor that detects double-stranded RNA, while the virus still needs HuR to replicate.",
+    "why": "It points to a possible way that a host protein could both restrain the immune sensing of viruses and support viral copying, which may matter for understanding coronavirus infection. The text does not show whether this applies in animals or people, so its wider significance is still uncertain.",
+    "background": "- RNA-binding proteins attach to RNA molecules and control their fate, such as how they are processed, stability, or how much protein they make.\n- RIG-I is a cytoplasmic sensor that detects double-stranded RNA, often produced by viruses, and triggers antiviral interferon signalling.\n- HCoV-OC43 and SARS-CoV-2 are coronaviruses; OC43 is a common human cold coronavirus.\n- CLIP-type methods (here an improved, nucleotide-resolution version, iiCLIP) identify exactly where a protein binds across RNA.\n- Knockout cell lines lack a specific gene, so researchers can test whether that gene is needed for a process.\n- The study compares real viral infection with stimulation using a synthetic double-stranded RNA mimic.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "RNA-binding proteins are central regulators of the innate response to viral infection. Human antigen R (HuR, also called ELAVL1) is an RNA-binding protein which post-transcriptionally regulates gene expression during homeostasis and under cell stress. However, its role in regulating RNA metabolism during viral infection is less well defined. Here, we investigated the contribution of HuR to the innate immune response following viral RNA sensing in human lung epithelial cells, in both human coronavirus infection and stimulation with a synthetic double-stranded RNA agonist. Using improved individual nucleotide-resolution CLIP (iiCLIP), we precisely map HuR binding sites for both HCoV-OC43 and SARS-CoV-2, and show that HuR binds to defined regions of the viral genome, predominantly within the ORF1a and Spike coding regions. We then define how the HuR-RNA interactome shifts in response to RNA sensing, with distinct responses in RNA-stimulated cells compared to bona fide viral infection. Among the most bound transcripts was the pre-mRNA encoding RIG-I, a major cytoplasmic double-stranded RNA sensor. Using knockout cell lines, we show that HuR both negatively regulates RIG-I mRNA expression and is required for HCoV-OC43 replication. Together, our data show how HuR-RNA interactome is remodelled during the antiviral response and describe a new function for HuR in negatively regulating cytoplasmic RNA sensing by controlling the induction of RIG-I.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771285",
    "title": "Prebiotic composition shapes taxonomic and functional remodeling of older-adult gut microbiomes",
@@ -14,12 +65,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "Ex vivo fermentation of 16 older adults' gut microbiomes (10 with mild cognitive impairment, 6 without) with three prebiotic ingredients and four formulations, profiled by DIA metaproteomics and targeted metabolite assays, to compare taxonomic, functional and metabolic responses.",
-    "plain": "Researchers grew gut bacteria taken from older adults in lab tubes, feeding them different fiber-like supplements (prebiotics), alone or in mixtures. They then measured which bacteria were active, which proteins they made, and which chemical byproducts appeared. The prebiotic mix changed each of these in different ways, and differences between people with and without mild memory or thinking problems were small and tentative.",
-    "why": "It suggests that counting which microbes are present, which functions they carry out, and what chemicals they produce can give different information, which matters for designing prebiotics for older adults. The link to cognition is only exploratory in this small sample, so it should not be read as evidence of a cognitive benefit.",
+    "ai": true,
     "background": "- Gut microbiome: the community of bacteria living in the intestine.\n- Prebiotic: a food ingredient, usually a fiber, that feeds certain gut bacteria.\n- Ex vivo fermentation: growing a sample of gut bacteria in a lab vessel outside the body.\n- Metaproteomics: measuring the proteins made by a whole community to see what it is actively doing.\n- Functional redundancy: how many different microbes can perform the same job, so losing one does not stop the function.\n- Mild cognitive impairment (MCI): a condition with noticeable memory or thinking decline that is not severe enough to be dementia.\n- Small sample (16 people) and exploratory comparisons limit how far results generalize.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Ex vivo fermentation of 16 older adults' gut microbiomes (10 with mild cognitive impairment, 6 without) with three prebiotic ingredients and four formulations, profiled by DIA metaproteomics and targeted metabolite assays, to compare taxonomic, functional and metabolic responses.",
+    "plain": "Researchers grew gut bacteria taken from older adults in lab tubes, feeding them different fiber-like supplements (prebiotics), alone or in mixtures. They then measured which bacteria were active, which proteins they made, and which chemical byproducts appeared. The prebiotic mix changed each of these in different ways, and differences between people with and without mild memory or thinking problems were small and tentative.",
+    "why": "It suggests that counting which microbes are present, which functions they carry out, and what chemicals they produce can give different information, which matters for designing prebiotics for older adults. The link to cognition is only exploratory in this small sample, so it should not be read as evidence of a cognitive benefit."
    },
    "abstract": "Fermentable substrates can reshape older-adult gut microbiomes, but taxonomic, functional and metabolic responses may diverge. We combined ex vivo fermentation, data-independent acquisition metaproteomics and targeted metabolite profiling to assess responses of microbiomes from 16 older adults (10 with mild cognitive impairment, 6 without) to three prebiotic ingredients, tested individually and in four formulations. Treatment composition generated distinct taxonomic, functional and metabolic responses. Microbiome-level functional redundancy increased under all treatments, while taxon-resolved analyses revealed treatment-dependent changes in the microbial contributors supporting expressed functions. Overall responsiveness and PBS-cultured community profiles did not differ significantly by cognitive status, but selected formulations showed exploratory MCI-associated differences in response organization. Together, these findings highlight the distinct but complementary information provided by functional abundance, contributor organization and metabolite responses.",
    "source": "biorxiv"
@@ -40,12 +91,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "Ex vivo supragingival plaque biofilms from 28 healthy children were challenged with five antimicrobials, showing strong donor-to-donor variation in tolerance and resistance genes that did not track clinical caries-risk category or age.",
-    "plain": "Tooth decay starts in the sticky layer of bacteria that builds up on teeth, called plaque. Dentists sort children into high or low caries risk, but this study asked whether that label predicts how a child's plaque responds to antimicrobials. The researchers grew plaque samples from 28 children in the lab, exposed them to different drugs and chemicals, and measured how much of the film survived and what bacteria and resistance genes were present.",
-    "why": "The results suggest that the standard caries-risk label does not reliably indicate how resistant a child's plaque is, which bears on how preventive treatment is chosen. Because the work uses only lab-grown samples from 28 donors, its reach to real mouths and to clinical practice is still uncertain.",
+    "ai": true,
     "background": "- Dental plaque is a biofilm: a community of many bacterial species stuck to a surface, which is harder to kill than loose bacteria.\n- Caries (tooth decay) is driven largely by acid-producing bacteria such as Streptococcus mutans.\n- Caries-risk category is a clinical rating given to children to guide preventive care.\n- Biofilm inhibitory concentration (BIC) is the lowest drug concentration that prevents or clears biofilm growth.\n- CFU/mL (colony-forming units) is a count of living bacteria, used to measure viability.\n- Resistome means the full set of antibiotic resistance genes in a community; qPCR is a method that counts specific DNA sequences.\n- 16S rRNA sequencing identifies which bacteria are present by reading a conserved gene; long-read versions read the whole gene.\n- Tested agents: sodium fluoride, chlorhexidine (an antiseptic mouthwash ingredient), and the antibiotics tetracycline, vancomycin and erythromycin.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Ex vivo supragingival plaque biofilms from 28 healthy children were challenged with five antimicrobials, showing strong donor-to-donor variation in tolerance and resistance genes that did not track clinical caries-risk category or age.",
+    "plain": "Tooth decay starts in the sticky layer of bacteria that builds up on teeth, called plaque. Dentists sort children into high or low caries risk, but this study asked whether that label predicts how a child's plaque responds to antimicrobials. The researchers grew plaque samples from 28 children in the lab, exposed them to different drugs and chemicals, and measured how much of the film survived and what bacteria and resistance genes were present.",
+    "why": "The results suggest that the standard caries-risk label does not reliably indicate how resistant a child's plaque is, which bears on how preventive treatment is chosen. Because the work uses only lab-grown samples from 28 donors, its reach to real mouths and to clinical practice is still uncertain."
    },
    "abstract": "Dental caries develops within complex supragingival plaque biofilms. Children are routinely assigned a clinical caries-risk category to guide preventive care, but whether that category reflects how their plaque communities respond to antimicrobial challenge remains unknown. Supragingival plaque samples from 28 systemically healthy pediatric donors were used to establish ex vivo biofilms and challenged with serial dilutions (2-1024 {micro}g/mL) of sodium fluoride (NaF), chlorhexidine (CHX), tetracycline, vancomycin, and erythromycin. Biofilm inhibitory concentrations (BIC) and cell viability (CFU/mL) were evaluated. Community composition was profiled by full-length 16S rRNA long-read sequencing, while 12 antimicrobial resistance genes (ARGs) were quantified by absolute qPCR. Responses of biofilms to these agents exhibited pronounced patient-to-patient heterogeneity uncoupled from clinical caries-risk status or age. CHX exhibited the highest antibiofilm potency (11/28 biofilms inhibited at 2-4 {micro}g/mL), whereas NaF (24/28) and erythromycin (18/28) frequently failed to achieve 50% biomass reduction. Biomass clearing correlated with bactericidal killing for CHX, vancomycin, and tetracycline but not for NaF, where biomass loss occurred without a corresponding loss of viability. Overall microbiome composition showed marked overlap between both high caries and low caries risk cohorts, despite enrichment of Streptococcus mutans and five other taxa in high-risk patients. The pediatric resistome was characterized by high carriage of tetM, ermB, and qacJ, but individual antibiotic-resistant gene presence did not predict functional biofilm tolerance. These findings demonstrate that conventional caries-risk classification does not reflect biofilm recalcitrance or genetic resistance profiles, underscoring the need for individualized, microbiome-informed strategies in pediatric dental care.",
    "source": "biorxiv"

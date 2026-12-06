@@ -1,7 +1,56 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770661",
+   "title": "Predicting the crystallinity dependence of the glass transition of structural proteins from network dynamics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770661v1",
+   "authors": [
+    "Pena-Francesch, A.",
+    "Jung, H.",
+    "Guclu, T. F.",
+    "demirel, m."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770661 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A recombinant squid ring-teeth protein study that links the beta-sheet content of protein films to their glass transition temperature, using a Gaussian network model of residue fluctuations calibrated with one constant and checked against atomistic simulations.",
+    "plain": "Researchers studied a protein made to mimic the tough material in squid ring teeth. They found that when more of the protein folds into stiff sheet-like structures (beta-sheets), the temperature at which the material turns from glassy-stiff to soft and rubbery rises, and it becomes stiffer. They built a model based on how the protein's internal contacts constrain its wiggling, and it matched their measurements with one fitted constant.",
+    "why": "The text suggests a way to predict a protein material's thermal behavior from its molecular structure instead of measuring it every time, which could help design protein materials. Its reach beyond this protein and its experimental range is not established in the text, and the simulations cover a separate set of tandem-repeat assemblies.",
+    "background": "- Glass transition (Tg): the temperature where a material changes from a hard, glassy state to a softer, rubbery state; molecules go from frozen to able to move.\n- Beta-sheet: a stiff, pleated arrangement of protein chains held together by hydrogen bonds; more beta-sheet usually means a stronger, stiffer material.\n- Recombinant protein: a protein produced by engineered microbes from a designed gene rather than extracted from animals.\n- Gaussian network model: a simplified model that treats a protein as beads connected by springs, predicting how much each residue (amino acid unit) jiggles based on its contacts.\n- Atomistic simulation: a computer simulation that tracks every atom's motion.\n- Calorimetry and dynamic mechanical measurements: lab methods that detect thermal transitions and stiffness as temperature changes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Designing structural proteins requires control over when their molecular networks become mobile, yet the glass transition remains largely an experimentally determined property. Here we connect glass formation to the topology of a protein's contact network, establishing a predictive route from molecular architecture to thermal properties. Using recombinant squid ring teeth protein from Loligo vulgaris, we show that processing-induced b-sheet formation controls both mechanical reinforcement and glass transition. Across films with approximately 35-56% b-sheet content, the glass transition temperature (Tg) rises linearly from approximately 160 to 210 C alongside an increase in glassy modulus. We explain this coupling through a framework that combines contact-topology-dependent residue fluctuations from a Gaussian network model with a vibrational localization relation for structural relaxation. With a single calibration constant, the framework reproduces calorimetric and dynamic mechanical measurements, accounts for the success of empirical mixing rules within the experimental range and retains physically meaningful behavior beyond it. Independent atomistic simulations of tandem-repeat assemblies spanning 12-65% b-sheet content support the mechanism: b-sheet enrichment stiffens the molecular network and suppresses the growth of residue fluctuations with temperature. These findings identify network-constrained molecular motion as the link between protein organization and glass formation, turning b-sheet architecture into a quantitative design variable for the thermal and mechanical performance of protein materials.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.768171",
+   "title": "Two-stage Dynamic Control Enabled by Computationally Designed Nanobody Based Enzyme Inhibitors",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.768171v1",
+   "authors": [
+    "Kim, Y.",
+    "Sarkar, P.",
+    "Yeo, C.",
+    "Golovsky, M.",
+    "Lynch, M. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.768171 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "Computationally designed nanobodies (VHHs) are used as direct inhibitors of glucose 1-dehydrogenase in E. coli to control enzyme activity without changing how much enzyme is made, enabling a two-stage myo-inositol production process in microfermentations.",
+    "plain": "Engineered microbes are often run in two phases: first they grow, then they switch to making a useful product. Today this switch usually works by changing how much of a key enzyme the cell makes. This paper instead designs small antibody fragments (nanobodies) that block the enzyme's activity directly, so the switch can be made without changing enzyme levels. The authors report that the best of nine tested candidates could replace the older level-based switch in a two-stage production run of myo-inositol.",
+    "why": "Controlling enzyme activity directly, rather than its amount, may offer finer and more portable control of microbial factories, which is relevant to metabolic engineering. The text is a short abstract, so the size of the benefit and how general the approach is remain untested here.",
+    "background": "- Metabolic engineering: rewiring microbes like E. coli to make useful chemicals.\n- Two-stage (dynamic) control: first grow the cells, then switch them to product-making, often to avoid wasting resources.\n- Enzyme: a protein that speeds up a chemical reaction; here glucose 1-dehydrogenase (Gdh).\n- Nanobody (VHH): a tiny antibody fragment from camelid animals that can bind and block a target protein.\n- Epitope: the specific patch on a protein that an antibody binds; the paper targets substrate, catalytic and cofactor sites.\n- In silico / molecular dynamics: computer simulations used to screen and rank designs before lab testing.\n- Myo-inositol: a sugar-alcohol compound that is the paper's product of interest.\n- Microfermentation: small-scale growth of microbes in culture vessels.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two-stage dynamic metabolic regulation optimizes biosynthesis by decoupling growth from product synthesis, but current abundance-based controls lack fine resolution and portability. To address this, we report a protein-level regulatory strategy using computationally designed nanobodies (VHHs) as enzyme inhibitors to modulate catalytic activity directly without altering protein abundance. Using glucose 1-dehydrogenase (Gdh) as a model system in E. coli, candidate VHHs targeting key functional epitopes (substrate, catalytic, and cofactor sites) were generated via the RFantibody framework and prioritized through in silico molecular dynamics and energetic ranking. Nine lead candidates were successfully expressed and tested. The top VHH effectively replaced abundance-based control, enabling equivalent two-stage production of myo-inositol in 2-stage microfermentations. This work establishes a versatile, programmable framework for direct enzymatic control with broad applications in metabolic engineering.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.769756",
    "title": "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes",
@@ -17,12 +66,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A family-specific protein language model, fine-tuned on about 47,000 putative PETase-family sequences, generated novel PET-hydrolase candidates, and one computationally designed enzyme (PETase B8) showed measurable activity on polymeric PET.",
-    "plain": "Plastic bottles are made from a material called PET, and some enzymes can break it down, but only a small number of such enzymes have been studied so far. This paper describes an AI text-style model trained on known plastic-degrading enzyme sequences to write new candidate sequences. One of the computer-generated enzymes, called B8, was tested in the lab and was able to break down PET, though it was not better than the natural enzyme IsPETase under the conditions tested and was weaker than established engineered versions.",
-    "why": "It offers one way to explore enzyme sequence space beyond what nature has produced, which could matter for plastic recycling research. The text reports a single active generated enzyme under limited test conditions, so it is an early proof of concept rather than a ready solution.",
+    "ai": true,
     "background": "- PET is a common plastic used in bottles and textiles; PET hydrolases are enzymes that cut its chemical bonds.\n- IsPETase is a natural PET-degrading enzyme from a bacterium and serves as a common reference point.\n- A protein language model is an AI model trained on protein sequences (strings of amino acid letters) that can generate new sequences, similar to how text models generate sentences.\n- Fine-tuning means further training a general model on a narrower set of data, here sequences from one enzyme family.\n- Profile hidden Markov model (HMM) searches are statistical methods for finding sequences that belong to a protein family.\n- ProGen2-small is a 151-million-parameter model; the paper uses it as the base for fine-tuning.\n- The generated candidates were filtered computationally before lab testing.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A family-specific protein language model, fine-tuned on about 47,000 putative PETase-family sequences, generated novel PET-hydrolase candidates, and one computationally designed enzyme (PETase B8) showed measurable activity on polymeric PET.",
+    "plain": "Plastic bottles are made from a material called PET, and some enzymes can break it down, but only a small number of such enzymes have been studied so far. This paper describes an AI text-style model trained on known plastic-degrading enzyme sequences to write new candidate sequences. One of the computer-generated enzymes, called B8, was tested in the lab and was able to break down PET, though it was not better than the natural enzyme IsPETase under the conditions tested and was weaker than established engineered versions.",
+    "why": "It offers one way to explore enzyme sequence space beyond what nature has produced, which could matter for plastic recycling research. The text reports a single active generated enzyme under limited test conditions, so it is an early proof of concept rather than a ready solution."
    },
    "abstract": "The discovery and engineering of polyethylene terephthalate (PET)-degrading enzymes are constrained by the limited diversity of experimentally characterized PET hydrolases and the vast protein sequence space available for exploration. Here, we present a family-specific protein language model (PLM) framework for generating novel PET hydrolase sequences. We curate a dataset of 47,387 putative PETase-family sequences through profile hidden Markov model searches against CureCraft Atlas v1 and use these sequences to fine-tune the 151-million-parameter ProGen2-small model. A multi-stage computational filtering strategy prioritizes generated candidates for experimental characterization. Experimental characterization identifies a sequence-distinct, computationally generated enzyme capable of hydrolyzing polymeric PET, with activity comparable to wild-type IsPETase under the tested conditions, although lower than that of established engineered PET hydrolases. These findings demonstrate the potential of family-specific generative modeling to produce functional PET-degrading enzymes beyond naturally occurring sequences. Our framework thus offers a complementary strategy for exploring PET hydrolase sequence diversity, with PETase B8 providing an experimentally validated starting point for further enzyme engineering and optimization.",
    "source": "biorxiv"
@@ -47,12 +96,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "The paper engineers a compact, PAM-independent TIGR-Tas DNA-targeting system (TIGR-ParTasR) into variants for genome editing (eTasR), transcriptional repression (eTIGRi), and transcriptional activation (eTIGRa), using structure-guided design and machine-learning-assisted evolution.",
-    "plain": "Scientists want tools that can be aimed at almost any spot in a cell's DNA and used to cut or switch genes, but current tools are limited in where they can aim, how easily they fit into delivery vehicles, and what they can do. This paper takes a small DNA-targeting protein and its short guide RNA and improves it for three jobs: cutting DNA, turning genes down, and turning genes up. The authors report modest gains in each (over twofold average improvements for cutting and for activation, per the summary) and a screen of about 12,000 guide-target pairs to learn which sequence patterns help it work.",
-    "why": "The protein is small enough to fit in adeno-associated virus (AAV) vectors, a common delivery route for gene therapies, and it does not need the specific short sequence motif (PAM) that limits many CRISPR tools, which could widen targeting options. The text does not show in vivo therapeutic outcomes, so its practical value for therapy remains to be tested.",
+    "ai": true,
     "background": "- Genome editing: tools that cut or modify specific DNA sequences in cells.\n- Guide RNA: a short RNA molecule that tells a DNA-binding protein where to bind.\n- PAM (protospacer adjacent motif): a short DNA sequence some CRISPR-type tools require next to the target; it limits where they can aim.\n- Indel: a small insertion or deletion of DNA created when a cut is repaired, used as a measure of editing efficiency.\n- Transcriptional activation/repression: turning a gene's expression up or down without changing its DNA sequence.\n- AAV (adeno-associated virus): a small virus widely used to deliver genetic cargo, which favors small tools.\n- Machine-learning-assisted evolution: using computer models to guide which protein variants to create and test.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper engineers a compact, PAM-independent TIGR-Tas DNA-targeting system (TIGR-ParTasR) into variants for genome editing (eTasR), transcriptional repression (eTIGRi), and transcriptional activation (eTIGRa), using structure-guided design and machine-learning-assisted evolution.",
+    "plain": "Scientists want tools that can be aimed at almost any spot in a cell's DNA and used to cut or switch genes, but current tools are limited in where they can aim, how easily they fit into delivery vehicles, and what they can do. This paper takes a small DNA-targeting protein and its short guide RNA and improves it for three jobs: cutting DNA, turning genes down, and turning genes up. The authors report modest gains in each (over twofold average improvements for cutting and for activation, per the summary) and a screen of about 12,000 guide-target pairs to learn which sequence patterns help it work.",
+    "why": "The protein is small enough to fit in adeno-associated virus (AAV) vectors, a common delivery route for gene therapies, and it does not need the specific short sequence motif (PAM) that limits many CRISPR tools, which could widen targeting options. The text does not show in vivo therapeutic outcomes, so its practical value for therapy remains to be tested."
    },
    "abstract": "Programmable genome engineering remains constrained by targeting restrictions, delivery constraints, and limited functional versatility. To overcome these constraints, we engineered TIGR-ParTasR, a PAM-independent DNA-targeting system consisting of a 331-amino-acid protein and a 36-nucleotide guide RNA, into a multifunctional platform for genome editing and transcriptional control. Integrating structure-guided design with machine learning-assisted evolution, we developed engineered TasR (eTasR), engineered TIGR-mediated transcriptional interference (eTIGRi), and engineered TIGR-mediated transcriptional activation (eTIGRa), with over twofold average improvements in indel frequency and transcriptional activation for eTasR and eTIGRa, respectively, alongside enhanced transcriptional repression with eTIGRi. High-throughput screening of ~12,000 guide-target pairs identified position-specific nucleotide preferences and combinatorial sequence interactions associated with TIGR-ParTasR indel efficiency. Biochemical characterization demonstrated improved DNA binding and cleavage kinetics, while the compact architecture enables adeno-associated viral (AAV) delivery and robust transcriptional regulation in mammalian cells. Together, these advances establish TIGR-ParTasR as a highly versatile and therapeutically relevant platform that expands the targeting landscape and functional capabilities of programmable genome engineering.",
    "source": "biorxiv"

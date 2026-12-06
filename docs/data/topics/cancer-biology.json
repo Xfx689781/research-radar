@@ -1,7 +1,93 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770600",
+   "title": "Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1",
+   "authors": [
+    "Huang, G.",
+    "Plewa-Juraszek, N.",
+    "Shamekhi, T.",
+    "Lim Kam Sian, T. C. C.",
+    "Tanuwidjaya, E.",
+    "Goncalves, G.",
+    "Truong, L.",
+    "Ludlow, L. E.",
+    "Schittenhelm, R. B.",
+    "Grünewald, T. G. P.",
+    "Heitzeneder, S.",
+    "Cain, J. E.",
+    "Faridi, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770600 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "Direct mass-spectrometry profiling of HLA class I peptides in Ewing sarcoma cell lines and patient tumours identifies recurrent canonical and non-canonical (cryptic) peptides, several of which elicit peptide-specific CD8 T-cell responses in vitro from healthy donors.",
+    "plain": "Ewing sarcoma is a rare bone and soft-tissue cancer in children, and it has few good treatments once it spreads or returns. This study looked directly at the small protein fragments that tumour cells display on their surface for the immune system to inspect. The authors found fragments shared across several patients' tumours and tested seven of them, showing that each could prompt immune cells from healthy donors to respond.",
+    "why": "Ewing sarcoma has few mutations for the immune system to target, so shared surface targets matter for designing off-the-shelf immunotherapies. The work is a laboratory and cell-based study with healthy-donor T cells, not a clinical trial, so it does not show that these targets would work in patients.",
+    "background": "- HLA class I molecules: proteins on most cells that display short peptide fragments to CD8 T cells, which act as the immune system's killer cells.\n- Immunopeptidomics: identifying these displayed peptides, usually by mass spectrometry.\n- Canonical vs non-canonical peptides: canonical ones come from known protein-coding genes; non-canonical (cryptic) ones come from unconventional reading frames or unusual transcripts.\n- Neoantigen: a peptide created by tumour-specific mutations; Ewing sarcoma has few, so this study looks at other sources.\n- Fusion-driven neotranscripts: abnormal RNA messages produced by the gene fusion characteristic of Ewing sarcoma.\n- CD8 T-cell priming and CD107a/cytokine readouts: lab tests showing that T cells recognise a peptide and become activated.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Children and adolescents with metastatic or relapsed Ewing sarcoma have few effective treatment options, and the low somatic mutational burden of this cancer limits conventional neoantigen-directed immunotherapy. Whether other HLA-presented peptides are recurrently displayed in patient tumours, and whether they are immunogenic, has remained unclear. We profiled HLA class I peptides from seven Ewing sarcoma cell lines, with and without interferon-{gamma}, and from 20 tumour specimens from 18 paediatric patients, searching canonical proteins, non-canonical open reading frames and reported fusion-associated neotranscripts. Across tumours, we identified 85,006 distinct HLA class I peptides. Candidates were prioritised by recurrence, overlap with healthy-tissue immunopeptidomic and expression references, and tumour-enriched expression. Recurrent canonical ligands included peptides from LIPI, NPW and PAX7, among them the PAX7-unique sequence SVDPVAGYQY, detected in three cell lines and five tumour specimens. Of the non-canonical repertoire, 174 recurrent peptides were not detected in the surveyed healthy-tissue reference, and 16 were found in both cohorts. Seven peptides mapped to four reported fusion-driven neotranscripts, two of them supported by synthetic-peptide spectral matching. Seven HLA-A*02:01-associated candidates (four canonical, three non-canonical) were tested by priming CD8 T cells from two healthy donors with peptide-pulsed autologous dendritic cells; all seven generated detectable peptide-specific populations, and restimulation induced cytokine production and CD107a mobilisation, with NEIL3, RBM11 and the cryptic TMEM60 peptide giving the strongest responses. Direct tumour immunopeptidomics therefore identifies recurrent canonical and cryptic HLA class I candidates that elicit functional CD8 T-cell responses, expanding the target space for shared HLA-directed immunotherapy in a low-mutational-burden childhood cancer.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770377",
+   "title": "Longitudinal scRNAseq-derived tumor and immune cell state alterations define Ewing sarcoma heterogeneity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770377v1",
+   "authors": [
+    "Pannucci, A.",
+    "Hawkins, A. G.",
+    "Mukherjee, E.",
+    "Daley, J. D.",
+    "Ganapathi, S. S.",
+    "Nguyen, C. T.",
+    "Pesic, D.",
+    "Shapiro, J. A.",
+    "Spielman, S. J.",
+    "Boguslawski, E.",
+    "Surrey, L. F.",
+    "Gutstein, L.",
+    "Azar, P.",
+    "Stockfisch, E.",
+    "Neyaz, A.",
+    "John, I.",
+    "Picarsic, J.",
+    "Tanaka, Y.",
+    "Butaney, B.",
+    "Gillani, R. J.",
+    "Crompton, B. D.",
+    "Davis, J. L.",
+    "Reed, D. R.",
+    "Shlien, A.",
+    "Laetsch, T. W.",
+    "Mody, R.",
+    "Lawlor, E. R.",
+    "Dela Cruz, F. S.",
+    "Pavisic, J.",
+    "Grohar, P. J.",
+    "Taroni, J. N.",
+    "Cillo, A. R.",
+    "Bailey, K. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770377 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "Single-cell RNA sequencing of 105 high-risk Ewing sarcoma specimens, including paired primary and metastatic samples, to map tumor cell programs and immune infiltration over disease progression and link chromosome 16 loss to reduced antigen presentation.",
+    "plain": "Ewing sarcoma is a bone and soft-tissue cancer in young people, and when it comes back after treatment it is almost always fatal. The researchers gathered tumor samples from 105 patients across several institutions and read the activity of individual cells in them, then used new computer methods to group cells into recurring patterns. They found that some tumors carry an \"inflamed\" pattern with immune cells packed in, especially in metastatic disease, and that tumors missing a piece of chromosome 16 tend to show weaker immune signaling and fewer immune cells.",
+    "why": "Understanding how the tumor and its immune surroundings change as the disease spreads could help explain why relapsed cases are so hard to treat and which patients might respond to immune-based therapies. The text does not test any treatment, so any clinical link is still a hypothesis.",
+    "background": "- Ewing sarcoma: a rare cancer mostly affecting children and young adults, usually driven by a single gene fusion.\n- Metastasis: spread of cancer from its original site to other organs.\n- Single-cell RNA sequencing: a method that measures which genes are active in each individual cell, revealing cell types and states.\n- Tumor microenvironment (TME): the non-cancer cells and signals around a tumor, including immune cells.\n- Metaprogram: a recurring set of co-active genes shared across many tumors, used to group cell behaviors.\n- Antigen presentation: how cells display fragments of proteins so immune cells can recognize them; reduced presentation can help tumors hide.\n- Chromosome 16 loss: missing genetic material from one chromosome copy in the tumor, here linked to weaker immune features.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Relapsed Ewing sarcoma (EwS) is nearly uniformly fatal. Malignant cell heterogeneity and the tumor microenvironment (TME) contribute to disease progression and metastases, and understanding which features are relevant over the disease course is needed. We established a multi-institutional collaborative effort to study high-risk EwS. From our cohort of 105 unique specimens, we performed single-cell RNAseq and applied novel computational workflows to annotate cells and define recurrent tumor metaprograms (MP). We modeled TME trajectories using paired primary and metastatic samples and found that tumor and immune features together describe TME changes during disease progression. We discovered a subset of patients with an inflamed tumor MP and associated immune infiltration in metastatic disease. We uncovered that tumors with chromosome 16 loss are associated with abrogated tumor antigen processing/presentation, and reduced immune cell infiltration. Our study provides new insights into EwS and provides a framework for retrospective genomic analyses of cancer patient cohorts.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770320",
    "title": "Organ-Specific Melanoma Adaptations Promote Immune Evasion and Reveal Site-Informed Therapeutic Strategies",
@@ -28,12 +114,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "Spatial multi-omics of 50 melanoma specimens from 43 patients shows bone metastases carry an immunosuppressive, angiogenic tumor-vascular niche, and VEGFR targeting enhanced anti-PD-1 response in syngeneic mouse models of bone metastasis.",
-    "plain": "Melanoma that spreads to different parts of the body can respond differently to immunotherapy, even within the same patient. This study compared tumor samples from different sites, with a focus on bone, and found that cancer cells and nearby blood vessels in bone appear to shield tumors from the immune system. In mice with melanoma in bone, blocking a blood-vessel growth signal (VEGFR) made the immune checkpoint drug anti-PD-1 work better.",
-    "why": "Immunotherapy often fails in some metastatic sites, and this paper suggests the tissue location itself shapes the tumor's immune defenses, which could point toward site-specific combination treatments. The evidence here is from mouse models and a set of patient specimens, so whether the VEGFR approach helps patients with bone metastases is not yet shown.",
+    "ai": true,
     "background": "- Metastasis: cancer cells spreading from the original tumor to distant organs.\n- Immunotherapy (anti-PD-1): drugs that release the brakes on T cells, the immune system's killer cells, so they can attack tumors.\n- Spatial multi-omics: measuring many kinds of molecules (genes, proteins) while keeping track of where each cell sits in the tissue.\n- Angiogenesis: growth of new blood vessels; VEGFR is a receptor that drives this process.\n- Endothelial cells: the cells lining blood vessels.\n- Syngeneic model: mice with a tumor from the same genetic background, allowing study of the immune system's role.\n- CD8+ T-cell exclusion: immune killer cells being kept out of the tumor core.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Spatial multi-omics of 50 melanoma specimens from 43 patients shows bone metastases carry an immunosuppressive, angiogenic tumor-vascular niche, and VEGFR targeting enhanced anti-PD-1 response in syngeneic mouse models of bone metastasis.",
+    "plain": "Melanoma that spreads to different parts of the body can respond differently to immunotherapy, even within the same patient. This study compared tumor samples from different sites, with a focus on bone, and found that cancer cells and nearby blood vessels in bone appear to shield tumors from the immune system. In mice with melanoma in bone, blocking a blood-vessel growth signal (VEGFR) made the immune checkpoint drug anti-PD-1 work better.",
+    "why": "Immunotherapy often fails in some metastatic sites, and this paper suggests the tissue location itself shapes the tumor's immune defenses, which could point toward site-specific combination treatments. The evidence here is from mouse models and a set of patient specimens, so whether the VEGFR approach helps patients with bone metastases is not yet shown."
    },
    "abstract": "Immunotherapy has transformed the treatment of metastatic melanoma, yet responses remain heterogeneous, even across metastatic sites within the same patient. How anatomical location shapes tumor biology and immune evasion remains poorly understood. Using spatial multi-omics profiling of 50 specimens from 43 melanoma patients, we identified conserved and site-specific adaptations across tumor, immune, stromal, and vascular compartments, with bone metastases harboring a distinctly immunosuppressive ecosystem. Melanoma cells in bone acquire an intermediate developmental state characterized by enhanced angiogenic signaling and diminished immune programs, accompanied by CD8+ T-cell exclusion and impaired cytotoxic activity. Endothelial cells in metastasis-bearing bones undergo coordinated remodeling toward angiogenic, immune-attenuated states and exhibit increased spatial proximity to melanoma cells, revealing a tumor-vascular axis associated with immune evasion. Targeting VEGFR remodeled the vasculature and enhanced anti-PD-1 therapeutic efficacy in syngeneic models of melanoma bone metastasis. Together, our findings reveal how anatomical context shapes multicellular ecosystems and identify site-specific therapeutic vulnerabilities in metastatic melanoma.",
    "source": "biorxiv"
@@ -76,12 +162,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A somatic, immunocompetent mouse model of IDH-mutant astrocytoma (IDHmut glioma) reveals two spatially segregated tumor states, Neuro and TiME, that also appear in human IDHmut gliomas and track with survival.",
-    "plain": "Gliomas with a mutation in a gene called IDH are brain tumors that are still incurable, and good lab models of them have been scarce. The authors built a mouse model by introducing the IDH mutation together with loss of two tumor-suppressor genes, then studied how the tumors were organized in space. They found two tumor \"states\" that sit side by side in different regions of the same tumor, and the same patterns showed up in human patient tumors.",
-    "why": "The model may give researchers a way to test new treatments in an immune-intact animal, and the link to patient survival suggests the tumor states could matter clinically. The text reports these associations but does not test treatments, so its therapeutic value remains to be shown.",
+    "ai": true,
     "background": "- IDH mutation: a change in the IDH1 enzyme gene that is common in certain slower-growing brain tumors (astrocytomas and oligodendrogliomas).\n- Glioma: a tumor arising from supportive brain cells called glia.\n- Somatic model: the mutations are added to cells in an adult animal, rather than bred into every cell from birth.\n- Immunocompetent: the mouse has a working immune system, so immune interactions with the tumor can be studied.\n- Spatial transcriptomics: measuring which genes are active at different locations within a tissue slice.\n- Multiregional sampling: taking samples from different parts of one tumor to see variation within it.\n- Tumor state: a distinct pattern of gene activity that a tumor cell population adopts.\n- Overall survival: how long patients live after diagnosis, used as a measure of clinical outcome.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A somatic, immunocompetent mouse model of IDH-mutant astrocytoma (IDHmut glioma) reveals two spatially segregated tumor states, Neuro and TiME, that also appear in human IDHmut gliomas and track with survival.",
+    "plain": "Gliomas with a mutation in a gene called IDH are brain tumors that are still incurable, and good lab models of them have been scarce. The authors built a mouse model by introducing the IDH mutation together with loss of two tumor-suppressor genes, then studied how the tumors were organized in space. They found two tumor \"states\" that sit side by side in different regions of the same tumor, and the same patterns showed up in human patient tumors.",
+    "why": "The model may give researchers a way to test new treatments in an immune-intact animal, and the link to patient survival suggests the tumor states could matter clinically. The text reports these associations but does not test treatments, so its therapeutic value remains to be shown."
    },
    "abstract": "IDH-mutant (IDHmut) gliomas are incurable brain malignancies whose biology remains poorly understood because faithful models are limited. We established a somatic, immunocompetent mouse model of IDHmut astrocytoma (IDH-A) by combining IDH1R132H expression with Trp53 loss and Atrx knockdown. Resulting tumors recapitulated histologic, genomic, epigenetic, and transcriptional features of human IDH-A. Multiregional and spatial transcriptomic analyses identified two previously unrecognized tumor states, neuro-developmental (Neuro) and tumor-immune microenvironmental (TiME), that coexisted within individual tumors in spatially segregated domains. Neuro and TiME were not uniquely associated with inferred genetic clones and were conserved in human IDHmut gliomas, where low Neuro in IDH-A and high TiME in IDHmut oligodendroglioma were independently associated with shorter overall survival. Thus, this model recapitulates key features of human disease while revealing conserved, clinically relevant intratumoral heterogeneity, providing a platform for discovering new biology and therapeutic vulnerabilities in IDHmut glioma.",
    "source": "biorxiv"

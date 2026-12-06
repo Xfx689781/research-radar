@@ -1,7 +1,65 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770783",
+   "title": "Nonlinear frequency mixing as a mechanism for the generation of infra-slow oscillations in coupled neural mass models",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770783v1",
+   "authors": [
+    "Just, A.",
+    "Mercadal, B.",
+    "Ruffini, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770783 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A modelling study proposing that the static sigmoidal firing-rate nonlinearity in neural mass models mixes fast oscillations from coupled nodes into infra-slow difference tones, tested on Jansen-Rit columns up to a 74-node whole-brain network.",
+    "plain": "Brain activity contains very slow rhythms, below 0.1 cycles per second, that are hard to explain with models built from fast oscillating parts. This paper proposes that a basic input-output curve inside each simulated brain region can combine two fast rhythms into a slow one, the way a radio mixer produces beat tones. The authors derive this analytically and show in simulations that slow signals resembling brain-imaging (BOLD) activity appear without added delays, noise, or tuning near a bifurcation.",
+    "why": "It offers a candidate deterministic explanation for infra-slow brain rhythms, which matter for resting-state fMRI interpretation, but it rests on simulations of one model family and has not been checked against recorded data in this text. Its connection to real brain mechanisms is not established here.",
+    "background": "- Infra-slow oscillations: brain rhythms slower than 0.1 Hz, seen in electrophysiology and fMRI.\n- BOLD signal: the blood-oxygen-level signal measured in functional MRI, a slow proxy for neural activity.\n- Neural mass model: a simplified model that describes the average activity of a brain population rather than single neurons.\n- Jansen-Rit model: a specific neural mass model producing alpha-band (about 8–13 Hz) oscillations.\n- Sigmoid firing-rate function: an S-shaped curve mapping input to firing rate; its steepest point is the inflection point.\n- Intermodulation distortion: when a nonlinear system combines two frequencies, producing sums and differences of them.\n- Difference tone: a slow beat frequency equal to the gap between two fast frequencies.\n- Bifurcation: a qualitative change in a system's behaviour as a parameter varies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Infra-slow oscillations (ISOs, below 0.1 Hz) are a prominent feature of spontaneous brain activity, observed in electrophysiology, behaviour, and resting-state functional MRI. In whole-brain modelling, generating these slow rhythms from networks of fast oscillators presents a persistent generative problem. Existing frameworks rely heavily on network-level mechanisms, including conduction delays, stochastic noise, or proximity to a bifurcation. Here, we present a deterministic, delay-free, and noise-free mechanism for ISO generation. We demonstrate that the static sigmoidal firing-rate function of rate-based neural mass models, which captures the heterogeneous distribution of firing thresholds within neural populations, acts as a continuous-time frequency mixer. When fast carriers from different nodes interact, intermodulation distortion (IMD) generates spectral components at all integer combinations of their frequencies. Provided the operating point lies away from the sigmoid's inflection point, carriers separated by less than 0.1 Hz yield difference tones directly within the infra-slow band. We derive this spectrum analytically and validate it through the simulated emergence of BOLD signals across alpha-band Jansen-Rit architectures of increasing complexity: a forced column, two coupled columns, and a 74-node whole-brain network. Under this framework, delays, noise, and proximity to a local bifurcation become unnecessary, shifting the generative role directly to the nonlinear properties of the mesoscopic scale. Within this model, ISO generation required that the network maintain spectrally proximate carriers that reach the same sigmoid without fully synchronising, and an operating point away from the sigmoid's centre of symmetry.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770343",
+   "title": "Menstrual Cycle Dynamics Shape Sleep Spindle Expression and Emotional Memory Consolidation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770343v1",
+   "authors": [
+    "Morehouse, A. B.",
+    "Ekhlasi, A.",
+    "Shuster, A.",
+    "Pena, A. A.",
+    "Zhang, J.",
+    "Gombert Labedens, M.",
+    "Alzueta, E.",
+    "Sattari, N.",
+    "Uzoigwe, P. T.",
+    "Chen, Y.",
+    "Adekoya, T.",
+    "Malerba, P.",
+    "Baker, F. C.",
+    "Simon, K. C.",
+    "Mednick, S. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770343 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "In 69 healthy women tested across four menstrual cycle phases, sleep spindle density and its link to emotional memory consolidation varied with salivary progesterone and estradiol levels.",
+    "plain": "Researchers asked whether the natural hormone changes of the menstrual cycle affect sleep and memory. Each of 69 women slept in a sleep lab four times, once in each main phase of her cycle, and her saliva was tested for hormone levels. Spindle bursts in sleep (short bursts of brain activity) were more common when hormones were high in the middle of the cycle and lowest during menstruation, and spindles seemed to help memory for emotional material in different ways across phases.",
+    "why": "Most sleep and memory studies have not controlled for the menstrual cycle, so this within-person design speaks to a gap in understanding female sleep. It may help explain why sleep-related memory processing could differ over a month, though the text alone does not show how large or clinically meaningful these effects are.",
+    "background": "- Menstrual cycle: a roughly monthly cycle in which estradiol and progesterone rise and fall. The phases here are menses (period), peri-ovulatory (around egg release), mid-luteal and late-luteal (after ovulation).\n- Sleep spindles: brief bursts of brain activity at about 12–15 Hz during light sleep, thought to help consolidate (stabilize) memories.\n- Polysomnography: overnight sleep recording using electrodes on the head, face and body.\n- Emotional memory valence: whether remembered material is negative or less negative in emotional tone.\n- Within-subject design: each person is tested repeatedly, so each woman serves as her own comparison.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sex hormones fluctuate substantially across the menstrual cycle, yet the role of these endogenous hormonal rhythms in female sleep physiology and behavior remains poorly understood. To address this gap, we employed a four-visit, within-subject design in 69 healthy women (18-35 years) to examine whether salivary hormone levels at four menstrual cycle phases (menses, peri-ovulatory, mid-luteal and late-luteal) were associated with polysomnographically-recorded overnight sleep and emotional memory consolidation. We specifically focused on sleep spindles (12-15 Hz thalamocortical oscillations), which have been shown to facilitate emotional memory consolidation. We found that sleep spindle density peaked during the mid-luteal phase, when progesterone and estradiol are concurrently elevated, and was lowest during the low-hormone menses phase. Similarly, the relation between progesterone and estradiol levels and spindles differed between these menstrual phases. Critically, the menstrual cycle systematically modulated the relation between spindles and emotional memory. During high-hormone peri-ovulatory and mid-luteal phases, spindle-dependent memory consolidation was biased toward less negative content, whereas during menses, spindles increased consolidation for more negative content. These results provide the first evidence of a tight integration of sleep spindles with hormonal rhythms during the menstrual cycle that may underlie dynamic valence shifts in emotional memory processing in females.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771026",
    "title": "Plasticity in Musical Beat Processing Driven by Body Movement and Culture",
@@ -18,12 +76,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "EEG and hand-clapping study testing whether culturally shaped metre preferences for an West/Central African-derived rhythm, and the ability to learn an alternative metre after stepping and clapping, differ between African- and European-enculturated listeners.",
-    "plain": "People tend to hear a repeating beat as grouped in threes or fours, and this study asks whether that habit is fixed by the brain's wiring or shaped by upbringing and practice. Participants from West/Central African or Western European backgrounds listened to an African-derived rhythm, clapped along, and then stepped and clapped to it while following a cued grouping, while their brain activity was recorded. European-background listeners leaned toward hearing three beats, while African-background listeners were more evenly split; African-background listeners also showed more behavioural learning of their less familiar grouping after the movement session, though the brain recordings did not show this.",
-    "why": "It bears on the long-running debate over whether rhythm perception is universal or learned, and it adds evidence that culture and movement may change how the brain groups beats. The text does not show how large or durable these effects are, and the neural null result limits how far the conclusions can be pushed.",
+    "ai": true,
     "background": "- Metre: the internal pattern of strong and weak beats that listeners impose on a rhythm, often grouped in twos, threes or fours.\n- EEG (electroencephalography): recording electrical brain activity through scalp electrodes.\n- Enculturation: the process by which a person absorbs the musical habits of their cultural environment.\n- Binary vs. ternary bias: a proposed universal tendency to group beats in twos or threes; this study focuses on three- vs. four-beat grouping.\n- Plasticity: the brain's capacity to change with experience.\n- Behavioural vs. neural responses: what people do (clapping) versus what their brain signals show.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "EEG and hand-clapping study testing whether culturally shaped metre preferences for an West/Central African-derived rhythm, and the ability to learn an alternative metre after stepping and clapping, differ between African- and European-enculturated listeners.",
+    "plain": "People tend to hear a repeating beat as grouped in threes or fours, and this study asks whether that habit is fixed by the brain's wiring or shaped by upbringing and practice. Participants from West/Central African or Western European backgrounds listened to an African-derived rhythm, clapped along, and then stepped and clapped to it while following a cued grouping, while their brain activity was recorded. European-background listeners leaned toward hearing three beats, while African-background listeners were more evenly split; African-background listeners also showed more behavioural learning of their less familiar grouping after the movement session, though the brain recordings did not show this.",
+    "why": "It bears on the long-running debate over whether rhythm perception is universal or learned, and it adds evidence that culture and movement may change how the brain groups beats. The text does not show how large or durable these effects are, and the neural null result limits how far the conclusions can be pushed."
    },
    "abstract": "Music is a ubiquitous collective practice across human cultures, often involving coordinated behaviour that relies on an internal regular timing template (i.e., metre). However, the extent to which this internal template is driven by predetermined neural mechanisms, such as a universal binary bias, or is shaped by learning and plasticity remains heavily debated. Here, we recorded separately electroencephalography (EEG) and hand-clapping to a rhythm derived from West/Central African music repertoires, across individuals with specific cultural background from West/Central Africa and Western Europe. These measurements were collected both before and after a body movement session where participants were asked to step and clap along with the rhythm, following a specific cued metre (three- vs. four-beat metre). At baseline, European-enculturated participants showed a trend towards three-beat metrical interpretation, whereas African-enculturated participants showed a more balanced distribution between metrical interpretations. Additionally, while body movement did not enhance behavioural metre-related responses in the European group, behavioural responses from African participants showed greater propensity in learning their less culturally congruent metrical interpretation (although these effects were not found in neural responses). These findings highlight the role of cultural experience in both preferred metrical interpretations and in the propensity to learn alternative metrical structures.",
    "source": "biorxiv"
@@ -43,12 +101,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "In mouse medial entorhinal cortex, astrocytic calcium activity tracks arousal rather than spatial information, and disrupting it impairs neuronal speed coding, experience-dependent refinement of spatial representations, and spatial learning.",
-    "plain": "The paper asks whether star-shaped support cells in the brain, called astrocytes, help shape the brain's map-making circuits in a region involved in spatial memory. The authors report that the calcium signals inside these cells rise and fall with how alert the animal is, not with where it is or what it has experienced. When they disrupted those signals, neurons changed how they encoded running speed, spatial maps became less refined with experience, and learning in space got worse.",
-    "why": "It suggests that non-neuron cells may be part of how arousal state gets built into spatial memory circuits, which bears on how the brain links alertness to learning. The summary alone does not show how broadly the effects generalize beyond the conditions tested, so this is best treated as a preliminary, specific finding.",
+    "ai": true,
     "background": "- Astrocytes: non-neuronal brain cells that sense and respond to nearby neural activity, and can influence it.\n- Medial entorhinal cortex (MEC): a brain region that feeds spatial information into the hippocampus and contains grid-like spatial maps.\n- Calcium imaging: measuring calcium levels inside cells as a proxy for their activity.\n- Arousal: the general level of alertness or physiological activation, often linked to movement and attention.\n- Speed modulation: how neuron firing changes with the animal's running speed, a component of spatial navigation coding.\n- Representation refinement: spatial maps becoming more precise as the animal gains experience in an environment.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse medial entorhinal cortex, astrocytic calcium activity tracks arousal rather than spatial information, and disrupting it impairs neuronal speed coding, experience-dependent refinement of spatial representations, and spatial learning.",
+    "plain": "The paper asks whether star-shaped support cells in the brain, called astrocytes, help shape the brain's map-making circuits in a region involved in spatial memory. The authors report that the calcium signals inside these cells rise and fall with how alert the animal is, not with where it is or what it has experienced. When they disrupted those signals, neurons changed how they encoded running speed, spatial maps became less refined with experience, and learning in space got worse.",
+    "why": "It suggests that non-neuron cells may be part of how arousal state gets built into spatial memory circuits, which bears on how the brain links alertness to learning. The summary alone does not show how broadly the effects generalize beyond the conditions tested, so this is best treated as a preliminary, specific finding."
    },
    "abstract": "Astrocytes actively regulate neural circuits, yet their role in the medial entorhinal cortex (MEC), a key region supporting spatial memory, remains unclear. We show that MEC astrocytic calcium activity is coupled to arousal rather than spatial information or experience, while local excitatory activity shapes its temporal dynamics. Disrupting astrocytic calcium signaling impairs neuronal speed modulation, experience-dependent representation refinement, and spatial learning, implicating arousal-associated astrocytic signaling in regulating MEC circuit function.",
    "source": "biorxiv"

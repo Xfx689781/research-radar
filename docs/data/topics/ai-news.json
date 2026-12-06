@@ -1,7 +1,108 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "news:964880bd9fecdd7f",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "authors": [],
+   "label": "The latest research from Google",
+   "primary_category": "research.google",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A news item titled \"Commitment tuning\" reports on a method for training reasoning AI models without needing human-written step-by-step explanations, though the supplied text is only a title and a section label.",
+    "plain": "The item is about a way to teach AI systems to reason through problems without first needing people to write out the step-by-step explanations for each example. The text provided contains only the title and the label \"General Science\", so I cannot say what was tested or what results were found.",
+    "why": "Training AI on fewer hand-written explanations could make reasoning models cheaper and faster to build, but the supplied text does not show how well the approach works or how it compares with existing methods.",
+    "background": "- \"Reasoning models\" are AI systems trained to work through a problem in intermediate steps before giving an answer.\n- \"Annotated rationales\" are human-written explanations of those steps, used as training examples.\n- \"Tuning\" means further training an existing AI model on specific examples or goals.\n- Much of this work relies on costly human labeling, which is why methods that reduce it draw interest.\n- The title alone gives no details on the method, data, or results.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "General Science",
+   "source": "rss"
+  },
+  {
+   "uid": "news:a37aed59ac67f88c",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A news item reports that OpenAI has placed restrictions on the independent evaluators it hosts in its lab, according to an executive at the evaluation group Apollo Research, and that its pilot program for such hosting has drawn complaints.",
+    "plain": "An AI company, OpenAI, lets outside testing groups examine its models inside its own lab. According to a leader at one of those groups, Apollo Research, OpenAI is now limiting what these outside testers can do, and the trial of this arrangement has already drawn complaints. The text is very short, so it does not say what the restrictions are or who complained.",
+    "why": "Independent outside testing is one way the public and regulators hope to check powerful AI systems before release, so limits on that testing may matter for how well such checks work. The text is too brief to show the scale of the restrictions or their reasons, so the wider significance is uncertain.",
+    "background": "- OpenAI is a company that builds AI systems such as ChatGPT.\n- \"Independent evaluators\" are outside groups paid or allowed to test AI models for risks, such as unsafe or deceptive behavior, rather than relying only on the company's own tests.\n- Apollo Research is one such outside group, focused on testing AI systems for risky behavior.\n- A \"pilot\" is a small trial run of a program before it is expanded.\n- The article is a short news item; the full story is not included in the provided text.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:01e04018a78a164e",
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "Sen. Elizabeth Warren publicly criticized Nvidia CEO Jensen Huang over Nvidia's chip sales to China, alleged deception, and the company's ties to the Trump administration, framing the matter as both a national security and political corruption issue.",
+    "plain": "A U.S. senator has publicly attacked the head of Nvidia, the company that makes many of the powerful chips used to train AI systems. She is focused on sales of those chips to China, claims that the company was not honest about them, and the company's links to the current Trump administration. The text is a short summary of her criticism and does not include Nvidia's response or detailed evidence.",
+    "why": "Advanced AI chips are treated by many governments as strategic goods, so rules on who can buy them affect both national security and the AI industry's competition. This story shows that such export decisions are now also a political fight; the text does not say what policy outcome, if any, may follow.",
+    "background": "- Nvidia designs graphics processors (GPUs), which are the main hardware for training large AI models.\n- The U.S. government has restricted exports of the most advanced AI chips to China on national security grounds, and those rules have changed over time.\n- Sen. Elizabeth Warren (D-Massachusetts) is a Democrat known for criticizing corporate and government conduct.\n- Jensen Huang is Nvidia's chief executive.\n- \"Alleged deception\" means the senator claims the company misled regulators or the public; this is her accusation, not a established finding.\n- The article is a brief news report based on the senator's remarks; the text provides no details of the specific sales, documents, or company replies.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:f2921a4160401be4",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A short OpenAI Economic Research piece reporting that business use of frontier reasoning models is growing and that usage differs across job roles and task capabilities.",
+    "plain": "This piece is about how companies are using the most advanced AI systems that work through problems step by step, often called \"reasoning models.\" According to the short description, OpenAI's economics team looked at how business use of these tools is growing and how it differs depending on the job someone does and the kind of task involved. The text provided is only a one-sentence summary, so it does not say what data was used or how large the changes are.",
+    "why": "Tracking where businesses actually put advanced AI to work is one way to gauge its economic reach, which matters to workers, employers, and policymakers. The provided text is too thin to show specific findings, so its weight is hard to judge without the full article.",
+    "background": "- \"Frontier\" models: the most capable AI systems available at a given time.\n- \"Reasoning models\": AI systems built to work through a problem in several steps before answering, rather than replying immediately.\n- Economic research on AI usually looks at adoption: who uses it, for which tasks, and how often.\n- The source is a company's own research team, so its framing reflects that company's perspective.\n- Only the title and a one-sentence summary were available; the full article's data and findings are not included here.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:b60826091ad0e17e",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "authors": [
+    "Julie Bort"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "Nvidia's SEC filing says its late quarterly report stems from a \"tone at the top\" problem, and the filing comes while an investigation involving CEO Jensen Huang continues.",
+    "plain": "Nvidia, the chipmaker that supplies much of the hardware used to build AI systems, has filed a required report with the U.S. securities regulator explaining why its quarterly financial report is late. The company blamed a problem with \"tone at the top,\" meaning the attitudes and conduct of its senior leaders. The article says an probe involving CEO Jensen Huang is still ongoing.",
+    "why": "A late financial report and a leadership-focused explanation can matter to investors and to anyone tracking the AI chip market, since Nvidia is a central supplier. The text does not give details of the probe's subject or outcome, so its wider effect is unclear.",
+    "background": "- The SEC (Securities and Exchange Commission) is the U.S. regulator for public companies and their financial reporting.\n- Public companies must file quarterly reports on time; a late filing often signals an accounting or internal review problem.\n- \"Tone at the top\" is a corporate governance term for how company leaders set ethical behavior and expectations.\n- Jensen Huang is Nvidia's CEO and co-founder.\n- Nvidia's chips are widely used to train and run AI models, so its company news draws wide attention.\n- The article is brief; it does not describe what the probe concerns or what specific findings were made.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "source": "rss"
+  },
   {
    "uid": "news:eb8cf1f971d13e98",
    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
@@ -11,12 +112,12 @@
    "primary_category": "research.google",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A news item announcing MedGemma 2, presented by its developer as an open model for health AI developers, though the supplied text contains only the title and a section label.",
-    "plain": "The item announces a new version of MedGemma, described in its title as the developer's most capable open model for building health-related AI tools. The text we were given is only the title and the word \"Generative AI,\" so it does not explain what the model can do, how it was built, or how well it performs.",
-    "why": "A new open model aimed at health developers may matter to people building medical software, but the supplied text gives no evidence of its results, so its significance cannot be judged from this item alone. It may connect to the wider push to make AI tools for medicine more widely available, but that is unconfirmed here.",
+    "ai": true,
     "background": "- \"Open model\" usually means the trained AI model's files are published so outside developers can download and adapt them, rather than being available only through a company's paid service.\n- MedGemma is a name suggesting a family of models built on Google's Gemma line, tuned for medical content; the text does not confirm the details.\n- \"Health AI developers\" refers to software builders creating AI for medical or health uses.\n- Claims about a model's capability normally need benchmarks or evaluation results, which are absent from this text.\n- A press announcement describes a developer's own claims and should be read with that in mind.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item announcing MedGemma 2, presented by its developer as an open model for health AI developers, though the supplied text contains only the title and a section label.",
+    "plain": "The item announces a new version of MedGemma, described in its title as the developer's most capable open model for building health-related AI tools. The text we were given is only the title and the word \"Generative AI,\" so it does not explain what the model can do, how it was built, or how well it performs.",
+    "why": "A new open model aimed at health developers may matter to people building medical software, but the supplied text gives no evidence of its results, so its significance cannot be judged from this item alone. It may connect to the wider push to make AI tools for medicine more widely available, but that is unconfirmed here."
    },
    "abstract": "Generative AI",
    "source": "rss"
@@ -32,12 +133,12 @@
    "primary_category": "technologyreview.com",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A news piece arguing that companies deploying AI should decide case by case whether a human needs to review the AI's work, citing a Gartner forecast about AI handling customer service issues.",
-    "plain": "The article is about how much freedom to give an AI system: whether a person should check its work or whether it can act on its own. It opens with a forecast from the research firm Gartner that AI will resolve 80% of common customer service issues by 2029, and suggests companies first ask whether a human reviewer would actually make the result better. The text provided is cut off, so the specific examples and recommendations it goes on to make are not visible here.",
-    "why": "Deciding where people stay involved in AI decisions is a practical question for many businesses and affects customers directly. The excerpt is too short to show the article's full argument, so its strength cannot be judged from this text alone.",
+    "ai": true,
     "background": "- \"Human in the loop\" means a person reviews or approves an AI system's output before it takes effect.\n- \"AI autonomy\" means the system acts without that step.\n- Gartner is a technology research and advisory firm; its forecasts are predictions, not measured results.\n- Customer service automation (chatbots and similar tools) is the example used in the excerpt.\n- The excerpt is truncated, so only the opening framing is available.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news piece arguing that companies deploying AI should decide case by case whether a human needs to review the AI's work, citing a Gartner forecast about AI handling customer service issues.",
+    "plain": "The article is about how much freedom to give an AI system: whether a person should check its work or whether it can act on its own. It opens with a forecast from the research firm Gartner that AI will resolve 80% of common customer service issues by 2029, and suggests companies first ask whether a human reviewer would actually make the result better. The text provided is cut off, so the specific examples and recommendations it goes on to make are not visible here.",
+    "why": "Deciding where people stay involved in AI decisions is a practical question for many businesses and affects customers directly. The excerpt is too short to show the article's full argument, so its strength cannot be judged from this text alone."
    },
    "abstract": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
    "source": "rss"
@@ -53,12 +154,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "Nvidia CEO Jensen Huang told a Senate hearing that the company cannot reliably track its chips once customers resell them, attributing diversion to supply chain \"leakages.\"",
-    "plain": "The article reports on testimony by the head of Nvidia, a major maker of AI computer chips, before a US Senate committee. He said the company cannot reliably follow its chips after customers sell them, which he linked to chips being smuggled. The text is a short news item, so it gives little detail beyond that statement.",
-    "why": "Chips are central to US export controls that limit which AI hardware can reach certain countries, so an admission that tracking is hard bears on whether those controls can be enforced. The text does not say what lawmakers did or proposed in response, so the wider effect is unclear.",
+    "ai": true,
     "background": "- Nvidia designs graphics processors (GPUs) that are widely used to train and run AI systems.\n- Export controls are US rules restricting sales of advanced chips to some countries, mainly China.\n- \"Smuggling\" here means chips reaching restricted buyers through resellers or third parties, not through the company directly.\n- A \"supply chain\" is the chain of manufacturers, distributors, and resellers that moves a product from factory to end user; \"leakage\" means goods slipping out of the intended path.\n- A Senate hearing is a public session where senators question witnesses, often to inform legislation or oversight.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Nvidia CEO Jensen Huang told a Senate hearing that the company cannot reliably track its chips once customers resell them, attributing diversion to supply chain \"leakages.\"",
+    "plain": "The article reports on testimony by the head of Nvidia, a major maker of AI computer chips, before a US Senate committee. He said the company cannot reliably follow its chips after customers sell them, which he linked to chips being smuggled. The text is a short news item, so it gives little detail beyond that statement.",
+    "why": "Chips are central to US export controls that limit which AI hardware can reach certain countries, so an admission that tracking is hard bears on whether those controls can be enforced. The text does not say what lawmakers did or proposed in response, so the wider effect is unclear."
    },
    "abstract": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
    "source": "rss"
@@ -74,12 +175,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A report says OpenAI's annualized revenue is holding near $50 billion, with flat quarterly revenue, a billing problem tied to two new frontier models, and possible early gains in advertising revenue.",
-    "plain": "This is a short news item about the money OpenAI, the company behind ChatGPT, is bringing in. According to the report, its yearly revenue pace is around $50 billion, but sales were flat for the most recent quarter. The company also reportedly had a billing issue with two of its newest large AI models, and advertising income may be starting to rise.",
-    "why": "Revenue trends are a rough signal of how well a large AI company is turning its technology into paying customers, which matters to investors and to the wider AI market. The text is thin, though, and does not explain the size of the billing problem or the ad figures, so it is hard to judge how significant these points are.",
+    "ai": true,
     "background": "- \"Annualized revenue\" means the revenue from a recent period (often a month or quarter) scaled up to a full year, so $50B is an estimate of yearly income at that pace, not total income earned.\n- \"Stagnant for the quarter\" means revenue did not grow over a three-month period.\n- \"Frontier models\" are the most advanced large AI systems a company offers.\n- A \"billing issue\" means a problem with how customers were charged for those models; the article does not say what went wrong.\n- The report is described as \"reportedly,\" meaning the figures come from sources rather than an official company filing in this text.\n- The article is brief, so details such as the source, exact figures, and the size of the ad business are not available here.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A report says OpenAI's annualized revenue is holding near $50 billion, with flat quarterly revenue, a billing problem tied to two new frontier models, and possible early gains in advertising revenue.",
+    "plain": "This is a short news item about the money OpenAI, the company behind ChatGPT, is bringing in. According to the report, its yearly revenue pace is around $50 billion, but sales were flat for the most recent quarter. The company also reportedly had a billing issue with two of its newest large AI models, and advertising income may be starting to rise.",
+    "why": "Revenue trends are a rough signal of how well a large AI company is turning its technology into paying customers, which matters to investors and to the wider AI market. The text is thin, though, and does not explain the size of the billing problem or the ad figures, so it is hard to judge how significant these points are."
    },
    "abstract": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
    "source": "rss"
@@ -93,12 +194,12 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A news item announcing Molmo 3, an open vision-language model that adds 3D understanding and grounding, though the article body itself is empty so details cannot be checked.",
-    "plain": "This item introduces Molmo 3, an AI model that works with both images and text, and says it can handle 3D understanding and grounding. Grounding means tying words to specific parts of what the model sees, such as pointing to an object. The article text is missing, so I cannot say how well it works or how it was built.",
-    "why": "Open models that can link language to 3D scenes may be useful for robotics, augmented reality, and visual assistants, but the text provided does not show any results, so its significance is unclear. Readers should look for the full announcement or the accompanying paper for specifics.",
+    "ai": true,
     "background": "- Vision-language model: an AI system that takes in both pictures (or video) and text, and can answer questions or describe what it sees.\n- Open model: one whose trained weights and often code are publicly released, so others can use and study it, unlike closed commercial models.\n- 3D understanding: recognizing the shape, depth, and spatial layout of objects, not just flat 2D pixels.\n- Grounding: linking a word or phrase to a specific location in an image or scene, for example drawing a box around \"the red cup.\"\n- Note: the source text is empty, so this brief relies only on the title.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A news item announcing Molmo 3, an open vision-language model that adds 3D understanding and grounding, though the article body itself is empty so details cannot be checked.",
+    "plain": "This item introduces Molmo 3, an AI model that works with both images and text, and says it can handle 3D understanding and grounding. Grounding means tying words to specific parts of what the model sees, such as pointing to an object. The article text is missing, so I cannot say how well it works or how it was built.",
+    "why": "Open models that can link language to 3D scenes may be useful for robotics, augmented reality, and visual assistants, but the text provided does not show any results, so its significance is unclear. Readers should look for the full announcement or the accompanying paper for specifics."
    },
    "abstract": "",
    "source": "rss"

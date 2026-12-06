@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "language": "en",
  "fields": [
   "Mathematics",
@@ -671,7 +671,7 @@
    "categories": [
     "pharmacology and toxicology"
    ],
-   "new_today": 1
+   "new_today": 0
   },
   {
    "slug": "biology",
@@ -834,7 +834,7 @@
     "health policy",
     "health economics"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "mental-health",
@@ -857,7 +857,7 @@
    "categories": [
     "oncology"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "health-informatics",
@@ -868,7 +868,7 @@
    "categories": [
     "health informatics"
    ],
-   "new_today": 2
+   "new_today": 0
   },
   {
    "slug": "economics",

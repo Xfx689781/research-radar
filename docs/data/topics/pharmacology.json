@@ -1,6 +1,6 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.04.771448",
@@ -30,12 +30,12 @@
    "primary_category": "pharmacology and toxicology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "The paper reports that a new class of inhibitors covalently binds a conserved cysteine near the ATP-binding site of Plasmodium falciparum PI4K, and argues this irreversible mode of action may overcome resistance and slow-killing liabilities of reversible PfPI4K inhibitors.",
-    "plain": "Malaria parasites rely on an enzyme called PI4K to survive, and drugs that block it work in animals, but earlier versions of these drugs had problems: parasites could become resistant to them, and they killed parasites too slowly. This paper describes compounds that attach permanently to one specific amino acid in the enzyme, instead of binding and letting go. The authors report that this permanent binding appears to reduce resistance and speed up killing, and that the compounds still work against artemisinin-resistant parasites and remain active after the drug is washed out.",
-    "why": "Malaria drug development has been constrained by resistance, and the Malaria Drug Accelerator had deprioritized this target because of these liabilities, so a way to address them could matter for reviving it. The text does not show how far the approach has progressed beyond laboratory and parasite studies, so its practical value remains to be tested.",
+    "ai": true,
     "background": "- Malaria is caused by Plasmodium parasites; P. falciparum is the most lethal species.\n- Artemisinin is a leading antimalarial; artemisinin-resistant parasites respond poorly to it.\n- PI4K is a lipid-modifying enzyme in the parasite; PfPI4K is its version in P. falciparum.\n- Reversible inhibitors bind a target and then dissociate; covalent (irreversible) inhibitors form a stable chemical bond with the target.\n- ATP-binding site: the pocket where the enzyme normally binds its energy molecule ATP; inhibitors often sit here.\n- Cysteine: an amino acid with a reactive sulfur group that can form covalent bonds.\n- Rate of killing: how quickly a drug clears parasites; resistance barrier: how hard it is for parasites to evolve resistance.\n- Washout: removing the drug to see whether its effect persists.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports that a new class of inhibitors covalently binds a conserved cysteine near the ATP-binding site of Plasmodium falciparum PI4K, and argues this irreversible mode of action may overcome resistance and slow-killing liabilities of reversible PfPI4K inhibitors.",
+    "plain": "Malaria parasites rely on an enzyme called PI4K to survive, and drugs that block it work in animals, but earlier versions of these drugs had problems: parasites could become resistant to them, and they killed parasites too slowly. This paper describes compounds that attach permanently to one specific amino acid in the enzyme, instead of binding and letting go. The authors report that this permanent binding appears to reduce resistance and speed up killing, and that the compounds still work against artemisinin-resistant parasites and remain active after the drug is washed out.",
+    "why": "Malaria drug development has been constrained by resistance, and the Malaria Drug Accelerator had deprioritized this target because of these liabilities, so a way to address them could matter for reviving it. The text does not show how far the approach has progressed beyond laboratory and parasite studies, so its practical value remains to be tested."
    },
    "abstract": "The Plasmodium falciparum lipid kinase phosphatidylinositol-4-OH kinase type III{beta} (PfPI4K) is a clinically validated antimalarial target. Reversible PfPI4K inhibitors show in vivo efficacy but suffer from high risk of resistance and slow rate of killing, two liabilities that led to the target being deprioritized by the Malaria Drug Accelerator. Here, we report a new mechanism of action, with covalent modification of a highly conserved cysteine residue on the outer rim of the ATP-binding site. Data support the hypothesis that an irreversible mechanism of action alters the pharmacological profile of PfPI4K inhibition, yielding a higher barrier to resistance and enhanced rate-of-killing compared to known reversible inhibitors. Importantly, these compounds are effective against artemisinin-resistant parasites and remain effective after washout. These data support a previously unreported mechanism that mitigates both liabilities for reversible inhibitors responsible for the targets deprioritization and provide structural and mechanistic basis for future development of covalent PfPI4K inhibitors.",
    "source": "biorxiv"

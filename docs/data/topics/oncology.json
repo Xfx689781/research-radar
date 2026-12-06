@@ -1,7 +1,81 @@
 {
  "slug": "oncology",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.02.26369469",
+   "title": "Validation of the CARG chemotherapy toxicity tool in a Dutch multicenter cohort of older patients with cancer",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369469v1",
+   "authors": [
+    "van der Plas-Krijgsman, W. G.",
+    "Wolbink, J. N.",
+    "van Holstein, Y.",
+    "Baltussen, J.",
+    "Derks, M. G. M.",
+    "Uit den Boogaard, A.",
+    "Trompet, S.",
+    "Holterhues, C.",
+    "Labots, G.",
+    "Slingerland, M.",
+    "van den Bos, F.",
+    "Mooijaart, S. P.",
+    "Liefers, G.-J.",
+    "de Glas, N. A.",
+    "Portielje, J. E. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.02.26369469 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "External validation in 154 Dutch patients aged 70+ with solid tumors found the US-developed CARG chemotoxicity tool showed limited calibration and poor discrimination (AUC 0.56) for predicting grade 3-5 chemotherapy toxicity.",
+    "plain": "Older cancer patients often get serious side effects from chemotherapy, and a US-built checklist called the CARG tool was designed to predict who is most at risk. This Dutch study tested that tool on 154 patients aged 70 or older and compared its predictions with the side effects recorded in their medical charts. The tool's predicted risks were often higher than the side effects actually observed, and it did only a little better than a coin toss at separating patients who would and would not have severe effects.",
+    "why": "Doctors may use tools like this to decide how much chemotherapy an older patient can safely take, so whether a tool works in a new country matters for care. The authors' conclusion is cautious: the results question whether the tool generalizes to the Netherlands and call for more external testing rather than settling the question.",
+    "background": "- Chemotherapy is toxic drug treatment for cancer; side effects are graded from 1 (mild) to 5 (death), and grade 3 or higher is severe.\n- The CARG tool is a risk score built from patient factors (developed in the US) to estimate the chance of severe chemotherapy toxicity in older adults.\n- Calibration: whether predicted risks match observed rates (e.g., predicted 80% should occur about 80% of the time).\n- Discrimination: whether the tool separates patients who will have toxicity from those who will not; measured by the AUC, where 0.5 means no better than chance and 1.0 means perfect.\n- External validation: testing a tool on a new population, here Dutch patients, to see if it holds up outside the original study.\n- The text is a short abstract; it does not describe the patient characteristics or the full statistical methods in detail.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background Older patients with cancer are at risk of experiencing severe chemotherapy-related toxicity. The Cancer and Aging Research Group (CARG) toxicity tool was developed in the United States to predict grade [&ge;]3 chemotoxicity in older adults. The aim of this study was to validate the CARG toxicity tool in a Dutch cohort of older patients treated with chemotherapy. Methods Patients aged [&ge;]70 years with a solid tumor and scheduled for chemotherapy were included between December 2015 and August 2021. The predicted risk of chemotoxicity was calculated using the CARG score. Occurrence of grade 3-5 toxicity was obtained from medical charts. Calibration was evaluated by comparing observed versus predicted toxicity across risk groups and composing calibration plots. Discrimination was assessed by calculating the area under the receiver-operating curve (AUC). Results 154 patients were included with a median age of 74 years (IQR 72.0-77.0). Observed grade 3-5 toxicity rates across the low-, intermediate- and high-risk categories were 42.9%, 50.0% and 55.3%, compared with predicted risks of 30%, 52% and 83%, respectively. The Calibration plot showed deviation from the ideal line. The AUC was 0.56 (95% CI 0.47-0.65). Conclusion In this Dutch cohort of older patients with cancer, the CARG toxicity tool showed limited calibration and poor discrimination, with observed toxicity rates across risk categories differing less than predicted. These findings question its generalizability to the Dutch population and warrant further external validation.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.11.30.26369305",
+   "title": "Tumours in their developmental context: the Central Nervous System Tumour Anatomy Database",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369305v1",
+   "authors": [
+    "Padevit, L.",
+    "Payer, C.",
+    "Zanon, K.",
+    "Lindemann, V. L.",
+    "Kadali, K. R.",
+    "Burri, M.",
+    "Serra, F.",
+    "Weltert, J.",
+    "Zanuttini, L.",
+    "Senn, G.",
+    "Chiang, D.",
+    "Liatsos, A.",
+    "Serra, C.",
+    "Krayenbuhl, N.",
+    "Beyersdorf, B.",
+    "Wicki, E.",
+    "Weller, M.",
+    "Regli, L.",
+    "Akeret, K."
+   ],
+   "label": "medRxiv doi:10.64898/2026.11.30.26369305 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "This protocol describes the CNS Tumour Anatomy Database (CTADb), a longitudinal, web-based registry that places each central nervous system tumour within an ontogenetic (developmental) parcellation of the brain, established as an ambispective cohort at one centre and planned for multicentre expansion.",
+    "plain": "Brain tumours seem to follow the way the brain was built during development, but existing patient databases record tumour location only roughly. The authors describe a new registry that records each tumour against a map of the brain's developmental regions, along with clinical, imaging, surgical, molecular and treatment details at every visit. The paper presents the design and rules for data collection rather than reporting outcomes.",
+    "why": "Recording tumour location by developmental origin could allow future studies to test whether treatments should be tailored to where a tumour's tissue came from. The text only describes the framework and protocol; it reports no results, so any benefit remains untested.",
+    "background": "- CNS tumours: growths in the brain, spinal cord and surrounding coverings, including neuroepithelial tumours, metastases, lymphomas, meningiomas and pituitary neuroendocrine tumours (pitNETs).\n- Ontogeny: the developmental origin and formation of body structures in the embryo.\n- Ontogenetic parcellation: dividing the brain into regions defined by how they develop.\n- Registry/cohort: a structured database that follows a group of patients over time; \"ambispective\" means it combines data collected prospectively and retrospectively.\n- Meninges: the protective membranes around the brain; meningiomas arise from them.\n- Adenohypophysis: the front part of the pituitary gland, which develops from a different embryonic origin than the back part.\n- Protocol: a written plan of methods, submitted before the study expands.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Tumours of the CNS appear to follow the developmental organisation of the brain, yet existing neuro-oncological databases capture tumour anatomy only coarsely and without reference to brain ontogeny. Here, we present the design and methodology of the CNS Tumour Anatomy Database (CTADb), a web-based longitudinal registry that documents each CNS tumour within the ontogenetic architecture of the brain. Established as an ambispective cohort at a tertiary neurosurgical referral centre and designed for multicentre international expansion, it includes patients with histopathologically confirmed cranial and spinal neuroepithelial tumours, metastases, primary CNS lymphomas, meningiomas and pituitary neuroendocrine tumours (pitNETs). Clinical, radiological, surgical, histomolecular and therapeutic data are recorded at each clinical encounter, capturing the course of disease. At its core, an ontogenetic parcellation of the brain provides a reference frame for granular topographic anatomy, anatomical staging of neuroepithelial tumours and therapeutic profiling of intra-axial tumours. Meningiomas are assigned to the embryological territory of the meninges at their dural attachment, and pitNETs to the developmental sectors of the adenohypophysis. Data integrity is maintained by a standardised, continuously refined acquisition manual, structured data entry, manual curation, fortnightly case discussions and independent secondary assessment. With this protocol, we submit the framework, acquisition manual, codebook and data dictionary to peer review before expanding the registry to further centres. By embedding each tumour within the developmental architecture of the brain, the CTADb offers a transferable blueprint for an ontogenetic understanding of CNS tumours and provides an observational basis for evaluating ontogenetically tailored treatment concepts. Abbreviated summaryPadevit et al. present the protocol of a registry that maps each central nervous system tumour onto the developmental architecture of the brain. Established at one centre, it is designed as the framework for a multicentre international database.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.02.26369490",
    "title": "Predicting the optimal switching time for extinction therapy in cancer",

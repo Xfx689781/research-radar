@@ -1,7 +1,55 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770525",
+   "title": "Ligands and pathway-selective mutation reshape CCR5 activation landscapes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770525v1",
+   "authors": [
+    "Feser, R.",
+    "Branco, C.",
+    "Aureli, S.",
+    "Hartley, O.",
+    "Gervasio, F. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770525 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "Enhanced-sampling molecular dynamics simulations map how the chemokine ligands [5P7]CCL5 (antagonist) and [6P4]CCL5 (superagonist) reshape the inactive-to-active free-energy landscape of CCR5, and identify the W248(6x48)-Y251(6x51) region as a ligand-sensitive allosteric element that is tested with a Y251A mutation in cells.",
+    "plain": "Cell-surface receptors switch between \"off\" and \"on\" shapes to pass messages into a cell. This study uses computer simulations to estimate how two engineered versions of a signaling molecule (CCL5) change how easily the CCR5 receptor flips to its \"on\" shape. The authors found that a specific patch inside the receptor acts as a control point, and that mutating one residue there kept the calcium signal but strongly weakened recruitment of arrestin-2, a protein involved in a second signaling route.",
+    "why": "CCR5 is a receptor relevant to immune signaling and is a known target for drugs, so knowing how different ligands bias which signals it sends could matter for drug design. The text is a preprint-style abstract that reports simulations plus some cell assays; the wider relevance to drugs or disease is not established in the text.",
+    "background": "- GPCRs (G protein-coupled receptors): a large family of cell-surface receptors that relay signals by changing shape.\n- Active vs. inactive states: the receptor's \"on\" and \"off\" shapes; ligands (binding molecules) can tilt the balance.\n- Chemokine (CCL5) and CCR5: a signaling protein and its receptor, involved in immune cell movement.\n- Antagonist vs. superagonist: a blocker that holds the receptor off versus a molecule that drives it more strongly on.\n- Molecular dynamics and free-energy landscapes: computer simulations of atomic motion, used to estimate how likely each receptor shape is.\n- Arrestin recruitment and calcium response: two downstream signaling readouts measured in cells.\n- Residue labels such as W248(6x48) denote specific amino acids at standard positions in the receptor.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "G protein-coupled receptors (GPCRs) are conformationally flexible cell-surface receptors that undergo conformational changes between inactive and active states to regulate cell signaling. Experimental structures of the chemokine receptor CCR5, a GPCR, in complex with chemokines have defined these two states but do not reveal how the ligands reshape the thermodynamic landscape connecting them. Here, we use enhanced-sampling molecular dynamics simulations to reconstruct the intrinsic activation free-energy landscapes of CCR5 in the unbound (apo) state and in complex with two engineered CCL5 variants that differ only in their N-terminal region, the antagonist [5P7]CCL5 and the superagonist [6P4]CCL5. Apo- and [5P7]CCL5-bound CCR5 predominantly populate inactive-like conformations, whereas [6P4]CCL5 stabilizes an active-like ensemble corresponding to the G-protein coupled state. Protein structure network and structural analyses show that the two ligands impose distinct constraints on the active-like ensemble, identifying the W2486x48-Y2516x51 region within the TM3/TM6/TM7 core as a ligand-sensitive element of allosteric communication. Perturbation of this region by the Y251A substitution flattens the [6P4]CCL5-bound activation landscape and alters conformational preferences extending from the transmembrane chemokine-binding pocket to the intracellular coupling surface. In cells, Y251A reduces the apparent binding affinity of both chemokines but retains a robust calcium response to [6P4]CCL5. In contrast, [6P4]CCL5-induced arrestin-2 recruitment is strongly impaired. Together, these findings implicate the W2486x48-Y2516x51 region as a mechanistic control point linking chemokine recognition, CCR5 activation thermodynamics, and signaling selectivity. Importantly, our workflow enables the structural interrogation of experimentally elusive conformational ensembles, such as active-like conformations of antagonist-bound CCR5, and exploits their mechanistic information to guide subsequent simulations and functional experiments.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770297",
+   "title": "The contribution of human DNMT1 N-terminal regulatory domains to DNA binding and catalysis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770297v1",
+   "authors": [
+    "Tommer, E. R.",
+    "Jansson-Fritzberg, L.",
+    "Cech, T. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770297 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "Deletion and in vitro enzyme assays map how the N-terminal regulatory domains (IDR and RFTS) of human DNMT1 contribute to DNA binding and methylation, and how the spacing of hemi-methylated CpG sites affects activity.",
+    "plain": "DNA methylation is a chemical tag on DNA that usually switches genes off, and it is copied onto new DNA strands each time a cell divides. This paper looks at the front end of DNMT1, the enzyme that does this copying in mammals, by removing parts of it and measuring how well the enzyme still binds and methylates DNA in a test tube. The authors report that two regions, a floppy unstructured stretch (IDR) and a domain called RFTS, help the enzyme grab DNA and work on it, and that the arrangement of the sites on the DNA changes activity only modestly, within about two-fold.",
+    "why": "DNMT1 copying errors are linked to disease such as cancer, so knowing which parts of the enzyme help it bind and act on DNA helps explain how it is controlled. The text suggests the RFTS domain may hold the enzyme in an inactive state until it reaches DNA, but the authors frame this as a possibility rather than a settled finding.",
+    "background": "- DNA methylation: adding a methyl group to a C followed by G (CpG) in DNA, usually silencing nearby genes.\n- DNMT1: the mammalian enzyme that copies methylation patterns from the old DNA strand to the new one after replication.\n- Hemi-methylated: a CpG site methylated on only one of its two strands, which is the state DNMT1 converts back to fully methylated.\n- Intrinsically disordered region (IDR): a part of a protein with no fixed 3D shape, often involved in binding other molecules.\n- RFTS domain: a regulatory region that targets DNMT1 to replication sites and is thought to block the active site until needed.\n- Autoinhibition and processivity: self-blocking of an enzyme's activity, and the ability to keep working along a DNA strand without falling off.\n- In vitro assay: an experiment run in a test tube with purified proteins rather than in living cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Methylation of DNA at CpG dinucleotides is an epigenetic regulatory mark that typically suppresses transcription of the downstream gene, providing the flexibility to turn on and off gene expression to differentiate cell types or respond to stimuli. Dysregulation of the DNA methylation landscape is implicated in diverse disease pathologies, including many cancers. DNA methyltransferase 1 (DNMT1) is the main maintenance methyltransferase in mammals, copying parent strand methylation patterns onto daughter strands following DNA replication. Here, we use protein deletions and in vitro enzyme assays to test the function of N-terminal regulatory domains of human DNMT1 and find that the intrinsically disordered region (IDR) and Replication Foci Targeting Sequence (RFTS) contribute to DNA binding and methylation activity. The number and spacing of adjacent hemi-methylated CpG sites on substrate DNA have a modest effect on activity within a two-fold range. The DNMT1 RFTS domain contribution to DNA binding and activity is consistent with an autoinhibitory function, engagement with DNA, and possible facilitation of processivity.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.02.770527",
    "title": "A CHIP-CHMP2B E3 ligase complex ubiquitinates CHMP4B and regulates endo-lysosomal morphology",
@@ -20,12 +68,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "A proximity-labeling screen identifies CHMP2B as a C-terminal-aspartate-binding substrate adaptor that links the E3 ligase CHIP to ubiquitination of ESCRT-III subunit CHMP4B, with disruption by FTD/ALS and SCA48 mutations correlating with aberrant endo-lysosomes.",
-    "plain": "Cells use a protein called CHIP to tag other proteins with a small label (ubiquitin) that marks them for recycling or disposal. This paper finds that CHIP can also work with a partner protein, CHMP2B, which steers CHIP toward another protein, CHMP4B. When CHMP2B or CHIP carry mutations linked to frontotemporal dementia/ALS or the ataxia SCA48, this pairing weakens, and the cell's endo-lysosomal compartments become abnormal. Restoring the CHIP-CHMP2B link reportedly restores the tagging and partly corrects those compartment defects.</plain>\n<parameter name=\"why\">It suggests that a disease-linked mutation can hurt a disease-relevant pathway by breaking a protein partnership rather than simply removing a protein, which may matter for how CHIP and CHMP2B mutations cause neurological disease. The text is a summary only, so the strength of the disease link and whether this applies in patients are not established here.",
-    "why": "",
+    "ai": true,
     "background": "- E3 ligase: an enzyme that attaches ubiquitin tags to specific proteins, marking them for processing.\n- CHIP: a ubiquitin ligase that helps clear misfolded proteins, usually by recognizing chaperone helper proteins.\n- C-terminal aspartate (CAspR): a specific amino acid at the very end of a protein chain that CHIP's TPR binding region can recognize.\n- Proximity labeling: a method that tags proteins lying physically close to a bait protein, used here to find CHIP's binding partners.\n- ESCRT-III: a machinery of protein filaments that reshapes membranes, involved in endosome and lysosome function; CHMP2B and CHMP4B are components.\n- Endo-lysosomes: membrane-bound compartments that sort and break down cellular material.\n- FTD/ALS: frontotemporal dementia and amyotrophic lateral sclerosis; SCA48 is a spinocerebellar ataxia linked to CHIP mutations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A proximity-labeling screen identifies CHMP2B as a C-terminal-aspartate-binding substrate adaptor that links the E3 ligase CHIP to ubiquitination of ESCRT-III subunit CHMP4B, with disruption by FTD/ALS and SCA48 mutations correlating with aberrant endo-lysosomes.",
+    "plain": "Cells use a protein called CHIP to tag other proteins with a small label (ubiquitin) that marks them for recycling or disposal. This paper finds that CHIP can also work with a partner protein, CHMP2B, which steers CHIP toward another protein, CHMP4B. When CHMP2B or CHIP carry mutations linked to frontotemporal dementia/ALS or the ataxia SCA48, this pairing weakens, and the cell's endo-lysosomal compartments become abnormal. Restoring the CHIP-CHMP2B link reportedly restores the tagging and partly corrects those compartment defects.</plain>\n<parameter name=\"why\">It suggests that a disease-linked mutation can hurt a disease-relevant pathway by breaking a protein partnership rather than simply removing a protein, which may matter for how CHIP and CHMP2B mutations cause neurological disease. The text is a summary only, so the strength of the disease link and whether this applies in patients are not established here.",
+    "why": ""
    },
    "abstract": "CHIP is a key E3 ligase that counters aging and neurodegeneration. Canonically, CHIP functions by binding the C-terminal aspartate of chaperones and ubiquitinating chaperone-bound misfolded proteins targeting them for degradation. Other proteins also bind the CHIP TPR domain, but their roles are unclear. Using a proximity-labeling screen, we find that CHIP binds additional C-terminal aspartate residue (CAspR) proteins and show that one, CHMP2B, functions as a substrate adaptor. CHMP2B binds the CHIP TPR domain, and the CHIP-CHMP2B complex ubiquitinates CHMP4B. Mutations in CHMP2B that cause FTD/ALS and mutations in CHIP that cause SCA48 disrupt the CHIP-CHMP2B complex and impair CHMP4B ubiquitination, correlating with the accumulation of aberrant endo-lysosomes. Restoring the targeting of FTD/ALS-mutant CHMP2B to CHIP restores CHMP4B ubiquitination and ameliorates these endo-lysosomal defects. Together, our studies identify CHIP as the catalytic component of a multi-subunit E3 ligase that uses the CAspR protein CHMP2B as a substrate adaptor to ubiquitinate CHMP4B and regulate ESCRT-III function, and provide insight into how CHIP and CHMP2B mutations contribute to SCA48 and FTD/ALS.",
    "source": "biorxiv"
@@ -48,12 +96,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "Biochemical study showing that purified mouse IHO1 stimulates DNA cutting by the SPO11–TOP6BL complex in vitro via TOP6BL-dependent interactions that favor the catalytically active SPO11 dimer, plus cryo-EM structures of SPO11–TOP6BL bound to DNA.",
-    "plain": "During sperm and egg formation, cells deliberately cut their own DNA so chromosomes can swap segments. This paper asks how the cutting enzyme SPO11 is switched on, using purified mouse proteins in a test tube. The authors found that the partner protein IHO1 boosts SPO11's cutting, but only when another partner, TOP6BL, is present, and that TOP6BL also makes SPO11 hold onto DNA more tightly. They also report 3D molecular structures of the enzyme bound to DNA.",
-    "why": "Controlling where and when DNA breaks form matters for fertility and for how chromosomes are shuffled into eggs and sperm, so understanding the switch that activates SPO11 is useful. The text does not make clinical claims, so any link to human infertility is a possibility rather than a demonstrated result.",
+    "ai": true,
     "background": "- Meiosis is the special cell division that makes eggs and sperm; chromosomes exchange pieces (recombination) during it.\n- Recombination starts when SPO11 makes deliberate double-strand breaks in DNA.\n- SPO11 is related to topoisomerases, enzymes that cut and rejoin DNA during normal cell work.\n- SPO11 must pair up (dimerize) to be active, and in living cells it relies on several accessory proteins.\n- IHO1 and TOP6BL are such accessory proteins; IHO1 is conserved across species and essential.\n- In vitro means in a test tube with purified proteins, not in a living organism.\n- Cryo-EM is a method that images frozen molecules to build 3D structures at near-atomic detail.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Biochemical study showing that purified mouse IHO1 stimulates DNA cutting by the SPO11–TOP6BL complex in vitro via TOP6BL-dependent interactions that favor the catalytically active SPO11 dimer, plus cryo-EM structures of SPO11–TOP6BL bound to DNA.",
+    "plain": "During sperm and egg formation, cells deliberately cut their own DNA so chromosomes can swap segments. This paper asks how the cutting enzyme SPO11 is switched on, using purified mouse proteins in a test tube. The authors found that the partner protein IHO1 boosts SPO11's cutting, but only when another partner, TOP6BL, is present, and that TOP6BL also makes SPO11 hold onto DNA more tightly. They also report 3D molecular structures of the enzyme bound to DNA.",
+    "why": "Controlling where and when DNA breaks form matters for fertility and for how chromosomes are shuffled into eggs and sperm, so understanding the switch that activates SPO11 is useful. The text does not make clinical claims, so any link to human infertility is a possibility rather than a demonstrated result."
    },
    "abstract": "Meiotic recombination is initiated by SPO11, which generates DNA double-strand breaks (DSBs) via a topoisomerase-like mechanism that requires SPO11 dimerization and the support of multiple accessory proteins in vivo. Among these supports, IHO1 (Interactor of HORMAD1) is a conserved, essential SPO11 partner whose biochemical functions have remained obscure. Here we report that purified full-length mouse IHO1 stimulates DNA cleavage by SPO11-TOP6BL complexes in vitro. Multiple lines of evidence indicate that stimulation occurs through direct, TOP6BL-dependent physical interactions that promote formation of the catalytically competent SPO11 dimer, rather than by enhancing the intrinsic activity of pre-formed dimers. We further show that TOP6BL has two distinct biochemical roles: it enables IHO1-dependent stimulation, and it independently enhances SPO11 affinity for DNA, thereby enforcing a kinetic DNA-binding trap that restrains SPO11 activity in the absence of other accessory factors. We also present cryo-EM structures of mammalian SPO11-TOP6BL bound to DNA, providing a detailed blueprint of SPO11-DNA interactions. These findings illuminate the mechanistic framework behind assembly and control of the meiotic DSB-forming machinery.",
    "source": "biorxiv"

@@ -1,7 +1,56 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.769937",
+   "title": "Soil aggregates as islands: cluster sizes critically shape microbial biodiversity and community assembly",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769937v1",
+   "authors": [
+    "Medina, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.769937 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A study of a neotropical coffee agroforest tests whether soil aggregates of different sizes act as island-like microhabitats, finding that microbial richness rises with aggregate surface area and that fungal community assembly shifts toward dispersal limitation with size, with a possible transition near the 250 µm micro/macro-aggregate boundary.",
+    "plain": "Soil is packed with microbes, and scientists have not fully explained how so many species live together in it. This paper proposes that the clumps of soil particles, called aggregates, work like separate islands, and it checks this in a coffee farm in the tropics. The authors report that larger aggregates hold more microbial species, that fungi (but not bacteria) change how they are assembled as aggregate size changes, and that the mix of chance and movement limits shifts around aggregates of intermediate size.",
+    "why": "Soils hold a large share of Earth's biodiversity, so understanding how it is maintained matters for both ecology and farming. The idea connects soil structure to island biogeography and metacommunity theory, which could help explain soil health in agricultural land, though the text alone does not show how far these patterns generalise beyond this one site.",
+    "background": "- Soil aggregates: small clumps of soil particles bound together; a common size boundary separates micro-aggregates (under about 250 µm) from macro-aggregates (larger).\n- Island biogeography: the theory that the number of species on an island depends on its size and isolation.\n- Metacommunity theory: views local communities as linked by movement (dispersal) among patches.\n- Community assembly: the processes that determine which species live together, such as chance (drift), dispersal limits, and environmental selection.\n- Dispersal limitation vs. drift: species fail to reach patches versus local populations fluctuating randomly.\n- Microbial richness: the number of distinct microbial species in a sample.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Soils hold over half of Earth's biodiversity, yet how so many microbes coexist in soil remains unclear. Soil aggregates may serve as habitat island patches, where island biogeography predicts richness tracking surface area, while metacommunity theory may explain how many small, separated patches help maintain diversity. Here, in a neotropical coffee agroforest, 1) microbial species richness increased with soil aggregate surface area, but was distributed more evenly than soil mass, 2) fungal but not bacterial assembly shifted with size, with increasing dispersal limitation over drift, contrasting assumptions of stronger determinism or selection, and 3) phylum-level drift and dispersal limitation crossed at 125-500 um near the typical 250 um micro-/macro-aggregate boundary, suggesting that intermediate aggregates may serve as 'critical clusters' within soil aggregate hierarchies. Results help extend aggregate hierarchy and island biogeography theories into soil microhabitats, supporting soil structure benefits to agricultural biodiversity.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770552",
+   "title": "Technical artifacts cause false signatures of genomic erosion in a biodiversity hotspot",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770552v1",
+   "authors": [
+    "Ferrer Obiol, J.",
+    "Paris, J. R.",
+    "Kardos, M. R.",
+    "Ghimire, P.",
+    "Hemstrom, W.",
+    "Izquierdo-Aranega, G.",
+    "Ruegg, K. C.",
+    "Funk, W. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770552 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A reanalysis argues that a reported 43–49% loss of genetic diversity in 62 Chinese songbird species over five decades, based on museum versus modern genomes, stems from sequencing errors and DNA damage in the old samples rather than real population decline.",
+    "plain": "Scientists compared DNA from old museum bird specimens with DNA from modern birds, and a earlier study concluded that many songbird species in a biodiversity-rich region of China had lost a large share of their genetic variety over fifty years. This comment re-examined the published sequence data for the six species with the biggest and smallest reported losses. The authors report that the apparent losses, and the signal of shrinking populations, come from sequencing mistakes and chemical damage to the old DNA, which make the historical samples look more genetically varied than they are.",
+    "why": "Reports of genomic erosion can drive conservation priorities and policy, so whether the underlying measurements are reliable matters. The text suggests the original signal may be an artifact of data handling, but this is a reanalysis of only six species, and the original authors' response is not included here.",
+    "background": "- Genetic diversity: the amount of variation among individuals' DNA in a population; losing it can make populations less able to adapt.\n- Heterozygosity: how often the two copies of a gene differ within one individual; it is a common measure of genetic diversity.\n- Museum specimens: old preserved animals whose DNA is often degraded and damaged over time.\n- DNA damage and sequencing errors: chemical changes and machine mistakes that can be mistaken for real genetic differences.\n- Genomic erosion: a decline in genetic diversity across the genome, often used as an early warning sign for species at risk.\n- Comment/reanalysis: a short published critique that reruns someone else's analysis on the same data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Liu et al. (1) compare genomes of museum specimens and modern samples of 62 songbird species from a biodiversity hotspot in China and conclude that, on average, they lost 43% to 49% of their genome-wide genetic diversity over five decades. We reanalyzed the published sequence data for the six species with the largest and smallest losses of genetic diversity, and show that the reported losses and the accompanying signal of population contraction arise from sequencing errors and DNA damage in the historical samples, artificially inflating the heterozygosity in the historical datasets. We argue that the errors produced by the bioinformatic handling of these data led to spurious results, raising a conservation alarm that the data do not support. We emphasise that while genetic indicators are crucial to conservation, technical biases must be ruled out before reports of genomic erosion are used to inform policy.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.30.768892",
    "title": "Assembling the ant tree of life through scalable phylogenetic synthesis",
@@ -15,12 +64,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "The authors build a genus-level ant family tree (chronogram) and graft species-level studies onto it, producing a 4,345-tip ant phylogeny using a combined grafting and supertree strategy, with R tools (MacroPhyloMaker) and an online, updatable resource.",
-    "plain": "Scientists studying how species evolved need family trees that show how all the species are related and when they split apart. For ants, existing trees are becoming outdated as new genetic data pile up. This paper assembles a new, larger ant family tree covering about 30% of known ant species, and it also provides software and an online version that can be updated over time.",
-    "why": "A current, broad tree lets researchers test questions about why ants are so diverse and how traits such as behavior and diet evolved across the group. The authors also note that the workflow is meant for other organisms, though its usefulness beyond ants is their claim rather than something the text demonstrates.",
+    "ai": true,
     "background": "- Phylogeny: a family tree showing how species or groups are related by descent.\n- Chronogram: a phylogeny where branch lengths represent time, so you can see when lineages split.\n- Genus and species: genus is a group of closely related species; a \"tip\" is one end point of the tree, usually one species or genus.\n- Grafting and supertree methods: ways of combining many smaller trees into one large tree, when no single dataset covers every species.\n- Macrophylogeny: a very large tree covering a whole group, used for broad comparative studies.\n- Ants: a highly diverse insect family where traits like social behavior and nesting have evolved repeatedly.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The authors build a genus-level ant family tree (chronogram) and graft species-level studies onto it, producing a 4,345-tip ant phylogeny using a combined grafting and supertree strategy, with R tools (MacroPhyloMaker) and an online, updatable resource.",
+    "plain": "Scientists studying how species evolved need family trees that show how all the species are related and when they split apart. For ants, existing trees are becoming outdated as new genetic data pile up. This paper assembles a new, larger ant family tree covering about 30% of known ant species, and it also provides software and an online version that can be updated over time.",
+    "why": "A current, broad tree lets researchers test questions about why ants are so diverse and how traits such as behavior and diet evolved across the group. The authors also note that the workflow is meant for other organisms, though its usefulness beyond ants is their claim rather than something the text demonstrates."
    },
    "abstract": "Understanding the history of biological diversification requires comprehensive and up-to-date species-level phylogenies, but assembling them remains a bottleneck. Ants are an exceptional model for evolutionary biology, combining extraordinary species diversity with repeated evolutionary transitions in morphology, behavior, and ecology, thereby providing unparalleled opportunities to investigate the origins and drivers of biodiversity. Meanwhile, rapid accumulation of phylogenetic data for ants is quickly rendering existing family-wide phylogenies incomplete. A reproducible and continually updated ant macrophylogeny would provide valuable resources for ecologists and evolutionary biologists. To achieve that, we constructed a complete genus-level chronogram and integrated it with species-level studies to produce the most comprehensive phylogeny of ants to date, containing 4,345 tips (ca. 29.9% of ant species) and assembled using a novel strategy combining advantages of grafting and supertree approaches. We use it to assess taxonomic and geographic biases in ant phylogenetic studies and outline future directions in this area. We also provide user-friendly R tools to reproduce and apply our workflow. The result is a continually updatable phylogenetic resource for a major clade, which we make available online (https://ant-tree.org/) along with a general macrophylogeny synthesis pipeline (MacroPhyloMaker). Taken together, these resources will facilitate comparative biology research in ants and other taxa.",
    "source": "biorxiv"
@@ -39,12 +88,12 @@
    "primary_category": "ecology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "The paper introduces an \"eta-Ricker\" competition model in which a history-weighted, backward-decaying crowding state replaces current density, and fits it to a multi-generation Tribolium beetle competition experiment to show that ecological memory stabilises equilibria, induces transient dynamics, and biases estimates of growth and competition parameters.",
-    "plain": "Population models usually assume that how crowded a population is affects its growth only right now. This paper asks what happens when the effects of crowding linger over several generations, for example through depleted food or chemical changes in the environment. The authors build a simple model with such a memory term, test it on data from two flour beetle species competing over multiple generations, and report that it fits much better than the standard model.",
-    "why": "Ignoring lingering crowding effects may distort the parameters ecologists estimate, such as growth rates and how strongly species compete, which in turn affects conclusions about whether species can coexist. The text does not go beyond its own model and single experiment, so the broader significance for other systems is untested here.",
+    "ai": true,
     "background": "- Ricker model: a standard discrete-time equation for how a population grows and is limited by its own density from one generation to the next.\n- Density dependence: the idea that crowding slows growth, for example through competition for food.\n- Chaos onset threshold: the point at which a population's cycling becomes unpredictable and irregular.\n- Equilibrium: a stable population size the system settles toward over time.\n- Transient dynamics: temporary fluctuations seen before a system settles, which can matter in short-term observations.\n- Niche differences: ways species differ in resource use that reduce their competition with each other, allowing coexistence.\n- Tribolium: flour beetles, a common lab organism for studying population dynamics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces an \"eta-Ricker\" competition model in which a history-weighted, backward-decaying crowding state replaces current density, and fits it to a multi-generation Tribolium beetle competition experiment to show that ecological memory stabilises equilibria, induces transient dynamics, and biases estimates of growth and competition parameters.",
+    "plain": "Population models usually assume that how crowded a population is affects its growth only right now. This paper asks what happens when the effects of crowding linger over several generations, for example through depleted food or chemical changes in the environment. The authors build a simple model with such a memory term, test it on data from two flour beetle species competing over multiple generations, and report that it fits much better than the standard model.",
+    "why": "Ignoring lingering crowding effects may distort the parameters ecologists estimate, such as growth rates and how strongly species compete, which in turn affects conclusions about whether species can coexist. The text does not go beyond its own model and single experiment, so the broader significance for other systems is untested here."
    },
    "abstract": "Density-dependent regulation is central to population dynamics, yet classic competition models largely assume that populations respond only to current density. In many organisms, however, the mechanisms through which density modifies growth, such as resource depletion or (bio)chemical conditioning, can persist across multiple generations, creating a form of ecological memory. Here we introduce the eta-Ricker model, which extends the classic Ricker competition model by replacing current density with a history-weighted crowding state that decays backwards in time, and we test it against a multi-generation competition experiment between two Tribolium beetle species. Analytically, we show that, in contrast to classical delay-density-dependent models where delays destabilise populations, ecological memory stabilises the equilibrium by raising the chaos onset threshold. The memory parameter also rescales equilibrium densities but leaves feasibility conditions unchanged, while introducing novel transient behaviour. Fitting the model to experimental data, the eta-Ricker substantially outperforms the classic Ricker, which by ignoring memory leads to biased estimates of intrinsic growth rates, competitive effects, and the extent of stabilising niche differences. Taken together, our study provides a relatively simple model that allows ecological memory to be inferred from data and shows how it can be dynamically consequential.",
    "source": "biorxiv"

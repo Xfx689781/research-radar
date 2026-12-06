@@ -1,7 +1,73 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770793",
+   "title": "FoxA/PHA-4 drives nutritional lifespan extension paradigms by modulating neuronal lysosome-related organelles",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770793v1",
+   "authors": [
+    "Li, S.",
+    "Stuhr, N.",
+    "Yerevanian, A.",
+    "Zhou, Y.",
+    "Ahsan, F.",
+    "Rotti, J.",
+    "Zhou, B.",
+    "Wu, L.",
+    "Wang, J.",
+    "Boschian, C.",
+    "Sheridan, S.",
+    "Perlis, R.",
+    "Soukas, A.",
+    "Curran, S. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770793 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "In C. elegans, the FoxA transcription factor PHA-4 acts in neurons to switch on lysosome-related organelle genes, and this axis is required for lifespan extension by biguanides (metformin, phenformin) and by dietary restriction, with partial support from a human neuronal cell experiment.",
+    "plain": "Scientists asked whether several different diet and drug treatments that lengthen life converge on one shared control switch. In tiny roundworms, they found that a gene regulator called PHA-4 in nerve cells turns on genes for cell-recycling compartments (lysosome-related organelles), and that this switch is needed for the lifespan boost from metformin, a common diabetes drug, and from eating less. In human nerve-like cells, metformin also raised levels of related FoxA genes.",
+    "why": "It suggests a single shared pathway linking several longevity treatments to the cell's recycling system, which could help explain how these interventions work. The text is limited to a worm study with a small human cell check, so whether the mechanism holds in mammals or people is not shown here.",
+    "background": "Lifespan research in C. elegans, a short-lived roundworm, is a common model. FoxA/PHA-4 is a transcription factor: a protein that switches genes on or off. Lysosomes are the cell's recycling and waste-breakdown compartments; lysosome-related organelles are similar structures in specialized cells. AMPK, mTORC1 and mitochondrial complex I are energy-sensing and metabolic pathways that metformin-type drugs affect. Dietary restriction means reduced food intake without malnutrition. Epistasis experiments test the order of genes in a pathway by seeing which mutations block the effect of others.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Metabolic and nutritional interventions extend lifespan through diverse pathways, but whether these responses converge on a common effector is unclear. Here we identify neuronal PHA-4/FoxA-dependent lysosome-related organelle (LRO) gene expression as a central regulator of longevity in Caenorhabditis elegans. Biguanides increased PHA-4 abundance and nuclear localization, enabling direct binding and activation of LRO genes. Genetic disruption of pha-4 or LRO biogenesis abolished lifespan extension by metformin and phenformin, whereas neuronal apd-3 expression was sufficient to restore drug responsiveness and extended lifespan. PHA-4 overexpression prolonged lifespan and markedly sensitized animals to biguanide intervention. Epistasis placed the PHA-4-LRO axis downstream of AMPK, mitochondrial complex I, mTORC1 and SKN-1, and demonstrated essentiality for longevity from dietary restriction. Metformin additionally induced FOXA1/2 and AP3D1 in differentiated human neuronal cell cultures. Thus, neuronal PHA-4/FoxA couples nutritional and metabolic stress to endolysosomal remodeling, revealing a shared control point for organismal longevity across species.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.11.30.770112",
+   "title": "Seminolipids in germ cells contribute to intercellular bridge organization and blood-testis barrier integrity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770112v1",
+   "authors": [
+    "Akiyama, K.",
+    "Nakano, A.",
+    "Iwamori, T.",
+    "Adachi, H.",
+    "Suzuki, S.",
+    "Matsumura, H.",
+    "Minakuchi, Y.",
+    "Toyoda, A.",
+    "Yamashita, T.",
+    "Honke, K.",
+    "Fujihara, Y.",
+    "Takashima, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.11.30.770112 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-06",
+   "summary": {
+    "one_liner": "A Th-EGFP transgene insertion that disrupts the Ugt8a gene shows that loss of seminolipid, a sulfated glycolipid, in germ cells causes spermatogenic arrest, multinucleated giant cell formation, abnormal TEX14 intercellular bridge structures, and increased blood-testis barrier permeability, with the phenotype reproduced by transplanting mutant spermatogonial stem cells into wild-type testes.",
+    "plain": "Sperm develop inside the testis, where a barrier between cells keeps the developing germ cells in an organized environment. This paper looks at a fat-like molecule called seminolipid, made by a gene called Ugt8a, and asks what it does for those germ cells. The mice lacking a working Ugt8a gene had stalled sperm development, clumped giant cells, and a leakier barrier, and the same problems appeared when mutant stem cells were transplanted into normal testes.",
+    "why": "It links a specific lipid made by germ cells to the structure of the bridges that connect developing sperm and to the blood-testis barrier, which matters for understanding male infertility. The text reports these associations in mice only, so how far they apply to humans is not established here.",
+    "background": "- Spermatogenesis: the process by which sperm cells form from stem cells in the testis.\n- Glycolipid: a fat molecule with a sugar group attached; seminolipid is a sulfated version found mainly in the testis.\n- Ugt8a (UGT8A enzyme): the enzyme that makes the galactose-ceramide precursor needed for seminolipid.\n- Blood-testis barrier (BTB): a layer of supporting cells, joined by tight junctions, that separates developing germ cells from the bloodstream and controls what passes through.\n- Intercellular bridges: thin connections that stay between sperm cells as they develop together; TEX14 is a protein that helps build them.\n- Multinucleated giant cells: abnormal cells containing several nuclei, a sign that cell division or separation went wrong.\n- Transgene insertion: foreign DNA added to a genome by genetic engineering, here used as a marker that disrupted Ugt8a.\n- Spermatogonial stem cell transplantation: moving stem cells into another testis to test their behavior in a new setting.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Seminolipid is a testis-enriched sulfated glycolipid whose biosynthesis depends on UDP-galactose:ceramide galactosyltransferase (UGT8A). How seminolipid contributes to germ cell organization and blood-testis barrier (BTB) integrity remains unclear. Here, we identified a Th-EGFP transgene insertion that disrupts the Ugt8a locus. Homozygous mice exhibited spermatogenic arrest and multinucleated giant cell (MGC) formation. Seminolipid was detected on spermatocyte membranes from leptotene through pachytene in control testes and was undetectable on spermatocyte membranes in mutant testes. Elongated TEX14-positive structures were detected in early pachytene spermatocytes and within MGCs, and tracer assays revealed increased BTB permeability. Transplantation of Ugt8a-mutant spermatogonial stem cells (SSC) into wild-type recipient testes reproduced MGC formation, abnormal TEX14 morphology, and increased BTB permeability. Together, these findings support a role for UGT8A-dependent lipids in germ cells, including seminolipid, in maintaining intercellular bridge organization and BTB integrity during spermatogenesis.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770449",
    "title": "Ribosomal protein genes reinforce their own transcription through their nascent RNA",
@@ -22,12 +88,12 @@
    "primary_category": "molecular biology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "PPRC1 is identified as a coactivator that binds nascent 5' TOP RNA together with the cap-binding complex (CBC) to drive transcription of TCT-promoter ribosomal protein genes in mammals, with a 2.6 Å cryo-EM structure of the complex and links to HCFC1 and KAT2A.",
-    "plain": "Cells must make large amounts of ribosomes, the machines that build proteins, and the genes for their parts share a special switch called a TCT promoter. This paper shows that a protein called PPRC1 helps switch these genes on by reading the start of the RNA copy as it is being made, working together with a cap-binding complex. The authors also show, with a structure and experiments, which parts of the RNA and protein matter, and that breaking this link slows cell growth.",
-    "why": "The study adds a nuclear role to a stretch of RNA long known only for controlling protein production in the cytoplasm, suggesting the same element acts twice on the same genes. This may matter for understanding how cells scale ribosome production and for cancer, since a companion preprint is cited as linking PPRC1 to cancer; the text does not itself establish clinical relevance.",
+    "ai": true,
     "background": "- Ribosomes are the cell's protein-building machines; ribosomal protein genes encode their parts.\n- A TCT promoter is a DNA control region where transcription (copying DNA into RNA) starts with a cytosine followed by pyrimidines (C or T nucleotides).\n- The 5' TOP tract is the matching run of pyrimidines at the start of the mRNA; it is known for controlling translation (protein making) in the cytoplasm.\n- The nuclear cap-binding complex (CBC) binds the protective cap at the front end of new RNA inside the nucleus.\n- Coactivators are proteins that boost gene switching; cryo-EM is a method for determining 3D molecular structures from frozen samples.\n- HCFC1 and KAT2A are regulators that help control gene activity, including by chemically modifying histones.\n- A degron-based screen uses tags that rapidly destroy a protein, to test which proteins are needed for a process.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PPRC1 is identified as a coactivator that binds nascent 5' TOP RNA together with the cap-binding complex (CBC) to drive transcription of TCT-promoter ribosomal protein genes in mammals, with a 2.6 Å cryo-EM structure of the complex and links to HCFC1 and KAT2A.",
+    "plain": "Cells must make large amounts of ribosomes, the machines that build proteins, and the genes for their parts share a special switch called a TCT promoter. This paper shows that a protein called PPRC1 helps switch these genes on by reading the start of the RNA copy as it is being made, working together with a cap-binding complex. The authors also show, with a structure and experiments, which parts of the RNA and protein matter, and that breaking this link slows cell growth.",
+    "why": "The study adds a nuclear role to a stretch of RNA long known only for controlling protein production in the cytoplasm, suggesting the same element acts twice on the same genes. This may matter for understanding how cells scale ribosome production and for cancer, since a companion preprint is cited as linking PPRC1 to cancer; the text does not itself establish clinical relevance."
    },
    "abstract": "Ribosomal protein genes are driven by TCT promoters, where transcription initiates with a cytosine followed by pyrimidines. These nucleotides also form the characteristic 5' terminal oligopyrimidine (5' TOP) tract of the mRNA, long studied for its role in translation control. Nevertheless, how TCT promoters are specifically regulated has remained unclear. Here, we identify PPRC1 as a coactivator that recognizes nascent 5' TOP mRNA alongside the nuclear cap-binding complex (CBC) to activate transcription of ribosomal protein genes in mammals. A degron-based genetic screen establishes PPRC1 as required for TCT-driven expression, and PPRC1 is enriched at TCT promoters genome-wide, dependent on nascent RNA. A 2.6 [A] cryo-EM structure of the C-terminal region of PPRC1 bound to CBC and 5' TOP RNA reveals contacts with both CBC subunits and base-specific recognition of the initiating +1 cytosine and of positions +3 and +4. Distinct PPRC1 domains engage HCFC1 and the ATAC acetyltransferase subunit KAT2A to stimulate transcription. Replacing the promoter's initiating cytosine with adenine abolishes PPRC1 dependence and suppresses ribosomal protein gene expression, and mutating PPRC1's 5' TOP-recognition interfaces impairs cell growth. The 5' TOP element therefore acts twice on its own genes: in the cytoplasm, it controls translation, and in the nucleus, it reinforces cis-acting transcription at TCT promoters. See also the preprint Sur et al., bioRxiv 2026 by the Taipale group for PPRC1's role in cancer.",
    "source": "biorxiv"
@@ -53,12 +119,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-05",
    "summary": {
-    "one_liner": "In zebrafish and human iPSC-derived melanocyte models, loss of RNase K impairs melanocyte development, alters the somatic piRNA repertoire, and shifts transposable element and EMT-associated gene expression in neural crest cells.",
-    "plain": "Neural crest cells are an embryonic cell population that can become pigment cells (melanocytes), among other cell types. This paper looks at a gene called RNase K, which was picked out from zebrafish single-cell data as a possible regulator of melanocyte formation. The authors report that losing RNase K keeps cells stuck in an in-between, partly migratory state, slows their movement, and reduces their progress toward becoming melanocytes.",
-    "why": "It suggests a link between small RNAs called piRNAs, the \"jumping gene\" elements they help control, and the epithelial-to-mesenchymal transition that lets cells detach and migrate. The text presents this as an underappreciated role for somatic piRNAs in neural crest cells, but how broadly it applies beyond these models is not shown in the summary provided.",
+    "ai": true,
     "background": "- Neural crest cells: a transient embryonic population that migrates through the body and gives rise to many tissues, including pigment cells (melanocytes).\n- Melanocytes: cells that make melanin pigment.\n- EMT (epithelial-to-mesenchymal transition): a change in which tightly connected cells loosen their junctions and become motile; \"hybrid\" means cells sit partly between the two states.\n- piRNAs (PIWI-interacting RNAs): short RNA molecules best known for silencing transposable elements, DNA sequences that can move around the genome.\n- RNase K: a ribonuclease, an enzyme that cuts RNA; its precise mechanism in this context is not described in the text.\n- Model systems: zebrafish embryos and human induced pluripotent stem cells (iPSCs) coaxed into becoming pigment progenitors.\n- Only the abstract-level text was provided, so methods and effect sizes are not available here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In zebrafish and human iPSC-derived melanocyte models, loss of RNase K impairs melanocyte development, alters the somatic piRNA repertoire, and shifts transposable element and EMT-associated gene expression in neural crest cells.",
+    "plain": "Neural crest cells are an embryonic cell population that can become pigment cells (melanocytes), among other cell types. This paper looks at a gene called RNase K, which was picked out from zebrafish single-cell data as a possible regulator of melanocyte formation. The authors report that losing RNase K keeps cells stuck in an in-between, partly migratory state, slows their movement, and reduces their progress toward becoming melanocytes.",
+    "why": "It suggests a link between small RNAs called piRNAs, the \"jumping gene\" elements they help control, and the epithelial-to-mesenchymal transition that lets cells detach and migrate. The text presents this as an underappreciated role for somatic piRNAs in neural crest cells, but how broadly it applies beyond these models is not shown in the summary provided."
    },
    "abstract": "Neural crest cells (NCCs) undergo profound changes in cellular identity, epithelial mesenchymal properties, and migratory behaviour to form differentiated lineages, including melanocytes. RNase K emerged as a candidate regulator of melanocyte lineage specification, identified from zebrafish single-cell RNA-sequencing. Functional studies in zebrafish and human induced pluripotent stem cell (hiPSC) derived melanocyte differentiation models revealed that RNase K deficiency impairs melanocyte development and maturation. RNase K loss was associated with the persistence of epithelial and premigratory neural crest cell states exhibiting hybrid epithelial mesenchymal (EMT) characteristics, accompanied by impaired neural crest cell migration and reduced progression toward the melanocyte lineage. RNase K altered the piRNA (Piwi interacting RNA) repertoire, accompanied by regulation of transposable element (TE) expression and altered expression of EMT-associated genes located in the vicinity of TEs during hiPSC differentiation toward pigment progenitors. Thus our findings reveal an underappreciated role for somatic piRNAs in neural crest cells, linking transposable element regulation to the control of EMT-associated gene expression across vertebrate NCCs.",
    "source": "biorxiv"
