@@ -1,7 +1,71 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.01.26369408",
+   "title": "Identifiability of transmission in a within-host malaria model",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369408v1",
+   "authors": [
+    "Deniz Galvez, P.",
+    "Greischar, M. A.",
+    "Saucedo, O.",
+    "Childs, L. M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.01.26369408 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "This paper tests whether the parameters of an established within-host malaria model, including asexual-wave-specific gametocyte conversion rates and three mortality terms, can be reliably estimated from historical patient parasite data, using profile likelihood and Monte Carlo methods.",
+    "plain": "Malaria parasites in a person's blood must sometimes turn into a special sexual form that can infect mosquitoes, but this switch is hard to measure directly. Researchers use mathematical models fitted to parasite counts to estimate how often the switch happens, and this paper checks whether those estimates can actually be trusted. It finds that some parts of the model cannot be pinned down reliably from the data, although the overall picture of how infectious a patient becomes over time looks fairly stable.",
+    "why": "Estimates of how parasites convert to transmissible forms feed into models of malaria spread, so knowing which estimates are unreliable matters for those models. The paper's main message is a methodological caution: check practical identifiability before reading the estimates biologically. The text does not show how directly these results change transmission policy.",
+    "background": "- Plasmodium falciparum is the most deadly human malaria parasite; mosquitoes spread it.\n- Gametocytes are the sexual parasite forms that can infect mosquitoes.\n- Asexual parasites multiply in red blood cells in cycles or \"waves\"; some waves convert to gametocytes.\n- Within-host models are equations describing parasite numbers inside one patient, fitted to observed data.\n- Identifiability asks whether model parameters can be uniquely determined. Structural identifiability is about the model's form in ideal data; practical identifiability is about whether real, noisy data pin the values down.\n- Profile likelihood and Monte Carlo simulation are standard ways to test this.\n- Mortality terms here are baseline death rate, age-dependent death, and death linked to asexual parasite numbers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Transmission of the most deadly human malaria parasite (Plasmodium falciparum) from the human host to the obligate mosquito host requires the development of specialized transmissible sexual forms of the parasite, known as gametocytes. These gametocytes result from the conversion during each developmental cycle of repeatedly replicating asexual parasites during the human blood stage of infection. Because conversion rates are difficult to measure directly, within-host mathematical models are used to estimate them from observations of parasite abundance. However, the accurate biological interpretation and utility of these estimates depend on whether the model and its parameters can be reliably determined from the available data. Here, we assess the structural and practical identifiability of an established model of malaria dynamics and conversion fit to historical data from four patients. The model incorporates asexual parasite wave-specific conversion-rates as well as three forms of mortality: baseline, age-dependent, and asexual-parasite-dependent. To assess identifiability, we apply profile likelihood analysis to the base model of gametocyte dynamics, which includes all three forms of mortality, and Monte Carlo simulations to the base model and simplifications obtained by fixing mortality parameters or removing mortality components. In the base model, the age-dependent and asexual-parasite-dependent mortality parameters were structurally but not practically identifiable via both approaches. However, the baseline mortality rate was structurally and practically identifiable by profile likelihood but did not consistently satisfy the Monte Carlo criterion. Identifiability of conversion-rates varied across patients and parasite waves. Simplifying the mortality formulation in the model increased the number of parameters that were practically identifiable, although some conversion rates remained practically non-identifiable, especially in patients with multiple waves. Despite these parameter-level limitations, model-derived cumulative infectiousness trajectories retained similar overall shapes and final values, suggesting the capacity for robust links across scales despite the lack of practical identifiability. These findings highlight the need to assess practical identifiability before interpreting conversion-rate estimates biologically or using them to inform transmission models.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.03.26369576",
+   "title": "Hepatitis C virus (HCV) testing and outcomes among children born to women with opioid use disorder and HCV infection during pregnancy",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369576v1",
+   "authors": [
+    "Newton, S.",
+    "Miele, K.",
+    "Woodworth, K.",
+    "Sizemore, L.",
+    "Ajayi, A.",
+    "Smid, M.",
+    "Shakib, J.",
+    "Wright, T.",
+    "Kendle, A.",
+    "Seligman, N.",
+    "Morse, D.",
+    "Ko, H.",
+    "Sanjuan, P.",
+    "Wachman, E.",
+    "Stransky, M.",
+    "Benninger, K.",
+    "Rood, K.",
+    "Henninger, M.",
+    "Tong, V.",
+    "Kim, S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.03.26369576 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "A multi-site study describing how often children born to mothers with hepatitis C and opioid use disorder were tested for HCV by 36 months of age, and what happened to them.",
+    "plain": "Babies born to mothers who have hepatitis C and an opioid use disorder are at risk of catching the virus during birth. This study looked at seven sites to see how many of these children were tested for the infection by age three. It found that about one in three had not been tested by then, and the rate differed quite a bit from site to site.",
+    "why": "Testing infants exposed to hepatitis C is a way to find infections early, so a large untested group is a gap in care worth noting. The text does not say why testing varied between sites or what would fix it, so those causes remain unclear from this summary alone.",
+    "background": "- Hepatitis C (HCV) is a blood-borne liver virus that can pass from mother to baby during pregnancy or birth.\n- Opioid use disorder is a medical condition involving compulsive use of opioid drugs, such as heroin or prescription painkillers.\n- \"Untested by 36 months\" means the child had no HCV test by about age three.\n- The summary gives only the headline findings; full methods, sample sizes and outcome details are not included in the text provided.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "This study describes the frequency of hepatitis C virus (HCV) testing and outcomes among children born to women with HCV infection and opioid use disorder during pregnancy at seven sites. One third of these children were untested for HCV infection by 36 months of age, with substantial variation across sites.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.04.26369636",
    "title": "Population-Level Health Burden Of Rhinovirus, Influenza Virus, And Sars-Cov-2 Among Adults: A Multi-Season Analysis In The Netherlands, October 2022- September 2025",
@@ -18,12 +82,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A multi-season participatory surveillance study in the Netherlands (October 2022 to September 2025) estimates population-level burden of rhinovirus, influenza and SARS-CoV-2 in adults, measured by respiratory infection incidence, multi-symptom febrile illness, absenteeism and GP visits.",
-    "plain": "Colds caused by rhinovirus are usually mild, but they are very common, and this study asks whether they add up to a large load on society. Using weekly symptom reports from volunteers across the Netherlands, with some samples tested for viruses, the authors compared rhinovirus with flu and COVID-19 in adults. They found that rhinovirus caused the most infections across the population and led to a steady number of missed work days and doctor visits, though each individual case was milder.",
-    "why": "It suggests that common, mild viruses may matter more for public health than their individual severity implies, which could inform how surveillance and resources are prioritised. The text is a summary and does not give full methods or uncertainty ranges, so how strongly the comparison holds is not yet clear.",
+    "ai": true,
     "background": "- Acute respiratory infection (ARI): an illness affecting the nose, throat or lungs, such as a cold, flu or COVID-19.\n- Rhinovirus: a very common cause of the common cold.\n- Influenza virus: the flu virus; SARS-CoV-2: the virus that causes COVID-19.\n- Participatory surveillance: tracking disease by asking volunteers to report symptoms weekly, rather than relying only on clinic records.\n- Incidence per 100,000 person-years: how many new cases occur per 100,000 people over a year.\n- Multiplex PCR: a lab test that detects several viruses at once from one sample.\n- Regression models adjusted for age, sex and comorbidities: statistical methods that account for differences in these factors between groups.\n- Absenteeism: time off work or school due to illness.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A multi-season participatory surveillance study in the Netherlands (October 2022 to September 2025) estimates population-level burden of rhinovirus, influenza and SARS-CoV-2 in adults, measured by respiratory infection incidence, multi-symptom febrile illness, absenteeism and GP visits.",
+    "plain": "Colds caused by rhinovirus are usually mild, but they are very common, and this study asks whether they add up to a large load on society. Using weekly symptom reports from volunteers across the Netherlands, with some samples tested for viruses, the authors compared rhinovirus with flu and COVID-19 in adults. They found that rhinovirus caused the most infections across the population and led to a steady number of missed work days and doctor visits, though each individual case was milder.",
+    "why": "It suggests that common, mild viruses may matter more for public health than their individual severity implies, which could inform how surveillance and resources are prioritised. The text is a summary and does not give full methods or uncertainty ranges, so how strongly the comparison holds is not yet clear."
    },
    "abstract": "Introduction: Rhinovirus may be an under-recognized contributor to community respiratory infectious disease burden. Aim: To compare the health impact of rhinovirus with influenza virus and SARS-CoV-2 among adults in the Netherlands. Methods: We used data from Infectieradar, a participatory surveillance system (October 2022 - September 2025), including weekly symptom reporting and sample collection from symptomatic participants for multiplex-PCR testing. Weekly incidence of self-reported acute respiratory infections (ARI) in adults (15-75 years) was weighted to represent the Dutch population. We estimated weekly and annual incidence of ARI, multi-symptom (> 6) febrile infections, absenteeism, and general practitioner (GP) visits by pathogen. Associations with health indicators were analysed using regression models adjusted for age, sex, and comorbidities. Results: We analysed 2.2 million symptom reports and 26,000 samples from 27,000 participants. At the individual-level, SARS-CoV-2 and influenza virus infections were associated with lower self-reported health, more symptoms, GP visits, absenteeism, and medication use than rhinovirus. At the population-level, rhinovirus infections had the highest annual incidence (91,000-100,000 per 100,000 person-years), compared to SARS-CoV-2 (41,000-68,000) and influenza virus (10,000-2,000). Annual incidence of multi-symptom infections was comparable between rhinovirus and influenza virus (6,000-7,000 vs. 5,500-10,000) and highest for SARS-CoV-2 (12,000-15,000). Rhinovirus accounted for a persistent burden of absenteeism (9,000-10,000) and GP visits (4,000-5,000), exceeding influenza. SARS-CoV-2 had the highest absenteeism and GP visits during the first two seasons, declining to levels comparable to rhinovirus in the last season. Conclusion: Despite causing milder illness at the individual-level, rhinovirus infections contribute substantially to community respiratory infectious disease burden, absenteeism, and GP visits.",
    "source": "medrxiv"
@@ -47,12 +111,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A spatial generalized additive model study of 2,466 schoolchildren from 21 schools in Chikwawa District, Malawi, examining environmental, demographic and behavioural determinants of sub-district clustering of malaria and urogenital schistosomiasis co-infection.",
-    "plain": "Malaria and urogenital schistosomiasis (a parasitic worm infection of the urinary tract, spread through water) both occur in the same part of southern Malawi, but it is unclear what drives where each one is worst within a district. The researchers surveyed school-aged children four times between 2023 and 2025, placed each child's village on a map, and used flexible statistical models to link infection to water, elevation, distance to health facilities and other local factors. They found that the two infections follow different local patterns, and that having one infection is linked to a higher chance of having the other.",
-    "why": "Knowing which villages carry the highest risk for each infection could help health programmes target screening and treatment more precisely instead of district-wide campaigns. The text supports integrated screening for both diseases, but it reports a single district and observational associations, so the findings may not transfer to other areas without testing.",
+    "ai": true,
     "background": "- Malaria: a mosquito-borne parasitic disease.\n- Urogenital schistosomiasis: a worm infection caught from freshwater contact, affecting the urinary and genital tract.\n- Co-endemic: both diseases are present in the same area at the same time.\n- Generalized additive model (GAM): a statistical method that fits flexible, curved relationships between factors and outcomes.\n- Spatial model: one that accounts for the fact that nearby villages tend to resemble each other.\n- Hotspot: a small area with notably higher disease levels than its surroundings.\n- Odds ratio (OR): a measure of how much more likely an outcome is when a factor is present; OR 1.53 means about 53% higher odds.\n- AIC: a score for comparing models, where a lower value indicates a better fit; the reported differences are modest for malaria and larger for schistosomiasis.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A spatial generalized additive model study of 2,466 schoolchildren from 21 schools in Chikwawa District, Malawi, examining environmental, demographic and behavioural determinants of sub-district clustering of malaria and urogenital schistosomiasis co-infection.",
+    "plain": "Malaria and urogenital schistosomiasis (a parasitic worm infection of the urinary tract, spread through water) both occur in the same part of southern Malawi, but it is unclear what drives where each one is worst within a district. The researchers surveyed school-aged children four times between 2023 and 2025, placed each child's village on a map, and used flexible statistical models to link infection to water, elevation, distance to health facilities and other local factors. They found that the two infections follow different local patterns, and that having one infection is linked to a higher chance of having the other.",
+    "why": "Knowing which villages carry the highest risk for each infection could help health programmes target screening and treatment more precisely instead of district-wide campaigns. The text supports integrated screening for both diseases, but it reports a single district and observational associations, so the findings may not transfer to other areas without testing."
    },
    "abstract": "Malaria and urogenital schistosomiasis remain co-endemic in southern Malawi, but the determinants of sub-district spatial variation in transmission are poorly understood. This study investigated the environmental, demographic, and behavioural determinants of malaria and urogenital schistosomiasis at the sub-district scale in Chikwawa District, Malawi. Village-level data were analysed from four repeated cross-sectional school-based surveys (September 2023-March 2025) involving 2,466 school-aged children from 21 primary schools. Participants' villages were geolocated, enabling community-level rather than school-level analyses. Spatial generalized additive models (GAMs) quantified non-linear relationships between infection risk and environmental, demographic, and behavioural factors while accounting for residual spatial dependence. Spatial GAMs performed at least as well as non-spatial models, with a modest improvement for malaria ({Delta}AIC = 3.11) and a clearer improvement for urogenital schistosomiasis (UGS; {Delta}AIC = 29.2). Significant residual spatial smooths in both models provided further evidence of sub-district spatial heterogeneity. Malaria risk decreased with elevation (p = 0.006) but increased with surface water coverage (p = 0.031), older age (p = 0.001), and UGS co-infection (OR = 1.53, p = 0.003). Predicted malaria risk increased from below 10% to approximately 25% as surface water coverage rose from 0% to 6%. UGS risk was associated with proximity to irrigation infrastructure (p = 0.001), greater distance to health facilities (p = 0.002), surface water coverage (p = 0.015), proximity to water bodies (p = 0.023), male sex, water contact, and malaria co-infection. Malaria hotspots were concentrated mainly along the western, low-elevation corridor, whereas UGS hotspots were concentrated in south-central and eastern communities. Despite district-wide co-endemicity, malaria and urogenital schistosomiasis exhibit distinct sub-district transmission patterns, while each infection acts as a risk factor for the other, supporting integrated screening. Spatial GAMs enable sub-district hotspot identification and can inform geographically targeted, integrated surveillance and control strategies in Malawi.",
    "source": "medrxiv"

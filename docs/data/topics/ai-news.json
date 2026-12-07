@@ -1,7 +1,89 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "papers": [
+  {
+   "uid": "news:8b6fa013cae634e7",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "A news report says senators from both parties challenged Nvidia CEO Jensen Huang's credibility over alleged chip smuggling to China, his ties to Trump, and an affair with a former Megaspeed executive.",
+    "plain": "Lawmakers in the U.S. Senate questioned Nvidia's chief executive, Jensen Huang, about whether he can be trusted. They raised three topics: chips that were allegedly smuggled into China, his relationship with President Trump, and a personal affair with a former executive of a company called Megaspeed. The text is a short summary and does not give details of what Huang answered or what was proven.",
+    "why": "Nvidia makes the advanced chips that power most AI systems, and U.S. rules limit which of those chips can be sold to China, so questions about smuggling bear on export controls. The text is too brief to show what came of the hearing or whether any allegation has been confirmed.",
+    "background": "- Nvidia designs graphics processors (GPUs), the chips used to train and run large AI models.\n- Jensen Huang is Nvidia's CEO and a prominent figure in the AI industry.\n- U.S. export controls restrict sales of advanced AI chips to China for national security reasons.\n- \"Chip smuggling\" means getting restricted chips to a country illegally, often through third parties.\n- A Senate hearing is a public session where senators question witnesses, often under oath or on the record.\n- Megaspeed is named only as a company whose former executive had a relationship with Huang; the text gives no further context.\n- The article is a single short summary; it does not include quotes, evidence, or outcomes.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:ab3860f6a0d5d819",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "authors": [
+    "Anthony Ha"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "A short news item reports that U.S. Attorney General Todd Blanche, on several Sunday talk shows, publicly defended Nvidia and said he does not think the chipmaker committed any crimes.",
+    "plain": "The U.S. government's top law enforcement official went on several Sunday TV news programs to speak up for Nvidia, the company that makes many of the chips used to run AI systems. He said he does not believe the company broke the law. The text is only a brief teaser, so it does not explain what allegations, if any, were being discussed.",
+    "why": "Nvidia is central to the AI boom, so statements by the Justice Department's leader about its legal standing could matter to investors, customers and policymakers. The text does not say what the underlying issue is, so its wider significance is unclear.",
+    "background": "- Nvidia designs high-performance chips (GPUs) widely used to train and run AI models.\n- The attorney general is the head of the U.S. Justice Department, which decides on and conducts federal criminal and civil cases.\n- \"Committed crimes\" means violating criminal law; a public statement of this kind is not a court ruling.\n- Sunday news shows are televised interview programs where officials often comment on current events.\n- The article is a brief summary; the full context (what prompted the remarks) is not included.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:e6b718ed38596bed",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "authors": [
+    "Anthony Ha"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "Pangram's CEO says the startup's AI-text detector should not be treated as infallible, a caveat he raises about his own company's tool.",
+    "plain": "A startup called Pangram makes a tool that tries to tell whether a piece of writing was produced by an AI. Its chief executive, Max Spero, says people should not assume the tool is never wrong. The text provided is only a single opening line, so it does not say how accurate the tool is or what tests were run.",
+    "why": "Tools that claim to spot AI-written text are used by schools, publishers and employers, so mistakes can affect real people. The source is too short to say what specific errors or evidence are involved, so the wider significance is unclear.",
+    "background": "- AI detectors are software that estimate whether text was written by a language model (such as ChatGPT) rather than a person.\n- They output probabilities or labels, not proof, and can misclassify human writing as machine-made or miss AI text.\n- Pangram is a company that sells such a detector; its CEO is Max Spero.\n- \"Infallible\" means never wrong. The CEO's point is that the tool should be treated as fallible.\n- The article text is a single sentence, so details on accuracy, testing or use cases are not available.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "source": "rss"
+  },
+  {
+   "uid": "news:66a22631f3539625",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "A short interview-style news piece in which Pillsbury's Chief AI Officer, Oz Benamram, describes how the law firm plans to use AI to let lawyers reuse the firm's past legal work while keeping final judgment with the lawyers.",
+    "plain": "Large law firms build up years of documents, memos and advice, but it is hard for lawyers to find and reuse that knowledge. This article covers the law firm Pillsbury and its AI chief's view that AI could help lawyers draw on the firm's earlier work. The text provided is only a brief teaser, so it does not say what tools were built or how well they work.",
+    "why": "It is an example of how professional services firms are thinking about putting AI on top of their own archives, a topic that bears on data privacy, quality control and who is responsible for legal advice. The available text is too short to say whether the approach is new or significant beyond this firm.",
+    "background": "- Chief AI Officer: an executive role responsible for how a company adopts and governs AI.\n- Knowledge management: the practice of storing and retrieving an organization's accumulated expertise, such as past documents and advice.\n- Prior work: earlier client matters, contracts or memos that a firm has produced.\n- Human judgment: the article's stated principle that lawyers, not the AI, keep final responsibility for legal decisions.\n- Limits of the source: only the headline and one summary sentence were provided, so details are missing.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "source": "rss"
+  },
   {
    "uid": "news:964880bd9fecdd7f",
    "title": "Commitment tuning: Training reasoning models without annotated rationales",
@@ -11,12 +93,12 @@
    "primary_category": "research.google",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A news item titled \"Commitment tuning: Training reasoning models without annotated rationales\" that, as provided, contains only a title and a section label, so its technical content cannot be verified.",
-    "plain": "This item is presented as being about a way to train AI systems that reason step by step without needing humans to write out the reasoning for each example. The text provided is only a title and the label \"General Science,\" so I cannot say what method was used or what results were reported.",
-    "why": "Training methods that skip hand-written reasoning examples could lower the cost of building reasoning AI, but the text does not show how well it works, so its significance is unclear. Treat this as a pointer to a topic rather than a finding.",
+    "ai": true,
     "background": "- \"Reasoning models\" are AI systems trained to work through problems in intermediate steps before answering.\n- \"Annotated rationales\" are written, step-by-step explanations that people provide as training examples.\n- \"Tuning\" means further training an existing AI model on specific data to change its behavior.\n- The provided text is too thin to summarize the method, data, or outcomes; the full article is needed.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A news item titled \"Commitment tuning: Training reasoning models without annotated rationales\" that, as provided, contains only a title and a section label, so its technical content cannot be verified.",
+    "plain": "This item is presented as being about a way to train AI systems that reason step by step without needing humans to write out the reasoning for each example. The text provided is only a title and the label \"General Science,\" so I cannot say what method was used or what results were reported.",
+    "why": "Training methods that skip hand-written reasoning examples could lower the cost of building reasoning AI, but the text does not show how well it works, so its significance is unclear. Treat this as a pointer to a topic rather than a finding."
    },
    "abstract": "General Science",
    "source": "rss"
@@ -32,12 +114,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A news item reports that OpenAI has placed limits on the independent evaluator firms it hosts in its labs, according to an Apollo Research executive, and that its pilot program for such hosting has drawn complaints.",
-    "plain": "An AI company, OpenAI, lets outside safety-testing groups work inside its labs to check its models. According to a executive at one of those groups, Apollo Research, OpenAI is now restricting what these outside evaluators can do, and the pilot program has already drawn complaints. The text is only a single sentence, so the details of the restrictions and the complaints are not given.",
-    "why": "Independent evaluators are one way outsiders can check claims that AI developers make about the safety of their systems, so limits on their access matter for how much outside scrutiny is possible. The text does not say what the restrictions are or who complained, so its wider significance is unclear.",
+    "ai": true,
     "background": "- OpenAI is a major AI developer that makes models such as ChatGPT.\n- Independent evaluators are outside organizations that test AI models for risks, such as deceptive or dangerous behavior, separately from the company that built them.\n- Apollo Research is one such outside evaluation organization; the article quotes one of its executives.\n- A \"pilot\" is a small trial run of a program before it is expanded.\n- The source is a single sentence, so it gives no detail on the restrictions, the complaints, or the reasons for either.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item reports that OpenAI has placed limits on the independent evaluator firms it hosts in its labs, according to an Apollo Research executive, and that its pilot program for such hosting has drawn complaints.",
+    "plain": "An AI company, OpenAI, lets outside safety-testing groups work inside its labs to check its models. According to a executive at one of those groups, Apollo Research, OpenAI is now restricting what these outside evaluators can do, and the pilot program has already drawn complaints. The text is only a single sentence, so the details of the restrictions and the complaints are not given.",
+    "why": "Independent evaluators are one way outsiders can check claims that AI developers make about the safety of their systems, so limits on their access matter for how much outside scrutiny is possible. The text does not say what the restrictions are or who complained, so its wider significance is unclear."
    },
    "abstract": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
    "source": "rss"
@@ -53,12 +135,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A short news item reports that OpenAI and Anthropic issued a joint statement saying newly reported cryptography vulnerabilities are not an immediate threat, after recent research reportedly alarmed federal security agencies.",
-    "plain": "Two AI companies, OpenAI and Anthropic, have published a joint statement about recent research into weaknesses in cryptography, the methods used to lock data and communications so only the right people can read them. The companies say these weaknesses are not an immediate danger. The text says the research apparently worried government security agencies, but it does not give details of what the weaknesses are or how serious they are.",
-    "why": "Security agencies reacting to research suggests the issue could matter for how sensitive data is protected, but the text is too brief to show how large the concern is. It is unclear from this item whether the research involves AI systems directly.",
+    "ai": true,
     "background": "- Cryptography: mathematical methods that scramble data so only holders of the right key can read it. It protects bank payments, messages, and government files.\n- Vulnerability: a flaw or weakness that could let someone bypass protection.\n- \"Immediate threat\": a danger that could be exploited now, as opposed to one that might arise later.\n- Federal security agencies: government bodies responsible for national cybersecurity.\n- Joint statement: a public message issued by two or more organizations together.\n- The article is a brief report; the original research and the full statement are not included in the text.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A short news item reports that OpenAI and Anthropic issued a joint statement saying newly reported cryptography vulnerabilities are not an immediate threat, after recent research reportedly alarmed federal security agencies.",
+    "plain": "Two AI companies, OpenAI and Anthropic, have published a joint statement about recent research into weaknesses in cryptography, the methods used to lock data and communications so only the right people can read them. The companies say these weaknesses are not an immediate danger. The text says the research apparently worried government security agencies, but it does not give details of what the weaknesses are or how serious they are.",
+    "why": "Security agencies reacting to research suggests the issue could matter for how sensitive data is protected, but the text is too brief to show how large the concern is. It is unclear from this item whether the research involves AI systems directly."
    },
    "abstract": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
    "source": "rss"
@@ -74,12 +156,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "Nvidia's latest SEC filing says its quarterly report is delayed because of problems with \"tone at the top,\" i.e., its senior leadership, while an investigation involving CEO Jensen Huang is ongoing.",
-    "plain": "Nvidia, the chipmaker that makes most of the processors used to train AI systems, has told US securities regulators that it is running late on its quarterly financial report. The company blamed a problem with the \"tone at the top,\" which means the attitude and conduct of its senior leaders. The article says this comes while a probe involving CEO Jensen Huang continues, but the text provided does not explain the details of that probe.",
-    "why": "Late financial reports and leadership-conduct issues can matter to investors and regulators, and Nvidia is a central company in the AI hardware market. The article gives only a short summary, so its wider significance is unclear from this text alone.",
+    "ai": true,
     "background": "- SEC: the US Securities and Exchange Commission, which oversees public companies and their financial disclosures.\n- SEC filing: an official document a public company submits to the SEC, such as a quarterly report.\n- Quarterly report: a financial update a public company must file every three months.\n- \"Tone at the top\": a corporate governance phrase for the ethics and behavior set by top executives and the board.\n- Governance: the rules and oversight that guide how a company is run.\n- Huang probe: an investigation involving Nvidia's CEO, Jensen Huang; the article does not specify its nature or scope.\n- Nvidia: a major maker of GPUs (graphics processors) widely used for AI computing.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Nvidia's latest SEC filing says its quarterly report is delayed because of problems with \"tone at the top,\" i.e., its senior leadership, while an investigation involving CEO Jensen Huang is ongoing.",
+    "plain": "Nvidia, the chipmaker that makes most of the processors used to train AI systems, has told US securities regulators that it is running late on its quarterly financial report. The company blamed a problem with the \"tone at the top,\" which means the attitude and conduct of its senior leaders. The article says this comes while a probe involving CEO Jensen Huang continues, but the text provided does not explain the details of that probe.",
+    "why": "Late financial reports and leadership-conduct issues can matter to investors and regulators, and Nvidia is a central company in the AI hardware market. The article gives only a short summary, so its wider significance is unclear from this text alone."
    },
    "abstract": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
    "source": "rss"
@@ -95,12 +177,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "Nvidia CEO Jensen Huang testified that he resigned because he broke the company's code of conduct through an affair with a senior employee, not because the board asked him to leave.",
-    "plain": "The article reports that Jensen Huang, the head of the chip maker Nvidia, gave testimony saying he stepped down on his own. He said the reason was that he had an affair with a senior employee, which broke the company's rules of conduct. The text says the board did not ask him to leave.",
-    "why": "This is a leadership story about one of the most valuable companies in AI hardware, so it may matter to investors and staff. The text is short and does not explain what the testimony was for or what happens to the company next, so the wider significance is unclear.",
+    "ai": true,
     "background": "- Nvidia makes the graphics processors (chips) widely used to train and run AI systems.\n- Jensen Huang co-founded Nvidia and has led it as chief executive (CEO), the top executive role.\n- A board of directors oversees a company and can ask executives to leave.\n- A code of conduct is a company's written rules for employee behavior, including personal conduct between staff.\n- \"Testified\" means gave sworn statements, usually in a legal or regulatory proceeding; the text does not say which one.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Nvidia CEO Jensen Huang testified that he resigned because he broke the company's code of conduct through an affair with a senior employee, not because the board asked him to leave.",
+    "plain": "The article reports that Jensen Huang, the head of the chip maker Nvidia, gave testimony saying he stepped down on his own. He said the reason was that he had an affair with a senior employee, which broke the company's rules of conduct. The text says the board did not ask him to leave.",
+    "why": "This is a leadership story about one of the most valuable companies in AI hardware, so it may matter to investors and staff. The text is short and does not explain what the testimony was for or what happens to the company next, so the wider significance is unclear."
    },
    "abstract": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
    "source": "rss"

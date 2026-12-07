@@ -1,7 +1,59 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770544",
+   "title": "Functional Redundancy in DNA Interstrand Crosslink Repair Revealed by FAN1-SNM1A Double Knockout Mice",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770544v1",
+   "authors": [
+    "Saffran, C.",
+    "White, R. R.",
+    "Harrison, B. A.",
+    "Miller, C. L. W.",
+    "Ruiz., P. D.",
+    "Liu, P.",
+    "Miranda, I. C.",
+    "Wiley, T. F.",
+    "Smogorzewska, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770544 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "Mice lacking both the nucleases FAN1 and SNM1A show greater sensitivity to DNA interstrand crosslinks, more chromosomal damage, and worse karyomegaly in kidney and liver than single knockouts, indicating redundant roles in crosslink repair.",
+    "plain": "Cells sometimes get their two DNA strands chemically stuck together, a damage that blocks copying and must be cut out and fixed. This paper asks whether two enzymes, FAN1 and SNM1A, can cover for each other in that repair. Researchers built mice and cells missing both enzymes and found that they were more damaged by crosslinking drugs, and that their kidneys and livers showed larger, enlarged cell nuclei, though their blood-forming systems were largely normal.",
+    "why": "The work helps explain why loss of FAN1 causes kidney disease in people while other repair problems do not always show the same tissue pattern, and it suggests that SNM1A may be a backup for FAN1. The text does not establish clinical implications, so any link to treatment or human disease is an open question.",
+    "background": "- DNA interstrand crosslinks are chemical bonds joining the two strands of the DNA double helix, which block the strands from separating for copying.\n- Crosslinking agents such as cisplatin-like drugs and mitomycin C are used in chemotherapy because they cause this damage.\n- Nucleases are enzymes that cut DNA; FAN1 and SNM1A are two nucleases that can help process crosslinks.\n- Fanconi anemia is an inherited disorder in which the cell's crosslink repair pathway is defective, leading to bone marrow failure.\n- Karyomegaly means abnormally enlarged cell nuclei, a sign of tissue stress or DNA damage.\n- Knockout mice are animals genetically engineered to lack a specific gene, used to study its function.\n- Mouse embryonic fibroblasts are cells grown in the lab from mouse embryos, used to test DNA damage responses.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The nuclease FAN1 processes DNA interstrand crosslinks (ICLs) in vitro, and germline FAN1 deficiency in humans causes karyomegalic interstitial nephritis, a chronic kidney disease accompanied by karyomegaly in the kidney and liver. Although FAN1-deficient mammalian cells are sensitive to ICL-inducing agents, Xenopus egg extracts lacking FAN1 support normal ICL processing, suggesting compensation by another nuclease, most plausibly SNM1A/DCLRE1A, which can also process ICLs. Here we characterize Fan1-/- Snm1a-/- mice and cells. Double-knockout mouse embryonic fibroblasts are more sensitive to ICL-inducing agents than Fanconi anemia pathway-deficient cells, with increased chromosomal aberrations and reduced survival. Fan1-/- Snm1a-/- mice show more pronounced karyomegaly in the kidney and liver than either single knockout. They do not, however, develop anemia or bone marrow failure under standard housing conditions, and show only mild hematopoietic dysfunction when hematopoietic stem cells are stressed. FAN1 and SNM1A therefore act redundantly in ICL repair, with tissue consequences restricted largely to the kidney and liver.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770561",
+   "title": "Aurora kinase C prevents aneuploidy by regulating abscission timing during meiosis I in mouse oocytes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770561v1",
+   "authors": [
+    "Tang, S.",
+    "Begley, M. A.",
+    "Schindler, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770561 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "In mouse oocytes, chromosome bridges and lagging chromosomes trap the meiotic midbody and delay abscission during meiosis I, and Aurora kinase C (AURKC) phosphorylation of KIF23 (S904) appears to set this timing so that segregation errors can be resolved before the cell divides.",
+    "plain": "When an egg cell divides, its chromosomes sometimes fail to separate cleanly, which can leave the daughter cells with the wrong number of chromosomes. Using live video of mouse oocytes, the authors found that stuck chromosomes get caught in the bridge that joins the two halves of the dividing cell, and that the final cut-off step is then held back. In some cases the errors were fixed during this pause, and a protein called AURKC appears to be what keeps the pause in place.",
+    "why": "Wrong chromosome numbers in eggs are a major cause of miscarriage and birth defects, so a mechanism that buys time to fix segregation errors matters. The text suggests it could connect to chromosome-error checks in other dividing cells, but it does not test that, so the wider relevance is unclear.",
+    "background": "- Abscission: the final step where two daughter cells pinch apart and separate.\n- Meiosis I: the first division in egg formation, which halves the chromosome number; errors here cause aneuploidy (wrong chromosome count).\n- Midbody: a dense structure in the narrow bridge between dividing cells; here, a specialized form called the meiotic midbody.\n- Chromosome bridges and lagging chromosomes: stretches of DNA that fail to separate properly and get stuck during division.\n- Aurora kinases: enzymes that add phosphate tags to other proteins to regulate division; AURKC is the version mainly found in germ cells.\n- KIF23 (MKLP1) and RACGAP1: structural proteins of the midbody; the paper's key site is serine 904 on KIF23, which the authors mutated to block phosphorylation.\n- Live-cell imaging: watching cells divide in real time under a microscope.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Control of abscission is essential for maintaining chromosome integrity because it provides the final opportunity to resolve chromosome segregation errors before cell division. In oocytes, a cell type with elevated chromosome segregation errors, the temporal control of oocyte abscission is poorly defined. Using live-cell imaging, we find that chromosome bridges and lagging chromosomes become trapped within the meiotic midbody (mMB) and are associated with pronounced abscission delay during meiosis I in mouse oocytes. In some oocytes, these segregation errors resolve during the delay, indicating that chromosome segregation remains actively monitored during telophase I. We identify that Aurora kinase C (AURKC), the germ cell-enriched Aurk, is critical to control abscission timing. Consistent with this role, chromosome bridges triggered prolonged maintenance of an open intracellular canal that delayed abscission, whereas AURKC inhibition abolished this protective response. The oocyte mMB adopts a unique ring and cap-like structure which consists of centralspindlin proteins KIF23/MKLP1 and RACGAP1. In oocytes with chromosome bridges, the mMB cap substructure is lost, leaving behind a mMB ring. Moreover, whereas AURKC association KIF23 was limited to the ring/cap junction in normal conditions, induction of chromosome bridges caused AURKC and KIF23 co-localization in the remaining ring. Expression of a non-phosphorylatable KIF23-S904A mutant in oocytes phenocopied AURKC inhibition, suggesting that AURKC-KIF23 phosphorylation underlies temporal regulation of abscission. Together, these findings identify an oocyte-specific abscission temporal-control mechanism that couples cytokinesis progression to chromosome segregation fidelity and establish AURKC as a critical protector of meiotic genome integrity.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.02.770793",
    "title": "FoxA/PHA-4 drives nutritional lifespan extension paradigms by modulating neuronal lysosome-related organelles",
@@ -26,12 +78,12 @@
    "primary_category": "molecular biology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "In C. elegans, the FoxA transcription factor PHA-4 acts in neurons to switch on lysosome-related organelle genes, and this axis is required for lifespan extension by biguanides (metformin, phenformin) and dietary restriction, with a partial parallel in human neuronal cultures.",
-    "plain": "Several diet and drug treatments make worms live longer, but it was unclear whether they all work through one common switch. This study points to a protein called PHA-4, which acts in nerve cells, as that switch: it turns on genes for small cell compartments that handle waste and recycling (lysosome-related organelles). When this pathway was broken, metformin and phenformin no longer extended the worms' lives, and boosting it made them more responsive to these drugs.",
-    "why": "Metformin is widely prescribed and studied for its possible effects on ageing, so a shared control point for several longevity treatments could help explain how they work. The text reports work in worms with a supporting observation in human neuronal cell cultures; whether the same mechanism matters in people is not shown here.",
+    "ai": true,
     "background": "- C. elegans is a tiny roundworm widely used to study ageing genes.\n- Lifespan extension here is measured in worm lifespan, not human lifespan.\n- Metformin and phenformin are biguanide drugs that affect cell energy sensing (AMPK, mitochondrial complex I, mTORC1).\n- Dietary restriction means reduced food intake, a known way to extend lifespan in many animals.\n- FoxA/PHA-4 is a transcription factor: a protein that switches genes on or off by binding DNA.\n- Lysosome-related organelles are membrane-bound compartments in cells that break down and recycle material, related to lysosomes.\n- Epistasis experiments test where a gene sits in a pathway by seeing which mutations block the effect of others.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In C. elegans, the FoxA transcription factor PHA-4 acts in neurons to switch on lysosome-related organelle genes, and this axis is required for lifespan extension by biguanides (metformin, phenformin) and dietary restriction, with a partial parallel in human neuronal cultures.",
+    "plain": "Several diet and drug treatments make worms live longer, but it was unclear whether they all work through one common switch. This study points to a protein called PHA-4, which acts in nerve cells, as that switch: it turns on genes for small cell compartments that handle waste and recycling (lysosome-related organelles). When this pathway was broken, metformin and phenformin no longer extended the worms' lives, and boosting it made them more responsive to these drugs.",
+    "why": "Metformin is widely prescribed and studied for its possible effects on ageing, so a shared control point for several longevity treatments could help explain how they work. The text reports work in worms with a supporting observation in human neuronal cell cultures; whether the same mechanism matters in people is not shown here."
    },
    "abstract": "Metabolic and nutritional interventions extend lifespan through diverse pathways, but whether these responses converge on a common effector is unclear. Here we identify neuronal PHA-4/FoxA-dependent lysosome-related organelle (LRO) gene expression as a central regulator of longevity in Caenorhabditis elegans. Biguanides increased PHA-4 abundance and nuclear localization, enabling direct binding and activation of LRO genes. Genetic disruption of pha-4 or LRO biogenesis abolished lifespan extension by metformin and phenformin, whereas neuronal apd-3 expression was sufficient to restore drug responsiveness and extended lifespan. PHA-4 overexpression prolonged lifespan and markedly sensitized animals to biguanide intervention. Epistasis placed the PHA-4-LRO axis downstream of AMPK, mitochondrial complex I, mTORC1 and SKN-1, and demonstrated essentiality for longevity from dietary restriction. Metformin additionally induced FOXA1/2 and AP3D1 in differentiated human neuronal cell cultures. Thus, neuronal PHA-4/FoxA couples nutritional and metabolic stress to endolysosomal remodeling, revealing a shared control point for organismal longevity across species.",
    "source": "biorxiv"
@@ -58,12 +110,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A Th-EGFP transgene insertion that disrupts the Ugt8a gene shows that loss of seminolipid, a sulfated glycolipid made by UGT8A, leads to spermatogenic arrest, multinucleated giant cells, abnormal TEX14 structures, and a leaky blood-testis barrier in mice, and transplanted mutant spermatogonial stem cells reproduce these defects.",
-    "plain": "Sperm develop inside the testis in a process that depends on tight cell-to-cell connections and a barrier that protects developing germ cells. This paper studies a fatty molecule called seminolipid, made by a gene called Ugt8a, and finds that mice missing it stop making sperm normally, form abnormal merged giant cells, and let a tracer dye leak past the barrier. Transplanting the mutant stem cells into normal mice reproduced these problems, which points to the germ cells themselves as the source.",
-    "why": "The work links a specific lipid to the physical structure of germ cell bridges and to the blood-testis barrier, which matters for understanding male fertility. The text reports these observations in mice only, and it does not show whether the same mechanism operates in humans.",
+    "ai": true,
     "background": "- Seminolipid: a sulfated glycolipid, a sugar-bearing fat enriched in the testis.\n- UGT8A: the enzyme that makes the galactose-ceramide precursor for seminolipid; the paper's gene of interest.\n- Spermatogenesis: the process by which sperm form from spermatogonial stem cells through meiosis stages (spermatocytes, including leptotene and pachytene).\n- Intercellular bridges: incomplete cell divisions that keep developing germ cells connected by channels; TEX14 is a protein needed for their structure.\n- Blood-testis barrier (BTB): junctions between Sertoli cells that separate developing germ cells from the blood supply.\n- Multinucleated giant cells: abnormal cells with several nuclei, a sign of failed normal cell division.\n- Transgene insertion: foreign DNA (here Th-EGFP) inserted into the genome, which here disrupted the Ugt8a gene.\n- Spermatogonial stem cell transplantation: moving stem cells into another testis to test whether they cause a defect.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A Th-EGFP transgene insertion that disrupts the Ugt8a gene shows that loss of seminolipid, a sulfated glycolipid made by UGT8A, leads to spermatogenic arrest, multinucleated giant cells, abnormal TEX14 structures, and a leaky blood-testis barrier in mice, and transplanted mutant spermatogonial stem cells reproduce these defects.",
+    "plain": "Sperm develop inside the testis in a process that depends on tight cell-to-cell connections and a barrier that protects developing germ cells. This paper studies a fatty molecule called seminolipid, made by a gene called Ugt8a, and finds that mice missing it stop making sperm normally, form abnormal merged giant cells, and let a tracer dye leak past the barrier. Transplanting the mutant stem cells into normal mice reproduced these problems, which points to the germ cells themselves as the source.",
+    "why": "The work links a specific lipid to the physical structure of germ cell bridges and to the blood-testis barrier, which matters for understanding male fertility. The text reports these observations in mice only, and it does not show whether the same mechanism operates in humans."
    },
    "abstract": "Seminolipid is a testis-enriched sulfated glycolipid whose biosynthesis depends on UDP-galactose:ceramide galactosyltransferase (UGT8A). How seminolipid contributes to germ cell organization and blood-testis barrier (BTB) integrity remains unclear. Here, we identified a Th-EGFP transgene insertion that disrupts the Ugt8a locus. Homozygous mice exhibited spermatogenic arrest and multinucleated giant cell (MGC) formation. Seminolipid was detected on spermatocyte membranes from leptotene through pachytene in control testes and was undetectable on spermatocyte membranes in mutant testes. Elongated TEX14-positive structures were detected in early pachytene spermatocytes and within MGCs, and tracer assays revealed increased BTB permeability. Transplantation of Ugt8a-mutant spermatogonial stem cells (SSC) into wild-type recipient testes reproduced MGC formation, abnormal TEX14 morphology, and increased BTB permeability. Together, these findings support a role for UGT8A-dependent lipids in germ cells, including seminolipid, in maintaining intercellular bridge organization and BTB integrity during spermatogenesis.",
    "source": "biorxiv"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "language": "en",
  "fields": [
   "Mathematics",
@@ -240,7 +240,7 @@
    "description": "New AI models and releases, AI companies and labs, model launches, large language models, open-weight models, AI products and agents, research announcements, funding and partnerships, AI chips and compute, AI policy and regulation.",
    "source": "rss",
    "categories": [],
-   "new_today": 5
+   "new_today": 4
   },
   {
    "slug": "model-architectures",
@@ -660,7 +660,7 @@
    "categories": [
     "biochemistry"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "pharmacology",

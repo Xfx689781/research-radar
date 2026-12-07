@@ -1,7 +1,57 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770877",
+   "title": "Temporal restructuring reshapes biodiversity-environment relationships in insects across cities",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770877v1",
+   "authors": [
+    "Celikgil, A.",
+    "Schmidt, A.",
+    "Friedel, S.",
+    "Boockmann, L.",
+    "Theodorou, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770877 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "Across 326 sites in three German cities, the authors show that the links between insect biodiversity (species, traits, richness, abundance) and environmental factors such as urbanisation, habitat and land surface temperature shift across the late spring to summer season, so single-date surveys may give an incomplete picture.",
+    "plain": "Scientists often assume that the relationship between nature and its surroundings stays the same over a season. This study tracked insects at 326 sites along rural-to-urban gradients in three German cities from late spring through summer. They found that the timing of sampling changed which species were present more than the distance between sites did, especially for bees and hoverflies, and that about a third of the links between insects and their environment changed noticeably over time.",
+    "why": "It suggests that conclusions about how cities affect wildlife can depend on when surveys are done, which matters for planning and monitoring. The text does not show how far these patterns hold beyond these three cities or these insect groups.",
+    "background": "- Biodiversity: the variety of species, and here also the functional traits (such as body size or diet) of the community.\n- Guild: a group of species that use resources in similar ways, here bees, wasps and hoverflies.\n- Richness: how many species are present; abundance: how many individuals are counted.\n- Urban intensity: how built-up and developed a location is, from rural to city centre.\n- Semi-natural cover: land that is largely unmanaged, such as meadows or hedgerows.\n- Land surface temperature: how hot the ground surface is, often measured by satellite.\n- Constant-effect expectation: the simple assumption that an environmental effect stays the same across the season, which the authors test against.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Biodiversity-environment relationships are often treated as temporally stable despite seasonal restructuring of ecological communities. We examined how insect biodiversity and its environmental associations varied from late spring through summer across 326 sites along rural-urban gradients in three German cities. Differences in sampling date were more strongly associated with species composition than geographic distance, particularly for bees and hoverflies, while community trait composition followed temporal trajectories across insect guilds. Urban intensity, landscape characteristics and local habitat conditions were associated with guild-specific variation in species and trait composition, richness and abundance. Urban intensity was negatively associated with wasp and hoverfly richness and abundance, whereas these relationships were weak in bees. Approximately one-third of the biodiversity-environment relationships fluctuated substantially relative to constant-effect expectations, particularly those involving flowering plant richness, semi-natural cover, landscape diversity and land surface temperature. Our findings highlight the importance of accounting for temporal variation when assessing biodiversity patterns and their responses to urban environmental gradients.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770209",
+   "title": "Getting the whole earthworm picture: biologically informed evaluation of image classification",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770209v1",
+   "authors": [
+    "Mehrotra, D.",
+    "Vittrup, M. S.",
+    "He, Z.",
+    "Holmstrup, M.",
+    "Geissmann, Q."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770209 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "A study that releases a Danish earthworm image dataset and tests deep-learning classifiers (notably ConvNeXt) for genus, species, and juvenile-stage identification, including how well they transfer across imaging setups.",
+    "plain": "Telling earthworm species apart usually needs an expert who can examine the animal closely, and young worms are especially hard. This paper asks whether a computer can identify earthworms from standardised photographs. The authors built a labelled photo collection from Danish specimens and trained three image-recognition models, with the best-performing one reaching high accuracy on genus and fairly high accuracy on species and life stage.",
+    "why": "Faster, cheaper identification could make biodiversity sampling in soil less dependent on scarce specialists, which matters for monitoring soil health. The paper's main contribution also includes a framework for judging when such automated identification can be trusted, though its real-world usefulness beyond the tested conditions is not yet shown.",
+    "background": "- Species identification: sorting organisms into named kinds, which is the core task of taxonomy.\n- Juveniles vs adults: young animals often look different from mature ones, so identification can be harder.\n- Deep learning / image classification: software that learns to recognise categories from many labelled example photos.\n- ConvNeXt: one specific neural network architecture among the three compared.\n- Macro-F1: an accuracy-style score (0 to 1) that balances precision and recall and treats each category equally, so rare categories count as much as common ones.\n- Transferability: whether a model trained under one photo setup still works when images are taken with different equipment or conditions.\n- Greyscale test: checking whether colour information is needed for recognition.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Reliable species identification is essential for biodiversity monitoring, yet identifying earthworms remains labour-intensive and dependent on specialist taxonomic expertise, particularly for juveniles. Automated image-based identification could substantially improve the processing of biodiversity samples, but its potential for distinguishing multiple earthworm species and developmental stages remains insufficiently established. Here, we investigate the feasibility of automated earthworm identification and the biological and technical factors determining its reliability. We release a new specimen-linked image dataset of earthworms collected in Denmark, comprising 6,191 reference images from 1,105 individuals representing three genera, eight species-level categories and two genus-only juvenile groups. An independent collection of 296 individuals, representing six of the eight species-level categories, was photographed using two acquisition systems. We evaluated three deep-learning architectures for simultaneous classification of genus, species and developmental stage. Through controlled experiments, we examined the contribution of visual information, biological training coverage and classifier transferability across acquisition conditions. ConvNeXt achieved high classification performance, with individual-level macro-F1 scores of 0.977 for genus, 0.906 for six shared species categories and 0.835 for developmental stage. Substantial species-level performance was retained on an independent collection of specimens (macro-F1 = 0.721) under comparable imaging conditions. We further found that species recognition remained effective after retraining on greyscale images, whereas incomplete developmental-stage representation substantially reduced classification performance for some taxa. Changes in image acquisition caused pronounced declines in classification performance, although feature-space adaptation partially recovered performance. Our findings demonstrate that standardised photographs can support accurate identification of multiple earthworm taxa and developmental stages, and could assist biodiversity monitoring. We also establish a biologically informed evaluation framework for identifying the conditions under which automated identification remains reliable. The associated dataset, annotations, trained models and reproducible analysis workflows are publicly available to support automated earthworm identification and broader biodiversity-monitoring applications.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.30.769937",
    "title": "Soil aggregates as islands: cluster sizes critically shape microbial biodiversity and community assembly",
@@ -13,12 +63,12 @@
    "primary_category": "ecology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "In a neotropical coffee agroforest, the authors test whether soil aggregates of different sizes act as island-like habitat patches, finding that microbial richness rises with aggregate surface area, fungal (but not bacterial) community assembly shifts toward dispersal limitation with size, and drift and dispersal limitation cross over at roughly 125–500 µm.",
-    "plain": "Soil is packed with microbes, and many of them coexist in small clumps of soil called aggregates. This study treats those clumps as tiny islands and asks how their size shapes which microbes live there and how their communities form. The authors report that larger aggregates held more microbial species, though the species were spread more evenly than soil mass would suggest, and that mid-sized aggregates may be a turning point in how communities are organized.",
-    "why": "Soil holds a large share of Earth's biodiversity, so explaining how microbes coexist there matters for both ecology and farming. The idea that soil structure supports biodiversity may connect to agricultural practices, but the text reports a single field site and does not show that management changes would produce the same effects.",
+    "ai": true,
     "background": "- Soil aggregates: small clumps of soil particles bound together; the text uses a 250 µm boundary between \"micro-\" and \"macro-\" aggregates.\n- Microbes: bacteria and fungi, too small to see without a microscope, that drive nutrient cycling.\n- Island biogeography: the theory that larger islands hold more species, and that isolated patches are shaped by dispersal (how organisms move between patches).\n- Metacommunity theory: the study of many linked local communities that exchange organisms.\n- Drift: random changes in which species are present, not driven by environment.\n- Dispersal limitation: communities differ because organisms cannot easily reach every patch.\n- Surface area: the total outer and inner area of an aggregate, which the authors treat as habitat size.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a neotropical coffee agroforest, the authors test whether soil aggregates of different sizes act as island-like habitat patches, finding that microbial richness rises with aggregate surface area, fungal (but not bacterial) community assembly shifts toward dispersal limitation with size, and drift and dispersal limitation cross over at roughly 125–500 µm.",
+    "plain": "Soil is packed with microbes, and many of them coexist in small clumps of soil called aggregates. This study treats those clumps as tiny islands and asks how their size shapes which microbes live there and how their communities form. The authors report that larger aggregates held more microbial species, though the species were spread more evenly than soil mass would suggest, and that mid-sized aggregates may be a turning point in how communities are organized.",
+    "why": "Soil holds a large share of Earth's biodiversity, so explaining how microbes coexist there matters for both ecology and farming. The idea that soil structure supports biodiversity may connect to agricultural practices, but the text reports a single field site and does not show that management changes would produce the same effects."
    },
    "abstract": "Soils hold over half of Earth's biodiversity, yet how so many microbes coexist in soil remains unclear. Soil aggregates may serve as habitat island patches, where island biogeography predicts richness tracking surface area, while metacommunity theory may explain how many small, separated patches help maintain diversity. Here, in a neotropical coffee agroforest, 1) microbial species richness increased with soil aggregate surface area, but was distributed more evenly than soil mass, 2) fungal but not bacterial assembly shifted with size, with increasing dispersal limitation over drift, contrasting assumptions of stronger determinism or selection, and 3) phylum-level drift and dispersal limitation crossed at 125-500 um near the typical 250 um micro-/macro-aggregate boundary, suggesting that intermediate aggregates may serve as 'critical clusters' within soil aggregate hierarchies. Results help extend aggregate hierarchy and island biogeography theories into soil microhabitats, supporting soil structure benefits to agricultural biodiversity.",
    "source": "biorxiv"
@@ -41,12 +91,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A comment reanalyzing published museum-versus-modern genome data for songbirds argues that the reported genome-wide diversity losses and population-contraction signals are caused by sequencing errors and DNA damage in old specimens rather than real biological decline.",
-    "plain": "Researchers had reported that songbirds in a biodiversity hotspot in China lost many of their genetic variants over about fifty years, based on comparing old museum specimens with modern samples. This comment re-examined the published sequence data for the six species with the largest and smallest reported losses. The authors say the apparent losses come from mistakes in reading old DNA, which is often damaged, and that these mistakes make the old samples look more genetically varied than they really were.",
-    "why": "Genetic indicators are used to guide conservation decisions, so a claim of rapid genomic erosion could influence policy. The comment suggests that such claims need checks for technical bias first; the text itself does not give broader evidence beyond the reanalysis of these six species.",
+    "ai": true,
     "background": "- Genetic diversity: the range of gene variants within a population; loss of it can make populations less able to adapt.\n- Heterozygosity: how often an individual carries two different versions of a gene; a common measure of diversity.\n- Museum specimens: old preserved animals whose DNA is often fragmented and chemically damaged over time.\n- DNA damage and sequencing errors: chemical changes and machine reading mistakes that can look like genetic variation if not filtered properly.\n- Genomic erosion: a decline in genetic diversity across the genome, sometimes read as a sign of shrinking populations.\n- Comment/reanalysis: a short published response that rechecks another study's raw data rather than collecting new samples.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A comment reanalyzing published museum-versus-modern genome data for songbirds argues that the reported genome-wide diversity losses and population-contraction signals are caused by sequencing errors and DNA damage in old specimens rather than real biological decline.",
+    "plain": "Researchers had reported that songbirds in a biodiversity hotspot in China lost many of their genetic variants over about fifty years, based on comparing old museum specimens with modern samples. This comment re-examined the published sequence data for the six species with the largest and smallest reported losses. The authors say the apparent losses come from mistakes in reading old DNA, which is often damaged, and that these mistakes make the old samples look more genetically varied than they really were.",
+    "why": "Genetic indicators are used to guide conservation decisions, so a claim of rapid genomic erosion could influence policy. The comment suggests that such claims need checks for technical bias first; the text itself does not give broader evidence beyond the reanalysis of these six species."
    },
    "abstract": "Liu et al. (1) compare genomes of museum specimens and modern samples of 62 songbird species from a biodiversity hotspot in China and conclude that, on average, they lost 43% to 49% of their genome-wide genetic diversity over five decades. We reanalyzed the published sequence data for the six species with the largest and smallest losses of genetic diversity, and show that the reported losses and the accompanying signal of population contraction arise from sequencing errors and DNA damage in the historical samples, artificially inflating the heterozygosity in the historical datasets. We argue that the errors produced by the bioinformatic handling of these data led to spurious results, raising a conservation alarm that the data do not support. We emphasise that while genetic indicators are crucial to conservation, technical biases must be ruled out before reports of genomic erosion are used to inform policy.",
    "source": "biorxiv"

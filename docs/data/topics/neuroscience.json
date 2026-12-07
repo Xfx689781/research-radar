@@ -1,7 +1,68 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771093",
+   "title": "Modulation of astrocytic FERMT2 modifies resilience to stress, prevents astrocytic atrophy, and contributes to beneficial effects of physical exercise",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771093v1",
+   "authors": [
+    "Ren, X.-Y.",
+    "Yu, G.-C.",
+    "Rao, H.",
+    "Wang, M.-Y.",
+    "Guo, J.",
+    "Ren, W.-J.",
+    "Illes, P.",
+    "Verkhratsky, A.",
+    "Tang, Y.",
+    "Lin, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771093 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "In mice, chronic stress reduced the adhesion-associated protein FERMT2 in medial prefrontal cortex astrocytes and shrank those cells, while running preserved FERMT2 and astrocyte structure alongside fewer depressive-like behaviors; manipulating FERMT2 in these cells shifted the behavioral and structural outcomes.",
+    "plain": "Chronic stress is linked to shrinking of support cells in the brain called astrocytes, in areas that help regulate mood. This study asked whether a protein called FERMT2, which helps cells change their shape, plays a role in that shrinking and in the benefits of exercise. The authors report that stress lowered FERMT2 and shrank astrocytes, while running prevented both, and that changing FERMT2 levels in these cells changed the mice's depressive-like behavior and cell structure.",
+    "why": "It points to a specific molecule that may link stress, exercise and the physical structure of brain support cells, a possible lead for understanding stress-related mood problems. The text is only an abstract, so the strength of the evidence, its size, and whether it applies to people cannot be judged from it.",
+    "background": "- Astrocytes: star-shaped support cells in the brain that surround and help neurons; their branching shape can change.\n- Medial prefrontal cortex (mPFC): a brain region involved in emotion and decision-making.\n- FERMT2 (kindlin-2): a protein that anchors cells to their surroundings and helps them reshape.\n- Depressive-like behavior: animal tests (for example, reduced interest in sweet rewards or social contact) used as stand-ins for depression symptoms; they are not depression itself.\n- Knockdown and overexpression: experimental tools that reduce or increase a gene's activity to test its role.\n- Colocalization: a microscopy measure of how much two signals overlap within a cell.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Chronic stress is associated with structural atrophy of astrocytes in the brain regions involved in emotional regulation, although the molecular mechanisms underlying astrocyte remodeling and its response to exercise remain unclear. FERM Domain Containing Kindlin 2 (FERMT2) is an adhesion-associated protein contributing to cellular structural plasticity, albeit its role in stress-induced astrocytic remodeling and recovery has not been established. Here we demonstrated that running prevented both stress-induced depressive-like behaviors and atrophy of astrocytes in the medial prefrontal cortex (mPFC). Chronic stress also reduced Fermt2 expression and decreased FERMT2-associated colocalization with astrocytic soma and branches, whereas running precluded these changes. Knockdown of Fermt2 in mPFC astrocytes induced depressive-like behaviors and alleviated beneficial effects of running. Overexpression of Fermt2 in mPFC astrocytes obviated selected stress-induced behavioral deficits and averted astrocytic atrophy. We concluded that FERMT2 mediates structural plasticity in mPFC astrocytes during chronic stress and running. Stress-induced FERMT2 reduction was accompanied by astrocyte atrophy, whereas running prevented FERMT2 decrease, astrocyte structure, and depressive behaviors.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770002",
+   "title": "Dissociated neural tracking of visual and linguistic features during sign language processing",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770002v1",
+   "authors": [
+    "Mertz, J.",
+    "Hannah, J.",
+    "Cantisani, G.",
+    "Santoro, M.",
+    "Besnard, G.",
+    "Geraci, C.",
+    "Ducasse, L.",
+    "Ma, H.",
+    "McGoldrick, M.",
+    "Di Liberto, G. M.",
+    "Kuhn, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770002 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "EEG study of neural tracking of continuous French Sign Language in deaf signers versus hearing non-signers, using temporal response function models with visual motion and sign-onset linguistic features, forward versus backward videos.",
+    "plain": "Researchers asked whether the brain's electrical activity follows the rhythm of sign language, and whether that tracking depends on actually knowing the language. Deaf signers and hearing people who do not sign watched sign language videos played forward and backward while their brain activity was recorded. The brain signals tracked forward videos more closely in deaf signers, and marking where each sign begins added explanatory power beyond simple movement, especially for signers.",
+    "why": "It suggests that the brain's tracking of sign language reflects language structure rather than only the visual motion of the hands and body, which bears on how language is processed across spoken and signed modalities. The text does not establish broader clinical or practical implications, and the findings would need replication before being treated as settled.",
+    "background": "- EEG (electroencephalography): recording electrical activity of the brain from electrodes on the scalp.\n- Neural entrainment / neural tracking: the brain's activity following the timing of an ongoing stimulus, such as speech or signing.\n- Temporal Response Function (TRF): a statistical model that links features of a stimulus to brain responses over time, and measures how well those features predict the EEG.\n- Prediction accuracy and correlation gain: how well the model predicts the recorded brain signal, and how much it improves when linguistic features are added.\n- Sign onsets: the moments when each sign begins, used here as a linguistic marker.\n- Backward videos: a control, since reversed sign language is not meaningful to signers but has similar visual motion.\n- ERP (event-related potential): a brain response averaged over repeated events; the study notes a negativity between 66 and 500 ms, consistent with earlier sign language ERP work.\n- Deaf signers: deaf people who use sign language as a first language; hearing non-signers serve as the comparison group.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the present study, we investigated neural entrainment to continuous French Sign Language (LSF) using EEG, testing whether neural tracking reflects linguistic processing beyond visual motion. Deaf signers and hearing non-signers viewed forward and backward LSF videos. We extracted global motion features based on luminance changes across video frames, as well as linguistic annotations (sign onsets), and modelled neural responses using Temporal Response Functions. The full model including visual and linguistic features revealed a main effect of condition and a group by video interaction, with higher prediction accuracy for forward videos in signers only. Crucially, adding linguistic features significantly improved model performance: correlation gain was greater for deaf signers in the forward video condition than for all other conditions, especially in frontal regions. Finally, feature weights in the TRF model allowed characterization of the temporal dynamics for each feature. No group differences emerged in the temporal profiles of the visual features alone. Analysis of sign onsets, however, showed enhanced neural responses in signers, with greater negativity between 66-500 ms, mirroring previous findings in the ERP sign language literature. These findings indicate that neural tracking of sign language is dependent on knowledge of the language and driven by linguistic structure above and beyond low-level visual dynamics.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.11.30.770343",
    "title": "Menstrual Cycle Dynamics Shape Sleep Spindle Expression and Emotional Memory Consolidation",
@@ -27,12 +88,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A within-subject study of 69 healthy women across four menstrual cycle phases links salivary progesterone and estradiol levels to sleep spindle density and to spindle-related shifts in how emotional memories are consolidated overnight.",
-    "plain": "This study asks whether the natural rise and fall of sex hormones over a menstrual cycle changes how well the brain sorts and stores memories during sleep. Sixty-nine healthy women slept in a sleep lab at four points in their cycle, and their hormone levels were measured from saliva. The researchers found that sleep spindles (short bursts of brain activity during light sleep) were most frequent in the middle of the luteal phase, when hormones are high, and least frequent during menses, when they are low. They also report that the link between spindles and emotional memory changed across the cycle.",
-    "why": "It adds to the limited evidence on how hormonal rhythms shape female sleep and memory, an area that has been under-studied in human sleep research. The findings may help explain why emotional memory processing varies within a person over time, but the text alone does not show how large or lasting these effects are, or whether they apply beyond this sample.",
+    "ai": true,
     "background": "- Menstrual cycle: a roughly monthly cycle with phases: menses (bleeding, hormones low), peri-ovulatory (around egg release, estradiol peaks), mid-luteal and late-luteal (after ovulation, progesterone and estradiol elevated).\n- Sex hormones: estradiol and progesterone, measured here from saliva.\n- Polysomnography: overnight sleep recording using brain waves, eye and muscle signals.\n- Sleep spindles: brief 12–15 Hz bursts of brain activity thought to help consolidate memory during sleep.\n- Memory consolidation: the process of stabilizing memories after learning, often during sleep.\n- Valence: whether a memory's content is positive or negative in emotional tone.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A within-subject study of 69 healthy women across four menstrual cycle phases links salivary progesterone and estradiol levels to sleep spindle density and to spindle-related shifts in how emotional memories are consolidated overnight.",
+    "plain": "This study asks whether the natural rise and fall of sex hormones over a menstrual cycle changes how well the brain sorts and stores memories during sleep. Sixty-nine healthy women slept in a sleep lab at four points in their cycle, and their hormone levels were measured from saliva. The researchers found that sleep spindles (short bursts of brain activity during light sleep) were most frequent in the middle of the luteal phase, when hormones are high, and least frequent during menses, when they are low. They also report that the link between spindles and emotional memory changed across the cycle.",
+    "why": "It adds to the limited evidence on how hormonal rhythms shape female sleep and memory, an area that has been under-studied in human sleep research. The findings may help explain why emotional memory processing varies within a person over time, but the text alone does not show how large or lasting these effects are, or whether they apply beyond this sample."
    },
    "abstract": "Sex hormones fluctuate substantially across the menstrual cycle, yet the role of these endogenous hormonal rhythms in female sleep physiology and behavior remains poorly understood. To address this gap, we employed a four-visit, within-subject design in 69 healthy women (18-35 years) to examine whether salivary hormone levels at four menstrual cycle phases (menses, peri-ovulatory, mid-luteal and late-luteal) were associated with polysomnographically-recorded overnight sleep and emotional memory consolidation. We specifically focused on sleep spindles (12-15 Hz thalamocortical oscillations), which have been shown to facilitate emotional memory consolidation. We found that sleep spindle density peaked during the mid-luteal phase, when progesterone and estradiol are concurrently elevated, and was lowest during the low-hormone menses phase. Similarly, the relation between progesterone and estradiol levels and spindles differed between these menstrual phases. Critically, the menstrual cycle systematically modulated the relation between spindles and emotional memory. During high-hormone peri-ovulatory and mid-luteal phases, spindle-dependent memory consolidation was biased toward less negative content, whereas during menses, spindles increased consolidation for more negative content. These results provide the first evidence of a tight integration of sleep spindles with hormonal rhythms during the menstrual cycle that may underlie dynamic valence shifts in emotional memory processing in females.",
    "source": "biorxiv"
@@ -50,12 +111,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A modelling study proposing that the static sigmoidal firing-rate function in rate-based Jansen-Rit neural mass models, acting as a nonlinear mixer, produces infra-slow difference tones (below 0.1 Hz) from interacting alpha-band carriers, without delays, noise or bifurcation proximity.",
-    "plain": "Brain activity contains very slow rhythms, slower than 0.1 cycles per second, that show up in recordings and in fMRI scans, but it is hard to explain how they arise from networks of much faster oscillators. This paper proposes that the way neuron populations convert input into firing rate, a smooth S-shaped curve, can mix two fast waves so that their difference appears as a slow wave. The authors derive this analytically and check it in simulations of increasingly complex models, up to a 74-node whole-brain network.",
-    "why": "It offers a deterministic explanation for slow brain rhythms that does not rely on noise, time delays or tuning near a bifurcation, which are the mechanisms usually invoked. Its relevance to real brain data rests on simulated BOLD signals from models, so it remains a model-based claim until tested against recordings.",
+    "ai": true,
     "background": "- Infra-slow oscillations: brain rhythms below 0.1 Hz, i.e. a cycle lasting more than 10 seconds.\n- BOLD signal: the blood-oxygen fMRI signal used as a proxy for neural activity.\n- Neural mass model: a simplified description where a whole population of neurons is represented by averaged quantities; Jansen-Rit is a standard example.\n- Sigmoid firing-rate function: the S-shaped curve mapping a population's input to its output firing rate.\n- Intermodulation distortion: when a nonlinear system combines two frequencies, producing sums and differences of them; the difference tone can be very low.\n- Carrier and difference tone: two fast waves, and the slow beat frequency their interaction creates.\n- Bifurcation: a point where a system's qualitative behaviour changes abruptly.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A modelling study proposing that the static sigmoidal firing-rate function in rate-based Jansen-Rit neural mass models, acting as a nonlinear mixer, produces infra-slow difference tones (below 0.1 Hz) from interacting alpha-band carriers, without delays, noise or bifurcation proximity.",
+    "plain": "Brain activity contains very slow rhythms, slower than 0.1 cycles per second, that show up in recordings and in fMRI scans, but it is hard to explain how they arise from networks of much faster oscillators. This paper proposes that the way neuron populations convert input into firing rate, a smooth S-shaped curve, can mix two fast waves so that their difference appears as a slow wave. The authors derive this analytically and check it in simulations of increasingly complex models, up to a 74-node whole-brain network.",
+    "why": "It offers a deterministic explanation for slow brain rhythms that does not rely on noise, time delays or tuning near a bifurcation, which are the mechanisms usually invoked. Its relevance to real brain data rests on simulated BOLD signals from models, so it remains a model-based claim until tested against recordings."
    },
    "abstract": "Infra-slow oscillations (ISOs, below 0.1 Hz) are a prominent feature of spontaneous brain activity, observed in electrophysiology, behaviour, and resting-state functional MRI. In whole-brain modelling, generating these slow rhythms from networks of fast oscillators presents a persistent generative problem. Existing frameworks rely heavily on network-level mechanisms, including conduction delays, stochastic noise, or proximity to a bifurcation. Here, we present a deterministic, delay-free, and noise-free mechanism for ISO generation. We demonstrate that the static sigmoidal firing-rate function of rate-based neural mass models, which captures the heterogeneous distribution of firing thresholds within neural populations, acts as a continuous-time frequency mixer. When fast carriers from different nodes interact, intermodulation distortion (IMD) generates spectral components at all integer combinations of their frequencies. Provided the operating point lies away from the sigmoid's inflection point, carriers separated by less than 0.1 Hz yield difference tones directly within the infra-slow band. We derive this spectrum analytically and validate it through the simulated emergence of BOLD signals across alpha-band Jansen-Rit architectures of increasing complexity: a forced column, two coupled columns, and a 74-node whole-brain network. Under this framework, delays, noise, and proximity to a local bifurcation become unnecessary, shifting the generative role directly to the nonlinear properties of the mesoscopic scale. Within this model, ISO generation required that the network maintain spectrally proximate carriers that reach the same sigmoid without fully synchronising, and an operating point away from the sigmoid's centre of symmetry.",
    "source": "biorxiv"

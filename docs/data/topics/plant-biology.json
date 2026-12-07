@@ -1,7 +1,62 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771031",
+   "title": "An early cytokinin-abscisic acid balance shapes the pericarp response to ethylene during tomato ripening",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771031v1",
+   "authors": [
+    "Gurevich, O.",
+    "Keren-Keiserman, A.",
+    "Nicholson, E.",
+    "Bui, Q. V.",
+    "Shaya, F.",
+    "Doron-Faigenboim, A.",
+    "Sorensen, I.",
+    "Mokrushov, R.",
+    "Carmeli-Weissberg, M.",
+    "Rose, J.",
+    "Goldshmidt, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771031 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "In tomato, manipulating cytokinin during days 10 to 40 after flowering shifts the timing and evenness of ripening and pericarp responses to ethylene, with cytokinin linked to lower abscisic acid and partial rescue of pigmentation by ABA.",
+    "plain": "Fruits such as tomatoes only ripen properly once they have reached a stage where they can respond to the ripening hormone ethylene; this paper asks when that readiness is set. The authors found that a plant hormone called cytokinin, acting in young fruit between about 10 and 40 days after flowering, affected how fast and how evenly the fruit ripened, including colour and firmness. Raising cytokinin lowered another hormone, abscisic acid, and adding abscisic acid back partly restored uneven colouring.",
+    "why": "It suggests that ripening readiness is decided early, well before fruit visibly changes, which may matter for controlling ripening uniformity in crops. The text does not show how general this is beyond tomato, so the wider relevance is uncertain.",
+    "background": "Ethylene is a gas plant hormone that triggers ripening in climacteric fruits such as tomato. Cytokinin and abscisic acid (ABA) are plant hormones; cytokinin generally promotes growth and ABA is often linked to stress and maturation. Anthesis means flowering, so \"days after anthesis\" counts time from flowering. Pericarp is the fleshy fruit wall. \"Developmental competence\" means the fruit's ability to respond to a signal, not just receiving it. The study relies on manipulating hormone levels and measuring gene expression, pigmentation, firmness and anatomy.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Fruit ripening is a complex developmental process of major agricultural importance, tightly regulated by hormonal interactions. In climacteric fruits such as tomato, ethylene promotes ripening only after developmental competence is acquired. However, how this competence is temporally defined remains poorly understood. Here we show that cytokinin activity in immature fruits from 10 to 40 days after anthesis determines the rate and uniformity of ripening. Manipulating cytokinin levels during this period alters ripening progression, including pigmentation and firmness, and affects pericarp anatomy, while having little effect on ethylene production. Nevertheless, cytokinin alters the spatial and temporal progression of ethylene-driven responses in the pericarp. We further show that increasing cytokinin levels are accompanied by reduced abscisic acid (ABA) accumulation and lower expression of ABA biosynthetic genes, and that exogenous ABA partially restores heterogeneous pigmentation in fruits with elevated cytokinin. Together, these findings suggest that transient cytokinin-abscisic acid interactions during the immature stages of fruit development contribute to ripening competence by shaping subsequent ethylene responsiveness.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770932",
+   "title": "CO2-induced chloroplast movements across land plants and their diversity in light dependence",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770932v1",
+   "authors": [
+    "Sugiyama, T.",
+    "Sakai, Y.",
+    "Takagi, S.",
+    "Terashima, I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770932 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "Across a liverwort, a fern, and isolated angiosperm leaf cells, this study reports CO2-induced chloroplast movements whose dependence on light differs among species, extending earlier moss work.",
+    "plain": "Plant cells can slide their chloroplasts, the green organelles that capture light and carbon dioxide, toward or away from light and gases. This paper asks whether plants beyond one moss species also move chloroplasts in response to carbon dioxide. The authors report that they do in a liverwort, a fern, and isolated cells from a flowering plant, but the light conditions needed for the movement vary between species.",
+    "why": "It suggests that moving chloroplasts toward CO2 may be a more widespread plant behaviour than one moss showed, which could matter for how plants get carbon for photosynthesis. The authors themselves note that only a few species were tested, so the wider significance remains open.",
+    "background": "- Chloroplasts are the organelles where photosynthesis happens; many plants reposition them within cells.\n- Chloroplast movements are typically driven by light: they gather in weak light and move away in strong light (\"avoidance\").\n- CO2-tactic movement means chloroplasts shift in response to carbon dioxide levels, not only light.\n- Red and far-red light are colours of light that plant light sensors respond to differently; far-red can switch off some red-light responses.\n- Liverworts, mosses and ferns are non-flowering land plants; Commelina is a flowering plant used here as isolated cells.\n- Phototropic and light-accumulation responses are the cell's way of finding the best light level.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "CO2-induced chloroplast movements could facilitate photosynthetic CO2 acquisition, yet direct experimental evidence for such movements is limited. We previously demonstrated CO2-tactic chloroplast movement in a moss (Physcomitrium patens), but this phenomenon has not been reported in other land plant lineages. Here, we investigated whether CO2-induced chloroplast movements occur in other land plant lineages and how their dependence on light differs among species. We demonstrate CO2-induced chloroplast movements in one-cell-layered photosynthetic tissues of a liverwort (Marchantia polymorpha) and a fern (Adiantum capillus-veneris), and in isolated leaf mesophyll cells of an angiosperm (Commelina benghalensis). Interestingly, the light dependence of CO2-induced chloroplast movement differed among species. In P. patens, CO2-tactic movement occurred only in the light, and the response in red light was suppressed by simultaneous far-red illumination. In contrast, M. polymorpha exhibited CO2-tactic movement both in the light and in the dark, and the response in red light was unaffected by additional far-red light. In A. capillus-veneris, CO2-tactic movement was not detected under constant low light but became apparent only after a preceding high light-induced avoidance response. Time-lapse microscopy of isolated mesophyll cells of C. benghalensis placed on transparent gel and illuminated from below showed that CO2 supply induced chloroplast movement toward the observer-facing cell surface exposed to CO2, whereas CO2 removal promoted peripheral positioning in white light but not in red light. Elevated CO2 suppressed the light-avoidance response and enhanced the light-accumulation response. Taken together, these findings indicate that CO2-induced chloroplast movement occurs across diverse land plant lineages but exhibits substantial diversity in its light dependence. This diversity may reflect adaptation or acclimation to the distinct CO2 environments experienced in different land plant habitats and tissue organization, as well as other species-specific factors, although only a limited number of species were examined.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770578",
    "title": "A chloroplast protein interactome reveals novel complexes and extensive cross-talk between metabolic pathways",
@@ -25,12 +80,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A protein-interaction map of the chloroplast in the alga Chlamydomonas reinhardtii, built by affinity purification-mass spectrometry, reports 9,200 interactions among 3,371 proteins and follows up several candidate complexes and regulators with AlphaFold modeling, native gels and mutant analysis.",
-    "plain": "Chloroplasts are the green compartments inside plant and algal cells that capture light to make sugars. This paper maps which chloroplast proteins physically stick to one another, like building a social network of proteins, using a green alga as the model. The authors used this map to suggest functions for poorly known proteins and new links between pathways, and tested two of them in mutant algae: RAIF1 appears to be needed for normal levels of ATP synthase parts, and DSP6 helps keep the chlorophyll-making enzyme CHLH1 at normal levels under high light.",
-    "why": "The interactome is offered as a public resource that can guide future work on photosynthesis and on engineering chloroplasts. Its predicted links are mostly hypotheses from interaction data, and only a few were tested directly in this text, so the wider value depends on follow-up studies.",
+    "ai": true,
     "background": "- Chloroplast: the organelle in algae and plants where photosynthesis happens.\n- Proteome and interactome: the full set of proteins in a cell, and the network of which proteins bind each other.\n- Affinity purification-mass spectrometry: a method that pulls a tagged protein out of cells along with its partners, then identifies those partners by mass.\n- Calvin-Benson cycle: the set of reactions that fix carbon dioxide into sugar.\n- Photosystem II and ATP synthase: protein complexes in the light-capturing membranes that make energy-carrying molecules.\n- Chlorophyll and heme: pigments made through biosynthesis pathways, each built from a series of enzyme steps.\n- AlphaFold: an AI tool that predicts the 3D shape of proteins and can suggest whether two proteins may bind.\n- Native gel: a gel that separates intact protein complexes by size, here used to estimate a complex of about 400 kDa.\n- Chlamydomonas reinhardtii: a single-celled green alga widely used as a lab model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A protein-interaction map of the chloroplast in the alga Chlamydomonas reinhardtii, built by affinity purification-mass spectrometry, reports 9,200 interactions among 3,371 proteins and follows up several candidate complexes and regulators with AlphaFold modeling, native gels and mutant analysis.",
+    "plain": "Chloroplasts are the green compartments inside plant and algal cells that capture light to make sugars. This paper maps which chloroplast proteins physically stick to one another, like building a social network of proteins, using a green alga as the model. The authors used this map to suggest functions for poorly known proteins and new links between pathways, and tested two of them in mutant algae: RAIF1 appears to be needed for normal levels of ATP synthase parts, and DSP6 helps keep the chlorophyll-making enzyme CHLH1 at normal levels under high light.",
+    "why": "The interactome is offered as a public resource that can guide future work on photosynthesis and on engineering chloroplasts. Its predicted links are mostly hypotheses from interaction data, and only a few were tested directly in this text, so the wider value depends on follow-up studies."
    },
    "abstract": "Chloroplasts perform photosynthesis and support diverse metabolic pathways, yet how their proteins are regulated and organized into complexes remains incompletely understood. Here, we present a chloroplast protein interactome comprising 9,200 interactions among 3,371 proteins, obtained by affinity purification-mass spectrometry in the model alga Chlamydomonas reinhardtii. The interactome assigns poorly characterized proteins to pathways and reveals unexpected connections between pathways, including a candidate regulator of Calvin-Benson cycle enzymes, a network of photosystem II biogenesis factors, links between ATP synthesis and carbon metabolism, and cross-talk between chlorophyll, carotenoid, and heme biosynthesis. AlphaFold modeling supports selected direct interactions, and native gels resolve a putative ~400-kDa chloroplast glycolysis metabolon. Mutant analysis shows that conserved RAIF1 is required for normal accumulation of ATP synthase subunits and that the putative phosphatase DSP6 maintains normal accumulation of the chlorophyll biosynthesis enzyme CHLH1 under high light. This resource opens new avenues for understanding and engineering chloroplast function.",
    "source": "biorxiv"
@@ -50,12 +105,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "A gene-edited, T-DNA-free set of Arabidopsis RSH mutants (three rsh1 alleles, crsh, all synthetase double mutants, and ppGpp-null rsh2 rsh3 crsh triples), mostly in Col-0, generated directly with multiplex CRISPR and with independent alleles for most combinations.",
-    "plain": "Plant cells use a small chemical signal, ppGpp, to adjust their chloroplasts (the green energy-making parts of cells) when conditions change. This paper describes a new collection of plant lines in which the genes that make or break this signal have been edited out using CRISPR, a gene-editing tool, rather than with earlier inserted DNA fragments. The authors report that the triple mutants have no detectable ppGpp, and that they respond weakly to nitrogen shortage in terms of photosynthesis, while the rsh1 lines respond more strongly than normal.",
-    "why": "Earlier studies relied on lines carrying inserted DNA in mixed genetic backgrounds, which can make comparisons with the wild type harder. A clean, uniform set of lines with independent alleles should make it easier to test which enzyme does what, and the editing constructs could be reused in other plant backgrounds; the text does not go beyond describing this as a resource.",
+    "ai": true,
     "background": "- ppGpp is a nucleotide signal (a small molecule like those in DNA, but used for signalling) that regulates chloroplasts.\n- Chloroplasts are the organelles where photosynthesis happens.\n- Four RSH enzymes make or break ppGpp in Arabidopsis (a model plant): RSH1 (mainly breaks it down), RSH2 and RSH3 (make and break it), and CRSH (makes it, activated by calcium).\n- T-DNA insertions are pieces of foreign DNA inserted into a gene to disrupt it; CRISPR is a method for making precise edits to DNA.\n- Col-0 and Col-3 are closely related genetic backgrounds (strains) of Arabidopsis; the wild type is the unmutated reference.\n- Multiplex CRISPR means editing several genes at once; \"allele\" means a particular version of a gene.\n- Photosynthetic response to nitrogen limitation is a measure of how plants adjust photosynthesis when nitrogen is scarce.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A gene-edited, T-DNA-free set of Arabidopsis RSH mutants (three rsh1 alleles, crsh, all synthetase double mutants, and ppGpp-null rsh2 rsh3 crsh triples), mostly in Col-0, generated directly with multiplex CRISPR and with independent alleles for most combinations.",
+    "plain": "Plant cells use a small chemical signal, ppGpp, to adjust their chloroplasts (the green energy-making parts of cells) when conditions change. This paper describes a new collection of plant lines in which the genes that make or break this signal have been edited out using CRISPR, a gene-editing tool, rather than with earlier inserted DNA fragments. The authors report that the triple mutants have no detectable ppGpp, and that they respond weakly to nitrogen shortage in terms of photosynthesis, while the rsh1 lines respond more strongly than normal.",
+    "why": "Earlier studies relied on lines carrying inserted DNA in mixed genetic backgrounds, which can make comparisons with the wild type harder. A clean, uniform set of lines with independent alleles should make it easier to test which enzyme does what, and the editing constructs could be reused in other plant backgrounds; the text does not go beyond describing this as a resource."
    },
    "abstract": "Guanosine tetraphosphate (ppGpp) is a nucleotide signal that regulates chloroplast activity in plants, where it contributes to growth and development, acclimation to stress, and immunity. ppGpp levels are determined by four chloroplastic RelA SpoT homologue (RSH) enzymes in Arabidopsis: the hydrolase RSH1, the bifunctional synthetases RSH2 and RSH3, and the Ca2+-activated synthetase CRSH. Progress in understanding ppGpp function has relied on mutant lines built from T-DNA insertions, in Col-3 or mixed backgrounds. These lines established the main features of the pathway, including that ppGpp can be eliminated in planta, but a T-DNA-free set in a uniform Col-0 background would simplify complementation studies and allow direct comparison with the wild type. Here we describe a set of RSH mutants generated by gene editing, principally in Col-0. The set spans all levels of the pathway: three rsh1 alleles, a crsh single mutant, all three synthetase double combinations, and three ppGpp-null rsh2 rsh3 crsh triples. Combinations were generated directly rather than by crossing, and most are represented by two or more lines carrying independent alleles, so that allele-specific effects and co-segregating mutations can be excluded. We confirm that the triple mutants lack detectable ppGpp, and show that they mount a weak photosynthetic response to nitrogen limitation, while rsh1 lines over-respond. Most alleles carry deletions, so the lines are readily genotyped by PCR product size, and the editing constructs allow equivalent mutations to be made in other backgrounds. Together, the lines and constructs provide a resource for dissecting ppGpp signalling in plants, from the function of the nucleotide itself to the contributions of individual RSH enzymes.",
    "source": "biorxiv"

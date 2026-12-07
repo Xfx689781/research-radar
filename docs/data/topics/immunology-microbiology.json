@@ -1,7 +1,63 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.769169",
+   "title": "Repeated phage administration in a mouse model of pneumonia triggers antibody responses against both the phage and its host bacterium",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.769169v1",
+   "authors": [
+    "ECOMARD, S.",
+    "BALACHEFF, Q.",
+    "GASTINEAU, B.",
+    "TERRACOL, L.",
+    "MULET, C.",
+    "SIVELLE, C.",
+    "BOHORQUEZ GARZON, J.",
+    "DEBARBIEUX, L.",
+    "DUFOUR, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.769169 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "In a mouse model of lung Pseudomonas aeruginosa infection, repeated intrapulmonary phage preparations elicited dose-dependent neutralizing antibodies against closely related phages, and phage immunization alone protected mice from lethal infection, with protection correlating with antibodies against bacterial outer membrane components.",
+    "plain": "Phage therapy uses viruses that infect bacteria to treat infections that antibiotics no longer clear. This study asked what the immune system does when a patient is given phages repeatedly. In mice, the researchers found that the phage doses produced antibodies that blocked related phages, and that the treatment alone protected the mice against a lethal lung infection with the bacterium, which the authors link to small amounts of bacterial material left in the purified phage preparation.",
+    "why": "It offers a possible explanation for why anti-phage antibodies do not always seem to reduce how well phage therapy works, and it suggests that impurities in phage preparations may have an immune effect of their own. The text is limited to the abstract, so the size of the effect, the number of animals, and how well this carries over to patients are not visible here.",
+    "background": "- Phages (bacteriophages) are viruses that infect and kill specific bacteria; they do not infect human cells.\n- Phage therapy is the use of these viruses as medicine, often for antibiotic-resistant infections.\n- Neutralizing antibodies are immune proteins that block a virus or bacterium from infecting cells.\n- Cross-reactive antibodies recognize related but not identical targets.\n- Outer membrane components are structures on the outer surface of Gram-negative bacteria such as Pseudomonas aeruginosa, which can act as antigens (things the immune system recognizes).\n- Immunomodulation means changing how the immune system responds.\n- Mouse model: experiments in mice used to study a disease or treatment before human testing.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Phage therapy is increasingly used for personalized treatment of antibiotic-resistant infections, yet the immunological consequences of repeated phage administration remain poorly documented. Using a mouse model of pulmonary Pseudomonas aeruginosa infection, we show that intrapulmonary administration of a phage preparation induces dose-dependent neutralizing antibodies that cross-react with closely related but not with phylogenetically distant phages. Unexpectedly, phage immunization alone conferred complete protection against lethal pulmonary P. aeruginosa infection, in the absence of any prior bacterial exposure. This protection correlated with antibodies directed against P. aeruginosa outer membrane components, indicating that residual bacterial antigens in purified phage preparations can elicit a functional adaptive immune response against the pathogen. Our findings provide a mechanistic basis for the suggested immunomodulatory role of phages, propose an explanation for why anti-phage neutralizing antibodies do not systematically compromise therapeutic efficacy, and raise the provocative question of whether ever-purer phage preparations are truly desirable.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770770",
+   "title": "Complementary Phages with Overlapping Host Ranges but Distinct Resistance Phenotypes Suppress Resistance Emergence in Vibrio parahaemolyticus",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770770v1",
+   "authors": [
+    "Imdad, M. J.",
+    "Khalid, H.",
+    "Li, H.",
+    "Zhu, L.",
+    "Zhao, Y.",
+    "Zhang, Z.",
+    "Malakar, P. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770770 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "Two lytic phages (PK_4 and PK_10) that infect clinically relevant ST3 O3:K6 Vibrio parahaemolyticus show no cross-resistance, and their cocktail better limits resistance emergence, with resistance mutations clustering in a ~28.6-kb KL6-associated surface-polysaccharide region.</one_liner>\n<parameter name=\"plain\">Antibiotics used in fish farming and livestock can drive resistant bacteria, so researchers are testing viruses that eat bacteria (phages) as an alternative. This study looked at two such viruses that kill a seafood-associated bacterium, Vibrio parahaemolyticus. Used together, they were better than either alone at stopping the bacteria from becoming resistant.",
+    "plain": "",
+    "why": "Phage resistance is a major obstacle to using phages as treatments, so a pair that resists escape in different ways is a useful design idea. The link to a specific bacterial surface-sugar region is a lead for future work, though the text does not show how far the findings extend beyond these 18 isolates.",
+    "background": "- Phages are viruses that infect and kill bacteria; they are host-specific.\n- \"Lytic\" means the phage kills its host cell by bursting it open.\n- Host range: the set of bacterial strains a phage can infect.\n- Phage resistance: bacteria evolve changes (often to surface structures) that block the virus.\n- Cross-resistance: when resistance to one phage also gives resistance to another; here it did not occur.\n- Cocktail: a mixture of phages given together.\n- V. parahaemolyticus: a marine bacterium that can cause seafood-linked illness.\n- Surface polysaccharide: sugar coating on the bacterial cell surface, often a phage receptor.\n- Depolymerase: an enzyme that breaks down such sugar chains.\n- Genomics and taxonomy: sequencing DNA to classify viruses and find genes involved.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Excessive use of antibiotics in aquaculture and animal food production has increased concerns over antibiotic resistance. This highlights the potential of bacteriophages as promising antimicrobial alternatives. However, narrow host range and phage resistance remain important limitations. Here, we characterized two lytic phages, PK_4 and PK_10, active against clinically relevant ST3 O3:K6 Vibrio parahaemolyticus isolates. Both phages effectively lysed all 18 ST3 O3:K6 V. parahaemolyticus isolates included in the analysis. Notably, despite overlapping host ranges, PK_4 and PK_10 showed no cross-resistance; resistant variants to PK_4 remained susceptible to PK_10 and vice versa, suggesting distinct routes to resistance. The phage cocktail performed significantly better in controlling phage resistance than individual treatments, thereby substantially increasing the depth of phage activity. Resistance-associated mutations against both phages repeatedly implicated genes within the same approximately 28.6-kb KL6-associated surface-polysaccharide region, suggesting the potential involvement of this genetic locus in resistance emergence to PK_4 and PK_10. Comparative genomic analysis of clinical isolates revealed lineage-associated variation within this region between susceptible and resistant isolates. Comparative genomics and taxonomic analyses revealed a close relationship of PK_4 to a previously discovered phage lineage reported in 2014, whereas PK_10 was genomically distinct, fulfilling the criteria for a novel genus. The presence of a putative depolymerase suggested polysaccharide-degrading activity for PK_10. Together, these findings support this complementary phage combination as a promising strategy for the biocontrol of ST3 O3:K6 V. parahaemolyticus while limiting resistance emergence.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771133",
    "title": "Gut microbial function, not community structure, shapes the Klebsiella pneumoniae fitness landscape in healthy microbiomes",
@@ -18,12 +74,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "In mouse and human gut microbiomes, the functional activity of resident microbes and the pathogen's own respiratory and carbon-metabolic genes, rather than community composition, appear to shape how densely Klebsiella pneumoniae colonizes the gut.",
-    "plain": "This study asks why some gut microbiomes keep the bacterium Klebsiella pneumoniae at low levels while others let it settle at high levels. The researchers compared naturally varying mouse gut communities, along with a human dataset, and found that the overall makeup of the community and the taxa present explained little of the variation. Instead, activity patterns in the gut, such as whether microbes ferment or use oxygen-like respiration, tracked with colonization level.",
-    "why": "It suggests that decolonization strategies might work better if they target how the microbial community functions and the pathogen's metabolism, not just which species are present. The text does not show whether these findings would translate into a treatment, so that link remains open.",
+    "ai": true,
     "background": "- Klebsiella pneumoniae is a gut bacterium that can cause infections, especially in hospital settings.\n- \"Colonization resistance\" is the gut community's ability to keep a pathogen from taking hold.\n- Metatranscriptomics measures which genes microbes are actively switching on, indicating what they are doing.\n- Fermentation extracts energy without oxygen; respiration uses an electron acceptor such as oxygen and generally yields more energy.\n- Transposon sequencing (Tn-seq) knocks out many genes at random to find which ones a bacterium needs in a given setting.\n- Murine means mouse; the study uses mice with naturally differing gut microbes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse and human gut microbiomes, the functional activity of resident microbes and the pathogen's own respiratory and carbon-metabolic genes, rather than community composition, appear to shape how densely Klebsiella pneumoniae colonizes the gut.",
+    "plain": "This study asks why some gut microbiomes keep the bacterium Klebsiella pneumoniae at low levels while others let it settle at high levels. The researchers compared naturally varying mouse gut communities, along with a human dataset, and found that the overall makeup of the community and the taxa present explained little of the variation. Instead, activity patterns in the gut, such as whether microbes ferment or use oxygen-like respiration, tracked with colonization level.",
+    "why": "It suggests that decolonization strategies might work better if they target how the microbial community functions and the pathogen's metabolism, not just which species are present. The text does not show whether these findings would translate into a treatment, so that link remains open."
    },
    "abstract": "Microbiome-based therapies can prevent infection, yet strategies to decolonize opportunistic gut pathogens remain variably effective. Here, we investigated how resident microbiome properties and Klebsiella pneumoniae (Kp) physiology jointly influence gut colonization. Across naturally varying murine microbiomes, community structure and taxonomic predictors poorly explained Kp density, a higher-order pattern also evident in a human dataset. In contrast, metatranscriptomics associated low-density colonization with fermentative metabolism and high-density colonization with a respiration-permissive functional signature. Transposon sequencing and in vivo mutant competitions revealed context-dependent requirements for respiratory and carbon-metabolic functions. Finally, gut environmental perturbation that increased Kp respiratory opportunity increased the likelihood of sustained high-density colonization, accompanied by fewer transitions back to low density. Together, our findings show that colonization resistance depends on interactions between microbial community function, intestinal environmental conditions, and pathogen fitness, highlighting functional ecology and colonization-state stability as targets for decolonization strategies.",
    "source": "biorxiv"
@@ -43,12 +99,12 @@
    "primary_category": "immunology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "This study shows that the RNA-binding protein HuR binds coronavirus RNA and the RIG-I sensor transcript in lung epithelial cells, negatively regulates RIG-I expression, and is needed for HCoV-OC43 replication.",
-    "plain": "Cells have sensors that detect viral RNA and set off an antiviral alarm. This paper looks at a protein called HuR, which attaches to RNA and helps control how genes are read, and asks how it affects that alarm during coronavirus infection. The authors mapped where HuR sits on viral RNA (including parts of SARS-CoV-2 and HCoV-OC43 genomes) and found that HuR binds the RNA that makes RIG-I, a key viral RNA sensor, and dampens its production; cells lacking HuR also replicated the virus less well.",
-    "why": "It suggests a host protein that both restrains an antiviral sensor and supports virus replication, which could point to host-directed targets. The text does not show whether this applies to SARS-CoV-2 in vivo or to other viruses, so that link remains open.",
+    "ai": true,
     "background": "- RNA-binding proteins: cell proteins that attach to RNA molecules and influence their processing, stability, or translation.\n- RIG-I: an intracellular sensor that detects double-stranded RNA, a common by-product of viral replication, and triggers interferon-based antiviral defence.\n- Double-stranded RNA (dsRNA) agonist: a synthetic molecule that mimics viral RNA to activate these sensors without infection.\n- CLIP (crosslinking and immunoprecipitation): a lab method to find exactly where a protein binds RNA; the \"improved, nucleotide-resolution\" version maps binding sites to single letters of the sequence.\n- HCoV-OC43 and SARS-CoV-2: coronaviruses; OC43 is a common human cold coronavirus, often used as a laboratory model.\n- Knockout cell lines: cells with a specific gene deleted, used to test that gene's role.\n- Pre-mRNA: an early, unprocessed RNA copy of a gene.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This study shows that the RNA-binding protein HuR binds coronavirus RNA and the RIG-I sensor transcript in lung epithelial cells, negatively regulates RIG-I expression, and is needed for HCoV-OC43 replication.",
+    "plain": "Cells have sensors that detect viral RNA and set off an antiviral alarm. This paper looks at a protein called HuR, which attaches to RNA and helps control how genes are read, and asks how it affects that alarm during coronavirus infection. The authors mapped where HuR sits on viral RNA (including parts of SARS-CoV-2 and HCoV-OC43 genomes) and found that HuR binds the RNA that makes RIG-I, a key viral RNA sensor, and dampens its production; cells lacking HuR also replicated the virus less well.",
+    "why": "It suggests a host protein that both restrains an antiviral sensor and supports virus replication, which could point to host-directed targets. The text does not show whether this applies to SARS-CoV-2 in vivo or to other viruses, so that link remains open."
    },
    "abstract": "RNA-binding proteins are central regulators of the innate response to viral infection. Human antigen R (HuR, also called ELAVL1) is an RNA-binding protein which post-transcriptionally regulates gene expression during homeostasis and under cell stress. However, its role in regulating RNA metabolism during viral infection is less well defined. Here, we investigated the contribution of HuR to the innate immune response following viral RNA sensing in human lung epithelial cells, in both human coronavirus infection and stimulation with a synthetic double-stranded RNA agonist. Using improved individual nucleotide-resolution CLIP (iiCLIP), we precisely map HuR binding sites for both HCoV-OC43 and SARS-CoV-2, and show that HuR binds to defined regions of the viral genome, predominantly within the ORF1a and Spike coding regions. We then define how the HuR-RNA interactome shifts in response to RNA sensing, with distinct responses in RNA-stimulated cells compared to bona fide viral infection. Among the most bound transcripts was the pre-mRNA encoding RIG-I, a major cytoplasmic double-stranded RNA sensor. Using knockout cell lines, we show that HuR both negatively regulates RIG-I mRNA expression and is required for HCoV-OC43 replication. Together, our data show how HuR-RNA interactome is remodelled during the antiviral response and describe a new function for HuR in negatively regulating cytoplasmic RNA sensing by controlling the induction of RIG-I.",
    "source": "biorxiv"

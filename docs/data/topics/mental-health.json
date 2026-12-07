@@ -1,7 +1,86 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.02.26369480",
+   "title": "Simulated software updates that change audio processing can mimic cognitive change in speech-based measures for Alzheimer's disease trials: stability and recalibration across three speech datasets",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369480v1",
+   "authors": [
+    "Ortiz, A.",
+    "Ioannidis, A.",
+    "Chiang, L."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.02.26369480 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "A simulation study showing that software updates to audio processing can shift speech-based cognitive measures in Alzheimer's trials, and that a multi-stream model and a recalibration step were more stable across simulated software versions than a handcrafted-feature model.",
+    "plain": "Speech recorded on phones, tablets, and computers goes through hidden audio cleaning steps, and software updates can change those steps. This paper simulates such updates in three existing speech datasets and asks whether they can make a person's speech look like it is getting better or worse over time, which could confuse a long clinical trial. The authors report that simulated updates did change predicted outcomes for many people and created false trends in timing features, and that their proposed multi-stream model and a recalibration step reduced this effect in most comparisons.",
+    "why": "Digital speech tests are being considered as low-cost ways to track Alzheimer's progress, so a software change that looks like decline could distort trial results. The work is simulation-based, so it shows a possible risk and a possible mitigation rather than a demonstrated effect in real patients or real software releases.",
+    "background": "- Analytical validation (V3 framework): a standard way to check that a digital measure is accurate and reliable before it is used in trials.\n- Audio processing: noise reduction and similar steps applied to a recording before analysis; these can change the numbers extracted from it.\n- Handcrafted features: measures defined by hand, such as pauses and speaking rate.\n- Self-supervised and multi-stream models: machine-learning models that learn from raw audio and from text and sound features together.\n- Intra-class correlation (ICC): a score from 0 to 1 for how consistently the same person is measured across conditions; higher is more stable.\n- Simulation: the software versions and the 52-week decline were created artificially on existing recordings, not observed in real trials.\n- Datasets are small (about 40 to 90 people per group) and come from published studies in English, Slovak, and Spanish.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Speech recorded on participants' phones, tablets and computers passes through audio processing that software updates change. Mid-trial, such changes can mimic cognitive decline or improvement. Methods: Analytical validation (V3 framework) in three published datasets: English and Slovak picture description (78 Alzheimer's disease [AD] vs 78 controls; 44 AD or mild cognitive impairment [MCI] vs 44 controls) and Spanish read speech (74 AD vs 87 MCI). The same audio, with added noise, was re-processed by three noise-reduction methods as simulated software versions (launch v1; updates v2, v3). Cephalgo's Multi-stream model (linguistic, acoustic, self-supervised) and a handcrafted-feature model were trained on one version and tested on a later one. We simulated 52-week trials with known decline in 17 timing features. Results: For AD versus MCI, a simulated update changed the predicted group for 32% of people with handcrafted features and 27% (v2) or 21% (v3) with Multi-stream (difference at v3 -11.4 points, 95% CI -15.3 to -7.4). With fold-tuned settings, worst-case sensitivity and specificity were 17 and 19 points higher with Multi-stream (95% CI 11 to 23 and 13 to 24; 10 and 21 with fixed settings), and per-person ICC across versions was 0.66 vs 0.44. In simulated trials, one update made individual timing features decline at 12% to 164% of the true decline; Multi-stream recalibration removed 95% to 97% of the false trend. Conclusions: In simulation, processing updates created false change in speech measures. Multi-stream was more stable across processing versions in the Slovak (development) and Spanish datasets (paired 95% CIs exclude 0); in the English dataset, reproducibility was similar and worst-case accuracy and AUC higher; recalibration kept simulated trends close to the true decline.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.02.26369426",
+   "title": "Functional outcomes in STXBP1-related disorder correlate with EEG spectral features",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369426v1",
+   "authors": [
+    "McSalley, I.",
+    "Ruggiero, S. M.",
+    "Chisari, T.",
+    "Galer, P. D.",
+    "Bane, B.",
+    "Cunningham, K.",
+    "Dhaduk, R.",
+    "Ganesan, S.",
+    "Gonzalez, A. K.",
+    "Glatts, C.",
+    "Harrison, A.",
+    "Kaufman, M. C.",
+    "McCarthy, M.",
+    "Mercurio, J.",
+    "Mosner, M.",
+    "Nolan, J.",
+    "Orlando, J.",
+    "Padmanabhan, V.",
+    "Pierce, S.",
+    "Tefft, S.",
+    "Woo, C.",
+    "Zbikowski, S.",
+    "Miele, A.",
+    "Demarest, S.",
+    "Grinspan, Z.",
+    "Chao, H.-T.",
+    "Knowles, J.",
+    "Berry-Kravis, E.",
+    "Tabarestani, S.",
+    "Goss, J.",
+    "Rigby, C. S.",
+    "Prosser, B.",
+    "Boland, M.",
+    "Helbig, I.",
+    "Marsh, E.",
+    "McKee, J. L."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.02.26369426 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-07",
+   "summary": {
+    "one_liner": "In a cohort of 33 retrospective and 115 prospective STXBP1-RD participants, random forest models found alpha:theta EEG power ratios the most distinctive spectral features, with moderate discrimination against epilepsy controls, positive links to developmental scores, and the highest longitudinal stability among the features tested.",
+    "plain": "Children with STXBP1-related disorder, a rare genetic condition that causes seizures and developmental delay, are hard to measure with standard clinical tests and seizure counts. This study used brain-wave recordings (EEG) to look for objective markers that could track the condition. The authors found that the ratio of alpha waves to theta waves stood out, tracked with developmental scores, and stayed fairly consistent across repeated recordings.",
+    "why": "Reliable, objective measures are needed before new treatments for this disorder can be tested fairly in clinical trials. The authors claim the ratio could serve as a biomarker, but the text reports only one cohort and modest discrimination against epilepsy controls (AUC 0.67), so its usefulness as a trial endpoint remains to be confirmed.",
+    "background": "- STXBP1-RD: a rare genetic disorder causing seizures, movement problems and developmental delay.\n- EEG (electroencephalogram): recording of electrical activity from the scalp; high-density means many electrodes.\n- Spectral power / frequency bands: how much signal falls in slow (delta, theta) versus faster (alpha) rhythms.\n- Powerband ratio: one band's power divided by another's, e.g. alpha divided by theta.\n- Random forest: a machine-learning method that combines many decision trees to classify groups.\n- AUC: a 0 to 1 score of how well a model separates two groups; 0.5 is chance, 1 is perfect.\n- ICC (intraclass correlation): a measure of how consistent a value is across repeated measurements.\n- Biomarker endpoint: a measurable indicator used to judge whether a treatment is working.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "STXBP1-related disorder (STXBP1-RD) is one of the most common genetic causes of developmental and epileptic encephalopathy, with existing literature describing a spectrum of phenotypic heterogeneity across developmental trajectories, seizure burden, and movement disorders. This variability poses a major barrier to trial design as disease-modifying therapies approach clinical trials. In addition, typical endpoints like clinical scale evaluations and seizure frequency monitoring carry inherent limitations in STXBP1-RD; behavioral features can confound test performance, while subtle seizure types complicate accurate quantification. As such, we investigate the utility of quantitative electroencephalogram (qEEG) measures as potential biomarker endpoints. We assembled a comprehensive cohort of individuals with STXBP1-RD by identifying retrospective clinical EEGs (n=33 individuals, 182 EEGs) and prospectively collecting high-density resting-state recordings from participants (n=115 individuals, 295 EEGs) in an ongoing natural history study (STARR). From these EEG recordings, we extracted spectral features in the form of canonical powerbands (e.g. delta:1-4Hz) and powerband ratios (e.g. alpha:delta). We trained random forest (RF) models to classify STXBP1-RD EEGs from age-matched control EEGs as well as EEGs from a broad pediatric epilepsy cohort. Feature importance was evaluated to understand which spectral features distinguished STXBP1-RD from neurotypical and epilepsy controls. To explore the relationship between these features and developmental assessments, we assessed pairwise correlations between individual spectral features and developmental outcome measures. Finally, we used intraclass correlation coefficients to measure the longitudinal stability of all EEG spectral features. RF models identified alpha:theta powerband ratios as the most distinct features. Model performance showed good discrimination against control (AUC=0.83) and fair discrimination against a broad epilepsy cohort (AUC=0.67), with continuous trajectory modeling demonstrating that STXBP1-RD cohorts exhibit a flattened developmental trend in alpha:theta compared to both cohorts (control: p=<0.001; broad epilepsy: p<0.005). Furthermore, global alpha:theta ratios display positive correlations with standardized developmental assessments across gross motor (Bayley-4-GM: p=0.011, GMFM-66: p=0.028, S-CSA-GM: p=0.029), fine motor (Bayley-4-FM: p=0.022, PDMS-3-Eye-Hand: p=0.032), and cognition (Bayley-4-Cog: p=0.032) domains. Additionally, we found alpha:theta measures had the highest longitudinal stability (ICC=0.66-0.81) of all spectral EEG features. Our results suggest that alpha:theta powerband ratios distinguish STXBP1-RD from more general cohorts, correlate with developmental outcomes across multiple domains, and are reliable longitudinal electrophysiological measures. Together, these findings establish alpha:theta ratios as dependable, scalable biomarkers of disease severity. Their integration into upcoming trial protocols will provide a crucial, objective benchmark for assessing therapeutic efficacy in STXBP1-RD.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.03.26369626",
    "title": "Motor Extinction After Stroke: Bimanual Testing Unmasks Right-Hemisphere Motor Deficits",
@@ -20,12 +99,12 @@
    "primary_category": "neurology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "In 137 people (43 left-hemisphere stroke, 45 right-hemisphere stroke, 49 reference participants), this prospective observational study quantifies \"motor extinction\" (worse performance when both hands work together than when one hand works alone) using grip dynamometry and finger tapping, and relates it to neglect, hemiparesis and lesion location.",
-    "plain": "After a stroke, some people can use their weakened hand fine when it works alone, but struggle once both hands are asked to do something together. This study measured that gap in people with left- or right-sided strokes, using grip strength and finger tapping, and compared them with healthy reference participants. The authors report that the grip-strength gap was clearly larger after right-sided strokes, and that a right-side brain area involved in movement was linked to it.",
-    "why": "The authors suggest this problem may be under-recognised after right-hemisphere stroke, and that a simple bimanual grip test could help clinicians spot it. Whether the test picks up real everyday disability is not yet shown; the authors say future studies need to establish this.",
+    "ai": true,
     "background": "- Stroke: loss of brain blood supply that can damage movement and sensation on the opposite side of the body.\n- Hemiparesis: partial weakness on one side of the body.\n- Contralesional: the side opposite the brain damage (here, the non-affected side's hand is the one tested for extinction... more precisely, the hand on the side opposite the lesion).\n- Neglect: reduced awareness or use of one side of space or body, often after right-hemisphere damage.\n- Extinction: a phenomenon where a stimulus is noticed alone but disappears from awareness when a second one is presented at the same time; motor extinction applies this idea to movement.\n- Dynamometer: a device that measures grip force in kilograms-force (kgf).\n- Mixed-effects model: a statistical method handling repeated measures from the same people.\n- Lesion-symptom mapping: linking damaged brain areas to behavioural deficits across patients.\n- Holm correction: an adjustment for running many statistical tests at once.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In 137 people (43 left-hemisphere stroke, 45 right-hemisphere stroke, 49 reference participants), this prospective observational study quantifies \"motor extinction\" (worse performance when both hands work together than when one hand works alone) using grip dynamometry and finger tapping, and relates it to neglect, hemiparesis and lesion location.",
+    "plain": "After a stroke, some people can use their weakened hand fine when it works alone, but struggle once both hands are asked to do something together. This study measured that gap in people with left- or right-sided strokes, using grip strength and finger tapping, and compared them with healthy reference participants. The authors report that the grip-strength gap was clearly larger after right-sided strokes, and that a right-side brain area involved in movement was linked to it.",
+    "why": "The authors suggest this problem may be under-recognised after right-hemisphere stroke, and that a simple bimanual grip test could help clinicians spot it. Whether the test picks up real everyday disability is not yet shown; the authors say future studies need to establish this."
    },
    "abstract": "BACKGROUND: Following stroke, patients may show preserved contralesional motor function during unimanual use yet exhibit disproportionate impairment during bimanual tasks--a phenomenon termed motor extinction (ME). We quantified ME using grip dynamometry and finger tapping and examined clinical and anatomical correlates. METHODS: In this prospective observational study, we assessed unimanual and bimanual grip force and target-directed tapping in 137 participants (43 left-hemisphere stroke [Stroke L], 45 right-hemisphere stroke [Stroke R], 49 reference participants). For each task, we calculated a contralesional motor-extinction index (MEI) as (\"bimanual\" -\"unimanual\" )/(\"bimanual\" +\"unimanual\" ) and compared MEIs between stroke groups and hand-matched reference participants. MEIs below fifth-percentile reference limits were classified as abnormal. Mixed-effects models assessed group, hand, and execution-condition effects on raw performance. Sensitivity analyses examined whether unimanual deficits accounted for bimanual impairment. Spearman correlations assessed cross-task concordance and associations with perceptual neglect, motor neglect, and hemiparesis. Atlas-based lesion-symptom mapping investigated neural correlates. RESULTS: Stroke R patients showed greater grip-force ME than reference participants (MEI relative effect 0.73; 95% CI, 0.61 to 0.84; Holm-adjusted P<0.001), and 15/40 (37.5%) had abnormal MEIs. Mixed-effects models confirmed excess contralesional grip-force deterioration during bimanual action (-1.84 kgf; 95% CI, -3.01 to -0.67; Holm-adjusted P=0.004), which was not explained by unimanual weakness alone. The tapping MEI group difference in Stroke R patients did not survive Holm correction (adjusted P=0.051); 8/25 (32.0%) had abnormal MEIs. Stroke L patients showed no significant MEI group differences on either task. MEIs showed little cross-task concordance and weak or inconsistent associations with motor and spatial neglect. Greater right precentral lesion involvement was associated with grip-force ME. CONCLUSIONS: Motor extinction may be under-recognized after right-hemisphere stroke. Bimanual grip dynamometry offers a practical quantitative assessment of ME. Future studies should establish whether grip-force ME testing identifies clinically meaningful bimanual disability and improves post-stroke assessment and neurorehabilitation planning.",
    "source": "medrxiv"
@@ -67,12 +146,12 @@
    "primary_category": "neurology",
    "date": "2026-12-06",
    "summary": {
-    "one_liner": "In 1,852 amyloid PET scans from two Alzheimer's cohorts, visual clinical reads and centiloid quantitation disagreed in 6%, and the authors interpret these discordant cases as likely early amyloid accumulation, with high white matter binding a possible source of false-positive quantitation.",
-    "plain": "Brain scans that detect amyloid, a protein linked to Alzheimer's disease, are judged in two ways: a trained reader looks at the picture and says yes or no, or a computer converts the signal into a number (centiloids). This study looked at about 1,850 scans and found that the two methods disagreed in about 6% of them. The authors suggest that most of these disagreements reflect amyloid that is just starting to build up, rather than simple reading mistakes.",
-    "why": "Deciding whether a person's brain is \"amyloid positive\" affects diagnosis and eligibility for treatment, so borderline cases matter. The finding that women and APOE-ε4 gene carriers make up much of the group where the number says positive but the reader says negative may matter for clinical decisions, though the text does not show how this changes practice.",
+    "ai": true,
     "background": "- Amyloid PET: a brain scan using a tracer that binds to amyloid plaques, a sticky protein deposit associated with Alzheimer's.\n- Visual read: a trained expert's yes/no judgment of the scan image.\n- Centiloid: a standard scale that converts amyloid PET signal into a number; 18 or higher is used here as the positive cutoff.\n- APOE-ε4: a gene variant that raises Alzheimer's risk.\n- White matter binding: tracer signal in the brain's deeper wiring tissue; the authors suggest it can spill into nearby cortex and inflate the number.\n- Autopsy: post-mortem examination of brain tissue, used to check the scan result. Only three discordant cases had one, so this evidence is very limited.\n- Accumulation rate: how fast amyloid signal rises over time, in centiloids per year.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In 1,852 amyloid PET scans from two Alzheimer's cohorts, visual clinical reads and centiloid quantitation disagreed in 6%, and the authors interpret these discordant cases as likely early amyloid accumulation, with high white matter binding a possible source of false-positive quantitation.",
+    "plain": "Brain scans that detect amyloid, a protein linked to Alzheimer's disease, are judged in two ways: a trained reader looks at the picture and says yes or no, or a computer converts the signal into a number (centiloids). This study looked at about 1,850 scans and found that the two methods disagreed in about 6% of them. The authors suggest that most of these disagreements reflect amyloid that is just starting to build up, rather than simple reading mistakes.",
+    "why": "Deciding whether a person's brain is \"amyloid positive\" affects diagnosis and eligibility for treatment, so borderline cases matter. The finding that women and APOE-ε4 gene carriers make up much of the group where the number says positive but the reader says negative may matter for clinical decisions, though the text does not show how this changes practice."
    },
    "abstract": "Objective: Evaluating amyloid positron emission tomography (PET) positivity has revealed some images show visual read and quantitation discordance. We aimed to evaluate whether discordance reflects visual reader/quantitation error or amyloid PET signal approaching positivity, where adjudication is most challenging. Methods: Amyloid PET from the Longitudinal Early-onset Alzheimer's Disease Study and Alzheimer's Disease Neuroimaging Initiative (N=1852) underwent dichotomous interpretations by experienced readers (clinical read positive, C+) and quantitation ([&ge;]18 centiloids, Q+). We compared demographics, APOE genotype, neuroimaging, and fluid biomarkers between C+Q-, C-Q+, and C-Q-. Results: One hundred eighteen scans (6%) were discordant (65 C-Q+, 53 C+Q-). C-Q+ were twice as likely as C+Q- to be female or APOE-{epsilon}4 carriers. C+Q- had higher centiloid values than C-Q- (mean=4 vs. 0 centiloids, p=.007), while C-Q+ showed only mild-to-moderate PET signal (mean=27 centiloids, range=18-56). C-Q+ had higher white matter binding than C+Q-. Amyloid PET accumulation rate was higher in discordant groups than in C-Q- (mean=1.7-1.9 vs. 0.25 CL/year, both p<.001). Of three discordant cases with autopsy (mean=1.1 years PET-to-autopsy), two showed high AD neuropathologic changes (one C+Q-, one C-Q+; both A3, B3, C3). Interpretation: C/Q discordance likely indicates emergent amyloid pathology. High white matter binding may yield false positive quantitation due to signal bleed-in into the cortex. Women and APOE-{epsilon}4 carriers largely comprise the C-Q+ group whose clinical diagnosis may be affected in absence of quantitation. This underscores the complementary role of the two methods in clinical contexts.",
    "source": "medrxiv"
