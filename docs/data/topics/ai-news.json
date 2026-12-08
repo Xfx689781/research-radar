@@ -13,10 +13,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Cohere has released an update to its open-source Transcription model and a smaller \"nano\" variant, with the update including a mode that cleans up speech for dictation.",
-    "plain": "Cohere, an AI company, has updated its open-source model that turns spoken audio into written text, and added a smaller version called \"nano.\" The source text notes one feature: a mode that cleans up speech so it reads well as dictated writing. The text is very brief, so it does not say how well the models perform or how they compare to others.",
-    "why": "Speech-to-text tools matter for anyone who dictates notes, captions, or meetings, and open-source releases let developers build on them freely. The source gives no benchmark or pricing details, so its wider significance is unclear.",
-    "background": "- Transcription model: AI software that converts spoken words into text.\n- Open source: the model's code or weights are published so anyone can use or modify them.\n- Nano version: a smaller, typically lighter model meant to run faster or on less powerful hardware.\n- Dictation mode / speech cleanup: removing filler words and false starts so the text reads cleanly, as opposed to a verbatim record.\n- Cohere: a company that builds AI language models for businesses.",
+    "one_liner": "Cohere has updated its open-source speech-to-text (transcription) model and released a smaller \"nano\" version, per a brief news item whose text mentions only a clean-speech mode suited to dictation.",
+    "plain": "Cohere, an AI company, has updated its free, publicly available model that turns spoken audio into written text, and added a smaller version called \"nano.\" The only detail given in the text is that the main model includes a mode that cleans up speech, which suits dictation. The text does not say how well either model performs or how they were built.",
+    "why": "Open models that convert speech to text are used in dictation, captioning, and meeting notes, so a free update and a smaller version may matter to developers and users who want to run this locally. The text is too thin to judge how large the improvement is.",
+    "background": "- Speech-to-text (transcription): software that converts recorded speech into written words.\n- Open-source model: an AI model whose code or weights are publicly released so others can use or modify them.\n- \"Nano\" version: a smaller model, usually faster and lighter to run, often with some loss in accuracy.\n- Clean-speech mode: an option that removes filler words like \"um\" and tidies up phrasing, useful for dictation.\n- Cohere: a company that develops AI language models for businesses.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -34,10 +34,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Suno, an AI music generation company, has introduced a new label intended to change how \"AI-generated\" music is defined, though the source text is only a single sentence and gives few details.",
-    "plain": "Suno, a company that makes AI tools for creating songs, has announced a new label for music. The only detail available here is that the label does not mean a track had little or no AI involved in making it. The article text is too short to say what the label actually certifies or how it would be applied.",
-    "why": "Questions about how music made with AI should be labelled matter to listeners, artists and streaming platforms. The text does not show how the label works or whether other companies have adopted it, so its wider impact is unclear.",
-    "background": "- Suno is a company whose AI tools can generate complete songs from text prompts.\n- \"AI-generated\" can mean anything from fully machine-made audio to a human song with some AI help, so labels can be ambiguous.\n- Music labels of this kind are usually meant to tell listeners how a track was made.\n- The source provides only one sentence, so the label's rules, scope and purpose are not known from this text alone.",
+    "one_liner": "Suno, an AI music generator, has introduced a new label intended to change how \"AI-generated\" music is defined, though the provided text is only a single sentence and gives no details of the label's criteria.",
+    "plain": "An AI music company called Suno has launched a new label for songs. The only detail available is that the label does not mean a track had little or no AI involvement in making it. The text does not explain what the label does mean or how it is applied.",
+    "why": "Labels that describe how much AI was used in a creative work bear on questions of transparency for listeners and platforms. The text is too thin to say how this label works or whether it will be adopted widely, so its significance is uncertain.",
+    "background": "- Suno is a company whose AI tools generate full songs from text prompts.\n- \"AI-generated\" is not a settled term; a song might be fully machine-made, or only partly shaped by AI tools.\n- Labels like this are usually meant to tell listeners how a track was made, but the rules behind them vary.\n- The provided text is a single sentence, so the article's full claims and details are not available here.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -55,10 +55,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A short news item reporting a partnership between Instinct and DoorDash to enable AI-agent-led food ordering and delivery, with the text giving few details beyond the announcement itself.",
-    "plain": "Two companies, Instinct and DoorDash, have announced a partnership aimed at letting AI assistants handle food orders, such as ordering a burrito on a person's behalf. The article is brief and says the arrangement \"threatens\" to bring more automation to food delivery, but it does not describe how the system works, what it can do, or when it will be available.",
-    "why": "It is a sign of AI tools moving from answering questions toward carrying out everyday purchases for people, which could affect how delivery apps and restaurants reach customers. The text is too thin to judge how large or practical the change will be.",
-    "background": "- \"AI agent\": software that can take actions for a user (such as placing an order), not just generate text.\n- DoorDash: a large US food delivery platform connecting customers, restaurants and couriers.\n- Instinct: named in the article as the partner; the text gives no further description of it.\n- Partnerships like this are usually announced before products are widely available, so claims about impact are often early.\n- The article gives no figures, customer data, or technical details, so readers should treat it as an announcement only.",
+    "one_liner": "A short news item reporting a partnership between Instinct and DoorDash to enable AI-agent-driven food ordering and delivery, based on a one-paragraph teaser with few details.",
+    "plain": "The article says a new partnership between Instinct and DoorDash could let AI assistants handle food orders for people, such as ordering a burrito on a customer's behalf. The text is a single teaser paragraph, so it does not explain how the system works, what it can do, or when it will be available.",
+    "why": "It points to AI software acting on a user's behalf to complete a real-world purchase, which is a use case many companies are exploring. The text does not show results or scale, so its significance is uncertain.",
+    "background": "- An \"AI agent\" is software that can carry out multi-step tasks, like placing an order, instead of only answering questions.\n- DoorDash is a large US food delivery company that connects customers, restaurants and couriers.\n- The article does not say what Instinct is or what its technology does; the reader should check other sources for that.\n- The text is very brief, so claims about the partnership's terms, capabilities or launch plans cannot be verified from it.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -76,10 +76,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A news report says DeepSeek stated it used Nvidia technology covered by a reported secret arrangement between Nvidia and Chinese government regulators to train a frontier large language model in 2024.",
-    "plain": "This news item is about a claim that a Chinese AI company, DeepSeek, trained a powerful AI language model in 2024 using chip technology from the American company Nvidia. According to the headline, that use was tied to a secret deal between Nvidia and Chinese regulators, which the headline suggests helped Chinese AI labs catch up with rivals. The text provided is only a single sentence, so it does not give the details of the deal or how the claim was checked.",
-    "why": "Access to advanced AI chips is a central issue in the competition between US and Chinese AI developers and in government export controls. The text is too short to show what the deal involved, so its significance is uncertain until more reporting is available.",
-    "background": "- Large language model (LLM): an AI system trained on huge amounts of text to generate and understand language, such as chatbots.\n- Frontier model: one of the most capable AI systems available at a given time.\n- Nvidia: a US company whose graphics processing chips (GPUs) are widely used to train AI models.\n- Export controls: government rules that limit which advanced chips and technology can be sold to certain countries, such as China.\n- Chinese AI labs: AI research groups in China, including DeepSeek, that build and release their own models.\n- Caveat: the source text is one sentence, so the existence and terms of the \"secret deal\" are not confirmed here.",
+    "one_liner": "A news report says DeepSeek stated it trained a frontier large language model in 2024 using technology covered by a reported secret arrangement between Nvidia and the Chinese government.",
+    "plain": "The article concerns a claim that a Chinese AI company, DeepSeek, used chip technology from the US company Nvidia to build a major AI language model in 2024, even though the arrangement behind that technology was reportedly kept secret. The text is only a single sentence, so it gives no details of the deal, the chips involved, or how the model performed.",
+    "why": "It touches on how US chip export rules and US-China tech competition may affect which AI labs can build advanced systems. The text is too short to show how large or lasting this effect is, so it is hard to judge the wider impact.",
+    "background": "- Large language model (LLM): the kind of AI system behind chatbots, trained on huge amounts of text.\n- Frontier model: one of the most capable models available at a given time.\n- Nvidia: a US company that makes the graphics processors widely used to train AI.\n- Export controls: government rules limiting which advanced chips and technology can be sold to certain countries, such as China.\n- DeepSeek: a Chinese AI lab whose model releases have drawn wide attention.\n- Note: the source text is a single sentence, so the \"secret deal\" is reported, not described in detail.",
     "difficulty": "introductory",
     "ai": true
    },

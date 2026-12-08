@@ -3,6 +3,35 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.07.771874",
+   "title": "Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771874v1",
+   "authors": [
+    "Uriu, K.",
+    "Kaku, Y.",
+    "Kawakubo, S.",
+    "Guo, Z.",
+    "Fujiwara, M.",
+    "Itoh, N.",
+    "Satoh, H.",
+    "The Genotype to Phenotype Japan (G2P-Japan) Consortium,",
+    "Sato, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.771874 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Neutralizing antibody titers against ten SARS-CoV-2 pseudoviruses, including BA.3.2 and PQ.16.1.1, were measured before and 3-4 weeks after an XFG-based monovalent mRNA vaccine in adults (25-57) and children (12-15).",
+    "plain": "This study asks how well a COVID-19 vaccine updated to the XFG version of the virus protects against a range of newer and older variants, and whether adults and children respond differently. Researchers took blood serum before and about three to four weeks after vaccination and tested how well it blocked pseudoviruses (harmless look-alikes carrying each variant's spike protein). Antibody levels rose against the vaccine's own XFG variant the most in both age groups, and rose against many variants in children, though the authors caution that prior infection and vaccination history may also explain the differences.",
+    "why": "Variant-updated vaccines are deployed worldwide while the virus keeps changing, so it matters how well they cover distant variants such as BA.3.2. The age comparison is relevant to vaccine planning for children, but the authors themselves say the age difference cannot be separated from prior immunity, so it should be treated as a hypothesis rather than a settled finding.",
+    "background": "- Antibodies are proteins the immune system makes; neutralizing antibodies block a virus from infecting cells.\n- The spike protein on the virus surface is the main target of vaccines and antibodies.\n- Pseudoviruses are safe, non-replicating test particles carrying a variant's spike protein, used to measure neutralization without handling live virus.\n- NT50 (50% neutralization titer) is the serum dilution that blocks half the test virus; higher means more protective antibody.\n- Omicron is a large family of SARS-CoV-2 variants; JN.1, XFG and related lineages descend from it. BA.3.2 is a more distant branch that evades immunity strongly.\n- Immune imprinting: earlier exposure to an original strain can shape how the immune system responds to later variants.\n- Fold increase compares titers before and after vaccination.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Since the emergence of the SARS-CoV-2 Omicron variant in late 2021, Omicron has continuously evolved into a variety of sublineages. Following the emergence of JN.1 in 2023, several descendants, including LP.8.1, NB.1.8.1 and XFG, have emerged In addition to these JN.1-derived variants, BA.3.2, a descendant of Omicron BA.3, has attracted considerable attention because of its profound immune evasion ability. The continued evolution of SARS-CoV-2 underscores the importance of assessing vaccine-induced humoral immunity against newly emerging variants, including PQ.16.1.1. Variant-adapted vaccines have been developed and deployed worldwide to mitigate the public health impact of continuously evolving SARS-CoV-2 variants. Although the humoral immune responses induced by variant-adapted vaccines have been extensively investigated in adults, age-associated differences in vaccine-induced cross-neutralizing antibody responses remain incompletely understood. Here, we investigated the humoral immunity induced by XFG-based vaccine against a panel of ten SARS-CoV-2 variants, including BA.3.2 and PQ.16.1.1, in adults and children. To assess the difference in the neutralizing antibody responses induced by XFG-based vaccination in adults and children, we obtained sera from adults aged 25-57 years and children aged 12-15 years who received an XFG-based monovalent mRNA vaccine. We collected sera before and 3-4 weeks after vaccination and then performed a neutralization assay using these sera with pseudoviruses bearing SARS-CoV-2 variant S proteins of B.1.1, Delta, BA.2, XBB.1.5, JN.1, LP.8.1, NB.1.8.1, XFG, BA.3.2 and PQ.16.1.1. In adults, the 50% neutralization titers (NT50s) of the sera against all variants tested were significantly increased after vaccination, except for B.1.1, Delta, and BA.3.2. On the other hand, the NT50 of the sera against all variants, including B.1.1, Delta, and BA.3.2, were significantly increased after vaccination in children. Among the variants tested, the greatest fold increase in NT50 was observed against XFG, the vaccine antigen, in both age groups. In addition, XFG-based vaccination elicited greater fold increases in neutralization titers against JN.1 and its descendants, including LP.8.1, NB.1.8.1 and PQ.16.1.1, than against the pre-JN.1 variants (B.1.1, Delta, BA.2 and XBB.1.5) and BA.3.2. Interestingly, the fold increases in NT50 tended to be greater in children than in adults across the variants tested. However, these observations should be interpreted with caution, given the potential influence of not only age but also baseline humoral immunity shaped by prior infection and vaccination histories. A recent study demonstrated that the absence of immune imprinting by the ancestral SARS-CoV-2 strain in children was associated with impaired neutralization of BA.3.2-related lineages. Given that all children in our cohort had previously received ancestral Wuhan strain-based vaccines, it would be of particular interest to investigate whether XFG-based vaccination can elicit cross-neutralizing antibodies against antigenically distant variants in children with pre-existing immunity to the ancestral strain but no pre-existing immunity to Omicron variants, including BA.3.2.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.07.771845",
    "title": "Diglucosyldiacylglycerol metabolism contributes to daptomycin resistance in Staphylococcus aureus",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771845v1",
@@ -18,51 +47,14 @@
    "primary_category": "microbiology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "In Staphylococcus aureus, boosting production of the glycolipid Glc2DAG (via the YpfP synthase, with the LtaA flippase) raises resistance to the antibiotic daptomycin, apparently by reducing membrane permeabilization, independently of the MprF lysinylation pathway.",
-    "plain": "Daptomycin is a last-resort antibiotic that attacks the fatty outer membrane of bacteria, and some strains, including the hospital pathogen Staphylococcus aureus, are learning to resist it. This study looks at a fat-like molecule, a glycolipid called Glc2DAG, and finds that making more of it, together with a protein that moves it to the other side of the membrane, makes the bacteria better able to survive the drug. The resistance appeared to come from less damage to the membrane, not from changes to the drug's usual target.",
-    "why": "Daptomycin resistance is a clinical problem, and this paper points to a membrane-lipid mechanism that is separate from the best-known resistance route (MprF). The text reports laboratory and liposome experiments only; whether this matters in patients is not addressed.",
-    "background": "- Daptomycin: a cyclic lipopeptide antibiotic that punctures bacterial cell membranes, acting through a membrane fat called phosphatidylglycerol (PG).\n- Staphylococcus aureus: a common bacterium that can cause serious infections and can become drug-resistant.\n- Membrane lipids: fats that form the bacterial membrane barrier; glycolipids carry sugar groups on their fat tails.\n- Glc2DAG (diglucosyldiacylglycerol): a sugar-bearing membrane lipid made by the synthase enzyme UgtP or its relative YpfP.\n- LtaA and LtaS: proteins involved in lipoteichoic acid (LTA), a surface polymer; LtaA is described as a flippase that moves glycolipids across the membrane.\n- MprF: an enzyme that adds lysine to PG, a known route to daptomycin resistance; this study looks at resistance that works without it.\n- Liposomes: artificial lipid bubbles used to test how membranes respond to a drug.\n- Earlier work: the same group reported that UgtP overexpression gave resistance in the model bacterium Bacillus subtilis.",
+    "one_liner": "In Staphylococcus aureus, boosting production of the glycolipid Glc2DAG (via YpfP, a UgtP ortholog) together with the flippase LtaA raises daptomycin resistance, apparently by lowering DAP-induced membrane permeabilization and LTA levels, independent of LtaS and MprF.",
+    "plain": "Daptomycin is an antibiotic that damages the outer membrane of bacteria, and some strains of Staphylococcus aureus, a common cause of hard-to-treat infections, have become resistant to it. This study looked at a fatty, sugar-containing membrane molecule called Glc2DAG and found that making more of it, together with a helper protein that moves it across the membrane, made the bacteria more resistant. Mutants that survived the drug also tended to have higher Glc2DAG levels.",
+    "why": "Daptomycin is a last-line antibiotic, so understanding how resistance arises matters for treatment. The work links membrane lipid composition to resistance, but it is a laboratory study in bacteria and does not show whether these routes operate in clinical infections.",
+    "background": "- Daptomycin: a cyclic lipopeptide antibiotic that acts on bacterial cell membranes, binding phosphatidylglycerol (PG), a membrane lipid.\n- Staphylococcus aureus: a bacterium that causes skin, bloodstream and other infections, and can be methicillin-resistant (MRSA).\n- Cell membrane: the fatty envelope around a cell; its lipid makeup controls what gets in and out.\n- Glc2DAG (diglucosyldiacylglycerol): a sugar-bearing membrane lipid made by synthase enzymes such as UgtP or its ortholog YpfP.\n- Flippase (LtaA): a protein that moves lipids from one side of a membrane to the other.\n- Lipoteichoic acid (LTA): a polymer on the bacterial surface, made by LtaS.\n- MprF: an enzyme that adds lysine to PG, a known route to daptomycin resistance; this study looked at routes that bypass it.\n- Liposomes: artificial lipid bubbles used to test membrane behavior outside the cell.\n- Ortholog: a gene in a different species that performs the same role as a known gene.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Daptomycin (DAP) is a cyclic lipopeptide antibiotic that disrupts bacterial membrane function in a phosphatidylglycerol (PG)-dependent manner. DAP-resistant pathogens, including Staphylococcus aureus, pose a clinical challenge. We previously demonstrated that overexpression of the diglucosyldiacylglycerol (Glc?DAG) synthase UgtP confers DAP resistance in Bacillus subtilis by reducing PG levels. Here, we investigated the relationship between Glc?DAG synthesis and DAP resistance in S. aureus. Overexpression of YpfP, an ortholog of UgtP, increased Glc?DAG levels but did not enhance DAP resistance. Co-overexpression of YpfP and the glycolipid flippase LtaA increased both Glc?DAG levels and DAP resistance. The enhanced resistance was accompanied by decreased lipoteichoic acid (LTA) levels, whereas PG levels remained unchanged. Co-overexpression of YpfP and LtaA also enhanced DAP resistance in a mutant lacking the LTA synthase LtaS, indicating that LTA synthesis is dispensable for this resistance phenotype. Liposomes reconstituted from lipids of cells co-overexpressing YpfP and LtaA exhibited reduced DAP-induced membrane permeabilization compared with those prepared from control cells. To explore resistance mechanisms independent of MprF, which contributes to DAP resistance through PG lysinylation, we selected DAP-resistant mutants from an mprF-deficient strain. Multiple mutants exhibited increased Glc?DAG levels, and some harbored mutations in the ypfP locus. Among these mutants and their parental strain, Glc?DAG levels positively correlated with colony-forming ability on DAP-containing agar. These findings suggest that regulation of Glc?DAG synthesis and membrane distribution contributes to DAP resistance through a mechanism involving reduced membrane permeabilization.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.03.771108",
-   "title": "MyD88 and TRIF trade dominance in directing B cell responses",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771108v1",
-   "authors": [
-    "Gokcek, S.",
-    "Theall, B.",
-    "Roesler, A. S.",
-    "Benson, T. A.",
-    "Pastierik, R. L.",
-    "Shoja, A.",
-    "Erci, E.",
-    "Pena, M.",
-    "Miller, R.",
-    "Sharma, A.",
-    "Jammula, S.",
-    "Brahaj, E.",
-    "Traba, J.",
-    "Collins, P.",
-    "Pierce, S. K.",
-    "Akkaya, B.",
-    "Akkaya, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.03.771108 v1",
-   "primary_category": "immunology",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "In mouse B cells, the MyD88 and TRIF innate-signaling adaptors interact non-additively when combined with B cell receptor stimulation, shaping activation, survival, interferon-response genes, and cognate T cell help in coculture.",
-    "plain": "Immune B cells, which make antibodies, receive signals from both the antigen they recognize and from germ-like molecules that mimic microbes. This paper tests how three microbe-mimicking signals (CpG, poly(I:C) and LPS) act alone and together on B cells, and found their combined effects were more than the sum of their parts. It also reports that the two internal signaling routes, MyD88 and TRIF, divide up different jobs, such as survival versus proliferation and antibody build-up.",
-    "why": "It helps explain how a single antigen-activated B cell can end up expanding or stalling depending on which microbial cues it sees at the same time, which matters for vaccine adjuvant design and immune regulation. The text does not show direct clinical implications, so any link to therapy or vaccines is a possibility rather than a demonstrated result.",
-    "background": "- B cells make antibodies after their receptor (BCR) recognizes an antigen, and they often need help from helper T cells.\n- Toll-like receptors (TLRs) are sensors that detect microbial molecules; CpG (TLR9), poly(I:C) (TLR3) and LPS (TLR4) are standard lab stand-ins for bacterial or viral signals.\n- MyD88 and TRIF are internal relay proteins (adaptors) that pass TLR signals on; LPS uses both, while CpG uses MyD88 and poly(I:C) uses TRIF.\n- Type I interferons (IFN) are antiviral signaling proteins; IFNAR is their receptor, and knockout mice lacking it help show whether interferon feedback matters.\n- Knockout mice lack a specific gene; MD4 and 3A9 are transgenic lines with defined antigen-specific B and T cells.\n- RNA sequencing measures which genes are switched on; calcium and mitochondrial stress are cell-state readouts.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Upon antigenic stimulation, B cells must expand to build an antibody response and present antigen to helper T cells to compete for selection. During microbial exposure, these cells can receive several innate signals alongside antigen-receptor stimulation. We asked how MyD88- and TRIF-dependent innate immune pathways combine to shape B cell responses. We chose CpG to probe TLR9-MyD88 signaling, poly(I:C) to probe TLR3-TRIF signaling, and LPS to examine TLR4, which uses both adaptors. Testing these ligands alone, together, and during BCR engagement revealed that their effects on B cells were more than additive. CpG maintained nutrient-acquisition receptors while blunting BCR-induced CD86 and CCR6. Although it elicited no IFN-{beta} alone, CpG amplified the response to poly(I:C) through MyD88. IFNAR-deficient B cells revealed type I IFN feedback sustaining CD69 and CD317 during combined BCR and poly(I:C) stimulation. In LPS-stimulated B cells from knockout mice, MyD88 was permissive for survival and for relief of BCR-associated calcium and mitochondrial stress, whereas TRIF regulated the response of viable cells, supporting proliferation and IgM accumulation. RNA sequencing showed that MyD88 deficiency broadly altered the LPS-treated transcriptome, while TRIF deficiency disproportionately weakened a small set of strongly induced interferon-response genes. In cocultures of HEL-specific MD4 B cells and 3A9 T cells from transgenic mice, CpG and LPS favored B cell proliferation while curtailing cognate T cell proliferation; poly(I:C) largely preserved the T cell response. In conclusion, our data reveal a complex interplay among TLR-mediated pathways that subsequently determines the fate of an antigen-activated B cell.",
    "source": "biorxiv"
   },
   {
