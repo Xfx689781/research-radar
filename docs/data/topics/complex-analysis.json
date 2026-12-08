@@ -1,7 +1,51 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07845",
+   "title": "Geometric Convolution Product",
+   "url": "https://arxiv.org/abs/2612.07845",
+   "authors": [
+    "Nikita Nikolaev"
+   ],
+   "label": "arXiv:2612.07845v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper gives a geometric, coordinate-free construction of the convolution product for Riemann surfaces and holomorphic functions, built from a three-dimensional holomorphic Lie groupoid, and proves closure results for endless and uniformly endless Riemann surfaces.",
+    "plain": "The paper generalises the ordinary \"convolution\" operation, a way of combining two functions into a new one, from the plane to general complex surfaces (Riemann surfaces) that may wrap around in complicated ways. It builds this combination from geometric objects rather than from explicit formulas, so it does not depend on a chosen coordinate system. The authors report that the construction is symmetric and functorial but not associative, and they relate it to analytic continuation, the process of extending a function beyond its original domain.",
+    "why": "Convolution of functions is central in analysis, and the paper's geometric version is meant to handle functions whose domains have nontrivial topology, which matters for analytic continuation. The reported link to resurgence theory (a area of asymptotic analysis) suggests possible applications there, but the text itself does not spell out those applications, so the broader significance is not yet clear.",
+    "background": "- Riemann surface: a one-dimensional complex manifold, a surface on which complex-analytic functions make sense.\n- Holomorphic function: a complex-differentiable function on such a surface.\n- Analytic continuation: extending a function's definition beyond its original region, possibly along different paths that give different results.\n- Convolution product: a rule combining two functions into a third, here generalised beyond the plane.\n- Lie groupoid: a geometric structure generalising groups, with many \"arrows\" between points rather than one group of symmetries.\n- Fundamental group / first homology: standard measures of loops and holes in a surface.\n- Simply connected: a space in which every loop can be shrunk to a point.\n- Resurgence: a theory in asymptotic analysis studying how divergent series encode information through analytic continuation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give a geometric construction of the convolution product for Riemann surfaces and holomorphic functions, providing a global and invariant generalisation of the ordinary convolution product. A pair of Riemann surfaces $X_1, X_2$ over the complex plane determines a three-dimensional holomorphic Lie groupoid, their convolution groupoid. Choosing origins singles out the convolution curve $X_1 \\ast X_2$ inside this groupoid. A pair of holomorphic functions $f, g$ determines a holomorphic groupoid cocycle, the convolution central charge, whose restriction near a distinguished point on the convolution curve recovers the ordinary convolution product $f \\ast g$. This construction is functorial and symmetric but, surprisingly, not associative. Convolution with the complex plane gives the universal abelian cover. The distinguished component $(X_1 \\ast X_2)^o$ is the maximal Riemann surface of simultaneous analytic continuation of the convolution products of germs of all global holomorphic functions on $X_1, X_2$. Consequently, convolution defines a commutative associative product on $\\mathcal{O}(X)$ if and only if the canonical projection $(X \\ast X)^o \\to X$ is an isomorphism, in which case $X$ is necessarily simply connected. We describe the convolution of prescribed singularities on $X_1, X_2$ as the bifurcation locus of a canonical map to their fibre product. We prove that the classes of endless and uniformly endless Riemann surfaces are both closed under convolution, recovering and generalising classical results on endless analytic continuation in the theory of resurgence. Underlying this construction is a general theory of fibrewise first homology groupoids. We prove that both the fibrewise fundamental groupoid and the fibrewise first homology groupoid of a holomorphic family of complex curves with Stein total space are Hausdorff and holomorphically separable.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07351",
+   "title": "Structure and Sharp Growth Bounds for Convex Harmonic Mappings",
+   "url": "https://arxiv.org/abs/2612.07351",
+   "authors": [
+    "Iason Efraimidis",
+    "Rodrigo Hern\\'andez",
+    "Mar\\'ia J. Mart\\'in"
+   ],
+   "label": "arXiv:2612.07351v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper studies the class K_H^0 of normalized, orientation-preserving harmonic maps from the unit disk onto convex domains, relates it to distinguished subclasses of convex harmonic mappings, and uses this to prove sharp growth bounds that settle a conjecture of Duren, with an independent geometric proof.",
+    "plain": "This paper looks at a family of smooth \"stretching\" maps that take a round disk and reshape it into a convex shape, such as a filled-in oval with no dents. The authors show these maps are linked to some special, more tightly controlled subfamilies, and use that link to find the exact limit on how fast such maps can grow. They also give a second proof of that limit based on geometry.",
+    "why": "The result settles an open conjecture of Duren, so it closes a specific question in the area rather than opening a broad new field. The text does not say how widely the methods apply beyond this class, so any wider significance is unclear from the abstract alone.",
+    "background": "- Harmonic mapping: a map of the plane whose two real coordinate functions each satisfy Laplace's equation, a generalization of ordinary complex-analytic functions.\n- Unit disk: the set of points within distance 1 of the origin.\n- Normalized: the map sends the origin to the origin and has a fixed scaling at the origin.\n- Orientation-preserving: the map does not flip the local sense of rotation.\n- Convex domain: a region with no inward dents, where any segment joining two points stays inside.\n- Growth bound: an upper limit on how large the map's values can get at a given distance from the origin; \"sharp\" means the limit cannot be improved.\n- Conjecture of Duren: a proposed result by the mathematician Peter Duren that this paper proves.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the structure of the class $\\mathcal{K}_H^0$ of normalized, orientation-preserving harmonic mappings of the unit disk onto convex domains. We establish new results that reveal unexpected connections between this class and certain distinguished subclasses of convex harmonic mappings; thus, we provide a new perspective on extremal problems in the class $\\mathcal{K}_H^0$. As an application, we obtain the sharp growth bounds for $\\mathcal{K}_H^0$, thereby settling a conjecture of Duren. We also give an independent geometric proof of these bounds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05424",
    "title": "CNED sets and Sobolev removability",

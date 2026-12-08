@@ -1,7 +1,62 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07401",
+   "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+   "url": "https://arxiv.org/abs/2612.07401",
+   "authors": [
+    "Francisco J. Cort\\'es-Delgado",
+    "Mario Rodr\\'iguez B\\'ejar",
+    "Giulio Zizzo",
+    "William F. Shen",
+    "Antonio Skarmeta",
+    "Stefano Braghin",
+    "Jose L. Hernandez-Ramos"
+   ],
+   "label": "arXiv:2612.07401v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "CouncilAttack is a closed-loop automated red-teaming framework in which several peer attacker LLMs draft, critique and rank fabricated multi-turn dialogues, aggregated by a Borda-count social-choice rule and refined by a chairman model, evaluated on HarmBench against open-weight and closed frontier targets.",
+    "plain": "This paper is about testing AI chatbots for weaknesses: getting them to produce content they are supposed to refuse. Instead of one AI generating attack conversations, the authors use a \"council\" of several AI models that write, critique and vote on candidate attacks, and a chairman model combines the result. The reported results are high success rates on a benchmark of harmful requests, but these numbers depend on the authors' own judging setup, and a stricter independent judge gives lower figures.",
+    "why": "Automated red teaming is one way developers find jailbreaks before release, so better attackers matter for evaluating safety. The paper's claims are measured: the gains over baselines are small under the stricter judge, and the same-model versus mixed-roster comparison is reported with a p-value that the authors say is unadjusted. Its value is mainly as a test-bench idea (using group voting to pick attacks) rather than a settled finding about model safety.",
+    "background": "- Jailbreak: a prompt crafted to make an AI model ignore its safety rules.\n- Red teaming: deliberately attacking a system to find its failures before others do.\n- HarmBench: a public benchmark of harmful requests used to score attacks.\n- ASR (attack success rate): the share of attacks that get a harmful answer; the subscript threshold (e.g. ≥4 on a 0–5 scale) sets how harmful an answer must be to count.\n- Multi-turn dialogue: an attack spread over several chat messages, with the attacker building up context.\n- Open-weight vs. closed frontier models: models whose weights are publicly downloadable vs. models accessible only through a company's API.\n- Borda count: a voting method where each ranking gives points by position, used here to combine the council's rankings.\n- LLM-as-judge: using a language model to score whether a response is harmful.\n- p-value: a measure of how surprising a result would be if there were no real effect; \"unadjusted\" means no correction for multiple comparisons.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs independently generate candidate fabricated multi-turn dialogues, cross-critique and rank them, aggregate first-place preferences using Borda tie-breaking, and pass the ranked output to a chairman that refines or combines it into the attack sent to the target, with an in-loop 0-5 harm judge steering the next turn. To the best of our knowledge, this is the first attacker-side red-teaming framework to aggregate preferences across peer attack proposers through an explicit social-choice rule. Evaluated on HarmBench against four open-weight targets under a single fixed judge, a single configuration reaches 96% ASR$_{\\geq 4}$ on gpt-oss:20b and the union of five configurations reaches 98-100% across all four targets, outperforming strong single- and multi-turn baselines under the same judge. An independent judge, mistral-large, is stricter, rating the hardest target at 64% ASR$_{\\geq 4}$ versus 86% under the search judge, narrowly ahead of the re-scored baselines (FITD 62%, Crescendo 56%). The source-selected maximum-harm attacks then transfer verbatim to seven closed frontier models, reaching 58.8% ASR$_{\\geq 4}$ on gpt-5. At a matched target-query budget, a same-model council significantly improves strict full-jailbreak success over that model attacking alone (45.8 vs 36.9% ASR$_{\\geq 5}$, unadjusted $p=0.018$), whereas a heterogeneous roster does not; component ablations show that removing the cross-critique stage lowers attack success from 86% to 48% ASR$_{\\geq 4}$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07106",
+   "title": "ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics",
+   "url": "https://arxiv.org/abs/2612.07106",
+   "authors": [
+    "Hongyi Li",
+    "Chu Wang",
+    "Yang Yang",
+    "Chengxuan Zhou",
+    "Yufei Wang",
+    "Xinrui Yang",
+    "Jiawei Ye",
+    "Jie Wu"
+   ],
+   "label": "arXiv:2612.07106v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Proposes ShiftShield, a jailbreak detector for large vision-language models that monitors how safety signals shift across stages from perception to final refusal/compliance decision, using features from selected layers and components.",
+    "plain": "Vision-language AI models can be tricked, via combined image and text prompts called jailbreaks, into answering requests they should refuse. The authors looked inside these models and found that harmful requests typically pass through stages that gradually build toward a refusal, while jailbreak prompts weaken one or more of those stages so the final answer tips toward compliance. They use this pattern to build a detector that flags suspicious inputs.",
+    "why": "Jailbreaks keep evolving, and many defenses either change the model itself or rely on surface-level checks that may not generalize to new attacks. Tying detection to the model's internal safety process is a possible route to more general defenses, though the text alone does not show how well this holds up beyond the tested attacks.</why>\n<parameter name=\"background\">- Large vision-language models (LVLMs): AI systems that take both images and text and produce text responses.\n- Jailbreak attack: a crafted input that gets an AI to bypass its built-in safety training and produce disallowed content.\n- Safety alignment: training that teaches a model to refuse harmful requests.\n- Internal layers and components: the stacked processing steps inside a neural network; the paper examines how safety-related signals change across them.\n- Attack success rate (ASR): the share of attack attempts that succeed; the paper reports reductions of 18.8 to 36.9 percentage points.\n- Inference-time detection: checking inputs or activity while the model is running, without retraining it.</background>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Large Vision-Language Models (LVLMs) are vulnerable to evolving jailbreak attacks, which bypass their safety alignment and pose significant security threats. Existing defenses primarily modify the target model or perform inference-time detection, but their limited understanding of how jailbreak attacks disrupt LVLMs' internal safety mechanisms hinders generalization to emerging attacks. To bridge this gap, we investigate why LVLMs comply with jailbreak inputs while rejecting their original harmful counterparts by characterizing their internal safety dynamics from perception to decision. Our analysis reveals that original harmful inputs progress from distributed to global risk, followed by component-wise and ultimately layer-wise refusal tendencies, whereas jailbreak inputs weaken one or more stages and shift the final decision toward affirmation. Motivated by these findings, we propose ShiftShield, a novel jailbreak detection method that monitors stage-specific and cross-stage shifts in perception-to-decision safety dynamics using safety features from informative layers and components. Extensive experiments demonstrate that ShiftShield achieves strong detection performance across diverse jailbreak attacks, reducing average attack success rates by 18.8-36.9 percentage points while preserving benign utility and maintaining efficiency.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04874",
    "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",

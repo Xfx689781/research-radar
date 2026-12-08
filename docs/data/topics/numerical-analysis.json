@@ -1,7 +1,50 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06595",
+   "title": "Analysis of a N\\'{e}d\\'{e}lec Finite Element Method for Maxwell's Equations with Second-Harmonic Generation",
+   "url": "https://arxiv.org/abs/2612.06595",
+   "authors": [
+    "Ansh Desai",
+    "Peter Monk"
+   ],
+   "label": "arXiv:2612.06595v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper analyzes a Nédélec (edge-element) finite element discretization of a nonlinear Maxwell system modeling second-harmonic generation, proving existence of discrete solutions via a fixed-point argument for small data and deriving quasi-optimal H(curl) error bounds and L^p/L^∞ convergence rates on smooth bounded domains.",
+    "plain": "When intense light passes through certain materials, the material's nonlinear response can produce light at double the original frequency; this is second-harmonic generation. The paper studies a standard computer method for simulating this process on a bounded region, and proves that the numerical solution exists and gets closer to the true solution as the mesh is refined. The key difficulty is controlling the nonlinear terms within the special finite element space used for the electric and magnetic fields.",
+    "why": "Reliable numerical simulation of nonlinear optics depends on having proven error guarantees, not just experiments that appear to work. The authors also note that extensions to non-smooth domains and scattering by nonlinear objects are possible, though the text does not establish these.",
+    "background": "- Maxwell's equations: the classical equations governing electric and magnetic fields.\n- Second-harmonic generation: a nonlinear optical effect in which light at frequency ω produces light at 2ω.\n- Finite element method: approximating a continuous problem by solving it on a mesh of small pieces.\n- Nédélec elements: finite element spaces designed for vector fields whose curl must behave well, which is natural for electromagnetic fields.\n- H(curl) and L^p spaces: function spaces measuring the size and smoothness of vector fields and their curls; L^∞ measures worst-case size.\n- Quasi-optimality: the numerical error is within a fixed constant of the best possible error for that space.\n- Fixed-point argument: a standard tool showing a nonlinear equation has a solution when the data are small enough.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "When high-intensity light, for example from lasers, interacts with matter, the nonlinear polarization of the material can generate light at new frequencies. In second-harmonic generation, a quadratic polarization couples the electric field at the fundamental frequency to a field at twice that frequency. In this paper, we analyze a N\\'{e}d\\'{e}lec finite element method for the resulting pair of Maxwell equations on a bounded domain. We assume a smooth boundary to obtain the necessary $W^{1,p}$ regularity of the continuous fields used in the analysis, with $3<p\\leq6$. The principal difficulty in the analysis is to control the quadratic terms in the curl-conforming finite element space. For this purpose, we prove $L^p$ bounds for the discrete linear Maxwell equation, and hence can apply a fixed point argument for boundary data sufficiently small relative to the susceptibility to verify the existence of a discrete solution and derive its approximation properties. These include quasi-optimality in $H(\\operatorname{curl})$, and convergence rates in $L^p$, $L^\\infty$, and $H(\\operatorname{curl})$. We include numerical experiments to illustrate the predicted order of convergence and explore extensions to more general problems, including polyhedral/non-smooth domains and scattering by a bounded nonlinear object.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07584",
+   "title": "Solving ODEs for Nonlinear Dynamics with Symplectic and Geometric Integration",
+   "url": "https://arxiv.org/abs/2612.07584",
+   "authors": [
+    "Christian Offen"
+   ],
+   "label": "arXiv:2612.07584v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A handbook-style overview of structure-preserving numerical integrators for nonlinear ODEs, covering how geometric features such as energy conservation and variational structure are kept intact in long-time simulations.",
+    "plain": "This is a textbook-style survey about how computers should step forward in time when simulating systems that change smoothly, like swinging pendulums or planetary motion. The main point is that methods which respect the built-in rules of the system, such as energy staying constant when nothing rubs or pushes, tend to stay reliable over very long simulations. The text describes these methods as a general approach rather than reporting a new experiment or specific result.",
+    "why": "Long simulations of physical systems, such as orbits or molecular motion, can drift into nonsense if the numerical method ignores conservation laws, so this overview is useful as a guide to choosing methods. The provided text is only an abstract-level description, so it does not show specific results or which applications the article covers in detail.",
+    "background": "- Ordinary differential equation (ODE): a rule that says how a quantity changes over time, such as how a position changes with velocity.\n- Numerical integration: approximating the solution by taking small time steps on a computer.\n- Nonlinear: the rules involve products or powers of the changing quantities, so the behavior can be complicated and is rarely solvable by hand.\n- Conservation law: a quantity, such as total energy, that stays fixed as the system evolves.\n- Symplectic / geometric integrator: a time-stepping method built to preserve the mathematical structure (such as energy or the variational, least-action form) of the original equations.\n- Step size: the length of each time increment; larger steps save computing time but risk error.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "This handbook article discusses numerical methods for nonlinear differential equations with a specific focus on structure-preserving methods. Many differential equations exhibit geometric features that are related to conservation laws, such as energy conservation in autonomous, friction-less mechanical systems, or subtle properties such as that the equations of motions can be derived from a variational principle. A careful numerical treatment takes the special geometric structure into account, which can increase stability properties and accuracy in long-term simulations. This enables computational savings through large step-sizes and very long time horizons can be considered. The article adopts a handbook-style presentation of the material.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06045",
    "title": "An Elman-type bound for flexible GMRES",

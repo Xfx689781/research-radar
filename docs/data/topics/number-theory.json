@@ -1,7 +1,49 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06353",
+   "title": "Lang conjecture on the number of integral points for some families of elliptic curves",
+   "url": "https://arxiv.org/abs/2612.06353",
+   "authors": [
+    "Camille Amoyal"
+   ],
+   "label": "arXiv:2612.06353v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Applies the uniform Mordell-Lang theorem for semiabelian varieties (due to Han, Luo and Yu) to bound the number of integral points on elliptic curves, obtaining Lang-type bounds for certain families including the Legendre family.",
+    "plain": "This paper is about counting whole-number solutions to equations that define elliptic curves, which are smooth curves studied in number theory. The authors use a recent general result about how rational points behave on certain algebraic groups to limit how many such solutions can exist. For some families of curves, including the Legendre family, they get limits of the shape that a well-known conjecture of Serge Lang predicts.",
+    "why": "Lang's conjecture is a long-standing guiding question about how many integral points a curve can have depending on its genus and the number of points removed, so concrete bounds for specific families test and support that picture. The text does not indicate wider applications beyond these families.",
+    "background": "- Elliptic curve: a smooth cubic curve over the rationals, with a group law on its points.\n- Integral point: a point whose coordinates are both whole numbers (or integers in a ring), as opposed to rational points.\n- Legendre family: a one-parameter family of elliptic curves, y^2 = x(x-1)(x-λ), with λ varying.\n- Mordell-Lang conjecture: a theorem-type statement that rational points on a subvariety of a commutative algebraic group form a finite union of translates of subgroups; the \"uniform\" version bounds this uniformly over families.\n- Semiabelian variety: a commutative algebraic group that is an extension of an abelian variety by a torus.\n- Lang's conjecture: a predicted bound on integral points on curves in terms of genus and the number of punctures (missing points).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this article, we apply a theorem of Han-Luo-Yu establishing the uniform Mordell-Lang conjecture for semiabelian varieties to derive bounds for the number of integral points on elliptic curves. In particular, for certain families of elliptic curves, including the Legendre family, we obtain bounds of the form predicted by Lang's conjecture.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06352",
+   "title": "On the arithmetic of integral points on elliptic curves",
+   "url": "https://arxiv.org/abs/2612.06352",
+   "authors": [
+    "Camille Amoyal"
+   ],
+   "label": "arXiv:2612.06352v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper builds arithmetic Galois closures for cubic covers of elliptic curves (with a rational 2-torsion point) by genus-two curves ramified over one point, computes Jacobian ranks of twists via explicit Chevalley-Weil descent, and uses the uniform Mordell-Lang theorem to bound integral points on Legendre and general elliptic curves.</one_liner>\n<parameter name=\"plain\">The paper is about counting \"integral points\" on elliptic curves, meaning solutions to certain polynomial equations in whole numbers, and asking how many such solutions there can be. The authors study a specific family of geometric objects that map onto elliptic curves, work out their symmetry structure, and calculate the sizes of certain associated algebraic groups. They then use these results to derive upper bounds on how many integral points can exist, first for Legendre curves and then for general elliptic curves.",
+    "plain": "",
+    "why": "Bounding integral points is a classical question in Diophantine geometry, and the paper relates the bounds to two named conjectures, Lang's and Schmidt's. The text indicates that Schmidt's conjecture is proven for curves with a nontrivial rational torsion point, but it does not show how broadly the results go beyond that case, so their wider significance is uncertain from this summary alone.",
+    "background": "- Elliptic curve: a smooth cubic curve with a group structure on its rational points, a central object in number theory.\n- Integral point: a point on a curve whose coordinates are both whole numbers (integers).\n- Rational point of order two (torsion point): a point with rational coordinates that returns to the origin after being added to itself twice in the curve's group law.\n- Cover / ramification: a map between curves; ramification is where the map folds or branches.\n- Genus: a count of \"holes\" in a curve; genus two is a curve with two holes.\n- Jacobian: an abelian variety attached to a curve; its rank measures the size of its group of rational points.\n- Galois closure: the smallest extension of the field of definition that makes a cover behave symmetrically.\n- Mordell-Lang theorem: a finiteness result about rational points lying on subvarieties of groups.\n- Lang's and Schmidt's conjectures: predictions bounding the number of integral points on curves in terms of genus and the number of points removed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this article, we study cubic covers of elliptic curves with a rational point of order two by genus-two curves, ramified above a single rational point. We construct their arithmetic Galois closures and determine the ranks of the Jacobians of the twists arising from an explicit version of the Chevalley-Weil descent theorem. Then, we apply the uniform Mordell-Lang theorem for curves in order to derive bounds for the number of integral points on Legendre elliptic curves, and then for a general elliptic curve. In particular, for a fixed $\\epsilon > 0$, at least one of the bound predicted by Lang's conjecture and Schmidt's conjecture is satisfied, and Schmidt's conjecture holds for elliptic curves $E/K$ containing a non-trivial K-rational torsion point.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06222",
    "title": "Perfect powers with bases up to \\(10^4\\) in the Perrin and Padovan sequences",

@@ -1,7 +1,54 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07346",
+   "title": "Integro-differential integrable equations for random matrices and directed polymers",
+   "url": "https://arxiv.org/abs/2612.07346",
+   "authors": [
+    "Thomas Bothner",
+    "Mattia Cafasso",
+    "Amari Jaconelli",
+    "Sofia Tarricone"
+   ],
+   "label": "arXiv:2612.07346v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper derives integro-differential integrable systems (an AKNS-type system, a sigma-Painlevé IV version, and a non-abelian Merola-Ragnisco-Tu lattice) for a finite-temperature generalisation of the GUE Hermite kernel's Fredholm determinant, using operator-valued Riemann-Hilbert problems.",
+    "plain": "The paper studies a mathematical object that arises in random matrix theory, where random grids of numbers have eigenvalues with predictable statistics. The authors add a \"finite temperature\" version of a standard random-matrix kernel and show that the quantity built from it (a Fredholm determinant) obeys a family of structured equations of the kind that describe exactly solvable systems. The equations are of an integro-differential type, meaning they mix derivatives with integrals over a range of values.",
+    "why": "Connections between random matrices, directed polymer models and integrable systems are an active research area, so the results may matter to people working on those links. The text does not say what concrete applications follow, so the wider significance is uncertain from the abstract alone.",
+    "background": "- Random matrices: matrices with random entries whose eigenvalue statistics are studied; GUE is the Gaussian Unitary Ensemble, a standard model.\n- Kernel and Fredholm determinant: a kernel is a function encoding correlations; a Fredholm determinant is a single number computed from it that often generates probabilities.\n- Integrable systems: nonlinear equations with many exact solutions and conserved structure (e.g. Painlevé equations, AKNS system).\n- Directed polymers: random path models in which a growing path accumulates random weights; \"finite temperature\" refers to a smoothing parameter in such models.\n- Riemann-Hilbert problems: a technique that recasts solving certain equations as finding a matrix-valued function with prescribed jumps across a contour.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate a finite temperature generalisation of the GUE Hermite kernel and derive connections with integrable systems for the corresponding Fredholm determinant. In the most general case, we obtain an integro-differential version of the AKNS system. For a specific specialisation, an integro-differential version of the $\\sigma$-Painlev\\'e IV equation emerges, together with a non-abelian version of the Merola-Ragnisco-Tu lattice system. Our results are obtained by utilising operator-valued Riemann-Hilbert problems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07497",
+   "title": "Quantum Fields and their Relative Entropy near Noncommutative Black Hole Horizons in Spherically Symmetric Spacetimes",
+   "url": "https://arxiv.org/abs/2612.07497",
+   "authors": [
+    "Philipp Dorau",
+    "Albert Much",
+    "Rainer Verch"
+   ],
+   "label": "arXiv:2612.07497v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper deforms quantum field theory on partially noncommutative spherically symmetric spacetimes via a generalized Rieffel product, then uses modular theory to compute relative entropy for a scalar field near a trapping horizon, finding angular-momentum-dependent corrections and a cutoff.",
+    "plain": "The paper studies how quantum fields would behave near the edge of a black hole if space itself had a fuzzy, non-commuting structure at the smallest scales. The authors build a mathematical deformation of the 2-sphere, which reproduces a known \"fuzzy sphere\" model, and apply it to a free scalar field near a horizon. They report that each angular mode of the field gets rescaled, that positivity forces a cutoff on angular resolution, and that the relative entropy (a measure of how distinguishable two states are) shrinks for angularly varying excitations.",
+    "why": "It offers a concrete, calculable way to ask how Planck-scale geometry might change horizon-related quantities such as the entropy-area relation, which is a central theme in quantum gravity. The text does not show that these effects are observable or that the framework is the correct description of real spacetime, so its connection to physical black holes remains speculative.",
+    "background": "- Noncommutative geometry: coordinates whose products depend on order, so they cannot be pinned down to sharp points at small scales.\n- Fuzzy sphere (Madore): a finite-dimensional, noncommutative version of the 2-sphere.\n- Poisson structure: an extra algebraic structure on a space that controls how its coordinates fail to commute; the deformation parameter theta sets the strength of this effect.\n- Quantum field theory on curved spacetime: fields are treated as operators on a background geometry, here a spherically symmetric one.\n- Trapping horizon: a surface where light rays sent outward are pulled inward, a general notion of black hole boundary.\n- Two-point function and positivity: correlations of the field that must be non-negative for a valid quantum state.\n- Modular theory and relative entropy: tools from operator algebras that quantify how distinguishable a state is from a reference state; relative entropy is linked to horizon area in some frameworks.\n- Spherical harmonics and angular momentum l: the standard decomposition of functions on a sphere into angular modes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce an algebraic deformation procedure to describe quantum field theory on partially noncommutative spherically symmetric spacetimes in regimes where Planck-scale effects are expected to become relevant. This procedure is based on the generalized Rieffel product and deforms the $2$-sphere into a noncommutative geometry determined by the sphere's Poisson structure and a real deformation parameter $\\theta$. In particular, we show that the resulting noncommutative $2$-sphere reproduces the characteristic coordinate commutation relations of Madore's fuzzy sphere. We then apply the procedure to the scaling limit of a free scalar quantum field theory towards a null geodesic congruence emanating from the future outer trapping horizon of a general spherically symmetric spacetime. Up to second order in $\\theta$, the deformed two-point function exhibits mode-dependent corrections that rescale each angular momentum sector by a factor $P_l(\\theta)$. Requiring positivity of the corresponding state imposes a finite angular momentum cutoff, thereby confining the spherically deformed theory to a limited angular resolution. Moreover, using modular theory, we compute the relative entropy between the deformed state and its coherent excitations, and show that it decomposes into separate angular momentum sectors weighted by factors $0< P_l(\\theta) \\leq 1$, meaning that coherent excitations with nontrivial angular dependence become less distinguishable from the reference state than in the undeformed theory. This also leads to mode-dependent quantum corrections to the proportionality between the relative entropy and the horizon area.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04424",
    "title": "Torsion, quadratic refinements and covers in four-dimensional gauge theory II: Crane--Yetter invariants of pointed categories and torsion backgrounds",

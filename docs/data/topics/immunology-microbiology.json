@@ -1,7 +1,70 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.771845",
+   "title": "Diglucosyldiacylglycerol metabolism contributes to daptomycin resistance in Staphylococcus aureus",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771845v1",
+   "authors": [
+    "Yamamoto, R.",
+    "Ishikawa, K.",
+    "Furuta, K.",
+    "Miyaji, T.",
+    "MIYOSHI, S.-I.",
+    "Kaito, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.771845 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "In Staphylococcus aureus, boosting production of the glycolipid Glc2DAG (via the YpfP synthase, with the LtaA flippase) raises resistance to the antibiotic daptomycin, apparently by reducing membrane permeabilization, independently of the MprF lysinylation pathway.",
+    "plain": "Daptomycin is a last-resort antibiotic that attacks the fatty outer membrane of bacteria, and some strains, including the hospital pathogen Staphylococcus aureus, are learning to resist it. This study looks at a fat-like molecule, a glycolipid called Glc2DAG, and finds that making more of it, together with a protein that moves it to the other side of the membrane, makes the bacteria better able to survive the drug. The resistance appeared to come from less damage to the membrane, not from changes to the drug's usual target.",
+    "why": "Daptomycin resistance is a clinical problem, and this paper points to a membrane-lipid mechanism that is separate from the best-known resistance route (MprF). The text reports laboratory and liposome experiments only; whether this matters in patients is not addressed.",
+    "background": "- Daptomycin: a cyclic lipopeptide antibiotic that punctures bacterial cell membranes, acting through a membrane fat called phosphatidylglycerol (PG).\n- Staphylococcus aureus: a common bacterium that can cause serious infections and can become drug-resistant.\n- Membrane lipids: fats that form the bacterial membrane barrier; glycolipids carry sugar groups on their fat tails.\n- Glc2DAG (diglucosyldiacylglycerol): a sugar-bearing membrane lipid made by the synthase enzyme UgtP or its relative YpfP.\n- LtaA and LtaS: proteins involved in lipoteichoic acid (LTA), a surface polymer; LtaA is described as a flippase that moves glycolipids across the membrane.\n- MprF: an enzyme that adds lysine to PG, a known route to daptomycin resistance; this study looks at resistance that works without it.\n- Liposomes: artificial lipid bubbles used to test how membranes respond to a drug.\n- Earlier work: the same group reported that UgtP overexpression gave resistance in the model bacterium Bacillus subtilis.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Daptomycin (DAP) is a cyclic lipopeptide antibiotic that disrupts bacterial membrane function in a phosphatidylglycerol (PG)-dependent manner. DAP-resistant pathogens, including Staphylococcus aureus, pose a clinical challenge. We previously demonstrated that overexpression of the diglucosyldiacylglycerol (Glc?DAG) synthase UgtP confers DAP resistance in Bacillus subtilis by reducing PG levels. Here, we investigated the relationship between Glc?DAG synthesis and DAP resistance in S. aureus. Overexpression of YpfP, an ortholog of UgtP, increased Glc?DAG levels but did not enhance DAP resistance. Co-overexpression of YpfP and the glycolipid flippase LtaA increased both Glc?DAG levels and DAP resistance. The enhanced resistance was accompanied by decreased lipoteichoic acid (LTA) levels, whereas PG levels remained unchanged. Co-overexpression of YpfP and LtaA also enhanced DAP resistance in a mutant lacking the LTA synthase LtaS, indicating that LTA synthesis is dispensable for this resistance phenotype. Liposomes reconstituted from lipids of cells co-overexpressing YpfP and LtaA exhibited reduced DAP-induced membrane permeabilization compared with those prepared from control cells. To explore resistance mechanisms independent of MprF, which contributes to DAP resistance through PG lysinylation, we selected DAP-resistant mutants from an mprF-deficient strain. Multiple mutants exhibited increased Glc?DAG levels, and some harbored mutations in the ypfP locus. Among these mutants and their parental strain, Glc?DAG levels positively correlated with colony-forming ability on DAP-containing agar. These findings suggest that regulation of Glc?DAG synthesis and membrane distribution contributes to DAP resistance through a mechanism involving reduced membrane permeabilization.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771108",
+   "title": "MyD88 and TRIF trade dominance in directing B cell responses",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771108v1",
+   "authors": [
+    "Gokcek, S.",
+    "Theall, B.",
+    "Roesler, A. S.",
+    "Benson, T. A.",
+    "Pastierik, R. L.",
+    "Shoja, A.",
+    "Erci, E.",
+    "Pena, M.",
+    "Miller, R.",
+    "Sharma, A.",
+    "Jammula, S.",
+    "Brahaj, E.",
+    "Traba, J.",
+    "Collins, P.",
+    "Pierce, S. K.",
+    "Akkaya, B.",
+    "Akkaya, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771108 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "In mouse B cells, the MyD88 and TRIF innate-signaling adaptors interact non-additively when combined with B cell receptor stimulation, shaping activation, survival, interferon-response genes, and cognate T cell help in coculture.",
+    "plain": "Immune B cells, which make antibodies, receive signals from both the antigen they recognize and from germ-like molecules that mimic microbes. This paper tests how three microbe-mimicking signals (CpG, poly(I:C) and LPS) act alone and together on B cells, and found their combined effects were more than the sum of their parts. It also reports that the two internal signaling routes, MyD88 and TRIF, divide up different jobs, such as survival versus proliferation and antibody build-up.",
+    "why": "It helps explain how a single antigen-activated B cell can end up expanding or stalling depending on which microbial cues it sees at the same time, which matters for vaccine adjuvant design and immune regulation. The text does not show direct clinical implications, so any link to therapy or vaccines is a possibility rather than a demonstrated result.",
+    "background": "- B cells make antibodies after their receptor (BCR) recognizes an antigen, and they often need help from helper T cells.\n- Toll-like receptors (TLRs) are sensors that detect microbial molecules; CpG (TLR9), poly(I:C) (TLR3) and LPS (TLR4) are standard lab stand-ins for bacterial or viral signals.\n- MyD88 and TRIF are internal relay proteins (adaptors) that pass TLR signals on; LPS uses both, while CpG uses MyD88 and poly(I:C) uses TRIF.\n- Type I interferons (IFN) are antiviral signaling proteins; IFNAR is their receptor, and knockout mice lacking it help show whether interferon feedback matters.\n- Knockout mice lack a specific gene; MD4 and 3A9 are transgenic lines with defined antigen-specific B and T cells.\n- RNA sequencing measures which genes are switched on; calcium and mitochondrial stress are cell-state readouts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Upon antigenic stimulation, B cells must expand to build an antibody response and present antigen to helper T cells to compete for selection. During microbial exposure, these cells can receive several innate signals alongside antigen-receptor stimulation. We asked how MyD88- and TRIF-dependent innate immune pathways combine to shape B cell responses. We chose CpG to probe TLR9-MyD88 signaling, poly(I:C) to probe TLR3-TRIF signaling, and LPS to examine TLR4, which uses both adaptors. Testing these ligands alone, together, and during BCR engagement revealed that their effects on B cells were more than additive. CpG maintained nutrient-acquisition receptors while blunting BCR-induced CD86 and CCR6. Although it elicited no IFN-{beta} alone, CpG amplified the response to poly(I:C) through MyD88. IFNAR-deficient B cells revealed type I IFN feedback sustaining CD69 and CD317 during combined BCR and poly(I:C) stimulation. In LPS-stimulated B cells from knockout mice, MyD88 was permissive for survival and for relief of BCR-associated calcium and mitochondrial stress, whereas TRIF regulated the response of viable cells, supporting proliferation and IgM accumulation. RNA sequencing showed that MyD88 deficiency broadly altered the LPS-treated transcriptome, while TRIF deficiency disproportionately weakened a small set of strongly induced interferon-response genes. In cocultures of HEL-specific MD4 B cells and 3A9 T cells from transgenic mice, CpG and LPS favored B cell proliferation while curtailing cognate T cell proliferation; poly(I:C) largely preserved the T cell response. In conclusion, our data reveal a complex interplay among TLR-mediated pathways that subsequently determines the fate of an antigen-activated B cell.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.02.769169",
    "title": "Repeated phage administration in a mouse model of pneumonia triggers antibody responses against both the phage and its host bacterium",
@@ -21,12 +84,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "In a mouse model of lung Pseudomonas aeruginosa infection, repeated intrapulmonary phage preparations elicited dose-dependent neutralizing antibodies against closely related phages, and phage immunization alone protected mice from lethal infection, with protection correlating with antibodies against bacterial outer membrane components.",
-    "plain": "Phage therapy uses viruses that infect bacteria to treat infections that antibiotics no longer clear. This study asked what the immune system does when a patient is given phages repeatedly. In mice, the researchers found that the phage doses produced antibodies that blocked related phages, and that the treatment alone protected the mice against a lethal lung infection with the bacterium, which the authors link to small amounts of bacterial material left in the purified phage preparation.",
-    "why": "It offers a possible explanation for why anti-phage antibodies do not always seem to reduce how well phage therapy works, and it suggests that impurities in phage preparations may have an immune effect of their own. The text is limited to the abstract, so the size of the effect, the number of animals, and how well this carries over to patients are not visible here.",
+    "ai": true,
     "background": "- Phages (bacteriophages) are viruses that infect and kill specific bacteria; they do not infect human cells.\n- Phage therapy is the use of these viruses as medicine, often for antibiotic-resistant infections.\n- Neutralizing antibodies are immune proteins that block a virus or bacterium from infecting cells.\n- Cross-reactive antibodies recognize related but not identical targets.\n- Outer membrane components are structures on the outer surface of Gram-negative bacteria such as Pseudomonas aeruginosa, which can act as antigens (things the immune system recognizes).\n- Immunomodulation means changing how the immune system responds.\n- Mouse model: experiments in mice used to study a disease or treatment before human testing.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a mouse model of lung Pseudomonas aeruginosa infection, repeated intrapulmonary phage preparations elicited dose-dependent neutralizing antibodies against closely related phages, and phage immunization alone protected mice from lethal infection, with protection correlating with antibodies against bacterial outer membrane components.",
+    "plain": "Phage therapy uses viruses that infect bacteria to treat infections that antibiotics no longer clear. This study asked what the immune system does when a patient is given phages repeatedly. In mice, the researchers found that the phage doses produced antibodies that blocked related phages, and that the treatment alone protected the mice against a lethal lung infection with the bacterium, which the authors link to small amounts of bacterial material left in the purified phage preparation.",
+    "why": "It offers a possible explanation for why anti-phage antibodies do not always seem to reduce how well phage therapy works, and it suggests that impurities in phage preparations may have an immune effect of their own. The text is limited to the abstract, so the size of the effect, the number of animals, and how well this carries over to patients are not visible here."
    },
    "abstract": "Phage therapy is increasingly used for personalized treatment of antibiotic-resistant infections, yet the immunological consequences of repeated phage administration remain poorly documented. Using a mouse model of pulmonary Pseudomonas aeruginosa infection, we show that intrapulmonary administration of a phage preparation induces dose-dependent neutralizing antibodies that cross-react with closely related but not with phylogenetically distant phages. Unexpectedly, phage immunization alone conferred complete protection against lethal pulmonary P. aeruginosa infection, in the absence of any prior bacterial exposure. This protection correlated with antibodies directed against P. aeruginosa outer membrane components, indicating that residual bacterial antigens in purified phage preparations can elicit a functional adaptive immune response against the pathogen. Our findings provide a mechanistic basis for the suggested immunomodulatory role of phages, propose an explanation for why anti-phage neutralizing antibodies do not systematically compromise therapeutic efficacy, and raise the provocative question of whether ever-purer phage preparations are truly desirable.",
    "source": "biorxiv"
@@ -48,12 +111,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "Two lytic phages (PK_4 and PK_10) that infect clinically relevant ST3 O3:K6 Vibrio parahaemolyticus show no cross-resistance, and their cocktail better limits resistance emergence, with resistance mutations clustering in a ~28.6-kb KL6-associated surface-polysaccharide region.</one_liner>\n<parameter name=\"plain\">Antibiotics used in fish farming and livestock can drive resistant bacteria, so researchers are testing viruses that eat bacteria (phages) as an alternative. This study looked at two such viruses that kill a seafood-associated bacterium, Vibrio parahaemolyticus. Used together, they were better than either alone at stopping the bacteria from becoming resistant.",
-    "plain": "",
-    "why": "Phage resistance is a major obstacle to using phages as treatments, so a pair that resists escape in different ways is a useful design idea. The link to a specific bacterial surface-sugar region is a lead for future work, though the text does not show how far the findings extend beyond these 18 isolates.",
+    "ai": true,
     "background": "- Phages are viruses that infect and kill bacteria; they are host-specific.\n- \"Lytic\" means the phage kills its host cell by bursting it open.\n- Host range: the set of bacterial strains a phage can infect.\n- Phage resistance: bacteria evolve changes (often to surface structures) that block the virus.\n- Cross-resistance: when resistance to one phage also gives resistance to another; here it did not occur.\n- Cocktail: a mixture of phages given together.\n- V. parahaemolyticus: a marine bacterium that can cause seafood-linked illness.\n- Surface polysaccharide: sugar coating on the bacterial cell surface, often a phage receptor.\n- Depolymerase: an enzyme that breaks down such sugar chains.\n- Genomics and taxonomy: sequencing DNA to classify viruses and find genes involved.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Two lytic phages (PK_4 and PK_10) that infect clinically relevant ST3 O3:K6 Vibrio parahaemolyticus show no cross-resistance, and their cocktail better limits resistance emergence, with resistance mutations clustering in a ~28.6-kb KL6-associated surface-polysaccharide region.</one_liner>\n<parameter name=\"plain\">Antibiotics used in fish farming and livestock can drive resistant bacteria, so researchers are testing viruses that eat bacteria (phages) as an alternative. This study looked at two such viruses that kill a seafood-associated bacterium, Vibrio parahaemolyticus. Used together, they were better than either alone at stopping the bacteria from becoming resistant.",
+    "plain": "",
+    "why": "Phage resistance is a major obstacle to using phages as treatments, so a pair that resists escape in different ways is a useful design idea. The link to a specific bacterial surface-sugar region is a lead for future work, though the text does not show how far the findings extend beyond these 18 isolates."
    },
    "abstract": "Excessive use of antibiotics in aquaculture and animal food production has increased concerns over antibiotic resistance. This highlights the potential of bacteriophages as promising antimicrobial alternatives. However, narrow host range and phage resistance remain important limitations. Here, we characterized two lytic phages, PK_4 and PK_10, active against clinically relevant ST3 O3:K6 Vibrio parahaemolyticus isolates. Both phages effectively lysed all 18 ST3 O3:K6 V. parahaemolyticus isolates included in the analysis. Notably, despite overlapping host ranges, PK_4 and PK_10 showed no cross-resistance; resistant variants to PK_4 remained susceptible to PK_10 and vice versa, suggesting distinct routes to resistance. The phage cocktail performed significantly better in controlling phage resistance than individual treatments, thereby substantially increasing the depth of phage activity. Resistance-associated mutations against both phages repeatedly implicated genes within the same approximately 28.6-kb KL6-associated surface-polysaccharide region, suggesting the potential involvement of this genetic locus in resistance emergence to PK_4 and PK_10. Comparative genomic analysis of clinical isolates revealed lineage-associated variation within this region between susceptible and resistant isolates. Comparative genomics and taxonomic analyses revealed a close relationship of PK_4 to a previously discovered phage lineage reported in 2014, whereas PK_10 was genomically distinct, fulfilling the criteria for a novel genus. The presence of a putative depolymerase suggested polysaccharide-degrading activity for PK_10. Together, these findings support this complementary phage combination as a promising strategy for the biocontrol of ST3 O3:K6 V. parahaemolyticus while limiting resistance emergence.",
    "source": "biorxiv"

@@ -1,7 +1,52 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07447",
+   "title": "Gradient expansion of the kinetic energy functional on the torus",
+   "url": "https://arxiv.org/abs/2612.07447",
+   "authors": [
+    "Mih\\'aly A. Csirik"
+   ],
+   "label": "arXiv:2612.07447v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves, with an explicit error bound, the fourth-order gradient expansion of the mixed-state kinetic energy of noninteracting fermions for slowly varying periodic perturbations of a constant density on the torus.",
+    "plain": "Electrons in a solid can be described by their overall density, and a key quantity is how much kinetic energy they carry for a given density pattern. This paper looks at the case where the density is nearly uniform and only gently wavy, repeating periodically, and checks a known series of correction terms for that energy. The authors prove that the series is accurate, and they attach a bound on how large the error can be.",
+    "why": "Kinetic energy functionals are central to orbital-free density functional theory, a way of computing material properties from density alone, so a rigorous error bound for the standard approximation is useful to that community. The text does not say how the result will be used in practice, so its practical reach is uncertain.",
+    "background": "- Density functional theory: computing a system's energy from its electron density rather than from full wavefunctions.\n- Kinetic energy functional: the formula giving the motion energy of electrons as a function of density.\n- Noninteracting fermions: particles (like electrons) that obey the Pauli exclusion principle but do not interact with each other.\n- Gradient expansion: approximating a quantity as a sum of terms involving the density and its successive spatial derivatives (gradients), ordered by importance.\n- Thomas-Fermi term, von Weizsäcker term, Hodges gradient term: specific named correction terms in that expansion.\n- Torus: a periodic domain, like a box whose opposite faces are joined, used to avoid boundary effects.\n- Sobolev class: a smoothness condition on functions that measures how well-behaved their derivatives are.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The gradient expansion of the mixed-state kinetic energy of noninteracting fermions is well known in density functional theory. Through fourth order it consists of the Thomas-Fermi term, one ninth of the von Weizs\\\"acker term and the gradient term of Hodges. We prove this expansion rigorously, with an error bound, for slowly varying periodic perturbations of a constant density, where the perturbation is of Sobolev class.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06648",
+   "title": "Conducting electrodes in neural classical density functional theory",
+   "url": "https://arxiv.org/abs/2612.06648",
+   "authors": [
+    "Dominic P. W. Thomas",
+    "Anna T. Bui",
+    "Connie J. Fairchild",
+    "Stephen J. Cox"
+   ],
+   "label": "arXiv:2612.06648v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper models conducting electrodes explicitly in classical density functional theory by representing them as one-component plasmas, uses local molecular field theory to handle long-range electrostatics, and trains a neural functional for the strong-coupling regime of the inhomogeneous plasma.",
+    "plain": "Scientists who study the layer where a metal electrode meets a liquid often ignore the electrode's microscopic structure and treat it only as a background. This paper instead represents the electrode explicitly as a charged plasma inside a computer model of the interface. Applied to a simple parallel-plate capacitor, the model reproduces the textbook behavior of an ideal conductor, and it also predicts a voltage difference between two electrodes with different charge-carrier densities.",
+    "why": "Electrode microstructure is known to affect interfacial structure and capacitance, so an explicit electrode description could make these models more realistic. The authors say the framework is meant as a platform for studying electric double layers and blue-energy cycles (power harvested from salinity differences), but the text does not show results for those applications.",
+    "background": "- Classical density functional theory (cDFT): a method that predicts how particles arrange near a surface by minimizing a free-energy functional, rather than simulating every particle.\n- Electric double layer: the layer of charge that forms where an electrode meets an electrolyte.\n- One-component plasma (OCP): a simplified model of charged particles moving in a uniform background of opposite charge, used here as a stand-in for a conductor.\n- Local molecular field theory (LMFT): a way to split long-range electrostatic forces into a simpler reference part and a short-range correction.\n- Neural functional: a machine-learning model trained to approximate the free-energy functional.\n- Capacitance, Galvani potential, potential of zero charge: standard electrochemical quantities describing stored charge and voltage at an interface.\n- Strong-coupling regime: where electrostatic interactions dominate over thermal motion.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Classical density functional theory (cDFT) studies of electrochemical interfaces typically treat electrodes only implicitly, yet the microscopic nature of the electrode is known to affect interfacial structure and capacitance. Here, we model conducting electrodes explicitly within cDFT, representing them by the one-component plasma (OCP). Using local molecular field theory (LMFT) to handle long-ranged electrostatics, we train a neural functional for the inhomogeneous OCP in the strong-coupling regime. Applied to a parallel-plate capacitor, the approach recovers ideal-conductor behavior: the field across the gap and the differential capacitance agree with classical electrostatics, and the reversible work of charging, obtained directly from the grand potential, is consistent with the electrode charge. For electrodes with different bulk charge carrier densities, a Galvani potential difference arises spontaneously from both interfacial dipoles and charge transfer, and we determine the potential of zero charge. LMFT also provides a well-defined separation of the electrochemical potential into \"chemical\" and \"electrostatic\" contributions, and we show that constraints on the functional permit modeling of both closed- and open-circuit conditions. The framework we present lays a platform for studying how electrode properties affect electric double layers and blue-energy cycles.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05313",
    "title": "Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations",

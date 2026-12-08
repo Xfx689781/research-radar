@@ -1,7 +1,51 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06463",
+   "title": "Comment on \"The Converse Envelope Theorem\"",
+   "url": "https://arxiv.org/abs/2612.06463",
+   "authors": [
+    "Shuo Li Liu"
+   ],
+   "label": "arXiv:2612.06463v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A comment on Sinander's \"Converse Envelope Theorem\" that gives counterexamples to one implication of its lemma, flags errors in the implementability proof and a strict outer Spence–Mirrlees condition definition, refutes a convergence result used in information selling, and proves a repaired envelope theorem for measurable profile paths.",
+    "plain": "This is a critical follow-up to a published economics paper about when the way an optimal choice changes can be recovered from the payoff formula (the \"envelope theorem\"). The author shows that one direction of a key lemma fails, using explicit counterexamples, and points out errors in related proofs and definitions. The author then offers a corrected version of the envelope theorem and a result on how an information seller's preferences behave when the prior belief is one half.",
+    "why": "It matters for whether results that rely on the converse envelope theorem, such as mechanism design and information-sales models, still hold as stated. The text itself does not show how widely those downstream results are affected, so that is an open question.",
+    "background": "- Envelope theorem: a rule saying how the best achievable payoff changes when a parameter changes, without needing to recompute the best choice.\n- Converse envelope theorem: going the other way, asking whether a payoff formula plus conditions implies that the choices are optimal.\n- First-order condition: a calculus test (set the slope to zero) used to find optimal choices.\n- Spence–Mirrlees condition: a single-crossing style assumption that makes higher types choose higher actions.\n- Decision rule / profile path: a mapping from types or states to actions, here assumed measurable over a range of parameters.\n- Supremum metric and payoff-equivalence classes: ways of measuring distance between functions and treating functions that give the same payoffs as one object.\n- Binary information sale with prior 1/2: a seller sells information about a two-state world to a buyer who initially believes each state is equally likely.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sinander's Lemma 2(ii)$\\Rightarrow$(i) is false: a decision rule satisfies the outer first-order condition while the two sides of the envelope formula are $1$ and $0$. A second counterexample combines compact actions, jointly continuous payoffs, and an optimal decision rule whose deviation integrals are undefined. The stated payoff assumptions induce a supremum metric and a topology on payoff-equivalence classes. We expose errors in the implementability proof and the definition of the strict outer Spence--Mirrlees condition, and refute the convergence result used in selling information. We prove a repaired envelope theorem for measurable profile paths and continuity of preferences in binary information sales with prior $1/2$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07158",
+   "title": "Toll and No-Toll Equilibrium in Corridor Problems with Heterogeneous Preferred Arrival Times and Endogenous Residential Location",
+   "url": "https://arxiv.org/abs/2612.07158",
+   "authors": [
+    "Takara Sakai",
+    "Takashi Akamatsu",
+    "Koki Satsukawa"
+   ],
+   "label": "arXiv:2612.07158v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper derives and compares toll and no-toll equilibria in a corridor with multiple bottlenecks, heterogeneous preferred arrival times, and endogenous residential location, using a linear program with a nested one-dimensional optimal transport problem and a queue replacement principle that links the no-toll state to the toll state under a capacity-decline condition.",
+    "plain": "The paper studies rush-hour traffic on a road corridor where people choose where to live and when to travel, and compares two situations: one where drivers pay a congestion toll and one where they do not. The authors first solve the toll case as a mathematical optimization problem, then show how the no-toll case can be built from it, provided road capacity falls off fast enough toward the upstream end. They use this to ask how spreading out people's preferred arrival times should be done differently in the two situations.",
+    "why": "Congestion pricing is a widely discussed policy for crowded roads, and this work offers a way to compare tolled and untolled corridors within one theory, including where people live. The proposed link between the two states is the main contribution; the text does not report empirical tests, so its practical reach is untested here.",
+    "background": "- Bottleneck model: a road section where cars queue because arrivals exceed capacity.\n- Equilibrium: a state where no commuter can lower their own cost by changing behavior.\n- Toll equilibrium vs. no-toll equilibrium: with a congestion charge versus without one.\n- Schedule delay cost: the cost of arriving earlier or later than one's preferred time.\n- Preferred arrival times: each commuter's ideal arrival moment, which varies across people.\n- Endogenous residential location: where people live is determined by the model, not fixed.\n- Land rent: the price of housing, which adjusts so that locations are equally attractive.\n- Optimal transport: a method for matching one distribution to another at minimum total cost.\n- Linear program: an optimization problem with linear costs and constraints.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This study develops a framework that derives and compares the toll equilibrium (TE) state and the no-toll equilibrium (NE) state of a corridor network with multiple bottlenecks under heterogeneous preferred arrival times and endogenous residential location. The proposed approach derives both states semi-analytically, with the NE state expressed through the TE state. We first characterize the TE state by formulating the TE problem as a linear program that nests a one-dimensional optimal transport problem. We then construct the NE state from the TE state through the queue replacement principle (QRP), an equivalence between the queuing delay pattern in the NE state and the optimal toll pattern in the TE state. We prove the QRP when the capacities decrease toward the upstream end sufficiently fast relative to the slope of the schedule delay cost. Under this condition, the queuing delays, the arrival flows, the equilibrium costs, and the land rents of the NE state are recovered from the solution of the TE problem. As an application, we compare the staggering of preferred arrival times that minimizes the sum of the total commuting cost and the rescheduling cost between the TE and NE scenarios. We find that the optimal distribution of preferred arrival times differs between the two scenarios, because the presence of queues changes the effect of dispersing the demand on the total cost. By relating the TE state and the NE state, the proposed method provides a theoretical basis for comparing management policies between corridors with and without congestion pricing.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06077",
    "title": "When to Stage? Optimal Contracts and Dynamic Project Organization",

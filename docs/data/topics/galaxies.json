@@ -1,7 +1,62 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07076",
+   "title": "Ansky: Quasi-periodic eruptions in a supermassive black hole binary",
+   "url": "https://arxiv.org/abs/2612.07076",
+   "authors": [
+    "Na Wang",
+    "Tong Liu",
+    "Yan-Qing Qi",
+    "Jing-Tong Xing"
+   ],
+   "label": "arXiv:2612.07076v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A proposed hierarchical triple model, with a satellite black hole crossing a supermassive black hole's accretion disc and an outer supermassive companion, is offered to explain the lengthening recurrence intervals of the quasi-periodic X-ray eruptions from Ansky (ZTF19acnskyy).",
+    "plain": "Some galaxy centres give off repeating bursts of soft X-rays, and the source called Ansky has been repeating them at gradually longer intervals, from about 5 days in 2024 to about 13.5 days in early 2026. The authors propose that a smaller black hole orbiting inside the disc of gas around the central giant black hole, pushed around by a second giant black hole further out, could cause this drift. Using only the observed timing, their model qualitatively matches the non-steady pattern of the flare brightness.",
+    "why": "If correct, the timing of these eruptions could act as a probe for hard-to-detect black hole companions in galactic nuclei. The text presents this as a proposal fitted to timing alone, so it remains a hypothesis that would need testing against further observations.",
+    "background": "- Supermassive black hole (SMBH): a black hole millions to billions of times the Sun's mass, found at the centres of galaxies.\n- Accretion disc: a flattened, rotating disc of gas spiralling into a black hole, which can glow brightly in X-rays.\n- Quasi-periodic eruptions (QPEs): repeating X-ray flares that recur at roughly regular but not exactly fixed intervals, whose cause is still debated.\n- Recurrence interval: the time between successive flares.\n- Hierarchical triple: three gravitationally bound bodies arranged as a close pair orbited by a more distant third body.\n- Orbital geometry: the shape and orientation of an orbit, which determines how often the smaller object crosses the disc.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quasi-periodic eruptions (QPEs) are recurrent soft X-ray flares from galactic nuclei whose physical origin remains uncertain. Ansky (ZTF19acnskyy) exhibits a remarkable long-term evolution: its recurrence intervals increased from $\\sim$ 5 days in 2024 to $\\sim$ 10 days in 2025 and $\\sim$ 13.5 days in early 2026, while its peak X-ray luminosity evolved non-monotonically. Here we propose a hierarchical triple system comprising a central supermassive black hole (SMBH), a satellite black hole (sBH) crossing its accretion disc, and an outer SMBH companion. The companion perturbs both the sBH's orbit and the disc orientation, progressively changing their relative geometry. This evolution can reduce the number of effective disc crossings from two to one per orbit, producing distinct recurrence-interval regimes. Subsequent orbital energy exchange with the outer companion further increases the satellite's radial period. Constrained solely by the observed timing, our model qualitatively reproduces the non-monotonic luminosity evolution. Our results provide a dynamical explanation for Ansky's long-term evolution and suggest that QPE timing may offer a new probe of otherwise scarce and elusive SMBH companions in galactic nuclei.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06626",
+   "title": "The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods",
+   "url": "https://arxiv.org/abs/2612.06626",
+   "authors": [
+    "Shi Shao (IMU",
+    "NAOC)",
+    "Carlos S. Frenk (Durham)",
+    "Yizhou Liu (BNU)",
+    "Qi Guo (BNU)",
+    "Jingkun Zhao (NAOC)",
+    "Xiang-Xiang Xue (NAOC)",
+    "Jie Wang (NAOC)",
+    "Liang Gao (BNU)",
+    "Gang Zhao (IMU",
+    "NAOC)"
+   ],
+   "label": "arXiv:2612.06626v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The MAGPIE project pairs high-resolution hydrodynamical zoom-in simulations of Milky Way analogues with the GALFORM semi-analytic model to study the stellar mass function and spatial distribution of faint satellites, including orphan galaxies whose dark matter subhaloes have been disrupted.",
+    "plain": "The paper asks how many small, faint satellite galaxies orbit the Milky Way and where they sit. The authors ran detailed computer simulations of galaxies resembling ours and combined them with a faster statistical model of galaxy formation. They report that the simulated satellite counts agree with what is inferred for the Milky Way above a certain mass, and that adding \"orphan\" galaxies, whose dark matter halos have been stripped away, extends the count to much fainter objects.",
+    "why": "Faint satellites are a test of how galaxies form and of the nature of dark matter, since their numbers and positions depend on both. The text suggests that combining simulations with a semi-analytic model can overcome limits of even the best simulations, but its connection to other observations is not covered here.",
+    "background": "- Satellite galaxies: small galaxies orbiting a larger host, here the Milky Way.\n- Dark matter halo (subhalo): an invisible mass cloud that surrounds a galaxy; a subhalo is one orbiting inside a larger halo.\n- Hydrodynamical simulation: a computer model that tracks gas, stars and dynamics together, in detail.\n- Zoom-in simulation: a method that re-simulates one region at very high resolution while keeping the large-scale surroundings.\n- Semi-analytic model (GALFORM): a faster model that applies recipes for star formation and gas to the dark matter history of a simulation.\n- Stellar mass function: how many galaxies exist at each stellar mass.\n- Orphan galaxy: a galaxy that remains after its dark matter subhalo has been lost, for physical or numerical reasons, so its position must be tracked by other means.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce the MilkyWay-Alike Galaxies' Population Inventory and Environment (MAGPIE) project, a suite of high-resolution hydrodynamical zoom-in simulations of Milky Way analogues. We investigate the properties and dynamics of their satellite galaxies, combining the simulations with a semi-analytic galaxy formation model (GALFORM) applied to their dark matter haloes. We focus on the stellar mass function and spatial distribution of satellites. Using GALFORM we trace the orbital evolution of orphan galaxies (galaxies that have lost their subhaloes for physical or numerical reasons) after their subhaloes have been disrupted. In the hydrodynamical simulations the number of satellites converges well with resolution and, in the converged range, $M_\\star > 10^5 {~\\rm M_\\odot}$, it agrees remarkably well with the GALFORM stellar mass function and with the Milky Way data. The inclusion of orphans extends the mass function down to $M_\\star > 100 {~\\rm M_\\odot}$. The predicted total number of satellites agrees with that inferred for the Milky Way and the shape of the predicted stellar mass function is similar to that of the Milky Way. The radial distribution of satellites reflects the accretion history of the host halo, but the satellites end up being more concentrated towards the centre than the overall mass distribution as a result of dynamical processes and tidal interactions. The fraction of orphan satellites increases towards the centre where orphans become dominant. The radial distribution (including orphans) agrees remarkably well with the inferred distribution for the Milky Way. This work highlights the utility of using a semi-analytic model to mitigate the limitations of even the highest-resolution hydrodynamical simulations for studies of faint satellite galaxies.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06229",
    "title": "The vertex deviation of young giants with Gaia DR4: Two types of spiral arm in the Milky Way disc?",

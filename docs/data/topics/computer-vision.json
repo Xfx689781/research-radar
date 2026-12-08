@@ -1,7 +1,57 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06478",
+   "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+   "url": "https://arxiv.org/abs/2612.06478",
+   "authors": [
+    "Qi Long",
+    "Ziyi Rong",
+    "Mei Yuan",
+    "Yizhou Zhao",
+    "Lei Wang",
+    "Yang Liu",
+    "Min Xu"
+   ],
+   "label": "arXiv:2612.06478v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "O-JAT is an agentic video-understanding system that pairs a lightweight Qwen3-VL-8B orchestrator with object-centric visual grounding tools and a three-stage joint training of reasoning, actions, and tool observations, evaluated on Phys-AD and HandyVQA.",
+    "plain": "This paper is about getting an AI system to answer questions about videos by breaking the job into steps and calling small visual tools, such as ones that find and track specific objects. The authors built a system around a fairly small model and trained it in three stages to reason, choose actions, and use what the tools return. They report that it beats some larger models, including GPT-4o, on two tasks: spotting physics-violating anomalies and recognizing how people interact with objects.",
+    "why": "Video understanding that is both accurate and cheap to run matters for monitoring and robotics-style applications. The text reports results only in the abstract, so how well the gains hold across other tasks or setups is unclear.",
+    "background": "- Agentic system: an AI that plans a sequence of steps and calls tools, rather than answering in one pass.\n- Orchestrator: the controlling model that decides which tool to call and when.\n- Visual grounding: linking words or questions to specific regions or objects in an image or video.\n- Object tracking: following the same object across video frames.\n- Vision-language model (VLM): a model that takes both images/video and text as input.\n- Qwen3-VL-8B: a mid-sized open vision-language model with about 8 billion parameters.\n- Phys-AD and HandyVQA: benchmark tasks on physics-based anomaly detection and human-object interaction question answering.\n- Abstract-level claims: the summary gives no detailed numbers, tables, or training specifics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads to unprecedentedly good performance in complex domains. We introduce O-JAT, an agentic system of a light-weight orchestration model and an object-centric operation space of visual grounding tools for fine-grained and fast system coordination, with a subsequent three-stage agentic training strategy that enhances orchestrator's reasoning-action and tracking tool observation for domain expertise. Our method achieves frontier performance on two complex video understanding tasks with much more efficient Qwen3-VL-8B centralized model, including physics-based anomaly detection Phys-AD and human-object interaction HandyVQA, surpassing expensive frontier models including GPT-4o and latest agentic systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06663",
+   "title": "On Panorama Generation with Pose-Conditioned Diffusion Models",
+   "url": "https://arxiv.org/abs/2612.06663",
+   "authors": [
+    "Simon Coessens",
+    "Akash Malhotra",
+    "Nac\\'era Seghouani"
+   ],
+   "label": "arXiv:2612.06663v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper tests whether off-the-shelf pose-conditioned diffusion models, trained on video and scene data, can be repurposed to generate 360-degree panoramas from one or more input images, finding Stable Virtual Camera (SEVA) the most suitable backbone and reporting FID results against CubeDiff on SUN360 and Laval Indoor plus a new multi-view benchmark.",
+    "plain": "The paper asks whether AI models that generate new camera views of a scene from a chosen viewpoint can also be used to create a full 360-degree panorama, filling in the parts of a room or landscape that the input photos don't show. The authors compared four such pre-trained models and picked one, SEVA, as the best starting point. They also found that a classical image-blending method for joining the frames worked well, and they built a new test for the case where several input photos are given.",
+    "why": "Panorama generation has so far relied on models fine-tuned on panorama datasets, which are limited to one input image at a fixed field of view; this work suggests models trained on much larger video and scene data may be a useful alternative. The text reports that the pipeline beats the strongest prior method on SUN360 (FID 21.1 vs. 27.4) and is competitive on Laval Indoor, but these are results on specific benchmarks, and the wider significance is not established by the text.",
+    "background": "- Diffusion models: AI systems that generate images by gradually turning noise into a picture, guided by a condition such as text or a camera pose.\n- Pose-conditioned models: models that generate the view of a scene from a specified camera position and direction.\n- Panorama: a wide, roughly 360-degree image covering all directions around a point.\n- FID (Fréchet Inception Distance): a score for how similar generated images are to real ones; lower is better. KID and CLIP-FID are related similarity measures.\n- Multi-band blending: a classical technique that merges overlapping images smoothly across different spatial frequencies to hide seams.\n- Hashgrid stitcher: a small learned model that combines frames, here trained with a perceptual (human-like visual similarity) objective.\n- CubeDiff: a prior method that generates panoramas from a single image using a model fine-tuned on panoramic data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Generating a 360$^\\circ$ panorama from one or more input images requires synthesising the unseen part of the scene while keeping the visible content consistent. Existing methods adapt diffusion models fine-tuned on panoramic image datasets and are restricted to a single input image at a fixed field of view. A different family, pose-conditioned diffusion models, is trained on far larger video and scene-level data and produces views that remain consistent across viewpoints. This matches what panorama generation requires, yet no prior work evaluates them as panorama generators. In this paper, we investigate how to repurpose off-the-shelf pose-conditioned diffusion models for panorama generation. We compare four such pre-trained models, Stable Virtual Camera (SEVA), Lyra 2.0, Gen3C and ViewCrafter, and identify SEVA as the most suitable backbone for panorama generation. To aggregate the frames produced by the chosen backbone into a coherent 360$^\\circ$ panorama, we compare classical multi-band blending with a hashgrid stitcher trained under a perceptual objective, and find that multi-band remains a strong baseline. To assess the multi-image regime, where existing single-image panorama generation methods break down, we also introduce a multi-view panorama generation benchmark. On the standard single-image panorama generation benchmark our pipeline outperforms the strongest existing method, CubeDiff, on SUN360 (FID 21.1 vs. 27.4) and remains competitive with it on Laval Indoor across FID, KID and CLIP-FID. On our multi-view benchmark, our pipeline reconstructs the reference panoramas with an FID of 62.4 under a horizon-band crop protocol.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04927",
    "title": "Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis",

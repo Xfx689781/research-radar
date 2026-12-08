@@ -1,7 +1,64 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.05.770534",
+   "title": "Joint single-cell profiling of DNA methylation, chromatin accessibility, and 3D genome architecture reveals pervasive and context-dependent epigenetic concordance across long-range contacts",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.770534v1",
+   "authors": [
+    "Fu, H.",
+    "Ma, J. Y.",
+    "Youngblood, M.",
+    "Li, Z.",
+    "Tong, E. L.",
+    "Gomez, M.",
+    "Yan, A.",
+    "Yue, F.",
+    "Wang, L.",
+    "Liu, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.05.770534 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A single-nucleus method (scNOMe-HiC) jointly measures DNA methylation, chromatin accessibility and 3D contacts, and uses it to test whether genomically contacting loci share epigenetic states within individual cells.",
+    "plain": "DNA folds inside the cell nucleus so that distant stretches of the genome touch each other. This paper asks whether touching stretches also tend to look alike in their chemical \"switch\" marks, such as methylation and openness, within the same cell. The authors built a method that reads these marks and the folding from individual nuclei, tested it on cell lines, mouse brain tissue and human meningioma tumours, and report that contacting loci tend to share marks more than random matched pairs do.",
+    "why": "It offers a single-cell view of how 3D genome structure relates to gene regulation, which bulk averages could blur. The reported patterns, including mosaic X inactivation at escape genes, may matter for understanding cell identity and tumour heterogeneity, though the text does not establish clinical or functional consequences.",
+    "background": "- DNA methylation: chemical tags on DNA that are usually linked to gene silencing.\n- Chromatin accessibility: how open or tightly packed DNA is; open regions are typically more active.\n- 3D genome architecture (Hi-C-type contact maps): measurements of which DNA segments physically sit close together in the nucleus.\n- Single-cell profiling: measuring each nucleus separately instead of averaging millions of cells.\n- X inactivation: in female cells one X chromosome is silenced; \"escape genes\" stay active on the silent X.\n- Copy-number variation: differences in how many copies of a chromosome segment a cell carries, used here to define tumour cell groups.\n- Matched controls: random pairs of loci chosen to match the distance between contacting pairs, used as a baseline.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Genome folding brings distant loci into proximity, but whether they share epigenetic states within individual cells remains unclear. We introduce scNOMe-HiC, which jointly profiles DNA methylation, chromatin accessibility and the 3D genome in single nuclei, measuring both epigenetic marks at contact ends. The method reproduces bulk profiles and resolves cell populations in cell lines, frozen mouse cortex and primary meningiomas. Joint integration better recovers copy-number-defined meningioma populations than individual modalities. Concordance of both epigenetic marks declines with genomic distance at short ranges, yet contacting loci exhibit excess concordance relative to matched controls from 10 kb to 10 Mb, with stronger effects for accessibility. Accessibility concordance is elevated in nearly all cortical nuclei, while regional patterns vary across cell types and are enriched near promoters. Allele-resolved analyses reveal mosaic X inactivation and active-X-like epigenetic states at escape genes despite inactive-X-like folding. Together, scNOMe-HiC reveals pervasive, context-dependent epigenetic coordination across contacts in single cells.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.765567",
+   "title": "Single-cell transcriptomics of stem cell-derived human neurons reveals critical developmental timepoints for brain diseases",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.765567v1",
+   "authors": [
+    "Assaf, N.",
+    "Sundaresh, A.",
+    "Lampela, R.",
+    "Shadman, Z.",
+    "Gerety, S. S.",
+    "Puigdevall, P.",
+    "Kilpinen, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.765567 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A systematic benchmark of 2D and 3D stem cell-derived cortical and midbrain neurons against fetal brain cells, using a single-cell transcriptomic atlas of 2.90 million cells, with heritability partitioning of 29 brain-related traits across developmental timepoints.",
+    "plain": "Scientists grow human brain-like nerve cells from stem cells in dishes, and these cells are often used to study the inherited genetic risk behind brain disorders. This paper compares many such dish-grown cells, in flat and 3D cultures, with real nerve cells from early human fetal brains, measuring the activity of genes in millions of individual cells. The authors found that the dish cells look most like first-trimester fetal brain cells, and that the genetic risk for brain traits shows up in them about as strongly as in real brain cells.",
+    "why": "Choosing a good lab model matters for interpreting results on brain diseases, and this work offers a large reference for judging which culture systems and developmental stages reflect the genetic risk of specific traits. The text does not show how these findings translate to specific diseases or treatments, so its practical reach is still uncertain.",
+    "background": "- Induced pluripotent stem cells (iPSCs): adult cells reprogrammed to an early, flexible state, which can be guided to become other cell types such as neurons.\n- 2D vs 3D cultures: neurons grown flat on a dish versus in clumped, tissue-like structures.\n- Single-cell transcriptomics: measuring which genes are active in each individual cell, here across 2.90 million cells.\n- Fetal/first-trimester brain: early stages of human brain development, used here as the reference \"real\" tissue.\n- Heritability partitioning: a statistical method that asks which cell types carry more of the inherited variation linked to a trait, such as a brain disorder.\n- Post-mitotic neurons: mature neurons that have stopped dividing.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Neurons derived from induced pluripotent stem cells (iPSCs) are widely used to study genetic risk factors of brain disorders. However, protocols to differentiate them vary considerably, and it is not known which cell types and developmental stages of these models best capture the genetic risk of a particular trait. We performed a systematic benchmarking of cortical and midbrain neurons cultured in 2D and 3D against primary neurons from the fetal brain by constructing a transcriptomic atlas of 2.90 million uniformly processed single cells. The in vitro-derived cell types recapitulated fetal developmental trajectories and were most similar to the first-trimester fetal brain irrespective of 2D or 3D origin. No significant difference in transcriptomic fidelity was detected among age-matched cultures. Heritability partitioning of 29 common brain-related traits across the cell types in the atlas revealed comparable enrichment of genetic risk in neuronal cells in vitro and in vivo, with post-mitotic excitatory and inhibitory neurons in both 2D and 3D capturing most signal overall. By resolving heritability across the developmental trajectories of the cells, we identified specific timepoints and cellular states across multiple in vitro differentiation systems where genetic risk of brain disorders is most likely to have an effect. Together, these results highlight that the genetic risk of brain disorders is dynamic and context-specific and confirm the ability of both 2D and 3D differentiation systems to produce these dynamic cellular states.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771065",
    "title": "Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs",
@@ -21,12 +78,12 @@
    "primary_category": "genetics",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "The paper proposes PLUME, a lossless token encoding of the differences between an individual's genome and a reference genome, and RAVEN models trained with self-supervised objectives (SEED) to compress these tokens into gene-level embeddings for downstream classification and visualization.",
-    "plain": "Every person's DNA differs from a standard reference copy at millions of spots, mostly single-letter changes. This paper describes a way to convert those differences into compact numerical summaries that a computer model can learn from, without throwing information away. The authors report that these summaries cluster by gene and ancestry and can be used to classify human, animal and bacterial data, though the text gives few concrete results.",
-    "why": "Making genetic variation small enough to process cheaply could lower the cost of training and reusing genomic models, which the authors suggest could widen access to this kind of work. The text does not show how well the embeddings predict real health outcomes compared with existing methods, so the practical impact is uncertain.",
+    "ai": true,
     "background": "- Genome: the full set of DNA; humans share a roughly 3 billion letter reference sequence.\n- SNP (single nucleotide polymorphism): a single-letter DNA difference between individuals.\n- Indel: a short stretch of DNA inserted or deleted.\n- GWAS (genome-wide association study): statistical scans linking gene variants to traits, limited by the need to correct for testing many variants at once.\n- Embedding: a list of numbers that represents an object (here a gene variant) so that similar items sit close together.\n- Self-supervised learning: training a model on the data's own structure (e.g., predicting masked parts) without human labels.\n- Autoencoder: a model that compresses input into a small code and reconstructs it.\n- Variant Call File (VCF): a standard text file listing an individual's variants.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes PLUME, a lossless token encoding of the differences between an individual's genome and a reference genome, and RAVEN models trained with self-supervised objectives (SEED) to compress these tokens into gene-level embeddings for downstream classification and visualization.",
+    "plain": "Every person's DNA differs from a standard reference copy at millions of spots, mostly single-letter changes. This paper describes a way to convert those differences into compact numerical summaries that a computer model can learn from, without throwing information away. The authors report that these summaries cluster by gene and ancestry and can be used to classify human, animal and bacterial data, though the text gives few concrete results.",
+    "why": "Making genetic variation small enough to process cheaply could lower the cost of training and reusing genomic models, which the authors suggest could widen access to this kind of work. The text does not show how well the embeddings predict real health outcomes compared with existing methods, so the practical impact is uncertain."
    },
    "abstract": "We present Reference-Aware Variant Embedding Networks (RAVENs). Human genomes share a 3 billion base-pairs reference template punctuated by an average of 5-7 million individual variations, primarily comprising single nucleotide polymorphisms (SNPs) and insertion or deletions. Due to redundancies in the genetic code, non-coding regulatory function and unknown roles, it is extremely difficult to map how these sequence-level variations propagate across genomic, transcriptomic, and proteomic strata to dictate phenotype. Directly correlating millions of high-dimensional features with specific outcomes has severe computational bottlenecks; traditional Genome-Wide Association Studies (GWAS) are constrained by multiple-testing burdens to yield candidate sources. While deep learning can capture complex non-linear interactions, standard sequence models face severe scaling trade-offs between quadratic attention mechanisms and inefficient long-context recurrence when processing long stretches of DNA, in the absence of a priori filtering heuristics. In this study we focus on efficiently representing all SNPs that differentiate an subject's gene from its reference. The final representation must entail known phenotypical differences due to sequence differences, and possibly uncover new relationships between genotype and phenotype. We first develop Positional-CDF, Locus-frame, Unit-base, and Mutation-type Encoding (PLUME), a deterministic, lossless encoding of genetic differences from a reference. We then train RAVEN models to process and compress PLUME tokens with Self-supervised Embedding of EDits (SEED), obtaining a rich latent space of Single Nucleotide Variants through predictive and autoencoding objectives. The informativeness of RAVEN embeddings is validated on human, animal and bacterial genetic data via classification tasks and visualizations. PLUME and RAVEN allow for reductions up to x600 and x8.0-14,258 in feature width, compared to full-sequence and Variant Call Files, respectively. Our results show that sequences projected in SEED-induced vector spaces are clustered by genes and ancestry, with directions that encode the number, position, and contents of mutations. Aggregating gene representations for each individual, we obtain biometric identifiers, clustered by interpretable external features. Across experiments with data of several species, separate regions of the embedding spaces are associated with phenotype and clinical differences. PLUME and SEED are naturally extended to Insertion-Deletion mutations, non-coding RNA and amino-acid sequences. The computational compactness of RAVENs may foster a democratization of transfer learning, fine-tuning and total pretraining of models tailored to application domain, as well as lowering the costs of scaling foundation models.",
    "source": "biorxiv"
@@ -43,12 +100,12 @@
    "primary_category": "genomics",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "The paper introduces RegBench, a standardized benchmark for genomic foundation models, and AlphaGemini, a compact model distilled from AlphaGenome, which is then used in an s2fgrn workflow to infer cell-type-specific gene regulatory networks from single-cell data in a human retinal atlas.",
-    "plain": "Researchers built a common testing framework to compare AI models that read DNA sequence and predict how genes are switched on or off. They found that the larger \"sequence-to-function\" models generally outperformed DNA language models, with AlphaGenome performing best overall. They then made a smaller model, AlphaGemini, that keeps about 92% of AlphaGenome's predictive accuracy while being much faster and lighter, and used it to map which regulators likely control genes in different retinal cell types.",
-    "why": "Standardized benchmarks make it possible to judge which DNA-reading AI tools are actually reliable, and a lighter model could make them practical for everyday lab use. The retinal application shows one possible route to finding candidate regulators of cell identity, though the text does not report experimental validation of those candidates.",
+    "ai": true,
     "background": "- Genome: the full DNA sequence of an organism; regulatory DNA controls when and where genes are turned on.\n- Gene regulatory network: a map of which regulatory proteins (transcription factors) influence which genes.\n- Single-cell ATAC-seq / RNA-seq: lab methods that measure which DNA regions are open (ATAC) or which genes are active (RNA) in individual cells.\n- Foundation model: a large AI model trained on broad data and then adapted to many tasks.\n- DNA language model vs. sequence-to-function model: the first learns DNA patterns like text; the second is trained to predict measured regulatory activity from sequence.\n- Distillation: training a smaller model to mimic a larger one, trading some accuracy for speed and lower memory use.\n- Benchmark: a shared set of datasets and tests for fair comparison.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces RegBench, a standardized benchmark for genomic foundation models, and AlphaGemini, a compact model distilled from AlphaGenome, which is then used in an s2fgrn workflow to infer cell-type-specific gene regulatory networks from single-cell data in a human retinal atlas.",
+    "plain": "Researchers built a common testing framework to compare AI models that read DNA sequence and predict how genes are switched on or off. They found that the larger \"sequence-to-function\" models generally outperformed DNA language models, with AlphaGenome performing best overall. They then made a smaller model, AlphaGemini, that keeps about 92% of AlphaGenome's predictive accuracy while being much faster and lighter, and used it to map which regulators likely control genes in different retinal cell types.",
+    "why": "Standardized benchmarks make it possible to judge which DNA-reading AI tools are actually reliable, and a lighter model could make them practical for everyday lab use. The retinal application shows one possible route to finding candidate regulators of cell identity, though the text does not report experimental validation of those candidates."
    },
    "abstract": "Genomic foundation models offer a powerful approach for predicting regulatory function from DNA sequence, but their comparative performance and practical utility remain difficult to assess because existing evaluations lack standardized datasets, interfaces and protocols. Here we develop RegBench, a unified framework for benchmarking and deploying genomic foundation models across diverse regulatory genomics tasks. Using RegBench, we systematically compare sequence-to-function (S2F) models with DNA language models (DLMs) and find that S2F models generally achieve higher performance, with AlphaGenome performing best overall. We further develop AlphaGemini, a compact model distilled from AlphaGenome that retains ~92% of the its predictive performance while requiring 10 times less inference time and 6.6 times less memory. We then apply AlphaGemini to develop s2fgrn, a workflow for cell-type-resolved gene regulatory network inference from single-cell ATAC-seq or RNA-seq data. Applied to a human retinal single-cell atlas, s2fgrn reconstructs cell-type-specific regulatory networks, identifies distinct regulatory programs across retinal cell types and prioritizes candidate transcriptional regulators. Together, RegBench and AlphaGemini provide a unified and scalable framework for evaluating genomic foundation models and applying them to biological discovery.",
    "source": "biorxiv"

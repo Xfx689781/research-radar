@@ -1,7 +1,91 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "news:db6646c43b593761",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "authors": [
+    "Ivan Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Cohere has released an update to its open-source Transcription model and a smaller \"nano\" variant, with the update including a mode that cleans up speech for dictation.",
+    "plain": "Cohere, an AI company, has updated its open-source model that turns spoken audio into written text, and added a smaller version called \"nano.\" The source text notes one feature: a mode that cleans up speech so it reads well as dictated writing. The text is very brief, so it does not say how well the models perform or how they compare to others.",
+    "why": "Speech-to-text tools matter for anyone who dictates notes, captions, or meetings, and open-source releases let developers build on them freely. The source gives no benchmark or pricing details, so its wider significance is unclear.",
+    "background": "- Transcription model: AI software that converts spoken words into text.\n- Open source: the model's code or weights are published so anyone can use or modify them.\n- Nano version: a smaller, typically lighter model meant to run faster or on less powerful hardware.\n- Dictation mode / speech cleanup: removing filler words and false starts so the text reads cleanly, as opposed to a verbatim record.\n- Cohere: a company that builds AI language models for businesses.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:9c635c989ec3f529",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "authors": [
+    "Ivan Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Suno, an AI music generation company, has introduced a new label intended to change how \"AI-generated\" music is defined, though the source text is only a single sentence and gives few details.",
+    "plain": "Suno, a company that makes AI tools for creating songs, has announced a new label for music. The only detail available here is that the label does not mean a track had little or no AI involved in making it. The article text is too short to say what the label actually certifies or how it would be applied.",
+    "why": "Questions about how music made with AI should be labelled matter to listeners, artists and streaming platforms. The text does not show how the label works or whether other companies have adopted it, so its wider impact is unclear.",
+    "background": "- Suno is a company whose AI tools can generate complete songs from text prompts.\n- \"AI-generated\" can mean anything from fully machine-made audio to a human song with some AI help, so labels can be ambiguous.\n- Music labels of this kind are usually meant to tell listeners how a track was made.\n- The source provides only one sentence, so the label's rules, scope and purpose are not known from this text alone.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:b9c85b8a18820152",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "authors": [
+    "Lucas Ropek"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A short news item reporting a partnership between Instinct and DoorDash to enable AI-agent-led food ordering and delivery, with the text giving few details beyond the announcement itself.",
+    "plain": "Two companies, Instinct and DoorDash, have announced a partnership aimed at letting AI assistants handle food orders, such as ordering a burrito on a person's behalf. The article is brief and says the arrangement \"threatens\" to bring more automation to food delivery, but it does not describe how the system works, what it can do, or when it will be available.",
+    "why": "It is a sign of AI tools moving from answering questions toward carrying out everyday purchases for people, which could affect how delivery apps and restaurants reach customers. The text is too thin to judge how large or practical the change will be.",
+    "background": "- \"AI agent\": software that can take actions for a user (such as placing an order), not just generate text.\n- DoorDash: a large US food delivery platform connecting customers, restaurants and couriers.\n- Instinct: named in the article as the partner; the text gives no further description of it.\n- Partnerships like this are usually announced before products are widely available, so claims about impact are often early.\n- The article gives no figures, customer data, or technical details, so readers should treat it as an announcement only.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:9b4ea3bd6d90950a",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A news report says DeepSeek stated it used Nvidia technology covered by a reported secret arrangement between Nvidia and Chinese government regulators to train a frontier large language model in 2024.",
+    "plain": "This news item is about a claim that a Chinese AI company, DeepSeek, trained a powerful AI language model in 2024 using chip technology from the American company Nvidia. According to the headline, that use was tied to a secret deal between Nvidia and Chinese regulators, which the headline suggests helped Chinese AI labs catch up with rivals. The text provided is only a single sentence, so it does not give the details of the deal or how the claim was checked.",
+    "why": "Access to advanced AI chips is a central issue in the competition between US and Chinese AI developers and in government export controls. The text is too short to show what the deal involved, so its significance is uncertain until more reporting is available.",
+    "background": "- Large language model (LLM): an AI system trained on huge amounts of text to generate and understand language, such as chatbots.\n- Frontier model: one of the most capable AI systems available at a given time.\n- Nvidia: a US company whose graphics processing chips (GPUs) are widely used to train AI models.\n- Export controls: government rules that limit which advanced chips and technology can be sold to certain countries, such as China.\n- Chinese AI labs: AI research groups in China, including DeepSeek, that build and release their own models.\n- Caveat: the source text is one sentence, so the existence and terms of the \"secret deal\" are not confirmed here.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "source": "rss"
+  },
   {
    "uid": "news:8b6fa013cae634e7",
    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -13,12 +97,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "A news report says senators from both parties challenged Nvidia CEO Jensen Huang's credibility over alleged chip smuggling to China, his ties to Trump, and an affair with a former Megaspeed executive.",
-    "plain": "Lawmakers in the U.S. Senate questioned Nvidia's chief executive, Jensen Huang, about whether he can be trusted. They raised three topics: chips that were allegedly smuggled into China, his relationship with President Trump, and a personal affair with a former executive of a company called Megaspeed. The text is a short summary and does not give details of what Huang answered or what was proven.",
-    "why": "Nvidia makes the advanced chips that power most AI systems, and U.S. rules limit which of those chips can be sold to China, so questions about smuggling bear on export controls. The text is too brief to show what came of the hearing or whether any allegation has been confirmed.",
+    "ai": true,
     "background": "- Nvidia designs graphics processors (GPUs), the chips used to train and run large AI models.\n- Jensen Huang is Nvidia's CEO and a prominent figure in the AI industry.\n- U.S. export controls restrict sales of advanced AI chips to China for national security reasons.\n- \"Chip smuggling\" means getting restricted chips to a country illegally, often through third parties.\n- A Senate hearing is a public session where senators question witnesses, often under oath or on the record.\n- Megaspeed is named only as a company whose former executive had a relationship with Huang; the text gives no further context.\n- The article is a single short summary; it does not include quotes, evidence, or outcomes.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news report says senators from both parties challenged Nvidia CEO Jensen Huang's credibility over alleged chip smuggling to China, his ties to Trump, and an affair with a former Megaspeed executive.",
+    "plain": "Lawmakers in the U.S. Senate questioned Nvidia's chief executive, Jensen Huang, about whether he can be trusted. They raised three topics: chips that were allegedly smuggled into China, his relationship with President Trump, and a personal affair with a former executive of a company called Megaspeed. The text is a short summary and does not give details of what Huang answered or what was proven.",
+    "why": "Nvidia makes the advanced chips that power most AI systems, and U.S. rules limit which of those chips can be sold to China, so questions about smuggling bear on export controls. The text is too brief to show what came of the hearing or whether any allegation has been confirmed."
    },
    "abstract": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
    "source": "rss"
@@ -34,12 +118,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "A short news item reports that U.S. Attorney General Todd Blanche, on several Sunday talk shows, publicly defended Nvidia and said he does not think the chipmaker committed any crimes.",
-    "plain": "The U.S. government's top law enforcement official went on several Sunday TV news programs to speak up for Nvidia, the company that makes many of the chips used to run AI systems. He said he does not believe the company broke the law. The text is only a brief teaser, so it does not explain what allegations, if any, were being discussed.",
-    "why": "Nvidia is central to the AI boom, so statements by the Justice Department's leader about its legal standing could matter to investors, customers and policymakers. The text does not say what the underlying issue is, so its wider significance is unclear.",
+    "ai": true,
     "background": "- Nvidia designs high-performance chips (GPUs) widely used to train and run AI models.\n- The attorney general is the head of the U.S. Justice Department, which decides on and conducts federal criminal and civil cases.\n- \"Committed crimes\" means violating criminal law; a public statement of this kind is not a court ruling.\n- Sunday news shows are televised interview programs where officials often comment on current events.\n- The article is a brief summary; the full context (what prompted the remarks) is not included.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short news item reports that U.S. Attorney General Todd Blanche, on several Sunday talk shows, publicly defended Nvidia and said he does not think the chipmaker committed any crimes.",
+    "plain": "The U.S. government's top law enforcement official went on several Sunday TV news programs to speak up for Nvidia, the company that makes many of the chips used to run AI systems. He said he does not believe the company broke the law. The text is only a brief teaser, so it does not explain what allegations, if any, were being discussed.",
+    "why": "Nvidia is central to the AI boom, so statements by the Justice Department's leader about its legal standing could matter to investors, customers and policymakers. The text does not say what the underlying issue is, so its wider significance is unclear."
    },
    "abstract": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
    "source": "rss"
@@ -55,12 +139,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "Pangram's CEO says the startup's AI-text detector should not be treated as infallible, a caveat he raises about his own company's tool.",
-    "plain": "A startup called Pangram makes a tool that tries to tell whether a piece of writing was produced by an AI. Its chief executive, Max Spero, says people should not assume the tool is never wrong. The text provided is only a single opening line, so it does not say how accurate the tool is or what tests were run.",
-    "why": "Tools that claim to spot AI-written text are used by schools, publishers and employers, so mistakes can affect real people. The source is too short to say what specific errors or evidence are involved, so the wider significance is unclear.",
+    "ai": true,
     "background": "- AI detectors are software that estimate whether text was written by a language model (such as ChatGPT) rather than a person.\n- They output probabilities or labels, not proof, and can misclassify human writing as machine-made or miss AI text.\n- Pangram is a company that sells such a detector; its CEO is Max Spero.\n- \"Infallible\" means never wrong. The CEO's point is that the tool should be treated as fallible.\n- The article text is a single sentence, so details on accuracy, testing or use cases are not available.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Pangram's CEO says the startup's AI-text detector should not be treated as infallible, a caveat he raises about his own company's tool.",
+    "plain": "A startup called Pangram makes a tool that tries to tell whether a piece of writing was produced by an AI. Its chief executive, Max Spero, says people should not assume the tool is never wrong. The text provided is only a single opening line, so it does not say how accurate the tool is or what tests were run.",
+    "why": "Tools that claim to spot AI-written text are used by schools, publishers and employers, so mistakes can affect real people. The source is too short to say what specific errors or evidence are involved, so the wider significance is unclear."
    },
    "abstract": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
    "source": "rss"
@@ -74,12 +158,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "A short interview-style news piece in which Pillsbury's Chief AI Officer, Oz Benamram, describes how the law firm plans to use AI to let lawyers reuse the firm's past legal work while keeping final judgment with the lawyers.",
-    "plain": "Large law firms build up years of documents, memos and advice, but it is hard for lawyers to find and reuse that knowledge. This article covers the law firm Pillsbury and its AI chief's view that AI could help lawyers draw on the firm's earlier work. The text provided is only a brief teaser, so it does not say what tools were built or how well they work.",
-    "why": "It is an example of how professional services firms are thinking about putting AI on top of their own archives, a topic that bears on data privacy, quality control and who is responsible for legal advice. The available text is too short to say whether the approach is new or significant beyond this firm.",
+    "ai": true,
     "background": "- Chief AI Officer: an executive role responsible for how a company adopts and governs AI.\n- Knowledge management: the practice of storing and retrieving an organization's accumulated expertise, such as past documents and advice.\n- Prior work: earlier client matters, contracts or memos that a firm has produced.\n- Human judgment: the article's stated principle that lawyers, not the AI, keep final responsibility for legal decisions.\n- Limits of the source: only the headline and one summary sentence were provided, so details are missing.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A short interview-style news piece in which Pillsbury's Chief AI Officer, Oz Benamram, describes how the law firm plans to use AI to let lawyers reuse the firm's past legal work while keeping final judgment with the lawyers.",
+    "plain": "Large law firms build up years of documents, memos and advice, but it is hard for lawyers to find and reuse that knowledge. This article covers the law firm Pillsbury and its AI chief's view that AI could help lawyers draw on the firm's earlier work. The text provided is only a brief teaser, so it does not say what tools were built or how well they work.",
+    "why": "It is an example of how professional services firms are thinking about putting AI on top of their own archives, a topic that bears on data privacy, quality control and who is responsible for legal advice. The available text is too short to say whether the approach is new or significant beyond this firm."
    },
    "abstract": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
    "source": "rss"

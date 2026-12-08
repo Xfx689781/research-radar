@@ -1,7 +1,54 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06557",
+   "title": "Optimal Regret-Inference Tradeoffs in Bandits: A Geometric Characterization",
+   "url": "https://arxiv.org/abs/2612.06557",
+   "authors": [
+    "Wanteng Ma",
+    "T. Tony Cai",
+    "Yuting Wei"
+   ],
+   "label": "arXiv:2612.06557v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "This paper derives a geometric lower bound on the product of the square root of expected regret and expected confidence-interval length for linear functionals in stochastic bandits, and shows matching procedures in several settings (two-armed, K-armed, fixed-action evaluation, linear, and Hölder-smooth nonparametric bandits).",
+    "plain": "When an algorithm chooses actions to earn high rewards, it also collects the data used to estimate quantities such as average outcomes, and those two goals can conflict. This paper studies how much extra regret (lost reward compared with the best choice) is needed to get tight, valid error bars on a chosen quantity. The authors give a general lower bound on this trade-off and show that, in several standard settings, procedures can reach that bound.",
+    "why": "Online experiments such as adaptive A/B testing need both good payoffs and trustworthy uncertainty statements, so a precise statement of the cost of having both is useful for designing such methods. The text presents this as a unified characterization of a tension previously seen only in particular settings; I cannot judge from the text alone how it compares with prior work in depth.",
+    "background": "- Multi-armed bandit: repeatedly choosing among options (arms) with unknown rewards, learning as you go.\n- Regret: the total shortfall in reward relative to always picking the best option.\n- Confidence interval: a range that should contain the true value with a stated probability (coverage).\n- Linear functional: a weighted combination of the reward values, the kind of target being estimated.\n- Lower bound: a limit showing no method can do better than a given trade-off.\n- Hölder smoothness: a measure of how smooth the reward function is, controlling how hard it is to learn.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In online decision-making problems, regret minimization and uncertainty quantificationvplace competing demands on the same policy: low regret favors near-optimal actions, whereas short confidence intervals require information along inferential directions that may incur large regret. While this tension has been observed in several settings, a general characterization has remained elusive. This paper provides the first unified characterization of this tradeoff under the general stochastic bandit framework. We establish a geometric lower bound on the product of the square root of expected regret and the expected length of confidence intervals with specified coverage. For linear functionals of the reward function, this bound is determined by a regret-priced separation coefficient, which measures how much the target can vary under local perturbations that are difficult to distinguish given the policy's regret budget. We instantiate this lower bound for two-armed and K-armed bandits, fixed-action evaluation, and linear bandits, and its extension to H\\\"older-smooth nonparametric bandits yields a smoothness-dependent power of regret in the corresponding product bound. In each setting, we construct procedures that attain these lower bounds over explicit ranges of target interval lengths, up to constants and confidence-level factors. Together, these results show how the geometry of the action space, the reward class, and the inferential target jointly determine the regret required for valid uncertainty quantification.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06442",
+   "title": "A proof and some consequences of the spherical cap conjecture",
+   "url": "https://arxiv.org/abs/2612.06442",
+   "authors": [
+    "Jiashun Jin",
+    "Jiaming Li",
+    "Hu Tan",
+    "Jingming Wang"
+   ],
+   "label": "arXiv:2612.06442v1",
+   "primary_category": "math.MG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves Farber's 1968 conjecture that, among congruent spherical caps on a sphere, D+1 caps cover the most area when their centers form a regular simplex, extends this to 3 to D+1 caps with a uniqueness characterization, and draws consequences for Gaussian maxima, multiple testing, and communication channels.",
+    "plain": "The paper settles a long-standing geometry question: if you place several equal-sized round patches on the surface of a high-dimensional ball, how should you arrange them so they cover the most area? The answer proposed by Farber in 1968 is that the centers should form a regular simplex, the most symmetric arrangement, and the paper proves this. The same geometry is then used to get results in statistics and communication theory, such as sharp cutoffs for testing many hypotheses at once.",
+    "why": "A conjecture from 1968 is now proven, with a precise statement of when the optimal arrangement is unique. The text links the geometry to Gaussian maxima, multiple testing with family-wise error control, and an old question of Shannon about equal-energy signals, so it has reach beyond pure geometry; the text does not show how far these applications will be taken.",
+    "background": "- Spherical cap: the region of a sphere within a fixed angular distance of a center point, like a dome or polar cap.\n- Regular simplex: the most symmetric arrangement of points, e.g. a triangle in 2D or a tetrahedron in 3D, where all points are equally far apart.\n- Dimension D: the paper works on a sphere in D-dimensional space, so the ideas apply well beyond ordinary 3D.\n- Gaussian (normal) random variables and their correlations: a maximum over many correlated bell-curve variables; the geometry describes which correlation pattern gives the largest maximum.\n- Family-wise error rate (FWER): the chance of making at least one false positive when testing many hypotheses at once.\n- Borell–Brascamp–Lieb inequality: a classical tool from geometric analysis about how volumes behave under certain averaging; the abstract calls its critical form the key step.\n- Shannon's signal question: how to arrange a set of equal-energy signals so they are as easy to tell apart as possible in a noisy channel.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove Farber's 1968 conjecture that, for every angular radius, $D+1$ congruent caps on $S^{D-1}$ cover the largest area when their centers form a regular simplex. We extend the comparison to $3\\le N\\le D+1$ caps and determine exactly when the maximizer is unique. In the intermediate range, the proof compares adjacent facets using the critical Borell--Brascamp--Lieb inequality and uses equality in this comparison to identify the regular simplex. The theorem has consequences in probability, statistics, and information theory. Conditioning on the Gaussian radius gives a geometric proof that the regular-simplex correlation matrix yields the stochastically largest maximum among Gaussian vectors with standard normal marginals. This gives sharp common cutoffs for one-sided Gaussian multiple testing under arbitrary correlations, with strong family-wise error rate (FWER) control in finite samples. The same cutoffs give valid global tests based on marginal screening scores in Gaussian linear regression. For Gaussian communication channels, we recover the weak simplex inequality that arose from Shannon's question about how to arrange equal-energy signals. The decoding result extends to noise with a radially nonincreasing density.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06230",
    "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",

@@ -1,7 +1,49 @@
 {
  "slug": "logic",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07318",
+   "title": "Mathias Forcing and Hyperfiniteness",
+   "url": "https://arxiv.org/abs/2612.07318",
+   "authors": [
+    "Ben-Zion Weltsch"
+   ],
+   "label": "arXiv:2612.07318v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper shows that the equivalence of generics relation for Mathias forcing is hyperfinite, settling a case left open by earlier work by Chen, De Bondt, Smythe and others.",
+    "plain": "This paper is about a question in set theory, the branch of mathematics that studies infinite collections. Researchers build new \"generic\" versions of the number line by adding reals using a rule called a forcing notion, and they ask how hard it is to tell apart the results of using different generic choices. The author confirms that for one specific rule, Mathias forcing, the problem is as tame as possible in a technical sense called hyperfiniteness.",
+    "why": "Earlier work had shown that almost every classical forcing notion adding reals gives a hyperfinite relation, with random real forcing as the known exception, so Mathias forcing was a remaining open case. Closing it adds to the picture Smythe asked about, though the text does not say what broader consequences follow.",
+    "background": "- Forcing: a method in set theory for extending a model of mathematics by adding new objects, such as real numbers, that satisfy chosen properties.\n- Generic filter: a suitably \"typical\" selection of conditions from a forcing notion, used to build the extension.\n- Equivalence of generics relation (Smythe): asks when two different generic filters produce the same extension; measures how complicated this sameness test is.\n- Borel equivalence relation: an equivalence relation on real numbers whose graph is a Borel set, a well-behaved class of sets.\n- Hyperfiniteness: a regularity property saying the relation can be approximated by a increasing sequence of finite pieces, meaning it is tame in a precise sense.\n- Mathias forcing and random real forcing: two specific classical ways of adding real numbers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In recent years, Smythe introducted the equivalence of generics relation, which measures the complexity of separating generic extensions by distinct generic filters for a particular forcing. Hyperfiniteness is an important regularity property of Borel equivalence relations. Smythe asked which classical forcing notions adding reals yield a hyperfinite relation. Work of Chen, De Bondt, and Smythe has shown that nearly every such notion is hyperfinite, with the sole expection of Random real forcing. However, the methods in these works did not settle the case of Mathias forcing. In this paper, we confirm that Mathias forcing yields a hyperfinite relation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07178",
+   "title": "Constructive Derivation of Three-Dimensional Axiomatic Geometry",
+   "url": "https://arxiv.org/abs/2612.07178",
+   "authors": [
+    "Peter Fletcher"
+   ],
+   "label": "arXiv:2612.07178v1",
+   "primary_category": "math.MG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A constructive (Bishop-style, no unrestricted proof by contradiction) reconstruction of Hilbert's axioms for three-dimensional geometry, covering Desargues and Pascal's theorems, coordinates, area, inner products, and ruler-and-compass constructions, and relating geometric types to types of number systems.",
+    "plain": "This paper rebuilds the standard logical foundations of three-dimensional geometry, the kind set out by Hilbert, using a stricter style of mathematical reasoning in which every claim must be backed by an explicit construction. It walks through the usual landmark results, such as Desargues' and Pascal's theorems, Pythagoras' theorem, and constructions with ruler and compass. The author reports that different kinds of geometry correspond to different kinds of number system.",
+    "why": "It shows how much of classical geometry can be established without non-constructive arguments, and it links geometric structure to algebraic structure on numbers, a connection that matters in foundations of mathematics. The text does not say how widely the result will be used or taken up, so its wider impact is uncertain.",
+    "background": "- Axiomatic geometry: deriving theorems from a list of basic assumptions (axioms), as in Hilbert's 'Foundations of Geometry'.\n- Constructive mathematics: a style that rejects some standard logical shortcuts, such as proof by contradiction for existence claims, and requires explicit ways to build objects. Bishop's school is a well-known version.\n- Number systems: fields and similar algebraic structures, such as the rationals or real numbers, that support addition and multiplication.\n- Desargues' and Pascal's theorems: classical results about intersecting lines and points on conics.\n- Ruler-and-compass constructions: geometric figures built using only an unmarked straightedge and compass.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This study is a rigorous reconstruction of three-dimensional axiomatic geometry, from the standpoint of Bishop-style constructivism. The ground covered is roughly that of Hilbert's 'Foundations of Geometry', including analytic models of geometry, various topologies, Desargues' theorem, vectors and proportion, construction of number systems from geometry, coordinate systems, the theory of area of polygonal regions, Pascal's theorem, inner products, Pythagoras' theorem, the Euclidean and Archimedean theories of measurement, homomorphisms between geometries, completeness, and constructions using ruler and compasses. My axioms are constructive versions of Hilbert's. A special interest of this study is establishing the relationship between geometric concepts in space and algebraic concepts for numbers. It turns out that different types of geometry are equivalent to different types of number system.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05405",
    "title": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus",

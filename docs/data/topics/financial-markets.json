@@ -1,7 +1,51 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07502",
+   "title": "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?",
+   "url": "https://arxiv.org/abs/2612.07502",
+   "authors": [
+    "Stijn De Backer",
+    "Jan Ryckebusch",
+    "Koen Schoors"
+   ],
+   "label": "arXiv:2612.07502v1",
+   "primary_category": "q-fin.ST",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper fits a discrete-time quantum walk model, as an alternative to the classical Gaussian (diffusion-based) model, to 612 option pricing curves across 49 assets with expirations from 1 to 920 days, and reports where it does better.",
+    "plain": "Option prices are contracts that depend on how an asset's price might move before a deadline, and the standard models assume that movement looks like ordinary random noise. This paper tests whether a model based on a quantum walk, a kind of random process with quantum-style interference, describes these prices better. The authors fitted it to hundreds of real price curves and found it did better than the classical model in 67.72% of cases for options expiring after 200 days, but not clearly better for shorter ones.",
+    "why": "Long-dated options are important for valuing and managing risk, and the classical assumption may be too simple for them. The result is a data-based hint rather than a proven advantage, and the text does not show how much better the fit is or whether it holds out of sample.",
+    "background": "- Option: a contract giving the right to buy or sell an asset at a set price by a set date; its price depends on expected future price moves.\n- Time to expiration: how long until the contract ends.\n- Classical Gaussian (diffusion) model: assumes prices move in small, random, bell-curve-shaped steps, like particles spreading in a liquid.\n- Discrete-time quantum walk: a random walk on a grid where a internal \"coin\" state and interference between paths shape the spread; it is a quantum-physics analogue of a random walk.\n- Entanglement entropy: a measure of how strongly the walker's position and internal coin state are linked; higher means stronger correlation.\n- Model fitting: adjusting model parameters so its predictions match observed data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with extended times to expiration spanning several months or years. It is commonly assumed that option prices can be modeled using classical Gaussian dynamics for the temporal evolution of the underlying asset price. In a detailed data analysis, we explore whether discrete-time quantum walks can improve the modeling of option pricing curves. To this end, the quantum walk model is fitted to 612 option pricing curves across 49 assets, with times to expiration ranging from 1 to 920 days. For times to expiration exceeding 200 days, the quantum walk model outperforms its classical counterpart in 67.72% of the analyzed cases. At shorter times to expiration, quantum walks do not provide a substantially improved framework over their classical counterpart. The increasing entropy of entanglement at longer times to expiration further suggests that the improved performance may be associated with stronger correlations between the modeled price dynamics and the internal coin dynamics. These results indicate that discrete-time quantum walks provide a promising framework for long-term option pricing and motivate further investigation of their use in financial modeling.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07035",
+   "title": "cuSpQCP and Diff-cuSpQCP: A CUDA Interior-Point Solver and Differentiable Layer for Parametric Cone Programs",
+   "url": "https://arxiv.org/abs/2612.07035",
+   "authors": [
+    "Fan Zhao"
+   ],
+   "label": "arXiv:2612.07035v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A GPU interior-point solver (cuSpQCP) for parametric quadratic and second-order cone programs, plus a differentiable layer (Diff-cuSpQCP) that returns gradients of a decision loss with respect to forecasts, benchmarked on portfolio-style problems.",
+    "plain": "The paper is about the optimization step inside a portfolio process: each time market inputs change, the system must re-solve a constrained allocation problem, and it must also compute how the outcome shifts when the forecasts change. The authors build a solver that runs on a graphics processor (GPU) and reuse work between steps so repeated re-solves are faster. They report that it was the fastest of the solvers they tested on the quadratic and second-order cone problems with 1,000 or more assets that reached the stated tolerance on an NVIDIA RTX A6000.",
+    "why": "Faster, differentiable portfolio optimization could matter for systems that re-optimize frequently and tune forecasts against a decision loss. The text only reports benchmarks on one GPU and a limited fine-tuning test, and it explicitly says the fine-tuning result is not evidence of a robust alpha, so practical impact is unproven.",
+    "background": "- Convex optimization: choosing the best allocation subject to constraints, where the problem is a quadratic program (QP) or a second-order cone program (SOCP).\n- Parametric problem: the same problem structure is re-solved as inputs (such as forecasts) change, e.g., at each portfolio rebalance.\n- Interior-point method: a standard solver approach that moves through the interior of the feasible region along a \"central path\"; the paper's variant uses a predictor-corrector scheme.\n- Warm start: reusing the previous solution to speed up the next solve.\n- GPU computing: running the linear algebra on graphics hardware; the paper keeps data on the device across rebalances.\n- Differentiable layer: an optimization step whose output can be differentiated, so gradients of a loss flow back to the input forecasts; here via an adjoint factorization.\n- Clarke generalized Jacobian: a generalized derivative used where the function is not smooth; the paper picks one element of it.\n- Tolerance (1e-7): how precisely the solver must satisfy the conditions before stopping.\n- Benchmark caveat: results depend on the specific hardware, problem families and comparison solver (Clarabel) used.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper presents cuSpQCP (CUDA-based Sparse Quadratic Conic Program solver), a GPU interior-point solver for the parametric quadratic cone programs that a portfolio process re-solves as its inputs change. cuSpQCP follows the strongly monotone central-path formulation, with a predictor-corrector iteration and a kappa-explicit linearized surrogate of the Josephy-Newton scalar root; one factorization serves both steps, and the central path does not depend on the starting point. The step needs fewer iterations than Clarabel's linearized step, most visibly on the second-order cone programs; the warm-start reduces iterations on the quadratic programs, where re-solves pass the acceptance screen and beat the cold solve. Equilibration, KKT assembly, cone kernels, and the factorization can stay on the device across a rebalance in both the QP and SOCP configurations; refinement is reserved for the iterations that decide the tolerance. Diff-cuSpQCP, a differentiable layer on cuSpQCP, returns the gradient of a decision loss with respect to the forecast through a separate adjoint factorization; where the cone projection is not differentiable it returns one element of the Clarke generalized Jacobian, and a degenerate active set is resolved by the minimum-norm multiplier. For this family, the step and factorization reuse make sequential re-solves and differentiation practical. On an NVIDIA RTX A6000 at 1e-7 or tighter, cuSpQCP is the fastest solver on the quadratic and second-order cone rows from 1,000 assets that reached the tolerance, and Diff-cuSpQCP is the fastest layer on both programs. Decision-focused fine-tuning indicates that the layer is usable in a live portfolio process, though not as evidence of a robust alpha.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05850",
    "title": "From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data",

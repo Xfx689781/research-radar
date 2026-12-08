@@ -1,7 +1,57 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07233",
+   "title": "Compositional Embodied World Models via Implicit Coupling",
+   "url": "https://arxiv.org/abs/2612.07233",
+   "authors": [
+    "Shaopeng Yi",
+    "Chunyan Wang",
+    "Wei Dong"
+   ],
+   "label": "arXiv:2612.07233v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper composes two independently trained embodied world models (a robot-with-external-payload response model and a payload model) by coupling them through a six-dimensional spatial wrench interface using linearized implicit coupling, with a gradient-recomputation scheme for speed, and reports zero-shot compositional stability in MuJoCo evaluations.",
+    "plain": "Robots often need to predict how their bodies will move, and a \"world model\" is a learned simulator that does this. This paper looks at how to combine two such learned simulators, one for a robot and one for an object it carries, so the combined system can be predicted without retraining. The authors connect them through a shared way of describing push-and-twist forces, and they report that the combined model stayed stable in simulation tests against baselines.",
+    "why": "Being able to snap together separately learned models, rather than retraining one large model for every new payload or tool, could make robot prediction more reusable. The text only reports simulation results in MuJoCo, so how well this holds on real hardware or in other settings is not shown here.",
+    "background": "- World model: a learned model that predicts how a system's state changes over time, often used for planning or control.\n- Payload: an extra object or load attached to a robot, which pushes back on it.\n- Wrench: a combined force and torque (six numbers in 3D space), used to describe how one body acts on another.\n- Implicit coupling: linking two systems so each one's output feeds the other's input, solved together rather than one after the other.\n- Linearization: approximating a nonlinear relationship with a straight-line (first-order) approximation near the current state.\n- Gradient: the direction and rate at which an output changes with respect to inputs; used to train and optimize models.\n- Zero-shot: working on a new combination without any additional training for it.\n- MuJoCo: a physics simulator widely used in robotics research.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper proposes a compositional world modeling approach via differentiable implicit coupling. The proposed method consists of three parts: two world models trained independently, a six-dimensional spatial wrench interface designed, and a gradient-recomputation scheme to accelerate execution. First, an external payload response world model for the nominal robot model and a payload world model are trained in independent environments. Second, a six-dimensional spatial wrench interface is designed to connect the two world models via linearized implicit coupling with synchronized state updates. Third, a gradient-recomputation scheme is designed to accelerate execution by reconstructing the local derivative graph on demand. Finally, MuJoCo evaluations against baseline and comparative methods demonstrate zero-shot compositional stability.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07941",
+   "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+   "url": "https://arxiv.org/abs/2612.07941",
+   "authors": [
+    "Dongwon Kim",
+    "Yeho Gwon",
+    "Gawon Seo",
+    "Ying Wang",
+    "Gaoyue Zhou",
+    "Jeany Son",
+    "Suha Kwak"
+   ],
+   "label": "arXiv:2612.07941v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proposes Denoising Predictive Coding (DPC), which trains a video generative model end to end as a joint-embedding predictive world model, using the denoising loss on future latents as the learning signal for its high-level representation.",
+    "plain": "Robots and self-driving systems need an internal model of how the world will change given what they see and do. This paper describes a way to build such a model that learns its own compact description of the scene while it learns to predict, instead of predicting raw pixels or using a fixed, pre-built encoder. The authors report gains over a frozen representation and over deterministic prediction on driving and navigation tasks, and say a robot model trained from scratch on 4,500 hours of data is comparable to recent systems while using far fewer parameters.",
+    "why": "Learning the representation jointly with the prediction task, rather than fixing it in advance, is a recognized direction for world models that plan and act. The text does not establish how broadly the approach generalizes beyond the reported driving, navigation and robot-data settings, so its wider significance is uncertain.",
+    "background": "- World model: a learned system that predicts how an environment will evolve from past observations and actions.\n- Latent space: a compressed internal description of an image or video, rather than raw pixels.\n- Stochastic model: one that accounts for uncertainty, so it can represent several possible futures.\n- Denoising / diffusion-style generative model: a model that learns to produce data by removing noise step by step; here its loss is applied to future latent representations.\n- Joint-Embedding Predictive Architecture (JEPA): a design that predicts the embedding of future inputs rather than the inputs themselves.\n- Predictive coding: learning by minimizing the error between what is predicted and what is observed.\n- Vision-language-action (VLA) and world-action models: robot policies that map images and instructions to actions, sometimes via a predicted future.\n- Frozen representation: an encoder whose weights are fixed and not updated during training.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06153",
    "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",

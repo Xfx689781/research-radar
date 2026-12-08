@@ -1,7 +1,50 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06480",
+   "title": "On some moderated strong maximal functions and BMO spaces",
+   "url": "https://arxiv.org/abs/2612.06480",
+   "authors": [
+    "Galia Dafni",
+    "Laurent Moonens"
+   ],
+   "label": "arXiv:2612.06480v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Introduces moderated strong maximal operators and moderated strong BMO spaces, where a weight depending on the eccentricity (shape) of the averaging rectangle is built in, and compares them with the classical versions.",
+    "plain": "This paper is about a way of measuring the typical size of a function by averaging it over rectangles, where the averages are adjusted depending on how long and thin the rectangle is. The authors define new versions of two standard tools, a maximal operator and a space of functions with bounded mean oscillation (BMO), that include this shape-dependent adjustment. They then compare these new tools with the classical ones.",
+    "why": "Maximal operators and BMO spaces are basic tools in harmonic analysis, used in studying how functions behave and in the theory of differential equations. The text gives only the definitions and the goal of comparison, so it is unclear from this summary how significant the comparison results are or what applications they might have.",
+    "background": "- Averages: the mean value of a function over a region, such as a rectangle.\n- Maximal operator: takes the largest such average over all rectangles containing a point.\n- Strong maximal operator: uses rectangles with sides in arbitrary directions and lengths (product-type sets), not only cubes.\n- Eccentricity: how elongated a rectangle is, i.e. the ratio of its longest to shortest side.\n- BMO (bounded mean oscillation): functions whose averages do not vary too wildly across regions; a substitute for bounded functions with many uses.\n- A \"moderation factor\" is a weight that changes the penalty or emphasis based on rectangle shape.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We here introduce moderated strong maximal operators and moderated strong BMO spaces involving a moderation factor function of the eccentricity of the rectangle on which the average is computed. We then compare those to classical maximal operators and BMO spaces.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07774",
+   "title": "Sharp $L^9$ and high-amplitude $L^8$ estimates for two-dimensional cubic Weyl sums with general coefficients",
+   "url": "https://arxiv.org/abs/2612.07774",
+   "authors": [
+    "Dominique Maldague"
+   ],
+   "label": "arXiv:2612.07774v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves sharp ninth-moment bounds for two-dimensional cubic Weyl sums with arbitrary complex coefficients (mixed ℓ²–ℓ^∞ control) and sharp eighth-moment bounds on the high-amplitude set, by combining the circle method with the high-low approach to Fourier decoupling.",
+    "plain": "The paper studies sums of complex waves whose frequencies are built from squares and cubes of whole numbers, a classic object in number theory and harmonic analysis. The authors bound how large these sums can get when averaged over a space of possible inputs, and they show the bounds are sharp (cannot be improved) up to small losses of size N^ε, where N is the length of the sum. The text indicates the main gain is handling general coefficients at the odd exponent nine, where earlier comparison methods do not apply.",
+    "why": "Sharp moment bounds for Weyl sums are central tools for questions about how integers are distributed and about the Vinogradov mean value problem, so the results are of interest to specialists in those areas. The paper also says it identifies a specific estimate that would give the full eighth-moment bound for bounded coefficients, but the text does not say how far that estimate is from being settled, so its wider significance is unclear from this text alone.",
+    "background": "- Weyl sum: a sum of e^(2πi·(frequency)·x) over whole numbers up to N; here the frequencies involve cubes (cubic Weyl sum) in two dimensions.\n- Moment estimate: a bound on the average of the sum raised to a power p (here 8 or 9) over a set of inputs; \"sharp\" means the bound matches the best possible size.\n- Coefficients: the complex numbers weighting each term; \"general\" means arbitrary, not special choices.\n- Circle method: a number-theory technique that splits the sum into major and minor arcs and estimates each.\n- Fourier restriction / decoupling: harmonic-analysis tools that bound integrals of Fourier transforms over curved sets; the high-low method is a way of splitting frequencies into scales to apply them.\n- ℓ² and ℓ^∞ norms: ways of measuring the size of a sequence of coefficients (root-sum-of-squares and largest entry).\n- N^ε: a factor that is at most a small power of N for any ε>0, so the bound is sharp up to negligible losses.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop a Fourier restriction approach to cubic Weyl sums that exploits arithmetic features of the frequencies beyond their curvature. We prove sharp ninth-moment estimates for arbitrary complex coefficients, with mixed $\\ell^2$--$\\ell^\\infty$ control, and sharp eighth-moment estimates on the high-amplitude set, with coefficients measured in $\\ell^4$. The estimates are sharp in the summation length $N$, up to $C_\\epsilon N^\\epsilon$ factors. The proof connects the circle method with the high-low approach to Fourier decoupling, bringing Wooley's lifting argument into a Fourier restriction framework. This connection allows us to handle general coefficients at the odd exponent nine, where the usual even-moment comparison with the unweighted sum is unavailable. The high-low framework also identifies a concrete estimate that would imply the full eighth-moment bound for bounded coefficients. Partial verification of this estimate yields the high-amplitude eighth-moment result.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04924",
    "title": "Sharp Herz conditions and optimal weight dependence for Fourier multipliers on matrix-weighted Besov spaces",

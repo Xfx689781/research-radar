@@ -1,7 +1,52 @@
 {
  "slug": "probability",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07384",
+   "title": "The convex structure of the Crisanti--Sommers formula for multi-species spin glasses",
+   "url": "https://arxiv.org/abs/2612.07384",
+   "authors": [
+    "Hong-Bin Chen",
+    "Victor Issa",
+    "Jean-Christophe Mourrat"
+   ],
+   "label": "arXiv:2612.07384v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper shows that the Crisanti–Sommers variational formula for multi-species spherical spin glasses equals the Hopf (Hamilton–Jacobi) formula after a change of variables, extends its validity to non-convex covariances, and recasts the Parisi and Crisanti–Sommers formulas as concave maximization problems with a unique maximizer.",
+    "plain": "This paper studies a mathematical model of disordered magnets, called spin glasses, where many interacting particle types are mixed together. Its central question is how to compute the long-run free energy of such systems, which the field describes with two known formulas. The authors show that one of these formulas can be rewritten as a different one, and that this rewriting lets them handle a wider class of models and prove that the optimal value is unique.",
+    "why": "Free-energy formulas for spin glasses are central to probability and statistical physics, and this work links two separate approaches (the physics-derived Crisanti–Sommers formula and a Hamilton–Jacobi/Hopf formula from analysis). The text does not say how far the results reach beyond spherical models, so the wider significance is unclear from the abstract alone.",
+    "background": "- Spin glass: a disordered magnetic system where interactions are random, so the energy landscape is complicated.\n- Multi-species model: the system contains several types of spins, each with its own interaction strength.\n- Free energy: a scalar summary of the system's typical behavior in the large-size limit; here it is given by a variational (optimization-based) formula.\n- Parisi formula: the classic formula for the free energy of spin glasses, used for convex covariance functions.\n- Crisanti–Sommers formula: an alternative variational formula from physics that is meant to cover the same models.\n- Hopf / Hamilton–Jacobi formula: a formula from the theory of first-order PDEs, used as a variational representation.\n- Convex vs. non-convex covariance: a property of the function describing how interaction strength depends on overlap between configurations.\n- Concave optimization: maximizing a concave function, which has a unique maximizer under suitable conditions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider mean-field multi-species spin glasses, and mostly focus on spherical models. For such models, we observe that the Crisanti--Sommers formula is equivalent, after a simple change of variables, to the Hopf formula arising from the Hamilton--Jacobi approach. Since the latter has been recently identified as the limit free energy, this shows the validity of the Crisanti--Sommers formula for all spherical models, including those with non-convex covariance functions. For convex models, this point of view also yields a transparent proof that the Crisanti--Sommers and Parisi formulas coincide. Finally, we show that the Parisi formula (for convex models) and the Crisanti--Sommers formula (for all models) can be recast as concave optimization problems, and thereby obtain the uniqueness of the maximizer.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07717",
+   "title": "Convergence of the laws of finite-time Lyapunov exponents for stochastic partial differential equations in truncated Wasserstein distances",
+   "url": "https://arxiv.org/abs/2612.07717",
+   "authors": [
+    "Alexandra Blessing",
+    "Dirk Bl\\\"omker"
+   ],
+   "label": "arXiv:2612.07717v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves that the laws (probability distributions) of finite-time Lyapunov exponents for stochastic PDEs near phase transitions converge in a truncated Wasserstein distance, using approximation by an amplitude equation and an invariant-measure argument, illustrated on a stochastic Swift-Hohenberg equation with a Hopf bifurcation.",
+    "plain": "The paper studies randomly driven pattern-forming systems that are close to a tipping point, where the behaviour of the system changes qualitatively. It looks at finite-time Lyapunov exponents, which measure how fast nearby trajectories separate over a fixed time window, and asks whether their probability distributions can be approximated by those of a simpler random equation. The authors show this approximation works under stated conditions and illustrate it on a specific example.",
+    "why": "Finite-time Lyapunov exponents are used to gauge sensitivity and predictability in random dynamical systems, so controlled approximations of their distributions near bifurcations may help in analysing such systems. The text does not say how far the results reach beyond the stated example, so the wider significance is uncertain.",
+    "background": "- Stochastic PDE: a partial differential equation with random noise, describing a spatially extended system (here, pattern formation).\n- Phase transition / bifurcation: a parameter value at which the qualitative behaviour of a system changes, such as the onset of oscillations (Hopf bifurcation).\n- Amplitude equation: a simpler, low-dimensional random equation capturing the slow dynamics near such a transition.\n- Lyapunov exponent: a rate at which nearby trajectories diverge; finite-time versions use a fixed time window.\n- Wasserstein distance: a way of measuring how far apart two probability distributions are, based on the cost of moving mass between them.\n- Invariant measure: a probability distribution that is preserved by the system's dynamics over time.\n- Markov semigroup and contractivity: the family of operators describing how distributions evolve, and a condition under which they get closer together over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the approximation of the Wasserstein distance of the laws of finite-time Lyapunov exponents for stochastic partial differential equations with dissipative cubic and quadratic nonlinearities near phase transitions. Based on coming down from infinity estimates, we establish moment bounds for the approximation of the dynamics close to a transition by a stochastic differential equation called amplitude equation. We also show that every invariant measure of the rescaled SPDE has uniformly bounded moments and concentrates near the critical subspace. Under a Wasserstein contractivity assumption for the Markov semigroup of the amplitude equation, we can approximate the invariant measure of the SPDE with the one of the amplitude equation. Combining this approximation with estimates for the linearized dynamics, we prove that the laws of the finite-time Lyapunov exponents converge in a truncated Wasserstein distance. We illustrate the results for a Hopf bifurcation in the stochastic Swift-Hohenberg equation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05303",
    "title": "Tractable Schr\\\"odinger equations for sparse bicausal optimal transport",

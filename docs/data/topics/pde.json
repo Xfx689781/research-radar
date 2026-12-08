@@ -1,7 +1,51 @@
 {
  "slug": "pde",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06441",
+   "title": "A Hamiltonian Description of Overturning Water Waves",
+   "url": "https://arxiv.org/abs/2612.06441",
+   "authors": [
+    "Alan Riquier"
+   ],
+   "label": "arXiv:2612.06441v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper generalises the Zakharov/Craig–Sulem Hamiltonian water-wave equations to any physical dimension by parametrising the free surface, so that overturning (breaking) waves can be described, and proves equivalence with the standard formulation when no breaking occurs.",
+    "plain": "The paper is about the mathematical description of ocean surface waves, including waves that curl over and break. The standard equations work only when the surface is a simple graph, meaning it cannot fold over itself. The author builds an alternative formulation that tracks the surface as a parametrised shape, which allows overturning, and shows it matches the standard equations whenever a wave does not break.",
+    "why": "Breaking waves are hard to model with the usual equations, so a framework that handles them while keeping a Hamiltonian (energy-conserving, variational) structure could matter for wave theory. The text does not report numerical results or applications, so its practical reach is unclear from this abstract alone.",
+    "background": "- Free-surface Euler equations: the equations of incompressible, inviscid fluid motion with a moving boundary (the water surface).\n- Velocity potential: a scalar function whose gradient gives the fluid velocity; it exists only if the flow is irrotational (no local spinning).\n- Graph of a function: a surface written as height over a horizontal position; overturning waves cannot be written this way.\n- Hamiltonian structure: a formulation in which the system is governed by an energy function and paired variables, typically conserving energy.\n- Variational principle: the equations arise as the stationary points of an action, with a constraint enforcing the tangential velocity.\n- Lagrangian versus Eulerian description: following fluid particles versus watching fixed points in space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This work supplements an unpublished article of Craig (2017). We propose a generalisation of the Water Waves equations (Zakharov (1968), Craig & Sulem (1993)) in any physical dimension where the fluid's free surface is represented using a parametrised surface, in lieu of the graph of some function. Thus, it describes possibly-overturning oceanic surface waves. This reformulation of the incompressible free-surface Euler equations makes use of the velocity potential and therefore presupposes that the initial condition is irrotational. The normal advection of the free surface is achieved in a Lagrangian manner while the tangential movement is prescribed but arbitrarily-chosen. A variational principle for breaking waves is introduced, wherein the tangential velocity is enforced via a constraint. It naturally leads to a non-degenerate Hamiltonian structure, i.e. describing both the normal and the tangential movements of the free surface. The link with the conventional Water Waves equations is emphasised by proving equivalence of both systems whenever no breaking happens.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07533",
+   "title": "From chemical reactions to the porous medium equation: A discrete-to-continuum limit via convergence of gradient systems",
+   "url": "https://arxiv.org/abs/2612.07533",
+   "authors": [
+    "Georg Heinze",
+    "Alexander Mielke",
+    "Artur Stephan"
+   ],
+   "label": "arXiv:2612.07533v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves that a spatial discretization of the porous medium equation on a d-dimensional torus, viewed as a chemical reaction system, converges both at the level of solutions and at the level of the underlying gradient systems, using EDP-convergence and liminf and recovery-sequence arguments built on Fehrman, Gess and Heydecker's large-deviation work.",
+    "plain": "The porous medium equation describes how a substance such as fluid or heat spreads through a material whose spreading speed depends on how much is already there. This paper approximates that smooth spreading by a model made of discrete particles that jump between sites, similar to a set of chemical reactions. It shows that as the grid gets finer, the discrete model converges to the continuous equation, not just in its solutions but also in the energy-and-dissipation structure that drives the flow.",
+    "why": "The result connects a classical nonlinear diffusion equation to particle and reaction models, and the convergence is established at the level of the gradient-flow structure rather than only the solutions. The text does not discuss applications beyond this mathematical link, so the wider significance is uncertain from the abstract alone.",
+    "background": "- Porous medium equation: a diffusion equation where spreading slows or speeds depending on local density, modeling things like groundwater flow or gas in porous rock.\n- Torus: a space with no edges, like a square with opposite sides glued together, used to avoid boundary effects.\n- Gradient flow: evolution of a system that always moves downhill in some energy, here the Boltzmann entropy.\n- Mobility and dissipation: a measure of how easily mass moves, which here is nonlinear and nonconcave.\n- Spatial discretization: replacing a continuous space with a finite grid of sites.\n- Chemical reaction system: a model where particles convert or move between states at rates, used here as the discrete model.\n- Gamma-convergence (evolutionary): a notion of convergence for families of energy functionals and their flows; EDP convergence is the energy-dissipation version.\n- liminf estimate and recovery sequence: the two standard halves of proving such convergence (a lower bound along sequences, and constructing approximating sequences that achieve it).\n- Large-deviation theory: the study of unlikely random behavior in particle systems, used here as a tool.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the convergence of spatial discretizations for the porous medium equation (PME) on the $d$-dimensional torus. Understanding the PME as a gradient flow of the Boltzmann entropy and a dissipation mechanism incorporating a nonlinear and nonconcave mobility, we interpret its spatial discretization as a chemical reaction system. We show convergence not only on the level of solutions, but also on the level of the gradient systems governing the equations by exploiting the theory of evolutionary $\\Gamma$-convergence for gradient systems in the sense of the energy-dissipation principle (EDP convergence). For this we derive the suitable liminf estimates and construct recovery sequences. The latter construction builds on recent works by Fehrman, Gess and Heydecker on large-deviation theory for interacting particle systems with nonlinear jump rates.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05865",
    "title": "Blow-up for semiilinear wave equations of spatial derivatives with spatial weights in high dimensions",

@@ -1,7 +1,54 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07639",
+   "title": "Observation of a Space-Glass Time Crystal",
+   "url": "https://arxiv.org/abs/2612.07639",
+   "authors": [
+    "Guoqing Liu",
+    "Jimin Bai",
+    "Matteo Baggioli",
+    "Jie Zhang"
+   ],
+   "label": "arXiv:2612.07639v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper reports a \"space-glass time crystal\" in a vibrated quasi-2D active granular system, a state rigid in space and time but with exact translational order only in time, and shows it connects to a spacetime crystal as granular bidispersity is tuned.",
+    "plain": "Physicists studied a flat layer of grains that are driven by energy input so they keep moving. They report a new kind of organized state in which the pattern repeats regularly in time, and the arrangement is rigid like a solid but has no exact repeating order in space, like a glass. By gradually changing the mix of grain sizes, they show this state is linked to a fully ordered spacetime crystal.",
+    "why": "It tests whether rigidity in space and time has to come with perfect spatial order, a question about how order is classified in nonequilibrium matter. The text does not state applications, so any link to wider materials or technology is unclear.",
+    "background": "- A time crystal is a state that repeats periodically in time without being driven by a periodic input at its own rhythm, in the way a crystal repeats in space.\n- A spacetime crystal breaks translational symmetry (the rule that a pattern looks the same when shifted) in both space and time.\n- A glass is rigid and solid-like but lacks long-range, exact repeating order.\n- \"Active granular system\" means a collection of grains kept in motion by an external energy input, here in a quasi-two-dimensional (nearly flat) layer.\n- \"Bidispersity\" means the packing contains two different grain sizes; tuning the size mix is the control parameter.\n- Non-equilibrium means the system is continuously driven and does not settle into thermal equilibrium.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Spacetime crystals are exotic states of matter characterized by the simultaneous spontaneous breaking of spatial and temporal translations, and they have recently been realized experimentally in mesoscopic and macroscopic classical many-body systems. Whether rigidity in space and time must be tied to exact spatiotemporal order remains an open question. Here, we report the experimental observation of a space-glass time crystal: a state of matter that is rigid in both space and time, but has exact translational order only in time. We realize it in a macroscopic quasi-two-dimensional active granular system and show that it is connected to a spacetime crystalline phase by continuously tuning the bidispersity of the granular packing. Our results demonstrate that rigidity and long-range order can be decoupled in spacetime, broadening the classification of nonequilibrium spatiotemporal phases of matter in artificial classical many-body systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07499",
+   "title": "Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data",
+   "url": "https://arxiv.org/abs/2612.07499",
+   "authors": [
+    "Daniel Khaykelson",
+    "Mathias Nero",
+    "Tom Willhammar"
+   ],
+   "label": "arXiv:2612.07499v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper applies a self-supervised denoising network with hidden patches to low-dose 4D-STEM scans of a beam-sensitive plant cell wall, checked against multislice simulations, to map cellulose microfibril orientation from single diffraction patterns.",
+    "plain": "Electron microscopes can show how the tiny crystal fibers inside a material are arranged, but strong electron beams damage delicate samples like plant tissue. So each spot can only be measured once, and the data is very noisy. The authors used a computer method that cleans up such noisy images without needing a second exposure or repeated measurements, and used it on a plant cell wall to find where two layers of differently aligned cellulose fibers meet and overlap.",
+    "why": "Many natural and engineered composites are damaged by the beam, so being able to read their fiber structure from one measurement could extend this kind of imaging to more materials. The text does not go beyond the plant cell wall example, so wider applicability is a hope stated by the authors rather than something shown here.",
+    "background": "- 4D-STEM: a scanning electron microscope records a full diffraction pattern (a pattern of spots showing crystal orientation and spacing) at every scanned point.\n- Low dose: using very few electrons to avoid damaging the sample, which makes each pattern noisy.\n- Denoising: removing random noise from data; self-supervised means the network learns from the noisy data itself, without clean reference images.\n- Hidden patches: parts of the data are masked so the network must predict them from the rest, a training trick that avoids needing clean targets.\n- Cellulose microfibrils: thin crystalline fibers that give plant cell walls their strength; their orientation determines the wall's structure.\n- Multislice simulation: a computer model of how electrons scatter through a stack of material layers, used here to check interpretation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Composite materials play a crucial role in everyday life, from advanced carbon-fiber materials to naturally grown wood. Many of them are built from crystalline fibers embedded in a continuous matrix, and their properties depend on how the fibers are organized at the nanoscale. Four-dimensional scanning transmission electron microscopy (4D-STEM) is well suited to study this organization, but many such materials are highly beam sensitive, and the dose they tolerate allows at best a single measurement, with signals close to the noise level. To address this problem, we adopted a self-supervised denoising network with hidden patches, which avoids several requirements of other methods: a second exposure, similar neighboring scan positions, or uncorrelated detector counts. We apply it to a scan series of a plant cell wall, combined with multislice simulations, and show that the boundary between two layers of differently oriented cellulose microfibrils, and the region where they overlap, can be resolved from single diffraction patterns. More broadly, the approach opens the door to studying materials that tolerate only extremely low doses at the level of single diffraction patterns.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06001",
    "title": "Competing Chirality and Alignment Generate Active Turbulence",

@@ -1,7 +1,60 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07219",
+   "title": "Lagrangian tracking of plasma blobs from drift-wave to interchange scrape-off-layer turbulence",
+   "url": "https://arxiv.org/abs/2612.07219",
+   "authors": [
+    "K. Lim",
+    "L. S. Chan",
+    "F. Xing",
+    "X. Garbet",
+    "J. C. Huang",
+    "K. Li",
+    "H. Mao",
+    "Z. Qu",
+    "A. Shaa",
+    "C. G. Wan",
+    "Y. Zhang"
+   ],
+   "label": "arXiv:2612.07219v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Lagrangian tracer analysis of how plasma inside density blobs in the tokamak scrape-off layer is retained and transported radially across drift-wave-dominated and interchange-dominated turbulence regimes in 2D flux-driven drift-reduced fluid simulations.",
+    "plain": "This paper studies lumps of hot plasma, called blobs, that drift outward from the edge of a fusion device (a tokamak) and can damage the walls. Instead of only tracking where the blobs move, the authors follow virtual tracer particles carried by the flow to see how much of the plasma originally inside a blob actually leaves with it. They find that blobs can move outward while losing their original plasma, and that the answer depends on which turbulence regime dominates.",
+    "why": "Blobs are a major route for heat and particles to reach the reactor wall, so knowing whether the blob's motion really carries its plasma matters for edge-transport models. The text is a simulation study and does not show the result directly in experiments; its link to real devices is implied rather than demonstrated.",
+    "background": "- Scrape-off layer (SOL): the thin outer edge region of magnetically confined plasma where open field lines carry heat and particles outward.\n- Blob: a filament-like packet of denser, hotter plasma that is ejected outward across magnetic field lines.\n- Drift-wave vs. interchange turbulence: two instability types driving edge turbulence; drift waves are wave-like, interchange is buoyancy-driven, and the regime changes how blobs behave.\n- ExB flow: the drift motion of charged particles caused by electric and magnetic fields; a Lagrangian tracer is a virtual particle that follows this flow.\n- Eddy time: a characteristic turnover time of a swirling turbulent structure.\n- Strain and diffusion: stretching of the flow and random spreading that mix plasma between a blob and its surroundings.\n- Flux-driven simulation: a model where turbulence is sustained by sources rather than imposed gradients.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The retention and radial transport of plasma within blobs in the scrape-off layer (SOL) are investigated using Lagrangian tracers advected by the ExB flow in two-dimensional, flux-driven, drift-reduced fluid simulations ranging from drift-wave (DW)-dominated to interchange (IC)-dominated turbulence. In both regimes, density blobs persist for several eddy times while exchanging plasma with their surroundings. In DW-dominated turbulence, blobs propagate relative to the plasma, losing half their initial plasma within approximately one eddy time without transporting it outward. In contrast, IC blobs retain half their initial plasma for approximately two eddy times and carry it outward, while strain and diffusion lead to plasma exchange. In IC-dominated turbulence, newly entrained plasma accounts for about 40% of the blob-associated radial flux at the reference detection threshold, whereas rotationally coherent vortices contribute little to radial transport. A reduced model combining relative pattern motion and mixing due to strain and diffusion captures the regime dependence of plasma retention, although it systematically underestimates retention times. These results demonstrate that outward blob propagation does not necessarily imply outward transport of the plasma initially contained within blobs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06452",
+   "title": "Moisture dynamics and inertial-particle clustering in multiphase stratified turbulence",
+   "url": "https://arxiv.org/abs/2612.06452",
+   "authors": [
+    "Gast\\'on Fainsod",
+    "Pablo Daniel Mininni"
+   ],
+   "label": "arXiv:2612.06452v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Direct numerical simulations of a moist, stratified Boussinesq flow with water vapor, liquid water and latent heat show how inertial particle transport and Voronoi-based clustering are shaped by turbulence, gravity waves and moisture structure.",
+    "plain": "This paper studies how tiny particles carried by air move and bunch together in a layered, moist atmosphere, where turbulence mixes with gravity waves and water can change between vapor and liquid. The authors ran three-dimensional computer simulations and found that stratification boosts sideways spreading of particles while damping up-and-down motion. They also found that particles cluster most in turbulent layers, and less (but still noticeably) near the boundaries between vapor-rich and liquid-rich air.",
+    "why": "Clustering of droplets or aerosols affects processes such as cloud formation and rain development, so how moisture organization changes it may matter for atmospheric modeling. The text does not quantify how large this effect is in real clouds, so its practical reach is uncertain.",
+    "background": "- Inertial particles: particles heavy or large enough that they do not follow the air exactly, so they drift relative to it.\n- Preferential concentration: inertial particles gather in some regions of turbulence rather than spreading evenly; this is usually linked to strain-dominated regions of the flow.\n- Stratification: layering of air by density, as in the atmosphere, which suppresses vertical motion and supports gravity waves.\n- Boussinesq model: a simplified fluid model that treats density changes as small except where they drive buoyancy.\n- Latent heat: heat released or absorbed when water changes phase (condensation or evaporation).\n- Direct numerical simulation (DNS): solving the full flow equations on a fine grid without turbulence modeling.\n- Voronoi tessellation: a way of dividing space into cells around each particle; small cells indicate crowding.\n- Mean-square displacement and multi-particle dispersion: measures of how far particles spread over time, alone and in groups.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The dynamics of inertial particles in turbulent flows plays a central role in atmospheric and environmental processes. While preferential concentration and clustering of inertial particles have been extensively studied in homogeneous and isotropic turbulence, less is known about their behavior in stratified moist flows where turbulence coexists with gravity waves and phase transitions. We investigate the transport and clustering of inertial particles in three-dimensional direct numerical simulations of a moist Boussinesq model that includes water vapor, liquid water, and latent heat release. Simulations reveal the emergence of strongly anisotropic turbulent states characterized by layered moisture structures and the coexistence of turbulence-dominated and wave-dominated regions. We analyze particle transport through mean-square displacements and multi-particle dispersion, showing that stratification enhances horizontal transport while suppressing vertical motion. Using three-dimensional Vorono\\\"i tessellations, we quantify preferential concentration and show that clustering depends on both particle inertia and the degree of moist stratification. Beyond the classical tendency of inertial particles to accumulate in strain-dominated regions, clustering is also influenced by moisture structures: a second-order correction in the particle response time couples the divergence of the particle velocity to buoyancy gradients, and its contribution is non-negligible for the more inertial particles. Clustering is strongest in turbulence-dominated layers, while in the wave-dominated layers found near the interfaces separating vapor-rich and liquid-water-rich regions it is weaker but persists. The results suggest that phase transitions and the spatial organization of moisture can provide an additional mechanism affecting particle clustering in turbulence.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05258",
    "title": "Closures for drag, lift, and torque for dynamic arrays of spherocylinders using an Immersed Boundary Method",

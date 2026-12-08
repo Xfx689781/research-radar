@@ -1,7 +1,62 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06896",
+   "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+   "url": "https://arxiv.org/abs/2612.06896",
+   "authors": [
+    "Sunkalp Chandra",
+    "Gautham Korrapati",
+    "Dheeraj Chintapalli",
+    "Seungyong Yang",
+    "Saketh Satti",
+    "Jainish H. Patel"
+   ],
+   "label": "arXiv:2612.06896v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "NeuroLoom is an open-source framework for building spiking neural network models of cortical microcircuits, fitting them to Allen Brain Observatory recordings, and running example models of plasticity, cognitive performance, and neuromodulation, with a pilot fit of AdEx neurons to mouse visual cortex data.",
+    "plain": "The paper presents a software toolkit for building computer models of small circuits of brain cells, then adjusting those models so they match real recordings of mouse brain activity. The authors tested it in a pilot study: a circuit model of simplified spiking neurons was tuned to data from the mouse visual cortex and then checked against separate data. The toolkit also includes ready-made examples of other brain processes, such as learning at connections, task performance, and chemical signaling that changes circuit behavior.",
+    "why": "Tools that connect brain-circuit models directly to public experimental datasets could make it easier for researchers to test whether models are realistic. The text describes a pilot demonstration only, so its usefulness for broader research is not yet shown.",
+    "background": "- Spiking neural network: a simulation where model neurons fire discrete electrical pulses (spikes), as real neurons do.\n- Cortical microcircuit: a small, local network of neurons within the brain's outer layer.\n- AdEx (adaptive exponential integrate-and-fire) neuron: a simplified mathematical neuron model that captures spiking and slow adaptation.\n- In-vivo electrophysiology: recording electrical activity from neurons in a living animal.\n- Allen Brain Observatory: a public database of such recordings; AllenSDK is the software used to access it.\n- Synaptic plasticity: changes in how strongly neurons influence one another over time, often linked to learning.\n- Neuromodulation: chemical signals that change how neurons or circuits respond.\n- Fitting and validation: tuning model parameters to one dataset, then testing on held-out data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A key problem in neuroscience is understanding how cognitive function emerges from the dynamics of neural circuits. While classical Spiking Neural Networks (SNNs) provide a viable, biologically-based template for modeling these dynamics, their value can emerge only through comparisons to experimental data. Here, we present NeuroLoom, an open-source, customizable framework to design, validate, and analyze models of cortical microcircuits against experimental data. NeuroLoom provides a complete end-to-end workflow that incorporates a model library of standard neurons and synapses and programmatic access to the Allen Brain Observatory experimental recordings through the AllenSDK, making it simple to construct, fit, and analyze model microcircuits. We demonstrate the capabilities of the framework through a pilot experiment in which a cortical microcircuit model of adaptive exponential integrate-and-fire (AdEx) neurons is constrained and validated against in-vivo electrophysiology recordings from the mouse visual cortex. The framework additionally contains runnable examples of important cortical phenomena, including models of synaptic plasticity, cognitive performance, and neuromodulation, making NeuroLoom a step towards building stronger, verifiable models of the brain, and is an extensible, interpretable framework to facilitate advancing interdisciplinary research.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07688",
+   "title": "A landscape-level pangenomic framework reveals both adaptation and vulnerability in a secretive bird",
+   "url": "https://arxiv.org/abs/2612.07688",
+   "authors": [
+    "Jong Yoon Jeon",
+    "Natalie M. Allen",
+    "Audrey J. Heckel",
+    "Alberto Mac\\'ias-Duarte",
+    "Ren\\'e Jes\\'us Toscano-Mel\\'endrez",
+    "Jes\\'us Ra\\'ul Mart\\'inez-Sandoval",
+    "Angel Montoya",
+    "John McLaughlin",
+    "J. Andrew DeWoody"
+   ],
+   "label": "arXiv:2612.07688v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A species-wide pangenome of Montezuma quail, combined with phenotype and climate data, identifies local adaptation to winter climate, a ring-like range expansion history, and genomic vulnerability in isolated Central Texas populations, with genetic rescue proposed as a response.",
+    "plain": "This paper looks at the Montezuma quail, a secretive ground-dwelling bird found from southern Mexico to the southwestern United States, whose isolated populations face habitat loss and a changing climate. The authors sampled birds across most of the range, built a combined reference genome for the whole species, and linked the genetic differences to climate and body traits. They found that winter climate mainly shapes local adaptation, and that the isolated Central Texas populations look the most vulnerable under the climate scenarios they tested.",
+    "why": "It applies genomic tools directly to a conservation question across a species' full range, rather than to a single population, which is a relatively uncommon approach. The authors' suggestion that moving birds between suitable populations could help fragmented groups is a proposal from their modelling, not a tested outcome.",
+    "background": "- Pangenome: a reference built from the genomes of many individuals of a species, capturing variation that a single genome would miss.\n- Structural genetic variants: large rearrangements of DNA (insertions, deletions, inversions), as opposed to single-letter changes.\n- Local adaptation: when populations in different environments evolve traits suited to their own conditions.\n- Central-marginal hypothesis: species tend to be most genetically diverse at the core of their range and less so at the edges.\n- Glacial refugia: areas where species survived past ice ages and from which they later recolonized.\n- Genomic offset: a estimate of how far a population's genetic makeup would need to shift to match future climate.\n- Genetic swamping: when incoming individuals dilute a local population's unique genetic makeup.\n- Genetic rescue: adding individuals from other populations to boost diversity and fitness of a small, isolated group.\n- Forward-time simulation: computer models that replay evolution forward through generations under set assumptions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Structural genetic variants play key roles in evolution, but their contributions to adaptation have never been considered in a conservation context across the range of a species. The Montezuma quail (Cyrtonyx montezumae) is a ground-dwelling bird inhabiting arid and montane habitats from southern Mexico to the southwestern United States, and it provides an opportunity to address this gap as habitat degradation, fragmentation, and climate flux threaten isolated populations. We sampled Montezuma quail across most of their geographic range, constructed a species-wide pangenome, and integrated the species' genomic diversity with phenotypic and environmental data in a landscape-level assessment of adaptation and conservation. We identified genomic and environmental signatures of local adaptation driven primarily by winter climate and secondarily by climate variability. Patterns of adaptive variation, population structure, and genomic diversity support a historical range expansion in a ring-like fashion consistent with the central-marginal hypothesis and glacial refugia theory, whereby diversity was greatest in the core south of the species' range and reduced in the peripheral north. Genomic offset analyses and forward-time simulations consistently indicate that isolated Central Texas populations are particularly vulnerable under multiple projected climate scenarios, and that potential translocations from populations with a similar adaptive profile may slow genomic erosion while reducing the risk of genetic swamping. Our results highlight the importance of structural variation in shaping adaptive potential and suggest that proactive genetic rescue could alleviate climate-associated risk in fragmented peripheral populations of this secretive bird.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05471",
    "title": "A Biological Reinterpretation of Next-Generation Elasticity: The Most Frequent Life Histories in Generational Cycles",

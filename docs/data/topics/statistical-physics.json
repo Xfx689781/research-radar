@@ -1,7 +1,52 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07636",
+   "title": "Non-Hermitian phase transition and critical phenomena in the $\\mathbb{Z}_N$ chain",
+   "url": "https://arxiv.org/abs/2612.07636",
+   "authors": [
+    "Dongchang Liu",
+    "Murray Batchelor"
+   ],
+   "label": "arXiv:2612.07636v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A numerical and analytical study of the non-Hermitian Z_N clock chain (Baxter-Fendley model) under periodic boundary conditions for N=3 and 4, finding an extended critical phase around the self-dual point and critical exponents that the authors link to a Pokrovsky-Talapov transition with space and imaginary time interchanged.",
+    "plain": "This paper studies a model of many tiny magnetic-like units arranged in a ring, where the energy rules are non-Hermitian, meaning they are not the usual kind that guarantee real energies. The authors compute several standard measures of the system (energy levels, how sensitively the ground state responds to changes, a measure of magnetic order, and entanglement) to map out where the system changes its behavior. They report that, instead of a sharp boundary, the self-dual point sits inside a wide region that behaves critically, with power-law correlations, and that this differs from the ordinary, Hermitian version of the model.",
+    "why": "The non-Hermitian setting changes which phase transitions appear and how they behave, which is a question of interest for theories of open or dissipative quantum systems. The text links the results to a Pokrovsky-Talapov transition, but it does not establish how closely that connection holds, so the significance beyond this model is unclear from the text alone.",
+    "background": "- Phase transition: a qualitative change in a system's collective behavior, such as a material switching from ordered to disordered as temperature or a parameter changes.\n- Critical phase: a range of parameters over which correlations decay slowly as a power law instead of quickly, so there is no single length scale.\n- Z_N clock chain: a one-dimensional chain of sites, each with N possible states arranged like clock hours; a generalization of the Ising model.\n- Non-Hermitian: a rule set whose operators are not self-adjoint; energies can become complex, which models gain or loss or non-standard setups.\n- Periodic boundary conditions: the chain is closed into a ring so the last site connects back to the first.\n- Energy gap, fidelity susceptibility, entanglement entropy, order parameter: standard diagnostics for locating and classifying transitions.\n- Critical exponents (z, nu, alpha) and central charge c: numbers describing how quantities scale near a transition; the central charge characterizes the underlying critical theory.\n- Pokrovsky-Talapov transition: a known type of transition in some one-dimensional systems, used here only as a comparison the authors draw.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the non-Hermitian $\\mathbb{Z}_N$ clock chain of Baxter and Fendley under periodic boundary conditions. By calculating the groundstate energy, energy gap, fidelity susceptibility, order parameter and entanglement entropy, we characterize the phase transitions for $N=3$ and $4$. The self-dual point lies inside an extended critical phase that separates the $\\mathbb{Z}_N$ ordered and disordered phases. This differs from the open chain and the Hermitian clock chain, where the self-dual point is a transition point. For odd $N$, a second critical phase occupies the negative coupling axis. In both critical phases, the gaps close as $1/L$, and the imaginary energies of charged excitations are independent of system size. The correlations decay algebraically with continuously varying exponents, and the effective central charge is $c\\approx1$. The transition exponents are consistent with $z=1/2$, $\\nu=1$, and $\\alpha=1/2$. The resulting critical behavior differs from that of the Hermitian chain. It agrees with a Pokrovsky--Talapov transition in which space and imaginary time are interchanged.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06644",
+   "title": "Competing Glauber and KLS Dynamics in a Driven Antiferromagnetic Ising Model",
+   "url": "https://arxiv.org/abs/2612.06644",
+   "authors": [
+    "R. A. Dumer",
+    "M. Godoy",
+    "J. F. F. Mendes"
+   ],
+   "label": "arXiv:2612.06644v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A simulation study of a two-dimensional antiferromagnetic Ising model driven by competing conservative (KLS) and nonconservative (Glauber) dynamics, mapping how temperature, drive, and the mixing probability reshape its phase diagram, tricritical points, and metastability.",
+    "plain": "The paper studies a simple grid model of magnets whose neighboring spins prefer to point in opposite directions, and asks what happens when the rules for changing the spins are mixed. One rule swaps neighboring spins and is pushed by an external drive; the other flips single spins at random, as in ordinary heating. The authors map out where the system orders or stays disordered as they vary temperature, drive, and how often each rule is used.",
+    "why": "The text reports that adding spin flips changes whether transitions are sharp (first-order) or smooth (second-order), and that the continuous transitions still show equilibrium-like critical exponents. This is relevant to understanding how nonequilibrium driving can alter phase behavior, though the text alone does not establish broader applications.",
+    "background": "- Ising model: a grid of spins, each up or down, with nearest neighbors interacting; an antiferromagnet prefers neighbors to be opposite.\n- Phase transition: an abrupt (first-order) or smooth, continuous (second-order) change between ordered and disordered states; a tricritical point marks where the two kinds meet.\n- Glauber dynamics: random single-spin flips that drive the system toward thermal equilibrium.\n- KLS (Katz-Lebowitz-Spohn) dynamics: conservative moves that swap neighboring particles or spins under an external drive, so the total number is conserved.\n- Metastability and hysteresis: a system stuck in a state that is not its most stable one, which can depend on history.\n- Critical exponents and finite-size scaling: numbers describing how quantities diverge near a transition, estimated from simulations of increasingly large systems; matching ratios suggest a shared universality class.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Competing conservative and nonconservative dynamics can profoundly reshape nonequilibrium phase transitions, even when the underlying interactions remain unchanged. Here, we investigate the antiferromagnetic Ising model on a square lattice with competing Katz-Lebowitz-Spohn (KLS) and Glauber dynamics, mapping its phase diagram as a function of temperature, external drive, and competition probability. For purely KLS dynamics, our simulations reveal signatures of phase coexistence and susceptibility scaling consistent with first-order transitions, even without detectable hysteresis. Introducing Glauber spin flips progressively suppresses low-temperature metastability, reshapes the phase boundaries, and generates reentrant sequences between antiferromagnetically ordered and disordered phases. We identify tricritical points that separate first- and second-order transition regimes and show that metastable states depend sensitively on local spin configurations and initial conditions. Despite these pronounced changes in the phase diagram, finite-size scaling at selected continuous transitions yields critical-exponent ratios compatible with the two-dimensional equilibrium Ising universality class. Our results reveal how competing dynamical mechanisms can reorganize phase stability and transition order while preserving equilibrium-like critical behavior.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05105",
    "title": "Collective motion of active algal rotors yields spin and drift particles",

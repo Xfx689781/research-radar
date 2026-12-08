@@ -1,7 +1,81 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.04.26369722",
+   "title": "Oral Anticoagulant With or Without Antiplatelet Therapy by Cerebrovascular Stenosis: ATIS-NVAF Trial Subgroup Analysis",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369722v1",
+   "authors": [
+    "Sawamura, S.",
+    "Shirakawa, M.",
+    "Uchida, K.",
+    "Matsukawa, H.",
+    "Okazaki, S.",
+    "Tanaka, K.",
+    "Yazawa, Y.",
+    "Doijiri, R.",
+    "Koga, M.",
+    "Ihara, M.",
+    "Yamamoto, S.",
+    "Yoshimoto, T.",
+    "Yamamoto, H.",
+    "Hirano, T.",
+    "Toyoda, K.",
+    "Sakai, N.",
+    "Yoshimura, S.",
+    "Yamagami, H."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.04.26369722 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A prespecified subgroup analysis of the ATIS-NVAF trial finds that narrowed carotid or intracranial arteries did not significantly change the effect of adding antiplatelet drugs to anticoagulants in patients with ischemic stroke and atrial fibrillation.",
+    "plain": "This study looks at people who have had a stroke caused by a clot, who also have an irregular heartbeat (atrial fibrillation) and hardened, narrowed arteries. Doctors often wonder whether adding a second, clot-preventing drug (an antiplatelet) to a blood thinner (an anticoagulant) helps more in patients whose neck or brain arteries are narrowed. Using 316 patients from one trial, the researchers found that narrowing did not change whether the extra drug reduced new strokes, and the extra drug was linked to more bleeding in the narrowed-artery group.",
+    "why": "Choosing between blood thinners alone and blood thinners plus a second drug is a common, practical decision after a stroke, and this trial suggests artery narrowing alone is not a good reason to add the second drug. The conclusions rest on a small subgroup of one trial, and the confidence intervals are wide, so the findings are suggestive rather than definitive.",
+    "background": "- Ischemic stroke: a stroke caused by a blocked blood vessel, often by a clot.\n- Atrial fibrillation: an irregular heartbeat that can let clots form in the heart and travel to the brain.\n- Anticoagulants (oral anticoagulants): blood thinners that slow clotting.\n- Antiplatelet drugs: medicines that make blood cells (platelets) less sticky, reducing clot formation in arteries.\n- Carotid or intracranial stenosis: narrowing of the main neck arteries or arteries inside the brain.\n- Subgroup analysis: a look at one slice of a larger trial; such results are more prone to chance than the main findings.\n- Hazard ratio (HR): a comparison of event rates over time; below 1 means fewer events in the treated group, above 1 means more.\n- Interaction P value: tests whether the effect of treatment differs between subgroups; here it was not significant.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: In patients with ischemic stroke, nonvalvular atrial fibrillation, and atherosclerotic cardiovascular disease, the presence of carotid or intracranial artery stenosis may suggest a role for adding antiplatelet therapy to oral anticoagulants (OACs). We examined whether cerebrovascular stenosis (CVS) modifies the effect of combination therapy compared with OAC monotherapy. Methods: The 316 patients from the Antithrombotic Therapy in Ischemic Stroke Patients with Nonvalvular Atrial Fibrillation and Atherothrombosis (ATIS-NVAF) trial were stratified by CVS status (+, n = 162; -, n = 154). Outcomes within each stratum were compared between combination therapy (OACs plus antiplatelet agents) and OAC monotherapy. The primary outcome was recurrent ischemic stroke; secondary outcomes included major and clinically relevant nonmajor bleeding, intracranial hemorrhage, and all-cause mortality. Results: In the CVS (+) stratum, combination therapy was not associated with a reduction in recurrent ischemic stroke (adjusted hazard ratio [HR], 1.04; 95% confidence interval [CI], 0.39-2.78; P = 0.94) but was associated with an increased bleeding risk (adjusted HR, 3.82; 95% CI, 1.37-10.6; P = 0.01). In the CVS (-) stratum, no significant difference was observed in stroke recurrence (adjusted HR, 0.42; 95% CI, 0.13-1.41; P = 0.16) or bleeding (adjusted HR, 1.61; 95% CI, 0.64-4.05; P = 0.31). No significant interaction was detected between CVS status and treatment effect for either outcome (P for interaction = 0.27 for both). The number of intracranial hemorrhage events was small in both strata. All-cause mortality did not differ between the treatment groups within each stratum. Conclusions: In this prespecified subgroup analysis of the ATIS-NVAF trial, CVS did not significantly modify the effect of combination therapy on recurrent ischemic stroke or bleeding. These findings do not support the routine addition of antiplatelet therapy to OAC on the basis of CVS alone.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.03.26369605",
+   "title": "Loneliness and White Matter Hyperintensity Burden in Older Adults: An Ancillary Study of the ACE Trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369605v1",
+   "authors": [
+    "Chi, Y.",
+    "Mizuno, A.",
+    "Li, J.",
+    "Li, M.",
+    "Huang, Y.",
+    "Rose, M.",
+    "Jacobs, I.",
+    "Minhaj, S.",
+    "Snitz, B.",
+    "Chang, Y.",
+    "Hu, X.",
+    "Coccari, M.",
+    "Sekikawa, A.",
+    "Yang, S.",
+    "Aizenstein, H.",
+    "Wu, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.03.26369605 v1",
+   "primary_category": "psychiatry and clinical psychology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "In 110 older adults without dementia, higher self-reported loneliness was associated with greater white matter hyperintensity volume (a marker of cerebral small vessel disease) but not with aortic stiffness, with the link seen in males but not females, though the sex difference was not statistically significant.",
+    "plain": "This study asks whether feeling lonely is linked to changes in the brain's small blood vessels, or to stiffer major arteries, in people over about 70 who do not have dementia. Researchers measured loneliness with a standard questionnaire and used brain MRI scans to estimate white matter hyperintensities, which are bright spots that show up in scans when small vessels are damaged. They found that lonelier participants had more of these spots, while loneliness was not clearly tied to arterial stiffness.",
+    "why": "Loneliness is a possibly changeable factor, so if it contributes to brain small vessel damage, it could be a target for intervention. The paper is cross-sectional, so it shows an association rather than cause, and the sex-specific result is not a confirmed difference.",
+    "background": "- White matter hyperintensities (WMH): bright patches on brain MRI scans, linked to damage in tiny blood vessels deep in the brain.\n- Cerebral small vessel disease (SVD): gradual damage to the brain's smallest blood vessels, a common contributor to brain aging and dementia risk.\n- Pulse wave velocity (cfPWV): a measure of how fast a pressure wave travels along the aorta; faster means stiffer arteries.\n- Ancillary study: a secondary analysis using data collected for a larger trial (here, the ACE trial).\n- Linear regression with adjustment: a statistical method that estimates an association while accounting for other factors such as age, sex, blood pressure, and diabetes.\n- Beta and 95% confidence interval: beta is the size of the estimated effect; the interval shows the range of plausible values.\n- Cross-sectional design: data collected at one point in time, so cause and effect cannot be established.\n- APOE ε4: a gene variant linked to higher Alzheimer's risk.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Loneliness is a potentially modifiable psychosocial risk factor for brain aging in late life. White matter hyperintensities (WMH) reflect cerebral small vessel disease (SVD), whereas carotid-femoral pulse wave velocity (cfPWV) reflects aortic stiffness. In this study, we investigated whether loneliness is associated with SVD, aortic stiffness, or both in older adults without dementia. We studied 110 participants (mean age 71.1, {+/-} 4.7 years, 52% male) from the Sex, Equol, and Risk of Alzheimer's study. Loneliness was assessed with the UCLA Loneliness Scale Version 3. WMH volume was quantified from T2-weighted FLAIR images using a transformer-based U-Net model, normalized to intracranial volume, and natural log-transformed; cfPWV was measured with the SphygmoCor XCEL system. Multivariable linear regression related loneliness to each outcome, adjusting for age, sex, race, BMI, education, hyperlipidemia, hypertension, diabetes, and APOE {epsilon}4 status. Higher loneliness was associated with greater WMH volume ({beta} = 0.027, 95% CI [0.004, 0.050], P = 0.021), and this persisted under full adjustment ({beta} = 0.029, 95% CI [0.006, 0.051], P = 0.012). Loneliness was not associated with cfPWV (adjusted {beta} = -0.028, 95% CI [-0.060, 0.005], P = 0.093). Sex-stratified analyses showed a significant association in males ({beta} = 0.052, P < 0.001) but not females ({beta} = 0.002, P = 0.939). The sex-by-loneliness interaction was not significant (P = 0.170). Loneliness was associated with WMH, identifying loneliness as a potential modifiable risk factor for cerebral small vessel disease. Longitudinal and interventional studies are warranted to determine whether reducing loneliness mitigates WMH progression.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.02.26369480",
    "title": "Simulated software updates that change audio processing can mimic cognitive change in speech-based measures for Alzheimer's disease trials: stability and recalibration across three speech datasets",
@@ -15,12 +89,12 @@
    "primary_category": "neurology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "A simulation study showing that software updates to audio processing can shift speech-based cognitive measures in Alzheimer's trials, and that a multi-stream model and a recalibration step were more stable across simulated software versions than a handcrafted-feature model.",
-    "plain": "Speech recorded on phones, tablets, and computers goes through hidden audio cleaning steps, and software updates can change those steps. This paper simulates such updates in three existing speech datasets and asks whether they can make a person's speech look like it is getting better or worse over time, which could confuse a long clinical trial. The authors report that simulated updates did change predicted outcomes for many people and created false trends in timing features, and that their proposed multi-stream model and a recalibration step reduced this effect in most comparisons.",
-    "why": "Digital speech tests are being considered as low-cost ways to track Alzheimer's progress, so a software change that looks like decline could distort trial results. The work is simulation-based, so it shows a possible risk and a possible mitigation rather than a demonstrated effect in real patients or real software releases.",
+    "ai": true,
     "background": "- Analytical validation (V3 framework): a standard way to check that a digital measure is accurate and reliable before it is used in trials.\n- Audio processing: noise reduction and similar steps applied to a recording before analysis; these can change the numbers extracted from it.\n- Handcrafted features: measures defined by hand, such as pauses and speaking rate.\n- Self-supervised and multi-stream models: machine-learning models that learn from raw audio and from text and sound features together.\n- Intra-class correlation (ICC): a score from 0 to 1 for how consistently the same person is measured across conditions; higher is more stable.\n- Simulation: the software versions and the 52-week decline were created artificially on existing recordings, not observed in real trials.\n- Datasets are small (about 40 to 90 people per group) and come from published studies in English, Slovak, and Spanish.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A simulation study showing that software updates to audio processing can shift speech-based cognitive measures in Alzheimer's trials, and that a multi-stream model and a recalibration step were more stable across simulated software versions than a handcrafted-feature model.",
+    "plain": "Speech recorded on phones, tablets, and computers goes through hidden audio cleaning steps, and software updates can change those steps. This paper simulates such updates in three existing speech datasets and asks whether they can make a person's speech look like it is getting better or worse over time, which could confuse a long clinical trial. The authors report that simulated updates did change predicted outcomes for many people and created false trends in timing features, and that their proposed multi-stream model and a recalibration step reduced this effect in most comparisons.",
+    "why": "Digital speech tests are being considered as low-cost ways to track Alzheimer's progress, so a software change that looks like decline could distort trial results. The work is simulation-based, so it shows a possible risk and a possible mitigation rather than a demonstrated effect in real patients or real software releases."
    },
    "abstract": "Background: Speech recorded on participants' phones, tablets and computers passes through audio processing that software updates change. Mid-trial, such changes can mimic cognitive decline or improvement. Methods: Analytical validation (V3 framework) in three published datasets: English and Slovak picture description (78 Alzheimer's disease [AD] vs 78 controls; 44 AD or mild cognitive impairment [MCI] vs 44 controls) and Spanish read speech (74 AD vs 87 MCI). The same audio, with added noise, was re-processed by three noise-reduction methods as simulated software versions (launch v1; updates v2, v3). Cephalgo's Multi-stream model (linguistic, acoustic, self-supervised) and a handcrafted-feature model were trained on one version and tested on a later one. We simulated 52-week trials with known decline in 17 timing features. Results: For AD versus MCI, a simulated update changed the predicted group for 32% of people with handcrafted features and 27% (v2) or 21% (v3) with Multi-stream (difference at v3 -11.4 points, 95% CI -15.3 to -7.4). With fold-tuned settings, worst-case sensitivity and specificity were 17 and 19 points higher with Multi-stream (95% CI 11 to 23 and 13 to 24; 10 and 21 with fixed settings), and per-person ICC across versions was 0.66 vs 0.44. In simulated trials, one update made individual timing features decline at 12% to 164% of the true decline; Multi-stream recalibration removed 95% to 97% of the false trend. Conclusions: In simulation, processing updates created false change in speech measures. Multi-stream was more stable across processing versions in the Slovak (development) and Spanish datasets (paired 95% CIs exclude 0); in the English dataset, reproducibility was similar and worst-case accuracy and AUC higher; recalibration kept simulated trends close to the true decline.",
    "source": "medrxiv"
@@ -71,12 +145,12 @@
    "primary_category": "neurology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "In a cohort of 33 retrospective and 115 prospective STXBP1-RD participants, random forest models found alpha:theta EEG power ratios the most distinctive spectral features, with moderate discrimination against epilepsy controls, positive links to developmental scores, and the highest longitudinal stability among the features tested.",
-    "plain": "Children with STXBP1-related disorder, a rare genetic condition that causes seizures and developmental delay, are hard to measure with standard clinical tests and seizure counts. This study used brain-wave recordings (EEG) to look for objective markers that could track the condition. The authors found that the ratio of alpha waves to theta waves stood out, tracked with developmental scores, and stayed fairly consistent across repeated recordings.",
-    "why": "Reliable, objective measures are needed before new treatments for this disorder can be tested fairly in clinical trials. The authors claim the ratio could serve as a biomarker, but the text reports only one cohort and modest discrimination against epilepsy controls (AUC 0.67), so its usefulness as a trial endpoint remains to be confirmed.",
+    "ai": true,
     "background": "- STXBP1-RD: a rare genetic disorder causing seizures, movement problems and developmental delay.\n- EEG (electroencephalogram): recording of electrical activity from the scalp; high-density means many electrodes.\n- Spectral power / frequency bands: how much signal falls in slow (delta, theta) versus faster (alpha) rhythms.\n- Powerband ratio: one band's power divided by another's, e.g. alpha divided by theta.\n- Random forest: a machine-learning method that combines many decision trees to classify groups.\n- AUC: a 0 to 1 score of how well a model separates two groups; 0.5 is chance, 1 is perfect.\n- ICC (intraclass correlation): a measure of how consistent a value is across repeated measurements.\n- Biomarker endpoint: a measurable indicator used to judge whether a treatment is working.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a cohort of 33 retrospective and 115 prospective STXBP1-RD participants, random forest models found alpha:theta EEG power ratios the most distinctive spectral features, with moderate discrimination against epilepsy controls, positive links to developmental scores, and the highest longitudinal stability among the features tested.",
+    "plain": "Children with STXBP1-related disorder, a rare genetic condition that causes seizures and developmental delay, are hard to measure with standard clinical tests and seizure counts. This study used brain-wave recordings (EEG) to look for objective markers that could track the condition. The authors found that the ratio of alpha waves to theta waves stood out, tracked with developmental scores, and stayed fairly consistent across repeated recordings.",
+    "why": "Reliable, objective measures are needed before new treatments for this disorder can be tested fairly in clinical trials. The authors claim the ratio could serve as a biomarker, but the text reports only one cohort and modest discrimination against epilepsy controls (AUC 0.67), so its usefulness as a trial endpoint remains to be confirmed."
    },
    "abstract": "STXBP1-related disorder (STXBP1-RD) is one of the most common genetic causes of developmental and epileptic encephalopathy, with existing literature describing a spectrum of phenotypic heterogeneity across developmental trajectories, seizure burden, and movement disorders. This variability poses a major barrier to trial design as disease-modifying therapies approach clinical trials. In addition, typical endpoints like clinical scale evaluations and seizure frequency monitoring carry inherent limitations in STXBP1-RD; behavioral features can confound test performance, while subtle seizure types complicate accurate quantification. As such, we investigate the utility of quantitative electroencephalogram (qEEG) measures as potential biomarker endpoints. We assembled a comprehensive cohort of individuals with STXBP1-RD by identifying retrospective clinical EEGs (n=33 individuals, 182 EEGs) and prospectively collecting high-density resting-state recordings from participants (n=115 individuals, 295 EEGs) in an ongoing natural history study (STARR). From these EEG recordings, we extracted spectral features in the form of canonical powerbands (e.g. delta:1-4Hz) and powerband ratios (e.g. alpha:delta). We trained random forest (RF) models to classify STXBP1-RD EEGs from age-matched control EEGs as well as EEGs from a broad pediatric epilepsy cohort. Feature importance was evaluated to understand which spectral features distinguished STXBP1-RD from neurotypical and epilepsy controls. To explore the relationship between these features and developmental assessments, we assessed pairwise correlations between individual spectral features and developmental outcome measures. Finally, we used intraclass correlation coefficients to measure the longitudinal stability of all EEG spectral features. RF models identified alpha:theta powerband ratios as the most distinct features. Model performance showed good discrimination against control (AUC=0.83) and fair discrimination against a broad epilepsy cohort (AUC=0.67), with continuous trajectory modeling demonstrating that STXBP1-RD cohorts exhibit a flattened developmental trend in alpha:theta compared to both cohorts (control: p=<0.001; broad epilepsy: p<0.005). Furthermore, global alpha:theta ratios display positive correlations with standardized developmental assessments across gross motor (Bayley-4-GM: p=0.011, GMFM-66: p=0.028, S-CSA-GM: p=0.029), fine motor (Bayley-4-FM: p=0.022, PDMS-3-Eye-Hand: p=0.032), and cognition (Bayley-4-Cog: p=0.032) domains. Additionally, we found alpha:theta measures had the highest longitudinal stability (ICC=0.66-0.81) of all spectral EEG features. Our results suggest that alpha:theta powerband ratios distinguish STXBP1-RD from more general cohorts, correlate with developmental outcomes across multiple domains, and are reliable longitudinal electrophysiological measures. Together, these findings establish alpha:theta ratios as dependable, scalable biomarkers of disease severity. Their integration into upcoming trial protocols will provide a crucial, objective benchmark for assessing therapeutic efficacy in STXBP1-RD.",
    "source": "medrxiv"

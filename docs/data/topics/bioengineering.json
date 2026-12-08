@@ -1,7 +1,38 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.770914",
+   "title": "Systematic 360-fold downsizing of a 20-Mb chromosomal locus in human cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770914v1",
+   "authors": [
+    "Akase, T.",
+    "Kurasawa, H.",
+    "Endo, N.",
+    "Ueda, R.",
+    "Hashimoto, H.",
+    "Matsuura, Y.",
+    "Yamane, R.",
+    "Yamazaki, S.",
+    "Yamashita, H.",
+    "Ohno, T.",
+    "Aizawa, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.770914 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper reports a systematic shrinking of a 20-megabase region of the X chromosome in human HCT116 cells, using a new survival-based assay (DEGES) to find essential and dispensable segments and a compact set of miniaturized gene cassettes with short introns.",
+    "plain": "Researchers asked how much of a large stretch of human DNA can be removed while cells still survive. They built a method that tests which pieces of a 20-million-letter region are needed, then deleted the unneeded parts. The result was a 360-fold reduction of that region, with a compact set of five essential gene units kept in a small tandem cluster that preserved cell viability.",
+    "why": "Most human genome engineering works on single genes, so showing that megabase-scale regions can be cut down while cells keep growing is a step toward larger redesigns. The text does not show how far this approach would extend to whole chromosomes or to therapeutic use; those links remain speculative.",
+    "background": "- A megabase (Mb) is one million DNA letters; this region is 20 Mb and holds 109 protein-coding genes.\n- HCT116 is a common human colon cancer cell line used in lab research.\n- Hemizygous means only one copy of the chromosome is present here (the X chromosome in this context).\n- Essential genes are those a cell cannot lose; dispensable regions can be deleted without killing the cell.\n- Introns are non-coding stretches inside genes that are spliced out of the RNA; the paper finds they are needed for transcription under native promoters.\n- A landing pad is a pre-placed docking site where new DNA can be inserted precisely.\n- Genome downsizing means deliberately removing non-essential DNA to simplify a genome.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Genome downsizing offers a powerful strategy to decipher genetic redundancy and advance rational cell engineering, yet scaling this approach to the human genome has remained challenging due to its sheer size, vast non-coding landscape, and regulatory complexity. Here we established a systematic framework for megabase-scale genome downsizing to achieve a 360-fold reduction of a 20-megabase (20-Mb) locus containing 109 protein-coding genes on the hemizygous chromosome X in human HCT116 cells. Our newly developed Dynamic Evaluation of Genome Essentiality for Cell Survival (DEGES) assay identified five essential loci and six intervening or flanking dispensable regions, whose dispensability was confirmed by isolating clonal deletion lines for each interval. Systematic streamlining of these five loci revealed that intronic sequences are indispensable for transcription under native promoters, yielding miniaturized essential gene cassettes (miniECs) with ~1-kb mini-introns. Integrating a 55-kb cluster of these five cassettes arranged in tandem at a landing pad rescued deletion of the entire 20-Mb region, eliminating 104 genes and extensive intervening sequence while maintaining cell viability. Together, our work provides an experimental blueprint for genome downsizing to guide large-scale human genome rewriting, accelerating the rational design of next-generation therapeutic and engineered human cells.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.02.770920",
    "title": "Human-based and nuclease-free programmable RNA knockdown with reduced transcriptome-wide toxicity",
@@ -14,12 +45,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "A 459-amino-acid, all-human RNA-targeting system (CIRTSv2-ZFP36F126N) that knocks down chosen mRNAs and a lncRNA by recruiting endogenous decay and translational silencing machinery rather than cleaving RNA, with fewer off-target transcript changes than Cas13d and shRNA in the reported experiments.",
-    "plain": "Cells constantly regulate which messenger RNA molecules they keep, and scientists often want to switch off specific ones. Existing tools for this use bacterial-derived enzymes that cut RNA and can also disturb many unrelated RNAs, which can be toxic. This paper describes a tool built only from human proteins that instead tags a target RNA so the cell's own clean-up and silencing machinery removes or quiets it, and it reports fewer unintended RNA changes and better cell survival in a Parkinson's-related model of alpha-synuclein overexpression.",
-    "why": "Reducing off-target effects and immune-triggering components is a practical concern for both lab research and possible RNA-based therapies, so an all-human design could matter if the results hold up. The text reports comparisons in cell experiments only, so its relevance to animals or patients is not shown here.",
+    "ai": true,
     "background": "- Messenger RNA (mRNA) carries instructions from genes to protein-making machinery; \"knockdown\" means reducing how much of it is present.\n- Off-target effects: unintended changes to RNAs other than the intended one.\n- Nucleases: enzymes that cut nucleic acids; Cas13d is a bacterial-derived RNA-cutting enzyme used as a comparison.\n- shRNA: a short RNA-based tool for silencing genes, also used as a comparison.\n- lncRNA: long non-coding RNA, an RNA that does not encode protein.\n- Zinc finger protein (ZFP36, also called TTP): a human protein that binds RNA and promotes its decay.\n- Alpha-synuclein: a protein that clumps in Parkinson's disease; here its overproduction is used as a cell model.\n- Results are from cultured cells as described in the abstract; no clinical data is given.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A 459-amino-acid, all-human RNA-targeting system (CIRTSv2-ZFP36F126N) that knocks down chosen mRNAs and a lncRNA by recruiting endogenous decay and translational silencing machinery rather than cleaving RNA, with fewer off-target transcript changes than Cas13d and shRNA in the reported experiments.",
+    "plain": "Cells constantly regulate which messenger RNA molecules they keep, and scientists often want to switch off specific ones. Existing tools for this use bacterial-derived enzymes that cut RNA and can also disturb many unrelated RNAs, which can be toxic. This paper describes a tool built only from human proteins that instead tags a target RNA so the cell's own clean-up and silencing machinery removes or quiets it, and it reports fewer unintended RNA changes and better cell survival in a Parkinson's-related model of alpha-synuclein overexpression.",
+    "why": "Reducing off-target effects and immune-triggering components is a practical concern for both lab research and possible RNA-based therapies, so an all-human design could matter if the results hold up. The text reports comparisons in cell experiments only, so its relevance to animals or patients is not shown here."
    },
    "abstract": "Programmable RNA degradation enables both biological research and emerging RNA-directed therapeutics, but existing genetically encodable platforms rely on applying nucleases that drive significant off-target transcript degradation resulting in cellular toxicity and immunogenicity. Here we report CIRTSv2-ZFP36F126N, a 459-amino-acid programmable RNA-degradation system built entirely from human proteins. We screened human proteins for proximity-dependent, but RNA-binding independent knockdown of disease-relevant transcripts and paired the most active effector, ZFP36, with CIRTS, a humanized, guide-dependent RNA-targeting module. Rather than cleaving RNA directly, CIRTSv2-ZFP36F126N recruits endogenous decay and translational silencing machinery, reducing the number of significantly perturbed off-target transcripts by ~80% relative to Cas13d and shRNA. The platform achieves efficient knockdown of multiple disease-relevant mRNAs and lncRNA, lowers toxic -synuclein protein by over 50%, and improves cell viability in an -synuclein-overexpression model. Its compact, all-human design expands the mechanistic space available for RNA-targeting therapeutics and provides an improved platform for programmable RNA control.",
    "source": "biorxiv"
@@ -38,12 +69,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "This paper tests whether protein nanosheets at oil-water droplet interfaces, chosen for their nanoscale mechanical strength, can support iPSCs directly reprogrammed into skeletal myocytes and glutamatergic neurons, and whether such microdroplets can carry these cells.",
-    "plain": "Stem cells can be pushed to become specific cell types, such as muscle cells or nerve cells, by switching on certain genes. Scaling this up needs small carriers that cells can grow on, and tiny oil droplets coated with protein films are one option. The authors found that protein films with tougher, stronger nanoscale structure kept the programmed muscle cells healthy at oil surfaces, and that the cells did not tear the films as they contracted.",
-    "why": "Scaling up production of specific cell types for regenerative medicine and disease models is a practical bottleneck, and this work links the mechanical properties of a carrier surface to how well reprogrammed cells survive on it. The text reports results only for two cell types and does not show clinical or large-scale relevance, so the broader significance remains uncertain.",
+    "ai": true,
     "background": "- iPSCs (induced pluripotent stem cells): adult cells reprogrammed to an early, flexible state that can in principle become many cell types.\n- Direct reprogramming: turning one cell type into another by switching on key regulator genes, which can be faster than the multi-week differentiation protocols.\n- Microdroplets and oil-water interfaces: tiny droplets used as culture carriers; a protein film forms at the oil-water boundary and can be made thin (nanosheet scale).\n- Nanoscale mechanics: how stiff, strong, or tough these very thin films are; toughness here means resistance to cracking or fracture.\n- Myocytes and neurons: muscle cells and nerve cells; beta3-tubulin is a marker protein used to identify neurons.\n- Contractility: the cells' ability to pull and contract, which can stress the film underneath them.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper tests whether protein nanosheets at oil-water droplet interfaces, chosen for their nanoscale mechanical strength, can support iPSCs directly reprogrammed into skeletal myocytes and glutamatergic neurons, and whether such microdroplets can carry these cells.",
+    "plain": "Stem cells can be pushed to become specific cell types, such as muscle cells or nerve cells, by switching on certain genes. Scaling this up needs small carriers that cells can grow on, and tiny oil droplets coated with protein films are one option. The authors found that protein films with tougher, stronger nanoscale structure kept the programmed muscle cells healthy at oil surfaces, and that the cells did not tear the films as they contracted.",
+    "why": "Scaling up production of specific cell types for regenerative medicine and disease models is a practical bottleneck, and this work links the mechanical properties of a carrier surface to how well reprogrammed cells survive on it. The text reports results only for two cell types and does not show clinical or large-scale relevance, so the broader significance remains uncertain."
    },
    "abstract": "Induced pluripotent stem cells (iPSCs) have rapidly transformed the fields of regenerative medicine and advanced in vitro models, allowing the derivation of a broad range of cells and organoids whilst preserving the genetic background of patient cells. Whilst differentiation of iPSCs is typically associated with long protocols and relatively low yields, direct reprogramming induced through the expression of transcription factors and master regulators of differentiation into defined lineages such as skeletal myocytes and glutamatergic neurons has recently been proposed, with particularly high success rates. The scale up of production of associated cells requires the control of direct reprogramming on defined microcarriers. For such applications, microdroplets recently attracted attention owing to their simple formulation and processing of resulting cell cultures and microtissues, for example for the expansion of iPSCs and differentiation into cardiomyocytes. However, the impact of the cell microenvironment and microcarrier formulation on direct reprogramming has not yet been explored. In this report, we investigate the differentiation of iPSCs programmed to differentiate into skeletal myocytes and glutamatergic neurons at oil-water interfaces. We show that the selection of protein nanosheets with strong nanoscale mechanical properties enables the maintenance of programmed skeletal myocytes phenotypes at oil interfaces, to comparable levels to tissue culture plastic. We evidence that the toughness of protein nanosheets allows corresponding interfaces to resist fracture during myocyte contractility. In contrast, programmed glutamatergic neurons are found to spread and maintain comparable expression of {beta}3-tubulin on the range of protein nanosheet-stabilised oil interfaces tested, in agreement with the weaker contractile behaviour of these cells. In turn, we demonstrate that the protein nanosheets identified to support directly reprogrammed skeletal myocytes and glutamatergic neurons enable their maintenance on microdroplets. Therefore, microdroplets displaying controlled nanoscale mechanics are promising candidates for the production of differentiated cells by cell programming from engineered iPSCs.",
    "source": "biorxiv"

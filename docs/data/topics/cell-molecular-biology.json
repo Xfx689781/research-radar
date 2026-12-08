@@ -1,7 +1,69 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.770520",
+   "title": "Physiological lipid peroxidation drives epidermal differentiation and links cornification to ferroptosis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770520v1",
+   "authors": [
+    "Kuprasertkul, N.",
+    "Chen, C.",
+    "Magahis, C. T.",
+    "Anderson, A. S.",
+    "Xu, J. P.",
+    "Huang, S.",
+    "Egolf, S.",
+    "Minzaghi, D.",
+    "Dang, Q.-M.",
+    "Ayers, J. L.",
+    "Wang, L.",
+    "Simpson, C. L.",
+    "Grice, E. A.",
+    "Mesaros, C. A.",
+    "Rompolas, P.",
+    "Wellen, K. E.",
+    "Capell, B. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.770520 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "In human epidermis and organotypic skin models, GPX4 inhibition (and lipoxygenase inhibition) shifts keratinocyte differentiation and lipid composition, linking lipid peroxidation and ER calcium signalling to cornification, which the authors propose is a physiological form of ferroptosis.",
+    "plain": "Skin's outer layer is made of cells that differentiate and then die in a controlled way to form a waterproof barrier. This paper asks whether \"lipid peroxidation,\" a kind of fat-damaging chemical reaction usually linked to a form of cell death called ferroptosis, is a normal part of this process. The authors used human skin samples, cell cultures, mice and skin models, and report that blocking the enzyme GPX4 (which normally limits this damage) pushed skin cells toward forming the barrier, changed their fats, and affected calcium signalling.",
+    "why": "It suggests that a process usually seen as harmful, lipid damage leading to cell death, may be used by healthy tissue to build a functional barrier. This could matter for understanding skin disease and for drugs that target lipid peroxidation, though the text itself only frames these as possibilities.",
+    "background": "- Keratinocytes: the main skin cells; they move up through the epidermis, differentiate, and die to become the protective outer layer.\n- Cornification: the specialised, non-apoptotic (not classic self-destruct) cell death that forms this barrier.\n- Lipid peroxidation: oxidative damage to fats in cell membranes, which can be harmful.\n- Ferroptosis: an iron-dependent, regulated form of cell death driven by lipid peroxidation.\n- GPX4: an enzyme that protects membranes by neutralising lipid peroxides; inhibiting it promotes peroxidation.\n- Ceramides and hexosylceramides: fat molecules that are key to the skin's barrier.\n- Endoplasmic reticulum (ER): a cell compartment that folds proteins and stores calcium; ER stress and calcium release are reported here.\n- Organotypic epidermis: a lab-grown, multilayered skin model.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Ferroptosis is an evolutionarily conserved form of regulated cell death driven by iron-dependent lipid peroxidation, yet its contribution to normal tissue physiology remains incompletely understood. Epidermal differentiation culminates in cornification, a specialized form of non-apoptotic cell death essential for skin barrier formation. Here, we identify lipid peroxidation as a physiological regulator of epidermal differentiation and uncover mechanistic links between cornification and ferroptosis. Analysis of normal human epidermis revealed a progressive shift toward a pro-peroxidative state during keratinocyte differentiation. Pharmacological inhibition of glutathione peroxidase 4 (GPX4) induced transcriptional programs associated with cornification and remodeled the keratinocyte lipidome, increasing barrier-associated ceramides and hexosylceramides. Conversely, lipoxygenase inhibition attenuated differentiation-associated gene expression. Mechanistically, GPX4 inhibition induced endoplasmic reticulum (ER) lipid peroxidation, activation of the unfolded protein response, and release of ER calcium stores, with calcium mobilization prevented by the lipid radical-trapping antioxidant liproxstatin-1. In vivo, epidermal deletion of Gpx4 induced cornification-associated gene expression and hyperkeratosis, while topical GPX4 inhibition promoted epidermal differentiation. In human organotypic epidermis, GPX4 inhibition induced premature cornification and dyskeratosis, phenotypes reversed by ferrostatin-1. Collectively, these findings reveal a physiological role for lipid peroxidation in coordinating epidermal differentiation, lipid remodeling, and calcium signaling. We propose that epidermal cornification may represent a physiological form of ferroptotic cell death, whereby the epidermis harnesses potentially lethal lipid oxidation to generate a functional tissue barrier. These findings establish a conceptual framework for investigating lipid peroxidation as a regulator of epithelial cell fate and a potential therapeutic target in skin disease.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770762",
+   "title": "A screen for muscle cell-intrinsic repair factors nominates Usp28 as a regulator of sarcomere homeostasis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770762v1",
+   "authors": [
+    "Mankhong, S.",
+    "Andre, M.",
+    "Jang, W.",
+    "Riveline, D.",
+    "Kim, M. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770762 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A cultured-muscle-cell platform using electrical stimulation to damage and then recover sarcomeres, combined with temporal transcriptomics and a functional screen, nominates the deubiquitinase Usp28 (acting downstream of Atf3 and Zbtb20) as a stabilizer of sarcomere repair factors Klhl40 and Dnaja4.</one_liner>\n<parameter name=\"plain\">Muscle fibers have a way of repairing their own internal contractile machinery during everyday stress, without needing stem cells. This paper studies that process by electrically stimulating cultured muscle cells to damage their sarcomeres, the repeating units that let muscle contract, and then watching them recover. The authors report that a protein called Usp28 helps keep sarcomeres intact, and that removing it makes muscle fibers shrink and their sarcomeres disorganized.",
+    "plain": "",
+    "why": "It points to a stem-cell-independent repair mechanism inside muscle fibers themselves, which is relevant to understanding muscle wasting and maintenance under normal use. The text does not say how far these findings extend to human muscle disease, so that link remains open.",
+    "background": "Sarcomeres are the repeating contractile units inside muscle fibers. Myofibers are individual muscle cells. Stem-cell-mediated regeneration is the usual model of muscle repair, typically after major injury. Deubiquitinases are enzymes that remove ubiquitin tags from proteins, which can stop those proteins from being degraded, so stabilizing them. Transcriptomics measures which genes are switched on or off over time. Chaperones are proteins that help other proteins fold correctly and maintain proteostasis (protein quality control). Knockout means deleting a gene; acute deletion in adults means removing it after development is complete.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Skeletal muscle repair has been studied predominantly in the context of stem cell-mediated regeneration following catastrophic injury. Although myofibers are known to possess cell-autonomous, stem cell-independent repair capacity under physiological contractile stress, the mechanisms underlying this process remain largely unknown. Here, we establish a scalable in vitro platform in which electrical pulse stimulation induces reproducible sarcomere damage followed by robust cell-autonomous recovery. Combining temporal transcriptomics with functional screening, we identify multiple classes of sarcomere integrity regulators and uncover a damage-responsive regulatory axis linking the transcription factors Atf3 and Zbtb20 to the deubiquitinase Usp28. Muscle-specific loss of Usp28 causes myofiber atrophy and sarcomere disorganization, while its acute deletion in adult demonstrates a continued requirement for maintaining muscle integrity. Mechanistically, Usp28 deubiquitinates and stabilizes other sarcomere repair factors including Klhl40 and the molecular co-chaperone Dnaja4, which is required for myofiber proteostasis under mechanical stress. Together, our findings identify Usp28 as a key regulator of cell-autonomous sarcomere homeostasis and provide a framework for understanding how myofiber integrity is maintained under physiological stress.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770544",
    "title": "Functional Redundancy in DNA Interstrand Crosslink Repair Revealed by FAN1-SNM1A Double Knockout Mice",
@@ -21,12 +83,12 @@
    "primary_category": "molecular biology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "Mice lacking both the nucleases FAN1 and SNM1A show greater sensitivity to DNA interstrand crosslinks, more chromosomal damage, and worse karyomegaly in kidney and liver than single knockouts, indicating redundant roles in crosslink repair.",
-    "plain": "Cells sometimes get their two DNA strands chemically stuck together, a damage that blocks copying and must be cut out and fixed. This paper asks whether two enzymes, FAN1 and SNM1A, can cover for each other in that repair. Researchers built mice and cells missing both enzymes and found that they were more damaged by crosslinking drugs, and that their kidneys and livers showed larger, enlarged cell nuclei, though their blood-forming systems were largely normal.",
-    "why": "The work helps explain why loss of FAN1 causes kidney disease in people while other repair problems do not always show the same tissue pattern, and it suggests that SNM1A may be a backup for FAN1. The text does not establish clinical implications, so any link to treatment or human disease is an open question.",
+    "ai": true,
     "background": "- DNA interstrand crosslinks are chemical bonds joining the two strands of the DNA double helix, which block the strands from separating for copying.\n- Crosslinking agents such as cisplatin-like drugs and mitomycin C are used in chemotherapy because they cause this damage.\n- Nucleases are enzymes that cut DNA; FAN1 and SNM1A are two nucleases that can help process crosslinks.\n- Fanconi anemia is an inherited disorder in which the cell's crosslink repair pathway is defective, leading to bone marrow failure.\n- Karyomegaly means abnormally enlarged cell nuclei, a sign of tissue stress or DNA damage.\n- Knockout mice are animals genetically engineered to lack a specific gene, used to study its function.\n- Mouse embryonic fibroblasts are cells grown in the lab from mouse embryos, used to test DNA damage responses.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Mice lacking both the nucleases FAN1 and SNM1A show greater sensitivity to DNA interstrand crosslinks, more chromosomal damage, and worse karyomegaly in kidney and liver than single knockouts, indicating redundant roles in crosslink repair.",
+    "plain": "Cells sometimes get their two DNA strands chemically stuck together, a damage that blocks copying and must be cut out and fixed. This paper asks whether two enzymes, FAN1 and SNM1A, can cover for each other in that repair. Researchers built mice and cells missing both enzymes and found that they were more damaged by crosslinking drugs, and that their kidneys and livers showed larger, enlarged cell nuclei, though their blood-forming systems were largely normal.",
+    "why": "The work helps explain why loss of FAN1 causes kidney disease in people while other repair problems do not always show the same tissue pattern, and it suggests that SNM1A may be a backup for FAN1. The text does not establish clinical implications, so any link to treatment or human disease is an open question."
    },
    "abstract": "The nuclease FAN1 processes DNA interstrand crosslinks (ICLs) in vitro, and germline FAN1 deficiency in humans causes karyomegalic interstitial nephritis, a chronic kidney disease accompanied by karyomegaly in the kidney and liver. Although FAN1-deficient mammalian cells are sensitive to ICL-inducing agents, Xenopus egg extracts lacking FAN1 support normal ICL processing, suggesting compensation by another nuclease, most plausibly SNM1A/DCLRE1A, which can also process ICLs. Here we characterize Fan1-/- Snm1a-/- mice and cells. Double-knockout mouse embryonic fibroblasts are more sensitive to ICL-inducing agents than Fanconi anemia pathway-deficient cells, with increased chromosomal aberrations and reduced survival. Fan1-/- Snm1a-/- mice show more pronounced karyomegaly in the kidney and liver than either single knockout. They do not, however, develop anemia or bone marrow failure under standard housing conditions, and show only mild hematopoietic dysfunction when hematopoietic stem cells are stressed. FAN1 and SNM1A therefore act redundantly in ICL repair, with tissue consequences restricted largely to the kidney and liver.",
    "source": "biorxiv"
@@ -44,12 +106,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "In mouse oocytes, chromosome bridges and lagging chromosomes trap the meiotic midbody and delay abscission during meiosis I, and Aurora kinase C (AURKC) phosphorylation of KIF23 (S904) appears to set this timing so that segregation errors can be resolved before the cell divides.",
-    "plain": "When an egg cell divides, its chromosomes sometimes fail to separate cleanly, which can leave the daughter cells with the wrong number of chromosomes. Using live video of mouse oocytes, the authors found that stuck chromosomes get caught in the bridge that joins the two halves of the dividing cell, and that the final cut-off step is then held back. In some cases the errors were fixed during this pause, and a protein called AURKC appears to be what keeps the pause in place.",
-    "why": "Wrong chromosome numbers in eggs are a major cause of miscarriage and birth defects, so a mechanism that buys time to fix segregation errors matters. The text suggests it could connect to chromosome-error checks in other dividing cells, but it does not test that, so the wider relevance is unclear.",
+    "ai": true,
     "background": "- Abscission: the final step where two daughter cells pinch apart and separate.\n- Meiosis I: the first division in egg formation, which halves the chromosome number; errors here cause aneuploidy (wrong chromosome count).\n- Midbody: a dense structure in the narrow bridge between dividing cells; here, a specialized form called the meiotic midbody.\n- Chromosome bridges and lagging chromosomes: stretches of DNA that fail to separate properly and get stuck during division.\n- Aurora kinases: enzymes that add phosphate tags to other proteins to regulate division; AURKC is the version mainly found in germ cells.\n- KIF23 (MKLP1) and RACGAP1: structural proteins of the midbody; the paper's key site is serine 904 on KIF23, which the authors mutated to block phosphorylation.\n- Live-cell imaging: watching cells divide in real time under a microscope.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse oocytes, chromosome bridges and lagging chromosomes trap the meiotic midbody and delay abscission during meiosis I, and Aurora kinase C (AURKC) phosphorylation of KIF23 (S904) appears to set this timing so that segregation errors can be resolved before the cell divides.",
+    "plain": "When an egg cell divides, its chromosomes sometimes fail to separate cleanly, which can leave the daughter cells with the wrong number of chromosomes. Using live video of mouse oocytes, the authors found that stuck chromosomes get caught in the bridge that joins the two halves of the dividing cell, and that the final cut-off step is then held back. In some cases the errors were fixed during this pause, and a protein called AURKC appears to be what keeps the pause in place.",
+    "why": "Wrong chromosome numbers in eggs are a major cause of miscarriage and birth defects, so a mechanism that buys time to fix segregation errors matters. The text suggests it could connect to chromosome-error checks in other dividing cells, but it does not test that, so the wider relevance is unclear."
    },
    "abstract": "Control of abscission is essential for maintaining chromosome integrity because it provides the final opportunity to resolve chromosome segregation errors before cell division. In oocytes, a cell type with elevated chromosome segregation errors, the temporal control of oocyte abscission is poorly defined. Using live-cell imaging, we find that chromosome bridges and lagging chromosomes become trapped within the meiotic midbody (mMB) and are associated with pronounced abscission delay during meiosis I in mouse oocytes. In some oocytes, these segregation errors resolve during the delay, indicating that chromosome segregation remains actively monitored during telophase I. We identify that Aurora kinase C (AURKC), the germ cell-enriched Aurk, is critical to control abscission timing. Consistent with this role, chromosome bridges triggered prolonged maintenance of an open intracellular canal that delayed abscission, whereas AURKC inhibition abolished this protective response. The oocyte mMB adopts a unique ring and cap-like structure which consists of centralspindlin proteins KIF23/MKLP1 and RACGAP1. In oocytes with chromosome bridges, the mMB cap substructure is lost, leaving behind a mMB ring. Moreover, whereas AURKC association KIF23 was limited to the ring/cap junction in normal conditions, induction of chromosome bridges caused AURKC and KIF23 co-localization in the remaining ring. Expression of a non-phosphorylatable KIF23-S904A mutant in oocytes phenocopied AURKC inhibition, suggesting that AURKC-KIF23 phosphorylation underlies temporal regulation of abscission. Together, these findings identify an oocyte-specific abscission temporal-control mechanism that couples cytokinesis progression to chromosome segregation fidelity and establish AURKC as a critical protector of meiotic genome integrity.",
    "source": "biorxiv"

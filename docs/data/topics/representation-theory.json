@@ -1,7 +1,51 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07496",
+   "title": "Quasicentral approximation properties for actions of unitary tensor categories",
+   "url": "https://arxiv.org/abs/2612.07496",
+   "authors": [
+    "Sergio Gir\\'on Pacheco",
+    "Kan Kitamura",
+    "Robert Neagu"
+   ],
+   "label": "arXiv:2612.07496v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper introduces amenability-type conditions (including the \"amplified QAP\") for actions of unitary tensor categories on C*-algebras, and studies their consequences for C*-completions and classification-style results on Kirchberg algebras.",
+    "plain": "The paper studies a property that generalises the classical idea of \"amenability,\" a notion of mathematical tameness for symmetries acting on algebras of operators. The authors check that their version agrees with known versions for group actions, quantum-group actions and related settings. They then show that this property makes certain ways of completing these algebras coincide, and that such actions on nuclear algebras can be related to nicer actions on Kirchberg algebras.",
+    "why": "The work extends a well-established framework to a broader setting that includes quantum symmetries, so it may matter to specialists in operator algebras and quantum groups. The abstract gives no wider applications beyond these structural results, so its reach beyond this area is unclear.",
+    "background": "- C*-algebra: a algebra of bounded operators on a Hilbert space, used as a mathematical model for quantum systems.\n- Amenability: a tameness property (originally for groups) that makes certain averaging arguments possible.\n- Unitary tensor category: an abstract framework of symmetries that can be combined, generalising groups and quantum groups.\n- Action: a way a symmetry structure acts on an algebra by transformations.\n- Quasicentral approximation property (QAP): an approximation condition on actions that serves as an amenability-type criterion.\n- Nuclear and Kirchberg algebras: well-behaved classes of C*-algebras; Kirchberg algebras are simple, purely infinite, nuclear, and are classified by K-theory.\n- KK-equivalence: a notion of sameness of C*-algebras up to K-theoretic invariants, here applied to actions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this article, we introduce and study amenability type conditions for actions of unitary tensor categories on C*-algebras. We call one of these properties the amplified QAP. In particular, we show it coincides with known characterisations of amenability in various contexts such as group actions, Fell bundles, or actions of discrete quantum groups. Among many desirable properties which are reminiscent of the classical notion of amenability in C*-dynamics, we show that the amplified QAP yields that certain reduced and universal C*-completions coincide. Moreover, we prove that any action on a nuclear C*-algebra which has the amplified QAP is $KK^\\mathcal{C}$-equivalent to an outer, $\\mathcal{O}_\\infty$-absorbing action on a Kirchberg algebra which has the amplified QAP. As a consequence, we obtain large classes of actions with the amplified QAP on Kirchberg algebras.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06895",
+   "title": "Stencil products of quivers and actions of $\\ell$-complexes",
+   "url": "https://arxiv.org/abs/2612.06895",
+   "authors": [
+    "Shashank Pratap Singh"
+   ],
+   "label": "arXiv:2612.06895v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper defines a family of \"stencil\" products on quiver representations, classifies which stencils give unital associative products, and builds a tensor category of ℓ-complexes (for roots of unity q of order ℓ) that acts on representations of shorter directed cycles.",
+    "plain": "The paper studies a way of combining mathematical objects built from directed graphs (quivers) by gluing copies of them along a small shared pattern, called a stencil. It finds which stencils give a well-behaved, order-independent way of combining, and it shows how a twisted version of differentiation on paths, which works only on loops of arrows, leads to a structured way of combining representations when a special number q is a root of unity.",
+    "why": "The text gives a specific classification and a link to known objects (twisted Taft algebras), which may interest people working on quantum groups and tensor categories. The abstract alone does not show how broadly the construction applies, so its wider significance is uncertain.",
+    "background": "- Quiver: a directed graph whose vertices and arrows define a path algebra.\n- Representation: an assignment of vector spaces to vertices and linear maps to arrows.\n- Tensor product / tensor category: a way of multiplying objects that is associative up to coherent isomorphism.\n- Root of unity of order ℓ: a number q with q^ℓ = 1 (and no smaller power equal to 1).\n- Nilpotent operator: an operator ∂ with ∂^ℓ = 0 for some power ℓ.\n- Taft algebra: a small finite-dimensional Hopf algebra built from a root of unity.\n- Leibniz rule: the product rule for derivatives, here adapted to a twisted setting.\n- Exact module category: a category where the relevant sequences behave well under the action.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Given a quiver $U$ (a stencil), we define a product $G\\otimes_U H$: a copy of $G$ for each map $U\\to H$ and a copy of $H$ for each map $U\\to G$, glued along the images of $U$. Exactly four stencils give a unital, associative product: the empty quiver, a vertex, an arrow, and a loop. Two give closed products: the vertex gives the box product, and the arrow gives what we call the incidence product. In the box product, vertex counts multiply and arrow counts obey the Leibniz rule; in the incidence product, arrow counts multiply and vertex counts obey it up to an error term from the glued endpoints. We then ask which path-algebra operators obey such a rule: a twisted derivation shortening paths by one arrow and sending a generator of the arrows to $1$ (as $d/dt$ sends $t$ to $1$) exists only on unions of directed cycles. Transposing its Leibniz rule gives a tensor product of representations of directed cycles, yielding a representation of the box product of the cycles with arrows weighted by powers of the twist scalar $q$. When $q$ is a root of unity of order $\\ell$, this product preserves $\\partial^\\ell=0$ on the arrow operator $\\partial$, so $\\ell$-complexes form a tensor category. This tensor category acts on representations of shorter directed cycles, preserving exactly the relations $p(\\partial^\\ell)=0$ for polynomials $p$. When the shorter length divides $\\ell$ and $p$ splits, the module category is exact if and only if $p$ has distinct roots. The truncated exponential of $\\partial$ is multiplicative on tensor products up to one factor, which recovers known twists of Taft algebras. From an autoequivalence $T$ of an abelian category with enough projectives, an extension of the identity by $T$, and maps $P\\to T^\\ell P$ on projectives, we construct actions of $\\ell$-complexes whose associativity is corrected by this factor.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04971",
    "title": "Construction of solutions to the Yang-Baxter equation and the reflection equation in tensor categories",

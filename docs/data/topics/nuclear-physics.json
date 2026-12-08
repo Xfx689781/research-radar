@@ -1,7 +1,64 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06535",
+   "title": "A new Oslo method normalization procedure using a Bayesian inference framework",
+   "url": "https://arxiv.org/abs/2612.06535",
+   "authors": [
+    "A. Sebastian",
+    "P. Giuliani",
+    "A. Spyrou",
+    "D. L. Bleuel",
+    "J. A. Clark",
+    "C. Dembski",
+    "P. DeYoung",
+    "E. C. Good",
+    "T. H. Ogunbeku",
+    "A. L. Richard",
+    "D. Santiago-Gonzalez",
+    "G. Savard",
+    "M. K. Smith",
+    "A. Sweet",
+    "A. Tsantiri"
+   ],
+   "label": "arXiv:2612.06535v1",
+   "primary_category": "nucl-ex",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper introduces a Bayesian framework that quantifies both statistical and normalization uncertainties in Oslo-method extractions of nuclear level densities and gamma-ray strength functions, using TALYS 2.0 model parameters, and propagates them to the 99Zr(n,γ)100Zr cross section and astrophysical reaction rate.",
+    "plain": "Nuclear physicists measure how atomic nuclei store energy and release it as gamma rays, and these measurements feed into models that predict how nuclei capture neutrons. The Oslo method extracts these properties from experiments, but the absolute scale of the results depends on outside constraints that add their own uncertainty. This paper uses a Bayesian approach, a way of combining prior knowledge with data to get probability ranges for model settings, to measure that extra uncertainty and carry it through to a neutron-capture calculation for zirconium-99.",
+    "why": "Neutron-capture rates for nuclei like zirconium-99 matter for modeling how heavy elements form in stars and for nuclear reactor and data-library work. The text does not give the size of the resulting uncertainties or how they compare with earlier methods, so the practical impact is not yet shown in this summary.",
+    "background": "- Nuclear level density: how many energy states a nucleus has at a given excitation energy.\n- Gamma-ray strength function: a measure of how strongly a nucleus emits or absorbs gamma rays at a given energy.\n- Oslo method: an experimental technique that extracts these two quantities from gamma-ray measurements after nuclear reactions.\n- Normalization: fixing the absolute scale of measured data, which here needs outside reference information.\n- Bayesian inference: estimating probability distributions for model parameters by combining prior assumptions with data.\n- Neutron-capture cross section: the likelihood that a nucleus absorbs a neutron; the reaction rate is the astrophysical counterpart used in stellar models.\n- TALYS: a widely used computer code for simulating nuclear reactions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Nuclear level densities (NLDs) and $\\gamma$-ray strength functions ($\\gamma$SFs) are essential inputs to statistical nuclear reaction models used to calculate neutron-capture cross sections and astrophysical reaction rates. The Oslo method provides an experimental approach for extracting these quantities. However, their absolute normalization relies on external experimental or theoretical constraints, introducing systematic uncertainties in addition to the statistical uncertainties associated with the extraction procedure. In this work, we present a Bayesian framework to quantify both sources of uncertainty using model parameters of the NLD and $\\gamma$SF models implemented in TALYS 2.0. The resulting posterior distributions are propagated to calculate the $^{99}\\mathrm{Zr}(n,\\gamma)^{100}\\mathrm{Zr}$ neutron-capture cross section and astrophysical reaction rate.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06686",
+   "title": "A Tour of Nuclear Density Functional Theory: Foundations and Frontiers",
+   "url": "https://arxiv.org/abs/2612.06686",
+   "authors": [
+    "Matthew Kafker",
+    "Ryan A. Corbin"
+   ],
+   "label": "arXiv:2612.06686v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A pedagogical survey of nuclear density functional theory that builds from Gross-Pitaevskii and nonlinear Schrödinger mean-field equations to Hartree-Fock and nuclear DFT, with numerical studies (via the GPU-accelerated nedf-py package) of Hartree-Fock convergence across more than 3,000 nuclei, collective motion, heavy-ion collisions, and extensions to superfluidity, fission, and compound nucleus formation.",
+    "plain": "This paper is a guided tour of the mathematical tools physicists use to model atomic nuclei, the dense cores of atoms, as collections of many interacting particles. The author starts with a simpler theory developed for ultracold gases and works up to models of nuclei, then runs computer simulations of nuclear shape changes, nuclei colliding at low energy, and how nuclei split apart. The text describes these as illustrations of what the methods can and cannot do, rather than as new discoveries.",
+    "why": "It is useful as a teaching resource that connects a widely used but hard-to-learn framework to its physical foundations, and it reports a large-scale convergence test across more than 3,000 nuclei. The text does not say how these tools will be applied beyond nuclear physics, so any wider connection is uncertain.",
+    "background": "- Atomic nucleus: a tiny dense core of protons and neutrons; nuclear physics studies its structure and reactions.\n- Many-body problem: predicting the behavior of many interacting particles is very hard to solve exactly, so approximations are used.\n- Mean-field theory: each particle is treated as moving in an average field produced by all the others.\n- Schrödinger equation: the basic equation of quantum mechanics describing how a wave function evolves; \"nonlinear\" versions include extra terms that depend on the wave function itself.\n- Gross-Pitaevskii equation: a nonlinear equation describing Bose-Einstein condensates, clouds of atoms cooled near absolute zero that behave as one quantum wave.\n- Hartree-Fock: a standard mean-field method for fermions (particles such as protons and neutrons that obey the Pauli exclusion principle).\n- Density functional theory: a method that describes a system through its particle density rather than full wave functions.\n- Superfluidity: flow without resistance, here applied to paired nucleons.\n- Heavy-ion collision: two heavy nuclei smashed together in an accelerator.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a pedagogical survey of nuclear density functional theory, emphasizing the physical ideas underlying the theory and its application to the structure and dynamics of atomic nuclei. Beginning with the Gross-Pitaevskii equation describing Bose-Einstein condensates, we introduce the nonlinear Schr\\\"{o}dinger equations characteristic of mean field theories of interacting quantum systems. We then turn to fermionic systems, introducing Hartree-Fock theory and its extension to nuclear density functional theory. To illustrate both the capabilities and limitations of these methods and several characteristic features of nuclear structure and dynamics, we undertake a series of numerical investigations using \\texttt{nedf-py}, a GPU-accelerated Python package developed for this work. These investigations include a study of the convergence properties of the Hartree-Fock method across more than 3,000 nuclei, as well as simulations of nuclear collective motion and low-energy heavy-ion collisions. Finally, we consider extensions beyond Hartree-Fock theory, introducing the physics of fermionic superfluidity and discussing recent advances in the microscopic description of nuclear fission and compound nucleus formation. These examples illustrate how the theoretical foundations developed here connect to the frontiers of contemporary nuclear many-body physics. The calculations discussed in this paper range from those performed on a single desktop GPU to those utilizing some of the world's largest supercomputers.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04565",
    "title": "Photons and Dileptons in Heavy-Ion Collisions: Recent Theoretical Developments",

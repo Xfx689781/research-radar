@@ -1,7 +1,53 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07914",
+   "title": "Containers meets Park--Pham",
+   "url": "https://arxiv.org/abs/2612.07914",
+   "authors": [
+    "Marcelo Campos",
+    "Xinbu Cheng"
+   ],
+   "label": "arXiv:2612.07914v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves a hypergraph container lemma whose dependence on the parameters is logarithmic, and notes its use in improving size Ramsey number bounds and in a universality result for random graphs G(n,p), with the Campos–Samotij container lemma as the key tool.",
+    "plain": "This paper is about a counting-style tool from combinatorics: a way to show that the many \"bad\" structures in a large system can be covered by a small number of representative sets, called containers. The authors prove a version of this tool where the cost grows only logarithmically with the parameters involved. The text reports that other researchers have already used this result to improve bounds in graph theory and random graph theory.",
+    "why": "The text says the lemma has been applied to two specific problems (size Ramsey numbers of bounded-degree graphs, and universality of random graphs for spanning bounded-degree graphs), which suggests it is a useful general technique. The provided text is only an abstract, so I cannot judge the full technical details or how large the improvement is.",
+    "background": "- Graph: a set of vertices joined by edges; a hypergraph generalizes this so each edge can join more than two vertices.\n- Random graph G(n,p): a graph on n vertices where each possible edge appears independently with probability p.\n- Container lemma: a result saying every independent-type object in a structure lies inside one of a few chosen \"container\" sets, which limits how many objects must be counted.\n- Ramsey number: the smallest size of a graph guaranteeing a monochromatic pattern; the size Ramsey number asks for the smallest graph that forces such a pattern in a colored version.\n- Maximum degree: the largest number of edges meeting at any single vertex.\n- Universality: a random graph contains every graph from a given family as a subgraph, with high probability.\n- With high probability: holds with probability tending to 1 as n grows.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove a hypergraph container lemma with logarithmic dependence on the parameters, which has significant applications in probabilistic combinatorics. In particular, it has been used by Campos, Dahia, Marciano and Mota to improve the best known bounds on the size Ramsey numbers of graphs with bounded maximum degree, and by Campos, Morris, Morris and Riordan to show that with high probability $G(n,p)$ is universal for spanning graphs of maximum degree $\\Delta$ for all $p\\geq n^{-\\frac{2}{\\Delta+2}+o(1)}$. The key tool in the proof is a container lemma of Campos and Samotij.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06800",
+   "title": "Modularity and hypercube characterizations for k-median graphs",
+   "url": "https://arxiv.org/abs/2612.06800",
+   "authors": [
+    "Meilin Yan",
+    "Yan-Ting Xie",
+    "Zhaoman Huang",
+    "Shou-Jun Xu"
+   ],
+   "label": "arXiv:2612.06800v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper shows that Q3^- -free k-median graphs are modular and that finite r-regular K_{2,3}-free k-median graphs are hypercubes Q_r, extending Mulder's theorem on regular median graphs.",
+    "plain": "The paper studies networks of points (graphs) that have a \"centre-like\" structure defined by a set of special reference points, a generalisation of a well-known class called median graphs. It asks when such networks have simpler, more regular shapes. The authors prove that under certain exclusions of small forbidden patterns, these networks are \"modular\" (every three points share a meeting point on shortest routes), and that regular networks of this kind are exactly hypercubes, the familiar cube-like structures in any number of dimensions.",
+    "why": "It sharpens the known picture of which graphs are median-like and gives a partial answer to an open question posed in the original paper introducing k-median graphs. The text does not discuss applications beyond discrete mathematics.",
+    "background": "- Graph: vertices (points) joined by edges; a shortest path is a route with the fewest edges.\n- Median graph: a graph where any three vertices have exactly one vertex lying on shortest paths between each pair of them.\n- Modular graph: a relaxed version where that common vertex need not be unique.\n- k-median graph: a graph with at least k reference vertices satisfying the median-type uniqueness condition with each of them.\n- Hypercube Q_r: the graph of r-dimensional cube corners, where each vertex has r neighbours.\n- Induced subgraph: a smaller graph formed by some vertices and all edges between them; Q_3^- (a cube with one corner removed) and K_{2,3} (two vertices joined to three others) are small forbidden patterns.\n- r-regular: every vertex has exactly r neighbours.\n- Mulder's theorem (1980): every finite regular median graph is a hypercube.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For some positive integer \\(k\\), Hellmuth and Thekkumpadan Puthiyaveedu (2025) introduced \\(k\\)-median graphs. A graph \\(G\\) with vertex set $V(G)$ is called \\(k\\)-median graph if there exist at least \\(k\\) distinct vertices \\(\\mu_1,\\ldots,\\mu_k\\in V(G)\\) such that, for all \\(u,v\\in V(G)\\) and all \\(1\\leq i\\leq k\\), there is a unique vertex lying on a shortest path between each pair of vertices among \\(\\mu_i,u,v\\). In particular \\(k=|V(G)|\\), \\(G\\) is exactly a median graph, which are the most well known and studied class of isometric subgraphs of hypercubes. If we relax the uniqueness condition in the definition of median graphs, then we get modular graphs, i.e., a graph $G$ is called \\emph{modular} if every triple of its vertices has at least one common vertex on shortest paths between every pair of the triple. In this paper, first we prove that, for any positive integer $k$, every \\(Q_3^{-}\\)-free \\(k\\)-median graph is modular, where \\(Q_3^{-}\\) is the graph obtained from \\(Q_3\\) by deleting a vertex. Combined with known results, we give a positive answer to a problem in the paper mentioned above: every non-median \\(k\\)-median graph contains an induced \\(Q_3^{-}\\) or an induced \\(K_{2,3}\\). Furthermore, we show that, for any $k$, every finite \\(r\\)-regular \\(K_{2,3}\\)-free \\(k\\)-median graph is isomorphic to the hypercube \\(Q_r\\), which extends Mulder's classical theorem that every finite regular median graph is a hypercube [J. Graph Theory, 1980].",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05315",
    "title": "A proof of the Ota-Sanka conjecture on Hamilton cycles",

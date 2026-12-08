@@ -1,7 +1,53 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06776",
+   "title": "Spin-spin effects on continuous gravitational waves from a triaxial neutron star in a compact binary",
+   "url": "https://arxiv.org/abs/2612.06776",
+   "authors": [
+    "Fan-Yun He",
+    "Wen-Fan Feng",
+    "Tan Liu",
+    "Yan Wang"
+   ],
+   "label": "arXiv:2612.06776v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper extends a spin-orbit-modulated waveform model for continuous gravitational waves from a triaxial neutron star in a compact binary to include spin-spin coupling and gravitational-wave-driven spin-down, and compares the results for black hole-neutron star and double neutron star systems.",
+    "plain": "Some neutron stars in tight pairs with another compact object may emit a steady, ripple-like gravitational-wave signal rather than a single burst. This paper asks whether the way the spinning star's axis wobbles is affected by the spin of its partner, not just by its orbit. The authors report that for a black hole-neutron star pair with a 2-minute orbit, the wobble phase shifts by about 1 radian over 10^7 seconds, which gives a waveform mismatch of 0.28, while a double neutron star pair with a slowly spinning companion shows a mismatch of only about 10^-5.",
+    "why": "If spin-spin coupling changes the predicted signal enough, searches that ignore it could miss or mis-model continuous-wave sources in black hole-neutron star systems. The text reports these numbers from a model comparison; it does not show a detection, and how far the result matters for real searches is not established in the text.",
+    "background": "- Gravitational waves: tiny ripples in spacetime produced by accelerating masses, detected by instruments such as LIGO, Virgo and KAGRA.\n- Continuous gravitational waves: long-lasting, nearly constant-frequency signals, expected from spinning, non-perfectly-symmetric neutron stars.\n- Neutron star: an extremely dense stellar remnant, roughly city-sized but more massive than the Sun.\n- Triaxial: the star is shaped unevenly, like a lopsided rugby ball, so it radiates gravitational waves as it spins.\n- Compact binary: two dense objects (neutron stars or black holes) orbiting each other closely.\n- Spin-orbit and spin-spin coupling: gravitational effects by which a spinning object's rotation affects its orbit or the rotation of its partner, causing precession (wobble).\n- Spin-down: slowing of rotation as energy is lost, here partly through gravitational-wave emission.\n- Waveform mismatch: a number between 0 and 1 measuring how different two predicted signals are; larger means more different.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate how spin-spin interactions modulate continuous gravitational waves emitted by a precessing, triaxial neutron star in a compact binary. We extend the previous spin-orbit-modulated waveform model to include spin-spin coupling and spin-down due to the star's gravitational radiation. By comparing waveform models with and without spin-spin coupling, we find that, for a stellar-mass black hole-neutron star binary with an orbital period of 2 min, the spin-precession phase difference reaches $\\sim 1$ rad in $10^7$ s, with a corresponding waveform mismatch of 0.28. Over the same interval, a double neutron star binary with a slowly spinning companion gives a mismatch of order $10^{-5}$. Therefore, spin-spin coupling appreciably modulates the continuous gravitational waves in the black hole-neutron star system, while its effect remains small in the double neutron star system with a slowly spinning companion.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07751",
+   "title": "Gravitational waves and pulsar timing can tell a rotating black-hole mimicker from a Kerr black hole",
+   "url": "https://arxiv.org/abs/2612.07751",
+   "authors": [
+    "Ulf Danielsson",
+    "Suvendu Giri"
+   ],
+   "label": "arXiv:2612.07751v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proposes that a horizonless \"black shell\" mimicker, whose shape is fixed by thermal equilibrium, could be distinguished from a Kerr black hole by future gravitational-wave detectors and pulsar timing, using the object's spin-induced quadrupole moment.",
+    "plain": "Gravitational waves are ripples in space produced when massive objects merge, and the GW241011 event gave the first useful measurement of how squashed a black hole is. This paper asks whether a different kind of compact object, a \"black shell\" that has no true event horizon, could look the same. It argues that the shell is about 4% flatter at the poles than a Kerr black hole with the same spin, a difference that future detectors or a pulsar orbiting the centre of our galaxy might be able to detect.",
+    "why": "Testing whether black holes are really the objects general relativity predicts is a central goal of gravitational-wave astronomy, and this paper suggests a concrete observational route to doing so. The text does not show how robust the black-shell model is beyond its string-theory motivation, so its relevance depends on that model being viable.",
+    "background": "- Kerr black hole: the standard model of a spinning black hole, defined by its mass and spin.\n- Quadrupole moment: a measure of how non-spherical (squashed or stretched) an object is; for a spinning object it is set by its spin.\n- Event horizon: the boundary past which nothing can escape a black hole; a horizonless mimicker lacks one.\n- Black shell: a hypothetical object, motivated by string theory, consisting of a thin shell of matter around a bubble of anti-de Sitter space (a negatively curved spacetime).\n- Gravitational-wave detectors: LIGO (current), Cosmic Explorer (planned future), and pulsar timing (tracking the precise pulse arrival times of spinning neutron stars).\n- Sagittarius A*: the supermassive black hole at the centre of the Milky Way.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "GW241011 gave the first informative measurement of the shape of a black hole, finding its spin-induced quadrupole moment within about ten per cent of Kerr's. For a black hole the horizon fixes this shape through the mass and spin. A horizonless mimicker can have a different shape but is testable only if its physics fixes that shape. This is so for the black shell, motivated by string theory, in which a thin shell of matter surrounds a bubble of anti-de Sitter space and thermal equilibrium fixes the shape with no free parameter. It looks like a Kerr black hole in X-ray observations but is $4\\%$ more oblate than Kerr at the spin of GW241011's primary, consistent with the measurement. A single such event in Cosmic Explorer, a few tens at planned LIGO sensitivities or, if one is found, a pulsar orbiting Sagittarius~A* could tell the two apart.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04749",
    "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",

@@ -1,7 +1,29 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771145",
+   "title": "MolModa 2026: Client-side structure-based drug design in a web browser, from compound discovery to pose analysis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771145v1",
+   "authors": [
+    "Duaka, N. N.",
+    "Durrant, J. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771145 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "MolModa 2026 extends a browser-based, client-side molecular docking tool into a broader early-stage drug-discovery workflow covering compound library building, triage, receptor comparison, and pose analysis, demonstrated on the SARS-CoV-2 main protease.",
+    "plain": "Designing new drugs on a computer often means testing how candidate molecules fit into a target protein, but the best tools either need to be installed, cost money, or require uploading private data to a remote server. This paper describes MolModa 2026, a free website where all the calculations run on the user's own computer, so the data never leaves it. The authors add tools for building and sorting lists of candidate molecules, comparing protein structures, and interpreting how molecules sit in the protein, and show an example aimed at a SARS-CoV-2 enzyme.",
+    "why": "Keeping proprietary molecular data on the user's own machine while still offering a full workflow in a browser could make this kind of drug-design work easier to access for smaller labs and teams. The text does not report how well the predictions perform or how it compares with other tools, so its practical value for real drug discovery is not yet clear from this description alone.",
+    "background": "- Molecular docking: a computer simulation that predicts how a small molecule (a possible drug) fits into a target protein, and how strongly it might bind.\n- Structure-based drug design: choosing or improving drug candidates using the three-dimensional shape of their protein target.\n- Client-side application: software that runs on the user's own device (here, inside a web browser) rather than on a remote server.\n- Cheminformatics: computer methods for storing, searching, and analyzing chemical structures; similarity and substructure searches find molecules that resemble or contain a given chemical pattern.\n- Physicochemical descriptors: measurable properties such as size, weight, and solubility-related traits used to judge whether a compound is drug-like.\n- Bioassay: a laboratory experiment that measures a compound's biological activity.\n- SARS-CoV-2 main protease: an enzyme essential to the COVID-19 virus and a common drug target.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Molecular docking is a central technique in structure-based computer-aided drug design, but its software often forces a tradeoff between data privacy and usability. Locally installed programs keep data private but are often proprietary, costly, or limited to the command line. Server-based tools remove the installation burden but require users to upload proprietary data, wait in queues, and rely on the host to keep the service running. MolModa, our previously published client-side application, avoids this tradeoff by running its calculations in the web browser, on the user's own hardware, so structures and results never leave the local machine. Here we present MolModa 2026, which extends this approach beyond docking to a more complete early-stage drug-discovery workflow. New cheminformatics tools let users assemble compound libraries via similarity, substructure, and superstructure searches, then annotate and triage the results by physicochemical descriptors and recorded bioassay activity. Further additions support protein-receptor comparison, improved visualization, and pose interpretation. A case study targeting the SARS-CoV-2 main protease illustrates the workflow. The same approach could serve other molecular-modelling tasks, demonstrating that substantive scientific computation can be performed locally in a web browser. MolModa 2026 is freely available, without login or installation, at https://molmoda.org.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.04.771448",
    "title": "Covalent modification of a conserved cysteine for inhibition of Plasmodium PI4K enhances antimalarial profile",

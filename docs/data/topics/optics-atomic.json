@@ -1,7 +1,60 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06696",
+   "title": "Pumping Thermal Motion into a Phonon Laser via Coherent Excitation Addition",
+   "url": "https://arxiv.org/abs/2612.06696",
+   "authors": [
+    "Yu Zheng",
+    "Lyu-Hang Liu",
+    "Yuan Tian",
+    "Long Wang",
+    "Xu-Yuan Cheng",
+    "Xiang-Dong Chen",
+    "Guang-Can Guo",
+    "Fang-Wen Sun"
+   ],
+   "label": "arXiv:2612.06696v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper reports a levitated silica microsphere in an asymmetric dual-beam trap, where coherent optical pumping with phase-matched push-pull forces and energy-dependent feedback turns a thermally moving mechanical mode into a phonon laser, with no gain medium or cavity.",
+    "plain": "The researchers studied how to make a tiny vibrating object move in a single, coherent, organized way instead of jiggling randomly from heat. They levitated a small glass sphere with laser light in open air and pushed on its motion in a carefully timed way. As the pushing increased, the sphere's vibration went from random heat-driven motion to a steady, laser-like oscillation.",
+    "why": "The claim is that laser-like coherence can be produced by adding coherent energy to a mode, rather than by the usual gain medium inside a cavity. This could matter for precision frequency measurement in noisy environments, but the text does not show how broadly the approach applies beyond this levitated-particle setup.",
+    "background": "- A phonon laser is the mechanical analogue of a light laser: it produces coherent vibrations rather than coherent light.\n- Thermal Brownian motion is the random jiggling of an object caused by heat; it is incoherent.\n- Coherence means the oscillation has a stable phase and frequency; a narrower linewidth indicates a purer frequency.\n- g²(0) is a measure of photon or phonon statistics at zero time delay; a value near 2 indicates thermal randomness, and a value near 1 indicates a steady, laser-like state.\n- Optical levitation uses focused laser beams to hold a particle without physical contact.\n- Conventional lasers need a gain medium (a material with population inversion) and a cavity (mirrors that feed light back).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "High thermal mode occupation alone cannot establish laser coherence, which typically requires intracavity gain. Incoherent thermal pumping introduces randomly phased excitations and produces only a heated thermal state. Here we employ coherent excitation addition to pump a thermal mechanical mode into a phonon-lasing state, requiring neither an inverted medium nor a cavity. We realize this with a silica microsphere levitated in an asymmetric dual-beam trap at atmospheric pressure. A phase-matched push-pull optical force provides mechanical gain, while energy-dependent feedback saturates it at a finite amplitude. Increasing coherent pumping drives the mode from thermal Brownian motion to phonon lasing, with the linewidth narrowing from $12.9\\,\\mathrm{kHz}$ to $5.46\\,\\mathrm{Hz}$ and the zero-delay second-order correlation $g^{(2)}(0)$ falling from $1.983$ toward unity. These results demonstrate that laser coherence can be achieved through external coherent excitation addition, complementing the conventional cavity-based scheme with a gain medium. This approach also enables precise frequency measurement under strong environmental decoherence.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07078",
+   "title": "Photonic-chip-enabled computational aberration correction for high-performance electron spectroscopy",
+   "url": "https://arxiv.org/abs/2612.07078",
+   "authors": [
+    "Chenyu Guo",
+    "Jian Li",
+    "Ting Lei",
+    "Peng Gao",
+    "Yujia Yang"
+   ],
+   "label": "arXiv:2612.07078v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A photonic-chip microresonator imprints a frequency comb of photon sidebands onto an electron beam, giving an optical energy reference for computationally calibrating and correcting aberrations in a magnetic-sector electron spectrometer.",
+    "plain": "Electron microscopes can measure the energy of electrons that have interacted with a sample, which reveals chemistry and materials properties. The spectrometers that do this normally need bulky, complicated electron optics to correct distortions before the signal is recorded. This paper instead uses a tiny light-based chip to put a ladder of evenly spaced energy markers onto the electron beam, and then uses those markers to correct the distortions in software.",
+    "why": "The approach moves part of the job of spectrometer calibration and aberration correction from hardware into a photonic chip plus computation, which could make precise electron spectroscopy cheaper and more widely available. The text reports results for one spectrometer type and does not show how well it would transfer to other instruments, so its broader impact is still an open question.",
+    "background": "- Electron spectroscopy: measuring how much energy electrons lose or gain when they pass through a sample, which identifies the chemical and electronic makeup of the material.\n- Aberration: a systematic distortion in an instrument's optics that blurs or shifts the measurement.\n- Magnetic sector spectrometer: a device that bends electrons with a magnetic field, spreading them by energy so they can be counted.\n- Microresonator frequency comb: a tiny optical ring on a chip that produces many light frequencies at evenly spaced intervals, like the markings on a ruler.\n- Photon sidebands: small energy packets of light that are absorbed or emitted alongside the electron, creating reference peaks at known energy offsets.\n- Computational correction: fixing distortions after data are collected using software models rather than adjusting physical lenses.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Computational methods are reshaping microscopy by extracting information beyond conventional imaging and correcting instrumental imperfections after acquisition. In electron microscopy, four-dimensional scanning transmission electron microscopy and computational reconstruction techniques have enabled retrospective aberration correction and resolution beyond conventional limits. Electron spectroscopy complements imaging by probing the chemical, electronic, vibrational and optical properties of matter at atomic scales. Yet high-performance electron spectrometers still rely heavily on sophisticated electron optics to suppress aberrations before detection. Here we introduce optically referenced computational electron spectroscopy, in which a photonic-chip microresonator imprints a comb of precisely spaced photon sidebands onto the electron beam, providing a frequency-referenced energy ruler for computational calibration and aberration correction. With only 9~$\\mu$W of optical input power, the proposed scheme generates about 125 reference sidebands, with an energy span that can be extended by increasing the optical power. Applied to a $90^\\circ$ homogeneous-field magnetic sector without multipole aberration correctors, the approach suppresses electronvolt-scale spectral distortions, reducing residual contributions of modeled aberrations to a few millielectronvolts. We further demonstrate the recovery of spectral features across both low-loss and core-loss regimes, highlighting the versatility of the computational correction framework. By transferring spectrometer calibration and aberration correction from complex electron-optical hardware to a photonic and computational framework, our approach establishes a new architecture for high-performance electron spectrometers, with the potential to make nanoscale chemical, vibrational and optical spectroscopy more precise and broadly accessible.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05760",
    "title": "Magnetic-octupole hyperfine structure along isoelectronic sequences: prospects for quantum logic spectroscopy",

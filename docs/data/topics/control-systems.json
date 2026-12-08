@@ -1,7 +1,50 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06517",
+   "title": "Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics",
+   "url": "https://arxiv.org/abs/2612.06517",
+   "authors": [
+    "Graeme Damberger",
+    "Chris Eliasmith"
+   ],
+   "label": "arXiv:2612.06517v1",
+   "primary_category": "cs.NE",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A fully spiking neural network solves the constrained quadratic program inside model predictive control using primal-dual flow dynamics, with the control trajectory compressed into shifted Legendre basis coefficients and neuron count governing steady-state error.",
+    "plain": "Model predictive control is a common way to steer machines, but it must solve an optimization problem at every time step, which is expensive for small, low-power hardware. This paper proposes doing that optimization entirely inside a network of spiking neurons, the brain-inspired units that communicate in brief pulses, rather than handing it to a conventional processor. The authors report a proof that the idealized dynamics converge to the constrained best answer, and simulations on two simple systems (a mass-spring-damper and a 3-degree-of-freedom hover system) showing closed-loop tracking and error that shrinks roughly as the inverse of the number of neurons.",
+    "why": "It addresses a practical bottleneck: running optimal control on embedded, low-power hardware without an external processor. It may matter for neuromorphic robotics and edge control, though the text covers only two simple simulated systems, so how it scales to real hardware or harder problems is not shown here.",
+    "background": "- Model predictive control (MPC): at each step, solve a short optimization to pick the best control inputs, apply the first one, then repeat.\n- Constrained quadratic program (QP): an optimization with a quadratic cost and limits (constraints) on the variables.\n- Primal-dual flow: a continuous-time dynamical system whose state evolves so that it settles at the optimum, balancing the solution and the constraint multipliers.\n- Spiking neurons / neuromorphic computing: brain-inspired units that communicate through discrete pulses, often run on low-power chips.\n- Neural Engineering Framework (NEF): a method for designing spiking networks that represent and compute with continuous variables.\n- Shifted Legendre basis: a set of standard polynomial functions used to describe the control trajectory with only a few coefficients.\n- Steady-state error: the leftover gap between the system's settled value and the target.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Model predictive control (MPC) solves a constrained optimization online at every step, a computational cost that limits its implementation on embedded and low-power platforms. Neuromorphic computing is a natural fit for this iterative and dynamic computation; however, existing neuromorphic MPC still offloads the optimization to a conventional processor. We present a fully spiking MPC in which the constrained quadratic program is solved entirely by the network's own dynamics. The control trajectory is parameterized in the shifted Legendre basis, compressing the optimization to a reduced set of coefficients. The resulting problem is solved through primal-dual flow realized fully in spiking neurons through the Neural Engineering Framework. We prove the ideal flow converges to the constrained optimum, and derive an ultimate bound relating the steady-state error to the neuron count. On both a mass-spring-damper and 3-DOF hover system, we demonstrate closed-loop tracking, convergence of the control trajectory to the optimum, and that steady-state error falls at the inverse of neuron count.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06821",
+   "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+   "url": "https://arxiv.org/abs/2612.06821",
+   "authors": [
+    "Abdelrahman Sayed Sayed"
+   ],
+   "label": "arXiv:2612.06821v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A thesis developing fast reachability-based bounds and an automated verification tool for Neural ODE models, demonstrated on a plankton-recognition vision system in an underwater vehicle.",
+    "plain": "AI models that drive cars or steer underwater robots are hard to trust, because testing only covers the examples tried so far. This thesis builds mathematical methods that prove how a particular kind of AI model responds to all slightly altered versions of an input at once, rather than checking a few samples. The author applied the tool to an underwater vehicle's vision system that identifies plankton, keeping only identifications it can guarantee.",
+    "why": "Formal guarantees for learned models matter for safety-critical systems such as self-driving cars and marine robots, where unseen situations are a real risk. The text does not report how the methods compare with existing verification approaches, so its wider significance is unclear from this summary alone.",
+    "background": "- Neural network: a learned model that maps inputs (such as images) to outputs (such as labels).\n- Formal verification: using mathematical proof to show a model meets a requirement for every input in a defined range, not just tested ones.\n- Neural ODE: a neural network whose computation is treated as a continuous process evolving over time, described by differential equations.\n- Reachability / range of outputs: the set of all answers a model can give when inputs vary within a small region around a given input.\n- Robustness: whether small changes to an input (noise, slight alterations) leave the model's answer unchanged.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis develops mathematical tools that prove how such AI models behave, instead of only observing them on examples. Rather than checking a single camera image, they examine all its slightly altered versions at once and prove that none changes the answer. The model studied here is a recent kind of AI models in which information evolves continuously, like a physical system. The thesis provides fast ways to compute the range of answers such a model can give, and a verification tool that checks a safety requirement automatically. The tool was experimented on the vision system of an underwater vehicle in Norway that recognizes plankton in images, keeping only those whose identification it can guarantee.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06214",
    "title": "Learning-based predictive control of the cooling system of a large business center",

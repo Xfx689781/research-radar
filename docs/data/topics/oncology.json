@@ -1,7 +1,42 @@
 {
  "slug": "oncology",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.02.26369469",
+   "title": "Validation of the CARG chemotherapy toxicity tool in a Dutch multicenter cohort of older patients with cancer",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369469v1",
+   "authors": [
+    "van der Plas-Krijgsman, W. G.",
+    "Wolbink, J. N.",
+    "van Holstein, Y.",
+    "Baltussen, J.",
+    "Derks, M. G. M.",
+    "Uit den Boogaard, A.",
+    "Trompet, S.",
+    "Holterhues, C.",
+    "Labots, G.",
+    "Slingerland, M.",
+    "van den Bos, F.",
+    "Mooijaart, S. P.",
+    "Liefers, G.-J.",
+    "de Glas, N. A.",
+    "Portielje, J. E. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.02.26369469 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "External validation in 154 Dutch patients aged 70+ with solid tumors found the US-developed CARG tool showed limited calibration and poor discrimination (AUC 0.56) for predicting grade 3-5 chemotherapy toxicity.",
+    "plain": "Older people with cancer can have serious side effects from chemotherapy, and a US-built tool, the CARG score, was designed to estimate that risk beforehand. This study tested whether the tool works in a group of older Dutch patients treated between 2015 and 2021. The tool's predicted risks did not match what was observed well, and it did not reliably separate patients who would and would not have serious side effects.",
+    "why": "Doctors may use such tools to decide who needs closer monitoring or dose changes, so whether a tool transfers to another country matters for care. The authors say the results question generalizability to the Dutch population and call for further external validation, and the text does not show whether the tool should be dropped.",
+    "background": "- Chemotherapy toxicity: harmful side effects of cancer drugs; \"grade 3-5\" means severe to fatal, on a standard 1-5 severity scale.\n- Risk prediction tool: a scoring system that turns patient features (such as age or health status) into an estimated chance of a future event.\n- Validation: testing a tool on new patients, ideally from a different setting, to see if it still works.\n- Calibration: whether predicted risks match observed rates (e.g., predicted 30% should mean about 30% of patients have the event).\n- Discrimination: whether the tool ranks higher-risk patients above lower-risk ones; measured by the AUC, where 0.5 is no better than chance and 1.0 is perfect.\n- Cohort: the group of patients studied; here 154 patients, median age 74.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background Older patients with cancer are at risk of experiencing severe chemotherapy-related toxicity. The Cancer and Aging Research Group (CARG) toxicity tool was developed in the United States to predict grade [&ge;]3 chemotoxicity in older adults. The aim of this study was to validate the CARG toxicity tool in a Dutch cohort of older patients treated with chemotherapy. Methods Patients aged [&ge;]70 years with a solid tumor and scheduled for chemotherapy were included between December 2015 and August 2021. The predicted risk of chemotoxicity was calculated using the CARG score. Occurrence of grade 3-5 toxicity was obtained from medical charts. Calibration was evaluated by comparing observed versus predicted toxicity across risk groups and composing calibration plots. Discrimination was assessed by calculating the area under the receiver-operating curve (AUC). Results 154 patients were included with a median age of 74 years (IQR 72.0-77.0). Observed grade 3-5 toxicity rates across the low-, intermediate- and high-risk categories were 42.9%, 50.0% and 55.3%, compared with predicted risks of 30%, 52% and 83%, respectively. The Calibration plot showed deviation from the ideal line. The AUC was 0.56 (95% CI 0.47-0.65). Conclusion In this Dutch cohort of older patients with cancer, the CARG toxicity tool showed limited calibration and poor discrimination, with observed toxicity rates across risk categories differing less than predicted. These findings question its generalizability to the Dutch population and warrant further external validation.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.04.26369618",
    "title": "Process and flow of molecular profiling in metastatic Colorectal cancer in a community hospital",
@@ -16,12 +51,12 @@
    "primary_category": "oncology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "A retrospective chart audit of how molecular testing is ordered, processed and reported for metastatic colorectal cancer patients at a community hospital, aimed at identifying delays, reporting gaps and possible pilot improvements.",
-    "plain": "This paper looks at the behind-the-scenes steps needed to get genetic test results for patients with colorectal cancer that has spread. Researchers reviewed patient records from a community hospital to measure how the process works and where it is slow or unclear. The text says it reports quantitative and qualitative findings and points to some promising efficiencies, but the summary given does not list specific numbers.",
-    "why": "Test results guide which treatment a patient gets, so delays or inconsistent reports can affect care. The paper is aimed at helping community hospitals plan pilot projects, though the text does not show whether those projects were carried out or how much they would help.",
+    "ai": true,
     "background": "- Colorectal cancer (CRC) is cancer of the colon or rectum; metastatic means it has spread to other parts of the body.\n- Molecular profiling: lab tests that look for specific genetic changes in a tumour, which help choose targeted drugs.\n- Retrospective chart audit: a study that reviews existing medical records rather than enrolling new patients.\n- Community hospital: a non-university hospital that delivers local care, often with fewer specialist resources than an academic centre.\n- The text gives only the abstract-level description; detailed results, sample sizes and specific findings are not included.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A retrospective chart audit of how molecular testing is ordered, processed and reported for metastatic colorectal cancer patients at a community hospital, aimed at identifying delays, reporting gaps and possible pilot improvements.",
+    "plain": "This paper looks at the behind-the-scenes steps needed to get genetic test results for patients with colorectal cancer that has spread. Researchers reviewed patient records from a community hospital to measure how the process works and where it is slow or unclear. The text says it reports quantitative and qualitative findings and points to some promising efficiencies, but the summary given does not list specific numbers.",
+    "why": "Test results guide which treatment a patient gets, so delays or inconsistent reports can affect care. The paper is aimed at helping community hospitals plan pilot projects, though the text does not show whether those projects were carried out or how much they would help."
    },
    "abstract": "Last year, more than 25,000 Canadians were diagnosed with colorectal cancer (CRC). As more treatment options become available for many of these patients, the treatment algorithm has become more complex. Molecular profiling results are essential to inform optimal treatment decisions. However, there is concern regarding delays in obtaining molecular testing results and with differences in reporting details could limit their clinical utility. There is a paucity of published research addressing the processes involved in molecular testing in metastatic CRC (mCRC) in a community hospital setting. This retrospective chart audit study provides quantitative and qualitative information regarding molecular testing relating to mCRC, highlights some promising efficiencies, and helps to inform potential pilot projects to address some of these challenges.",
    "source": "medrxiv"
@@ -48,12 +83,12 @@
    "primary_category": "oncology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "Single-blind randomized placebo-controlled trial of once-daily 100 mg oral modafinil versus pyridoxine placebo, started with curative-intent radiotherapy, reporting reduced fatigue (BFI, FSI), better quality of life and performance status, and a rise in blood pressure, in 186 per-protocol patients.",
-    "plain": "Many people getting radiation for cancer become very tired, and that tiredness can make daily life much harder. This trial tested whether a low daily dose of modafinil, a drug usually used for sleepiness, taken from the start of radiation, could ease that fatigue compared with a placebo pill. In the 186 patients analysed, the modafinil group reported less fatigue, better quality-of-life scores and kept more body weight, but their blood pressure went up somewhat.",
-    "why": "Fatigue is one of the most common and disabling side effects of cancer treatment, and few drugs have been tested for it during active radiotherapy rather than afterwards. The blood pressure rise and the trial's single-blind design, single centre, and exclusion of many enrolled patients from the analysis mean the findings need confirmation in larger, independent studies before they could guide practice.",
+    "ai": true,
     "background": "- Cancer-related fatigue: a persistent, exhausting tiredness not relieved by rest, common during cancer treatment.\n- Radiotherapy (RT): high-energy radiation aimed at a tumour with curative intent.\n- Modafinil: a wakefulness-promoting drug; here tested at 100 mg/day, half the 200 mg dose used in earlier studies.\n- Placebo: an inactive pill (here pyridoxine, a vitamin B6 tablet) used as a comparison.\n- Single-blind: patients did not know which pill they took; the research team did.\n- Randomised, per-protocol analysis: patients were assigned by chance; only those who completed the treatment as planned were analysed (186 of 217 randomised).\n- Brief Fatigue Inventory (BFI) and Fatigue Symptom Inventory (FSI): questionnaires scoring fatigue; lower scores mean less fatigue.\n- Karnofsky Performance Status (KPS): a 0–100 rating of how well a patient can carry out daily activities.\n- Spitzer Quality of Life Index (SQLI): a 0–10 quality-of-life score.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Single-blind randomized placebo-controlled trial of once-daily 100 mg oral modafinil versus pyridoxine placebo, started with curative-intent radiotherapy, reporting reduced fatigue (BFI, FSI), better quality of life and performance status, and a rise in blood pressure, in 186 per-protocol patients.",
+    "plain": "Many people getting radiation for cancer become very tired, and that tiredness can make daily life much harder. This trial tested whether a low daily dose of modafinil, a drug usually used for sleepiness, taken from the start of radiation, could ease that fatigue compared with a placebo pill. In the 186 patients analysed, the modafinil group reported less fatigue, better quality-of-life scores and kept more body weight, but their blood pressure went up somewhat.",
+    "why": "Fatigue is one of the most common and disabling side effects of cancer treatment, and few drugs have been tested for it during active radiotherapy rather than afterwards. The blood pressure rise and the trial's single-blind design, single centre, and exclusion of many enrolled patients from the analysis mean the findings need confirmation in larger, independent studies before they could guide practice."
    },
    "abstract": "Background: Cancer-related fatigue (CRF) affects 70%-100% of patients undergoing radiotherapy (RT), severely impairing functional status and quality of life (QOL). While the eugeroic agent modafinil has been studied in post-treatment cancer survivors and chemotherapy cohorts at 200 mg/day, prospective randomized evidence evaluating low-dose modafinil (100 mg/day) initiated concurrently with curative-intent RT remains limited. Methods: Between July 1, 2010, and June 30, 2011, 363 patients scheduled for radical-intent RT at Indira Gandhi Medical College, Shimla, were screened. Eligible non-anemic (hemoglobin [&ge;]10.0 g/dL), normotensive patients aged 18-70 years with Karnofsky Performance Status (KPS) [&ge;]60 were stratified by primary site, stage, treatment modality (RT alone, post-neoadjuvant chemotherapy [NACT], or concurrent chemoradiotherapy [CRT]), and baseline KPS (60-70 vs. 80-100), and randomized (1:1, single-blind) to oral modafinil 100 mg once daily (Arm M) or matching placebo (pyridoxine 10 mg, Arm P) from Day 1 of RT until first post-RT follow-up. Fatigue was assessed weekly via the Brief Fatigue Inventory (BFI, 0-90) and at baseline and first follow-up via the Fatigue Symptom Inventory (FSI, 0-131). Secondary endpoints included Spitzer Quality of Life Index (SQLI, 0-10), KPS, body weight, blood pressure, and hematologic/biochemical safety. Results: Of 217 randomized patients (108 Arm M, 109 Arm P), 186 completed per-protocol treatment and were analyzed (91 Arm M, 95 Arm P; mean age 53.6 +/- 9.9 years; 56.5% male; 45.7% head and neck, 20.4% abdominopelvic, 15.6% breast, 14.5% lung). Baseline characteristics were well balanced. From baseline to first follow-up, mean BFI decreased by -9.54 +/- 17.24 points in Arm M (41.46 +/- 16.50 to 31.91 +/- 14.16; p < 0.0001) versus an increase of +7.13 +/- 15.20 points in Arm P (42.13 +/- 14.11 to 49.25 +/- 17.22; p < 0.0001; between-arm difference -16.67, 95% CI -21.37 to -11.98, p < 0.0001). Mean FSI decreased by -15.70 +/- 28.08 in Arm M versus +13.96 +/- 25.50 in Arm P (between-arm difference -29.66, 95% CI -37.40 to -21.92, p < 0.0001). SQLI improved significantly in Arm M (+1.19 +/- 1.84 vs. -0.02 +/- 1.69 in Arm P; p < 0.0001), and KPS improved in 49.5% vs. 22.1% of patients at first follow-up (p = 0.0001). Subgroup analysis revealed greatest benefit in patients with moderate (BFI 31-60; {Delta} -11.8 vs. +6.1, p < 0.0001) and severe (BFI 61-90; {Delta} -25.8 vs. -6.5, p = 0.012) baseline fatigue, whereas patients with mild baseline fatigue (BFI 0-30) showed no net reduction (+4.5 vs. +13.2). Arm M preserved body weight (-0.51 +/- 2.07 kg vs. -2.43 +/- 2.02 kg in Arm P; p < 0.0001) but exhibited modest elevations in mean systolic (+10.48 mmHg, p < 0.0001) and diastolic (+3.87 mmHg, p = 0.0009) blood pressure. Conclusions: Once-daily oral modafinil (100 mg) is well tolerated and significantly mitigates radiation-induced fatigue, preserves body weight, and improves performance status and QOL in patients undergoing curative radiotherapy, particularly among those presenting with moderate-to-severe baseline fatigue. Routine blood pressure monitoring is warranted during administration.",
    "source": "medrxiv"

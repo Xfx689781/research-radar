@@ -1,7 +1,51 @@
 {
  "slug": "systems",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06748",
+   "title": "HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem",
+   "url": "https://arxiv.org/abs/2612.06748",
+   "authors": [
+    "Vivek Anand Rajopanth",
+    "Rakesh Nagi",
+    "Asser Tantawi"
+   ],
+   "label": "arXiv:2612.06748v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "HeatFlow pairs a non-autoregressive graph neural network, which predicts operation ordering and resource allocation in one pass, with a feasibility-guaranteeing decoder and MILP-derived training labels to schedule cloud workflows.",
+    "plain": "Cloud platforms must decide when and where to run large batches of data-processing jobs, and the best possible schedules are often too slow to compute in practice. This paper proposes HeatFlow, a learning-based scheduler that a neural network trains on schedules produced offline by a slow exact optimizer. On the tested benchmarks it reports gaps of 5.44% (TPCH), 2.91% (Alibaba) and a roughly 53% improvement over the best heuristic (SRASearch, synthetic), and it also held up better than heuristics in a simulated Kubernetes cluster with unpredictable pod start and stop times.",
+    "why": "Scheduling is a costly everyday problem in large data centers, so a fast method that gets near-optimal schedules could matter if it holds up outside these tests. The text does not show how it compares with the production schedulers used by real cloud providers, and the results come from specific traces and a simulator, so its practical reach is uncertain.",
+    "background": "- Workflow scheduling: deciding the order of tasks with dependencies and assigning them to machines so that the whole batch finishes quickly or cheaply.\n- Heuristic: a fast rule of thumb that gives good but not guaranteed-best answers.\n- MILP (mixed integer linear programming): an exact mathematical optimization method that finds optimal answers but can be very slow on large problems.\n- Graph neural network (GNN): a neural network that operates on graph-structured data, here the tasks and their dependencies.\n- Non-autoregressive: the model outputs the full solution at once rather than building it step by step.\n- Optimality gap: how far a schedule's cost is above the best known solution, given as a percentage.\n- Kubernetes / pod: a widely used system for running containers in a cluster; a \"pod\" is a unit of work that starts and stops.\n- TPCH, Alibaba traces: benchmark and real-world workload datasets used to test schedulers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Efficiently orchestrating large batches of data and compute-intensive workflows is a central challenge for modern cloud platforms. Existing production schedulers rely on hand-crafted heuristics that trade solution quality for speed, whereas exact approaches such as Mixed Integer Linear Programming (MILP) can deliver optimal schedules that are prohibitively slow for use in practice. We introduce HeatFlow, an MILP-aided, non-autoregressive Graph Neural Network (GNN) framework with low scheduling latency for the cloud workflow scheduling problem. HeatFlow consists of GNNs that predict an ordering of operations along with an allocation of operations to resources. The resulting \"heat maps\" are decoded using a lightweight heuristic that guarantees feasibility. Training labels are harvested offline from an MILP that accounts for all relevant constraints in the cloud environment. Experiments on the TPCH and Alibaba traces demonstrate that HeatFlow attains gaps of 5.44% and 2.91% respectively compared to the best known incumbent, and around a 53% improvement over the best heuristic baseline on the synthetic SRASearch dataset. Furthermore, experiments conducted on a simulated Kubernetes KWOK cluster validate HeatFlow's robustness, outperforming heuristic baselines on average by around 8-11% even in the presence of pod lifecycle uncertainties, highlighting the promise of learning-augmented optimization for cloud schedulers and for other similar combinatorial problems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07017",
+   "title": "Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System",
+   "url": "https://arxiv.org/abs/2612.07017",
+   "authors": [
+    "Apostolos Georgiadis"
+   ],
+   "label": "arXiv:2612.07017v1",
+   "primary_category": "cs.OS",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A report on implementing AUTOSAR OS Schedule Tables, which add statically configured, time-triggered task activation to the event-triggered OSEK kernel DOSEK, tested on an HCS12 microcontroller.",
+    "plain": "Small computers inside cars run software that must start tasks at precise times. This report describes how a teaching operating system called DOSEK was extended with \"schedule tables,\" which are fixed timetables that say when each task should start. The authors built this on top of the existing system, which normally reacts to events, and tested starting, stopping and chaining of these timetables on a Freescale HCS12 microcontroller.",
+    "why": "Timing-driven control is central to automotive electronics, and the text presents this as a way to make periodic task sequences easier to follow than chains of alarms. Its relevance beyond this teaching kernel is not established by the text, which describes a condensed bachelor-thesis project from 2010.",
+    "background": "- Real-time operating system (RTOS): software that runs tasks with strict timing requirements.\n- OSEK/VDX and AUTOSAR OS: industry standards for automotive control software; AUTOSAR is the later, extended version.\n- Event-triggered vs. time-triggered: event-triggered systems run tasks when something happens; time-triggered systems run them at scheduled times.\n- Alarms and counters: the existing OSEK mechanism for timing, which becomes hard to manage as alarms multiply.\n- Schedule table: a fixed timetable of task activations and event settings at set offsets.\n- Microcontroller (HCS12): a small, cheap processor of the kind used in embedded devices.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "OSEK/VDX OS, the operating system standard used in many automotive control units, is event-triggered. Tasks run when other tasks, interrupt routines or alarms activate them. Periodic and time-triggered task sequences have to be built from alarms and counters, which becomes hard to follow as the number of alarms grows. AUTOSAR OS keeps the OSEK programming model and adds Schedule Tables: statically configured timetables that activate tasks and set events at fixed offsets on a counter, and that can be synchronised to a global time base. The goal of this report is to show how Schedule Tables bring time-triggered activation into an event-triggered OSEK kernel, and what an implementation has to take care of. The report describes the semantics of AUTOSAR OS Schedule Tables and their integration into DOSEK, an OSEK-compatible real-time operating system developed for teaching at Hochschule Esslingen, University of Applied Sciences. The implementation adds Schedule Tables and the AUTOSAR counter interface to the event-triggered kernel while keeping its priority-based scheduling. It also introduces a static configuration scheme and an AUTOSAR-conformant file structure. Test applications on a Freescale HCS12 microcontroller showed the expected behaviour for starting, stopping and chaining tables. The work was carried out in 2010 as a bachelor thesis and is presented here in condensed form, with a short retrospective.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05126",
    "title": "Hardware and Software Implementation of Image Security Algorithms With AI-ML Integration : A Comprehensive Survey",

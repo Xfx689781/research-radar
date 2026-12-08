@@ -1,7 +1,81 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.04.26369700",
+   "title": "Synchronized Return of Respiratory Virus Seasonality Across Four Climatically Distinct U.S. Military Communities, 2022 to 2026",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369700v1",
+   "authors": [
+    "MacArthur, J. l.",
+    "Dombach, J. L.",
+    "Min, M.",
+    "Jerke, K.",
+    "Downham, R.",
+    "Bodwell, A.",
+    "Rodriguez, R.",
+    "Glinski, D.",
+    "Stewart, C.",
+    "Jones, M.",
+    "Konopka, B.",
+    "Alba, M.",
+    "Yeo, T.",
+    "Kamau, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.04.26369700 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A retrospective analysis of 319,754 molecular respiratory tests from four U.S. Army medical centers (March 2022 to February 2026) examines whether seasonal patterns of RSV, influenza A, SARS-CoV-2 and rhinovirus/enterovirus have returned in step across climatically different sites.",
+    "plain": "After COVID-19 disrupted the usual yearly timing of colds, flu and other respiratory viruses, this study asks whether those patterns have settled back in different climates. Using lab test results from four U.S. Army medical centers in Hawaii, Washington, Texas and North Carolina, the authors tracked how often each virus was detected month by month from 2022 to 2026. They report that the sites moved together in timing, while RSV was still shifting back toward its earlier winter peak.",
+    "why": "Knowing whether respiratory virus seasons have normalized helps hospitals plan staffing and testing, and the comparison across very different climates, including tropical Honolulu, is the study's main point. The text does not show how far these patterns would generalize beyond military medical centers, so that remains open.",
+    "background": "- Positivity: the share of tests that come back positive for a given virus in a given month.\n- RSV (respiratory syncytial virus): a common virus that causes colds in most people but can be serious in infants and young children.\n- Influenza A: a major type of flu virus.\n- SARS-CoV-2: the virus that causes COVID-19.\n- Rhinovirus/enterovirus: common cold-causing viruses.\n- Seasonality: the regular yearly rise and fall of a disease.\n- Correlation (r): a number from -1 to 1 showing how closely two patterns move together; higher means more closely.\n- Coinfection: when a person has two or more viruses at the same time.\n- Molecular test: a lab test that detects viral genetic material, such as PCR.\n- Retrospective study: an analysis of records already collected, not a new trial.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The COVID-19 pandemic disrupted the seasonality of respiratory viruses, and it is unclear whether pre-pandemic patterns have returned uniformly across climates. We analyzed 319,754 molecular respiratory tests from four U.S. Army medical centers in Hawaii, Washington, Texas and North Carolina (March 2022 to February 2026) and calculated monthly positivity for each pathogen among tests that reported it. Respiratory syncytial virus (RSV) positivity peaked in October 2022 at all four sites, then shifted later, reaching December by 2024-25 and December to February in 2025-26. Influenza A peaked in November 2022 and in December or January thereafter. SARS-CoV-2 peaked each summer, in July or August, at 24% to 28% positivity. Monthly positivity was correlated across all sites for SARS-CoV-2 (r = 0.63-0.94), influenza A (r = 0.61-0.86) and RSV (r = 0.69-0.92), including tropical Honolulu, but less so for rhinovirus/enterovirus (r = 0.29-0.59), which peaked each September. Influenza A peaked in the same month in all age groups in three of four seasons, whereas after 2022 RSV peaked in children aged 5 years or younger 1 to 2 months before adults. Influenza A positivity was higher in colder, drier months and rhinovirus/enterovirus positivity when schools were in session; air arrivals were not associated with higher positivity. Coinfections were found in 18.2% of syndromic panels from children aged 5 years or younger and varied little by season, but the viruses involved followed the seasons. Respiratory virus seasonality has returned in step across climatically distinct communities, with RSV timing still moving back toward its pre-pandemic winter peak.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.03.26368792",
+   "title": "Discovery of Cell-Intrinsic Regulators of Epstein-Barr Virus Infection via Targeted CRISPR Screening",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26368792v1",
+   "authors": [
+    "Reinoso-Vizcaino, N. M.",
+    "Lim, J. Q.",
+    "Grabowski, J. C.",
+    "Berkman, A.",
+    "Zhang, Y.",
+    "Karakoc-Aydiner, E.",
+    "Ertem, D.",
+    "Xiong, J.",
+    "Zhao, W.-L.",
+    "Ong, C. K.",
+    "NIAID Centralized Sequencing Program,",
+    "Melani, C.",
+    "Roschewski, M.",
+    "Su, H. C.",
+    "Ozen, A.",
+    "Freeman, A. F.",
+    "Dowdell, K.",
+    "Durkee-Shock, J.",
+    "Cohen, J. I.",
+    "Luftig, M. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.03.26368792 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A targeted Cas9-ribonucleoprotein CRISPR screen in primary human B cells identifies host genes that promote or restrict Epstein-Barr virus-driven B-cell outgrowth, and links free ISG15 with USP18 to control of type I interferon signaling and EBV susceptibility.",
+    "plain": "Epstein-Barr virus (EBV) is a very common virus that infects a type of immune cell called B cells and is linked to several cancers and, more recently, multiple sclerosis. The researchers used gene-editing to switch off many human genes one at a time in B cells and watched which edits changed how strongly the virus made those cells multiply. They found 11 genes that help the virus and 35 that hold it back, and reported that a small protein tag called ISG15 helps the virus early on.",
+    "why": "The work points to how a cell's own defenses, rather than only the immune system as a whole, shape whether EBV takes hold. The report also describes rare inherited variants in the UBA7 gene in patients with severe EBV-associated disease, which suggests a possible link to human risk, though the text does not establish how common or strong this effect is.",
+    "background": "- EBV is a herpesvirus that infects most adults and can transform B cells so they keep dividing.\n- CRISPR is a gene-editing tool; a Cas9 ribonucleoprotein is a ready-made form of the editing machinery used in screens.\n- A screen tests many gene knockouts at once to see which ones change an outcome.\n- Type I interferons are signaling proteins that alert cells to viruses; ISG15 is a small protein that gets attached to other proteins in response to interferon, and free (unattached) ISG15 can act differently.\n- USP18 is an enzyme that removes ISG15 tags and dampens interferon signaling.\n- UBA7 is the enzyme that starts the process of attaching ISG15 to other proteins.\n- Inborn errors of immunity are inherited gene variants that weaken immune defenses.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Epstein-Barr Virus (EBV) is a ubiquitous B-lymphotropic human herpesvirus linked to numerous malignancies and, more recently, multiple sclerosis. Human genetic variation leading to inborn errors of immunity has explained cell-extrinsic control of EBV infection in vivo. However, cell-intrinsic control of EBV remains incompletely understood. Here, employing a Cas9-ribonucleoprotein-based screen in primary B cells, we identified 11 new host factors that promote and 35 that restrict EBV-driven outgrowth. Restriction factors included BCR signaling regulators such as the phosphatases DUSP2 and PTEN that limit transformation. Notably, the ubiquitin-like modifier ISG15 was critical for early EBV-driven B-cell outgrowth. Mechanistically, free, unconjugated ISG15 together with USP18 suppresses type I IFN signaling amplification, determining EBV susceptibility. Finally, we identified rare, deleterious germ-line variants in UBA7, the ISG15 E1 enzyme, in patients with severe EBV-associated diseases, suggesting that ISG15 homeostasis may represent a risk factor for inadequate EBV control.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.01.26369408",
    "title": "Identifiability of transmission in a within-host malaria model",
@@ -16,12 +90,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "This paper tests whether the parameters of an established within-host malaria model, including asexual-wave-specific gametocyte conversion rates and three mortality terms, can be reliably estimated from historical patient parasite data, using profile likelihood and Monte Carlo methods.",
-    "plain": "Malaria parasites in a person's blood must sometimes turn into a special sexual form that can infect mosquitoes, but this switch is hard to measure directly. Researchers use mathematical models fitted to parasite counts to estimate how often the switch happens, and this paper checks whether those estimates can actually be trusted. It finds that some parts of the model cannot be pinned down reliably from the data, although the overall picture of how infectious a patient becomes over time looks fairly stable.",
-    "why": "Estimates of how parasites convert to transmissible forms feed into models of malaria spread, so knowing which estimates are unreliable matters for those models. The paper's main message is a methodological caution: check practical identifiability before reading the estimates biologically. The text does not show how directly these results change transmission policy.",
+    "ai": true,
     "background": "- Plasmodium falciparum is the most deadly human malaria parasite; mosquitoes spread it.\n- Gametocytes are the sexual parasite forms that can infect mosquitoes.\n- Asexual parasites multiply in red blood cells in cycles or \"waves\"; some waves convert to gametocytes.\n- Within-host models are equations describing parasite numbers inside one patient, fitted to observed data.\n- Identifiability asks whether model parameters can be uniquely determined. Structural identifiability is about the model's form in ideal data; practical identifiability is about whether real, noisy data pin the values down.\n- Profile likelihood and Monte Carlo simulation are standard ways to test this.\n- Mortality terms here are baseline death rate, age-dependent death, and death linked to asexual parasite numbers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper tests whether the parameters of an established within-host malaria model, including asexual-wave-specific gametocyte conversion rates and three mortality terms, can be reliably estimated from historical patient parasite data, using profile likelihood and Monte Carlo methods.",
+    "plain": "Malaria parasites in a person's blood must sometimes turn into a special sexual form that can infect mosquitoes, but this switch is hard to measure directly. Researchers use mathematical models fitted to parasite counts to estimate how often the switch happens, and this paper checks whether those estimates can actually be trusted. It finds that some parts of the model cannot be pinned down reliably from the data, although the overall picture of how infectious a patient becomes over time looks fairly stable.",
+    "why": "Estimates of how parasites convert to transmissible forms feed into models of malaria spread, so knowing which estimates are unreliable matters for those models. The paper's main message is a methodological caution: check practical identifiability before reading the estimates biologically. The text does not show how directly these results change transmission policy."
    },
    "abstract": "Transmission of the most deadly human malaria parasite (Plasmodium falciparum) from the human host to the obligate mosquito host requires the development of specialized transmissible sexual forms of the parasite, known as gametocytes. These gametocytes result from the conversion during each developmental cycle of repeatedly replicating asexual parasites during the human blood stage of infection. Because conversion rates are difficult to measure directly, within-host mathematical models are used to estimate them from observations of parasite abundance. However, the accurate biological interpretation and utility of these estimates depend on whether the model and its parameters can be reliably determined from the available data. Here, we assess the structural and practical identifiability of an established model of malaria dynamics and conversion fit to historical data from four patients. The model incorporates asexual parasite wave-specific conversion-rates as well as three forms of mortality: baseline, age-dependent, and asexual-parasite-dependent. To assess identifiability, we apply profile likelihood analysis to the base model of gametocyte dynamics, which includes all three forms of mortality, and Monte Carlo simulations to the base model and simplifications obtained by fixing mortality parameters or removing mortality components. In the base model, the age-dependent and asexual-parasite-dependent mortality parameters were structurally but not practically identifiable via both approaches. However, the baseline mortality rate was structurally and practically identifiable by profile likelihood but did not consistently satisfy the Monte Carlo criterion. Identifiability of conversion-rates varied across patients and parasite waves. Simplifying the mortality formulation in the model increased the number of parameters that were practically identifiable, although some conversion rates remained practically non-identifiable, especially in patients with multiple waves. Despite these parameter-level limitations, model-derived cumulative infectiousness trajectories retained similar overall shapes and final values, suggesting the capacity for robust links across scales despite the lack of practical identifiability. These findings highlight the need to assess practical identifiability before interpreting conversion-rate estimates biologically or using them to inform transmission models.",
    "source": "medrxiv"
@@ -56,12 +130,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "A multi-site study describing how often children born to mothers with hepatitis C and opioid use disorder were tested for HCV by 36 months of age, and what happened to them.",
-    "plain": "Babies born to mothers who have hepatitis C and an opioid use disorder are at risk of catching the virus during birth. This study looked at seven sites to see how many of these children were tested for the infection by age three. It found that about one in three had not been tested by then, and the rate differed quite a bit from site to site.",
-    "why": "Testing infants exposed to hepatitis C is a way to find infections early, so a large untested group is a gap in care worth noting. The text does not say why testing varied between sites or what would fix it, so those causes remain unclear from this summary alone.",
+    "ai": true,
     "background": "- Hepatitis C (HCV) is a blood-borne liver virus that can pass from mother to baby during pregnancy or birth.\n- Opioid use disorder is a medical condition involving compulsive use of opioid drugs, such as heroin or prescription painkillers.\n- \"Untested by 36 months\" means the child had no HCV test by about age three.\n- The summary gives only the headline findings; full methods, sample sizes and outcome details are not included in the text provided.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A multi-site study describing how often children born to mothers with hepatitis C and opioid use disorder were tested for HCV by 36 months of age, and what happened to them.",
+    "plain": "Babies born to mothers who have hepatitis C and an opioid use disorder are at risk of catching the virus during birth. This study looked at seven sites to see how many of these children were tested for the infection by age three. It found that about one in three had not been tested by then, and the rate differed quite a bit from site to site.",
+    "why": "Testing infants exposed to hepatitis C is a way to find infections early, so a large untested group is a gap in care worth noting. The text does not say why testing varied between sites or what would fix it, so those causes remain unclear from this summary alone."
    },
    "abstract": "This study describes the frequency of hepatitis C virus (HCV) testing and outcomes among children born to women with HCV infection and opioid use disorder during pregnancy at seven sites. One third of these children were untested for HCV infection by 36 months of age, with substantial variation across sites.",
    "source": "medrxiv"

@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.07073",
+   "title": "Flat left-invariant pseudo-Riemannian metrics of index 3 on nilpotent Lie groups",
+   "url": "https://arxiv.org/abs/2612.07073",
+   "authors": [
+    "Sofiane Bouarroudj",
+    "Hamza El Ouali"
+   ],
+   "label": "arXiv:2612.07073v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper studies flat left-invariant pseudo-Riemannian metrics of index 3 on simply connected nilpotent Lie groups, showing via a six-dimensional counterexample that the known \"parallel central vector\" property fails for index 3, and proving a weaker replacement that yields a structure theorem via three successive double extensions.",
+    "plain": "This is a pure mathematics paper about a particular family of curved-space shapes, the \"flat\" ones, built on groups of symmetries that can be composed in a nilpotent way. The question is how such spaces can be built up step by step from simpler pieces, and it is known how to do this for the two smallest cases of a certain sign-count (index 1 and 2). The authors show that the neat rule that works in those cases breaks for the next case (index 3) with an explicit six-dimensional example, and then prove a replacement result for index 3 that still gives a step-by-step construction.",
+    "why": "It closes a gap in the classification of flat metrics of each index by showing the natural generalisation of the earlier method does not carry over. The text does not say what wider applications it has; its link to other areas is not stated.",
+    "background": "- Pseudo-Riemannian metric: a way of measuring lengths and angles in which some directions count as negative; the \"index\" is the number of negative directions.\n- Flat metric: one with no intrinsic curvature, locally like ordinary space.\n- Lie group and Lie algebra: a smooth group of symmetries and its linearised version (a vector space with a bracket).\n- Nilpotent: the bracket operations eventually vanish after repeated application; such groups are \"mildly\" non-commutative.\n- Left-invariant metric: a metric that looks the same from every point when viewed through the group's own translations.\n- Center: elements that commute with everything; degenerate means the metric restricted to it has zero-length directions.\n- Double extension: a algebraic construction that builds a bigger Lie algebra from a smaller one by adding two dimensions.\n- Parallel vector: a direction field that stays constant as one moves along the space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Flat left-invariant pseudo-Riemannian metrics of index $s$ on simply connected nilpotent Lie groups correspond to simply transitive isometric actions of nilpotent groups on the pseudo-Euclidean space $\\mathbb R^{s,n-s}$. For $s=0$, Milnor showed that every nilpotent Lie group admitting a flat left-invariant Riemannian metric is abelian. For $s=1$ and $s=2$, Aubert-Medina and Boucetta-Lebzioui showed that the Lie algebras of such groups are obtained from abelian Riemannian Lie algebras by successive double extensions; the key point is that every central vector orthogonal to the center is parallel. We show, by a six-dimensional example, that this property fails for $s=3$. Nevertheless, we prove that for a non-abelian nilpotent Lie group with a flat left-invariant metric of signature $(3,n-3)$, $n\\geq 6$, the center of the Lie algebra is degenerate and contains a nonzero parallel vector orthogonal to it. Consequently, these Lie algebras are obtained from abelian Riemannian Lie algebras by three successive double extensions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.06586",
+   "title": "A sharp total mean curvature inequality in $\\mathbb{R}^3$",
+   "url": "https://arxiv.org/abs/2612.06586",
+   "authors": [
+    "Mattia Fogagnolo",
+    "Lorenzo Mazzieri"
+   ],
+   "label": "arXiv:2612.06586v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves a sharp total mean curvature inequality for every bounded open set in R^3 with smooth boundary, with equality exactly for round balls, and notes that this yields the classical Minkowski inequality for sets with mean-convex boundary.",
+    "plain": "The paper looks at solid shapes in three-dimensional space and how much the curvature of their surfaces adds up over the whole boundary. It shows that for any reasonable solid with a smooth surface, this total \"bending\" is at least a certain amount, and the only shapes that reach that minimum exactly are round balls.",
+    "why": "This sharpens a classical geometric inequality (Minkowski's) and extends it beyond the convex case, as far as the abstract states. The text does not say what further applications it has, so its wider significance is unclear from this summary alone.",
+    "background": "- Mean curvature: at each point of a surface, a measure of how much it bends, averaged over directions.\n- Total mean curvature: that bending summed over the entire surface.\n- Bounded open set with smooth boundary: a solid region of finite size whose outer surface has no sharp corners or edges.\n- Mean-convex boundary: a surface whose mean curvature has a consistent sign, so it bends in a uniform way.\n- Minkowski inequality: a classical bound relating a surface's total mean curvature to its area, with equality for round spheres.\n- Sharp inequality: one where the bound cannot be improved, and equality is attained by specific shapes (here, round balls).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that every nonempty bounded open subset of $\\mathbb{R}^3$ with smooth boundary satisfies the sharp total mean curvature inequality. Equality holds exactly for round balls. In particular, the classical Minkowski inequality holds for all such sets with mean-convex boundary.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.05623",
    "title": "Local entropy and pseudolocality for complete Ricci flows",

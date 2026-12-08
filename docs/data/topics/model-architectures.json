@@ -1,7 +1,51 @@
 {
  "slug": "model-architectures",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "arxiv:2612.06379",
+   "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+   "url": "https://arxiv.org/abs/2612.06379",
+   "authors": [
+    "Guang Yang",
+    "Fengchen Liu"
+   ],
+   "label": "arXiv:2612.06379v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proposes a four-level framework (Recognition, Behavior, Decision, Prediction) for interpreting machine learning models and reports four controlled studies on four open-weight architectures testing how these levels relate inside the models.",
+    "plain": "The paper argues that AI models should be studied at four stacked levels: recognizing what something is, knowing what it does and what you can do with it, choosing a course of action toward a goal, and predicting how events would unfold if a different choice were made. The authors ran four experiments on different model designs, including some that interfere with internal representations and some that scramble word order. They report, for example, that explicit decisions account for most of the change in forecasts, and that accuracy drops more at the higher levels when word order is disrupted.",
+    "why": "Most interpretability work today focuses on the lowest level, recognition and simple fact recall, so a shared vocabulary for the higher levels could matter for judging whether models plan or reason. Whether the framework is the right way to carve up intelligence, and whether the reported effects hold up, is not something the summary can settle.",
+    "background": "- Interpretability: methods for finding out what information and computations are inside a trained neural network.\n- Next-token prediction: the basic training objective of language models, guessing the next word or chunk of text.\n- Open-weight model: a model whose trained parameters are publicly released, so researchers can inspect and modify them.\n- Mixture of experts (MoE): a design where only some specialized sub-networks run for each input.\n- Linear attention and diffusion models: alternative model architectures to the standard transformer.\n- Subspace erasure and patching: techniques that remove or swap parts of a model's internal activations to test whether they matter.\n- Steering: nudging a model's internal activations to push its output in a chosen direction.\n- Mediation: a statistical way to say how much of an effect passes through an intermediate step.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different decision, and why? Each level supplies the explanatory vocabulary for the next, even when a running model loops across all four in parallel. Current interpretability tools focus on Recognition and shallow factual recall. At Decision and Prediction, it is harder to fully specify what counts as a good choice or forecast. We advance this relational framework, answer the objection that prediction comes first, and predict graded cross-system convergence across levels. Four controlled studies cover four open-weight frontier architectures: a sparse mixture of experts (MoE), hybrid linear attention, a looped MoE, and block discrete diffusion. First, functional transfer is stronger for physical than for social forecasts and stronger for Behavior than for value dilemmas. Second, erasing rank-4 affordance subspaces impairs target decisions more than object recognition or control plans in all three decoders. Third, explicit decisions mediate 73.5-95.0% of the total forecast shift. Patching locates a sharp mid-layer transition in causal control. Cross-domain steering shifts forecasts in opposite directions under opposite rules. Holding the decision fixed nearly eliminates that shift. Fourth, on tasks matched for difficulty before scrambling, all four architectures retain progressively less accuracy from Recognition to Prediction when text order is disrupted.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07885",
+   "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+   "url": "https://arxiv.org/abs/2612.07885",
+   "authors": [
+    "Yi-Chia Chen",
+    "Simon Frieder"
+   ],
+   "label": "arXiv:2612.07885v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A technical report describing a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks, built on a compressed 176B-parameter open-source LLM, with a set of inference, memory and training choices that together reached leaderboard scores of 87.22 (ARC-AGI-2) and 75.56 (ARC-AGI-3).",
+    "plain": "The paper describes an entry in a public competition that tests whether AI systems can solve abstract puzzle-style reasoning tasks, including interactive games whose rules must be figured out by trial and error. The authors ran a language model under tight limits of no internet, modest hardware and limited time, and they used several engineering shortcuts to make it fit. Their main conclusion is that the top score came from combining many smaller design choices rather than one decisive trick.",
+    "why": "It is a concrete, documented account of what it takes to run a large model as an agent under real resource limits, which is useful for anyone deploying AI on constrained hardware. The text reports leaderboard scores but does not show how they compare with other entries or with human performance, so its wider significance is best treated as unclear.",
+    "background": "- ARC-AGI: a benchmark of visual puzzles where a system must infer a hidden rule from a few examples and apply it to new inputs.\n- Agent: a language model that writes code, runs tests and keeps notes across many steps, rather than answering in one pass.\n- Quantization: storing model numbers at lower precision (here three bits per expert) to save memory, at some cost to accuracy.\n- Expert pruning: removing parts of a mixture-of-experts model that are used least, to shrink it.\n- Distillation: training a smaller or cheaper model to imitate a larger one.\n- Speculative decoding: a small fast \"drafter\" proposes tokens that the main model checks, speeding up generation.\n- Reinforcement learning (RL): training by rewarding good outcomes from the model's own attempts.\n- Kaggle leaderboard: a public ranking of competition submissions; scores here are as reported by the authors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses about a game's rules with short action batches and records confirmed rules, ruled-out hypotheses and reusable scripts in files that persist across context windows. No weights are trained on the test games, and there is no learned exploration policy. Both pipelines run on the Codex agent runtime. To deploy the 176B-parameter LLM alongside concurrent agent sessions, we combine expert pruning, three-bit expert quantization and quantization-aware distillation. We adapt SGLang to keep sparse-attention history in host memory and preserve session state across tool calls, reducing memory pressure and repeated prefill, and a speculative drafter trained on agent trajectories improves decoding throughput. A server-side trajectory recorder preserves exact token sequences and behavior probabilities, supporting distillation and offline reinforcement learning (RL) on trajectories from the deployed runtime. One selected submission per track uses RL-trained weights, loaded at start-up on ARC-AGI-2 and swapped in after six hours on ARC-AGI-3. Our highest-scoring submissions scored 87.22 on ARC-AGI-2 (four L4 GPUs, twelve hours) and 75.56 on ARC-AGI-3 (one RTX PRO 6000, nine hours) on the public leaderboards. Taken together, our results show that there is no silver bullet: top-ranked performance comes from many complementary design, inference and training choices, not from any single component.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.06223",
    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",

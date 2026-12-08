@@ -1,7 +1,34 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770803",
+   "title": "Core and specialized root exudates define chemical niches for microbiome assembly across plant functional groups",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770803v1",
+   "authors": [
+    "Fremont, A.",
+    "Wipf, E. M.- L.",
+    "Escalante, V.",
+    "Tsesmetzis, N.",
+    "Walker, L.",
+    "Ceja-Navarro, J. A.",
+    "Zhalnina, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770803 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Untargeted LC-MS/MS profiling of sterile root exudates from eight cover crops, paired with in vitro enrichment cultures, tests whether a shared \"core\" exudate chemistry and species-specific \"specialized\" chemistry shape which soil bacteria assemble.",
+    "plain": "Plants release a mix of sugars, acids, and other chemicals from their roots, and these shape which microbes live in the soil around them. This study collected these root releases from eight cover crops (legumes, brassicas, and grasses), sterilized them, and used four of them as the only food source for microbes taken from one soil sample. The researchers found that the chemistry split into a common core of basic nutrients plus species-specific compounds, and that each exudate tended to favor a different group of bacteria, with nine bacterial types enriched across all four treatments.",
+    "why": "It offers a chemical explanation for why different cover crops may support different soil microbes and functions, which could matter for designing cover-crop mixtures. The text is an abstract-level summary, so the strength of the links between specific compounds and specific bacteria is not clear from it alone.",
+    "background": "- Root exudates: compounds plants leak from roots, including sugars, amino acids, and specialized compounds such as isoflavonoids, saponins, and coumarins.\n- Rhizosphere: the thin soil zone directly around roots, where microbes are most influenced by the plant.\n- Cover crops: plants grown mainly to protect and improve soil rather than for harvest; legumes, brassicas (mustard family), and grasses are common groups.\n- LC-MS/MS: a lab method that separates and identifies many chemicals in a sample by mass.\n- Untargeted profiling: measuring all detectable chemicals without starting from a fixed list.\n- Enrichment culture: growing a microbial community in a lab medium with one added food source to see which microbes thrive.\n- Core vs. specialized metabolites: core = widely shared primary metabolites; specialized = narrower, species-specific compounds.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Root exudates shape rhizosphere microbiomes and nutrient cycling, yet whether cover crop chemistry predicts microbiome assembly and function remains unresolved. We profiled sterile root exudates from eight cover crops representing legumes, brassicas, and grasses using untargeted LC-MS/MS. We then tested whether sterile exudates from four species, used as carbon source for in vitro liquid enrichment cultures, could select distinct microbial communities from a shared soil inoculum. The exudate chemical space was organized into a conserved core dominated by primary metabolites and specialized fractions enriched in isoflavonoids and saponins in legumes and coumarins in brassicas. Functional assignments revealed a core exudate metabolome enriched in compounds supporting microbial nutrition, whereas specialized fractions were enriched in symbiotic signals in legumes and defense and nutrient-mobilizing metabolites in brassicas. Distinct exudates selected species-specific bacterial communities, and nine shared taxa were enriched across the four single-species treatments. Broadly enriched genera included reported responders to core metabolites, whereas species-specific responders belonged to lineages with documented responses to specialized compounds. These findings support a model in which a resource-based core metabolome sustains shared microbial responses, while specialized chemistry contributes species-specific communities. This organization provides a testable chemical basis for linking cover-crop diversity to rhizosphere functions and microbial assembly.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771031",
    "title": "An early cytokinin-abscisic acid balance shapes the pericarp response to ethylene during tomato ripening",
@@ -23,12 +50,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "In tomato, manipulating cytokinin during days 10 to 40 after flowering shifts the timing and evenness of ripening and pericarp responses to ethylene, with cytokinin linked to lower abscisic acid and partial rescue of pigmentation by ABA.",
-    "plain": "Fruits such as tomatoes only ripen properly once they have reached a stage where they can respond to the ripening hormone ethylene; this paper asks when that readiness is set. The authors found that a plant hormone called cytokinin, acting in young fruit between about 10 and 40 days after flowering, affected how fast and how evenly the fruit ripened, including colour and firmness. Raising cytokinin lowered another hormone, abscisic acid, and adding abscisic acid back partly restored uneven colouring.",
-    "why": "It suggests that ripening readiness is decided early, well before fruit visibly changes, which may matter for controlling ripening uniformity in crops. The text does not show how general this is beyond tomato, so the wider relevance is uncertain.",
+    "ai": true,
     "background": "Ethylene is a gas plant hormone that triggers ripening in climacteric fruits such as tomato. Cytokinin and abscisic acid (ABA) are plant hormones; cytokinin generally promotes growth and ABA is often linked to stress and maturation. Anthesis means flowering, so \"days after anthesis\" counts time from flowering. Pericarp is the fleshy fruit wall. \"Developmental competence\" means the fruit's ability to respond to a signal, not just receiving it. The study relies on manipulating hormone levels and measuring gene expression, pigmentation, firmness and anatomy.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "In tomato, manipulating cytokinin during days 10 to 40 after flowering shifts the timing and evenness of ripening and pericarp responses to ethylene, with cytokinin linked to lower abscisic acid and partial rescue of pigmentation by ABA.",
+    "plain": "Fruits such as tomatoes only ripen properly once they have reached a stage where they can respond to the ripening hormone ethylene; this paper asks when that readiness is set. The authors found that a plant hormone called cytokinin, acting in young fruit between about 10 and 40 days after flowering, affected how fast and how evenly the fruit ripened, including colour and firmness. Raising cytokinin lowered another hormone, abscisic acid, and adding abscisic acid back partly restored uneven colouring.",
+    "why": "It suggests that ripening readiness is decided early, well before fruit visibly changes, which may matter for controlling ripening uniformity in crops. The text does not show how general this is beyond tomato, so the wider relevance is uncertain."
    },
    "abstract": "Fruit ripening is a complex developmental process of major agricultural importance, tightly regulated by hormonal interactions. In climacteric fruits such as tomato, ethylene promotes ripening only after developmental competence is acquired. However, how this competence is temporally defined remains poorly understood. Here we show that cytokinin activity in immature fruits from 10 to 40 days after anthesis determines the rate and uniformity of ripening. Manipulating cytokinin levels during this period alters ripening progression, including pigmentation and firmness, and affects pericarp anatomy, while having little effect on ethylene production. Nevertheless, cytokinin alters the spatial and temporal progression of ethylene-driven responses in the pericarp. We further show that increasing cytokinin levels are accompanied by reduced abscisic acid (ABA) accumulation and lower expression of ABA biosynthetic genes, and that exogenous ABA partially restores heterogeneous pigmentation in fruits with elevated cytokinin. Together, these findings suggest that transient cytokinin-abscisic acid interactions during the immature stages of fruit development contribute to ripening competence by shaping subsequent ethylene responsiveness.",
    "source": "biorxiv"
@@ -47,12 +74,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-07",
    "summary": {
-    "one_liner": "Across a liverwort, a fern, and isolated angiosperm leaf cells, this study reports CO2-induced chloroplast movements whose dependence on light differs among species, extending earlier moss work.",
-    "plain": "Plant cells can slide their chloroplasts, the green organelles that capture light and carbon dioxide, toward or away from light and gases. This paper asks whether plants beyond one moss species also move chloroplasts in response to carbon dioxide. The authors report that they do in a liverwort, a fern, and isolated cells from a flowering plant, but the light conditions needed for the movement vary between species.",
-    "why": "It suggests that moving chloroplasts toward CO2 may be a more widespread plant behaviour than one moss showed, which could matter for how plants get carbon for photosynthesis. The authors themselves note that only a few species were tested, so the wider significance remains open.",
+    "ai": true,
     "background": "- Chloroplasts are the organelles where photosynthesis happens; many plants reposition them within cells.\n- Chloroplast movements are typically driven by light: they gather in weak light and move away in strong light (\"avoidance\").\n- CO2-tactic movement means chloroplasts shift in response to carbon dioxide levels, not only light.\n- Red and far-red light are colours of light that plant light sensors respond to differently; far-red can switch off some red-light responses.\n- Liverworts, mosses and ferns are non-flowering land plants; Commelina is a flowering plant used here as isolated cells.\n- Phototropic and light-accumulation responses are the cell's way of finding the best light level.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Across a liverwort, a fern, and isolated angiosperm leaf cells, this study reports CO2-induced chloroplast movements whose dependence on light differs among species, extending earlier moss work.",
+    "plain": "Plant cells can slide their chloroplasts, the green organelles that capture light and carbon dioxide, toward or away from light and gases. This paper asks whether plants beyond one moss species also move chloroplasts in response to carbon dioxide. The authors report that they do in a liverwort, a fern, and isolated cells from a flowering plant, but the light conditions needed for the movement vary between species.",
+    "why": "It suggests that moving chloroplasts toward CO2 may be a more widespread plant behaviour than one moss showed, which could matter for how plants get carbon for photosynthesis. The authors themselves note that only a few species were tested, so the wider significance remains open."
    },
    "abstract": "CO2-induced chloroplast movements could facilitate photosynthetic CO2 acquisition, yet direct experimental evidence for such movements is limited. We previously demonstrated CO2-tactic chloroplast movement in a moss (Physcomitrium patens), but this phenomenon has not been reported in other land plant lineages. Here, we investigated whether CO2-induced chloroplast movements occur in other land plant lineages and how their dependence on light differs among species. We demonstrate CO2-induced chloroplast movements in one-cell-layered photosynthetic tissues of a liverwort (Marchantia polymorpha) and a fern (Adiantum capillus-veneris), and in isolated leaf mesophyll cells of an angiosperm (Commelina benghalensis). Interestingly, the light dependence of CO2-induced chloroplast movement differed among species. In P. patens, CO2-tactic movement occurred only in the light, and the response in red light was suppressed by simultaneous far-red illumination. In contrast, M. polymorpha exhibited CO2-tactic movement both in the light and in the dark, and the response in red light was unaffected by additional far-red light. In A. capillus-veneris, CO2-tactic movement was not detected under constant low light but became apparent only after a preceding high light-induced avoidance response. Time-lapse microscopy of isolated mesophyll cells of C. benghalensis placed on transparent gel and illuminated from below showed that CO2 supply induced chloroplast movement toward the observer-facing cell surface exposed to CO2, whereas CO2 removal promoted peripheral positioning in white light but not in red light. Elevated CO2 suppressed the light-avoidance response and enhanced the light-accumulation response. Taken together, these findings indicate that CO2-induced chloroplast movement occurs across diverse land plant lineages but exhibits substantial diversity in its light dependence. This diversity may reflect adaptation or acclimation to the distinct CO2 environments experienced in different land plant habitats and tissue organization, as well as other species-specific factors, although only a limited number of species were examined.",
    "source": "biorxiv"
