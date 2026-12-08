@@ -3,6 +3,57 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09775",
+   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+   "url": "https://arxiv.org/abs/2612.09775",
+   "authors": [
+    "Yunzhi Yao",
+    "Ningyu Zhang",
+    "Buqiang Xu",
+    "Hao Deng",
+    "Xu Wang",
+    "Shumin Deng",
+    "Mengru Wang",
+    "Xiang Wang",
+    "Huajun Chen"
+   ],
+   "label": "arXiv:2612.09775v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper analyzes knowledge editing in LLMs through distributed \"knowledge circuits\" and proposes CaKE+, a continual editing method that uses circuit-level constraints to make edited facts usable in multi-hop reasoning.",
+    "plain": "Large language models store facts, and sometimes we need to correct an outdated one, such as changing who holds a job, without retraining the whole model. This paper finds that existing editing methods, which treat each fact as a small stored piece inside the network's feed-forward layers, often change a fact in isolation so that it is not used when the model has to combine it with other facts. The authors propose CaKE+, which builds training data that follows the model's multi-step reasoning and limits parameter changes to the internal components that matter for that reasoning.",
+    "why": "Edited facts that do not carry over into multi-step questions are a practical reliability problem for anyone trying to keep models up to date. The paper's claim that interpretability findings can guide editing design is a reasonable research direction, though the text alone does not show how far the gains extend beyond the benchmarks it reports.",
+    "background": "- LLMs store knowledge in their weights, which are numerical parameters inside the network.\n- Knowledge editing means changing a specific stored fact without full retraining.\n- Feed-forward network (FFN) layers are blocks inside each transformer layer; some prior work views them as key-value memories for facts.\n- Multi-hop question: a question needing two or more linked facts, such as finding a person's employer's headquarters city.\n- Circuits: small interacting sets of components in a network that carry out a specific computation; circuit analysis is a way of tracing them.\n- Continual editing: applying many edits in sequence while keeping earlier edits and unrelated abilities intact.\n- Locality: the requirement that edits do not disturb unrelated knowledge.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing. However, their edited knowledge often fails to generalize to downstream reasoning scenarios, particularly multi-hop questions that require the updated fact to be composed with other pieces of knowledge. In this paper, we study knowledge editing from a circuit-level perspective. We argue that factual knowledge should not be understood solely as localized FFN memories, but rather as computations supported by distributed circuits involving information extraction, routing, and integration. Our analysis of knowledge circuits reveals that FFN-centered editing methods may update local associations without ensuring that the new knowledge is accessible to the reasoning pathways that depend on it. Motivated by this finding, we propose CaKE+, a continual editing method that incorporates circuit-level constraints into the editing process. CaKE+ first constructs circuit-aware data aligned with the model's multi-hop reasoning procedure, and then identifies batch-level critical circuit components to guide constrained parameter updates. Experiments on continual editing benchmarks demonstrate that CaKE+ substantially improves the use of edited knowledge in multi-hop question answering, while maintaining locality and general capability preservation. These results indicate that mechanistic interpretability can serve not only as an analysis tool, but also as a principled basis for designing more reliable knowledge editing methods.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11428",
+   "title": "Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers",
+   "url": "https://arxiv.org/abs/2612.11428",
+   "authors": [
+    "Haoyou Zhang",
+    "Baolin Wan"
+   ],
+   "label": "arXiv:2612.11428v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A paper comparing a finite element simulation and physics-informed neural networks (a plain MLP versus a residual graph neural network) for predicting compressive behavior of extrusion-printed concrete columns, with explainability analyses of which coordinates drive predictions.",
+    "plain": "Concrete printed layer by layer by a machine can be weaker and less predictable than poured concrete, because the layers bond imperfectly. This study builds a computer simulation of a printed concrete column and trains two kinds of neural networks that are guided by mechanical physics to predict how the column responds to squeezing. The graph-based network gave slightly lower displacement error than the simpler network while using fewer trainable parameters.",
+    "why": "Reliable prediction of printed concrete behavior could support safer structural design for automated construction, which the text presents as the goal. The text reports only one experimentally tested column for validation, so the findings are preliminary and their wider applicability is not established.",
+    "background": "- 3D concrete printing: building walls or columns by extruding concrete layer by layer, without formwork.\n- Anisotropy: material properties that differ depending on direction, here due to layering.\n- Finite element method (FEM): a standard engineering technique that splits a structure into small pieces to simulate stress and deformation.\n- Damage model (Mazars): a formula describing how a material loses stiffness as cracking accumulates.\n- Physics-informed neural network (PINN): a neural network trained with penalties that enforce known physical laws.\n- Graph neural network (GNN): a network that learns from data arranged as nodes connected by edges, such as mesh points in a simulation.\n- Root mean square error (RMSE): a typical size of prediction error, in the same units as the quantity predicted.\n- Signal-to-noise ratio: how strong the true pattern is relative to random variation in the data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Extrusion-based three-dimensional concrete printing enables automated, formwork-free fabrication, but anisotropy and weak interlayer bonding complicate reliable prediction of the mechanical behavior of 3D-printed concrete (3DPC). This study developed a framework employing two parallel approaches, the finite element method (FEM) and physics-informed neural networks (PINNs), to simulate the compressive response of 3DPC. An open-source FEM formulation incorporating node-to-surface contact mechanics and the Mazars damage model was first established and validated against an experimentally tested 3DPC column, yielding a 19.5% underestimation of load capacity and displacement errors within 7.7%. PINNs were then adopted to embed governing mechanical laws directly into learning, improving physical consistency and interpretability over purely data-driven prediction. Two architectures, a multilayer perceptron (MLP) and a novel residual graph neural network (GNN), were evaluated against the FEM results. The GNN achieved a lower displacement root mean square error of 0.002 mm than the MLP (0.003 mm) while requiring fewer trainable parameters (90 vs. 141). Benign generalization analysis indicated that graph convolution reduced the required signal-to-noise ratio by approximately 1.4x, thereby enabling the model to extract the true signal in the presence of greater noise. Explainability analyses further showed that the $z$-coordinate dominated compressive-response prediction, while tangential coordinates governed interlayer behavior, and subgraph visualization revealed physically consistent stress and deformation pathways. The results show that coupling physics constraints with graph learning enhances both accuracy and interpretability, providing a pathway toward reliable structural design in 3DPC construction.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06321",
    "title": "Linear? Representation? Hypothesis?",
    "url": "https://arxiv.org/abs/2612.06321",

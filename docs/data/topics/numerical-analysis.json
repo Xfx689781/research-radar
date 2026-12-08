@@ -3,6 +3,51 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11422",
+   "title": "Unfitted space-time methods for the first-order wave system on moving domains",
+   "url": "https://arxiv.org/abs/2612.11422",
+   "authors": [
+    "Erik Burman",
+    "Stefan Frei",
+    "Fabian Heimann",
+    "Jan Reichle"
+   ],
+   "label": "arXiv:2612.11422v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "An unfitted space-time finite element method, with Nitsche-type weak boundary conditions and a space-time ghost penalty, is analysed for the first-order velocity/density acoustic wave system on a moving domain, with stability and a priori error bounds for piecewise linear geometry.",
+    "plain": "This paper is about simulating how sound waves travel in air or water around an object that moves, such as a submarine. The authors build a numerical method that does not need a mesh fitted to the object's changing shape: it uses a fixed background grid and handles the boundary with a weak penalty-style condition. They prove the method is stable and estimate its error, and test it on two- and three-dimensional problems, including sound scattering off a moving submarine.",
+    "why": "Simulating waves around moving bodies is costly when the computational mesh must be regenerated as the boundary moves, so avoiding remeshing can make such problems more tractable. The text does not say how the method compares with existing approaches, so its relative advantage is not established here.",
+    "background": "- Acoustic wave equation: the mathematical model of sound pressure and particle velocity spreading through a medium.\n- First-order (velocity/density) form: rewriting the wave equation as a system of two coupled first-order equations.\n- Finite element method: approximating a solution by piecewise polynomials on a mesh of small cells.\n- Unfitted (embedded) mesh: a fixed grid that does not conform to the boundary, which is cut by it.\n- Space-time method: treating time as another dimension and solving over whole space-time slabs at once.\n- Galerkin and discontinuous Galerkin elements: two families of polynomial approximations; the latter allow jumps between cells.\n- Nitsche-type weak boundary condition: enforcing a boundary condition through an integral penalty term rather than strictly.\n- Ghost penalty: an added stabilisation term that keeps the method well-behaved when cells are only partly inside the domain.\n- A priori error estimate: a bound on numerical error proven before computing, in terms of mesh size h.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present and analyse an unfitted space-time finite element method for the first-order (velocity/density) form of the acoustic wave equation on a moving domain, with the boundary condition imposed weakly by a Nitsche-type upwind flux term. The method combines continuous Galerkin finite elements of order $k_s$ in space with discontinuous Galerkin elements of order $k_t$ in time on a fixed background mesh using a direct space-time ghost penalty. We show stability and a priori error estimates for a spatially piecewise linear geometry resulting in error estimates of order $h^{\\min(k_s,k_t)+1/2}$ plus the boundary approximation error. Numerical experiments in two and three space dimensions confirm the orders in the piecewise linear setting and show higher-order convergence using either a boundary value correction or an isoparametric space-time geometry. Finally, we illustrate the capability of the approach by computing the scattering of sound at a moving submarine.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10483",
+   "title": "Sequential tangent-plane finite element method for coupled stochastic heat flows with competitive interactions and $L^2$ constraints",
+   "url": "https://arxiv.org/abs/2612.10483",
+   "authors": [
+    "Agus L. Soenjaya"
+   ],
+   "label": "arXiv:2612.10483v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A sequential tangent-plane finite element scheme for stochastic nonlocal heat flows with competitive interactions and componentwise L2 constraints, with well-posedness, norm preservation, energy dissipation, and optimal error estimates on convex polytopal domains in dimensions d ≤ 3.",
+    "plain": "The paper studies a mathematical model of several interacting quantities spreading out over space while being pushed around by random noise, with each quantity's total size held fixed. Such models arise in computing the lowest-energy states of multi-species Bose–Einstein condensates (ultra-cold atomic gases), in spatial segregation, and in splitting a domain into optimal parts. The authors build a numerical method that updates each component in turn, uses a simple normalization step to keep the sizes exact, and proves the method is well-behaved and accurate.",
+    "why": "The norm constraints are kept exactly and the error bounds do not require tying the mesh size to the time step, which makes the method easier to rely on in practice. The link to physics and optimization is the main reason it may matter, though the text itself only reports the mathematical results and numerical experiments.",
+    "background": "- Finite element method: a standard way to approximate solutions of partial differential equations by splitting space into small pieces (a mesh).\n- Stochastic (random) differential equations: equations with a random noise term; \"pathwise\" well-posedness means solutions exist and are unique for each noise realization.\n- Heat flow / diffusion: smoothing and spreading of a quantity over time; \"nonlocal\" means interactions depend on values at a distance.\n- L2 norm constraint: the total squared size of a function is fixed, a common requirement in quantum-state and wavefunction problems.\n- Energy minimization and stationary states: finding the configuration with lowest energy, where the update no longer changes.\n- Error estimates: bounds on how far the numerical answer can be from the true solution as the mesh and time step shrink.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study stochastic nonlocal heat flows with competitive interactions, componentwise $L^2$ constraints, and projected multiplicative noise. This problem is motivated by ground-state computations of multicomponent Bose--Einstein condensates, spatial segregation dynamics, and optimal spectral partitioning. Exploiting the component-wise convexity of the energy, we develop a sequential tangent-plane finite element method with an explicit normalized stochastic update. Each deterministic stage requires only a linear solve in the absence of self-interaction, or a strictly convex minimization otherwise. The scheme is uniquely solvable, preserves all norm constraints exactly, satisfies an energy dissipation identity, and is consistent with the discrete stationary equations. In dimensions $d\\leq 3$, we establish global pathwise well-posedness and higher regularity on bounded domains admitting $H^2$ elliptic regularity, for initial data in $(H^2\\cap H_0^1)^m$ and suitable coefficients. On convex polytopal domains, we derive optimal error estimates in both the deterministic and stochastic settings (in probability in the latter case), without mesh--time-step coupling conditions. Numerical experiments illustrate convergence and segregation dynamics, and demonstrate the potential of the scheme combined with intermittent diffusion for non-convex constrained energy minimization.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06045",
    "title": "An Elman-type bound for flexible GMRES",
    "url": "https://arxiv.org/abs/2612.06045",

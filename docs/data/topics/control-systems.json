@@ -3,6 +3,50 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08070",
+   "title": "Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure",
+   "url": "https://arxiv.org/abs/2612.08070",
+   "authors": [
+    "Istiak Mahmud",
+    "Ahmed Abdelhadi"
+   ],
+   "label": "arXiv:2612.08070v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A Raspberry Pi-based testbed integrates vision lane-following, YOLO sign recognition, LiDAR predecessor tracking, LoRa radio, dynamic platooning, and a learned jammer detector (JATNet) with adaptive frequency hopping, evaluated under controlled software-defined-radio jamming.",
+    "plain": "Cars that drive in a tight convoy, with each vehicle following the one ahead, depend on wireless messages that an attacker could block with radio noise. This paper builds a small, low-cost robot-car system that drives itself, keeps its place in a convoy, and detects when someone is jamming its radio. When jamming is detected, the lead vehicle switches to other radio channels so the convoy can keep communicating.",
+    "why": "Platooning could ease traffic and improve safety, but it only works if the wireless link survives interference, so the attack-and-recovery design matters. The text reports demonstrations on small robot vehicles in controlled experiments; it does not show performance on full-size vehicles or on real roads, so how far the results transfer is unclear.",
+    "background": "- Platooning: vehicles driving closely behind one another, coordinated by wireless messages from a leader.\n- Jamming: deliberately transmitting radio noise to block communication.\n- LoRa: a long-range, low-power radio technology used here for vehicle messages.\n- Frequency hopping: switching among radio channels so that a jammer on one channel cannot block all traffic.\n- LiDAR: a laser sensor that measures distances, used here to track the vehicle ahead.\n- YOLO: a widely used fast object-detection method, here used to recognise traffic signs.\n- Software-defined radio (USRP-2901): programmable radio hardware, used here to generate controlled jamming.\n- Two-stream neural network: a model that processes two kinds of input features in parallel and combines them.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Autonomous vehicle platooning has the potential to improve traffic efficiency, roadway capacity, and driving safety through coordinated vehicle-to-vehicle cooperation. However, practical deployment requires the seamless integration of autonomous perception, reliable wireless communication, dynamic platoon management, and resilience against wireless jamming attacks. This paper presents a unified AI-enabled cyber-physical framework that integrates vision-based lane following, YOLO-based traffic-sign recognition, LiDAR-based predecessor tracking, reliable LoRa communication, dynamic platoon formation and reformation, intelligent jammer detection, and adaptive frequency hopping within a distributed embedded architecture. A lightweight Jammer-Aware Two-stream Network (JATNet) is proposed to jointly learn radio-quality and communication-reliability features for real-time wireless jammer detection. Upon persistent interference, the leader vehicle automatically performs adaptive frequency hopping to restore reliable communication while maintaining coordinated platoon operation. The proposed framework is implemented on Raspberry Pi-based autonomous robotic vehicles equipped with cameras, LiDAR sensors, RYLR896 LoRa transceivers, and an NI USRP-2901 software-defined radio for controlled wireless jamming experiments. Experimental results demonstrate reliable autonomous navigation, stable LiDAR-based predecessor tracking, successful dynamic platoon reconfiguration, accurate real-time jammer detection, and rapid communication recovery through adaptive frequency hopping. The proposed framework provides a practical, low-cost, and resilient solution for secure AI-enabled autonomous vehicle platooning.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10043",
+   "title": "Policy-Guided Model Predictive Control",
+   "url": "https://arxiv.org/abs/2612.10043",
+   "authors": [
+    "Salim Msaad",
+    "Koty McAllister"
+   ],
+   "label": "arXiv:2612.10043v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Proposes Policy-Guided MPC, which builds the terminal cost and terminal constraint of a model predictive controller from a suboptimal guiding policy rather than from a steady state, and establishes recursive feasibility, performance bounds relative to that policy, and asymptotic stability.",
+    "plain": "Model predictive control is a method where a controller repeatedly plans a short sequence of future actions and applies only the first one. Standard versions need a target \"steady state\" (a resting operating point) to guarantee the system stays stable, but that point may not exist or may be undesirable, and forcing the system into a region around it can make the planning problem impossible to solve. This paper replaces that target with a state reached by simply running an existing, imperfect control policy forward in time.",
+    "why": "It offers a way to keep the stability guarantees of MPC without needing a steady state, which the text says can be unavailable or unwanted. The two numerical examples (obstacle avoidance and energy management) are the stated test cases; the text does not indicate how broadly the approach will generalize.",
+    "background": "- Model predictive control (MPC): at each time step, solve an optimization over a finite look-ahead horizon, apply the first action, and repeat.\n- Terminal cost and terminal constraint: extra penalty and restriction at the end of the look-ahead window, used to guarantee stability.\n- Steady state: an equilibrium the system can settle into and stay at.\n- Recursive feasibility: the guarantee that the optimization stays solvable at every future step once it is solvable at the start.\n- Asymptotic stability: the system's state eventually converges to the desired target.\n- Suboptimal control policy: any reasonable but not best-possible rule that maps states to actions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Model predictive control (MPC) commonly uses steady-state-based terminal costs and constraints to ensure closed-loop stability and performance. However, relying on steady-state-based terminal ingredients has two main drawbacks. First, a steady state may be unavailable or undesirable. Second, the terminal constraint may make the MPC problem infeasible if the terminal region is unreachable within the prediction horizon. This paper introduces Policy-Guided MPC, a framework that addresses these limitations by designing terminal costs and constraints from an available suboptimal control policy. Specifically, the terminal region is centered at a state reached by rolling out the policy, and the terminal cost penalizes deviations from this state. This construction requires neither a steady state nor a reference trajectory. We show recursive feasibility and derive performance bounds with respect to the guiding policy. Asymptotic stability is also established. Two numerical examples involving obstacle avoidance and energy management show that the framework improves performance while overcoming limitations associated with terminal ingredients derived from steady states.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06214",
    "title": "Learning-based predictive control of the cooling system of a large business center",
    "url": "https://arxiv.org/abs/2612.06214",

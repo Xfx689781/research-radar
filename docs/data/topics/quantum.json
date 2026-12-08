@@ -3,6 +3,54 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10469",
+   "title": "Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning",
+   "url": "https://arxiv.org/abs/2612.10469",
+   "authors": [
+    "Arturo Loaiza-Bonilla",
+    "Michael Kubal",
+    "Thomas Lubinski",
+    "Sonika Johri"
+   ],
+   "label": "arXiv:2612.10469v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A proof-of-concept study applying the Red Cedar quantum machine learning framework to a synthetic clinical trial dataset, identifying high-order feature interactions by clustering the Fourier spectrum of a trained model.",
+    "plain": "Clinical trial results often depend on how several patient traits, biological markers, and treatment factors act together, not just one at a time. This paper uses a quantum machine learning tool on a made-up (synthetic) trial dataset to find which combinations of factors seem to drive outcomes, and reports that this can be done efficiently.",
+    "why": "The authors argue that such models can generate data-driven hypotheses about why predictions come out as they do, not just predict outcomes, which could eventually help with patient selection and trial design. The text only covers a synthetic dataset, so it does not show this works on real trial data; the authors present real-data retrospective analysis as a future possibility.",
+    "background": "- Machine learning model: a program that learns patterns from data to make predictions.\n- Quantum machine learning (QML): machine learning run on or inspired by quantum computers.\n- Feature interaction: when the effect of one factor depends on the level of another factor.\n- High-order interaction: an interaction involving three or more factors at once.\n- Fourier spectrum: a way of breaking a function into simple repeating components; here it reveals which combinations of inputs the model relies on.\n- Clustering: grouping similar items together, here grouping the spectrum components to pick out interaction patterns.\n- Synthetic dataset: artificially generated data, not from real patients.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Clinical trial outcomes depend on complex relationships among patient characteristics, molecular markers, and treatment-related factors. Identifying these relationships can provide important insights into why some patients respond favorably to treatment while others experience adverse reactions. We describe a proof-of-concept study using the Red Cedar quantum machine learning (QML) framework to identify high-order feature interactions in a synthetic clinical trial dataset. We demonstrate that these interactions can be efficiently obtained via applying a clustering procedure to the Fourier spectrum of a trained QML model. These results illustrate that QML can offer insights beyond predicting outcomes by generating data-driven hypotheses about the relationships driving those predictions. They also provide a basis for using QML for retrospective analysis of real clinical trial data, where applying these methods may help identify previously unrecognized relationships among patient characteristics and treatment outcomes, potentially guiding patient selection and clinical trial design.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08931",
+   "title": "Implementation freedom in non-Hermitian quantum sensing",
+   "url": "https://arxiv.org/abs/2612.08931",
+   "authors": [
+    "Yuan Liu",
+    "Ke-Mi Xu",
+    "Hong-Bo Sun",
+    "Linhan Lin"
+   ],
+   "label": "arXiv:2612.08931v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "For pseudo-Hermitian qubit sensors, the choice of Hermitian dilation (the larger unitary system plus post-selection used to realize a non-Hermitian Hamiltonian) affects success probabilities and bounds the Fisher information, with the paper giving a lower bound on total information including failed runs and an upper bound on information conditioned on success.",
+    "plain": "Some quantum sensors are described by a non-Hermitian rule, which can be carried out by running a larger, ordinary quantum system and then keeping only the runs that pass a filter. The same rule can be carried out in more than one such way, and these ways leave the kept state the same but change how often a run succeeds. The paper shows that this freedom sets limits on how precisely the sensor can measure a parameter.",
+    "why": "Non-Hermitian sensing has attracted interest for enhanced precision, so the point that the implementation, not just the Hamiltonian, limits performance matters for how such sensors are designed and compared. The text gives only the abstract-level bounds, so how large the effect is in practice is not shown here.",
+    "background": "- Hermitian operator: the standard kind of rule governing a closed quantum system's evolution, which conserves total probability.\n- Non-Hermitian evolution: a effective rule for a system that is partly lost or filtered; it is realized by post-selection.\n- Post-selection: keeping only the runs that yield a chosen outcome, and discarding the rest.\n- Dilation: embedding the effective dynamics in a larger system evolving unitarily, then post-selecting.\n- Fisher information: a measure of how much data reveals about an unknown parameter; higher means more precise estimation is possible in principle.\n- Quantum Fisher information: the maximum Fisher information attainable for a quantum state under ideal measurement.\n- Pseudo-Hermitian: a non-Hermitian operator with a real spectrum, related to a Hermitian one by a similarity transformation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A non-Hermitian quantum sensor is not specified by its Hamiltonian alone: the same Hamiltonian admits different dilations, i.e., unitary evolutions of a larger Hermitian system followed by post-selection, which leave the post-selected state unchanged but yield different success probabilities. For pseudo-Hermitian qubit sensing we show how this freedom bounds the attainable precision. Recording both the post-selected and the discarded branches, the total classical Fisher information satisfies $\\mathcal{F}\\ge\\mathcal{F}_0+(\\dot{p}_\\mathrm{fail})^2/p_\\mathrm{fail}$, where $\\mathcal{F}_0$ is the success-branch contribution and the second term is the information in the parameter-dependent success probability. Recording only post-selected events, the conditional Fisher information obeys $\\mathcal{F}_\\mathrm{cond}\\le p_{\\max}\\kappa\\mathcal{F}_\\mathrm{H}$, where $\\mathcal{F}_\\mathrm{H}$ is the quantum Fisher information of the Hermitian evolution, $p_{\\max}$ the largest success probability, and $\\kappa$ a metric factor. Implementation freedom thus enters as a designable parameter in non-Hermitian quantum sensing.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06245",
    "title": "Interpretability in Quantum Machine Learning",
    "url": "https://arxiv.org/abs/2612.06245",

@@ -3,6 +3,52 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10025",
+   "title": "Dark Matter estimation as simple as possible",
+   "url": "https://arxiv.org/abs/2612.10025",
+   "authors": [
+    "Eleonora Panini",
+    "Guido Goldoni",
+    "Eugenio Tufino",
+    "Enrico Bertuzzo"
+   ],
+   "label": "arXiv:2612.10025v1",
+   "primary_category": "physics.ed-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper presents a minimal, self-contained procedure for estimating the dark matter fraction and radial profile in individual galaxies and galaxy clusters from SPARC, SARS and Coma data, and claims it agrees favorably with more sophisticated analyses.",
+    "plain": "Astronomers infer dark matter, an invisible mass that shapes how galaxies spin and how clusters hold together, by measuring how fast stars and gas move. This paper lays out a simple, step-by-step method for going from published galaxy and cluster observations to an estimate of how much dark matter there is and where it sits. The authors say the method gives results of reasonable quality when checked against more complex analyses.",
+    "why": "The method is aimed at making a standard analysis accessible, so its main value is pedagogical and practical for teaching and for non-specialists. The text does not show it changes any physical conclusion about dark matter, so its scientific significance is modest and should be judged from the full paper.",
+    "background": "- Dark matter: unseen mass inferred from its gravitational effects, here on galaxy and cluster scales.\n- Rotation curve: how orbital speed of stars or gas changes with distance from a galaxy's center; flat curves at large radii point to extra mass.\n- Galaxy clusters: groups of hundreds or thousands of galaxies bound by gravity; Coma is a well-studied nearby cluster.\n- Surveys named: SPARC (galaxy rotation curves and photometry), SARS (Southern Abell Redshift Survey of clusters).\n- Photometry: measuring brightness, used to estimate how much visible matter (stars, gas) a galaxy contains.\n- Model fitting: adjusting model parameters to match observed data.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Dark matter reconciles Newtonian physics with cosmological observations on astrophysical scales. Evaluating its contribution in the Universe involves, in principle, a few simple relations, following the early intuitions of Zwicky and Rubin. Yet, deriving the amount of dark matter and its spatial distribution directly from observational datasets is not straightforward for the non-specialist, involving data filtering, parameter fitting, model selection, and controlled approximations spread across a vast literature. Here we present and validate a minimal, self-contained framework to extract the fraction and profile of dark matter in large sets of both single galaxies and galaxy clusters, directly from the Spitzer Photometry and Accurate Rotation Curves (SPARC), Southern Abell Redshift Survey (SARS), and Coma datasets. The framework is of quantitative quality and tests favorably with more sophisticated evaluations. It is designed to support instructors and students in introductory courses on astrophysics and cosmology with a limited time allocation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08191",
+   "title": "Holographic Warm Inflation",
+   "url": "https://arxiv.org/abs/2612.08191",
+   "authors": [
+    "Raman Sundrum",
+    "Zhaohui Xu"
+   ],
+   "label": "arXiv:2612.08191v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proposes a controlled theory of warm inflation in which a strongly interacting thermal bath has a 5D holographic dual, yielding a steady-state geometry supporting slow-roll inflation with approximate 4D scale invariance and well-defined cosmological correlators.",
+    "plain": "In the early universe, a brief period of rapid expansion, called inflation, is thought to have seeded the density ripples that later became galaxies. This paper looks at a version called \"warm inflation,\" where the universe is filled with a hot soup of particles while it expands, and the ripples come from that heat. The authors use a holographic method, which describes a strongly interacting system through a geometry in one extra dimension, to build a consistent version of this idea.",
+    "why": "Warm inflation is an alternative to the standard picture, but its predictions have been hard to pin down, so a controlled, self-consistent model is a useful step. Whether the holographic approach gives observable predictions that can be tested against cosmological measurements is not addressed in the text I was given.",
+    "background": "- Inflation: a very fast expansion of the early universe that is proposed to explain its smoothness and the seeds of later structure.\n- Warm inflation: a variant in which the energy of a hot thermal bath of particles, rather than only a slow-rolling field, produces the density fluctuations.\n- Slow-roll: a regime where a field's energy changes gently, keeping expansion nearly constant.\n- Scale invariance: the ripples have roughly the same strength at all size scales, as observed approximately in the sky.\n- Holography (AdS/CFT): a correspondence relating a strongly interacting quantum system in 4D to a gravity geometry in 5D; used here as a calculational tool.\n- Cosmological correlators: statistical measures of how density fluctuations are related across space, which are compared with observations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Warm inflation with thermally induced primordial density fluctuations offers an intriguing alternative to standard inflation, yet robust predictions remain theoretically challenging. We show a controlled theory of warm inflation can arise from a strongly interacting thermal bath with a holographic description in 5D. We find a 5D geometry dual to a steady thermal state supported by slow-roll inflation with approximate 4D scale-invariance. We formulate the interacting quantum state without sensitivity to the pre-inflationary past, leading to well-defined cosmological correlators.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04453",
    "title": "Massive neutrinos meet emergent dark energy in light of DESI DR2",
    "url": "https://arxiv.org/abs/2612.04453",

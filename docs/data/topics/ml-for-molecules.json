@@ -3,6 +3,57 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11317",
+   "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+   "url": "https://arxiv.org/abs/2612.11317",
+   "authors": [
+    "Yi Wang",
+    "Xincheng Zeng",
+    "Sihao Yuan",
+    "Shimian Li",
+    "Tianyu Zhao",
+    "Yilin Han",
+    "Zhixiang Ren"
+   ],
+   "label": "arXiv:2612.11317v1",
+   "primary_category": "q-bio.BM",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "LQ-Molecule is a non-Markovian generative model that produces all-atom explicit-solvent-like trajectories for proteins, protein-ligand complexes and nucleic acids using a multiscale memory mechanism inside a dual-track spatiotemporal diffusion architecture.",
+    "plain": "Proteins and other biological molecules are constantly wiggling and changing shape, and those motions matter for how they bind drugs and carry out their jobs. This paper presents a computer model that learns from simulated molecular movies and then generates new ones, including long stretches of motion of hundreds of nanoseconds, starting from a single structure. The authors report that across five benchmark sets (262 systems) it does better than other trajectory and structure models on overall shape distributions, timing of changes, and local geometry, and that it runs about 100 times faster than explicit-solvent enhanced sampling in their single-GPU test.",
+    "why": "Simulating how biomolecules move is expensive, so a faster way to generate realistic motion could help study drug binding, hidden pockets and mutation effects. The text is a preprint-style abstract, so the claims are the authors' own and have not been independently checked; the broader impact on drug discovery is not established by the text.",
+    "background": "- Biomolecular dynamics: proteins and nucleic acids (DNA/RNA) are not rigid; they fluctuate and change shape over nanoseconds to microseconds.\n- Explicit-solvent simulation: modeling each water molecule and ion around the molecule, which is accurate but very costly.\n- Enhanced sampling: special simulation techniques that speed up rare events such as large conformational changes.\n- Markovian vs non-Markovian: a Markovian process depends only on the present state; a non-Markovian one also depends on past history, here used to mimic effects of averaged-out solvent.\n- Diffusion model: a generative AI method that learns to turn random noise into realistic samples, here applied to molecular structures over time.\n- Collective variables: hand-picked descriptors of motion that many older methods rely on; the paper says its transition-pathway generation does not need them.\n- Benchmarks and observables: comparison against measured experimental data, such as NMR or other experiments, to check whether generated ensembles are realistic.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple sequence alignments) or from multi-lag conformations. Across five matched benchmarks (262 systems), LQ-Molecule achieves state-of-the-art overall performance in conformational distributions, temporal correlations and local geometry relative to leading trajectory, sampling and structure-prediction models. In a single-GPU benchmark spanning 22 models, LQ-Molecule achieves over 100-fold acceleration relative to explicit-solvent enhanced sampling. Generated ensembles also improve agreement with experimental observables over static structures. Beyond forward simulation, unified temporal conditioning enables collective-variable-free transition-pathway generation, sparse trajectory reconstruction and velocity-free retrodiction. Applications to cryptic pockets, transient intermediates, binding kinetics and mutation-dependent functional responses connect biomolecular dynamics with biological function.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11198",
+   "title": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
+   "url": "https://arxiv.org/abs/2612.11198",
+   "authors": [
+    "Alessio Borgi",
+    "Mario Severino",
+    "Andrea Rubbi",
+    "Pietro Li\\`o"
+   ],
+   "label": "arXiv:2612.11198v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Gen-ESNN is a pocket-conditioned diffusion and flow-matching generator for drug-like molecules that uses learned, edge-dependent transport operators from equivariant sheaf neural networks to exchange directional geometric information, compared against EGNN and identity-transport baselines.",
+    "plain": "The paper looks at how computer models can design small drug molecules that fit a specific protein pocket in three-dimensional space. The authors add a new way for the model's internal parts to pass directional spatial information between neighboring atoms, instead of only passing simple numbers. They report that this improves several measures across four test settings, including fewer atoms crowding into each other (steric clashes down by 43 to 81 percent).",
+    "why": "Generating molecules that physically fit a protein pocket is a core task in early drug discovery, so better inductive biases could matter there. The paper's main claim is that how geometric information is exchanged, not only which symmetries are respected, affects results; the comparisons against identity-transport versions support this only within the authors' own setup, and the text gives no evidence of real drug-discovery outcomes.",
+    "background": "- Structure-based drug design: creating molecules tailored to the 3D shape of a target protein's binding pocket.\n- Diffusion and flow matching: generative methods that turn random noise into structures by gradually refining them.\n- Equivariance: a model's outputs rotate and move consistently with its inputs, so physical meaning is preserved regardless of orientation.\n- Equivariant graph neural networks (EGNNs): models that treat atoms as nodes in a graph and update positions while respecting these symmetries.\n- Sheaf neural networks: an extension of graph networks where each edge carries a learned transformation (\"transport\") that maps information between neighboring nodes.\n- Steric clashes: atoms placed too close together, a sign of physically implausible molecules.\n- C-alpha-only resolution: representing the protein backbone by one atom per residue, rather than every atom.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. While equivariance ensures that molecular representations transform consistently under rigid motions, it does not prescribe how geometric information is communicated between interacting atoms. Equivariant Graph Neural Networks (EGNNs) encode such interactions primarily through invariant messages and displacement-based coordinate updates, motivating a richer mechanism for directional information propagation. To this end, we introduce Gen-ESNN, a pocket-conditioned molecular generative framework that integrates Equivariant Sheaf Neural Networks into diffusion and flow matching. Our approach learns edge-dependent transport operators that act separately on radial and tangential vector components, enabling geometry-dependent propagation and aggregation of directional information while preserving equivariance. We establish sufficient conditions for conditional equivariance and isolate the contribution of learned transport through approximately parameter-matched comparisons with EGNNs and their identity-transport sheaf counterparts. Across four experimental settings spanning two generative formulations on full-atom and $C_\\alpha$-only resolutions, Gen-ESNN improves across all seven primary metrics, reducing intraligand steric clashes by 43--81\\%. Comparisons with identity transport further demonstrate improvements in steric validity, bond-angle distributions, protein--ligand interaction recovery and drug-likeness. These results suggest that the effectiveness of equivariant generative models depends not only on the symmetries they respect, but also on the mechanisms through which geometric information is exchanged, positioning learned geometric transport as a promising inductive bias for molecular generation.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05888",
    "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
    "url": "https://arxiv.org/abs/2612.05888",

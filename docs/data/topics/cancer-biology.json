@@ -21,9 +21,9 @@
    "date": "2026-12-08",
    "summary": {
     "one_liner": "Single-cell and spatial transcriptomic analysis of primary and lung-metastatic osteosarcoma finds six shared malignant cell states and altered cell-cell signaling (notably VEGF and MHC-II) in metastases.",
-    "plain": "Osteosarcoma is a bone cancer that often spreads to the lungs, and spread is a major cause of death from it. The authors measured gene activity in individual cells from many primary tumors and lung metastases, and asked whether metastases contain different kinds of cancer cells or the same cell types in different states. They found six groups of cancer cells, several of which appear in both primary tumors and metastases, with metastases showing more and stronger predicted signaling between cells.",
-    "why": "Lung metastasis is the main cause of death in osteosarcoma, so knowing whether metastases share cancer cell states with the original tumor could help guide future targets. The signaling findings are inferred from gene expression patterns rather than directly measured, so they are hypotheses that need experimental testing before any clinical meaning can be claimed.",
-    "background": "- Osteosarcoma: a cancer of bone-forming cells, most common in young people.\n- Metastasis: spread of cancer from its original site to distant organs, here the lungs.\n- Single-cell RNA sequencing: measures which genes are active in each individual cell, used to sort cells into types and states.\n- Spatial transcriptomics (Visium): gene activity mapped onto tissue slices, showing where in the tissue each signal sits.\n- Malignant states: groups of cancer cells with similar gene activity patterns, such as proliferating (dividing) or interferon-responsive.\n- Cell-cell communication (CellChat): a computational estimate of which signaling molecules cells might use to talk to each other, based on gene expression; it is not a direct measurement.\n- VEGF: a signal that promotes blood vessel growth. MHC-II: a molecule used by immune cells to present antigens.\n- Hypoxia (low oxygen) and EMT (cells becoming more mobile) are standard biological programs used as reference points.",
+    "plain": "Osteosarcoma is a bone cancer that often spreads to the lungs, and spread is a major cause of death from it. The researchers looked at the activity of individual genes in tens of thousands of tumor and surrounding cells from primary tumors and lung metastases, and used computer models to group the cancer cells into six types of behavior.",
+    "why": "The study suggests that metastases are not made of entirely new cancer cell types but share the same cell states as the primary tumor, with the surrounding tissue signaling changing instead. This may point to where treatments could target spread, but the text is a computational study that does not test any treatment, so its clinical relevance is still unclear.",
+    "background": "- Osteosarcoma: a cancer of bone-forming cells, most common in children and young adults.\n- Metastasis: spread of cancer from its original site to other organs, here the lungs.\n- Single-cell RNA sequencing: measures which genes are active in each individual cell, to sort cells into types and states.\n- Malignant states: distinct patterns of gene activity within cancer cells (for example proliferative, meaning actively dividing, or interferon-signaling, meaning responding to an immune-related chemical messenger).\n- Spatial transcriptomics (Visium): gene activity measured on tissue slices, showing where in the tissue each pattern sits.\n- Cell-cell communication (CellChat): a computational estimate of which cells may signal to which others, based on known ligand-receptor pairs. These are inferred, not directly observed.\n- VEGF: a signal that promotes blood vessel growth. MHC-II: a molecule immune cells use to display antigens.\n- Hypoxia: low oxygen conditions. EMT (epithelial-mesenchymal transition): a shift toward a more mobile, invasive cell form.",
     "difficulty": "research-level",
     "ai": true
    },
@@ -31,36 +31,31 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.03.771058",
-   "title": "Functional genomics reveals metabolic vulnerabilities of dhodh-inhibited non-small cell lung cancer",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771058v1",
+   "uid": "biorxiv:10.64898/2026.12.03.768716",
+   "title": "Single-Nucleus Transcriptomics of Archival Osteosarcoma Reveals Conserved Cell States and Genomic Alterations",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.768716v1",
    "authors": [
-    "Alghadi, A.",
-    "Jakoube, P.",
-    "Wong Soon, J.",
-    "Hyrossova, P.",
-    "Novotny, O.",
-    "Mitric, I.",
-    "Milosevic, M.",
-    "Shevzov-Zebrun, A.",
-    "Jarousek, R.",
-    "Stanko, R.",
-    "Vander Heiden, M. G.",
-    "Rohlena, J.",
-    "Rohlenova, K."
+    "Truong, D. D.",
+    "Agyemang, C.",
+    "Murgas, K.",
+    "Shamsutdinova, D.",
+    "Ingram, D. R.",
+    "Lazar, A.",
+    "Lewis, V. O.",
+    "Ludwig, J."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.03.771058 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.03.768716 v1",
    "primary_category": "cancer biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "CRISPR knockout and drug-based screens in NSCLC cells lacking or blocked for DHODH (a pyrimidine-synthesis enzyme) identify synthetic-lethal metabolic dependencies, notably N-glycosylation genes and folate-cycle targets of pemetrexed, which sensitize these cells to pemetrexed via thymidylate synthase.",
-    "plain": "Cancer drugs that block an enzyme called DHODH, which cells use to build the building blocks of DNA and RNA, have worked poorly in lung tumors. The researchers used systematic gene-knockout screens to find other processes that lung cancer cells depend on once this enzyme is blocked. They found that blocking DHODH made lung cancer cells more vulnerable to pemetrexed, an existing chemotherapy drug, and that this effect held in tumors grown in mice when DHODH was genetically removed.",
-    "why": "Lung cancer drugs often face resistance, and the paper proposes a specific drug combination (DHODH loss or inhibition plus pemetrexed) and a resource of metabolic weak points. The text is limited to a summary of cell-line and mouse experiments, so whether this translates to patients is not shown here.",
-    "background": "- DHODH is an enzyme in the de novo pathway that makes pyrimidines (one of the two families of DNA/RNA letter-building blocks).\n- Pyrimidine synthesis can be bypassed by salvage from uridine in the environment; the paper measured uridine in tumor interstitial fluid for its screens.\n- CRISPR loss-of-function screens knock out genes one by one to see which ones make cells die when a pathway is blocked (\"synthetic lethality\").\n- Pemetrexed is an antifolate chemotherapy that blocks folate-dependent steps in nucleotide synthesis, including thymidylate synthase (TYMS).\n- N-glycosylation is the attachment of sugar chains to proteins; lipid metabolism concerns fat molecules.\n- Orthotopic tumors are grown in the organ of origin (here, lung) in animals.",
+    "one_liner": "This study tests whether archived formalin-fixed paraffin-embedded (FFPE) osteosarcoma tissue can be profiled with single-nucleus RNA sequencing using the 10x Genomics Flex Fixed RNA Profiling platform, comparing it against matched fixed-frozen samples.",
+    "plain": "Osteosarcoma is a rare bone cancer, and fresh tumor samples are hard to collect for detailed study. This paper asks whether tissue that has been stored routinely in hospital archives (preserved in wax blocks) can still be used to read the activity of individual cell nuclei. The authors found that the archived samples gave fewer nuclei and less detailed data, but still kept the main cell types and genomic changes typical of each subtype.",
+    "why": "If archived clinical tissue can be used this way, researchers could study rare sarcoma subtypes retrospectively, using samples that already exist with linked clinical records. The text supports this as a feasibility and comparison study; its broader practical value depends on testing in larger cohorts, which the abstract does not describe.",
+    "background": "- Osteosarcoma: a rare cancer of bone-forming cells, with several subtypes.\n- Bulk sequencing measures averaged activity across a whole tumor; single-nucleus sequencing measures gene activity in each cell's nucleus separately, revealing cell diversity.\n- FFPE (formalin-fixed, paraffin-embedded): the standard hospital method of preserving tissue in wax. It is widely archived but degrades RNA (the molecular messages cells use to make proteins).\n- Fixed-frozen: an alternative preservation method that generally keeps RNA in better condition.\n- Copy-number alterations: gains or losses of chunks of DNA, which can be inferred from expression data using tools such as inferCNV and CopyKAT.\n- Transcript complexity: how many different RNA messages are detected per nucleus; lower complexity means less detailed data.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Inhibitors of dihydroorotate dehydrogenase (DHODH), an essential enzyme of de novo pyrimidine synthesis, have shown limited efficacy in solid tumors including non-small cell lung cancer (NSCLC), implying that cancer cells may activate compensatory metabolic programs. To define these, we performed metabolism-focused loss-of-function CRISPR screens in two NSCLC cell lines, using both genetic ablation and pharmacological inhibition of DHODH, at the uridine concentrations we measured in the interstitial fluid of NSCLC tumors. These screens identified synthetic-lethal metabolic vulnerabilities in nucleotide, folate, glycosylation and lipid metabolism, which we validated in three NSCLC cell lines. Most hits belonged to the N-glycosylation pathway. Folate cycle hits contained direct targets of pemetrexed, a first-line antifolate in advanced non-squamous NSCLC whose efficacy is frequently limited by resistance. DHODH loss sensitized all three NSCLC models to pemetrexed, with thymidylate synthase (TYMS), not DHFR or GART, being the primary target. Pemetrexed induced caspase-dependent intrinsic apoptosis that was not affected by environmental factors such as high uric acid or low glucose, known to reduce effectiveness of antifolates or DHODH inhibitors. Pemetrexed suppressed growth of orthotopic DHODH-knockout but not parental NSCLC tumors. Intermittent pharmacological DHODH inhibition was less effective than the genetic knockout, indicating that sustained target engagement is required. Together, these findings identify metabolic vulnerabilities of DHODH-deficient NSCLC and provide a functional-genomics resource of the metabolic weaknesses created by pyrimidine-synthesis blockade.",
+   "abstract": "Osteosarcoma comprises a heterogeneous group of primary bone sarcomas characterized by diverse histologic and molecular phenotypes that are not fully captured by bulk sequencing approaches. Single-cell and single-nucleus transcriptomic studies have improved the resolution of tumor heterogeneity; however, their application to rare osteosarcoma subtypes is limited by rarity, which creates challenges when prospectively collecting fresh tissue specimens. To overcome this challenge, we evaluated whether archival formalin-fixed paraffin-embedded (FFPE) tissue could be used for single-nucleus RNA sequencing (snRNA-seq) using the Flex Fixed RNA Profiling (FRP) from 10x Genomics Flex platform. FFPE and Fixed-Frozen osteosarcoma specimens representing osteoblastic, chondroblastic, periosteal, and dedifferentiated low-grade subtypes were profiled and compared. Although FFPE samples yielded fewer nuclei and exhibited lower transcript complexity than matched Fixed-Frozen samples, likely due to RNA degradation and differences in tissue input, they retained the major transcriptional programs and cellular states characteristic of each subtype. Integrated analyses identified osteoblastic, chondroblastic, fibroblastic, periosteal, smooth muscle-like, mesenchymal stem cell-like, and dedifferentiated tumor populations, with strong concordance between matched FFPE and Fixed-Frozen specimens at both the transcriptomic and inferred copy-number levels. Gene expression signatures characteristic of each subtype was preserved across preservation methods, while copy-number analysis using inferCNV and CopyKAT identified recurrent genomic alterations typical of osteosarcoma. Collectively, these findings demonstrate that FRP reliably captures the biological features of osteosarcoma and provides a practical approach for retrospective single-cell studies of rare sarcoma subtypes using routinely archived clinical specimens.",
    "source": "biorxiv"
   },
   {

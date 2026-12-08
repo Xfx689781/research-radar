@@ -3,6 +3,49 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08043",
+   "title": "Crossed simplicial groups and combinatorial formulas for characteristic classes",
+   "url": "https://arxiv.org/abs/2612.08043",
+   "authors": [
+    "Philipp Polyakov"
+   ],
+   "label": "arXiv:2612.08043v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper builds a simplicial (combinatorial, triangulation-style) model of the classifying space BO(2) and gives explicit combinatorial formulas for the first and second Stiefel–Whitney classes of unoriented simplicial circle bundles, using crossed simplicial groups and the approach of Mnev (arXiv:2406.01625).",
+    "plain": "The paper is about describing a standard geometric object, the space that classifies two-dimensional real vector bundles (BO(2)), using discrete building blocks made of simplices, like triangles and tetrahedra glued together. Given a circle bundle built this way, the authors write explicit combinatorial recipes for two numerical invariants, the first and second Stiefel–Whitney classes, which measure how the bundle twists. The main stated result is that a certain combinatorial object HD has the same homotopy type as BO(2), along with an explicit map that assigns to each such bundle a map into HD.",
+    "why": "It offers a purely combinatorial route to characteristic classes, which could be useful for computation and for discrete approximations of topological spaces. The text does not say how it compares with existing computational methods, so its practical reach is unclear from the abstract alone.",
+    "background": "- Simplicial set: a space built from simplices (points, edges, triangles, ...) with face and degeneracy maps; a discrete model of a topological space.\n- Classifying space BG: a space whose homotopy classes of maps from a space X correspond to G-bundles over X.\n- Homotopy equivalence (~): two spaces with the same shape up to continuous deformation, invisible to many tests.\n- Circle bundle: a family of circles attached over each point of a base space, like a twisted tube; \"unoriented\" means the circles' orientation may flip.\n- Stiefel–Whitney classes: mod-2 invariants of a vector bundle that detect twisting; first and second are the lowest-degree ones.\n- Crossed simplicial group: an algebraic structure combining simplicial structure with group actions, used to organize these discrete models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a simplicial model for the space $BO(2)$, together with combinatorial formulas for the first and second Stiefel--Whitney characteristic classes of unoriented simplicial circle bundles $\\mathbf{S}^1 \\hookrightarrow \\mathbf{E}\\xrightarrow{\\mathbf{p}}\\mathbf{B}$. We develop the approach to describing combinatorial models for classifying spaces introduced by Nikolai Mnev in arXiv:2406.01625. In particular, the main result is a theorem establishing the homotopy equivalence $|\\mathbf{HD}| \\sim BO(2)$, together with the construction of an explicit simplicial map $B \\rightarrow \\mathbf{HD}$ for a simplicial circle bundle over $B$. The construction makes extensive use of crossed simplicial groups.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08320",
+   "title": "Zero Surgeries on Links",
+   "url": "https://arxiv.org/abs/2612.08320",
+   "authors": [
+    "Miriam Kuzbary",
+    "Ryan Stees"
+   ],
+   "label": "arXiv:2612.08320v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves every closed orientable 3-manifold arises as 0-framed surgery on some link in S^3, and uses this to compare non-isotopic and non-concordant links that share homeomorphic 0-surgeries and to show the Whitehead link is weakly 0-shake slice but not weakly slice.",
+    "plain": "The paper is about knots and links, which are closed loops of string tangled in three-dimensional space, and about the 3D shapes that result when you cut and reglue along such a loop in a specific way (a \"0-framed surgery\"). The authors show that every closed 3D shape of the kind studied in topology can be produced this way from some link. They then use this as a tool to compare different links and to test whether a particular link, the Whitehead link, can be undone in certain weaker senses.",
+    "why": "Whether two different links can give the same resulting 3D shape, and when a link can be \"slice\" (bounded by a disk in four dimensions), are open questions connecting knot theory to 3- and 4-manifold topology. The text presents the universality result and the examples as tools for these questions; it does not claim to resolve them.",
+    "background": "- Link: one or more closed loops tangled together in 3D space; a knot is a single loop.\n- Isotopy: deforming a link into another without cutting it. Concordance: a looser equivalence, realized by sliding links through a 4D \"tube\".\n- 3-manifold: a closed 3D space with no edges, such as a sphere or a torus-like shape.\n- Surgery: cutting out a neighborhood of a link and regluing it; the \"0-framing\" fixes one specific gluing choice.\n- Homeomorphic: the same shape up to continuous stretching, without tearing.\n- Slice: a knot bounds an embedded disk in 4D space. \"Weakly slice\" and \"weakly 0-shake slice\" are weaker variants defined in the paper's framework, which the text does not spell out.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that every closed, orientable 3-manifold can be obtained by $\\mathbf{0}$-framed surgery on a link in $S^3$. Motivated by the role $\\mathbf{0}$-surgery 3-manifolds play in connecting isotopy and concordance properties of knots and links to open questions in 3- and 4-manifold topology, we use this result as a lens through which we study both manifolds and links. In particular, we discuss multiple constructions of non-isotopic (and even non-concordant) links with homeomorphic $\\mathbf{0}$-surgeries, and we apply our methods to show that the Whitehead link is weakly $\\mathbf{0}$-shake slice but not weakly slice.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05876",
    "title": "Lefschetz fibrations from $5$-manifolds to $3$-manifolds",
    "url": "https://arxiv.org/abs/2612.05876",

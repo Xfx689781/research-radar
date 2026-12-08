@@ -3,6 +3,52 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11595",
+   "title": "Universality in random graphs via containers",
+   "url": "https://arxiv.org/abs/2612.11595",
+   "authors": [
+    "Marcelo Campos",
+    "Patrick Morris",
+    "Robert Morris",
+    "Oliver Riordan"
+   ],
+   "label": "arXiv:2612.11595v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves that the random graph G(n,p) with edge probability p above n^(-2/(Δ+2)+ε) contains every n-vertex graph of maximum degree at most Δ, establishing universality down to the 2-density threshold.",
+    "plain": "Imagine building a network by flipping a coin for every possible pair of nodes, keeping the link with some fixed probability. This paper asks how dense that random network must be before it is guaranteed to contain a copy of every possible pattern of connections, as long as no node in the pattern has too many links. The authors show that once the probability passes a specific threshold (slightly above n to the power of minus 2 over Δ+2), the random network almost surely contains all such patterns.",
+    "why": "The result gives a sharp answer to a universality question for random graphs, and the stated threshold matches the 2-density barrier, which the text presents as the natural limit. The text itself does not discuss broader applications, so beyond this specific question its wider significance is unclear from the excerpt alone.",
+    "background": "- Random graph G(n,p): n vertices, each pair joined independently with probability p.\n- \"With high probability\": the chance of the statement failing goes to zero as n grows.\n- Universality: a random graph contains every graph from a given family (here, all n-vertex graphs with maximum degree at most Δ).\n- Maximum degree Δ: the largest number of links at any single vertex of the pattern graph.\n- 2-density threshold: a graph-theoretic quantity measuring how dense a small subgraph must be; it sets a lower bound on p for containing spanning patterns.\n- Containers method: a technique that bounds the number of \"almost-independent\" structures, used here to control the proof.\n- Spanning subgraph: a pattern using all n vertices of the host graph.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper we prove universality in $G(n,p)$ for spanning bounded-degree graphs down to the $2$-density threshold. In particular, it follows from our main result that, for every fixed $\\Delta \\geq 2$ and $\\varepsilon > 0$, if $$p \\geq n^{-2/(\\Delta+2)+\\varepsilon},$$ then with high probability $G(n,p)$ contains every graph with $n$ vertices and $\\Delta(H) \\leq \\Delta$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10804",
+   "title": "An excess of cycles in the random $d$-process",
+   "url": "https://arxiv.org/abs/2612.10804",
+   "authors": [
+    "Viktor Harangi",
+    "Krist\\'of M\\'arton"
+   ],
+   "label": "arXiv:2612.10804v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper refutes Wormald's conjecture that the random d-process (random graphs with a maximum degree d built edge by edge) is mutually contiguous with the uniform random d-regular graph, for every fixed d ≥ 31, by showing the two are asymptotically singular and distinguished by a cycle count.",
+    "plain": "This paper studies two ways of generating a random network where every node has the same maximum number of connections, d. One way adds links one at a time at random while respecting the limit; the other picks uniformly among all networks where every node has exactly d links. The authors show that these two random models are so different that a simple count of loops of a particular length can almost always tell them apart.",
+    "why": "It settles a conjecture made by Wormald about how close these two standard random-graph models are, which matters for anyone who uses the process to model networks. The text notes the proof was developed through a discussion with ChatGPT, which is worth knowing when judging how the argument was produced; the paper itself is the authoritative source.",
+    "background": "- A graph is a set of nodes (vertices) joined by links (edges); the degree of a node is its number of links.\n- A d-regular graph is one where every node has degree exactly d.\n- The random d-process adds random edges one by one, never letting any node exceed degree d, and stops when no more can be added.\n- Contiguity means two random models cannot be told apart by any statistic with high probability; asymptotically singular is the opposite extreme, where some statistic almost surely separates them.\n- A cycle is a closed loop of edges; counting cycles of a given length is a common test statistic.\n- Fluctuations are the random variation of a count around its typical value.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "During the random $d$-process, we start from the empty graph and add edges uniformly at random subject to the restriction that every vertex degree remains at most $d$, stopping when no further edge can be added. We call the final graph the degree-restricted random graph. Wormald conjectured that its law is similar to that of the uniform random $d$-regular graph, in the sense of mutual contiguity. In this paper we refute this conjecture for every fixed $d\\ge31$. In fact, the two models are asymptotically singular. The distinguishing statistic is the number of cycles of a suitably chosen length. In the degree-restricted model, the arrival times of two incident edges are positively correlated. This correlation propagates along paths and decays slowly enough to give rise to an excess of cycles that dominates the fluctuations of the cycle count in the uniform model. The proof was developed through a discussion with ChatGPT.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05315",
    "title": "A proof of the Ota-Sanka conjecture on Hamilton cycles",
    "url": "https://arxiv.org/abs/2612.05315",

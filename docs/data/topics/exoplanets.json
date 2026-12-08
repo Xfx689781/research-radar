@@ -3,6 +3,54 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08397",
+   "title": "Evidence against local gravitational instability in the massive protoplanetary disk of WaOph 6",
+   "url": "https://arxiv.org/abs/2612.08397",
+   "authors": [
+    "Nicol\\'as Viaux",
+    "Alejandra Rojas Lilay\\'u",
+    "James Miley"
+   ],
+   "label": "arXiv:2612.08397v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Using ALMA observations spanning 7.8 years, the authors measure the pattern speed of the millimetre spiral in the massive disk WaOph 6 and find it rigid rather than shearing with the gas, arguing against local gravitational instability as its origin.",
+    "plain": "Young stars are often surrounded by disks of gas and dust, and some disks show spiral arms. One explanation is that the disk's own gravity forms the spiral, which could eventually help build giant planets far from the star; another is that a hidden companion body stirs it. This paper watched the spiral in the disk around WaOph 6 over about eight years to see how it moves. The spiral turned as a single rigid pattern rather than being carried along with the gas, which points away from the disk's self-gravity as the cause.",
+    "why": "Whether spirals come from disk self-gravity or from companions bears on how giant planets might form at wide orbits. The paper also shows that tracking how structures move over years, not just their shape in one snapshot, can test their origin; the result is evidence against one explanation for this disk rather than a settled answer.",
+    "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets may form.\n- Millimetre spiral: a spiral arm seen in millimetre-wavelength radio light, traced by dust, observed here with ALMA (a radio telescope array in Chile).\n- Gravitational instability: a massive disk clumps or forms spiral arms under its own gravity, possibly leading to giant planets.\n- Companion: a hidden orbiting body, such as a planet or small star, that can launch spiral waves.\n- Pattern speed: how fast the spiral pattern rotates around the star, compared with how fast the gas moves.\n- Keplerian shear: the gas near the star orbits faster than gas farther out, so a spiral carried by gas would wind up over time.\n- Toomre parameter: a stability measure; values above about 1 usually mean the disk is stable against its own gravity. Here it is 11–17 where the spiral is seen.\n- au: astronomical unit, the Earth–Sun distance.\n- Sigma (σ): a measure of statistical confidence; 3–4σ is strong but not conclusive evidence.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Spirals in massive protoplanetary disks may signal gravitational instability, a possible route to wide-orbit giant planets, or a companion. How a spiral moves tells the two apart: spirals sustained by the gravity of the disk turn with the gas at every radius and wind up, whereas a wave launched by a companion turns as a single pattern. Here we report the first measurement of the motion of the millimetre spiral of WaOph~6, a massive disk where it has been attributed to gravitational instability. We modeled the spiral as a single free-form pattern fitted to the visibilities to study its motion over a period of 7.8 years using the Atacama Large Millimeter/submillimeter Array (ALMA). Between 34 and 60~au the angular speed of the pattern changes by $-0.07\\pm0.24$ degrees per year, whereas that of the gas changes by 1.07 degrees per year. Keplerian shear is disfavoured at $3.0$--$4.1\\sigma$, and the motion is consistent with a rigid pattern. The disk is gravitationally stable where the spiral is seen (Toomre parameter 11--17). These results provide evidence against local gravitational instability as the origin of the spiral and demonstrate the importance of studying motion in millimeter disk structures over time, as this offers insights into how they form.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09294",
+   "title": "Observational Signatures of MHD Winds in Protoplanetary Disks",
+   "url": "https://arxiv.org/abs/2612.09294",
+   "authors": [
+    "Marius Lehmann",
+    "Jacob B. Simon",
+    "Kevin Flaherty",
+    "A. Meredith Hughes",
+    "Charles J. Law"
+   ],
+   "label": "arXiv:2612.09294v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Global axisymmetric non-ideal MHD simulations with synthetic 12CO J=2-1 and [C I] 1-0 maps test how wind strength, far-UV shielding, and disk evolution change the observable wind signatures in protoplanetary disks, and what ALMA would need to detect them.",
+    "plain": "This paper asks whether magnetically driven winds flowing off young, planet-forming disks of gas and dust can be seen with telescopes. The authors ran computer simulations of such disks, then predicted what the gas would look like through ALMA, a radio telescope array, using two spectral lines from carbon-bearing gas. They found that winds can bend the expected pattern of rotating gas into spiral shapes, but whether those shapes show up depends on field strength, how far ultraviolet light penetrates, and how long the disk has evolved.",
+    "why": "Disk winds are one proposed way that young disks shed angular momentum so gas can fall inward, but they are hard to confirm observationally. The paper gives specific predictions and observing requirements (such as resolution and sensitivity targets) that could guide future observations; the text does not show whether these predictions match any real disk.",
+    "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- Accretion: the slow inward flow of disk gas onto the star, which needs some way to lose angular momentum.\n- Magnetohydrodynamic (MHD) wind: gas pushed away from the disk by magnetic fields, carrying angular momentum outward.\n- Non-ideal MHD: includes effects where magnetic fields and gas do not stay perfectly coupled, such as Hall drift and ambipolar diffusion.\n- Plasma beta: ratio of gas pressure to magnetic pressure; lower beta means a stronger field.\n- Channel maps: images of emission taken at narrow slices of velocity, used to read gas motion.\n- Far-ultraviolet (FUV) shielding: how much harmful UV light from the star reaches and dissociates molecules like CO.\n- 12CO and [C I]: a common carbon monoxide line and an atomic neutral carbon line used as tracers of gas.\n- ALMA Band 8: a high-frequency receiver band of the ALMA telescope; arcsec resolution is the smallest angular detail resolvable.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Magnetized winds can drive accretion in protoplanetary disks, but their observational signatures remain uncertain. We use global, axisymmetric non-ideal magnetohydrodynamic simulations and synthetic $^{12}\\mathrm{CO}$ $J=2$--1 and [C I] 1--0 observations to test how field strength, far-ultraviolet (FUV) shielding, and disk evolution affect wind signatures. Near systemic velocity, poloidal wind motion distorts the Keplerian emission lobes into spiral-shaped features in channel maps. The [C I] features are clearest for initial midplane plasma beta values ($\\beta_0$) between $2.5\\times10^3$ and $5\\times10^3$. The $^{12}\\mathrm{CO}$ maps show spirals only in the strongest-field fiducial model ($\\beta_0=1.25\\times10^3$). Deeper FUV penetration shifts emission into slower, rotation-dominated gas and can erase the apparent spirals even while the wind persists. In the two strongest-field models, spirals dim over $\\sim10^4$ yr after peak brightness, partly as CO columns decline. They remain visible through the end of the simulations ($\\sim28{,}000$ yr). Aligned Hall drift and higher stellar X-ray luminosity can promote asymmetries across the disk midplane, yielding lopsided [C I] channel maps. Winds fill the central dip of the integrated [C I] profile and can mimic microturbulent broadening, while $^{12}\\mathrm{CO}$ largely retains a double-peaked profile. Ambipolar heating of the midplane current layer produces narrow, bright $^{12}\\mathrm{CO}$ stripes in the two strongest-field runs. Our sensitivity estimates favor deep ALMA Band 8 observations at 0.2 to 0.3 arcsec angular resolution to recover extended [C I] wind signatures. In $^{12}\\mathrm{CO}$, the narrow stripes are the most promising targets and require resolution finer than 0.1 arcsec to resolve the heated accretion layer.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04543",
    "title": "Refractory solid condensation detected in an embedded protoplanetary disk",
    "url": "https://arxiv.org/abs/2612.04543",

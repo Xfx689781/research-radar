@@ -3,6 +3,50 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09947",
+   "title": "On total mean curvature and Morse index for one-phase free boundaries",
+   "url": "https://arxiv.org/abs/2612.09947",
+   "authors": [
+    "Jos\\'e Basulto",
+    "Nikola Kamburov"
+   ],
+   "label": "arXiv:2612.09947v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper studies the Morse index (a count of independent unstable directions) of global solutions to the one-phase free boundary problem in R^n with respect to the Alt–Caffarelli functional, relating it to stability outside a compact set and to the total mean curvature of the free boundary.",
+    "plain": "The paper looks at a family of shapes that arise as boundaries between a region where a quantity is positive and a region where it is zero, such as the edge of a drop or a flame front in an idealized model. It asks how many independent ways such a shape can be perturbed so that its energy goes down, which is measured by a number called the Morse index. The authors show that a finite count is equivalent to the shape being stable far from the origin, bound that count by the total curvature of the boundary in dimensions three and higher, and show that in three dimensions a finite count forces finite total curvature.",
+    "why": "The results are presented as the one-phase analogues of classical theorems for minimal surfaces, so they show how a well-known body of geometric results carries over to free boundary problems. The text does not claim wider applications, and its connection to physical models is not spelled out beyond the general setting.",
+    "background": "- Free boundary problem: a partial differential equation where the solution and the interface separating its regions are both unknown and solved for together.\n- One-phase setting: only one of the two regions carries a nonzero quantity; the other is empty.\n- Alt–Caffarelli functional: an energy whose minimizers describe such one-phase interfaces.\n- Morse index: the number of independent directions in which an energy can be lowered; zero means locally stable.\n- Stability outside a compact set: the shape is stable once you ignore a bounded region around the origin.\n- Total mean curvature: an integral over the boundary of how strongly it bends, a global geometric size measure.\n- Heat kernel method of Li and Yau: a technique from geometry that uses heat diffusion to bound eigenvalue counts, here adapted to a weighted Dirichlet-to-Neumann operator.\n- Sobolev inequalities: bounds relating the size of a function to the size of its derivatives, used here in scale-invariant form.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the Morse index, with respect to the Alt--Caffarelli functional, of global classical solutions of the one-phase free boundary problem in $\\mathbb{R}^n$. We first establish the equivalence between finite Morse index and stability outside a compact set. Then, for $n\\geq 3$, we bound the Morse index of a solution by the total mean curvature of its free boundary by adapting the heat kernel method of Li and Yau to the weighted Dirichlet-to-Neumann operator associated with the second variation. For this purpose, we develop scale-invariant Sobolev (bulk and trace) inequalities, specific for the one-phase setting. Finally, we prove that in $\\mathbb{R}^3$, finite Morse index implies finite total mean curvature. The results in the paper mirror the corresponding classical theorems in the minimal surface literature.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10280",
+   "title": "Alexandrov-Bakelman-Pucci estimate for cone degenerate quasilinear elliptic equations",
+   "url": "https://arxiv.org/abs/2612.10280",
+   "authors": [
+    "Yawei Wei",
+    "Mengnan Zhang"
+   ],
+   "label": "arXiv:2612.10280v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves an Alexandrov-Bakelman-Pucci (ABP) estimate for viscosity solutions of cone degenerate quasilinear elliptic equations, built on a new framework using a cone distance to handle the degeneracy.",
+    "plain": "The paper studies a class of equations that describe steady-state behaviour, such as heat or pressure settling in a shape, where the equation becomes degenerate near a \"cone-shaped\" boundary or tip. The authors set up a way to handle this degeneracy and prove an ABP estimate, which is a bound that controls how large a solution can get in terms of its boundary values and the equation's forcing term. The text presents this as an extension of known results for classical equations.",
+    "why": "Estimates of this type are standard tools for showing that solutions exist, are unique, and behave regularly, so a version for cone degenerate equations may help later analysis of such problems. The abstract does not show specific applications or numerical results, so the practical reach is unclear from the text alone.",
+    "background": "- Elliptic partial differential equations: equations describing equilibrium states, such as steady temperature or potential, without time.\n- p-Laplacian: a nonlinear generalisation of the Laplace operator used in models of nonlinear diffusion.\n- Degenerate equation: one where the governing operator loses strength in some region, here near a cone-shaped singularity.\n- Cone calculus: a method from analysis on singular spaces (such as shapes with a pointed vertex) for handling such degeneracies.\n- Viscosity solution: a generalised notion of solution that works even when the equation is not smooth enough for classical derivatives.\n- ABP estimate: a classical bound (named after Alexandrov, Bakelman and Pucci) relating a solution's size to its boundary behaviour and forcing; it is a basic tool in fully nonlinear elliptic theory.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper concerns the cone degenerate quasilinear elliptic equations driven by the cone degenerate $p$-Laplacian arising from cone calculus. Based on the significant work of L. A. Caffarelli, M. G. Crandall, P. Felmer, and others on classical fully nonlinear elliptic equations, we establish the Alexandrov-Bakelman-Pucci (ABP) estimate for viscosity solutions by developing a framework for cone degenerate operators. The main difficulty arises from the cone degeneracy, which prevents the direct application of techniques developed for classical fully nonlinear elliptic equations. By introducing the cone distance and setting up a framework for cone degenerate operators, we overcome the difficulties caused by the cone degeneracy. This framework provides an approach for studying cone degenerate operators and their associated viscosity solutions. Based on this framework, we derive the ABP estimate for viscosity solutions. The result extends the classical ABP estimate to cone degenerate quasilinear elliptic equations and provides a useful tool for further analysis of viscosity solutions of cone degenerate equations.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05865",
    "title": "Blow-up for semiilinear wave equations of spatial derivatives with spatial weights in high dimensions",
    "url": "https://arxiv.org/abs/2612.05865",

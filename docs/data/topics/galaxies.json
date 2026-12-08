@@ -3,6 +3,61 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10813",
+   "title": "Diving Deeper into the Mythical River Eridanus: Discovery of the Outer Halo Milky Way Satellite Eridanus VI in Euclid DR1",
+   "url": "https://arxiv.org/abs/2612.10813",
+   "authors": [
+    "Aashay Pai",
+    "Chin Yi Tan",
+    "Peter S. Ferguson",
+    "Kayleigh Excell",
+    "Alex Drlica-Wagner",
+    "William Cerny",
+    "Keith Bechtol",
+    "Andrew B. Pace",
+    "Nora Shipp"
+   ],
+   "label": "arXiv:2612.10813v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Reports the discovery of the faint Milky Way satellite Eridanus VI in Euclid DR1 imaging, with DOLPHOT-reprocessed photometry and a simultaneous fit of its structural parameters, finding an old, metal-poor, ultra-faint-dwarf-like system at about 211 kpc.",
+    "plain": "The paper describes a newly found, very faint cluster of old stars orbiting our Milky Way galaxy, spotted in images from the European Space Agency's Euclid space telescope. The authors searched the survey data for such clumps, then re-measured the brightness of stars in that area to better pin down the object's size, brightness, age and chemical makeup. They report it is about 211 kilometres... more precisely about 211 thousand light-year-scale distance units (kiloparsecs), making it the most distant such object Euclid has found so far.",
+    "why": "Faint satellite galaxies of the Milky Way are useful tests of how small galaxies form and of the dark matter thought to surround them, and this paper suggests that Euclid's sharp wide-field imaging can find them. The text reports four new satellites in this data release, but it does not discuss broader implications, so the wider significance is unclear from this text alone.",
+    "background": "- Milky Way satellites: small galaxies or star groups gravitationally bound to our galaxy.\n- Ultra-faint dwarf galaxies (UFDs): very faint, old, metal-poor satellites, often thought to be among the oldest galaxies known.\n- Euclid: a European Space Agency space telescope surveying large areas of sky; DR1 is its first public data release.\n- Significance (8.7 sigma): a statistical measure of how unlikely the detection is by chance; higher means more convincing.\n- Photometry: measuring how bright objects are in given colour filters.\n- Surface brightness and absolute magnitude: ways of describing how bright a diffuse object looks and how much light it emits in total.\n- Metallicity [Fe/H]: how rich a star is in elements heavier than helium, relative to the Sun; negative values mean metal-poor.\n- Parsec (pc) and kiloparsec (kpc): astronomical distance units (1 kpc is about 3,260 light-years).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present the discovery of a Milky Way satellite, Eridanus VI (Euclid J0420-3249), identified with data from Euclid Data Release 1 (DR1). The system was discovered with a statistical significance of $8.7\\sigma$ in the $I_E$ and $H_E$ bands through a likelihood-based search across the DR1 footprint. We reprocess the Euclid images in the vicinity of Eridanus VI with the DOLPHOT package to obtain deeper photometry, which we use to perform a simultaneous fit of the structural parameters of Eridanus VI. We find that it is a faint ($-1.8^{+0.5}_{-0.7}\\text{ mag}$) Milky Way satellite system comprised of an old, metal-poor stellar population ($\\tau >10.2\\text{ Gyr}$; $\\rm{[Fe/H]_{iso}}<-2.45 \\text{ dex}$). The object's size ($37^{+8}_{-7}\\text{ pc}$) and surface brightness ($29.6^{+0.7}_{-0.8}\\text{ mag}\\text{ arcsec}^{-2}$) are similar to confirmed ultra-faint dwarf galaxies (UFDs). At a distance of $211^{+20}_{-17}\\text{ kpc}$, it is the most distant Milky Way UFD discovered by Euclid to date, and is also among the most distant Milky Way satellites. The discovery of four new Milky Way satellites in Euclid DR1 confirms the effectiveness of high angular resolution wide-field space-based imaging for identifying and characterizing faint satellites.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11680",
+   "title": "Gaia BH15: an ancient, massive, proto-Milky Way black hole",
+   "url": "https://arxiv.org/abs/2612.11680",
+   "authors": [
+    "Tom Wagg",
+    "Danny Horta",
+    "Adrian M. Price-Whelan",
+    "Andrew R. Casey",
+    "Alexander Ji",
+    "Vedant Chandra"
+   ],
+   "label": "arXiv:2612.11680v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A joint dynamical, chemical, and age analysis of Gaia BH15, a dormant 37 solar-mass black hole with a metal-poor giant companion, concludes it most likely originated in the Milky Way's oldest in-situ population, the proto-Galaxy.",
+    "plain": "The paper looks at a newly announced dormant black hole, about 37 times the mass of the Sun, that is orbiting a older, sun-like-mass giant star. The authors trace its path through the Milky Way, measure the chemistry of its companion star, and estimate its age. They conclude the black hole most likely formed in the earliest population of stars that built up our galaxy.",
+    "why": "If the origin is right, it would tie a single compact object to the earliest stage of the Milky Way's assembly, which is useful for reconstructing that history. The text does not establish this beyond a likelihood, and the chemistry rests on a single low-resolution star spectrum, so the conclusion should be treated as provisional.",
+    "background": "- Black hole: a remnant of a collapsed massive star; \"dormant\" means it is not currently pulling in and heating much gas, so it is detected through its gravitational effect on a companion star.\n- Gaia: a European space telescope that measures precise star positions and motions; RVS is its instrument for radial velocities (motion toward or away from us).\n- Galactic orbit: the path a star or object follows around the galaxy's center, described by shape (eccentricity: 0 is circular, near 1 is very elongated) and energy.\n- Halo vs. disk: the galaxy's thick outer halo holds older, more tilted and elongated orbits than the flat disk where the Sun sits.\n- Metallicity [M/H]: how much iron and other elements heavier than helium a star has relative to the Sun, on a log scale; -1.62 means about 2.4% of the Sun's amount.\n- Alpha elements [α/M]: elements such as oxygen and magnesium made mainly in massive stars; their ratio helps date and sort star populations.\n- In-situ vs. accreted: stars formed in the Milky Way itself versus stars brought in from smaller galaxies it absorbed.\n- Proto-Galaxy: the early Milky Way before its main disk formed.\n- Data-driven model: a statistical method trained on well-measured stars (here SDSS-V APOGEE) that predicts parameters for stars with lower-quality spectra.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The discovery of Gaia BH15, a $37\\, M_{\\rm \\odot}$ dormant black hole (BH) with a $0.8\\, M_{\\rm \\odot}$ giant companion, was recently announced by the Gaia Collaboration. We conduct a joint dynamical, chemical, and temporal analysis of the system to determine its origin within the Milky Way. We use the present-day kinematics to compute the Galactic orbit of this BH through the Milky Way with Gala. We find that the orbit is highly radial, has low orbital energy and has a generally halo-like orbit in other kinematics (eccentricity, $e=0.87\\pm0.05$) and action space. For the luminous companion of BH15, a data-driven model trained on SDSS-V DR19 APOGEE stellar parameters and applied to its Gaia RVS spectrum yields [M/H]$= -1.62 \\pm 0.11$, [$\\alpha$/M]$= 0.34 \\pm 0.02$, and [(C+N)/M]$ = 0.00 \\pm 0.06$. We infer a minimum age of $11.5$ Gyr for BH15 based on the present-day properties of its stellar companion. From comparing BH15's dynamics, chemistry, and age with known accreted and in-situ Milky Way populations, we find that BH15 is most likely associated with the oldest stellar populations formed in the Milky Way, the in-situ proto-Galaxy. Future follow-up observations of BH15's stellar companion with high-resolution spectroscopy would provide interesting data to chemically characterize this intriguing system in more detail.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06229",
    "title": "The vertex deviation of young giants with Gaia DR4: Two types of spiral arm in the Milky Way disc?",
    "url": "https://arxiv.org/abs/2612.06229",

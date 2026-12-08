@@ -3,6 +3,54 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08308",
+   "title": "Bipolarons and superconductivity in flat bands",
+   "url": "https://arxiv.org/abs/2612.08308",
+   "authors": [
+    "Natale Matranga",
+    "Chen-How Huang",
+    "Tero T. Heikkil\\\"a",
+    "Risto Ojaj\\\"arvi"
+   ],
+   "label": "arXiv:2612.08308v1",
+   "primary_category": "cond-mat.supr-con",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Theoretical study of how electron-phonon coupling in an ideal flat band on a staggered Lieb lattice forms bipolarons and pairing correlations, and why superconductivity additionally requires non-ideal perturbations such as band distortion or disorder.",
+    "plain": "Electrons in some two-dimensional materials can move as if they were almost stuck in place, which makes them prone to forming strongly interacting states. This paper looks at how vibrations of the crystal lattice can grab electrons, tie them into pairs, and affect how those pairs move. The authors find that such pairing can be strong in an perfectly flat band, but pairing alone does not give superconductivity; small imperfections like band distortion or disorder are what allow a superconducting state to form.",
+    "why": "It suggests that superconductivity in flat-band materials may depend on imperfections, unlike some other correlated electron states driven by direct electron-electron repulsion. The text is a theory study on one example lattice, so how far the conclusion extends to real materials is not established here.",
+    "background": "- Superconductivity: a state where electrons move with zero electrical resistance, usually via paired electrons.\n- Flat band: an energy band where electrons have nearly the same energy regardless of momentum, so they move very slowly and interact strongly.\n- Electron-phonon coupling: the interaction between electrons and vibrations of the crystal lattice (phonons).\n- Polaron: an electron dressed by a cloud of lattice distortion, which makes it heavier and less mobile.\n- Bipolaron: a bound pair of such dressed electrons.\n- Lieb lattice: a two-dimensional lattice geometry (a square lattice with extra sites on bonds) that hosts flat bands.\n- Band distortion and disorder: deviations from a perfectly regular crystal, such as uneven spacing or random impurities.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show how electron-phonon-mediated superconductivity in flat-band systems is strongly affected by polaronic effects. Lattice vibrations dress the electrons, bind them into pairs, and determine the mobility and interactions of these pairs. Using a staggered Lieb lattice as an example, we show that electron-phonon coupling can induce strong pairing correlations and stabilize bipolarons in an ideal flat band, but that pair formation alone does not establish superconductivity. However, small perturbations such as band distortions or disorder can instead stabilize a superconducting phase. Hence, contrary to other correlated phases induced by direct Coulomb interactions, superconductivity needs such non-idealities. This finding helps in analyzing the conditions for different correlated states in two-dimensional materials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10562",
+   "title": "Geometric engineering of Floquet bands in driven systems",
+   "url": "https://arxiv.org/abs/2612.10562",
+   "authors": [
+    "Giuseppe Bevilacqua",
+    "Michele Burrello",
+    "Sandro Wimberger",
+    "Luca Lepori"
+   ],
+   "label": "arXiv:2612.10562v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A proposal for a two-level system driven at two frequencies, where a slow light-shift modulation combined with a sawtooth drive yields a geometric (non-topological) energy exchange between the drives whose size is set continuously by the modulation amplitude.",
+    "plain": "Researchers study atoms or ions that are shaken by two rhythmic drives at once, which can be arranged so that energy flows from one drive to the other in a controlled way. Earlier work found this flow is locked to a topological number and cancels when the two energy bands are equally filled, as happens when the system is heated. The paper proposes a scheme where a slow modulation and a sawtooth-shaped drive together give an energy exchange that can be tuned continuously, and it works out the behaviour in two simple models.",
+    "why": "It offers a way to tune the shape of engineered energy bands directly rather than relying on topology, and the authors report that the exchange survives even at infinite temperature for the non-equal case. The text is a theory proposal only, with no experiment shown, so its practical relevance for ultracold atoms or trapped ions is untested here.",
+    "background": "- Floquet systems: a quantum system under periodic driving has effective energy bands (\"Floquet bands\") that can be engineered by the drive.\n- Topological bands: band properties described by integers that are robust to small changes; here the quantized energy pump is one such effect.\n- Two-level system: a quantum system with just two states, such as two internal levels of an atom.\n- Raman Lambda scheme: a two-photon light arrangement that couples two atomic levels via a third, used to make effective drives.\n- Light shift: a shift in energy levels caused by off-resonant laser light.\n- Sawtooth modulation: a drive that ramps up steadily and then resets abruptly, here used to break adiabaticity (slow, gradual change) in a controlled way.\n- Density matrix and infinite temperature: a mixed-state description of a system; infinite temperature means both states are equally populated.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Periodically driven ultracold atoms provide a versatile platform for engineering Floquet band structures with nontrivial topology. In a two-level system driven at two different frequencies, topological Floquet bands give rise to a quantized energy pump between the drives, which however cancels when both bands are equally populated, as typically occurs under heating or imperfect state preparation. Here we propose a scheme that trades topological protection for a direct control of the shape of the Floquet bands. In optical Raman $\\Lambda$-schemes, a slowly modulated light-shift acting equally on both atomic levels breaks the effective particle-hole symmetry of the two-level dynamics. Combined with a sawtooth modulation, which breaks adiabaticity in a controlled way through a fast reset, it yields an energy exchange with the slower drive that is set continuously by the modulation amplitude rather than by topological invariants. We characterize this geometric energy exchange in two minimal models, both within and beyond the adiabatic regime of the faster drive. Our discussion is developed for both pure and mixed initial states. When both bands are equally populated -- corresponding to the infinite-temperature density matrix -- the energy exchanged during the sawtooth ramp is returned at the reset. All the other initial states induce instead a net, state-dependent energy exchange per cycle, which we derive in closed form. We discuss implementations based on simple optical schemes for ultracold atoms or trapped ions, without the introduction of any real-space lattice.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05923",
    "title": "Spectral localizer versus winding marker in the disordered Su-Schrieffer-Heeger chain",
    "url": "https://arxiv.org/abs/2612.05923",

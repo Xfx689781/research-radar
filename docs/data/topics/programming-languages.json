@@ -3,6 +3,52 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08140",
+   "title": "Checking Tensor Index Transformations with Independent Contracts",
+   "url": "https://arxiv.org/abs/2612.08140",
+   "authors": [
+    "Samarth Narang",
+    "Brandon Reagen"
+   ],
+   "label": "arXiv:2612.08140v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "CIVIC is a framework that checks, using exact Presburger arithmetic over witness contracts from independent compiler frontends, whether tensor index transformations in ML compilers access the correct elements, reporting integer counterexamples when they do not.",
+    "plain": "Machine-learning compilers rearrange how numbers stored in multi-dimensional arrays (tensors) are read and written, and a mistake in those index calculations can silently pick the wrong numbers even though the program still looks valid. This paper presents CIVIC, a checker that compares each compiler's generated access pattern against a separately written description of what the access should be. The authors report that their verdicts matched independent semantic references in all 300 tested configurations and that the checker found bugs across four compiler projects.",
+    "why": "Silent wrong-element errors are hard to catch with ordinary type or shape checks, so a tool that verifies index mappings at compiler transformation steps addresses a real gap. The reported bug counts (26 in MLIR, five in XLA, one in IREE, and six known TorchInductor bugs reproduced) suggest practical relevance, though the text does not show how broadly the approach generalizes beyond the three transformation families tested.",
+    "background": "- Tensor: a multi-dimensional array of numbers, the basic data object in machine learning.\n- Compiler transformation: an automatic rewrite of a program (for example, tiling or reshaping loops) to make it run faster.\n- Index mapping: the rule that says which stored element a given position in the computation reads or writes.\n- Presburger arithmetic: a decidable logic of integers with addition and comparison, used here to exhaustively check index rules over ranges of values.\n- Counterexample: a concrete set of input positions that shows a rule is violated.\n- Known compilers named: MLIR, XLA, IREE, and TorchInductor, all ML compiler infrastructures.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Indexing errors in ML compilers can select the wrong tensor elements while preserving types, shapes, and allocation bounds. We present CIVIC, a framework for checking selected indexing properties at compiler transformation boundaries. Compiler-specific frontends independently derive expected mappings from source semantics and express them in the execution coordinates used by the generated computation. Each frontend records these mappings, domains, access predicates, and storage layouts in a witness contract, adding expressions recovered from compiler output when checking generated accesses. A shared checker uses exact Presburger reasoning to check bounds, coverage, write uniqueness, and address correspondence over the encoded domains, returning integer counterexamples for violations. Applying these guarantees to compiler behavior requires faithful witness construction, which we assess by comparing CIVIC's verdicts with independent semantic references. Across 300 parameter configurations from three transformation families, the verdicts agree in every case. Using the same checker across four compiler integrations, CIVIC detects 26 bugs in MLIR, five in XLA, and one in IREE, and reproduces six known TorchInductor bugs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08985",
+   "title": "Bridging the Reality Gap: Automated Co-Evolution of Industrial Digital Twins Using Virtual Commissioning System Models",
+   "url": "https://arxiv.org/abs/2612.08985",
+   "authors": [
+    "J\\'er\\^ome Pfeiffer",
+    "Sharon-Naemi Stiliadou",
+    "Andreas Wortmann",
+    "Alexander Fay"
+   ],
+   "label": "arXiv:2612.08985v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A vision paper proposing an automated, model-driven way to co-evolve industrial digital twins with their changing physical systems by diffing and repairing virtual commissioning system models and regenerating the twin's software.",
+    "plain": "Factory and plant digital twins are virtual copies of real machines that are used for monitoring and decisions. Today they are usually hand-built software, so when the real machine or its engineering design changes, the copy quickly falls out of date. This paper proposes an approach that compares versions of a shared multi-domain model of the system, fixes inconsistencies it finds, and automatically regenerates the matching parts of the twin's software.",
+    "why": "Keeping a digital twin accurate over a plant's lifetime is a practical problem for industrial operators, and the proposal aims to remove a manual maintenance bottleneck. The text is a vision statement without implementation results or evaluation, so its feasibility is not yet shown.",
+    "background": "- Digital twin: a software model that mirrors a real physical system and is kept in sync with it.\n- Virtual commissioning: testing a machine's control software against a simulated version of the plant before it is built or started up.\n- Model-driven software engineering: generating code from higher-level models instead of writing it by hand.\n- Model inconsistency: when different parts of a design (e.g., mechanical, electrical, software) no longer agree with each other.\n- Co-evolution: keeping two linked artifacts, here the twin and its source models, consistent as both change.\n- Model versions: comparing an older and newer model to find structural and behavioral differences.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "This paper presents a vision for addressing model-based engineering and continuous lifecycle maintenance of industrial digital twins (DTs). The core research question we tackle is how to automatically prevent DTs from becoming functionally obsolete when their physical twin and underlying engineering models inevitably evolve over time. Current engineering practices treat DTs as handcrafted software artifacts, failing to provide automated mechanisms that resolve inconsistencies in changing physical twin models and systematically propagate those updates to the DT architecture. We propose a novel, end-to-end model-based co-evolution strategy that leverages virtual commissioning system models (VCSMs) as the definitive, multi-domain baseline for aligning physical reality with the DT. By integrating software language engineering, model-driven software engineering, and AI-assisted modeling, our proposed approach automatically identifies structural and behavioral differences between VCSM versions, repairs introduced model inconsistencies, and dynamically generates the dependent software components of the DT architecture. This automation promises to eliminate the manual software engineering bottleneck in DT maintenance, ensuring continuous fidelity between the physical and digital twin to support reliable, long-term operational decision-making.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05192",
    "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
    "url": "https://arxiv.org/abs/2612.05192",

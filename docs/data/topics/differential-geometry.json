@@ -3,6 +3,49 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10007",
+   "title": "A Myers-Steenrod type theorem for Cartan geometries",
+   "url": "https://arxiv.org/abs/2612.10007",
+   "authors": [
+    "Jacob W. Erickson"
+   ],
+   "label": "arXiv:2612.10007v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves that a Myers-Steenrod-type regularity theorem (continuous symmetries that are a priori only continuous are automatically smooth) holds for Cartan geometries with effective model pair (G,H) exactly when Ad(H) is closed in GL(g).",
+    "plain": "The paper studies a standard fact from Riemannian geometry: a map that preserves the geometry of a space and is only assumed to be continuous must automatically be smooth. The author asks whether this holds for a broader family of geometric structures called Cartan geometries. The answer given is yes exactly when a certain group of linear transformations, the image of the subgroup H under the adjoint representation, is a closed set.",
+    "why": "It settles precisely when a well-known regularity result extends beyond Riemannian geometry, which clarifies what structure is really needed for it. The text shown is only the abstract, so the wider connections and significance are not stated here and I cannot say more.",
+    "background": "- Riemannian geometry: the study of curved spaces with a notion of distance; the Myers-Steenrod theorem says distance-preserving maps between such spaces are smooth.\n- Smooth vs. continuous: a smooth map has derivatives of all orders; a continuous map may have no derivatives at all.\n- Lie groups and Lie algebras: continuous symmetry groups and their linearised versions.\n- Cartan geometry: a generalisation of Riemannian and other geometries, modelled on a pair (G,H) where H is a subgroup of the symmetry group G.\n- Adjoint representation: the way a group acts on its own Lie algebra by linear maps; GL(g) is the group of invertible linear maps on that algebra.\n- Closed subset: a subset that contains its limit points, a basic topological property.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that an analogue of the Myers-Steenrod theorem in Riemannian geometry holds for Cartan geometries with effective model geometry $(G,H)$ if and only if the image of $H$ under the adjoint representation is closed in $\\mathrm{GL}(\\mathfrak{g})$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09882",
+   "title": "Geometric inequalities for statistical submanifolds: A survey",
+   "url": "https://arxiv.org/abs/2612.09882",
+   "authors": [
+    "Bang-Yen Chen",
+    "Aliya Naaz Siddiqui"
+   ],
+   "label": "arXiv:2612.09882v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A survey of geometric inequalities (bounds relating curvature-type quantities) for statistical submanifolds, collecting results established in the current century.",
+    "plain": "The paper is a review of mathematical results about statistical manifolds, spaces whose points are probability distributions, and about smaller statistical submanifolds sitting inside them. It gathers the inequalities that have been proved for these smaller pieces since the year 2000. The text itself does not list the individual inequalities or their results, so this brief cannot say what they are.",
+    "why": "Such inequalities tie the geometry of a space to the geometry of its subspaces, which can constrain how statistical models can behave. The abstract does not say which applications, if any, the authors highlight, so the wider connections remain unclear from this text alone.",
+    "background": "- Probability distributions can be treated as points in a space (a statistical manifold), which is the basic object of information geometry.\n- A submanifold is a smaller surface or space living inside a larger one; a statistical submanifold inherits this structure.\n- Shimon Amari's 1980s work introduced dual connections (paired ways of measuring change) and dually flat spaces, which the field builds on.\n- A geometric inequality is a bound comparing two geometric quantities, such as curvature and how a surface bends within the larger space.\n- A survey summarises existing published results rather than presenting new ones.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Statistical manifolds are mathematical spaces in which each point represents a probability distribution. Such manifolds play a central role in information geometry. In the 1980s, S. Amari significantly advanced the modern theory of statistical manifolds and information geometry by introducing the notions of dual connections and dually flat structures. Today, information geometry and statistical manifolds are expanding into many fields, including mathematics, physics, economics, and the life sciences. In this century, statistical submanifolds of statistical manifolds have been intensively studied, and many geometric inequalities for statistical submanifolds have been established. The main aim of this paper is to present a comprehensive survey of geometric inequalities for statistical submanifolds established during this century.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05623",
    "title": "Local entropy and pseudolocality for complete Ricci flows",
    "url": "https://arxiv.org/abs/2612.05623",

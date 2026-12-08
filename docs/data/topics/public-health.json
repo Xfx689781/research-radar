@@ -3,6 +3,36 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.06.26369805",
+   "title": "Public Health Intelligence for Action: Lessons from the 2026 World Cup and a roadmap for the 2028 Games",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369805v1",
+   "authors": [
+    "Holbrook, A. J.",
+    "Sinai, C.",
+    "Harrigan, R. J.",
+    "Halbrook, M.",
+    "Alperstein, J.",
+    "Nianogo, R. A.",
+    "Banerjee, S.",
+    "Nadeau, K. C.",
+    "Katz, R.",
+    "Rimoin, A. W."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.06.26369805 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "This paper proposes PHIA, a five-layer architecture that turns surveillance data, models and forecasts into a local risk index with two decision thresholds, and retrospectively tests its forecasts for measles, heat/PM2.5 and norovirus during the 2026 World Cup.",
+    "plain": "Large events like the World Cup bring crowds from many places, which can speed up the spread of diseases and make health threats harder to track. The authors describe a framework, called PHIA, for combining disease monitoring, computer models and forecasts into one local risk score with two clear triggers: when risk is elevated and when there is a chance to act early. They then checked past forecasts for measles, heat and smoke, and norovirus against what actually happened during the 2026 tournament.",
+    "why": "Mass gatherings are a recurring test for public health systems, and the paper is candid that its forecasts did not beat existing warnings for heat/smoke or give earlier warning than current operational intelligence for measles and norovirus. Its value lies in the plan to test the framework prospectively, starting with weekly measles briefs in Los Angeles County ahead of the 2028 Olympics; whether it improves decisions is not yet shown.",
+    "background": "- Surveillance: routine monitoring of disease or hazard signals, such as case reports or sewage (wastewater) testing.\n- Forecasting: estimating what will happen in the coming days or weeks; \"persistence\" is a simple baseline that assumes things stay as they are now.\n- Measles importation: a case arriving from elsewhere, which can seed an outbreak.\n- Norovirus in wastewater: detecting the stomach-bug virus in sewage as an early sign of spread.\n- PM2.5: fine airborne particles, such as those from wildfire smoke, that harm breathing and heart health.\n- Risk index with thresholds: a single score plus set cut-off points that trigger a decision, such as \"alert\" or \"act now.\"\n- Retrospective vs prospective: checking past forecasts against known outcomes versus making predictions and testing them forward in time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Mass gatherings challenge routine surveillance and require enhanced, faster systems: the population moves, the threats interact, and many decision-makers are involved. Host systems from the London Olympics in 2012 to the 2026 World Cup detect what has already presented and often have access to forecasts, but integrating them and reconciling disparate signals is an evolving science. We ask how best to integrate surveillance, modeling, and forecasting for earlier warning, more actionable intelligence, and better support for response. PHIA, Public Health Intelligence for Action, is a five-layer architecture designed to map local and global threats to a local risk index and two thresholds: elevated risk and an opportunity to intervene. Using data from the Health Security Operations Center's World Cup activation and public sources, we evaluate forecasts retrospectively for summer 2026: measles importation, heat and PM2.5 at outdoor events two days ahead, and norovirus in wastewater two weeks ahead. The results are a baseline to improve iteratively with decision-makers and partner organizations: measles and norovirus forecasts improved on persistence, but none was shown to warn of an episode earlier than existing operational intelligence, and for heat and smoke the agencies' advisories warned earlier. These results support integrating predictive models with independent surveillance signals, existing operational intelligence, and clearly defined decision thresholds, as PHIA is designed to do; whether such integration improves decisions can be tested prospectively, beginning with weekly measles briefs for Los Angeles County and at the region's other mass gatherings leading up to the 2028 Olympic and Paralympic Games.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.04.26369698",
    "title": "Evaluating the cost-effectiveness of CarePak, a co-packaging solution for self-monitoring of blood glucose, for people living with diabetes in Tanzania",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369698v1",
@@ -17,38 +47,14 @@
    "primary_category": "public and global health",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A model-based cost-effectiveness analysis of CarePak, a co-packaged set of blood glucose self-testing supplies, for people with type 1 and type 2 diabetes in Tanzania, using health impact estimates from a pilot trial.",
-    "plain": "People with diabetes in poorer countries often cannot get reliable supplies for checking their own blood sugar. This paper looks at CarePak, a bundle that packages those supplies together to make them more consistently available, and asks whether it is worth its cost in Tanzania. The authors estimate that it is cost-effective for people with type 1 diabetes at the study's purchase prices, but not for people with type 2 diabetes.",
-    "why": "It gives health planners a cost-based argument for including low-cost testing supplies in publicly funded benefit packages in a low-income setting. The results depend heavily on the price of CarePak, and the estimates rely on modelled future complications rather than observed outcomes, so they should be read as projections.",
-    "background": "- Type 1 diabetes: the body makes little or no insulin, usually diagnosed in youth; type 2: the body does not use insulin well, usually later in life.\n- Self-monitoring of blood glucose: a person checks their own blood sugar, often with a finger-prick meter and test strips, to guide treatment.\n- Co-packaging: supplies bundled into one package so they arrive together and consistently.\n- Cost-effectiveness analysis: compares the extra cost of an intervention with the health it gains, here measured as disability-adjusted life years (DALYs) averted, a unit combining years of life lost and years lived with disability.\n- Health impact model: a simulation that predicts long-term complications (such as eye, kidney or nerve damage) from changes in blood sugar.\n- Cost-effectiveness threshold: a benchmark for how much a health gain can cost, here set as multiples of Tanzania's per capita GDP.\n- Sensitivity analysis: testing how results change when key assumptions change.",
-    "difficulty": "intermediate",
+    "one_liner": "A model-based cost-effectiveness analysis of CarePak, a co-packaged set of blood glucose self-testing supplies, for people with type 1 and type 2 diabetes in Tanzania, using pilot trial glucose data and disability-adjusted life year (DALY) outcomes.",
+    "plain": "People with diabetes in lower-income countries often cannot reliably get the supplies needed to check their own blood sugar. This paper looks at CarePak, a bundled package of those supplies, and asks whether it is good value for money in Tanzania. The authors combined a health model, data from a small pilot, and cost figures to estimate the cost of each year of healthy life gained.",
+    "why": "Decisions about which items go into publicly funded health packages in low- and middle-income countries depend on this kind of value-for-money evidence. The reported result is that CarePak looks cost-effective for type 1 diabetes at study prices but not for type 2, and the authors note that the price of CarePak was the most influential input; the findings rest on model predictions rather than observed complication outcomes.",
+    "background": "- Type 1 and type 2 diabetes: chronic conditions in which blood sugar must be managed to prevent complications such as kidney, eye, and nerve damage.\n- Self-monitoring of blood glucose: patients testing their own blood sugar, usually with a meter and test strips.\n- Co-packaging: supplying several related items (for example, meter, strips, lancets) together as one kit so supply is more consistent.\n- Cost-effectiveness analysis: comparing the extra cost of an intervention with the health it produces, here measured as the cost per DALY averted (one DALY is one lost year of healthy life).\n- Health impact model: a simulation that predicts long-term disease outcomes from changes in an intermediate measure such as blood sugar.\n- Health system perspective, one-year time horizon: the analysis counts only costs to the health system over one year.\n- Cost-effectiveness threshold: a benchmark, here based on multiples of Tanzania's per capita GDP, used to judge whether a cost per DALY is acceptable.",
+    "difficulty": "research-level",
     "ai": true
    },
    "abstract": "People living with type 1 or type 2 diabetes mellitus in low- and middle-income countries have limited access to supplies for self-monitoring of blood glucose. A co-packaging solution called CarePak was developed to provide consistent access to these supplies. We evaluated the cost-effectiveness of CarePak using data from Tanzania. We leveraged health impact models to predict risk reductions for diabetes-related complications from improved glucose levels due to self-monitoring of blood glucose with CarePak versus no CarePak. Data on glucose levels were obtained from a health impact trial conducted as part of the CarePak pilot in Tanzania. The health impact estimates were combined with costing data from the pilot and data from the literature. We evaluated various CarePak pricing, including study procurement prices. The cost-effectiveness analysis was done from a health system perspective, with a one-year time horizon and 2024 as the reference year. We calculated the incremental cost per disability-adjusted life year averted. Sensitivity analyses were done to evaluate the impact of changes in inputs on the model outputs. Cost-effectiveness thresholds were based on increments of the Tanzania per capita gross domestic product in 2024. Our analysis found that among CarePak users with type 1 diabetes mellitus, the incremental cost per disability-adjusted life year averted was US$558, making it cost-effective at study procurement prices. Among those with type 2 diabetes mellitus, the cost per disability-adjusted life year averted was US$5,886, making it not cost-effective. Sensitivity analyses showed that the cost of CarePak had the largest impact on the results. Co-packaging solutions such as CarePak can be a cost-effective solution for people with type 1 diabetes mellitus. This evidence can inform the inclusion of such interventions in health benefit packages.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.04.26369656",
-   "title": "Multidimensional health disparities by insurance status among adults in post-conflict Liberia: a cross-sectional study across four counties",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369656v1",
-   "authors": [
-    "OMISORE, O.",
-    "Wollor, B.",
-    "Agala, V.",
-    "Ogaji, D."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.04.26369656 v1",
-   "primary_category": "health policy",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A cross-sectional survey of 542 adults in four Liberian counties compares health, disability, pain, wellbeing and social participation between people with and without National Health Insurance coverage.",
-    "plain": "Liberia is rolling out a national health insurance scheme after years of civil conflict, and its health system remains weak. This study surveyed 542 adults in four counties, half insured and half uninsured, and asked about their health, pain, daily functioning, wellbeing and participation in community meetings.",
-    "why": "The reported gaps between insured and uninsured adults are large, and the paper says the design cannot show that insurance causes them. The findings may inform how the scheme is designed, such as reaching informal-sector workers and including mental-health care, but the study's sampling method (purposive, not random) limits how far the results generalize.",
-    "background": "- National Health Insurance (NHI): a government scheme meant to pay for health care so people do not rely on out-of-pocket payments.\n- Cross-sectional study: a survey taken at one point in time; it shows associations, not cause and effect.\n- Purposive sampling: participants are chosen deliberately by the researchers rather than at random, so results may not represent the whole population.\n- PROMIS, WHODAS 2.0 and WHO-5: standardized questionnaires measuring general health and pain, disability, and wellbeing (WHO-5 has a screening cut-off for low mood).\n- Effect size (d, V): a measure of how far apart two groups are; d around 0.8 is usually called large, and values above 1.3 are very large.\n- Adjustment: statistical models that account for age, sex, education, employment and county to check whether insurance status still matters.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Liberia is implementing a National Health Insurance (NHI) scheme amid a post-conflict reconstruction context characterized by high out-of-pocket expenditure, constrained health-system capacity, and substantial geographic inequality. Empirical evidence on how insurance coverage relates to multidimensional health outcomes in such settings remains limited. This study quantified disparities between insured and uninsured adults across four counties representing Liberia's geographic diversity. A cross-sectional survey was conducted in May 2026 in Montserrado, Margibi, Nimba, and Grand Gedeh counties. Adults aged [&ge;]18 years (n=542; 271 insured, 271 uninsured) were enrolled through stratified purposive sampling at health facilities and community sites. Outcomes were measured with the Patient-Reported Outcomes Measurement Information System (PROMIS) Global Health Scale v1.2 (general health, quality of life, pain), the World Health Organization Disability Assessment Schedule (WHODAS) 2.0 12-item version, and the World Health Organization-Five (WHO-5) Well-Being Index. Social health was measured with the WHODAS 2.0 social items and community-meeting attendance. Groups were compared using t-tests, chi-square tests, and regression models adjusted for age, sex, education, employment, and county. Compared with insured adults, uninsured adults reported more severe pain (PROMIS, d=0.81), greater difficulty on WHODAS 2.0 functioning and social items (d=1.34 to 1.65) and markedly lower wellbeing (WHO-5, d=3.39); 48.0% of uninsured adults, and no insured adult, scored below the WHO-5 screening cut-off. Community-meeting non-attendance was more common among the uninsured (V=0.42). All these differences were statistically significant (p<0.001) and essentially unchanged after adjustment for socio-demographic factors and county. Insurance non-coverage is associated with profound, geographically pervasive multidimensional health disadvantage in post-conflict Liberia. The disparities were unusually large for population health research (WHODAS item-level d=1.34 to 1.65; wellbeing d=3.39); the cross-sectional design cannot establish causation. Findings support inclusive NHI design (informal-sector enrollment pathways; integrated mental-health benefits) and prioritization of Nimba and other geographically disadvantaged counties.",
    "source": "medrxiv"
   },
   {

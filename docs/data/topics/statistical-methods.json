@@ -3,6 +3,51 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08314",
+   "title": "A Hilbertian Framework for Singular Spectrum Analysis: Data-Adaptive and Regularized Extensions",
+   "url": "https://arxiv.org/abs/2612.08314",
+   "authors": [
+    "Ishmael Jesse Adikorley",
+    "Hossein Haghbin",
+    "Mehdi Maadooliat"
+   ],
+   "label": "arXiv:2612.08314v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Extends Singular Spectrum Analysis to time series whose observations are functions or other Hilbert-space objects, adding a smoothness-regularized variant and a data-driven basis (DSSA) for faster computation, with recurrent and vector forecasting built on top.",
+    "plain": "This paper is about a method for finding patterns in a sequence of measurements where each measurement is itself a curve, such as a daily call-volume profile over the day. The authors generalize an existing pattern-extraction technique so it works on these curve-valued observations, and they add versions that produce smoother results and run faster on finely detailed data. They report that, in simulations and on a call-center dataset, the methods reconstruct the data accurately, forecast competitively within the same family of methods, and save substantial computing time.",
+    "why": "Many modern datasets record whole curves over time, so tools that handle them directly and scale to fine resolution may be useful in areas such as operations, energy or finance. The text does not show how the methods compare with functional time-series methods outside the SSA family, so its wider standing is unclear.",
+    "background": "- Time series: data collected in order over time, such as hourly call counts.\n- Singular Spectrum Analysis (SSA): a method that splits a time series into trend, seasonal and noise components using a matrix decomposition, then rebuilds it from the important parts.\n- Singular value decomposition (SVD): a way of breaking a matrix into ranked components, largest first; used to keep the dominant structure.\n- Hilbert space: a generalized space of vectors (including functions) where distances and angles can be measured; lets each observation be a curve.\n- Functional time series: a sequence in which each time point holds a whole function rather than a single number.\n- Regularization: adding a penalty, here for roughness, so results are smoother and less sensitive to noise.\n- Forecasting (recurrent and vector): predicting future values, either one series at a time or jointly across components.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce Hilbertian Singular Spectrum Analysis (HSSA), a generalization of classical Singular Spectrum Analysis (SSA) for time series whose observations lie in a Hilbert space. The proposed framework naturally accommodates functional time series (FTS), an important class of high-dimensional time series in which each observation is a function, by representing the data through trajectory operators in suitable product Hilbert spaces. Using an operator-based singular value decomposition, HSSA provides a unified formulation for extracting and reconstructing dominant temporal structures without requiring restrictive stationarity assumptions. To improve stability and reduce sensitivity to short-scale noise, we develop a regularized version, rHSSA, which incorporates smoothness directly into the decomposition. We also introduce a data-adaptive approach, DSSA, in which empirical basis elements are constructed from the observed data, substantially improving computational efficiency and scalability for large-scale or finely discretized HTS. Combining this data-adaptive representation with regularized SVD yields rDSSA, which preserves the computational advantages of DSSA while producing smoother and more interpretable components. Recurrent and vector forecasting algorithms are further developed within the proposed Hilbert-space framework. Simulation studies and an empirical analysis of Callcenter data show that the proposed methods provide accurate reconstruction, competitive forecasting performance within the SSA family, and substantial computational gains. The results demonstrate that regularization improves smoothness, stability, and interpretability, while the data-adaptive formulations offer a scalable alternative for modern high-dimensional time series applications.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09471",
+   "title": "Nonlinear tests of independence for circular time series",
+   "url": "https://arxiv.org/abs/2612.09471",
+   "authors": [
+    "\\'Angel L\\'opez Oriona",
+    "Jos\\'e Antonio Vilar Fern\\'andez"
+   ],
+   "label": "arXiv:2612.09471v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proposes omnibus tests of serial independence for circular time series based on a circular quantile autocorrelation, derives their null distributions, claims consistency under mild conditions, and illustrates them on wind direction data.",
+    "plain": "The paper is about checking whether a sequence of directions, such as wind bearings measured over time, has memory: whether the direction at one moment tells you something about the direction at a later moment. The authors build a new statistical test for this that respects the fact that directions wrap around a circle. They report simulations showing it can pick up complicated kinds of dependence and applications to wind data from the Italian Alps and British Columbia.",
+    "why": "Many environmental and other measurements are directional, and standard tests may miss dependence that is not a simple linear pattern. The approach may be useful to people analysing wind or similar angular data, though the text alone does not show how it performs beyond the cases reported.",
+    "background": "- Circular data: measurements that live on a circle (angles, compass directions), where 359 degrees and 1 degree are neighbours.\n- Serial independence: the idea that observations at different times carry no information about each other; a test checks whether this holds.\n- Lag: the time gap between two observations being compared.\n- Autocorrelation: a measure of how strongly a series is related to a time-shifted copy of itself.\n- Quantile: a cut-off point that splits data by rank (for example, the median is the 50% quantile).\n- Omnibus test: a single test designed to detect many different kinds of departure from the null hypothesis at once.\n- Limiting null distribution: the known shape the test statistic takes when the data really are independent, used to judge significance.\n- Consistency: the property that the test eventually detects dependence as the sample grows.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose new tests of serial independence for circular time series based on the circular quantile autocorrelation. Defined as the correlation between indicators of membership in quantile-centered circular arcs for observations separated by a given lag, the circular quantile autocorrelation captures complex dependence structures that conventional second-order circular correlation measures may miss. Building on this framework, we introduce omnibus test statistics that aggregate dependence information across quantile levels and arc radii. We derive their limiting null distributions and establish consistency under mild regularity conditions. Extensive simulation experiments assess finite-sample size and power, showing that the proposed procedure reliably detects complex forms of serial dependence and compares favorably with existing competitors across a range of scenarios. Applications to wind direction time series from the Italian Alps and British Columbia illustrate the practical utility of the methodology. The test also gives rise to intuitive graphical tools for visualizing and interpreting serial dependence across lags and directional regions. The resulting framework provides a flexible and interpretable approach to detecting serial dependence that respects the geometry of circular data.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05444",
    "title": "Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression",
    "url": "https://arxiv.org/abs/2612.05444",

@@ -3,6 +3,35 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.05.26369730",
+   "title": "Standardized Imaging-guided Contact Selection for Deep Brain Stimulation in Parkinson Disease: A Randomized Crossover Trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369730v1",
+   "authors": [
+    "Brandt, G. A.",
+    "Piotrowsky, L.",
+    "Petry-Schmelzer, J. N.",
+    "van der Linden, C.",
+    "Schedlich-Teufer, C.",
+    "Visser-Vandewalle, V.",
+    "Fink, G. R.",
+    "Dembek, T. A.",
+    "Barbe, M. T."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.05.26369730 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A small randomized, double-blind crossover trial (18 Parkinson patients with subthalamic deep brain stimulation) found most preferred a standardized imaging-guided electrode-contact selection protocol over conventional clinical programming, with exploratory motor-score differences after one week.",
+    "plain": "Some people with Parkinson disease have electrodes implanted deep in the brain that send electrical pulses to ease movement problems. Doctors must choose which of the electrode's contacts to switch on, and the usual method is slow and depends on the clinician's judgment. This study compared a standardized method guided by brain imaging with the usual approach. Of 18 patients who completed both one-week periods, 14 said they preferred the imaging-guided method.",
+    "why": "Choosing the right stimulation settings is time-consuming and varies between clinicians, so a more consistent method could matter for patient care. The trial is small, stopped early at a planned interim check, and the motor results are exploratory, so the findings need confirmation in larger, longer studies.",
+    "background": "- Parkinson disease: a neurological condition causing tremor, slowness and stiffness, partly from loss of dopamine-producing brain cells.\n- Deep brain stimulation (DBS): surgically implanted electrodes that deliver continuous electrical pulses to a brain target; here the subthalamic nucleus, a small brain region involved in movement.\n- Contacts: separate electrical sites along the electrode. Programming means choosing which contacts are active and at what strength.\n- Monopolar review: a conventional step where each contact is tested one at a time to see its effects, including side effects.\n- Crossover, double-blind design: each patient tries both methods in turn, and neither patient nor assessor knows which is which.\n- Prescott test: a statistical test used here for preference data.\n- MDS-UPDRS III: a standard clinical rating scale for motor symptoms; \"MedOFF/StimON\" means measured off medication with stimulation on.\n- Therapeutic window: the range of stimulation strength that helps symptoms without causing side effects.\n- Confidence interval (CI): a range of values the true figure plausibly falls within.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Importance: Contact selection is a crucial programming step in subthalamic deep brain stimulation for Parkinson disease. Conventional monopolar review is demanding, time consuming, operator-dependent, and acute stimulation effects may not fully represent long-term benefits. Imaging-guided selection has been proposed as a more efficient approach, but standardization and comparative evaluation of its therapeutic effects are pending. Objective: To determine whether patients prefer a standardized imaging-guided contact selection protocol over conventional programming. Design, Setting, and Participants: Randomized, double-blind, crossover trial (2 x 1 week) with a predefined interim analysis. At our single academic center (Cologne, Germany), we enrolled adults with Parkinson disease who had bilateral directional subthalamic deep brain stimulation for at least 10 weeks and were on stable medication. Of 31 individuals screened, 18 were enrolled and completed both periods. Interventions: Standardized imaging-guided contact selection targeting the dorsolateral subthalamic nucleus and conventional contact selection based on clinical assessment of acute stimulation effects. Main Outcomes and Measures: The prespecified primary outcome was patient preference. Secondary outcomes included motor symptom control (acute and after 1 week of continuous stimulation), motor fluctuations, freezing of gait, and stimulation thresholds. Results: Among 18 participants, 14 (78%; 95% CI, 52% to 94%) preferred the imaging-guided protocol (Prescott test, P = .039), so the trial stopped at the predefined interim analysis. In secondary exploratory analyses, motor symptom control did not differ acutely, whereas imaging-guided programming yielded greater motor improvement after 1 week (MDS-UPDRS III MedOFF/StimON mean difference, -6.6 points; 95% CI, -9.7 to -3.4). Conventional contact selections were associated with wider therapeutic windows, which did not predict preference or chronic benefit. Conclusions and Relevance: In this randomized crossover trial, 14 of 18 patients (78%) preferred contact selection based on a standardized imaging-guided protocol over conventional programming, meeting a predefined stopping criterion. Exploratory analyses suggested greater motor improvement after 1 week of continuous stimulation despite narrower therapeutic windows, whereas acute motor symptom control did not differ, challenging conventional programming strategies. Trial Registration: Deutsches Register Klinischer Studien Identifier: DRKS00034229 (registered May 27, 2024); https://www.drks.de/DRKS00034229",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.04.26369722",
    "title": "Oral Anticoagulant With or Without Antiplatelet Therapy by Cerebrovascular Stenosis: ATIS-NVAF Trial Subgroup Analysis",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369722v1",
@@ -30,50 +59,14 @@
    "primary_category": "neurology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A prespecified subgroup analysis of the ATIS-NVAF trial finds that narrowed carotid or intracranial arteries did not significantly change the effect of adding antiplatelet drugs to oral anticoagulants in patients with stroke and atrial fibrillation.",
-    "plain": "This study looks at people who had a stroke and also have an irregular heartbeat (atrial fibrillation), and who already take a blood thinner. Some of them also have narrowed arteries in the neck or brain, which might suggest adding a second, antiplatelet drug. The researchers split 316 patients by whether they had this narrowing and compared outcomes for those on both drugs versus the blood thinner alone.",
-    "why": "It addresses a practical question about whether artery narrowing alone should prompt doctors to add a second drug, which would also raise bleeding risk. The study is a subgroup analysis with a small sample and wide confidence intervals, so its findings are suggestive rather than conclusive.",
-    "background": "- Ischemic stroke: a stroke caused by a blocked blood vessel in the brain.\n- Atrial fibrillation: an irregular heartbeat that can form clots that travel to the brain.\n- Oral anticoagulants (OACs): blood thinners taken by mouth that slow clotting.\n- Antiplatelet drugs: medicines that stop blood cell fragments from sticking together; often used alongside or instead of blood thinners.\n- Cerebrovascular stenosis: narrowing of arteries supplying the brain, in the neck (carotid) or inside the skull (intracranial).\n- Subgroup analysis: a look at a smaller slice of a trial's patients, defined in advance; it can be less reliable than the main results.\n- Hazard ratio (HR): a comparison of event rates over time; below 1 favors the first group, above 1 favors the second. Confidence intervals show the range of plausible values.\n- Interaction P value: tests whether the treatment effect differs between subgroups; here it was not significant.",
+    "one_liner": "A prespecified subgroup analysis of the ATIS-NVAF trial finds that narrowed carotid or intracranial arteries did not significantly change the effect of adding antiplatelet drugs to oral anticoagulants on recurrent stroke or bleeding in patients with atrial fibrillation and ischemic stroke.",
+    "plain": "People who have had a stroke, an irregular heartbeat called atrial fibrillation, and clogged or narrowed arteries in the neck or brain are often given blood thinners. This study asked whether adding a second type of clot-preventing drug (an antiplatelet) helps more when those arteries are narrowed. Among 316 patients, adding the second drug did not reduce new strokes in either group, and in the narrowed-artery group it was linked to more bleeding.</plain>\n<parameter name=\"why\">It addresses a real treatment question: whether arterial narrowing alone should prompt doctors to add a second drug, which can raise bleeding risk. The text reports that the narrowing did not change the drug effect, and the authors say these results do not support adding antiplatelet drugs based on narrowing alone. The sample is small and the stroke comparisons are wide, so the findings are best read as tentative.</why>\n<parameter name=\"background\">- Ischemic stroke: a stroke caused by a blocked blood vessel in the brain.\n- Atrial fibrillation (AF): an irregular heartbeat that can let clots form in the heart and travel to the brain.\n- Oral anticoagulants (OACs): blood thinners taken by mouth that reduce clotting.\n- Antiplatelet drugs: medicines that stop blood cells called platelets from sticking together; often used alongside or instead of anticoagulants.\n- Cerebrovascular stenosis (CVS): narrowing of the carotid arteries (neck) or intracranial arteries (inside the skull).\n- Hazard ratio (HR): a comparison of how often an event happens over time in one group versus another; HR below 1 means fewer events, above 1 means more.\n- Subgroup analysis: a look at part of a trial's patients defined in advance; it can suggest but not prove effects.\n- Interaction P value: a test of whether the treatment effect differs between subgroups; here it was not significant.",
+    "why": "",
+    "background": "",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Background: In patients with ischemic stroke, nonvalvular atrial fibrillation, and atherosclerotic cardiovascular disease, the presence of carotid or intracranial artery stenosis may suggest a role for adding antiplatelet therapy to oral anticoagulants (OACs). We examined whether cerebrovascular stenosis (CVS) modifies the effect of combination therapy compared with OAC monotherapy. Methods: The 316 patients from the Antithrombotic Therapy in Ischemic Stroke Patients with Nonvalvular Atrial Fibrillation and Atherothrombosis (ATIS-NVAF) trial were stratified by CVS status (+, n = 162; -, n = 154). Outcomes within each stratum were compared between combination therapy (OACs plus antiplatelet agents) and OAC monotherapy. The primary outcome was recurrent ischemic stroke; secondary outcomes included major and clinically relevant nonmajor bleeding, intracranial hemorrhage, and all-cause mortality. Results: In the CVS (+) stratum, combination therapy was not associated with a reduction in recurrent ischemic stroke (adjusted hazard ratio [HR], 1.04; 95% confidence interval [CI], 0.39-2.78; P = 0.94) but was associated with an increased bleeding risk (adjusted HR, 3.82; 95% CI, 1.37-10.6; P = 0.01). In the CVS (-) stratum, no significant difference was observed in stroke recurrence (adjusted HR, 0.42; 95% CI, 0.13-1.41; P = 0.16) or bleeding (adjusted HR, 1.61; 95% CI, 0.64-4.05; P = 0.31). No significant interaction was detected between CVS status and treatment effect for either outcome (P for interaction = 0.27 for both). The number of intracranial hemorrhage events was small in both strata. All-cause mortality did not differ between the treatment groups within each stratum. Conclusions: In this prespecified subgroup analysis of the ATIS-NVAF trial, CVS did not significantly modify the effect of combination therapy on recurrent ischemic stroke or bleeding. These findings do not support the routine addition of antiplatelet therapy to OAC on the basis of CVS alone.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.03.26369605",
-   "title": "Loneliness and White Matter Hyperintensity Burden in Older Adults: An Ancillary Study of the ACE Trial",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369605v1",
-   "authors": [
-    "Chi, Y.",
-    "Mizuno, A.",
-    "Li, J.",
-    "Li, M.",
-    "Huang, Y.",
-    "Rose, M.",
-    "Jacobs, I.",
-    "Minhaj, S.",
-    "Snitz, B.",
-    "Chang, Y.",
-    "Hu, X.",
-    "Coccari, M.",
-    "Sekikawa, A.",
-    "Yang, S.",
-    "Aizenstein, H.",
-    "Wu, M."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.03.26369605 v1",
-   "primary_category": "psychiatry and clinical psychology",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "In 110 older adults without dementia, higher self-reported loneliness was associated with greater white matter hyperintensity volume (a marker of cerebral small vessel disease) but not with aortic stiffness, with the link seen in males only and the sex difference not statistically significant.",
-    "plain": "This study asks whether feeling lonely is linked to changes in the brain's small blood vessels, or to stiffening of the main artery in the body. The researchers used a loneliness questionnaire and brain MRI scans from 110 people in their early seventies, and measured how stiff the aorta was. Greater loneliness went along with more white matter hyperintensities, which are bright spots on MRI that reflect damage to small vessels, but not with aortic stiffness.",
-    "why": "Loneliness is a feature of daily life that might be changed, so a link to brain small-vessel damage could point to a possible target for prevention. The design is cross-sectional, so it shows an association at one point in time and cannot show that loneliness causes the damage; the authors themselves call for longitudinal and intervention studies.",
-    "background": "- Loneliness: feeling that one's social connections are less than one wants; measured here with the UCLA Loneliness Scale.\n- White matter hyperintensities (WMH): bright patches on MRI scans of the brain's white matter, linked to small blood vessel disease and associated with later decline and dementia risk.\n- Cerebral small vessel disease: damage to the tiny vessels that supply deep brain tissue.\n- Pulse wave velocity (cfPWV): a measure of how fast a pressure wave travels along the aorta; faster means stiffer arteries.\n- Regression with adjustment: a statistical method that estimates an association while holding other factors (age, blood pressure, diabetes, etc.) constant.\n- Ancillary study: an extra analysis using data collected for a different main trial (here, the ACE trial data from the Sex, Equol, and Risk of Alzheimer's study).\n- Sex-stratified analysis and interaction test: checking whether the association differs between men and women; the reported interaction was not statistically significant.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Loneliness is a potentially modifiable psychosocial risk factor for brain aging in late life. White matter hyperintensities (WMH) reflect cerebral small vessel disease (SVD), whereas carotid-femoral pulse wave velocity (cfPWV) reflects aortic stiffness. In this study, we investigated whether loneliness is associated with SVD, aortic stiffness, or both in older adults without dementia. We studied 110 participants (mean age 71.1, {+/-} 4.7 years, 52% male) from the Sex, Equol, and Risk of Alzheimer's study. Loneliness was assessed with the UCLA Loneliness Scale Version 3. WMH volume was quantified from T2-weighted FLAIR images using a transformer-based U-Net model, normalized to intracranial volume, and natural log-transformed; cfPWV was measured with the SphygmoCor XCEL system. Multivariable linear regression related loneliness to each outcome, adjusting for age, sex, race, BMI, education, hyperlipidemia, hypertension, diabetes, and APOE {epsilon}4 status. Higher loneliness was associated with greater WMH volume ({beta} = 0.027, 95% CI [0.004, 0.050], P = 0.021), and this persisted under full adjustment ({beta} = 0.029, 95% CI [0.006, 0.051], P = 0.012). Loneliness was not associated with cfPWV (adjusted {beta} = -0.028, 95% CI [-0.060, 0.005], P = 0.093). Sex-stratified analyses showed a significant association in males ({beta} = 0.052, P < 0.001) but not females ({beta} = 0.002, P = 0.939). The sex-by-loneliness interaction was not significant (P = 0.170). Loneliness was associated with WMH, identifying loneliness as a potential modifiable risk factor for cerebral small vessel disease. Longitudinal and interventional studies are warranted to determine whether reducing loneliness mitigates WMH progression.",
    "source": "medrxiv"
   },
   {

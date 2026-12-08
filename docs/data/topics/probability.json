@@ -3,6 +3,51 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11088",
+   "title": "Averaging principle for slow-fast systems of rough stochastic differential equations",
+   "url": "https://arxiv.org/abs/2612.11088",
+   "authors": [
+    "Miaomiao Li",
+    "Yongge Li",
+    "Bin Pei",
+    "Yong Xu"
+   ],
+   "label": "arXiv:2612.11088v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Establishes an averaging principle for slow-fast systems of rough stochastic differential equations, using stochastic controlled rough paths and a Khasminskii-type time discretization to show the slow component converges to an averaged equation as the time-scale separation parameter goes to zero, in a Hölder topology.",
+    "plain": "The paper studies systems that change at two speeds: a fast-moving part that is driven by randomness and rough, irregular signals, and a slow-moving part that is affected by it. When the fast part is much quicker than the slow part, the authors show that the slow part can be approximated by a simpler \"averaged\" equation that smooths out the fast fluctuations. The argument is made rigorous within the theory of rough stochastic differential equations.",
+    "why": "Averaging is a standard way to simplify models with widely separated time scales, so a rigorous version for rough and random driving signals extends that toolkit to more irregular settings. The text does not discuss specific applications, so any connection beyond the mathematics is unclear from the abstract alone.",
+    "background": "- Stochastic differential equations: equations for how a quantity evolves when random noise is part of the dynamics.\n- Rough paths: a way to make sense of very irregular driving signals (for example, paths like Brownian motion) that ordinary calculus cannot handle directly.\n- Averaging principle: the idea that when one component moves much faster than another, the slow component can be approximated by replacing the fast one with its average.\n- Time-scale separation parameter (ε): a small number measuring how much faster the fast component is; the result concerns the limit as ε goes to zero.\n- Hölder topology: a way of measuring closeness of paths that controls how rough they are.\n- Khasminskii-type discretization: a technique that splits time into small blocks to approximate the fast dynamics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we apply the theory of rough stochastic differential equations to the study of slow--fast systems and establish the corresponding averaging principle. Within the framework of stochastic controlled rough paths, we employ a Khasminskii-type time discretization method to prove that, as the time-scale separation parameter $\\varepsilon$ tends to zero, the slow component converges to the solution of the averaged rough stochastic differential equation in an appropriate H\\\"{o}lder topology.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09720",
+   "title": "Distribution-flow dependent BSDEs",
+   "url": "https://arxiv.org/abs/2612.09720",
+   "authors": [
+    "Hao Wu"
+   ],
+   "label": "arXiv:2612.09720v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Introduces distribution-flow dependent backward stochastic differential equations (DFDBSDEs), proves existence and uniqueness of solutions, establishes a comparison theorem, and uses it to obtain a minimal solution under continuity conditions.",
+    "plain": "This paper studies a type of random-process equation whose rules depend not only on the current state but on the whole probability distribution of the process over time. The authors show that such equations have a solution and that it is the only one under the stated conditions. They also compare solutions and use that comparison to identify a smallest possible solution.",
+    "why": "The text does not say what applications the work has, so its practical reach is unclear from the abstract alone. It is best read as a contribution to the mathematical theory of equations in which randomness depends on the distribution of the whole system, a theme that connects to mean-field models in probability.",
+    "background": "- Stochastic differential equation: an equation describing a quantity that evolves randomly over time, such as a noisy price or particle path.\n- Backward stochastic differential equation (BSDE): an equation solved backward from a known final value; it is often used in finance and control, and its solution is a pair of random processes.\n- Distribution flow: the family of probability distributions of a random quantity at each moment in time, rather than its single value.\n- Existence and uniqueness: a solution exists, and only one solution exists under the assumptions.\n- Comparison theorem: a rule saying that if one equation's terminal value and driver are ordered, its solution is ordered too.\n- Minimal solution: the smallest solution among all solutions satisfying the conditions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this article, we introduce a novel class of backward stochastic differential equations, called distribution-flow dependent backward stochastic differential equations(DFDBSDEs), which depend on the entire distribution flow. We get the existence and uniqueness of solution. Furthermore, we investigate the comparison theorem. By using the comparison theorem, we get the minimal solution for this type equation under the continuous conditions.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05303",
    "title": "Tractable Schr\\\"odinger equations for sparse bicausal optimal transport",
    "url": "https://arxiv.org/abs/2612.05303",

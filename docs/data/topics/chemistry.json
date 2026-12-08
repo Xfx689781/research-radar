@@ -3,6 +3,61 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09268",
+   "title": "Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal",
+   "url": "https://arxiv.org/abs/2612.09268",
+   "authors": [
+    "Abibat Adekoya-Olowofela",
+    "Sukriti Manna",
+    "Shola Folarin",
+    "Mikhail Trought",
+    "Benjamin Emley",
+    "Ann Straccia",
+    "Xueping Qin",
+    "Avinesh Ojha",
+    "Subramanian K. R. S. Sankaranarayanan"
+   ],
+   "label": "arXiv:2612.09268v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A machine-learned reactive molecular dynamics study, using a fine-tuned MACE foundation model, simulates early solid electrolyte interphase (SEI) formation on Li(001) in EC/DMC electrolyte at 298–333 K and links product chemistry to changes in local Li coordination.",
+    "plain": "Lithium-metal batteries form a thin protective layer on the metal surface, called the solid electrolyte interphase, which strongly affects how long the battery lasts. This paper uses a computer simulation, guided by a machine-learned model trained on quantum-mechanical calculations, to watch that layer form atom by atom at three temperatures. The simulations suggest the electrolyte solvent (ethylene carbonate) is consumed first, leaving a layer rich in lithium carbonate, and that warmer conditions produce more of the reaction byproducts and a sign of the layer beginning to stop further breakdown.",
+    "why": "Understanding how this layer forms is central to making lithium-metal batteries last longer, and the paper shows that fine-tuned foundation models can reach timescales and system sizes beyond typical first-principles simulations. The study is limited to very short simulations (120 ps, three trajectories per temperature) on one surface and electrolyte, so its conclusions about passivation should be treated as early indications rather than established results.",
+    "background": "- Lithium-metal batteries: promising high-energy batteries whose lithium anode reacts with the liquid electrolyte.\n- Solid electrolyte interphase (SEI): a thin, mostly solid layer formed by electrolyte decomposition on the electrode; its composition controls battery life.\n- Electrolyte components: ethylene carbonate (EC) and dimethyl carbonate (DMC) are common solvents in lithium-battery liquids.\n- Molecular dynamics: simulating how atoms move over time using interaction rules; reactive versions allow bonds to break and form.\n- First-principles calculations: quantum-mechanical calculations of electron behavior, accurate but expensive, so they usually cover only small, short simulations.\n- Machine-learned interatomic potentials (MACE): neural-network models trained on quantum calculations to predict atomic forces far faster; \"foundation model\" means a broadly pretrained model that is then fine-tuned for a specific task.\n- Coordination number: the average number of neighboring atoms around a given atom, here Li–O, Li–C and Li–Li around lithium.\n- Passivation: the layer becoming protective enough that further reaction slows down.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Solid electrolyte interphase (SEI) formation governs the performance and cycle life of lithium-metal batteries, yet its coupled chemical and structural evolution remains difficult to resolve at the atomic scale. Here, we use reactive molecular dynamics driven by a Multi-Atomic Cluster Expansion (MACE) foundation model fine-tuned on a targeted first-principles reference dataset to investigate spontaneous early-stage SEI formation on Li(001) in contact with an equimolar ethylene carbonate/dimethyl carbonate (EC/DMC) electrolyte. Simulations spanning 120 ps at 298.15, 318.15, and 333.15 K, with three independent trajectories per temperature, capture competing decomposition reactions without prescribing reaction pathways. EC is preferentially consumed, yielding a carbonate-rich interphase dominated by Li2CO3 alongside EC- and DMC-derived organic carbonates, with concurrent C2H4 evolution consistent with two-electron EC ring-opening reduction. Elevated temperature enhances radical, gaseous, and DMC-derived product populations while retaining broadly similar dominant product families. Despite these compositional changes, the first-shell Li-O and Li-C coordination numbers remain comparatively insensitive to temperature, whereas Li-Li coordination number increases from 4.26 at 298.15 K to 4.97 at 333.15 K. The progressive slowing of electrolyte decomposition and metallic-lithium consumption indicates the onset of interfacial passivation. These findings connect electrolyte decomposition chemistry with the emerging local structure and passivating behavior of the SEI, demonstrating the potential of fine-tuned foundation models for resolving the collective evolution of reactive nanoscale interfaces beyond the length and time scales routinely accessible to first-principles molecular dynamics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11308",
+   "title": "Configurational spread and machine-learning potential error in a defective calcium silicate hydrate",
+   "url": "https://arxiv.org/abs/2612.11308",
+   "authors": [
+    "Seung Cho",
+    "D. ChangMo Yang",
+    "Hyun Gyu Park",
+    "Seyoon Yoon",
+    "Chang Woo Myung",
+    "Jae Eun Oh"
+   ],
+   "label": "arXiv:2612.11308v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper compares the error of four machine-learning interatomic potentials against the spread in elastic moduli caused by choosing different vacancy and hydrogen arrangements in a defective tobermorite-type calcium silicate hydrate, and proposes benchmarking practices based on that comparison.",
+    "plain": "Computer models that predict how a material responds to squeezing and stretching are only as good as the atomic arrangement they are given, and cement-like minerals have many possible arrangements. The authors computed every arrangement of missing-atom \"bridging vacancies\" in a model of tobermorite, a mineral related to cement, plus different hydrogen positions, using a quantum-mechanical method. They then checked how much the stiffness estimates varied across arrangements and compared that variation with the errors of four faster machine-learning stand-ins.",
+    "why": "The study suggests that the difference between structural arrangements can be as large as the error of the fast models, so benchmark results can be misleading if the structures tested are not identical. It may matter for anyone using machine-learning potentials to predict the mechanical properties of cement-like or other disordered materials, though the text covers only one mineral and one set of methods.",
+    "background": "- Interatomic potential: a formula that gives the forces between atoms, so a simulation can run without solving quantum mechanics for every step.\n- Machine-learning interatomic potential (MLIP): such a formula trained on quantum-mechanical reference data; it is much faster but has its own errors.\n- Density functional theory (DFT): a standard quantum-mechanical method for computing atomic energies and forces; PBE-D3 is one specific version with a correction for weak attractions.\n- Bulk modulus (K) and shear modulus (G): measures of how hard a material resists compression and shearing.\n- Calcium silicate hydrate: the main binding phase in cement; tobermorite is a crystalline model of it.\n- Bridging vacancy: a missing silicon-oxygen linking unit in the crystal structure; which ones are missing changes the stiffness.\n- Fine-tuning: retraining an existing model on extra data from the system of interest.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The error of machine-learning interatomic potentials (MLIPs) is rarely compared with the uncertainty from choosing the structure of a disordered material. Every bridging-vacancy configuration of tobermorite 9 {\\AA}, a calcium silicate hydrate, is computed with density functional theory (PBE-D3) at two fixed formulas, with hydrogens searched. Hydrogen orientation alone changes the bulk modulus K of one configuration by 7.2 GPa. The spread of K across configurations, 1.8 and 3.3 GPa, is comparable to the error of four MLIPs on the same structures (bias-removed root-mean-square error 0.7--4.2 GPa). The spread about halves in a 236-atom cell for three potentials and shrinks two- to eightfold if vacancies froze at 453 K. Fine-tuning on this system lowers the force error of all four MLIPs, but two lose 35--54 \\% of K and the shear modulus G at small stress errors. Benchmarks should use identical enumerated structures, state the ensemble and test the elastic response after fine-tuning.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05313",
    "title": "Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations",
    "url": "https://arxiv.org/abs/2612.05313",

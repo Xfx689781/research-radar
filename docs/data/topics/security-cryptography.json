@@ -3,6 +3,54 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11503",
+   "title": "End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference",
+   "url": "https://arxiv.org/abs/2612.11503",
+   "authors": [
+    "Jianqiao Mo",
+    "Alhad Daftardar",
+    "Gaurav Kuwar",
+    "Benedikt B\\\"unz",
+    "Brandon Reagen"
+   ],
+   "label": "arXiv:2612.11503v1",
+   "primary_category": "cs.AR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "zkInf is a hardware-software co-design that builds GKR/SumCheck multilinear-extension tables on chip during proving, cutting off-chip reads by over 80% and running end-to-end GKR-based zero-knowledge proofs of model inference in cycle-accurate simulation.",
+    "plain": "Zero-knowledge proofs let someone show that an AI model produced a given output without revealing the model's private weights, but creating these proofs is far slower than running the model itself. This paper proposes a custom chip design, zkInf, that does more of the proof work in hardware rather than on a regular processor, including a key step that earlier accelerators left to the CPU. In a computer simulation, the authors report that a 199 mm² design proves inference for models from small CNNs to a 13-billion-parameter transformer over 1,000 times faster than a CPU prover, taking about one second instead of over 20 minutes for the largest workload.",
+    "why": "Verifiable AI inference is a live question for model privacy and trust, and the bottleneck of proof generation is what stops it being practical. The reported speedups come from cycle-accurate simulation of a chip, not a fabricated device, so they show what the design could achieve rather than measured real-world performance.",
+    "background": "- Zero-knowledge proof (ZKP): a method to prove a statement is true without revealing the secret inputs behind it.\n- Verifiable inference: proving that a model's output came from a specific model, without exposing the weights.\n- GKR protocol and SumCheck: interactive proof methods for layered computations; SumCheck is the core checking routine.\n- Multilinear-extension (MLE) tables: large lookup-style tables of field values that the prover must build and read during SumCheck.\n- Field elements and 256-bit challenges: proofs work in large number systems; random verifier challenges expand small model numbers into these large values.\n- Off-chip traffic: data moved between the chip and external memory, which is the main cost the paper targets.\n- Cycle-accurate simulation: a detailed software model of hardware timing, used because the chip is not built.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Zero-knowledge proofs (ZKPs) enable verifiable inference without revealing private model weights, but generating proofs remains orders of magnitude slower than inference. Provers built on the GKR protocol and SumCheck are widely used for large, layered computations. Existing SumCheck accelerators take input tables that are fixed before proving begins. In GKR-based proving, however, key multilinear-extension (MLE) tables combine circuit data with fresh verifier challenges and must be built during proving. Even with accelerated SumCheck, leaving this construction on the CPU limits the proof-system speedup to 2-3x in our evaluated workloads. We present zkInf, a hardware-software co-design for end-to-end GKR-based proving of model inference. zkInf builds the MLE tables on chip for any GKR circuit and integrates all subprotocols required by the inference-proving pipeline on one unified architecture. Because 256-bit challenges expand low-precision model data into wide field elements, building these tables is bound by off-chip traffic. Although the table values depend on runtime challenges, their access patterns are fixed by the circuit. zkInf's compiler exploits this structure: for each part of each layer, it decides whether a challenge-dependent table value is generated on chip, kept on chip for reuse, or streamed from memory. It cuts these off-chip reads by over 80% and nearly halves the GKR table-construction time. In cycle-accurate simulation, a 199 mm$^2$ zkInf proves inference of models from CNNs to 13B-parameter transformers over 1,000x faster end to end than a CPU prover, for example in about one second instead of over 20 minutes for the largest model workload.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09245",
+   "title": "AdaptivePQC: Human-centered adaptive cryptographic discovery for trustworthy post-quantum readiness assessment in cyber-physical systems",
+   "url": "https://arxiv.org/abs/2612.09245",
+   "authors": [
+    "Tran Viet Xuan Phuong",
+    "Ishmam Solaiman",
+    "Philip Huff"
+   ],
+   "label": "arXiv:2612.09245v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "AdaptivePQC is a human-centered framework that helps cyber-physical system operators assess post-quantum cryptography readiness by eliciting deployment facts without requiring them to name algorithms, combining language-model assistance with deterministic rules, and recording unknowns as evidence gaps.",
+    "plain": "Many operators of power grids and similar systems do not fully know which encryption their equipment uses, especially equipment run by vendors, and future quantum computers could break today's public-key encryption. This paper describes a tool-based process that asks operators plain questions about how their systems are used, proposes possible hidden components, and flags what is still unknown instead of guessing. The authors report tests on a synthetic electric-utility example showing that unknown items stay marked as gaps, mixed-encryption setups get warnings, and repeated runs with the same inputs give the same outputs.",
+    "why": "Migration to quantum-resistant encryption is a long, costly task for infrastructure operators, and missing inventories are a practical obstacle. The text is a framework proposal with tests on a synthetic case only; it does not report real-world deployment or evaluation results, since the proposed evaluation protocol is described but not yet carried out.",
+    "background": "- Public-key cryptography: encryption and signatures that protect data in transit and identity, and that quantum computers could eventually break.\n- Post-quantum cryptography (PQC): newer algorithms designed to resist quantum attacks.\n- Hybrid configurations: systems that run both classical and post-quantum algorithms side by side during transition.\n- Harvest-now-decrypt-later: adversaries recording encrypted data today to decrypt once quantum computers are available.\n- Cyber-physical systems: networked systems that control physical processes, such as power grids and industrial plants.\n- Evidence gap: an item whose facts are unknown, recorded explicitly rather than assumed.\n- Deterministic rules: fixed logic that gives the same output for the same input, as opposed to language-model output, which can vary.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Operators of cyber-physical systems must plan migration from quantum-vulnerable public-key cryptography with incomplete inventories and limited visibility into vendor-managed equipment. We present AbstractPQC, a human-centered framework for assessing readiness for post-quantum cryptography. It proposes potentially missing assets and services and asks operators about deployment and use. Operators can answer without identifying cryptographic algorithms. The framework distinguishes reported and observed facts from conditional inferences and records unknown configurations as evidence gaps. Language models support elicitation, extraction, harm analysis, and remediation drafting. Deterministic rules classify cryptographic mechanisms, assess harvest-now-decrypt-later exposure, and combine reviewed estimates of operational impact, migration cost, and configuration-change risk. The consequences of an incorrect claim determine the level of review, and analysts review high-risk readiness profiles in five stages. Source-level tests and a keyless replay of a synthetic electric-utility case verify that unknown deployments remain evidence gaps, hybrid configurations receive warnings, and fixed accepted inputs and rule versions reproduce the same deterministic outputs. We describe a protocol for evaluating inventory coverage, decision correctness, analyst workload, trust calibration, and operational usefulness.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06106",
    "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
    "url": "https://arxiv.org/abs/2612.06106",

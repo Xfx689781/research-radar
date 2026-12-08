@@ -3,6 +3,53 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11028",
+   "title": "M\\\"uller-Israel-Stewart versus Langevin description of charm-quark transport in an expanding quark-gluon plasma",
+   "url": "https://arxiv.org/abs/2612.11028",
+   "authors": [
+    "Ruwen Schulz",
+    "Federica Capellino",
+    "Silvia Masciocchi"
+   ],
+   "label": "arXiv:2612.11028v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper checks whether a Müller-Israel-Stewart hydrodynamic description of charm-quark transport is internally consistent on a boost-invariant, radially expanding quark-gluon plasma background, and compares it with a Langevin (kinetic) description for central Pb-Pb collisions.",
+    "plain": "Heavy particles called charm quarks are created in high-energy collisions of lead nuclei and then travel through a very hot soup of free quarks and gluons. This paper compares two mathematical ways of tracking how those charm quarks move and spread through the expanding soup. The authors report that how well the two methods agree depends strongly on how the particles' out-of-equilibrium state is treated at the end of the expansion, and on the charm-quark spatial diffusion coefficient.",
+    "why": "Charm quarks are used as probes of the hot medium, so getting their transport right matters for interpreting heavy-ion data. The text does not show how the results bear on specific experimental measurements, so the wider significance is unclear from this summary alone.",
+    "background": "- Quark-gluon plasma (QGP): a very hot, dense state of matter made of unbound quarks and gluons, briefly created in heavy-ion collisions.\n- Heavy-ion collision: smashing heavy nuclei (here lead) at near light speed to create the QGP.\n- Charm quark: a heavy elementary particle produced in these collisions, used as a probe of the medium.\n- Langevin / Fokker-Planck equation: a kinetic description of a particle being pushed around by many small random kicks, like a grain of pollen in water.\n- Hydrodynamics: describing a fluid by its averaged flow, density and similar quantities rather than each particle.\n- Müller-Israel-Stewart (MIS) theory: a relativistic hydrodynamic framework that also tracks how far the system is from equilibrium.\n- Spatial diffusion coefficient (D_sT): a number measuring how quickly a heavy quark spreads through the medium.\n- Freeze-out: the stage where the medium becomes dilute enough that particles stop interacting and fly off to detectors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Heavy quarks are sensitive probes of the quark-gluon plasma (QGP) created in ultrarelativistic heavy-ion collisions. In the limit of multiple soft scatterings of the heavy quark off the light partons of the medium, its dynamics is described by a Fokker-Planck/Langevin equation. The lowest moments of that equation can be cast into a M\\\"uller-Israel-Stewart (MIS) hydrodynamic description of the heavy-quark conserved current. The purpose of this paper is twofold. First, we test the internal consistency of the hydrodynamic description for charm quarks on a boost-invariant, radially expanding QGP background for central Pb-Pb collisions. Second, we compare the kinetic and the hydrodynamic descriptions of charm quarks on the same QGP background during the fluid evolution and for transverse-momentum spectra obtained at freeze-out. We find that the level of agreement depends strongly on the treatment of the out-of-equilibrium distribution function at freeze-out and on the heavy-quark spatial diffusion coefficient $D_sT$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10954",
+   "title": "Distinguishability of Neutron Star Equations of State with Next-Generation Gravitational-Wave Detectors",
+   "url": "https://arxiv.org/abs/2612.10954",
+   "authors": [
+    "Dae Ik Kim",
+    "Gyeongbin Park",
+    "Hee-Suk Cho",
+    "Chang-Hwan Lee"
+   ],
+   "label": "arXiv:2612.10954v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Using Fisher-matrix forecasts with a TaylorF2 waveform, this paper tests whether three relativistic mean field neutron-star equations of state (Liu, NL3, QMC) can be told apart via the binary tidal deformability for LIGO A+ and the Einstein Telescope.",
+    "plain": "Neutron stars are so dense that how they squeeze under each other's gravity during a merger depends on the physics of matter at extreme density. This paper asks whether future gravitational-wave detectors could tell apart three proposed models of that matter, using a GW170817-like merger as the test case. The authors report that the upgraded LIGO A+ can clearly separate only one of the three models, while the Einstein Telescope can separate all three.",
+    "why": "Gravitational waves offer a way to test theories of dense matter that cannot be reproduced in laboratories, so knowing which detector can resolve which model matters for planning. The result is a forecast from a Fisher-matrix estimate on a single signal type, not a measurement, so its real-world reach depends on the assumptions in the analysis.",
+    "background": "- Neutron star: the collapsed core of a massive star, with roughly a solar mass packed into a city-sized ball.\n- Equation of state: the rule relating a material's pressure to its density; different rules predict different star sizes and stiffness.\n- Tidal deformability: how easily a star is stretched by its companion's gravity before the two merge; it leaves a measurable imprint on the gravitational-wave signal.\n- Binary tidal deformability (Λ̃): a combined value summarizing this effect for a pair of stars.\n- Relativistic mean field models: a class of theoretical models of dense nuclear matter named for the approach used to build them.\n- GW170817: the 2017 detection of gravitational waves from two merging neutron stars.\n- LIGO A+ and Einstein Telescope: an upgraded current detector and a planned future detector, respectively.\n- Fisher matrix analysis: a fast statistical estimate of how precisely a signal's parameters could be measured, rather than a full Bayesian fit to data.\n- TaylorF2 waveform: a standard analytic model of the inspiral part of a merger signal.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The tidal deformability of neutron stars, first constrained by the binary neutron star merger GW170817, provides a direct probe of the dense matter equation of state. In this work, we construct neutron star equations of state from three relativistic mean field parameter sets, Liu, NL3, and QMC, and examine how well they can be distinguished through the binary tidal deformability $\\tilde{\\Lambda}$ with the second-generation LIGO A$+$ and the third-generation Einstein Telescope. The posterior probability density functions of $\\tilde{\\Lambda}$ are obtained for a GW170817-like signal using Fisher matrix analysis with the TaylorF2 waveform. For LIGO A$+$, only the NL3 posterior is clearly separated, while those of Liu and QMC are only marginally resolved; with the Einstein Telescope the posteriors become much narrower and all three equations of state are mutually distinguishable. Taking the Liu-QMC pair as the limiting case, the two models can be distinguished at the $1\\sigma$ level out to approximately 100 Mpc with LIGO A$+$, whereas the Einstein Telescope extends this range to approximately 700 Mpc.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04565",
    "title": "Photons and Dileptons in Heavy-Ion Collisions: Recent Theoretical Developments",
    "url": "https://arxiv.org/abs/2612.04565",

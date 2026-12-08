@@ -3,6 +3,49 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08781",
+   "title": "Sound and Complete Calculi for Deep and Shallow Embeddings of Modal Logics in HOL",
+   "url": "https://arxiv.org/abs/2612.08781",
+   "authors": [
+    "Christoph Benzm\\\"uller",
+    "Luca Pasetto"
+   ],
+   "label": "arXiv:2612.08781v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper gives sound and strongly complete Hilbert and tableau calculi for a deep embedding of propositional modal logics, and proves them faithful to two shallow embeddings in classical higher-order logic, formalised in both Isabelle/HOL and Lean 4.",
+    "plain": "Logicians often describe modal logics (logics of necessity, possibility, knowledge, and time) inside a general-purpose logic so that computer proof tools can check them. This paper shows how to give those logics their own formal rules of proof, so statements in them can be derived step by step rather than only checked semantically. It proves that these rules are correct and complete for many standard modal logics, and that they match two earlier ways of embedding the logics in higher-order logic.",
+    "why": "It matters for anyone who wants automated proof tools to reason about modal logics with a clear object-level syntax and proof system. It is a theoretical formalisation paper, so its broader practical impact on AI-assisted mathematics is not established by the text; the connection to automated reasoning is suggested rather than demonstrated.",
+    "background": "- Modal logic: a logic with operators for necessity and possibility, interpreted over \"worlds\" linked by an accessibility relation.\n- Modal cube: a standard family of about fifteen modal logics, differing in which axioms they assume.\n- Deep vs. shallow embedding: a deep embedding represents formulas as syntax objects that can be manipulated; a shallow embedding represents them directly as meanings (e.g. predicates on worlds) inside another logic.\n- Higher-order logic (HOL): a logic that allows quantifying over predicates and functions; Isabelle/HOL is a proof assistant for it.\n- Soundness and completeness: sound means everything derivable is true in the semantics; complete means everything true is derivable.\n- Hilbert calculus and tableau calculus: two styles of formal proof system.\n- Proof assistants such as Isabelle and Lean; \"hammer\" and \"model finder\" are automation tools that call external provers or search for counterexamples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Shallow embeddings of modal logics in classical higher-order logic (HOL) make the automation of proof assistants available for these logics. However, they have no object-level syntax and hence no proof calculi. We obtain such calculi from a deep embedding. Benzmueller (CADE 2025) related a deep embedding of propositional modal logic to two shallow embeddings by faithfulness theorems. In the maximal shallow embedding, a formula takes the set of worlds, the accessibility relation and the valuation as arguments. In the minimal one, as in earlier shallow embeddings, a formula is a predicate on worlds. On the deep embedding we define Hilbert calculi, parametric in the axiom schemata. These calculi are sound, and one model existence theorem for abstract consistency classes shows that they are strongly complete for the fifteen logics of the modal cube and five further logics. The same theorem proves cut-free tableau calculi for K, KT, K4 and S4 complete. With faithfulness, soundness and completeness give the main result: a formula is derivable in the calculus of a logic if and only if its translation into either shallow embedding is valid on the frames of that logic (in Isabelle/HOL at one type of worlds). The development also covers Goedel--Loeb logic, the finite model property, bisimulation, compactness, a multimodal language and public announcement logic (PAL). For PAL, predicates on worlds admit no compositional announcement operator, whereas the formulas of the maximal shallow embedding admit one. The results are formalised twice, in Isabelle/HOL and in Lean 4 without Mathlib, with corresponding main theorems. The statements differ where the logics of the two proof assistants differ. The systems differ most in automation: in Isabelle/HOL a hammer shortens the proofs, and a model finder finds and enumerates countermodels.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08225",
+   "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+   "url": "https://arxiv.org/abs/2612.08225",
+   "authors": [
+    "Ahmad B. Hassanat"
+   ],
+   "label": "arXiv:2612.08225v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "This paper describes the Riemann Proof Atlas, an open system for splitting a human audit of a Lean 4 formalisation (checked against Mathlib) of a claimed proof of the Riemann hypothesis into reviewable units, tracked through a public register and a 16-step reading map.",
+    "plain": "The paper concerns a claimed proof of the Riemann hypothesis, a famous open problem about the distribution of prime numbers, which was announced in November 2026 and written out in a computer proof language called Lean. A computer checking the proof only shows that its steps are logically valid; it does not show that a person understands the argument or that the formal statement means what mathematicians intend. The authors built an open system that splits the roughly 300,000-line readable version into about 800 small files and lets many mathematicians review them and record their approvals. The text reports the setup and a first test of the review process, but the full human audit is still pending.",
+    "why": "The Riemann hypothesis is one of the best-known unsolved problems in mathematics, so any claimed proof draws close scrutiny. The paper is mainly about how a large machine-checked argument can be reviewed by people, which may matter for other large formal projects, though the text does not claim that the proof is correct.",
+    "background": "- The Riemann hypothesis: a conjecture about where the nontrivial zeros of the Riemann zeta function lie; it is tied to how primes are spread out among whole numbers.\n- Lean 4: a programming language and proof assistant in which mathematical statements and proofs can be checked by computer.\n- Mathlib: a large community library of formalised mathematics that Lean proofs build on.\n- Kernel checking: the small core of Lean that verifies each step; passing it means the proof is valid relative to its stated axioms, not that the statement is the intended one.\n- Axioms: the basic assumptions a proof rests on; the paper says the proof uses only Lean's three standard ones.\n- Dependency graph: a map of which files and results rely on which others.\n- Formal statement vs. intended statement: a formal statement can be checked by computer yet still fail to match the classical claim, which is why a separate review unit targets it.\n- Analytic number theory and automorphic forms: the research areas most relevant to the argument.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was written by Claude: about 300,000 lines of code that compile against Mathlib and prove Mathlib's RiemannHypothesis using only Lean's three standard axioms. Kernel checking does not by itself give mathematicians a human understanding of the argument, or a check that the formal statement says what is intended, and the readable edition is far longer than one person can review. We describe the Riemann Proof Atlas, an open infrastructure for dividing that review among many mathematicians. A Lean metaprogram extracts the dependency graph of the headline theorem from the compiled environment; the 802 source files it reaches, each under 1,500 lines, become review units, together with one unit that asks whether the formal statement says the classical Riemann hypothesis. Reviews are filed through GitHub or by email and recorded in a public register; a unit meets the register's threshold after approvals from two distinct accounts with no open gap, and status rolls up a 16-step reading map that follows Michael Rubinstein's outline. We report our reproduction of the build and axiom check, a cross-check of the dependency graph against the source imports, a first end-to-end test of the review loop, and the start of an expert review of the formal statement. Lean kernel-checked. The Atlas's structured human audit is pending. We are auditing the argument as presented in Anthropic's readable rewrite of Alp\\\"oge's proof. We invite analytic number theorists, specialists in automorphic forms, and Lean users to take part.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04372",
    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
    "url": "https://arxiv.org/abs/2612.04372",

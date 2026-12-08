@@ -3,6 +3,53 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10317",
+   "title": "Maximal ideals of universal affine vertex algebras",
+   "url": "https://arxiv.org/abs/2612.10317",
+   "authors": [
+    "Cuipo Jiang",
+    "Jingtian Song",
+    "Tong Wu"
+   ],
+   "label": "arXiv:2612.10317v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper determines the maximal proper ideal of the universal affine vertex algebra at a noncritical level, showing its top layer is a finite-dimensional module with explicit decomposition, and links the multiplicities to leading Kazhdan–Lusztig coefficients for the integral affine Weyl group.",
+    "plain": "The paper studies a large algebraic structure built from a simple Lie algebra (a standard kind of symmetry object) at a fixed \"level\" k. It looks at the largest proper piece inside that structure that does not swallow the whole thing. The authors find that this piece can be described by a finite list of simpler building blocks, and they work out exactly which blocks appear and how many copies there are.",
+    "why": "The result gives a complete, explicit answer for a central object in conformal field theory and representation theory, and it says the minimal length of a filtration (a step-by-step building of the ideal) is finite. The link to Kazhdan–Lusztig coefficients connects the problem to combinatorics of affine Weyl groups; the text does not indicate further applications beyond this.",
+    "background": "- Simple Lie algebra: a classical family of symmetry structures, classified by types such as A, B, C, D, E.\n- Affine Lie algebra and universal affine vertex algebra: infinite-dimensional symmetry objects from conformal field theory, indexed by a \"level\" k.\n- Ideal: a subspace closed under the algebra's operations; the maximal proper ideal is the largest one that is not the whole algebra.\n- Highest weight and irreducible module: labels and building blocks describing representations of a Lie algebra.\n- Conformal weight: a grading that measures how the pieces scale.\n- Kazhdan–Lusztig coefficients: integers from combinatorics of Coxeter/affine Weyl groups, used here to count multiplicities.\n- Dual Coxeter number h-vee and lacing number r-vee: fixed invariants of each Lie algebra type.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $\\mathfrak{g}$ be a finite-dimensional complex simple Lie algebra and $N$ the maximal proper ideal of the universal affine vertex algebra $V^k(\\mathfrak{g})$ at a noncritical level $k\\neq -h^\\vee$. We determine the maximal proper ideal $N$ of $V^k(\\mathfrak{g})$. More specifically, we prove that the graded $\\mathfrak{g}$-module $H(N)=N/\\mathfrak{u}_-N$ is finite-dimensional and determine its decomposition into irreducible $\\mathfrak{g}$-modules explicitly $H(N)=\\bigoplus_{y\\in S}L_{\\mu_y}[qd_y]^{\\oplus m_y}$. As a consequence, $N$ always admits a finite primitive filtration, and we obtain the minimum filtration length together with the $\\mathfrak{g}$-highest weights, conformal weights in any shortest filtration. When $N\\neq 0$, write $r^\\vee(k+h^\\vee)=p/q$ with coprime integers $p\\ge 2$ and $q\\ge 1$. The $\\mathfrak{g}$-highest weights and multiplicities depend only on $p$, while $q$ scales the conformal weights. The multiplicity $m_y$ is 1 for all cases, except in type $D_n$ ($n\\ge 4$) whenever $p$ is even, $p<n$, and $p\\mid n$, where a $m_y$ equals 2. To prove completeness, we identify the multiplicities with leading Kazhdan--Lusztig coefficients $\\mu(x,y)$ for the integral affine Weyl group and establish matching lower and upper bounds on $\\sum_y m_y^2$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09211",
+   "title": "Character estimates in compact Lie groups and L^{q}-mixing of word measures",
+   "url": "https://arxiv.org/abs/2612.09211",
+   "authors": [
+    "Nir Avni",
+    "Itay Glazer",
+    "Peter Keevash",
+    "Noam Lifshitz"
+   ],
+   "label": "arXiv:2612.09211v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves character bounds |ρ(g)| ≤ ρ(1)^{1-ε} for classical compact Lie groups, with ε set by the trace of g, and applies these to L^∞ and L^1 mixing times of word measures and to cutoff for conjugacy class random walks.",
+    "plain": "The paper studies symmetry groups of rotations and unitary transformations, the compact Lie groups, and how their \"characters\" (numerical fingerprints of representations) behave on individual elements. It shows these fingerprints are noticeably smaller than their maximum possible size, by a margin that depends on the trace of the element. The authors then use this to study how quickly random products of group elements, formed from a fixed \"word\", spread out evenly over the group.",
+    "why": "The bounds are described as asymptotically optimal as the rank grows, when the trace is not too small, which suggests the exponent cannot be improved in that regime. The mixing-time results (including a sharp upper bound of 2 for L^1 mixing time) address how fast random walks on groups converge, a question of interest in probability and random matrix theory; the text does not say more about wider connections.",
+    "background": "- Compact Lie group: a continuous family of symmetries (such as rotations or unitary matrices) that is closed and bounded.\n- Irreducible representation and character: a basic building block of how a group acts on vectors, and its character is the trace (sum of diagonal entries) of the action, a numerical fingerprint.\n- Trace of a matrix: the sum of its diagonal entries; here it measures how \"rotated\" an element is.\n- Word measure: the distribution of values obtained by plugging random group elements into a fixed expression (a word) such as commutators.\n- Mixing time: how many random steps are needed before a random process is close to its uniform or equilibrium distribution; L^1 and L^∞ are ways of measuring that closeness.\n- Cutoff: a sharp transition where a random walk goes from far from equilibrium to close to it within a narrow window of steps.\n- Rank: a number describing the size of the group's structure; the results concern the limit as rank grows.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We obtain character bounds in compact classical Lie groups of the form $\\left|\\rho(g)\\right|\\leq\\rho(1)^{1-\\epsilon}$, where $\\epsilon$ depends only on the trace $\\left|\\operatorname{tr}(g)\\right|$, uniformly over all irreducible characters $\\rho$. When $\\left|\\operatorname{tr}(g)\\right|$ is not too small, the exponent is asymptotically optimal as the rank tends to infinity. As an application, we prove that, for every non-trivial word $w$ of length $\\ell(w)$, the associated word measure on a compact connected simple Lie group has $L^{\\infty}$-mixing time $O(\\ell(w)^{2})$, provided that the rank is sufficiently large in terms of $w$. Further applications include the sharp upper bound of $2$ for the $L^{1}$-mixing time of word measures and cutoff for conjugacy class random walks.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04971",
    "title": "Construction of solutions to the Yang-Baxter equation and the reflection equation in tensor categories",
    "url": "https://arxiv.org/abs/2612.04971",

@@ -3,6 +3,53 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09529",
+   "title": "Graviton Scattering from a D$p$-brane with Background and Internal Fields",
+   "url": "https://arxiv.org/abs/2612.09529",
+   "authors": [
+    "Akbar Khadem-Rabbani",
+    "Davoud Kamani"
+   ],
+   "label": "arXiv:2612.09529v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Computes the tree-level amplitude for a graviton scattering off a static Dp-brane in bosonic string theory, with a U(1) gauge field and Kalb-Ramond background field turned on, using the operator formalism and boundary state method.",
+    "plain": "This paper studies how a particle of gravity, the graviton, bounces off a flat object called a D-brane in a version of string theory. The authors add two extra ingredients to the brane: an internal gauge field and a background field of the type called Kalb-Ramond. They compute the leading-order scattering result and say how it depends on these fields and on the brane's dimension.",
+    "why": "Scattering amplitudes are the basic calculable quantities that connect a theory to observable interactions, so they show how gravity and branes interact in string theory. The text does not claim any particular physical application, so its connection to observation or to other results is unclear from this summary alone.",
+    "background": "- String theory models fundamental particles as tiny vibrating strings; this paper uses the simpler bosonic version.\n- A D-brane is a surface on which open strings can end; a Dp-brane has p spatial dimensions plus time.\n- The graviton is the hypothetical quantum of gravity, a closed-string state with spin 2.\n- A scattering amplitude is the quantity that gives the probability-like weight for an incoming particle to become an outgoing one.\n- Tree-level means the leading-order approximation with no quantum loops.\n- A U(1) gauge potential is the field of electromagnetism-like theory; the Kalb-Ramond field is a two-index background field that appears in string theory.\n- The boundary state method and operator formalism are standard tools for computing string amplitudes involving branes.\n- The zero-slope limit (field-theory limit) recovers point-particle physics from string results.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the framework of the bosonic string theory, we investigate the scattering of the graviton state from a static $Dp$-brane. The brane has been dressed with a $U(1)$ internal gauge potential and the Kalb-Ramond background field. We employ the operator formalism and the boundary state method to compute the tree-level scattering amplitude. The resultant amplitude depends on the brane dimension, external momenta, polarization tensors, internal and background fields. The zero-slope limit of the amplitude will also be discussed.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08190",
+   "title": "Quantum Gravity on the Sphere: Graviton-scalar interactions at two loops",
+   "url": "https://arxiv.org/abs/2612.08190",
+   "authors": [
+    "Robert Bourne",
+    "Alejandra Castro",
+    "Jackson R. Fliss",
+    "Bob Knighton",
+    "Y. T. Albert Law"
+   ],
+   "label": "arXiv:2612.08190v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A two-loop perturbative calculation of how graviton and ghost exchange shifts the free energy of a massive scalar field on a round sphere, using dimensional regularisation and point-splitting adapted to curved space, compared against a flat-space result and against exact three-dimensional gravity.",
+    "plain": "This paper asks how quantum gravity affects ordinary quantum matter, such as a particle-like field, when the space it lives in is curved like the surface of a ball. The authors calculate the leading quantum corrections to the field's free energy (a measure of its thermodynamic-like behaviour) by summing two-loop diagrams that involve gravitons, the hypothetical quanta of gravity, and ghost particles, which are bookkeeping devices used in gravity calculations. They compare the result with a flat-space version of the same calculation and discuss how their approach lines up with exact results in three-dimensional gravity.",
+    "why": "Quantum gravity is hard to test directly, so calculations that show how gravity modifies matter in a controlled setting help clarify what perturbative methods can and cannot say. The text does not claim a specific physical consequence beyond the comparison with flat space and with exact three-dimensional results.",
+    "background": "- Quantum field theory: fields whose quanta are particles; a scalar field is the simplest type (spin zero).\n- Free energy: a quantity from statistical physics and quantum field theory that summarises a system's behaviour; here it is computed on a sphere.\n- Loop diagrams: pictures that stand for quantum corrections; \"two-loop\" means second-order corrections to the simplest process.\n- Graviton: the hypothetical quantum of the gravitational field; ghosts are auxiliary fields needed for consistent gravity calculations.\n- Dimensional regularisation and point-splitting: mathematical techniques for handling infinities that appear in these calculations.\n- Perturbative vs exact methods: perturbative means expanding in small corrections; exact methods solve the full theory, here in a simpler three-dimensional gravity setting.\n- Curved manifold: a space with non-zero curvature, such as a sphere.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We quantify the imprint of quantum gravity on quantum matter by evaluating two-loop diagrams that modify the free energy of a massive scalar field on the round sphere through graviton and ghost exchange. These contributions are evaluated by adapting standard methods in quantum field theory on flat space to a curved manifold; in particular, we implement dimensional regularisation and a point-splitting procedure on the sphere. The results are compared against a flat-space computation, which provides a clear contrast to effects of the curved manifold at the quantum level. We also discuss how the perturbative methods compare against exact methods in three-dimensional gravity.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06299",
    "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
    "url": "https://arxiv.org/abs/2612.06299",

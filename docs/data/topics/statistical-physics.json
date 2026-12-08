@@ -3,6 +3,52 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09648",
+   "title": "Disorder-induced long-range correlations in wet active matter",
+   "url": "https://arxiv.org/abs/2612.09648",
+   "authors": [
+    "Tanmoy Chakraborty",
+    "Yariv Kafri"
+   ],
+   "label": "arXiv:2612.09648v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "In wet active matter, pinned obstacles that rectify swimmer motion and generate random flows suppress disorder-induced long-range density fluctuations, with hydrodynamics changing the strength of correlations in 3D and yielding logarithmic suppression in 2D via a renormalization-group analysis.",
+    "plain": "The paper studies self-propelled particles, like microscopic swimmers, moving through a fluid that contains fixed obstacles scattered at random. Without the fluid, such a disordered setting can make the swimmers' densities vary over long distances. The authors show that when the swimmers push on the fluid, the resulting flows stir the particles and smooth out these long-range density variations.",
+    "why": "It refines the picture of how active particles respond to disorder by showing that the surrounding fluid can qualitatively change that response, which matters for understanding transport in crowded or porous biological and synthetic environments. The text does not establish practical applications, so the wider relevance is a reasonable inference rather than a stated result.",
+    "background": "- Active matter: systems of particles that consume energy to move themselves, such as swimming bacteria or synthetic microswimmers.\n- Disorder-induced correlations: random fixed obstacles can cause particle densities to be non-uniform over long distances, even when the particles do not interact directly.\n- Hydrodynamic interactions: moving particles push the surrounding fluid, which then moves other particles.\n- Incompressibility: the fluid cannot be compressed, so its flow patterns extend over long distances.\n- Viscosity vs. drag: near a particle, the fluid's internal friction (viscosity) dominates; far away, friction with fixed surroundings (drag, e.g. from a porous medium) dominates.\n- Renormalization group: a mathematical method for tracking how effects change across length scales, here used to find how the 2D suppression grows with distance.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Disordered environments can generate long-ranged density correlations in active matter, even in dilute systems without direct particle interactions. We investigate how these correlations are modified when active particles are coupled to a surrounding fluid. Pinned obstacles rectify swimmer motion and transfer momentum to the fluid, producing random flows whose character changes from viscosity-dominated at short distances to drag-dominated at large distances. Despite this drag, incompressibility preserves long-ranged velocity correlations. We find that the resulting fluid motion mixes the swimmers and suppresses disorder-induced density fluctuations. In three dimensions, hydrodynamic interactions change the strength, but not the leading spatial decay, of the density correlations. In two dimensions, their effect grows with distance and requires a renormalization-group treatment, which predicts a logarithmic suppression of long-wavelength density fluctuations. Our results reveal how fluid-mediated transport qualitatively reshapes the response of active matter to disordered environments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11271",
+   "title": "Fisher Information Geometry and Scaling of Nonequilibrium Phase Transitions in Active Matter",
+   "url": "https://arxiv.org/abs/2612.11271",
+   "authors": [
+    "Yuewei Du",
+    "Bing Yang",
+    "Fanlong Meng",
+    "Weikang Wang"
+   ],
+   "label": "arXiv:2612.11271v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proposes using the Fisher information matrix, a statistical measure of how distinguishable nearby parameter settings are, as a model-free geometric tool to locate and characterize continuous and discontinuous nonequilibrium phase transitions in active matter.",
+    "plain": "The paper looks at how systems that are constantly driven by energy input, such as swarms or self-propelled particles, change abruptly from one state to another, a situation where the usual equilibrium tools do not directly apply. The authors use a quantity from statistics, the Fisher information matrix, which measures how well one can tell apart slightly different parameter settings, to flag where these changes happen. They report that its peaks mark the critical regions, and that for abrupt (discontinuous) transitions the peak comes from the system switching between coexisting phases, scaling as N squared in a q-state Potts model test.",
+    "why": "Nonequilibrium transitions are hard to characterize when no Boltzmann weights or predefined order parameter are available, so a model-free way to locate them could be useful. The text only reports the approach and a single check on the Potts model, so its general applicability is not yet established; the claim that it extends easily to other systems is stated by the authors and not tested in the text shown.",
+    "background": "- Phase transition: a sudden or gradual change in a system's collective state, such as water freezing.\n- Equilibrium vs. nonequilibrium: equilibrium systems settle into balance; nonequilibrium systems are continuously driven by energy flow.\n- Active matter: materials made of self-propelled units, such as swarming particles or motile cells.\n- Order parameter: a quantity that tracks which phase a system is in; often unavailable for nonequilibrium systems.\n- Fisher information matrix: a statistics measure of how sensitively observed data depend on model parameters, i.e., how distinguishable nearby settings are.\n- Susceptibility: how strongly a system responds to a small change in a control parameter; peaks near transitions.\n- Potts model: a standard lattice model of interacting spins with q possible states, used as a test case.\n- Finite-size scaling: how a measured quantity grows with system size N near a transition.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Characterizing nonequilibrium phase transitions is challenging without equilibrium Boltzmann weights or predefined order parameters. Here we show that the Fisher information matrix (FIM) provides a model-free geometric framework for nonequilibrium criticality. Applied to continuous and discontinuous transitions in active matter, the FIM locates critical manifolds as a generalized susceptibility, and its eigenstructure identifies directions of maximal and minimal statistical distinguishability in parameter space. For discontinuous transitions, the FIM peak stems from switching between coexisting phases and scales as $N^2$, as verified in the $q$-state Potts model. This framework can be easily extended to other nonequilibrium systems.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05105",
    "title": "Collective motion of active algal rotors yields spin and drift particles",
    "url": "https://arxiv.org/abs/2612.05105",

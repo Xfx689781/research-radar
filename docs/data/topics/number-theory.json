@@ -3,6 +3,50 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09208",
+   "title": "Lower bound for primes of isogenous reduction of elliptic curves",
+   "url": "https://arxiv.org/abs/2612.09208",
+   "authors": [
+    "Chantal David",
+    "Jerry Yu Fu",
+    "Tian Wang"
+   ],
+   "label": "arXiv:2612.09208v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "For two elliptic curves over a number field, the paper proves a lower bound of order (log log x)^η, for any η below 1/2, on the number of primes of norm at most x where both curves have good reduction and their reductions are geometrically isogenous.",
+    "plain": "The paper studies pairs of elliptic curves, which are smooth curves given by cubic equations with rational-type coefficients. Each curve can be reduced modulo many prime-like \"places\" to get a simpler curve over a finite field. The authors show that, for two given curves, there are always many such places where the two reduced curves are closely related (isogenous), and the count grows at least roughly like a power of log log x as the size limit x grows.",
+    "why": "This is a rigorous lower bound on how often a particular coincidence between two curves must happen, which is a standard type of question in arithmetic geometry. The text does not say what applications it has, so its wider significance is unclear from the excerpt alone.",
+    "background": "- Elliptic curve: a smooth cubic curve with a group law, central to number theory.\n- Number field: a finite extension of the rational numbers.\n- Finite place: a prime ideal (or prime-like location) of the number field; its norm measures its size.\n- Good reduction: reducing the curve modulo a place gives a curve that is still smooth.\n- Reduction is a curve over a finite field; isogenous means related by a structure-preserving map with finite kernel.\n- Geometrically isogenous: isogenous after passing to an algebraic closure of the finite field.\n- Asymptotic notation: \"lower bound of order (log log x)^η\" means the count is at least a constant times that function for large x.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $E$ and $E'$ be elliptic curves over a number field. We prove that, for every $0<\\eta<1/2$, the number of finite places of norm at most $x$ at which both curves have good reduction and their reductions are geometrically isogenous is bounded below by a positive constant times $(\\log\\log x)^\\eta$ for sufficiently large $x$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10128",
+   "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold II: Theta Constants and Periods",
+   "url": "https://arxiv.org/abs/2612.10128",
+   "authors": [
+    "Ryunosuke Nakano"
+   ],
+   "label": "arXiv:2612.10128v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "This paper (Part II) gives an explicit formula for the square of a Hermitian theta constant, expressed through the determinant of a period matrix of four differentials on cyclic triple covers of an elliptic curve branched at four points, with the marking fixed in this paper.",
+    "plain": "The paper studies a family of smooth curves built by taking a three-sheeted cover of a fixed-type elliptic curve (a torus-shaped curve) branched at four points, letting both the torus and the points vary. The authors write one special function, a theta constant, in terms of a matrix of integrals (periods) computed on these covers. Their formula also uses a classical Jacobi theta function and the theta series of the root lattice A2.",
+    "why": "The text says this is the second part of a study in which the Prym map identifies the moduli space of these covers with the complement of a divisor in a Hermitian modular fourfold, and the modular form's nonvanishing locus is the image of the Prym map. The explicit formula connects these period and theta-function objects, but the text does not say what further consequences follow, so wider significance is uncertain.",
+    "background": "- Elliptic curve: a torus-like smooth curve, often studied via its j-invariant, a number that labels it up to isomorphism.\n- Cyclic triple cover: a curve mapping three-to-one onto another curve, with the sheets permuted cyclically; branch points are where sheets merge.\n- Moduli space: the space whose points parametrize such objects up to isomorphism.\n- Prym map: a construction that assigns to a cover an abelian variety (the Prym variety) capturing part of its Jacobian.\n- Modular form and theta constant: special functions on symmetric or Hermitian domains that transform nicely under a group action; the weight indicates how they scale.\n- Period matrix: a table of integrals of differentials over a basis of cycles on a curve, encoding its complex geometry.\n- Theta series of a lattice: a generating function counting lattice vectors by size, here for the root lattice A2.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We continue the study of smooth cyclic triple covers of a complex elliptic curve that are branched at four points, where both the elliptic curve and the four branch points vary. It is shown in Part I that the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold. Five Hermitian theta constants give the $j$-invariant of the elliptic curve and a modular form of weight $108$. The locus where this form is nonzero is the image of the Prym map. With the marking specified in this paper, we express the square of one of these theta constants in terms of the determinant of the $B$-period matrix of four specified differentials on the cover. The formula also involves the odd Jacobi theta function of the elliptic curve and the theta series of the root lattice $A_2$.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06222",
    "title": "Perfect powers with bases up to \\(10^4\\) in the Perrin and Padovan sequences",
    "url": "https://arxiv.org/abs/2612.06222",

@@ -3,6 +3,50 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10351",
+   "title": "Contextually Private Mechanisms: Comment",
+   "url": "https://arxiv.org/abs/2612.10351",
+   "authors": [
+    "Soo Hong Chew",
+    "Wenqian Wang",
+    "Zhiwen Zheng"
+   ],
+   "label": "arXiv:2612.10351v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A comment on Haupt and Hitzig (2026) showing, by counterexample, that their ascending-join protocol for the k-item Vickrey auction is not maximally contextually private, and offering an exhaustive-challenge protocol that does better.",
+    "plain": "The paper looks at how an auction or similar group decision can be run while asking each participant for as little personal information as possible. A earlier paper claimed one specific step-by-step procedure for a multi-item auction could not be improved on in this respect. This comment shows that claim is false with a counterexample, and presents an alternative procedure that reveals a subset of the first procedure's privacy losses.",
+    "why": "It corrects a specific claimed optimality result in the mechanism design literature on privacy, so it matters for anyone relying on that result. The text does not say how widely the new protocol would be used in practice, so its wider significance is unclear.",
+    "background": "- Social choice rule: a rule that maps participants' preferences to an outcome, such as who wins which items.\n- Mechanism / protocol: a step-by-step procedure, often with rounds of questions, that implements such a rule.\n- Vickrey auction: a sealed-bid auction where winners pay based on other bids; the k-item version sells k identical items.\n- Contextual privacy violation: asking a person for information that the outcome does not actually need.\n- Maximally contextually private: no other protocol that achieves the same outcome has a strictly smaller set of such violations (the comment's claim, which it disproves for the ascending-join protocol).\n- Proper subset: a subset that is smaller than the whole set, not equal to it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Haupt and Hitzig (2026) study privacy in dynamic protocols implementing any given social choice rule. A contextual privacy violation occurs when a protocol elicits information about an individual that is unnecessary for implementation. For the k-item Vickrey auction rule, they propose an ascending-join protocol and claim it is maximally contextually private: no other protocol implementing this rule produces a proper subset of its contextual privacy violations. We disprove this claim by a counterexample. We construct an exhaustive-challenge protocol that is maximally contextually private and produces a subset and, under mild conditions, a proper subset of the ascending-join protocol's contextual privacy violations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11471",
+   "title": "Double votes: information aggregation and unanimity",
+   "url": "https://arxiv.org/abs/2612.11471",
+   "authors": [
+    "Pietro Dall'Ara"
+   ],
+   "label": "arXiv:2612.11471v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper studies committees that vote in two rounds, where the first-round tally is revealed before a second vote, and characterizes which first-round voting rules can yield the full-information optimal decision in equilibrium, finding that only unanimity works regardless of preferences, information, and the second-stage rule.",
+    "plain": "The paper looks at how a group such as a committee or jury should decide on a proposal when its members know different things. Under a \"double vote,\" if the proposal fails the first time, the vote count is made public and a second vote follows. The authors ask which first-round voting rules let the group reach the same decision it would make if everyone shared all their information, and they find that only requiring unanimity in the first round does this in every case.",
+    "why": "The result sharpens a question about how voting rules pool private information, and it shows that a rule that looks natural can fail to aggregate information fully. The abstract gives only the main characterization; how far it extends to other settings is not stated in the text provided.",
+    "background": "- Committee voting: a group chooses yes or no on a proposal, often by a voting rule such as majority or unanimity.\n- Information aggregation: combining members' private knowledge into one group decision.\n- Full-information optimum: the decision that would be best if all private information were shared.\n- Equilibrium: a set of strategies where no member gains by changing their vote, given what others do.\n- Voting rule: the threshold of yes votes needed to pass a proposal.\n- Disclosure: revealing the vote tally after the first round, which can itself carry information.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study information aggregation in committees that decide on a proposal by a ``double vote'': if the proposal is not adopted in a first vote, then the tally is disclosed and a second vote takes place. We characterize the voting rules that have an equilibrium implementing the full-information optimal decision. Unanimity is the only first-stage voting rule that guarantees such an equilibrium regardless of preferences, the information structure, and the second-stage voting rule.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06077",
    "title": "When to Stage? Optimal Contracts and Dynamic Project Organization",
    "url": "https://arxiv.org/abs/2612.06077",

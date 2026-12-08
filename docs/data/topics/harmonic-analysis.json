@@ -3,6 +3,52 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08476",
+   "title": "A $BLO$-type John-Nirenberg space and maximal functions",
+   "url": "https://arxiv.org/abs/2612.08476",
+   "authors": [
+    "Galia Dafni",
+    "Ryan Gibara",
+    "Timo Takala"
+   ],
+   "label": "arXiv:2612.08476v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper introduces LJN_p, a subspace of the John-Nirenberg space JN_p defined by lower oscillation conditions, shows it is strictly between L^p and JN_p, and studies how dyadic and non-dyadic Hardy-Littlewood maximal functions act on these spaces.",
+    "plain": "The paper studies a family of function spaces, which are collections of functions sorted by how much they wiggle or vary across intervals. The authors define a smaller collection, LJN_p, by looking at how small the local variation can get, and show it is genuinely different from both the ordinary L^p class and the larger John-Nirenberg class. They also examine a standard averaging operation, the maximal function, and find that in the dyadic (grid-based) setting it moves functions from the larger class into this smaller one, while in the non-dyadic setting it fails to keep functions in the required classes.",
+    "why": "Maximal functions are basic tools in harmonic analysis, and knowing exactly which function spaces they preserve clarifies their limits. The text does not indicate wider applications, so the broader significance beyond this area is unclear.",
+    "background": "- Function spaces: classes of functions grouped by a size or regularity condition.\n- L^p space: functions whose p-th power is integrable; a standard benchmark class.\n- BMO / John-Nirenberg space JN_p: functions whose average oscillation over every interval is bounded; the paper's starting point.\n- Lower oscillation: a companion to the usual oscillation measure, looking at how small local variation can be.\n- Dyadic intervals: intervals from a fixed nested grid of halves, which makes calculations simpler than general intervals.\n- Hardy-Littlewood maximal function: takes the largest average of |f| over intervals containing a point; a standard averaging tool.\n- Boundedness: a map is bounded between two spaces if it sends functions in one into the other.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we introduce a subset $LJN_p$ of the John-Nirenberg space $JN_p$ that is defined in terms of lower oscillations. We prove that $LJN_p$ is non-trivial in the sense that it neither coincides with $L^p$ nor $JN_p$. Moreover, we show that the dyadic Hardy-Littlewood maximal function, which is known to be bounded on dyadic $JN_p$, actually maps dyadic $JN_p$ functions to dyadic $LJN_p$ functions. Lastly, we show that the non-dyadic Hardy-Littlewood maximal function does not map $JN_p$ to $JN_p$, nor $LJN_p$ to $JN_p$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11402",
+   "title": "$(L^p-L^{p'})$-norm decay rate of the Fourier oscillatory integral operators for a class of nonsmooth phases",
+   "url": "https://arxiv.org/abs/2612.11402",
+   "authors": [
+    "Pham Tuan Anh",
+    "Vu Nhat Huy",
+    "Nguyen Minh Tuan"
+   ],
+   "label": "arXiv:2612.11402v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves sharp (L^p - L^{p'}) norm decay rates for Fourier oscillatory integral operators whose phase function S(x,y) is nonsmooth, using a dyadic decomposition along zero curves of the mixed second derivative S_xy, an operator van der Corput lemma, and Cauchy-type bounds on polynomial roots.",
+    "plain": "The paper studies a family of integral operators, which are averaging processes that weight a function by a rapidly oscillating exponential whose exponent (the phase) is not smooth. The authors ask how fast these operators shrink functions when measured between two different L^p spaces, and they claim the rates they obtain are sharp. Their method differs from the standard approach used for smooth phases, and the text says it may extend to other nonsmooth phases and to phases that are differentiable in x and y in asymmetric ways.",
+    "why": "Decay estimates of this kind control how oscillatory operators behave, which matters for wave equations and Fourier restriction-type problems in analysis. The text does not show concrete applications, so the wider connections are unclear from the excerpt alone.",
+    "background": "- Fourier integral operator: an averaging operator that multiplies a function by e^{iS(x,y)} and integrates; the phase S controls the oscillation.\n- L^p spaces: families of functions whose p-th power is integrable; the operator is measured as a map from one L^p space to the dual L^{p'} space, where 1/p + 1/p' = 1.\n- Norm decay rate: how the size of the operator norm shrinks as the oscillation parameter grows.\n- Van der Corput lemma: a classical estimate bounding oscillatory integrals using derivatives of the phase; the paper proves an operator version for nonsmooth phases.\n- Mixed derivative S_xy: the second derivative in x and y together, whose zero set drives the decomposition.\n- Dyadic (2^{-l}) decomposition: splitting the domain into pieces at scales that halve each time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper establishes sharp $(L^p-L^{p'})$-norm decay rates for Fourier oscillatory integral operators whose phase is a class of \\textbf{nonsmooth} functions. Our method differs from the one used for smooth phases. Namely, we use a simple $2^{-\\ell}$-decomposition along the zero curves of $S_{xy}^{''}(x, y)$; we prove an operator Corput lemma that is suitable for nonsmooth phases; and we choose Cauchy-type upper and lower bounds of the moduli of roots of the associated polynomial, so that no further decomposition is needed (Step 2 p. \\pageref{step-2}). This approach can be applied for other nonsmooth phases, and for those whose differentiability in variables $x$ and $y$ is asymmetric.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04924",
    "title": "Sharp Herz conditions and optimal weight dependence for Fourier multipliers on matrix-weighted Besov spaces",
    "url": "https://arxiv.org/abs/2612.04924",

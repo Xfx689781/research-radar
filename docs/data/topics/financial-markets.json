@@ -3,6 +3,52 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08107",
+   "title": "Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?",
+   "url": "https://arxiv.org/abs/2612.08107",
+   "authors": [
+    "Yue Deng"
+   ],
+   "label": "arXiv:2612.08107v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A two-stage meta-labeling framework for medium-term anticipatory stock trading, where interpretable rules first propose entries near likely price turning points and a learned model then decides which candidates to take, aiming to balance returns against risk and large drawdowns.",
+    "plain": "This paper looks at how to buy or sell stocks just before prices are expected to turn, while holding positions for a medium length of time. The authors split the job in two: simple, explainable rules (based on price indicators, statistics and trading-activity measures) flag possible entry points, and an AI model then decides which of those flagged entries are worth taking. The stated goal is to keep returns reasonable while reducing large losses from sudden market shocks.",
+    "why": "Anticipatory trading is riskier than waiting for a trend to confirm, so a way to filter candidate trades with a learned model could be useful to researchers and practitioners. The text is only an abstract, so it does not show whether the approach actually reduces risk in tests; the connection to real-world performance is unverified.",
+    "background": "- Stock trading: buying and selling shares to profit from price moves.\n- Turning point: a moment when a price trend is expected to reverse direction.\n- Medium-term holding: keeping a position for weeks or months rather than seconds (high-frequency trading).\n- Drawdown: the drop from a portfolio's peak value to a later low; large drawdowns are a key risk measure.\n- Stop-loss and profit-taking: preset rules to exit a trade at a set loss or gain.\n- Technical indicators and market microstructure: price-chart statistics and measures of how orders and trades are placed.\n- Meta-labeling: a second model that decides whether to act on signals produced by a first, simpler rule.\n- AI/machine learning: models that learn decision rules from historical data.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Anticipatory trading aims to buy or sell stocks near potential price turning points to maximize returns or minimize losses in the future, while medium-term holding periods help reduce exposure to unexpected market shocks through timely profit-taking and stop-loss, with lower execution costs than high-frequency trading. However, anticipatory trading is usually riskier because stock prices may continue moving against expectations rather than reversing. To address this challenge, this work develops a two-stage meta-labeling framework that supports transparent market entry decisions and identifies trading opportunities with lower risk. In the primary stage, interpretable event construction methods based on technical indicators, statistical signals, and market microstructure measures are proposed to identify candidate market entries near potential price turning points. In the secondary stage, learning-based (i.e., AI-driven) approaches determine whether each candidate entry should be taken or passed, considering predefined return targets and holding-period constraints. In practice, the proposed approach aims to better manage the trade-off between returns and risk while minimizing large drawdowns caused by unexpected market shocks.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08823",
+   "title": "Context Trading in the G20 Context",
+   "url": "https://arxiv.org/abs/2612.08823",
+   "authors": [
+    "N. S. Gonchar",
+    "O. P. Dovzhyk",
+    "A. S. Zhokhin",
+    "W. H. Kozyrsky",
+    "A. P. Makhort"
+   ],
+   "label": "arXiv:2612.08823v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A paper proposing a formal equilibrium model of world trade, based on \"context trading\" and a market-clearing criterion, applied to China's trade with major European productive economies over 2019–2022.",
+    "plain": "The paper looks at how trade between China and several large European manufacturing economies balanced out between 2019 and 2022. It builds a mathematical model of trade in which every market must clear, meaning supply and demand are matched. The abstract claims the model describes all equilibrium states and includes a method for finding one with the smallest surplus of unsold goods.",
+    "why": "It applies an economic-equilibrium model to a real and policy-relevant trade relationship during a turbulent period. The abstract does not show how the results compare with existing trade models or data, so its practical weight is hard to judge from this text alone.",
+    "background": "- Market clearing: a state where the quantity supplied equals the quantity demanded, so nothing is left unsold or unmet.\n- Equilibrium: a balanced state in which no part of the system has a reason to change.\n- Excess supply: goods produced but not bought at the going terms.\n- Trade balance dynamics: how exports and imports between two economies shift over time.\n- The G20 is a forum of major economies; the paper focuses on China and main European productive economies, not the full group.\n- The abstract uses its own terms (\"context trading,\" \"fair\" trade) without defining them, so the full paper is needed to know their exact meaning.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The paper contains a productive application of original concept for world trading description. The comprehensive model created on this ground with the criterion of complete market clearing, a constructive description of all equilibrium states, an original algorithm for finding equilibrium with the smallest excess supply and a method of coordinating the structures of demand and supply, under which international trade is fair, was used to analyze the trade of China with main European productive economies. We present the results of the dynamics analysis for 2019--2022.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05850",
    "title": "From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data",
    "url": "https://arxiv.org/abs/2612.05850",

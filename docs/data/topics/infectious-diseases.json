@@ -3,6 +3,38 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.08.26369663",
+   "title": "Klebsiella as a sentinel of emerging antimicrobial resistance in eastern Democratic Republic of the Congo: multidrug-resistant and carbapenem-resistant isolates at the Bukavu referral hospital, 2024",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369663v1",
+   "authors": [
+    "Kabagale Ansima, C.",
+    "Alanga Murhabazi, S.",
+    "Zigashane Kawala, L.",
+    "Iragi Mulume, G.",
+    "Kalume Kamwanga, K.",
+    "Anani Esuku, M.",
+    "Dina Raharisoa, P.",
+    "Rugendabanga Karume, E.",
+    "Songolo Kongolo, I.",
+    "Baguderha Cubaka, N.",
+    "Mushobekwa Biringanine, W.",
+    "Cubaka Kabagale, A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.08.26369663 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A species-focused secondary analysis of 2024 hospital lab records from Bukavu, DRC, reporting antibiotic resistance patterns (ESBL-compatible, multidrug and carbapenem resistance) in Klebsiella isolates compared with E. coli.",
+    "plain": "Klebsiella is a common group of bacteria that can cause urine, blood and other infections, and many strains now resist the antibiotics meant to treat them. This paper looks at one year (2024) of lab results from a referral hospital in Bukavu, eastern Congo, to see which Klebsiella species were found and how many resisted key drugs. It finds that resistance is common, and that resistance to carbapenems (a last-line antibiotic class) is clearly higher in Klebsiella than in E. coli.",
+    "why": "Data from the Democratic Republic of the Congo on resistance at the species level are described as scarce, so a single-hospital snapshot adds to a thin evidence base. The authors' own conclusions are limited to this one hospital, and the text does not include clinical outcomes or confirmation of the resistance mechanisms, so the findings should be read as warning signals rather than a full picture.",
+    "background": "- Klebsiella pneumoniae is a bacterium that often causes hospital infections; it is a WHO-style \"sentinel\" pathogen, meaning it is tracked as an early indicator of antibiotic resistance.\n- ESBL (extended-spectrum beta-lactamase) is an enzyme that lets bacteria break down many penicillin-type and cephalosporin antibiotics.\n- Carbapenems are among the strongest antibiotics; resistance to them leaves few treatment options.\n- MDR (multidrug-resistant) means resistant to at least one drug in several antibiotic classes, following a standard definition by Magiorakos et al.\n- Phenotypic data are based on how bacteria grow in lab tests, not on genetic confirmation.\n- GLASS is the WHO global system for surveillance of antimicrobial resistance.\n- Odds ratios and confidence intervals are standard ways of expressing how strongly a factor is linked to an outcome and how certain that estimate is.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: Klebsiella pneumoniae is a priority sentinel pathogen for antimicrobial resistance (AMR), but species-level phenotypic data from the Democratic Republic of the Congo (DRC) are scarce. Objective: To describe the species distribution, resistance profiles and resistance phenotypes of Klebsiella spp. at the Hopital Provincial General de Reference de Bukavu (HPGRB) in 2024 and compare them with Escherichia coli. This is a species-focused secondary analysis of the 1,801 isolate laboratory database reported in the parent article (1). Methods: Retrospective analysis of the 1,801 unique isolates of 2024. All Klebsiella records were harmonised; no additional de-duplication was applied, in line with the parent study. Results were used as categorised by the laboratory (S/I/R; I not counted as resistant, but as non-susceptible for MDR). MDR and XDR-compatible phenotypes followed Magiorakos et al. applied to six available antimicrobial categories. Wilson and Newcombe 95% confidence intervals, Fisher/chi-square tests, clustering, PCA and logistic regression were used. Results: Klebsiella accounted for 306/1,801 isolates (17.0%; 95% CI 15.3 to 18.8): K. pneumoniae 245 (80.1%), K. aerogenes 36 (11.8%), K. ozaenae 16 (5.2%), K. oxytoca 7 (2.3%) and Klebsiella sp. 2 (0.7%). Paediatrics contributed 40.5% and urine 53.6% of isolates. In K. pneumoniae, resistance was 88.7% for ceftazidime, 84.0% for ceftriaxone, 71.8% for gentamicin, 69.9% for ciprofloxacin, 38.2% for amikacin, 59.2% for piperacillin-tazobactam and 17.3% for meropenem. Across Klebsiella spp., third-generation cephalosporin resistance (ESBL-compatible) was 87.5% (239/273; 95% CI 83.1 to 90.9), MDR 85.4% (240/281; 80.8 to 89.1) and carbapenem resistance 17.4% (45/259; 13.2 to 22.5), versus 4.5% in E. coli (3.9-fold; p<0.001). Carbapenem resistance was 24.1% in paediatrics and 36.1% in blood isolates, and 41/43 carbapenem-resistant isolates tested were also resistant to fluoroquinolones. Male sex was associated with MDR (adjusted OR 3.69; 95% CI 1.75 to 7.77). No temporal trend was observed. Results were unchanged in a sensitivity analysis restricted to the first isolate per ID, month and specimen (n=287). Conclusions: Phenotypes compatible with ESBL production, multidrug resistance and carbapenem resistance are common among Klebsiella at HPGRB, with carbapenem resistance clearly higher than in E. coli and then in the hospital as a whole. Carbapenemase confirmation, extended testing (colistin, Fosfomycin, ceftazidime-avibactam), clinical data and integration into GLASS are urgently needed. Keywords: antimicrobial resistance; Klebsiella pneumoniae; ESBL; carbapenem resistance; MDR; Democratic Republic of the Congo; Bukavu",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.04.26369700",
    "title": "Synchronized Return of Respiratory Virus Seasonality Across Four Climatically Distinct U.S. Military Communities, 2022 to 2026",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369700v1",
@@ -26,54 +58,14 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A retrospective analysis of 319,754 molecular respiratory tests from four U.S. Army medical centers (March 2022 to February 2026) compares monthly positivity for SARS-CoV-2, influenza A, RSV and rhinovirus/enterovirus across climatically different sites, age groups and seasons.",
-    "plain": "Before COVID-19, flu, RSV and other common respiratory viruses followed fairly predictable yearly cycles, but the pandemic scrambled those timings. This study looked at lab test results from four U.S. Army hospitals in Hawaii, Washington, Texas and North Carolina over about four years to see whether those usual patterns have come back, and whether they look the same in very different climates. The authors report that the viruses' seasonal rhythms moved together across all four sites, with RSV still arriving somewhat later than before the pandemic.",
-    "why": "Knowing whether respiratory virus seasons have settled back into a predictable pattern helps hospitals and public health planners time staffing, vaccination and testing. The text does not describe interventions or outcomes beyond timing and positivity, so its direct practical impact is unclear from this summary alone.",
-    "background": "- Positivity: the share of tests that come back positive for a given virus in a given month.\n- RSV (respiratory syncytial virus): a common virus that causes cold-like illness and can be serious in infants and young children.\n- Influenza A and SARS-CoV-2: the flu virus type A and the virus that causes COVID-19.\n- Rhinovirus/enterovirus: a large group of common cold viruses.\n- Correlation (r): a number from -1 to 1 showing how closely two monthly patterns move together; values near 1 mean they rise and fall in step.\n- Coinfection: when a person tests positive for more than one virus at once.\n- Syndromic panel: a multi-target test that checks for many respiratory pathogens at once.\n- Retrospective observational study: analysis of existing records, not a controlled experiment, so it shows association and timing rather than cause.",
-    "difficulty": "intermediate",
+    "one_liner": "A retrospective analysis of 319,754 molecular respiratory tests from four U.S. Army medical centers (Hawaii, Washington, Texas, North Carolina; March 2022 to February 2026) examines how monthly positivity for RSV, influenza A, SARS-CoV-2, and rhinovirus/enterovirus has returned toward pre-pandemic seasonal timing across climates.</one_liner>\n<parameter name=\"plain\">Before COVID-19, respiratory viruses like flu and RSV followed fairly predictable yearly cycles, but the pandemic scrambled those cycles. This study looked at four years of test results from four military hospitals in very different climates to see whether the usual timing has come back and whether it has come back in the same way everywhere. The authors report that the seasonal patterns moved together across sites, though RSV was still shifting back toward its old winter peak.",
+    "plain": "",
+    "why": "Knowing when each virus peaks helps hospitals plan staffing and vaccination timing, and it shows whether pandemic-era disruption is fading. The text reports that the patterns were correlated across sites, but it is an observational study of one health system, so how far these findings generalize to other populations is unclear from the text alone.</why>\n<parameter name=\"background\">- Positivity: the share of tests that come back positive for a given virus in a given month.\n- RSV (respiratory syncytial virus): a common cause of colds that can be serious in infants and young children.\n- Influenza A: a major flu virus type with yearly seasonal waves.\n- SARS-CoV-2: the virus that causes COVID-19.\n- Rhinovirus/enterovirus: common cold viruses.\n- Correlation (r): a number from -1 to 1 showing how closely two series move together; higher values mean they move more in step.\n- Coinfection: when a person is infected with more than one virus at the same time.\n- Syndromic panel: a single test that screens for many respiratory pathogens at once.</background>\n<parameter name=\"difficulty\">intermediate",
+    "background": "",
+    "difficulty": "",
     "ai": true
    },
    "abstract": "The COVID-19 pandemic disrupted the seasonality of respiratory viruses, and it is unclear whether pre-pandemic patterns have returned uniformly across climates. We analyzed 319,754 molecular respiratory tests from four U.S. Army medical centers in Hawaii, Washington, Texas and North Carolina (March 2022 to February 2026) and calculated monthly positivity for each pathogen among tests that reported it. Respiratory syncytial virus (RSV) positivity peaked in October 2022 at all four sites, then shifted later, reaching December by 2024-25 and December to February in 2025-26. Influenza A peaked in November 2022 and in December or January thereafter. SARS-CoV-2 peaked each summer, in July or August, at 24% to 28% positivity. Monthly positivity was correlated across all sites for SARS-CoV-2 (r = 0.63-0.94), influenza A (r = 0.61-0.86) and RSV (r = 0.69-0.92), including tropical Honolulu, but less so for rhinovirus/enterovirus (r = 0.29-0.59), which peaked each September. Influenza A peaked in the same month in all age groups in three of four seasons, whereas after 2022 RSV peaked in children aged 5 years or younger 1 to 2 months before adults. Influenza A positivity was higher in colder, drier months and rhinovirus/enterovirus positivity when schools were in session; air arrivals were not associated with higher positivity. Coinfections were found in 18.2% of syndromic panels from children aged 5 years or younger and varied little by season, but the viruses involved followed the seasons. Respiratory virus seasonality has returned in step across climatically distinct communities, with RSV timing still moving back toward its pre-pandemic winter peak.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.03.26368792",
-   "title": "Discovery of Cell-Intrinsic Regulators of Epstein-Barr Virus Infection via Targeted CRISPR Screening",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26368792v1",
-   "authors": [
-    "Reinoso-Vizcaino, N. M.",
-    "Lim, J. Q.",
-    "Grabowski, J. C.",
-    "Berkman, A.",
-    "Zhang, Y.",
-    "Karakoc-Aydiner, E.",
-    "Ertem, D.",
-    "Xiong, J.",
-    "Zhao, W.-L.",
-    "Ong, C. K.",
-    "NIAID Centralized Sequencing Program,",
-    "Melani, C.",
-    "Roschewski, M.",
-    "Su, H. C.",
-    "Ozen, A.",
-    "Freeman, A. F.",
-    "Dowdell, K.",
-    "Durkee-Shock, J.",
-    "Cohen, J. I.",
-    "Luftig, M. A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.03.26368792 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A targeted CRISPR knockout screen in primary human B cells identifies host genes that promote or restrict Epstein-Barr virus-driven B-cell outgrowth, with a mechanistic focus on free ISG15 and USP18 dampening type I interferon amplification.",
-    "plain": "Epstein-Barr virus (EBV) infects most people and can cause several cancers, and it has been linked to multiple sclerosis. This study used a gene-editing method to switch off many human genes one at a time in immune B cells, then checked which ones made it easier or harder for the virus to make those cells multiply. It found 11 genes that help the virus and 35 that hold it back, and it traced one protein-tag system, ISG15 with its partner USP18, as an important brake on the cell's antiviral alarm signals.",
-    "why": "Knowing which cell-internal factors control EBV could point to new ways to understand who is at risk of EBV-related disease. The text also reports rare inherited variants in UBA7, an enzyme needed to attach ISG15, in patients with severe EBV-associated disease, which suggests a possible link, though the text does not show how large this risk is.",
-    "background": "- EBV is a common herpesvirus that infects B cells, a type of white blood cell, and can drive them to multiply uncontrollably.\n- Inborn errors of immunity are inherited immune-system defects; they have already explained how the wider body controls EBV.\n- CRISPR-Cas9 is a gene-editing tool used here to knock out individual genes; a \"screen\" tests many knockouts at once.\n- Primary B cells are cells taken directly from donors, not immortal cell lines.\n- Type I interferons are signaling proteins that alarm cells against viruses; ISG15 is a small protein that can tag other proteins, and USP18 removes such tags and dampens interferon signaling.\n- Restriction factors are host proteins that limit viral infection; host factors are those the virus relies on.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Epstein-Barr Virus (EBV) is a ubiquitous B-lymphotropic human herpesvirus linked to numerous malignancies and, more recently, multiple sclerosis. Human genetic variation leading to inborn errors of immunity has explained cell-extrinsic control of EBV infection in vivo. However, cell-intrinsic control of EBV remains incompletely understood. Here, employing a Cas9-ribonucleoprotein-based screen in primary B cells, we identified 11 new host factors that promote and 35 that restrict EBV-driven outgrowth. Restriction factors included BCR signaling regulators such as the phosphatases DUSP2 and PTEN that limit transformation. Notably, the ubiquitin-like modifier ISG15 was critical for early EBV-driven B-cell outgrowth. Mechanistically, free, unconjugated ISG15 together with USP18 suppresses type I IFN signaling amplification, determining EBV susceptibility. Finally, we identified rare, deleterious germ-line variants in UBA7, the ISG15 E1 enzyme, in patients with severe EBV-associated diseases, suggesting that ISG15 homeostasis may represent a risk factor for inadequate EBV control.",
    "source": "medrxiv"
   },
   {

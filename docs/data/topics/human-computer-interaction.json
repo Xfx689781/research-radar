@@ -3,6 +3,57 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10668",
+   "title": "The more the better? Multisensory redundant mappings to convey information in abstract visualizations",
+   "url": "https://arxiv.org/abs/2612.10668",
+   "authors": [
+    "Alejandro Rey",
+    "Andrea Bellucci",
+    "Paloma D\\'iaz",
+    "Ignacio Aedo"
+   ],
+   "label": "arXiv:2612.10668v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A within-subjects study (n = 52) testing whether redundantly encoding data in a simple 3D point-cloud visualization through visual, auditory (pitch), and haptic (vibration) channels improves task efficiency, accuracy, and workload.",
+    "plain": "Virtual reality can show data in more than one way at once, for example by sight, sound, and touch. This paper asks whether using several senses to show the same information at the same time helps people read the data, and it tested this with 52 participants on a simple 3D dot-cloud display. The authors report that repeating the information across senses helped performance when the visual channel was compromised, while people's experiences of the vibration signal varied.",
+    "why": "Most immersive data tools still rely mainly on sight, so showing that extra senses can back up a visual display is relevant to designing more accessible or usable VR analytics. The text only covers simple visualizations, so how far these findings extend to complex real-world data is not established.",
+    "background": "- Immersive Analytics: using VR or AR to explore data.\n- Multisensory / redundant encoding: the same data value is conveyed through more than one sense (e.g., dot size, pitch, and vibration all reflecting one value).\n- Sensory substitution: replacing one sense's job with another, which the authors contrast with their redundant approach.\n- Point cloud: a set of individual dots placed in 3D space.\n- Within-subjects study: every participant experiences all conditions, so results are compared within the same people.\n- Workload: how much mental effort a task demands, often measured by questionnaire.\n- Haptic: relating to touch or vibration feedback.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Immersive technology like Virtual Reality enables the integration of multisensory stimuli in data visualizations, enhancing comprehension and decision-making, especially when the visual channel is overloaded or ambiguous. While most Immersive Analytics (IA) applications rely on visual-centric approaches, multisensory feedback remains rare, and few studies have explored non-visual senses as conventional channels for data representation. Existing work often focuses on sensory substitution rather than leveraging the potential of redundant multisensory codification. This study addresses this gap by investigating the combined use of visual, auditory, and haptic stimuli for encoding data in a simple abstract visualization. We conducted a within-subjects study (n = 52) using a 3D point-cloud visualization to evaluate how redundant codifications (node radius, pitch, and vibration intensity) influence task efficiency, accuracy, and user workload. We also studied behaviour and user experience when presented with the different combinations of stimuli. Our findings show that redundant mappings positively affect performance metrics in situations where the visual modality might be compromised. The user experiences varied, underscoring the need for tailored training and adaptation to artificial sensory codifications such as vibration. While limited to simple visualizations, this study provides insights into designing effective multisensory redundant codifications.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09151",
+   "title": "\"The Robot Was Listening to Me\": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration",
+   "url": "https://arxiv.org/abs/2612.09151",
+   "authors": [
+    "Seungwan Jin",
+    "Rachel Lowy",
+    "Yeonsoo Chang",
+    "Dongyeop Kang",
+    "Jeyoun Dong",
+    "Sehoon Ha",
+    "Jennifer G Kim"
+   ],
+   "label": "arXiv:2612.09151v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A user study of an LLM-powered robot dog that people guide through a collaborative task, comparing how young adults with intellectual and developmental disabilities and neurotypical participants interact with it and what they gain from it.",
+    "plain": "Robots are often designed for speed and efficiency, and people with neurodevelopmental differences are often treated as passive users of them. This study built a robot dog that talks with users through a large language model (the technology behind chatbots) and let young adults with intellectual and developmental disabilities and neurotypical participants guide it through a task. The researchers found that neurotypical participants mostly used the robot as a tool, while the disabled participants gave it feedback and guidance as if it were a partner they could teach. The authors report that this seemed to build confidence and a sense of emotional connection.",
+    "why": "It challenges the common assumption that robots for disabled users should simply be efficient helpers, and suggests designs that give users more say. The text does not show how broadly the findings apply, since it describes one study with its own set of participants and robot versions.",
+    "background": "- Human-robot interaction (HRI): the study of how people and robots work and communicate together.\n- Neurodivergent (ND) vs. neurotypical (NT): ND refers to people whose brains work differently, such as those with intellectual and developmental disabilities (IDD); NT refers to people without such differences.\n- Large language model (LLM): an AI system trained on large amounts of text that can understand and generate language, letting people talk to the robot naturally.\n- Self-efficacy: a person's belief in their own ability to succeed at something.\n- User agency: the degree to which users feel in control and able to shape an interaction.\n- Efficiency-centered design: judging a technology mainly by how fast and accurately it completes tasks.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Users' characteristics---such as cognitive profiles or social motivations---shape how they engage with robots in everyday settings, indicating the importance of considering user diversity in Human-Robot Interaction (HRI). In particular, neurodivergent (ND) users' motivations and interaction patterns can differ from neurotypical (NT) users. However, research on robots for ND individuals has often reflected NT-centered design perspectives, which position them as passive recipients rather than active users with agency. This framing risks overlooking how ND users can shape and lead interactions. To better understand how ND and NT users differ in their interaction patterns and the benefits they perceive from collaborating with a robot, we developed an LLM-powered robot dog that enables users to guide it through a collaborative task. We conducted a user study comparing how ND participants---young adults with intellectual and developmental disabilities (IDD)---and NT participants interacted with two robot agents that differed in their interaction features and task performance. Results show that NT participants tended to treat the robot as a functional tool, prioritizing efficiency, while ND participants valued interaction, treating the robot as if it were a teachable partner through feedback and guidance. These interactions fostered self-efficacy and emotional connection. Our findings suggest that robots should move beyond efficiency-centered design, focusing instead on creating opportunities for user agency and engagement that support inclusive collaboration.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04658",
    "title": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "url": "https://arxiv.org/abs/2612.04658",

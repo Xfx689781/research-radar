@@ -3,6 +3,38 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.04.771321",
+   "title": "Suppression of responses to IL-25 by secretions of an intestinal nematode",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771321v1",
+   "authors": [
+    "Gelly, J.",
+    "Smyth, D. J.",
+    "Shek, V.",
+    "Chia, S. L.",
+    "Fisher, G.",
+    "Di Carmine, S.",
+    "Colomb, F.",
+    "Frangova, T.",
+    "Chauche, C.",
+    "Maizels, R. M.",
+    "Lloyd, A. F.",
+    "McSorley, H. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771321 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Excretory/secretory products of the intestinal nematode Heligmosomoides polygyrus bakeri suppress IL-25 signalling in vitro, and acetylcholinesterase-1 (AChE1) is proposed as the likely direct IL-25-binding suppressor.",
+    "plain": "Parasitic worms release proteins that can calm the immune system, which lets them survive in the gut. This paper looks at one such signal, a messenger molecule called IL-25 that normally helps the body fight worms, and finds that the worm's secretions can block the body's response to it in lab cultures. The authors used two separate chemical sorting methods to narrow the search, and both pointed to one worm enzyme, AChE1, as the most likely cause.",
+    "why": "It suggests a specific way parasites may dampen the body's anti-worm defences, which could matter for understanding chronic infections and allergy-like immune responses. However, the link between AChE1 and IL-25 is a proposal based on these experiments, and the text does not show that AChE1 blocks IL-25 in live animals or people.",
+    "background": "- IL-25 (interleukin-25) is a signalling protein (cytokine) that switches on type 2 immunity, the arm of the immune system used against worms and involved in allergies.\n- ILC2 cells (type 2 innate lymphoid cells) and memory Th2 cells are immune cells that respond to IL-25 and drive anti-parasite responses.\n- HES (excretory/secretory products) is the mixture of proteins a worm releases, here from Heligmosomoides polygyrus bakeri, a mouse intestinal worm used as a model.\n- Pull-down mass spectrometry fishes out proteins that stick to a target molecule and identifies them by mass.\n- Size exclusion and anion exchange chromatography separate proteins by size and electrical charge, respectively.\n- Acetylcholinesterase is an enzyme that breaks down the signalling chemical acetylcholine; here it is proposed to have a second, binding role.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The secretions of parasitic nematodes contain immunomodulatory proteins which inhibit type 2 immune responses designed to damage and eject the parasites. An important cytokine in the anti-parasitic type 2 immune response is IL-25, which activates type 2 innate lymphoid cells (ILC2) and memory Th2 cells, inducing anti-parasite responses. Here, we find that the excretory/secretory products (HES) of the intestinal nematode Heligmosomoides polygyrus bakeri (Hpb) can abrogate the response to IL-25 stimulation in vitro. We find that this suppressive effect is heat-labile, can act on both mouse and human IL-25, and must be present simultaneously with IL-25 stimulation to have an effect. We hypothesised that a factor in HES binds directly to IL-25, and therefore carried out pull-down mass spectrometry to identify IL-25-binding proteins. In an orthogonal approach, we also fractionated HES by size, using size exclusion chromatography, and charge, using anion exchange chromatography, and identified proteins which correlated with the suppressive effect. Both approaches identified Hpb acetylcholinesterase-1 (AChE1) as the most likely protein responsible for IL-25 suppression. Therefore we propose that AChE1 interacts directly with IL-25, blocking responses to the cytokine.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.03.771180",
    "title": "Predicting bacterial population crashes during phage therapy",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771180v1",
@@ -16,52 +48,14 @@
    "primary_category": "microbiology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A mathematical framework models phage therapy against established, resource-limited bacterial populations, finding that treatment outcomes hinge on transient population crashes sensitive to resource consumption dynamics, with phage and bacterial reproductive numbers as key predictors.",
-    "plain": "This paper is about whether viruses that infect bacteria (phages) can wipe out an already established bacterial infection, rather than just slowing its growth. The authors build a mathematical model of this situation, where bacteria compete for limited resources, and use it to work out when treatment succeeds. They report that success depends on short-lived drops in bacterial numbers, and that other microbes in the same environment can either help or hinder the treatment.",
-    "why": "Phage therapy is being explored as a possible response to antimicrobial resistance, but the text notes that predictive tools for it are limited. The work may help guide which treatments are likely to clear an infection, though the text itself is a modeling study and does not report clinical testing.",
-    "background": "- Bacteriophages (phages): viruses that infect and kill bacteria, and reproduce inside them.\n- Antimicrobial resistance: bacteria evolving to survive standard antibiotics.\n- Reproductive number: a measure of how many new infections or copies one unit produces in a given setting; above a threshold, the population tends to grow.\n- Mathematical model: equations describing how populations change over time, used to predict outcomes under different conditions.\n- Resource-limited population: a population whose growth is capped by available nutrients or space.\n- Transient population crash: a sharp but temporary drop in numbers.",
+    "one_liner": "A mathematical model of phage therapy in established, resource-limited bacterial populations, showing that treatment outcomes hinge on transient population crashes sensitive to resource consumption dynamics, with phage and bacterial reproductive numbers as predictors and effects of competing microbes and resistant strains.",
+    "plain": "Phages are viruses that infect and kill bacteria, and doctors are looking at them as a possible treatment for infections that antibiotics no longer control. This paper builds a mathematical model of what happens when phages are applied to a bacterial population that is already established and limited by food or other resources. The authors report that whether the phages wipe out the bacteria depends on short-lived population crashes, and that the outcome is sensitive to how fast the bacteria use up resources.",
+    "why": "Most existing phage models focus on slowing the spread of an invader, so a framework for fully eliminating an established infection addresses a stated gap. The text suggests the work may help guide treatment design and explain variability in outcomes, but the abstract alone does not show how well the predictions hold up against real experiments or patients.",
+    "background": "- Bacteriophages (phages): viruses that infect and kill specific bacteria; they are being studied as alternatives to antibiotics.\n- Antimicrobial resistance: bacteria evolving to survive drugs that once killed them.\n- Reproductive number: roughly, how many new infections or copies one individual produces in a given setting; above a threshold, the population grows.\n- Population crash: a sharp, temporary drop in population size.\n- Resource limitation: bacteria grow only as far as nutrients allow, which shapes how they respond to attack.\n- Mathematical model: equations that simulate how populations change over time, used here to predict outcomes without running experiments.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Bacteriophages, viruses that prey on bacteria, are increasingly being explored as antimicrobial therapeutics, offering a potential solution to rising antimicrobial resistance. However, despite ongoing case studies and clinical trials, predictive frameworks for phage therapy remain limited. Existing models have largely focused on delaying the growth of invading pathogens, but understanding when phage can fully eliminate established bacterial populations remains a critical open challenge. Here, we address this gap by developing a mathematical framework for modeling phage therapy in established, resource-limited populations. We show that therapeutic outcomes are governed by transient population crashes that are exponentially sensitive to the dynamics of resource consumption. We derive analytical approximations that identify the reproductive numbers of phages and bacteria as key predictors of treatment efficacy. Extending this framework to more complex ecological settings, we find that phage-driven crashes create opportunities for resistant strains to expand, while competing microbes can either enhance or inhibit treatment efficacy depending on their effects on pathogen growth and phage replication. Together, our results reveal how ecological context can generate substantial variability in phage therapy outcomes and provide quantitative principles for designing more effective treatments.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.04.771430",
-   "title": "CCL3 Therapy Boosts Immunotherapy Efficacy Against Glioma through Increased Systemic T-cell Numbers",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771430v1",
-   "authors": [
-    "Hotchkiss, K. M.",
-    "Cho, E.",
-    "Janampalli, M.",
-    "Cook, S. L.",
-    "Wilkinson, D.",
-    "Shen, S.",
-    "Moelker, E.",
-    "Singh, K.",
-    "Halabi, D.",
-    "Norberg, P.",
-    "Archer, G. E.",
-    "Nair, S.",
-    "Ayasoufi, K.",
-    "Khasraw, M.",
-    "Gunn, M.",
-    "Fecci, P. E.",
-    "Batich, K.",
-    "Sampson, J. H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.04.771430 v1",
-   "primary_category": "immunology",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "In mouse models of glioma, CCL3 chemokine co-administration increased dendritic cell vaccine migration to lymph nodes via CCR5, expanded systemic T cells, and improved survival when combined with DC vaccination, anti-PD-1, or a 4-1BB agonist.",
-    "plain": "This study looks at whether a signaling protein called CCL3 can help immunotherapies work against glioblastoma, an aggressive brain cancer that rarely responds to treatment. In laboratory and mouse experiments, CCL3 helped immune cells move to the lymph nodes and raised the number of T cells circulating in the body and reaching the brain. CCL3 alone did not extend survival, but when added to other immunotherapies, the authors report that a substantial share of mice survived long term.",
-    "why": "Glioblastoma has very limited treatment options, and earlier dendritic cell vaccines have struggled to reach lymph nodes and to overcome immune suppression. If the effect holds up, CCL3 could be a low-toxicity add-on to existing immunotherapies, but the evidence so far is preclinical (mice only), and the text does not address safety or human translation.",
-    "background": "- Glioblastoma: a fast-growing brain tumor with median survival under about 21 months, resistant to immunotherapy.\n- Immunotherapy: treatments that help the body's own immune system attack cancer.\n- Dendritic cell (DC) vaccine: immune cells loaded with tumor-related antigens to train T cells; they must migrate to lymph nodes to work.\n- Chemokine: a signaling protein that guides immune cells to move; CCL3 acts through the receptor CCR5.\n- T cells: immune cells that kill target cells; CD8+ T cells are the killer subtype.\n- Checkpoint and co-stimulation drugs: anti-PD-1 blocks an \"off switch\" on T cells; a 4-1BB agonist stimulates T cells.\n- Preclinical: tested in cells and animals, not yet in people.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Background: Glioblastoma has a median overall survival of less than 21 months and remains resistant to immunotherapy. Dendritic cell (DC) vaccines have shown some promise but ultimately fail due to limited migration and widespread immune suppression in brain tumor patients. Chemokines (e.g., CCL3) play crucial roles in immune cell migration and function and may serve as a safe adjuvant able to enhance immunotherapy efficacy. Methods: We evaluated the effect of CCL3 on bone marrow-derived DC (BMDC) vaccine migration using in vitro transwell assays toward the chemokine CCL19, and in vivo tracking of DsRed BMDC vaccines to draining lymph nodes following local (intradermal) or systemic (intravenous) CCL3 administration in C57Bl/6 mice. BMDCs from CCR5-/- mice were used to confirm the CCL3-CCR5 mechanistic axis. Antigen-specific T cell responses were quantified by tetramer staining and intracellular cytokine staining after OVA-loaded BMDC vaccination. Systemic immunosuppression and T cell sequestration were assessed in CT2A and SMA560 orthotopic glioma models by measuring spleen weight and T cell counts in bone marrow, blood, and brain across single- and multi-dose CCL3 regimens (days 7, 14, and 21 post-tumor implantation). Survival was evaluated in CT2A, SMA560, and GL261-OVA glioma models with CCL3 given as monotherapy or combined with BMDC vaccination, anti-PD-1, or a 4-1BB agonist. Results: CCL3 increased BMDC vaccine migration to lymph nodes by 200% in vitro and 250% in vivo, an effect ablated in CCR5-/- mice. CCL3 also increased vaccine-specific CD8+ T cells 3-fold. In tumor-bearing mice, CCL3 reversed hallmarks of glioma-induced immunosuppression, doubling spleen size, reducing bone marrow T cell sequestration by 50%, and increasing T cells in blood and brain by over 200%, with or without a DC vaccine. While CCL3 monotherapy did not extend survival, it licensed efficacy of otherwise-unsuccessful immunotherapies: combination with BMDC vaccine produced 38-43% long-term survival, and combination with 4-1BB agonist produced 60-90% survival. Conclusions: CCL3 is a promising adjuvant that enhances the efficacy of otherwise ineffective immunotherapies in preclinical glioma models.",
    "source": "biorxiv"
   },
   {

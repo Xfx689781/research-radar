@@ -3,6 +3,51 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10912",
+   "title": "Population Robustness and Uncertainty Quantification under Local Tilts",
+   "url": "https://arxiv.org/abs/2612.10912",
+   "authors": [
+    "Chen Cheng",
+    "Dmitriy Drusvyatskiy",
+    "John Duchi",
+    "Rohith Kuditipudi"
+   ],
+   "label": "arXiv:2612.10912v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper develops a local influence-functional framework that maps small distributional tilts of the population to shifts in a statistical parameter, with consistency and confidence-set guarantees for robustness quantification.",
+    "plain": "Statisticians often ask how much an estimate would change if the data were contaminated by outliers, missing values, or deliberate tampering. This paper looks at a version of that question where the whole underlying population shifts slightly, not just a few samples are removed. The authors offer general tools to find the direction of shift that matters most, estimate it, and build confidence sets around the resulting effect.",
+    "why": "Most earlier robustness methods give conservative worst-case bounds or only consider dropping samples, so this work aims for more usable, inference-ready measures of stability. The text does not indicate how widely the approach will be adopted, and its results are stated only for infinitesimal shifts, so its reach beyond that local setting is unclear.",
+    "background": "- Estimator: a rule that computes a parameter (such as a mean or regression coefficient) from data.\n- Influence function: a standard measure of how much an estimate moves when one data point is removed or changed.\n- Distributional tilt: a small reweighting of the population's probability distribution, as opposed to changing individual points.\n- Local (infinitesimal) shift: a very small change in the distribution, so that linear approximations apply.\n- Confidence set: a range of plausible parameter values that contains the truth with a stated probability.\n- Hypothesis testing: a procedure for deciding whether data are consistent with a claimed value.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study robustness and stability in statistical estimation that deviates from conventional sampling error due to outliers, missing data or adversarial corruption of the samples. Previous works primarily study the consequences of removing portions of the samples, while we focus on robustness quantification in statistical inferential questions when there is a potential population tilt. We provide generic approaches to identify consequences of the tilts, estimate the most influential tilt direction, infer problem-specific parameters and build confidence sets for them. Our methodology amounts to studying local tilts through the influence functional, which---unlike usual influence functions that measure the variation in the parameter due to removal of a sample---maps arbitrary distributional tilts to parameter shifts. Existing approaches often provide conservative worst-case guarantees and fall short of providing inferential power to population-level stability. We address these two limitations in the local sense---that is, when the distribution shift is infinitesimal. Our way of quantifying robustness provides consistency and inferential guarantees, with applications to hypothesis testing and generating confidence sets. We apply this framework to both simulated data and real-world datasets to evaluate the impact of distribution shifts with uncertainty quantification.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08745",
+   "title": "Federated Kernel-Based Two-Sample Testing under Sparse and Dense Alternatives",
+   "url": "https://arxiv.org/abs/2612.08745",
+   "authors": [
+    "Alejandro de la Concha"
+   ],
+   "label": "arXiv:2612.08745v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper formalizes federated two-sample testing across silos via kernel mean embeddings and MMD, derives nonasymptotic minimax testing rates in terms of silo count, sparsity, and per-silo sample size, and proposes an adaptive test without raw-data sharing that attains these rates up to log factors.",
+    "plain": "Several data holders (called silos) each have samples from two possible distributions, and the question is whether the two distributions are the same everywhere. The paper asks how hard this check is when the difference shows up in only a few silos (sparse) versus many (dense). It derives the best achievable accuracy limits for such tests and proposes a test that gets close to those limits without sharing raw data.",
+    "why": "Federated settings, where data cannot be pooled for privacy or regulatory reasons, make statistical testing harder, and this work gives precise limits on what is achievable. The text does not indicate specific applications or empirical validation, so its practical reach beyond theory is unclear from the excerpt alone.",
+    "background": "- Two-sample test: a statistical test deciding whether two samples come from the same distribution.\n- Federated setting: data is split across several holders (silos) who keep their data locally.\n- Kernel mean embedding: a way to represent a whole distribution as a single point in a function space, so distributions can be compared.\n- Maximum mean discrepancy (MMD): a distance between two distributions computed from these embeddings; zero when they are equal.\n- Minimax rate: the best worst-case sample requirement any test can achieve, showing how difficulty scales with parameters.\n- Sparse vs. dense alternatives: the difference appears in few silos versus many.\n- Adaptive test: a test that does not need to know the sparsity level in advance.\n- Nonasymptotic: results hold for finite sample sizes, not only as sizes go to infinity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we study a two-sample testing problem in a federated setting, where each silo $v \\in \\{1,\\dots,N\\}$ has access to observations coming from a pair of probability measures $P_v,Q_v$. The goal is to test the global null hypothesis $P_v=Q_v$ at every silo against the alternative under which they differ at one to $k$ of them. As a first contribution, we formalize this testing problem in terms of kernel mean embeddings and the maximum mean discrepancy (MMD). We then derive nonasymptotic minimax rates of testing that quantify the joint effects of the number of silos $N$, the sparsity level $k$, and the number of observations per silo. Finally, we propose an adaptive test that avoids raw-data sharing and achieves minimax rates up to logarithmic factors.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06230",
    "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",
    "url": "https://arxiv.org/abs/2612.06230",

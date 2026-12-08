@@ -3,6 +3,48 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10288",
+   "title": "On a question of Kobayashi",
+   "url": "https://arxiv.org/abs/2612.10288",
+   "authors": [
+    "Ming Xiao"
+   ],
+   "label": "arXiv:2612.10288v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper constructs disk bundles over compact Riemann surfaces of genus at least five whose Bergman metric is complete while all holomorphic functions are constant, and uses these to answer Kobayashi's question negatively in every complex dimension n ≥ 2.",
+    "plain": "Mathematicians study a kind of geometry on complex spaces, called the Bergman metric, which measures distances in a way tied to the holomorphic (complex-differentiable) functions on the space. A known result says that for regions in ordinary complex space, a complete Bergman metric forces the region to be \"holomorphically convex,\" meaning it has enough holomorphic functions to pin down its shape. This paper builds specific counterexample spaces showing the same implication can fail for general complex manifolds.",
+    "why": "It answers a question Kobayashi posed, showing the link between metric completeness and function-theoretic convexity does not extend beyond the classical setting. The text does not say how this affects wider applications, so its significance beyond this question is unclear.",
+    "background": "- Complex manifold: a space that locally looks like complex coordinates, generalizing the complex plane.\n- Holomorphic function: a complex-valued function that is complex-differentiable; the paper's examples have only constant ones.\n- Bergman metric: a distance structure defined from holomorphic functions; \"complete\" means no finite-length path runs off to a missing boundary.\n- Holomorphically convex: a space with enough holomorphic functions to separate points and control how it can be exhausted by compact pieces.\n- Riemann surface: a one-complex-dimensional complex manifold; genus is the number of \"handles\" on it.\n- Disk bundle: a family of disks parametrized by a base surface, locally a product.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A classical theorem states that a domain in $\\mathbb{C}^n$ with a complete Bergman metric is holomorphically convex. Kobayashi asked whether the same holds for an arbitrary complex manifold. In this paper, we construct a disk bundle $D$ over each compact Riemann surface of genus at least five such that the Bergman metric of $D$ is complete and every holomorphic function on $D$ is constant. Building on these examples, we give counterexamples to Kobayashi's question in every complex dimension $n \\geq 2$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09133",
+   "title": "Ueda-type linearization for singular curves",
+   "url": "https://arxiv.org/abs/2612.09133",
+   "authors": [
+    "Takayuki Koike"
+   ],
+   "label": "arXiv:2612.09133v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper extends Ueda's linearization theorem, which concerns unitary flat normal line bundles on curves in complex surfaces, to connected compact reduced curves that may have singularities.",
+    "plain": "The paper is about a question in complex geometry: how to describe shapes (curves) sitting inside a complex surface together with a certain kind of twisting \"rule\" attached to them. A known result of Ueda covers smooth curves, and this work extends it to curves that may have pinch points or self-crossings. The authors do this by extending functions defined on the curve across its singular spots, using a classical interpolation formula together with careful size bounds on small neighborhoods of those spots.",
+    "why": "Extending a known theorem from smooth to singular curves is a natural step in the field, and the text presents it as a generalization of Ueda's result. The text does not say what further applications it leads to, so its wider significance is unclear from the abstract alone.",
+    "background": "- Complex surface: a space locally like the complex plane in two complex dimensions.\n- Compact reduced curve: a closed, finite-size one-dimensional complex set with no hidden multiplicities; \"singular\" means it has points where it is not smooth, such as crossings or cusps.\n- Line bundle: a family of one-dimensional vector spaces attached to each point, roughly a consistent way of assigning a number-like object everywhere.\n- Unitary flat line bundle: a line bundle whose transition \"twists\" have absolute value one and are locally constant; it is described by a representation of the fundamental group.\n- Ueda's linearization theorem: a classical result describing when such bundles on a curve can be made to look simple (linear) in a neighborhood.\n- Hermite interpolation: a formula that builds a function matching prescribed values and derivatives at given points.\n- L-infinity estimate: a bound on the largest size a function takes on a set.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give a generalization of Ueda's linearization theorem to connected compact reduced curves, possibly singular, with unitary flat normal line bundles in non-singular complex surfaces. The proof uses Hermite's interpolation formula to extend holomorphic functions from a curve with $L^\\infty$ estimates on suitably chosen neighborhoods of singular points.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05424",
    "title": "CNED sets and Sobolev removability",
    "url": "https://arxiv.org/abs/2612.05424",

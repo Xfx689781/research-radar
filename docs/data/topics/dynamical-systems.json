@@ -3,6 +3,50 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11268",
+   "title": "Pesin's entropy formula for non-smooth maps and flows",
+   "url": "https://arxiv.org/abs/2612.11268",
+   "authors": [
+    "Elia Bru\\'e",
+    "Maria Colombo",
+    "Carl Johan Peter Johansson"
+   ],
+   "label": "arXiv:2612.11268v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proves Pesin's entropy formula, which links metric entropy to Lyapunov exponents, for a class of non-smooth dynamical systems including Lagrangian flows of Sobolev velocity fields and systems with singularities, using Mañé's method instead of Pesin theory.",
+    "plain": "This paper studies how chaotic a system is when it moves through space, for systems whose rules are not smooth (they may have sharp edges, kinks, or singular points). The authors show that a standard formula relating two measures of chaos still holds for this wider class. Their argument avoids a heavier body of theory, because that theory is not yet known to apply to the full class.",
+    "why": "Pesin's formula is a central tool in the study of chaotic motion, so extending it to non-smooth settings widens where those tools can be used. The text does not say what concrete applications it will have, so the wider significance is uncertain from the abstract alone.</why>\n<parameter name=\"background\">- Dynamical systems: rules that describe how a point or fluid particle moves over time.\n- Metric entropy: a measure of how unpredictable or chaotic the motion is, relative to a chosen probability measure.\n- Lyapunov exponents: rates at which nearby trajectories separate, exponentially fast on average; positive values signal chaos.\n- Pesin's entropy formula: a classical result saying that, under suitable conditions, entropy equals the sum of the positive Lyapunov exponents.\n- Smooth versus non-smooth: smooth systems have well-behaved derivatives; here the velocity fields may be less regular, e.g. Sobolev fields.\n- Mañé's method: a proof technique the authors adapt in place of Pesin theory.</background>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "We study a class of non-smooth systems which includes Lagrangian flows of Sobolev velocity fields and systems with singularities from the literature. We prove Pesin's entropy formula for such systems, relating metric entropy to Lyapunov exponents. Our proof follows Ma\\~{n}\\'{e}'s method avoiding Pesin theory, which is unknown in our full class of systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11661",
+   "title": "Bifurcations in near-identity families of maps",
+   "url": "https://arxiv.org/abs/2612.11661",
+   "authors": [
+    "Pedro C. C. R. Pereira"
+   ],
+   "label": "arXiv:2612.11661v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Gives explicit sufficient conditions, stated through the displacement function of a parameter-dependent diffeomorphism family, for specific local bifurcations when the family is an O(ε^l) perturbation of the identity, and applies this to averaging theory for periodic solutions and invariant tori.",
+    "plain": "This paper studies how the behavior of a repeating process (modeled as a map that takes each state to the next one) can change suddenly as a control setting is varied. It looks at the case where the map is only a small nudge away from doing nothing. The authors state conditions for such sudden changes in terms of a \"displacement function\" that measures how far each point moves, and they use these conditions to study periodic and quasi-periodic motions in slightly perturbed differential equations.",
+    "why": "Bifurcation theory explains when a system's long-term behavior switches type, which matters across physics, engineering and biology. The text presents the method as a generalization of existing averaging results, but it does not show how far the new conditions reach beyond those results, so its wider impact is unclear from the abstract alone.",
+    "background": "- Diffeomorphism: a smooth, invertible map from a space to itself, used here as a model of one step of a repeating process.\n- Bifurcation: a qualitative change in a system's behavior (for example, a stable cycle appearing or disappearing) as a parameter passes a threshold.\n- Perturbation of the identity: a map that differs from \"do nothing\" by a small amount of size ε raised to power l.\n- Displacement function: a function measuring how a point's position changes after one step; its zeros correspond to periodic behavior.\n- Averaging theory: a method that approximates a slowly varying or weakly perturbed system by a simpler averaged system.\n- Periodic solution and invariant torus: a closed repeating orbit, and a surface-like set on which motion winds around in a quasi-periodic way.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We provide sufficient conditions for a parameter-dependent family of diffeomorphisms $(x,\\mu) \\mapsto \\Pi(x,\\mu,\\e)$, with $x \\in \\R^n$ and $n \\geq 1$, to undergo specific local bifurcations when the family is an $\\mathcal{O}(\\e^l)$ perturbation of the identity map. The conditions are stated explicitly in terms of the displacement function associated with $\\Pi$. We then apply this novel methodology to averaging theory, generalizing available results on the bifurcation of periodic solutions and invariant tori in perturbed non-autonomous differential systems.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06148",
    "title": "Revisiting Machine Learning for Koopman Operator Methods",
    "url": "https://arxiv.org/abs/2612.06148",

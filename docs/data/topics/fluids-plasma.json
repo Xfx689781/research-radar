@@ -3,6 +3,50 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11571",
+   "title": "Towards unification of our understanding of scaling in plasmas: the modified Iroshnikov-Kraichnan model",
+   "url": "https://arxiv.org/abs/2612.11571",
+   "authors": [
+    "Olivier Coquand"
+   ],
+   "label": "arXiv:2612.11571v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A proposed tensorial toy model of plasma turbulence that aims to unify several classical scaling theories (Iroshnikov-Kraichnan, Kolmogorov, Goldreich-Sridhar) as special limits, with the added tensor structure said to produce attracting submanifolds of distinct scaling regimes.",
+    "plain": "This paper proposes a simplified mathematical model of turbulence in plasmas, the hot electrically charged gas found in stars and fusion devices. The authors aim to gather results that are scattered through the literature into one framework. They state that several well-known older models can be recovered as special cases of their model.",
+    "why": "Plasma turbulence is hard to describe, and a single model that reproduces several accepted theories could help organise the field. The text gives no numerical comparisons or validation against data, so how far the unification holds is not something this summary can judge.",
+    "background": "- Plasma: an ionised gas whose charged particles respond to magnetic and electric fields.\n- Turbulence: chaotic, swirling motion spanning many sizes of eddies.\n- Scaling: how a quantity (such as energy at a given eddy size) changes with the size of the eddies, usually as a power law.\n- Toy model: a deliberately simplified model used to capture the essential behaviour of a complicated system.\n- Special limits: cases where parameters of a general model are set so it reduces to an older, known model.\n- Tensorial structure: the model uses tensors, mathematical objects that generalise vectors and matrices to describe quantities with several directional components.\n- Attractive submanifolds: in dynamical systems, sets of states toward which the system tends to settle; here, regions where particular scaling behaviour is stable.\n- Kolmogorov and Iroshnikov-Kraichnan are classic turbulence scaling theories for fluids and magnetised plasmas, respectively.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This study presents a new toy-model of plasma physics, trying to bind together results scattered all over the literature in order to get a better overall understanding of the physics of plasmas as a general physical object, and not just within a very specific context. We show that most of the landmark models of the field (Iroshnikov-Kraichnan, Kolmogorov, Goldreich-Sridhar, ...) can be recovered as special limits of our model. Finally, we show why the newly acquired tensorial structure of the model leads to an overall increase in complexity that allows for the different scaling regimes to have non-trivial attractive submanifolds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10832",
+   "title": "Kolmogorov-Arnold networks for RANS turbulence modeling: A posteriori training for closed-form corrections",
+   "url": "https://arxiv.org/abs/2612.10832",
+   "authors": [
+    "Kherlen Jigjid",
+    "Nguyen Anh Khoa Doan",
+    "Richard P. Dwight"
+   ],
+   "label": "arXiv:2612.10832v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper trains a Kolmogorov-Arnold Network (KAN) on adjoint gradients to correct the turbulent kinetic energy production term in a k-ω SST RANS model, then compresses it into a three-function closed-form expression tested on periodic hill flows at Re = 5600.",
+    "plain": "Engineers use simplified equations to predict how turbulent (chaotic, swirling) fluid flow behaves, and those equations are often somewhat inaccurate. This paper uses a machine-learning model, trained against flow simulations, to correct one part of those equations, then converts the learned model into a short, readable mathematical formula. The authors report that the formula predicts flow about as well as the original learned model, and both beat the standard equations for most of the test shapes, though accuracy drops on the steepest hill.",
+    "why": "Most learned turbulence corrections are black boxes that are hard to interpret or trust, so a compact formula that performs comparably is of interest to people working on physics-informed machine learning. The text does not establish how far the approach generalises beyond the single flow case and Reynolds number studied.",
+    "background": "- RANS (Reynolds-Averaged Navier-Stokes) models: simplified equations that predict average turbulent flow without resolving every swirl.\n- Turbulence model corrections: adjustments to a model's terms, here learned from data.\n- A posteriori training: tuning the correction by running the full flow simulation and comparing results to data, rather than fitting local data points.\n- Adjoint gradients: an efficient way to compute how a result changes with each model parameter, making this tuning feasible.\n- Kolmogorov-Arnold Network (KAN): a neural network whose building blocks are one-variable functions, which can be read off and written as formulas.\n- Symbolic extraction: converting a learned model into an explicit mathematical expression.\n- Periodic hill: a standard benchmark flow over a wavy bottom wall, with hill steepness varied across test cases.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Data-driven corrections to Reynolds-Averaged Navier-Stokes (RANS) turbulence models can be trained $\\textit{a posteriori}$ using adjoint gradients, but this approach has largely been limited to black-box models such as Neural Networks (NNs). We propose a framework that combines $\\textit{a posteriori}$ training of a Kolmogorov-Arnold Network (KAN) with subsequent compression and symbolic extraction to obtain a closed-form turbulence correction. The framework is applied to the Turbulent Kinetic Energy (TKE) production term in the $k$-$\\omega$ Shear Stress Transport (SST) model, using only two flow invariants as inputs. The KAN is trained on one parameterized periodic hill geometry and evaluated on four others with unseen hill steepness, all at $Re = 5600$. It improves the baseline velocity and TKE predictions, despite being trained using only velocity-gradient features, and performs comparably to an NN trained with the same adjoint-based procedure. The resulting symbolic model consists of three univariate functions with 11 coefficients and produces practically identical flow predictions to the original KAN, including on unseen geometries. Both models improve upon the baseline for most geometries, although their accuracy deteriorates on the steepest hill. These results demonstrate that parsimonious symbolic corrections to turbulence models can be discovered through $\\textit{a posteriori}$ training of a KAN using adjoint gradients.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05258",
    "title": "Closures for drag, lift, and torque for dynamic arrays of spherocylinders using an Immersed Boundary Method",
    "url": "https://arxiv.org/abs/2612.05258",

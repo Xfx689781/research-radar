@@ -3,6 +3,61 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10755",
+   "title": "Dissecting the Gaia HR diagram III. The distribution of initial stellar rotational velocities in the Solar Neighbourhood",
+   "url": "https://arxiv.org/abs/2612.10755",
+   "authors": [
+    "Leo Girardi",
+    "Alessandro Mazzi",
+    "Guglielmo Costa",
+    "Alessandro Bressan",
+    "Yang Chen",
+    "Chi Thanh Nguyen",
+    "Giada Pastorelli",
+    "Michele Trabucchi",
+    "Guglielmo Volpato",
+    "Simone Zaggia"
+   ],
+   "label": "arXiv:2612.10755v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Fits Gaia colour-magnitude diagrams and Gaia line-broadening (vbroad) distributions for vertical slices of the solar neighbourhood, using PARSEC v2.0 rotating-star models, to infer the initial rotation-velocity distribution and star formation history of field stars.",
+    "plain": "Stars spin at different speeds, and that spin affects how they age and look. This paper uses measurements from the Gaia space telescope of how much starlight lines are broadened by rotation, for millions of nearby stars, together with the stars' brightness and colour, to estimate how fast stars were spinning when they were born. The authors report that most stars in the general field of the Galaxy appear to be slow rotators.",
+    "why": "The authors say the result suggests fast rotators are less common among field stars than in star clusters, which would matter for how stellar models are calibrated, since those models have been compared to both kinds of stars alike. The text itself flags many approximations and limits in the data, so the finding should be treated as provisional until confirmed by others.",
+    "background": "- Gaia is an ESA space mission that measures positions, brightnesses and colours of stars; Data Release 3 included a line-broadening measure, vbroad.\n- A colour-absolute magnitude diagram (HR diagram) plots star brightness against colour; stars of different mass and age fall in characteristic places on it.\n- Vsini is the projected rotation speed seen from Earth; vbroad is related to it but is not the same quantity.\n- Break-up velocity is the speed at which a star would fly apart from its spin; the paper expresses rotation as a fraction of it.\n- PARSEC is a suite of stellar evolution models; v2.0 includes rotating-star tracks.\n- Field stars are scattered across the Galaxy, while star clusters are groups of stars born together; the paper compares the two.\n- Vertical slices are bands at different heights above the Galactic plane.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gaia Data Release 3 recently provided measurements of line broadening, vbroad, for more than 3.5 million nearby stars, which were soon shown to be indicative of their spectroscopic projected rotational velocities, Vsini. In this work, we simultaneously fit the colour-absolute magnitude diagram from Gaia and its observed distribution of vbroad, for samples in the Solar vicinity covering several vertical slices at different heights from the Galactic Plane. The fitted models are based on the rotating star models from the PARSEC v2.0 suite. The method produces the best-fit distribution of initial rotational velocities, together with the star formation history of each vertical slice. Despite the many approximations involved and the limitations of the present vbroad data, our models indicate that the field population is largely dominated by slowly-rotating stars, with initial rotational velocities smaller than 0.3 times their break-up velocities. This finding, together with results from the recent literature, suggests that rapidly-rotating stars are less frequent in the general field of the Galaxy than in its star clusters. If this result is confirmed, it should prompt a re-discussion of present methods to calibrate the stellar models, which have so far indistinctly compared the same models to field stars and star clusters.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08744",
+   "title": "Evolution of Thermal and Cumulative Nonthermal Energy in Solar Flares",
+   "url": "https://arxiv.org/abs/2612.08744",
+   "authors": [
+    "Soumya Roy",
+    "Sophie Musset",
+    "Katharine K. Reeves",
+    "Durgesh Tripathi",
+    "Christopher S. Moore"
+   ],
+   "label": "arXiv:2612.08744v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Tracks how thermal (hot plasma) and cumulative nonthermal (fast electron) energy evolve in two solar flares, using multi-wavelength imaging, a differential emission measure method, and STIX X-ray spectra, with a focus on the supra-arcade fan in the M-class event.",
+    "plain": "The paper studies two bursts of energy on the Sun: a large X-class flare in October 2021 and a smaller M-class flare in November 2020. The authors estimate how much heat the hot gas holds over time and how much energy is carried by fast-moving particles, using images and X-ray data from several spacecraft. They report that the cooling of a glowing region above the flare loops (the fan) is slower than in the loops, which they suggest points to a different heating process there.",
+    "why": "Knowing where a flare's energy goes, and when, helps test how flares release energy, which matters for understanding space weather near Earth. The text does not show how broadly these findings apply beyond the two events studied, and the authors stress that the volume estimate strongly affects the thermal energy result.",
+    "background": "- Solar flare: a sudden burst of light and X-rays from the Sun's surface, driven by magnetic energy being released.\n- Thermal energy: energy stored in very hot gas (plasma), here several million degrees.\n- Nonthermal energy: energy carried by fast-moving electrons, seen through their hard X-rays.\n- Flare loops and supra-arcade fan: loops of hot plasma arching over the surface, and a fan-shaped hot region above them.\n- Differential emission measure: a method that infers how much hot material is at each temperature from images in several colours.\n- Instruments named: SDO/AIA and Hinode/XRT (imaging), GOES (monitoring), STIX on Solar Orbiter and Fermi/GBM (X-rays).\n- Footpoints occulted behind the limb: the flare's base was hidden behind the Sun's edge as seen from Earth.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The time evolution of thermal and nonthermal energy during solar flares provides valuable insights into the underlying mechanisms. Here, we examine two solar flares: an X-class event on 2021 October 28 and an M-class event on 2020 November 29. We aim to understand the dynamical evolution of their energetics throughout their evolution. We utilize data collected from various sources, including the Atmospheric Imaging Assembly on board the Solar Dynamic Observatory (SDO/AIA), the X-Ray Telescope on board Hinode (Hinode/XRT), the Solar Ultraviolet Imager on board GOES (GOES/SUVI), the X-Ray Sensor on board GOES (GOES/XRS), and the Spectrometer/Telescope for Imaging X-rays (STIX) on board the Solar Orbiter. We employ the differential mission measure technique to infer thermal energy over time. Combining AIA and STEREO-A observations, we accurately determine the volume of the flare arcade, a crucial parameter for estimating thermal energy. Additionally, we use spectra from STIX to estimate the cumulative nonthermal energy component. Our analysis highlights the importance of precise volume estimation as a function of time, as variations in volume can significantly impact thermal energy estimates. For the M-class event, with the footpoints occulted behind the limb, we focus on the thermal structure of the supra-arcade fan, comparing it to the overall thermal evolution of the event. We find that the decrease in thermal energy within the fan occurs at a slower rate than in the flare loops, suggesting a distinct heating mechanism within the fan. We also compare the evolution of the thermal energy of the fan with the hard X-ray light curve from the loop-top source, observed via the Fermi Gamma-ray Burst Monitor (Fermi/GBM). This study emphasizes the importance of high-resolution imaging across various wavelengths and perspectives for a comprehensive understanding of solar flare energetics.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06268",
    "title": "The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun",
    "url": "https://arxiv.org/abs/2612.06268",

@@ -3,6 +3,59 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10324",
+   "title": "Prism: Agent-Collaborative Hybrid Cost Model Design for AI Accelerators",
+   "url": "https://arxiv.org/abs/2612.10324",
+   "authors": [
+    "Boyu Li",
+    "Qianyue Cao",
+    "Yulong Zu",
+    "Jiawei Geng",
+    "Zongwei Zhu",
+    "Xi Li"
+   ],
+   "label": "arXiv:2612.10324v1",
+   "primary_category": "cs.AR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Prism is an agent-collaborative framework that automatically builds hybrid analytical-plus-machine-learning cost models for AI accelerator design-space exploration, using LLM agents only when prediction error stays high for unresolved reasons.",
+    "plain": "Chip designers need fast estimates of how well a proposed AI hardware design will perform, but exact simulation is slow. This paper describes Prism, a system that automatically assembles a mix of hand-written performance formulas and machine-learning models to make those estimates, and calls in large language model assistants only when the estimates remain inaccurate. Across six test tasks, the authors report errors of about 0.86% to 7.14% and query speedups of 220 to 6,683 times over cycle-accurate simulation.",
+    "why": "Faster yet accurate performance estimates let designers explore many more hardware options before committing to costly builds. The paper's reported gains over pure machine-learning and fixed hybrid models are relative to baselines the authors chose, so independent validation would be needed to judge how general they are.",
+    "background": "- AI accelerator: specialized chip (e.g., for neural networks) whose design is being evaluated.\n- Design space exploration (DSE): systematically trying many hardware configurations to find good ones.\n- Cycle-accurate simulation: detailed, slow simulation of hardware timing, used as ground truth.\n- White-box model: formula derived from known hardware mechanisms.\n- Black-box model: machine-learning model trained on simulation samples without knowledge of internals.\n- Hybrid model: combines formulas with learned corrections.\n- Mean absolute percentage error (MAPE): average size of prediction error as a percentage.\n- Large language model (LLM) agent: AI system that reasons about text and can direct tasks such as choosing the next simulations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Design space exploration (DSE) for AI accelerators requires cost models that are both accurate and fast to query. White-box methods build analytical formulas from hardware mechanisms and extrapolate reliably across scales, yet often miss complex contention or load imbalance. Black-box methods train machine learning models from simulation samples to capture complex behaviors, yet depend heavily on input feature choice and sample coverage. Hybrid modeling combines both strengths, but existing work typically fixes one formula, feature set, and regression model by hand for a single target architecture, which often breaks down when hardware bottlenecks change. We present \\textbf{Prism}, an agent-collaborative framework that automates hybrid cost model design. Prism organizes basic analytical formulas, multi-level feature sets, and white-box, hybrid, and black-box predictors into a unified \\textbf{feature-model graph}. Numerical tools first rule out overly simplified features that erase real latency differences and select the fastest model that meets target accuracy. Only when prediction error remains high for unresolved reasons does Prism invoke large language model (LLM) agents on demand to analyze the bottleneck and guide the next batch of simulations. Across six tasks spanning dense arrays, on-chip interconnects, and sparse accelerators, Prism achieves $0.86\\%$ to $7.14\\%$ mean absolute percentage error with $220\\times$ to $6{,}683\\times$ query speedups over cycle-accurate simulation, reducing overall mean error by $51.2\\%$ over pure black-box models and $45.1\\%$ over predefined fixed hybrids while cutting LLM calls by $66.7\\%$ and token usage by $67.7\\%$ compared with fixed dual-agent polling.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07995",
+   "title": "Towards Tiny Autonomic Computing: Challenges, Enablers, and Open Research Directions",
+   "url": "https://arxiv.org/abs/2612.07995",
+   "authors": [
+    "Wojciech Kalka",
+    "Kamil Faber",
+    "Ruitao Xue",
+    "Devki Nadan Jha",
+    "Aleksander Slominski",
+    "Rajiv Ranjan",
+    "Tomasz Szydlo"
+   ],
+   "label": "arXiv:2612.07995v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A position-style survey proposing Tiny Autonomic Computing (TinyAC), a lightweight decentralised MAPE-K self-management loop for microcontroller-based IoT devices, built on TinyML, observability, and multi-agent coordination, and identifying gaps in benchmarking and tooling.",
+    "plain": "Many Internet of Things sensors run on tiny microcontroller chips with very little memory, power, and processing. This paper argues that the \"self-managing\" computer systems idea, which normally runs on large cloud servers, should be brought down to these tiny devices. The authors describe what that would require and mainly consolidate existing research rather than presenting new algorithms or experiments.",
+    "why": "Billions of small devices are being deployed, and keeping them running well without constant human attention is a practical problem. The paper is a roadmap rather than a result, so its value lies in pointing out where research and tools are missing, such as benchmarking closed-loop autonomy on microcontrollers.",
+    "background": "- Autonomic computing: systems that monitor themselves and adjust automatically, often described by a loop called MAPE-K (Monitor, Analyse, Plan, Execute, using shared Knowledge).\n- Microcontroller (MCU): a very small, low-power chip that runs simple programs, common in sensors and appliances.\n- TinyML: running machine-learning models on such small chips.\n- Edge and the computing continuum: processing done on devices near the data source, linked to cloud servers.\n- Observability: collecting enough measurements from a system to understand its state.\n- Multi-agent coordination: many small programs cooperating without a central controller.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Autonomic Computing (AC) is a foundational paradigm that addresses the growing complexity of modern computing systems by enabling autonomous, self-managing operation. AC has traditionally focused on cloud and middleware environments, where abundant computational and energy resources enable the deployment of complex resource-heavy self-managing control loops. However, the rapid expansion of the Internet of Things exposes a critical gap at the extreme edge, where microcontroller-based devices operate under severe constraints in memory, energy, and compute. This paper examines the convergence of Autonomic Computing and Tiny Machine Learning (TinyML) and argues for extending autonomic principles down to resource-constrained IoT end devices. We introduce the concept of Tiny Autonomic Computing (TinyAC) as a lightweight, decentralised realisation of the MAPE-K paradigm tailored to resource-constrained devices. We identify three crucial enablers of autonomy at the extreme edge: E1) TinyML, E2) Observability, and E3) Multi-agent coordination. Rather than proposing new algorithms, our study consolidates fragmented research and highlights fundamental gaps, particularly in benchmarking, tooling, and evaluation of closed-loop autonomy on MCUs. Moreover, we outline a research roadmap for developing scalable, resilient, and energy-aware autonomic systems across the computing continuum.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05126",
    "title": "Hardware and Software Implementation of Image Security Algorithms With AI-ML Integration : A Comprehensive Survey",
    "url": "https://arxiv.org/abs/2612.05126",

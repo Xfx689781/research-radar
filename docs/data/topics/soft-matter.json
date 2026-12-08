@@ -3,6 +3,55 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08321",
+   "title": "Time-dependent electro-optic response in ferroelectric nematic liquid crystals",
+   "url": "https://arxiv.org/abs/2612.08321",
+   "authors": [
+    "Ayusha Paul",
+    "Parikshit Guragain",
+    "Samuel N. Sprunt",
+    "Robert J. Twieg",
+    "Antal J\\'akli",
+    "James T. Gleeson"
+   ],
+   "label": "arXiv:2612.08321v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Fourier analysis of electro-optic switching in the apolar nematic, ferroelectric nematic, and antiferroelectric smectic ZA phases of the liquid crystal DIO, compared against a simplified torque-balance model.",
+    "plain": "This paper studies how a special liquid crystal, DIO, changes the way it bends light when an electric field is switched on and off. The authors break the time-varying optical signal into its frequency components, which they say can tell apart different ways an electric field can couple to the crystal's optic axis (the preferred direction that controls how light passes through). They report that the measurements agree qualitatively, and in some cases quantitatively, with a simple force-balance model.",
+    "why": "Ferroelectric nematic liquid crystals are a newly studied class of materials with a built-in electrical polarization, and understanding how they switch is needed to judge whether they could be used in displays or photonic devices. The text does not claim any specific application, so the practical impact remains uncertain.",
+    "background": "- Liquid crystals: fluids whose molecules point in a shared direction, so they affect light like a crystal does.\n- Nematic phase: molecules share an orientation but have no layers; \"apolar\" means no preferred up/down polarity.\n- Ferroelectric nematic: a nematic phase where the molecules line up with a net electrical polarity, like tiny built-in magnets for electricity.\n- Smectic phase: molecules arranged in layers; smectic ZA is an antiferroelectric version where neighbouring layers alternate polarity.\n- Optic axis: the direction along which the material's optical behaviour is defined.\n- Electro-optic switching: changing the optical response by applying an electric field.\n- Torque balance: a model where the forces twisting the molecules balance out at each moment.\n- Fourier components: splitting a time-varying signal into its constituent frequencies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present analyses of the Fourier components of electro-optic switching in the apolar nematic, ferroelectric nematic and antiferroelectric smectic Z (smectic ZA) phases of the ferroelectric nematic liquid crystal DIO. These measurements unambiguously distinguish between various mechanisms of coupling between an external electric field and the liquid crystalline optic axis. We demonstrate qualitative, and in some cases quantitative, agreement with predictions of a simplified torque balance equation. In the smectic ZA phase, we show a dramatic response depending on the orientation between the smectic layer normal and the electric field direction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11544",
+   "title": "A matrix-free differentiable framework for soft elastohydrodynamic lubrication",
+   "url": "https://arxiv.org/abs/2612.11544",
+   "authors": [
+    "Jacopo Bilotto",
+    "Joaquin Garcia-Suarez",
+    "Jean-Fran\\c{c}ois Molinari"
+   ],
+   "label": "arXiv:2612.11544v1",
+   "primary_category": "physics.class-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A GPU-accelerated, matrix-free, automatically differentiable solver couples FFT-based boundary element elasticity with finite-volume lubrication to simulate soft elastohydrodynamic lubrication, including transient impacts, sliding, and elastic Leidenfrost regimes, and to run gradient-based shape optimization.</one_liner>\n<parameter name=\"plain\">When two soft, squishy surfaces get very close with a thin layer of liquid between them, the liquid pushes on the surfaces and the surfaces bend in response, and the two effects feed back on each other. This paper describes a computer method that simulates this coupled behavior in three dimensions, covering fast impacts, steady sliding under load, and a case where a hot-surface-style vapor layer keeps objects apart. The authors also use the method to optimize the shape of rough or patterned surfaces.",
+    "plain": "",
+    "why": "Soft lubricated contact matters for biological joints, soft robotics, and engineered seals, where the surface deformation can change friction and load support. The paper's claims rest on the authors' own benchmarks and a reported problem size of 268 million degrees of freedom on one GPU; the text does not show how the results compare with experiments or other solvers, so its practical reach is not yet clear.",
+    "background": "- Lubrication: a thin fluid film separates surfaces and carries load.\n- Elastohydrodynamic (EHL) coupling: fluid pressure deforms the solid, and the deformed shape changes the pressure.\n- Soft EHL: the solids are compliant enough that this coupling is strong.\n- Boundary element method: a way to compute solid deformation by working only on surfaces.\n- Fast Fourier Transform (FFT): a fast mathematical tool used here to speed up those surface calculations.\n- Finite volume method: a standard way to discretize fluid flow on a grid.\n- Matrix-free solver: avoids storing huge matrices, saving memory.\n- Multigrid preconditioner: a technique that speeds up iterative solving by working on multiple grid resolutions.\n- Automatic differentiation: lets software compute gradients, which enables optimization and parameter fitting.\n- Leidenfrost regime: a state where a vapor layer separates a surface from a liquid; here an elastic analogue is studied.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "When lubricated soft solid interfaces approach contact, a strong coupling between fluid flow and elastic deformation emerges. These phenomena, referred to as soft elastohydrodynamic interactions, arise in many natural and industrial systems of interest in soft matter, bio-physics, and robotics. Here we present a framework combining the Fast-Fourier-Transform boundary element method for elasticity with a finite volume implementation for the lubrication, to unify 3D EHL transient impact, load-controlled sliding, and elastic Leidenfrost regimes. Motivated by discrete energy stability analysis we introduce an implicit kinematic scheme with pressure splitting that guarantees positive energy dissipation in normal impacts. The solution is accelerated by an adaptive geometric multigrid preconditioner with Haar detail splitting. Leveraging GPU acceleration and automatic differentiation, our solver scales up to 268 million degrees of freedom on a single NVIDIA B200 and enables tackling inverse problems such as gradient-based optimization and parameter identification. We validate the framework across several benchmarks and demonstrate forward simulations and shape optimization of rough and patterned interfaces.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06001",
    "title": "Competing Chirality and Alignment Generate Active Turbulence",
    "url": "https://arxiv.org/abs/2612.06001",

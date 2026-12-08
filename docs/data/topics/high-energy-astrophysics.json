@@ -3,6 +3,59 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09223",
+   "title": "Seen and Heard: The intrinsic populations of Gaia and LIGO-Virgo-KAGRA black holes",
+   "url": "https://arxiv.org/abs/2612.09223",
+   "authors": [
+    "Aditya Vijaykumar",
+    "Katelyn Breivik",
+    "Amanda M. Farah",
+    "Maya Fishbach",
+    "Tom Wagg",
+    "Michael Zevin",
+    "Duncan B. Maclean",
+    "Carl L. Rodriguez",
+    "Soumendra Kishore Roy",
+    "Daniel E. Holz"
+   ],
+   "label": "arXiv:2612.09223v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Hierarchical Bayesian inference of the mass, orbital-period, and eccentricity distributions of Gaia DR4 astrometric black hole binaries (after correcting for Gaia selection effects), compared with the mass distribution of LIGO-Virgo-KAGRA merger black holes.",
+    "plain": "Astronomers have found a catalog of black holes that reveal themselves by gently tugging on a visible star they orbit, which Gaia's precise star-position measurements can detect. This paper estimates the typical masses, orbit lengths, and orbit shapes of these hidden black holes, correcting for the fact that Gaia is more likely to spot some kinds than others. It then compares their masses with those of black holes detected when they collide and merge, as gravitational waves, in the LIGO-Virgo-KAGRA network.",
+    "why": "Two very different ways of finding black holes give similar mass patterns, which bears on how stars collapse into black holes and on how binary evolution shapes them. The authors' conclusion that stellar interior physics, metallicity, and core-collapse physics dominate over binary processes is a suggestion from this analysis, not a settled result.",
+    "background": "- Black hole binary: a black hole orbiting a companion star; its mass can be inferred from the star's motion.\n- Astrometry: precise measurement of a star's position on the sky over time; a wobble reveals an unseen companion.\n- Gaia: a European space observatory whose later data release (DR4) is the source of this catalog.\n- LIGO-Virgo-KAGRA (LVK): ground-based gravitational-wave detectors that sense black holes merging.\n- Hierarchical Bayesian analysis: a statistical method that fits a population-level distribution while accounting for measurement uncertainty and detection bias.\n- Selection effects: the fact that a survey detects some objects more easily than others, so the raw sample is biased.\n- Orbital period and eccentricity: how long one orbit takes and how stretched (non-circular) it is.\n- Metallicity: the fraction of elements heavier than helium in a star; it affects how massive stars lose mass before collapsing.\n- Hierarchical mergers: mergers in which a black hole formed from an earlier merger merges again.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Gaia DR4 has revealed a catalog of black holes in binaries with luminous companions. We infer the mass, period, and eccentricity distributions of astrometrically detected black holes using a hierarchical Bayesian analysis correcting for Gaia selection effects. We find that Gaia black hole binaries favor longer orbital periods than a flat-in-log period distribution, as well as a uniform eccentricity distribution. We compare the mass distribution of Gaia black holes with the black holes detected in binary mergers by the LIGO-Virgo-KAGRA detector network. Despite their different binary evolution histories, we find a striking similarity between the two mass distributions, which display a global maximum around black hole masses of $10\\,M_\\odot$ and a tentative secondary maximum around $30\\,M_\\odot$. Our findings suggest that Gaia and LVK's black hole masses are predominantly shaped by stellar interior physics, metallicity, and/or core-collapse physics, with binary processes and hierarchical mergers only affecting the mass distribution marginally.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08246",
+   "title": "I Don't Think It's Gonna Be a Long, Long Time: Short Gamma-Ray Burst Observations Allow for Early Neutron Star Mergers",
+   "url": "https://arxiv.org/abs/2612.08246",
+   "authors": [
+    "Sanika Khadkikar",
+    "Floor S. Broekgaarden",
+    "Michael Zevin"
+   ],
+   "label": "arXiv:2612.08246v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Using 68 well-localized short gamma-ray bursts and their host galaxies, the authors fit five parametric and one Gaussian-process model of the binary neutron star delay-time distribution, finding that the inferred minimum delay depends strongly on the assumed functional form and that rapid mergers are not ruled out.",
+    "plain": "Short gamma-ray bursts are brief flashes of high-energy light thought to come mainly from two neutron stars colliding. This paper asks how long after their parent stars formed these collisions happen, by studying the galaxies where the bursts occur. The authors find that the answer for very fast collisions depends heavily on which mathematical model is assumed, and that the data do not rule out very quick mergers.",
+    "why": "Very fast neutron star mergers matter because they may be needed to explain how heavy elements such as gold were already present early in the universe's history. The paper suggests that burst-host observations alone cannot settle this tension, though the text does not say how much further data would be needed.",
+    "background": "- Short gamma-ray bursts: very brief, very energetic flashes, widely linked to merging neutron stars.\n- Host galaxy: the galaxy where a burst occurs; its star formation history records when stars were forming.\n- Delay time distribution (DTD): the spread of times between a binary's stars forming and the binary merging.\n- Power law: a relation where one quantity scales as a fixed power of another; the slope describes how fast the rate falls off.\n- Gaussian process: a flexible statistical model that fits a smooth curve without committing to a fixed formula.\n- Bayesian evidence: a score used to compare how well different models explain the data.\n- r-process: rapid neutron-capture nucleosynthesis, the process that forms many heavy elements.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Short gamma-ray bursts are thought to originate predominantly from binary neutron star mergers. Thus, the star formation histories of their host galaxies can constrain the delay time distribution (DTD), the distribution of times between progenitor star formation and merger. The DTD is commonly modeled as a power law truncated below a minimum delay time, and the minimum delay previously inferred from short gamma-ray burst hosts is in apparent tension with the rapid mergers needed for early $r$-process enrichment. We analyze 68 well-localized short gamma-ray bursts and their host galaxies using five parametric DTD models and a flexible Gaussian process model. Parametric models with comparable Bayesian evidence predict DTDs that differ by orders of magnitude below $\\sim$100 Myr, showing that the inferred minimum delay depends strongly on the assumed functional form. With the Gaussian process, we infer that a fraction $0.17^{+0.20}_{-0.14}$ of binary neutron star mergers occur within 150 Myr of progenitor star formation. At longer delay times, the DTD is reasonably described by a power law with slope $\\alpha = -1.46^{+0.28}_{-0.29}$, shallower than but still consistent with that inferred under a truncated power law. At shorter delay times the DTD is weakly constrained, but the observations permit rapidly merging binaries that a truncated power law excludes. Overall, our work shows that short gamma-ray burst host observations alone do not rule out binary neutron star mergers as a source of early $r$-process enrichment.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04749",
    "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
    "url": "https://arxiv.org/abs/2612.04749",

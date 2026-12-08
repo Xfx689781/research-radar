@@ -3,6 +3,51 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09583",
+   "title": "The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks",
+   "url": "https://arxiv.org/abs/2612.09583",
+   "authors": [
+    "Edward Tansley",
+    "Coralia Cartis"
+   ],
+   "label": "arXiv:2612.09583v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "In wide two-layer and deep networks trained in the feature-learning (maximal update, μP) regime, the paper shows how weight decay, and the choice of reference point it penalises weights against, determines whether training examples can be reconstructed from the trained weights.",
+    "plain": "Trained neural networks store information about their training examples in their weights, and an attacker who has the weights may be able to recover those examples. Earlier guarantees for this assumed the weights barely move during training, which fails for wide networks that learn useful features. This paper studies that case and finds that whether the examples can be recovered depends on whether weight decay is used and what the decay pulls the weights toward.",
+    "why": "It matters for privacy and security of trained models, since it shows reconstruction can work for realistic feature-learning networks and that certain weight-decay choices change the risk. The text is a theory paper with experiments on synthetic data, MNIST and CIFAR-10; its wider practical impact is not established by the text.",
+    "background": "- Neural network weights: the numbers a model learns; training adjusts them to fit data.\n- Weight decay: a penalty that pulls weights toward zero (or toward a reference point) during training, to keep them small.\n- Neural tangent kernel (NTK) regime: an idealised limit where weights barely change; the paper contrasts this with feature learning.\n- Feature learning and μP (maximal update parametrisation): a scaling of very wide networks in which individual neurons change substantially and learn useful features.\n- Stationary point: a set of weights where the training objective has zero gradient, so further small updates do not change it.\n- Absolute continuity with respect to Lebesgue measure: roughly, the weights are spread out smoothly rather than concentrated on lower-dimensional sets.\n- Optimal transport: the cheapest way to move one probability distribution onto another under a given cost.\n- Mean-field limit: describing a very wide network by the distribution of its neurons rather than each one individually.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The weights of a trained neural network can be used to reconstruct its training examples. Reconstruction guarantees in the neural tangent kernel (NTK) regime rely on per-neuron parameter changes vanishing as the width grows. We study what changes when wide networks learn features, in the maximal update parametrisation ($\\mu$P). For two-layer networks trained without weight decay, we prove that the stationarity attack has a nonzero residual at the true training data at short times during training, and our experiments show that this mismatch persists at convergence. With weight decay, the outcome depends on the reference relative to which the weights are penalised. For two-layer networks at exact stationary points, the distribution of the trained weights is absolutely continuous with respect to Lebesgue measure if and only if that of the reference is. With anchored weight decay, which penalises the distance to a random or pretrained reference, this identifies the active training points at sufficient width. With standard weight decay, sufficiently few distinct neurons and a rank condition instead allow different datasets to satisfy the same stationarity equations. At global minimisers of the infinite-width mean-field problem, the law of the trained neurons is the image of the reference law under the optimal transport map for the quadratic cost. For fully connected deep networks with anchored weight decay, the row space of the weight change between the first two hidden layers equals the span of the first-layer features of the active training points. Under density, rank and width conditions, these points are the only inputs whose features lie in this span, which gives an algorithm that searches for points separately. Experiments on synthetic data, MNIST and CIFAR-10 distinguish local identifiability from blind search and demonstrate reconstruction from models trained in single precision.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09113",
+   "title": "An Uncertainty-Aware Decision Framework for Academic Risk Prediction Using Conformal Prediction",
+   "url": "https://arxiv.org/abs/2612.09113",
+   "authors": [
+    "Anca Muresan",
+    "Mihaela Cardei",
+    "Ionut Cardei"
+   ],
+   "label": "arXiv:2612.09113v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper applies post-hoc probability calibration (Temperature Scaling, Dirichlet Calibration) followed by Conformal Prediction to a temporal four-class student performance classifier on the OULA dataset, reporting class-conditional coverage at alpha = 0.1.",
+    "plain": "The paper looks at predicting which students are at risk of poor results, using data from an online university course. Standard prediction models often sound more certain than they should, so the authors add a step that adjusts the model's confidence and then returns a set of possible outcomes rather than a single guess. Their reported results show predictions become more accurate and more certain as the semester goes on.",
+    "why": "Knowing when a prediction is uncertain matters when staff must decide where to send limited support, so calibrated uncertainty could be useful for human-in-the-loop education tools. The text reports the specific scores on one dataset only, so how well the approach generalizes to other courses or institutions is not shown here.",
+    "background": "- Classifier: a model that assigns each student to a category (here, four performance classes).\n- F1-score: a single accuracy-style number balancing false alarms and missed cases; higher is better, with a maximum of 1.\n- Calibration: adjusting a model's stated probabilities so that, say, \"80% confident\" predictions are right about 80% of the time.\n- Conformal prediction: a method that outputs a set of plausible labels guaranteed to contain the true label at a chosen rate (here at least 88% per class, for alpha = 0.1); sets with one item mean high confidence, larger sets mean uncertainty.\n- Class-conditional coverage: the guarantee is checked separately for each performance category.\n- Open University Learning Analytics (OULA) dataset: a public record of online student activity and outcomes.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Early identification of students at risk is an important yet inherently uncertain decision-making support task. Standard machine learning (ML) models often produce overconfident predictions, which can lead to misallocated resources or missed opportunities for timely intervention. This paper presents an uncertainty-aware decision framework for academic risk prediction that integrates ML models, probability calibration, and Conformal Prediction (CP) to provide statistically reliable predictions with formal coverage guarantees. The framework is evaluated on the Open University Learning Analytics (OULA) dataset, formulating student performance as a temporal four-class classification problem (Inadequate, Deficient, Satisfactory, and Excellent) beginning at only 8% of the semester duration. To improve the reliability of predictive probabilities, we investigate two post-hoc calibration techniques, Temperature Scaling and Dirichlet Calibration, prior to constructing conformal prediction sets. Experimental results demonstrate progressively improved predictive performance throughout the semester. At the earliest checkpoint of day 20 (8% completion), the proposed framework achieves an F1-score of 0.573 for the Inadequate class, increasing to 0.910 by day 140 (54% completion), while the Deficient class improves from 0.372 to 0.749. At a significance level of $\\alpha = 0.1$, the framework maintains class-conditional coverage of at least 88% across all performance categories from the very first checkpoint. As additional evidence becomes available, prediction sets transition from larger uncertainty sets to high-confidence singleton predictions, enabling calibrated, uncertainty-aware decision support and providing a principled foundation for human-in-the-loop academic interventions.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05740",
    "title": "Synthetic Corruptions Understate Class-Wise Conformal Failures under Real Shift",
    "url": "https://arxiv.org/abs/2612.05740",

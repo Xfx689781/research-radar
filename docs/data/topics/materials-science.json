@@ -3,6 +3,51 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08362",
+   "title": "Topological defects in altermagnets in three dimensions",
+   "url": "https://arxiv.org/abs/2612.08362",
+   "authors": [
+    "Ishaan U. Patel",
+    "Jeffrey C. Y. Teo"
+   ],
+   "label": "arXiv:2612.08362v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A classification of all spatial topological defects (domain walls, vortices, monopoles, skyrmions, hopfions) in a classical Landau theory of three-dimensional nematic altermagnets with spin-1, spin-2 and spin-3 order parameters, with analytic and numerical stability checks on selected defects.",
+    "plain": "This paper studies a type of magnetic material called an altermagnet, whose magnetic pattern averages to zero but still splits electron spins depending on their direction of motion. The authors sort all the stable kinds of twisted or wall-like patterns the magnetic order can form in three dimensions. They then check, using calculations and numerical simulations, which of these patterns are energetically stable, and they predict periodic lattices of skyrmion and hopfion textures under added topological terms.",
+    "why": "Altermagnets are a recent focus in spintronics because they can carry spin currents without net magnetization, so knowing which defects are stable could guide device ideas. The text is a theoretical classification and does not report experiments, so any practical link is speculative.",
+    "background": "- Magnetic order: the pattern of electron spins (tiny magnetic arrows) in a material.\n- Altermagnet: a magnet whose spins cancel overall, yet electron spin and momentum are coupled so spin-split currents can appear.\n- Landau theory: a general mathematical framework describing phase changes using a small set of order-parameter variables, without modeling every atom.\n- Topological defect: a pattern in the order that cannot be smoothed away continuously; examples include domain walls (boundaries between regions), vortices (swirls), monopoles (point sources), skyrmions and hopfions (knotted-like swirling textures in 2D and 3D).\n- Symmetry group and stabilizer: the set of rotations that leave a given ordered pattern unchanged, used to label phases.\n- Spin-1, spin-2, spin-3 phases: order parameters with triplet, quadrupolar, and octupolar character, meaning increasingly complex spin arrangements.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We classify topological defects in the classical Landau theory of continuous nematic altermagnets in three dimensions. The unconventional magnetic order preserves spatial translation and inversion but breaks rotation and time-reversal symmetries. It has vanishing net spin magnetization in the perturbative limit. We focus on the (spin 1) triplet, (spin 2) quadrupolar, and (spin 3) octupolar phases of altermagnets, where the order parameter minimally couples the electron's spin and momentum. We present all ordered phases and their corresponding rotational stabilizer subgroups. We completely classify all spatial topological defects, where the spatial modulations of the altermagnetic order parameter cannot be continuously removed. This includes domain walls, vortices, monopoles, as well as the topological textures of periodic flux cycles, skyrmions and hopfions. We analytically and numerically address the energetic stability and favorability of some of these defects and textures. In particular, we derive stable solutions of confined vortices of spin current in quadrupolar and octupolar altermagnets. By allowing specific topological terms in the Landau energy, we predict the appearance of periodic skyrmion and hopfion lattices.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11173",
+   "title": "Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction",
+   "url": "https://arxiv.org/abs/2612.11173",
+   "authors": [
+    "Hiuyu Ting",
+    "Zhilong Song",
+    "Lixue Cheng"
+   ],
+   "label": "arXiv:2612.11173v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Compact 0.6B–4B \"decision models\" that output class probabilities directly (without generating text) are benchmarked on materials property classification and fused with 3D crystal graph neural networks to improve accuracy, AUROC, and calibrated uncertainty.",
+    "plain": "Scientists screening new materials need fast tools that predict properties, such as whether a material is a good semiconductor, and that also say how confident they are. This paper tests small language-model-based classifiers that give class probabilities directly instead of writing out an answer, and combines them with a model that reads the 3D atomic arrangement of a crystal. The authors report that the combined approach beats each part alone on all six task-model combinations they tested, with better-calibrated confidence scores.",
+    "why": "Relying on large generative language models for screening is costly and slow, so a small, non-generative, uncertainty-aware alternative could matter for materials discovery if the gains hold up. The text reports specific gains (for example, up to 12% lower negative log-likelihood and 27–28% fewer band-gap misclassifications when focusing on the most confident candidates), but I cannot judge how well these generalize beyond the benchmarks described.",
+    "background": "- Materials property prediction: using computer models to estimate properties (e.g., band gap, stability) from a material's composition or structure, to avoid costly lab tests.\n- Crystal graph neural network (GNN): a model that represents a crystal as a network of atoms linked by bonds and distances, capturing 3D geometry.\n- Large language model (LLM): a text-trained AI model; \"generative\" means it produces text, which is slower than directly outputting numbers.\n- Class probabilities: the model's estimated chance for each category (e.g., metal vs. insulator).\n- AUROC: a 0–1 score of how well a model ranks positives above negatives; higher is better.\n- Calibration, negative log-likelihood, Brier score: measures of whether predicted confidence matches how often predictions are actually right; lower is better for the last two.\n- Fine-tuning: further training a pretrained model on a specific task.\n- Band gap: the energy needed for a material to conduct electricity; a key property for electronics and solar materials.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to decode, and unreliable when class probabilities must be extracted from free text. Here, we evaluate compact (0.6B-4B) decision models, which bypass text generation to output class probabilities directly, and fuse them with 3D crystal graph neural networks (GNNs). Standalone decision models rival specialized predictors and similarly sized generative LLMs across experimental and crystal benchmarks, while scaling from 2B down to 0.6B parameters cuts median inference latency by ~38% and single-GPU fine-tuning time by 27-38%. With 3D structures, lightweight fusion of frozen language and geometric representations surpasses both standalone baselines in accuracy and area under the receiver operating characteristic curve (AUROC) across all six task-model combinations. It also improves temperature-calibrated probability quality, lowering negative log-likelihood by up to 12% and Brier score by up to 13% over text alone. Prioritizing the 80% most confident band-gap candidates cuts misclassifications by 27-28% relative to standalone models. More broadly, these findings challenge the default reliance on generative LLMs for scientific screening, establishing compact, non-generative multimodal fusion as a fast, trustworthy blueprint for resource-efficient materials discovery.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05818",
    "title": "Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy",
    "url": "https://arxiv.org/abs/2612.05818",

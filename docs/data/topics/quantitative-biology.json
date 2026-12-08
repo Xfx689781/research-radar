@@ -3,6 +3,64 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08435",
+   "title": "Umzeit I: Evolution toward Temporal Continuity",
+   "url": "https://arxiv.org/abs/2612.08435",
+   "authors": [
+    "Jamshid Ghajar (Brain Trauma Foundation",
+    "Menlo Park",
+    "CA",
+    "USA)"
+   ],
+   "label": "arXiv:2612.08435v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A speculative theoretical proposal that brain evolution, from Hydra's nerve net to the human cerebro-cerebellar system, was organized around predictive interpolation that builds temporal continuity from discrete sensory samples, with attention identified as that predictive process.",
+    "plain": "The paper argues that brains evolved not just to react to the world but to predict it, filling in the gaps between delayed, fragmented snapshots of sensing so that movement, perception and thought feel smooth. It proposes that the cerebellum, and especially its granule-cell layer, does this work, that attention is this same predictive process, and that play in childhood helps build the wiring for it. The text is a framing essay with no experiments or measurements described.",
+    "why": "It offers a single unifying idea linking attention, cerebellar timing and the evolution of brains, which may interest researchers in motor control, cognition and evolutionary neuroscience. The text itself gives no evidence or tests, so its value depends on whether the idea can be checked against data later.",
+    "background": "- Sensing and acting are delayed, so brains must predict to stay in step with the world.\n- The cerebellum is a brain region long associated with fine timing of movement; dysmetria means poorly scaled or mistimed movement.\n- Granule cells are the most numerous neurons in the cerebellum, forming its input layer.\n- Interpolation means estimating values between known samples.\n- Hydra is a simple animal with a diffuse nerve net, used here as the starting point of the proposed evolutionary sequence.\n- This is the first part of a series (\"Umzeit I\"), and the text is a conceptual proposal rather than a report of findings.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "It is postulated that nervous systems evolved not merely to react but to anticipate, compensating for the delays that separate sensing from acting in a world that does not wait. A single computation, the construction of temporal continuity through predictive interpolation across discrete sensory samples, is proposed to have organized the evolution of brains from the diffuse nerve net of Hydra to the human cerebro-cerebellar system. As the repertoire of movement and cognition capabilities expands, the interactions among them grow combinatorially, and coordinating them in real time becomes a timing problem of escalating difficulty. The cerebellar granule-cell scaffold and its expanding forebrain connectivity may be the substrate that meets this demand. Attention is identified with this predictive process: it fills the gaps between fragmented present-past samples to produce continuous movement, perception and thought. Mediated by the cerebellum, it reduces the variability of sensorimotor interaction, and smoothness is the result; its failure appears as variability and dysmetria. Play from birth to puberty is proposed to build the granule-cell connectivity on which this predictive timing depends. On this view, the evolutionary trajectory of attention is the trajectory of temporal continuity itself.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10418",
+   "title": "Stimulus-conditioned Flow Matching Captures Shared Variability in Population Spike Trains",
+   "url": "https://arxiv.org/abs/2612.10418",
+   "authors": [
+    "Federico D'Agostino",
+    "Jai Bhagat",
+    "Jaivardhan Kapoor",
+    "Alex Gilbert",
+    "Zhuokun Ding",
+    "Anaya G. Pouget",
+    "Surya Ganguli",
+    "Edgar Y. Walker",
+    "Fabian H. Sinz",
+    "Katrin Franke",
+    "Sophia Sanborn",
+    "Andreas S. Tolias",
+    "Matthias Bethge",
+    "Konstantin Friedrich Willeke"
+   ],
+   "label": "arXiv:2612.10418v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "SpikeDiT is a stimulus-conditioned latent flow-matching transformer that generates joint, millisecond-resolution spike trains for neural populations, aiming to reproduce both stimulus-driven mean responses and shared trial-to-trial noise correlations.",
+    "plain": "Neurons often respond differently each time the same stimulus is shown, and those differences tend to move together across cells. Most computer models of neurons only predict the average response, or force the variation into a simple fixed shape. This paper presents SpikeDiT, a generative model that produces whole populations of spike trains at 1 millisecond resolution, and reports that it matches average responses in macaque visual cortex and ferret auditory cortex while better reproducing these shared fluctuations.",
+    "why": "Realistic simulated neural populations could be useful for testing hypotheses and for studying how groups of neurons encode information, but the text reports results only from this paper's own comparisons. Its claims about in silico modeling are the authors' framing and have not been independently tested here.",
+    "background": "- Spike train: the sequence of electrical pulses (spikes) a neuron fires over time, recorded in brief time bins.\n- Stimulus-conditioned mean response: the average firing pattern a neuron shows to a given stimulus, typically across repeated trials.\n- Trial-to-trial variability: differences in responses when the identical stimulus is repeated.\n- Noise correlation: the tendency of two neurons' random fluctuations on the same trial to rise and fall together, beyond what the stimulus explains.\n- Flow matching: a generative modeling method that learns to transform random noise into realistic samples, here applied to spike data.\n- Latent-variable baseline: a model that explains shared variability through a hidden, unobserved factor.\n- Training-free completion: inferring unobserved neurons' activity from observed ones without retraining the model.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In biological neural populations, repeated presentations of the same stimulus evoke distinct spike trains with structured, shared variability. Yet neural encoding models typically predict only the stimulus-conditioned mean response, either ignoring trial-to-trial variability or constraining it to a fixed parametric form. We introduce SpikeDiT, a stimulus-conditioned generative framework that models the joint distribution of population activity across neurons and time at 1 ms resolution. SpikeDiT pairs a modular stimulus encoder and a frozen single-neuron spike tokenizer with a latent flow-matching transformer, learning both stimulus-driven responses and shared fluctuations directly from individual trials without repeat labels. Across macaque visual cortex and ferret auditory cortex, SpikeDiT predicts mean responses competitively while recovering population noise-correlation patterns more accurately than latent-variable baselines. Ablating joint generation into independent per-neuron flows preserves mean accuracy but abolishes these shared fluctuations. Furthermore, jointly generated trials capture the relative timing of spikes across neurons and enable training-free completion, where observing part of the population improves same-trial predictions for unobserved neurons. By modeling the full joint distribution of millisecond-resolution spike trains, SpikeDiT provides a unified foundation for realistic in silico neural population modeling.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05471",
    "title": "A Biological Reinterpretation of Next-Generation Elasticity: The Most Frequent Life Histories in Generational Cycles",
    "url": "https://arxiv.org/abs/2612.05471",

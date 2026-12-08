@@ -3,53 +3,59 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.04.769693",
-   "title": "Estimating fitness effects of mutations that evolve in a long-term evolution experiment of HIV-1",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.769693v1",
+   "uid": "biorxiv:10.64898/2026.12.04.771272",
+   "title": "Evolution of population bottleneck in symbiosis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771272v1",
    "authors": [
-    "Dunstan, J.",
-    "Sundar, S.",
-    "Movasati, A.",
-    "Chen, R.",
-    "Liechti, C.",
-    "Neumann, K.",
-    "Leemann, C.",
-    "Metzner, K. J.",
-    "Regoes, R. R."
+    "Maeda, T.",
+    "Koga, R.",
+    "Moriyama, M.",
+    "Shibai, A.",
+    "Kotani, H.",
+    "Wakamoto, Y.",
+    "Furusawa, C.",
+    "Fukatsu, T."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.04.769693 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.04.771272 v1",
    "primary_category": "evolutionary biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Using high-throughput sequencing from a roughly five-year HIV-1 passaging experiment in two human T-cell lines, the authors infer fitness effects of individual mutations with the MPL method, which accounts for linkage and clonal interference, and test the predictions against competition assays.",
-    "plain": "Researchers tracked how a virus changed over many generations as it was repeatedly grown in human immune cell lines. They estimated how much each individual genetic change helped or hurt the virus's ability to reproduce. Their predictions of overall virus fitness matched lab competition experiments reasonably well, especially when they accounted for mutations being inherited together.",
-    "why": "Predicting how fast a population adapts depends on knowing how much individual mutations matter, which is hard to measure directly. The work suggests this can be estimated from routine sequencing data, which may be useful for studying viruses such as HIV, though the text does not establish broader applications.",
-    "background": "- Fitness: a measure of how well a genetic variant reproduces relative to others.\n- Fitness effect of a mutation: how much a single genetic change raises or lowers fitness.\n- Linkage: mutations on the same genome are inherited together, so their effects can be confused.\n- Clonal interference: different beneficial lineages compete with each other, slowing or distorting adaptation.\n- Passaging: repeatedly transferring a virus to fresh cells, so each transfer is a round of replication.\n- Genetic drift: random changes in variant frequencies, stronger in small populations.\n- Distribution of fitness effects: the spread of how strongly mutations help or harm; the beneficial tail describes the helpful ones.\n- Competition assay: mixing a virus with a reference strain and measuring which grows faster.",
+    "one_liner": "Using chromosomal DNA barcodes in an insect–bacterium symbiosis, the authors measure how many bacterial lineages establish in newborn hosts and show that mutualistic evolution widens the effective transmission bottleneck, with a further narrowing inside the host at the egg-transmission site.",
+    "plain": "Many insects pass helpful bacteria from parent to offspring, and only a small, random handful of bacteria often makes it through this step. This paper measures that step directly by tagging bacteria with unique DNA barcodes, so the researchers can see which bacterial lineages survive rather than just counting cells. They report that a non-helpful ancestral E. coli strain usually came through from only one or a few lineages, while evolved helpful strains came through from tens to hundreds.",
+    "why": "The work suggests that transmission between generations is not one simple population drop but a series of checkpoints that can themselves evolve, which could matter for how partner microbes become more beneficial over time. The text reports results from one insect system plus a barcoded native Pantoea symbiont; how far these patterns hold in other host–microbe partnerships is not shown here.",
+    "background": "- Symbionts: microbes living inside a host, here bacteria in an insect.\n- Vertical transmission: passing symbionts from parent to offspring, often via eggs.\n- Population bottleneck: a sharp drop in the number of individuals (here, bacterial lineages), so only a few survive and pass on.\n- Genetic drift: random change in which variants become common, stronger when populations are small.\n- Mutualism: a relationship where both partners benefit.\n- DNA barcoding: inserting unique, trackable DNA sequences into bacteria so individual lineages can be followed.\n- Effective bottleneck: the number of lineages that actually contribute to the next generation, which can differ greatly from total cell counts.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Quantitative estimates of fitness, particularly of individual genetic mutations, are crucial to predict the evolutionary dynamics of biological systems. However, estimating fitness effects is challenging as they can be confounded by linkage disequilibrium of mutations on the same genome as well as by clonal interference between competing genotypes. Here we estimated the fitness effects of individual mutations that are observed in a long-term HIV-1 evolution experiment, in which we passaged four evolutionary lines for almost 5 years, or over 1500 generations, and sequenced the populations using a high-throughput method every 10 transfers. Two populations were passaged on one human T-cell line, called MT-2, and the other two on a different line, called MT-4. We used MPL; a method to infer mutational fitness effects that takes into account genetic linkage and clonal interference. We analysed the mutational distribution of fitness effects and found that mutations in non-coding regions are associated with higher fitness effects, as are beneficial mutations that evolved independently in all four lines. We found that the beneficial tail of the distribution of fitness effects is best described by either an exponential or heavy-tailed distribution, depending on the cell culture conditions, suggesting a better adaptation of the virus in the MT-2 cell line. We then combined the mutational fitness estimates to predict population fitness over time and found continual adaptation in all evolutionary lines. We compared these predictions to the results of competition assays against the ancestor virus population with which we determined the viral population fitness every 100 transfers. We found a good agreement with experimental results, and in two of the evolutionary lines, this agreement diminishes when we do not account for linkage. This is possibly due to increased genetic drift; a hypothesis supported by simulations of an evolution experiment. Overall, we show that mutational fitness effects can be inferred from high-throughput sequencing data, allowing for the prediction of population fitness over many generations.",
+   "abstract": "Vertically transmitted symbionts repeatedly pass through population bottlenecks that can intensify genetic drift and shape the evolution of host-microbe mutualisms. Yet the effective size of these bottlenecks is rarely measured directly, because cell numbers do not reveal which bacterial lineages establish, proliferate and reach the next host generation. Here we show that, using a chromosomal DNA barcoding technology and an insect-bacterium experimental symbiotic system, while bacteria inoculated to newborns experience severe bottlenecks during host colonization, mutualistic evolution markedly relaxes the effective bottleneck. A nonsymbiotic ancestral Escherichia coli strain typically established from only one or a few lineages, whereas independently evolved mutualistic E. coli strains established from tens to hundreds, despite large inoculum sizes (~10^4) and peak symbiont loads (~10^9). Spatial barcode profiling further revealed a cryptic bottleneck within the host, where bacterial diversity reduced as symbionts migrated into newly formed posterior crypts specialized for transmission to eggs. A barcoded native Pantoea symbiont showed parallel population genetic dynamics, supporting the relevance of these processes to natural symbiosis. These findings resolve vertical transmission into an evolvable sequence of demographic checkpoints rather than a single reduction in symbiont abundance, linking mutualistic evolution to the population genetic architecture of symbiont inheritance.",
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.11.29.770015",
-   "title": "Three Levels of Language Comprehension in Neurodevelopmental Disorders: Implications for the Evolution of Human Cognition",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770015v1",
+   "uid": "biorxiv:10.64898/2026.12.04.771341",
+   "title": "Male-killing Wolbachia drive evolution of the core sex determination gene doublesex",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771341v1",
    "authors": [
-    "Vyshedskiy, A."
+    "Hornett, E. A.",
+    "Arai, H.",
+    "Reynolds, L. A.",
+    "Gemmell, M.",
+    "Jiggins, C. D.",
+    "Saccheri, I. J.",
+    "Wedell, N.",
+    "Hurst, G. D. D."
    ],
-   "label": "bioRxiv doi:10.64898/2026.11.29.770015 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.04.771341 v1",
    "primary_category": "evolutionary biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Using data from 62,414 autistic individuals aged 4–22, this paper profiles the expressive language, arithmetic, drawing, block construction, imitation, and pretend play associated with three staged levels of language comprehension (Command, Modifier, Syntactic), and proposes linking these profiles to archaeological evidence for when each stage of human cognition emerged.",
-    "plain": "Children learn to understand language in stages: first single words, then pairs like \"red ball,\" then full stories such as fairy tales. Many autistic people stop at one of the early stages, so their development offers a way to study what each stage looks like. The authors used a very large group of autistic people to describe the other skills that go along with each stage, such as drawing, building with blocks, and pretend play.",
-    "why": "The authors suggest that the early stages of language understanding may mirror stages that human ancestors passed through, and that the skill profiles could be matched to archaeological artifacts to estimate when those abilities appeared. The excerpt does not show that this matching was carried out, so the evolutionary claim remains a proposal rather than a finding.",
-    "background": "- Language comprehension here is the ability to understand what is said, as distinct from producing speech.\n- Command level: understanding single words (typically reached around age 2).\n- Modifier level: understanding noun-adjective pairs, such as \"big dog\" (typically around age 3).\n- Syntactic level: understanding complex sentences and narratives (typically around age 4).\n- Neurodevelopmental disorders: conditions such as autism that affect early brain development.\n- Archaeological artifacts: physical remains such as tools or art, used as indirect evidence of past human abilities.\n- The excerpt is only the abstract; methods, results, and the specific findings are not included, so the details of the skill profiles cannot be verified here.",
+    "one_liner": "Population genomic and expression data in the butterfly Hypolimnas bolina suggest that spread of a novel rearranged doublesex copy (Hbdsx2), which suppresses male-killing Wolbachia, has driven evolution of this core sex-determination gene.",
+    "plain": "Some bacteria living inside insects kill male offspring, which skews the population toward females. This paper looks at a butterfly where a new copy of a sex-determining gene, called doublesex, spread through the population at about the time that male-killing was suppressed. The authors compared samples collected in 2001 and 2010 and found the new copy had reached about 98% frequency by 2010.",
+    "why": "It proposes that microbes that kill males can be a force shaping how sex is determined in animals, a link that is not often considered. The text presents this as a conclusion from one species, so its broader reach across arthropods is a hypothesis the authors argue for rather than something shown here.",
+    "background": "- Doublesex (dsx) is a gene that controls whether an insect develops as male or female.\n- Wolbachia are common bacteria that live inside insect cells and are passed through eggs; some strains kill male embryos.\n- Male-killing bacteria reduce male numbers, so host genes that block the killing are favoured by selection.\n- Population genomics compares genetic variation across many individuals, here from samples taken at two times in the same place.\n- Isoforms are different versions of a protein made from the same gene.\n- Dimerization domains are protein regions that let two copies of a protein pair up.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Prior work demonstrated that language comprehension develops stepwise through three distinct levels: (1) Command, characterized by comprehension of individual words and typically attained by 2 years-of-age; (2) Modifier, characterized by comprehension of noun-adjective combinations and typically attained by 3 years-of-age; and (3) Syntactic, characterized by comprehension of complex narratives, such as fairy tales, and typically attained by 4 years-of-age. While typically-developing children advance sequentially through the three levels, neurodevelopmental disorders, such as autism, often limit comprehension development to the Command or Modifier level. Such phenotypes have been suggested to represent disruption of evolutionarily novel, human-specific developmental processes. Accordingly, human cognitive evolution may have followed a similar progression, with the Modifier and Command levels representing earlier stages of syntactic development. Individuals who plateau at the Modifier or Command levels therefore offer a natural opportunity to characterize the broader cognitive profile associated with each level. This broader cognitive profile can then be matched to archaeological artifacts, providing a basis for estimating when each stage of language development emerged. Here, using a cohort of 62,414 autistic individuals aged 4-22 years, we describe the expressive language, arithmetic, drawing, block construction, imitation behavior, and pretend play associated with each level of syntactic development.",
+   "abstract": "Sex determination systems in arthropods present a contrast to other developmental pathways in that a common problem, differentiation into male and female forms, is underpinned by diverse genetic architecture. Within this system, the core organiser of sexual differentiation, the gene doublesex, is known to evolve in response to the requirements of sexual dimorphism. In this study, we present a second driver of the evolution of doublesex, in the form of selection to avoid the action of male-killing bacteria. We show that selection to suppress male-killing in the butterfly Hypolimnas bolina is tightly associated with the spread of a novel additional rearranged copy of doublesex, Hbdsx2. Population genomic analysis comparing variation in sympatric samples taken in 2001 (before suppressor spread) and 2010 (5-8 years after spread) revealed genetic differentiation to be highest at the dsx-Hbdsx2 locus and that the novel Hbdsx2 copy had attained 98% frequency in the post-invasion sample. Hbdsx2 is expressed in males, producing a unique male-specific isoform alongside multiple additional isoforms predicted to encode proteins with intact female-like dimerization domains. We conclude that the evolution of this core organiser of male and female differentiation has been driven by the need to avoid sex specific killing. The widespread nature of male-killers, the diverse ways in which they interact with host sex determination systems, and the frequency with which suppression of male-killing has evolved, argues for a broad role of these microbes in driving the evolution of sex determining systems.",
    "source": "biorxiv"
   },
   {

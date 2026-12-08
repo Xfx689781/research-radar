@@ -3,6 +3,52 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08463",
+   "title": "A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test",
+   "url": "https://arxiv.org/abs/2612.08463",
+   "authors": [
+    "William Yik",
+    "Dale Durran",
+    "Akshay Subramaniam",
+    "Cl\\'ement Bouvier"
+   ],
+   "label": "arXiv:2612.08463v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper tests whether DLESyM, a deep-learning Earth system model trained only on ERA5 reanalysis, has learned atmospheric dynamics that transfer to an idealized aquaplanet baroclinic wave test it never saw.",
+    "plain": "Weather-forecasting AI models are being considered for predicting climate, which requires them to work in conditions far from their training data. The authors trained one such model, DLESyM, only on historical weather records of Earth and then placed it in a simplified, ocean-only planet setup that has no continents. They report that it reproduced a growing wave pattern similar to a set of traditional physics-based simulations, while some other AI models drifted back to Earth-like patterns or became unstable.",
+    "why": "The result suggests a way to check whether AI weather models have learned real atmospheric physics rather than memorizing Earth's past weather, which matters if they are to be used for climate projections. The text does not show how far this generalizes beyond the one idealized test, so its wider significance is still unclear.",
+    "background": "- Reanalysis (ERA5): a reconstructed historical record of global weather, built by combining observations with a physics model; used as training data.\n- Aquaplanet: a hypothetical planet covered entirely by ocean with no continents, used to study atmospheric circulation in a simplified setting.\n- Baroclinic wave: a swirling weather system (like mid-latitude storms) that forms where air masses differ in temperature.\n- Out-of-distribution test: evaluating a model on conditions unlike anything in its training data.\n- Positional embedding: extra location information given to a neural network; here it helped forecasts but brought continental patterns into the idealized planet.\n- IFS HRES / OpenIFS: established physics-based forecast systems from the European Centre for Medium-Range Weather Forecasts, used as benchmarks.\n- Sea surface temperature (SST) perturbation: a uniform 4 K warming of the ocean surface, used to test a climate-like response.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Machine learning weather prediction (MLWP) models have revolutionized weather forecasting, matching or exceeding the skill of the best traditional, physics-based models, and there is growing interest in using them for climate prediction. Unlike weather prediction, however, climate prediction requires a model to generalize beyond its training data, which requires it to have internalized fundamental atmospheric dynamics rather than simply the historical weather of Earth. Here, we show that DLESyM, a deep learning Earth system model trained solely on historical ERA5 reanalysis, has learned dynamics which transfer to an idealized aquaplanet it has never seen. We use the moist aquaplanet baroclinic wave test of Bouvier et al. (2024), with its analytically derived initial state, as a far out-of-distribution testbed. DLESyM maintains the zonally uniform aquaplanet state and propagates a small perturbation into a baroclinic wave which closely matches that of an ensemble of OpenIFS simulations. In contrast, other MLWP models revert to ERA5-like conditions with continental imprinting or become numerically unstable. DLESyM achieves this while remaining competitive with IFS HRES in medium-range forecasts and producing a plausible response to a uniform 4 K increase in sea surface temperature. We attribute its generalization to its minimal location information, with physical constraints removing a drift in global mass. Adding a positional embedding to DLESyM improves its weather skill but imprints the continents of Earth onto the aquaplanet. Our results highlight the role that idealized tests can play in probing the learned physics of MLWP models alongside real world evaluations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08729",
+   "title": "A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa",
+   "url": "https://arxiv.org/abs/2612.08729",
+   "authors": [
+    "Rogers Mukiibi",
+    "Jan Mikelson"
+   ],
+   "label": "arXiv:2612.08729v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A Random Forest machine-learning model trained on 21 African ground stations corrects satellite-derived daily solar irradiance (GHI) estimates and is validated on 53 independent Ugandan stations, reducing RMSE from 0.713 to 0.582 kWh m⁻² d⁻¹ relative to NASA CERES.",
+    "plain": "Solar power projects need to know how much sunlight reaches the ground at a given site, but Sub-Saharan Africa has few sunlight sensors on the ground, so planners rely on satellite estimates that the paper says are often biased. The authors trained a machine-learning model on measurements from 21 African sites, using satellite and atmospheric data as inputs, to predict the local sunlight more accurately. When tested on 53 separate stations in Uganda, the corrected values had lower average error than the uncorrected satellite product.",
+    "why": "Biased solar estimates affect how lenders and developers judge whether a solar project will pay off, so better local estimates matter for renewable energy investment in data-scarce regions. The reported gain is an 18.4% reduction in error on one validation network, which is a useful but single-region result; the text does not show how well it transfers to other regions or seasons.",
+    "background": "- GHI (global horizontal irradiance): the total sunlight hitting a flat horizontal surface, usually given as energy per square metre per day (kWh m⁻² d⁻¹).\n- Satellite-based estimates: sunlight values computed from satellite images and atmospheric models, used where no ground sensor exists.\n- Bias: a systematic offset where estimates consistently run high or low compared with measurements.\n- Bias correction: adjusting estimates using reference measurements so they match reality more closely.\n- Random Forest: a machine-learning method that combines many decision trees to predict a number from input variables.\n- RMSE (root mean square error): a standard measure of average prediction error; lower is better.\n- Validation on independent stations: testing on sites not used for training, to check the model generalises.\n- PV (photovoltaic) bankability: whether a solar project is considered financially secure enough to attract investment.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance on satellite-based GHI estimates. Such estimates have been shown to contain substantial bias, which significantly compromises PV project bankability. To address this challenge, we introduce a machine learning framework for GHI bias correction. The method uses a Random Forest model trained on ground measurements from 21 African sites. By integrating multi-scale satellite GHI estimates (NASA CERES, CAMS) alongside atmospheric and topographical variables (MERRA-2) as input features, the model directly predicts local GHI, effectively overriding the systematic biases of the raw satellite data. Validated on an independent network of 53 Ugandan stations, the bias-corrected GHI substantially outperforms uncorrected products. The model achieved an RMSE of $0.582\\ \\mathrm{kWh\\,m^{-2}\\,d^{-1}}$, compared with $0.713\\ \\mathrm{kWh\\,m^{-2}\\,d^{-1}}$ (NASA CERES), representing an 18.4\\% error reduction. These results confirm that machine learning correction strengthens the reliability of satellite-based solar resource assessments in data-scarce regions.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04572",
    "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
    "url": "https://arxiv.org/abs/2612.04572",

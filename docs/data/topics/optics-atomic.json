@@ -3,6 +3,53 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08252",
+   "title": "Permanent and time-varying tidal contributions to relativistic redshifts of atomic clocks on Earth",
+   "url": "https://arxiv.org/abs/2612.08252",
+   "authors": [
+    "Ingo Nosske",
+    "S\\\"oren D\\\"orscher",
+    "Kilian Stahl",
+    "Christian Lisdat"
+   ],
+   "label": "arXiv:2612.08252v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper argues that the permanent part of the Moon and Sun's tidal potential, which zero-tide gravity conventions leave out, shifts optical clock rates by a latitude-dependent amount of about 3×10^-17, and that time-varying tides add redshift variations of several 10^-17.",
+    "plain": "Atomic clocks tick slightly faster or slower depending on how strong gravity is where they sit, so their rates must be corrected for this. This paper looks at a part of the Earth's gravity-related pull from the Moon and Sun that current standard correction methods leave out. It finds that this left-out part changes clock rates by an amount that depends on latitude, and that the regular rise and fall of tides adds further shifts.",
+    "why": "Optical clocks are now precise enough that these corrections matter when comparing clocks far apart, and they will matter more for future timescales built from optical clocks. The text does not show how widely the omitted term has already affected published comparisons, so its practical impact is best judged by specialists in time and frequency metrology.",
+    "background": "- Gravitational redshift: clocks run slower deeper in a gravity well, and this is corrected using a reference gravity potential.\n- Fractional uncertainty: the size of an error relative to the total, here around one part in 10^18 for the best optical clocks.\n- Tidal potential: the gravity effect of the Moon and Sun on Earth. The permanent part is a steady bulge-like effect; the time-varying part rises and falls with the daily and monthly cycles.\n- Zero-tide potential: a standard gravity model, recommended by the International Association of Geodesy, that includes the Earth's response to tides but not the permanent tidal term itself.\n- Coordinated timescale: an agreed common time scale built from many clocks worldwide.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Correcting the rates of atomic clocks for relativistic redshifts is an established procedure in both frequency comparisons and the generation of coordinated timescales. As optical atomic clocks now reach fractional uncertainties below $10^{-18}$, the effects of solid Earth tides are becoming increasingly relevant. Relativistic redshifts relative to a conventional reference potential are often calculated using zero-tide gravity potentials, whose use to represent the gravity potential on Earth has been recommended by the International Association of Geodesy. These potentials include the Earth's response to $W_\\mathrm{pt}$, which denotes the permanent part of the tidal potential originating primarily from the Moon and the Sun, but exclude $W_\\mathrm{pt}$ itself. On Earth, the fractional redshift caused by $W_\\mathrm{pt}$ depends on latitude and varies by about $3 \\times 10^{-17}$ from the equator to the poles, which is substantial compared to the uncertainties of state-of-the-art optical clocks. We discuss implications regarding optical clock comparisons in Europe. While this fact has been overlooked by parts of the time and frequency metrology community to date, this additional constant redshift contribution is relevant for comparisons of distant, state-of-the-art optical clocks and will become relevant for future coordinated timescales based on optical clocks. We also investigate the impact of time-varying tidal potentials, which induce redshift variations of several $10^{-17}$ that may remain non-negligible even when averaged over continuous data sets spanning a week or longer.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08967",
+   "title": "Spectroscopy of low-lying triplet states in neutral zinc",
+   "url": "https://arxiv.org/abs/2612.08967",
+   "authors": [
+    "Felix Waldherr",
+    "Lukas M\\\"oller",
+    "Simon Steller"
+   ],
+   "label": "arXiv:2612.08967v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Optical shelving and state-selective fluorescence measurements of the 3P0,1,2 to 3S1 transitions in neutral zinc give isotope shifts, hyperfine structure for 67Zn, and reconstructed ground-to-metastable-state transition frequencies that narrow the search for direct clock-transition spectroscopy.</one_liner>\n<parameter name=\"plain\">This paper measures the colors of light that a zinc atom absorbs when it is nudged from a few long-lived \"parking\" energy levels up to a higher level. Zinc has five stable versions (isotopes), and the authors measured all of them, plus the fine internal splitting of one of them, 67Zn. From these measurements they worked out where the parking levels sit in energy, which in turn points to where a direct, very narrow optical transition could be searched for.",
+    "plain": "",
+    "why": "Precise atomic energy levels matter for optical clocks and tests of fundamental physics, and zinc's metastable states have not been directly reached by spectroscopy. The text reports narrowed frequency search ranges rather than a direct observation of the clock transition, so its practical payoff depends on future experiments.",
+    "background": "- Atoms have discrete energy levels; light is absorbed or emitted only at specific frequencies (colors).\n- Metastable states are excited levels that decay very slowly, so atoms stay in them a long time.\n- Optical shelving: moving atoms into a long-lived state so they stop fluorescing under a probe laser, which reveals when the transition is driven.\n- Hyperfine structure: small energy splittings caused by the interaction between the nucleus and the electrons; isotopes with a nuclear spin, like 67Zn, show it.\n- Isotope shifts: small frequency differences between isotopes of the same element.\n- Optical clocks use very narrow optical transitions as ultra-stable timekeepers.\n- THz: terahertz, a frequency of a trillion cycles per second.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a comprehensive spectroscopic characterization of the ${}^{3}P_{0,1,2}\\rightarrow{}^{3}S_1$ transitions in neutral zinc. Optical shelving and state-selective fluorescence detection enable isotope-resolved measurements of all five stable isotopes and hyperfine spectroscopy of $^{67}$Zn. The measured frequencies constrain the hyperfine structure of the $4s4p$ ${}^{3}P_J$ and $4s5s$ ${}^{3}S_1$ states and yield the energies of the metastable ${}^{3}P_0$ and ${}^{3}P_2$ states for each isotope. For $^{67}$Zn, we obtain reconstructed ${}^{1}S_0\\rightarrow{}^{3}P_0$ and ${}^{1}S_0\\rightarrow{}^{3}P_2$ transition frequencies of 968.6695968(83) and 986.0278485(83) THz, respectively. These results narrow the frequency search for direct spectroscopy of the metastable states, including the clock transition in zinc.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.05760",
    "title": "Magnetic-octupole hyperfine structure along isoelectronic sequences: prospects for quantum logic spectroscopy",
    "url": "https://arxiv.org/abs/2612.05760",

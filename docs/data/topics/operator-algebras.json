@@ -3,6 +3,49 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.11177",
+   "title": "Examples of property (T) II$_1$ factors with nontrivial fundamental groups",
+   "url": "https://arxiv.org/abs/2612.11177",
+   "authors": [
+    "Yuhei Suzuki"
+   ],
+   "label": "arXiv:2612.11177v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper constructs the first type II$_1$ factors with Kazhdan's property (T) and nontrivial fundamental group, using twisted group von Neumann algebras built from Kassabov's relative property (T) and Ershov–Jaikin-Zapirain's results on noncommutative universal lattices.",
+    "plain": "This paper is about a question concerning infinite-dimensional \"matrix-like\" algebras called von Neumann factors, which are studied in operator algebra theory. The authors build new examples that have a rigidity property called property (T) and also have a nontrivial fundamental group, a set of symmetry-like invariants that measures how the algebra can be cut into smaller pieces. According to the abstract, the examples are obtained by combining known results on group actions and lattices, and the same construction also gives certain simple C*-algebras.",
+    "why": "Before this work, it was not known whether a factor could have both property (T) and a nontrivial fundamental group, so the abstract presents these as the first examples. Their importance depends on how the two properties interact in the wider theory, which the text does not discuss.",
+    "background": "- Von Neumann algebra: an algebra of bounded operators on a Hilbert space, the infinite-dimensional analogue of matrix algebras.\n- Factor: a von Neumann algebra whose center (elements commuting with everything) is trivial.\n- Type II$_1$ factor: a factor with a finite, trace-like notion of size, where the \"dimension\" of subpieces can take any value in a continuum.\n- Property (T): a rigidity condition, originating with Kazhdan for groups, that forces a symmetric structure to be stable under small perturbations.\n- Fundamental group: the group of scaling factors arising when a factor is cut into corners and those corners are compared (corner isomorphisms).\n- Twisted group von Neumann algebra and group measure space decomposition: two standard ways of building factors from groups and their actions.\n- C*-algebra: a norm-closed algebra of operators, the analytic counterpart of von Neumann algebras.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give the first examples of type II$_1$ factors with property (T) and nontrivial fundamental groups. Our examples are twisted group von Neumann algebras that also admit group measure space decompositions. The key ingredients are Kassabov's relative property (T) theorem and the property (T) theorem of Ershov--Jaikin-Zapirain for noncommutative universal lattices. Nontrivial corner isomorphisms are constructed at the algebraic level. The construction also yields simple monotracial C*-algebras with property (T) and nontrivial fundamental groups.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08292",
+   "title": "On the OpenAI resolution of the quasitrace problem for C*-algebras",
+   "url": "https://arxiv.org/abs/2612.08292",
+   "authors": [
+    "Bruce Blackadar",
+    "Mikael R{\\o}rdam"
+   ],
+   "label": "arXiv:2612.08292v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A presentation of the OpenAI argument showing that a C*-algebra can carry a quasitrace that is not a trace, which gives a negative answer to Kaplansky's question about AW*-factors of type II$_1$.",
+    "plain": "This paper explains, step by step, a proof released by OpenAI that settles an old question in operator algebras, a branch of mathematics about collections of bounded operators that behave like generalized number systems. The question asked whether a certain kind of algebra must always be a particular well-behaved type, and the proof shows it need not be. The abstract describes the paper as a presentation of that existing proof rather than a new result.",
+    "why": "The question is long-standing and usually credited to Kaplansky, so a clear walkthrough of how the answer was reached may matter to specialists checking or learning the argument. The text does not say how the proof was produced or verified, so I cannot comment on that from this source alone.",
+    "background": "- C*-algebra: a collection of bounded linear operators closed under addition, multiplication, scalar multiplication and taking adjoints (a conjugate-transpose analogue), used as a model for quantum systems.\n- Trace: a linear function on an algebra that behaves like \"sum of diagonal entries\" and satisfies tr(xy) = tr(yx).\n- Quasitrace: a weaker version of a trace that is only required to be additive on commuting elements and positive; it need not be linear.\n- AW*-factor and W*-algebra: von Neumann-style classes of operator algebras; type II$_1$ refers to a factor with a finite, continuous trace-like dimension.\n- Kaplansky's question: whether an AW*-factor of type II$_1$ must already be a W*-algebra.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give a presentation of the OpenAI proof of the existence of a quasitrace on a C*-algebra that is not a trace, and hence a negative answer to the question, usually credited to Kaplansky, whether an AW*-factor of type II$_1$ must be a W*-algebra.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04792",
    "title": "Optimal Control of the Liouville-von Neumann Equation in Tracial von Neumann Algebras via Relaxation",
    "url": "https://arxiv.org/abs/2612.04792",

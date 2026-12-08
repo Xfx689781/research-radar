@@ -3,6 +3,34 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.04.768813",
+   "title": "A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.768813v1",
+   "authors": [
+    "Hillis, J.",
+    "Aristodemou, A.",
+    "Papadopoulos, A.",
+    "Mastrokalou, C.",
+    "Barrell, D.",
+    "Ross-Thriepland, D.",
+    "Kalinka, A.",
+    "Walter, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.768813 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Genome-wide CRISPR knockout screens in healthy donor T cells were used to define a high-confidence set of T cell-essential genes, intended as a non-malignant quality-control reference for future primary T cell screens.",
+    "plain": "Researchers switch off genes one at a time across the genome in T cells taken from healthy donors, to find which genes those cells need in order to survive and grow. Until now, quality checks for these experiments leaned on genes known to be essential in cancer cells, which may not match normal immune cells. The resulting list is meant to serve as a more appropriate yardstick for future T cell experiments.</plain>\n<why>A reference built from healthy, non-cancerous T cells may give a better check on T cell screening experiments and help drug teams flag targets likely to cause toxicity across all T cells. The text does not report how well the list performs against other standards, so its practical value is still to be shown.</why>\n<background>- CRISPR screening: a method that knocks out genes one by one in a pooled population to see which knockouts reduce cell fitness.\n- Essential genes: genes a cell needs to survive or proliferate; their loss makes the cell die or stop growing.\n- T cells: immune cells that fight infection and cancer; primary T cells are taken directly from donors rather than from cell lines.\n- Quality control (QC): checks that confirm an experiment worked as intended, often by testing known essential genes as positive controls.\n- Pan-T-cell toxicity: harm to all T cells, a concern when a drug target is needed across the immune system.\n- SLICE: a screening method for primary T cells mentioned in the text, described only briefly.</background>\n<difficulty>intermediate</difficulty>",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Pooled CRISPR screening is a key tool for drug target discovery and functional genomics. While methods such as SLICE enable primary T cell screening, quality control relies on cancer-derived essentials because a well-defined non-malignant T-cell essentialome is lacking. To address this, we performed genome-wide CRISPR screens in healthy donor T cells to define a high-confidence set of T cell-essential genes. As a rare resource derived from healthy, non-malignant T-cells, this dataset provides a specific QC standard for future T-cell screening and serves as a valuable resource for early drug discovery, enabling de-prioritisation of targets associated with pan-T-cell toxicity.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.05.770534",
    "title": "Joint single-cell profiling of DNA methylation, chromatin accessibility, and 3D genome architecture reveals pervasive and context-dependent epigenetic concordance across long-range contacts",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.770534v1",
@@ -22,41 +50,14 @@
    "primary_category": "genomics",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper introduces scNOMe-HiC, a single-nucleus method that jointly measures DNA methylation, chromatin accessibility and 3D contacts, and uses it to test whether genomically contacting loci share epigenetic states within individual cells.",
-    "plain": "DNA is folded inside each cell's nucleus, so parts of the genome that are far apart along the strand can end up touching. This paper asks whether those touching regions also tend to share the same chemical \"switch\" settings that control gene activity. The authors built a method that reads folding and two epigenetic marks from the same single nucleus, and applied it to cell lines, frozen mouse brain tissue and human meningioma tumours.",
-    "why": "It offers a way to link 3D genome structure and epigenetic states inside individual cells rather than only in averaged bulk samples, which may help clarify how gene regulation is coordinated across the genome. The text does not establish how far these findings generalise or what they mean for disease, so those links remain open.",
-    "background": "- Epigenetics: chemical marks on DNA and its packaging that influence which genes are switched on, without changing the DNA sequence.\n- DNA methylation: addition of small chemical tags to DNA, often associated with gene silencing.\n- Chromatin accessibility: how open or tightly packed DNA is, indicating whether regulatory machinery can reach it.\n- 3D genome architecture (Hi-C-type contact maps): measurements of which distant DNA segments physically touch in the nucleus.\n- Single-cell and single-nucleus profiling: measuring molecules in individual cells, which reveals differences hidden by averaging.\n- Concordance: the degree to which two touching loci have the same epigenetic state.\n- Copy-number variation: gains or losses of DNA segments, used here as a reference for identifying tumour cell populations.\n- X inactivation: silencing of one of the two X chromosomes in female cells; \"escape genes\" stay active on the silenced copy.",
+    "one_liner": "A single-nucleus method (scNOMe-HiC) jointly measures DNA methylation, chromatin accessibility and 3D contacts, finding that contacting genomic loci share epigenetic states more often than matched random controls, with stronger effects for accessibility.",
+    "plain": "Inside each cell, DNA is folded so that distant pieces touch. This paper asks whether the two touching pieces tend to look alike in their chemical \"switch\" marks, and it builds a method to measure folding and those switch marks together in single nuclei. The authors report that contacting regions agree more often than comparable control pairs across a wide range of distances, and they test this in cell lines, mouse cortex and human meningioma tumours.",
+    "why": "It suggests that 3D genome folding and gene-regulatory marks may be coordinated cell by cell, not only in averages across many cells. The authors also report that the joint measurement better separates tumour cell populations than either measurement alone, which may matter for cell-type mapping; the wider biological implications are not established by the text.",
+    "background": "- DNA methylation: a chemical tag on DNA that is usually linked to gene silencing.\n- Chromatin accessibility: how open or packed the DNA is, indicating which regions are available to be read.\n- 3D genome architecture / Hi-C: a method that finds which distant DNA segments physically touch inside the nucleus.\n- Single-cell profiling: measuring molecules in individual cells rather than averaging over millions.\n- Copy-number variation: gains or losses of DNA segments, used here to define tumour cell populations.\n- X inactivation: silencing of one of the two X chromosomes in female cells; \"escape genes\" stay active on the silenced X.\n- Matched controls: comparison pairs chosen to match distance and other features, to test whether contact itself matters.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Genome folding brings distant loci into proximity, but whether they share epigenetic states within individual cells remains unclear. We introduce scNOMe-HiC, which jointly profiles DNA methylation, chromatin accessibility and the 3D genome in single nuclei, measuring both epigenetic marks at contact ends. The method reproduces bulk profiles and resolves cell populations in cell lines, frozen mouse cortex and primary meningiomas. Joint integration better recovers copy-number-defined meningioma populations than individual modalities. Concordance of both epigenetic marks declines with genomic distance at short ranges, yet contacting loci exhibit excess concordance relative to matched controls from 10 kb to 10 Mb, with stronger effects for accessibility. Accessibility concordance is elevated in nearly all cortical nuclei, while regional patterns vary across cell types and are enriched near promoters. Allele-resolved analyses reveal mosaic X inactivation and active-X-like epigenetic states at escape genes despite inactive-X-like folding. Together, scNOMe-HiC reveals pervasive, context-dependent epigenetic coordination across contacts in single cells.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.03.765567",
-   "title": "Single-cell transcriptomics of stem cell-derived human neurons reveals critical developmental timepoints for brain diseases",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.765567v1",
-   "authors": [
-    "Assaf, N.",
-    "Sundaresh, A.",
-    "Lampela, R.",
-    "Shadman, Z.",
-    "Gerety, S. S.",
-    "Puigdevall, P.",
-    "Kilpinen, H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.03.765567 v1",
-   "primary_category": "genomics",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A systematic benchmark of 2D and 3D stem cell-derived cortical and midbrain neurons against fetal brain cells, using a single-cell transcriptomic atlas of 2.90 million cells, with heritability partitioning of 29 brain-related traits across developmental stages.",
-    "plain": "Scientists grow human brain-like nerve cells from stem cells in dishes, and these cells are used to study genetic risk for brain disorders. This paper compared many such cultures, grown in flat (2D) and three-dimensional (3D) setups, against real cells from fetal brains, measuring the activity of genes in about 2.9 million individual cells. The authors report that the dish-grown cells look most like first-trimester fetal brain cells, and that both flat and 3D methods capture a similar amount of inherited risk for brain traits.",
-    "why": "Many brain disease studies rely on lab-grown neurons, so knowing which cell types and developmental stages reflect genetic risk helps researchers choose better models. The text does not show how these findings translate into new treatments or diagnoses, so their practical impact is still to be tested.",
-    "background": "- Induced pluripotent stem cells (iPSCs): adult cells reprogrammed back to an early, flexible state, which can be coaxed into becoming other cell types such as neurons.\n- 2D vs 3D culture: neurons grown on flat surfaces versus in small three-dimensional clumps (organoid-like structures) that more closely resemble tissue.\n- Single-cell transcriptomics: measuring which genes are switched on in each individual cell, used to identify cell types and their developmental stage.\n- Fetal brain / first trimester: early stages of human brain development, used here as a reference for how lab cells should look.\n- Heritability partitioning: a statistical method that asks how much of a trait's inherited genetic risk is concentrated in particular cell types or stages, here across 29 brain-related traits.\n- Post-mitotic neurons: mature neurons that have stopped dividing.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Neurons derived from induced pluripotent stem cells (iPSCs) are widely used to study genetic risk factors of brain disorders. However, protocols to differentiate them vary considerably, and it is not known which cell types and developmental stages of these models best capture the genetic risk of a particular trait. We performed a systematic benchmarking of cortical and midbrain neurons cultured in 2D and 3D against primary neurons from the fetal brain by constructing a transcriptomic atlas of 2.90 million uniformly processed single cells. The in vitro-derived cell types recapitulated fetal developmental trajectories and were most similar to the first-trimester fetal brain irrespective of 2D or 3D origin. No significant difference in transcriptomic fidelity was detected among age-matched cultures. Heritability partitioning of 29 common brain-related traits across the cell types in the atlas revealed comparable enrichment of genetic risk in neuronal cells in vitro and in vivo, with post-mitotic excitatory and inhibitory neurons in both 2D and 3D capturing most signal overall. By resolving heritability across the developmental trajectories of the cells, we identified specific timepoints and cellular states across multiple in vitro differentiation systems where genetic risk of brain disorders is most likely to have an effect. Together, these results highlight that the genetic risk of brain disorders is dynamic and context-specific and confirm the ability of both 2D and 3D differentiation systems to produce these dynamic cellular states.",
    "source": "biorxiv"
   },
   {

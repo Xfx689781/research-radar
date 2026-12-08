@@ -3,6 +3,52 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10114",
+   "title": "Neuron's resting potential and Na/K pump can be described by Lambert's W function",
+   "url": "https://arxiv.org/abs/2612.10114",
+   "authors": [
+    "Janos Vegh"
+   ],
+   "label": "arXiv:2612.10114v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proposes a closed-form description, using the Lambert W function, of the coupled intracellular Na and K concentrations that set a neuron's resting membrane potential, and argues that the GHK model describes an effect of channel operation rather than its cause.",
+    "plain": "Nerve cells keep a steady electrical voltage across their outer membrane even when they are not firing, and that voltage depends on how much sodium and potassium is inside versus outside the cell. This paper offers a mathematical relationship between the inside sodium and potassium levels that the author says can be written with a special function called Lambert's W, and uses it to explain how pumps keep the cell at rest.",
+    "why": "The resting potential and the sodium-potassium pump are basic to how neurons work, so a compact mathematical description could be useful for teaching or modeling. The text is only an abstract-length summary, though, and does not show the derivation or compare its predictions with experimental data, so its strength and novelty are hard to judge from this alone.",
+    "background": "- Resting potential: the steady voltage across a cell membrane when the cell is not firing, typically around tens of millivolts negative inside.\n- Ions: charged atoms such as sodium (Na+) and potassium (K+) whose uneven distribution across the membrane creates the voltage.\n- Semipermeable membrane: a barrier that lets some substances pass and blocks others, here letting ions move through channels.\n- Nernst voltage: the voltage at which an ion's concentration gradient balances its electrical pull across the membrane.\n- GHK model: the Goldman-Hodgkin-Katz equation, a standard formula that estimates membrane voltage from ion permeabilities and concentrations.\n- Na/K pump: a membrane protein that actively moves sodium out and potassium in, using cellular energy.\n- Lambert's W function: a special mathematical function that is the inverse of x·e^x, used to solve certain equations that cannot be solved with ordinary functions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A mathematical method is presented for describing the resting potential of a neuron (and other systems containing a two-component saline solution separated by a semipermeable membrane), its setting and maintenance. The interdependence of intracellular Na and K concentrations (assuming only a constant membrane thickness and external saline composition) fundamentally determines the neuron's resting potential. The relationship between the two concentrations can be calculated using Lambert's W function. Based on this relationship, we explain the goal and implementation of maintaining the resting potential and the operation of the Na/K pumps. We show that the GKH model is actually not a cause but an effect: the operation of ion channels is necessary to maintain equilibrium, and their permeability is set in such a way that the resultant Nernst voltage of the two dominant concentrations counteracts the voltage generated on the capacitor created by the ion layer absorbed on the neuron's membrane. Lambert's W function can describe the two concentrations in equilibrium. This form of the relationship is valid only for (quasi-)static equilibrium states, since it assumes that the neuron can respond immediately to a change in concentration. A change in one concentration also changes the absorbed charge (and thus the membrane voltage), which forces the neuron to change the other concentration to restore equilibrium. This is achieved by Na/K pumps, which must operate continuously because diffusion is slow.}",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08288",
+   "title": "Polymerization kinetics and the shape of sickled red cells",
+   "url": "https://arxiv.org/abs/2612.08288",
+   "authors": [
+    "Zhaojie Chai",
+    "Jianlu Zheng",
+    "He Li",
+    "Ming Dao",
+    "George Em Karniadakis"
+   ],
+   "label": "arXiv:2612.08288v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "A kinetic model of hemoglobin S polymerization, coupled to a deformable-cell simulation, argues that the number of nucleation domains and the side-fiber-to-growth ratio set the shapes of sickled red cells.",
+    "plain": "Sickle cell disease makes red blood cells take on odd, pointed shapes when oxygen drops, because the hemoglobin inside them clumps into long fibers. This paper builds a mathematical model of how those fibers start and grow, and a computer simulation of fibers pushing on a flexible cell membrane. The authors report that the number of starting points for fiber growth, and how many side fibers form, determine whether a cell ends up long and pointed or rounder with several points.",
+    "why": "It offers a physical explanation linking the molecular growth of polymer to the visible cell shapes that doctors and microfluidic tests observe. The text says the model's predicted domain number is not yet pinned down by published data, so the link remains a hypothesis to be tested rather than an established result.",
+    "background": "- Sickle cell disease: a genetic condition in which hemoglobin S forms rigid fibers when deoxygenated.\n- Polymerization and nucleation: fibers first need a seed (nucleation) and then grow; the seeding step sets how many separate growth regions (domains) appear.\n- Side fibers: branches that sprout from the main fibers at a set ratio to their growth speed.\n- Deformable cell simulation: a computer model in which a flexible membrane is pushed by internal fibers and relaxes between steps.\n- Microfluidic device: a tiny channel used to observe cells under controlled oxygen.\n- Repeated deoxygenation: cycles of low and high oxygen, where leftover polymer can change later behavior.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sickled red cells take several shapes, and experiments tie them to how hemoglobin S polymerizes. We connect them with a kinetic model and a cell simulation. The model uses published rate laws and turns the oxygen history into polymer domains, growth speed and side fibers. The simulation grows the fibers inside a deformable red cell, and they push the membrane. With a membrane that relaxes between growth steps and a fixed ratio of side-fiber rate to speed, the growth speed sets only the time. The number of domains, this ratio and the amount of polymer set the shape. One domain with few side fibers gives a long pointed cell, several give three to six points and forty the roundest cell. Cells of a patient's blood in a microfluidic device change either from one place or all over at once, as one domain or many domains do in the simulation. Published nucleation data leave the number open: one typical cell gets one, 5 or 77 domains. In repeated deoxygenation leftover polymer would shorten the delay and change the domain number.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06250",
    "title": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
    "url": "https://arxiv.org/abs/2612.06250",

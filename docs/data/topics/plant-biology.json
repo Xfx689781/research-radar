@@ -3,6 +3,33 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.03.771129",
+   "title": "Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771129v1",
+   "authors": [
+    "Astudillo-Estevez, I.",
+    "Syamsu Rizaludin, M.",
+    "Sarango-Flores, S.",
+    "Cornado, D.",
+    "Lozano-Torres, J.",
+    "Raaijmakers, J. M.",
+    "vant Hof, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771129 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "In wild (Solanum cheesmaniae) and domesticated (S. lycopersicum) tomato, root-knot nematode infection changed root-emitted volatile compounds in a genotype-dependent way, while bacterial communities in the volatile-exposed soil were shaped mainly by plant genotype and not detectably by infection.",
+    "plain": "Plant roots give off airborne-style chemical signals into the soil, and these can influence which microbes settle nearby. This study compared a wild Galapagos tomato with a domesticated tomato, some infected by a parasitic root worm (nematode), and looked at both the root chemicals and the soil bacteria they reached. The plant's genotype mattered most, and the infection changed the chemicals but did not detectably change the overall bacterial community, only some individual bacterial types.",
+    "why": "It suggests that a plant's inherited makeup may set a fairly stable pattern of soil microbes even when the plant is under attack, which is relevant to breeding crops that work with soil microbes. The text does not show whether these bacterial differences affect plant health or yield, so that link remains open.",
+    "background": "- Roots release volatile organic compounds (VOCs): small carbon-based molecules that evaporate or diffuse, acting as chemical messages.\n- The rhizosphere is the soil zone around roots, where microbes are strongly influenced by root exudates.\n- Root-knot nematodes (Meloidogyne incognita) are microscopic soil worms that infect roots and cause galls.\n- A belowground olfactometer is a device that lets root volatiles reach soil while keeping roots and soil physically separate.\n- GC/Q-TOF-MS is a lab instrument that separates and identifies chemicals in a sample.\n- 16S rRNA gene amplicon sequencing identifies bacteria by reading a standard marker gene, giving a community profile.\n- Wild relatives of crops often differ from domesticated varieties in their chemistry and associated microbes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Root-emitted volatile organic compounds (rVOCs) are increasingly recognised as mediators of belowground plant-microbe interactions, yet whether biotic stress reshapes rVOC-mediated bacterial community assembly remains poorly resolved. We hypothesised that wild and domesticated tomato genotypes emit distinct rVOC profiles, that root-knot nematode infection further modifies these profiles in a genotype-dependent manner, and that these changes are associated with distinct bacterial assemblages. Using a belowground olfactometer that physically separates roots from a soil compartment, we profiled the rVOCs of the Galapagos endemic Solanum cheesmaniae and of domesticated Solanum lycopersicum by GC/Q-TOF-MS following infection with the root-knot nematode Meloidogyne incognita and characterised the bacterial communities establishing in the volatile-exposed soil by 16S rRNA gene amplicon sequencing. Host genotype accounted for the largest fraction of volatilome variation, and infection altered rVOC composition in a genotype-dependent manner, amplifying the chemical divergence between the two species. By contrast, bacterial richness, diversity, and community composition in the volatile-exposed compartment were primarily structured by genotype, whereas infection status had no detectable effect. Volatile-mediated bacterial assembly therefore appears to be a comparatively stable, genotype-associated trait that persists across infection-induced shifts in the root volatilome, with infection linked to taxon-level rather than whole-community changes.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.02.770803",
    "title": "Core and specialized root exudates define chemical niches for microbiome assembly across plant functional groups",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770803v1",
@@ -19,10 +46,10 @@
    "primary_category": "plant biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Untargeted LC-MS/MS profiling of sterile root exudates from eight cover crops shows a shared core of primary metabolites plus species-specific specialized compounds, and these exudates selected distinct bacterial communities in liquid enrichment cultures.",
-    "plain": "Plants release sugars, acids, and other chemicals from their roots, and these shape which microbes live nearby in the soil. This study collected those root releases from eight cover crops (legumes, brassicas, and grasses), measured their chemical makeup, and used them as the only carbon food for soil microbes grown in the lab. Each plant's exudate favored a somewhat different set of bacteria, with a few groups growing well on all of them.",
-    "why": "It proposes a chemical link between cover-crop diversity and soil microbial communities, which could matter for nutrient cycling and soil health. The text is a lab-scale study, though, so how far these patterns hold in real field soils is not shown here.",
-    "background": "- Root exudates: compounds that roots release into the surrounding soil.\n- Rhizosphere: the thin soil zone directly around roots, where microbes are most active.\n- Cover crops: plants grown mainly to protect and improve soil rather than for harvest.\n- Legumes, brassicas, grasses: plant families with different chemistry; legumes often partner with nitrogen-fixing bacteria.\n- Primary metabolites: basic compounds (e.g., sugars, amino acids) used for growth; specialized metabolites: plant-specific compounds such as isoflavonoids, saponins, and coumarins that often serve defense or signaling roles.\n- LC-MS/MS: a lab instrument that separates and identifies chemicals by mass, used here untargeted, meaning it surveys everything rather than checking for specific compounds.\n- Enrichment culture: growing a microbial community in a controlled liquid medium with one added food source to see which microbes thrive.",
+    "one_liner": "Untargeted LC-MS/MS profiling of sterile root exudates from eight cover crops, showing a conserved core of primary metabolites plus specialized legume and brassica chemistries, and testing whether four exudates selected distinct bacterial communities from a shared soil inoculum in liquid enrichment cultures.",
+    "plain": "Plants release a mix of sugars, acids, and other chemicals from their roots, and these shape which microbes live nearby. This paper looked at the root chemicals from eight cover crops (legumes, mustard-family plants, and grasses) and grew soil bacteria in liquid cultures fed with the sterile exudates of four of them. The authors found a shared set of basic chemicals plus plant-specific extras, and the extras went with different groups of bacteria.",
+    "why": "It offers a chemical explanation for why different cover crops may support different soil microbes, which could in principle link crop diversity to soil functions such as nutrient cycling. The text is an abstract-level summary, so the strength of the link is untested here and the work is laboratory-based rather than field-based.",
+    "background": "- Root exudates: chemicals plants leak from roots, including sugars, amino acids and specialized compounds.\n- Rhizosphere: the thin soil zone directly around roots, where microbes are dense and active.\n- Cover crops: plants grown mainly to protect and improve soil rather than to harvest.\n- Legumes, brassicas, grasses: plant families; legumes (e.g., beans, clover) host nitrogen-fixing symbionts, brassicas (e.g., mustard, radish) produce defense compounds.\n- Primary vs. specialized metabolites: primary ones are basic to growth (sugars, amino acids); specialized ones are extra compounds such as isoflavonoids, saponins and coumarins.\n- LC-MS/MS: a lab method that separates and identifies many chemicals in a sample by mass.\n- Enrichment culture: growing a mixed microbial community in a lab medium with a chosen carbon source to see which microbes thrive.",
     "difficulty": "research-level",
     "ai": true
    },

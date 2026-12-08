@@ -3,6 +3,58 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.09668",
+   "title": "HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark",
+   "url": "https://arxiv.org/abs/2612.09668",
+   "authors": [
+    "Madhushankha de Silva",
+    "Akindu Himan",
+    "Dineth Randula",
+    "Dilanka Heshan",
+    "Thimira Sahan",
+    "Nishan Kavinda",
+    "Nevidu Jayatilleke",
+    "Dasuni Rathnayaka",
+    "Nisansa de Silva"
+   ],
+   "label": "arXiv:2612.09668v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "HalluSination is a benchmark for measuring hallucination (fluent output not supported by the source) in Sinhala, evaluating 14 LLMs and three conventional machine translation systems on source-grounded translation and question answering across news, legal, and cultural domains, with native speakers annotating the outputs.",
+    "plain": "Large AI language models sometimes produce text that sounds fluent but is not backed by the source material, which is called hallucination. This paper builds a test set for this problem in Sinhala, a language spoken by millions in Sri Lanka that has far fewer digital resources than English. The authors ran 14 AI models and three standard translation tools on about 600 examples and had native speakers label over 9,000 outputs.",
+    "why": "Most hallucination research focuses on high-resource languages, so this paper checks whether the problem looks similar in a low-resource one. The reported gaps are large, with faithfulness in translation ranging from 0.7% to 92.5% across systems, which suggests that model quality cannot be assumed to carry over to smaller languages. The text does not say how these results should guide deployment or training.",
+    "background": "- Hallucination: an AI output that is fluent but unsupported or contradicted by the source it should be based on.\n- Large language model (LLM): an AI system trained on large amounts of text to generate and answer in natural language.\n- Machine translation (MT): automatic translation between languages; here, tools such as Google Translate, NLLB and MADLAD-400.\n- Low-resource language: a language with relatively little digital text available for training AI systems.\n- Benchmark: a standard test set used to compare systems on the same task.\n- Faithfulness and refusal: faithfulness means output stays true to the source; correct refusal means the model declines to answer when the source lacks the answer.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Hallucination in large language models (LLMs) is a critical challenge, particularly for low-resource languages where fluent outputs may lack supporting evidence. Although hallucination has been extensively studied in high-resource settings, Sinhala lacks a dedicated benchmark study. We introduce HalluSination, the first benchmark for hallucination in Sinhala. We evaluated 14 LLMs and three conventional machine translation systems (Google Translate, NLLB, and MADLAD-400) on approximately 600 source-grounded examples across machine translation and question answering, spanning news, legal, and cultural domains. Native speakers manually annotated all 9,000+ model outputs using a task-specific hallucination taxonomy. The results reveal substantial hallucination across all models, with pronounced variation by task and domain. In question answering, human-judged faithfulness ranges from 38.7% to 97.0%, and correct refusal ranges from 2.6% to 100%; in machine translation, faithfulness ranges from 0.7% to 92.5%, and hallucination ranges from 0.0% to 28.4%. This work provides the first systematic characterization of hallucination patterns in Sinhala NLP.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11146",
+   "title": "Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation",
+   "url": "https://arxiv.org/abs/2612.11146",
+   "authors": [
+    "Jimin Ha",
+    "Sumin An",
+    "Heeyoul Choi"
+   ],
+   "label": "arXiv:2612.11146v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "This paper compares how to mark morpheme boundaries (Pre## vs. Post##) in Korean word segmentation before BPE, and how BPE boundary marking conventions interact with them, for Korean-English Transformer NMT.",
+    "plain": "Machine translation systems often chop words into small pieces before learning from them. This paper looks at Korean, where words are built from smaller meaning units called morphemes, and asks how to label where one unit ends and the next begins. The authors tested two labeling styles and found that marking the start of each unit, rather than the end, gave noticeably better Korean-to-English translation scores.",
+    "why": "The gap reported is large (3.38 BLEU points for Korean-to-English), which suggests that how boundaries are encoded, not only whether words are split, can matter for morphologically rich languages. The text offers a plausible explanation (less fragmentation of word meanings) but does not test it directly, so the link to broader tokenization design is a hypothesis.",
+    "background": "- Neural machine translation (NMT): software that learns to translate by training on many paired sentences.\n- Transformer: the neural network architecture most such translation models use.\n- Tokenization: splitting text into the pieces a model reads, such as words or sub-word chunks.\n- Byte Pair Encoding (BPE): a common method that builds sub-word pieces from frequent letter sequences.\n- Morpheme: the smallest unit of meaning in a word (for example, a stem or a suffix). Korean words often combine several.\n- Boundary marker (##): a symbol attached to a piece to show where a unit starts or ends.\n- BLEU: a standard score for translation quality; higher is better. A 3-point gap is a sizable difference in this field.\n- Training data: about 1.6 million Korean-English sentence pairs.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Segmenting Korean words into morphemes before applying Byte Pair Encoding (BPE) has been shown to benefit neural machine translation (NMT), but how the resulting morpheme boundaries should be represented in the token sequence has received relatively little attention. We investigate this question by attaching a boundary marker (##) either to the morpheme that follows a boundary (Pre##) or to the one that precedes it (Post##), and contrast these strategies with two marking conventions for BPE boundaries. Using Transformer-based NMT models trained on approximately 1.6 million Korean-English sentence pairs, we observe BLEU differences of at most 0.24 points between the two BPE marking conventions, whereas Pre##+BPE outperforms Post##+BPE by 3.38 BLEU points on Korean-to-English test data. Pre##+BPE achieves the highest observed BLEU scores in both translation directions, with 24.1% fewer duplicated vocabulary entries and 1.5% fewer training tokens than Post##+BPE. These findings suggest that prefix marking may reduce boundary-induced fragmentation of lexical representations in Korean and highlight the importance of boundary representation in morphology-aware tokenization.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.06254",
    "title": "Rethinking Text Simplification Evaluation as Preference Learning",
    "url": "https://arxiv.org/abs/2612.06254",

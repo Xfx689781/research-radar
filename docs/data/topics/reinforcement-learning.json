@@ -3,6 +3,50 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.10124",
+   "title": "Extreme-Value Calibrated Q-Learning for Diffusion-Based Offline Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.10124",
+   "authors": [
+    "Xinming Gao",
+    "Shangzhe Li",
+    "Weitong Zhang"
+   ],
+   "label": "arXiv:2612.10124v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper proposes an uncertainty-adaptive soft Q-learning method for diffusion-policy offline RL, using extreme value theory on critic-ensemble disagreement to set state-dependent softmax temperatures and guiding diffusion sampling via Contrastive Energy Prediction (CEP) without extra critic calls.",
+    "plain": "Offline reinforcement learning means teaching a decision-making agent only from a fixed log of past experience, without trying things out live. This paper tackles the problem of how cautious the agent should be when its value estimates are uncertain, and it lets that caution vary from one situation to the next. It reports theoretical properties of the proposed update and says that the method performs competitively or better on standard D4RL benchmarks on average.",
+    "why": "Choosing how conservative to be under uncertainty is a central issue in offline RL, and linking it to extreme value statistics is an unusual angle. The text does not show how large the gains are or how the approach compares beyond \"competitive or superior mean performance,\" so its practical weight is still to be judged.",
+    "background": "- Offline RL: learning a policy from a fixed dataset of past actions and outcomes, with no new interaction.\n- Diffusion policy: a generative model that produces actions by gradually denoising random noise, here pretrained on behavior data.\n- Critic ensemble: several value-estimating networks; their disagreement serves as an uncertainty signal.\n- Soft Q-learning / softmax temperature: values are combined by a weighted average where a temperature controls how sharply the best option dominates.\n- Extreme Value Theory: statistics on the behavior of maxima of many random variables; here the maximum of ensemble residuals is modeled with a Gumbel distribution.\n- Contraction and fixed point: a mathematical guarantee that repeated application of an update converges to a single unique answer.\n- D4RL: a standard public benchmark suite of offline RL tasks.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Offline reinforcement learning (RL) aims to learn effective policies from fixed datasets under distribution shift and uncertain value estimation. Behavior-pretrained diffusion policies can generate data-supported actions, motivating state-dependent refinement of the conservatism used in value learning. We propose an uncertainty-adaptive soft Q-learning framework for diffusion-based offline RL, using Extreme Value Theory (EVT) to connect ensemble dispersion with value aggregation and policy improvement. Under an independent Logistic model for critic-ensemble residuals, the centered ensemble maximum has an asymptotic Gumbel distribution whose state-dependent scale provides an adaptive softmax temperature. For fixed state-dependent temperatures, we establish contraction and unique-fixed-point properties of the behavior-relative soft Bellman operator. Independent, scale-matched Gumbel residuals yield an exact Logistic difference, while a shared-residual construction satisfies a conditional-mean identity for candidate soft values. These identities motivate a finite-ensemble estimator combining L-moments, residual centering, robust median regression, and a variance adjustment. We incorporate the resulting candidate scores and adaptive temperatures into Contrastive Energy Prediction (CEP), enabling uncertainty-aware diffusion-policy guidance without additional critic evaluations during reverse diffusion. Experiments on D4RL benchmarks demonstrate competitive or superior mean performance against strong offline RL baselines, and controlled diagnostics quantify the location and dispersion of the constructed targets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11118",
+   "title": "Applying the Blackwell-Cover Guessing Strategy to Multi-armed Bandits",
+   "url": "https://arxiv.org/abs/2612.11118",
+   "authors": [
+    "James D. Stein"
+   ],
+   "label": "arXiv:2612.11118v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper extends the Blackwell-Cover guessing strategy for two Bernoulli arms to settings with more than two arms and/or more than one observation (capped at the number of arms), comparing King of the Hill and tournament methods for picking the best arm via head-to-head matches.",
+    "plain": "This paper looks at a puzzle about choosing the better of several slot-machine-like options when you can only sample them a little. A known guessing rule picks the better of two options using one sample plus a coin flip. The authors test versions of that rule with more options, more samples, or both, and compare two ways of running head-to-head contests to find the best one.",
+    "why": "It extends a clean, theoretical guessing result to the multi-armed bandit setting, a common model for decisions under uncertainty such as testing options online. The provided text does not report the specific results or how the methods perform, so its practical significance cannot be judged from this text alone.",
+    "background": "- Multi-armed bandit: a set of options (\"arms\") with unknown payoff chances, where you learn by trying them.\n- Bernoulli trial: a yes/no outcome with a fixed success probability, like a biased coin flip.\n- Blackwell-Cover guessing strategy: a rule that guesses which of two coins is more likely to succeed, using one observation and a random number.\n- Thompson sampling: a common bandit method that updates beliefs after many observations; the paper deliberately sets it aside.\n- King of the Hill: a contest where a current champion faces challengers one at a time.\n- Tournament: a bracket of head-to-head matches that eliminates options round by round.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Blackwell-Cover Guessing Strategy for Bernoulli trials (which can be thought of as the arms of a multi-armed bandit) allows us to guess which of two Bernoulli trials has the higher success probability by combining a random variable with a single observation of one of the trials. In this paper we investigate variations of this strategy when we have either more than two trials, more than a single observation, or both. We restrict ourselves to situations in which there are at most as many observations as there are bandit arms, as there is an extensive literature on strategies such as Thompson sampling when the number of observations greatly outnumber the number of arms. Two classically-used methods for determining the best competitor via head-on-head matches are King of the Hill and tournament. We investigate both in the context of the Blackwell-Cover Guessing Strategy, and include a tournament simulation program.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04716",
    "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
    "url": "https://arxiv.org/abs/2612.04716",

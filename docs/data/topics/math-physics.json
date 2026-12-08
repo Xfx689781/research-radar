@@ -3,6 +3,49 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "arxiv:2612.08213",
+   "title": "Global structure of abelian Coulomb branches from the hyperk\\\"ahler metric",
+   "url": "https://arxiv.org/abs/2612.08213",
+   "authors": [
+    "Quentin Lamouret"
+   ],
+   "label": "arXiv:2612.08213v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Using the one-loop exact hyperkähler metric, the paper determines the global geometry of abelian 3d N=4 Coulomb branches, including symplectic leaf closures, transverse slices, mirror gauge group forms, and local fundamental groups at isolated singularities.",
+    "plain": "This paper studies the shape of a certain geometric space, the Coulomb branch, that arises from a family of simple physics theories in three dimensions with a particular symmetry structure. The authors use an explicit formula for the space's curved geometry to map out how it breaks into smaller pieces and what its loops look like near its most singular points. Among the results, they say the approach proves two existing computational procedures for quiver theories and shows that the local loop structure matches a symmetry count of the physics theory.",
+    "why": "The work connects the geometry of physics moduli spaces with algebraic and topological invariants such as symmetry groups and fundamental groups, and it supports known algorithms with a geometric proof. The text does not show broader impact beyond these abelian cases, so its wider significance is uncertain.",
+    "background": "- 3d N=4 gauge theory: a supersymmetric quantum field theory in three spacetime dimensions with extra symmetry.\n- Coulomb branch: a moduli space of vacua of such a theory, which carries a hyperkähler (complex symplectic-like, Ricci-flat) metric.\n- Abelian gauge group: a commuting, commutative symmetry group, such as circles multiplied together.\n- Mirror symmetry: a duality exchanging two different 3d theories, swapping Coulomb and Higgs branch roles.\n- Symplectic leaves: pieces of a singular space on which a natural geometric form is nondegenerate; the space is a union of these.\n- Fundamental group: a topological invariant recording the independent kinds of loops in a space; the Pontryagin dual relates it to a one-form symmetry.\n- Quiver gauge theory: theories encoded by directed graphs; decay-and-fission and quiver subtraction are algorithms for reading off their geometry.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the global structure of Coulomb branches of 3d $\\mathcal N=4$ abelian gauge theories using their one-loop exact hyperk\\\"ahler metric. We compute the foliation into symplectic leaves and show that both leaf closures and transverse slices are abelian Coulomb branches. For abelian quiver gauge theories, this provides a proof of the decay-and-fission and quiver subtraction algorithms. Matching the metric across mirror symmetry fixes the global form of the mirror gauge group. For an isolated singularity, we compute the local fundamental group and, when the quaternionic dimension is at least two, show that it is the Pontryagin dual of the electric one-form symmetry. We show that abelian Coulomb branches with an isolated singularity are cyclic quotients of a flat space or of one of Namikawa's toric hyperk\\\"ahler varieties.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11197",
+   "title": "Measurement Schemes for Interacting Quantum Fields",
+   "url": "https://arxiv.org/abs/2612.11197",
+   "authors": [
+    "Ben M. W. Graham",
+    "Kasia Rejzner"
+   ],
+   "label": "arXiv:2612.11197v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "Studies the Fewster–Verch operational framework for measuring relativistic quantum fields within the C*-algebraic approach to interacting quantum field theory, constructing induced observables and operations from the scattering morphism of a two-field dynamical net under commuting-subnet and preparation-map assumptions.",
+    "plain": "This paper asks how a measurement of one quantum field can be described when a measuring device, itself modelled as a second quantum field, interacts with the system being measured. The authors work within a rigorous mathematical setup and build the measured quantities and resulting operations from how the combined two-field system scatters. They state that their conclusions about where measurements are localised depend on an extra assumption, the Haag property, for the algebra in question.",
+    "why": "Measurement in relativistic quantum field theory is conceptually delicate, because fields are spread through spacetime and cannot be treated like single particles. This work gives a mathematically precise route to modelling probes that interact with the system, which may matter for foundations of quantum measurement in relativistic settings. The text does not show wider applications, so its reach beyond this formal framework is uncertain.",
+    "background": "- Quantum field theory: a framework where particles are excitations of fields spread across spacetime.\n- Operational framework: describing physics in terms of what can be prepared and measured in a lab, rather than abstract states alone.\n- C*-algebra: a mathematical structure of observables (quantities that can be measured) used to describe quantum systems without choosing a particular representation.\n- Net of algebras: an assignment of observable algebras to regions of spacetime, capturing locality.\n- Commuting subnets: two subsystems whose observables can be measured independently without disturbing each other.\n- Scattering morphism: a map relating interacting dynamics to the free, non-interacting situation, used to define interacting theories.\n- Preparation map and completely positive unital map: mathematical descriptions of how a state is prepared and how measurements transform states, with positivity and normalisation requirements.\n- Haag property: a technical condition on the algebra concerning how its observables are separated across spacetime regions; the paper's localisation results rely on it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The operational framework for the measurement of relativistic quantum fields due to Fewster and Verch is studied using the C*-algebraic approach to interacting quantum field theories of Buchholz and Fredenhagen and its perturbative counterpart. Assuming that system and probe embed as commuting subnets of the two-field dynamical net and that a unital completely positive preparation map is given, we construct induced observables and operations from the scattering morphism of the full two-field algebra; preparation maps are additional data. Localisation conclusions are conditional on the Haag property for the algebra under consideration.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.04424",
    "title": "Torsion, quadratic refinements and covers in four-dimensional gauge theory II: Crane--Yetter invariants of pointed categories and torsion backgrounds",
    "url": "https://arxiv.org/abs/2612.04424",

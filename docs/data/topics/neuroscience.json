@@ -3,6 +3,34 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.04.771395",
+   "title": "Intrinsic dimension estimation in large-scale neural recordings",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771395v1",
+   "authors": [
+    "Fadanni, J.",
+    "Salamanca, M.",
+    "Topal, I.",
+    "Pacelli, R.",
+    "Zucchetta, A.",
+    "Lombardi, F.",
+    "Dal Maschio, M.",
+    "Allegra, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771395 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper applies a range of linear and non-linear intrinsic dimension estimators to large calcium-imaging recordings (about 10,000 neurons each) from mouse and zebrafish brains to estimate the dimension and curvature of their neural manifolds.",
+    "plain": "Brain cells can be recorded together, and their joint activity can be thought of as a point moving through a space with one coordinate per cell. This paper asks how many independent directions that activity really uses, which is its \"intrinsic dimension.\" The authors compared several estimation methods on large recordings from mouse and zebrafish brains and on synthetic data with known answers.",
+    "why": "Earlier analyses of covariance spectra suggested these activity patterns are very high-dimensional, but linear methods can overstate dimension if the pattern is curved. Clarifying this matters for how neuroscientists summarize large-scale brain activity, though the text itself does not establish how broadly the conclusions will hold beyond the datasets studied.",
+    "background": "- Neural manifold: the lower-dimensional shape that population activity traces out, even when many neurons are recorded.\n- Intrinsic dimension: the minimum number of coordinates needed to describe that shape locally, regardless of how it sits in the full space.\n- Linear vs non-linear estimators: linear methods (such as covariance spectra) assume flat structure; non-linear methods can handle curved shapes.\n- Calcium imaging: a fluorescence technique that records activity of many neurons over time, with indirect and slower readout of spikes.\n- Scaling analysis: checking how the estimated dimension changes as more neurons are included.\n- Synthetic data: artificial datasets whose true dimension is known, used to test the estimators.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The geometry of low-dimensional neural manifolds that arise during simple motor or decision-making tasks has been thoroughly characterized. However, manifolds associated with unconstrained activity or complex tasks have received (relatively) limited attention to date. The analysis of covariance matrix spectra in large-scale recordings suggests that those manifolds can be very high-dimensional, but this result could be contingent on the limitations of linear analysis---low-dimensional, curved manifolds may appear as high-dimensional. Here, we employed an array of intrinsic dimension estimators, including linear and non-linear ones, to systematically investigate the dimension and curvature of large-scale calcium imaging recordings with ~10000 neurons from the mouse and zebrafish brain. Comparing different estimators, we conclude that neural manifolds are high-dimensional, with typical values in the range [50,350], and approximately flat, both during spontaneous and stimulated activity. Scaling analysis shows that the manifold dimension does not grow unbounded, but saturates when roughly 1000 neurons are included in the analysis. In the presence of temporal subsampling or short recordings, a careful choice of the estimator is needed to correctly characterize the manifold's dimension. Analyses of synthetic data sets with known properties support these conclusions. Beyond corroborating previous evidence, this work introduces a general (flexible) methodology to confidently assess the dimension of neural manifolds that can be widely applied to investigate large-scale neural recordings.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.03.771222",
    "title": "Closed-loop control of cortex-wide neural dynamics",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771222v1",
@@ -21,35 +49,14 @@
    "primary_category": "neuroscience",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Using widefield calcium imaging with multi-site optogenetic stimulation, the authors map cortex-wide causal connectivity (the \"perturbome\"), derive a controllability manifold of reachable population trajectories, and report real-time closed-loop steering of cortex-wide activity within that manifold.",
-    "plain": "Brain activity across the outer layer of the brain moves through patterns that can be described as paths in a very high-dimensional space. This paper asks which of those paths can actually be forced by outside stimulation. The authors measured how stimulating many spots causes activity to change across the cortex, used that map to find the set of activity patterns that can be reached, and then tried to steer activity in real time while staying inside that set.",
-    "why": "Being able to write specific activity patterns into the brain would be useful for testing whether those patterns cause behaviour, and the text reports that the reachable set matched experiments in which steering worked inside but not outside it. The text does not show how far the approach generalises beyond the mouse-style widefield setup it describes, so its wider significance is unclear.",
-    "background": "- Widefield calcium imaging: a method that records fluorescent signals from large areas of cortex as a proxy for neural activity.\n- Optogenetics: using light to switch on specific neurons that have been genetically made light-sensitive.\n- Neural population dynamics: describing many neurons' combined activity as a trajectory through a high-dimensional space.\n- Controllability: whether a system can be driven from one state to another with a given set of inputs.\n- Manifold/subspace: the restricted set of states or directions that a system can reach, rather than all possible states.\n- Closed-loop control: measuring activity and adjusting the stimulation continuously based on what is observed.",
+    "one_liner": "Combines widefield calcium imaging with multi-site optogenetic stimulation to map cortex-wide connectivity (the \"perturbome\") and uses it to define a controllability manifold that guides real-time closed-loop steering of cortical population trajectories.",
+    "plain": "Brain activity across the outer surface of the cortex can be described as a path through many possible patterns over time. This paper asks whether researchers can push that activity along chosen paths by stimulating the brain with light at several spots, and which paths are even reachable. The authors report that a map of how stimulation affects the cortex defines a set of reachable patterns, that activity could be steered within that set but not outside it, and that they used this to steer activity in real time.",
+    "why": "The work tests a causal claim, that population dynamics matter for brain function, by directly writing activity patterns into the brain, which is a stronger test than observing correlations. It may matter for future work on brain-computer interfaces and for controlling large-scale brain states, though the text alone does not show how far the approach generalises beyond the reported experiments.",
+    "background": "- Widefield calcium imaging: recording activity across a large area of cortex at once by detecting fluorescent signals that track neural firing.\n- Optogenetics: using light to switch on or off genetically sensitised neurons, here at several cortical sites.\n- Neural population dynamics: viewing the joint activity of many neurons as a trajectory through a high-dimensional space.\n- Controllability: in control theory, the set of states a system can be driven to by its inputs; here, a \"manifold\" is the low-dimensional subspace of such reachable trajectories.\n- Closed-loop control: measuring activity and adjusting stimulation continuously in response.\n- The \"perturbome\": a causal map of how each stimulation site changes activity across the cortex.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Neural population activity evolves along high-dimensional, structured trajectories thought to underlie neural computation and behaviour. Establishing that these dynamics are causally related to brain function requires steering populations along desired trajectories in real time. Here, we combined widefield calcium imaging with multi-site optogenetics to infer the `perturbome', a causal map of cortex-wide connectivity. Using the perturbome, we derived the cortical controllability manifold, the subspace of trajectories that can be driven with limited input, and confirmed experimentally that activity could be steered within, but not outside, this manifold. Guided by the manifold, we then achieved, for the first time, real-time, closed-loop control of high-dimensional cortex-wide trajectories. Cortical dynamics therefore constrains which activity patterns can be written into the brain, and our approach identifies these constraints and controls trajectories within them.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.03.771193",
-   "title": "Accelerating neuron reconstruction toward whole-brain light-microscopy connectomics",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771193v1",
-   "authors": [
-    "Wadduwage, D. N."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.03.771193 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper speeds up flood-filling networks (FFNs), the neural-network tracers used to reconstruct neurons from expansion light-microscopy images (LICONN), by mixing lower-precision arithmetic, distilling smaller networks, and testing a new encoder-decoder design, while tracking accuracy at each step.",
-    "plain": "Mapping the brain's wiring requires tracing each nerve cell's thin branches through huge 3D image stacks, and the current AI tracing method would take an impractically long time for a whole mouse brain. The authors tried several ways to make the tracing faster and checked how much accuracy each change cost, using a public dataset. Their best version, which does most calculations at half precision and the final output at full precision, ran nearly five times faster with only small accuracy losses.",
-    "why": "Light microscopy with expansion is a cheaper route to connectomes than electron microscopy, so cutting tracing cost matters if it is to scale. The paper estimates that its fast variant would reduce whole-brain tracing of large objects from about 21,000 to about 4,400 GPU-years, though this is a projection from a single dataset and the authors frame it as groundwork rather than a finished solution.",
-    "background": "- Connectomics: mapping the wiring diagram of neurons, with each cell's branches traced through 3D images.\n- Expansion light microscopy: physically swelling tissue so fine structures become visible on ordinary microscopes.\n- Flood-filling network (FFN): a neural network that grows a trace of one neuron outward from a starting point, voxel by voxel.\n- Precision (16-bit vs 32-bit): how many digits a computer uses per number; lower precision is faster but less exact.\n- Distillation: training a smaller network to imitate a larger one.\n- GPU-years: how many years one graphics processor would need to finish the job; a common cost measure for AI compute.\n- Segmentation: labeling which pixels or voxels belong to which object.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Expansion light microscopy resolves neural wiring on standard optical microscopes, but reconstructing neurons remains expensive. With the flood-filling networks (FFNs) currently demonstrated for light-microscopy-based connectomics (LICONN), it would take over 20,000 GPU-years to trace a whole mouse brain. To address this, we successively accelerated FFN tracing while measuring the accuracy at each modification on the public LICONN dataset. We tested lower-precision FFNs, smaller networks distilled from the original FFN, and a new encoder-decoder FFN architecture that reduces repeated processing. We also fine-tuned a state-of-the-art dense generalist segmentation model originally trained on electron-microscopy datasets. Our results suggest that careful engineering of mixed-precision layers can accelerate the original LICONN-FFN architecture with minimal accuracy penalties. We demonstrate one such \"fast FFN\" with 16-bit half-precision layers followed by a 32-bit full-precision output head that accelerated the original FFN nearly 5x. We also show that further architectural changes to speed up FFNs come with accuracy penalties, while fine-tuned dense segmentation remains suboptimal compared to most accelerated FFN variants. Scaled to a whole mouse brain, our fast FFN variant would bring the tracing of large objects from about 21,000 to about 4,400 GPU-years, setting the foundation to build faster neural tracers toward whole-brain light-microscopy connectomics in the future.",
    "source": "biorxiv"
   },
   {
