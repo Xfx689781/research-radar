@@ -3,6 +3,30 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.03.771109",
+   "title": "Influence of Intracellular Fatty Acid Binding Protein 1 on the Inhibition of Cytochrome P450 3A4 by Ritonavir",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771109v1",
+   "authors": [
+    "Hartmann, H. A.",
+    "Essex, H.",
+    "Proffett, D.",
+    "Guengerich, F. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771109 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "In vitro work showing that liver fatty acid binding protein 1 (FABP1) binds the P450 3A4 inhibitor ritonavir and restores P450 3A4 activity toward testosterone and terfenadine, with kinetic modeling and a check in human liver microsomes supplemented with cytosol.",
+    "plain": "Many drugs are broken down in the liver by an enzyme called CYP3A4, and one drug, ritonavir, switches that enzyme off. This study found that a protein in the liver's watery interior, FABP1, grabs onto ritonavir and can undo its blocking effect in lab tests. The authors also report that adding liver cytosol (the watery fluid part of liver cells) rescued the enzyme's activity in human liver samples.",
+    "why": "Standard lab predictions of drug-drug interactions often ignore how much of a drug is soaked up by proteins like FABP1, so this may help make those predictions more accurate. The text does not show how large the effect is in living people, so its practical impact remains to be tested.",
+    "background": "- CYP3A4: a liver enzyme (a protein that speeds up chemical reactions) that breaks down many common drugs.\n- Ritonavir: a drug that strongly blocks CYP3A4; it is used as a booster in some other medicines and also slows the breakdown of co-administered drugs.\n- Drug-drug interaction: when one drug changes how fast the body clears another.\n- FABP1: a small, abundant liver protein that normally binds fatty acids and can also bind some drugs.\n- Kd: a measure of how tightly two molecules bind; a lower number means tighter binding. Here 0.34 µM is described as moderately tight.\n- In vitro: done in a test tube or dish rather than in a living body.\n- Microsomes and cytosol: liver-cell fractions used in lab assays; microsomes contain the enzymes, cytosol is the soluble fluid around them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A role has been demonstrated for the abundant liver cytosolic fatty acid binding protein (FABP1) in binding drugs and as a factor in cytochrome P450 (P450) 3A4 in vitro/in vivo predictions. We identified moderately tight binding of FABP1 with a classic P450 3A4 inhibitor, ritonavir (Kd 0.34 M). The addition of increasing concentrations of FABP1 restored the ritonavir-inhibited P450 3A4 activity towards two classic substrates, testosterone and terfenadine, and in vitro oxidation data could be modeled with individual rate constants. Also, the ritonavir-inhibited testosterone 6 beta-hydroxylation activity in human liver microsomes could be rescued by the addition of human liver cytosol, rationalized by the model. Thus, the binding of both substrates and inhibitors to FABP1 can contribute to in vitro/in vivo pharmacokinetic predictions allowing for better predictions of drug-drug interactions.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.02.770072",
    "title": "TMTpro-nDIA: Precursor Purity-Guided Reporter-Ion Quantification with Overlapping Narrow Windows for High-Throughput Multiplexed Proteomics",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770072v1",

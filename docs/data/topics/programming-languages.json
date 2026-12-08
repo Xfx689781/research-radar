@@ -3,50 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07785",
-   "title": "Cover semantics beyond distributivity",
-   "url": "https://arxiv.org/abs/2612.07785",
-   "authors": [
-    "Jim de Groot",
-    "Nachiappan Valliappan"
-   ],
-   "label": "arXiv:2612.07785v1",
-   "primary_category": "cs.LO",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper extends cover semantics, a semantic framework for intuitionistic logics, to non-distributive lattice-based logics, covering lattice logic, a positive modal extension, first-order lattice logic, and a typed program calculus with commuting conversions.",
-    "plain": "Logicians use mathematical \"models\" to explain what statements in a formal logic mean and to prove that the logic behaves well. This paper takes an existing model-building method, cover semantics, which has mostly been used for logics where \"A and (B or C)\" behaves like \"(A and B) or (A and C)\", and shows it still works when that rule is dropped. The authors apply it to several systems built this way and to a typed programming calculus that matches the logic.",
-    "why": "The work tests how far a known tool can be stretched, which matters for anyone who wants machine-checkable proofs about programs and logics without the distributive law. The text does not report specific results beyond the scope of the framework, so its practical impact is uncertain from the abstract alone.",
-    "background": "- Intuitionistic logic: a logic where proof means constructive evidence, with no automatic \"either A or not A\".\n- Kripke-style semantics: models made of possible worlds with an order of growing knowledge, used to explain logics.\n- Cover semantics: a generalisation of these models, using \"covers\" (collections of ways to be covered by smaller pieces) in place of simple worlds.\n- Lattice logic: a positive logic with only \"and\", \"or\" and their rules, with no implication or negation, and without distributivity.\n- Distributivity: the rule that \"and\" spreads over \"or\"; dropping it is the central change here.\n- Completeness and normalisation: properties saying the semantics captures all valid truths and that proofs can be simplified to a canonical form.\n- Commuting conversions: simplification rules in typed programming calculi that reorder certain steps.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Cover semantics is an approach to modelling non-classical logics, pioneered by Goldblatt, that can be understood as a generalisation of Beth-Kripke-Joyal semantics for intuitionistic propositional logic. The versatility of cover semantics has been demonstrated in recent results that show how cover semantics can be used to constructively prove meta-logical results such as completeness, consistency and normalisation for a variety of logics with an intuitionistic base. In this work, we take a step backwards and show that this versatility runs deeper than previously shown. We show that cover semantics can as well be used for logics that forego the intuitionistically characteristic distribution of conjunction over disjunction. We begin with cover semantics for a non-distributive positive logic, i.e.~without implication or negation, known as lattice logic and show how it can be extended to model complex systems with a lattice base including a positive modal logic, first-order lattice logic, and a typed program calculus with commuting conversions that corresponds to lattice logic.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07505",
-   "title": "Verified Compilation Modulo Custom Type and Function Implementations",
-   "url": "https://arxiv.org/abs/2612.07505",
-   "authors": [
-    "J\\'er\\'emy Thibault",
-    "Cl\\'ement Pit-Claudel"
-   ],
-   "label": "arXiv:2612.07505v1",
-   "primary_category": "cs.PL",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proposes verified compilers parameterized by user-chosen implementations of source types (constructors and eliminators), with a behavioural correctness criterion based on a pattern-matching reduction rule, and demonstrates it via a compiler to CompCert's Clight and an extension of a Rocq-to-Malfunction extraction pipeline.",
-    "plain": "Programs proved correct inside an interactive proof assistant are usually automatically translated into a general-purpose programming language so they can run. This paper addresses the fact that existing verified versions of this translation fix how every data type is represented, which blocks users from customizing the output. The authors instead build translators that accept a user's chosen representation for data types, and state correctness in terms of how those representations behave when values are taken apart by pattern matching.",
-    "why": "Being able to customize how verified code is extracted could matter for practical use of proof assistants, since users often need output that fits existing libraries or runtimes. The text does not report performance or adoption results, so its practical impact beyond the two case studies is unclear.",
-    "background": "- Interactive theorem prover (proof assistant): software where mathematical claims and programs are checked formally; here, Rocq.\n- Extraction: automatically translating proven functions into an ordinary programming language.\n- Verified compiler: a compiler whose translation is proven to preserve program meaning; CompCert is a well-known one for C.\n- Clight: a C-like intermediate language inside CompCert.\n- Constructors and eliminators: the ways a data type's values are built and taken apart (e.g., matching on cases of a list or option).\n- Pattern matching: branching on the shape of a value, the source-level rule the paper's correctness criterion is built on.\n- Malfunction: a small functional intermediate language used as an extraction target.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In order to be run, programs verified in an interactive theorem prover are often extracted to an executable language. Existing verified extraction pipelines do not support custom extraction schemes that allow a user to customize the output of extraction, at least in part because their theorems pin the internal implementation of every type. To solve this, we propose building compilers that are parameterized by the implementation of the source types, i.e. constructors and eliminators. We characterize the correctness of such compilers behaviourally: a type is correctly implemented when its values and its eliminator respect a source reduction rule for pattern-matching. We apply our technique to two case studies: first, writing a compiler from a simple functional language to CompCert's Clight, and then, extending an existing verified extraction pipeline from Rocq to Malfunction.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05192",
    "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
    "url": "https://arxiv.org/abs/2612.05192",

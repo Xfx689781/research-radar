@@ -3,53 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06557",
-   "title": "Optimal Regret-Inference Tradeoffs in Bandits: A Geometric Characterization",
-   "url": "https://arxiv.org/abs/2612.06557",
-   "authors": [
-    "Wanteng Ma",
-    "T. Tony Cai",
-    "Yuting Wei"
-   ],
-   "label": "arXiv:2612.06557v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper derives a geometric lower bound on the product of the square root of expected regret and the expected width of valid confidence intervals in stochastic bandits, and shows matching procedures in several settings (two-armed, K-armed, fixed-action evaluation, linear, and Hölder-smooth nonparametric bandits).",
-    "plain": "When an algorithm chooses actions to earn high rewards, it also collects data that can be used to estimate quantities such as average payoffs with error bars. This paper studies the trade-off between these two goals: keeping regret (the reward lost compared with always picking the best option) low, and keeping confidence intervals short and reliable. It gives a general lower bound on how these two quantities must trade off and says the bound depends on the geometry of the action space, the reward class, and the target being estimated.",
-    "why": "Decision-making systems such as adaptive experiments and online trials need both good performance and valid statistical conclusions, and this work offers a unified way to quantify the cost of having both. The text does not indicate how the results are received or used beyond the theory, so its practical impact is unclear from the abstract alone.",
-    "background": "- Multi-armed bandit: a sequential choice problem where each option (arm) gives an uncertain reward, and one must balance trying options with exploiting the best one.\n- Regret: the total reward lost relative to always choosing the best action.\n- Confidence interval: a range computed from data that should contain the true value with a stated probability (the coverage level).\n- Expected interval length: the average width of such ranges; shorter means more precise.\n- Lower bound: a mathematical limit showing no method can do better than a certain trade-off.\n- Hölder smoothness: a measure of how smoothly the reward function changes, controlling how hard it is to learn.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In online decision-making problems, regret minimization and uncertainty quantificationvplace competing demands on the same policy: low regret favors near-optimal actions, whereas short confidence intervals require information along inferential directions that may incur large regret. While this tension has been observed in several settings, a general characterization has remained elusive. This paper provides the first unified characterization of this tradeoff under the general stochastic bandit framework. We establish a geometric lower bound on the product of the square root of expected regret and the expected length of confidence intervals with specified coverage. For linear functionals of the reward function, this bound is determined by a regret-priced separation coefficient, which measures how much the target can vary under local perturbations that are difficult to distinguish given the policy's regret budget. We instantiate this lower bound for two-armed and K-armed bandits, fixed-action evaluation, and linear bandits, and its extension to H\\\"older-smooth nonparametric bandits yields a smoothness-dependent power of regret in the corresponding product bound. In each setting, we construct procedures that attain these lower bounds over explicit ranges of target interval lengths, up to constants and confidence-level factors. Together, these results show how the geometry of the action space, the reward class, and the inferential target jointly determine the regret required for valid uncertainty quantification.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06442",
-   "title": "A proof and some consequences of the spherical cap conjecture",
-   "url": "https://arxiv.org/abs/2612.06442",
-   "authors": [
-    "Jiashun Jin",
-    "Jiaming Li",
-    "Hu Tan",
-    "Jingming Wang"
-   ],
-   "label": "arXiv:2612.06442v1",
-   "primary_category": "math.MG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proves Farber's 1968 spherical cap conjecture that D+1 equal caps on a sphere cover the most area when their centers form a regular simplex, extends it to 3 to D+1 caps with a uniqueness characterization, and derives consequences for Gaussian maxima, multiple testing, and Gaussian channel coding.",
-    "plain": "The paper concerns how to place a fixed number of equal-sized round patches on a sphere so that together they cover as much of the surface as possible. The authors show that when the number of patches is one more than the dimension, the best arrangement is the most symmetric one, a regular simplex (the generalization of an equilateral triangle or tetrahedron). They then use this geometric fact to draw conclusions about the largest value among correlated random variables, about statistical tests, and about signal design in communication.",
-    "why": "The result settles a conjecture that had been open since 1968, and the text says it links geometry to probability, statistics, and information theory. The statistical application (common cutoffs for one-sided Gaussian multiple testing with family-wise error control) is the part most likely to matter to practitioners, but the text gives only a summary, so the strength of those practical gains is not something I can assess from it.",
-    "background": "- A spherical cap is the region of a sphere within a given angular distance of a center point, like a dome or a polar cap.\n- A regular simplex is the equal-sided shape with D+1 corners in D dimensions (a triangle in 2D, a tetrahedron in 3D).\n- Family-wise error rate (FWER) is the chance of making at least one false positive when running many tests at once.\n- Gaussian (normal) random variables are the familiar bell-curve-distributed quantities; their correlation matrix describes how they move together.\n- Stochastic dominance means one random quantity tends to take larger values than another across its whole distribution.\n- Borell–Brascamp–Lieb inequality is a tool from convex geometry and analysis used to compare volumes and integrals; the text gives no detail beyond naming it.\n- Shannon's signal question concerns how to choose equal-energy signals for a noisy channel so they are easy to tell apart.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We prove Farber's 1968 conjecture that, for every angular radius, $D+1$ congruent caps on $S^{D-1}$ cover the largest area when their centers form a regular simplex. We extend the comparison to $3\\le N\\le D+1$ caps and determine exactly when the maximizer is unique. In the intermediate range, the proof compares adjacent facets using the critical Borell--Brascamp--Lieb inequality and uses equality in this comparison to identify the regular simplex. The theorem has consequences in probability, statistics, and information theory. Conditioning on the Gaussian radius gives a geometric proof that the regular-simplex correlation matrix yields the stochastically largest maximum among Gaussian vectors with standard normal marginals. This gives sharp common cutoffs for one-sided Gaussian multiple testing under arbitrary correlations, with strong family-wise error rate (FWER) control in finite samples. The same cutoffs give valid global tests based on marginal screening scores in Gaussian linear regression. For Gaussian communication channels, we recover the weak simplex inequality that arose from Shannon's question about how to arrange equal-energy signals. The decoding result extends to noise with a radially nonincreasing density.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06230",
    "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",
    "url": "https://arxiv.org/abs/2612.06230",

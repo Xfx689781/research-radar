@@ -3,56 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06841",
-   "title": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition",
-   "url": "https://arxiv.org/abs/2612.06841",
-   "authors": [
-    "Haobo Liang",
-    "Changsheng Ma",
-    "Jiajie Jing",
-    "Baozhen An",
-    "Kai Li",
-    "Bin Hu",
-    "Minqiang Yang"
-   ],
-   "label": "arXiv:2612.06841v1",
-   "primary_category": "cs.CV",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "CARPO is a GRPO-based reinforcement learning method for multimodal emotion recognition that gates a reasoning-consistency reward by prediction correctness, using valence-arousal-space consistency checks and a peak penalty for uncertainty calibration.",
-    "plain": "This paper tackles the problem of getting AI models that read emotions from text, voice, or video to explain their reasoning without making up plausible-sounding but wrong explanations. The authors propose a training method that only rewards a model's reasoning to the extent its final emotion prediction is correct, so logical-looking but inaccurate reasoning earns less credit. The text reports that this achieves state-of-the-art emotion recognition on several benchmarks with competitive reasoning quality.",
-    "why": "Emotion recognition is hard to score because emotions are continuous and subjective, so simple right-or-wrong rewards may miss nuance. The approach may be relevant to making AI reasoning more trustworthy in other fields where a fluent explanation can hide a factual error, but the text does not show how far the idea generalizes beyond emotion tasks.",
-    "background": "- Reinforcement learning: training a model by rewarding good outputs and penalizing bad ones.\n- GRPO (Group Relative Policy Optimization): a reinforcement learning method that scores several sampled answers against each other, rather than against a separate learned critic.\n- Multimodal large language model: an AI model that handles more than one input type, such as text, audio, and images.\n- Valence-arousal (VA): a two-dimensional way of describing emotion, with valence as how positive or negative and arousal as how calm or excited.\n- Reward hacking/hallucination: a model producing reasoning that looks coherent while being factually wrong.\n- Information bottleneck: forcing a model to keep only the smallest set of intermediate facts needed for its answer.\n- Ablation: an experiment that removes one component to see how much it contributes.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Reinforcement learning with Group Relative Policy Optimization (GRPO) has improved the reasoning capabilities of multimodal large language models, yet transferring it to emotion reasoning remains difficult. Discrete hard-label rewards cannot capture the continuous and subjective nature of human affect, while unconstrained process rewards reinforce reasoning that is logically coherent but factually incorrect. We identify two interconnected failure modes: reasoning-answer inconsistency and coherent hallucination. To address them, we propose CARPO (Calibrated Affective Reasoning Policy Optimization), a GRPO-based reinforcement learning framework that anchors reasoning consistency in prediction correctness. Its core mechanism, correctness-anchored adaptive modulation, gates the consistency reward quadratically by classification evidence, so that coherence is credited in proportion to correctness rather than independently of it, and requires neither a learned reward model nor an external verifier. Two components supply the quantities this gate acts on. Hierarchical minimal-sufficient evidence distillation compresses free-text reasoning into quantifiable, causally grounded intermediate states, forming an information bottleneck. On these states, process self-consistency measures agreement among cue-level affect, candidate distributions, and the final prediction on the continuous valence-arousal (VA) manifold, while a peak penalty acts as an uncertainty calibrator that keeps plausible ambiguity instead of unwarranted certainty. Experiments on multiple benchmarks demonstrate that CARPO achieves state-of-the-art emotion recognition with competitive reasoning quality, with ablations showing that the correctness gate and the peak penalty each contribute to the imbalance-sensitive metrics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07744",
-   "title": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
-   "url": "https://arxiv.org/abs/2612.07744",
-   "authors": [
-    "Adrien Goldszal",
-    "Malte Franke",
-    "Andreas Krause"
-   ],
-   "label": "arXiv:2612.07744v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Proposes TFPO, a reinforcement learning fine-tuning method that treats the choice of molecule size and structural edits (insertions and deletions) as part of a parameterized-action decision process, applied to the flexible-size 3D molecular generator Morph.",
-    "plain": "Computer models can now design molecules in 3D, and some of them can change how many atoms a molecule has while they build it. This paper describes a way to train such a model toward goals like validity, low strain energy, or fitting a protein pocket, by rewarding it for good outcomes, including the decisions that add or remove atoms. The authors report results on three test settings, including generating molecules well beyond the sizes seen in training.",
-    "why": "Drug and materials design often needs molecules of a size that suits a target, and this work targets that size choice directly rather than fixing it in advance. The text reports gains in validity, strain, and pocket fit on specific benchmarks, but it does not show these molecules work in the lab, so the practical value is still unproven.",
-    "background": "- Generative model: a neural network that produces new examples (here, 3D molecules) from learned patterns.\n- Reinforcement learning (RL): training by trial, scoring outcomes with a reward, and adjusting the model to earn higher rewards.\n- Fine-tuning: further training a pretrained model on a new objective.\n- Markov decision process: a standard way to frame sequential decisions where each step depends on the current state.\n- Parameterized action space: a setup where a discrete choice (such as what kind of step to take) selects which set of continuous or discrete options follows.\n- Validity and strain energy: basic chemical checks, and a measure of how stressed or unstable a 3D structure is.\n- QM9 and GEOM-Drugs: standard public molecule datasets used for benchmarking; a binding \"pocket\" is the cavity in a protein where a drug molecule docks.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. However, steering such trans-dimensional processes with reinforcement learning (RL) requires accounting for actions that can change the state's dimension along the generative trajectory, such as insertions and deletions. We introduce Transdimensional Flow Policy Optimization (TFPO), formulating RL finetuning of flexible-size generative models as a parameterized-action Markov decision process, in which discrete structural decisions select an action-space component and where variables such as continuous positions and discrete atom types and bonds are sampled conditionally within it. We instantiate TFPO on Morph, a trans-dimensional 3D molecular generator, and derive its corresponding per-step policy density. Across three settings, we evaluate TFPO and show through controlled ablations that directly optimizing dimension-changing decisions benefits both explicit size control and downstream property optimization. On QM9, we steer the model far beyond the pretraining size support, generating viable structures 4 times larger than the training support mean. On GEOM-Drugs, RL with verifiable rewards increases strict validity from 93.1% to 98.2% while decreasing the strain energy and preserving the pretrained distribution. For pocket-conditioned ligand generation, fine-tuning the structural policy improves binding efficiency and successfully adapts ligand size to the target protein pocket.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04716",
    "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
    "url": "https://arxiv.org/abs/2612.04716",

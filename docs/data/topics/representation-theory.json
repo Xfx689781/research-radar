@@ -3,50 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07496",
-   "title": "Quasicentral approximation properties for actions of unitary tensor categories",
-   "url": "https://arxiv.org/abs/2612.07496",
-   "authors": [
-    "Sergio Gir\\'on Pacheco",
-    "Kan Kitamura",
-    "Robert Neagu"
-   ],
-   "label": "arXiv:2612.07496v1",
-   "primary_category": "math.OA",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper introduces amenability-type conditions (including the \"amplified QAP\") for actions of unitary tensor categories on C*-algebras, and relates them to known characterisations of amenability and to structural results for Kirchberg algebras.",
-    "plain": "The paper studies a generalised notion of \"amenability,\" a term for objects that are mild or well-behaved in a precise sense, applied to symmetry-like structures (unitary tensor categories) acting on operator algebras, which are collections of operators used to model quantum systems. The authors define a property they call the amplified QAP and show it agrees with existing versions of amenability for groups, Fell bundles and discrete quantum groups. They also show that, under this property, certain ways of completing these algebras give the same result, and that such actions can be related to a standard, simpler form on Kirchberg algebras.",
-    "why": "The work offers a unified framework that recovers known amenability criteria across several settings, which may help classify actions on C*-algebras. Its practical reach beyond the specialist community is not stated in the text, so the broader significance is uncertain.",
-    "background": "- C*-algebra: a algebra of bounded operators on a Hilbert space, the basic setting for quantum mechanics-style mathematics.\n- Amenability: a classical property of groups (roughly, admitting approximately invariant averages); extended here to other structures.\n- Group action on an algebra: a way a group's symmetries act on the algebra by automorphisms.\n- Tensor category: an algebraic structure generalising groups and their representations, with a way of \"multiplying\" objects.\n- Unitary tensor category: a tensor category with compatible adjoint (star) structure, as in representation theory of quantum symmetries.\n- Kirchberg algebra: a well-behaved, nuclear, purely infinite simple C*-algebra, classified by K-theory.\n- KK-equivalence and O-infinity absorption: ways of saying two actions are equivalent in a homotopy-type sense, and an action is \"stable\" in a specific absorbing sense.\n- Fell bundle and discrete quantum group: generalisations of groups and graded algebras used in operator algebra theory.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In this article, we introduce and study amenability type conditions for actions of unitary tensor categories on C*-algebras. We call one of these properties the amplified QAP. In particular, we show it coincides with known characterisations of amenability in various contexts such as group actions, Fell bundles, or actions of discrete quantum groups. Among many desirable properties which are reminiscent of the classical notion of amenability in C*-dynamics, we show that the amplified QAP yields that certain reduced and universal C*-completions coincide. Moreover, we prove that any action on a nuclear C*-algebra which has the amplified QAP is $KK^\\mathcal{C}$-equivalent to an outer, $\\mathcal{O}_\\infty$-absorbing action on a Kirchberg algebra which has the amplified QAP. As a consequence, we obtain large classes of actions with the amplified QAP on Kirchberg algebras.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06895",
-   "title": "Stencil products of quivers and actions of $\\ell$-complexes",
-   "url": "https://arxiv.org/abs/2612.06895",
-   "authors": [
-    "Shashank Pratap Singh"
-   ],
-   "label": "arXiv:2612.06895v1",
-   "primary_category": "math.QA",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper defines a family of \"stencil\" products on quiver representations, classifies which stencils give unital associative products, and builds a tensor category of ℓ-complexes at roots of unity that acts on representations of shorter directed cycles.",
-    "plain": "The paper studies a way of combining mathematical objects built from directed graphs (quivers) by gluing copies of them along a small shared pattern, called a stencil. It finds that only four simple stencils give a clean, well-behaved combining rule, and it studies how certain operators on these graphs can be combined under that rule. When the twist parameter is a root of unity, the author reports that these combinations form a tensor category, and it connects this to known constructions for Taft algebras.",
-    "why": "The text supports a modest claim: it gives an algebraic framework that unifies several product constructions and recovers known twists of Taft algebras, which are standard objects in Hopf algebra theory. Its wider significance beyond that area is not shown in the text, so I cannot say how far it will reach.",
-    "background": "- Quiver: a directed graph with vertices and arrows; a representation assigns vector spaces to vertices and linear maps to arrows.\n- Path algebra: the algebra of all paths (sequences of arrows) in a quiver, with composition as multiplication.\n- Derivation with a twist: a rule that behaves like differentiation, d/dt, but with a scalar q that changes how products are differentiated.\n- Root of unity of order ℓ: a number q with q^ℓ = 1; this makes ∂^ℓ = 0 a constraint that the construction preserves.\n- Tensor category: a category with a product that is associative up to isomorphism and has a unit, roughly a setting where objects can be multiplied like tensors.\n- Taft algebra: a finite-dimensional Hopf algebra built from a root of unity, used as a standard example in quantum group theory.\n- Abelian category with enough projectives: a setting from homological algebra where modules can be resolved by projective objects.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Given a quiver $U$ (a stencil), we define a product $G\\otimes_U H$: a copy of $G$ for each map $U\\to H$ and a copy of $H$ for each map $U\\to G$, glued along the images of $U$. Exactly four stencils give a unital, associative product: the empty quiver, a vertex, an arrow, and a loop. Two give closed products: the vertex gives the box product, and the arrow gives what we call the incidence product. In the box product, vertex counts multiply and arrow counts obey the Leibniz rule; in the incidence product, arrow counts multiply and vertex counts obey it up to an error term from the glued endpoints. We then ask which path-algebra operators obey such a rule: a twisted derivation shortening paths by one arrow and sending a generator of the arrows to $1$ (as $d/dt$ sends $t$ to $1$) exists only on unions of directed cycles. Transposing its Leibniz rule gives a tensor product of representations of directed cycles, yielding a representation of the box product of the cycles with arrows weighted by powers of the twist scalar $q$. When $q$ is a root of unity of order $\\ell$, this product preserves $\\partial^\\ell=0$ on the arrow operator $\\partial$, so $\\ell$-complexes form a tensor category. This tensor category acts on representations of shorter directed cycles, preserving exactly the relations $p(\\partial^\\ell)=0$ for polynomials $p$. When the shorter length divides $\\ell$ and $p$ splits, the module category is exact if and only if $p$ has distinct roots. The truncated exponential of $\\partial$ is multiplicative on tensor products up to one factor, which recovers known twists of Taft algebras. From an autoequivalence $T$ of an abelian category with enough projectives, an extension of the identity by $T$, and maps $P\\to T^\\ell P$ on projectives, we construct actions of $\\ell$-complexes whose associativity is corrected by this factor.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04971",
    "title": "Construction of solutions to the Yang-Baxter equation and the reflection equation in tensor categories",
    "url": "https://arxiv.org/abs/2612.04971",

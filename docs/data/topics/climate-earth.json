@@ -3,59 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06594",
-   "title": "Km-scale weather forecasts in regions with little to no data",
-   "url": "https://arxiv.org/abs/2612.06594",
-   "authors": [
-    "Bj\\\"orn L\\\"utjens",
-    "Paolo Giani",
-    "Campbell D Watson",
-    "Sujit Roy",
-    "Johannes Jakubik",
-    "Ildar Khabibrakhamanov",
-    "Juan Bernab\\'e-Moreno",
-    "Rahul Ramachandran",
-    "Johannes Schmude"
-   ],
-   "label": "arXiv:2612.06594v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A machine-learning emulator of kilometre-scale weather physics, pretrained on WRF simulations over the Americas, is tested for zero-shot and few-shot transfer to new regions, including across hemispheres.",
-    "plain": "Detailed weather models that resolve thunderstorms at scales of 1 to 10 km are very useful for forecasting extreme weather, but they are expensive to run and most of the world lacks the high-resolution data needed to train faster machine-learning versions. This paper builds an emulator that is first trained on data from North and South America and then tested on regions it has never seen. The authors report that it matches a established regional weather model's average surface forecast skill and captures mountain winds better than typical global ML models, and that a small amount of local data plus this pretraining can cut the data needed by up to 97%.",
-    "why": "Most km-scale ML emulators exist only in a few well-observed regions, so a model that transfers to new places could extend high-resolution forecasting to data-poor areas. The text is a preprint-style summary and does not show how well this holds up operationally, so the practical impact is still uncertain.",
-    "background": "- Numerical weather prediction: physics-based models that simulate the atmosphere on a grid.\n- Km-scale (convection-permitting) models: grids of 1 to 10 km that explicitly represent thunderstorms, rather than parameterising them.\n- Emulator: a fast machine-learning model trained to imitate a slower physics-based model.\n- Reanalysis: a gridded historical record that blends observations with a model; ERA5 is a global example.\n- WRF and HRRR: regional weather models; HRRRv1 is a US high-resolution rapid refresh model used here as a benchmark.\n- Zero-shot vs few-shot: applying a model to unseen regions with no local training data vs with a small amount of local data.\n- Lat-lon encodings vs boundary forcings: ways of telling the model where it is on Earth; the paper replaces the former with the latter.\n- Hemisphere flip augmentation: a training trick that mirrors data between hemispheres to add variety.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Physics-based models that explicitly resolve convection at km-scale (1-10km) are essential to forecasting extreme weather. Emulating these models with machine learning (ML) improves the mean skill and computational cost of regional weather forecasts, but ML training requires km-scale (re-)analysis datasets that are unavailable across much of the world. So, km-scale emulators only exist in a few regions. We propose a km-scale emulator that can generalize outside of its training region. In a \"zero-shot\" setting the emulator has never seen the test regions during training and can simulate mesoscale atmospheric phenomena, match a weather model's (HRRRv1) mean surface forecasting skill, and resolve mountain winds better than most global ML weather emulators (represented by ERA5). In a \"few-shot\" setting in which limited km-scale reanalysis data over the test regions is available, we show that pretraining on other regions can reduce data requirements by up to 97% in comparison to training a region-specific emulator from scratch. We achieved these results by pretraining our emulator, Prithvi-WxCv2, on randomly sampled tiles from km-scale WRF data in North and South America, replacing lat-lon encodings with boundary forcings, and introducing a hemisphere flip augmentation. Our results demonstrate that emulators can learn internal representations of atmospheric dynamics that generalize to a new region -- even across hemispheres -- taking a step towards km-scale forecasts anywhere in the world.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07794",
-   "title": "Summertime midlatitude circulation trends: important mechanisms, their representation in a seasonal prediction system, and the role of external forcing",
-   "url": "https://arxiv.org/abs/2612.07794",
-   "authors": [
-    "Jacob W. Maddison",
-    "Daniel J. Befort",
-    "Michael Mayer",
-    "Antje Weisheimer"
-   ],
-   "label": "arXiv:2612.07794v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Examines how summertime Northern Hemisphere upper-level circulation trends in reanalyses, seasonal hindcasts and CMIP simulations differ, linking the gap to Indian summer monsoon Rossby wave sources and to the model response to CO2 forcing.",
-    "plain": "Several recent very hot northern summers showed a wavy pattern of high-altitude winds that stretches around the hemisphere, and this pattern has strengthened in observation-based datasets over recent decades. The authors ask why seasonal forecast models reproduce this trend much more weakly, and they trace part of the cause to the Indian monsoon, which acts as a source of large-scale waves. They also ran forecast experiments with CO2 held constant or amplified, and found that amplifying CO2 made the simulated trends look more realistic.",
-    "why": "The circulation pattern is linked to persistent European heat extremes, so errors in how models capture it matter for seasonal prediction and climate projections. The text suggests the monsoon and the model's response to CO2 may be part of the explanation, but it does not show how large the effect is on actual forecasts of heat.",
-    "background": "- Rossby waves: large meandering waves in the upper atmosphere that steer weather systems; a \"circumglobal\" wave runs around the whole hemisphere.\n- Wave-5 pattern: a circulation shape with five wave crests around the globe.\n- Reanalysis: a gridded dataset that blends past observations with a weather model to reconstruct the atmosphere.\n- Seasonal hindcast: a model run started from observed conditions and run forward for months, then checked against what happened, to test forecast skill.\n- CMIP: the coordinated set of long-term climate model simulations used in IPCC assessments.\n- Subtropical Rossby wave source: a region where tropical heating (here the Indian monsoon) generates waves that propagate poleward.\n- Counterfactual experiment: a model run with altered forcing (e.g., CO2 held fixed or boosted) to isolate its effect.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Several recent extremely hot boreal summers have featured a Northern Hemisphere extratropical circulation pattern resembling an amplified circumglobal Rossby wave. Consistent with this, upper-level circulation trends in reanalyses over recent decades exhibit a pronounced wave-5 pattern. However, these trends are substantially weaker in initialized seasonal hindcasts from ECMWF and in free-running CMIP climate simulations. Here, we investigate the mechanisms driving the circulation trends in reanalysis and why seasonal hindcasts fail to reproduce their magnitude. We show that midlatitude Rossby wave trends are linked to changes in the subtropics. In particular, subtropical Rossby wave sources associated with the Indian summer monsoon promote large-scale wave patterns resembling the observed circulation trend, while the wave source itself exhibits a significant positive trend over the recent period. Both this trend and the model response to the Rossby wave source are weaker in the seasonal hindcasts, potentially explaining their weaker circulation trends and pointing to deficiencies in the representation of, and/or response to, the monsoon. We further investigate the role of external forcing, particularly CO2, using novel counterfactual seasonal hindcast experiments in which anthropogenic forcing since 1993 is either held constant or amplified. Amplifying CO2 forcing improves the simulated circulation trends, suggesting that the model response to increasing CO2, including its influence on ocean warming, may be too weak. Our results highlight the importance of accurately representing the Indian summer monsoon and its forced response to climate change for simulating and projecting large-scale circulation changes affecting Europe, with important implications for regional extreme-temperature events.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04572",
    "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
    "url": "https://arxiv.org/abs/2612.04572",

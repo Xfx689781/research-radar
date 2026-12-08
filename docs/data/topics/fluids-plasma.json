@@ -3,59 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07219",
-   "title": "Lagrangian tracking of plasma blobs from drift-wave to interchange scrape-off-layer turbulence",
-   "url": "https://arxiv.org/abs/2612.07219",
-   "authors": [
-    "K. Lim",
-    "L. S. Chan",
-    "F. Xing",
-    "X. Garbet",
-    "J. C. Huang",
-    "K. Li",
-    "H. Mao",
-    "Z. Qu",
-    "A. Shaa",
-    "C. G. Wan",
-    "Y. Zhang"
-   ],
-   "label": "arXiv:2612.07219v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Lagrangian tracer analysis of how plasma inside density blobs in the tokamak scrape-off layer is retained and radially transported across drift-wave- to interchange-dominated turbulence in 2D flux-driven drift-reduced fluid simulations.",
-    "plain": "This paper studies clumps of hot, dense plasma (called blobs) that drift outward from the core edge of a fusion device, where they can damage walls and carry heat and particles away. The authors place virtual tracer particles that move with the flow to follow the plasma that starts inside each blob. They find that blobs can move outward while the plasma they started with stays behind in some turbulence regimes, and is carried outward in others.",
-    "why": "Blob motion is a main route for heat and particles to reach the walls in fusion plasmas, so knowing whether a moving blob really moves its own plasma matters for predicting that loss. The reduced model is a useful simple description, though it underestimates how long blobs keep their plasma, so its accuracy is limited.",
-    "background": "- Tokamak: a doughnut-shaped magnetic device used for fusion research.\n- Scrape-off layer (SOL): the thin outer edge region where hot plasma flows toward the walls.\n- Blob: a filament-like parcel of denser plasma that gets flung outward by turbulence.\n- Drift-wave vs. interchange turbulence: two different instability mechanisms that drive the turbulence; the paper compares them.\n- Lagrangian tracer: a virtual particle that moves with the flow, used to follow fluid parcels.\n- Eddy time: a characteristic turnover time of a swirling flow structure.\n- Strain and diffusion: stretching of the flow and random spreading that mix plasma with its surroundings.\n- Reduced model: a simplified mathematical description that approximates the full simulation.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The retention and radial transport of plasma within blobs in the scrape-off layer (SOL) are investigated using Lagrangian tracers advected by the ExB flow in two-dimensional, flux-driven, drift-reduced fluid simulations ranging from drift-wave (DW)-dominated to interchange (IC)-dominated turbulence. In both regimes, density blobs persist for several eddy times while exchanging plasma with their surroundings. In DW-dominated turbulence, blobs propagate relative to the plasma, losing half their initial plasma within approximately one eddy time without transporting it outward. In contrast, IC blobs retain half their initial plasma for approximately two eddy times and carry it outward, while strain and diffusion lead to plasma exchange. In IC-dominated turbulence, newly entrained plasma accounts for about 40% of the blob-associated radial flux at the reference detection threshold, whereas rotationally coherent vortices contribute little to radial transport. A reduced model combining relative pattern motion and mixing due to strain and diffusion captures the regime dependence of plasma retention, although it systematically underestimates retention times. These results demonstrate that outward blob propagation does not necessarily imply outward transport of the plasma initially contained within blobs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06452",
-   "title": "Moisture dynamics and inertial-particle clustering in multiphase stratified turbulence",
-   "url": "https://arxiv.org/abs/2612.06452",
-   "authors": [
-    "Gast\\'on Fainsod",
-    "Pablo Daniel Mininni"
-   ],
-   "label": "arXiv:2612.06452v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Three-dimensional simulations of a moist Boussinesq model with vapor, liquid water and latent heat show how inertial particles transport and cluster in stratified, phase-changing turbulence, using mean-square displacement, multi-particle dispersion and Voronoi tessellation analysis.",
-    "plain": "This paper studies how small, heavy-ish particles (like droplets or aerosols) move and bunch together in air that is layered by density, contains moisture, and turbulent swirling. The authors ran detailed computer simulations of such moist layered air and tracked the particles. They report that layering pushes particles sideways more than up and down, and that particles bunch up most in turbulent layers, less near the edges between vapor-rich and liquid-rich zones, though some bunching remains there.",
-    "why": "Clustering of particles affects how droplets grow and collide in clouds, which matters for weather and climate models. The text suggests moisture and phase changes may add a new influence on clustering beyond the usual flow-only picture, but the text alone does not show how large this effect is in real atmospheres.",
-    "background": "- Inertial particles: particles that do not follow the fluid exactly because of their mass, so they can drift out of swirling regions.\n- Preferential concentration/clustering: the tendency of such particles to gather in certain parts of a turbulent flow rather than spread evenly.\n- Boussinesq model: a simplified way to model fluid motion where density differences matter only through buoyancy (lift or sink due to density).\n- Stratified flow: fluid arranged in horizontal layers of different density, which suppresses vertical motion and supports gravity waves.\n- Latent heat release: heat given off when vapor condenses into liquid, which feeds back on the flow.\n- Mean-square displacement and multi-particle dispersion: measures of how far particles spread over time, singly and in groups.\n- Voronoi tessellation: a way of dividing space into cells around particles; cell size statistics reveal how crowded or clustered particles are.\n- Direct numerical simulation (DNS): solving the full fluid equations on a fine grid without modeling the small-scale turbulence.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The dynamics of inertial particles in turbulent flows plays a central role in atmospheric and environmental processes. While preferential concentration and clustering of inertial particles have been extensively studied in homogeneous and isotropic turbulence, less is known about their behavior in stratified moist flows where turbulence coexists with gravity waves and phase transitions. We investigate the transport and clustering of inertial particles in three-dimensional direct numerical simulations of a moist Boussinesq model that includes water vapor, liquid water, and latent heat release. Simulations reveal the emergence of strongly anisotropic turbulent states characterized by layered moisture structures and the coexistence of turbulence-dominated and wave-dominated regions. We analyze particle transport through mean-square displacements and multi-particle dispersion, showing that stratification enhances horizontal transport while suppressing vertical motion. Using three-dimensional Vorono\\\"i tessellations, we quantify preferential concentration and show that clustering depends on both particle inertia and the degree of moist stratification. Beyond the classical tendency of inertial particles to accumulate in strain-dominated regions, clustering is also influenced by moisture structures: a second-order correction in the particle response time couples the divergence of the particle velocity to buoyancy gradients, and its contribution is non-negligible for the more inertial particles. Clustering is strongest in turbulence-dominated layers, while in the wave-dominated layers found near the interfaces separating vapor-rich and liquid-water-rich regions it is weaker but persists. The results suggest that phase transitions and the spatial organization of moisture can provide an additional mechanism affecting particle clustering in turbulence.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05258",
    "title": "Closures for drag, lift, and torque for dynamic arrays of spherocylinders using an Immersed Boundary Method",
    "url": "https://arxiv.org/abs/2612.05258",

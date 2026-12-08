@@ -3,53 +3,53 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.05.771433",
-   "title": "Shared behavioral effects conceal distinct neural signatures of MDMA and methylone",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771433v1",
+   "uid": "biorxiv:10.64898/2026.12.03.771222",
+   "title": "Closed-loop control of cortex-wide neural dynamics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771222v1",
    "authors": [
-    "Rosado, A. F.",
-    "George, A.",
-    "Aboharb, F.",
-    "Kwan, A. C.",
-    "Pittenger, C.",
-    "Krystal, J. H.",
-    "Kaye, A. P."
+    "de Alteriis, G.",
+    "Harvey, M.",
+    "Machado Ferreira, F.",
+    "Davey, M.",
+    "Tor, S. Y.",
+    "Expert, P.",
+    "Turkheimer, F. E.",
+    "Sadeh, S.",
+    "Khan, A. G."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.05.771433 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.03.771222 v1",
    "primary_category": "neuroscience",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "In mice, MDMA and its analog methylone produced similar enhancement of fear extinction recall and similar suppression of head-twitch behavior, yet showed distinct brain-wide activation patterns, with hippocampal CA1 and somatostatin neuron differences identified via machine learning.",
-    "plain": "Researchers compared MDMA (the club drug \"ecstasy\") with methylone, a chemically related compound, to see how each affects the brain and how they might help people with trauma-related conditions. In mice, both drugs helped the animals hold on to a learned fear extinction, and both reduced a serotonin-linked head-twitch behavior. But when the team mapped activity across 315 brain regions, the two drugs left different footprints, especially in the hippocampus, a memory-related area.",
-    "why": "Methylone and MDMA are both being studied for PTSD, and the paper suggests they look alike in behavior but differ in brain activity, which could guide the design of next-generation treatments. The text is a summary of an animal study, so any link to human treatment remains a hypothesis; the authors themselves say the findings \"may inform\" development.",
-    "background": "- MDMA and methylone are \"entactogens,\" drugs that produce feelings of openness and empathy and act mainly on serotonin signaling.\n- Fear extinction is a lab model in which an animal learns that a previously scary cue no longer predicts danger; it is studied as a model for therapy for PTSD.\n- Head-twitch response in mice is a common behavioral marker of serotonin 2A receptor activation.\n- Immediate-early genes (such as c-Fos) are switched on in recently active neurons, so their expression works as a map of brain activity.\n- Somatostatin (SST) neurons are a class of inhibitory brain cells that help regulate circuit activity.\n- Machine learning with \"explainable AI\" identifies which brain regions most strongly separate the drug groups.\n- The study is preclinical (mice only), with modest group sizes, so results should be read as early findings.",
+    "one_liner": "Using widefield calcium imaging with multi-site optogenetic stimulation, the authors map cortex-wide causal connectivity (the \"perturbome\"), derive a controllability manifold of reachable population trajectories, and report real-time closed-loop steering of cortex-wide activity within that manifold.",
+    "plain": "Brain activity across the outer layer of the brain moves through patterns that can be described as paths in a very high-dimensional space. This paper asks which of those paths can actually be forced by outside stimulation. The authors measured how stimulating many spots causes activity to change across the cortex, used that map to find the set of activity patterns that can be reached, and then tried to steer activity in real time while staying inside that set.",
+    "why": "Being able to write specific activity patterns into the brain would be useful for testing whether those patterns cause behaviour, and the text reports that the reachable set matched experiments in which steering worked inside but not outside it. The text does not show how far the approach generalises beyond the mouse-style widefield setup it describes, so its wider significance is unclear.",
+    "background": "- Widefield calcium imaging: a method that records fluorescent signals from large areas of cortex as a proxy for neural activity.\n- Optogenetics: using light to switch on specific neurons that have been genetically made light-sensitive.\n- Neural population dynamics: describing many neurons' combined activity as a trajectory through a high-dimensional space.\n- Controllability: whether a system can be driven from one state to another with a given set of inputs.\n- Manifold/subspace: the restricted set of states or directions that a system can reach, rather than all possible states.\n- Closed-loop control: measuring activity and adjusting the stimulation continuously based on what is observed.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "BACKGROUND: MDMA and methylone are structural analogs in the entactogen class of drugs. Although both compounds show efficacy in the treatment of posttraumatic stress disorder and in facilitating fear extinction, their pharmacological differences, and the necessity of co-administration with therapy are unknown. METHODS: We compared MDMA and methylone in serotonin-2A behavioral effects (head-twitch responses; n = 24) and fear extinction (n = 32) in male and female mice. In a separate cohort (n=48) we administered drug with or without extinction training followed by whole brain mapping of immediate-early gene and somatostatin neuron expression mapping across 315 brain regions. A machine learning platform and multivariate statistical model are used to define multiscale activation patterns that are shared by and distinguish the compounds. RESULTS: Entactogens enhanced fear extinction recall similarly, while suppressing serotonin-2A related head-twitch behavior. Brain regional activation patterns strongly distinguished MDMA, methylone, and vehicle; extinction affected the drug effect for MDMA but not methylone. While thalamic activation characterized the effect of both compounds, significant differences were observed in hippocampal, septal, and thalamic regions. Machine learning (explainable AI) approaches identified hippocampal CA1, a core region in contextual memory, as a significant discrepancy between MDMA (increased) and methylone (decreased). Somatostatin interneuron activation across cortex was suppressed by both drugs, but hippocampal somatostatin neuron suppression was stronger with MDMA then methylone. CONCLUSIONS: Structurally related entactogens MDMA and methylone share effects on learned fear suppression but have distinct brain activity patterns and effects on SST neuron populations. Machine-learning enhanced brain-wide cellular mapping revealed a hippocampal CA1 locus of distinction between these two drugs, which may inform the development of next-generation therapeutics for posttraumatic stress disorder.",
+   "abstract": "Neural population activity evolves along high-dimensional, structured trajectories thought to underlie neural computation and behaviour. Establishing that these dynamics are causally related to brain function requires steering populations along desired trajectories in real time. Here, we combined widefield calcium imaging with multi-site optogenetics to infer the `perturbome', a causal map of cortex-wide connectivity. Using the perturbome, we derived the cortical controllability manifold, the subspace of trajectories that can be driven with limited input, and confirmed experimentally that activity could be steered within, but not outside, this manifold. Guided by the manifold, we then achieved, for the first time, real-time, closed-loop control of high-dimensional cortex-wide trajectories. Cortical dynamics therefore constrains which activity patterns can be written into the brain, and our approach identifies these constraints and controls trajectories within them.",
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.04.770444",
-   "title": "Dynamic vision as a low-activity combination of static image responses",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770444v1",
+   "uid": "biorxiv:10.64898/2026.12.03.771193",
+   "title": "Accelerating neuron reconstruction toward whole-brain light-microscopy connectomics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771193v1",
    "authors": [
-    "Causin, T.",
-    "Livingstone, M.",
-    "Wurm, M. F. N."
+    "Wadduwage, D. N."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.04.770444 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.03.771193 v1",
    "primary_category": "neuroscience",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "In macaque face-selective inferotemporal cortex, static images evoke larger responses than movies that end on the same frame, yet tuning and population geometry are stable across conditions, and movie responses follow the same low-to-high-level hierarchy as images, which the authors interpret as dynamic vision being a low-activity combination of static image responses.",
-    "plain": "Most of what scientists know about how the brain's high-level visual areas recognise objects and faces comes from still pictures shown briefly on a blank screen. This study asked whether the same brain cells respond to moving scenes in a similar way. Three monkeys watched 100 pairs of still images and short movies that ended on the same frame, and researchers recorded activity from face-sensitive regions of the temporal lobe.",
-    "why": "It suggests that a large part of how the brain handles moving scenes may be explained by simpler responses to still images, without needing extra prediction signals from higher areas. Whether this holds beyond face-selective regions and this particular setup is not established by the text, so it should be read as a proposed model rather than a settled result.",
-    "background": "- Inferotemporal cortex: a late stage of the primate visual system involved in recognising objects and faces.\n- Multiunit activity: a recording that picks up the combined firing of several nearby nerve cells.\n- Tuning preference: which kinds of images make a group of cells fire most.\n- Population geometry: the overall pattern of how a group of cells responds across many images.\n- Hierarchical order: the idea that early visual areas handle simple features like edges and later areas handle complex features like faces.\n- Top-down prediction: the idea that higher brain areas send expectations down to lower ones, which the authors argue may not be needed here.",
+    "one_liner": "The paper speeds up flood-filling networks (FFNs), the neural-network tracers used to reconstruct neurons from expansion light-microscopy images (LICONN), by mixing lower-precision arithmetic, distilling smaller networks, and testing a new encoder-decoder design, while tracking accuracy at each step.",
+    "plain": "Mapping the brain's wiring requires tracing each nerve cell's thin branches through huge 3D image stacks, and the current AI tracing method would take an impractically long time for a whole mouse brain. The authors tried several ways to make the tracing faster and checked how much accuracy each change cost, using a public dataset. Their best version, which does most calculations at half precision and the final output at full precision, ran nearly five times faster with only small accuracy losses.",
+    "why": "Light microscopy with expansion is a cheaper route to connectomes than electron microscopy, so cutting tracing cost matters if it is to scale. The paper estimates that its fast variant would reduce whole-brain tracing of large objects from about 21,000 to about 4,400 GPU-years, though this is a projection from a single dataset and the authors frame it as groundwork rather than a finished solution.",
+    "background": "- Connectomics: mapping the wiring diagram of neurons, with each cell's branches traced through 3D images.\n- Expansion light microscopy: physically swelling tissue so fine structures become visible on ordinary microscopes.\n- Flood-filling network (FFN): a neural network that grows a trace of one neuron outward from a starting point, voxel by voxel.\n- Precision (16-bit vs 32-bit): how many digits a computer uses per number; lower precision is faster but less exact.\n- Distillation: training a smaller network to imitate a larger one.\n- GPU-years: how many years one graphics processor would need to finish the job; a common cost measure for AI compute.\n- Segmentation: labeling which pixels or voxels belong to which object.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Visual perception happens in a dynamic world, yet much of our knowledge about the ventral visual system is based on static images flashed out of a blank screen. To directly compare static and dynamic visual processing, we presented three macaques with 100 image-movie pairs while recording multiunit activity from face-selective patches in inferotemporal cortex. Each image was displayed either in isolation or as the final frame of a movie, matching visual input and duration across conditions. Images evoked much larger responses than movies and spanned a longer trajectory at the onset, yet tuning preference and population geometry remained remarkably stable. Moreover, movie responses showed the same bottom-up hierarchical order seen for images, with low-level features progressively evolving into high-level features over time. Together, these findings challenge the necessity of predictive top-down mechanisms to explain dynamic visual processing. Instead, we propose a minimal model: dynamic vision can be largely understood as a low-activity combination of static image responses.",
+   "abstract": "Expansion light microscopy resolves neural wiring on standard optical microscopes, but reconstructing neurons remains expensive. With the flood-filling networks (FFNs) currently demonstrated for light-microscopy-based connectomics (LICONN), it would take over 20,000 GPU-years to trace a whole mouse brain. To address this, we successively accelerated FFN tracing while measuring the accuracy at each modification on the public LICONN dataset. We tested lower-precision FFNs, smaller networks distilled from the original FFN, and a new encoder-decoder FFN architecture that reduces repeated processing. We also fine-tuned a state-of-the-art dense generalist segmentation model originally trained on electron-microscopy datasets. Our results suggest that careful engineering of mixed-precision layers can accelerate the original LICONN-FFN architecture with minimal accuracy penalties. We demonstrate one such \"fast FFN\" with 16-bit half-precision layers followed by a 32-bit full-precision output head that accelerated the original FFN nearly 5x. We also show that further architectural changes to speed up FFNs come with accuracy penalties, while fine-tuned dense segmentation remains suboptimal compared to most accelerated FFN variants. Scaled to a whole mouse brain, our fast FFN variant would bring the tracing of large objects from about 21,000 to about 4,400 GPU-years, setting the foundation to build faster neural tracers toward whole-brain light-microscopy connectomics in the future.",
    "source": "biorxiv"
   },
   {

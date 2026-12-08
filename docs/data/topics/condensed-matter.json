@@ -3,55 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06856",
-   "title": "Tensor network study of the thermal Hall effect in the kagome antiferromagnet",
-   "url": "https://arxiv.org/abs/2612.06856",
-   "authors": [
-    "Yuma Nakanishi",
-    "Kota Ido",
-    "Satoshi Morita",
-    "Takahiro Misawa",
-    "Youhei Yamaji",
-    "Tsuyoshi Okubo"
-   ],
-   "label": "arXiv:2612.06856v1",
-   "primary_category": "cond-mat.str-el",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Using the exponential thermal tensor renormalization group, the paper computes finite-temperature thermal Hall current in the spin-1/2 kagome antiferromagnet with out-of-plane Dzyaloshinskii-Moriya interactions, contrasting the 1/9 and 1/3 magnetization plateaus.",
-    "plain": "This paper studies a two-dimensional magnet made of tiny quantum spins arranged in a kagome (triangle-based) lattice. The authors ask how heat flows sideways, a \"thermal Hall\" effect, when the magnet is held in one of its special plateau states. They used a numerical simulation method that does not need to assume a particular ground state or particle-like picture of the excitations.</plain>\n<parameter name=\"why>The text reports that the 1/3 plateau keeps the heat current at the edges, while the 1/9 plateau lets it spread into the bulk as the system cools, and that the two plateaus have different specific-heat scales. These are presented as testable predictions, but the text does not compare them to experiments, so their experimental relevance is not yet shown.</plain>\n<parameter name=\"why\">The kagome antiferromagnet is a well-known test case for frustrated quantum magnetism, and its low-energy excitations are still debated. Heat-transport signatures could help distinguish between competing pictures, though the text itself does not establish this.",
-    "why": "",
-    "background": "- Spin: a tiny quantum magnetic moment on each lattice site.\n- Kagome lattice: a corner-sharing triangle pattern that makes it hard for neighboring spins to all line up (\"frustration\").\n- Magnetization plateau: a flat step in magnetization versus applied field, where the magnet's total magnetization stays fixed over a range of fields.\n- Dzyaloshinskii-Moriya interaction: a twisting coupling between spins that can give heat or charge a preferred sideways direction.\n- Thermal Hall effect: a sideways flow of heat produced by a transverse setup; carried here by neutral excitations, not electric charge.\n- Tensor network method: a numerical technique for approximating quantum states of many interacting particles on a computer.\n- Specific heat: how much heat a material absorbs per degree of temperature change; its temperature dependence reveals low-energy excitations.</background>\n<parameter name=\"difficulty\">research-level",
-    "difficulty": "",
-    "ai": true
-   },
-   "abstract": "The spin-$1/2$ kagome antiferromagnet is a paradigmatic frustrated quantum magnet exhibiting $1/9$ and $1/3$ magnetization plateaus whose microscopic nature and low-energy excitations remain under debate. The thermal Hall effect probes charge-neutral heat carriers, but its finite-temperature behavior in these plateau states remains largely unexplored. Here, using the exponential thermal tensor renormalization group, we calculate the finite-temperature thermal Hall current of the kagome antiferromagnet with out-of-plane Dzyaloshinskii-Moriya interactions. This method allows us to calculate the thermal Hall effect without assuming a specific ground state or quasiparticle picture. We find that the $1/9$ and $1/3$ plateaus exhibit qualitatively distinct finite-temperature behavior. In the $1/3$ plateau, the thermal Hall current remains edge localized, whereas in the $1/9$ plateau it spreads into the bulk upon cooling. This contrast is accompanied by distinct specific-heat scales. Our results provide experimentally testable predictions for the thermodynamic properties, including the thermal Hall effect in the plateau regimes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07942",
-   "title": "Composition-pressure topological phase diagram of TlBi(S$_{1-x}$Se$_x$)$_2$ calibrated against photoemission: Band inversions at $\\Gamma$ and $F$ and the origin of the Raman anomalies",
-   "url": "https://arxiv.org/abs/2612.07942",
-   "authors": [
-    "Zahra Raeisdanaei",
-    "Mohammad Hossein Amirkhani",
-    "Amirhossein Ahmadkhan Kordbacheh"
-   ],
-   "label": "arXiv:2612.07942v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A relativistic density-functional study maps the bulk topological phase diagram of TlBi(S1-xSex)2 versus Se content and hydrostatic pressure, and proposes a single gap correction, calibrated to ARPES, that reconciles the calculations with photoemission and links Raman anomalies to band inversions at Γ and F.",
-    "plain": "This paper looks at a layered crystal, TlBi(S,Se)2, whose electronic states can be \"topological,\" meaning they carry protected conducting behavior on the surface. The authors calculate how the material's classification changes with the mix of sulfur and selenium and with squeezing pressure. Standard calculations label every composition as topological, which disagrees with photoemission experiments, so they add one empirical correction to the energy gap to bring the two into line.",
-    "why": "The work offers a specific, testable prediction: pressures at which TlBiS2 and TlBiSe2 should change their topological character, which the authors tie to existing Raman anomalies. It is a theory paper whose main claims rest on a fitted correction, so the predictions should be checked against new experiments before being taken as settled.",
-    "background": "- Topological insulator: a material that is an insulator in its bulk but has conducting states on its surface, protected by symmetry.\n- Band inversion: when the order of two electronic energy bands flips relative to normal, which is the signature of a topological phase.\n- Density-functional theory (DFT): a standard computational method for approximating electronic structure; PBE is a common approximation of the exchange-correlation energy.\n- ARPES (angle-resolved photoemission spectroscopy): an experiment that maps electron energies and momenta at a material's surface.\n- Raman spectroscopy: light scattering used to probe vibrations of the crystal lattice.\n- Gamma (Γ) and F: high-symmetry points in the crystal's momentum-space Brillouin zone where band inversions occur.\n- Hydrostatic pressure: uniform squeezing of a crystal in all directions.\n- Topological crystalline insulator: a topological phase protected by crystal symmetry rather than time-reversal symmetry alone.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We determine the bulk topological phase diagram of rhombohedral TlBi(S$_{1-x}$Se$_x$)$_2$ as a function of Se content $x$ and hydrostatic pressure from relativistic density-functional theory with all lattice degrees of freedom relaxed, and we place it on the experimental pressure axis. In PBE the strong-topological-insulator (STI) phase occupies a window of about 4 GPa bounded by the loss of the $\\Gamma$ inversion and by the simultaneous inversion of the three $F$ points; leave-one-out tests fix both boundaries to within 0.04-0.7 GPa. PBE nevertheless classifies every composition as an STI at its equilibrium and at its measured lattice, in conflict with photoemission (ARPES), which finds a transition near $x=0.5$. We resolve this conflict with a single gap correction $\\Delta$ that opens the inverted gap at $\\Gamma$ and the normal gap at $F$ by the same amount and that is evaluated at the measured lattices. Anchoring $\\Delta$ to the ARPES critical composition alone gives $\\Delta=0.38\\pm0.02$ eV. Without further adjustment, the calibrated phase diagram reproduces the bulk gaps of TlBiS$_2$ (0.19 eV) and TlBiSe$_2$ (0.19 eV at $\\Gamma$, with the band edges at $\\Gamma$), and it predicts the $\\Gamma$ inversion of TlBiS$_2$ at $1.8_{-0.2}^{+0.3}$ GPa and the $F$ inversion of TlBiSe$_2$ at $2.5_{-0.3}^{+0.3}$ GPa, coinciding with the two Raman anomalies at 1.8 and 2.5 GPa. TlBiS$_2$ therefore turns from trivial into an STI under pressure and reaches the $\\Gamma+3F$ phase only above its structural transition, whereas the 0.5 GPa Raman feature lies below every band inversion. The $\\Gamma+3F$ phase has $Z_4=0$ and an even mirror Chern number, and it is the cation-ordered descendant of the SnTe-class topological crystalline insulator, with in-gap surface states on the mirror line.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05923",
    "title": "Spectral localizer versus winding marker in the disordered Su-Schrieffer-Heeger chain",
    "url": "https://arxiv.org/abs/2612.05923",

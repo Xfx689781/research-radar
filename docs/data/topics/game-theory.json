@@ -3,51 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06678",
-   "title": "Beyond IDV: Mechanism Design for Matchdependent Valuations",
-   "url": "https://arxiv.org/abs/2612.06678",
-   "authors": [
-    "Gagan Aggarwal",
-    "Aviad Rubinstein"
-   ],
-   "label": "arXiv:2612.06678v1",
-   "primary_category": "cs.GT",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Introduces Matchdependent Valuations (MDV), a model where an agent's value depends on the private signal of the specific partner it is matched with, and studies exact and approximate welfare-maximizing mechanisms and the Price of Anarchy of first-price auctions in that model.",
-    "plain": "This paper looks at auctions and markets where what you get out of a deal depends on who you are paired with, specifically on that partner's private information. Standard models assume each person's value depends on everyone's private information at once, which does not fit these one-to-one settings well. The authors define a new model for this case and study what kinds of market rules can and cannot maximize total welfare, exactly or approximately.",
-    "why": "Many real bilateral markets, such as matching partners or pairing buyers with sellers, may fit this structure better than existing models, so the framework could be useful there. The text does not report applications or empirical tests, so its practical reach is not established here.",
-    "background": "- Mechanism design: designing auction or market rules so that participants reveal private information and a good outcome results.\n- Private signal: information a participant holds that others cannot observe, such as their own estimate of an item's quality.\n- Interdependent values: a setting where one agent's worth depends on others' private information, not only its own.\n- Welfare maximization: allocating goods so that total value to all participants is as large as possible.\n- Price of Anarchy: a measure of how much efficiency is lost when self-interested participants act strategically instead of cooperatively.\n- First-price auction: a sealed-bid auction in which the highest bidder pays their own bid.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Standard models of interdependent values assume that an agent's valuation depends on the private signals of all other agents globally. However, in many modern bilateral markets, interdependence is inherently local: an agent's value depends specifically on the hidden signal of the partner they are allocated with. This paper introduces a new model called Matchdependent Valuations (MDV) to address these settings. We study mechanism design in this new model, and explore the landscape of what is (im)possible for exact and approximate welfare-maximization. We also analyze the Price of Anarchy for First-Price Auctions in this setting. Our results provide a theoretical foundation for markets where your partner is as important as whether you are allocated.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06568",
-   "title": "Decentralized Q-Learning in Markov Potential Games",
-   "url": "https://arxiv.org/abs/2612.06568",
-   "authors": [
-    "Onur Unlu",
-    "Eilyan Bitar",
-    "Francesca Parise"
-   ],
-   "label": "arXiv:2612.06568v1",
-   "primary_category": "cs.GT",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A fully decentralized Q-learning scheme for infinite-horizon discounted Markov potential games, where players use smoothed best responses with an exploration rate tied to an online estimate of state-visitation mass, shown to converge almost surely to a set of approximate Nash equilibria.",
-    "plain": "This paper studies how several decision-makers, each acting in a shared changing environment, can learn good strategies by trial and error without knowing the rules of the game or what the others are doing. Each player keeps its own running estimates of future rewards and adjusts how much it explores based on how often each situation tends to arise. The authors prove that the strategies settle into a set of approximately stable outcomes, where no player gains much by switching alone, and test the method on a routing game against simpler learning rules.",
-    "why": "Many real systems, such as traffic routing or markets, involve many learners in a changing setting, so guarantees that learning converges to stable outcomes are useful. The main reported contribution is the convergence proof plus the adaptive exploration idea; the text does not show how it compares to the wider literature, so its broader significance is uncertain.",
-    "background": "- Game theory: a Nash equilibrium is a set of strategies where no player can do better by changing only their own strategy; an approximate one allows a small gap.\n- Markov game: a repeated game where the state of the world changes over time depending on the players' actions.\n- Potential game: a game where one global score function tracks every player's incentive to change, which helps guarantee stable outcomes.\n- Q-learning: a trial-and-error method where an agent estimates the long-run value of taking each action in each state.\n- Discounted infinite horizon: the future counts, but less than the present, and the process goes on indefinitely.\n- Exploration vs. exploitation: trying unfamiliar actions to learn versus using the best known action.\n- Almost-sure convergence: the learning settles down with probability one.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We propose a fully decentralized $Q$-learning dynamic for infinite-horizon discounted Markov potential games in which agents observe the global state and their own realized payoffs, but do not know the reward functions, the transition probabilities, the potential function, or the policies and the actions of the other players. In the proposed dynamic, each player maintains a local estimate of its continuation payoff for each state and action and updates its policy through a smoothed best response. Importantly, the smoothing parameter is adjusted by using an online estimate of the aggregate discounted state-visitation mass across initial states, so that players explore more in rarely visited states while exploitation is encouraged in states that are frequently visited. We prove that the induced policy sequence converges almost surely to a set of approximate Nash equilibria of the Markov potential game, with an approximation guarantee that depends only on easily computable parameters. We illustrate the performance of the proposed learning dynamic via numerical experiments on a routing game and compare it with existing independent learning schemes based on persistent $\\theta$-greedy exploration.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05266",
    "title": "Online Fair Division with Maximin Share Information",
    "url": "https://arxiv.org/abs/2612.05266",

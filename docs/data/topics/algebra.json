@@ -3,49 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06807",
-   "title": "Globalization of partial Hopf actions in braided monoidal categories",
-   "url": "https://arxiv.org/abs/2612.06807",
-   "authors": [
-    "Fabio Calder\\'on",
-    "H\\'ector Pinedo"
-   ],
-   "label": "arXiv:2612.06807v1",
-   "primary_category": "math.QA",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proves that, in an abelian, left closed braided monoidal category, every partial Hopf algebra action on an algebra has a unique minimal enveloping (globalized) action, constructed functorially inside the convolution algebra [H,A].",
-    "plain": "Mathematicians study \"partial actions,\" where a symmetry-like operation only acts on part of a structure and is undefined elsewhere. This paper shows that any such partial action can always be extended to a full action in a minimal, canonical way, and it does this in a very general setting where objects need not be ordinary vector spaces. The proofs are carried out largely with diagrams of strings, a standard tool for reasoning about such settings.",
-    "why": "The result generalizes a known theorem about partial actions of Hopf algebras (a classical globalization theorem) to a much broader framework, which the text says includes graded, super, and anyonic vector spaces as well as abelian groups. Its wider significance beyond this framework is not stated in the text, so the connections to other areas are unclear from the text alone.",
-    "background": "- Algebra: a vector space (or object) with a multiplication; an algebra is the basic object here.\n- Hopf algebra: an algebra with extra structure (comultiplication, antipode) that lets it act on other algebras, generalizing group symmetries.\n- Partial action: a symmetry that is only defined on part of the object, so it may not compose cleanly.\n- Globalization (enveloping action): extending a partial action to a full action in a universal, minimal way.\n- Monoidal category: a setting where objects can be \"multiplied\" via a tensor product; braided means there is a consistent way to swap factors, which need not be symmetric.\n- Abelian and left closed: technical conditions ensuring kernels, cokernels and internal homs behave well.\n- Convolution algebra [H,A]: a standard algebra built from maps between H and A.\n- String diagrams: a graphical notation for morphisms in monoidal categories.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We prove that, in a braided monoidal category that is abelian and left closed, every partial action of a Hopf algebra $H$ on an algebra $A$ has a minimal enveloping action, which is unique up to a unique isomorphism and terminal among all enveloping actions. This enveloping action lies inside the convolution algebra $[H,A]$, and its construction is functorial. The braiding need not be symmetric, and most proofs use string diagrams. Over vector spaces this result recovers the classical globalization theorem for partial actions of Hopf algebras; graded, super and anyonic vector spaces give further examples, as do abelian groups, whose tensor product is not exact.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07548",
-   "title": "Generalized Electrical Lie Algebras and Model Wonderful Varieties",
-   "url": "https://arxiv.org/abs/2612.07548",
-   "authors": [
-    "Zhenyu Zhou"
-   ],
-   "label": "arXiv:2612.07548v1",
-   "primary_category": "math.RT",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "For each complex simple Lie algebra, the paper realizes generalized electrical Lie subalgebras (edge-type, with arbitrary edge parameters) inside it, classifies such tuples in simply laced types, and identifies their conjugacy-family closure in a Grassmannian with a model wonderful variety.",
-    "plain": "This paper is about a family of special subspaces built from the symmetry structure of a Lie algebra, a mathematical object describing continuous symmetries. The authors show these subspaces can be realized inside the algebra, count and describe them in the simply laced cases, and show that the collection of all their conjugates forms a geometric shape (a variety) that matches a known standard object called a model wonderful variety. The abstract also says that in every irreducible representation, the vectors killed by one of these subalgebras form a one-dimensional space.",
-    "why": "The result links a concrete family of Lie subalgebras to a well-studied class of algebraic varieties, which may be of interest to researchers in representation theory and algebraic geometry. The abstract does not spell out applications beyond these connections, so the wider significance is unclear from the text alone.",
-    "background": "- Lie algebra: a vector space with a bracket operation that encodes continuous symmetry.\n- Simple and simply laced Lie algebras: the basic building blocks of Lie theory; simply laced means the types A, D, E.\n- Nilpotent orbit (minimal): a special family of elements that \"shrink\" under scaling; the minimal one is the smallest nonzero such family.\n- Subalgebra: a subset closed under the bracket, forming a smaller Lie algebra.\n- Grassmannian: the space of all subspaces of a fixed dimension, used here as the ambient space.\n- Wonderful variety: a compactification of a group-related space with a nice boundary structure; model wonderful varieties are standard special cases.\n- Representation (irreducible module): a way the Lie algebra acts on vectors by linear maps.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "For each finite-dimensional complex simple Lie algebra $\\mathfrak g$, we realize the generalized electrical Lie algebras of edge type with arbitrary edge parameters as Lie subalgebras of $\\mathfrak g$. In simply laced types, we classify ordered triangular tuples whose entries in the minimal nilpotent orbit and commute at nonadjacent vertices. The variety of such tuples is explicitly isomorphic to the product of the negative maximal unipotent group and the affine space of edge parameters. For every simply connected algebraic group $G$ whose Lie algebra is $\\mathfrak g$, the conjugates of electrical Lie subalgebras constructed in this paper under $G$ form a closed subvariety of the Grassmannian $\\operatorname{Gr}_N(\\mathfrak g)$. This subvariety is isomorphic as a $G$-variety to the model wonderful variety of $G$. We describe its the boundary divisors and $G$-orbits. In every finite-dimensional irreducible $\\mathfrak g$-module, the subspace of vectors annihilated by one of these subalgebra is one-dimensional.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06253",
    "title": "Pointed Hopf algebras over non-abelian groups with decomposable braidings, II",
    "url": "https://arxiv.org/abs/2612.06253",

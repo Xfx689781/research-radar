@@ -3,51 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07128",
-   "title": "Velo\\v{c}ech: Fast computation of \\v{C}ech persistent homology in high dimension",
-   "url": "https://arxiv.org/abs/2612.07128",
-   "authors": [
-    "H{\\aa}vard Bakke Bjerkevik",
-    "Barbara Giunti",
-    "Anna Schenfisch",
-    "Martina Scolamiero"
-   ],
-   "label": "arXiv:2612.07128v1",
-   "primary_category": "cs.CG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper gives an exact (not approximate) way to compute Čech persistent homology by restricting the reduction to \"uncrowded\" simplices whose minimum enclosing balls have empty interiors, and reports large speed-ups over prior software in ambient dimension above four.",
-    "plain": "This paper is about a standard but very costly calculation in topological data analysis: finding the shapes and holes that appear in a cloud of points as you grow balls around them. Instead of approximating the answer with a simpler version, the authors show the exact answer can be read from a smaller subset of the pieces, which they call uncrowded simplices. Using only those pieces, plus other optimizations, they report that their software is faster and uses less memory than earlier tools when the data has more than four dimensions, often by about two orders of magnitude.",
-    "why": "Čech persistence is a theoretically natural way to summarize the shape of point-cloud data, but it has been hard to compute exactly in high dimensions, so a faster exact method could make it practical for more datasets. The text reports benchmark comparisons only; it does not show how broadly the speed-ups hold on other kinds of data.",
-    "background": "- Point cloud: a set of data points in space, such as measurements treated as coordinates.\n- Simplex: a basic building block made of vertices, e.g. a point, an edge between two points, a filled triangle, and so on.\n- Čech filtration: a growing family of shapes built by drawing balls of increasing radius around points and recording which groups of balls overlap.\n- Persistent homology: a method that tracks which holes or loops appear and disappear as the radius grows; the resulting list of birth and death times is the \"barcode\".\n- Minimum enclosing ball: the smallest ball that contains all vertices of a simplex.\n- Ambient dimension: the number of coordinates each data point has.\n- Reduction (matrix reduction): the core linear-algebra step that computes the barcode from the boundary structure of the simplices.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Computing the persistent homology of a \\v{C}ech filtration is an infamously expensive task. A common approach to this problem is to identify a subfiltration whose persistence approximates the true solution. Here, we instead take an exact approach and show that the \\v{C}ech persistence barcode corresponds bijectively to a pairing of the set of simplices whose minimum enclosing balls have empty interiors, which we call uncrowded simplices. Identifying these simplices and using only them in the reduction, together with other optimization and geometrical tricks, provides a considerable speed-up in computation. We tested running time and memory usage against previous software, finding that as soon as the ambient dimension is greater than four, our method is more efficient on all fronts, usually by two orders of magnitude.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06671",
-   "title": "Family Seiberg-Witten invariant and Symplectic mapping class group on 4-manifolds with concave boundaries",
-   "url": "https://arxiv.org/abs/2612.06671",
-   "authors": [
-    "Yi Du"
-   ],
-   "label": "arXiv:2612.06671v1",
-   "primary_category": "math.GT",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Using family Seiberg-Witten theory, the paper shows that boundary Dehn twists on the complement of a (-2)-sphere in closed symplectic 4-manifolds, with concave boundary, have infinite order in the relative symplectic mapping class group yet finite order in the relative smooth mapping class group.",
-    "plain": "This paper studies a family of shapes in four-dimensional space, specifically closed symplectic 4-manifolds (smooth spaces carrying a compatible way of measuring area) with a special embedded sphere removed. A \"Dehn twist\" is a standard way of cutting a space and twisting one side around before regluing it, and the question is whether repeating that twist ever returns to the start. The authors report a wide range of such spaces where repeating the twist never returns to the start when symplectic structure is respected, but it does return after finitely many repeats when only the smooth shape is considered.",
-    "why": "The result shows that the symplectic and smooth versions of this mapping class group can differ sharply in this setting, which is a question about how much extra structure symplectic geometry imposes on the topology. The text does not say what broader consequences follow, so the wider significance is uncertain from the abstract alone.",
-    "background": "- Symplectic 4-manifold: a smooth four-dimensional space with a closed, non-degenerate 2-form (a way of measuring oriented area), which underlies classical mechanics and geometry.\n- Symplectic sphere of self-intersection -2: an embedded, area-preserving 2-sphere that, in the smooth setting, is the kind of sphere appearing in Milnor-type or Lefschetz-type configurations.\n- Concave boundary: the boundary of the complement of a tubular neighborhood (a thin tube around the sphere) is of a specific contact-geometric type.\n- Dehn twist: cutting along a loop or boundary and regluing with a full rotation; its order is the number of repetitions needed to return to the identity map up to isotopy.\n- Mapping class group: the group of symmetries of a space up to continuous deformation; \"relative\" means symmetries fixing the boundary.\n- Seiberg-Witten theory: a gauge-theoretic invariant of smooth 4-manifolds; \"family\" version studies parametrized families of such invariants.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Let $(M,\\omega)$ be a closed symplectic $4$-manifold and let $C\\subset M$ be a symplectic sphere of self-intersection $-2$. We study the boundary Dehn twists on the complement of a tubular neighborhood of $C$ in $(M,\\omega)$. Using family Seiberg-Witten theory, we get a wide variety of symplectic $4$-manifolds with concave boundaries such that the boundary Dehn twist has infinite order in the relative symplectic mapping class group but finite order in the relative smooth mapping class group.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05876",
    "title": "Lefschetz fibrations from $5$-manifolds to $3$-manifolds",
    "url": "https://arxiv.org/abs/2612.05876",

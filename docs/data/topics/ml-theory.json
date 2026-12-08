@@ -3,52 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07429",
-   "title": "Hessian-Dependent Sample Complexity in Zeroth-Order Stochastic Optimization: Suboptimality of Convex-Support Sampling and Optimal Sample Complexity",
-   "url": "https://arxiv.org/abs/2612.07429",
-   "authors": [
-    "Mengtian Hong",
-    "Jason D. Lee",
-    "Qian Yu"
-   ],
-   "label": "arXiv:2612.07429v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proposes a zeroth-order (function-value-only) gradient estimator, SGE, that samples over a non-convex union of sphere sections to exploit local Hessian geometry, and proves matching lower bounds establishing its optimality for Hessian-dependent sample complexity on second-order smooth, strongly convex functions.",
-    "plain": "The paper studies how to optimize a function when you can only observe its output values, not its slope, which is common in design problems where each evaluation is noisy and costly. The authors introduce a new way of probing the function, called the Spectrally Grouped Estimator, that picks sample points from a non-convex union of sphere slices rather than from a simple convex region. They report that this sampling gives better accuracy per evaluation than the standard baseline, that the baselines share a performance bottleneck, and that their method matches a lower bound on how well any method can do.",
-    "why": "Reducing the number of function evaluations needed for a given accuracy matters wherever gradients are unavailable, such as black-box tuning or experimental design. The text claims to resolve an open conjecture from an earlier version of the work, which is the main reason it is notable, though the significance beyond this specialist setting is not established in the text.",
-    "background": "- Zeroth-order optimization: finding a minimum using only function values, with no gradient (slope) information.\n- Gradient estimator: a recipe that builds an approximate slope from a few noisy function evaluations at sampled points.\n- Hessian: a matrix describing how a function curves near a point; \"second-order smooth\" means its curvature varies smoothly.\n- Strongly convex: a bowl-shaped function with a single well-defined lowest point.\n- Sample complexity: how many function evaluations are needed to reach a target accuracy.\n- Simple regret: the gap between the best value found and the true minimum.\n- Lower (converse) bound: a proof that no algorithm can do better than a given rate.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Zeroth-order stochastic optimization is a fundamental formulation that arises in real-world design problems where gradients are inaccessible. A central challenge in this pursuit is to design gradient estimators and optimization algorithms under noisy, function-only feedback that exploit local Hessian geometry to achieve optimal sample efficiency. We introduce the Spectrally Grouped Estimator (SGE), a novel gradient estimator that samples over a non-convex union of sphere sections, and utilize it to build an algorithm that achieves order-wise improved Hessian-dependent simple regrets over second-order smooth, strongly convex functions compared to conventional convex-sets sampling baseline methods. We complement these results with the first tight analyses of the baseline schemes, revealing a shared performance bottleneck and thus emphasizing the necessity of non-convex sampling for optimality. We further establish matching converse bounds that tightly characterize the optimal sample complexities within general subclasses of functions sharing the same Hessian at the global minimum, thereby proving the universal optimality of SGE with respect to the Hessian-dependent rates. This fully resolves an open conjecture from the preliminary version of this work.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07719",
-   "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
-   "url": "https://arxiv.org/abs/2612.07719",
-   "authors": [
-    "Luis Marchante Arjona",
-    "Protim Bhattacharjee",
-    "Peter Jung"
-   ],
-   "label": "arXiv:2612.07719v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A label-free conformal prediction method that groups inputs by corruption magnitude times model sensitivity, calibrating a separate threshold per group to keep coverage under covariate shift in remote sensing imagery.",
-    "plain": "Satellite and aerial cameras feed images to AI models that run on their own, but sensor drift, detector artifacts and noise can change the data so it no longer matches what the model was checked on. This paper proposes a way for the model to return a set of possible labels instead of one guess, with the set sized so the correct answer is still included as often as intended, without needing labels for the new data or retraining the model. The authors report that across five remote sensing datasets, four corruption types and several models, their method hit the target coverage in up to 89% of configurations, compared with 41% for weighted conformal prediction, the standard baseline under shift.",
-    "why": "Onboard AI that works autonomously needs a trustworthy signal of when its outputs might be wrong, and this text suggests a practical, retraining-free way to get one under sensor degradation. Its reach beyond the reported experiments is unclear from the abstract alone, and the claims rest on the authors' own benchmarks.",
-    "background": "- Conformal prediction: a method that outputs a set of plausible labels whose size is chosen so the true label is inside the set with a target probability (e.g. 1-alpha).\n- Coverage guarantee: the promise that the true answer lands in the set at the stated rate, which holds only if new data resembles the calibration data (exchangeability).\n- Covariate shift: the input data's distribution changes between calibration and deployment while the underlying labels stay the same.\n- Autoencoder reconstruction error: how poorly a network trained to reproduce normal inputs can rebuild a given input; used here as a proxy for corruption size.\n- Jacobian: the matrix of how much each output changes for a small change in each input; used here as a measure of model sensitivity.\n- Mondrian conformal: calibrating separately within groups of inputs, so each group gets its own threshold.\n- Weighted conformal prediction: a standard shift-correction method that reweights calibration data by density ratios.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribution between calibration and inference data without changing scene semantics: covariate shift. To study such integrated sensor-AI systems we turn to conformal prediction, which returns a set of labels rather than a point prediction and carries a finite-sample, distribution-free coverage guarantee: the true label lies in the prediction set with probability at least $1-\\alpha$, provided calibration and test data are exchangeable. Distribution shift breaks exactly this condition. This work proposes a label-free framework that restores it. A first-order perturbation analysis identifies two quantities governing how far a prediction can move: the magnitude of the corruption, measured by the reconstruction error of a frozen autoencoder, together with the local sensitivity of the model, measured by its input-output Jacobian. Their product defines an ordinal score that partitions the input space into separately calibrated groups, a conformal Mondrian construction, so that the shift is absorbed among groups rather than corrected by density ratios. The framework requires no labels, no access to the test inputs and no retraining, reducing to one threshold per group. Across five remote sensing datasets spanning hyperspectral, multispectral and aerial imagery, three tasks, four CNN and foundation models and four corruption types, it attains the $1-\\alpha$ level in up to 89% of configurations against 41% for weighted conformal prediction, the standard baseline under shift. It is optimal in the undercoverage versus set size trade-off in eight of ten dataset and severity pairs, with the most stable coverage across methods and provides operating limits at deployment.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05740",
    "title": "Synthetic Corruptions Understate Class-Wise Conformal Failures under Real Shift",
    "url": "https://arxiv.org/abs/2612.05740",

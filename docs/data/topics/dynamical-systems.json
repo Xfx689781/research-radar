@@ -3,49 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07482",
-   "title": "Random Attractors and Synchronization for Singular SPDEs",
-   "url": "https://arxiv.org/abs/2612.07482",
-   "authors": [
-    "Alexandra Blessing Neam\\c{t}u",
-    "Mazyar Ghani Varzaneh"
-   ],
-   "label": "arXiv:2612.07482v1",
-   "primary_category": "math.PR",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper builds random dynamical systems for singular stochastic PDEs with nonlinear multiplicative noise (generalised parabolic Anderson model and massive dynamical sine-Gordon), proves existence of compact random pullback attractors for mu<0, and studies when these attractors collapse to a single point and solutions synchronize.",
-    "plain": "The paper studies equations that describe how a quantity spreads and evolves in space and time while being randomly shaken by noise rough enough that ordinary calculus fails. The authors show that, when a damping-type parameter is negative, solutions settle into a bounded random \"long-run\" set, and for sufficiently negative values, different starting points are pulled together so they track each other. The main tools are a rough-path-style theory of regularity structures and pathwise estimates.",
-    "why": "Random attractors describe long-term behaviour of noisy systems, so results on when they are unique and when solutions synchronize are of interest to people studying stochastic dynamics and noisy physical models. The text does not discuss applications beyond these two model equations, so wider impact is unclear from the abstract alone.",
-    "background": "- Stochastic PDE: a partial differential equation with a random noise term, here very rough in space and/or time.\n- Random attractor: a random set that solutions are eventually drawn into, describing long-run behaviour under noise.\n- Pullback attractor: a long-run set defined by starting the system far in the past and looking at where it lands at the present time.\n- Synchronization: different solutions driven by the same noise converge to one another over time.\n- Regularity structures: a theory (Hairer) for giving meaning to equations whose noise is too rough for classical solutions.\n- Parabolic Anderson model: a diffusion equation with a random potential, used as a model in physics and probability.\n- Sine-Gordon equation: a nonlinear wave equation from physics with sine-shaped nonlinearity.\n- Ito formulation: a standard way of writing stochastic equations with white noise in time, used in the case H = 1/2.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study random attractors and synchronization for singular stochastic partial differential equations with nonlinear multiplicative noise. Our main applications are the generalised parabolic Anderson model driven by temporally fractional Gaussian noise and the massive dynamical sine--Gordon equation, formulated through its transformed remainder. For bounded, sufficiently regular multiplicative coefficients, we construct random dynamical systems using regularity structures and stationary enhanced models with ergodic time-one noise shifts. Pathwise a priori estimates and spatial regularisation yield tempered absorbing sets and unique compact random pullback attractors whenever the linear drift parameter satisfies $\\mu<0$. We further derive estimates for the reconstructed derivative of the solution map that quantify its dependence on $\\mu$ and control the time-one Lipschitz constants on absorbing sets. For sufficiently negative $\\mu$, ergodic averaging yields singleton random attractors and almost-sure exponential synchronization along pullback iterates. In the white-in-time case $H=\\frac12$, we identify gPAM with its It\\^o formulation and establish synchronization for every $\\mu<0$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07829",
-   "title": "A two-point test for inertial manifolds in chaotic reaction-diffusion chains",
-   "url": "https://arxiv.org/abs/2612.07829",
-   "authors": [
-    "Pavel V. Kuptsov"
-   ],
-   "label": "arXiv:2612.07829v1",
-   "primary_category": "nlin.CD",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A numerical two-point test that checks whether tangent subspaces at nearby states of a chaotic reaction-diffusion chain are consistent with a low-dimensional inertial manifold, offered as a complement to the existing angle test.",
-    "plain": "The paper asks how many dimensions are needed to describe the long-run behaviour of certain chaotic systems that evolve in space and time, such as chains of coupled chemical or electrical oscillators. The authors propose a test that compares the directions the system can move in at two nearby points on its attractor, checking whether they fit a smooth, low-dimensional surface. They apply it to three oscillator chains and report that its dimension estimates agree well with an existing method, the angle test.",
-    "why": "Inertial manifolds are a way to reduce a complicated system to a simpler, low-dimensional description without losing its long-term behaviour, which matters for modelling and computation. The paper adds a second, independent numerical check for whether such a manifold exists, though the text only reports agreement on three example systems.",
-    "background": "- Dynamical system: a rule describing how a state changes over time; a chaotic one is highly sensitive to starting conditions.\n- Attractor: the set of states a system settles into over time.\n- Reaction-diffusion chain: a row of coupled units where local reactions and spreading between neighbours both act.\n- Inertial manifold: a smooth, finite-dimensional surface that the long-term dynamics eventually collapse onto.\n- Lyapunov vectors: directions that describe how small perturbations grow or shrink under the dynamics.\n- Tangent subspace: the set of directions a system can move in locally at a given state.\n- Stuart-Landau, van der Pol, Brusselator: standard textbook models of oscillators and chemical reactions.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We propose a numerical two-point test for estimating the dimension of inertial manifolds in chaotic dynamical systems. While the previously developed angle test examines the hyperbolic separation of subspaces spanned by covariant Lyapunov vectors, the proposed method examines their consistency with the local nonlinear geometry of the attractor. Using the tangent subspaces at two nearby trajectory states, we account for the leading quadratic contribution to the deviation from the tangent space. For a sufficiently smooth inertial manifold, the resulting residual is expected to scale at least cubically with the distance between the states. The method requires no explicit computation of covariant Lyapunov vectors and can be implemented using orthogonal Lyapunov vectors. We apply the test to three chaotic reaction-diffusion chains consisting of Stuart-Landau oscillators, van der Pol oscillators, and Brusselators. In all three cases, the dimension estimates are in good agreement with those obtained using the angle test. The proposed test also reproduces finer features of the dependence of the diagnostic quantities on the trial dimension. A comparison of the three systems reveals that neither a low attractor dimension nor a nonsingular diffusion operator necessarily implies a low-dimensional inertial manifold. The two-point test provides additional numerical evidence for the existence of inertial manifolds based on their local geometry and serves as a complementary tool to the angle test.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06148",
    "title": "Revisiting Machine Learning for Koopman Operator Methods",
    "url": "https://arxiv.org/abs/2612.06148",

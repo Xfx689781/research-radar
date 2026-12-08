@@ -3,49 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06725",
-   "title": "Exponential Lower Bounds for Non-Commutative Circuits",
-   "url": "https://arxiv.org/abs/2612.06725",
-   "authors": [
-    "Ran Raz"
-   ],
-   "label": "arXiv:2612.06725v1",
-   "primary_category": "cs.CC",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proves exponential lower bounds on the size of non-commutative arithmetic circuits over any field, for an explicit degree-n polynomial and for the determinant and permanent, and extends these to free non-commutative rings via a reduction attributed to [Raz26].",
-    "plain": "The paper is about how large a formula-like recipe must be to compute certain polynomials, where the order of multiplication matters (non-commutative arithmetic). The author shows that for an explicit n-variable polynomial, and also for the determinant and permanent of an n-by-n matrix, any such recipe needs at least about 2 to the power of n steps. The result is stated for every field and, through a reduction from earlier work, for free non-commutative rings.",
-    "why": "Lower bounds of this kind are a central goal of algebraic complexity theory, since they show limits on how efficiently certain computations can be done. The text says the techniques build on recent work it attributes to OpenAI and on a reduction from [Raz26]; I could not verify those sources or assess how the new proofs compare to them from the text alone.",
-    "background": "- Arithmetic circuit: a network of additions and multiplications that computes a polynomial; its size is the number of operations.\n- Non-commutative: the order of multiplied variables matters (xy differs from yx), unlike ordinary numbers.\n- Lower bound: a proof that every circuit for a function must be at least some size.\n- Exponential lower bound: the size must grow like 2 to a power proportional to n.\n- Determinant and permanent: standard functions of a matrix; the permanent is believed to be much harder to compute than the determinant.\n- Field and free non-commutative ring: algebraic settings in which the arithmetic is carried out.\n- The abstract gives only the statement and a reference chain; the full proofs are not in the provided text, so the claims are reported as stated.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We use techniques from OpenAI's recent breakthroughs in arithmetic circuit complexity to prove exponential lower bounds for non-commutative arithmetic circuits, over every field, and for arithmetic circuits over free non-commutative rings. Specifically, we give an explicit example for an $n$-variate degree-$n$ non-commutative polynomial $f$, such that any non-commutative circuit for $f$ is of size $\\geq 2^{\\Omega(n)}$. We also prove the same lower bound for the determinant and the permanent of an $n \\times n$ matrix. Using the reduction of [Raz26], this implies that over free non-commutative rings $R$, any arithmetic circuit that computes as a function the determinant or the permanent of a matrix, or the induced polynomial function $f: R^n \\rightarrow R$, using the ring operations of addition and multiplication, is of size $\\geq 2^{\\Omega(n)}$. AI Usage: All proofs in this paper are by the author. We used ChatGPT 6.2 Astra to assist in writing the paper, for minor calculations and for proofreading.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07177",
-   "title": "Capacitated Sum of Radii: Improved FPT Approximations and Hardness Bounds",
-   "url": "https://arxiv.org/abs/2612.07177",
-   "authors": [
-    "Han Dai",
-    "Shi Li"
-   ],
-   "label": "arXiv:2612.07177v1",
-   "primary_category": "cs.DS",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "This paper studies capacitated sum-of-radii clustering in the supplier model (separate facility and client sets) and gives hardness bounds plus improved randomized and deterministic FPT approximation factors for hard and soft capacities.",
-    "plain": "The paper concerns a placement problem: choose at most k facility sites, assign every client to an open site without exceeding capacity limits, and keep the sum of the service radii (the farthest distance each site must reach) small. The authors prove that, under standard complexity assumptions, no fast deterministic or parameterized method can get within a factor of 3 minus any small amount of the best possible answer for uniform hard capacities. They also give algorithms with guaranteed approximation factors of 3 plus epsilon (randomized), 5 plus epsilon (deterministic, hard capacities), and 3.795 plus epsilon (randomized, soft capacities).",
-    "why": "The results tighten known approximation factors for a clustering problem with capacity limits, such as placing service depots or towers. The text does not indicate applications beyond this theoretical setting, so its practical reach is unclear.",
-    "background": "- Clustering: grouping points by choosing centers; here, the cost is the sum of each center's radius.\n- Approximation factor: a guarantee that the algorithm's cost is within a given multiple of the optimal cost.\n- Supplier model: facility candidates and clients are distinct sets, unlike the co-located model where they coincide.\n- Capacity constraints: a limit on how many clients one facility can serve; hard means one open copy per facility, soft allows multiple copies.\n- FPT (fixed-parameter tractable): solvable in time f(k) times a polynomial in input size, where k is the number of centers.\n- Inapproximability: a proof that no efficient algorithm can beat a given factor unless a complexity assumption (P ≠ NP, FPT ≠ W[1]) fails.\n- Epsilon (ε): an arbitrarily small positive slack in the guarantee.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study capacitated sum-of-radii clustering in general metric spaces under the supplier model, where candidate facilities and clients are separate sets. The goal is to open at most $k$ facility copies and assign every client to an open copy, subject to capacity constraints, while minimizing the sum of their service radii. The service radius of a copy is the maximum distance to a client assigned to it. Under hard capacities, each facility may be opened at most once; soft capacities allow multiple copies of the same facility. For uniform hard capacities and every fixed $\\epsilon > 0$, we establish the first $(3-\\epsilon)$-inapproximability result for deterministic polynomial-time and fixed-parameter tractable (FPT) algorithms parameterized by $k$, assuming $\\mathrm{P}\\ne\\mathrm{NP}$ and $\\mathrm{FPT}\\ne\\mathrm{W[1]}$, respectively. We also give a randomized FPT $(3+\\epsilon)$-approximation. The same approximation factor was previously known for the co-located model, where the facility and client sets are the same[Filtser and Gadekar, SoCG 2026; Jaiswal, Kumar, and Yadav, J. Comput. Syst. Sci.2026}. For hard capacities, we give a deterministic FPT $(5+\\epsilon)$-approximation algorithm, improving upon the previous approximation factor of $3+2\\sqrt{2}+\\epsilon\\approx5.83+\\epsilon$[Filtser and Gadekar, SoCG 2026]. A deterministic extension achieves the same approximation guarantee in the outlier setting. For soft capacities without outliers, we give a randomized FPT $(3.795+\\epsilon)$-approximation algorithm. All our algorithms run in $f(k,\\epsilon)n^{O(1)}$ time, where $n$ is the total number of facilities and clients.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06110",
    "title": "An $\\Omega(n^{7/5})$ Randomized Query Lower Bound for Monotone Graph Properties",
    "url": "https://arxiv.org/abs/2612.06110",

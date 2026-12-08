@@ -3,53 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07022",
-   "title": "Probing Neutrino Physics and Gravity with Large-Scale Structure and Beyond",
-   "url": "https://arxiv.org/abs/2612.07022",
-   "authors": [
-    "Sourav Pal"
-   ],
-   "label": "arXiv:2612.07022v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A doctoral thesis using the large-scale distribution of galaxies and hydrogen-line maps to constrain massive and interacting neutrinos and Hu-Sawicki f(R) modified gravity, with a focus on the redshift-space bispectrum.",
-    "plain": "The thesis asks how the universe's large-scale clumping of matter can reveal two things: how heavy neutrinos are and whether gravity works differently on cosmic scales than Einstein's theory predicts. The author uses detailed statistics of how galaxy positions cluster, including three-point (bispectrum) statistics, and combines galaxy surveys with maps of hydrogen emission. The reported results include tighter limits on interacting neutrinos from existing BOSS data and forecasts for future surveys.",
-    "why": "Neutrino mass and possible departures from General Relativity are both open questions in fundamental physics, and cosmological surveys are one of the few ways to test them. The abstract's forecasts (for example, a neutrino-mass uncertainty of about 0.02 eV for combined Euclid and CMB-S4 analyses) are projections, not measured results, so their real-world reach depends on how future data turn out.",
-    "background": "- Large-scale structure: the web of galaxies and dark matter that forms over cosmic time; its clustering encodes the underlying physics.\n- Neutrinos: nearly massless, very light particles; their mass slows the growth of clumps on small scales.\n- Power spectrum vs. bispectrum: the power spectrum measures clumping at each scale (two-point statistic); the bispectrum measures how triples of scales correlate (three-point statistic) and can carry extra information.\n- Redshift-space distortions: galaxy positions appear shifted along the line of sight because of their motion, which must be modelled.\n- f(R) gravity: a modified-gravity theory (Hu-Sawicki form) that can change structure growth; the parameter f_R0 sets its strength.\n- Effective Field Theory of Large-Scale Structure (EFTofLSS): a framework for modelling clustering on large, mildly nonlinear scales.\n- BOSS, Euclid, CMB-S4, Lyman-alpha and 21-cm: galaxy and cosmic-microwave-background surveys and hydrogen-line probes used or forecast in the work.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The large-scale structure of the Universe provides a powerful laboratory for testing fundamental physics. This thesis investigates two phenomena that govern cosmic structure formation: the suppression of growth by massive and interacting neutrinos, and the potential enhancement of structure driven by modifications to General Relativity, specifically $f(R)$ gravity. Using higher-order clustering statistics, namely the redshift-space bispectrum, and multi-tracer cross-correlations at intermediate and high redshifts, it shows how the distinct signatures of neutrino physics and of the nature of gravity can be robustly extracted. Employing the Effective Field Theory of Large-Scale Structure with BOSS DR12 full-shape data, the thesis significantly tightens lower bounds on the onset of neutrino free-streaming, ruling out moderately interacting modes with current data, and projects $\\sigma(\\sum m_\\nu) \\approx 0.02$ eV for future Euclid and CMB-S4 joint analyses. To probe smaller scales and higher redshifts, it develops a novel model for the Lyman-$\\alpha$ and 21-cm cross-correlation power spectrum; forecasts show that this multi-tracer approach substantially improves over CMB-S4 alone in constraining moderately interacting neutrino modes. The central focus is the redshift-space bispectrum. By modifying Eulerian perturbation theory kernels to include redshift-space distortions (RSD) and the scale-dependent effects of Hu-Sawicki $f(R)$ gravity, a full spherical harmonic decomposition of the bispectrum is performed. RSD substantially amplifies the signatures of both massive neutrinos and modified gravity, and the monopole and quadrupole from folded and squeezed triangles deliver signal-to-noise ratios of $\\sim 30$ and $15$ for $|f_{R0}| = 10^{-5}$. The redshift-space bispectrum thus yields independent, high-precision constraints beyond the reach of power-spectrum-only analyses.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07982",
-   "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
-   "url": "https://arxiv.org/abs/2612.07982",
-   "authors": [
-    "Mary Gerhardinger",
-    "Tanvi Karwal",
-    "Justin Khoury",
-    "Meng-Xiang Lin",
-    "Jeremy Sakstein",
-    "Mark Trodden"
-   ],
-   "label": "arXiv:2612.07982v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A study of a neutrino-coupled early dark energy scalar field, showing via an estimated bound and background-level MCMC fits for quartic and axion-like potentials that the peak early-dark-energy fraction is likely too small to substantially ease the Hubble tension.",
-    "plain": "Cosmologists disagree about how fast the universe is expanding today: measurements from nearby stars and from the early universe's leftover glow give different answers, the \"Hubble tension.\" One proposed fix is a temporary extra energy component called early dark energy, which would need to switch on around the time matter and radiation had equal energy density. This paper tests a version where the extra field is triggered by neutrinos becoming slow-moving at that time, and finds that the amount of such energy is likely too small to resolve the disagreement.",
-    "why": "It tests whether a physical trigger, neutrino mass, can remove the awkward fine-tuning that early dark energy normally needs, and it gives a concrete limit on how much such energy can exist. The text does not say how broadly the limit applies beyond the potentials studied, and it explicitly leaves more general potentials and trajectories open.",
-    "background": "- Hubble tension: measured expansion rates today from different methods disagree.\n- Early dark energy (EDE): an extra scalar field that adds a small share (about 10%) of energy for a short period in the early universe, then fades.\n- Scalar field: a field with a single value at each point in space, like a dial, that can drive energy changes.\n- Potential: the \"shape\" of the field's energy landscape; quartic, sextic and axion-like are different shapes.\n- Matter-radiation equality: the era (about redshift 3000) when matter and radiation contributed equal energy.\n- Neutrinos becoming non-relativistic: when neutrinos slow down enough that their mass energy dominates their motion energy.\n- Effective field theory (EFT) bound: a consistency limit on how strongly the field may couple to neutrinos.\n- MCMC (Markov chain Monte Carlo): a statistical method that samples many model parameter combinations to fit data.\n- Background-level analysis: fits only the smooth average expansion history, not detailed structure.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples to the Standard Model neutrinos: as neutrinos become non-relativistic near equality, their energy density sources the field, supplying a physical trigger for the EDE epoch and potentially alleviating the coincidence problem. We investigate several realizations of this mechanism. For convex potentials and trajectories that adiabatically track the effective-potential minimum, the balance between the bare potential and the neutrino coupling bounds the scalar energy density in terms of the neutrino stress-energy trace. Combining this with the effective field theory (EFT) restriction on the coupling yields an estimated upper bound on the peak EDE fraction of order $10^{-2}$ for a benchmark interacting-neutrino mass of $0.5\\,\\mathrm{eV}$, which is below the $f_{\\rm EDE}\\sim0.1$ typically required to appreciably alleviate the Hubble tension. We test this prediction numerically using background-level Monte Carlo Markov Chain (MCMC) analyses for quartic and axion-like potentials, supplemented by background evolution calculations for a sextic potential. The numerical results favor small EDE fractions for the representative models considered, with the inferred Hubble constant remaining close to its $\\Lambda$CDM value. Our results therefore place significant constraints on these realizations of neutrino-assisted EDE, while leaving open the possibility of more general potentials and dynamical trajectories.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04453",
    "title": "Massive neutrinos meet emergent dark energy in light of DESI DR2",
    "url": "https://arxiv.org/abs/2612.04453",

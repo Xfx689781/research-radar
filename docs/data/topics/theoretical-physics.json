@@ -3,49 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06502",
-   "title": "Twenty-Three Lectures on General Relativity",
-   "url": "https://arxiv.org/abs/2612.06502",
-   "authors": [
-    "William H. Kinney"
-   ],
-   "label": "arXiv:2612.06502v1",
-   "primary_category": "gr-qc",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A set of lecture notes for a one-semester introductory course on General Relativity, adapted from a graduate-level course (PHY555) at the University at Buffalo, SUNY.",
-    "plain": "These are teaching notes, not a research result. They are written to guide a single semester of study of Einstein's theory of gravity, which describes gravity as the curving of space and time. The text provided is only a short course description, so it does not say which specific topics or derivations the lectures cover.",
-    "why": "Its value is mainly for students and instructors who want a structured route into General Relativity. It does not report new findings, and the provided text does not indicate how the notes connect to current research.",
-    "background": "- Basic calculus and linear algebra\n- Classical mechanics and Newtonian gravity\n- Special relativity (time dilation, the speed of light as a fixed limit)\n- Some familiarity with vectors and tensors is helpful, though the notes presumably build these up\n- Awareness that General Relativity describes gravity as spacetime curvature",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "These are lecture notes suitable for a one-semester introductory course on General Relativity, based on PHY555: General Relativity at the University at Buffalo, SUNY.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06779",
-   "title": "Black Hole Scales in the Gravitational S-Matrix",
-   "url": "https://arxiv.org/abs/2612.06779",
-   "authors": [
-    "Diptarka Das",
-    "Aninda Sinha"
-   ],
-   "label": "arXiv:2612.06779v1",
-   "primary_category": "hep-th",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper bootstraps maximally supersymmetric graviton scattering amplitudes in 9 to 11 dimensions and reports absorption bands with discrete scale symmetry at small impact parameter, which the authors compare to numerical relativity simulations of head-on collapse at the black hole formation threshold.",
-    "plain": "The paper studies how gravitons (the hypothetical particles that carry gravity) scatter off each other when they pass close together, using mathematical consistency constraints rather than assuming a black hole in advance. The authors report that at large distances the results match Einstein's known prediction, while closer in the scattering shows a repeating pattern of absorption in which each band sits at about half the distance of the previous one. They say that computer simulations of head-on collapse near the point where a black hole just forms show a similar repeating pattern with a similar ratio.",
-    "why": "If the match holds, it would link a particle-scattering calculation to the classical physics of black hole formation, which is a notable connection. The text is a short abstract, so the strength of the evidence and how robust the ratio match is cannot be judged from it alone.",
-    "background": "- Scattering amplitude: a mathematical quantity giving the probability-like outcome when particles collide.\n- Impact parameter: the perpendicular distance by which two colliding particles would miss each other; smaller means closer approach.\n- Eikonal phase: an approximation for how much scattering shifts a wave at high energy; Einstein's gravity predicts it at large distances.\n- Bootstrap: building answers from consistency requirements (such as unitarity and symmetry) instead of starting from a specific model.\n- Supersymmetry: a symmetry relating particles of different spin; \"maximal\" means the most of it allowed.\n- Extra dimensions: the calculation is done in 9 to 11 spacetime dimensions, not the usual 4.\n- Numerical relativity: computer simulation of Einstein's equations, used for events like black hole mergers and collapse.\n- Discrete scale symmetry: a pattern that repeats at fixed ratios of size, like the same shape at half scale.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We bootstrap maximally supersymmetric graviton amplitudes in 9 to 11 dimensions. With no black hole input, they match Einstein's eikonal phase at large impact parameter and absorb where a black hole would capture light. Slightly closer in, the gravitons return almost fully. Closer still, absorption recurs in a ladder of bands with a discrete scale symmetry, each at about half the impact parameter of the last. New numerical simulations of head-on collapse at the threshold of black hole formation show such a symmetry with a similar ratio, linking the S-matrix bootstrap to numerical relativity.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06299",
    "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
    "url": "https://arxiv.org/abs/2612.06299",

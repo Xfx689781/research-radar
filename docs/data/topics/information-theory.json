@@ -3,50 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06438",
-   "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
-   "url": "https://arxiv.org/abs/2612.06438",
-   "authors": [
-    "Jude Ramanan"
-   ],
-   "label": "arXiv:2612.06438v1",
-   "primary_category": "cs.CR",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper shows that adversarial perturbations can be crafted to lie in the null space of a code's parity-check matrix so they pass syndrome checks, and proposes a keyed Fisher-Yates interleaver (AMRCC) between quantization and encoding as a defense, evaluated on simulated satellite downlinks with SMAP/MSL data and DVB-S2 LDPC codes.",
-    "plain": "Satellites often run AI classifiers on data sent over radio links that are protected by error-correcting codes, and engineers have assumed those codes' built-in integrity checks also help block tampering with the AI. This paper argues that assumption is wrong: the mathematical structure of the codes can actually help an attacker slip manipulated inputs past the check. It also proposes a scrambling step, keyed with a secret, that the authors report cuts attack success sharply in most tested settings.",
-    "why": "Satellite and other cyber-physical systems often rely on error-correction checks as an implicit security layer, so showing that layer can guide an attacker matters for their design. The reported defense is tested only in simulation on selected configurations (46 of 50 cells), so its practical strength in real links is not established by this text alone.",
-    "background": "- Adversarial attack: a small, deliberately chosen change to an AI model's input that causes a wrong output.\n- Error-correcting code: extra bits added to data so that receivers can detect and fix transmission errors.\n- Parity-check matrix and syndrome: a matrix whose product with a valid codeword is zero; a nonzero result (syndrome) flags corruption.\n- Null space: the set of vectors that pass the parity check, i.e. look like valid codewords.\n- Projected Gradient Descent (PGD): an iterative method for finding adversarial inputs within allowed limits.\n- Interleaver / Fisher-Yates shuffle: a keyed reordering of bits; the key is secret, so an attacker cannot predict the order.\n- LDPC codes and DVB-S2: a widely used class of error-correcting codes and the satellite broadcast standard that uses them.\n- Pseudorandom function (PRF): a keyed function whose outputs look random to anyone without the key.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "It is an established practice in cyber-physical systems such as satellites to couple AI-based classifiers with error codes on communication links. The naive conjecture is that the code's integrity check, which can identify modifications that push a message outside the codespace, helps protect the ML models from adversarial attacks. We show that this is not only false, but that the algebraic structure of the codes can in fact guide an adversary. We introduce the NullSpace attack, a class of adversarial perturbations generated from a modified Projected Gradient Descent (PGD) algorithm that preserves mathematical properties, such as lying in the null space of a parity-check matrix. This allows attackers to perform adversarial attacks while passing syndrome verification. We prove that any combination of static linear integrity functions, public or hidden, is vulnerable. To address this, we propose a defense which we call Adversarial-ML-Resistant Channel Coding (AMRCC), a keyed cryptographic interleaver leveraging a Fisher-Yates shuffle that sits between quantization and encoding. Security of the detector's decision reduces to its robustness to random bit flips and to pseudorandom function (PRF) indistinguishability. We empirically demonstrate the attack, defense, and key-randomized certified robustness on simulated satellite downlinks and low-Earth-orbit (LEO) federated learning constellations with experiments using NASA's SMAP/MSL models and datasets and ETSI standardized DVB-S2 LDPC codes. Against attackers who do not see the frame, results show that AMRCC reduces success at equal information weight from 100% to less than 5% on 46 of 50 evaluated anomaly-configuration cells with zero link-budget overhead.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06325",
-   "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
-   "url": "https://arxiv.org/abs/2612.06325",
-   "authors": [
-    "Zihe Zhou",
-    "Chun Hei Michael Shiu",
-    "Yanxiao Liu"
-   ],
-   "label": "arXiv:2612.06325v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Refines high-probability generalization bounds for learning from classical-quantum data by applying f-divergences, Sibson-Rényi information and maximal leakage to the outer change-of-measure step, and a loss-sensitive quantum hockey-stick correction to the inner reference-tail step.",
-    "plain": "The paper studies how well a learning system trained on quantum measurement data will perform on new data, and how to state that performance guarantee with high confidence from a single batch of training samples. The authors tighten two parts of the existing argument: one that accounts for the training sample's link to the learned hypothesis, and one that handles the quantum effects in the loss. They test each refinement alone and together on a quantum-network selection example using real data and a multi-tier randomized-reveal channel.",
-    "why": "Tighter guarantees for quantum learning matter for judging when quantum machine-learning models can be trusted on limited data. The text reports tighter bounds in its experiments, but it does not establish broader significance, and its impact beyond the two examples is unclear from the text alone.",
-    "background": "- Generalization bound: a mathematical guarantee that a model's error on new data will not greatly exceed its error on training data, holding with high probability.\n- Classical-quantum data: training examples where the input is a quantum state and the label is classical.\n- Quantum neural network (QNN): a machine-learning model whose computation runs on quantum circuits.\n- Divergence: a measure of how different two probability distributions are; f-divergences and the hockey-stick divergence are specific families of these.\n- Change of measure / data processing: a standard tool that converts a guarantee under one distribution into one under another, and cannot make a quantity less informative when applied to a derived quantity.\n- Maximal leakage and Sibson-Rényi information: information-theoretic measures of how much an output reveals about its input.\n- Bell-augmented QNN: a model that uses entangled Bell-pair states as part of its design, per the paper's example.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study single-draw, high-probability generalization guarantees for learning from classical-quantum data, following the framework of Caro et al. and Warsi et al. The analysis naturally separates into two layers: an inner quantum reference-tail bound, which accounts for quantum-state dependence in the loss, and an outer classical change-of-measure step, which accounts for the dependence between the training sample and the learned hypothesis. We refine both layers. For the outer layer, we apply data processing to the indicator of the bad-generalization event, yielding bounds based on general $f$-divergences, including hockey-stick divergence, as well as Sibson-R\\'enyi information and maximal leakage. For the inner layer, we develop a loss-sensitive quantum correction based on quantum hockey-stick divergence to obtain a sharper reference tail. We evaluate the two refinements, separately and jointly, using a Bell-augmented QNN selection example on real data and a multi-tier randomized-reveal channel, both with a nonzero quantum correction. The results demonstrate that improvements to the classical and quantum layers are complementary and can jointly yield tighter high-probability generalization bounds.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05984",
    "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes",
    "url": "https://arxiv.org/abs/2612.05984",

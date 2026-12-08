@@ -3,48 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07318",
-   "title": "Mathias Forcing and Hyperfiniteness",
-   "url": "https://arxiv.org/abs/2612.07318",
-   "authors": [
-    "Ben-Zion Weltsch"
-   ],
-   "label": "arXiv:2612.07318v1",
-   "primary_category": "math.LO",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper shows that the equivalence of generics relation for Mathias forcing is hyperfinite, settling a case left open by earlier work on Smythe's question about classical real-adding forcing notions.",
-    "plain": "This paper is about a question in set theory, the branch of mathematics that studies infinite collections. Researchers build new \"generic\" versions of the number line by adding reals using a method called forcing, and they ask how hard it is to tell these extensions apart. The authors show that for one specific forcing method, Mathias forcing, the tool used to tell them apart behaves in a tidy, \"hyperfinite\" way.",
-    "why": "Smythe asked which standard forcing notions give hyperfinite relations, and earlier work covered nearly all of them except Mathias forcing; this paper closes that gap. The text does not say how far the result extends beyond this case, so its wider significance is uncertain from the abstract alone.",
-    "background": "- Forcing: a technique for building new models of set theory by adding objects (here, real numbers) to a universe.\n- Generic filter: a collection of conditions that meets every dense set, used to define a generic extension.\n- Equivalence of generics relation: a measure of how hard it is to separate extensions made from different generic filters for the same forcing.\n- Borel equivalence relation: an equivalence relation on real numbers that is definable in a well-behaved (Borel) way.\n- Hyperfiniteness: a regularity property saying the relation can be broken into a increasing sequence of finite-piece pieces, roughly \"almost finite\" in structure.\n- Mathias forcing and random real forcing: two standard ways of adding real numbers; random real forcing is the one noted as not hyperfinite.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In recent years, Smythe introducted the equivalence of generics relation, which measures the complexity of separating generic extensions by distinct generic filters for a particular forcing. Hyperfiniteness is an important regularity property of Borel equivalence relations. Smythe asked which classical forcing notions adding reals yield a hyperfinite relation. Work of Chen, De Bondt, and Smythe has shown that nearly every such notion is hyperfinite, with the sole expection of Random real forcing. However, the methods in these works did not settle the case of Mathias forcing. In this paper, we confirm that Mathias forcing yields a hyperfinite relation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07178",
-   "title": "Constructive Derivation of Three-Dimensional Axiomatic Geometry",
-   "url": "https://arxiv.org/abs/2612.07178",
-   "authors": [
-    "Peter Fletcher"
-   ],
-   "label": "arXiv:2612.07178v1",
-   "primary_category": "math.MG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A constructive (Bishop-style) reworking of Hilbert's axioms for three-dimensional geometry, covering Desargues' and Pascal's theorems, coordinates, area, inner products, and the link between geometric types and number systems.",
-    "plain": "This paper rebuilds the basic rules of three-dimensional geometry, the kind set out by Hilbert, but using only proof methods that build each result explicitly rather than relying on general existence arguments. The author works through a long list of classic geometry results and uses the rebuilt framework to study how different kinds of geometry correspond to different kinds of number system.",
-    "why": "Its main claimed contribution is a precise matching between geometric properties and algebraic number systems, which bears on the foundations of mathematics and on how geometry and arithmetic relate. The text does not show how far this link extends or what practical uses it might have, so its wider significance is unclear from the summary alone.",
-    "background": "- Axiomatic geometry: building geometry from a small set of stated rules (axioms) and deriving everything else by logic.\n- Hilbert's 'Foundations of Geometry': the standard early-20th-century axiom system this work adapts.\n- Constructivism: a school of mathematics that accepts a result only when it can be explicitly constructed, not merely shown to be impossible to be false.\n- Bishop-style constructivism: a particular, widely used constructive approach to analysis and algebra.\n- Number systems: such as rational, real, or ordered fields, which are the algebraic objects geometry is matched against.\n- Desargues' and Pascal's theorems: classic results about points and lines in projective geometry.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "This study is a rigorous reconstruction of three-dimensional axiomatic geometry, from the standpoint of Bishop-style constructivism. The ground covered is roughly that of Hilbert's 'Foundations of Geometry', including analytic models of geometry, various topologies, Desargues' theorem, vectors and proportion, construction of number systems from geometry, coordinate systems, the theory of area of polygonal regions, Pascal's theorem, inner products, Pythagoras' theorem, the Euclidean and Archimedean theories of measurement, homomorphisms between geometries, completeness, and constructions using ruler and compasses. My axioms are constructive versions of Hilbert's. A special interest of this study is establishing the relationship between geometric concepts in space and algebraic concepts for numbers. It turns out that different types of geometry are equivalent to different types of number system.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05405",
    "title": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus",
    "url": "https://arxiv.org/abs/2612.05405",

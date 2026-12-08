@@ -3,51 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07366",
-   "title": "Long-lived dark photons and axion-like particles from low reheating freeze-in at the FCC-ee",
-   "url": "https://arxiv.org/abs/2612.07366",
-   "authors": [
-    "Paulo Areyuna C.",
-    "Giovanna Cottin",
-    "Jorge Lucero"
-   ],
-   "label": "arXiv:2612.07366v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A phenomenology study of a dark sector with a dark vector boson and an axion-like particle, connected to the Standard Model via dark-axion and Higgs portals, examining displaced-vertex signatures at the FCC-ee and freeze-in dark matter production under low reheating temperatures.",
-    "plain": "This paper asks whether a hidden sector of particles, one that interacts only weakly with ordinary matter, could be seen at a planned future electron-positron collider in Europe. The hidden particles could be long-lived, so they would fly a short distance before decaying, leaving a visible gap between where they are made and where they decay. The authors also check which early-universe temperatures would produce the right amount of dark matter through a slow \"freeze-in\" process.",
-    "why": "The work connects two open questions: what dark matter is, and what the early universe was like before the hot Big Bang phase was fully established. It is a theoretical study based only on the abstract, so it does not show that such particles exist, and its actual reach would depend on the detailed numbers in the full paper.",
-    "background": "- Dark matter: invisible matter that makes up most of the mass of galaxies; its identity is unknown.\n- Standard Model: the established theory of known particles and forces.\n- Axion-like particle (ALP): a hypothetical light particle, a relative of the axion proposed to solve other puzzles.\n- Dark photon: a hypothetical force carrier, like the photon, but belonging to a hidden sector.\n- Portal: a weak interaction channel linking hidden particles to ordinary ones; here the Higgs boson and an axion coupling.\n- Freeze-in: a way dark matter forms slowly from very weak couplings, rather than being in thermal equilibrium.\n- Reheating temperature: the temperature the universe reached after inflation, when hot matter was re-created.\n- Displaced vertex: a decay point clearly separated from the collision point, a signature detectors can search for.\n- FCC-ee: a proposed circular electron-positron collider; IDEA is a proposed detector concept for it.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study the dark matter and collider phenomenology of a dark sector featuring a dark vector boson and an axion-like particle (ALP), interacting with the Standard Model through the dark-axion and Higgs portals, at the Future Circular Collider in electron-positron mode (FCC-ee). Depending on which portal is enabled and the mass hierarchies of the particles in the dark sector, visible displaced decays of a long-lived mediator (either the dark photon or the ALP) could be identified by the IDEA proposed detector at FCC-ee. Considering freeze-in production of the dark matter candidate in each portal, we determine which values of the reheating temperature are both consistent with the relic abundance and lie in a region of parameter space that searches for displaced vertices can probe. This work joins other efforts in motivating the exploration of low, $\\mathcal{O}$(GeV), reheating scenarios with displaced searches at future colliders.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06394",
-   "title": "Dark Matter Annihilation Bursts from Compact Objects",
-   "url": "https://arxiv.org/abs/2612.06394",
-   "authors": [
-    "Ngan H. Nguyen",
-    "Erwin H. Tanin"
-   ],
-   "label": "arXiv:2612.06394v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A proposed regime in which dark matter captured by white dwarfs and neutron stars becomes self-gravitating, collapses, and annihilates in a burst before forming a black hole, with possible photon or neutrino signatures from long-lived mediators.",
-    "plain": "Dark matter, the invisible material thought to make up most of the mass of galaxies, may get trapped inside dense dead stars such as white dwarfs and neutron stars. This paper looks at an in-between case: the trapped dark matter piles up until it collapses under its own gravity and annihilates in a short burst, before any black hole forms. The authors report that such bursts could be bright and rare for white dwarfs, and frequent and weak for neutron stars, which together would look almost like a steady glow.",
-    "why": "If the bursts occur, white dwarf bursts could fall into time windows that current transient searches do not cover, and neutron star bursts could still contribute to a steady signal that Galactic Center searches already measure. The text does not show observational results, so whether these signals exist is untested here.",
-    "background": "- Dark matter: hypothetical invisible matter that interacts with ordinary matter weakly, if at all, and is inferred from gravity.\n- Capture and annihilation: dark matter particles can be gravitationally trapped in dense stars, and when two meet they can annihilate and release particles.\n- Equilibrium: the steady state where capture rate equals annihilation rate; a common assumption in prior analyses.\n- Self-gravitating collapse: when enough dark matter gathers, its own gravity pulls it into a tiny dense clump.\n- Mediators: intermediate particles that carry the energy away and decay into photons (light) or neutrinos.\n- Galactic Center: the densest region of dark matter in the Milky Way, a common target for searches.\n- Transient search: a survey looking for brief, one-time flashes in the sky.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Dark matter captured by white dwarfs and neutron stars is commonly assumed either to annihilate steadily or to collapse into a black hole. We study the regime in between, in which the dark matter accumulates until it becomes self-gravitating, then collapses and annihilates in a burst before a black hole forms. If the annihilation produces long-lived mediators that decay into photons or neutrinos, the bursts become potentially observable. White dwarfs produce rare, bright bursts with durations and energies that existing transient searches do not cover, motivating broad, model-agnostic searches in the time domain, especially toward the Galactic Center. Neutron stars instead produce frequent, weak bursts that add up to a nearly steady flux, with the same time-average as in capture-annihilation equilibrium. Hence, Galactic Center searches previously interpreted under the equilibrium assumption also probe annihilation cross sections far below the equilibrium threshold.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05283",
    "title": "Reconstructing the Milky Way's dark matter halo from local dark matter experiments",
    "url": "https://arxiv.org/abs/2612.05283",

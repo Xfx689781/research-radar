@@ -3,54 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07421",
-   "title": "InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals",
-   "url": "https://arxiv.org/abs/2612.07421",
-   "authors": [
-    "Xin-De Wang",
-    "Ze-Feng Gao",
-    "Zhong-Yi Lu"
-   ],
-   "label": "arXiv:2612.07421v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "InvDesTool is an open-source Python toolkit that runs composition-based crystal structure prediction and de novo generation across several pretrained crystal generators, tracking inputs, budgets, and settings so that results from different models can be compared.",
-    "plain": "Designing a new inorganic crystal means working out how atoms should arrange themselves in a solid, and several AI models can now suggest such arrangements. These models each take different inputs and produce outputs in different formats, which makes it hard to compare them. This paper presents a toolkit that checks a user's inputs, splits a budget of candidate structures, runs the chosen models, and keeps a record linking each result back to the settings that produced it.",
-    "why": "The main contribution is a tool for making comparisons between generators fair and reproducible, which matters for anyone choosing or evaluating AI methods for materials discovery. The text reports only a few demonstration cases (titanium oxide and silicon dioxide examples), so it does not show how accurate or useful the generated structures are in general.",
-    "background": "- Crystal structure: the repeating three-dimensional arrangement of atoms in a solid, described by a unit cell.\n- Composition-based prediction: starting from only which elements are present and in what ratio (e.g., Ti2O4) and predicting likely structures.\n- De novo generation: producing new structures without a fixed template.\n- Generative model / diffusion model: an AI that learns patterns from known crystals and samples new ones; DiffCSP and CrystalFlow are two such models named in the text.\n- Polymorphs: the same chemical composition with different structures, e.g., rutile and anatase forms of titanium dioxide.\n- Cell volume per atom and pressure: a density-like measure; the SiO2 example shows it shrinking when the target pressure rises from 0 to 50 GPa.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model. We present InvDesTool, an open-source Python toolkit for composition-based crystal structure prediction and de novo generation. It validates user-defined cases, allocates a candidate budget, and dispatches sampling to the configured backend environment. The toolkit links exported structures and unsuccessful attempts to the original inputs and effective sampling settings. In a Ti$_2$O$_4$ study, all three generators recover rutile and DiffCSP also recovers anatase. In de novo generation, DiffCSP and CrystalFlow each export 32 structures from a shared dataset with three specified cell sizes. A pressure-conditioned SiO$_2$ example yields smaller cell volumes per atom at a target pressure of 50~GPa than at 0~GPa.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07963",
-   "title": "Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites",
-   "url": "https://arxiv.org/abs/2612.07963",
-   "authors": [
-    "Ke Ji",
-    "Yu Xie",
-    "Xiaofan Shen",
-    "Junting Zhang",
-    "Milorad V. Milo\\v{s}evi\\'c"
-   ],
-   "label": "arXiv:2612.07963v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Ab initio study proposing that octahedral rotation and rotation-tilt coupling in monolayer perovskites set the symmetry (g-wave or d-wave) of altermagnetic spin splitting, with biaxial strain switching Ca2MnO4 between states.",
-    "plain": "This paper looks at a special class of magnetic materials called altermagnets, whose electron spins split in different ways depending on direction, even though the material has no net magnetism overall. The authors study ultra-thin layers of perovskite crystals and find that how the internal building blocks of the crystal are twisted determines which kind of spin pattern appears. They report that stretching the layer evenly can flip the calculated pattern between two types, and that more stretching favors other magnetic arrangements.",
-    "why": "The work suggests that the crystal's lattice distortions could serve as a handle for designing spin behavior in two-dimensional materials, which may matter for spintronics. The text is limited to computer calculations on candidate compounds, so experimental confirmation and the practical reach of the idea are not shown here.",
-    "background": "- Magnetism: spins of electrons act like tiny magnets; in most materials, opposing spins cancel out.\n- Altermagnet: a class where opposing spins cancel overall, yet electron energy depends on direction of motion, producing a \"spin splitting\".\n- g-wave and d-wave: labels for the symmetry shape of that direction-dependent splitting, similar to how orbitals have named shapes.\n- Perovskite: a common crystal structure built from corner-linked oxygen octahedra (cages around metal atoms).\n- Octahedral rotation and tilt: twisting of these oxygen cages, which distorts the lattice.\n- Monolayer / two-dimensional: a material only one or a few atoms thick.\n- Biaxial strain: stretching or squeezing a thin film equally in two directions.\n- Ab initio calculation: computer simulation from basic quantum mechanics, without fitted experimental inputs.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Altermagnetism combines compensated magnetization with momentum-dependent spin splitting. We here establish a symmetry rule for monolayer perovskites - octahedral rotation supports g-wave altermagnetism, while coupling rotation to a tilt can produce d-wave order. \\textit{Ab initio} calculations validate this rule in candidate oxide and fluoride compounds and predict strain-driven phase transitions. We show that biaxial strain switches Ca$_2$MnO$_4$ between g- and d-wave states, while larger tensile strain favors stripe antiferromagnetic and ferromagnetic order. For the multilayer stacking and magnetic configurations studied, we derive the conditions under which altermagnetic splitting persists. Together, these results establish lattice-distortion symmetry as a design principle for controlling altermagnetic spin splitting in two-dimensional materials.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05818",
    "title": "Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy",
    "url": "https://arxiv.org/abs/2612.05818",

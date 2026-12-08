@@ -3,50 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07268",
-   "title": "Reliable tuning of unbiased Markov chain Monte Carlo",
-   "url": "https://arxiv.org/abs/2612.07268",
-   "authors": [
-    "Tam\\'as P. Papp",
-    "Sam Power"
-   ],
-   "label": "arXiv:2612.07268v1",
-   "primary_category": "stat.CO",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proposes an automatic tuning procedure for unbiased MCMC based on coalescing couplings that targets a user-specified efficiency level, and corrects the over-optimistic performance estimates of such methods using parametric models.",
-    "plain": "The paper is about a family of computer sampling methods that produce estimates from random simulations without the usual bias that comes from stopping early. These methods run in parallel, but they are hard to set up well, and poor settings can go unnoticed. The authors offer an automatic way to adjust the settings toward a chosen efficiency goal, and a way to correct overly rosy estimates of how well the method is performing.",
-    "why": "Reliable settings and honest performance checks matter for anyone relying on these samplers for statistical inference. The text reports that the tuning matches the efficiency of standard (stationary) MCMC on a range of benchmarks and beats prior heuristics by several orders of magnitude in challenging cases; the full benchmark details are not in the given text, so the size of the practical gain is unclear from this summary alone.",
-    "background": "- Markov chain Monte Carlo (MCMC): a way to draw samples from a complicated probability distribution by taking a random walk through possible values.\n- Bias: a systematic error where estimates are consistently off target; \"unbiased\" means the average estimate is correct in expectation, even though each run is finite.\n- Coupling: running two or more random walks so they are linked and eventually merge (\"coalesce\"), which allows the bias to be removed.\n- Parallel inference: splitting the work across many processors at once.\n- Tuning: choosing method settings (such as step sizes or run lengths) that control how efficiently the method uses computing time.\n- Efficiency and overly optimistic estimates: how much accuracy per unit of computation, and the risk that a method's own performance report looks better than reality.\n- Parametric models: simple mathematical curves with a few fitted parameters, here used to adjust the performance estimates.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Unbiased Markov chain Monte Carlo methods based on coalescing couplings of Markov chains enable principled, parallel inference. Yet tuning them well can be difficult, and tuning them badly can be difficult to detect. We address both of these practical difficulties. Firstly, we provide a robust automatic tuning procedure for unbiased Markov chain Monte Carlo that adapts to a user-specified efficiency target. Secondly, observing that standard estimators of the performance measures of unbiased Markov chain Monte Carlo tend to be overly optimistic, we enable reliable performance assessments by correcting this optimism using parametric models. Across a range of benchmarks, we demonstrate that the proposed tuning results in unbiased estimators that are as efficient as stationary Markov chain Monte Carlo ones. In challenging settings, the tuning outperforms prior heuristics by several orders of magnitude.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07272",
-   "title": "Efficiency bounds for the coalescing, lagged, unbiased Markov chain Monte Carlo estimator under contractivity",
-   "url": "https://arxiv.org/abs/2612.07272",
-   "authors": [
-    "Tam\\'as P. Papp",
-    "Sam Power"
-   ],
-   "label": "arXiv:2612.07272v1",
-   "primary_category": "stat.CO",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper derives sharp, non-asymptotic efficiency bounds for unbiased MCMC estimators built from lagged, coalescing couplings of Markov chains, under a contractivity assumption on the coupling.",
-    "plain": "Markov chain Monte Carlo is a common way to estimate averages by simulating a random walk through possible values, but the estimates are usually slightly biased, which complicates statistics and parallel computing. This paper studies a recent method that runs pairs of such walks in a linked way so the estimate has no bias. The authors show, with mathematical bounds under a stated assumption, that this unbiased version can be about as efficient as the standard biased approach.",
-    "why": "Removing bias from MCMC estimates without losing much efficiency matters for statistical inference and for splitting computation across many processors. The text gives the central assumption (contractivity of the coupling) and illustrative examples, but the summary does not show how broadly that assumption applies in practice.",
-    "background": "- Markov chain Monte Carlo (MCMC): a method that estimates averages by generating a correlated sequence of random samples.\n- Bias: a systematic error where the expected value of an estimate differs from the true value; standard MCMC has this, especially for short runs.\n- Coupling: running two or more random processes so that they are linked, here so their paths meet.\n- Lagged coupling: starting one chain later than another so the pair can be combined into an unbiased estimator.\n- Contractivity: a property meaning the linked chains move closer together over time, which makes the analysis tractable.\n- Efficiency: how much accuracy is obtained per unit of computing cost.\n- Non-asymptotic bounds: guarantees for finite run lengths, rather than only as run lengths go to infinity.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The bias of Markov chain Monte Carlo (MCMC) algorithms complicates downstream statistical inference and hinders efficient parallelisation. Recent work by Jacob, O'Leary, and Atchad\\'e constructs unbiased estimators based on a lagged coupling of MCMC algorithms and promises to resolve these issues; however, a precise theoretical understanding of the efficiency of such estimators is lacking. We provide sharp, quantitative, non-asymptotic bounds on the performance of these unbiased MCMC estimators. Our central working assumption is the contractivity of the coupling construction. We illustrate our theoretical results with several stylised examples, including practical algorithms. Our analysis shows that unbiased MCMC can be, and often is, as efficient as standard MCMC while additionally being unbiased.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05444",
    "title": "Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression",
    "url": "https://arxiv.org/abs/2612.05444",

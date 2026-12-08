@@ -3,50 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06503",
-   "title": "Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding",
-   "url": "https://arxiv.org/abs/2612.06503",
-   "authors": [
-    "Rana Saad",
-    "Achraf Toufah",
-    "Moulay Youssef El Hafidi"
-   ],
-   "label": "arXiv:2612.06503v1",
-   "primary_category": "eess.IV",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A controlled benchmark of variational quantum versus parameter-matched classical models for breast imaging tasks (BI-RADS, RSNA-2023, BreastMNIST), with transpilation-based resource estimates for amplitude encoding of mammograms.",
-    "plain": "This paper asks whether small quantum-computing models can classify breast scans better than ordinary computer models with a similar number of settings. The authors ran several comparisons on public mammography datasets, simulating the quantum circuits on classical computers. They found mixed results: the quantum head matched a ResNet50 baseline on one score and trailed it on another, showed no significant difference in a fusion task, and a classical control beat a published quantum network in a replication. They also found that the circuit depth needed to load a mammogram grows quickly with image size, far beyond what current hardware can run.",
-    "why": "It gives a fairly careful, matched-baseline check of a quantum machine learning claim in a clinically relevant field, and its resource estimate points to a concrete bottleneck (encoding image data into a quantum circuit). Its relevance to real quantum hardware is limited by the simulation-only evaluation and the extrapolated depth law, so the practical implications remain uncertain.",
-    "background": "- Quantum machine learning: using parameterised quantum circuits as trainable models, often in a hybrid setup with a classical part.\n- Amplitude encoding: storing a list of numbers (such as image pixels) as the amplitudes of a quantum state; it needs a number of qubits that grows with the log of the data size, but preparing the state can require deep circuits.\n- Transpilation: rewriting a circuit into the gates a specific hardware can run; circuit depth is the number of sequential steps.\n- Statevector simulation: running the quantum circuit exactly on a classical computer, which limits the size of models that can be tested.\n- Baselines: ResNet50 is a standard image neural network; BreastMNIST is a small public breast ultrasound benchmark.\n- Metrics: AUROC measures how well a model ranks positive versus negative cases; quadratic weighted kappa measures agreement on ordered categories; generalisation gap is the difference between training and test performance.\n- BI-RADS is a standard radiology rating scale for breast imaging findings.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Objective: Quantum machine learning is a promising route to better generalisation from the limited labelled data typical of breast imaging. We compare variational quantum models with matched classical models on clinical breast-imaging tasks and quantify the circuit resources that amplitude encoding of mammograms requires. Approach: Variational quantum and matched classical heads were compared on three tasks, with every quantum model evaluated by exact classical statevector simulation: BI-RADS assessment on CBIS-DDSM (two seeds, exploratory), multimodal malignancy classification on RSNA-2023 (20 paired seeds) and a matched-budget replication on BreastMNIST. Amplitude-encoding circuits were transpiled to a superconducting backend model at five image sizes up to 32x32 pixels, and the fitted depth law was extrapolated to clinical resolutions. Main results: A hybrid quantum head matched a ResNet50 head on quadratic weighted kappa (+0.015) and trailed on macro-AUROC (-0.016); a variational fusion head showed no significant difference from a parameter-matched classical head ($\\Delta$AUROC -0.0063 [-0.0132, +0.0006]); and in a matched-budget replication of a published 57-parameter quantum convolutional network, a 50-parameter classical control was ahead at every training size. Ordinal decoders roughly halved the generalisation gap of both heads. Transpiled depth grew by about 8.3 per pixel, which places mammographic resolutions 136 to 5,655 times beyond an executable depth of $10^4$. Significance: Input encoding is the key design challenge for quantum models in mammography. Encodings of low-dimensional representations, evaluated against matched classical baselines, are a promising direction for clinical quantum machine learning.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07895",
-   "title": "Strong converse for visible ensemble-source quantum state redistribution",
-   "url": "https://arxiv.org/abs/2612.07895",
-   "authors": [
-    "Kohdai Kuroiwa"
-   ],
-   "label": "arXiv:2612.07895v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proves a strong converse (accuracy collapses to zero beyond the achievable rate threshold) for the full achievable rate region of visible ensemble-source quantum state redistribution, using a Rényi-entropy method.",
-    "plain": "The paper studies a quantum version of a data-transfer task: a sender must pass a quantum system to a receiver while keeping its correlations with other parties intact, using quantum and classical channels plus shared entanglement. Here the quantum states come from a random mix (an ensemble) rather than identical copies, and the sender may use the label of which state was drawn. The authors show that if the sender tries to communicate faster than the theoretical limit, the success rate falls off to zero, not just gets worse.",
-    "why": "A strong converse gives a sharp boundary for what is possible, so the limit is not just a loose bound. The authors say the Rényi-entropy method may carry over to other tasks involving ensemble sources, but the text does not show that extension.",
-    "background": "- Quantum state: the description of a quantum system, which can be mixed or pure.\n- Entanglement: correlation between quantum systems that can be used as a resource.\n- Rate region: the set of communication rates (quantum and classical bits per use) that can be achieved with vanishing error.\n- Converse: a proof that rates beyond a limit cannot be achieved. A strong converse says success probability drops to zero beyond that limit, not just that error rises.\n- Ensemble source: a set of states each drawn with some probability, rather than many copies of one state.\n- Visible setting: the sender knows the classical label of the drawn state.\n- Rényi entropy: a family of entropy measures, parameterised by an order, used here as the analytic tool.\n- Referee: a third party who holds a purifying system to check correlations are preserved.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Strong converse is a remarkable phenomenon in information theory: the accuracy of an information-processing task drops abruptly to zero once one attempts to operate beyond the threshold at which faithful execution is possible. In this work, we investigate the strong converse property for visible ensemble-source quantum state redistribution. In this task, the sender attempts to transmit a quantum system to the receiver while maintaining correlations among quantum systems held by the sender, the receiver, and the referee, with the assistance of quantum and classical communication and shared entanglement between the sender and the receiver. Conventional quantum state redistribution considers identical copies of a pure state. In ensemble-source quantum state redistribution, by contrast, the target states are drawn from a quantum ensemble, so the model covers more general scenarios. In particular, we focus on the visible setting, in which the sender can use the classical label of the sampled state during encoding. Using a R\\'enyi-entropy approach, we establish the strong converse for the entire achievable rate region of visible ensemble-source quantum state redistribution. Our results provide a new strong converse property in quantum information theory, and we believe the method may extend other information-processing tasks involving ensemble sources.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06245",
    "title": "Interpretability in Quantum Machine Learning",
    "url": "https://arxiv.org/abs/2612.06245",

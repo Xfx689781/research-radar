@@ -3,56 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07217",
-   "title": "RaDiGen: Radar Data Generation via Multi-Channel Conditional Diffusion",
-   "url": "https://arxiv.org/abs/2612.07217",
-   "authors": [
-    "Anming Bai",
-    "Wei Ren",
-    "Huageng Liu",
-    "Shaoqiang Chang",
-    "Quanhua Liu"
-   ],
-   "label": "arXiv:2612.07217v1",
-   "primary_category": "cs.AR",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "RaDiGen generates raw complex radar data by applying a per-range-bin STFT along slow time, then training a multi-channel conditional diffusion model with a U-Net denoiser to produce all range channels jointly, followed by inverse transforms to reconstruct the complex signals.",
-    "plain": "Radar systems that sense things like human movement need large, varied sets of recordings, and collecting them is expensive. This paper proposes a way to create synthetic radar recordings on a computer, so that fewer real measurements are needed for rare situations. The method first converts the signal into a different representation, has an AI image-style generator learn to produce it under a label describing the target, and then converts the result back to raw radar form.",
-    "why": "Synthetic data could help train radar sensing systems for conditions that are hard or costly to measure, which the authors say is the motivation. The text reports one result, an average structural similarity score of 0.8149 on the intermediate representations for human motion data; it does not give a comparison to other methods, so how much this improves on existing approaches is unclear from the summary alone.",
-    "background": "- Radar sends radio waves and analyzes the echoes; \"raw complex radar data\" holds both signal strength and phase for each sample.\n- Range bins: slices of the echo by distance from the sensor. Slow time: the sequence of echoes across repeated radar pulses over time.\n- Short-time Fourier transform (STFT): a method that shows how a signal's frequency content changes over time, similar to a spectrogram.\n- Diffusion model: a generative AI method that learns to turn random noise into realistic data by reversing a gradual noising process.\n- U-Net: a neural network architecture, common in image work, used here as the denoiser.\n- SSIM (structural similarity index): a 0 to 1 score of how closely a generated image matches a reference; higher is more similar.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Data-driven methods for radar applications such as human sensing need data across diverse targets and environments, and the cost of collecting these data motivates research on raw complex radar data generation. Existing approaches mainly fall into two categories: direct generation of raw complex radar data and generation of intermediate representations. Direct generation involves learning the relationship between target conditions and the high-dimensional physical information in complex radar data. Intermediate representations, however, may omit information needed to reconstruct the original data. The challenge is to reduce learning task complexity while preserving as much of the physical information in the raw data as possible. To address this challenge, we propose RaDiGen, a radar data generation framework based on multi-channel conditional diffusion. The framework uses a domain transformation to facilitate learning. It also investigates the conditions for recovering data in the original signal domain. It consists of three modules: preprocessing, conditional generation, and complex radar data reconstruction. First, preprocessing applies the short-time Fourier transform (STFT) along slow time separately in each range bin to preserve range information in the intermediate representation. Then, a multi-channel conditional diffusion model with a U-Net denoiser jointly generates data for all range channels under a shared condition label. Finally, the reconstruction module uses inverse transforms to estimate complex radar data and examines the information needed for recovery. On human motion data, the generated intermediate representations achieve a mean structural similarity index (SSIM) of 0.8149. This work offers a new approach to radar data generation, with potential to supplement measured data for underrepresented target conditions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07546",
-   "title": "A Method for Optimizing Arrangements of Minimum-Scattering Antennas",
-   "url": "https://arxiv.org/abs/2612.07546",
-   "authors": [
-    "Georg Schwan",
-    "Nic Cantieni",
-    "Jaden Holborn",
-    "Raphael T. L. Rolny",
-    "Alexander Stutz-Tirri"
-   ],
-   "label": "arXiv:2612.07546v1",
-   "primary_category": "eess.SP",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proposes a method for placing physically realizable, approximately minimum-scattering antennas (here monopoles) so that mutual coupling raises array gain across a wide range of directions, and validates it with simulations and measurements.",
-    "plain": "Devices that use several antennas can aim their signal in chosen directions, and how strongly nearby antennas interfere with each other usually limits how well they do this. The usual fix is to space the antennas half a wavelength apart to keep that interference small. This paper shows a way to arrange real antennas so that this interference can instead be used to boost the signal, and the authors built and measured such arrangements of monopole antennas.",
-    "why": "The claim that mutual coupling can increase array gain, beyond what ideal uncoupled antennas achieve, challenges a common design rule, so it is worth attention. The text does not say how large the gain improvement is or how the approach compares with other methods, so its practical impact is still uncertain.",
-    "background": "- Antenna array: several antennas working together to focus signal power in a direction.\n- Array gain: how much stronger the signal becomes in a chosen direction compared with a single antenna.\n- Mutual coupling: electromagnetic interference between nearby antennas, normally seen as harmful.\n- Half-wavelength spacing: the conventional antenna separation that keeps coupling low.\n- Minimum-scattering antenna: an idealized antenna that re-radiates as little incoming energy as possible; real antennas can be approximated as such.\n- Monopole antenna: a simple rod-like antenna over a ground plane.\n- Full-wave electromagnetic simulation: computer modeling that solves Maxwell's equations for the full structure.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Equipping wireless communication and sensing systems with multiple antennas enables them to focus signal power in specific directions. The resulting improvement of the signal power in a given direction is quantified by the array gain. The array gain strongly depends on the mutual coupling between the antennas, which is commonly regarded as detrimental. In most systems, the antennas are therefore spaced half a wavelength apart to keep mutual coupling low. However, mutual coupling does not always degrade the array gain, but can also increase it. In this paper, we propose a method for arranging physically realizable antennas that can be approximated as minimum-scattering antennas to optimize the array gain over a wide range of directions. Using this method, we design and fabricate arrangements of monopole antennas that achieve a higher array gain than ideal uncoupled antennas could achieve. We validate our results with full-wave electromagnetic simulations and real-world measurements. Our results demonstrate that mutual coupling can be exploited to increase the array gain.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05135",
    "title": "Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC",
    "url": "https://arxiv.org/abs/2612.05135",

@@ -3,51 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07896",
-   "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-   "url": "https://arxiv.org/abs/2612.07896",
-   "authors": [
-    "Amartya Hatua",
-    "Ashley Nicole Babjac",
-    "Adrienne Hoarfrost"
-   ],
-   "label": "arXiv:2612.07896v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Layer-wise probing, TopK sparse autoencoders, and causal ablation in ESM-2 show that enzyme-function information peaks at an intermediate layer and that certain SAE features localize to annotated active sites and affect active-site predictions when ablated.",
-    "plain": "Protein language models are AI systems trained on amino acid sequences, and this paper asks where inside one such model (ESM-2) information about what an enzyme does is stored, and whether specific internal signals actually drive its predictions. The authors looked at the model's internal layers, pulled out sparse groups of signals with a tool called a sparse autoencoder, and switched some of them off to see what changed. They report that the useful information peaks in a middle layer rather than the last one, and that switching off the matched signals hurt predictions at active sites, the parts of an enzyme where chemistry happens.",
-    "why": "It offers a concrete check that internal features in a biological AI model are not just correlated with a biological property but can causally affect its predictions, with random-control comparisons. The suggestion that the final layer is not the best place to read out function may matter for how such models are used downstream, though the text alone does not show how general this is across other models or enzyme families.",
-    "background": "- Protein language model: an AI model trained on protein sequences, analogous to a text model trained on words.\n- Layer: one stage of processing in a neural network; early layers capture simple patterns, later ones more abstract ones.\n- Probing: training a simple classifier on a model's internal activations to test what information they contain.\n- Sparse autoencoder (SAE): a tool that breaks a model's internal activity into a larger set of mostly-off signals, meant to make them easier to interpret.\n- TopK SAE: a variant that keeps only the K strongest signals active for each input.\n- EC number: the standard classification code for enzyme function.\n- Active site: the small region of an enzyme where its chemical reaction takes place.\n- Causal intervention / ablation: switching a feature off and measuring how the model's output changes, to test whether the feature matters rather than just correlates.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on this layer recovers EC-specific features that strongly localize to annotated active sites, with active-site residues ranking in the top 5\\% of feature activations in 97.1\\% of cases. Ablating these features selectively degrades active-site predictions, whereas matched random controls show no comparable effect. These results identify both where functional information is most accessible in ESM-2 and which sparse features are causally involved in its predictions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06381",
-   "title": "Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment",
-   "url": "https://arxiv.org/abs/2612.06381",
-   "authors": [
-    "Mohamed Mouaici",
-    "Fr{\\'e}d{\\'e}ric Royet"
-   ],
-   "label": "arXiv:2612.06381v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proposes a real-time traffic accident prediction system that clusters accident-prone zones by multi-criteria similarity, trains a separate model for each cluster, and uses LIME to generate textual explanations for each prediction.",
-    "plain": "The paper asks whether predicting where and when traffic accidents are likely can be improved by first grouping road areas into similar clusters and building a dedicated prediction model for each group. The authors combine past accident records, traffic, weather, and road data, and report that these cluster-specific models detect accidents better than one model trained on all the data. They also add a tool that explains each prediction in plain text.",
-    "why": "Better early warning of accidents could support proactive prevention by traffic authorities, and explaining predictions may help people trust and act on them. The text does not give the specific figures or datasets behind the reported gains, so the size of the benefit is unclear from the summary alone.",
-    "background": "- Accident prediction: a classifier estimates whether an accident will occur in a given place and time, based on past records and conditions.\n- Clustering: grouping items (here, road zones) so that items in a group are similar to each other.\n- Recall and F1-score: measures of how many real accidents a model catches and how well it balances false alarms against misses.\n- Global vs. specialized models: one model for all data versus separate models for each group.\n- LIME: a method that explains an individual prediction by showing which inputs most influenced it, here rendered as text.\n- Generalization to unseen zones: testing whether the approach works on areas it was not trained on.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "This paper presents a novel approach for real-time traffic accident prediction that leverages a clustering-based methodology and integrates multiple data sources, including historical accident records, traffic conditions, weather information, and road infrastructure characteristics. The proposed system identifies accident-prone zones by analyzing geospatial patterns in accident occurrences and clusters these zones based on multi-criteria similarities. Subsequently, six predictive models are trained separately on each cluster to capture context-specific risk factors. The performance of the cluster-based models is evaluated against a global model trained on the entire dataset, showing that specialized models outperform the global model in detecting accident occurrences, with significant improvements in recall and F1-score. Further, the generalization ability of the approach is assessed by predicting accident occurrences in previously unseen zones, demonstrating the effectiveness of the clustering approach. To enhance interpretability, the integration of LIME (Local Interpretable Model-agnostic Explanations) is proposed to provide textual explanations for each prediction, supporting informed decision-making and proactive accident prevention.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06321",
    "title": "Linear? Representation? Hypothesis?",
    "url": "https://arxiv.org/abs/2612.06321",

@@ -3,56 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06721",
-   "title": "Rethinking Text-First Pretraining for Audio Language Models",
-   "url": "https://arxiv.org/abs/2612.06721",
-   "authors": [
-    "Joosung Lee",
-    "Shukjae Choi",
-    "Cheonbok Park",
-    "Shinyoung Joo",
-    "Hwiyeol Jo",
-    "Soyoon Kim",
-    "Joonsuk Park",
-    "Jeonghoon Kim"
-   ],
-   "label": "arXiv:2612.06721v1",
-   "primary_category": "cs.SD",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A controlled comparison finds that training a decoder-only model on text and audio jointly from scratch generally balances text and audio ability better than the common text-first approach of adding audio to an existing text model under the same total budget.",
-    "plain": "Many audio-capable AI models are built by first training a language model on text and then teaching it sound. This paper asks whether that two-step order is actually better than training on text and audio together from the start, using the same total amount of training. The authors found that joint training generally gave a better balance between text and audio performance, and that the result held in a different model design and after fine-tuning on speech question answering.",
-    "why": "Choosing how to split a fixed training budget affects how expensive audio-language models are to build and how well they keep their text skills. The paper suggests the timing of when each objective is introduced matters, though the findings are reported for the evaluated settings only.",
-    "background": "- Large language model: a neural network trained to predict text, here extended to handle audio tokens (small chunks representing sound).\n- Continued pretraining (CPT): starting from an already trained model and training it further on new data.\n- Joint pretraining from scratch (SPT): training on text and audio together from the beginning.\n- Matched budget: both methods get the same total amount of training compute and data mix, so the comparison is fair.\n- Decoder-only architecture: the common transformer design that generates output one token at a time.\n- Mixture-of-Experts: a model design that activates only part of its parameters for each input.\n- Catastrophic interference: when learning one objective degrades another; the paper notes the two objectives can still interfere.\n- Supervised fine-tuning: a final training stage on labeled examples, here speech question answering.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text-first strategy reuses an already capable linguistic backbone, but it also commits part of the total training budget to a text-only objective before the model begins joint text--audio learning. Determining whether this sequential allocation is more effective than learning both modalities from the beginning requires a controlled comparison. We therefore compare text-first continued pretraining (CPT) with joint text--audio pretraining from scratch (SPT) under matched end-to-end training budgets. We conduct a controlled sweep over training budgets, text--audio mixture ratios, and model scales while holding the decoder-only architecture and data sources fixed across CPT and SPT. Across the evaluated settings, SPT generally achieves a better balance between text and audio performance than CPT. Because cumulative text--audio allocations are matched, the observed gap cannot be explained by the budget consumed by text replay alone. Instead, the results highlight the importance of when the text-only and audio-side objectives are introduced during training. SPT's advantage, however, does not appear to arise from simple positive cross-modal transfer, as the two objectives can still interfere. Together, these findings are consistent with the view that allowing both objectives to shape the model throughout training supports a better balance between text and audio capabilities. This trend extends to a Mixture-of-Experts architecture and a speech-generation objective, and persists after supervised fine-tuning on speech question answering.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06339",
-   "title": "Diffugue: Discrete Diffusion Language Modeling for Symbolic Music Representation and Generation",
-   "url": "https://arxiv.org/abs/2612.06339",
-   "authors": [
-    "Langchu Huang",
-    "Yang Xu"
-   ],
-   "label": "arXiv:2612.06339v1",
-   "primary_category": "cs.SD",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Diffugue is a family of discrete diffusion language models for symbolic music, using an interleaved ABC text representation, a structure-aware BPE tokenizer, bidirectional masked pre-training on 2.5B tokens, and a new bar-hop parallel decoding scheme.",
-    "plain": "This paper builds AI models that write sheet music in a text-like notation, rather than audio. The models fill in missing parts of a score by working from the surrounding bars and the voices that are still present. The authors report that the approach works especially well for filling in a missing voice, and that their bar-hop decoding method cuts the time needed to generate music without, they say, hurting quality.",
-    "why": "Filling in or editing parts of a score is a practical task for composers and arrangers, and the paper argues that diffusion models suit it because they can rebuild any region from its context. The text also reports that frozen-model probing yields transferable musical representations, but the abstract gives few details, so how far this generalizes is unclear.",
-    "background": "- Symbolic music: music written as discrete notes and rhythms (like sheet music or text notation), not raw sound.\n- ABC notation: a plain-text way of writing tunes.\n- Language model: a model trained to predict or fill in tokens (pieces of text or symbols).\n- Diffusion model: a model that starts from corrupted or masked data and gradually restores it; discrete diffusion does this on symbols rather than continuous values.\n- Bidirectional attention: the model looks at context both before and after a position at once.\n- BPE tokenizer: a method that splits text into common chunks of characters, here adapted to respect musical structure.\n- Infilling: generating a missing section given the material around it.\n- Frozen-backbone probing: training only a small add-on classifier on top of a fixed pretrained model to test what its internal representations capture.\n- Inference latency: the time it takes to produce output.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Symbolic music is organized through rich interactions across time and voices, making score generation fundamentally dependent on surrounding musical context. This setting is well suited to discrete diffusion language models, whose bidirectional attention and flexible generation order allow arbitrary score regions to be reconstructed from preserved context. We introduce Diffugue, a family of discrete diffusion language models for symbolic music, built on an interleaved ABC representation, a structure-aware BPE tokenizer, and bidirectional masked pre-training over 2.5B tokens. To exploit the parallelism of diffusion while preserving local musical dependencies, we further propose bar-hop decoding, which coordinates parallel updates along voice-measure structure. Experiments show that Diffugue is particularly effective for voice infilling, where the generated material can exploit both surrounding temporal context and preserved voices, while bar-hop substantially reduces inference latency without sacrificing generation quality. Frozen-backbone probing further shows that the generative diffusion objective yields transferable musical representations. Together, these results suggest a natural alignment between discrete diffusion and the structured, editable nature of symbolic music.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05123",
    "title": "EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation",
    "url": "https://arxiv.org/abs/2612.05123",

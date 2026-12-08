@@ -3,48 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07824",
-   "title": "(Convex) order restored: Gatheral conjecture in uncorrelated models",
-   "url": "https://arxiv.org/abs/2612.07824",
-   "authors": [
-    "Vladimir Lucic"
-   ],
-   "label": "arXiv:2612.07824v1",
-   "primary_category": "q-fin.MF",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper studies the Gatheral conjecture (a claim that implied volatility smiles are U-shaped, and that this shape forces local volatility to be U-shaped) for uncorrelated stochastic volatility models, and gives a sufficient shape condition on the conditional expectation of variance given integrated variance.",
-    "plain": "Option prices in finance can be translated into a \"volatility\" curve that shows how the expected size of price swings changes with strike price. Gatheral conjectured that, under certain modelling assumptions, this curve must have a U-shape. This paper proves the conjecture holds for a class of models where the random volatility is independent of the asset's own random motion, provided a specific shape condition holds at almost every maturity.",
-    "why": "The result clarifies when a widely discussed shape property of option prices follows from a model's structure, which matters for calibrating and checking pricing models. The text does not say how broadly the condition applies beyond the Heston example it mentions, so its wider significance is uncertain.",
-    "background": "- Implied volatility: the volatility value that, plugged into the standard option pricing formula, reproduces a market option price; plotted against strike it forms a \"smile\" or \"skew\".\n- Log-forward moneyness: a standardised measure of how far a strike is from the forward price, on a logarithmic scale.\n- U-shaped: the curve falls then rises, so it is lowest near the money and higher on both sides.\n- Local volatility: a deterministic volatility function of asset price and time that reproduces the same option prices as the more complex model.\n- Stochastic volatility: a model in which volatility is itself random and follows its own process.\n- Uncorrelated model: the randomness driving volatility is independent of the randomness driving the asset price.\n- Brownian motion: the basic continuous random walk used to model price movements.\n- Integrated variance: the accumulated variance over time up to a maturity.\n- Heston model and Feller condition: a standard stochastic volatility model, and a parameter inequality that keeps its variance strictly positive.\n- Counterexample of Beiglböck, Friz and Sturm: an earlier example showing the conjecture does not hold in general.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In this work we consider the Gatheral conjecture for uncorrelated stochastic volatility models, namely the models in which the variance process is independent of the spot Brownian motion. For these models the implied volatility is U-shaped in log-forward moneyness. Somewhat surprisingly, this is not necessarily the case for the corresponding local volatility. Under mild regularity conditions, the Gatheral conjecture holds if, at almost every maturity, the local volatility slice is U-shaped for every rescaling \\(\\alpha V\\), \\(\\alpha>0\\). This shape condition is equivalent to \\(\\E[V_t\\mid I_t=i]\\) being nondecreasing in integrated variance \\(i\\) at those maturities. We illustrate the result with the Heston model under the Feller condition and shed more light on the counterexample of Beiglb\\\"ock, Friz and Sturm.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06837",
-   "title": "Nonlinear range accruals under time-dependent local volatility",
-   "url": "https://arxiv.org/abs/2612.06837",
-   "authors": [
-    "Andrey Itkin"
-   ],
-   "label": "arXiv:2612.06837v1",
-   "primary_category": "q-fin.PR",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A spectral method, using eigenfunction expansions, Fourier inversion and matrix exponentials, prices nonlinear range accrual contracts under piecewise-constant time-dependent local volatility, and is reported to beat two finite-difference solvers on speed at matched accuracy.",
-    "plain": "This paper is about how to put a fair price on a financial contract that pays interest only for the days an asset's price stays inside a set band. The authors build a new numerical calculation for this, which handles a market model where volatility (how jumpy prices are) changes with both price level and time. According to the paper, the method reaches the same accuracy as two standard comparison methods but runs faster in their tests.",
-    "why": "Range accruals are common structured products, so faster accurate pricing could matter to practitioners who need many repeated valuations. The text reports only speed comparisons against two finite-difference solvers in the authors' own tests, so its wider reach beyond these cases is not established.",
-    "background": "- Range accrual: a contract that pays interest on each day the underlying price lies within a corridor (band), and loses or keeps accrued payments if a barrier is hit.\n- Local volatility: a model where volatility is a function of price level and time, rather than a constant.\n- Finite-difference solver: a standard numerical method that approximates the pricing equation on a grid of prices and times.\n- Spectral method: approximates the solution as a sum of smooth basis functions (here eigenfunctions of the diffusion operator), often more efficient for smooth problems.\n- Fourier transform and inversion: a change of viewpoint to frequency space, used here to convert the accrued-time quantity and then convert back to prices.\n- Matrix exponential: a way to advance a linear system forward in time in one step within each interval.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We develop a spectral method for pricing nonlinear range accruals under local volatility that is piecewise constant in price and time. The method computes the Fourier transform of accrued time using eigenfunctions of the diffusion operator, supplemented by functions that account for derivative discontinuities at the corridor edges. Matrix exponentials propagate the solution within each time interval, while changes of basis connect successive intervals. Fourier inversion gives prices for contracts whose accrued payments are either forfeited or retained after a barrier hit. Probability masses at zero and full accrual are evaluated separately. At matched accuracy, the method is faster than the two finite-difference solvers considered in our tests.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05905",
    "title": "On propagation of (strong-)convexity by real martingale diffusions",
    "url": "https://arxiv.org/abs/2612.05905",

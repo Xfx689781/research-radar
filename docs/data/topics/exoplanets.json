@@ -3,64 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07419",
-   "title": "Planet formation in compact disks around low-mass M dwarfs: super-Earths abundance and giant planets scarcity",
-   "url": "https://arxiv.org/abs/2612.07419",
-   "authors": [
-    "Mariana Sanchez",
-    "Nienke van der Marel",
-    "Michiel Lambrechts",
-    "Gijs D. Mulders"
-   ],
-   "label": "arXiv:2612.07419v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "N-body simulations of planet formation around a 0.1 solar-mass star in compact dust disks (radii under 40 au) with low turbulence (alpha = 10^-4), varying pebble reservoir, gas disk mass, and embryo distributions, compared against observed close-in and giant planet occurrence rates.",
-    "plain": "Very small stars called M dwarfs are known to have many rocky super-Earths but few giant planets. This paper asks whether the small, calm disks of gas and dust these stars form from can explain that pattern. The authors ran computer simulations of planets growing in such disks under different amounts of pebbles and gas and report that a set of conditions broadly matches the observed population.",
-    "why": "The result offers one possible explanation for why M dwarfs host abundant super-Earths and few giant planets, a pattern that planet formation models have had trouble reproducing. The text notes that simulated rates match observations for close-in planets and giants, but that planets below 3 Earth masses are overproduced, so the explanation is only partial.",
-    "background": "- Exoplanets: planets orbiting stars other than the Sun.\n- M dwarf: a small, cool, dim star, about a tenth of the Sun's mass here.\n- Protoplanetary disk: the rotating disk of gas and dust around a young star, where planets form.\n- Pebbles: centimeter-to-meter-sized dust clumps that drift inward and feed growing planets.\n- Embryo: a planetary seed that grows by collisions and accretion.\n- Migration: planets drifting inward through the disk after forming (Type I and II refer to small and large planets).\n- Turbulence (alpha): how strongly the disk gas is stirred; lower values mean a calmer disk.\n- Au (astronomical unit): the Earth-Sun distance. Earth masses (M_earth) and Jupiter masses (M_Jup) measure planet mass.\n- N-body simulation: a computer model tracking many gravitating bodies over time.\n- Occurrence rate: how often a planet of a given type is found around stars.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Understanding the diverse exoplanet demographics around very low-mass stars requires considering compact disks, as key planet formation processes depend sensitively on disk properties. We investigate planet formation around a 0.1 M$_\\odot$ star in compact dust disks (radii $<40$ au), assuming low gas disk turbulence ($\\alpha_{\\rm t}=10^{-4}$). We vary the pebble reservoir ($10-30$ M$_\\oplus$), gas disk mass ($1$-$10\\%$ of the stellar mass), and initial embryo distributions extending from 0.1 au to outer edges of $2$-$10$ au. We use N-body simulations with planet-disk interactions, Type I and II migration, and planetary growth through pebble and gas accretion to study planetary masses, orbital architectures, and occurrence rates. We find that disks with pebble reservoirs below 30 M$_\\oplus$ and gas masses above 5 M$_{\\rm Jup}$ reproduce key features of the observed close-in planet population, including frequent formation of Earth- and super-Earth-mass planets ($1$-$3$ M$_\\oplus$) and less frequent formation of massive planets up to 66 M$_\\oplus$ within 0.2 au. Higher pebble masses overproduce intermediate-mass planets, whereas lower gas disk masses yield overly ordered systems. Simulated occurrence rates broadly match observations for close-in planets within 0.2 au and giant planets ($M_{\\rm p}>100$ M$_\\oplus$) out to 5 au, although planets below 3 M$_\\oplus$ are overproduced. Our results suggest that the abundance of super-Earths and scarcity of giant planets around low-mass M dwarfs may result from planet formation in low-viscosity gas and compact dust disks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07190",
-   "title": "Ionization Signature of Circumstellar Material around the Class I Protostar Elias 29 Probed by XRISM/Resolve Fe K$\\alpha$ Spectroscopy",
-   "url": "https://arxiv.org/abs/2612.07190",
-   "authors": [
-    "Shun Inoue",
-    "Teruaki Enoto",
-    "Yoko Oya",
-    "Shinsuke Takasao",
-    "Hiroyuki Uchida",
-    "Yuta Notsu",
-    "Kenji Furuya",
-    "Shota Notsu",
-    "Hirokazu Odaka",
-    "Ryota Tomaru",
-    "Masayoshi Nobukawa",
-    "Haruka Washinoue",
-    "Marina Yoshimoto",
-    "Takeshi Go Tsuru"
-   ],
-   "label": "arXiv:2612.07190v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A 106 ks XRISM/Resolve high-resolution X-ray spectrum of the Class I protostar Elias 29 detects fluorescent Fe Kα emission, which is compared against Cloudy photoionization models of its disk and envelope, finding that X-rays and cosmic rays alone do not explain the low-ionized Fe ions seen.",
-    "plain": "Young stars still wrapped in gas and dust give off X-rays that may change the chemistry of the material around them, which matters for how planets form. This paper uses a very precise X-ray instrument on the XRISM satellite to look at one such young star, Elias 29, and finds a faint iron glow that hints at iron atoms that have lost several electrons. Simple models of X-rays and cosmic rays cannot fully account for that glow, so the authors suggest scattering of X-rays or high-energy particles from the star, or possibly gas jet motion, may be involved.</plain>\n<parameter name=\"why\">It offers a rare direct observational check on models of how stellar X-rays ionize planet-forming disks, an area where simulations have advanced faster than measurements. The text does not show how broadly the discrepancy applies beyond this one object and model, so its wider significance remains uncertain.",
-    "why": "",
-    "background": "- Protostar: a very young star still forming and embedded in gas and dust.\n- Class I protostar: an evolutionary stage with a thick envelope surrounding a disk.\n- Protoplanetary disk: the rotating disk of gas and dust from which planets form.\n- Ionization: knocking electrons off atoms, which makes gas chemically reactive.\n- Fe Kα line: X-ray glow at about 6.4 keV from iron atoms that have been struck by X-rays and relaxed.\n- Redshift: a shift to lower energy, here about 6 eV, which could indicate gas moving away from us.\n- Equivalent width: a measure of how strong a spectral line is relative to the background.\n- Cloudy: a widely used code that models how gas responds to radiation.\n- XRISM/Resolve: a Japan-led X-ray satellite with a high-energy-resolution spectrometer.\n- Cosmic-ray and stellar energetic particle ionization: other ways gas gets ionized, besides X-rays.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "X-ray activity of protostars and T tauri stars is suggested to induce chemical reactions in the protoplanetary disk and envelope, and thus affects planet formation. While simulation-based studies have advanced in this field, direct observational constraints remain limited. The fluorescent Fe K$\\alpha$ emission at 6.4 keV produced when the disk and envelope are irradiated by X-rays from the central protostar provides a direct probe of the X-ray ionization processes in these circumstellar materials. Here, we present the results of the 106 ks high-energy-resolution X-ray spectroscopic observation of the Class I protostar Elias 29 in the $\\rho$ Ophiuchi L1688 star-forming region with XRISM/Resolve. The Fe K$\\alpha$ emission from Elias 29 can be modeled with an unshifted neutral component and a possible redshifted component ($-6^{+2}_{-2}$ eV), with respective equivalent widths of $32^{+29}_{-23}$ and $26^{+26}_{-19}$ eV (90% confidence intervals). This could reflect fluorescence from multiple low-ionized Fe charge states, including $q=7$--$8$. We calculated the photoionization equilibrium in the protoplanetary disk and envelope with the one-dimensional radiative-transfer code Cloudy. Within the adopted disk/envelope model, X-ray photoionization and galactic cosmic-ray ionization alone cannot account for the presence of these low-ionized Fe ions. This discrepancy may partly arise from the neglect of X-ray scattering in the disk, while additional ionization by stellar energetic particles remains another possibility. Alternatively, jet motion cannot be ruled out as the origin of the redshift.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04543",
    "title": "Refractory solid condensation detected in an embedded protoplanetary disk",
    "url": "https://arxiv.org/abs/2612.04543",

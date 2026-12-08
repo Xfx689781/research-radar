@@ -21,9 +21,9 @@
    "date": "2026-12-08",
    "summary": {
     "one_liner": "Single-cell and spatial transcriptomic analysis of primary and lung-metastatic osteosarcoma finds six shared malignant cell states and altered cell-cell signaling (notably VEGF and MHC-II) in metastases.",
-    "plain": "Osteosarcoma is a bone cancer, and its spread to the lungs is a major cause of death. This study looked at gene activity in individual tumor cells from primary tumors and lung metastases to ask whether the spread brings in new types of cancer cells or mainly changes the cells already present in the original tumor. The authors found six recurring groups of cancer cell states in both settings, and reported that the surrounding cells in metastases appear to send and receive signals differently.</plain>\n<parameter name=\"why\">Understanding how cancer cells change when they colonize the lung could point toward new treatment targets for metastatic bone cancer, though the text does not show that any such target has been tested. The findings are computational and correlational, so they suggest hypotheses rather than established mechanisms.",
-    "why": "",
-    "background": "- Osteosarcoma: a cancer of bone-forming cells, most common in young people.\n- Metastasis: spread of cancer from its original site to another organ, here the lungs.\n- Single-cell RNA sequencing: measures which genes are active in each individual cell, used to sort cells into types and states.\n- Malignant state / subcluster: a group of cancer cells sharing a similar gene-activity pattern; \"computational\" means the groups were defined by algorithms, not confirmed biologically.\n- Spatial transcriptomics (Visium): gene activity measured on tissue slices, showing where in the tissue each pattern occurs.\n- Cell-cell communication (CellChat): an inference tool estimating which signals cells may send to one another based on ligand and receptor gene activity.\n- VEGF, MHC-II, hypoxia, EMT, interferon: signaling pathways and cell programs (blood vessel growth, immune antigen presentation, low oxygen, cells becoming more mobile, antiviral/immune response).",
+    "plain": "Osteosarcoma is a bone cancer that often spreads to the lungs, and spread is a major cause of death from it. The authors measured gene activity in individual cells from many primary tumors and lung metastases, and asked whether metastases contain different kinds of cancer cells or the same cell types in different states. They found six groups of cancer cells, several of which appear in both primary tumors and metastases, with metastases showing more and stronger predicted signaling between cells.",
+    "why": "Lung metastasis is the main cause of death in osteosarcoma, so knowing whether metastases share cancer cell states with the original tumor could help guide future targets. The signaling findings are inferred from gene expression patterns rather than directly measured, so they are hypotheses that need experimental testing before any clinical meaning can be claimed.",
+    "background": "- Osteosarcoma: a cancer of bone-forming cells, most common in young people.\n- Metastasis: spread of cancer from its original site to distant organs, here the lungs.\n- Single-cell RNA sequencing: measures which genes are active in each individual cell, used to sort cells into types and states.\n- Spatial transcriptomics (Visium): gene activity mapped onto tissue slices, showing where in the tissue each signal sits.\n- Malignant states: groups of cancer cells with similar gene activity patterns, such as proliferating (dividing) or interferon-responsive.\n- Cell-cell communication (CellChat): a computational estimate of which signaling molecules cells might use to talk to each other, based on gene expression; it is not a direct measurement.\n- VEGF: a signal that promotes blood vessel growth. MHC-II: a molecule used by immune cells to present antigens.\n- Hypoxia (low oxygen) and EMT (cells becoming more mobile) are standard biological programs used as reference points.",
     "difficulty": "research-level",
     "ai": true
    },
@@ -31,32 +31,36 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.02.770774",
-   "title": "The melanoma IFNγ gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1",
+   "uid": "biorxiv:10.64898/2026.12.03.771058",
+   "title": "Functional genomics reveals metabolic vulnerabilities of dhodh-inhibited non-small cell lung cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771058v1",
    "authors": [
-    "Singh, N.",
-    "Wagner, C.",
-    "Shaikhutdinova, R.",
-    "Mertz, K. D.",
-    "Simon, M.",
-    "Sterniczky, B.",
-    "Tschandl, P.",
-    "Wagner, S. N.",
-    "Griss, J."
+    "Alghadi, A.",
+    "Jakoube, P.",
+    "Wong Soon, J.",
+    "Hyrossova, P.",
+    "Novotny, O.",
+    "Mitric, I.",
+    "Milosevic, M.",
+    "Shevzov-Zebrun, A.",
+    "Jarousek, R.",
+    "Stanko, R.",
+    "Vander Heiden, M. G.",
+    "Rohlena, J.",
+    "Rohlenova, K."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.02.770774 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.03.771058 v1",
    "primary_category": "cancer biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Single-cell spatial transcriptomics of 141 melanoma patients maps the ten-gene IFNγ gene expression profile to a four-cell niche at the tumour-stroma interface, with B-cell infiltration linked to the niche's abundance and signalling output.",
-    "plain": "Doctors already use a ten-gene activity score, the IFNγ gene expression profile, to predict which melanoma patients will respond to immunotherapy, but that score is measured on a chopped-up piece of tumour and so cannot show where or in which cells the signal comes from. The authors measured gene activity cell by cell, in place, across 272 tumour samples from 141 patients. They found the signal concentrated in a repeating group of four cell types at the edge where the tumour meets surrounding tissue, and reported that more B immune cells in the tumour went with a larger version of this group. When B cells were depleted with an anti-CD20 drug, the score dropped in most of six patients.",
-    "why": "It suggests a concrete cellular neighbourhood behind a clinically used response score and proposes B cells as a possible factor in immunotherapy response, which could inform patient selection. The link to B cells rests on correlations and a small depletion sample (six patients, with paired single-cell data from three), so causation and general applicability remain to be tested.",
-    "background": "- Melanoma: skin cancer; immunotherapy works by reactivating the immune system against tumour cells.\n- Gene expression profile (GEP): a score from the activity levels of a set of genes; here, ten genes reflecting interferon-gamma (IFNγ), an immune signalling molecule.\n- Bulk versus single-cell measurement: bulk averages signals across all cells in a sample; single-cell methods read each cell separately.\n- Spatial transcriptomics: measures gene activity while keeping each cell's physical position in the tissue.\n- Tumour-stroma interface: the boundary between cancer cells and the surrounding supportive tissue and immune cells.\n- Immune cell types: CD8+ T cells (cells that kill targeted cells; \"exhausted\" means functionally worn down), TAMs (tumour-associated macrophages), and B cells (antibody-producing immune cells, targeted by anti-CD20 therapy).\n- Ligand-receptor interaction: a signal molecule on one cell binding a receptor on another, such as CXCL9 to CXCR3, which helps recruit immune cells.\n- Neoadjuvant therapy: treatment given before surgery.",
+    "one_liner": "CRISPR knockout and drug-based screens in NSCLC cells lacking or blocked for DHODH (a pyrimidine-synthesis enzyme) identify synthetic-lethal metabolic dependencies, notably N-glycosylation genes and folate-cycle targets of pemetrexed, which sensitize these cells to pemetrexed via thymidylate synthase.",
+    "plain": "Cancer drugs that block an enzyme called DHODH, which cells use to build the building blocks of DNA and RNA, have worked poorly in lung tumors. The researchers used systematic gene-knockout screens to find other processes that lung cancer cells depend on once this enzyme is blocked. They found that blocking DHODH made lung cancer cells more vulnerable to pemetrexed, an existing chemotherapy drug, and that this effect held in tumors grown in mice when DHODH was genetically removed.",
+    "why": "Lung cancer drugs often face resistance, and the paper proposes a specific drug combination (DHODH loss or inhibition plus pemetrexed) and a resource of metabolic weak points. The text is limited to a summary of cell-line and mouse experiments, so whether this translates to patients is not shown here.",
+    "background": "- DHODH is an enzyme in the de novo pathway that makes pyrimidines (one of the two families of DNA/RNA letter-building blocks).\n- Pyrimidine synthesis can be bypassed by salvage from uridine in the environment; the paper measured uridine in tumor interstitial fluid for its screens.\n- CRISPR loss-of-function screens knock out genes one by one to see which ones make cells die when a pathway is blocked (\"synthetic lethality\").\n- Pemetrexed is an antifolate chemotherapy that blocks folate-dependent steps in nucleotide synthesis, including thymidylate synthase (TYMS).\n- N-glycosylation is the attachment of sugar chains to proteins; lipid metabolism concerns fat molecules.\n- Orthotopic tumors are grown in the organ of origin (here, lung) in animals.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The ten-gene IFN{gamma} gene expression profile (GEP) predicts response to neoadjuvant immunotherapy in melanoma, and can guide prospective treatment selection. However, as a bulk measurement, it lacks cellular and spatial resolution. Here, we used single-cell spatial transcriptomics on 272 samples from 141 primary and metastatic melanoma patients to profile 506,935 cells. Spatial colocalisation and tumour-stroma interface analyses mapped the IFN{gamma}-GEP to a recurrent four-cell niche at the melanoma-stroma interface. Within the niche, IFN{gamma}-responsive melanoma expressed antigen-presentation machinery, IFN{gamma} TAMs expressed lymphocyte-recruiting chemokines, intermediate-exhausted CD8+ T cells expressed effector-associated GZMA, whereas terminally exhausted CD8+ T cells expressed IFNG. Spatial ligand-receptor analysis identified 94 interactions among niche members, including CXCL9-CXCR3-mediated recruitment, CXCL16-CXCR6-associated T-cell positioning and PD-L1/PD-L2-PD-1 inhibitory signalling, suggesting concurrent immune engagement and potentially reactive local inhibition. Intratumoural B-cell infiltration correlated with 23.3-fold greater IFN{gamma} niche density, higher inferred interaction output and higher mean interface IFN{gamma}-GEP scores (0.133 in B-poor versus 0.410 in B-rich cores). After B cell depletion via anti-CD20 therapy, bulk IFN{gamma}-GEP declined in five of six patients, and paired single-cell profiles from three patients showed reduced proportions of IFN{gamma}-responsive melanoma and exhausted CD8+ T cells. In an independent immunotherapy cohort, adding B cell abundance improved response prediction by the IFN{gamma}-GEP, with the highest response rate observed when both measures were high (80%; 4/5 patients). Together, these findings resolve the IFN{gamma}-GEP into a tumour-stroma interface-associated multicellular niche and link its abundance and transcriptional output to B-cell infiltration.",
+   "abstract": "Inhibitors of dihydroorotate dehydrogenase (DHODH), an essential enzyme of de novo pyrimidine synthesis, have shown limited efficacy in solid tumors including non-small cell lung cancer (NSCLC), implying that cancer cells may activate compensatory metabolic programs. To define these, we performed metabolism-focused loss-of-function CRISPR screens in two NSCLC cell lines, using both genetic ablation and pharmacological inhibition of DHODH, at the uridine concentrations we measured in the interstitial fluid of NSCLC tumors. These screens identified synthetic-lethal metabolic vulnerabilities in nucleotide, folate, glycosylation and lipid metabolism, which we validated in three NSCLC cell lines. Most hits belonged to the N-glycosylation pathway. Folate cycle hits contained direct targets of pemetrexed, a first-line antifolate in advanced non-squamous NSCLC whose efficacy is frequently limited by resistance. DHODH loss sensitized all three NSCLC models to pemetrexed, with thymidylate synthase (TYMS), not DHFR or GART, being the primary target. Pemetrexed induced caspase-dependent intrinsic apoptosis that was not affected by environmental factors such as high uric acid or low glucose, known to reduce effectiveness of antifolates or DHODH inhibitors. Pemetrexed suppressed growth of orthotopic DHODH-knockout but not parental NSCLC tumors. Intermittent pharmacological DHODH inhibition was less effective than the genetic knockout, indicating that sustained target engagement is required. Together, these findings identify metabolic vulnerabilities of DHODH-deficient NSCLC and provide a functional-genomics resource of the metabolic weaknesses created by pyrimidine-synthesis blockade.",
    "source": "biorxiv"
   },
   {

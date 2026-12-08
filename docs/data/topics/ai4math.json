@@ -3,58 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07376",
-   "title": "Directed Multi-Relational GCNs for Premise Selection in Lean",
-   "url": "https://arxiv.org/abs/2612.07376",
-   "authors": [
-    "Shu Miao",
-    "Zichen Wang",
-    "Anjie Dong",
-    "Yishan Wu",
-    "Zaiwen Wen"
-   ],
-   "label": "arXiv:2612.07376v1",
-   "primary_category": "cs.LO",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "R-DGCN is a graph neural network for premise selection in Lean that uses typed, paired-reverse expression graphs, mean-plus-attention pooling, and directed collapse-match reranking over precomputed theorem embeddings.",
-    "plain": "Proof assistants like Lean store huge libraries of formal theorems, and a prover has to pick which earlier results are relevant to the step it is working on. This paper proposes a method that represents each mathematical expression as a graph, learns a similarity score between a query and each theorem, and then reranks the candidates by checking how much of their structure is explicitly covered. The text reports that learned and structural scores help in complementary ways, with the biggest recall gains at larger cutoffs.",
-    "why": "Choosing the right lemmas is a practical bottleneck for automated and interactive theorem proving, so better retrieval can make such tools more usable. The abstract does not say how it compares with other published premise-selection systems, so its wider standing is unclear from this text alone.",
-    "background": "- Theorem prover (Lean): software that checks mathematical proofs step by step, with a large library of formal theorems.\n- Premise selection: choosing which existing theorems are likely useful for proving the current goal.\n- Expression tree: a formula written as a branching structure, where each node is an operation or term.\n- Graph neural network (GCN): a model that learns from nodes and connections in a graph by passing information between neighbours.\n- Typed edges: connections labelled by the role they play, such as which argument of a function a subterm fills.\n- Embedding: a list of numbers that represents an object so that similar objects get similar numbers.\n- Recall at cutoff k: the fraction of needed theorems that appear among the top k retrieved candidates.\n- Reranking: reordering a shortlist of candidates using a second, more detailed score.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Premise selection is a central bottleneck for interactive theorem proving over large formal libraries. Semantic similarity can miss syntactic roles that govern premise applicability, while Lean elaboration can give similar expressions different tree representations through implicit arguments and typeclass evidence. We present R-DGCN, which learns from expression graphs designed to reduce this variation while retaining role distinctions. Retrieval preprocessing reduces recurring expression-tree variation. Typed edges encode constructor-field roles, and paired reverse edges expose subterms to their surrounding context. A relation-specific graph convolutional encoder combines mean and attention pooling to capture global structure and emphasize informative nodes in shared query-theorem embeddings. Precomputed theorem embeddings support retrieval, followed by directed collapse-match (CM) reranking that refines learned similarity using explicit structural coverage. Retrieval comparisons show complementary benefits from learned and structural scores, with recall gains most consistent at larger retrieval cutoffs. Precomputed theorem embeddings enable low online retrieval latency.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07094",
-   "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
-   "url": "https://arxiv.org/abs/2612.07094",
-   "authors": [
-    "Hongyi Yang",
-    "Ke Ma",
-    "Yanshan Li",
-    "Linhui Dai",
-    "Yangxue Li",
-    "Lizheng Zu",
-    "Pan Zhou"
-   ],
-   "label": "arXiv:2612.07094v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "RADA is a framework that decides, step by step, when a small language model's reasoning should be checked or taken over by a larger model, and whether to fix only the faulty part or regenerate the whole answer, evaluated on math and general reasoning benchmarks.",
-    "plain": "Large AI models are accurate but expensive, while small ones are cheap but make more mistakes. This paper proposes a way for a small model to do most of the work and call in a large model only when needed. Instead of judging only the final answer, the method looks at each reasoning step for signs of risk, and chooses either a local fix or a full redo based on the kind of error.",
-    "why": "Balancing answer quality against computing cost matters for running AI reasoning affordably at scale. The paper reports that its method has the highest average accuracy among the methods it tested, with gains of up to 4.33 percentage points on math over the best baseline; the text does not show how these results hold up beyond the reported benchmarks.",
-    "background": "- Large language model (LLM): a big, more capable AI model that costs more to run.\n- Small language model (SLM): a smaller, cheaper model that is weaker but faster.\n- Collaboration/escalation: handing hard cases from the small model to the large one.\n- Reasoning trajectory: the sequence of intermediate steps a model writes before its final answer.\n- Calibrated confidence: a score for how likely an answer is to be correct, matched to actual accuracy.\n- Percentage points: the absolute difference between two accuracy rates.\n- Accuracy-computation trade-off: how much correctness is gained per unit of compute spent.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, existing methods typically determine collaboration through response-level confidence or fixed escalation rules, overlooking step-level failures in reasoning trajectories and the need for adaptive interventions tailored to different failure patterns. To address these problems, we propose step-level Risk-Aware Dynamic Action Allocation (RADA), a framework that formulates SLM-LLM collaboration as a risk-aware multi-action decision problem. RADA jointly models global response reliability and step-level reasoning risk to determine when LLM intervention is needed, adapts the intervention criterion using calibrated quality estimates of previously selected actions, and selects the intervention scope between local revision and full regeneration based on the identified failure pattern. Across mathematical and general reasoning benchmarks and multiple SLM-LLM pairs, RADA achieves the highest average accuracy among the evaluated collaboration methods. It improves average mathematical reasoning accuracy by up to 4.33 percentage points over the best-performing baseline while maintaining a favorable accuracy-computation trade-off.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04372",
    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
    "url": "https://arxiv.org/abs/2612.04372",

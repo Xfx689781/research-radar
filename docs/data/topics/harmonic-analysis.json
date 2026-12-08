@@ -3,49 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06480",
-   "title": "On some moderated strong maximal functions and BMO spaces",
-   "url": "https://arxiv.org/abs/2612.06480",
-   "authors": [
-    "Galia Dafni",
-    "Laurent Moonens"
-   ],
-   "label": "arXiv:2612.06480v1",
-   "primary_category": "math.FA",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "Introduces moderated strong maximal operators and moderated strong BMO spaces, where a weight depending on the eccentricity (shape elongation) of the averaging rectangle is included, and compares them with classical strong maximal functions and BMO spaces.",
-    "plain": "This is a mathematics paper about ways of measuring how much a function's averages change when you average over rectangles. The authors add a correction factor that depends on how stretched or squarish each rectangle is. They then compare these new measures with the standard versions to see how they relate.",
-    "why": "The text only gives the abstract, so the specific results and their significance are not visible here. Work of this kind typically refines tools used in analysis of functions and differential equations, but the abstract does not state any particular application.",
-    "background": "- Maximal function: takes the largest average of a function over a family of sets containing a given point; a standard tool for studying functions.\n- Strong maximal function: uses rectangles with arbitrary side lengths, not only cubes, so it is sensitive to shape.\n- BMO (bounded mean oscillation): a space of functions whose local averages do not vary too wildly; a central function space in harmonic analysis.\n- Eccentricity: how elongated a rectangle is (ratio of its longest to shortest side).\n- Moderation factor: a weight added to the definition to adjust results depending on rectangle shape.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We here introduce moderated strong maximal operators and moderated strong BMO spaces involving a moderation factor function of the eccentricity of the rectangle on which the average is computed. We then compare those to classical maximal operators and BMO spaces.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07774",
-   "title": "Sharp $L^9$ and high-amplitude $L^8$ estimates for two-dimensional cubic Weyl sums with general coefficients",
-   "url": "https://arxiv.org/abs/2612.07774",
-   "authors": [
-    "Dominique Maldague"
-   ],
-   "label": "arXiv:2612.07774v1",
-   "primary_category": "math.CA",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proves sharp ninth-moment bounds for two-dimensional cubic Weyl sums with arbitrary complex coefficients, and sharp eighth-moment bounds on the high-amplitude set, by combining the circle method with the high-low approach to Fourier decoupling.",
-    "plain": "The paper studies sums of complex exponentials whose frequencies are cubic expressions in two integer variables, a standard object in analytic number theory. The authors bound how large these sums can get on average, in the \"ninth moment\" and, on a restricted set where the sum is large, the \"eighth moment\". They report that the bounds are sharp in the summation length N, up to small factors of size N to any tiny power.",
-    "why": "Bounds of this kind control how often such sums can be unusually large, which matters for problems about representing numbers by cubic forms and for Fourier restriction theory. The abstract also names a specific estimate that would imply the full eighth-moment bound for bounded coefficients, and says only partial verification is given, so the full case remains open according to the text.",
-    "background": "- Weyl sum: a sum of e^(2πi times a polynomial in integers), used to count solutions to Diophantine equations.\n- Circle method: a technique that studies such sums by splitting the unit circle into arcs (\"major\" and \"minor\") and estimating each.\n- Moments: the L^p norm raised to a power; the k-th moment measures the average size of the sum to the power k.\n- Coefficients: the numbers multiplying each term; \"general\" means arbitrary complex values rather than all equal to one.\n- Fourier restriction and decoupling: tools from harmonic analysis that bound integrals of Fourier transforms over curved sets.\n- Sharp in N: the exponent of the bound matches the best possible one up to N^epsilon losses.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We develop a Fourier restriction approach to cubic Weyl sums that exploits arithmetic features of the frequencies beyond their curvature. We prove sharp ninth-moment estimates for arbitrary complex coefficients, with mixed $\\ell^2$--$\\ell^\\infty$ control, and sharp eighth-moment estimates on the high-amplitude set, with coefficients measured in $\\ell^4$. The estimates are sharp in the summation length $N$, up to $C_\\epsilon N^\\epsilon$ factors. The proof connects the circle method with the high-low approach to Fourier decoupling, bringing Wooley's lifting argument into a Fourier restriction framework. This connection allows us to handle general coefficients at the odd exponent nine, where the usual even-moment comparison with the unweighted sum is unavailable. The high-low framework also identifies a concrete estimate that would imply the full eighth-moment bound for bounded coefficients. Partial verification of this estimate yields the high-amplitude eighth-moment result.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04924",
    "title": "Sharp Herz conditions and optimal weight dependence for Fourier multipliers on matrix-weighted Besov spaces",
    "url": "https://arxiv.org/abs/2612.04924",

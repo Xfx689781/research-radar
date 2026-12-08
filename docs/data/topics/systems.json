@@ -3,50 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06748",
-   "title": "HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem",
-   "url": "https://arxiv.org/abs/2612.06748",
-   "authors": [
-    "Vivek Anand Rajopanth",
-    "Rakesh Nagi",
-    "Asser Tantawi"
-   ],
-   "label": "arXiv:2612.06748v1",
-   "primary_category": "cs.DC",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "HeatFlow pairs a non-autoregressive graph neural network, trained on labels from an MILP solver, with a feasibility-guaranteeing heuristic decoder to schedule cloud workflows with low latency.",
-    "plain": "This paper is about deciding when and where large batches of data-processing jobs should run on cloud computers. Today's production schedulers use quick rules of thumb that are fast but often leave performance on the table, while exact mathematical optimization gives good plans but takes too long to be practical. The authors train a neural network on schedules produced offline by the exact solver, so it can predict a good plan quickly.",
-    "why": "Faster schedulers that stay close to optimal could matter for cloud operators' costs and throughput, and the approach of learning from an exact solver may carry over to other hard combinatorial scheduling problems. The text reports gains against heuristic baselines, but these are results on specific benchmark traces and a simulated Kubernetes cluster, so how well they transfer to real production systems is not established here.",
-    "background": "- Workflow scheduling: assigning interdependent tasks (operations) to a limited set of machines so that the whole batch finishes efficiently.\n- Heuristic: a fast rule of thumb that gives a reasonable but not guaranteed-best answer.\n- MILP (mixed integer linear programming): an exact optimization method that finds provably optimal plans but can be very slow on large problems.\n- Graph neural network (GNN): a neural network that operates on graph-structured data, such as tasks linked by dependencies.\n- Non-autoregressive: the model outputs the whole plan at once rather than building it step by step.\n- Heat map: here, a grid of predicted scores for ordering tasks and assigning them to machines, which a decoder turns into a valid schedule.\n- Kubernetes/KWOK: a widely used container-orchestration system and a tool for simulating a cluster without real machines; the pod lifecycle uncertainty refers to containers starting and stopping with variable delays.\n- Benchmarks: TPC-H and Alibaba cluster traces are public workload datasets; SRASearch is a synthetic workflow dataset.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Efficiently orchestrating large batches of data and compute-intensive workflows is a central challenge for modern cloud platforms. Existing production schedulers rely on hand-crafted heuristics that trade solution quality for speed, whereas exact approaches such as Mixed Integer Linear Programming (MILP) can deliver optimal schedules that are prohibitively slow for use in practice. We introduce HeatFlow, an MILP-aided, non-autoregressive Graph Neural Network (GNN) framework with low scheduling latency for the cloud workflow scheduling problem. HeatFlow consists of GNNs that predict an ordering of operations along with an allocation of operations to resources. The resulting \"heat maps\" are decoded using a lightweight heuristic that guarantees feasibility. Training labels are harvested offline from an MILP that accounts for all relevant constraints in the cloud environment. Experiments on the TPCH and Alibaba traces demonstrate that HeatFlow attains gaps of 5.44% and 2.91% respectively compared to the best known incumbent, and around a 53% improvement over the best heuristic baseline on the synthetic SRASearch dataset. Furthermore, experiments conducted on a simulated Kubernetes KWOK cluster validate HeatFlow's robustness, outperforming heuristic baselines on average by around 8-11% even in the presence of pod lifecycle uncertainties, highlighting the promise of learning-augmented optimization for cloud schedulers and for other similar combinatorial problems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07017",
-   "title": "Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System",
-   "url": "https://arxiv.org/abs/2612.07017",
-   "authors": [
-    "Apostolos Georgiadis"
-   ],
-   "label": "arXiv:2612.07017v1",
-   "primary_category": "cs.OS",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A condensed report on adding AUTOSAR OS Schedule Tables (statically configured, time-triggered activation timetables on a counter, optionally synchronised to a global time base) to DOSEK, a teaching OSEK-compatible real-time kernel, with a static configuration scheme and AUTOSAR-conformant file structure, tested on an HCS12 microcontroller.",
-    "plain": "Car and embedded controllers often run software that reacts to events, so repeating tasks have to be assembled from many small timers, which gets messy as the count grows. This report describes how a newer standard adds fixed timetables that start tasks at set times, and how these were added to a teaching operating system and tried on a small microcontroller. The text reports that starting, stopping and chaining the timetables behaved as expected in test programs.",
-    "why": "It shows a concrete way to bring time-scheduled behaviour into an event-driven automotive operating system, which matters for the reliability of control software. The text does not report quantitative results or comparisons, so its practical reach beyond this teaching system is unclear.",
-    "background": "- Real-time operating system (RTOS): software that runs tasks with strict timing guarantees.\n- OSEK/VDX and AUTOSAR: standards for automotive control software; AUTOSAR OS extends OSEK.\n- Event-triggered vs. time-triggered: tasks start because something happened (event) versus because a clock reached a set time.\n- Alarm and counter: a counter counts ticks; an alarm fires when the counter hits a value.\n- Schedule Table: a fixed timetable of task activations and events at set offsets.\n- Global time base: a shared clock used to keep several devices in step.\n- HCS12: a Freescale (now NXP) 16-bit microcontroller family.\n- Context: a 2010 bachelor thesis, presented in condensed form.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "OSEK/VDX OS, the operating system standard used in many automotive control units, is event-triggered. Tasks run when other tasks, interrupt routines or alarms activate them. Periodic and time-triggered task sequences have to be built from alarms and counters, which becomes hard to follow as the number of alarms grows. AUTOSAR OS keeps the OSEK programming model and adds Schedule Tables: statically configured timetables that activate tasks and set events at fixed offsets on a counter, and that can be synchronised to a global time base. The goal of this report is to show how Schedule Tables bring time-triggered activation into an event-triggered OSEK kernel, and what an implementation has to take care of. The report describes the semantics of AUTOSAR OS Schedule Tables and their integration into DOSEK, an OSEK-compatible real-time operating system developed for teaching at Hochschule Esslingen, University of Applied Sciences. The implementation adds Schedule Tables and the AUTOSAR counter interface to the event-triggered kernel while keeping its priority-based scheduling. It also introduces a static configuration scheme and an AUTOSAR-conformant file structure. Test applications on a Freescale HCS12 microcontroller showed the expected behaviour for starting, stopping and chaining tables. The work was carried out in 2010 as a bachelor thesis and is presented here in condensed form, with a short retrospective.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05126",
    "title": "Hardware and Software Implementation of Image Security Algorithms With AI-ML Integration : A Comprehensive Survey",
    "url": "https://arxiv.org/abs/2612.05126",

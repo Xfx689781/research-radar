@@ -3,6 +3,33 @@
  "updated": "2026-12-08",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.03.771130",
+   "title": "Implementation of the core sequence of the synthetic CETCH cycle for CO2-fixation into Escherichia coli rescues cell wall-biosynthesis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771130v1",
+   "authors": [
+    "Sanchez-Pascuala, A.",
+    "Pfister, P.",
+    "Bernhardsgrütter, I.",
+    "Delicado-Mateo, R.",
+    "Borgosch, M.",
+    "Paczia, N.",
+    "Erb, T. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771130 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-08",
+   "summary": {
+    "one_liner": "The paper reports building nine of the thirteen enzyme steps of the synthetic CETCH CO2-fixation cycle into E. coli, using succinyl-CoA auxotrophic strains whose peptidoglycan (cell wall) synthesis depends on that CO2 fixation, with metabolomics and 13C-labeling as evidence of carbon capture.",
+    "plain": "Researchers tried to make ordinary E. coli bacteria pull carbon dioxide from the air into their metabolism using a man-made chain of reactions, rather than the natural pathways. They split the chain into four modules, assembled them as genetic units, and engineered strains that can only build their cell walls if this CO2-fixing route works. Tracer tests with labeled carbon showed that carbon from CO2 was indeed captured through the new sequence.",
+    "why": "Carbon-fixing pathways designed from scratch and run inside living cells are a long-standing goal for bio-based production and carbon capture, and this work is a step toward that in vivo use. The text does not show the cells fixing CO2 at a useful rate or reaching the full cycle, so its practical reach is still unclear.",
+    "background": "- CO2 fixation: converting CO2 into organic molecules; natural examples include the Calvin cycle in photosynthesis.\n- CETCH cycle: a synthetic cycle designed in the lab, previously shown to work in test tubes (in vitro), not yet inside living cells.\n- Coenzyme A (CoA) and succinyl-CoA: carrier molecules that activate small carbon units for reactions; the strains need succinyl-CoA made by the new route.\n- Auxotroph: a strain that cannot make a needed nutrient itself and so depends on an external supply or a pathway the researcher supplies; here, the cell wall building block depends on CO2 fixation.\n- Peptidoglycan: the mesh-like polymer forming the bacterial cell wall.\n- Metabolomics and 13C-labeling: measuring metabolite levels, and tracking heavy carbon isotopes to see where carbon atoms end up.\n- Modules and expression units: groups of genes assembled as standard, switchable pieces that produce the enzymes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Synthetic biology has enabled the bottom-up design of artificial pathways for carbon dioxide (CO2)-fixation that surpass naturally evolved processes, such as photosynthesis. One prominent example is the crotonyl-coenzyme A (CoA)/ethylmalonyl-CoA/hydroxybutyryl-CoA (CETCH) cycle that has been realized and characterized in vitro, while its in vivo implementation has remained elusive, so far. In this study, we integrated the central reaction sequence of the CETCH cycle-that is nine out of thirteen enzyme activities, including the two essential carboxylation steps-into Escherichia coli. To that end, we divided the CETCH cycle into four metabolic modules and developed a genetic framework for the standardized assembly of these modules into expression units. Subsequently, we created succinyl-CoA auxotrophic E. coli strains that grow on glucose, but depend on CETCH cycle-dependent CO2-fixation for peptidoglycan-biosynthesis. We then successfully realized the central modules of the CETCH cycle through combination of externally introduced and endogenous enzyme activities. Metabolomics and 13C-labeling demonstrate functional carbon capture through the CETCH sequence, marking an essential step forward towards realizing new-to-nature CO2-fixation in vivo.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.04.770914",
    "title": "Systematic 360-fold downsizing of a 20-Mb chromosomal locus in human cells",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770914v1",
@@ -23,10 +50,10 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper reports a systematic 360-fold shrinking of a 20-megabase region on human chromosome X in HCT116 cells, using a new essentiality assay (DEGES) and miniaturized essential gene cassettes with ~1-kb mini-introns.",
-    "plain": "Researchers asked how much of a large stretch of human DNA can be removed while cells still survive. They tested a 20-million-letter region holding 109 protein-coding genes in cultured human cells and found which parts are essential. They then rebuilt the essential genes into much smaller compact versions and placed them in a single small cluster, keeping the cells viable.",
-    "why": "Shrinking a human genome region this much is a step toward rewriting human genomes on purpose, which could matter for engineered and therapeutic cells. The text does not show how far this approach would extend to other regions or to clinical use, so those connections remain speculative.",
-    "background": "- A genome is the full set of DNA in a cell; a megabase (Mb) is one million DNA letters.\n- Chromosome X is one of the sex chromosomes; HCT116 is a widely used human cell line grown in the lab.\n- \"Hemizygous\" means only one copy of the region is present, so deleting it is simpler to study.\n- Essential genes are those a cell cannot survive without; dispensable regions can be removed without killing the cell.\n- Introns are non-coding stretches inside genes that are cut out of the RNA copy; here the authors found they are needed for normal gene expression.\n- Promoters are DNA switches that start gene transcription; \"native\" means the gene's own original switch.\n- A landing pad is a pre-placed DNA docking site where new sequences can be inserted.\n- Genetic redundancy means several genes or regions can perform the same job, so one can be removed without harm.",
+    "one_liner": "The paper reports a systematic shrinking of a 20-megabase region of the X chromosome in human HCT116 cells, using a new survival-based assay (DEGES) to find essential and dispensable segments and a streamlined set of compact essential gene cassettes with mini-introns.",
+    "plain": "Researchers tried to see how much of a large stretch of human DNA can be removed while cells still live. They tested a 20-million-letter region holding 109 protein-coding genes, cut out pieces, and checked which ones cells could lose. They found five essential regions they had to keep and reduced the rest, ending with a compact version that kept cell viability while removing 104 genes and much of the surrounding sequence.",
+    "why": "Compacting a human chromosome region this much is a step toward rewriting human genomes for engineered or therapeutic cells, and the finding that introns are needed for transcription under native promoters is a concrete design rule. The text does not show how far this approach extends beyond this one locus or cell line, so its wider impact is uncertain.",
+    "background": "- Genome: the full set of DNA in a cell; here, a single human chromosome (X) in a cultured cell line (HCT116).\n- Megabase (Mb): one million DNA letters; the locus is 20 Mb.\n- Protein-coding gene: a DNA segment that is read out to make a protein.\n- Intron: a non-coding stretch inside a gene that is cut out of the RNA copy before protein-making; here the authors found introns are needed for the gene to be transcribed properly.\n- Promoter: the DNA switch that starts gene transcription.\n- Essential gene: one whose loss kills the cell; the DEGES assay is a method for testing which regions can be deleted without killing cells.\n- Landing pad: a pre-placed site in the genome where new DNA pieces can be inserted.\n- Hemizygous: only one copy of the chromosome is present (X in a male-type cell line), so deletions are not masked by a second copy.",
     "difficulty": "research-level",
     "ai": true
    },

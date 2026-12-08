@@ -3,50 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07073",
-   "title": "Flat left-invariant pseudo-Riemannian metrics of index 3 on nilpotent Lie groups",
-   "url": "https://arxiv.org/abs/2612.07073",
-   "authors": [
-    "Sofiane Bouarroudj",
-    "Hamza El Ouali"
-   ],
-   "label": "arXiv:2612.07073v1",
-   "primary_category": "math.DG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper studies flat left-invariant pseudo-Riemannian metrics of index 3 on nilpotent Lie groups, showing a six-dimensional counterexample to a parallel-vector property known for index 1 and 2 and proving a structure theorem for signature (3, n-3) with n ≥ 6.",
-    "plain": "This paper is about certain geometric spaces built from symmetric groups of motions, where distances can be measured with a metric that has some negative directions as well as positive ones. Earlier work classified these spaces when the number of negative directions was 0, 1 or 2. The authors show that a pattern from those earlier cases breaks down for 3 negative directions, and then prove a weaker but still useful structural result for that case.",
-    "why": "It extends a classification from index 1 and 2 to index 3 and shows the naive generalization fails, which clarifies where the structure theory stops working. The text does not indicate applications beyond this area of differential geometry.",
-    "background": "- Lie group: a smooth group of transformations, such as rotations and shifts, whose structure is captured by a Lie algebra.\n- Nilpotent: the group's commutators eventually become trivial; its center is the set of elements commuting with everything.\n- Left-invariant metric: a way of measuring distance that stays the same under the group's left translations.\n- Pseudo-Riemannian metric of index s: a metric with s negative directions and the rest positive; index 0 is ordinary Riemannian.\n- Flat: the space has zero curvature, locally like ordinary Euclidean or Minkowski space.\n- Signature (s, n-s): s negative and n-s positive directions in an n-dimensional space.\n- Double extension: a algebraic construction that builds a larger Lie algebra from a smaller one plus a metric data; here used iteratively.\n- Parallel vector: a vector field whose direction and length are preserved along the space.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Flat left-invariant pseudo-Riemannian metrics of index $s$ on simply connected nilpotent Lie groups correspond to simply transitive isometric actions of nilpotent groups on the pseudo-Euclidean space $\\mathbb R^{s,n-s}$. For $s=0$, Milnor showed that every nilpotent Lie group admitting a flat left-invariant Riemannian metric is abelian. For $s=1$ and $s=2$, Aubert-Medina and Boucetta-Lebzioui showed that the Lie algebras of such groups are obtained from abelian Riemannian Lie algebras by successive double extensions; the key point is that every central vector orthogonal to the center is parallel. We show, by a six-dimensional example, that this property fails for $s=3$. Nevertheless, we prove that for a non-abelian nilpotent Lie group with a flat left-invariant metric of signature $(3,n-3)$, $n\\geq 6$, the center of the Lie algebra is degenerate and contains a nonzero parallel vector orthogonal to it. Consequently, these Lie algebras are obtained from abelian Riemannian Lie algebras by three successive double extensions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06586",
-   "title": "A sharp total mean curvature inequality in $\\mathbb{R}^3$",
-   "url": "https://arxiv.org/abs/2612.06586",
-   "authors": [
-    "Mattia Fogagnolo",
-    "Lorenzo Mazzieri"
-   ],
-   "label": "arXiv:2612.06586v1",
-   "primary_category": "math.DG",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper proves a sharp total mean curvature inequality for every bounded open set in R^3 with smooth boundary, with equality only for round balls, and derives the classical Minkowski inequality for sets with mean-convex boundary.",
-    "plain": "The paper studies how the \"bending\" of a solid's surface, added up over the whole surface, relates to its size. For any reasonably smooth solid in three-dimensional space, the author(s) show the sharp version of this bound holds. The only shapes that exactly reach the bound are round balls.",
-    "why": "A sharp inequality that holds for all such bodies, with balls as the unique extremal case, is a clean geometric statement. The text notes it implies the classical Minkowski inequality for mean-convex boundaries, but the wider significance beyond that is not described in the given text.",
-    "background": "- Mean curvature: a local measure of how much a surface bends, averaged over its two principal directions; it is positive for surfaces that curve like a ball's outside.\n- Total mean curvature: the integral of mean curvature over the whole boundary surface.\n- Bounded open set with smooth boundary: a solid of finite size with a smooth surface and no sharp edges.\n- Sharp inequality: a bound that is attained, so some shape gives exact equality.\n- Minkowski inequality: a classical bound relating total mean curvature to surface area, for convex or mean-convex bodies.\n- Mean-convex: a surface whose mean curvature does not change sign in the bad direction (roughly, it bends inward-consistently everywhere).",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We prove that every nonempty bounded open subset of $\\mathbb{R}^3$ with smooth boundary satisfies the sharp total mean curvature inequality. Equality holds exactly for round balls. In particular, the classical Minkowski inequality holds for all such sets with mean-convex boundary.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05623",
    "title": "Local entropy and pseudolocality for complete Ricci flows",
    "url": "https://arxiv.org/abs/2612.05623",

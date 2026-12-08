@@ -3,51 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07636",
-   "title": "Non-Hermitian phase transition and critical phenomena in the $\\mathbb{Z}_N$ chain",
-   "url": "https://arxiv.org/abs/2612.07636",
-   "authors": [
-    "Dongchang Liu",
-    "Murray Batchelor"
-   ],
-   "label": "arXiv:2612.07636v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A numerical and analytical study of phase transitions and critical behavior in the non-Hermitian Z_N clock chain of Baxter and Fendley under periodic boundary conditions, for N=3 and 4, including an extended critical phase at the self-dual point.",
-    "plain": "This paper studies a model of many tiny magnets arranged in a line, where the usual rules are changed to use non-Hermitian quantum mechanics (a version whose energy values can be complex). The authors look at how the system switches between an ordered state and a disordered one. They report that, unlike the standard version of this model, the special dividing point is not a sharp switching point but sits inside a whole range of critical behavior.",
-    "why": "The text reports that the critical behavior differs from the Hermitian (standard) clock chain, and that it agrees with a Pokrovsky–Talapov transition with space and imaginary time swapped. This may link non-Hermitian models to known transition classes, but the text alone does not establish how general that connection is.",
-    "background": "- Quantum spin chain: a line of coupled quantum magnets; the model here has N states per site (Z_N clock model).\n- Phase transition: a sudden change in the system's collective state as a control parameter, such as coupling strength, is varied.\n- Ordered vs disordered phase: ordered means the magnets line up on average; disordered means they do not.\n- Non-Hermitian: a model whose operator is not equal to its conjugate, so energies can be complex; this is used in some open-system and gain/loss settings.\n- Self-dual point: a symmetry point where the model's two competing terms are balanced.\n- Critical phase: a range of parameters where correlations decay as power laws rather than exponentially.\n- Critical exponents (z, nu, alpha) and central charge c: numbers describing how quantities scale near a transition and how the system's correlations behave.\n- Periodic vs open boundary conditions: whether the chain's ends are joined into a loop.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study the non-Hermitian $\\mathbb{Z}_N$ clock chain of Baxter and Fendley under periodic boundary conditions. By calculating the groundstate energy, energy gap, fidelity susceptibility, order parameter and entanglement entropy, we characterize the phase transitions for $N=3$ and $4$. The self-dual point lies inside an extended critical phase that separates the $\\mathbb{Z}_N$ ordered and disordered phases. This differs from the open chain and the Hermitian clock chain, where the self-dual point is a transition point. For odd $N$, a second critical phase occupies the negative coupling axis. In both critical phases, the gaps close as $1/L$, and the imaginary energies of charged excitations are independent of system size. The correlations decay algebraically with continuously varying exponents, and the effective central charge is $c\\approx1$. The transition exponents are consistent with $z=1/2$, $\\nu=1$, and $\\alpha=1/2$. The resulting critical behavior differs from that of the Hermitian chain. It agrees with a Pokrovsky--Talapov transition in which space and imaginary time are interchanged.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06644",
-   "title": "Competing Glauber and KLS Dynamics in a Driven Antiferromagnetic Ising Model",
-   "url": "https://arxiv.org/abs/2612.06644",
-   "authors": [
-    "R. A. Dumer",
-    "M. Godoy",
-    "J. F. F. Mendes"
-   ],
-   "label": "arXiv:2612.06644v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A simulation study of a two-dimensional antiferromagnetic Ising model driven by competing conservative (KLS) and nonconservative (Glauber) dynamics, mapping how temperature, drive, and the competition probability reshape its phase diagram, tricritical points, and metastability.",
-    "plain": "The paper looks at a grid of magnetic spins that prefer to point in opposite directions to their neighbours, and asks how the way the spins are updated changes when they are pushed by an external drive. One update rule swaps neighbouring spins (conserving the total), the other flips single spins at random, and the authors vary how often each is used. They report that the mix changes whether the ordering transition is sharp or gradual, creates reentrant sequences of ordered and disordered phases, and identifies tricritical points separating the two regimes.",
-    "why": "It shows that the dynamical rules alone, not just the interactions, can change the order of a phase transition and how stable states are. Its relevance to other driven systems is plausible but the text does not spell out specific applications, so that link is uncertain.",
-    "background": "- Ising model: a lattice of spins, each up or down, that interact with neighbours; a standard toy model for magnetism and phase transitions.\n- Antiferromagnetic: neighbouring spins prefer opposite orientations, producing a checkerboard-like ordered pattern at low temperature.\n- Phase transition: an abrupt or continuous change between ordered and disordered states; first-order means abrupt (with coexistence and often hysteresis), second-order means continuous.\n- Tricritical point: a special point where a first-order transition line turns into a second-order one.\n- Glauber dynamics: a nonconservative update that flips single spins; KLS (Katz-Lebowitz-Spohn) dynamics: a conservative update that swaps neighbouring spins, so the total magnetisation is preserved.\n- Nonequilibrium: the system is continually driven, so it need not settle into equilibrium-type behaviour.\n- Finite-size scaling and critical exponents: methods that estimate how measured quantities behave with system size near a transition, used to identify universality classes.\n- Metastability and hysteresis: states that persist although not the most stable, and path-dependent behaviour when a control parameter is swept back and forth.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Competing conservative and nonconservative dynamics can profoundly reshape nonequilibrium phase transitions, even when the underlying interactions remain unchanged. Here, we investigate the antiferromagnetic Ising model on a square lattice with competing Katz-Lebowitz-Spohn (KLS) and Glauber dynamics, mapping its phase diagram as a function of temperature, external drive, and competition probability. For purely KLS dynamics, our simulations reveal signatures of phase coexistence and susceptibility scaling consistent with first-order transitions, even without detectable hysteresis. Introducing Glauber spin flips progressively suppresses low-temperature metastability, reshapes the phase boundaries, and generates reentrant sequences between antiferromagnetically ordered and disordered phases. We identify tricritical points that separate first- and second-order transition regimes and show that metastable states depend sensitively on local spin configurations and initial conditions. Despite these pronounced changes in the phase diagram, finite-size scaling at selected continuous transitions yields critical-exponent ratios compatible with the two-dimensional equilibrium Ising universality class. Our results reveal how competing dynamical mechanisms can reorganize phase stability and transition order while preserving equilibrium-like critical behavior.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05105",
    "title": "Collective motion of active algal rotors yields spin and drift particles",
    "url": "https://arxiv.org/abs/2612.05105",

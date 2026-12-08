@@ -3,52 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.07324",
-   "title": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
-   "url": "https://arxiv.org/abs/2612.07324",
-   "authors": [
-    "Holle Meding",
-    "Aurel Daugs"
-   ],
-   "label": "arXiv:2612.07324v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper evaluates a retrieval-augmented generation pipeline, pairing LLMs with vector-based search over a DER SPIEGEL newspaper corpus, for use in historical research.",
-    "plain": "Language-model AI tools sometimes invent facts when asked about the past. This paper tests a method where the AI first searches a collection of old German magazine articles and then answers using those passages. The authors report that this cuts down on made-up answers, but the quality of results varies.",
-    "why": "The text suggests the method may help historians trust AI output more, but the authors stress that it still needs expert judgement, careful tuning, and clear documentation rather than replacing historical interpretation. The abstract alone does not give the size of the improvement or the test details, so the strength of the claim is hard to judge.",
-    "background": "- Large language models (LLMs): AI systems trained on large text collections that generate fluent answers.\n- Hallucination: when an AI states something false with confidence.\n- Retrieval-augmented generation (RAG): the AI looks up relevant documents first, then writes its answer based on them.\n- Vector-based retrieval: searching by meaning, using numerical representations of text, rather than exact keywords.\n- Parameter optimisation: adjusting the system's settings to improve its performance.\n- Corpus: a structured collection of texts, here a newspaper archive.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "How can Large Language Models (LLMs) be made reliable for historical research? This article tests a retrieval-augmented generation (RAG) pipeline combining models with vector-based retrieval from a corpus of the German newspaper DER SPIEGEL. Results show that while RAG reduces hallucinations, results vary in quality. We argue that its value depends on domain expertise, parameter optimisation, and transparent documentation, supporting but not replacing historical interpretation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.07718",
-   "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-   "url": "https://arxiv.org/abs/2612.07718",
-   "authors": [
-    "Alessio Miaschi",
-    "Cristiano Ciaccio",
-    "Felice Dell'Orletta",
-    "Giulia Venturi"
-   ],
-   "label": "arXiv:2612.07718v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper extracts morpho-syntactic, syntactic, and lexical features from reasoning traces of seven thinking LLMs across three model families and four benchmarks, finding distinct per-model styles and features that separate successful from unsuccessful traces.",
-    "plain": "AI models that \"think out loud\" before answering write long chains of text along the way. This paper studies the writing style of those chains, measuring grammar patterns, sentence structure, and word choice, rather than just whether the final answer is right. The authors report that each model has a recognisable style, that the style is less distinctive in larger models, and that successful reasoning differs from unsuccessful reasoning in ways such as length, connecting words, and hedging language.",
-    "why": "It offers a way to look inside the reasoning process using plain linguistic measurements, which may help in judging when a model's reasoning is going well. The text does not show how far these features would predict success on new tasks, so the practical value is still uncertain.",
-    "background": "- Large language models (LLMs): AI systems that generate text by predicting likely words.\n- Reasoning or \"thinking\" models: models that produce a long intermediate chain of text before the final answer.\n- Reasoning trace: that intermediate text.\n- Linguistic features: measurable properties of text, such as word forms (morpho-syntax), sentence structure (syntax), and vocabulary (lexical).\n- Discourse markers: connecting words like \"however\" or \"so\" that signal how ideas relate.\n- Benchmarks: standard test sets used to compare model performance.\n- Model scale: the size of a model, usually counted in parameters.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three model families and four reasoning benchmarks, using morpho-syntactic, syntactic, and lexical features. We find that models exhibit distinct linguistic styles, whose distinctiveness decreases with model scale and is negatively associated with model accuracy. Comparing successful and unsuccessful traces reveals linguistic features of reasoning style shared across models and benchmarks, including differences in trace length, discourse markers, and expressions of uncertainty. These differences are strongest at the beginning and end of the reasoning process, suggesting that the linguistic framing of a problem and the formulation of its final answer are particularly informative about reasoning success.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.06254",
    "title": "Rethinking Text Simplification Evaluation as Preference Learning",
    "url": "https://arxiv.org/abs/2612.06254",

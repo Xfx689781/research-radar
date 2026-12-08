@@ -3,56 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06614",
-   "title": "RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality",
-   "url": "https://arxiv.org/abs/2612.06614",
-   "authors": [
-    "Michael Pabst",
-    "Jan Kolberg",
-    "Verena Biener",
-    "Thinesh Thiyakesan Ponbagavathi",
-    "Shohei Mori",
-    "Alina Roitberg",
-    "Dieter Schmalstieg"
-   ],
-   "label": "arXiv:2612.06614v1",
-   "primary_category": "cs.HC",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "RealityGraph uses foundation models to build rich semantic scene graphs, capturing both objects and the relationships between them, to support context-aware interaction and object retrieval in augmented reality, with user studies and an in-AR authoring tool.",
-    "plain": "Augmented reality systems can usually recognize individual objects in a room, but they rarely understand how those objects relate to each other, such as which cup sits on which table. This paper presents RealityGraph, which builds a map of objects and their relationships from real-world views, so an AR system can answer richer requests like finding a specific item by where it is. The authors report better results than earlier approaches on object segmentation and complex queries, plus two small user studies and a tool that lets people correct the map inside AR.",
-    "why": "Most AR work treats objects one at a time, so a system that stores relationships could support tasks like searching, inventory, and navigation with less effort from the user. The text suggests the approach may matter for context-aware AR, though the user studies are described as exploratory and the evaluation is limited to the authors' benchmarks and custom dataset.",
-    "background": "- Scene graph: a map where nodes are objects (chair, table) and edges are relationships between them (chair \"next to\" table).\n- Semantic: meaning-aware, so the system knows what things are, not just their shapes.\n- Segmentation: separating a scene into distinct objects in the image or 3D data.\n- Foundation models: large pretrained AI models that are adapted to many tasks, here used to label objects and relations.\n- Augmented reality (AR): overlaying digital content on the real world, usually through a headset or phone.\n- Node-only baseline: a comparison system that stores objects without their relationships.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Augmented reality (AR) requires advanced scene understanding to enable context-awareness and spatially grounded interaction. Scene understanding based on machine learning has made tremendous progress, but its application in AR has been restricted mainly to interaction with individual objects. Multi-object relationships, which are essential for complex tasks and high-level reasoning, have been largely neglected. In this paper, we present RealityGraph, a novel framework that relies on a Semantic Scene Graph (SSG) for context-aware interactions in AR. We leverage foundation models to generate an SSG from real-world observations and ensure that the SSG is rich in representing both objects and their relationships. We evaluate the SSG on various benchmarks, including 3D object segmentation and complex query understanding. RealityGraph outperforms previous approaches, demonstrating its effectiveness in semantic understanding and object retrieval. We demonstrate the versatility of the SSG and, in particular, the stored relationships, for spontaneously performing tasks such as object search, inventorizing, spatial navigation, or remote control. We present results from two exploratory user studies: the first provides qualitative insights into the benefits of an SSG in AR applications, while the second provides quantitative evidence that an SSG offers advantages over a node-only baseline. In addition, we present a situated authoring tool that lets the user inspect and improve the SSG directly in AR. We conducted a quantitative evaluation of our AR authoring tool using a custom dataset, showing that AR-based authoring improves the quality of the SSG.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06472",
-   "title": "Personalization Without the Person: A Scoping Review of Physical AI in Assistive and Rehabilitative Systems",
-   "url": "https://arxiv.org/abs/2612.06472",
-   "authors": [
-    "Melika Barjesteh Vaezi",
-    "Faraz Gholamzadeh Gharehgheshlaghi",
-    "Ahmad Gholizadeh Lonbar"
-   ],
-   "label": "arXiv:2612.06472v1",
-   "primary_category": "cs.HC",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "A scoping review of 86 studies on machine-learning-driven assistive and rehabilitative robots, mapping how much each study involves the user and what kind of personalization it claims, finding that adaptation mostly tracks the device's signals rather than the person's experience.",
-    "plain": "Assistive and rehabilitation robots, such as wearable devices and exoskeletons, are often described as \"personalized\" through machine learning. This review asks what that word really means: does the device adapt to signals coming from the body, or to what the person experiences and wants? The authors searched three research databases, screened and charted 86 studies, and scored how involved the users were in each.",
-    "why": "The finding that most adaptation responds to the wearer's signal without asking the wearer matters for how personalization claims are judged in health technology. It is a review of published study designs, so it describes what the field has done, not whether those devices help patients.",
-    "background": "- Scoping review: a structured survey of a research area that maps what has been studied, rather than pooling results.\n- PRISMA-ScR: a reporting checklist for scoping reviews.\n- Physical AI: machine learning embedded in physical devices such as robots and wearables.\n- Exoskeleton or wearable controller: a device worn on the body that assists movement, often adjusting its output in real time.\n- TF-IDF: a text-matching method that ranks documents by how closely their wording matches a topic description.\n- Risk ratio (RR): the relative chance of an outcome in one group versus another; an RR below 1 means less likely.\n- Confounding: when a third factor (here, whether the device is worn) explains an apparent association.\n- Engaged tier: studies where the person was actually involved, e.g. recruited or asked about their experience.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Personalization is the usual justification for machine learning in assistive and rehabilitative robotics. The word covers two claims, though: adapting to a signal the person emits, and adapting to what the person experiences and wants. Objective. To map Physical AI in these systems on two axes: a User Involvement Tier (Ignored, Modeled, Engaged) and a Personalization Level (A, mechanical, to F, participatory). We also tested whether methodological sophistication goes together with evidence about the person. Methods. This was a scoping review reported according to PRISMA-ScR. We searched Scopus, Web of Science and IEEE Xplore on 7 June 2026. Records were ranked by TF-IDF similarity to a topic statement and screened to rank 110. We charted 86 studies and tested associations with risk ratios on the 52 primary studies. To estimate recall below the cutoff, a language model screened 150 unscreened records. Results. Of the 52 primary studies, 7 were Ignored, 28 Modeled and 17 Engaged. Of 19 real-time adaptive controllers, 14 adapted to the wearer's signal without engaging the wearer, and 1 measured a subjective outcome. Nine of 86 studies measured anyone's subjective experience, and no worn-device study asked a patient. Advanced-AI studies recruited patients less often (RR 0.27, 95% CI 0.09 to 0.85). This association was confounded by embodiment, because worn devices reached the Engaged tier less often than non-worn systems (22% vs 75%; RR 0.29, 0.14 to 0.61). The Engaged share fell from 44% before 2023 to 22% after. An estimated 85 more eligible studies lie below the screening threshold. Conclusions. The field personalizes to the signal, not to the person. Claims of personalization should state which sense is meant, on whom it was shown, and whether anyone was asked.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.04658",
    "title": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "url": "https://arxiv.org/abs/2612.04658",

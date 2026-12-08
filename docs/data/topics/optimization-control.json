@@ -3,50 +3,6 @@
  "updated": "2026-12-08",
  "papers": [
   {
-   "uid": "arxiv:2612.06995",
-   "title": "A Model-Free Reinforcement Learning Algorithm for Exploratory Time-Inconsistent Stochastic Control Problems",
-   "url": "https://arxiv.org/abs/2612.06995",
-   "authors": [
-    "Keyu Zhang"
-   ],
-   "label": "arXiv:2612.06995v1",
-   "primary_category": "math.OC",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "The paper develops a model-free, continuous-time reinforcement learning method for entropy-regularized, time-inconsistent stochastic control problems, using an exploratory equilibrium HJB equation recast as a fixed-point problem and analyzing an Euler discretization with convergence guarantees over a finite horizon.",
-    "plain": "The paper studies how to teach a computer to make a sequence of decisions over time under randomness when the goal changes as time passes, so that a plan that looked best earlier may no longer look best later. The authors do not assume they know the underlying system's rules; they learn from observed state changes and rewards instead. They show how to turn the search for a good decision rule into a fixed-point computation, prove that a discretized version of it converges over a fixed time window, and test the resulting algorithm on a retirement withdrawal problem.",
-    "why": "Time-inconsistent problems arise in finance and economics, such as discounting that weights the near future differently from the distant future, so a learning method with convergence analysis for them may matter to those areas. The text reports only a single test case (retirement withdrawal), so its practical reach beyond that setting is not established here.",
-    "background": "- Stochastic control: choosing actions over time when outcomes are partly random.\n- Reinforcement learning: learning good decisions from trial-and-error feedback (rewards) rather than from a known model.\n- Model-free: the method does not need the system's equations (drift, reward function) written down; it uses sampled transitions and rewards.\n- Time inconsistency: an optimal plan made at one time may not stay optimal later, because the objective is weighted differently over time (e.g., non-exponential discounting). Equilibrium policies handle this by treating the future self as a game player.\n- Entropy regularization: adds a bonus for keeping choices spread out, which encourages exploration.\n- Hamilton–Jacobi–Bellman (HJB) equation: a partial differential equation whose solution characterizes optimal control; the \"exploratory\" version here adapts it to randomized policies.\n- Fixed point: a solution that the iteration maps back to itself; Euler discretization approximates continuous time with small time steps.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In this paper, we develop a model-free continuous-time reinforcement learning framework for general entropy-regularized time-inconsistent stochastic control problems with unknown drift and running reward. Utilizing the exploratory equilibrium Hamilton--Jacobi--Bellman (EEHJB) equation and probabilistic representations, we recast computing the equilibrium policy into a model-free fixed-point formulation using state transition samples and reward observations. We then construct a discrete-time scheme of the fixed-point formulation via Euler discretization and carry out a quantitative error analysis of the associated discrete operators, establishing theoretical convergence guarantees for approximating the equilibrium policy over an arbitrary finite horizon. Building upon these results, we devise a model-free learning algorithm and demonstrate its satisfactory performance in a finite-horizon retirement withdrawal problem under weighted discounting.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.06654",
-   "title": "A line-search-free adaptive primal-dual algorithm with two decoupled multipliers for structured nonbilinear saddle-point problems",
-   "url": "https://arxiv.org/abs/2612.06654",
-   "authors": [
-    "Xiaokai Chang",
-    "Jidong Deng",
-    "Junfeng Yang"
-   ],
-   "label": "arXiv:2612.06654v1",
-   "primary_category": "math.OC",
-   "date": "2026-12-08",
-   "summary": {
-    "one_liner": "An adaptive, line-search-free primal-dual method with two decoupled multipliers for structured nonbilinear saddle-point problems, with ergodic O(1/N) rates, a corrected rate variant, and non-ergodic linear convergence under metric subregularity.",
-    "plain": "The paper studies a class of optimization problems where one must find a balance point between minimizing one quantity and maximizing another, under constraints, and the relationship between the two is not simply bilinear. The authors propose an iterative method whose step sizes are computed from information already available at each step, so it needs no line search and no prior knowledge of how steeply the problem changes. They prove the iterates converge globally and give convergence rates, and they report numerical tests on LASSO, random quadratically constrained quadratic programs, and kernel matrix learning.",
-    "why": "Step-size tuning is a practical bottleneck for first-order methods, so a rule that adapts automatically without knowing problem constants may be useful to practitioners in machine learning and large-scale optimization. The text does not indicate how the method compares with existing alternatives beyond the reported experiments, so its wider significance is unclear from this summary alone.",
-    "background": "- Saddle-point problem: minimize over one set of variables while maximizing over another, often arising from constrained optimization via Lagrange multipliers.\n- Primal-dual method: an iterative scheme alternating updates to the primal variables (the solution) and dual variables (multipliers for constraints).\n- Step size: how far each iteration moves; too large can diverge, too small is slow. Line search is a trial-and-error way to choose it.\n- Lipschitz constant: a measure of how fast a function's gradient can change; step rules often depend on it.\n- Ergodic O(1/N) rate: averaged iterates' error shrinks roughly in proportion to 1/N after N steps.\n- Metric subregularity: a growth condition on the residual near a solution that enables faster (linear) convergence.\n- LASSO: a sparse regression method; QCQP: optimization with quadratic objective and quadratic constraints.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "This paper studies a class of non-bilinear saddle-point problems and presents a novel adaptive variant of the primal-dual method with two-multiplier decoupling scheme. The averaging step and the two-multiplier structure allow the algorithm to exploit the latest available primal and dual information and to obtain an explicit step-size rule with a safeguard upper bound, so that the step sizes are computed from quantities already available at the current iterate, without line search or a priori knowledge of the local Lipschitz constants. We establish global convergence of the iterates and an ergodic O(1/N) convergence rate, measured by the residual associated with the weighted average of objective function values and the norm of the weighted average of the constraint residual vectors. Moreover, we derive a corrected ergodic O(1/N) convergence rate measured by the absolute objective error and equality residual. For the linear case, we further develop a step-size rule that removes the safeguard upper bound of step sizes. Under metric subregularity of the KKT residual, non-ergodic linear convergence results are established. Numerical experiments on LASSO, random quadratically constrained quadratic programs, and kernel matrix learning instances demonstrate the practical effectiveness of the proposed methods.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.05493",
    "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
    "url": "https://arxiv.org/abs/2612.05493",
