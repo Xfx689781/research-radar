@@ -1,7 +1,53 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.08631",
+   "title": "Stand-By Transactions: A Counter-Side to Priority Gas Auctions on Arbitrum One",
+   "url": "https://arxiv.org/abs/2612.08631",
+   "authors": [
+    "Duanyang Dan Guo (TLM Labs)",
+    "Fan Zhang (Yale University)",
+    "Brian Zhu (Columbia University)"
+   ],
+   "label": "arXiv:2612.08631v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proposes \"stand-by\" transactions on Arbitrum One that receive a rebate for waiting through base-fee spikes, extending the priority-fee scale below zero, with claimed proofs of no displacement of normal transactions, a bounded quota, a non-drainable reserve, and no party made worse off.",
+    "plain": "On Arbitrum One, a blockchain network, users pay a priority fee to have their transactions processed sooner, and the fee can only go up from zero. When the base fee spikes, some senders who could wait are priced out and may leave the chain. This paper proposes a second class of \"stand-by\" transactions that run after all normal ones and, if they are held through a spike, get a partial refund of the base fee, so waiting can actually earn money.</plain>\n<parameter name=\"why\">It is a design proposal for how a fee market could price waiting as well as urgency, which matters for keeping users on a chain during congestion. The text itself is only the abstract, so how well the claimed guarantees hold in practice, and whether the scheme is adopted, is not something it establishes.</plain>\n<parameter name=\"background\">- Blockchain \"gas\": the unit of computing work each transaction uses.\n- Base fee: a network-set price per unit of gas that rises and falls with demand.\n- Priority fee (tip): an extra amount a sender pays to get earlier processing.\n- Priority gas auction: a bidding contest where senders outbid each other to go first.\n- Layer 2 (L2) rollup: a secondary chain that processes transactions off the main Ethereum chain and posts results back to it.\n- Mechanism design: designing rules so that participants' best strategy leads to the intended outcome.\n- \"Metered\" vs \"unmetered\" gas here refers to two accounting pools; the abstract does not give full details of how they work.</plain>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Under Arbitrum One's priority gas auction, a sender's effective priority fee lies in $[0,\\infty)$: it can bid without limit to go earlier, but the scale stops at zero, so none can offer to go later for a lower price. Because the base fee is volatile, with spikes, a sender that could wait but cannot afford a spike is priced out and may move to another chain. We extend the scale below zero. Stand-by transactions run after every normal transaction and, when held through a spike, are paid a rebate of up to a fraction $\\zeta < 1$ of the base fee $b$, so their effective priority fee lies in $[-\\zeta b, 0]$. To our knowledge this is the first scheme that gives an L2 rollup's priority fee a negative side. It rests on dividing gas into two camps: metered gas, from normal transactions, sets the base fee as today; unmetered stand-by gas does not, and is limited to a quota of the slack metered gas leaves. Stand-by senders are the counter-side to priority bidders: they supply slack when it is scarce, and the rebate pays them for it. We prove that stand-by transactions displace no normal transaction: every block has the same base fee and the same normal transactions, in the same order, with the same tips and execution, as the same block, from the same history, without stand-by transactions, under any demand. We also prove that the quota keeps every window within its target, that the reserve cannot be drained at a profit, and that no party is worse off in any block, given its history.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08618",
+   "title": "A Two-Sided Market for Priority after a PropAMM Update on Ethereum: Empirical Evidence and Design",
+   "url": "https://arxiv.org/abs/2612.08618",
+   "authors": [
+    "Duanyang Dan Guo",
+    "Fan Zhang",
+    "Brian Zhu"
+   ],
+   "label": "arXiv:2612.08618v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "An empirical study of a market-maker-quoted on-chain trading venue (PropAMM) on Ethereum, measuring how takers pay through spreads and builder payments, and proposing a builder-run auction that sells execution priority after a maker's quote update.",
+    "plain": "The paper looks at a type of decentralized exchange on Ethereum where a market maker posts price quotes that trades use, and where the block builders who assemble transactions decide the order in which trades run. Using about 93,000 trades over 30 days, the authors measure what traders actually pay, both through price spread and through payments to builders. They also propose an auction in which traders bid for an early place in line, while traders willing to wait name the smallest rebate they would accept for going later.",
+    "why": "Who gets served first on a blockchain, and what that position is worth, is a live question for decentralized trading. The paper offers a concrete market design for selling that position, though its claims rest on one chain, one 30-day window, and the authors' own decoder and estimates.",
+    "background": "- Ethereum: a public blockchain where transactions are grouped into blocks.\n- Block builder: the party that assembles a block and chooses transaction order, often paid by traders for inclusion and priority.\n- Automated market maker (AMM): an on-chain exchange that sets prices by formula or by quotes, instead of an order book.\n- PropAMM: a venue where the market maker signs and posts its own price quotes, which trades then use.\n- Basis point (bp): one hundredth of a percent; 1.04 bp is about 0.0104%.\n- Spread/execution cost: the gap between the price a trader gets and a reference price.\n- Priority/ordering: the position of a trade within a block, which can affect the price it receives.\n- Mechanism design and auctions: rules for allocating a scarce good (here, earlier execution) based on bids.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A PropAMM is an on-chain trading venue where the market maker provides quotes to incoming orders through signed updates. On Ethereum, block builders place the maker's latest quote update ahead of the swaps that use it. Over 30 days and nearly 93,000 fills, we measure what takers pay on Ethereum, with a decoder we build and release as open source. For quiet flow, a single-swap transaction costs 0.47 bp in spread and 0.57 bp in builder payments, for a combined cost of 1.04 bp, below costs for similar flow on Uniswap v3 for trades under \\$100,000. A trade's position after the update matters for both execution prices and builder payments: a later fill's execution cost rises by 0.08 to 0.66 bp, depending on the venue, per \\$10,000 traded ahead of it. Across neighboring fills, the earlier transaction pays the builder more in 44% of pairs examined and less in 25%. One payment to the builder buys both inclusion and priority, so a taker that trades later can at best pay less; it is never paid for waiting. We propose a market for execution priority after a maker update, run by the builder under rules the maker publishes. Takers valuing early positions place bids for priority, while takers willing to trade later post a minimum rebate they would accept for giving up priority. The bids fund the rebates, so takers that wait are paid for it, and the builder keeps the rest. The auction can run alongside existing builder arrangements, giving makers a way to reach additional builders and to negotiate the volume fee with them. We use observed payments to estimate how much additional volume an incumbent builder such as Titan would need to be better off by adopting the auction.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08681",
    "title": "Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing Auctions",
@@ -19,12 +65,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper models supplier pricing for LLM routing as a sealed-bid first-price reverse auction over collaboration modes, proves equilibrium existence in a finite game, and computes and certifies mixed-strategy profiles numerically on calibrated profiles of nine open-weight models.",
-    "plain": "Systems that send each user question to the most suitable AI model usually treat the providers' prices as fixed. This paper flips the view and asks how the providers would set their prices if they competed in an auction for that work. The authors show that a stable pricing outcome exists in the finite version of the game, then simulate nine open-weight models and report that task leaders tend to keep high bids on their own tasks while weaker substitutes cut prices.",
-    "why": "It applies auction and equilibrium ideas to a new market, AI query routing, where prices are set by competing suppliers rather than taken as given. The authors are explicit that the results describe the tested markets only, and that a pure-strategy existence theorem did not hold cleanly for their learned routing caches, so they used numerical methods instead.",
+    "ai": true,
     "background": "- Reverse auction: buyers request work and sellers bid prices; the lowest acceptable bid wins, and in a first-price auction the winner is paid their own bid.\n- Bayesian Nash equilibrium: a stable outcome where each bidder's strategy is a best response to the others' strategies, given uncertainty about their private information.\n- Mixed strategy: a randomized choice among bids, used when no deterministic choice is stable.\n- Fictitious play: an iterative learning procedure in which each player best-responds to the historical average of the others' play.\n- Unilateral-deviation residual: a check of how much any single player could gain by switching bids; near zero means close to equilibrium.\n- LLM routing: deciding which language model should answer a given query, trading off cost against quality.\n- Open-weight model: a language model whose trained parameters are publicly released.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper models supplier pricing for LLM routing as a sealed-bid first-price reverse auction over collaboration modes, proves equilibrium existence in a finite game, and computes and certifies mixed-strategy profiles numerically on calibrated profiles of nine open-weight models.",
+    "plain": "Systems that send each user question to the most suitable AI model usually treat the providers' prices as fixed. This paper flips the view and asks how the providers would set their prices if they competed in an auction for that work. The authors show that a stable pricing outcome exists in the finite version of the game, then simulate nine open-weight models and report that task leaders tend to keep high bids on their own tasks while weaker substitutes cut prices.",
+    "why": "It applies auction and equilibrium ideas to a new market, AI query routing, where prices are set by competing suppliers rather than taken as given. The authors are explicit that the results describe the tested markets only, and that a pure-strategy existence theorem did not hold cleanly for their learned routing caches, so they used numerical methods instead."
    },
    "abstract": "Routing systems for large language models match queries to suppliers on cost-quality grounds, usually taking supplier prices as given. We study the complementary supply-side pricing problem as a sealed-bid first-price reverse auction over collaboration modes. We establish mixed-strategy Bayesian Nash equilibrium (BNE) existence for the finite game and a conditional monotone pure-strategy existence result for continuous games with aggregate own-price monotonicity and continuous payoff aggregates. Cache-based solvers separate routing estimation from equilibrium computation. Experiments use calibrated profiles of nine open-weight LLMs spanning 3B--32B parameters and three task categories. In the tested markets, task leaders tend to retain high own-task bids while weaker substitutes discount; a dominant generalist can weaken this differentiation. Direct audits show that the learned routing caches are not uniformly monotone. We therefore compute mixed profiles by fictitious play and certify them by exhaustive finite-grid unilateral-deviation residuals, rather than invoking the conditional pure-strategy theorem; iterated best response cycles on the audited learned games and serves only as a diagnostic. Analytical-router and finer-grid controls preserve the qualitative price ordering, while cycle periods and supports change. We report monetary consumer surplus, supplier profits, and total welfare separately from the customer's price-weighted utility. The findings characterize the tested routing markets, not a universal pricing law.",
    "source": "arxiv"
@@ -40,12 +86,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "This paper gives a counterexample to a conjectured O(1/k+ε) bound on expected revenue loss in first-price auctions with known values, showing the loss can be of order k^{-1/2} when there are two bidders, and derives a matching-order bound for any number of bidders.",
-    "plain": "The paper looks at a sealed-bid auction where the highest bidder pays their own bid, and asks how much the seller loses compared with the second-highest value. A recent conjecture by Ipsen and Skoulakis predicted this loss would be small, shrinking like 1/k when bids are restricted to a grid of k+1 steps and bidders have small regret. The author shows with two bidders of equal value that the loss can be larger, of order the square root of 1/k, and gives a general bound for any number of bidders.",
-    "why": "It tests a specific conjecture about how bidders' learning dynamics affect seller revenue, so it matters for anyone relying on that bound. The text does not say how widely the conjectured bound is used beyond this setting, so the wider significance is uncertain.",
+    "ai": true,
     "background": "- First-price auction: the winner pays their own bid, so bidders shade bids below their values.\n- Revenue loss: the gap between what the seller gets and the second-highest value, which is the benchmark here.\n- Grid of bids: bids are restricted to multiples of a step size (1/k here), rather than any real number.\n- Swap regret: a measure of how much a learning bidder could gain by consistently swapping one bid for another; ε bounds it.\n- Big-O notation: O(·) and Θ(·) describe how a quantity scales as a parameter gets large or small.\n- Counterexample: a specific case showing a conjectured general claim is false.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper gives a counterexample to a conjectured O(1/k+ε) bound on expected revenue loss in first-price auctions with known values, showing the loss can be of order k^{-1/2} when there are two bidders, and derives a matching-order bound for any number of bidders.",
+    "plain": "The paper looks at a sealed-bid auction where the highest bidder pays their own bid, and asks how much the seller loses compared with the second-highest value. A recent conjecture by Ipsen and Skoulakis predicted this loss would be small, shrinking like 1/k when bids are restricted to a grid of k+1 steps and bidders have small regret. The author shows with two bidders of equal value that the loss can be larger, of order the square root of 1/k, and gives a general bound for any number of bidders.",
+    "why": "It tests a specific conjecture about how bidders' learning dynamics affect seller revenue, so it matters for anyone relying on that bound. The text does not say how widely the conjectured bound is used beyond this setting, so the wider significance is uncertain."
    },
    "abstract": "Ipsen and Skoulakis (ICML 2026) conjecture a bound of $O(1/k+\\epsilon)$ on the expected revenue loss relative to the second-highest value in a first-price auction with known values, on the grid $\\{0,1/k,\\ldots,1\\}$ and with swap regret at most $\\epsilon$ per bidder. I give a counterexample with two bidders, both of value one. For $\\epsilon=1/k$, independent bids give an expected loss of at least $2\\sqrt{2/k}-4/k$. The largest loss in this case is $\\Theta(k^{-1/2})$. I also give a bound for any number of bidders. It uses only the gains of the two bidders with the highest values when they raise their bids to a fixed floor. With two bidders of value $M$ and continuous bids, the largest expected loss is $2\\sqrt{2M\\epsilon}-2\\epsilon$ for $0\\le\\epsilon\\le M/2$, and $M$ for $\\epsilon\\ge M/2$. On a grid of step $\\eta$ with at least two intervals up to $M$, this maximum changes by at most $2\\eta$. At zero regret the difference is exactly $2\\eta$. The maximum on the grid is therefore of order $\\min\\{M,\\eta+\\sqrt{M\\epsilon}\\}$, uniformly in $\\epsilon$.",
    "source": "arxiv"

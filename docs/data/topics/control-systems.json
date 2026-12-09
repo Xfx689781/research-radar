@@ -1,7 +1,55 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10735",
+   "title": "Data-Driven Model Predictive Control for Distributed Markov Jump Systems with Unknown Time-Varying Transition Probabilities",
+   "url": "https://arxiv.org/abs/2612.10735",
+   "authors": [
+    "Masaki Yanai",
+    "Kenji Fujimoto",
+    "Ichiro Maruta"
+   ],
+   "label": "arXiv:2612.10735v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A data-driven model predictive control scheme for distributed Markov jump systems whose transition probabilities are unknown and piecewise-constant, using online estimation, an LMI-based uncertainty polytope, and an average dwell time condition to guarantee probabilistic recursive feasibility and stochastic stability.",
+    "plain": "Many engineered systems, such as networked machines or power grids, switch between operating modes at random, and the odds of switching are not known in advance. This paper describes a controller that learns those switching odds from recent data as it runs, and adjusts its control actions accordingly. It also limits how often switches happen on average, which the authors show keeps the system stable even while the learned odds are temporarily off.",
+    "why": "Controlling systems that jump randomly between modes with unknown switching rules is a practical problem in distributed and networked control. The paper gives formal guarantees (feasibility and stability) and a finite cost bound, with numerical examples, but the text does not show how it performs on real hardware or against competing methods.",
+    "background": "- Markov jump system: a system that switches between several modes, where the next mode is chosen randomly with probabilities that depend only on the current mode.\n- Transition probability matrix: the table of switching odds between modes.\n- Model predictive control (MPC): at each step, the controller optimizes its actions over a short look-ahead horizon, applies the first action, and repeats.\n- Linear matrix inequality (LMI): a convex optimization condition used to design controllers and certify stability.\n- Uncertainty polytope: a set of possible model parameters, here used to cover the unknown switching odds.\n- Average dwell time: a condition limiting the average number of switches over time, used to keep a stability certificate (Lyapunov function) from growing too much.\n- Recursive feasibility: the guarantee that the optimization problem stays solvable at every future step.\n- Stochastic stability: stability holding in a probabilistic sense, since the system's behavior is random.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper proposes a data-driven model predictive control (MPC) method for distributed Markov jump systems with unknown piecewise-constant transition probability matrices. The transition probabilities are estimated online using recent mode-transition data, and a mode-dependent state-feedback controller is designed through a linear matrix inequality (LMI) optimization problem based on the estimated uncertainty polytope. To account for a temporary mismatch between the estimated uncertainty polytope and the true transition probability matrix after switching, an average dwell time (ADT) condition is imposed to limit the average switching frequency. This condition ensures that the Lyapunov function decreases sufficiently outside the mismatch periods to compensate for its possible increase during those periods. Under this condition, the online MPC problem is proved to be probabilistically recursively feasible, and the closed-loop system is shown to be stochastically stable. A finite upper bound on the weighted cost function is also derived, and numerical examples demonstrate the effectiveness of the proposed method.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10691",
+   "title": "Robust MPC Design for Uncertain Systems: A Game Theory Approach",
+   "url": "https://arxiv.org/abs/2612.10691",
+   "authors": [
+    "Komeil Nosrati",
+    "Majid Ghorbani",
+    "Juri Belikov",
+    "Aleksei Tepljakov",
+    "Eduard Petlenkov"
+   ],
+   "label": "arXiv:2612.10691v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A recursive Riccati-equation robust MPC scheme that recasts a min-max problem for discrete-time linear systems with bounded data uncertainty as a two-player game, using a large penalty to handle equality constraints, with sufficient conditions for solution existence and uniqueness.",
+    "plain": "Engineers often use model predictive control, a method that repeatedly plans the best next moves for a machine while respecting limits. This paper tackles the case where the machine's model is only known within bounds, and the goal is to keep planning reliable under that uncertainty. The authors turn the worst-case planning problem into a two-sided game and solve it with a recursive formula, and they report numerical examples where the approach performs well.",
+    "why": "Robust control that stays computable in real time is a long-standing practical concern for controlling physical systems. The text reports only numerical examples and does not show how the method compares in general or in hardware, so its practical weight is not yet clear.",
+    "background": "- Model predictive control (MPC): at each step, optimize a plan over a short future window, apply the first move, then repeat.\n- Robust MPC: a version that guarantees good behavior even when the system model is uncertain.\n- Bounded data uncertainty: the unknown parts of the model are only known to lie within set limits.\n- Min-max problem: choose the control that performs best against the worst-case uncertainty.\n- Two-player game: one player picks controls, the other picks the uncertainty, each opposing the other.\n- Riccati equation: a matrix equation commonly used to solve linear-quadratic optimal control efficiently.\n- Penalty method: replacing hard constraints with a large cost for violating them, turning the problem into an unconstrained one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Model predictive control (MPC) excels at handling constraints and achieving high performance, yet struggles to guarantee closed-loop properties under uncertainties. Although various robust MPC (R-MPC) schemes have been developed, they still encounter feasibility challenges in real-time implementation. In this paper, we propose a recursive Riccati equation-based R-MPC approach that employs a game-theoretic framework to handle bounded data uncertainties (BDU) in discrete-time linear systems. First, the original min-max problem is reformulated by stacking the dynamics and uncertainty matrices and combining stage costs over the prediction horizon into a single objective that captures the dynamics of an augmented uncertain system. Then, equality constraints are embedded into the objective via a large penalty parameter, transforming the problem into an unconstrained optimization and, consequently, a two-player game within the BDU framework. To this end, sufficient conditions are derived to guarantee the existence and uniqueness of the solution, enabling tractable computation of the optimal control law via a recursive Riccati equation. Numerical examples demonstrate the superior performance of the proposed R-MPC scheme.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08070",
    "title": "Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure",
@@ -14,12 +62,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A Raspberry Pi-based testbed integrates vision lane-following, YOLO sign recognition, LiDAR predecessor tracking, LoRa radio, dynamic platooning, and a learned jammer detector (JATNet) with adaptive frequency hopping, evaluated under controlled software-defined-radio jamming.",
-    "plain": "Cars that drive in a tight convoy, with each vehicle following the one ahead, depend on wireless messages that an attacker could block with radio noise. This paper builds a small, low-cost robot-car system that drives itself, keeps its place in a convoy, and detects when someone is jamming its radio. When jamming is detected, the lead vehicle switches to other radio channels so the convoy can keep communicating.",
-    "why": "Platooning could ease traffic and improve safety, but it only works if the wireless link survives interference, so the attack-and-recovery design matters. The text reports demonstrations on small robot vehicles in controlled experiments; it does not show performance on full-size vehicles or on real roads, so how far the results transfer is unclear.",
+    "ai": true,
     "background": "- Platooning: vehicles driving closely behind one another, coordinated by wireless messages from a leader.\n- Jamming: deliberately transmitting radio noise to block communication.\n- LoRa: a long-range, low-power radio technology used here for vehicle messages.\n- Frequency hopping: switching among radio channels so that a jammer on one channel cannot block all traffic.\n- LiDAR: a laser sensor that measures distances, used here to track the vehicle ahead.\n- YOLO: a widely used fast object-detection method, here used to recognise traffic signs.\n- Software-defined radio (USRP-2901): programmable radio hardware, used here to generate controlled jamming.\n- Two-stream neural network: a model that processes two kinds of input features in parallel and combines them.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A Raspberry Pi-based testbed integrates vision lane-following, YOLO sign recognition, LiDAR predecessor tracking, LoRa radio, dynamic platooning, and a learned jammer detector (JATNet) with adaptive frequency hopping, evaluated under controlled software-defined-radio jamming.",
+    "plain": "Cars that drive in a tight convoy, with each vehicle following the one ahead, depend on wireless messages that an attacker could block with radio noise. This paper builds a small, low-cost robot-car system that drives itself, keeps its place in a convoy, and detects when someone is jamming its radio. When jamming is detected, the lead vehicle switches to other radio channels so the convoy can keep communicating.",
+    "why": "Platooning could ease traffic and improve safety, but it only works if the wireless link survives interference, so the attack-and-recovery design matters. The text reports demonstrations on small robot vehicles in controlled experiments; it does not show performance on full-size vehicles or on real roads, so how far the results transfer is unclear."
    },
    "abstract": "Autonomous vehicle platooning has the potential to improve traffic efficiency, roadway capacity, and driving safety through coordinated vehicle-to-vehicle cooperation. However, practical deployment requires the seamless integration of autonomous perception, reliable wireless communication, dynamic platoon management, and resilience against wireless jamming attacks. This paper presents a unified AI-enabled cyber-physical framework that integrates vision-based lane following, YOLO-based traffic-sign recognition, LiDAR-based predecessor tracking, reliable LoRa communication, dynamic platoon formation and reformation, intelligent jammer detection, and adaptive frequency hopping within a distributed embedded architecture. A lightweight Jammer-Aware Two-stream Network (JATNet) is proposed to jointly learn radio-quality and communication-reliability features for real-time wireless jammer detection. Upon persistent interference, the leader vehicle automatically performs adaptive frequency hopping to restore reliable communication while maintaining coordinated platoon operation. The proposed framework is implemented on Raspberry Pi-based autonomous robotic vehicles equipped with cameras, LiDAR sensors, RYLR896 LoRa transceivers, and an NI USRP-2901 software-defined radio for controlled wireless jamming experiments. Experimental results demonstrate reliable autonomous navigation, stable LiDAR-based predecessor tracking, successful dynamic platoon reconfiguration, accurate real-time jammer detection, and rapid communication recovery through adaptive frequency hopping. The proposed framework provides a practical, low-cost, and resilient solution for secure AI-enabled autonomous vehicle platooning.",
    "source": "arxiv"
@@ -36,12 +84,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Proposes Policy-Guided MPC, which builds the terminal cost and terminal constraint of a model predictive controller from a suboptimal guiding policy rather than from a steady state, and establishes recursive feasibility, performance bounds relative to that policy, and asymptotic stability.",
-    "plain": "Model predictive control is a method where a controller repeatedly plans a short sequence of future actions and applies only the first one. Standard versions need a target \"steady state\" (a resting operating point) to guarantee the system stays stable, but that point may not exist or may be undesirable, and forcing the system into a region around it can make the planning problem impossible to solve. This paper replaces that target with a state reached by simply running an existing, imperfect control policy forward in time.",
-    "why": "It offers a way to keep the stability guarantees of MPC without needing a steady state, which the text says can be unavailable or unwanted. The two numerical examples (obstacle avoidance and energy management) are the stated test cases; the text does not indicate how broadly the approach will generalize.",
+    "ai": true,
     "background": "- Model predictive control (MPC): at each time step, solve an optimization over a finite look-ahead horizon, apply the first action, and repeat.\n- Terminal cost and terminal constraint: extra penalty and restriction at the end of the look-ahead window, used to guarantee stability.\n- Steady state: an equilibrium the system can settle into and stay at.\n- Recursive feasibility: the guarantee that the optimization stays solvable at every future step once it is solvable at the start.\n- Asymptotic stability: the system's state eventually converges to the desired target.\n- Suboptimal control policy: any reasonable but not best-possible rule that maps states to actions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes Policy-Guided MPC, which builds the terminal cost and terminal constraint of a model predictive controller from a suboptimal guiding policy rather than from a steady state, and establishes recursive feasibility, performance bounds relative to that policy, and asymptotic stability.",
+    "plain": "Model predictive control is a method where a controller repeatedly plans a short sequence of future actions and applies only the first one. Standard versions need a target \"steady state\" (a resting operating point) to guarantee the system stays stable, but that point may not exist or may be undesirable, and forcing the system into a region around it can make the planning problem impossible to solve. This paper replaces that target with a state reached by simply running an existing, imperfect control policy forward in time.",
+    "why": "It offers a way to keep the stability guarantees of MPC without needing a steady state, which the text says can be unavailable or unwanted. The two numerical examples (obstacle avoidance and energy management) are the stated test cases; the text does not indicate how broadly the approach will generalize."
    },
    "abstract": "Model predictive control (MPC) commonly uses steady-state-based terminal costs and constraints to ensure closed-loop stability and performance. However, relying on steady-state-based terminal ingredients has two main drawbacks. First, a steady state may be unavailable or undesirable. Second, the terminal constraint may make the MPC problem infeasible if the terminal region is unreachable within the prediction horizon. This paper introduces Policy-Guided MPC, a framework that addresses these limitations by designing terminal costs and constraints from an available suboptimal control policy. Specifically, the terminal region is centered at a state reached by rolling out the policy, and the terminal cost penalizes deviations from this state. This construction requires neither a steady state nor a reference trajectory. We show recursive feasibility and derive performance bounds with respect to the guiding policy. Asymptotic stability is also established. Two numerical examples involving obstacle avoidance and energy management show that the framework improves performance while overcoming limitations associated with terminal ingredients derived from steady states.",
    "source": "arxiv"

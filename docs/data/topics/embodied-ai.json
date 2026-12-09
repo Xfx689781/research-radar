@@ -1,7 +1,62 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10347",
+   "title": "RAMACoBench: A Real-Time Asynchronous Closed-Loop Benchmark for Autonomous Driving under Realistic Temporal Constraints",
+   "url": "https://arxiv.org/abs/2612.10347",
+   "authors": [
+    "Shunyao Zhang",
+    "Yingfeng Cai",
+    "Ziheng Lu",
+    "Zhuoyi Jiang",
+    "Caizhen He",
+    "Qilong Wang",
+    "Long Chen",
+    "Hai Wang"
+   ],
+   "label": "arXiv:2612.10347v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "RAMACoBench is a closed-loop autonomous driving benchmark that runs the driving software asynchronously against a simulator so that real computation latency affects actuation timing, and adds long-horizon, time-resolved, hierarchical evaluation.",
+    "plain": "Many tests of self-driving software pause the simulated world while the software thinks, which hides how slow computation would affect a real car. This paper proposes a test setup where the driving software and the simulated world run separately, so delays in decisions show up in the results as they would on a real vehicle. The authors report that this setup exposes timing effects that the paused style of testing hides, and that the ranking of some driving methods changes compared with mainstream benchmarks.",
+    "why": "Self-driving systems are getting heavier to compute, so the gap between how they are benchmarked and how they run in real time matters for judging them fairly. The work is best seen as a new evaluation tool; the text does not show it has been adopted or validated beyond the authors' own experiments.",
+    "background": "- Closed-loop evaluation: the driving software controls a simulated car, and the simulated world reacts to its actions.\n- Synchronous (lockstep) execution: the simulation waits for the software to finish each step before moving on.\n- Asynchronous execution: the software and simulation run on their own clocks, so slow computation means the car acts on older information.\n- Latency and staleness: the delay between sensing and acting, and how out-of-date the information used for a decision is.\n- Route-level metrics: scores summarizing a whole drive, versus time-resolved metrics that track performance moment by moment.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "As autonomous driving models become increasingly capable and computationally intensive, balancing model complexity with real-time execution has emerged as a crucial challenge. However, many existing closed-loop benchmarks still rely on synchronous lockstep execution, where the simulation environment remains frozen during algorithm computation. As a result, runtime latency and its impact on actuation timing are largely masked, obscuring temporal misalignment among observation, decision-making, and actuation. Meanwhile, route-level aggregate metrics provide limited insight into how driving performance evolves over sustained operation. To address these limitations, we present RAMACoBench, a real-time asynchronous closed-loop benchmark designed to capture the temporal characteristics of real-world autonomous driving systems. Through process separation and asynchronous execution, RAMACoBench decouples the driving pipeline from environment progression, allowing actual runtime latency to directly affect actuation timing and naturally expose decision delays, information staleness, and other temporal pressures encountered in real-world deployment. On this foundation, RAMACoBench integrates sustained long-horizon operation with online time-resolved evaluation and introduces a hierarchical multidimensional evaluation system for fine-grained performance assessment. Experimental results show that the asynchronous mechanism of RAMACoBench effectively exposes temporal effects obscured by synchronous lockstep execution, while the relative performance of representative driving methods differs from that observed in mainstream synchronous benchmarks. Long-horizon experiments further reveal method-specific performance patterns and bottlenecks during sustained closed-loop operation. Overall, RAMACoBench provides a unified benchmark for system-level closed-loop evaluation under realistic temporal constraints.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09686",
+   "title": "An Intention and Interaction-Driven Fast-Slow Decision-Making System for Autonomous Driving Under Human Uncertainty",
+   "url": "https://arxiv.org/abs/2612.09686",
+   "authors": [
+    "Hai Lin",
+    "Shiyu Fang",
+    "Jiarui Zhang",
+    "Zhoudong Yan",
+    "Yiming Cui",
+    "Peng Hang",
+    "Jian Sun"
+   ],
+   "label": "arXiv:2612.09686v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A fast-slow autonomous driving framework in which an LLM-based slow module maps passenger preferences and nearby vehicles' inferred intentions to driving-style parameters and behavior-type probabilities, which then condition a fast optimizer for lateral and longitudinal control, with the approach evaluated in simulation studies and field tests.",
+    "plain": "Self-driving cars need to do two things at once: follow what the passenger asks for, such as a more relaxed or faster ride, and anticipate how other drivers and road users will behave. This paper proposes a two-layer system. A slower reasoning layer, built on a large language model (an AI text model), reads the scene, recent vehicle movements, and passenger instructions to set driving style and estimate how likely each nearby vehicle is to be a certain type of driver. A faster layer then plans steering and acceleration using those estimates, and the authors report results from comparison and ablation tests and from field tests in Tongji Smart Town.",
+    "why": "The work tries to combine personal rider preferences with game-theoretic reasoning about other drivers, a combination that matters if autonomous vehicles are to be deployed commercially. The text reports improvements in task success and traffic efficiency while keeping safety and comfort, but these are the authors' own evaluations, and it is unclear how well they transfer beyond the tested scenarios.",
+    "background": "- Autonomous driving decision-making: deciding when to change lanes, how fast to accelerate, and how to interact with other vehicles.\n- Large language model (LLM): an AI system trained on text that can interpret instructions and reason in natural language; here it is used as a \"slow\" high-level reasoner.\n- Fast-slow architecture: a common design where a slow module handles interpretation and planning while a fast module handles real-time control.\n- Bayesian game: a game-theory model where players are uncertain about each other's type or intentions and update beliefs as they observe behavior.\n- Lateral and longitudinal control: sideways (steering/lane) and forward (speed/acceleration) vehicle motion.\n- Intention inference: estimating what another road user is likely to do next from its past motion.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "As autonomous driving technology matures and enters commercial deployment, expectations of autonomous vehicles are expanding beyond safe point-to-point transportation to include responsiveness to passengers' personalized needs. However, accommodating passenger preferences while maintaining appropriate interactions with other road users remains a challenge, highlighting the need to integrate intention-driven and interaction-driven decision-making. To address this challenge, this paper proposes an intent-conditioned fast--slow decision-making framework that integrates large language model (LLM) reasoning with Bayesian games to unify intention understanding and interactive decision-making. The slow system processes scene information, motion histories, and passenger instructions, mapping passenger preferences and surrounding-vehicle intentions to driving-style parameters and probability distributions over behavioral types. Conditioned on these outputs, the fast system jointly optimizes lateral maneuvers and longitudinal acceleration under safety and motion constraints. Intention-inference evaluations, multi-scenario comparative and ablation studies, and passenger-instruction response experiments demonstrate that the proposed framework improves task success and traffic efficiency while maintaining safety and ride comfort, and adapts driving strategies to changing passenger requests and surrounding-vehicle behavior. The effectiveness of the system is confirmed in field interactions in Tongji Smart Town. The code is publicly available at https://github.com/RedwhiskeredBulbul/llmgame",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10060",
    "title": "ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis",
@@ -21,12 +76,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "ActuatorTwin identifies reusable joint dynamics (gravity, rotor inertia, static and dynamic friction) for robot arms from commands and encoder data alone, then uses a frozen model to improve simulation-to-real transfer and estimate external force across three arm platforms.",
-    "plain": "Robot simulators often miss the messy physics inside a robot's joints, such as sticking, slipping, and uneven resistance. This paper describes a method that learns these joint behaviors from ordinary movements, using only the motor commands and joint position readings, without extra force sensors. The authors report that one fixed model per robot gave millimeter-level accuracy in replaying motions and estimated sliding external force without force labels, with early tests on new tasks and reproducing a real failure.</plain>\n<parameter name=\"why\">Closing the gap between simulated and real robots is a practical bottleneck for training robot control policies, and better joint models could also help diagnose hardware faults. The text reports only preliminary cross-task and failure-reproduction results, so the generality of these claims is not yet established.</why>\n<parameter name=\"background\">- Sim-to-real transfer: training a robot controller in simulation and then deploying it on physical hardware, where mismatches in physics can cause failures.\n- Actuator dynamics: how a motor and its gearing respond to a command, including inertia (resistance to speed changes) and friction.\n- Stiction vs. sliding friction: stiction is the resistance that must be overcome to start motion; sliding friction acts once the parts are moving. Stick-slip is the jerky alternation between the two.\n- Quasi-static pose: holding the arm nearly still so that only gravity and friction matter, which helps separate those effects.\n- Encoders: sensors that report joint angle; torque-controlled and position-controlled arms are two common control styles.\n- External force estimation: inferring how hard the robot is being pushed without a force sensor.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "ActuatorTwin identifies reusable joint dynamics (gravity, rotor inertia, static and dynamic friction) for robot arms from commands and encoder data alone, then uses a frozen model to improve simulation-to-real transfer and estimate external force across three arm platforms.",
+    "plain": "Robot simulators often miss the messy physics inside a robot's joints, such as sticking, slipping, and uneven resistance. This paper describes a method that learns these joint behaviors from ordinary movements, using only the motor commands and joint position readings, without extra force sensors. The authors report that one fixed model per robot gave millimeter-level accuracy in replaying motions and estimated sliding external force without force labels, with early tests on new tasks and reproducing a real failure.</plain>\n<parameter name=\"why\">Closing the gap between simulated and real robots is a practical bottleneck for training robot control policies, and better joint models could also help diagnose hardware faults. The text reports only preliminary cross-task and failure-reproduction results, so the generality of these claims is not yet established.</why>\n<parameter name=\"background\">- Sim-to-real transfer: training a robot controller in simulation and then deploying it on physical hardware, where mismatches in physics can cause failures.\n- Actuator dynamics: how a motor and its gearing respond to a command, including inertia (resistance to speed changes) and friction.\n- Stiction vs. sliding friction: stiction is the resistance that must be overcome to start motion; sliding friction acts once the parts are moving. Stick-slip is the jerky alternation between the two.\n- Quasi-static pose: holding the arm nearly still so that only gravity and friction matter, which helps separate those effects.\n- Encoders: sensors that report joint angle; torque-controlled and position-controlled arms are two common control styles.\n- External force estimation: inferring how hard the robot is being pushed without a force sensor.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "Accurate actuator dynamics are essential for sim-to-real manipulation, yet standard simulators rarely capture joint nonlinearities, stiction, and directional asymmetry. Recovering these effects without external sensors is difficult because gravity, rotor inertia, and friction are tightly coupled in noisy motion. We present ActuatorTwin, a physics-guided, task-agnostic framework that identifies reusable joint dynamics from generic motions using commands and encoders. Mapping torque- and position-controlled arms into a unified torque domain, we isolate gravity via bidirectional quasi-static poses, identify rotor inertia via time integration, and train compact static and dynamic friction networks for a coupled stick-slip solver. Validation-matched Gaussian randomization covers remaining unmodeled jitter during policy training. Across Franka Research 3, SO101, and OpenManipulator-X, one frozen model per robot achieves millimeter-level rollout accuracy and sliding external force estimation without force labels, with preliminary results on cross-task sim-to-real transfer and real-failure reproduction.",
    "source": "arxiv"
@@ -48,12 +103,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "CoDriveD2T is a framework that uses LLM-negotiated driving decisions for cooperative vehicles and maps those decisions onto stage-aligned, refined future trajectories, evaluated mainly in lane-changing scenarios.",
-    "plain": "Self-driving cars that talk to each other can agree on what they plan to do, such as changing lanes, using a language model. The paper addresses a gap: an agreed-on decision in words does not always turn into a safe, smooth driving path. The authors propose three modules that tie the decision to vehicle dynamics, to stages of the planned path, and to the path refinement, and report up to a 16.78% gain in driving score in lane-changing tests.",
-    "why": "It targets a practical weakness of using language models in driving: high-level agreements may not be carried out faithfully by the low-level planner. The text reports gains only in its own experiments, and the abstract gives no details on the benchmark or baselines, so the size of the advance is hard to judge from this text alone.",
+    "ai": true,
     "background": "- Cooperative autonomous driving: multiple vehicles coordinating their plans, for example during lane changes.\n- Large language model (LLM): an AI text model that here is used to negotiate high-level intentions in plain language.\n- Trajectory: the sequence of future positions a vehicle plans to follow (waypoints).\n- Vehicle dynamics: physical limits of how a car can accelerate, brake, and turn.\n- Kinematic stages: distinct phases of motion along a planned path.\n- Driving score: a benchmark metric combining how well a simulated car completes its route safely.\n- Consensus-to-execution gap: the mismatch between what vehicles agree to do and what their motion planner actually produces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "CoDriveD2T is a framework that uses LLM-negotiated driving decisions for cooperative vehicles and maps those decisions onto stage-aligned, refined future trajectories, evaluated mainly in lane-changing scenarios.",
+    "plain": "Self-driving cars that talk to each other can agree on what they plan to do, such as changing lanes, using a language model. The paper addresses a gap: an agreed-on decision in words does not always turn into a safe, smooth driving path. The authors propose three modules that tie the decision to vehicle dynamics, to stages of the planned path, and to the path refinement, and report up to a 16.78% gain in driving score in lane-changing tests.",
+    "why": "It targets a practical weakness of using language models in driving: high-level agreements may not be carried out faithfully by the low-level planner. The text reports gains only in its own experiments, and the abstract gives no details on the benchmark or baselines, so the size of the advance is hard to judge from this text alone."
    },
    "abstract": "Large language models (LLMs) provide a promising semantic interface for cooperative autonomous driving by enabling vehicles to negotiate high-level intentions in complex traffic scenarios. However, existing LLM-based driving systems still exhibit a consensus-to-execution gap. Consensus decisions specify the intended behavior but lack explicit stage-wise alignment with future trajectories and consequently provide limited guidance on how the waypoints should evolve. Moreover, language-level decisions could overlook vehicle dynamics, and this hinders high-level consensus from being faithfully and safely translated by the low-level planner into continuous and executable trajectories. To address these challenges, we propose CoDriveD2T, a decision-to-trajectory grounding framework for cooperative autonomous driving. CoDriveD2T consists of three novel components, including (i) the LLM-based Consensus Decision Making (LCDM) module that generates driving decisions through negotiation and incorporates vehicle dynamics knowledge to reduce the risk of unsafe consensus; (ii) the Ordered Boundary Alignment (OBA) module that predicts the boundaries of different kinematic stages of the future waypoint sequence and aligns high-level decision semantics with these stages, respectively; and (iii) the Semantics-guided Trajectory Refinement (STR) module that further injects the aligned semantic guidance into the trajectory refinement process, guiding how the base waypoint sequence should be refined to realize the high-level consensus. Experimental results demonstrate that CoDriveD2T consistently and significantly outperforms existing approaches, achieving up to a 16.78\\% improvement in driving score in challenging lane-changing scenarios.",
    "source": "arxiv"

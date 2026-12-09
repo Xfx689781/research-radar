@@ -1,7 +1,60 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11552",
+   "title": "TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs",
+   "url": "https://arxiv.org/abs/2612.11552",
+   "authors": [
+    "Keanu Nichols",
+    "Dahye Kim",
+    "Zhuoqi Chen",
+    "Bryan A. Plummer",
+    "Deepti Ghadiyaram"
+   ],
+   "label": "arXiv:2612.11552v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper probes where temporal (time-related) information lives inside video multimodal LLMs and proposes TEMPURA, a lightweight module that routes intermediate visual-encoder features to the language decoder via relay tokens while keeping all pretrained components frozen.",
+    "plain": "Video AI models that answer questions about video often struggle with fine-grained timing, such as the order or timing of events. This paper looks inside these models and finds that the middle layers of the visual part hold rich timing information, but that signal fades by the final layers. The authors add a small add-on, TEMPURA, that carries those middle-layer visual features forward to the language part of the model, without retraining the original components.",
+    "why": "The work offers a concrete explanation for why video models miss fine temporal detail and a cheap fix that needs only about 1.1M added parameters. It reports gains on eight benchmarks across three existing models, but the text gives no details on how large those gains are relative to alternatives beyond a comparison claim, so its significance should be judged from the full paper.",
+    "background": "- Multimodal LLM (MLLM): a language model that also takes images or video as input.\n- Visual encoder and language decoder: the first part turns frames into features; the second part generates the answer text.\n- Linear probing: a test where a simple linear classifier is trained on a model's internal activations to see what information they contain.\n- Frozen weights: the pretrained model's parameters are not updated; only the small added module is trained.\n- Relay tokens: extra tokens that carry information from one part of the network to another.\n- Parameters (1.1M): the count of adjustable numbers in the add-on module, small relative to billion-parameter models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained temporal reasoning. Interpretability-based linear probing reveals that, across MLLMs, intermediate visual-encoder layers are temporally rich, but this signal dilutes toward the final layers. Motivated by this, we introduce TEMPURA, a lightweight framework that routes intermediate visual representations to the language decoder through relay tokens, leaving the native visual pathway intact. We explore three routing designs within TEMPURA, each using as few as 1.1M parameters with all pretrained MLLM components frozen. Regardless of the router, TEMPURA improves average accuracy across eight temporal reasoning and video understanding benchmarks by up to 8.2 points on InternVideo2-Chat-8B, 5.1 points on VideoChat2-Mistral-7B, and 3.1 points on Qwen2.5-VL-7B. We further compare TEMPURA against competing approaches and demonstrate superior performance in both temporal reasoning and video understanding. Our findings show where and how MLLMs process temporal signal, and offer a computationally efficient way to resurface it for better performance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10137",
+   "title": "The Object Is the State: A Configuration World Model for Procedural Video Understanding",
+   "url": "https://arxiv.org/abs/2612.10137",
+   "authors": [
+    "Di Wen",
+    "Wenhao Guo",
+    "Kailun Yang",
+    "Yufan Chen",
+    "Junwei Zheng",
+    "Ruiping Liu",
+    "Rainer Stiefelhagen",
+    "Kunyu Peng"
+   ],
+   "label": "arXiv:2612.10137v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proposes OCWM, a world model that tracks each component of an object as absent, in progress, or in place, and combines visual evidence with learned change dynamics to improve transition timing in procedural video segmentation on IMPACT, IndustReal, and CaptainCook4D.",
+    "plain": "The paper looks at videos of people assembling machines or cooking, and asks where the task currently stands: which steps are done, what state the object is in, and whether a mistake happened. The authors argue that tracking the object's physical state is a better guide than labeling each frame with an action, since the task moves forward only when the object actually changes. Their model recognizes the object's state and also models when those changes happen, and it reports clear gains in how accurately it times those changes.</plain>\n<parameter name=\"why\">The key finding is that recognizing states well is not the same as timing their changes well, and that explicitly modeling change improves timing on several benchmarks. This may matter for video monitoring of assembly and cooking, though the text does not show use beyond these benchmarks.",
+    "why": "",
+    "background": "- Temporal action segmentation: labeling each moment of a video with the step or action taking place.\n- Transition-F1: a score for whether predicted changes land within about one second of the annotated change.\n- F1@50: a segmentation score that counts a predicted segment as correct when it overlaps the true one by at least 50%.\n- World model: a model that keeps an internal estimate of the state of the world and predicts how it changes over time.\n- Posterior: the updated probability estimate of hidden states after seeing the evidence.\n- Frozen features: pretrained visual features that are not retrained for this task.\n- Benchmarks used: IMPACT and IndustReal (assembly), CaptainCook4D (cooking).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A central question in procedural video understanding, for tasks such as assembling a machine or cooking a dish, is where the procedure stands: which steps are complete, what state the object is in, and whether a mistake has occurred. We argue that progress in such procedures is better represented by the state of the manipulated object than by frame-wise action or step labels. The procedure advances when the object changes, whereas many actions leave it unchanged. Recognizing this state well does not mean timing its changes well. On the standard split of the IMPACT assembly benchmark, the strongest temporal action segmentation model on the same frozen video and image features recognizes the component states almost as well as our model. Yet its transition-F1, which scores changes within one second of their annotation, is 8 points lower. We introduce the Object-Configuration World Model (OCWM), a world model whose state is the configuration of the object, with each component absent, in progress, or in place. OCWM separates visual evidence for the current configuration from evidence for its changes and combines both with admissible dynamics induced from the training recordings. Exact inference yields one posterior for component states and completed steps. OCWM improves the best transition-F1 from 50 to 58 on this split and from 13 to 29 on the IndustReal assembly benchmark. On the CaptainCook4D cooking benchmark, it improves step segmentation by 6.6 F1@50 points over the strongest segmentation model. Applied to two other segmentation models, it raises their transition-F1 on IMPACT by 12 and 13 points. These results support persistent object state and explicit change modeling as a foundation for procedural video understanding. The source code is publicly available at https://github.com/Kratos-Wen/OCWM.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08418",
    "title": "CLARA-CF: Clinically Localised, Attention-Guided, and Representation Anchored Counterfactuals for Medical Imaging",
@@ -15,12 +68,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "CLARA-CF is a counterfactual image-generation framework for medical vision foundation models that uses patch-level predictions, spatial guidance, and real target-class examples in representation space, evaluated on chest X-rays (CheXpert, Rad-DINO) and dermoscopy (ISIC2019, PanDerm).",
-    "plain": "The paper looks at how to make a medical image-analysis AI show what would need to change in a scan to flip its prediction, for example from \"disease present\" to \"absent\". The authors' concern is that a flip can come from edits outside the actual condition, such as unrelated markers or patient details. Their framework aims to keep the edits inside the relevant area and to steer them toward real examples of the target class, and the text reports that this improves overlap with annotated lesion regions and helps the flip happen.",
-    "why": "Checking what an AI model is actually sensitive to is important before trusting it in clinical settings, and this offers a way to probe that using paired image edits. The text does not show how these probes relate to real clinical use or to other models, so its broader value is still an open question.",
+    "ai": true,
     "background": "- Counterfactual explanation: a minimally edited version of an input that changes the model's output, used to reveal what the model relies on.\n- Medical vision foundation model: a large image model pretrained on many scans, then adapted to medical tasks (here Rad-DINO and PanDerm).\n- Chest radiography and dermoscopy: X-ray and skin-lesion photography; CheXpert and ISIC2019 are public labelled datasets.\n- Patch-level prediction: scoring small image regions separately so the model's evidence can be localised.\n- Representation space: the model's internal numeric description of images, where nearby points look similar.\n- Subgroup disparity: differences in model performance across groups such as sex or age.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "CLARA-CF is a counterfactual image-generation framework for medical vision foundation models that uses patch-level predictions, spatial guidance, and real target-class examples in representation space, evaluated on chest X-rays (CheXpert, Rad-DINO) and dermoscopy (ISIC2019, PanDerm).",
+    "plain": "The paper looks at how to make a medical image-analysis AI show what would need to change in a scan to flip its prediction, for example from \"disease present\" to \"absent\". The authors' concern is that a flip can come from edits outside the actual condition, such as unrelated markers or patient details. Their framework aims to keep the edits inside the relevant area and to steer them toward real examples of the target class, and the text reports that this improves overlap with annotated lesion regions and helps the flip happen.",
+    "why": "Checking what an AI model is actually sensitive to is important before trusting it in clinical settings, and this offers a way to probe that using paired image edits. The text does not show how these probes relate to real clinical use or to other models, so its broader value is still an open question."
    },
    "abstract": "Visual counterfactual explanations show how an image can be modified to change a model prediction, supporting both interpretation and sensitivity analysis of model behaviour. In medical imaging, however, a valid prediction flip may result from changes outside the relevant pathology or from modifications to unrelated clinical evidence. We introduce CLARA-CF, a counterfactual generation framework for medical vision foundation models that combines patch-level prediction, spatial guidance, and real target-class exemplars in representation space. The framework is evaluated on chest radiography using CheXpert and Rad-DINO, and on dermoscopy using ISIC2019 and PanDerm. Patch-level evidence improves correspondence between counterfactual changes and annotated pathology or lesion regions across both modalities, while spatial guidance further concentrates modifications within clinically relevant regions. Representation anchoring encourages counterfactuals towards nearby observed target-class examples and improves target attainment. Protected-attribute and artefact interventions involving sex, age, and rulers further evaluate preservation of non-target diagnostic predictions. Combining subgroup disparities with paired counterfactual responses exposes model sensitivities that may not be apparent from subgroup metrics alone. CLARA-CF therefore supports clinically evaluated counterfactual generation and complementary sensitivity probing of medical vision models.",
    "source": "arxiv"
@@ -38,12 +91,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Coarse-to-Sparse (C2S) Diffusion speeds up diffusion transformers for image and video generation by increasing resolution and restricting attention progressively during denoising, with schedules derived from the model's power spectrum.",
-    "plain": "Image and video generators work by starting from noise and gradually cleaning it up into a picture, but the core attention step gets much more expensive as images get larger or videos get longer. This paper proposes a way to speed that up: it begins with a small, blurry version of the content and only adds resolution and fine detail in later steps, while focusing attention on fewer places as the detail appears. The authors report speedups of up to 12.8x on images and 7.6x on videos for existing pre-trained models without retraining.",
-    "why": "Generating high-resolution or long video is currently costly, so a method that cuts this cost without retraining could matter for practical use. The text reports speedups and quality retention, but the evidence here is only the abstract, so the size of the real-world benefit and how it compares with other acceleration methods are unclear.",
+    "ai": true,
     "background": "- Diffusion models: generators that create content by reversing a gradual noising process, one denoising step at a time.\n- Diffusion transformers: diffusion models that use transformer neural networks, whose attention step compares every token (small image or video patch) with every other.\n- Quadratic scaling: doubling the number of tokens roughly quadruples attention cost, which is why high resolution and long video are expensive.\n- Power spectrum: a measure of how much image or video content sits at each level of detail, from coarse shapes (low frequency) to fine edges (high frequency).\n- Training-free acceleration: speeding up an existing trained model without further training.\n- Few-step distillation: training a model to produce results in very few denoising steps.\n- World-action models: models that predict or simulate the outcomes of actions, used in robotics and embodied AI.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Coarse-to-Sparse (C2S) Diffusion speeds up diffusion transformers for image and video generation by increasing resolution and restricting attention progressively during denoising, with schedules derived from the model's power spectrum.",
+    "plain": "Image and video generators work by starting from noise and gradually cleaning it up into a picture, but the core attention step gets much more expensive as images get larger or videos get longer. This paper proposes a way to speed that up: it begins with a small, blurry version of the content and only adds resolution and fine detail in later steps, while focusing attention on fewer places as the detail appears. The authors report speedups of up to 12.8x on images and 7.6x on videos for existing pre-trained models without retraining.",
+    "why": "Generating high-resolution or long video is currently costly, so a method that cuts this cost without retraining could matter for practical use. The text reports speedups and quality retention, but the evidence here is only the abstract, so the size of the real-world benefit and how it compares with other acceleration methods are unclear."
    },
    "abstract": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law spectra of images and videos suggest that diffusion models resolve coarse low-frequency structure early in denoising, with attention increasingly localized as high-frequency details emerge. We propose Coarse-to-Sparse (C2S) Diffusion, a principled framework that accelerates diffusion models by progressively increasing resolution and localizing attention during denoising. To this end, we use the model's power spectrum to determine spatiotemporal coarse and sparse schedules with only two hyperparameters. C2S accelerates pre-trained diffusion models training-free by up to 12.8x on images, 7.6x on videos, and 86.6x with few-step distillation, generating faster than one base-model denoising step while maintaining high generation quality. It also accelerates world-action models while maintaining success rate, improves quality and efficiency with post-training, and supports pre-training with an order of magnitude less compute.",
    "source": "arxiv"

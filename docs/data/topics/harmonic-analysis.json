@@ -1,7 +1,50 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11307",
+   "title": "Gelfand-Shilov Operators and Quantum Time-Frequency Analysis",
+   "url": "https://arxiv.org/abs/2612.11307",
+   "authors": [
+    "Franz Luef",
+    "Edoardo Pucci"
+   ],
+   "label": "arXiv:2612.11307v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Defines Gelfand-Shilov classes of operators (the operator analogue of Gelfand-Shilov test functions), characterizes them via phase-space short-time Fourier transforms of Weyl symbols for polarized Cohen's class operators, and gives a characterization in terms of Garg-Thangavelu Hermite operators.",
+    "plain": "This paper studies a family of mathematical objects called operators, which act on functions and describe quantum-style measurements of position and frequency. The authors define an operator version of the Gelfand-Shilov classes, which are collections of very smooth, rapidly decaying functions. They then show that these operator classes can be described using a time-frequency tool called the short-time Fourier transform, and using a special family of Hermite operators.",
+    "why": "The text describes these as characterizations, meaning the classes can be identified by checkable conditions, which is the main contribution. The text does not state applications, so any link to quantum signal processing or physics is a plausible but unconfirmed connection.",
+    "background": "- Operators: maps that take a function and return another function; in quantum mechanics they represent observables.\n- Gelfand-Shilov classes: spaces of functions that are both very smooth and decay very fast, used as test functions in analysis.\n- Short-time Fourier transform: a way to see how a signal's frequency content changes over time (a time-frequency picture).\n- Weyl symbol: a function on phase space (position and momentum together) that encodes an operator.\n- Cohen's class: a family of time-frequency distributions that smooth out the quantum-style phase-space picture.\n- Hermite functions and operators: a standard orthogonal basis of functions tied to the quantum harmonic oscillator.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce the class of Gelfand-Shilov operators that plays the same role as the class of test functions of Gelfand-Shilov plays in harmonic analysis, and the $\\epsilon$-Gelfand-Shilov classes. In the case of functions, there is a characterization of these classes of functions in terms of the short-time Fourier transform. We derive analogous results for the polarized Cohen's class of operators, which rely on expressing the latter in terms of the phase space short-time Fourier transform of their respective Weyl symbols. Finally, we prove a characterization of the Gelfand-Shilov classes of operators in terms of Garg-Thangavelu's Hermite operators.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09350",
+   "title": "Sharp Lipschitz retraction constants for hyperspaces of convex sets",
+   "url": "https://arxiv.org/abs/2612.09350",
+   "authors": [
+    "Leonid V. Kovalev"
+   ],
+   "label": "arXiv:2612.09350v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper determines sharp Lipschitz retraction constants for the Hausdorff hyperspace of bounded closed convex subsets of a closed convex set in a real Banach space, including explicit values for Hilbert spaces and compact convex values.",
+    "plain": "The paper studies a space whose points are themselves convex blobs (sets) taken from a larger convex region, measured by the Hausdorff distance, which says how far apart two sets are. It asks how well one can \"fold\" or retract this big space back onto a smaller piece while keeping distances from stretching too much. The text reports the best possible stretch factor in general, 2e, and gives a sharper value, the square root of 8e, for Hilbert spaces.",
+    "why": "Sharp constants pin down exactly how much distortion is unavoidable, which is useful for judging what geometric structures can be embedded or retracted nicely. The text does not say what applications or further connections it has, so the wider significance is unclear from this excerpt alone.",
+    "background": "- Banach space: a complete normed vector space, the general setting for infinite-dimensional geometry.\n- Convex set: a set containing the straight segment between any two of its points.\n- Hausdorff distance: a way to measure how far apart two sets are, by the largest gap from a point in one set to the nearest point in the other.\n- Lipschitz map: a map whose output distances are at most a fixed multiple of input distances; the smallest such multiple is the Lipschitz constant.\n- Retract / absolute Lipschitz retract: a space that can be mapped back onto a subset with bounded distortion, in every setting where it embeds.\n- Hilbert space: an infinite-dimensional space with an inner product, where angles and lengths behave like Euclidean geometry.\n- Reflexive and separable: technical conditions on the Banach space; separable means it has a countable dense subset.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $\\mathcal{H}(C)$ be the Hausdorff hyperspace of nonempty bounded closed convex subsets of a nonempty closed convex set $C$ in a real Banach space. We prove that $2e$ is the sharp universal absolute Lipschitz retract constant of $\\mathcal{H}(C)$. A compact convex subset of a separable reflexive Banach space attains it. For Hilbert spaces the sharp bound is $\\sqrt{8e}$, attained for every closed convex set of infinite affine dimension. For compact convex values the constant is below $14$ in separable Banach spaces and can be infinite in nonseparable ones.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08476",
    "title": "A $BLO$-type John-Nirenberg space and maximal functions",
@@ -15,12 +58,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper introduces LJN_p, a subspace of the John-Nirenberg space JN_p defined by lower oscillation conditions, shows it is strictly between L^p and JN_p, and studies how dyadic and non-dyadic Hardy-Littlewood maximal functions act on these spaces.",
-    "plain": "The paper studies a family of function spaces, which are collections of functions sorted by how much they wiggle or vary across intervals. The authors define a smaller collection, LJN_p, by looking at how small the local variation can get, and show it is genuinely different from both the ordinary L^p class and the larger John-Nirenberg class. They also examine a standard averaging operation, the maximal function, and find that in the dyadic (grid-based) setting it moves functions from the larger class into this smaller one, while in the non-dyadic setting it fails to keep functions in the required classes.",
-    "why": "Maximal functions are basic tools in harmonic analysis, and knowing exactly which function spaces they preserve clarifies their limits. The text does not indicate wider applications, so the broader significance beyond this area is unclear.",
+    "ai": true,
     "background": "- Function spaces: classes of functions grouped by a size or regularity condition.\n- L^p space: functions whose p-th power is integrable; a standard benchmark class.\n- BMO / John-Nirenberg space JN_p: functions whose average oscillation over every interval is bounded; the paper's starting point.\n- Lower oscillation: a companion to the usual oscillation measure, looking at how small local variation can be.\n- Dyadic intervals: intervals from a fixed nested grid of halves, which makes calculations simpler than general intervals.\n- Hardy-Littlewood maximal function: takes the largest average of |f| over intervals containing a point; a standard averaging tool.\n- Boundedness: a map is bounded between two spaces if it sends functions in one into the other.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces LJN_p, a subspace of the John-Nirenberg space JN_p defined by lower oscillation conditions, shows it is strictly between L^p and JN_p, and studies how dyadic and non-dyadic Hardy-Littlewood maximal functions act on these spaces.",
+    "plain": "The paper studies a family of function spaces, which are collections of functions sorted by how much they wiggle or vary across intervals. The authors define a smaller collection, LJN_p, by looking at how small the local variation can get, and show it is genuinely different from both the ordinary L^p class and the larger John-Nirenberg class. They also examine a standard averaging operation, the maximal function, and find that in the dyadic (grid-based) setting it moves functions from the larger class into this smaller one, while in the non-dyadic setting it fails to keep functions in the required classes.",
+    "why": "Maximal functions are basic tools in harmonic analysis, and knowing exactly which function spaces they preserve clarifies their limits. The text does not indicate wider applications, so the broader significance beyond this area is unclear."
    },
    "abstract": "In this paper, we introduce a subset $LJN_p$ of the John-Nirenberg space $JN_p$ that is defined in terms of lower oscillations. We prove that $LJN_p$ is non-trivial in the sense that it neither coincides with $L^p$ nor $JN_p$. Moreover, we show that the dyadic Hardy-Littlewood maximal function, which is known to be bounded on dyadic $JN_p$, actually maps dyadic $JN_p$ functions to dyadic $LJN_p$ functions. Lastly, we show that the non-dyadic Hardy-Littlewood maximal function does not map $JN_p$ to $JN_p$, nor $LJN_p$ to $JN_p$.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proves sharp (L^p - L^{p'}) norm decay rates for Fourier oscillatory integral operators whose phase function S(x,y) is nonsmooth, using a dyadic decomposition along zero curves of the mixed second derivative S_xy, an operator van der Corput lemma, and Cauchy-type bounds on polynomial roots.",
-    "plain": "The paper studies a family of integral operators, which are averaging processes that weight a function by a rapidly oscillating exponential whose exponent (the phase) is not smooth. The authors ask how fast these operators shrink functions when measured between two different L^p spaces, and they claim the rates they obtain are sharp. Their method differs from the standard approach used for smooth phases, and the text says it may extend to other nonsmooth phases and to phases that are differentiable in x and y in asymmetric ways.",
-    "why": "Decay estimates of this kind control how oscillatory operators behave, which matters for wave equations and Fourier restriction-type problems in analysis. The text does not show concrete applications, so the wider connections are unclear from the excerpt alone.",
+    "ai": true,
     "background": "- Fourier integral operator: an averaging operator that multiplies a function by e^{iS(x,y)} and integrates; the phase S controls the oscillation.\n- L^p spaces: families of functions whose p-th power is integrable; the operator is measured as a map from one L^p space to the dual L^{p'} space, where 1/p + 1/p' = 1.\n- Norm decay rate: how the size of the operator norm shrinks as the oscillation parameter grows.\n- Van der Corput lemma: a classical estimate bounding oscillatory integrals using derivatives of the phase; the paper proves an operator version for nonsmooth phases.\n- Mixed derivative S_xy: the second derivative in x and y together, whose zero set drives the decomposition.\n- Dyadic (2^{-l}) decomposition: splitting the domain into pieces at scales that halve each time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves sharp (L^p - L^{p'}) norm decay rates for Fourier oscillatory integral operators whose phase function S(x,y) is nonsmooth, using a dyadic decomposition along zero curves of the mixed second derivative S_xy, an operator van der Corput lemma, and Cauchy-type bounds on polynomial roots.",
+    "plain": "The paper studies a family of integral operators, which are averaging processes that weight a function by a rapidly oscillating exponential whose exponent (the phase) is not smooth. The authors ask how fast these operators shrink functions when measured between two different L^p spaces, and they claim the rates they obtain are sharp. Their method differs from the standard approach used for smooth phases, and the text says it may extend to other nonsmooth phases and to phases that are differentiable in x and y in asymmetric ways.",
+    "why": "Decay estimates of this kind control how oscillatory operators behave, which matters for wave equations and Fourier restriction-type problems in analysis. The text does not show concrete applications, so the wider connections are unclear from the excerpt alone."
    },
    "abstract": "This paper establishes sharp $(L^p-L^{p'})$-norm decay rates for Fourier oscillatory integral operators whose phase is a class of \\textbf{nonsmooth} functions. Our method differs from the one used for smooth phases. Namely, we use a simple $2^{-\\ell}$-decomposition along the zero curves of $S_{xy}^{''}(x, y)$; we prove an operator Corput lemma that is suitable for nonsmooth phases; and we choose Cauchy-type upper and lower bounds of the moduli of roots of the associated polynomial, so that no further decomposition is needed (Step 2 p. \\pageref{step-2}). This approach can be applied for other nonsmooth phases, and for those whose differentiability in variables $x$ and $y$ is asymmetric.",
    "source": "arxiv"

@@ -1,7 +1,50 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10102",
+   "title": "Approximation in the mean and bounded point evaluations on reduced Stein curves",
+   "url": "https://arxiv.org/abs/2612.10102",
+   "authors": [
+    "Mihai Putinar"
+   ],
+   "label": "arXiv:2612.10102v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "For an open Riemann surface with a finite positive measure of compact support, the analytic functions are non-dense in L^p(m) (p finite, at least 1) exactly when there is a nonempty open set of analytic bounded point evaluations, with extensions to reduced Stein curves and closed analytic curves in affine space.",
+    "plain": "This paper studies when simple \"analytic\" functions (smooth functions of a complex variable, defined on a curved complex surface) can approximate every reasonable function in an averaged-error sense, where the averaging is done with respect to a chosen measure. It shows a sharp yes-or-no dichotomy: either the approximation works everywhere, or there is an open region where the values of these functions are controlled by point evaluations. The authors extend the result from simple surfaces to more general singular curves and to polynomial and entire-function restrictions.</plain>\n<why>The result gives a clean equivalence between a density property and a point-evaluation property, which is the kind of structural statement specialists in approximation theory look for. The text does not indicate applications beyond this setting, and it is not clear from the abstract how far the techniques reach outside complex analysis on curves.</why>\n<background>\n- Riemann surface: a one-dimensional complex manifold, essentially a surface that can be locally described by a complex coordinate.\n- Analytic function: a function that is locally given by a convergent power series in the complex coordinate.\n- L^p space: the set of functions whose p-th power has finite integral against a measure; the \"error\" is measured by that average.\n- Density: a family is dense if its members can get arbitrarily close to every function in the space.\n- Bounded point evaluation: a point where the function's value is controlled by its L^p norm, so nearby values cannot blow up.\n- Analytic capacity: a planar measure of how large a set is for bounded analytic functions.\n- Stein curve: a complex curve with good global analytic properties, allowing solutions to certain extension problems.\n- Moment problem: a question about whether a sequence of integrals determines a measure or function.\n</background>\n<difficulty>research-level</difficulty>\n</invoke>",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Let M be an open Riemann surface and let m be a finite positive measure with compact support in M. For every p finite and greater or equal than 1, the analytic functions on M fail to be dense in Lebesgue space of order p associated to m, if and only if they admit a nonempty open set of analytic bounded point evaluations. The proof combines the planar analytic capacity estimates of Aleman, Richter, Sundberg and Tolsa with a global Cauchy kernel of Scheinberg-Forstneric type on the surface. Analytic normalization and a global conductor transfer the result to reduced Stein curves, allowing infinitely many singular points and atomic measures; on a closed analytic curve in complex affine space the same dichotomy holds for restrictions of polynomials and of entire functions. Explicit kernels on elliptic and transcendental curves, a Swiss-cheese example for unrestricted rational approximation, and a comparison with moment problems on non-compact one-dimensional supports delimit the hypotheses.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08095",
+   "title": "Spread relation for slowly moving hypersurfaces and growth of holomorphic curves into projective varieties with radially distributed targets",
+   "url": "https://arxiv.org/abs/2612.08095",
+   "authors": [
+    "Duc Quang Si",
+    "Thi Nhung Nguyen"
+   ],
+   "label": "arXiv:2612.08095v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proves a spread relation for holomorphic curves from the complex plane into projective space, with respect to slowly moving hypersurfaces that are slow only outside a set of finite measure, and applies it to growth bounds for curves into projective varieties with deficient and radially distributed targets.",
+    "plain": "This is a pure mathematics paper about smooth \"curves\" of complex numbers mapped into higher-dimensional geometric spaces, and how fast such curves can grow. The authors study how these curves interact with families of surfaces (hypersurfaces) that change slowly, and they prove a relation describing how the curves are spread across those surfaces. They then use this to bound how quickly the curves can grow when certain surfaces are avoided in specified ways.",
+    "why": "Results of this kind extend classical value distribution theory (Nevanlinna theory) and come with examples showing the bounds are sharp and that some assumptions are needed. The text does not claim wider applications beyond this area.",
+    "background": "- Holomorphic curve: a smooth map from the complex plane (or a disk) into a complex geometric space, roughly a complex-valued function of one variable.\n- Projective space: the standard geometric setting in which lines and higher flat objects are built from ratios of coordinates.\n- Hypersurface: a generalized surface defined by a polynomial equation, one dimension less than the ambient space.\n- Slowly moving hypersurface: a surface whose defining equation grows slowly along the curve, so it can be treated as nearly fixed.\n- Deficient hypersurface: one that the curve meets rarely, in a quantified sense.\n- Nevanlinna theory: the classical framework measuring how often and how fast a complex function takes given values.\n- Set of finite measure: a set small enough in a length-type sense that it can be ignored for growth estimates.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we give a spread relation for holomorphic curves from $\\mathbb C$ into a projective space and slowly moving hypersurfaces. The hypersurfaces are slow only outside a set of finite measure. As an application, we study the growth of holomorphic curves from $\\mathbb C$ into a projective variety with a deficient slowly moving hypersurface and an arbitrary family of radially distributed ones. Some consequences are given, and examples show that the bound is sharp and some assumptions cannot be omitted.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10288",
    "title": "On a question of Kobayashi",
@@ -13,12 +56,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper constructs disk bundles over compact Riemann surfaces of genus at least five whose Bergman metric is complete while all holomorphic functions are constant, and uses these to answer Kobayashi's question negatively in every complex dimension n ≥ 2.",
-    "plain": "Mathematicians study a kind of geometry on complex spaces, called the Bergman metric, which measures distances in a way tied to the holomorphic (complex-differentiable) functions on the space. A known result says that for regions in ordinary complex space, a complete Bergman metric forces the region to be \"holomorphically convex,\" meaning it has enough holomorphic functions to pin down its shape. This paper builds specific counterexample spaces showing the same implication can fail for general complex manifolds.",
-    "why": "It answers a question Kobayashi posed, showing the link between metric completeness and function-theoretic convexity does not extend beyond the classical setting. The text does not say how this affects wider applications, so its significance beyond this question is unclear.",
+    "ai": true,
     "background": "- Complex manifold: a space that locally looks like complex coordinates, generalizing the complex plane.\n- Holomorphic function: a complex-valued function that is complex-differentiable; the paper's examples have only constant ones.\n- Bergman metric: a distance structure defined from holomorphic functions; \"complete\" means no finite-length path runs off to a missing boundary.\n- Holomorphically convex: a space with enough holomorphic functions to separate points and control how it can be exhausted by compact pieces.\n- Riemann surface: a one-complex-dimensional complex manifold; genus is the number of \"handles\" on it.\n- Disk bundle: a family of disks parametrized by a base surface, locally a product.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs disk bundles over compact Riemann surfaces of genus at least five whose Bergman metric is complete while all holomorphic functions are constant, and uses these to answer Kobayashi's question negatively in every complex dimension n ≥ 2.",
+    "plain": "Mathematicians study a kind of geometry on complex spaces, called the Bergman metric, which measures distances in a way tied to the holomorphic (complex-differentiable) functions on the space. A known result says that for regions in ordinary complex space, a complete Bergman metric forces the region to be \"holomorphically convex,\" meaning it has enough holomorphic functions to pin down its shape. This paper builds specific counterexample spaces showing the same implication can fail for general complex manifolds.",
+    "why": "It answers a question Kobayashi posed, showing the link between metric completeness and function-theoretic convexity does not extend beyond the classical setting. The text does not say how this affects wider applications, so its significance beyond this question is unclear."
    },
    "abstract": "A classical theorem states that a domain in $\\mathbb{C}^n$ with a complete Bergman metric is holomorphically convex. Kobayashi asked whether the same holds for an arbitrary complex manifold. In this paper, we construct a disk bundle $D$ over each compact Riemann surface of genus at least five such that the Bergman metric of $D$ is complete and every holomorphic function on $D$ is constant. Building on these examples, we give counterexamples to Kobayashi's question in every complex dimension $n \\geq 2$.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper extends Ueda's linearization theorem, which concerns unitary flat normal line bundles on curves in complex surfaces, to connected compact reduced curves that may have singularities.",
-    "plain": "The paper is about a question in complex geometry: how to describe shapes (curves) sitting inside a complex surface together with a certain kind of twisting \"rule\" attached to them. A known result of Ueda covers smooth curves, and this work extends it to curves that may have pinch points or self-crossings. The authors do this by extending functions defined on the curve across its singular spots, using a classical interpolation formula together with careful size bounds on small neighborhoods of those spots.",
-    "why": "Extending a known theorem from smooth to singular curves is a natural step in the field, and the text presents it as a generalization of Ueda's result. The text does not say what further applications it leads to, so its wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Complex surface: a space locally like the complex plane in two complex dimensions.\n- Compact reduced curve: a closed, finite-size one-dimensional complex set with no hidden multiplicities; \"singular\" means it has points where it is not smooth, such as crossings or cusps.\n- Line bundle: a family of one-dimensional vector spaces attached to each point, roughly a consistent way of assigning a number-like object everywhere.\n- Unitary flat line bundle: a line bundle whose transition \"twists\" have absolute value one and are locally constant; it is described by a representation of the fundamental group.\n- Ueda's linearization theorem: a classical result describing when such bundles on a curve can be made to look simple (linear) in a neighborhood.\n- Hermite interpolation: a formula that builds a function matching prescribed values and derivatives at given points.\n- L-infinity estimate: a bound on the largest size a function takes on a set.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends Ueda's linearization theorem, which concerns unitary flat normal line bundles on curves in complex surfaces, to connected compact reduced curves that may have singularities.",
+    "plain": "The paper is about a question in complex geometry: how to describe shapes (curves) sitting inside a complex surface together with a certain kind of twisting \"rule\" attached to them. A known result of Ueda covers smooth curves, and this work extends it to curves that may have pinch points or self-crossings. The authors do this by extending functions defined on the curve across its singular spots, using a classical interpolation formula together with careful size bounds on small neighborhoods of those spots.",
+    "why": "Extending a known theorem from smooth to singular curves is a natural step in the field, and the text presents it as a generalization of Ueda's result. The text does not say what further applications it leads to, so its wider significance is unclear from the abstract alone."
    },
    "abstract": "We give a generalization of Ueda's linearization theorem to connected compact reduced curves, possibly singular, with unitary flat normal line bundles in non-singular complex surfaces. The proof uses Hermite's interpolation formula to extend holomorphic functions from a curve with $L^\\infty$ estimates on suitably chosen neighborhoods of singular points.",
    "source": "arxiv"

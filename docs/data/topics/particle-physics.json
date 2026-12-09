@@ -1,7 +1,51 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10674",
+   "title": "Non-perturbative QCD inputs for axion phenomenology: status and perspectives",
+   "url": "https://arxiv.org/abs/2612.10674",
+   "authors": [
+    "Claudio Bonanno"
+   ],
+   "label": "arXiv:2612.10674v1",
+   "primary_category": "hep-lat",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A conference-style review of lattice QCD determinations of non-perturbative inputs (such as topological susceptibility and related quantities) for axion phenomenology, compared against chiral effective theory and semiclassical predictions, with an outlook on future directions.",
+    "plain": "This is a review talk about the theory of the axion, a hypothetical particle proposed to explain a puzzle in the strong nuclear force. The author surveys computer simulations of quark and gluon physics that estimate key quantities needed to predict axion properties, and compares them with other theoretical approaches. The abstract does not give specific numerical results, so the summary here is only of the review's scope.",
+    "why": "Axion properties, such as its mass, depend on hard-to-compute strong-force quantities, so reliable inputs matter for interpreting dark matter and laboratory searches. The text does not say how far these results would change current experimental expectations.",
+    "background": "- Axion: a hypothetical light particle proposed to solve the \"strong CP problem\" (why the strong force seems to obey a symmetry it could in principle violate).\n- Quantum chromodynamics (QCD): the theory of the strong force binding quarks and gluons into protons and neutrons.\n- Lattice QCD: computer simulations that discretize space and time to compute strong-force quantities from first principles.\n- Non-perturbative: effects too strong for ordinary step-by-step approximation methods; they need simulations or other special tools.\n- Topological susceptibility: a measure of how fluctuations of gluon field configurations behave; a key input for axion mass.\n- Chiral effective theory and semiclassical methods: approximate theoretical frameworks used as cross-checks.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "I will review the status of non-perturbative QCD inputs for axion phenomenology. I will summarize existing lattice QCD results, and I will outline how they compare with available predictions coming from chiral effective theories and semiclassics. I will conclude delineating the main future directions that are currently being explored to further develop this field.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.07872",
+   "title": "Fate of the Electroweak Vacuum in Standard Model Warm Inflation",
+   "url": "https://arxiv.org/abs/2612.07872",
+   "authors": [
+    "Kyohei Mukaida",
+    "Tenta Tsuji",
+    "Hidenaga Watanabe"
+   ],
+   "label": "arXiv:2612.07872v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper argues that dissipation sustaining Standard Model warm inflation, via QCD sphalerons, can generate charge asymmetries that Bose-Einstein condense the Higgs and trigger decay of the electroweak vacuum, excluding part of the CMB-allowed parameter space.",
+    "plain": "The paper looks at whether a hot early-universe scenario, in which the universe expanded while filled with a hot bath of particles, could destabilize the current state of the Higgs field, the field that gives particles their masses. The authors suggest that the same energy loss that keeps this scenario running can build up imbalances of particle charge, which can pile the Higgs into a condensate that may run away or get stuck. Tracking this process, they report that part of the range of settings previously allowed by cosmic microwave background observations is ruled out.",
+    "why": "Whether the electroweak vacuum is stable is a long-standing question in particle physics, and this work links it to early-universe inflation and to measurable predictions such as the scalar spectral index n_s. The text does not establish how robust the exclusion is, and the authors only say inflaton dissipation may be altered, so the broader implications remain unclear.",
+    "background": "- Electroweak vacuum: the lowest-energy state of the Higgs field; if it is only metastable, it could in principle decay.\n- Warm inflation: a model of the early universe's rapid expansion in which the inflaton field continuously loses energy to a hot particle bath, rather than cooling down afterward.\n- Dissipation: the transfer of energy from the inflaton into the surrounding hot particles.\n- Sphalerons: rare transitions in the Standard Model that change the balance of particle charges (quarks and leptons).\n- Chemical potential: a measure of how many extra particles of a given charge there are; a large one can push bosons into a Bose-Einstein condensate, where many particles share one quantum state.\n- Thermal tunneling: the Higgs crossing an energy barrier by being kicked over it by heat.\n- Scalar spectral index n_s: a measured number describing how the density fluctuations of the early universe vary with scale; CMB (cosmic microwave background) data constrain it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that the very dissipation that sustains Standard Model warm inflation can trigger the decay of the electroweak vacuum. One might instead expect the thermal bath to protect the vacuum by giving the Higgs a positive thermal mass. However, dissipation through QCD sphalerons can generate charge asymmetries large enough to induce Bose-Einstein condensation of the Higgs. As the Higgs condenses, it takes up part of the charge, reducing the chemical potential that drives condensation. By evaluating the free energy at fixed charge densities, we show that the Higgs can either run away or become trapped in a local minimum. Tracking the evolution of the Higgs condensate and accounting for thermal tunneling, we exclude part of the parameter space previously allowed by CMB observations. The Higgs condensate in turn modifies inflaton dissipation, potentially altering inflationary predictions such as the scalar spectral index $n_s$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11475",
    "title": "Dark matter as an isopartner of normal matter",
@@ -18,12 +62,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proposes an extra SU(2) isospin symmetry that pairs each right-handed Standard Model fermion with a dark-sector isopartner, yielding a dark matter candidate stabilized by a residual dark parity, with an inverse seesaw for neutrino masses and constraints from electroweak, dark matter, and collider data.",
-    "plain": "The paper asks whether dark matter could be part of the same family structure as ordinary matter, rather than a separate unrelated sector. The authors add a new symmetry that gives each right-handed ordinary particle a \"dark partner,\" and they build a model where a dark particle is stable because of a conserved dark charge. They then check the model against existing measurements and report that a specific energy scale of about 12.6 to 20.5 TeV is allowed in one benchmark scenario.",
-    "why": "It is a theoretical attempt to tie dark matter to the known particle pattern through a symmetry, and it makes testable predictions for the high-luminosity LHC. Whether it is correct depends entirely on future collider and dark matter experiments, so it should be read as a proposal rather than an established result.",
+    "ai": true,
     "background": "- Fermions: matter particles such as electrons and quarks; \"left-handed\" and \"right-handed\" refer to their spin orientation relative to motion.\n- Weak isospin: a symmetry of the Standard Model that groups left-handed particles into doublets.\n- Gauge symmetry and gauge bosons: the symmetry rules of the forces; their carriers (like W and Z bosons) are the new particles this paper adds.\n- Dark matter: unseen matter that makes up most of the mass of galaxies; its relic abundance is the amount left over from the early universe.\n- Dark parity: a conserved sign that keeps the lightest dark particle from decaying.\n- Seesaw mechanism: a way to explain why neutrinos are very light by adding heavy partner particles.\n- Kinetic mixing: a coupling that lets two force carriers mix their properties.\n- The text is only the abstract, so detailed calculations and the full list of predictions are not available here.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes an extra SU(2) isospin symmetry that pairs each right-handed Standard Model fermion with a dark-sector isopartner, yielding a dark matter candidate stabilized by a residual dark parity, with an inverse seesaw for neutrino masses and constraints from electroweak, dark matter, and collider data.",
+    "plain": "The paper asks whether dark matter could be part of the same family structure as ordinary matter, rather than a separate unrelated sector. The authors add a new symmetry that gives each right-handed ordinary particle a \"dark partner,\" and they build a model where a dark particle is stable because of a conserved dark charge. They then check the model against existing measurements and report that a specific energy scale of about 12.6 to 20.5 TeV is allowed in one benchmark scenario.",
+    "why": "It is a theoretical attempt to tie dark matter to the known particle pattern through a symmetry, and it makes testable predictions for the high-luminosity LHC. Whether it is correct depends entirely on future collider and dark matter experiments, so it should be read as a proposal rather than an established result."
    },
    "abstract": "According to weak isospin symmetry, each fermion belongs to a left-handed doublet, whereas the corresponding right-handed fermions are singlets. We propose a new isospin symmetry, denoted by $SU(2)_{H}$, under which each right-handed fermion is paired with a new isopartner that may belong to the dark sector. We demonstrate that $SU(2)_H$ unifies dark matter and ordinary matter within common multiplets, thereby extending the ordinary matter sector to include a dark sector. We assume that each new dark-sector particle carries a dark charge $D=\\pm 1$, while ordinary standard model fields carry $D=0$. Since $D$ neither commutes nor closes algebraically with the $SU(2)_{H}$ generators, the gauge structure requires an additional Abelian charge, which we call the superdark charge. After gauge symmetry breaking, a residual dark parity, $P_{D}=(-1)^{D}$, remains conserved and stabilizes a dark matter candidate. Furthermore, the framework accommodates small neutrino masses via an inverse seesaw mechanism once sterile fermions are included. We analyze the gauge-boson sector, taking kinetic mixing into account, and diagonalize the scalar sector. Finally, we constrain the model using precision electroweak measurements, dark matter searches, and collider data. The observed relic abundance is obtained through resonant annihilation via the new Higgs boson $H_1$ or the new neutral gauge bosons $Z_{2,3}$; together with the LHC dilepton bound, this confines the $SU(2)_H$ breaking scale to $12.6~\\mathrm{TeV}\\lesssim\\omega\\lesssim 20.5$~TeV in a benchmark scenario, a range that will be largely probed at the high-luminosity LHC.",
    "source": "arxiv"
@@ -43,12 +87,12 @@
    "primary_category": "hep-lat",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A lattice QCD study that extracts unpolarized, helicity, and transversity transverse-momentum-dependent parton distributions of the proton at physical quark masses, using a single chiral-fermion setup and matching to light-cone quantities via the Collins-Soper kernel and an intrinsic soft function.",
-    "plain": "This paper uses a supercomputer simulation of the quarks and gluons inside a proton to map how their momenta sideways (perpendicular to the proton's direction of motion) are spread out, for three kinds of quark spin behavior. The authors compute every needed ingredient with the same simulation setup at the real-world quark masses, rather than mixing methods. They report that for moderate momentum fractions all three distributions fall off with separation in similar ways despite having different sizes, and that the results can be extended to small separations by matching to known collinear data.",
-    "why": "Knowing how quarks are distributed in both momentum and transverse position inside the proton is central to interpreting experiments on spin and 3D structure, so a first-principles calculation with all pieces at physical masses is a useful check on phenomenological fits. The text does not compare these results against experimental data, so its practical impact on that comparison is not established here.",
+    "ai": true,
     "background": "- Proton: a particle made of quarks and gluons bound by the strong force.\n- Lattice QCD: computing strong-force physics numerically on a discrete grid of space and time.\n- Parton distribution function (PDF): the probability of finding a quark or gluon carrying a given fraction of the proton's momentum.\n- TMD (transverse-momentum-dependent) PDF: extends PDFs to include the quark's sideways momentum and its dependence on transverse separation b_T.\n- Unpolarized, helicity, transversity: quark distributions for proton spin unaligned, aligned with motion, or transversely polarized.\n- Collins-Soper kernel and soft function: theoretical ingredients describing how TMDs evolve and how soft gluon radiation is subtracted.\n- Quasi-TMD and light-cone distributions: lattice-accessible versus physical-definition objects linked by perturbative matching.\n- Physical quark masses and chiral fermions: simulation choices meant to reproduce real-world quark behavior accurately.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A lattice QCD study that extracts unpolarized, helicity, and transversity transverse-momentum-dependent parton distributions of the proton at physical quark masses, using a single chiral-fermion setup and matching to light-cone quantities via the Collins-Soper kernel and an intrinsic soft function.",
+    "plain": "This paper uses a supercomputer simulation of the quarks and gluons inside a proton to map how their momenta sideways (perpendicular to the proton's direction of motion) are spread out, for three kinds of quark spin behavior. The authors compute every needed ingredient with the same simulation setup at the real-world quark masses, rather than mixing methods. They report that for moderate momentum fractions all three distributions fall off with separation in similar ways despite having different sizes, and that the results can be extended to small separations by matching to known collinear data.",
+    "why": "Knowing how quarks are distributed in both momentum and transverse position inside the proton is central to interpreting experiments on spin and 3D structure, so a first-principles calculation with all pieces at physical masses is a useful check on phenomenological fits. The text does not compare these results against experimental data, so its practical impact on that comparison is not established here."
    },
    "abstract": "We determine the proton isovector transverse-momentum-dependent parton distribution functions (TMDPDFs) in the unpolarized, helicity, and transversity channels from lattice QCD at physical quark masses. The nonperturbative Coulomb-gauge-fixed quasi-TMD beam functions are perturbatively matched to light-cone distributions using the nonperturbative Collins-Soper kernel, extracted from pion quasi-TMD wave functions, and the nonperturbative intrinsic soft function, obtained by combining those wave functions with a large-momentum pion form factor. All physical results are obtained using a unitary chiral-fermion setup for the same $2+1$-flavor physical-mass domain-wall fermion ensemble, reaching a transverse separation $b_T$ as large as 1.25 fm or $(160\\ {\\rm MeV})^{-1}$. For moderate values of longitudinal-momentum fraction $x$, all three TMDPDFs exhibit similar falloff in $b_T$, despite their different magnitudes. The soft-function-subtracted TMDPDFs show an exponential decay for large $b_T$. At small-$b_T$ behavior of the TMDPDF is constrained through perturbative matching to the corresponding collinear PDF, which is computed using the same lattice QCD setup. These allow us to obtain the transverse-momentum ($k_T$) dependence of TMDPDFs. The resulting TMDPDFs provide the first complete lattice QCD calculations of spin-dependent three-dimensional momentum structures of proton, where all the necessary nonperturbative ingredients are computed using the same unitary physical-mass setup.",
    "source": "arxiv"

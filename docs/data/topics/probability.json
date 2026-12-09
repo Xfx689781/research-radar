@@ -1,7 +1,52 @@
 {
  "slug": "probability",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.08490",
+   "title": "Mean-Field Limit and Long Time Stability of Stochastic Stein Interacting Particle Systems on Digraph Measures",
+   "url": "https://arxiv.org/abs/2612.08490",
+   "authors": [
+    "Haihan Yang",
+    "Xueru Liu",
+    "Yan Lv",
+    "Wei Wang"
+   ],
+   "label": "arXiv:2612.08490v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proves well-posedness, exponential convergence to a Gibbs equilibrium, and uniform-in-time mean-field and long-time stability estimates for stochastic Stein interacting particle systems on digraph measures, under convexity, regularity, and small-coupling conditions.",
+    "plain": "The paper studies a large group of interacting \"particles\" that move randomly while being pulled toward a preferred configuration and influenced by one another along the links of a directed network. The authors show that the idealized limiting version of this system is well behaved and settles into a stable equilibrium at an exponential rate, provided the interaction is weak enough compared with the randomness. They also show that the finite particle system stays close to this limit over long times, with the error broken into parts for particle coupling, sampling, label discretization, and network approximation.",
+    "why": "Stein-type particle methods are used for sampling from complicated probability distributions, so long-time guarantees on how close a finite system stays to its ideal limit bear on whether such methods can be trusted over long runs. The text does not say how the results compare with prior work or what practical applications are intended, so the wider significance is uncertain.",
+    "background": "- Interacting particle system: many random processes that influence each other; here each particle has a position that evolves over time.\n- Mean-field limit: the behavior of the system as the number of particles grows large, where each particle feels an average effect of the others.\n- McKean–Vlasov dynamics: a random process whose drift depends on its own probability distribution.\n- Stein interacting particles: a sampling method that moves particles using a gradient of the log-density, a Stein-type update.\n- Digraph (directed graph) measure: a probability description of a directed network of interactions, used here for large networks.\n- Gibbs equilibrium: a stable target distribution of the form exp(-potential), the long-run distribution the system settles into.\n- Uniform convexity: a bowl-shaped condition on the confining potential that keeps the system from spreading out.\n- Exponential convergence: approach to equilibrium that shrinks by a fixed fraction per unit time.\n- Bounded Lipschitz distance: a way of measuring how close two probability distributions are.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study stochastic Stein interacting particle systems on digraph measures associated with large network structures. Under uniform convexity and regularity conditions on the confining potential, we establish global well-posedness of the heterogeneous McKean--Vlasov dynamics. We prove exponential convergence of the limiting system to the Gibbs equilibrium when the interaction strength is sufficiently small relative to the squared noise intensity. To handle the long time behavior of empirical measures, we develop a weighted bounded Lipschitz framework and obtain a uniform-in-time mean-field approximation estimate under a sufficient coupling threshold that is uniform in the particle number. Combining these results, we derive a long time stability estimate for the particle system, with an error decomposition accounting for particle coupling and sampling, label discretization, and digraph measure approximation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08064",
+   "title": "Probability density with respect to Lebesgue measure for the solution of the rough Feynman-Kac equation with Brownian input via Malliavin calculus",
+   "url": "https://arxiv.org/abs/2612.08064",
+   "authors": [
+    "Mehdi Thaoui"
+   ],
+   "label": "arXiv:2612.08064v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper shows, via Malliavin calculus, that the Feynman-Kac functional driven by a Brownian rough path is Malliavin differentiable with moments of all orders, and that under some conditions its Malliavin matrix is non-degenerate, which gives the law of the solution a Lebesgue density.",
+    "plain": "The paper studies a quantity u(s,x; W) that comes from a random differential equation whose randomness is driven by a Brownian rough path, a rigorous way of describing a noisy path that is too rough for ordinary calculus. The authors ask whether this quantity's probability distribution has a smooth density, meaning its values are spread out in a way described by a standard curve rather than concentrated on special points. Their answer, under some conditions, is yes.",
+    "why": "Knowing that a random quantity has a density is a basic step for estimating its behaviour and for analysing the equations it solves. The text does not say which specific applications it targets, so any wider connection is uncertain.",
+    "background": "- Brownian motion: a random path that wiggles continuously; its increments are random and independent.\n- Rough path: an extension of a noisy path that carries extra information (such as iterated integrals) so that equations driven by very irregular noise can be defined.\n- Feynman-Kac functional: an expectation-type quantity linking a random differential equation to a potential, used to represent solutions of PDEs.\n- Malliavin calculus: a calculus of derivatives with respect to randomness; \"Malliavin differentiable\" means this derivative exists.\n- Malliavin matrix: a matrix built from these derivatives; if it is non-degenerate (invertible), it implies the distribution has a density.\n- Lebesgue measure: the ordinary notion of length, area and volume; a density with respect to it is an ordinary probability density function.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the Feynman--Kac functional \\(u(s,x;\\mathbf W)\\) associated with a stochastic differential equation perturbed by a Brownian rough path \\(\\mathbf W\\). We show that \\(u(s,x;\\mathbf W)\\) is Malliavin differentiable with respect to \\(\\mathbf W\\), that its derivative has moments of all orders, and that, under some conditions, its Malliavin matrix is non-degenerate. As a consequence, the law of \\(u(s,x;\\mathbf W)\\) has a density with respect to Lebesgue measure.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11088",
    "title": "Averaging principle for slow-fast systems of rough stochastic differential equations",
@@ -16,12 +61,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Establishes an averaging principle for slow-fast systems of rough stochastic differential equations, using stochastic controlled rough paths and a Khasminskii-type time discretization to show the slow component converges to an averaged equation as the time-scale separation parameter goes to zero, in a Hölder topology.",
-    "plain": "The paper studies systems that change at two speeds: a fast-moving part that is driven by randomness and rough, irregular signals, and a slow-moving part that is affected by it. When the fast part is much quicker than the slow part, the authors show that the slow part can be approximated by a simpler \"averaged\" equation that smooths out the fast fluctuations. The argument is made rigorous within the theory of rough stochastic differential equations.",
-    "why": "Averaging is a standard way to simplify models with widely separated time scales, so a rigorous version for rough and random driving signals extends that toolkit to more irregular settings. The text does not discuss specific applications, so any connection beyond the mathematics is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Stochastic differential equations: equations for how a quantity evolves when random noise is part of the dynamics.\n- Rough paths: a way to make sense of very irregular driving signals (for example, paths like Brownian motion) that ordinary calculus cannot handle directly.\n- Averaging principle: the idea that when one component moves much faster than another, the slow component can be approximated by replacing the fast one with its average.\n- Time-scale separation parameter (ε): a small number measuring how much faster the fast component is; the result concerns the limit as ε goes to zero.\n- Hölder topology: a way of measuring closeness of paths that controls how rough they are.\n- Khasminskii-type discretization: a technique that splits time into small blocks to approximate the fast dynamics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Establishes an averaging principle for slow-fast systems of rough stochastic differential equations, using stochastic controlled rough paths and a Khasminskii-type time discretization to show the slow component converges to an averaged equation as the time-scale separation parameter goes to zero, in a Hölder topology.",
+    "plain": "The paper studies systems that change at two speeds: a fast-moving part that is driven by randomness and rough, irregular signals, and a slow-moving part that is affected by it. When the fast part is much quicker than the slow part, the authors show that the slow part can be approximated by a simpler \"averaged\" equation that smooths out the fast fluctuations. The argument is made rigorous within the theory of rough stochastic differential equations.",
+    "why": "Averaging is a standard way to simplify models with widely separated time scales, so a rigorous version for rough and random driving signals extends that toolkit to more irregular settings. The text does not discuss specific applications, so any connection beyond the mathematics is unclear from the abstract alone."
    },
    "abstract": "In this paper, we apply the theory of rough stochastic differential equations to the study of slow--fast systems and establish the corresponding averaging principle. Within the framework of stochastic controlled rough paths, we employ a Khasminskii-type time discretization method to prove that, as the time-scale separation parameter $\\varepsilon$ tends to zero, the slow component converges to the solution of the averaged rough stochastic differential equation in an appropriate H\\\"{o}lder topology.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Introduces distribution-flow dependent backward stochastic differential equations (DFDBSDEs), proves existence and uniqueness of solutions, establishes a comparison theorem, and uses it to obtain a minimal solution under continuity conditions.",
-    "plain": "This paper studies a type of random-process equation whose rules depend not only on the current state but on the whole probability distribution of the process over time. The authors show that such equations have a solution and that it is the only one under the stated conditions. They also compare solutions and use that comparison to identify a smallest possible solution.",
-    "why": "The text does not say what applications the work has, so its practical reach is unclear from the abstract alone. It is best read as a contribution to the mathematical theory of equations in which randomness depends on the distribution of the whole system, a theme that connects to mean-field models in probability.",
+    "ai": true,
     "background": "- Stochastic differential equation: an equation describing a quantity that evolves randomly over time, such as a noisy price or particle path.\n- Backward stochastic differential equation (BSDE): an equation solved backward from a known final value; it is often used in finance and control, and its solution is a pair of random processes.\n- Distribution flow: the family of probability distributions of a random quantity at each moment in time, rather than its single value.\n- Existence and uniqueness: a solution exists, and only one solution exists under the assumptions.\n- Comparison theorem: a rule saying that if one equation's terminal value and driver are ordered, its solution is ordered too.\n- Minimal solution: the smallest solution among all solutions satisfying the conditions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Introduces distribution-flow dependent backward stochastic differential equations (DFDBSDEs), proves existence and uniqueness of solutions, establishes a comparison theorem, and uses it to obtain a minimal solution under continuity conditions.",
+    "plain": "This paper studies a type of random-process equation whose rules depend not only on the current state but on the whole probability distribution of the process over time. The authors show that such equations have a solution and that it is the only one under the stated conditions. They also compare solutions and use that comparison to identify a smallest possible solution.",
+    "why": "The text does not say what applications the work has, so its practical reach is unclear from the abstract alone. It is best read as a contribution to the mathematical theory of equations in which randomness depends on the distribution of the whole system, a theme that connects to mean-field models in probability."
    },
    "abstract": "In this article, we introduce a novel class of backward stochastic differential equations, called distribution-flow dependent backward stochastic differential equations(DFDBSDEs), which depend on the entire distribution flow. We get the existence and uniqueness of solution. Furthermore, we investigate the comparison theorem. By using the comparison theorem, we get the minimal solution for this type equation under the continuous conditions.",
    "source": "arxiv"

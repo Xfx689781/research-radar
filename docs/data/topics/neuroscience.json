@@ -1,7 +1,61 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.770214",
+   "title": "RodeOFlow: integrated behavioural tracking of face and body in head-fixed rodents using optical flow",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770214v1",
+   "authors": [
+    "Bui, L. Q.",
+    "Faust, J.",
+    "Sunil, A.",
+    "Blumenstock, S.",
+    "Paricio-Montesinos, R.",
+    "Remy, S.",
+    "Pakan, J. M. P.",
+    "Musall, S.",
+    "Mace, E.",
+    "Gruendemann, J.",
+    "Dudanova, I.",
+    "Ackels, T.",
+    "Barnstedt, O."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.770214 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "RodeOFlow is an open-source Python toolbox that combines pretrained deep-learning keypoint models with region-specific dense optical flow to quantify pupil, eye, whisker, respiration and gait behaviour in head-fixed rodents.",
+    "plain": "Neuroscientists often record brain activity while mice sit still under a microscope, and the small movements of their face and body can distort or explain those recordings. This paper presents a free software toolkit that uses video to measure many of these movements automatically, including pupil size, blinking, whisker movement, breathing (inferred from face motion) and walking pattern. The authors tested it on a mouse model of Huntington's disease, where it picked up walking problems, and on recordings linking whisking to brain activity in the thalamus.",
+    "why": "Being able to measure body movements precisely and consistently matters because these movements are tightly linked to neural activity, so errors here can mislead interpretations of brain data. The text reports that the tool also links whisking, breathing and stride together across different states of locomotion, but it does not give the size or accuracy of these effects, so how far the approach generalises beyond the reported datasets is unclear.",
+    "background": "- Head-fixed rodent: a mouse or rat whose head is clamped in place so it can be imaged or recorded while it runs on a treadmill or sits still.\n- Optical flow: a way of estimating how pixels in a video move between frames, giving a motion map rather than tracking single points.\n- Keypoints: specific marked body points (for example, eye corners or paw positions) tracked by a trained neural network.\n- Pretrained deep learning model: a neural network already trained on other data and reused here without training from scratch.\n- Whisking and respiration: rhythmic whisker sweeps and breathing movements that vary with behavioural state and can be linked to brain signals.\n- Thalamus: a brain region relaying sensory and motor information to the cortex.\n- Gait: the pattern of limb movements during walking, used here as a marker of locomotor health.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Orofacial movements and locomotion are closely linked to neural population activity, making their precise measurement essential for interpreting neural signals. Yet integrated tools for resolving their rapid dynamics and coordination across behavioural states remain limited. We present RodeOFlow, an open-source Python toolbox combining pretrained deep learning models with region-specific dense optical flow for automated, high-resolution behavioural quantification in head-fixed rodents. RodeOFlow measures pupil size, eye movements and blinks, quantifies whisking, estimates respiration from associated facial movements, and extracts gait parameters across locomotor speeds. We demonstrate its utility by detecting locomotor deficits in a mouse model of Huntington's disease and by relating whisking phase to thalamic activity in independent datasets. Simultaneous measurements reveal locomotor state-dependent coupling between whisking, respiration and stride. By integrating sparse keypoints with distributed motion signals, RodeOFlow provides a scalable, reproducible framework for quantifying coordinated behaviour across face and body and for interpreting neural population activity.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771193",
+   "title": "Accelerating neuron reconstruction toward whole-brain light-microscopy connectomics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771193v1",
+   "authors": [
+    "Wadduwage, D. N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771193 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper speeds up flood-filling networks (FFNs), a neuron-tracing method, for light-microscopy connectomics on the public LICONN expansion-microscopy dataset, reporting accuracy at each modification and a \"fast FFN\" with mixed 16-bit/32-bit precision that is nearly 5x faster.",
+    "plain": "Mapping the wiring of the brain means tracing each nerve cell's thin branches through huge 3D images, and the best current tracing software is too slow and costly to do this for a whole mouse brain. The authors tried several ways to make that software faster, including using less numerical precision, shrinking the network, and changing its architecture, and checked how accuracy changed each time. Their main result is that a version using lower-precision arithmetic in most layers, with full precision kept at the output, ran nearly five times faster with little loss of accuracy.",
+    "why": "Scaled to a whole mouse brain, the authors estimate the compute drops from about 21,000 to about 4,400 GPU-years for large objects, which matters if whole-brain light-microscopy wiring maps are to become practical. The text does not show whether this has been tested at whole-brain scale, so the figure is a projection.",
+    "background": "- Connectomics: mapping the wiring diagram of neurons, usually by tracing each cell's branches.\n- Expansion light microscopy: physically swelling tissue so fine wiring becomes visible on ordinary microscopes.\n- LICONN: a light-microscopy connectomics dataset and pipeline that the paper uses as its test case.\n- Flood-filling network (FFN): a deep neural network that grows a neuron's trace outward from a seed point, step by step.\n- GPU-years: the amount of graphics-processor computing time, expressed as years of one chip running.\n- Precision (16-bit vs 32-bit): how many bits a number uses in computation; fewer bits are faster but less exact.\n- Distillation: training a smaller network to mimic a larger one.\n- Segmentation model: a model that labels which pixels or voxels belong to which object.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Expansion light microscopy resolves neural wiring on standard optical microscopes, but reconstructing neurons remains expensive. With the flood-filling networks (FFNs) currently demonstrated for light-microscopy-based connectomics (LICONN), it would take over 20,000 GPU-years to trace a whole mouse brain. To address this, we successively accelerated FFN tracing while measuring the accuracy at each modification on the public LICONN dataset. We tested lower-precision FFNs, smaller networks distilled from the original FFN, and a new encoder-decoder FFN architecture that reduces repeated processing. We also fine-tuned a state-of-the-art dense generalist segmentation model originally trained on electron-microscopy datasets. Our results suggest that careful engineering of mixed-precision layers can accelerate the original LICONN-FFN architecture with minimal accuracy penalties. We demonstrate one such \"fast FFN\" with 16-bit half-precision layers followed by a 32-bit full-precision output head that accelerated the original FFN nearly 5x. We also show that further architectural changes to speed up FFNs come with accuracy penalties, while fine-tuned dense segmentation remains suboptimal compared to most accelerated FFN variants. Scaled to a whole mouse brain, our fast FFN variant would bring the tracing of large objects from about 21,000 to about 4,400 GPU-years, setting the foundation to build faster neural tracers toward whole-brain light-microscopy connectomics in the future.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.04.771395",
    "title": "Intrinsic dimension estimation in large-scale neural recordings",
@@ -20,12 +74,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper applies a range of linear and non-linear intrinsic dimension estimators to large calcium-imaging recordings (about 10,000 neurons each) from mouse and zebrafish brains to estimate the dimension and curvature of their neural manifolds.",
-    "plain": "Brain cells can be recorded together, and their joint activity can be thought of as a point moving through a space with one coordinate per cell. This paper asks how many independent directions that activity really uses, which is its \"intrinsic dimension.\" The authors compared several estimation methods on large recordings from mouse and zebrafish brains and on synthetic data with known answers.",
-    "why": "Earlier analyses of covariance spectra suggested these activity patterns are very high-dimensional, but linear methods can overstate dimension if the pattern is curved. Clarifying this matters for how neuroscientists summarize large-scale brain activity, though the text itself does not establish how broadly the conclusions will hold beyond the datasets studied.",
+    "ai": true,
     "background": "- Neural manifold: the lower-dimensional shape that population activity traces out, even when many neurons are recorded.\n- Intrinsic dimension: the minimum number of coordinates needed to describe that shape locally, regardless of how it sits in the full space.\n- Linear vs non-linear estimators: linear methods (such as covariance spectra) assume flat structure; non-linear methods can handle curved shapes.\n- Calcium imaging: a fluorescence technique that records activity of many neurons over time, with indirect and slower readout of spikes.\n- Scaling analysis: checking how the estimated dimension changes as more neurons are included.\n- Synthetic data: artificial datasets whose true dimension is known, used to test the estimators.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper applies a range of linear and non-linear intrinsic dimension estimators to large calcium-imaging recordings (about 10,000 neurons each) from mouse and zebrafish brains to estimate the dimension and curvature of their neural manifolds.",
+    "plain": "Brain cells can be recorded together, and their joint activity can be thought of as a point moving through a space with one coordinate per cell. This paper asks how many independent directions that activity really uses, which is its \"intrinsic dimension.\" The authors compared several estimation methods on large recordings from mouse and zebrafish brains and on synthetic data with known answers.",
+    "why": "Earlier analyses of covariance spectra suggested these activity patterns are very high-dimensional, but linear methods can overstate dimension if the pattern is curved. Clarifying this matters for how neuroscientists summarize large-scale brain activity, though the text itself does not establish how broadly the conclusions will hold beyond the datasets studied."
    },
    "abstract": "The geometry of low-dimensional neural manifolds that arise during simple motor or decision-making tasks has been thoroughly characterized. However, manifolds associated with unconstrained activity or complex tasks have received (relatively) limited attention to date. The analysis of covariance matrix spectra in large-scale recordings suggests that those manifolds can be very high-dimensional, but this result could be contingent on the limitations of linear analysis---low-dimensional, curved manifolds may appear as high-dimensional. Here, we employed an array of intrinsic dimension estimators, including linear and non-linear ones, to systematically investigate the dimension and curvature of large-scale calcium imaging recordings with ~10000 neurons from the mouse and zebrafish brain. Comparing different estimators, we conclude that neural manifolds are high-dimensional, with typical values in the range [50,350], and approximately flat, both during spontaneous and stimulated activity. Scaling analysis shows that the manifold dimension does not grow unbounded, but saturates when roughly 1000 neurons are included in the analysis. In the presence of temporal subsampling or short recordings, a careful choice of the estimator is needed to correctly characterize the manifold's dimension. Analyses of synthetic data sets with known properties support these conclusions. Beyond corroborating previous evidence, this work introduces a general (flexible) methodology to confidently assess the dimension of neural manifolds that can be widely applied to investigate large-scale neural recordings.",
    "source": "biorxiv"
@@ -49,12 +103,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Combines widefield calcium imaging with multi-site optogenetic stimulation to map cortex-wide connectivity (the \"perturbome\") and uses it to define a controllability manifold that guides real-time closed-loop steering of cortical population trajectories.",
-    "plain": "Brain activity across the outer surface of the cortex can be described as a path through many possible patterns over time. This paper asks whether researchers can push that activity along chosen paths by stimulating the brain with light at several spots, and which paths are even reachable. The authors report that a map of how stimulation affects the cortex defines a set of reachable patterns, that activity could be steered within that set but not outside it, and that they used this to steer activity in real time.",
-    "why": "The work tests a causal claim, that population dynamics matter for brain function, by directly writing activity patterns into the brain, which is a stronger test than observing correlations. It may matter for future work on brain-computer interfaces and for controlling large-scale brain states, though the text alone does not show how far the approach generalises beyond the reported experiments.",
+    "ai": true,
     "background": "- Widefield calcium imaging: recording activity across a large area of cortex at once by detecting fluorescent signals that track neural firing.\n- Optogenetics: using light to switch on or off genetically sensitised neurons, here at several cortical sites.\n- Neural population dynamics: viewing the joint activity of many neurons as a trajectory through a high-dimensional space.\n- Controllability: in control theory, the set of states a system can be driven to by its inputs; here, a \"manifold\" is the low-dimensional subspace of such reachable trajectories.\n- Closed-loop control: measuring activity and adjusting stimulation continuously in response.\n- The \"perturbome\": a causal map of how each stimulation site changes activity across the cortex.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Combines widefield calcium imaging with multi-site optogenetic stimulation to map cortex-wide connectivity (the \"perturbome\") and uses it to define a controllability manifold that guides real-time closed-loop steering of cortical population trajectories.",
+    "plain": "Brain activity across the outer surface of the cortex can be described as a path through many possible patterns over time. This paper asks whether researchers can push that activity along chosen paths by stimulating the brain with light at several spots, and which paths are even reachable. The authors report that a map of how stimulation affects the cortex defines a set of reachable patterns, that activity could be steered within that set but not outside it, and that they used this to steer activity in real time.",
+    "why": "The work tests a causal claim, that population dynamics matter for brain function, by directly writing activity patterns into the brain, which is a stronger test than observing correlations. It may matter for future work on brain-computer interfaces and for controlling large-scale brain states, though the text alone does not show how far the approach generalises beyond the reported experiments."
    },
    "abstract": "Neural population activity evolves along high-dimensional, structured trajectories thought to underlie neural computation and behaviour. Establishing that these dynamics are causally related to brain function requires steering populations along desired trajectories in real time. Here, we combined widefield calcium imaging with multi-site optogenetics to infer the `perturbome', a causal map of cortex-wide connectivity. Using the perturbome, we derived the cortical controllability manifold, the subspace of trajectories that can be driven with limited input, and confirmed experimentally that activity could be steered within, but not outside, this manifold. Guided by the manifold, we then achieved, for the first time, real-time, closed-loop control of high-dimensional cortex-wide trajectories. Cortical dynamics therefore constrains which activity patterns can be written into the brain, and our approach identifies these constraints and controls trajectories within them.",
    "source": "biorxiv"

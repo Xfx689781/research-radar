@@ -1,7 +1,80 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10595",
+   "title": "Machine learning zero clustering across the fractional quantum Hall transition",
+   "url": "https://arxiv.org/abs/2612.10595",
+   "authors": [
+    "Dan Ye",
+    "Jie Li",
+    "Shanni Xie",
+    "Wenjun Xiong",
+    "Zi-Xiang Hu"
+   ],
+   "label": "arXiv:2612.10595v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper uses a neural-network classifier on the spatial pattern of zeros of a fractional quantum Hall wavefunction to track a topological transition in the nu=1/3 state, and compares the result with an energy-based criterion from exact diagonalization.",
+    "plain": "The study looks at a quantum state of electrons in a strong magnetic field, where the places where the wavefunction vanishes (its \"zeros\") carry information about the state's hidden topological order. By slowly mixing two interaction models, the authors ask at what point the zeros start to cluster in a different way, and they use a small machine-learning classifier to detect that change. They report that the classifier's signal and a simpler energy-based marker both point to a transition in roughly the same range of mixing values.",
+    "why": "It offers a way to detect a topological change from the structure of a wavefunction rather than from energies alone, which may be useful for studying such phases. The text is limited to one model and a few geometries, and the reported thresholds differ between the disk and torus setups, so how far the method generalizes is not yet clear.",
+    "background": "- Fractional quantum Hall state: a two-dimensional electron state in strong magnetic field with fractional charge excitations and topological order.\n- Wavefunction zeros: points in the plane where the many-electron wavefunction equals zero; their arrangement encodes the phase.\n- Interaction mixing parameter eta: interpolates between two model interactions V1 and V3; the paper studies the transition near nu = 1/3.\n- Exact diagonalization: computing the exact quantum energies of a small system on a computer.\n- Disk vs. torus: two geometries for placing the electrons; the torus has periodic boundaries.\n- Multilayer perceptron: a basic feed-forward neural network used here as a classifier.\n- Energy gap: the energy needed to excite the system; a minimum in it is often taken as a sign of a transition.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The zeros of a fractional quantum Hall (FQH) ground state encode its topological order. We study their statistics across the $\\nu=1/3$ transition in $H(\\eta)=(1-\\eta)V_1+\\eta V_3$. Pinning all but one electron leaves two unpinned zeros per pinned electron; their displacement ratio $ \\zeta=(z_1-z_{\\rm e} )/( z_2- z_{\\rm e} )$ is a local, symmetry-invariant descriptor. Bootstrap densities of $\\zeta$ over pinning configurations are classified by a multilayer perceptron, whose output measures zero clustering. On the disk the output changes smoothly near $\\eta\\approx0.32$; for the $N=6$ torus it turns sharply and crosses $P({\\rm ordered})=1/2$ at $\\eta=0.409$. An exact-diagonalization criterion using the energies alone, the sign change of $dE_0/d\\eta=\\langle V_3\\rangle-\\langle V_1\\rangle$ within the degenerate Laughlin multiplet, gives $\\eta_c=0.400$, in the same window as the gap minimum reported previously. The same protocol applied to rotating dipolar fermions under tilt also follows the many-body gap minimum, extending the test beyond the $V_1$--$V_3$ model (Appendix B).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10596",
+   "title": "Direct spatiotemporal observation of spinons on a Rydberg quantum simulator",
+   "url": "https://arxiv.org/abs/2612.10596",
+   "authors": [
+    "Tsz-Chun Tsui",
+    "Feng Chen",
+    "Xiaoyu Jiang",
+    "Wei Xu",
+    "Yuanjiang Tang",
+    "Kunhong Shen",
+    "Kunlun Dai",
+    "Zhaodong Huo",
+    "Zhigao Li",
+    "Xinhui Liang",
+    "Yangyang Liu",
+    "An Luo",
+    "Yanxing Luo",
+    "Haoran Qin",
+    "Jifa Sun",
+    "Zhiyong Tan",
+    "Wenping Wang",
+    "Xiaoling Wu",
+    "Guitian You",
+    "Xingyu Zhao",
+    "Entong Zhao",
+    "Yang Zou",
+    "Xiaobin Ma",
+    "Bing Yang",
+    "Chang-Yan Wang",
+    "Xue-Feng Zhang",
+    "Dongyang Cao",
+    "Qi-Kun Xue"
+   ],
+   "label": "arXiv:2612.10596v1",
+   "primary_category": "cond-mat.quant-gas",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Using a two-dimensional Kagome array of Rydberg atoms as a quantum simulator of a (2+1)D U(1) lattice gauge theory, the authors create spinons with controlled gauge charges and watch their gauge strings evolve and interact shot by shot in real space and time.",
+    "plain": "This paper studies \"spinons,\" particle-like excitations that carry spin and can appear in exotic magnets, and the invisible \"strings\" that tie them together. The authors used a grid of individually controlled laser-trapped atoms to build a model of this physics and recorded single runs of the experiment, rather than averages over many runs. They report that a single spinon spreads within a cone shaped by its string, and that when spinons meet, their strings bend, branch and reconnect, or the pair annihilates.",
+    "why": "Most spectroscopy averages over many events, hiding the individual interactions that matter for fractionalized matter; watching single events directly is a new view of this physics. The text links the work to quantum spin liquids and high-temperature superconductivity, but it does not show a direct application, so the connection remains a hope rather than a demonstrated result.",
+    "background": "- Fractionalization: an excitation behaves as if a particle were split into pieces (here, spinons carry spin but not a full electron's charge).\n- Gauge theory: a physics framework in which forces are mediated by fields with conserved \"charges\"; lattice gauge theory discretizes space onto a grid.\n- Gauge string: a line of field that connects charged particles, like a tether; here it constrains how spinons can move.\n- Rydberg atom array: neutral atoms held in laser traps in a pattern, excited to highly energetic states so they interact strongly; used as a programmable quantum simulator.\n- Kagome lattice: a corner-sharing triangle pattern of sites in two dimensions.\n- Spin liquid: a magnetic state with no ordered pattern even at low temperature, hosting fractionalized excitations.\n- Single-shot measurement: recording the outcome of one run rather than averaging many.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fractionalization underpins quantum spin liquids and their emergent gauge fields, deconfined quantum criticality and high-temperature superconductivity [Ann. Phys. 321, 2 (2006); Rep. Prog. Phys. 80, 016502 (2017); Science 303, 1490 (2004); Science 235, 1196 (1987); Rev. Mod. Phys. 78, 17 (2006)]. Ensemble-averaged spectroscopies average over many events, whereas a shot-by-shot view exposes the single-event dynamics essential to the interactions among multiple spinons, the fractionalized carriers of spin, and their strings. Here, we create spinons with controlled gauge charges and observe their spinon--string dynamics in real space and time, on a Kagome Rydberg atom array realizing an effective (2+1)D U(1) lattice gauge theory. A single spinon propagates within a cone imposed by the directional geometry of its gauge string. When multiple spinons interact, their strings bend, branch and reconnect, revealing dynamics that are intrinsically two-dimensional. As in a cloud chamber, we resolve each single-shot outcome into a distinct event class. Oppositely charged spinons annihilate, or one collides with its partner's string and forms a three-pronged junction. A gauge constraint forbids the strings of same-charge spinons from crossing, driving correlated motion. For oppositely charged spinons, the relative weights of the encounter outcomes show no measurable dependence on cone overlap within the explored range, consistent with control by local gauge-string couplings. These observations open a microscopic window onto strongly correlated systems governed by emergent gauge fields.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08308",
    "title": "Bipolarons and superconductivity in flat bands",
@@ -16,12 +89,12 @@
    "primary_category": "cond-mat.supr-con",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Theoretical study of how electron-phonon coupling in an ideal flat band on a staggered Lieb lattice forms bipolarons and pairing correlations, and why superconductivity additionally requires non-ideal perturbations such as band distortion or disorder.",
-    "plain": "Electrons in some two-dimensional materials can move as if they were almost stuck in place, which makes them prone to forming strongly interacting states. This paper looks at how vibrations of the crystal lattice can grab electrons, tie them into pairs, and affect how those pairs move. The authors find that such pairing can be strong in an perfectly flat band, but pairing alone does not give superconductivity; small imperfections like band distortion or disorder are what allow a superconducting state to form.",
-    "why": "It suggests that superconductivity in flat-band materials may depend on imperfections, unlike some other correlated electron states driven by direct electron-electron repulsion. The text is a theory study on one example lattice, so how far the conclusion extends to real materials is not established here.",
+    "ai": true,
     "background": "- Superconductivity: a state where electrons move with zero electrical resistance, usually via paired electrons.\n- Flat band: an energy band where electrons have nearly the same energy regardless of momentum, so they move very slowly and interact strongly.\n- Electron-phonon coupling: the interaction between electrons and vibrations of the crystal lattice (phonons).\n- Polaron: an electron dressed by a cloud of lattice distortion, which makes it heavier and less mobile.\n- Bipolaron: a bound pair of such dressed electrons.\n- Lieb lattice: a two-dimensional lattice geometry (a square lattice with extra sites on bonds) that hosts flat bands.\n- Band distortion and disorder: deviations from a perfectly regular crystal, such as uneven spacing or random impurities.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Theoretical study of how electron-phonon coupling in an ideal flat band on a staggered Lieb lattice forms bipolarons and pairing correlations, and why superconductivity additionally requires non-ideal perturbations such as band distortion or disorder.",
+    "plain": "Electrons in some two-dimensional materials can move as if they were almost stuck in place, which makes them prone to forming strongly interacting states. This paper looks at how vibrations of the crystal lattice can grab electrons, tie them into pairs, and affect how those pairs move. The authors find that such pairing can be strong in an perfectly flat band, but pairing alone does not give superconductivity; small imperfections like band distortion or disorder are what allow a superconducting state to form.",
+    "why": "It suggests that superconductivity in flat-band materials may depend on imperfections, unlike some other correlated electron states driven by direct electron-electron repulsion. The text is a theory study on one example lattice, so how far the conclusion extends to real materials is not established here."
    },
    "abstract": "We show how electron-phonon-mediated superconductivity in flat-band systems is strongly affected by polaronic effects. Lattice vibrations dress the electrons, bind them into pairs, and determine the mobility and interactions of these pairs. Using a staggered Lieb lattice as an example, we show that electron-phonon coupling can induce strong pairing correlations and stabilize bipolarons in an ideal flat band, but that pair formation alone does not establish superconductivity. However, small perturbations such as band distortions or disorder can instead stabilize a superconducting phase. Hence, contrary to other correlated phases induced by direct Coulomb interactions, superconductivity needs such non-idealities. This finding helps in analyzing the conditions for different correlated states in two-dimensional materials.",
    "source": "arxiv"
@@ -40,12 +113,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A proposal for a two-level system driven at two frequencies, where a slow light-shift modulation combined with a sawtooth drive yields a geometric (non-topological) energy exchange between the drives whose size is set continuously by the modulation amplitude.",
-    "plain": "Researchers study atoms or ions that are shaken by two rhythmic drives at once, which can be arranged so that energy flows from one drive to the other in a controlled way. Earlier work found this flow is locked to a topological number and cancels when the two energy bands are equally filled, as happens when the system is heated. The paper proposes a scheme where a slow modulation and a sawtooth-shaped drive together give an energy exchange that can be tuned continuously, and it works out the behaviour in two simple models.",
-    "why": "It offers a way to tune the shape of engineered energy bands directly rather than relying on topology, and the authors report that the exchange survives even at infinite temperature for the non-equal case. The text is a theory proposal only, with no experiment shown, so its practical relevance for ultracold atoms or trapped ions is untested here.",
+    "ai": true,
     "background": "- Floquet systems: a quantum system under periodic driving has effective energy bands (\"Floquet bands\") that can be engineered by the drive.\n- Topological bands: band properties described by integers that are robust to small changes; here the quantized energy pump is one such effect.\n- Two-level system: a quantum system with just two states, such as two internal levels of an atom.\n- Raman Lambda scheme: a two-photon light arrangement that couples two atomic levels via a third, used to make effective drives.\n- Light shift: a shift in energy levels caused by off-resonant laser light.\n- Sawtooth modulation: a drive that ramps up steadily and then resets abruptly, here used to break adiabaticity (slow, gradual change) in a controlled way.\n- Density matrix and infinite temperature: a mixed-state description of a system; infinite temperature means both states are equally populated.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A proposal for a two-level system driven at two frequencies, where a slow light-shift modulation combined with a sawtooth drive yields a geometric (non-topological) energy exchange between the drives whose size is set continuously by the modulation amplitude.",
+    "plain": "Researchers study atoms or ions that are shaken by two rhythmic drives at once, which can be arranged so that energy flows from one drive to the other in a controlled way. Earlier work found this flow is locked to a topological number and cancels when the two energy bands are equally filled, as happens when the system is heated. The paper proposes a scheme where a slow modulation and a sawtooth-shaped drive together give an energy exchange that can be tuned continuously, and it works out the behaviour in two simple models.",
+    "why": "It offers a way to tune the shape of engineered energy bands directly rather than relying on topology, and the authors report that the exchange survives even at infinite temperature for the non-equal case. The text is a theory proposal only, with no experiment shown, so its practical relevance for ultracold atoms or trapped ions is untested here."
    },
    "abstract": "Periodically driven ultracold atoms provide a versatile platform for engineering Floquet band structures with nontrivial topology. In a two-level system driven at two different frequencies, topological Floquet bands give rise to a quantized energy pump between the drives, which however cancels when both bands are equally populated, as typically occurs under heating or imperfect state preparation. Here we propose a scheme that trades topological protection for a direct control of the shape of the Floquet bands. In optical Raman $\\Lambda$-schemes, a slowly modulated light-shift acting equally on both atomic levels breaks the effective particle-hole symmetry of the two-level dynamics. Combined with a sawtooth modulation, which breaks adiabaticity in a controlled way through a fast reset, it yields an energy exchange with the slower drive that is set continuously by the modulation amplitude rather than by topological invariants. We characterize this geometric energy exchange in two minimal models, both within and beyond the adiabatic regime of the faster drive. Our discussion is developed for both pure and mixed initial states. When both bands are equally populated -- corresponding to the infinite-temperature density matrix -- the energy exchanged during the sawtooth ramp is returned at the reset. All the other initial states induce instead a net, state-dependent energy exchange per cycle, which we derive in closed form. We discuss implementations based on simple optical schemes for ultracold atoms or trapped ions, without the introduction of any real-space lattice.",
    "source": "arxiv"

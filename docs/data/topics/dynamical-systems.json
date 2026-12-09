@@ -1,7 +1,50 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10441",
+   "title": "Weighted Entropy and Pressure of Induced Amenable Group Actions",
+   "url": "https://arxiv.org/abs/2612.10441",
+   "authors": [
+    "Xiaochen Wang"
+   ],
+   "label": "arXiv:2612.10441v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Establishes minimum/maximum weighted measure-theoretic entropies, barycentric pressure formulas, and zero-infinity dichotomies for weighted entropy on finite factor towers of amenable group actions, including a Z-action case and a counterexample for Feng-Huang weighted entropy of subsets.",
+    "plain": "This paper studies how chaotic or complicated a symmetry-driven system is, when each step of the system is scored with weights and the system is viewed through a stack of simpler systems mapped onto one another. The authors work out the smallest and largest possible weighted entropy (a measure of how spread out or unpredictable behaviour is) for given average points, and give exact formulas for a related quantity called pressure. They also show that, in several settings, the weighted entropy is either zero or infinite, and they note one case where the expected zero result fails.",
+    "why": "The text is a technical abstract and gives no applications, so its importance is hard to judge from it alone. It belongs to the study of entropy and pressure for group actions, a framework that links dynamical systems, probability and thermodynamic-style formalism; the weighted version is a generalization of established notions.",
+    "background": "- A group action: a way a group (here countable, amenable, i.e. averageable in a precise sense) moves the points of a space around.\n- Entropy: a number measuring how much new information or unpredictability a system generates over time.\n- Factor map / factor tower: a structured mapping from a system onto a simpler system, stacked in layers.\n- Empirical measure: the probability distribution formed by the points visited in a sample of fixed size.\n- Barycenter: the average (center of mass) of a probability measure.\n- Pressure: a generalization of entropy that incorporates a weighting function (potential), borrowed from statistical physics.\n- Zero-infinity dichotomy: the quantity can only be either zero or infinite, with nothing in between.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $G$ be a countably infinite discrete amenable group, and let $\\mathbf X$ be a finite factor tower of compact metrizable $G$-systems. For nonnegative weights with a positive first weight, we determine the minimum and maximum weighted measure-theoretic entropies at a prescribed barycenter on empirical measure towers with a fixed sample size, and we obtain exact pressure formulas for barycentric potentials. We establish the zero--infinity dichotomy for the weighted topological entropy of the induced tower and classify its weighted pressure. For $\\mathbb Z$-actions with a single factor map, we prove that the zero--infinity dichotomy of covering weighted entropy of subsets is preserved. For the Feng--Huang weighted entropy of subsets on finite towers, we illustrate that zero weighted entropy result no longer holds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09023",
+   "title": "On the Dynamical Information Contained in Finite Koopman Models",
+   "url": "https://arxiv.org/abs/2612.09023",
+   "authors": [
+    "Derek DeSantis",
+    "Yen Ting Lin"
+   ],
+   "label": "arXiv:2612.09023v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper asks which dynamical properties (ergodicity, weak mixing, rotation factors, entropy) can actually be recovered from a fixed finite-dimensional Koopman model, showing that some can be certified while entropy is generally not identified except under restricted classes of baker maps.",
+    "plain": "Scientists often approximate a system's behaviour with a finite table of numbers derived from its Koopman operator, which tracks how measurements of the system evolve over time. This paper asks which facts about the underlying system such a finite table can really reveal, since converging to the full operator does not guarantee that. The authors find that some properties, such as failure of ergodicity or weak mixing, can be certified from a finite model, but that for general classes of systems the model cannot pin down entropy, a measure of how unpredictable the dynamics are.",
+    "why": "It cautions that good approximation of a system does not automatically license every conclusion drawn from a finite Koopman model, which matters for data-driven analysis. The text does not indicate direct applications beyond this theoretical framing, and its broader impact is hard to judge from the abstract alone.",
+    "background": "- Dynamical system: a rule that evolves states over time, here studied in a measure-preserving setting (volume or probability is conserved).\n- Koopman operator: a linear operator that acts on measurement functions (observables) rather than on states, tracking how they change along the dynamics.\n- Finite Koopman model: a finite-dimensional matrix-like approximation of that operator, built on a chosen finite set of observables.\n- Ergodicity and weak mixing: properties saying a system, over long times, explores its space thoroughly and forgets its starting point, in graded strengths.\n- Kolmogorov–Sinai entropy: a number measuring the rate at which a system produces new information, i.e. its unpredictability.\n- Baker map: a standard toy model of chaotic stretching and folding on a square, used as a test case.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Finite-dimensional approximations of the Koopman operator are widely used to study dynamical systems from data. However, convergence of these approximations to the full Koopman operator does not establish which dynamical properties can be recovered from a fixed finite model. In this work, we formulate a notion of dynamical identification for measure-preserving transformations, asking whether transformations within an admissible class that have identical finite Koopman models necessarily agree on a given dynamical quantity. We first show that a finite Koopman model determines the largest Koopman-invariant subspace contained in its observable space and the action of the Koopman operator on that subspace. These results yield finite certificates for the failure of ergodicity and weak mixing, as well as the identification of common compact rotation factors. In contrast, we show that, for every prescribed finite-dimensional observable space on the unit square, there exists a finite Koopman model compatible with automorphisms of every finite nonnegative Kolmogorov--Sinai entropy. This ambiguity persists even when finitely many exact lagged compressions are retained. However, by restricting the admissible class to generalized affine baker maps with a bounded number of branches, we show that a fixed polynomial observable space identifies entropy through the eigenvalues of the finite model. Together, these results demonstrate that dynamical identification depends jointly on the admissible class, the choice of observable space, and the dynamical quantity of interest. This work advocates for a complementary direction of research in Koopman theory centered on establishing which questions about dynamical systems finite Koopman models can answer, and under what assumptions their use is justified.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11268",
    "title": "Pesin's entropy formula for non-smooth maps and flows",
@@ -15,12 +58,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proves Pesin's entropy formula, which links metric entropy to Lyapunov exponents, for a class of non-smooth dynamical systems including Lagrangian flows of Sobolev velocity fields and systems with singularities, using Mañé's method instead of Pesin theory.",
-    "plain": "This paper studies how chaotic a system is when it moves through space, for systems whose rules are not smooth (they may have sharp edges, kinks, or singular points). The authors show that a standard formula relating two measures of chaos still holds for this wider class. Their argument avoids a heavier body of theory, because that theory is not yet known to apply to the full class.",
-    "why": "Pesin's formula is a central tool in the study of chaotic motion, so extending it to non-smooth settings widens where those tools can be used. The text does not say what concrete applications it will have, so the wider significance is uncertain from the abstract alone.</why>\n<parameter name=\"background\">- Dynamical systems: rules that describe how a point or fluid particle moves over time.\n- Metric entropy: a measure of how unpredictable or chaotic the motion is, relative to a chosen probability measure.\n- Lyapunov exponents: rates at which nearby trajectories separate, exponentially fast on average; positive values signal chaos.\n- Pesin's entropy formula: a classical result saying that, under suitable conditions, entropy equals the sum of the positive Lyapunov exponents.\n- Smooth versus non-smooth: smooth systems have well-behaved derivatives; here the velocity fields may be less regular, e.g. Sobolev fields.\n- Mañé's method: a proof technique the authors adapt in place of Pesin theory.</background>\n<parameter name=\"difficulty\">research-level",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper proves Pesin's entropy formula, which links metric entropy to Lyapunov exponents, for a class of non-smooth dynamical systems including Lagrangian flows of Sobolev velocity fields and systems with singularities, using Mañé's method instead of Pesin theory.",
+    "plain": "This paper studies how chaotic a system is when it moves through space, for systems whose rules are not smooth (they may have sharp edges, kinks, or singular points). The authors show that a standard formula relating two measures of chaos still holds for this wider class. Their argument avoids a heavier body of theory, because that theory is not yet known to apply to the full class.",
+    "why": "Pesin's formula is a central tool in the study of chaotic motion, so extending it to non-smooth settings widens where those tools can be used. The text does not say what concrete applications it will have, so the wider significance is uncertain from the abstract alone.</why>\n<parameter name=\"background\">- Dynamical systems: rules that describe how a point or fluid particle moves over time.\n- Metric entropy: a measure of how unpredictable or chaotic the motion is, relative to a chosen probability measure.\n- Lyapunov exponents: rates at which nearby trajectories separate, exponentially fast on average; positive values signal chaos.\n- Pesin's entropy formula: a classical result saying that, under suitable conditions, entropy equals the sum of the positive Lyapunov exponents.\n- Smooth versus non-smooth: smooth systems have well-behaved derivatives; here the velocity fields may be less regular, e.g. Sobolev fields.\n- Mañé's method: a proof technique the authors adapt in place of Pesin theory.</background>\n<parameter name=\"difficulty\">research-level"
    },
    "abstract": "We study a class of non-smooth systems which includes Lagrangian flows of Sobolev velocity fields and systems with singularities from the literature. We prove Pesin's entropy formula for such systems, relating metric entropy to Lyapunov exponents. Our proof follows Ma\\~{n}\\'{e}'s method avoiding Pesin theory, which is unknown in our full class of systems.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Gives explicit sufficient conditions, stated through the displacement function of a parameter-dependent diffeomorphism family, for specific local bifurcations when the family is an O(ε^l) perturbation of the identity, and applies this to averaging theory for periodic solutions and invariant tori.",
-    "plain": "This paper studies how the behavior of a repeating process (modeled as a map that takes each state to the next one) can change suddenly as a control setting is varied. It looks at the case where the map is only a small nudge away from doing nothing. The authors state conditions for such sudden changes in terms of a \"displacement function\" that measures how far each point moves, and they use these conditions to study periodic and quasi-periodic motions in slightly perturbed differential equations.",
-    "why": "Bifurcation theory explains when a system's long-term behavior switches type, which matters across physics, engineering and biology. The text presents the method as a generalization of existing averaging results, but it does not show how far the new conditions reach beyond those results, so its wider impact is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Diffeomorphism: a smooth, invertible map from a space to itself, used here as a model of one step of a repeating process.\n- Bifurcation: a qualitative change in a system's behavior (for example, a stable cycle appearing or disappearing) as a parameter passes a threshold.\n- Perturbation of the identity: a map that differs from \"do nothing\" by a small amount of size ε raised to power l.\n- Displacement function: a function measuring how a point's position changes after one step; its zeros correspond to periodic behavior.\n- Averaging theory: a method that approximates a slowly varying or weakly perturbed system by a simpler averaged system.\n- Periodic solution and invariant torus: a closed repeating orbit, and a surface-like set on which motion winds around in a quasi-periodic way.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Gives explicit sufficient conditions, stated through the displacement function of a parameter-dependent diffeomorphism family, for specific local bifurcations when the family is an O(ε^l) perturbation of the identity, and applies this to averaging theory for periodic solutions and invariant tori.",
+    "plain": "This paper studies how the behavior of a repeating process (modeled as a map that takes each state to the next one) can change suddenly as a control setting is varied. It looks at the case where the map is only a small nudge away from doing nothing. The authors state conditions for such sudden changes in terms of a \"displacement function\" that measures how far each point moves, and they use these conditions to study periodic and quasi-periodic motions in slightly perturbed differential equations.",
+    "why": "Bifurcation theory explains when a system's long-term behavior switches type, which matters across physics, engineering and biology. The text presents the method as a generalization of existing averaging results, but it does not show how far the new conditions reach beyond those results, so its wider impact is unclear from the abstract alone."
    },
    "abstract": "We provide sufficient conditions for a parameter-dependent family of diffeomorphisms $(x,\\mu) \\mapsto \\Pi(x,\\mu,\\e)$, with $x \\in \\R^n$ and $n \\geq 1$, to undergo specific local bifurcations when the family is an $\\mathcal{O}(\\e^l)$ perturbation of the identity map. The conditions are stated explicitly in terms of the displacement function associated with $\\Pi$. We then apply this novel methodology to averaging theory, generalizing available results on the bifurcation of periodic solutions and invariant tori in perturbed non-autonomous differential systems.",
    "source": "arxiv"

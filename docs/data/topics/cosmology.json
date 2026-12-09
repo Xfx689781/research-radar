@@ -1,7 +1,55 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09262",
+   "title": "Early Dark Energy Realization from a Kination-modified Axion Model",
+   "url": "https://arxiv.org/abs/2612.09262",
+   "authors": [
+    "V. K. Oikonomou"
+   ],
+   "label": "arXiv:2612.09262v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A phenomenological model in which an axion field has a non-canonical (k-essence) kinetic term, so that it acts as early dark energy during late radiation domination, with the analysis kept at a qualitative, numerical level.",
+    "plain": "The paper explores a theoretical model for an early, short-lived form of dark energy in the young universe, which is one proposed way to ease tensions in measurements of how fast the universe expands. The authors build a version of a light hypothetical particle field (an axion) whose energy term is modified so that it matters mainly just before matter and radiation became equal. They report numerical runs showing that the total equation of state (the ratio of pressure to energy density, which sets how the universe expands) can shift smoothly from its radiation value toward its matter value, or into an early dark energy phase that oscillates back toward matter behavior.",
+    "why": "Early dark energy is studied as a possible response to the Hubble tension, a disagreement between expansion-rate measurements from the early and late universe. The text itself is careful: the authors say they did not check how the model clusters matter or how it affects the cosmic microwave background, so its relevance to real observations is not yet shown.",
+    "background": "- Dark energy: the unknown component that drives the accelerating expansion of the universe; \"early dark energy\" is a version thought to matter only briefly in the early universe.\n- Axion: a hypothetical light particle, here treated as a field that evolves over time.\n- Kinetic term: the part of a field's energy tied to how fast it changes; \"canonical\" is the standard form, and \"k-essence\" means a modified, non-standard form.\n- Equation of state parameter w: pressure divided by energy density; w = 1/3 for radiation, 0 for matter, and negative values for dark-energy-like behavior.\n- Radiation domination / matter-radiation equality: early epochs in which radiation, then matter, dominated the universe's energy content.\n- Cosmic microwave background (CMB): the leftover light from the early universe, used to test cosmological models.\n- Hubble tension: the mismatch between measured expansion rates from early and late cosmic observations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this work we present a phenomenological model of a $k$-essence deformed axion, which contains non-canonical kinetic terms. The model is engineered in such a way so that primordially and during the inflationary regime, the canonical kinetic term dominates, however during the late stages of the radiation domination era, and prior to matter/radiation equality, the non-canonical kinetic term dominates and in effect the axion develops an early dark energy quintessential phase. We show numerically that this scenario is realized and also we show that depending on the initial conditions and the values of the free parameters, the total equation of state parameter can deform smoothly from its radiation domination value $w_{tot}=1/3$ to either the matter domination value $w_{tot}=0$ or an early quintessential dark energy value, which in turn deforms in an oscillating way to the matter domination value $w_{tot}=0$. Thus this model shows that a phenomenological realization of the axion early dark energy can be achieved with non-canonical kinetic terms, however we did not examine the clustering properties during the EDE deformation and also the effects on the cosmic microwave background radiation, the analysis stays at a qualitative level.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10665",
+   "title": "Breaking Dark Energy Degeneracies with Fast Radio Bursts and Galaxy Clustering",
+   "url": "https://arxiv.org/abs/2612.10665",
+   "authors": [
+    "Jincheng Wang",
+    "Yang Liu",
+    "Bao Wang",
+    "Hongwei Yu",
+    "Junjie Wei",
+    "Xuefeng Wu",
+    "Puxun Wu"
+   ],
+   "label": "arXiv:2612.10665v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A forecast study showing that fast radio burst dispersion measurements combined with galaxy clustering could separate two dynamical dark energy models (w0waCDM and coupled quintessence) that produce nearly identical expansion histories.",
+    "plain": "Recent sky surveys hint that dark energy, the mysterious force driving the universe's accelerating expansion, may change over time, but the cause is unclear. Two competing models can produce almost the same expansion history yet differ in how matter clumps together. The authors argue that tracking how radio flashes from distant space are delayed by matter in between, together with maps of where galaxies cluster, could tell these models apart.",
+    "why": "Dark energy is one of the largest open questions in physics, and the two models here make different predictions for how structure grows, which is a route to telling them apart. The work is a forecast based on assumed future survey sizes, not a finished result, and the strong conclusions depend on future FRB catalogues and on reliable modelling of nonlinear effects and baryonic feedback, which the text says is not yet assured.",
+    "background": "- Dark energy: the unknown component driving accelerated cosmic expansion; here it may vary with time.\n- w0waCDM: a standard phenomenological model where dark energy's equation of state changes over time, with parameters w0 and wa.\n- Coupled quintessence (CQ): a model in which dark energy exchanges energy with dark matter.\n- DESI: a spectroscopic survey mapping galaxy positions and redshifts.\n- Fast radio bursts (FRBs): millisecond radio flashes from distant sources; their signal is dispersed (delayed by frequency) by free electrons along the path, which traces matter.\n- Power spectrum and multipoles: statistics describing how clumpy matter is at different scales; multipole ℓ indicates angular scale.\n- S8: a summary measure of how clumpy matter is today.\n- Bayesian evidence: a statistical score comparing how well two models fit the data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent measurements from the Dark Energy Spectroscopic Instrument (DESI), combined with cosmic microwave background and Type Ia supernova observations, suggest dynamical dark energy, but its physical origin remains uncertain. The phenomenological $w_0w_a$CDM model with phantom-divide crossing and coupled quintessence (CQ), in which dark energy interacts with cold dark matter, can exhibit nearly degenerate expansion histories despite their distinct effects on the growth of cosmic structure. We show that the complementary information on baryonic and total matter clustering encoded in fast radio burst (FRB) dispersion and galaxy number densities offers a means of distinguishing these scenarios. Galaxy clustering measurements from the DESI Legacy Imaging Surveys strengthen the Bayesian preference for CQ, while FRB measurements from CHIME/FRB Catalog~2 provide little additional support. Future FRB surveys, however, could substantially enhance model discrimination. Assuming CQ as the fiducial cosmology, we forecast that approximately 200,000 FRBs could yield strong Bayesian evidence for CQ over $\\Lambda$CDM using multipoles up to $\\ell=400$. The preference for CQ over $w_0w_a$CDM approaches the strong-evidence threshold with two million FRBs at the same multipole cutoff and exceeds it with 200,000 FRBs if reliable modeling of nonlinear evolution and baryonic feedback enables the use of the FRB dispersion auto-power spectrum up to $\\ell=1000$. The latter joint forecasts also reduce the posterior uncertainty in the matter clustering amplitude $S_8$ by $50$--$60\\%$ within CQ. These results highlight the potential of FRB dispersion and galaxy clustering to break dark energy degeneracies and probe dark-sector interactions through their imprints on cosmic structure.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10025",
    "title": "Dark Matter estimation as simple as possible",
@@ -16,12 +64,12 @@
    "primary_category": "physics.ed-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper presents a minimal, self-contained procedure for estimating the dark matter fraction and radial profile in individual galaxies and galaxy clusters from SPARC, SARS and Coma data, and claims it agrees favorably with more sophisticated analyses.",
-    "plain": "Astronomers infer dark matter, an invisible mass that shapes how galaxies spin and how clusters hold together, by measuring how fast stars and gas move. This paper lays out a simple, step-by-step method for going from published galaxy and cluster observations to an estimate of how much dark matter there is and where it sits. The authors say the method gives results of reasonable quality when checked against more complex analyses.",
-    "why": "The method is aimed at making a standard analysis accessible, so its main value is pedagogical and practical for teaching and for non-specialists. The text does not show it changes any physical conclusion about dark matter, so its scientific significance is modest and should be judged from the full paper.",
+    "ai": true,
     "background": "- Dark matter: unseen mass inferred from its gravitational effects, here on galaxy and cluster scales.\n- Rotation curve: how orbital speed of stars or gas changes with distance from a galaxy's center; flat curves at large radii point to extra mass.\n- Galaxy clusters: groups of hundreds or thousands of galaxies bound by gravity; Coma is a well-studied nearby cluster.\n- Surveys named: SPARC (galaxy rotation curves and photometry), SARS (Southern Abell Redshift Survey of clusters).\n- Photometry: measuring brightness, used to estimate how much visible matter (stars, gas) a galaxy contains.\n- Model fitting: adjusting model parameters to match observed data.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper presents a minimal, self-contained procedure for estimating the dark matter fraction and radial profile in individual galaxies and galaxy clusters from SPARC, SARS and Coma data, and claims it agrees favorably with more sophisticated analyses.",
+    "plain": "Astronomers infer dark matter, an invisible mass that shapes how galaxies spin and how clusters hold together, by measuring how fast stars and gas move. This paper lays out a simple, step-by-step method for going from published galaxy and cluster observations to an estimate of how much dark matter there is and where it sits. The authors say the method gives results of reasonable quality when checked against more complex analyses.",
+    "why": "The method is aimed at making a standard analysis accessible, so its main value is pedagogical and practical for teaching and for non-specialists. The text does not show it changes any physical conclusion about dark matter, so its scientific significance is modest and should be judged from the full paper."
    },
    "abstract": "Dark matter reconciles Newtonian physics with cosmological observations on astrophysical scales. Evaluating its contribution in the Universe involves, in principle, a few simple relations, following the early intuitions of Zwicky and Rubin. Yet, deriving the amount of dark matter and its spatial distribution directly from observational datasets is not straightforward for the non-specialist, involving data filtering, parameter fitting, model selection, and controlled approximations spread across a vast literature. Here we present and validate a minimal, self-contained framework to extract the fraction and profile of dark matter in large sets of both single galaxies and galaxy clusters, directly from the Spitzer Photometry and Accurate Rotation Curves (SPARC), Southern Abell Redshift Survey (SARS), and Coma datasets. The framework is of quantitative quality and tests favorably with more sophisticated evaluations. It is designed to support instructors and students in introductory courses on astrophysics and cosmology with a limited time allocation.",
    "source": "arxiv"
@@ -38,12 +86,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proposes a controlled theory of warm inflation in which a strongly interacting thermal bath has a 5D holographic dual, yielding a steady-state geometry supporting slow-roll inflation with approximate 4D scale invariance and well-defined cosmological correlators.",
-    "plain": "In the early universe, a brief period of rapid expansion, called inflation, is thought to have seeded the density ripples that later became galaxies. This paper looks at a version called \"warm inflation,\" where the universe is filled with a hot soup of particles while it expands, and the ripples come from that heat. The authors use a holographic method, which describes a strongly interacting system through a geometry in one extra dimension, to build a consistent version of this idea.",
-    "why": "Warm inflation is an alternative to the standard picture, but its predictions have been hard to pin down, so a controlled, self-consistent model is a useful step. Whether the holographic approach gives observable predictions that can be tested against cosmological measurements is not addressed in the text I was given.",
+    "ai": true,
     "background": "- Inflation: a very fast expansion of the early universe that is proposed to explain its smoothness and the seeds of later structure.\n- Warm inflation: a variant in which the energy of a hot thermal bath of particles, rather than only a slow-rolling field, produces the density fluctuations.\n- Slow-roll: a regime where a field's energy changes gently, keeping expansion nearly constant.\n- Scale invariance: the ripples have roughly the same strength at all size scales, as observed approximately in the sky.\n- Holography (AdS/CFT): a correspondence relating a strongly interacting quantum system in 4D to a gravity geometry in 5D; used here as a calculational tool.\n- Cosmological correlators: statistical measures of how density fluctuations are related across space, which are compared with observations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a controlled theory of warm inflation in which a strongly interacting thermal bath has a 5D holographic dual, yielding a steady-state geometry supporting slow-roll inflation with approximate 4D scale invariance and well-defined cosmological correlators.",
+    "plain": "In the early universe, a brief period of rapid expansion, called inflation, is thought to have seeded the density ripples that later became galaxies. This paper looks at a version called \"warm inflation,\" where the universe is filled with a hot soup of particles while it expands, and the ripples come from that heat. The authors use a holographic method, which describes a strongly interacting system through a geometry in one extra dimension, to build a consistent version of this idea.",
+    "why": "Warm inflation is an alternative to the standard picture, but its predictions have been hard to pin down, so a controlled, self-consistent model is a useful step. Whether the holographic approach gives observable predictions that can be tested against cosmological measurements is not addressed in the text I was given."
    },
    "abstract": "Warm inflation with thermally induced primordial density fluctuations offers an intriguing alternative to standard inflation, yet robust predictions remain theoretically challenging. We show a controlled theory of warm inflation can arise from a strongly interacting thermal bath with a holographic description in 5D. We find a 5D geometry dual to a steady thermal state supported by slow-roll inflation with approximate 4D scale-invariance. We formulate the interacting quantum state without sensitivity to the pre-inflationary past, leading to well-defined cosmological correlators.",
    "source": "arxiv"

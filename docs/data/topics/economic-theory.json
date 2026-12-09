@@ -1,7 +1,50 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09213",
+   "title": "Monopoly Pricing when Consumers Use a Misspecified Model",
+   "url": "https://arxiv.org/abs/2612.09213",
+   "authors": [
+    "Parco Wong"
+   ],
+   "label": "arXiv:2612.09213v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A monopolist facing consumers who evaluate quality with a misspecified utility model and learn from market feedback (Berk-Nash equilibrium under vanishing experimentation) chooses prices against the worst equilibrium payoff, showing that misspecification can make pooling on the low-quality product optimal and lift profit above the correctly specified benchmark.",
+    "plain": "This paper studies how a seller should price when buyers judge product quality using a simplified, partly wrong mental model of what they value, and they adjust their view based on what they see in the market. The author shows that, under this kind of learning, the seller may do better by offering the low-quality product to everyone rather than separating buyers by quality, so profit can exceed what it would be if buyers understood the market correctly. The text also points to two features, the perceived markup needed to keep buyers willing to pick the intended product and how spread out buyers' perceived utility is across purchases, as shaping the seller's profit.",
+    "why": "It challenges the standard assumption that a seller does best when buyers have correct beliefs, which matters for pricing, quality screening, and consumer-protection questions. The text does not show how broadly the result applies beyond its examples, so its reach should be judged from the full paper.",
+    "background": "- Monopoly screening: a seller offers a menu of products or prices so different buyer types choose different options; \"pooling\" means all types get the same option.\n- Misspecified model: a belief about how utility works that leaves out or distorts something real.\n- Berk-Nash equilibrium: a solution concept where agents hold beliefs that best fit the data they could observe, given their (possibly wrong) model; \"vanishing experimentation\" means they stop exploring alternatives over time.\n- Incentive compatibility: a condition that each buyer type prefers the option meant for it.\n- Worst equilibrium payoff: when several equilibria exist, the seller is assumed to plan for the least favorable one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Consumers often evaluate product quality using a misspecified utility model and learn from market feedback. I study a monopolist's screening problem in which consumers' beliefs are determined by a Berk-Nash fit under vanishing experimentation, while the monopolist chooses prices based on the worst equilibrium payoff. Misspecification can make pooling on the low-quality product optimal and raise profit above the correctly specified benchmark. The examples show how the perceived incentive-compatible markup and the dispersion of perceived utility across equilibrium purchases shape profit.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11534",
+   "title": "The Calculus of Majority Correctness under Organized Influence and Peer Communication",
+   "url": "https://arxiv.org/abs/2612.11534",
+   "authors": [
+    "Dan Braha",
+    "Marcus A. M. de Aguiar"
+   ],
+   "label": "arXiv:2612.11534v1",
+   "primary_category": "physics.soc-ph",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A zealot-contrarian voter model extends Condorcet majority-correctness analysis to electorates where votes are shaped by organized camps and peer imitation or opposition, with stationary vote-count results for fully mixed electorates and network simulations.",
+    "plain": "The paper asks how often a majority vote gets the \"right\" answer when voters are pushed by organized groups and by their peers, rather than deciding independently on private information. The authors model voters who imitate or oppose what others around them promote, with two camps: one backing a public-interest option and one backing a rent-generating option. They derive the long-run distribution of vote counts for well-mixed electorates and compare the results with a benchmark where peers do not interact.",
+    "why": "The work examines how organized influence and social communication jointly shape collective decisions, a question relevant to political economy and institutional design. The text reports that peer communication pulls majority correctness toward one half and that outcomes depend on which option the influence favors, but the wider policy implications are not spelled out in the text and should be read cautiously.",
+    "background": "- Condorcet jury theorem: the idea that a majority of independent voters, each slightly better than chance, is very likely to be right. This paper drops the assumption of independent private information.\n- Majority correctness: the probability that the majority picks the better alternative.\n- Zealots and contrarians: voters who always hold a fixed position (zealots) or tend to oppose the prevailing view (contrarians), here linked to camp influence.\n- Rent-generating alternative: an option that benefits a special interest at the public's expense.\n- Fully mixed electorate: a setting where every voter is equally likely to interact with every other, so the population is well mixed.\n- Stationary distribution: the long-run pattern of vote counts that the process settles into.\n- Network simulations: computer experiments on voters connected by specific communication structures.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We extend the Condorcet majority-correctness framework to decisions influenced by organized advocacy and peer communication, without independent private information. Our zealot--contrarian voter model allows decision makers to imitate or oppose positions promoted by peers and competing camps supporting public-interest and rent-generating alternatives. For fully mixed electorates, we derive the stationary vote-count distribution and establish that majority rule amplifies individual voters' tendency toward either alternative, despite dependence among votes. Compared with a no-peer-interaction benchmark, peer communication moves majority correctness toward one half. It reduces correctness when organized influence and voters' responses favor the public-interest alternative, but partially limits capture or backlash when they favor the rent-generating alternative, without reversing that disadvantage. With camp weights held fixed as a fully mixed electorate grows, individual and majority correctness converge to one half under every fixed departure from full conformity. Under full conformity, the stronger camp's advantage persists. Network simulations show that greater independence among votes can improve or worsen majority correctness depending on which alternative the influence process favors. The electronic supplementary material extends the analysis through five numerical studies of influence and network structure and derives complete graph limits when camp influence grows with electorate size. These findings clarify how organized influence, behavioral responses, and communication networks jointly affect collective decisions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10351",
    "title": "Contextually Private Mechanisms: Comment",
@@ -15,12 +58,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A comment on Haupt and Hitzig (2026) showing, by counterexample, that their ascending-join protocol for the k-item Vickrey auction is not maximally contextually private, and offering an exhaustive-challenge protocol that does better.",
-    "plain": "The paper looks at how an auction or similar group decision can be run while asking each participant for as little personal information as possible. A earlier paper claimed one specific step-by-step procedure for a multi-item auction could not be improved on in this respect. This comment shows that claim is false with a counterexample, and presents an alternative procedure that reveals a subset of the first procedure's privacy losses.",
-    "why": "It corrects a specific claimed optimality result in the mechanism design literature on privacy, so it matters for anyone relying on that result. The text does not say how widely the new protocol would be used in practice, so its wider significance is unclear.",
+    "ai": true,
     "background": "- Social choice rule: a rule that maps participants' preferences to an outcome, such as who wins which items.\n- Mechanism / protocol: a step-by-step procedure, often with rounds of questions, that implements such a rule.\n- Vickrey auction: a sealed-bid auction where winners pay based on other bids; the k-item version sells k identical items.\n- Contextual privacy violation: asking a person for information that the outcome does not actually need.\n- Maximally contextually private: no other protocol that achieves the same outcome has a strictly smaller set of such violations (the comment's claim, which it disproves for the ascending-join protocol).\n- Proper subset: a subset that is smaller than the whole set, not equal to it.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A comment on Haupt and Hitzig (2026) showing, by counterexample, that their ascending-join protocol for the k-item Vickrey auction is not maximally contextually private, and offering an exhaustive-challenge protocol that does better.",
+    "plain": "The paper looks at how an auction or similar group decision can be run while asking each participant for as little personal information as possible. A earlier paper claimed one specific step-by-step procedure for a multi-item auction could not be improved on in this respect. This comment shows that claim is false with a counterexample, and presents an alternative procedure that reveals a subset of the first procedure's privacy losses.",
+    "why": "It corrects a specific claimed optimality result in the mechanism design literature on privacy, so it matters for anyone relying on that result. The text does not say how widely the new protocol would be used in practice, so its wider significance is unclear."
    },
    "abstract": "Haupt and Hitzig (2026) study privacy in dynamic protocols implementing any given social choice rule. A contextual privacy violation occurs when a protocol elicits information about an individual that is unnecessary for implementation. For the k-item Vickrey auction rule, they propose an ascending-join protocol and claim it is maximally contextually private: no other protocol implementing this rule produces a proper subset of its contextual privacy violations. We disprove this claim by a counterexample. We construct an exhaustive-challenge protocol that is maximally contextually private and produces a subset and, under mild conditions, a proper subset of the ascending-join protocol's contextual privacy violations.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper studies committees that vote in two rounds, where the first-round tally is revealed before a second vote, and characterizes which first-round voting rules can yield the full-information optimal decision in equilibrium, finding that only unanimity works regardless of preferences, information, and the second-stage rule.",
-    "plain": "The paper looks at how a group such as a committee or jury should decide on a proposal when its members know different things. Under a \"double vote,\" if the proposal fails the first time, the vote count is made public and a second vote follows. The authors ask which first-round voting rules let the group reach the same decision it would make if everyone shared all their information, and they find that only requiring unanimity in the first round does this in every case.",
-    "why": "The result sharpens a question about how voting rules pool private information, and it shows that a rule that looks natural can fail to aggregate information fully. The abstract gives only the main characterization; how far it extends to other settings is not stated in the text provided.",
+    "ai": true,
     "background": "- Committee voting: a group chooses yes or no on a proposal, often by a voting rule such as majority or unanimity.\n- Information aggregation: combining members' private knowledge into one group decision.\n- Full-information optimum: the decision that would be best if all private information were shared.\n- Equilibrium: a set of strategies where no member gains by changing their vote, given what others do.\n- Voting rule: the threshold of yes votes needed to pass a proposal.\n- Disclosure: revealing the vote tally after the first round, which can itself carry information.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies committees that vote in two rounds, where the first-round tally is revealed before a second vote, and characterizes which first-round voting rules can yield the full-information optimal decision in equilibrium, finding that only unanimity works regardless of preferences, information, and the second-stage rule.",
+    "plain": "The paper looks at how a group such as a committee or jury should decide on a proposal when its members know different things. Under a \"double vote,\" if the proposal fails the first time, the vote count is made public and a second vote follows. The authors ask which first-round voting rules let the group reach the same decision it would make if everyone shared all their information, and they find that only requiring unanimity in the first round does this in every case.",
+    "why": "The result sharpens a question about how voting rules pool private information, and it shows that a rule that looks natural can fail to aggregate information fully. The abstract gives only the main characterization; how far it extends to other settings is not stated in the text provided."
    },
    "abstract": "We study information aggregation in committees that decide on a proposal by a ``double vote'': if the proposal is not adopted in a first vote, then the tally is disclosed and a second vote takes place. We characterize the voting rules that have an equilibrium implementing the full-information optimal decision. Unanimity is the only first-stage voting rule that guarantees such an equilibrium regardless of preferences, the information structure, and the second-stage voting rule.",
    "source": "arxiv"

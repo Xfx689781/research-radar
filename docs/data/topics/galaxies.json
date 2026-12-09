@@ -1,7 +1,60 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09424",
+   "title": "Unveiling the Quenching Mode of Dwarf Galaxies Beyond Redshift z = 1 with JWST Image Stacking",
+   "url": "https://arxiv.org/abs/2612.09424",
+   "authors": [
+    "Yubin Li",
+    "Nan Li",
+    "Fengshan Liu",
+    "Jirong Mao",
+    "Qifan Cui",
+    "Jian Ren",
+    "Pinsong Zhao",
+    "Hao Mo",
+    "Qi Song",
+    "Xin Zhang"
+   ],
+   "label": "arXiv:2612.09424v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Using JWST and HST multi-wavelength images of 3405 low-mass dwarf galaxies at redshift 1.0 to 1.5 from the CANDELS fields, the authors stack images to build UVJ color profiles for star-forming (above and below the main sequence) and quiescent subgroups and find they are nearly flat, suggesting self-similar growth and quenching.",
+    "plain": "This paper looks at small galaxies, with fewer stars than about three billion suns, as they existed roughly 8 to 10 billion years ago, when some of them were beginning to stop forming new stars. The authors combined thousands of faint galaxy images so that the faint outer regions show up clearly, then compared how colors change from the center outward. They report that, on average, the color profiles are nearly flat, which they read as the growth and shutdown of star formation happening in a similar way across the galaxy.",
+    "why": "Understanding how small galaxies stop forming stars helps explain how galaxy populations evolved, but the text does not show how decisive this result is. The authors say the flat profiles differ from what was seen in dwarf galaxies at lower redshifts, and they discuss internal and external causes of quenching without, in this summary, settling which one dominates.",
+    "background": "- Redshift: a measure of how far back in time we are looking; z = 1 to 1.5 corresponds to roughly 8 to 10 billion years ago, the \"cosmic noon\" era of peak star formation.\n- Dwarf galaxy: a small galaxy here defined as stellar mass below 10^9.5 times the Sun's mass.\n- Quenching: the process by which a galaxy stops forming new stars.\n- Star formation main sequence (SFMS): the typical relation between a galaxy's mass and its star-formation rate; galaxies above it are forming stars fast, those below more slowly.\n- sSFR (specific star formation rate): star-formation rate divided by mass, showing how vigorously a galaxy forms stars relative to its size.\n- UVJ colors: a pair of color measurements used to separate actively star-forming galaxies from quiet, quiescent ones.\n- Color profile: how a galaxy's color changes from its center outward.\n- Image stacking: averaging many images of similar objects to boost faint signals.\n- JWST and HST: the James Webb and Hubble Space Telescopes; CANDELS is a survey of deep fields observed with them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent JWST observations have revealed that dwarf galaxies start to cease star formation at redshifts z > 1, yet the quenching process remains unclear. In this study, we selected a large sample of 3405 dwarf galaxies with stellar masses below $10^{9.5}\\,M_\\odot$ and redshifts ranging from 1.0 to 1.5 across all five CANDELS fields. By utilizing multi-wavelength imaging data from both JWST and HST, we examined the growth patterns and modes of star formation quenching in dwarf galaxies during the cosmic noon era. Based on their specific star formation rates (sSFR), we categorized the sample into three subgroups: star-forming dwarf galaxies below and above the star formation main sequence (SFMS), and quiescent dwarf galaxies. To analyze the UVJ color profiles of these three subgroups of dwarf galaxies, we applied the image stacking technique. This method improves the signal-to-noise ratio and extends the color profiles to the outer regions of the galaxies. Our results show that these galaxies generally exhibit nearly flat stacked color profiles, suggesting that, on average, their growth and star formation quenching patterns are self-similar, differing from those previously observed in dwarf galaxies at lower redshifts. We further discuss the potential roles of internal and external physical processes in the star formation quenching of dwarf galaxies during the cosmic noon period.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10237",
+   "title": "Resolved gas links a star formation lull to companion growth at z = 5.19",
+   "url": "https://arxiv.org/abs/2612.10237",
+   "authors": [
+    "Bingqiu Chen",
+    "Jun Li",
+    "He Zhao"
+   ],
+   "label": "arXiv:2612.10237v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "JWST integral-field spectroscopy of a gravitationally lensed three-galaxy system at z=5.19 links a recent star-formation lull in its most massive member to stellar growth across the system and to a connected ionized-gas structure.",
+    "plain": "This study looks at a small group of very young galaxies seen as they were about 1.2 billion years after the Big Bang. The main galaxy holds most of the stars but has been forming new stars much more slowly over the last 10 million years than it did over the last 100 million years. The authors connect this slowdown to two smaller merging galaxies and a gas structure that links them to the main galaxy.",
+    "why": "It offers a detailed, resolved look at how star formation can pause in one member of a forming system while the system as a whole keeps growing. It may bear on how interactions redistribute gas in early galaxies, but the text itself only suggests this, so the link is a interpretation rather than a established result.",
+    "background": "- Redshift z=5.19 means the light was emitted when the universe was roughly a seventh of its current age (about 1.2 billion years after the Big Bang).\n- Gravitational lensing: a massive foreground object bends and magnifies light from a background object, making distant galaxies easier to study.\n- JWST integral-field spectroscopy: a telescope instrument that records a spectrum at every pixel of an image, so gas and stars can be mapped across a galaxy.\n- Stellar mass: the total mass locked up in stars; here the main galaxy is about 10^8 times the mass of the Sun.\n- Star formation history: how the rate of new star birth changed over time, inferred here from comparing averages over 10 and 100 million years.\n- O III: a glow from doubly ionized oxygen that traces hot ionized gas; a \"centroid shift\" is the change in where the glow is centred along the structure.\n- Lull: a temporary drop in star formation, not a permanent shutdown.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Star formation in young galaxies can decline rapidly, but how these lulls relate to growth across an assembling system remains unclear. Here we combine gravitationally lensed imaging with JWST integral-field spectroscopy of a three-galaxy system at z=5.19. Its dominant member has a stellar mass of about $10^8$ $M_\\odot$ and contains about 90% of the mass measured across four components, yet contributes only about 10% of their current star formation. The two merging galaxies and a peripheral clump each have stellar masses of a few times $10^6$ $M_\\odot$. Inferred star formation histories show that the dominant member's rate averaged over the past 10 Myr is approximately ten times lower than its 100 Myr average, whereas the corresponding ratios in the smaller components are two to five. Two extended branches of ionized gas link the merging galaxies to the dominant member, and their O III centroids both show an overall shift from red to blue in this direction. This shared trend supports their interpretation as one connected gas structure. This gas structure may reflect redistribution during interactions. A pronounced lull in the galaxy containing most of the existing stars can thus accompany continued stellar growth across the system.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10813",
    "title": "Diving Deeper into the Mythical River Eridanus: Discovery of the Outer Halo Milky Way Satellite Eridanus VI in Euclid DR1",
@@ -21,12 +74,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Reports the discovery of the faint Milky Way satellite Eridanus VI in Euclid DR1 imaging, with DOLPHOT-reprocessed photometry and a simultaneous fit of its structural parameters, finding an old, metal-poor, ultra-faint-dwarf-like system at about 211 kpc.",
-    "plain": "The paper describes a newly found, very faint cluster of old stars orbiting our Milky Way galaxy, spotted in images from the European Space Agency's Euclid space telescope. The authors searched the survey data for such clumps, then re-measured the brightness of stars in that area to better pin down the object's size, brightness, age and chemical makeup. They report it is about 211 kilometres... more precisely about 211 thousand light-year-scale distance units (kiloparsecs), making it the most distant such object Euclid has found so far.",
-    "why": "Faint satellite galaxies of the Milky Way are useful tests of how small galaxies form and of the dark matter thought to surround them, and this paper suggests that Euclid's sharp wide-field imaging can find them. The text reports four new satellites in this data release, but it does not discuss broader implications, so the wider significance is unclear from this text alone.",
+    "ai": true,
     "background": "- Milky Way satellites: small galaxies or star groups gravitationally bound to our galaxy.\n- Ultra-faint dwarf galaxies (UFDs): very faint, old, metal-poor satellites, often thought to be among the oldest galaxies known.\n- Euclid: a European Space Agency space telescope surveying large areas of sky; DR1 is its first public data release.\n- Significance (8.7 sigma): a statistical measure of how unlikely the detection is by chance; higher means more convincing.\n- Photometry: measuring how bright objects are in given colour filters.\n- Surface brightness and absolute magnitude: ways of describing how bright a diffuse object looks and how much light it emits in total.\n- Metallicity [Fe/H]: how rich a star is in elements heavier than helium, relative to the Sun; negative values mean metal-poor.\n- Parsec (pc) and kiloparsec (kpc): astronomical distance units (1 kpc is about 3,260 light-years).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Reports the discovery of the faint Milky Way satellite Eridanus VI in Euclid DR1 imaging, with DOLPHOT-reprocessed photometry and a simultaneous fit of its structural parameters, finding an old, metal-poor, ultra-faint-dwarf-like system at about 211 kpc.",
+    "plain": "The paper describes a newly found, very faint cluster of old stars orbiting our Milky Way galaxy, spotted in images from the European Space Agency's Euclid space telescope. The authors searched the survey data for such clumps, then re-measured the brightness of stars in that area to better pin down the object's size, brightness, age and chemical makeup. They report it is about 211 kilometres... more precisely about 211 thousand light-year-scale distance units (kiloparsecs), making it the most distant such object Euclid has found so far.",
+    "why": "Faint satellite galaxies of the Milky Way are useful tests of how small galaxies form and of the dark matter thought to surround them, and this paper suggests that Euclid's sharp wide-field imaging can find them. The text reports four new satellites in this data release, but it does not discuss broader implications, so the wider significance is unclear from this text alone."
    },
    "abstract": "We present the discovery of a Milky Way satellite, Eridanus VI (Euclid J0420-3249), identified with data from Euclid Data Release 1 (DR1). The system was discovered with a statistical significance of $8.7\\sigma$ in the $I_E$ and $H_E$ bands through a likelihood-based search across the DR1 footprint. We reprocess the Euclid images in the vicinity of Eridanus VI with the DOLPHOT package to obtain deeper photometry, which we use to perform a simultaneous fit of the structural parameters of Eridanus VI. We find that it is a faint ($-1.8^{+0.5}_{-0.7}\\text{ mag}$) Milky Way satellite system comprised of an old, metal-poor stellar population ($\\tau >10.2\\text{ Gyr}$; $\\rm{[Fe/H]_{iso}}<-2.45 \\text{ dex}$). The object's size ($37^{+8}_{-7}\\text{ pc}$) and surface brightness ($29.6^{+0.7}_{-0.8}\\text{ mag}\\text{ arcsec}^{-2}$) are similar to confirmed ultra-faint dwarf galaxies (UFDs). At a distance of $211^{+20}_{-17}\\text{ kpc}$, it is the most distant Milky Way UFD discovered by Euclid to date, and is also among the most distant Milky Way satellites. The discovery of four new Milky Way satellites in Euclid DR1 confirms the effectiveness of high angular resolution wide-field space-based imaging for identifying and characterizing faint satellites.",
    "source": "arxiv"
@@ -47,12 +100,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A joint dynamical, chemical, and age analysis of Gaia BH15, a dormant 37 solar-mass black hole with a metal-poor giant companion, concludes it most likely originated in the Milky Way's oldest in-situ population, the proto-Galaxy.",
-    "plain": "The paper looks at a newly announced dormant black hole, about 37 times the mass of the Sun, that is orbiting a older, sun-like-mass giant star. The authors trace its path through the Milky Way, measure the chemistry of its companion star, and estimate its age. They conclude the black hole most likely formed in the earliest population of stars that built up our galaxy.",
-    "why": "If the origin is right, it would tie a single compact object to the earliest stage of the Milky Way's assembly, which is useful for reconstructing that history. The text does not establish this beyond a likelihood, and the chemistry rests on a single low-resolution star spectrum, so the conclusion should be treated as provisional.",
+    "ai": true,
     "background": "- Black hole: a remnant of a collapsed massive star; \"dormant\" means it is not currently pulling in and heating much gas, so it is detected through its gravitational effect on a companion star.\n- Gaia: a European space telescope that measures precise star positions and motions; RVS is its instrument for radial velocities (motion toward or away from us).\n- Galactic orbit: the path a star or object follows around the galaxy's center, described by shape (eccentricity: 0 is circular, near 1 is very elongated) and energy.\n- Halo vs. disk: the galaxy's thick outer halo holds older, more tilted and elongated orbits than the flat disk where the Sun sits.\n- Metallicity [M/H]: how much iron and other elements heavier than helium a star has relative to the Sun, on a log scale; -1.62 means about 2.4% of the Sun's amount.\n- Alpha elements [α/M]: elements such as oxygen and magnesium made mainly in massive stars; their ratio helps date and sort star populations.\n- In-situ vs. accreted: stars formed in the Milky Way itself versus stars brought in from smaller galaxies it absorbed.\n- Proto-Galaxy: the early Milky Way before its main disk formed.\n- Data-driven model: a statistical method trained on well-measured stars (here SDSS-V APOGEE) that predicts parameters for stars with lower-quality spectra.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A joint dynamical, chemical, and age analysis of Gaia BH15, a dormant 37 solar-mass black hole with a metal-poor giant companion, concludes it most likely originated in the Milky Way's oldest in-situ population, the proto-Galaxy.",
+    "plain": "The paper looks at a newly announced dormant black hole, about 37 times the mass of the Sun, that is orbiting a older, sun-like-mass giant star. The authors trace its path through the Milky Way, measure the chemistry of its companion star, and estimate its age. They conclude the black hole most likely formed in the earliest population of stars that built up our galaxy.",
+    "why": "If the origin is right, it would tie a single compact object to the earliest stage of the Milky Way's assembly, which is useful for reconstructing that history. The text does not establish this beyond a likelihood, and the chemistry rests on a single low-resolution star spectrum, so the conclusion should be treated as provisional."
    },
    "abstract": "The discovery of Gaia BH15, a $37\\, M_{\\rm \\odot}$ dormant black hole (BH) with a $0.8\\, M_{\\rm \\odot}$ giant companion, was recently announced by the Gaia Collaboration. We conduct a joint dynamical, chemical, and temporal analysis of the system to determine its origin within the Milky Way. We use the present-day kinematics to compute the Galactic orbit of this BH through the Milky Way with Gala. We find that the orbit is highly radial, has low orbital energy and has a generally halo-like orbit in other kinematics (eccentricity, $e=0.87\\pm0.05$) and action space. For the luminous companion of BH15, a data-driven model trained on SDSS-V DR19 APOGEE stellar parameters and applied to its Gaia RVS spectrum yields [M/H]$= -1.62 \\pm 0.11$, [$\\alpha$/M]$= 0.34 \\pm 0.02$, and [(C+N)/M]$ = 0.00 \\pm 0.06$. We infer a minimum age of $11.5$ Gyr for BH15 based on the present-day properties of its stellar companion. From comparing BH15's dynamics, chemistry, and age with known accreted and in-situ Milky Way populations, we find that BH15 is most likely associated with the oldest stellar populations formed in the Milky Way, the in-situ proto-Galaxy. Future follow-up observations of BH15's stellar companion with high-resolution spectroscopy would provide interesting data to chemically characterize this intriguing system in more detail.",
    "source": "arxiv"

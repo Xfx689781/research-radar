@@ -1,7 +1,40 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771035",
+   "title": "Polar diatoms converge on a common thylakoid lipid response as light fades towards the polar night",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771035v1",
+   "authors": [
+    "Arthur, P.",
+    "Burke, R.",
+    "Guerin, S.",
+    "Bruyant, F.",
+    "Place, L.",
+    "Schilling, M.",
+    "Simon, M.",
+    "Louwagie, M.",
+    "Bodiguel, L.",
+    "Babin, M.",
+    "Bowler, C.",
+    "Jouhet, J.",
+    "Marechal, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771035 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Comparative lipidomics of four polar diatoms and one temperate reference shows a shared plastid and endomembrane lipid architecture, and a shift in thylakoid MGDG toward EPA-containing species (notably 20:5/16:4) as irradiance drops to near the growth compensation point.",
+    "plain": "As polar winters approach, the days get darker and the tiny algae living in polar seawater receive less light for making energy. This study grew four polar diatoms, a type of single-celled alga, under progressively dimmer light, down to about 0.3 micromoles of photons per square metre per second, and compared their fats. The authors report that the algae kept the same basic fat-making setup, and that the light membranes inside their cells shifted their fat composition as light fell.",
+    "why": "Polar algae drive a large share of spring and early-season ocean food webs, so how they keep photosynthetic membranes working in very low light matters for understanding their persistence. The text describes three putative control points but does not show how they were tested, so their broader significance is uncertain.",
+    "background": "- Diatoms: single-celled algae with glassy silica shells, abundant in the ocean.\n- Photosynthesis happens in thylakoids, internal membranes inside chloroplasts (the plastid).\n- Glycerolipids: fat-like molecules that build cell membranes; MGDG is a major lipid of thylakoid membranes.\n- Fatty acids are chains of carbon atoms; \"16-carbon\" and \"20-carbon\" refer to chain length, and PUFA means polyunsaturated (multiple double bonds). EPA (20:5) is eicosapentaenoic acid, an omega-3 fat.\n- Growth compensation point: the light level below which photosynthesis no longer covers the cell's energy needs.\n- Endomembrane system: the network of internal membranes outside the plastid.\n- Irradiance: the intensity of light reaching the cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "[bullet] In polar oceans, shortening days reduce light availability for phytoplankton. Diatom persistence requires functional photosynthetic membranes as photon supply approaches its lower limit for photosynthetic growth. We asked whether polar diatoms share a common glycerolipid response to declining irradiance. [bullet] We first characterized polar diatoms spanning pennate and centric lineages, Fragilariopsis cylindrus, Chaetoceros neogracile, C. gelidus and Thalassiosira gravida, with Phaeodactylum tricornutum as a temperate reference. The polar species were acclimated across a 30-fold irradiance gradient down to 0.3 {micro}mol photons m-2 s-1, close to the estimated growth compensation point of F. cylindrus. [bullet] Despite contrasting glycerolipidomes, all diatoms retained the same metabolic architecture, with polyunsaturation of 16-carbon acyl chains in the plastid and synthesis of 20+ very-long chain polyunsaturated fatty acids outside it, in the endomembrane system. F. cylindrus differs from by several features, including C20+ PUFA in its storage lipids. [bullet] Declining irradiance shifted monogalactosyldiacylglycerol (MGDG) from species with two 16-carbon chains towards species pairing a 16-carbon chain with eicosapentaenoic acid (EPA, 20:5), in particular 20:5/16:4. EPA was maintained independently of the extraplastidal pool of [&ge;]20-carbon PUFA. [bullet] At the lower limit of phototrophic growth diatoms continue to reconfigure thylakoid lipids, thus ensuring membrane modulation. We have identified three putative molecular control points for this strategy.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771129",
    "title": "Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome",
@@ -19,12 +52,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "In wild (Solanum cheesmaniae) and domesticated (S. lycopersicum) tomato, root-knot nematode infection changed root-emitted volatile compounds in a genotype-dependent way, while bacterial communities in the volatile-exposed soil were shaped mainly by plant genotype and not detectably by infection.",
-    "plain": "Plant roots give off airborne-style chemical signals into the soil, and these can influence which microbes settle nearby. This study compared a wild Galapagos tomato with a domesticated tomato, some infected by a parasitic root worm (nematode), and looked at both the root chemicals and the soil bacteria they reached. The plant's genotype mattered most, and the infection changed the chemicals but did not detectably change the overall bacterial community, only some individual bacterial types.",
-    "why": "It suggests that a plant's inherited makeup may set a fairly stable pattern of soil microbes even when the plant is under attack, which is relevant to breeding crops that work with soil microbes. The text does not show whether these bacterial differences affect plant health or yield, so that link remains open.",
+    "ai": true,
     "background": "- Roots release volatile organic compounds (VOCs): small carbon-based molecules that evaporate or diffuse, acting as chemical messages.\n- The rhizosphere is the soil zone around roots, where microbes are strongly influenced by root exudates.\n- Root-knot nematodes (Meloidogyne incognita) are microscopic soil worms that infect roots and cause galls.\n- A belowground olfactometer is a device that lets root volatiles reach soil while keeping roots and soil physically separate.\n- GC/Q-TOF-MS is a lab instrument that separates and identifies chemicals in a sample.\n- 16S rRNA gene amplicon sequencing identifies bacteria by reading a standard marker gene, giving a community profile.\n- Wild relatives of crops often differ from domesticated varieties in their chemistry and associated microbes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In wild (Solanum cheesmaniae) and domesticated (S. lycopersicum) tomato, root-knot nematode infection changed root-emitted volatile compounds in a genotype-dependent way, while bacterial communities in the volatile-exposed soil were shaped mainly by plant genotype and not detectably by infection.",
+    "plain": "Plant roots give off airborne-style chemical signals into the soil, and these can influence which microbes settle nearby. This study compared a wild Galapagos tomato with a domesticated tomato, some infected by a parasitic root worm (nematode), and looked at both the root chemicals and the soil bacteria they reached. The plant's genotype mattered most, and the infection changed the chemicals but did not detectably change the overall bacterial community, only some individual bacterial types.",
+    "why": "It suggests that a plant's inherited makeup may set a fairly stable pattern of soil microbes even when the plant is under attack, which is relevant to breeding crops that work with soil microbes. The text does not show whether these bacterial differences affect plant health or yield, so that link remains open."
    },
    "abstract": "Root-emitted volatile organic compounds (rVOCs) are increasingly recognised as mediators of belowground plant-microbe interactions, yet whether biotic stress reshapes rVOC-mediated bacterial community assembly remains poorly resolved. We hypothesised that wild and domesticated tomato genotypes emit distinct rVOC profiles, that root-knot nematode infection further modifies these profiles in a genotype-dependent manner, and that these changes are associated with distinct bacterial assemblages. Using a belowground olfactometer that physically separates roots from a soil compartment, we profiled the rVOCs of the Galapagos endemic Solanum cheesmaniae and of domesticated Solanum lycopersicum by GC/Q-TOF-MS following infection with the root-knot nematode Meloidogyne incognita and characterised the bacterial communities establishing in the volatile-exposed soil by 16S rRNA gene amplicon sequencing. Host genotype accounted for the largest fraction of volatilome variation, and infection altered rVOC composition in a genotype-dependent manner, amplifying the chemical divergence between the two species. By contrast, bacterial richness, diversity, and community composition in the volatile-exposed compartment were primarily structured by genotype, whereas infection status had no detectable effect. Volatile-mediated bacterial assembly therefore appears to be a comparatively stable, genotype-associated trait that persists across infection-induced shifts in the root volatilome, with infection linked to taxon-level rather than whole-community changes.",
    "source": "biorxiv"
@@ -46,12 +79,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Untargeted LC-MS/MS profiling of sterile root exudates from eight cover crops, showing a conserved core of primary metabolites plus specialized legume and brassica chemistries, and testing whether four exudates selected distinct bacterial communities from a shared soil inoculum in liquid enrichment cultures.",
-    "plain": "Plants release a mix of sugars, acids, and other chemicals from their roots, and these shape which microbes live nearby. This paper looked at the root chemicals from eight cover crops (legumes, mustard-family plants, and grasses) and grew soil bacteria in liquid cultures fed with the sterile exudates of four of them. The authors found a shared set of basic chemicals plus plant-specific extras, and the extras went with different groups of bacteria.",
-    "why": "It offers a chemical explanation for why different cover crops may support different soil microbes, which could in principle link crop diversity to soil functions such as nutrient cycling. The text is an abstract-level summary, so the strength of the link is untested here and the work is laboratory-based rather than field-based.",
+    "ai": true,
     "background": "- Root exudates: chemicals plants leak from roots, including sugars, amino acids and specialized compounds.\n- Rhizosphere: the thin soil zone directly around roots, where microbes are dense and active.\n- Cover crops: plants grown mainly to protect and improve soil rather than to harvest.\n- Legumes, brassicas, grasses: plant families; legumes (e.g., beans, clover) host nitrogen-fixing symbionts, brassicas (e.g., mustard, radish) produce defense compounds.\n- Primary vs. specialized metabolites: primary ones are basic to growth (sugars, amino acids); specialized ones are extra compounds such as isoflavonoids, saponins and coumarins.\n- LC-MS/MS: a lab method that separates and identifies many chemicals in a sample by mass.\n- Enrichment culture: growing a mixed microbial community in a lab medium with a chosen carbon source to see which microbes thrive.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Untargeted LC-MS/MS profiling of sterile root exudates from eight cover crops, showing a conserved core of primary metabolites plus specialized legume and brassica chemistries, and testing whether four exudates selected distinct bacterial communities from a shared soil inoculum in liquid enrichment cultures.",
+    "plain": "Plants release a mix of sugars, acids, and other chemicals from their roots, and these shape which microbes live nearby. This paper looked at the root chemicals from eight cover crops (legumes, mustard-family plants, and grasses) and grew soil bacteria in liquid cultures fed with the sterile exudates of four of them. The authors found a shared set of basic chemicals plus plant-specific extras, and the extras went with different groups of bacteria.",
+    "why": "It offers a chemical explanation for why different cover crops may support different soil microbes, which could in principle link crop diversity to soil functions such as nutrient cycling. The text is an abstract-level summary, so the strength of the link is untested here and the work is laboratory-based rather than field-based."
    },
    "abstract": "Root exudates shape rhizosphere microbiomes and nutrient cycling, yet whether cover crop chemistry predicts microbiome assembly and function remains unresolved. We profiled sterile root exudates from eight cover crops representing legumes, brassicas, and grasses using untargeted LC-MS/MS. We then tested whether sterile exudates from four species, used as carbon source for in vitro liquid enrichment cultures, could select distinct microbial communities from a shared soil inoculum. The exudate chemical space was organized into a conserved core dominated by primary metabolites and specialized fractions enriched in isoflavonoids and saponins in legumes and coumarins in brassicas. Functional assignments revealed a core exudate metabolome enriched in compounds supporting microbial nutrition, whereas specialized fractions were enriched in symbiotic signals in legumes and defense and nutrient-mobilizing metabolites in brassicas. Distinct exudates selected species-specific bacterial communities, and nine shared taxa were enriched across the four single-species treatments. Broadly enriched genera included reported responders to core metabolites, whereas species-specific responders belonged to lineages with documented responses to specialized compounds. These findings support a model in which a resource-based core metabolome sustains shared microbial responses, while specialized chemistry contributes species-specific communities. This organization provides a testable chemical basis for linking cover-crop diversity to rhizosphere functions and microbial assembly.",
    "source": "biorxiv"

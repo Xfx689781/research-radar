@@ -1,7 +1,71 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.08929",
+   "title": "Quantum-limited multi-heterodyne measurements using Moir\\'e-synchronized solitons",
+   "url": "https://arxiv.org/abs/2612.08929",
+   "authors": [
+    "Zihao Wang",
+    "Changrui Liu",
+    "Han Pan",
+    "Yue Hu",
+    "Zeying Zhong",
+    "Changxi Yang",
+    "Junqiu Liu",
+    "Chengying Bao"
+   ],
+   "label": "arXiv:2612.08929v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper reports Moiré synchronization of solitons in two co-pumped integrated microresonators, used to reach shot-noise-limited dual-comb ranging and spectrally resolved interferometry with a chip-thickness precision of 6 pm at 4 ms.",
+    "plain": "The work is about using two tiny chip-based optical ring resonators that each emit a train of very regular light pulses, called solitons, to make very precise distance and spectrum measurements. The researchers got the two pulse trains to lock together in phase by coupling them with a single tone, and they tracked how this locking built up over time. Using this setup, they measured the thickness of a photonic chip with a reported precision of 6 picometers in 4 milliseconds.",
+    "why": "Measurements limited only by the basic graininess of light (shot noise) are the ultimate target for dual-comb instruments, and this text reports a chip-scale demonstration of that limit for soliton microcombs. The reach beyond this specific experiment, such as for portable or on-chip metrology, is not assessed in the text.",
+    "background": "- Optical frequency comb: a light source whose output is a set of evenly spaced colors, acting like a ruler for light frequencies.\n- Microresonator soliton microcomb: a comb generated inside a tiny ring of glass on a chip, where light circulates and forms stable self-sustaining pulses (solitons).\n- Dual-comb measurement: two combs with slightly different spacing beat against each other, so their interference encodes distance or spectra, read out electronically.\n- Heterodyne/interferogram: the beat pattern produced when two light waves overlap; its timing and shape carry the measured information.\n- Shot noise: the random fluctuation that arises because light arrives as discrete photons; it sets a fundamental precision floor.\n- Moiré synchronization: a locking pattern arising from two slightly mismatched periodic structures, analogous to the interference pattern seen when two fine grids overlap.\n- Dual-comb ranging: measuring distance by timing light pulses from two combs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Photon quantization gives rise to shot-noise, setting the quantum limit of dual-comb multi-heterodyne measurements. When unleashing integrated soliton microcombs for precision measurements, this fundamental limit becomes increasingly critical but has not been realized yet. Phase-synchronized solitons without complicated interactions are essential to reach this limit. Here we demonstrate Moir\\'e synchronization between two co-pumped microresonators via single-tone coupling and achieved quantum-limited multi-heterodyne measurements for microcombs. Interferograms between the interacting solitons were leveraged to record the transient buildup of Moir\\'e synchronization, unveiling discrete soliton tunneling between trapping wells. The Moir\\'e synchronized microcavity solitons (MS-MSs) enabled high-precision dual-comb ranging (DCR) and validating theory of quantum-limited precision in DCR using soliton microcombs. We further used the MS-MSs to replace bulky spectrometers to demonstrate dual-comb spectrally resolved interferometry ranging, which measured photonic chip thickness with a record precision of 6 pm at 4 ms. Our work establishes a framework for optimizing integrated dual-comb systems towards quantum-limited performance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10887",
+   "title": "A high-power solid-state continuous-wave vacuum ultraviolet laser for $^{229}$Th nuclear clocks",
+   "url": "https://arxiv.org/abs/2612.10887",
+   "authors": [
+    "Keerthan Subramanian",
+    "Jack F. Doyle",
+    "Tian Ooi",
+    "Konstantin Herb",
+    "Sergey Vasilyev",
+    "Igor Moskalev",
+    "Mike Mirov",
+    "Victor Churikov",
+    "Viktor Sukharev",
+    "Evgeny Galenin",
+    "Georgiy Seryogin",
+    "Dan Perlov",
+    "Igor Samartsev",
+    "Stephan Hannig",
+    "Lars von der Wense",
+    "Jun Ye"
+   ],
+   "label": "arXiv:2612.10887v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper reports a compact, all solid-state continuous-wave vacuum ultraviolet laser at 148.4 nm, made by intracavity second-harmonic generation from a 296.8 nm fundamental, reaching 152 µW for the thorium-229 nuclear clock application.",
+    "plain": "Researchers built a laser that produces light in the vacuum ultraviolet range, a very short wavelength that is hard to generate. The light is needed to drive a special nuclear transition in thorium-229, which could be used as the ticking element of a very precise clock. The team reports the highest continuous power at this wavelength that the authors know of, about 152 microwatts.</plain>\n<parameter name=\"why\">Current thorium nuclear clock experiments are limited by how much laser power is available, so more power at this wavelength addresses a stated bottleneck for that clock. The text also suggests the approach may matter for other short-wavelength solid-state lasers, though its wider impact is not demonstrated in the excerpt.</why>\n<parameter name=\"background\">- Vacuum ultraviolet (VUV): light with wavelengths shorter than about 200 nm, which air absorbs, so experiments run in vacuum.\n- Second-harmonic generation: a nonlinear crystal converts light to half its wavelength, here 296.8 nm to 148.4 nm.\n- Intracavity: the conversion happens inside a resonant optical cavity, where the light bounces back and forth and builds up power.\n- Quadratic scaling: output power grows with the square of input power, which confirms the process is the expected nonlinear one.\n- Thorium-229 nuclear clock: a proposed clock that uses a nuclear rather than electronic transition, promising high precision.\n- Conversion efficiency here is quoted per milliwatt squared, so it measures how well input power is turned into VUV output.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "The laser excitation of the \\textsuperscript{229}Th nucleus and the first demonstrations of a solid-state nucleus disciplined optical clock mark the beginning of a new era in fundamental physics and precision metrology. Current demonstrations are limited by the available clock laser power and order of magnitude improvements are necessary to reach predicted performance. In this work we address this problem by demonstrating highest powers at this wavelength to date with a compact all solid-state continuous-wave (CW) vacuum ultraviolet (VUV) laser. Intracavity second harmonic generation is performed using an optical cavity resonant at the fundamental wavelength of 296.8~nm. Nonlinear nature of the frequency conversion process is verified by the quadratic scaling of the VUV power at 148.4~nm with the fundamental power at 296.8~nm. A maximum VUV power of {${(152\\pm26)~\\textrm{$\\mu$W}}$} is obtained with a conversion efficiency of {${(3.75\\pm0.13) \\times 10^{-6}~\\mu\\textrm{W/mW}^2}$}. The consequences of this work for the performance of the solid-state \\textsuperscript{229}Th nuclear clock and coherent driving of the nuclear transition in a crystal are presented. This work reaches the highest CW laser powers at 148.4~nm known to the authors to date,which is expected to not only impact optical clocks, precision metrology and fundamental physics, but also the development of high-power short-wavelength solid-state lasers.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08252",
    "title": "Permanent and time-varying tidal contributions to relativistic redshifts of atomic clocks on Earth",
@@ -16,12 +80,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper argues that the permanent part of the Moon and Sun's tidal potential, which zero-tide gravity conventions leave out, shifts optical clock rates by a latitude-dependent amount of about 3×10^-17, and that time-varying tides add redshift variations of several 10^-17.",
-    "plain": "Atomic clocks tick slightly faster or slower depending on how strong gravity is where they sit, so their rates must be corrected for this. This paper looks at a part of the Earth's gravity-related pull from the Moon and Sun that current standard correction methods leave out. It finds that this left-out part changes clock rates by an amount that depends on latitude, and that the regular rise and fall of tides adds further shifts.",
-    "why": "Optical clocks are now precise enough that these corrections matter when comparing clocks far apart, and they will matter more for future timescales built from optical clocks. The text does not show how widely the omitted term has already affected published comparisons, so its practical impact is best judged by specialists in time and frequency metrology.",
+    "ai": true,
     "background": "- Gravitational redshift: clocks run slower deeper in a gravity well, and this is corrected using a reference gravity potential.\n- Fractional uncertainty: the size of an error relative to the total, here around one part in 10^18 for the best optical clocks.\n- Tidal potential: the gravity effect of the Moon and Sun on Earth. The permanent part is a steady bulge-like effect; the time-varying part rises and falls with the daily and monthly cycles.\n- Zero-tide potential: a standard gravity model, recommended by the International Association of Geodesy, that includes the Earth's response to tides but not the permanent tidal term itself.\n- Coordinated timescale: an agreed common time scale built from many clocks worldwide.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues that the permanent part of the Moon and Sun's tidal potential, which zero-tide gravity conventions leave out, shifts optical clock rates by a latitude-dependent amount of about 3×10^-17, and that time-varying tides add redshift variations of several 10^-17.",
+    "plain": "Atomic clocks tick slightly faster or slower depending on how strong gravity is where they sit, so their rates must be corrected for this. This paper looks at a part of the Earth's gravity-related pull from the Moon and Sun that current standard correction methods leave out. It finds that this left-out part changes clock rates by an amount that depends on latitude, and that the regular rise and fall of tides adds further shifts.",
+    "why": "Optical clocks are now precise enough that these corrections matter when comparing clocks far apart, and they will matter more for future timescales built from optical clocks. The text does not show how widely the omitted term has already affected published comparisons, so its practical impact is best judged by specialists in time and frequency metrology."
    },
    "abstract": "Correcting the rates of atomic clocks for relativistic redshifts is an established procedure in both frequency comparisons and the generation of coordinated timescales. As optical atomic clocks now reach fractional uncertainties below $10^{-18}$, the effects of solid Earth tides are becoming increasingly relevant. Relativistic redshifts relative to a conventional reference potential are often calculated using zero-tide gravity potentials, whose use to represent the gravity potential on Earth has been recommended by the International Association of Geodesy. These potentials include the Earth's response to $W_\\mathrm{pt}$, which denotes the permanent part of the tidal potential originating primarily from the Moon and the Sun, but exclude $W_\\mathrm{pt}$ itself. On Earth, the fractional redshift caused by $W_\\mathrm{pt}$ depends on latitude and varies by about $3 \\times 10^{-17}$ from the equator to the poles, which is substantial compared to the uncertainties of state-of-the-art optical clocks. We discuss implications regarding optical clock comparisons in Europe. While this fact has been overlooked by parts of the time and frequency metrology community to date, this additional constant redshift contribution is relevant for comparisons of distant, state-of-the-art optical clocks and will become relevant for future coordinated timescales based on optical clocks. We also investigate the impact of time-varying tidal potentials, which induce redshift variations of several $10^{-17}$ that may remain non-negligible even when averaged over continuous data sets spanning a week or longer.",
    "source": "arxiv"
@@ -39,12 +103,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Optical shelving and state-selective fluorescence measurements of the 3P0,1,2 to 3S1 transitions in neutral zinc give isotope shifts, hyperfine structure for 67Zn, and reconstructed ground-to-metastable-state transition frequencies that narrow the search for direct clock-transition spectroscopy.</one_liner>\n<parameter name=\"plain\">This paper measures the colors of light that a zinc atom absorbs when it is nudged from a few long-lived \"parking\" energy levels up to a higher level. Zinc has five stable versions (isotopes), and the authors measured all of them, plus the fine internal splitting of one of them, 67Zn. From these measurements they worked out where the parking levels sit in energy, which in turn points to where a direct, very narrow optical transition could be searched for.",
-    "plain": "",
-    "why": "Precise atomic energy levels matter for optical clocks and tests of fundamental physics, and zinc's metastable states have not been directly reached by spectroscopy. The text reports narrowed frequency search ranges rather than a direct observation of the clock transition, so its practical payoff depends on future experiments.",
+    "ai": true,
     "background": "- Atoms have discrete energy levels; light is absorbed or emitted only at specific frequencies (colors).\n- Metastable states are excited levels that decay very slowly, so atoms stay in them a long time.\n- Optical shelving: moving atoms into a long-lived state so they stop fluorescing under a probe laser, which reveals when the transition is driven.\n- Hyperfine structure: small energy splittings caused by the interaction between the nucleus and the electrons; isotopes with a nuclear spin, like 67Zn, show it.\n- Isotope shifts: small frequency differences between isotopes of the same element.\n- Optical clocks use very narrow optical transitions as ultra-stable timekeepers.\n- THz: terahertz, a frequency of a trillion cycles per second.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Optical shelving and state-selective fluorescence measurements of the 3P0,1,2 to 3S1 transitions in neutral zinc give isotope shifts, hyperfine structure for 67Zn, and reconstructed ground-to-metastable-state transition frequencies that narrow the search for direct clock-transition spectroscopy.</one_liner>\n<parameter name=\"plain\">This paper measures the colors of light that a zinc atom absorbs when it is nudged from a few long-lived \"parking\" energy levels up to a higher level. Zinc has five stable versions (isotopes), and the authors measured all of them, plus the fine internal splitting of one of them, 67Zn. From these measurements they worked out where the parking levels sit in energy, which in turn points to where a direct, very narrow optical transition could be searched for.",
+    "plain": "",
+    "why": "Precise atomic energy levels matter for optical clocks and tests of fundamental physics, and zinc's metastable states have not been directly reached by spectroscopy. The text reports narrowed frequency search ranges rather than a direct observation of the clock transition, so its practical payoff depends on future experiments."
    },
    "abstract": "We present a comprehensive spectroscopic characterization of the ${}^{3}P_{0,1,2}\\rightarrow{}^{3}S_1$ transitions in neutral zinc. Optical shelving and state-selective fluorescence detection enable isotope-resolved measurements of all five stable isotopes and hyperfine spectroscopy of $^{67}$Zn. The measured frequencies constrain the hyperfine structure of the $4s4p$ ${}^{3}P_J$ and $4s5s$ ${}^{3}S_1$ states and yield the energies of the metastable ${}^{3}P_0$ and ${}^{3}P_2$ states for each isotope. For $^{67}$Zn, we obtain reconstructed ${}^{1}S_0\\rightarrow{}^{3}P_0$ and ${}^{1}S_0\\rightarrow{}^{3}P_2$ transition frequencies of 968.6695968(83) and 986.0278485(83) THz, respectively. These results narrow the frequency search for direct spectroscopy of the metastable states, including the clock transition in zinc.",
    "source": "arxiv"

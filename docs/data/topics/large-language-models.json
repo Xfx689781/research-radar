@@ -1,7 +1,51 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11526",
+   "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
+   "url": "https://arxiv.org/abs/2612.11526",
+   "authors": [
+    "Qi Chen",
+    "Dexi Liu"
+   ],
+   "label": "arXiv:2612.11526v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Co-RAG retrieves past emotional-support cases by matching fine-grained cognitive-distortion units, linked to ordered support-strategy sequences from human responses, rather than by whole-case semantic similarity, and reports gains on PsyQA with transfer tests on ESConv and SMILEChat.",
+    "plain": "This paper looks at how an AI chatbot can give better emotional support by pulling up earlier support conversations to learn from. Instead of matching a new post to old cases by overall topic, the method matches it to the specific unhelpful thinking pattern in the post, such as catastrophizing or all-or-nothing thinking, and then uses the way human helpers responded to that pattern as loose guidance. The authors report that this beat direct generation and two other retrieval-based baselines on automatic scores and was ranked best overall in a blinded human comparison.",
+    "why": "Retrieval-augmented generation is a common way to ground language model answers in examples, and this work tries to make retrieval target the underlying problem rather than surface topic. The text does not show how large or robust the gains are, and the transfer results are described as strongest only when enough dialogue context is available, so the practical value remains uncertain.",
+    "background": "- Retrieval-augmented generation (RAG): a language model first searches a database of examples and uses them when writing its answer.\n- Cognitive distortion: a habitual, inaccurate thinking pattern (for example, assuming the worst) that psychologists work to identify and reframe.\n- Support strategies: the kinds of moves helpers make in conversation, such as asking questions, reflecting feelings, or suggesting reframes, often ordered in a sequence.\n- Baselines: LightRAG and Naive-RAG are existing retrieval methods used for comparison; direct generation means the model answers without retrieval.\n- Datasets: PsyQA, ESConv and SMILEChat are collections of emotional-support texts, the latter two used for transfer tests.\n- Automatic evaluation uses scoring metrics; blinded evaluation has people compare outputs without knowing which system produced them.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Retrieval-augmented generation can leverage historical support cases for emotional-support response generation. Yet semantic similarity between complete cases is only an indirect retrieval objective: event and topic overlap may dominate without explicitly ensuring that the retrieved case addresses the same cognitive problem. We propose Co-RAG for cases with identifiable cognitive distortions. Rather than adding labels to complete cases, Co-RAG redefines each retrievable entry as a fine-grained cognitive-distortion unit linked by source evidence to ordered support-strategy sequences from human responses. For a new post, it identifies such units, retrieves aligned entries, and uses their sequences as optional organizational guidance. On PsyQA, Co-RAG outperforms direct generation, Naive-RAG, and LightRAG in automatic evaluation and obtains the best overall-quality mean rank in blinded evaluation. Transfer experiments on English ESConv and Chinese SMILEChat show the most consistent gains when sufficient dialogue context is available, without task-specific fine-tuning of the response generator.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10638",
+   "title": "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning",
+   "url": "https://arxiv.org/abs/2612.10638",
+   "authors": [
+    "Ruijie Du",
+    "Yanning Shen"
+   ],
+   "label": "arXiv:2612.10638v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proposes jointly fine-tuning a small student language model and its retriever under a single distillation objective, so that retrieved documents suit the smaller model's reasoning in retrieval-augmented generation (RAG).",
+    "plain": "Many AI systems answer questions by first looking up documents and then writing an answer, but the large models that do this are expensive to run. This paper looks at shrinking that system: a small model learns from a large one, and the search step that finds the documents is also adjusted so it fits the small model's abilities. The authors report that this joint approach beats simply copying the large model's behavior, and that the trained models work on mixed question sets as well as on the single datasets they were trained on.",
+    "why": "Cheaper models that still use outside documents could make retrieval-based question answering practical on smaller hardware. The main idea, that the search component should be tuned to the model that reads its results, is a reasonable point to consider, though the text gives no details on how large the gains are or how broadly they hold.",
+    "background": "- Retrieval-augmented generation (RAG): a model searches a document collection for relevant text and uses it when writing an answer.\n- Retriever: the search component that picks which documents to pass to the language model.\n- Knowledge distillation: training a small \"student\" model to imitate a large \"teacher\" model.\n- Fine-tuning: further training an existing model on a specific task or dataset.\n- Perplexity: a measure of how well a language model predicts text; lower generally means better prediction.\n- Mixed-source QA: question answering where questions come from several different datasets at once.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Retrieval-Augmented Generation (RAG) improves language model generation by incorporating external documents, but most RAG systems rely on large language models (LLM) that are costly to deploy and difficult to fine-tune. Knowledge distillation provides a natural way to transfer the capability of a large teacher model to a smaller student model. However, existing distillation methods mainly focus on the generator and neglect the interaction between retrieval and generation. In RAG, a retriever optimized for the teacher may not be optimal for the student, since smaller models can have different reasoning capacity and may require different retrieved evidence. In this paper, we study student-aware retrieval distillation for RAG, where both the student language model and retriever are trainable. We propose a joint distillation objective that transfers teacher knowledge while adapting the retriever to better support the student generation process. Experiments show that the proposed method outperforms pure distillation, and that models trained on individual datasets can generalize to mixed-source QA settings. Perplexity results also show clear improvements under the proposed objective, indicating that the retriever provides context more compatible with the student generation behavior.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09668",
    "title": "HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark",
@@ -21,12 +65,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "HalluSination is a benchmark for measuring hallucination (fluent output not supported by the source) in Sinhala, evaluating 14 LLMs and three conventional machine translation systems on source-grounded translation and question answering across news, legal, and cultural domains, with native speakers annotating the outputs.",
-    "plain": "Large AI language models sometimes produce text that sounds fluent but is not backed by the source material, which is called hallucination. This paper builds a test set for this problem in Sinhala, a language spoken by millions in Sri Lanka that has far fewer digital resources than English. The authors ran 14 AI models and three standard translation tools on about 600 examples and had native speakers label over 9,000 outputs.",
-    "why": "Most hallucination research focuses on high-resource languages, so this paper checks whether the problem looks similar in a low-resource one. The reported gaps are large, with faithfulness in translation ranging from 0.7% to 92.5% across systems, which suggests that model quality cannot be assumed to carry over to smaller languages. The text does not say how these results should guide deployment or training.",
+    "ai": true,
     "background": "- Hallucination: an AI output that is fluent but unsupported or contradicted by the source it should be based on.\n- Large language model (LLM): an AI system trained on large amounts of text to generate and answer in natural language.\n- Machine translation (MT): automatic translation between languages; here, tools such as Google Translate, NLLB and MADLAD-400.\n- Low-resource language: a language with relatively little digital text available for training AI systems.\n- Benchmark: a standard test set used to compare systems on the same task.\n- Faithfulness and refusal: faithfulness means output stays true to the source; correct refusal means the model declines to answer when the source lacks the answer.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "HalluSination is a benchmark for measuring hallucination (fluent output not supported by the source) in Sinhala, evaluating 14 LLMs and three conventional machine translation systems on source-grounded translation and question answering across news, legal, and cultural domains, with native speakers annotating the outputs.",
+    "plain": "Large AI language models sometimes produce text that sounds fluent but is not backed by the source material, which is called hallucination. This paper builds a test set for this problem in Sinhala, a language spoken by millions in Sri Lanka that has far fewer digital resources than English. The authors ran 14 AI models and three standard translation tools on about 600 examples and had native speakers label over 9,000 outputs.",
+    "why": "Most hallucination research focuses on high-resource languages, so this paper checks whether the problem looks similar in a low-resource one. The reported gaps are large, with faithfulness in translation ranging from 0.7% to 92.5% across systems, which suggests that model quality cannot be assumed to carry over to smaller languages. The text does not say how these results should guide deployment or training."
    },
    "abstract": "Hallucination in large language models (LLMs) is a critical challenge, particularly for low-resource languages where fluent outputs may lack supporting evidence. Although hallucination has been extensively studied in high-resource settings, Sinhala lacks a dedicated benchmark study. We introduce HalluSination, the first benchmark for hallucination in Sinhala. We evaluated 14 LLMs and three conventional machine translation systems (Google Translate, NLLB, and MADLAD-400) on approximately 600 source-grounded examples across machine translation and question answering, spanning news, legal, and cultural domains. Native speakers manually annotated all 9,000+ model outputs using a task-specific hallucination taxonomy. The results reveal substantial hallucination across all models, with pronounced variation by task and domain. In question answering, human-judged faithfulness ranges from 38.7% to 97.0%, and correct refusal ranges from 2.6% to 100%; in machine translation, faithfulness ranges from 0.7% to 92.5%, and hallucination ranges from 0.0% to 28.4%. This work provides the first systematic characterization of hallucination patterns in Sinhala NLP.",
    "source": "arxiv"
@@ -44,12 +88,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "This paper compares how to mark morpheme boundaries (Pre## vs. Post##) in Korean word segmentation before BPE, and how BPE boundary marking conventions interact with them, for Korean-English Transformer NMT.",
-    "plain": "Machine translation systems often chop words into small pieces before learning from them. This paper looks at Korean, where words are built from smaller meaning units called morphemes, and asks how to label where one unit ends and the next begins. The authors tested two labeling styles and found that marking the start of each unit, rather than the end, gave noticeably better Korean-to-English translation scores.",
-    "why": "The gap reported is large (3.38 BLEU points for Korean-to-English), which suggests that how boundaries are encoded, not only whether words are split, can matter for morphologically rich languages. The text offers a plausible explanation (less fragmentation of word meanings) but does not test it directly, so the link to broader tokenization design is a hypothesis.",
+    "ai": true,
     "background": "- Neural machine translation (NMT): software that learns to translate by training on many paired sentences.\n- Transformer: the neural network architecture most such translation models use.\n- Tokenization: splitting text into the pieces a model reads, such as words or sub-word chunks.\n- Byte Pair Encoding (BPE): a common method that builds sub-word pieces from frequent letter sequences.\n- Morpheme: the smallest unit of meaning in a word (for example, a stem or a suffix). Korean words often combine several.\n- Boundary marker (##): a symbol attached to a piece to show where a unit starts or ends.\n- BLEU: a standard score for translation quality; higher is better. A 3-point gap is a sizable difference in this field.\n- Training data: about 1.6 million Korean-English sentence pairs.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This paper compares how to mark morpheme boundaries (Pre## vs. Post##) in Korean word segmentation before BPE, and how BPE boundary marking conventions interact with them, for Korean-English Transformer NMT.",
+    "plain": "Machine translation systems often chop words into small pieces before learning from them. This paper looks at Korean, where words are built from smaller meaning units called morphemes, and asks how to label where one unit ends and the next begins. The authors tested two labeling styles and found that marking the start of each unit, rather than the end, gave noticeably better Korean-to-English translation scores.",
+    "why": "The gap reported is large (3.38 BLEU points for Korean-to-English), which suggests that how boundaries are encoded, not only whether words are split, can matter for morphologically rich languages. The text offers a plausible explanation (less fragmentation of word meanings) but does not test it directly, so the link to broader tokenization design is a hypothesis."
    },
    "abstract": "Segmenting Korean words into morphemes before applying Byte Pair Encoding (BPE) has been shown to benefit neural machine translation (NMT), but how the resulting morpheme boundaries should be represented in the token sequence has received relatively little attention. We investigate this question by attaching a boundary marker (##) either to the morpheme that follows a boundary (Pre##) or to the one that precedes it (Post##), and contrast these strategies with two marking conventions for BPE boundaries. Using Transformer-based NMT models trained on approximately 1.6 million Korean-English sentence pairs, we observe BLEU differences of at most 0.24 points between the two BPE marking conventions, whereas Pre##+BPE outperforms Post##+BPE by 3.38 BLEU points on Korean-to-English test data. Pre##+BPE achieves the highest observed BLEU scores in both translation directions, with 24.1% fewer duplicated vocabulary entries and 1.5% fewer training tokens than Post##+BPE. These findings suggest that prefix marking may reduce boundary-induced fragmentation of lexical representations in Korean and highlight the importance of boundary representation in morphology-aware tokenization.",
    "source": "arxiv"

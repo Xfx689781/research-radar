@@ -1,7 +1,56 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11262",
+   "title": "Universality in LLM representations",
+   "url": "https://arxiv.org/abs/2612.11262",
+   "authors": [
+    "Santiago Acevedo",
+    "Giulio Biroli",
+    "Alessandro Laio",
+    "Marco Baroni"
+   ],
+   "label": "arXiv:2612.11262v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Using Renormalization Group methods from statistical physics, the paper decomposes LLM hidden activations along the token axis and reports scale-invariance signatures in intermediate layers, with translation-shared information living in large-scale patterns spanning many tokens.",
+    "plain": "Large language models build internal numerical \"representations\" of text, and recent work found that representations of translated sentences end up looking alike locally. This paper asks what drives that match, by applying a tool from physics that studies patterns at different zoom levels. The authors report that, in middle layers, the activity looks like physical systems near a critical point, and that the shared meaning between translations sits in broad patterns spread over many words rather than in single tokens.",
+    "why": "It offers a physics-style framing for how meaning might be encoded in machine representations, and the authors suggest it could extend to brains, though the text only raises this as a possibility. The text is a short abstract, so the strength of the evidence and the specific models and methods used cannot be judged from it.",
+    "background": "- Representation (in LLMs): the list of numbers a model produces internally for each token or sentence.\n- Translations as \"semantically equivalent\" inputs: two texts with the same meaning in different languages.\n- Locally aligned: nearby points in one representation stay nearby in the other, so their neighborhoods match.\n- Renormalization Group (RG): a physics method that repeatedly coarse-grains a system, looking at how patterns change as you zoom out.\n- Scale invariance and universality: near a critical point, a system's patterns look similar across zoom levels, and details of the system stop mattering for large-scale behavior.\n- Token axis: the sequence direction along the text, one position per word or word piece.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "It was recently observed that the inner representations of LLMs processing inputs in semantic correspondence, such as translations, develop a similar neighborhood structure, namely, they become ``locally aligned''. However, we still lack an understanding of what information drives the observed convergence between such semantically equivalent representations. Under the Renormalization Group framework from Statistical Mechanics, we decompose the neural activity of LLMs into different length scales along the token axis, finding that the representation similarity between translations is consistent with the mathematical structure of large-scale universality in physics: LLM neural activity from intermediate layers shows strong signatures of scale invariance, and the information shared between translated sentences is encoded in large-scale patterns of neural activity that extend across many tokens. By describing inner LLM representations as critical systems from Statistical Mechanics, our findings open new perspectives on the encoding of meaning in machines, and possibly minds and brains.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09486",
+   "title": "Reorganization of eigen microstate spectral weights near phase transitions",
+   "url": "https://arxiv.org/abs/2612.09486",
+   "authors": [
+    "Jiashun Ji",
+    "Wei Liu",
+    "Fangfang Wang",
+    "Kai Qi",
+    "Zengru Di"
+   ],
+   "label": "arXiv:2612.09486v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Using Wasserstein distance between eigen-microstate spectra at neighboring temperatures, this paper tracks how subleading modes reorganize (not just the leading mode condensing) across the Ising and eight-state Potts transitions, and links the response to fluctuations and specific heat.",
+    "plain": "The paper studies how a magnet-like model changes as it is heated or cooled through a phase transition, where it switches between ordered and disordered states. Instead of looking only at the dominant pattern that takes over near the transition, the authors examine how the smaller secondary patterns shift between nearby temperatures, measuring the change with a distance between spectra. They find that shuffling the spatial arrangement while keeping the overall magnetization fixed barely changes the dominant pattern but does reshape the secondary ones, which suggests spatial-correlation information lives in that secondary part.",
+    "why": "It offers a finer way to read phase transitions than the leading mode alone, and the authors report that the timing of maximum change and the onset of gains and losses can be compared with system size. Its wider relevance beyond these lattice models is not established by the text, so that connection remains uncertain.",
+    "background": "- Phase transition: a sudden change in a system's collective state, such as a magnet losing its magnetization as it heats past a critical temperature.\n- Ising model: a simple grid of up/down spins with nearest-neighbor interactions; the Potts model generalizes it to more than two states (here eight).\n- Eigen-microstate: an eigenvector-based decomposition of a system's configurations into modes; each mode carries a \"spectral weight\" showing its share.\n- Spectral weight: the fraction of the total carried by each mode; the leading mode is the largest.\n- Wasserstein distance: a way to measure how much one distribution must be moved to become another, here applied to spectra at adjacent temperatures.\n- Specific heat: how much energy a system absorbs per unit temperature change; it peaks near transitions.\n- Magnetization-preserving randomization: shuffling spin positions while keeping the total magnetization unchanged.\n- First-order vs. continuous transitions: first-order transitions involve a jump in the order parameter; the paper contrasts these in the Potts model.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Eigen-microstate studies of phase transitions have focused on spectral-weight condensation into the leading mode; how the subleading modes reorganize, and what that reorganization reveals about fluctuations, remains less explored. We study this question in the square-lattice and random-regular-network Ising models and in the two-dimensional eight-state Potts model, measuring spectral change between adjacent temperatures by the Wasserstein distance and resolving it into rank-resolved gains and losses. A magnetization-preserving spatial randomization leaves the leading weight nearly unchanged but reorganizes the subleading weights, showing that spatial-correlation information resides in the subleading sector. At the response maximum, positive increments concentrate among the largest subleading weights on the square lattice, follow the initial weight proportions on random regular networks, and shift from the front ranks toward the spectral tail across the first-order Potts transition. Gains and losses within the subleading spectrum begin to coexist persistently at an onset temperature $T_\\times$; its separation from the maximum-response temperature $T_W$ shrinks with system size in square-lattice Ising, whereas the two markers fall within the same narrow transition region in eight-state Potts. In zero-field square-lattice Ising, the Wasserstein response is tied to the specific heat through the covariance between squared magnetization and energy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09648",
    "title": "Disorder-induced long-range correlations in wet active matter",
@@ -14,12 +63,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "In wet active matter, pinned obstacles that rectify swimmer motion and generate random flows suppress disorder-induced long-range density fluctuations, with hydrodynamics changing the strength of correlations in 3D and yielding logarithmic suppression in 2D via a renormalization-group analysis.",
-    "plain": "The paper studies self-propelled particles, like microscopic swimmers, moving through a fluid that contains fixed obstacles scattered at random. Without the fluid, such a disordered setting can make the swimmers' densities vary over long distances. The authors show that when the swimmers push on the fluid, the resulting flows stir the particles and smooth out these long-range density variations.",
-    "why": "It refines the picture of how active particles respond to disorder by showing that the surrounding fluid can qualitatively change that response, which matters for understanding transport in crowded or porous biological and synthetic environments. The text does not establish practical applications, so the wider relevance is a reasonable inference rather than a stated result.",
+    "ai": true,
     "background": "- Active matter: systems of particles that consume energy to move themselves, such as swimming bacteria or synthetic microswimmers.\n- Disorder-induced correlations: random fixed obstacles can cause particle densities to be non-uniform over long distances, even when the particles do not interact directly.\n- Hydrodynamic interactions: moving particles push the surrounding fluid, which then moves other particles.\n- Incompressibility: the fluid cannot be compressed, so its flow patterns extend over long distances.\n- Viscosity vs. drag: near a particle, the fluid's internal friction (viscosity) dominates; far away, friction with fixed surroundings (drag, e.g. from a porous medium) dominates.\n- Renormalization group: a mathematical method for tracking how effects change across length scales, here used to find how the 2D suppression grows with distance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In wet active matter, pinned obstacles that rectify swimmer motion and generate random flows suppress disorder-induced long-range density fluctuations, with hydrodynamics changing the strength of correlations in 3D and yielding logarithmic suppression in 2D via a renormalization-group analysis.",
+    "plain": "The paper studies self-propelled particles, like microscopic swimmers, moving through a fluid that contains fixed obstacles scattered at random. Without the fluid, such a disordered setting can make the swimmers' densities vary over long distances. The authors show that when the swimmers push on the fluid, the resulting flows stir the particles and smooth out these long-range density variations.",
+    "why": "It refines the picture of how active particles respond to disorder by showing that the surrounding fluid can qualitatively change that response, which matters for understanding transport in crowded or porous biological and synthetic environments. The text does not establish practical applications, so the wider relevance is a reasonable inference rather than a stated result."
    },
    "abstract": "Disordered environments can generate long-ranged density correlations in active matter, even in dilute systems without direct particle interactions. We investigate how these correlations are modified when active particles are coupled to a surrounding fluid. Pinned obstacles rectify swimmer motion and transfer momentum to the fluid, producing random flows whose character changes from viscosity-dominated at short distances to drag-dominated at large distances. Despite this drag, incompressibility preserves long-ranged velocity correlations. We find that the resulting fluid motion mixes the swimmers and suppresses disorder-induced density fluctuations. In three dimensions, hydrodynamic interactions change the strength, but not the leading spatial decay, of the density correlations. In two dimensions, their effect grows with distance and requires a renormalization-group treatment, which predicts a logarithmic suppression of long-wavelength density fluctuations. Our results reveal how fluid-mediated transport qualitatively reshapes the response of active matter to disordered environments.",
    "source": "arxiv"
@@ -38,12 +87,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proposes using the Fisher information matrix, a statistical measure of how distinguishable nearby parameter settings are, as a model-free geometric tool to locate and characterize continuous and discontinuous nonequilibrium phase transitions in active matter.",
-    "plain": "The paper looks at how systems that are constantly driven by energy input, such as swarms or self-propelled particles, change abruptly from one state to another, a situation where the usual equilibrium tools do not directly apply. The authors use a quantity from statistics, the Fisher information matrix, which measures how well one can tell apart slightly different parameter settings, to flag where these changes happen. They report that its peaks mark the critical regions, and that for abrupt (discontinuous) transitions the peak comes from the system switching between coexisting phases, scaling as N squared in a q-state Potts model test.",
-    "why": "Nonequilibrium transitions are hard to characterize when no Boltzmann weights or predefined order parameter are available, so a model-free way to locate them could be useful. The text only reports the approach and a single check on the Potts model, so its general applicability is not yet established; the claim that it extends easily to other systems is stated by the authors and not tested in the text shown.",
+    "ai": true,
     "background": "- Phase transition: a sudden or gradual change in a system's collective state, such as water freezing.\n- Equilibrium vs. nonequilibrium: equilibrium systems settle into balance; nonequilibrium systems are continuously driven by energy flow.\n- Active matter: materials made of self-propelled units, such as swarming particles or motile cells.\n- Order parameter: a quantity that tracks which phase a system is in; often unavailable for nonequilibrium systems.\n- Fisher information matrix: a statistics measure of how sensitively observed data depend on model parameters, i.e., how distinguishable nearby settings are.\n- Susceptibility: how strongly a system responds to a small change in a control parameter; peaks near transitions.\n- Potts model: a standard lattice model of interacting spins with q possible states, used as a test case.\n- Finite-size scaling: how a measured quantity grows with system size N near a transition.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes using the Fisher information matrix, a statistical measure of how distinguishable nearby parameter settings are, as a model-free geometric tool to locate and characterize continuous and discontinuous nonequilibrium phase transitions in active matter.",
+    "plain": "The paper looks at how systems that are constantly driven by energy input, such as swarms or self-propelled particles, change abruptly from one state to another, a situation where the usual equilibrium tools do not directly apply. The authors use a quantity from statistics, the Fisher information matrix, which measures how well one can tell apart slightly different parameter settings, to flag where these changes happen. They report that its peaks mark the critical regions, and that for abrupt (discontinuous) transitions the peak comes from the system switching between coexisting phases, scaling as N squared in a q-state Potts model test.",
+    "why": "Nonequilibrium transitions are hard to characterize when no Boltzmann weights or predefined order parameter are available, so a model-free way to locate them could be useful. The text only reports the approach and a single check on the Potts model, so its general applicability is not yet established; the claim that it extends easily to other systems is stated by the authors and not tested in the text shown."
    },
    "abstract": "Characterizing nonequilibrium phase transitions is challenging without equilibrium Boltzmann weights or predefined order parameters. Here we show that the Fisher information matrix (FIM) provides a model-free geometric framework for nonequilibrium criticality. Applied to continuous and discontinuous transitions in active matter, the FIM locates critical manifolds as a generalized susceptibility, and its eigenstructure identifies directions of maximal and minimal statistical distinguishability in parameter space. For discontinuous transitions, the FIM peak stems from switching between coexisting phases and scales as $N^2$, as verified in the $q$-state Potts model. This framework can be easily extended to other nonequilibrium systems.",
    "source": "arxiv"

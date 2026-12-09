@@ -1,7 +1,49 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10122",
+   "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold I: The Prym Map",
+   "url": "https://arxiv.org/abs/2612.10122",
+   "authors": [
+    "Ryunosuke Nakano"
+   ],
+   "label": "arXiv:2612.10122v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper studies smooth cyclic triple covers of a varying complex elliptic curve branched at four points, showing that the polarized Prym variety with its automorphism determines the cover and identifying the moduli space with the complement of an irreducible divisor in a Hermitian modular fourfold.",
+    "plain": "The paper looks at a family of geometric objects: ways of stacking a three-sheeted \"cover\" over a doughnut-shaped curve, with the cover branching at four points. It shows that a related object, the Prym variety, carries enough information to pin down the cover, and that the full family of such covers can be described as a region inside a known higher-dimensional space. It also says that three specific equations, built from special functions on the Prym variety, recover the underlying curve and branch data.",
+    "why": "The result gives a concrete geometric description of a moduli space (the space of all such covers) through a Hermitian modular fourfold, a well-studied kind of object in arithmetic geometry. The text does not state wider applications, so any further connections are not established here.",
+    "background": "- Elliptic curve: a smooth curve of genus one, the shape of a torus, often written in Hesse form.\n- Cyclic triple cover: a map of curves where each point has three preimages, related by a cube-root symmetry.\n- Branch points: points where the sheets of a cover come together.\n- Prym variety: an abelian variety attached to a cover that captures the part not coming from the base curve.\n- Moduli space: the space whose points parametrize isomorphism classes of a family of objects.\n- Hermitian modular fourfold: a four-dimensional quotient of a complex domain by an arithmetic group, a type of symmetric space.\n- Theta functions: special holomorphic functions on abelian varieties used to give explicit coordinates.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study smooth cyclic triple covers of a complex elliptic curve that are branched at four points. Both the elliptic curve and the four branch points vary. We show that the polarized Prym variety with its induced automorphism determines the cover with its chosen deck generator. Moreover, the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold. On a dense open subset of the moduli space, we recover the elliptic curve in Hesse form from three lines whose coefficients are values of theta functions on the Prym variety. These lines also recover the branch divisors and the cube root that defines the cover.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08983",
+   "title": "A classification of simple congruences for modular and mock modular forms of weights $1/2$ and $3/2$",
+   "url": "https://arxiv.org/abs/2612.08983",
+   "authors": [
+    "Wei Wang"
+   ],
+   "label": "arXiv:2612.08983v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Classifies which weight 1/2 and 3/2 (weakly holomorphic and mock) modular forms with rational coefficients have simple congruences at infinitely many primes, showing these are exactly unary theta series, and applies this to specific mock theta functions and the smallest parts function spt_omega.",
+    "plain": "The paper studies generating functions (infinite power series) whose coefficients follow patterns in number theory. A \"simple congruence\" means that, for a prime number, all coefficients on some fixed residue class of positions are divisible by that prime. The authors prove that only a specific family of series, called unary theta series, can have such patterns at infinitely many primes, and they determine all such patterns for several well-known functions.",
+    "why": "It gives a complete characterization in two weights, which is the kind of classification result that tells us exactly where a rare arithmetic pattern can occur. The connection to partition-type functions such as the smallest parts function suggests relevance to partition congruences, though the text itself does not go into those wider consequences.",
+    "background": "- Power series (Fourier series): an infinite sum whose coefficients encode a counting or arithmetic sequence.\n- Congruence modulo a prime: two integers are congruent if their difference is divisible by the prime; \"vanishing modulo l\" means all such coefficients are divisible by l.\n- Modular forms: highly symmetric analytic functions; \"weight\" measures their transformation behaviour. Weakly holomorphic means they may have poles at cusps.\n- Unary theta series: a simple family of series built from squares-type sums, the basic building blocks in weights 1/2 and 3/2.\n- Mock modular forms: a generalization of modular forms whose failure to be modular is governed by a \"shadow\", itself a modular-type object.\n- Mock theta functions: specific mock modular examples studied by Ramanujan, here f_R, omega, nu.\n- Partition function variants: spt_omega counts a type of smallest parts in partitions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A Fourier series has a simple congruence modulo a prime $\\ell$ if its coefficients vanish modulo $\\ell$ on some residue class modulo $\\ell$. We prove that a weakly holomorphic modular form of weight $1/2$ or $3/2$ with rational Fourier coefficients admits simple congruences at infinitely many primes if and only if it is a linear combination of unary theta series. The same characterization holds for mock modular forms with rational Fourier coefficients whose shadows lie in the unary theta subspace. In both weights, we also study simple congruences for linear combinations of a fixed finite family of forms, allowing the scalars to depend on $\\ell$. We apply our general results to determine all simple congruences for the third-order mock theta functions $f_{\\mathrm R}$, $\\omega$, and $\\nu$, as well as for the smallest parts function $\\spt_\\omega$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09208",
    "title": "Lower bound for primes of isogenous reduction of elliptic curves",
@@ -15,12 +57,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "For two elliptic curves over a number field, the paper proves a lower bound of order (log log x)^η, for any η below 1/2, on the number of primes of norm at most x where both curves have good reduction and their reductions are geometrically isogenous.",
-    "plain": "The paper studies pairs of elliptic curves, which are smooth curves given by cubic equations with rational-type coefficients. Each curve can be reduced modulo many prime-like \"places\" to get a simpler curve over a finite field. The authors show that, for two given curves, there are always many such places where the two reduced curves are closely related (isogenous), and the count grows at least roughly like a power of log log x as the size limit x grows.",
-    "why": "This is a rigorous lower bound on how often a particular coincidence between two curves must happen, which is a standard type of question in arithmetic geometry. The text does not say what applications it has, so its wider significance is unclear from the excerpt alone.",
+    "ai": true,
     "background": "- Elliptic curve: a smooth cubic curve with a group law, central to number theory.\n- Number field: a finite extension of the rational numbers.\n- Finite place: a prime ideal (or prime-like location) of the number field; its norm measures its size.\n- Good reduction: reducing the curve modulo a place gives a curve that is still smooth.\n- Reduction is a curve over a finite field; isogenous means related by a structure-preserving map with finite kernel.\n- Geometrically isogenous: isogenous after passing to an algebraic closure of the finite field.\n- Asymptotic notation: \"lower bound of order (log log x)^η\" means the count is at least a constant times that function for large x.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For two elliptic curves over a number field, the paper proves a lower bound of order (log log x)^η, for any η below 1/2, on the number of primes of norm at most x where both curves have good reduction and their reductions are geometrically isogenous.",
+    "plain": "The paper studies pairs of elliptic curves, which are smooth curves given by cubic equations with rational-type coefficients. Each curve can be reduced modulo many prime-like \"places\" to get a simpler curve over a finite field. The authors show that, for two given curves, there are always many such places where the two reduced curves are closely related (isogenous), and the count grows at least roughly like a power of log log x as the size limit x grows.",
+    "why": "This is a rigorous lower bound on how often a particular coincidence between two curves must happen, which is a standard type of question in arithmetic geometry. The text does not say what applications it has, so its wider significance is unclear from the excerpt alone."
    },
    "abstract": "Let $E$ and $E'$ be elliptic curves over a number field. We prove that, for every $0<\\eta<1/2$, the number of finite places of norm at most $x$ at which both curves have good reduction and their reductions are geometrically isogenous is bounded below by a positive constant times $(\\log\\log x)^\\eta$ for sufficiently large $x$.",
    "source": "arxiv"
@@ -36,12 +78,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "This paper (Part II) gives an explicit formula for the square of a Hermitian theta constant, expressed through the determinant of a period matrix of four differentials on cyclic triple covers of an elliptic curve branched at four points, with the marking fixed in this paper.",
-    "plain": "The paper studies a family of smooth curves built by taking a three-sheeted cover of a fixed-type elliptic curve (a torus-shaped curve) branched at four points, letting both the torus and the points vary. The authors write one special function, a theta constant, in terms of a matrix of integrals (periods) computed on these covers. Their formula also uses a classical Jacobi theta function and the theta series of the root lattice A2.",
-    "why": "The text says this is the second part of a study in which the Prym map identifies the moduli space of these covers with the complement of a divisor in a Hermitian modular fourfold, and the modular form's nonvanishing locus is the image of the Prym map. The explicit formula connects these period and theta-function objects, but the text does not say what further consequences follow, so wider significance is uncertain.",
+    "ai": true,
     "background": "- Elliptic curve: a torus-like smooth curve, often studied via its j-invariant, a number that labels it up to isomorphism.\n- Cyclic triple cover: a curve mapping three-to-one onto another curve, with the sheets permuted cyclically; branch points are where sheets merge.\n- Moduli space: the space whose points parametrize such objects up to isomorphism.\n- Prym map: a construction that assigns to a cover an abelian variety (the Prym variety) capturing part of its Jacobian.\n- Modular form and theta constant: special functions on symmetric or Hermitian domains that transform nicely under a group action; the weight indicates how they scale.\n- Period matrix: a table of integrals of differentials over a basis of cycles on a curve, encoding its complex geometry.\n- Theta series of a lattice: a generating function counting lattice vectors by size, here for the root lattice A2.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper (Part II) gives an explicit formula for the square of a Hermitian theta constant, expressed through the determinant of a period matrix of four differentials on cyclic triple covers of an elliptic curve branched at four points, with the marking fixed in this paper.",
+    "plain": "The paper studies a family of smooth curves built by taking a three-sheeted cover of a fixed-type elliptic curve (a torus-shaped curve) branched at four points, letting both the torus and the points vary. The authors write one special function, a theta constant, in terms of a matrix of integrals (periods) computed on these covers. Their formula also uses a classical Jacobi theta function and the theta series of the root lattice A2.",
+    "why": "The text says this is the second part of a study in which the Prym map identifies the moduli space of these covers with the complement of a divisor in a Hermitian modular fourfold, and the modular form's nonvanishing locus is the image of the Prym map. The explicit formula connects these period and theta-function objects, but the text does not say what further consequences follow, so wider significance is uncertain."
    },
    "abstract": "We continue the study of smooth cyclic triple covers of a complex elliptic curve that are branched at four points, where both the elliptic curve and the four branch points vary. It is shown in Part I that the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold. Five Hermitian theta constants give the $j$-invariant of the elliptic curve and a modular form of weight $108$. The locus where this form is nonzero is the image of the Prym map. With the marking specified in this paper, we express the square of one of these theta constants in terms of the determinant of the $B$-period matrix of four specified differentials on the cover. The formula also involves the odd Jacobi theta function of the elliptic curve and the theta series of the root lattice $A_2$.",
    "source": "arxiv"

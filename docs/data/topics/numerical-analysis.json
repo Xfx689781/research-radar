@@ -1,7 +1,53 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.08037",
+   "title": "Numerical Approximation of Quasilinear Hyperbolic Problems: A Comparison of PINNs and HHT-$\\alpha$ Finite Element Methods",
+   "url": "https://arxiv.org/abs/2612.08037",
+   "authors": [
+    "Ram Manohar",
+    "S. M. Mallikarjunaiah"
+   ],
+   "label": "arXiv:2612.08037v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper compares a finite element method with HHT-α time integration against physics-informed neural networks (PINNs) for solving one-dimensional quasilinear hyperbolic problems from dynamic strain-limiting elasticity, using manufactured solutions with Dirichlet boundary conditions.",
+    "plain": "The paper looks at how to compute approximate solutions to a family of nonlinear wave-type equations that describe how a material vibrates when its strain (stretching) is limited. Two different computer methods are tried: a standard grid-based approach with a special time-stepping rule, and a neural network trained to satisfy the governing equations. The authors report that both methods agree well with known exact solutions on test problems.",
+    "why": "Reliable numerical tools for nonlinear wave equations matter for modelling materials under large or fast loads, and the paper gives a direct side-by-side comparison of a classical method and a neural-network method. The text reports only test cases built from manufactured solutions in one dimension, so its relevance to realistic three-dimensional problems is not shown here.",
+    "background": "- Hyperbolic equations: partial differential equations describing waves and vibrations that travel through a medium.\n- Quasilinear: the highest-order terms depend on the unknown solution itself, so the equation is nonlinear.\n- Strain-limiting elasticity: a material model in which stress stays bounded even when strain grows, unlike classical elasticity.\n- Finite element method: splits a domain into small pieces and approximates the solution piecewise on them.\n- HHT-α scheme: a time-stepping rule that damps spurious high-frequency oscillations while keeping accuracy.\n- Lifting technique: rewrites a problem with nonzero boundary values into one with zero boundary values.\n- Newton's method: an iterative way to solve nonlinear equations.\n- PINN: a neural network trained by penalising violations of the governing equations and boundary conditions.\n- Convergence order: how quickly the error shrinks as the mesh is refined; second order in L2 and first order in H1 seminorm are reported.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The numerical approximation of a class of quasilinear hyperbolic problems occurring in dynamic strain-limiting elasticity is investigated in this article. To address these problems, two computational approaches are employed: a finite element technique combined with the Hilber-Hughes-Taylor ($HHT-\\alpha$) time-integration scheme and a physics-informed neural network ($PINN$) technique. Furthermore, the lifting technique is utilized for the nonhomogeneous Dirichlet boundary value problem, and spatial discretization is performed using continuous piecewise linear elements. Newton's method is applied to solve the resulting nonlinear algebraic systems. The efficiency of the proposed $HHT-\\alpha$ techniques is demonstrated for two manufactured solutions with both homogeneous and nonhomogeneous Dirichlet boundary conditions, exhibiting good agreement with exact solutions in key quantities such as displacement, velocity, acceleration, strain, stress, tangent wave speed, and mechanical energies. Additionally, roughly second-order convergence in the spatial $L^2$-norm is revealed by the finite element findings, whereas first-order convergence is observed in the $H^1$-seminorm. Excellent agreement with precise solutions is achieved by the PINN approximations, and the effects of network width and collocation points on approximation precision are highlighted through learning history and sensitivity investigations. Finally, the performance of both strategies in resolving the one-dimensional nonlinear strain-limiting elastodynamic challenges discussed in this investigation is confirmed by the numerical results.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09910",
+   "title": "Uncertainty quantification for nonlocal traffic flow: Sensitivity analysis and polynomial chaos methods",
+   "url": "https://arxiv.org/abs/2612.09910",
+   "authors": [
+    "Jan Friedrich",
+    "Simone G\\\"ottlich",
+    "Elisa Iacomini",
+    "Fabian Ziegler"
+   ],
+   "label": "arXiv:2612.09910v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper applies generalized polynomial chaos methods (stochastic Galerkin and stochastic collocation) to a nonlocal traffic flow model with uncertain parameters, proving differentiability in the parameter and a first-order convergence rate for truncated Legendre expansions.",
+    "plain": "Traffic models use data and settings that are never known exactly, so their forecasts carry uncertainty. This paper studies how that uncertainty spreads through a particular traffic model that looks at traffic over a neighbourhood of nearby road conditions rather than a single point. The authors show the model's solution changes smoothly with the uncertain setting, and their numerical tests show two standard uncertainty-tracking techniques converge quickly when the dependence is smooth.",
+    "why": "Reliable traffic forecasts need known error bars, and this work gives mathematical support for using polynomial expansions to estimate them for a nonlocal model. The text does not say how these results would be used in practical traffic management, so that link remains unclear.",
+    "background": "- Traffic flow model: equations describing how vehicle density evolves along a road over time.\n- Nonlocal model: the rate of change at a point depends on conditions in a surrounding region, not just the point itself.\n- Uncertainty quantification: estimating how uncertain inputs (parameters) affect the output.\n- Generalized polynomial chaos (gPC): representing a quantity that depends on a random input as a sum of orthogonal polynomials in that input.\n- Legendre polynomials: a specific family of polynomials used when the random input is uniformly distributed.\n- Stochastic Galerkin vs. stochastic collocation: two ways to compute the polynomial coefficients; one builds a coupled system of equations, the other samples the model at chosen points.\n- Hyperbolic equations: partial differential equations describing wave-like transport, such as traffic jams moving along a road.\n- Convergence rate: how quickly the approximation error shrinks as more polynomial terms are used.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Traffic flow models depend on data and parameters that are inherently uncertain, so assessing the reliability of model forecasts requires understanding how this uncertainty propagates. In this work, we consider a nonlocal traffic flow model and focus on its approximation by generalized polynomial chaos methods. We show that the solution is differentiable with respect to the uncertain parameter. For a uniformly distributed parameter, this yields a first-order convergence rate for the truncated Legendre gPC expansion. Moreover, we consider both the stochastic Galerkin method and stochastic collocation with quadrature-based computation of the coefficients, and show that the stochastic Galerkin system consists of a symmetric hyperbolic principal part and a nonlocal term without derivatives of the modes. Numerical experiments show fast convergence of both methods when the dependence on the parameters is smooth.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11422",
    "title": "Unfitted space-time methods for the first-order wave system on moving domains",
@@ -16,12 +62,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "An unfitted space-time finite element method, with Nitsche-type weak boundary conditions and a space-time ghost penalty, is analysed for the first-order velocity/density acoustic wave system on a moving domain, with stability and a priori error bounds for piecewise linear geometry.",
-    "plain": "This paper is about simulating how sound waves travel in air or water around an object that moves, such as a submarine. The authors build a numerical method that does not need a mesh fitted to the object's changing shape: it uses a fixed background grid and handles the boundary with a weak penalty-style condition. They prove the method is stable and estimate its error, and test it on two- and three-dimensional problems, including sound scattering off a moving submarine.",
-    "why": "Simulating waves around moving bodies is costly when the computational mesh must be regenerated as the boundary moves, so avoiding remeshing can make such problems more tractable. The text does not say how the method compares with existing approaches, so its relative advantage is not established here.",
+    "ai": true,
     "background": "- Acoustic wave equation: the mathematical model of sound pressure and particle velocity spreading through a medium.\n- First-order (velocity/density) form: rewriting the wave equation as a system of two coupled first-order equations.\n- Finite element method: approximating a solution by piecewise polynomials on a mesh of small cells.\n- Unfitted (embedded) mesh: a fixed grid that does not conform to the boundary, which is cut by it.\n- Space-time method: treating time as another dimension and solving over whole space-time slabs at once.\n- Galerkin and discontinuous Galerkin elements: two families of polynomial approximations; the latter allow jumps between cells.\n- Nitsche-type weak boundary condition: enforcing a boundary condition through an integral penalty term rather than strictly.\n- Ghost penalty: an added stabilisation term that keeps the method well-behaved when cells are only partly inside the domain.\n- A priori error estimate: a bound on numerical error proven before computing, in terms of mesh size h.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An unfitted space-time finite element method, with Nitsche-type weak boundary conditions and a space-time ghost penalty, is analysed for the first-order velocity/density acoustic wave system on a moving domain, with stability and a priori error bounds for piecewise linear geometry.",
+    "plain": "This paper is about simulating how sound waves travel in air or water around an object that moves, such as a submarine. The authors build a numerical method that does not need a mesh fitted to the object's changing shape: it uses a fixed background grid and handles the boundary with a weak penalty-style condition. They prove the method is stable and estimate its error, and test it on two- and three-dimensional problems, including sound scattering off a moving submarine.",
+    "why": "Simulating waves around moving bodies is costly when the computational mesh must be regenerated as the boundary moves, so avoiding remeshing can make such problems more tractable. The text does not say how the method compares with existing approaches, so its relative advantage is not established here."
    },
    "abstract": "We present and analyse an unfitted space-time finite element method for the first-order (velocity/density) form of the acoustic wave equation on a moving domain, with the boundary condition imposed weakly by a Nitsche-type upwind flux term. The method combines continuous Galerkin finite elements of order $k_s$ in space with discontinuous Galerkin elements of order $k_t$ in time on a fixed background mesh using a direct space-time ghost penalty. We show stability and a priori error estimates for a spatially piecewise linear geometry resulting in error estimates of order $h^{\\min(k_s,k_t)+1/2}$ plus the boundary approximation error. Numerical experiments in two and three space dimensions confirm the orders in the piecewise linear setting and show higher-order convergence using either a boundary value correction or an isoparametric space-time geometry. Finally, we illustrate the capability of the approach by computing the scattering of sound at a moving submarine.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A sequential tangent-plane finite element scheme for stochastic nonlocal heat flows with competitive interactions and componentwise L2 constraints, with well-posedness, norm preservation, energy dissipation, and optimal error estimates on convex polytopal domains in dimensions d ≤ 3.",
-    "plain": "The paper studies a mathematical model of several interacting quantities spreading out over space while being pushed around by random noise, with each quantity's total size held fixed. Such models arise in computing the lowest-energy states of multi-species Bose–Einstein condensates (ultra-cold atomic gases), in spatial segregation, and in splitting a domain into optimal parts. The authors build a numerical method that updates each component in turn, uses a simple normalization step to keep the sizes exact, and proves the method is well-behaved and accurate.",
-    "why": "The norm constraints are kept exactly and the error bounds do not require tying the mesh size to the time step, which makes the method easier to rely on in practice. The link to physics and optimization is the main reason it may matter, though the text itself only reports the mathematical results and numerical experiments.",
+    "ai": true,
     "background": "- Finite element method: a standard way to approximate solutions of partial differential equations by splitting space into small pieces (a mesh).\n- Stochastic (random) differential equations: equations with a random noise term; \"pathwise\" well-posedness means solutions exist and are unique for each noise realization.\n- Heat flow / diffusion: smoothing and spreading of a quantity over time; \"nonlocal\" means interactions depend on values at a distance.\n- L2 norm constraint: the total squared size of a function is fixed, a common requirement in quantum-state and wavefunction problems.\n- Energy minimization and stationary states: finding the configuration with lowest energy, where the update no longer changes.\n- Error estimates: bounds on how far the numerical answer can be from the true solution as the mesh and time step shrink.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A sequential tangent-plane finite element scheme for stochastic nonlocal heat flows with competitive interactions and componentwise L2 constraints, with well-posedness, norm preservation, energy dissipation, and optimal error estimates on convex polytopal domains in dimensions d ≤ 3.",
+    "plain": "The paper studies a mathematical model of several interacting quantities spreading out over space while being pushed around by random noise, with each quantity's total size held fixed. Such models arise in computing the lowest-energy states of multi-species Bose–Einstein condensates (ultra-cold atomic gases), in spatial segregation, and in splitting a domain into optimal parts. The authors build a numerical method that updates each component in turn, uses a simple normalization step to keep the sizes exact, and proves the method is well-behaved and accurate.",
+    "why": "The norm constraints are kept exactly and the error bounds do not require tying the mesh size to the time step, which makes the method easier to rely on in practice. The link to physics and optimization is the main reason it may matter, though the text itself only reports the mathematical results and numerical experiments."
    },
    "abstract": "We study stochastic nonlocal heat flows with competitive interactions, componentwise $L^2$ constraints, and projected multiplicative noise. This problem is motivated by ground-state computations of multicomponent Bose--Einstein condensates, spatial segregation dynamics, and optimal spectral partitioning. Exploiting the component-wise convexity of the energy, we develop a sequential tangent-plane finite element method with an explicit normalized stochastic update. Each deterministic stage requires only a linear solve in the absence of self-interaction, or a strictly convex minimization otherwise. The scheme is uniquely solvable, preserves all norm constraints exactly, satisfies an energy dissipation identity, and is consistent with the discrete stationary equations. In dimensions $d\\leq 3$, we establish global pathwise well-posedness and higher regularity on bounded domains admitting $H^2$ elliptic regularity, for initial data in $(H^2\\cap H_0^1)^m$ and suitable coefficients. On convex polytopal domains, we derive optimal error estimates in both the deterministic and stochastic settings (in probability in the latter case), without mesh--time-step coupling conditions. Numerical experiments illustrate convergence and segregation dynamics, and demonstrate the potential of the scheme combined with intermittent diffusion for non-convex constrained energy minimization.",
    "source": "arxiv"

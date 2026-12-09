@@ -1,6 +1,6 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.03.771109",
@@ -16,12 +16,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "In vitro work shows that liver fatty acid binding protein 1 (FABP1) binds the P450 3A4 inhibitor ritonavir (Kd 0.34 µM) and restores ritonavir-blocked P450 3A4 activity toward testosterone and terfenadine, with the data fit to a rate-constant model.",
-    "plain": "Many drugs are broken down in the liver by an enzyme called CYP3A4, and one drug can block that enzyme and cause dangerous interactions with others. This paper looks at a protein in liver fluid, FABP1, which grabs onto the blocking drug ritonavir. In laboratory tests, adding more FABP1 brought back the enzyme's activity, and liver fluid did the same in human liver samples.",
-    "why": "Predicting drug-drug interactions relies on lab measurements of how strongly a drug blocks an enzyme, and this suggests that binding to FABP1 could change those predictions. The text itself only reports lab results, so its effect on real-world predictions is a proposal rather than a demonstrated outcome.",
+    "ai": true,
     "background": "- Cytochrome P450 (P450) enzymes, especially CYP3A4, are liver enzymes that chemically break down many common drugs.\n- Ritonavir is a drug that strongly blocks CYP3A4; it is used as a booster in some medicines and is also a classic example of an inhibitor.\n- Drug-drug interaction prediction: scientists estimate from lab tests how much one drug will slow the breakdown of another; the amount of free (unbound) drug matters.\n- FABP1 is an abundant small protein in liver cytosol (the watery fluid inside cells) that binds fatty acids and some drugs.\n- Kd is a dissociation constant: a smaller value means tighter binding. Here 0.34 µM is described as moderately tight.\n- Microsomes are prepared liver membrane fractions used for enzyme tests; the text does not give further assay details.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In vitro work shows that liver fatty acid binding protein 1 (FABP1) binds the P450 3A4 inhibitor ritonavir (Kd 0.34 µM) and restores ritonavir-blocked P450 3A4 activity toward testosterone and terfenadine, with the data fit to a rate-constant model.",
+    "plain": "Many drugs are broken down in the liver by an enzyme called CYP3A4, and one drug can block that enzyme and cause dangerous interactions with others. This paper looks at a protein in liver fluid, FABP1, which grabs onto the blocking drug ritonavir. In laboratory tests, adding more FABP1 brought back the enzyme's activity, and liver fluid did the same in human liver samples.",
+    "why": "Predicting drug-drug interactions relies on lab measurements of how strongly a drug blocks an enzyme, and this suggests that binding to FABP1 could change those predictions. The text itself only reports lab results, so its effect on real-world predictions is a proposal rather than a demonstrated outcome."
    },
    "abstract": "A role has been demonstrated for the abundant liver cytosolic fatty acid binding protein (FABP1) in binding drugs and as a factor in cytochrome P450 (P450) 3A4 in vitro/in vivo predictions. We identified moderately tight binding of FABP1 with a classic P450 3A4 inhibitor, ritonavir (Kd 0.34 M). The addition of increasing concentrations of FABP1 restored the ritonavir-inhibited P450 3A4 activity towards two classic substrates, testosterone and terfenadine, and in vitro oxidation data could be modeled with individual rate constants. Also, the ritonavir-inhibited testosterone 6 beta-hydroxylation activity in human liver microsomes could be rescued by the addition of human liver cytosol, rationalized by the model. Thus, the binding of both substrates and inhibitors to FABP1 can contribute to in vitro/in vivo pharmacokinetic predictions allowing for better predictions of drug-drug interactions.",
    "source": "biorxiv"

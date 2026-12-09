@@ -1,7 +1,59 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.08244",
+   "title": "Same Mass, Different Explosions: Understanding the Progenitor-Supernova Connection through the Simulation of the Explosion of Four 25 Solar Mass Progenitors",
+   "url": "https://arxiv.org/abs/2612.08244",
+   "authors": [
+    "Zhendong Zhang",
+    "W. Raphael Hix",
+    "Eric J. Lentz",
+    "Stephen W. Bruenn"
+   ],
+   "label": "arXiv:2612.08244v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Simulations of four identical 25-solar-mass, solar-metallicity progenitors that differ only in how strongly convective boundary mixing shaped their final Si-burning phase show four successful 2D explosions whose properties track iron-core mass, proto-neutron star mass, and shock-revival timing.",
+    "plain": "Massive stars end their lives in core-collapse supernovae, but it is still unclear how a star's history determines how its explosion turns out. The authors took four stars with the same starting mass but different internal structures, caused by different amounts of stirring inside the star near the end of its life, and simulated their explosions on a computer. All four exploded in the 2D simulations, yet their explosions differed noticeably.",
+    "why": "Linking the star's internal structure before it dies to the explosion that follows is a long-standing open question, so these controlled comparisons are useful for testing that link. The text does not say how these results compare with observations or other models, so their wider significance is still uncertain.",
+    "background": "- Core-collapse supernova: explosion of a massive star (roughly 8+ times the Sun's mass) when its iron core collapses.\n- Progenitor: the star before it explodes; ZAMS mass is its mass when it first starts fusing hydrogen.\n- Solar metallicity: the star contains the same proportion of heavy elements as the Sun.\n- Convective boundary mixing: stirring of material at the edge of a convective zone inside a star, which changes its internal layers.\n- Silicon burning: a late fusion stage that builds the iron core.\n- Proto-neutron star: the hot, dense remnant left after the core collapses.\n- Neutrino heating: energy deposited behind the shock by neutrinos, which can help push the star's outer layers outward.\n- Shock revival: the point at which a stalled shock wave regains enough energy to drive the explosion.\n- 2D simulation: a model that assumes symmetry around an axis, a simplification of full 3D reality.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Core-collapse supernovae are the violent deaths of massive stars. Their explosion properties are determined by their progenitor stars' evolutionary histories; however, understanding the progenitor-supernova connection remains a long-standing problem in supernova research. In this research, we compare supernova simulations for four 25 $\\rm M_{\\odot}$, solar metallicity progenitors with different stellar structures caused by different strength of convective boundary mixing during their last stellar evolution phase, i.e., the Si-burning phase. The expectation is to see the differences in explosions and understand their connection with the progenitor's structure. Our results show four successful 2D explosions, and that these identical ZAMS mass progenitors with different structures lead to significantly different supernova explosions. We find that different masses of the iron core, attributed to differences in the progenitor silicon burning time, due to the different growth rate of the iron core, correlate with the masses of the proto-neutron stars. We also find that the shock crossing the boundary between the iron core and the silicon shell alters the entropy and neutrino heating pattern behind the shock, seeds convection, and shows evidence of a connection with the timing of shock revival. Our further analysis of multi-dimensional processes confirms that convection is essential for the revival of the shock and the successful explosion for these models, and accretion events with stochasticity will alter the neutrino heating rate and modify the explosion energy pattern in these models, in ways that are independent of the stellar structure.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10271",
+   "title": "Short-duration flares on T Tauri stars detected with Kiso Tomo-e Gozen at a 1-second cadence",
+   "url": "https://arxiv.org/abs/2612.10271",
+   "authors": [
+    "Shodai Nezu",
+    "Naoto Kobayashi",
+    "Yuu Niino",
+    "Satoshi Takita",
+    "Shigeyuki Sako",
+    "Sohei Kondo",
+    "Yuki Mori",
+    "Hidenori Takahashi"
+   ],
+   "label": "arXiv:2612.10271v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Optical white-light flares on young T Tauri stars in the Taurus region, caught with 1-second-cadence Tomo-e Gozen monitoring, are used to test the duration-energy scaling and compare decay times with flares on M-dwarf main-sequence stars.",
+    "plain": "Young stars still forming in the Taurus cloud throw off sudden bursts of light and X-rays, called flares. This paper watched more than 200 of these young stars with a wide-field camera taking one image per second, which let the team see the short flares that slower observations would blur or miss. They found seven flares, lasting from about 40 seconds to about 17 minutes, with energies roughly 100 million to 10 billion times smaller than the X-ray flares that X-ray surveys usually catch.",
+    "why": "Flares on young stars can affect the environment where planets form, so knowing how long and how energetic they are matters. The paper suggests that these flares last longer than similar flares on older M-type stars, which may point to larger, more complex magnetic loops, but the text offers this only as a possible explanation.",
+    "background": "- T Tauri stars: young, low-mass stars still contracting and forming, typically a few million years old.\n- Taurus: a nearby star-forming cloud where many such stars are found.\n- Flare: a sudden, short burst of brightness caused by magnetic energy being released on a star's surface.\n- White-light flare: a flare seen in visible light, which can be detected at lower energies than X-ray surveys can reach.\n- Cadence: how often the camera takes an image; 1 second lets short flares be resolved.\n- FWHM duration: the full width of the flare at half its peak brightness, a standard way to state how long it lasts.\n- Erg: a unit of energy; 10^32 to 10^34 erg is small on stellar scales.\n- Duration-energy scaling (tau proportional to E^1/3): a predicted relation in which more energetic flares last longer, in a specific power-law form.\n- M-type main-sequence stars: small, cool, long-lived stars like red dwarfs, used here as a comparison group.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "T Tauri stars (TTSs) exhibit more intense X-ray flares than main-sequence stars, driven by their strong magnetic activity. While X-ray surveys are primarily biased toward energetic events, optical observations of white-light flares (WLFs) are capable of detecting flares with bolometric energies of $E_{\\text{flare}} \\lesssim 10^{36}$ erg. Here, we conducted 1-s cadence monitoring observations of over 200 TTSs toward the Taurus star-forming region using the wide-field Tomo-e Gozen camera on the 1.05 m Kiso Schmidt Telescope. The 1-s cadence enabled us to resolve the temporal structure of short-duration flares and precisely measure their energies. We detected seven flares with FWHM durations of $40$--$10^3$ s and energies of $E_{\\text{flare}} \\sim 10^{32}$--$10^{34}$ erg. These flares, combined with previous optical flare observations, reveal a trend consistent with the theoretical duration-energy scaling $\\tau \\propto E^{1/3}$. Furthermore, compared with flares on M-type main-sequence stars of similar energies, TTS flares exhibit comparable rise times but systematically longer decay times by a factor of $\\sim 2$. This difference might reflect sustained heating supplied by magnetic loops that are larger and more complex than those of main-sequence stars.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10755",
    "title": "Dissecting the Gaia HR diagram III. The distribution of initial stellar rotational velocities in the Solar Neighbourhood",
@@ -22,12 +74,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Fits Gaia colour-magnitude diagrams and Gaia line-broadening (vbroad) distributions for vertical slices of the solar neighbourhood, using PARSEC v2.0 rotating-star models, to infer the initial rotation-velocity distribution and star formation history of field stars.",
-    "plain": "Stars spin at different speeds, and that spin affects how they age and look. This paper uses measurements from the Gaia space telescope of how much starlight lines are broadened by rotation, for millions of nearby stars, together with the stars' brightness and colour, to estimate how fast stars were spinning when they were born. The authors report that most stars in the general field of the Galaxy appear to be slow rotators.",
-    "why": "The authors say the result suggests fast rotators are less common among field stars than in star clusters, which would matter for how stellar models are calibrated, since those models have been compared to both kinds of stars alike. The text itself flags many approximations and limits in the data, so the finding should be treated as provisional until confirmed by others.",
+    "ai": true,
     "background": "- Gaia is an ESA space mission that measures positions, brightnesses and colours of stars; Data Release 3 included a line-broadening measure, vbroad.\n- A colour-absolute magnitude diagram (HR diagram) plots star brightness against colour; stars of different mass and age fall in characteristic places on it.\n- Vsini is the projected rotation speed seen from Earth; vbroad is related to it but is not the same quantity.\n- Break-up velocity is the speed at which a star would fly apart from its spin; the paper expresses rotation as a fraction of it.\n- PARSEC is a suite of stellar evolution models; v2.0 includes rotating-star tracks.\n- Field stars are scattered across the Galaxy, while star clusters are groups of stars born together; the paper compares the two.\n- Vertical slices are bands at different heights above the Galactic plane.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Fits Gaia colour-magnitude diagrams and Gaia line-broadening (vbroad) distributions for vertical slices of the solar neighbourhood, using PARSEC v2.0 rotating-star models, to infer the initial rotation-velocity distribution and star formation history of field stars.",
+    "plain": "Stars spin at different speeds, and that spin affects how they age and look. This paper uses measurements from the Gaia space telescope of how much starlight lines are broadened by rotation, for millions of nearby stars, together with the stars' brightness and colour, to estimate how fast stars were spinning when they were born. The authors report that most stars in the general field of the Galaxy appear to be slow rotators.",
+    "why": "The authors say the result suggests fast rotators are less common among field stars than in star clusters, which would matter for how stellar models are calibrated, since those models have been compared to both kinds of stars alike. The text itself flags many approximations and limits in the data, so the finding should be treated as provisional until confirmed by others."
    },
    "abstract": "Gaia Data Release 3 recently provided measurements of line broadening, vbroad, for more than 3.5 million nearby stars, which were soon shown to be indicative of their spectroscopic projected rotational velocities, Vsini. In this work, we simultaneously fit the colour-absolute magnitude diagram from Gaia and its observed distribution of vbroad, for samples in the Solar vicinity covering several vertical slices at different heights from the Galactic Plane. The fitted models are based on the rotating star models from the PARSEC v2.0 suite. The method produces the best-fit distribution of initial rotational velocities, together with the star formation history of each vertical slice. Despite the many approximations involved and the limitations of the present vbroad data, our models indicate that the field population is largely dominated by slowly-rotating stars, with initial rotational velocities smaller than 0.3 times their break-up velocities. This finding, together with results from the recent literature, suggests that rapidly-rotating stars are less frequent in the general field of the Galaxy than in its star clusters. If this result is confirmed, it should prompt a re-discussion of present methods to calibrate the stellar models, which have so far indistinctly compared the same models to field stars and star clusters.",
    "source": "arxiv"
@@ -47,12 +99,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Tracks how thermal (hot plasma) and cumulative nonthermal (fast electron) energy evolve in two solar flares, using multi-wavelength imaging, a differential emission measure method, and STIX X-ray spectra, with a focus on the supra-arcade fan in the M-class event.",
-    "plain": "The paper studies two bursts of energy on the Sun: a large X-class flare in October 2021 and a smaller M-class flare in November 2020. The authors estimate how much heat the hot gas holds over time and how much energy is carried by fast-moving particles, using images and X-ray data from several spacecraft. They report that the cooling of a glowing region above the flare loops (the fan) is slower than in the loops, which they suggest points to a different heating process there.",
-    "why": "Knowing where a flare's energy goes, and when, helps test how flares release energy, which matters for understanding space weather near Earth. The text does not show how broadly these findings apply beyond the two events studied, and the authors stress that the volume estimate strongly affects the thermal energy result.",
+    "ai": true,
     "background": "- Solar flare: a sudden burst of light and X-rays from the Sun's surface, driven by magnetic energy being released.\n- Thermal energy: energy stored in very hot gas (plasma), here several million degrees.\n- Nonthermal energy: energy carried by fast-moving electrons, seen through their hard X-rays.\n- Flare loops and supra-arcade fan: loops of hot plasma arching over the surface, and a fan-shaped hot region above them.\n- Differential emission measure: a method that infers how much hot material is at each temperature from images in several colours.\n- Instruments named: SDO/AIA and Hinode/XRT (imaging), GOES (monitoring), STIX on Solar Orbiter and Fermi/GBM (X-rays).\n- Footpoints occulted behind the limb: the flare's base was hidden behind the Sun's edge as seen from Earth.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Tracks how thermal (hot plasma) and cumulative nonthermal (fast electron) energy evolve in two solar flares, using multi-wavelength imaging, a differential emission measure method, and STIX X-ray spectra, with a focus on the supra-arcade fan in the M-class event.",
+    "plain": "The paper studies two bursts of energy on the Sun: a large X-class flare in October 2021 and a smaller M-class flare in November 2020. The authors estimate how much heat the hot gas holds over time and how much energy is carried by fast-moving particles, using images and X-ray data from several spacecraft. They report that the cooling of a glowing region above the flare loops (the fan) is slower than in the loops, which they suggest points to a different heating process there.",
+    "why": "Knowing where a flare's energy goes, and when, helps test how flares release energy, which matters for understanding space weather near Earth. The text does not show how broadly these findings apply beyond the two events studied, and the authors stress that the volume estimate strongly affects the thermal energy result."
    },
    "abstract": "The time evolution of thermal and nonthermal energy during solar flares provides valuable insights into the underlying mechanisms. Here, we examine two solar flares: an X-class event on 2021 October 28 and an M-class event on 2020 November 29. We aim to understand the dynamical evolution of their energetics throughout their evolution. We utilize data collected from various sources, including the Atmospheric Imaging Assembly on board the Solar Dynamic Observatory (SDO/AIA), the X-Ray Telescope on board Hinode (Hinode/XRT), the Solar Ultraviolet Imager on board GOES (GOES/SUVI), the X-Ray Sensor on board GOES (GOES/XRS), and the Spectrometer/Telescope for Imaging X-rays (STIX) on board the Solar Orbiter. We employ the differential mission measure technique to infer thermal energy over time. Combining AIA and STEREO-A observations, we accurately determine the volume of the flare arcade, a crucial parameter for estimating thermal energy. Additionally, we use spectra from STIX to estimate the cumulative nonthermal energy component. Our analysis highlights the importance of precise volume estimation as a function of time, as variations in volume can significantly impact thermal energy estimates. For the M-class event, with the footpoints occulted behind the limb, we focus on the thermal structure of the supra-arcade fan, comparing it to the overall thermal evolution of the event. We find that the decrease in thermal energy within the fan occurs at a slower rate than in the flare loops, suggesting a distinct heating mechanism within the fan. We also compare the evolution of the thermal energy of the fan with the hard X-ray light curve from the loop-top source, observed via the Fermi Gamma-ray Burst Monitor (Fermi/GBM). This study emphasizes the importance of high-resolution imaging across various wavelengths and perspectives for a comprehensive understanding of solar flare energetics.",
    "source": "arxiv"

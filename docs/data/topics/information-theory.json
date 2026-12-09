@@ -1,7 +1,58 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11412",
+   "title": "Bombe Codes: Generalized Polar Codes Over $\\mathbb{Z}/r\\mathbb{Z}$",
+   "url": "https://arxiv.org/abs/2612.11412",
+   "authors": [
+    "Angela Wroblewski",
+    "Leopold Bertholet",
+    "Connor Davis",
+    "Hanah Goetz",
+    "Chloe Makdad",
+    "Carilyn Rumrill",
+    "Stephen Mackes",
+    "Daniel Chew",
+    "Matthew Robinson"
+   ],
+   "label": "arXiv:2612.11412v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper generalizes binary polar codes to the cyclic group Z/rZ (\"Bombe codes\"), adapting encoding and successive cancellation decoding to target order-r modulation, and reports AWGN error-rate results said to be competitive with 5G BICM polar codes.",
+    "plain": "Polar codes are a way of adding structured redundancy to digital messages so they can be recovered after noisy transmission. This paper builds a version that works with symbols from a larger alphabet (the integers modulo r) rather than just 0 and 1, so it can pair more naturally with higher-order signal constellations. The authors report simulated results over a standard noisy-channel model, where their codes perform comparably to current 5G polar-code schemes.",
+    "why": "Matching the error-correcting code directly to a larger modulation alphabet could offer an alternative to the usual approach of coding bits separately and then mapping them onto symbols. The text gives only simulation comparisons against one benchmark, so how broadly the advantage holds is unclear from this description alone.",
+    "background": "- Channel coding: adding redundancy so errors caused by noise can be corrected.\n- Polar codes: a code family that provably reaches the channel's capacity (the maximum reliable rate) as code length grows; decoded successively, one bit at a time.\n- Successive cancellation: a decoding procedure that estimates symbols in order, using earlier estimates.\n- Modulation order r: how many distinct signal points are used; higher orders carry more bits per symbol.\n- BICM (bit-interleaved coded modulation) and multilevel coding: standard ways of combining binary codes with higher-order modulation.\n- Cyclic group Z/rZ: the integers modulo r with addition, a finite alphabet of r symbols.\n- AWGN: additive white Gaussian noise, the standard simple noisy-channel model used for benchmarking.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Binary polar codes are known for their ability to achieve the capacity of binary-input memoryless channels. They can be extended to higher-order modulations via bit-interleaved coded modulation (BICM) or multilevel coding. Non-binary polar codes generalize traditional polar codes to larger alphabets, providing a new technique for integrating with larger modulation schemes. In this work, we follow the non-binary approach by presenting a framework for implementing polar codes over the cyclic group $\\mathbb{Z}/r\\mathbb{Z}$, which we term Bombe codes. The encoding and successive cancellation algorithms for traditional binary polar codes are generalized to Bombe codes, yielding a new approach to polar coding for modulation schemes of order $r$. Numerical results over the additive white Gaussian noise channel demonstrate that Bombe codes achieve error rate performance competitive with state-of-the-art 5G BICM polar codes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11132",
+   "title": "Selected-Sequence Simulation",
+   "url": "https://arxiv.org/abs/2612.11132",
+   "authors": [
+    "Onur G\\\"unl\\\"u",
+    "Matthieu Bloch"
+   ],
+   "label": "arXiv:2612.11132v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "This paper studies selected-sample simulation: a transmitter picks an index into a list of shared i.i.d. samples drawn from a known distribution p so that the receiver's output approximates a distribution q known only to the transmitter, and it gives a first-order rate (log of list size ≈ nD(q||p)), a second-order term, a strong converse, and a first-order result for a noisy channel extension.",
+    "plain": "Two parties share a list of random samples generated from a publicly known pattern. One party wants the other to end up with samples that look like a different, privately known pattern, and it can send only the position of one chosen item in the list. The paper works out how large the shared list must be, roughly in proportion to how far the two patterns differ, for this to work well.",
+    "why": "It gives a precise answer to how many bits of communication are needed to convey a distribution through shared randomness, which is relevant to compressing model updates in federated learning. The text does not show how the results would be applied in practice, so the connection to that setting should be read as motivation rather than demonstrated outcome.",
+    "background": "- Total variation: a standard measure of how different two probability distributions are.\n- KL divergence D(q||p): a measure of how much q differs from p; it is the main quantity in the rate.\n- Absolutely continuous: q puts no probability on outcomes that p rules out.\n- i.i.d. samples: independent draws from the same distribution.\n- First-order vs second-order term: the leading growth rate of the required list size versus the next correction term.\n- Strong converse: a result showing that rates below the limit fail with probability going to one.\n- Noisy channel: a communication link that can corrupt the transmitted index.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the selected-sample simulation problem, in which two terminals observe a fixed number of independent and identically distributed (i.i.d.) common samples with known distribution $p$, while one terminal transmits the index of a sample to the other to simulate a new distribution $q$, only known to the transmitting terminal. This setting is motivated by stochastic compression with side information, including federated learning scenarios, in which a client 1) selects the index of a sample in a list of shared samples generated according to a server-side proposal distribution $p$; and 2) communicates only the selected index to the server. When distributions $p$ and $q$ have finite supports, $q$ is absolutely continuous w.r.t. $p$, and the common samples are i.i.d. sequences of length $n$, the logarithm of the required number of samples to approximate $q$ in total variation is on the order of $nD(q\\|p)$, where $D(\\cdot\\|\\cdot)$ is the Kullback-Leibler divergence. We also characterize the exact second-order term and establish a strong converse. We finally consider a noisy channel extension of the problem and establish a first-order result.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11365",
    "title": "Model-Aware Rate-Distortion Benchmarks and Operating-Point Information Requirements for Task-Oriented Source Coding",
@@ -14,12 +65,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper derives model-aware rate-distortion benchmarks for task-oriented source coding, estimates hard- and soft-output limits for classification via finite-sample Blahut-Arimoto, and uses these to diagnose gaps in model splitting and multi-task coding.",
-    "plain": "When a machine must compress data only to perform a task, such as classifying an image, it does not need to keep every detail. This paper sets out theoretical limits on how many bits of information a task model actually needs, and how those needs change depending on the operating point, meaning the chosen trade-off between compression size and accuracy. The authors estimate these limits for classification from finite samples and use them to point out where splitting a model across devices or sharing one code across several tasks loses efficiency.",
-    "why": "Compressing data for a specific task, rather than for faithful reconstruction, matters for systems that send data between sensors, edge devices and servers. The text does not show how the benchmarks perform against practical systems beyond the stated diagnoses, so the practical reach is uncertain.",
+    "ai": true,
     "background": "- Rate-distortion theory: the minimum number of bits (rate) needed to represent a source while keeping errors (distortion) below a target.\n- Task-oriented coding: compression judged by how well a downstream task, such as classification, still works, not by how well the original data is rebuilt.\n- Blahut-Arimoto algorithm: a standard iterative method for computing rate-distortion limits numerically.\n- Finite-sample estimation: computing these limits from a limited amount of data rather than from an exact known distribution.\n- Hard vs. soft output: a classifier that outputs one label versus one that outputs probabilities over labels.\n- Model splitting: dividing a neural network so part runs on one device and part on another, with compressed data passed between them.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives model-aware rate-distortion benchmarks for task-oriented source coding, estimates hard- and soft-output limits for classification via finite-sample Blahut-Arimoto, and uses these to diagnose gaps in model splitting and multi-task coding.",
+    "plain": "When a machine must compress data only to perform a task, such as classifying an image, it does not need to keep every detail. This paper sets out theoretical limits on how many bits of information a task model actually needs, and how those needs change depending on the operating point, meaning the chosen trade-off between compression size and accuracy. The authors estimate these limits for classification from finite samples and use them to point out where splitting a model across devices or sharing one code across several tasks loses efficiency.",
+    "why": "Compressing data for a specific task, rather than for faithful reconstruction, matters for systems that send data between sensors, edge devices and servers. The text does not show how the benchmarks perform against practical systems beyond the stated diagnoses, so the practical reach is uncertain."
    },
    "abstract": "We derive model-aware rate-distortion benchmarks for task-oriented source coding and estimate hard- and soft-output limits for classification using finite-sample Blahut-Arimoto. We show that the information required from a task model depends on the operating point, and use the benchmarks to diagnose gaps in model splitting and multi-task coding.",
    "source": "arxiv"
@@ -41,12 +92,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "This paper proposes and reviews joint source-channel coding and modulation (JSCM) as a way to send channel state information (CSI) feedback from user devices to the network in 6G systems, and reports simulation results.",
-    "plain": "Phones and other devices constantly measure the radio conditions between themselves and a base station, and they report those measurements back so the network can adjust its signals. This paper looks at a newer way to send that report, combining the compression of the data and the encoding of the radio signal into one step. The authors review current 5G methods and AI-based approaches, and they argue that this combined method avoids a common failure where AI-based methods break down when the signal is weak.",
-    "why": "Reliable, compact feedback of channel conditions affects how efficiently future wireless networks use their capacity, so the topic is relevant to 6G planning. The abstract only reports that simulations show potential; the text provided does not give the size of any gain, so its practical impact is not yet established.",
+    "ai": true,
     "background": "- Channel state information (CSI): a measurement of how a radio signal is distorted on its path from base station to device.\n- CSI feedback: the device sends this measurement back to the base station so it can pick better transmission settings.\n- Autoencoder: a neural network that compresses data into a short form and then reconstructs it.\n- Signal-to-noise ratio (SNR): how strong the wanted signal is compared with background noise; low SNR means a poor link.\n- Cliff effect: performance that stays good until the signal drops below a threshold, then collapses quickly.\n- Joint source-channel coding and modulation: designing compression and the radio encoding together, rather than separately.\n- 5G / 6G: successive generations of cellular wireless standards.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "This paper proposes and reviews joint source-channel coding and modulation (JSCM) as a way to send channel state information (CSI) feedback from user devices to the network in 6G systems, and reports simulation results.",
+    "plain": "Phones and other devices constantly measure the radio conditions between themselves and a base station, and they report those measurements back so the network can adjust its signals. This paper looks at a newer way to send that report, combining the compression of the data and the encoding of the radio signal into one step. The authors review current 5G methods and AI-based approaches, and they argue that this combined method avoids a common failure where AI-based methods break down when the signal is weak.",
+    "why": "Reliable, compact feedback of channel conditions affects how efficiently future wireless networks use their capacity, so the topic is relevant to 6G planning. The abstract only reports that simulations show potential; the text provided does not give the size of any gain, so its practical impact is not yet established."
    },
    "abstract": "Joint source-channel coding and modulation (JSCM) has recently emerged as an end-to-end communication technique for transmitting various types of data in semantic communication systems. In this paper, we investigate the use of JSCM for channel state information (CSI) feedback from user equipment (UE) to the network in 6G systems. First, an overview of CSI feedback mechanisms in 5G networks is provided, highlighting their key advantages and limitations. Next, emerging CSI feedback approaches, including autoencoder-based CSI compression techniques, are presented. Although AI-based CSI feedback methods have demonstrated significant potential, they often suffer from severe performance degradation at low signal-to-noise ratios (SNRs), a phenomenon commonly referred to as the cliff effect. JSCM is introduced as a promising solution to address these limitations. Furthermore, the benefits and challenges of JSCM are discussed, and several novel techniques are proposed to overcome its limitations. Simulation results demonstrate the potential of JSCM as an efficient CSI feedback solution for future 6G systems.",
    "source": "arxiv"

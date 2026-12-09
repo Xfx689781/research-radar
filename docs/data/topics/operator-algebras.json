@@ -1,7 +1,52 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11305",
+   "title": "Proper infiniteness does not imply \\(K_1\\)-injectivity",
+   "url": "https://arxiv.org/abs/2612.11305",
+   "authors": [
+    "Alexander G. Ravnanger",
+    "Mikael R{\\o}rdam",
+    "Ryo Toyota"
+   ],
+   "label": "arXiv:2612.11305v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper shows by construction that there is a properly infinite unital C*-algebra which fails to be K_1-injective, answering the question of whether proper infiniteness forces K_1-injectivity in the negative.",
+    "plain": "The paper concerns a class of mathematical objects called C*-algebras, which are collections of operators (generalized transformations) that can be added and multiplied. It asks whether one particular natural property, \"proper infiniteness,\" automatically brings along another property, \"K_1-injectivity,\" which concerns how these algebras behave under a certain invariant that measures their structure. The authors prove that the answer is no: there is a properly infinite unital C*-algebra that lacks K_1-injectivity.",
+    "why": "The result settles a question about how two structural properties of operator algebras relate, showing they are independent rather than linked. Its broader significance depends on the surrounding theory, which the short abstract does not spell out, so the wider impact is uncertain from this text alone.",
+    "background": "- C*-algebra: a algebra of bounded operators on a Hilbert space, closed under adjoints and norm limits; \"unital\" means it contains an identity element.\n- Proper infiniteness: a property saying an element can be split into pieces that are each equivalent to the whole in a suitable sense, a kind of \"infinite\" behavior.\n- K-theory: a tool that assigns groups K_0 and K_1 to an algebra, capturing invariants about projections and unitaries.\n- K_1-injectivity: a property relating the K_1-group of the algebra to that of larger algebras containing it; roughly, whether K_1 information embeds faithfully.\n- Basic functional analysis (operators, norms, Hilbert spaces).</background>\n<parameter name=\"difficulty\">research-level",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "We prove that there exists a properly infinite unital \\(C^*\\)-algebra that is not \\(K_1\\)-injective.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08409",
+   "title": "$\\mathbb{R}$-linear preservers of nilpotence and quasinilpotence in semisimple Banach algebras",
+   "url": "https://arxiv.org/abs/2612.08409",
+   "authors": [
+    "Zakariae Aznay",
+    "Fadil Chabbabi"
+   ],
+   "label": "arXiv:2612.08409v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper classifies real-linear surjections between Banach algebras that preserve nilpotence (and related nilpotent-index and quasinilpotence properties), showing that under semisimplicity and spanning hypotheses they are central invertible multiples of Jordan isomorphisms, and gives kernel formulas via the prime and Jacobson radicals.",
+    "plain": "The paper studies maps between two mathematical systems of operators (Banach algebras) that send \"nilpotent\" elements to nilpotent elements and back, where a nilpotent element is one that becomes zero when multiplied by itself enough times. The authors ask what such maps must look like. Under stated conditions, they find that each map is essentially a Jordan isomorphism (a structure-preserving map that respects the symmetrised product of elements) scaled by a central invertible factor.",
+    "why": "This is a result in the family of \"preserver problems,\" which ask how structure-preserving maps are forced to look once they respect a chosen property. It sits within spectral theory, since nilpotence and quasinilpotence are spectral notions, and the text does not claim wider consequences beyond this area.",
+    "background": "- Banach algebra: a complete normed space of operators or functions that can be multiplied, with the norm compatible with multiplication.\n- Nilpotent: an element x with x^k = 0 for some power k; quasinilpotent: its spectrum is {0}, a weaker condition.\n- Semisimple: the algebra has no nonzero elements that behave like \"hidden\" nilpotent pieces; formally, its Jacobson radical is zero.\n- Jordan isomorphism: a bijection preserving sums, scalar multiples and the Jordan product ab+ba, not necessarily the ordinary product.\n- Central: the scaling factor commutes with everything in the algebra.\n- Prime and Jacobson radicals: ideals capturing the \"non-semisimple\" part of an algebra.\n- R-linear: linear over the real numbers only.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study $\\mathbb{R}$-linear surjections between Banach algebras preserving nilpotence, nilpotence of index at most $n$, nilpotence of index exactly $n$, or quasinilpotence in both directions. If the domain is semisimple and either algebra is spanned by the corresponding nilpotents, these maps are central invertible multiples of Jordan isomorphisms. For quasinilpotence preservers, the spanning hypothesis concerns all nilpotents. We also establish kernel formulas in terms of the prime and Jacobson radicals.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11177",
    "title": "Examples of property (T) II$_1$ factors with nontrivial fundamental groups",
@@ -13,12 +58,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper constructs the first type II$_1$ factors with Kazhdan's property (T) and nontrivial fundamental group, using twisted group von Neumann algebras built from Kassabov's relative property (T) and Ershov–Jaikin-Zapirain's results on noncommutative universal lattices.",
-    "plain": "This paper is about a question concerning infinite-dimensional \"matrix-like\" algebras called von Neumann factors, which are studied in operator algebra theory. The authors build new examples that have a rigidity property called property (T) and also have a nontrivial fundamental group, a set of symmetry-like invariants that measures how the algebra can be cut into smaller pieces. According to the abstract, the examples are obtained by combining known results on group actions and lattices, and the same construction also gives certain simple C*-algebras.",
-    "why": "Before this work, it was not known whether a factor could have both property (T) and a nontrivial fundamental group, so the abstract presents these as the first examples. Their importance depends on how the two properties interact in the wider theory, which the text does not discuss.",
+    "ai": true,
     "background": "- Von Neumann algebra: an algebra of bounded operators on a Hilbert space, the infinite-dimensional analogue of matrix algebras.\n- Factor: a von Neumann algebra whose center (elements commuting with everything) is trivial.\n- Type II$_1$ factor: a factor with a finite, trace-like notion of size, where the \"dimension\" of subpieces can take any value in a continuum.\n- Property (T): a rigidity condition, originating with Kazhdan for groups, that forces a symmetric structure to be stable under small perturbations.\n- Fundamental group: the group of scaling factors arising when a factor is cut into corners and those corners are compared (corner isomorphisms).\n- Twisted group von Neumann algebra and group measure space decomposition: two standard ways of building factors from groups and their actions.\n- C*-algebra: a norm-closed algebra of operators, the analytic counterpart of von Neumann algebras.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs the first type II$_1$ factors with Kazhdan's property (T) and nontrivial fundamental group, using twisted group von Neumann algebras built from Kassabov's relative property (T) and Ershov–Jaikin-Zapirain's results on noncommutative universal lattices.",
+    "plain": "This paper is about a question concerning infinite-dimensional \"matrix-like\" algebras called von Neumann factors, which are studied in operator algebra theory. The authors build new examples that have a rigidity property called property (T) and also have a nontrivial fundamental group, a set of symmetry-like invariants that measures how the algebra can be cut into smaller pieces. According to the abstract, the examples are obtained by combining known results on group actions and lattices, and the same construction also gives certain simple C*-algebras.",
+    "why": "Before this work, it was not known whether a factor could have both property (T) and a nontrivial fundamental group, so the abstract presents these as the first examples. Their importance depends on how the two properties interact in the wider theory, which the text does not discuss."
    },
    "abstract": "We give the first examples of type II$_1$ factors with property (T) and nontrivial fundamental groups. Our examples are twisted group von Neumann algebras that also admit group measure space decompositions. The key ingredients are Kassabov's relative property (T) theorem and the property (T) theorem of Ershov--Jaikin-Zapirain for noncommutative universal lattices. Nontrivial corner isomorphisms are constructed at the algebraic level. The construction also yields simple monotracial C*-algebras with property (T) and nontrivial fundamental groups.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A presentation of the OpenAI argument showing that a C*-algebra can carry a quasitrace that is not a trace, which gives a negative answer to Kaplansky's question about AW*-factors of type II$_1$.",
-    "plain": "This paper explains, step by step, a proof released by OpenAI that settles an old question in operator algebras, a branch of mathematics about collections of bounded operators that behave like generalized number systems. The question asked whether a certain kind of algebra must always be a particular well-behaved type, and the proof shows it need not be. The abstract describes the paper as a presentation of that existing proof rather than a new result.",
-    "why": "The question is long-standing and usually credited to Kaplansky, so a clear walkthrough of how the answer was reached may matter to specialists checking or learning the argument. The text does not say how the proof was produced or verified, so I cannot comment on that from this source alone.",
+    "ai": true,
     "background": "- C*-algebra: a collection of bounded linear operators closed under addition, multiplication, scalar multiplication and taking adjoints (a conjugate-transpose analogue), used as a model for quantum systems.\n- Trace: a linear function on an algebra that behaves like \"sum of diagonal entries\" and satisfies tr(xy) = tr(yx).\n- Quasitrace: a weaker version of a trace that is only required to be additive on commuting elements and positive; it need not be linear.\n- AW*-factor and W*-algebra: von Neumann-style classes of operator algebras; type II$_1$ refers to a factor with a finite, continuous trace-like dimension.\n- Kaplansky's question: whether an AW*-factor of type II$_1$ must already be a W*-algebra.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A presentation of the OpenAI argument showing that a C*-algebra can carry a quasitrace that is not a trace, which gives a negative answer to Kaplansky's question about AW*-factors of type II$_1$.",
+    "plain": "This paper explains, step by step, a proof released by OpenAI that settles an old question in operator algebras, a branch of mathematics about collections of bounded operators that behave like generalized number systems. The question asked whether a certain kind of algebra must always be a particular well-behaved type, and the proof shows it need not be. The abstract describes the paper as a presentation of that existing proof rather than a new result.",
+    "why": "The question is long-standing and usually credited to Kaplansky, so a clear walkthrough of how the answer was reached may matter to specialists checking or learning the argument. The text does not say how the proof was produced or verified, so I cannot comment on that from this source alone."
    },
    "abstract": "We give a presentation of the OpenAI proof of the existence of a quasitrace on a C*-algebra that is not a trace, and hence a negative answer to the question, usually credited to Kaplansky, whether an AW*-factor of type II$_1$ must be a W*-algebra.",
    "source": "arxiv"

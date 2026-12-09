@@ -1,7 +1,54 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09448",
+   "title": "Tight Lower Bound for Randomized Majority Finding",
+   "url": "https://arxiv.org/abs/2612.09448",
+   "authors": [
+    "Chaoyang Qin",
+    "Xiaoming Sun",
+    "Zongqi Wan"
+   ],
+   "label": "arXiv:2612.09448v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proves a matching lower bound of 7n/6 minus lower-order terms on the expected number of equality comparisons for Las Vegas algorithms that find a majority among n items with unrestricted colors, closing an open problem of Gawrychowski, Suomela, and Uznański.",
+    "plain": "Given a pile of n balls, each colored, the task is to find a color that makes up more than half of them, using only tests that ask whether two balls are the same color. A Las Vegas algorithm always gives a correct answer, but its running time is random. The paper shows that any such randomized method needs, on average, about 7n/6 of these pairwise tests on some fixed arrangement of balls, and that this matches an earlier known method up to smaller terms.",
+    "why": "The result settles a question that an earlier paper had left open, so the gap between the known upper and lower bounds is now closed. It is a narrow, precise result; the text does not say how it bears on wider applications.",
+    "background": "- Majority: a value held by more than half of the items.\n- Equality comparison: a test that asks only whether two items are the same, with no ordering or other information.\n- Las Vegas algorithm: a randomized method that is always correct, with the running time varying randomly.\n- Expected cost: the average number of tests over the algorithm's random choices.\n- Upper bound: a method that achieves a given cost; lower bound: a proof that no method can do better than a given cost.\n- Lower-order terms: smaller pieces of the formula (here O(n^{99/100})) that vanish in relative size as n grows.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that every Las Vegas algorithm for finding a majority among $n$ balls with an unrestricted number of colors requires at least $7n/6-O(n^{99/100})$ equality comparisons in expectation on some fixed input. This matches the upper bound of Gawrychowski, Suomela, and Uzna\\'nski (SWAT 2016) up to lower-order terms, resolving their open problem.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08916",
+   "title": "Approximation Algorithms for Facility Activation Sequencing",
+   "url": "https://arxiv.org/abs/2612.08916",
+   "authors": [
+    "Minming Li",
+    "Xiaoyu Sheng",
+    "Lezhi Zhang",
+    "Ruilong Zhang"
+   ],
+   "label": "arXiv:2612.08916v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper studies facility-activation sequencing, where facilities must be opened one at a time in an order, and gives approximation algorithms for min-max and min-sum versions plus matching-style hardness lower bounds tied to Set Cover and Min-Sum Set Cover.",
+    "plain": "The paper looks at a problem where several facilities cannot all be switched on at once and must be brought online one after another, each taking its own build time. Each agent pays a cost that grows with how long it waits until some facility it can use is ready, and the question is what order to build them in to keep those costs low. The authors give algorithms that find near-optimal orders in polynomial time, with guarantees measured against the best possible order, and show that certain approximation limits are unavoidable unless P = NP.",
+    "why": "It combines two classic areas, facility location (choosing where to place service sites) and single-machine scheduling (ordering jobs on one machine), in a setting where both matter at once. The hardness results link it to well-known barriers in Set Cover, so it may be of interest to researchers in approximation algorithms, though the text alone does not show practical applications.",
+    "background": "- Approximation algorithm: a polynomial-time method that returns a solution guaranteed to be within a known factor of the best possible one.\n- O(log n) and 3+2√2+η factors: how far from optimal the solution may be, in the worst case; smaller is better.\n- Facility location: deciding which sites to open and which agents connect to which site.\n- Single-machine scheduling: ordering tasks that each take a set processing time, with completion times that depend on order.\n- Set Cover: covering all items using as few chosen subsets as possible; a standard hard problem whose approximation limits are known.\n- Min-Sum Set Cover: a variant where each item is counted at the time it first gets covered, summed over items.\n- Linear relaxation and rounding: replacing a yes/no choice with fractional values, solving the easier problem, then converting back to yes/no choices.\n- P = NP: an open question in computer science; the hardness claims hold only under the assumption that P ≠ NP.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a facility-activation sequencing (FAS) problem at the interface of scheduling and facility location, in which facilities cannot be made available simultaneously and must instead be activated sequentially. Each facility $j$ has a building time (or processing time) $p_j$, and a schedule is an ordering of facilities that determines the completion time $C_j$ at which $j$ becomes active. Each agent $i$ has a waiting penalty rate $d_{ij}$ for facility $j$, reflecting how costly it is for agent $i$ to wait for that particular facility. Thus assigning agent $i$ to facility $j$ after it opens incurs a connection-delay cost $d_{ij}C_j$, and the cost of agent $i$ under a schedule is $\\min_j d_{ij}C_j$. This model combines the assignment structure of facility location with the completion-time structure of single-machine scheduling. We consider two natural objectives. The min-max version of FAS (MM-FAS) minimizes the highest individual connection-delay cost, whereas the min-sum version (MS-FAS) minimizes the total connection-delay cost over all agents. For the min-max objective, we give a randomized $O(\\log n)$-approximation using a radius-feasibility relaxation and phase-wise weighted pipage rounding. For the min-sum objective, we give, for every fixed $\\eta>0$, a randomized polynomial-time $(3+2\\sqrt{2}+\\eta)$-approximation. The algorithm is based on a cost-threshold linear relaxation and a logarithmic-kernel rounding scheme that propagates early fractional completion mass to all later times with logarithmic accumulation, while controlling the expected processing load. We further show that the two objectives inherit the hardness barriers of Set Cover and Min-Sum Set Cover, respectively. Unless $\\mathrm{P}=\\mathrm{NP}$, MM-FAS is $\\Omega(\\log n)$-hard to approximate, while MS-FAS admits no polynomial-time $(4-\\varepsilon)$-approximation for any fixed $\\varepsilon>0$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09705",
    "title": "An Implicit Reversible Characterization of Two-Way Bijections",
@@ -14,12 +61,12 @@
    "primary_category": "cs.CC",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper introduces ForNo, an imperative, stack-based reversible programming model that is claimed to capture two-way bijections through syntactic control of computational complexity and zero-garbage computation.",
-    "plain": "The paper studies a way of writing programs that can always be run backwards, so that no information is lost along the way. It proposes a new language, called ForNo, meant to capture exactly the functions that map inputs to outputs one-to-one in both directions, while keeping the program's running cost under syntactic control. The text is only an abstract, so the details of how this is achieved are not visible here.",
-    "why": "Reversible computation links to theories of how little energy computing must cost and to quantum computing, where operations must be reversible. The abstract alone does not show how strong the result is or how it compares with existing reversible languages, so its significance is unclear from this text.",
+    "ai": true,
     "background": "- Reversible computation: every step can be undone, so the input can be recovered from the output.\n- Bijection: a one-to-one mapping in which each input gives a unique output and vice versa.\n- Two-way bijection: a bijection whose both directions are computable by programs of the model.\n- Garbage: leftover intermediate data a program produces; zero-garbage means none is left over.\n- Computational complexity: how the time or resources a program needs grow with input size.\n- Stack-based, imperative: the language manipulates a stack of data step by step, like issuing commands in sequence.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces ForNo, an imperative, stack-based reversible programming model that is claimed to capture two-way bijections through syntactic control of computational complexity and zero-garbage computation.",
+    "plain": "The paper studies a way of writing programs that can always be run backwards, so that no information is lost along the way. It proposes a new language, called ForNo, meant to capture exactly the functions that map inputs to outputs one-to-one in both directions, while keeping the program's running cost under syntactic control. The text is only an abstract, so the details of how this is achieved are not visible here.",
+    "why": "Reversible computation links to theories of how little energy computing must cost and to quantum computing, where operations must be reversible. The abstract alone does not show how strong the result is or how it compares with existing reversible languages, so its significance is unclear from this text."
    },
    "abstract": "We introduce ForNo, an imperative, stack-based reversible computational model that characterizes Two-way bijections through syntactic control of computational complexity and zero-garbage computation.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A deterministic polynomial-time e^{O(d)}-approximation for matroid-constrained determinant maximization, extended to maximizing homogeneous multiaffine real stable polynomials and weighted matroid basis-generating polynomials over matroid bases, via a self-reducible convex relaxation rounded iteratively with an entropic regularizer.</one_liner>\n<parameter name=\"plain\">The paper studies how to pick a set of vectors from a larger collection, subject to a matroid rule (a structure that generalizes things like spanning trees and independent sets), so that the picked vectors spread out as much as possible in the sense of a large determinant. The authors give a deterministic algorithm that finds a choice whose score is within a factor that depends only on the dimension d, and they say this removes a gap between earlier estimation methods and approximation methods for general matroids. The same approach extends to a broader class of polynomial scoring functions.",
-    "plain": "",
-    "why": "Determinant maximization and related polynomial optimization problems appear in experimental design, sampling and combinatorial optimization, so an efficient guaranteed-quality algorithm for general matroids is of interest. The text says the method is elementary and avoids earlier non-constructive capacity bounds, but the practical impact beyond theory is not stated.",
+    "ai": true,
     "background": "- Matroid: an abstract system of \"independent\" sets (generalizing linear independence and forests in graphs); a basis is a maximal independent set, all of size r.\n- Determinant of a sum of v v^T: a measure of how spread out / well-conditioned the chosen vectors are in d dimensions.\n- Approximation algorithm: runs in polynomial time and guarantees a solution within a known factor of the optimum; e^{O(d)} means the factor depends only on the dimension d.\n- APX-hardness: a result that no polynomial-time algorithm can get arbitrarily close to optimal, so some constant-factor loss is unavoidable.\n- Real stable polynomial: a polynomial with special stability properties under real inputs, which gives structure exploitable for optimization.\n- Convex relaxation and rounding: replace a discrete choice with a continuous convex problem, then convert its fractional solution into an integral basis.\n- Entropic regularizer: a penalty term based on entropy that guides the rounding.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A deterministic polynomial-time e^{O(d)}-approximation for matroid-constrained determinant maximization, extended to maximizing homogeneous multiaffine real stable polynomials and weighted matroid basis-generating polynomials over matroid bases, via a self-reducible convex relaxation rounded iteratively with an entropic regularizer.</one_liner>\n<parameter name=\"plain\">The paper studies how to pick a set of vectors from a larger collection, subject to a matroid rule (a structure that generalizes things like spanning trees and independent sets), so that the picked vectors spread out as much as possible in the sense of a large determinant. The authors give a deterministic algorithm that finds a choice whose score is within a factor that depends only on the dimension d, and they say this removes a gap between earlier estimation methods and approximation methods for general matroids. The same approach extends to a broader class of polynomial scoring functions.",
+    "plain": "",
+    "why": "Determinant maximization and related polynomial optimization problems appear in experimental design, sampling and combinatorial optimization, so an efficient guaranteed-quality algorithm for general matroids is of interest. The text says the method is elementary and avoids earlier non-constructive capacity bounds, but the practical impact beyond theory is not stated."
    },
    "abstract": "In the matroid-constrained determinant maximization problem, we are given vectors $v_{1},\\dots,v_{n} \\in \\mathbb{R}^{d}$ and a matroid $\\mathcal{M}$ on $[n]$ of rank $r \\ge d$, and the goal is to find a basis $B$ of $\\mathcal{M}$ maximizing $\\det(\\sum_{i \\in B} v_{i}v_{i}^{\\top})$. We give a deterministic polynomial-time $e^{O(d)}$-approximation algorithm for this problem, resolving the long-standing gap between estimation and approximation algorithms for general matroids and matching the known APX-hardness up to a constant in the exponent. Moreover, our approach is elementary and bypasses the non-constructive capacity bounds in previous works. We introduce a new, self-reducible convex relaxation and round it gradually to an integral basis guided by an entropic regularizer. More generally, our framework yields a deterministic $e^{O(d)}$-approximation algorithm for maximizing any homogeneous multiaffine real stable polynomial of degree $d$ with nonnegative coefficients over the bases of an arbitrary matroid of rank $r \\ge d$ (given a value oracle, or a randomized algorithm given a weaker coefficient oracle). Finally, as a step beyond real stable polynomials toward completely log-concave polynomials, we also obtain a deterministic $e^{O(d)}$-approximation for maximizing weighted matroid basis-generating polynomials.",
    "source": "arxiv"

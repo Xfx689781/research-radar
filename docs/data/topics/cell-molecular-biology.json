@@ -1,7 +1,71 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.770520",
+   "title": "Physiological lipid peroxidation drives epidermal differentiation and links cornification to ferroptosis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770520v1",
+   "authors": [
+    "Kuprasertkul, N.",
+    "Chen, C.",
+    "Magahis, C. T.",
+    "Anderson, A. S.",
+    "Xu, J. P.",
+    "Huang, S.",
+    "Egolf, S.",
+    "Minzaghi, D.",
+    "Dang, Q.-M.",
+    "Ayers, J. L.",
+    "Wang, L.",
+    "Simpson, C. L.",
+    "Grice, E. A.",
+    "Mesaros, C. A.",
+    "Rompolas, P.",
+    "Wellen, K. E.",
+    "Capell, B. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.770520 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "In human epidermis and keratinocyte models, GPX4 inhibition (and lipoxygenase inhibition) shifts lipid peroxidation, lipid composition and ER calcium handling in ways that promote differentiation and cornification, suggesting cornification may be a physiological form of ferroptosis.",
+    "plain": "Skin's outer layer is made of cells that keep maturing until they die and harden into a waterproof barrier, a process called cornification. This paper asks whether a chemical damage process usually linked to a harmful form of cell death, lipid peroxidation (fats in cell membranes being oxidized), also helps skin cells mature. The authors report that blocking GPX4, an enzyme that normally neutralizes these oxidized fats, pushed skin cells toward differentiation and changed their fats and calcium signaling.",
+    "why": "It proposes a new link between a known cell-death pathway, ferroptosis, and normal tissue development, which could matter for skin disease and for how cell death is understood more broadly. The text presents this as a proposal and conceptual framework; how far the link holds beyond the reported models is not established by the abstract alone.",
+    "background": "- Ferroptosis: a form of regulated cell death driven by iron and oxidized fats (lipid peroxidation).\n- GPX4: an enzyme that protects cells by neutralizing oxidized lipids; blocking it tends to trigger ferroptosis.\n- Lipid peroxidation: damage to fats in cell membranes by oxygen-derived reactive molecules.\n- Cornification: the final step of skin cell maturation, where cells die and become a protective, water-resistant layer.\n- Keratinocytes: the main cells of the epidermis (outer skin).\n- Ceramides and hexosylceramides: fat molecules that help build the skin barrier.\n- Endoplasmic reticulum (ER): a cell compartment that folds proteins and stores calcium; the unfolded protein response is a stress signal from it.\n- Organotypic epidermis: a lab-grown model of skin tissue.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Ferroptosis is an evolutionarily conserved form of regulated cell death driven by iron-dependent lipid peroxidation, yet its contribution to normal tissue physiology remains incompletely understood. Epidermal differentiation culminates in cornification, a specialized form of non-apoptotic cell death essential for skin barrier formation. Here, we identify lipid peroxidation as a physiological regulator of epidermal differentiation and uncover mechanistic links between cornification and ferroptosis. Analysis of normal human epidermis revealed a progressive shift toward a pro-peroxidative state during keratinocyte differentiation. Pharmacological inhibition of glutathione peroxidase 4 (GPX4) induced transcriptional programs associated with cornification and remodeled the keratinocyte lipidome, increasing barrier-associated ceramides and hexosylceramides. Conversely, lipoxygenase inhibition attenuated differentiation-associated gene expression. Mechanistically, GPX4 inhibition induced endoplasmic reticulum (ER) lipid peroxidation, activation of the unfolded protein response, and release of ER calcium stores, with calcium mobilization prevented by the lipid radical-trapping antioxidant liproxstatin-1. In vivo, epidermal deletion of Gpx4 induced cornification-associated gene expression and hyperkeratosis, while topical GPX4 inhibition promoted epidermal differentiation. In human organotypic epidermis, GPX4 inhibition induced premature cornification and dyskeratosis, phenotypes reversed by ferrostatin-1. Collectively, these findings reveal a physiological role for lipid peroxidation in coordinating epidermal differentiation, lipid remodeling, and calcium signaling. We propose that epidermal cornification may represent a physiological form of ferroptotic cell death, whereby the epidermis harnesses potentially lethal lipid oxidation to generate a functional tissue barrier. These findings establish a conceptual framework for investigating lipid peroxidation as a regulator of epithelial cell fate and a potential therapeutic target in skin disease.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.01.770292",
+   "title": "Volume EM imaging across tissue, cellular, and sub-cellular scales reveals differences in lamellar body ultrastructure between normal and neoplastic mouse lung",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770292v1",
+   "authors": [
+    "Mikolaj, M. R.",
+    "Dell, C.",
+    "Harned, A.",
+    "Jiong, Y.",
+    "Choksi, S.",
+    "Liu, Z.",
+    "Narayan, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.01.770292 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Multiscale electron microscopy (array tomography, FIB-SEM and electron tomography) of a single sample preparation compares lamellar body ultrastructure in healthy and tumor-bearing mouse lung alveolar type II cells.",
+    "plain": "Lungs make a substance called surfactant, which keeps the tiny air sacs from collapsing, and they store it in small compartments called lamellar bodies. This study used several kinds of electron microscopy to look at these compartments in healthy mouse lungs and in lungs with tumors, from whole-tissue views down to fine membrane details. The authors report differences in how the compartments look and how they mature in cells near lung tumors.",
+    "why": "The work moves beyond picking single representative electron microscope images by counting and measuring organelles across many cells and in 3D. It may help explain how lung tumors change surfactant-producing cells, though the abstract does not establish what those changes mean for disease.",
+    "background": "Alveolar type II (AT2) cells are the lung cells that make and store surfactant. Lamellar bodies are lysosome-related storage organelles inside these cells, and they release surfactant when needed. Electron microscopy uses beams of electrons to image very small structures; scanning EM images block faces, and tomography or FIB-SEM (a focused ion beam that shaves thin slices while a scanning electron beam images each new surface) rebuilds them in 3D. Segmentation means tracing and labeling individual structures in those images so they can be measured. Array tomography cuts serial sections and images them to cover large areas.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Lamellar bodies (LBs) are specialized lysosome-related organelles that store and secrete pulmonary surfactant in lung alveoli, yet their ultrastructural organization across tissue, cellular, and sub-cellular scales remains incompletely defined. Here, we integrate multiscale electron microscopy to characterize LBs in healthy and neoplastic mouse lung prepared using a single sample preparation protocol. Large-area 2D SEM array tomography (AT) enabled per-cell quantification and comparisons of LB abundance, size, and shape. 3D imaging of healthy and tumor alveolar type II (AT2) cells by focused ion beam scanning electron microscopy (FIB-SEM) followed by segmentation of LBs and LB precursors permitted organelle classification, 3D morphometrics, and intracellular distribution. Electron tomography further resolved membrane architectures and individual LB contacts. These complementary studies thus link tissue-scale remodeling to cell-level changes in morphology to organellar membrane organization in LBs; together, they reveal intriguing alterations in LBs and LB maturation in AT2 cells associated with lung tumors. This multiscale framework and quantitative analysis of LB ultrastructure reveal insights beyond 'representative EM images' and lays the foundation for a generalizable approach for studying membrane-rich organelles in situ.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.770735",
    "title": "A non-metabolic role for the glucose transporter GLUT1 in N-Cadherin-dependent adhesion and fate in human radial glia.",
@@ -26,12 +90,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper reports that GLUT1, a glucose transporter, has a non-metabolic structural role in human apical radial glia, where it binds N-Cadherin at adherens junctions to control adhesion, polarity and neurogenesis.",
-    "plain": "Cells in the developing brain need to stick to their neighbours and divide in the right direction to make the right kinds of cells. This study looks at GLUT1, a protein usually known for moving sugar into cells, and finds it also helps hold progenitor cells together in the developing human cortex and in brain organoids (lab-grown mini-tissues). When GLUT1 was disrupted, the cells' junctions weakened, their division orientation changed, and they differentiated too early.",
-    "why": "GLUT1 deficiency syndrome is a human disorder linked to brain development problems, and this work suggests part of the damage may come from cell adhesion rather than only from lack of sugar. The authors' claim that adhesion contributes early to the syndrome is a suggestion from their data, not something yet shown in patients.",
+    "ai": true,
     "background": "- Glucose transporter GLUT1: a protein that carries sugar into cells; its usual role is metabolic (energy).\n- Radial glia: stem-like progenitor cells in the developing cortex that generate neurons.\n- Adherens junctions and N-Cadherin: protein structures and a cell-surface glue that hold neighbouring cells together.\n- Cell polarity and division orientation: whether a dividing cell splits along an axis that keeps one daughter as a progenitor or lets it become a neuron.\n- Organoids: small lab-grown 3D tissues from stem cells, used to model human development.\n- Heterozygous vs homozygous: carrying one faulty gene copy vs two.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports that GLUT1, a glucose transporter, has a non-metabolic structural role in human apical radial glia, where it binds N-Cadherin at adherens junctions to control adhesion, polarity and neurogenesis.",
+    "plain": "Cells in the developing brain need to stick to their neighbours and divide in the right direction to make the right kinds of cells. This study looks at GLUT1, a protein usually known for moving sugar into cells, and finds it also helps hold progenitor cells together in the developing human cortex and in brain organoids (lab-grown mini-tissues). When GLUT1 was disrupted, the cells' junctions weakened, their division orientation changed, and they differentiated too early.",
+    "why": "GLUT1 deficiency syndrome is a human disorder linked to brain development problems, and this work suggests part of the damage may come from cell adhesion rather than only from lack of sugar. The authors' claim that adhesion contributes early to the syndrome is a suggestion from their data, not something yet shown in patients."
    },
    "abstract": "Glucose transporter 1 (GLUT1) is best known for its role in cellular metabolism, yet whether it contributes to cell-fate decisions through non-metabolic mechanisms is unexamined. We found that GLUT1, a canonical glucose transporter, localizes to adherens junctions in apical radial glia (aRG) in the human fetal cortex and cerebral organoids. GLUT1 co-precipitates with N-Cadherin, stabilizing junctional complexes and restricting premature differentiation. Genetic disruption of GLUT1 reduced apical N-Cadherin levels, impaired junction integrity, altered aRG polarity, and disrupted neurogenesis, effects rescued by restoring N-Cadherin. These defects were equivalent in heterozygous and homozygous organoids, whereas overt metabolic disruption occurred only upon complete loss of GLUT1. A patient variant in the GLUT1 C-terminus disrupted the N-Cadherin interaction, reduced apical N-Cadherin, and randomized aRG division polarity in patient-derived organoids. We reveal a non-canonical role for GLUT1 as a structural regulator of progenitor behavior and suggest that progenitor adhesion contributes early to GLUT1 Deficiency Syndrome.",
    "source": "biorxiv"
@@ -55,12 +119,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The authors build a three-dimensional human esophageal tissue model from pluripotent stem cells, including both epithelium and supporting mesenchyme, and use it to study bile-acid-driven conversion toward Barrett's-like metaplasia.",
-    "plain": "Barrett's esophagus is a condition in which the lining of the food pipe changes into a type that looks more like the stomach or intestine, often after long-term acid or bile reflux, and it can raise cancer risk. Because it is hard to study in people, the researchers grew a tissue model in the lab from stem cells that can become many cell types. They then exposed the model to bile acids over a long period and report that the lining first lost its normal identity and then turned into a mix of stomach-like and intestine-like cells.",
-    "why": "A lab model of the human esophagus that includes both lining and supporting tissue could make it possible to test how disease starts and to screen possible treatments without relying only on patient samples or animals. The text does not report any treatment tests or clinical findings, so its practical reach is still unclear.",
+    "ai": true,
     "background": "- Pluripotent stem cells (PSCs) are cells that can develop into many cell types; induced PSCs are made from ordinary adult cells, here taken from a patient with a genetic predisposition to metaplasia.\n- Organotypic \"rafts\" are small, layered tissue cultures grown to resemble a real organ's structure.\n- Epithelium is the surface lining layer; mesenchyme is the underlying supporting tissue (such as fibroblasts and smooth muscle cells).\n- Metaplasia means one mature cell type is replaced by another, here toward gastric or intestinal types.\n- Bile acids are digestive fluids that can flow back into the esophagus during reflux and are thought to contribute to Barrett's.\n- Single-cell analysis measures gene activity in individual cells, used here to compare the model with human fetal esophagus.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The authors build a three-dimensional human esophageal tissue model from pluripotent stem cells, including both epithelium and supporting mesenchyme, and use it to study bile-acid-driven conversion toward Barrett's-like metaplasia.",
+    "plain": "Barrett's esophagus is a condition in which the lining of the food pipe changes into a type that looks more like the stomach or intestine, often after long-term acid or bile reflux, and it can raise cancer risk. Because it is hard to study in people, the researchers grew a tissue model in the lab from stem cells that can become many cell types. They then exposed the model to bile acids over a long period and report that the lining first lost its normal identity and then turned into a mix of stomach-like and intestine-like cells.",
+    "why": "A lab model of the human esophagus that includes both lining and supporting tissue could make it possible to test how disease starts and to screen possible treatments without relying only on patient samples or animals. The text does not report any treatment tests or clinical findings, so its practical reach is still unclear."
    },
    "abstract": "Diseases impacting the esophagus range from congenital malformations to environmentally driven disorders like Barrett's esophagus (BE), yet human model systems lack the cellular complexity required to study development and disease mechanisms. Here, we established human esophageal organotypic rafts (HEORs) compromising both epithelium and mesenchyme derived from human pluripotent stem cells (PSC). HEORs generate a multilayered stratified epithelium supported by diverse mesenchymal populations, including fiborblasts and smooth muscle cells, and closely benchmark to the human fetal esophagus histologically and at the single cell level. We modeled metaplasia using an induced PSC line derived from a patient with genetically driven metaplasia. We further modeled reflux-associated disease, we chronically exposed HEORs to bile acids, inducing metaplastic transformation of the epithelium, starting with dedifferentiation, then conversion to a mix of gastric and intestinal epithelium, the hallmark of Barrett's metaplasia. Together, HEORs provide a scalable, human platform for investigating esophageal development and disease pathogenecies.",
    "source": "biorxiv"

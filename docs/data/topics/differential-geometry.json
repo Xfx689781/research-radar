@@ -1,7 +1,53 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09042",
+   "title": "Frobeniusian Invariants of Solvable Lie Groups",
+   "url": "https://arxiv.org/abs/2612.09042",
+   "authors": [
+    "Abdelhak Abouqateb",
+    "Charif Bourzik",
+    "Othmane Dani",
+    "Mehdi Nabil"
+   ],
+   "label": "arXiv:2612.09042v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper studies which homogeneous spaces G/H of connected solvable Lie groups carry a G-invariant primitive of a symplectic form, gives an existence criterion via adjoint weights, and introduces a \"Frobeniusian index\" that bounds the dimension of such quotients, with explicit classifications for metabelian, almost abelian, and upper triangular 3×3 groups.",
+    "plain": "The paper looks at symmetric-looking spaces built from a group of smooth transformations by quotienting out a subgroup, and asks when these spaces carry a certain geometric structure (a primitive of a symplectic form, which is a kind of tracked \"area\" measure that is invariant under the group). The authors give a test for when this is possible and a way to compute which subgroups allow it. They also define a counting number, the Frobeniusian index, which the text says gives the largest dimension of such a quotient.",
+    "why": "The text states that two three-dimensional examples share the same ordinary index but differ in the new Frobeniusian index, which suggests the new index captures information the old one misses. The explicit classifications for the upper triangular 3×3 group are concrete results a specialist could check; the broader connections to other areas are not described in the text.",
+    "background": "- Lie group: a continuous group of symmetries that is also a smooth manifold (e.g. rotations, or invertible matrices).\n- Solvable group: a group built up step by step from abelian (commutative) pieces; a rough measure of how far it is from being commutative.\n- Homogeneous space G/H: the set of cosets of a subgroup H inside G, viewed as a space that G acts on transitively.\n- Symplectic form: a way of measuring oriented area in even dimensions, used in classical mechanics; a primitive is a form whose derivative gives it.\n- Isotropy subgroup: the subgroup H that fixes a point, used to build G/H.\n- Adjoint weights and Lie algebra: the linear-algebra data (the Lie algebra) describing the group near the identity.\n- Automorphism class: sorting objects into groups that are equivalent under symmetries of the group.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the homogeneous spaces \\(G/H\\) of a connected solvable Lie group \\(G\\) that admit a \\(G\\)-invariant primitive of a symplectic form, with \\(H\\) closed and connected. Adjoint weights give an existence criterion, and restriction of covectors to the derived ideal yields a procedure for computing the admissible stabilizers. We give explicit formulas for metabelian and almost abelian Lie algebras and determine the automorphism classes in the simply connected almost abelian case when the abelian ideal is characteristic. The Frobeniusian index, obtained by restricting the ordinary index calculation to Frobeniusian covectors, determines the largest dimension of such a quotient. Two three-dimensional examples have the same ordinary index and different Frobeniusian indices. For the group of real upper triangular \\(3\\times3\\) matrices with positive diagonal, we classify the connected isotropy subgroups up to automorphism. The four classes have quotient dimensions \\(0,2,4,4\\), and the two four-dimensional models are a product of affine groups and the symplectization of the Heisenberg group.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11404",
+   "title": "On Meeks' connected graph conjecture",
+   "url": "https://arxiv.org/abs/2612.11404",
+   "authors": [
+    "Hongbing Qiu",
+    "Jiabin Yin"
+   ],
+   "label": "arXiv:2612.11404v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper studies Meeks' connected graph conjecture for solutions of the minimal surface equation with continuous zero boundary values on open subsets of R^n, proving that such a solution is nonzero on at most two components of its domain (sharp in every dimension n≥2) and giving sublinear-growth results on the nonzero components and sign behavior.",
+    "plain": "The paper is about soap-film-like surfaces: shapes that minimize area for a given edge, described by a particular equation. It asks how many separate pieces of the region a surface can be nonzero on when its boundary values are zero, a question tied to a conjecture by Meeks. The authors show the surface can be nonzero on at most two pieces, that this limit cannot be improved, and they add results about surfaces that grow slowly.",
+    "why": "The result settles how many separate nonplanar pieces such a surface graph can have, which sharpens a known conjecture in the geometry of minimal surfaces. The text does not describe wider applications, so any further connections beyond this field are unclear from the text alone.",
+    "background": "- Minimal surface equation: the equation whose solutions describe surfaces of least area, like soap films.\n- Graph of a function: the surface drawn as the set of points (x, f(x)) above a region in space.\n- Open subset and connected components: a region split into separate pieces that do not touch.\n- Continuous zero boundary values: the surface is pinned to height zero at the edge of the region.\n- Sublinear growth: the surface rises more slowly than any straight tilted plane would.\n- Planar component: a piece of the graph that lies flat in a plane.\n- Meeks' conjecture: a geometric question by William Meeks about whether such surface graphs must be connected.\n- Sharp bound: a limit that cannot be lowered further, shown by an example.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study Meeks' connected graph conjecture for solutions of the minimal surface equation with continuous zero boundary values on open subsets of $\\R^n$. We prove that, in every dimension $n\\ge2$, such a solution is nonzero on at most two components of its domain, and that this bound is sharp. Moreover, a nonzero component on which the solution has sublinear growth is the only nonzero component, and a solution of sublinear growth on its entire domain does not change sign. In geometric terms, the graph of such a solution has at most two nonplanar components, and it is connected if the solution has sublinear growth and the graph has no planar components.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10007",
    "title": "A Myers-Steenrod type theorem for Cartan geometries",
@@ -13,12 +59,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proves that a Myers-Steenrod-type regularity theorem (continuous symmetries that are a priori only continuous are automatically smooth) holds for Cartan geometries with effective model pair (G,H) exactly when Ad(H) is closed in GL(g).",
-    "plain": "The paper studies a standard fact from Riemannian geometry: a map that preserves the geometry of a space and is only assumed to be continuous must automatically be smooth. The author asks whether this holds for a broader family of geometric structures called Cartan geometries. The answer given is yes exactly when a certain group of linear transformations, the image of the subgroup H under the adjoint representation, is a closed set.",
-    "why": "It settles precisely when a well-known regularity result extends beyond Riemannian geometry, which clarifies what structure is really needed for it. The text shown is only the abstract, so the wider connections and significance are not stated here and I cannot say more.",
+    "ai": true,
     "background": "- Riemannian geometry: the study of curved spaces with a notion of distance; the Myers-Steenrod theorem says distance-preserving maps between such spaces are smooth.\n- Smooth vs. continuous: a smooth map has derivatives of all orders; a continuous map may have no derivatives at all.\n- Lie groups and Lie algebras: continuous symmetry groups and their linearised versions.\n- Cartan geometry: a generalisation of Riemannian and other geometries, modelled on a pair (G,H) where H is a subgroup of the symmetry group G.\n- Adjoint representation: the way a group acts on its own Lie algebra by linear maps; GL(g) is the group of invertible linear maps on that algebra.\n- Closed subset: a subset that contains its limit points, a basic topological property.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that a Myers-Steenrod-type regularity theorem (continuous symmetries that are a priori only continuous are automatically smooth) holds for Cartan geometries with effective model pair (G,H) exactly when Ad(H) is closed in GL(g).",
+    "plain": "The paper studies a standard fact from Riemannian geometry: a map that preserves the geometry of a space and is only assumed to be continuous must automatically be smooth. The author asks whether this holds for a broader family of geometric structures called Cartan geometries. The answer given is yes exactly when a certain group of linear transformations, the image of the subgroup H under the adjoint representation, is a closed set.",
+    "why": "It settles precisely when a well-known regularity result extends beyond Riemannian geometry, which clarifies what structure is really needed for it. The text shown is only the abstract, so the wider connections and significance are not stated here and I cannot say more."
    },
    "abstract": "We prove that an analogue of the Myers-Steenrod theorem in Riemannian geometry holds for Cartan geometries with effective model geometry $(G,H)$ if and only if the image of $H$ under the adjoint representation is closed in $\\mathrm{GL}(\\mathfrak{g})$.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A survey of geometric inequalities (bounds relating curvature-type quantities) for statistical submanifolds, collecting results established in the current century.",
-    "plain": "The paper is a review of mathematical results about statistical manifolds, spaces whose points are probability distributions, and about smaller statistical submanifolds sitting inside them. It gathers the inequalities that have been proved for these smaller pieces since the year 2000. The text itself does not list the individual inequalities or their results, so this brief cannot say what they are.",
-    "why": "Such inequalities tie the geometry of a space to the geometry of its subspaces, which can constrain how statistical models can behave. The abstract does not say which applications, if any, the authors highlight, so the wider connections remain unclear from this text alone.",
+    "ai": true,
     "background": "- Probability distributions can be treated as points in a space (a statistical manifold), which is the basic object of information geometry.\n- A submanifold is a smaller surface or space living inside a larger one; a statistical submanifold inherits this structure.\n- Shimon Amari's 1980s work introduced dual connections (paired ways of measuring change) and dually flat spaces, which the field builds on.\n- A geometric inequality is a bound comparing two geometric quantities, such as curvature and how a surface bends within the larger space.\n- A survey summarises existing published results rather than presenting new ones.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A survey of geometric inequalities (bounds relating curvature-type quantities) for statistical submanifolds, collecting results established in the current century.",
+    "plain": "The paper is a review of mathematical results about statistical manifolds, spaces whose points are probability distributions, and about smaller statistical submanifolds sitting inside them. It gathers the inequalities that have been proved for these smaller pieces since the year 2000. The text itself does not list the individual inequalities or their results, so this brief cannot say what they are.",
+    "why": "Such inequalities tie the geometry of a space to the geometry of its subspaces, which can constrain how statistical models can behave. The abstract does not say which applications, if any, the authors highlight, so the wider connections remain unclear from this text alone."
    },
    "abstract": "Statistical manifolds are mathematical spaces in which each point represents a probability distribution. Such manifolds play a central role in information geometry. In the 1980s, S. Amari significantly advanced the modern theory of statistical manifolds and information geometry by introducing the notions of dual connections and dually flat structures. Today, information geometry and statistical manifolds are expanding into many fields, including mathematics, physics, economics, and the life sciences. In this century, statistical submanifolds of statistical manifolds have been intensively studied, and many geometric inequalities for statistical submanifolds have been established. The main aim of this paper is to present a comprehensive survey of geometric inequalities for statistical submanifolds established during this century.",
    "source": "arxiv"

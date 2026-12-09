@@ -1,7 +1,52 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.08921",
+   "title": "Short Branching: Revealing Early Resolvability in Software Engineering Agents",
+   "url": "https://arxiv.org/abs/2612.08921",
+   "authors": [
+    "Minjae Gwon",
+    "Minseok Kim",
+    "Taesoo Kim",
+    "Sangdon Park"
+   ],
+   "label": "arXiv:2612.08921v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Short branching, a diagnostic that samples brief edit-only continuations from intermediate states of software engineering agents, is used to find resolving patches earlier than the agents' own trajectories reached them.",
+    "plain": "AI coding agents try to fix software bugs by exploring a codebase, making edits, and running tests, but more exploration costs time and money and does not always help. This paper proposes a check that pauses an agent partway through, asks it to write a few short edits without looking at code or running tests, and sees whether a working fix appears. Across 444 attempts on 111 real GitHub issues, using several AI models and agent tools, the authors report that in 54.6% of the successful attempts this shortcut found a working fix sooner than the agent's original path did.",
+    "why": "The method points to a practical question: whether coding agents waste effort by exploring after they already have a solution in reach. It may help make agents more efficient and give researchers a systematic way to study why good fixes get missed, though the text does not show how well the findings carry over to other tasks or agents.",
+    "background": "- SWE-bench-style benchmarks: real bug reports from open-source projects that an AI agent must fix so that hidden tests pass.\n- Agent rollout: one complete attempt by an AI agent, made of many steps such as reading files, editing, and testing.\n- Patch: a set of code changes that modifies a project; \"resolving\" means it passes the issue's tests.\n- Branching: pausing an attempt at a point and running alternative continuations from that point to see what outcomes they reach.\n- Diagnostic: a test used to analyze behavior, not a method that improves results by itself.\n- The paper reports behavioral categories (repeated inspection, editing mistakes, weak tests) from case studies, not a formal taxonomy with validated measures.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Software engineering agents incur additional costs as exploration continues, but further exploration does not always lead to better outcomes. We introduce short branching, a diagnostic method that samples short, edit-only continuations from intermediate states without further code inspection or testing. We analyze 444 rollouts on 111 SWE-rebench issues using mini-SWE-agent with GPT-5.6 Sol, Gemini 3.8 Flash, and DeepSeek V4 Flash, and Codex with GPT-5.6 Sol. In 54.6% of the 251 resolved rollouts, short branching reveals resolving paths shorter than the path to the first resolving base patch. Among 193 rollouts that end unresolved, 13 previously contained a resolving patch. Short branching finds resolving patches in 19 additional rollouts that never produced one. Through case studies, we categorize behaviors associated with delayed resolution and missed resolving opportunities, including repeated inspection, editing mistakes, and tests that miss issue requirements. Short branching reveals opportunities to improve the efficiency of software engineering agents and enables a more detailed and systematic analysis of how resolving opportunities are missed.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09169",
+   "title": "Towards Reliable Evaluation of AI Systems for Code",
+   "url": "https://arxiv.org/abs/2612.09169",
+   "authors": [
+    "Ali Asgari"
+   ],
+   "label": "arXiv:2612.09169v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A PhD proposal on evaluating AI coding systems, using test selection to cut evaluation cost and metamorphic testing plus negative log-likelihood (NLL) to probe robustness and detect benchmark memorization.",
+    "plain": "AI tools that write or patch code, such as large language models and autonomous agents, need to be tested before people trust them, but testing them is slow and expensive. This doctoral research looks at ways to test them more cheaply and to check whether they are robust, or have simply memorized public test problems. The author reports that choosing a smaller set of tests can estimate success rates and spot early failures within a limited budget, and that combining metamorphic testing (changing inputs in ways that should not change the answer) with NLL (a measure of how surprised a model is by a text) can reveal memorization.",
+    "why": "Unreliable code from AI could introduce bugs or security holes, so cheaper and more trustworthy evaluation matters for software development. The text is a short abstract and does not give detailed numbers or methods, so the strength of the results cannot be judged from it alone.",
+    "background": "- Large language models (LLMs): AI systems trained on large amounts of text, including code, that generate outputs.\n- Autonomous agents: AI systems that carry out multi-step tasks, such as fixing a software bug, with some independence.\n- Benchmark: a fixed set of tasks used to compare systems; memorization means a model may have seen the test items during training.\n- Test selection: choosing a subset of tests to save time while still estimating overall performance.\n- Metamorphic testing: checking that a system's answer stays consistent when the input is changed in a known, harmless way.\n- Negative log-likelihood (NLL): a score for how unexpected a text is to a model; unusually low surprise can hint at memorization.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "AI systems for code, from large language models (LLMs) to autonomous agents, are increasingly used in software development. As these systems take on more software engineering tasks, evaluation becomes essential to assess their reliability and robustness. Without proper evaluation, incorrect code or patches may introduce defects, security vulnerabilities, and unexpected behavior. However, this remains challenging and costly because benchmarks are large, and tasks may require repeated agent runs and test suite execution. Another challenge is that reported success rates may be affected by memorization of public benchmarks, raising concerns about these systems' robustness. This PhD research studies the evaluation of AI systems for code, focusing on robustness testing and reducing evaluation cost as two open problems the industry currently faces. Our results show that test selection can reduce the cost of success-rate estimation and early failure detection under a limited budget, while combining metamorphic testing and negative log-likelihood (NLL) can detect memorization and assess the AI system's robustness. Our next steps extend test selection to SWE generative coding agents and focus on combining it with metamorphic testing.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08140",
    "title": "Checking Tensor Index Transformations with Independent Contracts",
@@ -14,12 +59,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "CIVIC is a framework that checks, using exact Presburger arithmetic over witness contracts from independent compiler frontends, whether tensor index transformations in ML compilers access the correct elements, reporting integer counterexamples when they do not.",
-    "plain": "Machine-learning compilers rearrange how numbers stored in multi-dimensional arrays (tensors) are read and written, and a mistake in those index calculations can silently pick the wrong numbers even though the program still looks valid. This paper presents CIVIC, a checker that compares each compiler's generated access pattern against a separately written description of what the access should be. The authors report that their verdicts matched independent semantic references in all 300 tested configurations and that the checker found bugs across four compiler projects.",
-    "why": "Silent wrong-element errors are hard to catch with ordinary type or shape checks, so a tool that verifies index mappings at compiler transformation steps addresses a real gap. The reported bug counts (26 in MLIR, five in XLA, one in IREE, and six known TorchInductor bugs reproduced) suggest practical relevance, though the text does not show how broadly the approach generalizes beyond the three transformation families tested.",
+    "ai": true,
     "background": "- Tensor: a multi-dimensional array of numbers, the basic data object in machine learning.\n- Compiler transformation: an automatic rewrite of a program (for example, tiling or reshaping loops) to make it run faster.\n- Index mapping: the rule that says which stored element a given position in the computation reads or writes.\n- Presburger arithmetic: a decidable logic of integers with addition and comparison, used here to exhaustively check index rules over ranges of values.\n- Counterexample: a concrete set of input positions that shows a rule is violated.\n- Known compilers named: MLIR, XLA, IREE, and TorchInductor, all ML compiler infrastructures.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "CIVIC is a framework that checks, using exact Presburger arithmetic over witness contracts from independent compiler frontends, whether tensor index transformations in ML compilers access the correct elements, reporting integer counterexamples when they do not.",
+    "plain": "Machine-learning compilers rearrange how numbers stored in multi-dimensional arrays (tensors) are read and written, and a mistake in those index calculations can silently pick the wrong numbers even though the program still looks valid. This paper presents CIVIC, a checker that compares each compiler's generated access pattern against a separately written description of what the access should be. The authors report that their verdicts matched independent semantic references in all 300 tested configurations and that the checker found bugs across four compiler projects.",
+    "why": "Silent wrong-element errors are hard to catch with ordinary type or shape checks, so a tool that verifies index mappings at compiler transformation steps addresses a real gap. The reported bug counts (26 in MLIR, five in XLA, one in IREE, and six known TorchInductor bugs reproduced) suggest practical relevance, though the text does not show how broadly the approach generalizes beyond the three transformation families tested."
    },
    "abstract": "Indexing errors in ML compilers can select the wrong tensor elements while preserving types, shapes, and allocation bounds. We present CIVIC, a framework for checking selected indexing properties at compiler transformation boundaries. Compiler-specific frontends independently derive expected mappings from source semantics and express them in the execution coordinates used by the generated computation. Each frontend records these mappings, domains, access predicates, and storage layouts in a witness contract, adding expressions recovered from compiler output when checking generated accesses. A shared checker uses exact Presburger reasoning to check bounds, coverage, write uniqueness, and address correspondence over the encoded domains, returning integer counterexamples for violations. Applying these guarantees to compiler behavior requires faithful witness construction, which we assess by comparing CIVIC's verdicts with independent semantic references. Across 300 parameter configurations from three transformation families, the verdicts agree in every case. Using the same checker across four compiler integrations, CIVIC detects 26 bugs in MLIR, five in XLA, and one in IREE, and reproduces six known TorchInductor bugs.",
    "source": "arxiv"
@@ -38,12 +83,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A vision paper proposing an automated, model-driven way to co-evolve industrial digital twins with their changing physical systems by diffing and repairing virtual commissioning system models and regenerating the twin's software.",
-    "plain": "Factory and plant digital twins are virtual copies of real machines that are used for monitoring and decisions. Today they are usually hand-built software, so when the real machine or its engineering design changes, the copy quickly falls out of date. This paper proposes an approach that compares versions of a shared multi-domain model of the system, fixes inconsistencies it finds, and automatically regenerates the matching parts of the twin's software.",
-    "why": "Keeping a digital twin accurate over a plant's lifetime is a practical problem for industrial operators, and the proposal aims to remove a manual maintenance bottleneck. The text is a vision statement without implementation results or evaluation, so its feasibility is not yet shown.",
+    "ai": true,
     "background": "- Digital twin: a software model that mirrors a real physical system and is kept in sync with it.\n- Virtual commissioning: testing a machine's control software against a simulated version of the plant before it is built or started up.\n- Model-driven software engineering: generating code from higher-level models instead of writing it by hand.\n- Model inconsistency: when different parts of a design (e.g., mechanical, electrical, software) no longer agree with each other.\n- Co-evolution: keeping two linked artifacts, here the twin and its source models, consistent as both change.\n- Model versions: comparing an older and newer model to find structural and behavioral differences.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A vision paper proposing an automated, model-driven way to co-evolve industrial digital twins with their changing physical systems by diffing and repairing virtual commissioning system models and regenerating the twin's software.",
+    "plain": "Factory and plant digital twins are virtual copies of real machines that are used for monitoring and decisions. Today they are usually hand-built software, so when the real machine or its engineering design changes, the copy quickly falls out of date. This paper proposes an approach that compares versions of a shared multi-domain model of the system, fixes inconsistencies it finds, and automatically regenerates the matching parts of the twin's software.",
+    "why": "Keeping a digital twin accurate over a plant's lifetime is a practical problem for industrial operators, and the proposal aims to remove a manual maintenance bottleneck. The text is a vision statement without implementation results or evaluation, so its feasibility is not yet shown."
    },
    "abstract": "This paper presents a vision for addressing model-based engineering and continuous lifecycle maintenance of industrial digital twins (DTs). The core research question we tackle is how to automatically prevent DTs from becoming functionally obsolete when their physical twin and underlying engineering models inevitably evolve over time. Current engineering practices treat DTs as handcrafted software artifacts, failing to provide automated mechanisms that resolve inconsistencies in changing physical twin models and systematically propagate those updates to the DT architecture. We propose a novel, end-to-end model-based co-evolution strategy that leverages virtual commissioning system models (VCSMs) as the definitive, multi-domain baseline for aligning physical reality with the DT. By integrating software language engineering, model-driven software engineering, and AI-assisted modeling, our proposed approach automatically identifies structural and behavioral differences between VCSM versions, repairs introduced model inconsistencies, and dynamically generates the dependent software components of the DT architecture. This automation promises to eliminate the manual software engineering bottleneck in DT maintenance, ensuring continuous fidelity between the physical and digital twin to support reliable, long-term operational decision-making.",
    "source": "arxiv"

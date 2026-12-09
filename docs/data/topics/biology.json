@@ -1,7 +1,51 @@
 {
  "slug": "biology",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771265",
+   "title": "A zero-parameter biophysical model outperforms learned protein structural alignments",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771265v1",
+   "authors": [
+    "Boger, R. S.",
+    "Doudna, J. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771265 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A training-free, zero-parameter model built from C-alpha backbone geometry, paired with standard Smith-Waterman alignment, is reported to beat Foldseek's learned 3Di structural alphabet on remote fold retrieval and exact residue alignment, including on divergent CRISPR-Cas nucleases.",
+    "plain": "Protein structure search asks whether a protein's 3D shape matches shapes already stored in large databases, which can reveal distant evolutionary relatives. This paper proposes a simple method that uses no learned parameters: it describes each protein's shape directly from the geometry of its backbone and then uses a standard sequence-alignment algorithm to compare them. The authors report that this approach retrieves remote matches and aligns residues more accurately than Foldseek, a faster tool that relies on a learned structural alphabet, and that it works on multi-domain proteins and complexes too.",
+    "why": "Searching the hundreds of millions of predicted protein structures now available is a practical bottleneck, so a fast, interpretable alternative to deep-learning-based tools may be useful for discovery work. The CRISPR-Cas test case suggests possible use in finding distant relatives of gene-editing enzymes, though the text alone does not establish how broadly the gains will hold.",
+    "background": "- Proteins are chains of amino acids that fold into 3D shapes; shape is often more conserved than sequence, so distant relatives can share shape.\n- C-alpha (C-only) backbone geometry means using only the position of one atom per residue to describe the chain's shape.\n- Foldseek is a fast structure-search tool that converts 3D structure into a learned \"alphabet\" (3Di) of letters before comparison.\n- Smith-Waterman is a classic, exact algorithm for finding the best local alignment between two sequences.\n- Zero-parameter / training-free means the method has no weights fitted to data, unlike deep learning models.\n- Remote homologs are proteins that share ancestry but have diverged a lot in sequence and structure.\n- CRISPR-Cas13a and related nucleases are enzymes used in gene-editing and diagnostics; RuvC and HNH are their catalytic (active-site) domains.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Protein structure search identifies distant homologs with shared biological activities. Across hundreds of millions of predicted structures, fast tools increasingly rely on deep learning to embed proteins or compress 3D folds into discrete structural alphabets. Here we show that a simple, training-free, zero-parameter biophysical model (0p), built directly from local C -only backbone geometry and paired with standard Smith-Waterman alignment, outperforms Foldseek's 3Di in remote fold retrieval and exact residue alignment F1 while prefiltering faster at comparable search speed. 0p extends unchanged to multi-domain proteins and complexes. On deeply divergent CRISPR-Cas nucleases, 0p recovers 22 of 40 ancestral Cas13an pairs among the top five database hits (versus 2 of 40 for exhaustive Foldseek) and improves exact RuvC/HNH active-site alignment accuracy (15 of 30 versus 9 of 30). Free of learned structural parameters, 0p offers an accurate, fast, and interpretable foundation for protein discovery across structural databases.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.771183",
+   "title": "Conservation of regulatory elements in bacterial genomes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771183v1",
+   "authors": [
+    "Mikhailova, E. S.",
+    "Gelfand, M. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771183 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper tests whether regulatory elements in bacterial intergenic regions can be located by comparing sequence polymorphism within a species, using 3,760 E. coli and 424 B. subtilis genomes, rather than across species as in classic phylogenetic footprinting.",
+    "plain": "Bacteria switch genes on and off using short DNA signals that sit between genes. This study looked at how much those signals vary among many genomes of the same species. It compared the share of variable positions inside known regulatory signals with the share in the surrounding DNA.",
+    "why": "The approach offers a way to find regulatory signals using only variation within one species, which the authors say is not what existing cross-species methods are built for. The text does not show how well it performs against other methods, so its practical value is still to be judged.",
+    "background": "- Intergenic region: the DNA stretch between genes.\n- Regulatory elements: short DNA signals that control gene activity, such as binding sites, promoters, non-coding RNAs and terminators.\n- Purifying selection: evolutionary pressure that removes harmful mutations, so important sequences change less.\n- Polymorphic position: a DNA site where different genomes of the same species carry different letters.\n- Phylogenetic footprinting: finding functional DNA by spotting sequences conserved across related species.\n- Terminator hairpin: a folded RNA loop, with a stem and loop, that signals transcription to stop.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Regulation of gene expression involves elements located in intergenic regions: transcription factor binding sites, promoters, non-coding RNAs, and terminators. Purifying selection on intergenic regions has previously been demonstrated, and conserved sequences are used to predict regulatory elements by phylogenetic footprinting and shadowing. These methods, however, are designed for comparisons across species. We therefore examined regulatory elements at the level of within species variation. We compared the fraction of polymorphic positions in regulatory elements with that in flanking regions, in 3,760 Escherichia coli genomes and in 424 Bacillus subtilis genomes. We found greater conservation, relative to flanking regions, for transcription factor binding sites, promoter elements, and non-coding RNAs. Conservation also varied across different parts of regulatory elements, including the hairpin stem, loop, and poly-U tract of terminators and paired and unpaired positions of non-coding RNAs in B. subtilis. Thus, analysis of within-species variation can reveal regulatory elements through differences in sequence conservation between the elements and their surrounding regions.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.04.771313",
    "title": "Expanding protein language models beyond natural sequences improves single sequence structure prediction",
@@ -14,12 +58,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper fine-tunes ESM-2 (the language model inside ESMFold) on a mix of natural protein sequences and sequences designed onto known CATH domain backbones, reporting improved single-sequence structure prediction for proteins that ESMFold predicted poorly.",
-    "plain": "Scientists want to predict the 3D shape of a protein from its chain of amino acids, which is hard when few related natural sequences are known. This paper tried adding extra, computer-designed sequences that are built to fold into shapes already known from a structure database, then retraining the prediction model on them. The authors report that this recovered the correct fold for 85 of 640 proteins the original model handled badly, and a second version based on a model trained on more natural sequences rescued 186 targets.",
-    "why": "It offers a way to help structure predictors where natural sequence data are sparse, which matters for proteins with few known relatives. The text does not establish how broadly this will generalize beyond the tested targets, so its wider value is still unclear.",
+    "ai": true,
     "background": "- Protein structure prediction: inferring a protein's 3D shape from its amino acid sequence.\n- Language model in biology: a neural network trained on many protein sequences, learning patterns much as text models learn language. ESM-2 and ESMFold are examples.\n- Fine-tuning: further training an existing model on a smaller, targeted dataset.\n- CATH: a database that classifies known protein domain structures by fold.\n- Homologs: naturally related sequences from evolution; fewer homologs usually means harder prediction.\n- Single-sequence prediction: predicting structure from one sequence alone, without building an alignment of related sequences.\n- \"Rescue\" here means the model now predicts the correct fold for a protein it previously got wrong; the exact criterion is defined in the full paper, not the summary text.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper fine-tunes ESM-2 (the language model inside ESMFold) on a mix of natural protein sequences and sequences designed onto known CATH domain backbones, reporting improved single-sequence structure prediction for proteins that ESMFold predicted poorly.",
+    "plain": "Scientists want to predict the 3D shape of a protein from its chain of amino acids, which is hard when few related natural sequences are known. This paper tried adding extra, computer-designed sequences that are built to fold into shapes already known from a structure database, then retraining the prediction model on them. The authors report that this recovered the correct fold for 85 of 640 proteins the original model handled badly, and a second version based on a model trained on more natural sequences rescued 186 targets.",
+    "why": "It offers a way to help structure predictors where natural sequence data are sparse, which matters for proteins with few known relatives. The text does not establish how broadly this will generalize beyond the tested targets, so its wider value is still unclear."
    },
    "abstract": "Predicting a protein's structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.",
    "source": "biorxiv"
@@ -36,12 +80,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "FoldJet is a software package that bundles 11 AlphaFold3-style structure predictors and speeds up their shared computations with a reusable GPU kernel library (FoldJet Engine), reporting faster inference and training on an NVIDIA H100.",
-    "plain": "Predicting the 3D shape of proteins and other biomolecules with AI models takes a lot of computing time, which limits how many candidate shapes can be checked and how often models can be retrained and tested. This paper describes FoldJet, a set of optimized software pieces that run the common math steps of several such models faster. On an NVIDIA H100 graphics chip, the authors report that predictions ran about 3.9 to 6.6 times faster than compiled PyTorch across models, and that fine-tuning completed more than three times as many training updates in a similar time with similar loss values.",
-    "why": "Faster structure prediction matters because it lets researchers screen more candidate molecules and compare model changes within the same computing budget. The text does not show how these speed gains hold on other hardware or for real drug or biology tasks, so its practical impact is still to be tested.",
+    "ai": true,
     "background": "- AlphaFold3-style models: AI tools that predict how molecules such as proteins, DNA and small ligands fold and fit together in 3D.\n- Inference: running a trained model to make a prediction. Training/fine-tuning: adjusting a model's internal parameters using examples.\n- Kernel: a small, hardware-tuned routine that performs one core computation on a GPU (a graphics processor widely used for AI work).\n- PyTorch: a widely used open-source machine learning library; \"compiled\" means its code has been pre-processed for speed.\n- bf16 precision: a compact number format that uses less memory and computes faster, at a small cost in accuracy.\n- Median speed-up: the typical ratio of new to old runtime across test cases.\n- Protenix: one of the AlphaFold3-style open models named in the paper.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "FoldJet is a software package that bundles 11 AlphaFold3-style structure predictors and speeds up their shared computations with a reusable GPU kernel library (FoldJet Engine), reporting faster inference and training on an NVIDIA H100.",
+    "plain": "Predicting the 3D shape of proteins and other biomolecules with AI models takes a lot of computing time, which limits how many candidate shapes can be checked and how often models can be retrained and tested. This paper describes FoldJet, a set of optimized software pieces that run the common math steps of several such models faster. On an NVIDIA H100 graphics chip, the authors report that predictions ran about 3.9 to 6.6 times faster than compiled PyTorch across models, and that fine-tuning completed more than three times as many training updates in a similar time with similar loss values.",
+    "why": "Faster structure prediction matters because it lets researchers screen more candidate molecules and compare model changes within the same computing budget. The text does not show how these speed gains hold on other hardware or for real drug or biology tasks, so its practical impact is still to be tested."
    },
    "abstract": "The computational cost of biomolecular structure prediction limits the use of complementary predictors and repeated testing of model modifications. Here we introduce FoldJet, which integrates 11 AlphaFold3-style models and accelerates their shared operations through a reusable kernel library, FoldJet Engine. On an NVIDIA H100, median inference speed-ups across models ranged from 3.9x to 6.6x over compiled PyTorch and from 1.5x to 5.2x over Anthropic's optimized inference kits. Predictions using the default bf16 precision remained close to those from PyTorch. In Protenix v1 fine-tuning, FoldJet maintained similar losses over matched training steps while completing more than three times as many parameter updates within a comparable time budget. These gains make it more practical to evaluate larger pools of candidate structures and compare model modifications or training settings within a fixed GPU budget.",
    "source": "biorxiv"

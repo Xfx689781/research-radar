@@ -1,6 +1,6 @@
 {
  "slug": "oncology",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
   {
    "uid": "medrxiv:10.64898/2026.12.02.26369469",
@@ -27,12 +27,12 @@
    "primary_category": "oncology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "External validation in a Dutch multicenter cohort (n=154, age ≥70, solid tumors) of the US-developed CARG tool for predicting grade 3-5 chemotherapy toxicity, finding limited calibration and poor discrimination (AUC 0.56).",
-    "plain": "Older people with cancer often get severe side effects from chemotherapy, and a US-made checklist called the CARG tool was designed to predict who is most at risk. This study tested that tool on 154 Dutch patients aged 70 or older. The tool did not work well here: its predicted risks did not match what happened, and it was only slightly better than a coin toss at separating patients who had serious side effects from those who did not.",
-    "why": "Tools that guide treatment decisions for older patients only help if they work in the populations where they are used, so this result suggests the tool may need adjusting before it is trusted in the Netherlands. The authors themselves call for further external validation, and the small sample limits how far the findings can be generalized.",
+    "ai": true,
     "background": "- Chemotherapy is a drug treatment for cancer; its side effects (\"toxicity\") can be serious.\n- \"Grade 3-5 toxicity\" means severe to fatal side effects on a standard 1-5 scale.\n- The CARG tool is a risk score built from patient factors to estimate the chance of severe chemotherapy toxicity; it was developed in the United States.\n- \"Validation\" means checking whether a prediction tool works on new patients, ideally from a different setting.\n- Calibration: whether predicted risks match observed rates. Discrimination: whether the tool separates patients who will and will not have toxicity; an AUC of 0.5 is no better than chance, and 1.0 is perfect.\n- Multicenter means several hospitals took part; the study is observational and retrospective-style, using medical charts.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "External validation in a Dutch multicenter cohort (n=154, age ≥70, solid tumors) of the US-developed CARG tool for predicting grade 3-5 chemotherapy toxicity, finding limited calibration and poor discrimination (AUC 0.56).",
+    "plain": "Older people with cancer often get severe side effects from chemotherapy, and a US-made checklist called the CARG tool was designed to predict who is most at risk. This study tested that tool on 154 Dutch patients aged 70 or older. The tool did not work well here: its predicted risks did not match what happened, and it was only slightly better than a coin toss at separating patients who had serious side effects from those who did not.",
+    "why": "Tools that guide treatment decisions for older patients only help if they work in the populations where they are used, so this result suggests the tool may need adjusting before it is trusted in the Netherlands. The authors themselves call for further external validation, and the small sample limits how far the findings can be generalized."
    },
    "abstract": "BackgroundOlder patients with cancer are at risk of experiencing severe chemotherapy-related toxicity. The Cancer and Aging Research Group (CARG) toxicity tool was developed in the United States to predict grade [&ge;]3 chemotoxicity in older adults. The aim of this study was to validate the CARG toxicity tool in a Dutch cohort of older patients treated with chemotherapy. MethodsPatients aged [&ge;]70 years with a solid tumor and scheduled for chemotherapy were included between December 2015 and August 2021. The predicted risk of chemotoxicity was calculated using the CARG score. Occurrence of grade 3-5 toxicity was obtained from medical charts. Calibration was evaluated by comparing observed versus predicted toxicity across risk groups and composing calibration plots. Discrimination was assessed by calculating the area under the receiver-operating curve (AUC). Results154 patients were included with a median age of 74 years (IQR 72.0-77.0). Observed grade 3-5 toxicity rates across the low-, intermediate- and high-risk categories were 42.9%, 50.0% and 55.3%, compared with predicted risks of 30%, 52% and 83%, respectively. The Calibration plot showed deviation from the ideal line. The AUC was 0.56 (95% CI 0.47-0.65). ConclusionIn this Dutch cohort of older patients with cancer, the CARG toxicity tool showed limited calibration and poor discrimination, with observed toxicity rates across risk categories differing less than predicted. These findings question its generalizability to the Dutch population and warrant further external validation.",
    "source": "medrxiv"

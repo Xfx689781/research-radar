@@ -1,7 +1,53 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.08023",
+   "title": "A Simple Parameterization of Drag Forces Induced by Large Wind Farms for Numerical Weather Prediction Models",
+   "url": "https://arxiv.org/abs/2612.08023",
+   "authors": [
+    "Ulrich Blahak",
+    "Bernd Goretzki",
+    "Jon Meis"
+   ],
+   "label": "arXiv:2612.08023v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper presents a simple parameterization that represents the drag that large wind farms exert on the atmosphere inside a state-of-the-art numerical weather prediction model such as WRF, and that also outputs the total power produced by the simulated turbines.",
+    "plain": "Large wind farms slow down the air passing through them, which can change the local weather. This paper describes a simplified way to include that slowing effect in a computer weather model, so the model can show how wind power generation feeds back on the surrounding airflow. The same method also estimates how much electricity the simulated turbines would produce.",
+    "why": "Weather models are used to forecast wind power, and wind farms can alter the flow they are trying to predict, so a practical way to include them may matter for both forecasting and planning. The abstract alone does not show how accurate the scheme is or how it compares with other approaches, so its value beyond this description is unclear.",
+    "background": "- Numerical weather prediction (NWP): computer models that forecast weather by solving equations of air motion on a grid.\n- WRF: a widely used, open-source weather and climate model, named in the text as an example of such a framework.\n- Parameterization: a simplified rule that stands in for processes too small or complex for the model grid to resolve directly.\n- Drag force: the resistance that an obstacle applies to moving air, slowing it down; wind turbines act as such obstacles.\n- Feedback: here, the wind farm changes the airflow, and that changed airflow in turn affects the wind farm's output.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A simple parameterziation for the effect of drag forces caused by wind farms on the atmospheric flow is presented, which enables to simulate the feedback of wind power generation to the atmospheric flow in the framework of a state-of-the-art NWP-model (e.g., WRF). A further output of the parameterization is the total wind power production of the simulated turbines.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08090",
+   "title": "Quantification of joint and conditional dependence of surface soil moisture on atmospheric stress",
+   "url": "https://arxiv.org/abs/2612.08090",
+   "authors": [
+    "Sachini Karunarathne",
+    "Sanjeewa Perera",
+    "Kushani De Silva"
+   ],
+   "label": "arXiv:2612.08090v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proposes a dependency-based index that characterizes surface soil moisture through its probabilistic dependence on atmospheric conditions, so that atmospheric observations and forecasts can be used to infer soil moisture state.",
+    "plain": "Soil moisture, the water held in the top layer of ground, matters for droughts, floods and landslides, but it is hard to track directly. This paper instead links soil moisture to atmospheric conditions through statistical relationships, so that information about the air can help estimate what the soil is likely doing. The text describes the framework and its aim; it does not report specific numerical results in the excerpt provided.",
+    "why": "Conventional extreme-event indices depend heavily on long records of the variable being measured, which can limit how well they anticipate events. An approach that uses forecasted atmospheric data to infer soil conditions may be relevant to hazard early warning, though the excerpt gives no validation, so its practical value remains unclear.",
+    "background": "- Surface soil moisture: water content in the uppermost soil layer, a key driver of drought and runoff.\n- Environmental index: a single score built from one or more measurements to flag extreme conditions (e.g., a drought index).\n- Threshold-based index: flags an event when a measured value crosses a set cutoff.\n- Probabilistic dependence: how strongly the likelihood of one variable's values is linked to another's, rather than a fixed formula.\n- Conditional dependence: the link between two variables after accounting for a third.\n- Atmospheric stress: here, atmospheric conditions (such as heat and dryness) that pull moisture out of the land.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Environmental indices are widely used to characterize and monitor the occurrence and evolution of extreme events over time. Traditionally, these indices are constructed by transforming one or more observed variables onto a common scale, relying on historical observations collected over an extended period. Although threshold-based indices provide an effective means of identifying and monitoring extreme conditions, their predictive capabilities are often constrained by their dependence on observed data. This study introduces a dependency-based index framework that offers an alternative perspective by characterizing the variable of interest through its probabilistic dependencies on an associated observable system. Rather than constructing an index solely from historical observations of the target variable, the proposed approach establishes a dependency structure between two interconnected systems, allowing information from one system to infer the behavior of the other. Specifically, we investigate soil moisture as a dependent system driven by atmospheric conditions, establishing probabilistic relationships between atmospheric variables and soil moisture. By leveraging these relationships, the framework provides a means of assessing and anticipating soil moisture conditions using observed and forecasted atmospheric information. The proposed framework offers a potential pathway for understanding environmental hazards, including droughts, floods, and landslides, through the characterization of dependencies between interconnected environmental systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08463",
    "title": "A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test",
@@ -16,12 +62,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper tests whether DLESyM, a deep-learning Earth system model trained only on ERA5 reanalysis, has learned atmospheric dynamics that transfer to an idealized aquaplanet baroclinic wave test it never saw.",
-    "plain": "Weather-forecasting AI models are being considered for predicting climate, which requires them to work in conditions far from their training data. The authors trained one such model, DLESyM, only on historical weather records of Earth and then placed it in a simplified, ocean-only planet setup that has no continents. They report that it reproduced a growing wave pattern similar to a set of traditional physics-based simulations, while some other AI models drifted back to Earth-like patterns or became unstable.",
-    "why": "The result suggests a way to check whether AI weather models have learned real atmospheric physics rather than memorizing Earth's past weather, which matters if they are to be used for climate projections. The text does not show how far this generalizes beyond the one idealized test, so its wider significance is still unclear.",
+    "ai": true,
     "background": "- Reanalysis (ERA5): a reconstructed historical record of global weather, built by combining observations with a physics model; used as training data.\n- Aquaplanet: a hypothetical planet covered entirely by ocean with no continents, used to study atmospheric circulation in a simplified setting.\n- Baroclinic wave: a swirling weather system (like mid-latitude storms) that forms where air masses differ in temperature.\n- Out-of-distribution test: evaluating a model on conditions unlike anything in its training data.\n- Positional embedding: extra location information given to a neural network; here it helped forecasts but brought continental patterns into the idealized planet.\n- IFS HRES / OpenIFS: established physics-based forecast systems from the European Centre for Medium-Range Weather Forecasts, used as benchmarks.\n- Sea surface temperature (SST) perturbation: a uniform 4 K warming of the ocean surface, used to test a climate-like response.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper tests whether DLESyM, a deep-learning Earth system model trained only on ERA5 reanalysis, has learned atmospheric dynamics that transfer to an idealized aquaplanet baroclinic wave test it never saw.",
+    "plain": "Weather-forecasting AI models are being considered for predicting climate, which requires them to work in conditions far from their training data. The authors trained one such model, DLESyM, only on historical weather records of Earth and then placed it in a simplified, ocean-only planet setup that has no continents. They report that it reproduced a growing wave pattern similar to a set of traditional physics-based simulations, while some other AI models drifted back to Earth-like patterns or became unstable.",
+    "why": "The result suggests a way to check whether AI weather models have learned real atmospheric physics rather than memorizing Earth's past weather, which matters if they are to be used for climate projections. The text does not show how far this generalizes beyond the one idealized test, so its wider significance is still unclear."
    },
    "abstract": "Machine learning weather prediction (MLWP) models have revolutionized weather forecasting, matching or exceeding the skill of the best traditional, physics-based models, and there is growing interest in using them for climate prediction. Unlike weather prediction, however, climate prediction requires a model to generalize beyond its training data, which requires it to have internalized fundamental atmospheric dynamics rather than simply the historical weather of Earth. Here, we show that DLESyM, a deep learning Earth system model trained solely on historical ERA5 reanalysis, has learned dynamics which transfer to an idealized aquaplanet it has never seen. We use the moist aquaplanet baroclinic wave test of Bouvier et al. (2024), with its analytically derived initial state, as a far out-of-distribution testbed. DLESyM maintains the zonally uniform aquaplanet state and propagates a small perturbation into a baroclinic wave which closely matches that of an ensemble of OpenIFS simulations. In contrast, other MLWP models revert to ERA5-like conditions with continental imprinting or become numerically unstable. DLESyM achieves this while remaining competitive with IFS HRES in medium-range forecasts and producing a plausible response to a uniform 4 K increase in sea surface temperature. We attribute its generalization to its minimal location information, with physical constraints removing a drift in global mass. Adding a positional embedding to DLESyM improves its weather skill but imprints the continents of Earth onto the aquaplanet. Our results highlight the role that idealized tests can play in probing the learned physics of MLWP models alongside real world evaluations.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A Random Forest machine-learning model trained on 21 African ground stations corrects satellite-derived daily solar irradiance (GHI) estimates and is validated on 53 independent Ugandan stations, reducing RMSE from 0.713 to 0.582 kWh m⁻² d⁻¹ relative to NASA CERES.",
-    "plain": "Solar power projects need to know how much sunlight reaches the ground at a given site, but Sub-Saharan Africa has few sunlight sensors on the ground, so planners rely on satellite estimates that the paper says are often biased. The authors trained a machine-learning model on measurements from 21 African sites, using satellite and atmospheric data as inputs, to predict the local sunlight more accurately. When tested on 53 separate stations in Uganda, the corrected values had lower average error than the uncorrected satellite product.",
-    "why": "Biased solar estimates affect how lenders and developers judge whether a solar project will pay off, so better local estimates matter for renewable energy investment in data-scarce regions. The reported gain is an 18.4% reduction in error on one validation network, which is a useful but single-region result; the text does not show how well it transfers to other regions or seasons.",
+    "ai": true,
     "background": "- GHI (global horizontal irradiance): the total sunlight hitting a flat horizontal surface, usually given as energy per square metre per day (kWh m⁻² d⁻¹).\n- Satellite-based estimates: sunlight values computed from satellite images and atmospheric models, used where no ground sensor exists.\n- Bias: a systematic offset where estimates consistently run high or low compared with measurements.\n- Bias correction: adjusting estimates using reference measurements so they match reality more closely.\n- Random Forest: a machine-learning method that combines many decision trees to predict a number from input variables.\n- RMSE (root mean square error): a standard measure of average prediction error; lower is better.\n- Validation on independent stations: testing on sites not used for training, to check the model generalises.\n- PV (photovoltaic) bankability: whether a solar project is considered financially secure enough to attract investment.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A Random Forest machine-learning model trained on 21 African ground stations corrects satellite-derived daily solar irradiance (GHI) estimates and is validated on 53 independent Ugandan stations, reducing RMSE from 0.713 to 0.582 kWh m⁻² d⁻¹ relative to NASA CERES.",
+    "plain": "Solar power projects need to know how much sunlight reaches the ground at a given site, but Sub-Saharan Africa has few sunlight sensors on the ground, so planners rely on satellite estimates that the paper says are often biased. The authors trained a machine-learning model on measurements from 21 African sites, using satellite and atmospheric data as inputs, to predict the local sunlight more accurately. When tested on 53 separate stations in Uganda, the corrected values had lower average error than the uncorrected satellite product.",
+    "why": "Biased solar estimates affect how lenders and developers judge whether a solar project will pay off, so better local estimates matter for renewable energy investment in data-scarce regions. The reported gain is an 18.4% reduction in error on one validation network, which is a useful but single-region result; the text does not show how well it transfers to other regions or seasons."
    },
    "abstract": "Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance on satellite-based GHI estimates. Such estimates have been shown to contain substantial bias, which significantly compromises PV project bankability. To address this challenge, we introduce a machine learning framework for GHI bias correction. The method uses a Random Forest model trained on ground measurements from 21 African sites. By integrating multi-scale satellite GHI estimates (NASA CERES, CAMS) alongside atmospheric and topographical variables (MERRA-2) as input features, the model directly predicts local GHI, effectively overriding the systematic biases of the raw satellite data. Validated on an independent network of 53 Ugandan stations, the bias-corrected GHI substantially outperforms uncorrected products. The model achieved an RMSE of $0.582\\ \\mathrm{kWh\\,m^{-2}\\,d^{-1}}$, compared with $0.713\\ \\mathrm{kWh\\,m^{-2}\\,d^{-1}}$ (NASA CERES), representing an 18.4\\% error reduction. These results confirm that machine learning correction strengthens the reliability of satellite-based solar resource assessments in data-scarce regions.",
    "source": "arxiv"

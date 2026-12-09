@@ -1,7 +1,58 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09026",
+   "title": "The Mechanical Signature of Energetic Frustration in Proteins",
+   "url": "https://arxiv.org/abs/2612.09026",
+   "authors": [
+    "Yuxiang Zheng",
+    "Yang-Yang Zhang",
+    "Haoda Ren",
+    "Jian Wang",
+    "Guannan Wang",
+    "Weitong Ren",
+    "Wenfei Li",
+    "Qian-Yuan Tang"
+   ],
+   "label": "arXiv:2612.09026v1",
+   "primary_category": "q-bio.BM",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proposes that energetic frustration in proteins leaves a measurable mechanical signature in an elastic-network model with identical springs, defined as an \"elastic mismatch covariance\" from one normal-mode calculation, and tests it against atomistic frustration across more than 1000 structures.",
+    "plain": "Proteins are folded chains whose parts sometimes pull in competing directions, a situation called energetic frustration. This paper asks whether that tension can be seen in how a fold moves mechanically, using a simple model where every spring is the same. The authors report that a mismatch measure from this model tracks frustration across over 1000 protein structures, beyond what local packing alone explains.",
+    "why": "A fast structure-based way to estimate frustration could help study protein folding and function without costly energy comparisons. The text does not establish practical applications, and the link to broader biology is stated as a possibility rather than shown.",
+    "background": "- Energetic frustration: local interactions in a protein that cannot all be satisfied at once, so some compete.\n- Elastic network model: a protein is simplified to beads connected by identical springs, ignoring chemical identity.\n- Normal modes: the collective, low-frequency ways such a spring network tends to vibrate or deform.\n- Covariance: a measure of how two quantities vary together across many structures or conditions.\n- Atomistic frustration: frustration estimated from detailed atom-level energies and decoy structures.\n- Protein language and inverse-folding models: machine-learning models trained on sequences or structures that assign statistical scores to residues; the paper uses them as comparison points.\n- Packing-adjusted association: a statistical check that the signal persists after accounting for how tightly residues are packed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Energetic frustration characterizes locally competing interactions in proteins and is commonly quantified by comparing native contacts with energetic decoys. We show that it leaves a mechanical signature in the native fold, even in a network of identical springs without amino-acid-specific energies. An extended-contact elastic network separates low-frequency motions shared across nearby contact configurations from the internal response, defining an elastic mismatch covariance through a single normal-mode calculation. In modular proteins, the shared modes dominate the covariance and mask this signature. Across more than 1000 protein structures, elastic mismatch tracks atomistic frustration beyond local packing. Protein language and inverse-folding models recover related frustration trends from statistical pseudo-energies, while elastic mismatch retains the strongest packing-adjusted association. These findings connect local energetic competition to the hierarchical mechanics of the native fold and provide an efficient structural route to probing frustration.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09109",
+   "title": "Dynamical Response of the Cell Nucleus to Osmotic Shock",
+   "url": "https://arxiv.org/abs/2612.09109",
+   "authors": [
+    "Biplab Mandal",
+    "Dan Deviri",
+    "Samuel Safran"
+   ],
+   "label": "arXiv:2612.09109v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A minimal model couples water permeation, nuclear active-protein concentration, and Maxwell-type elastic stresses to analytically derive how a cell nucleus relaxes after an osmotic shock, and how the relaxation times scale with steady-state nuclear radius R*.",
+    "plain": "When the liquid around an isolated cell nucleus is changed in concentration (here, by adding polyethylene glycol, PEG, which pulls water out or lets it in), the nucleus swells or shrinks and then gradually settles. This paper builds a simplified mathematical model of that settling process: water moving across the nuclear envelope, the concentration of proteins inside the nucleus, and the stretchy, partly-relaxing stresses in the nuclear material. By solving the equations for small deviations from the final state, the authors derive how several relaxation timescales depend on the final nuclear size.",
+    "why": "The model predicts that the nucleus should show several distinct relaxation times and how each one changes with nuclear size, which the authors suggest could explain multiple timescales seen in osmotic shock experiments on isolated nuclei. The text does not report comparisons with experimental data, so how well the predictions match real nuclei is not shown here.",
+    "background": "- Osmotic shock: a sudden change in the solute concentration outside a cell or organelle, which drives water in or out by osmosis.\n- Cell nucleus: the compartment holding the genome, enclosed by a membrane (the nuclear envelope) that water and molecules can cross.\n- Polyethylene glycol (PEG): a large inert polymer often used to set the outside osmotic pressure without entering the cell.\n- Active proteins: proteins whose concentration inside the nucleus is regulated by the cell and can change over time.\n- Maxwell stress/model: a viscoelastic description of a material that behaves like a spring in the short term and flows (relaxes) over longer times.\n- Relaxation time: the characteristic time a system takes to return toward equilibrium after a disturbance.\n- Linearization: approximating the equations for small departures from a steady state so they can be solved analytically.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We formulate a minimal theoretical model to study the relaxation dynamics of a cell nucleus following osmotic shock. The osmotic shock is envisioned to be generated in experiments by altering the concentration of polyethylene glycol (PEG) molecules in the external buffer surrounding the nucleus. Our model couples water permeation and nuclear active-protein concentration, whose effects on nuclear size are resisted by both persistent and decaying Maxwell stresses. By linearizing the dynamical equations for the nuclear radius, protein concentrations and elastic stresses around their post-shock steady-state values, we analytically quantify the coupled dynamics which capture the time evolution of the system. This allows us to identify the scaling of the relaxation times that govern the dynamics and predict the characteristic scaling of each time on the steady-state nuclear size $R^*$. This dependence can resolve the multiple relaxation times that may be observed in osmotic shock experiments on isolated nuclei.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10114",
    "title": "Neuron's resting potential and Na/K pump can be described by Lambert's W function",
@@ -13,12 +64,12 @@
    "primary_category": "physics.bio-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proposes a closed-form description, using the Lambert W function, of the coupled intracellular Na and K concentrations that set a neuron's resting membrane potential, and argues that the GHK model describes an effect of channel operation rather than its cause.",
-    "plain": "Nerve cells keep a steady electrical voltage across their outer membrane even when they are not firing, and that voltage depends on how much sodium and potassium is inside versus outside the cell. This paper offers a mathematical relationship between the inside sodium and potassium levels that the author says can be written with a special function called Lambert's W, and uses it to explain how pumps keep the cell at rest.",
-    "why": "The resting potential and the sodium-potassium pump are basic to how neurons work, so a compact mathematical description could be useful for teaching or modeling. The text is only an abstract-length summary, though, and does not show the derivation or compare its predictions with experimental data, so its strength and novelty are hard to judge from this alone.",
+    "ai": true,
     "background": "- Resting potential: the steady voltage across a cell membrane when the cell is not firing, typically around tens of millivolts negative inside.\n- Ions: charged atoms such as sodium (Na+) and potassium (K+) whose uneven distribution across the membrane creates the voltage.\n- Semipermeable membrane: a barrier that lets some substances pass and blocks others, here letting ions move through channels.\n- Nernst voltage: the voltage at which an ion's concentration gradient balances its electrical pull across the membrane.\n- GHK model: the Goldman-Hodgkin-Katz equation, a standard formula that estimates membrane voltage from ion permeabilities and concentrations.\n- Na/K pump: a membrane protein that actively moves sodium out and potassium in, using cellular energy.\n- Lambert's W function: a special mathematical function that is the inverse of x·e^x, used to solve certain equations that cannot be solved with ordinary functions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a closed-form description, using the Lambert W function, of the coupled intracellular Na and K concentrations that set a neuron's resting membrane potential, and argues that the GHK model describes an effect of channel operation rather than its cause.",
+    "plain": "Nerve cells keep a steady electrical voltage across their outer membrane even when they are not firing, and that voltage depends on how much sodium and potassium is inside versus outside the cell. This paper offers a mathematical relationship between the inside sodium and potassium levels that the author says can be written with a special function called Lambert's W, and uses it to explain how pumps keep the cell at rest.",
+    "why": "The resting potential and the sodium-potassium pump are basic to how neurons work, so a compact mathematical description could be useful for teaching or modeling. The text is only an abstract-length summary, though, and does not show the derivation or compare its predictions with experimental data, so its strength and novelty are hard to judge from this alone."
    },
    "abstract": "A mathematical method is presented for describing the resting potential of a neuron (and other systems containing a two-component saline solution separated by a semipermeable membrane), its setting and maintenance. The interdependence of intracellular Na and K concentrations (assuming only a constant membrane thickness and external saline composition) fundamentally determines the neuron's resting potential. The relationship between the two concentrations can be calculated using Lambert's W function. Based on this relationship, we explain the goal and implementation of maintaining the resting potential and the operation of the Na/K pumps. We show that the GKH model is actually not a cause but an effect: the operation of ion channels is necessary to maintain equilibrium, and their permeability is set in such a way that the resultant Nernst voltage of the two dominant concentrations counteracts the voltage generated on the capacitor created by the ion layer absorbed on the neuron's membrane. Lambert's W function can describe the two concentrations in equilibrium. This form of the relationship is valid only for (quasi-)static equilibrium states, since it assumes that the neuron can respond immediately to a change in concentration. A change in one concentration also changes the absorbed charge (and thus the membrane voltage), which forces the neuron to change the other concentration to restore equilibrium. This is achieved by Na/K pumps, which must operate continuously because diffusion is slow.}",
    "source": "arxiv"
@@ -38,12 +89,12 @@
    "primary_category": "physics.bio-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A kinetic model of hemoglobin S polymerization, coupled to a deformable-cell simulation, argues that the number of nucleation domains and the side-fiber-to-growth ratio set the shapes of sickled red cells.",
-    "plain": "Sickle cell disease makes red blood cells take on odd, pointed shapes when oxygen drops, because the hemoglobin inside them clumps into long fibers. This paper builds a mathematical model of how those fibers start and grow, and a computer simulation of fibers pushing on a flexible cell membrane. The authors report that the number of starting points for fiber growth, and how many side fibers form, determine whether a cell ends up long and pointed or rounder with several points.",
-    "why": "It offers a physical explanation linking the molecular growth of polymer to the visible cell shapes that doctors and microfluidic tests observe. The text says the model's predicted domain number is not yet pinned down by published data, so the link remains a hypothesis to be tested rather than an established result.",
+    "ai": true,
     "background": "- Sickle cell disease: a genetic condition in which hemoglobin S forms rigid fibers when deoxygenated.\n- Polymerization and nucleation: fibers first need a seed (nucleation) and then grow; the seeding step sets how many separate growth regions (domains) appear.\n- Side fibers: branches that sprout from the main fibers at a set ratio to their growth speed.\n- Deformable cell simulation: a computer model in which a flexible membrane is pushed by internal fibers and relaxes between steps.\n- Microfluidic device: a tiny channel used to observe cells under controlled oxygen.\n- Repeated deoxygenation: cycles of low and high oxygen, where leftover polymer can change later behavior.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A kinetic model of hemoglobin S polymerization, coupled to a deformable-cell simulation, argues that the number of nucleation domains and the side-fiber-to-growth ratio set the shapes of sickled red cells.",
+    "plain": "Sickle cell disease makes red blood cells take on odd, pointed shapes when oxygen drops, because the hemoglobin inside them clumps into long fibers. This paper builds a mathematical model of how those fibers start and grow, and a computer simulation of fibers pushing on a flexible cell membrane. The authors report that the number of starting points for fiber growth, and how many side fibers form, determine whether a cell ends up long and pointed or rounder with several points.",
+    "why": "It offers a physical explanation linking the molecular growth of polymer to the visible cell shapes that doctors and microfluidic tests observe. The text says the model's predicted domain number is not yet pinned down by published data, so the link remains a hypothesis to be tested rather than an established result."
    },
    "abstract": "Sickled red cells take several shapes, and experiments tie them to how hemoglobin S polymerizes. We connect them with a kinetic model and a cell simulation. The model uses published rate laws and turns the oxygen history into polymer domains, growth speed and side fibers. The simulation grows the fibers inside a deformable red cell, and they push the membrane. With a membrane that relaxes between growth steps and a fixed ratio of side-fiber rate to speed, the growth speed sets only the time. The number of domains, this ratio and the amount of polymer set the shape. One domain with few side fibers gives a long pointed cell, several give three to six points and forty the roundest cell. Cells of a patient's blood in a microfluidic device change either from one place or all over at once, as one domain or many domains do in the simulation. Published nucleation data leave the number open: one typical cell gets one, 5 or 77 domains. In repeated deoxygenation leftover polymer would shorten the delay and change the domain number.",
    "source": "arxiv"

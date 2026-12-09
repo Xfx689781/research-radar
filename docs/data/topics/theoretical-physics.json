@@ -1,7 +1,54 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10700",
+   "title": "Exploring Exotic UV Completions via $\\mathrm{T} \\bar{\\mathrm{T}}$ Perturbations",
+   "url": "https://arxiv.org/abs/2612.10700",
+   "authors": [
+    "Fabio Sailis",
+    "Olalla A. Castro-Alvaredo",
+    "Stefano Negro"
+   ],
+   "label": "arXiv:2612.10700v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper studies how integrable quantum field theories deformed by the TT̄ operator behave at high temperature, showing a robust Hagedorn singularity in NCDD models and an \"exotic\" UV-complete alternative in which the ground-state energy scales as a root of temperature, supported by numerics for a two-hyperbolic-block scattering matrix.",
+    "plain": "The paper looks at a family of idealized quantum field theories, in which particles scatter in very constrained ways, that have been modified by a specific mathematical 'nudge' called TT̄. It focuses on how the energy of the lowest-energy state changes as the system gets very hot, which can show a sharp limit called a Hagedorn singularity. The authors report analytical and numerical evidence that this limit persists under parameter changes, and that starting from such a theory and applying the nudge can remove the limit while keeping an unusual temperature dependence.",
+    "why": "Theories that remain well-behaved at arbitrarily high energies are a central question in theoretical physics, and TT̄-type deformations are studied as a link to string theory and gravity. The text reports a concrete route to new high-energy behaviours, but its broader significance for gravity or string theory is not stated in the text and is uncertain.",
+    "background": "- Quantum field theory: a framework describing particles and their interactions; here restricted to 'integrable' theories, where scattering is exactly solvable.\n- Scattering matrix (S-matrix): the rule giving how incoming particles turn into outgoing ones; 'hyperbolic blocks' are specific building-block forms of it.\n- TT̄ deformation: a modification of a 2D theory built from the energy-momentum tensor; it changes high-energy behaviour in a controlled way.\n- UV completion: a theory that stays consistent at arbitrarily short distances or high energies.\n- Ground-state energy vs temperature: the lowest energy of the system at a given temperature; its scaling at high temperature is the key observable.\n- Hagedorn singularity: a limiting temperature where the energy behaviour develops a square-root branch point, typical of string-like spectra.\n- Conformal scaling: the standard linear-in-temperature behaviour of a scale-invariant theory, used as a reference.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The special properties of UV-complete, integrable quantum field theories perturbed by irrelevant operators such as $\\mathrm{T} \\bar{\\mathrm{T}}$ have been known for some time. A salient feature of these theories is the non-standard large-temperature behaviour of the ground-state energy, which develops a square-root branching point. This is known as a Hagedorn singularity. In this paper we provide new analytical and numerical evidence, that a large family of integrable quantum field theories known as $N$CDD models, have a Hagedorn singularity which is robust under parameter changes. Second, we show something remarkable, namely that starting with an integrable quantum field theory which presents a Hagedorn singularity and perturbing it by $\\mathrm{T} \\bar{\\mathrm{T}}$ can restore UV-completion, while retaining a non-standard large temperature behaviour of the ground-state energy. This ``exotic'' scaling is characterized by a ground-state energy that no longer has a branching point at a finite temperature $T_c$ and scales at large temperatures as a third root of temperature, rather than linearly. We support our findings with numerical results for a single-particle theory whose scattering matrix consists of two hyperbolic blocks. Our work suggests that by constructing scattering matrices with increasing numbers of hyperbolic blocks, it is possible to construct a family of UV-complete integrable quantum field theories with a range of new ground-state energy scalings. These are scalings that are ``slower'' than both the Hagedorn and the standard conformal scaling at high energies, meaning that they involve a leading power $\\frac{1}{2\\ell+1}$ of temperature with $\\ell\\in \\mathbb{Z}^+$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10551",
+   "title": "On the Gravitational Stefan-Boltzmann law for Linearised Gravitational Waves",
+   "url": "https://arxiv.org/abs/2612.10551",
+   "authors": [
+    "S. C. Ulhoa",
+    "A. F. Santos",
+    "R. G. G. de Amorim",
+    "L. V. A. Cunha"
+   ],
+   "label": "arXiv:2612.10551v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Using the teleparallel equivalent of general relativity and thermo field dynamics, the paper derives a gravitational Stefan-Boltzmann law for linearised gravitational waves, with energy density scaling as T^4 and transverse coordinate stresses depending on the two wave polarisations.",
+    "plain": "This paper asks whether gravitational waves, the faint ripples in spacetime that detectors such as LIGO measure, can be given a temperature and energy content in the same way that light or heat radiation can. The author works within a reformulation of Einstein's gravity theory and a method for treating thermal states, and finds that the thermal energy density grows with the fourth power of temperature, as in the classic Stefan-Boltzmann law for blackbody radiation. The text also reports that the spatial stress components depend on the two polarisations of the wave and still vary in time.",
+    "why": "The text presents a theoretical framework linking gravitational-wave thermodynamics to the weak metric that interferometers measure, with temperature treated as an independent variable. Its significance is uncertain from the abstract alone; it is a theoretical proposal whose physical consequences and checks are not described in the text provided.",
+    "background": "- Gravitational waves: small oscillations of spacetime geometry, produced by accelerating massive objects, detected by interferometers like LIGO.\n- Linearised gravity: an approximation where the spacetime distortion is small enough that equations become simpler, close to flat space.\n- Teleparallel equivalent of general relativity: an alternative formulation of Einstein's theory that uses a different geometric quantity (torsion) instead of curvature to describe gravity.\n- Thermo field dynamics: a mathematical method for treating thermal (heat) states in quantum theory as pure states in a doubled system.\n- Stefan-Boltzmann law: the classic result that the energy radiated by a hot body scales with the fourth power of its temperature.\n- Energy-momentum tensor: the mathematical object describing energy density, pressure, and stress in a region of space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The letter deals with the gravitational Stefan-Boltzmann law and the spatial energy-momentum components of a linearised gravitational wave, obtained using the teleparallel equivalent of general relativity and thermo field dynamics. In a leading local-equilibrium approximation, the thermal energy density is proportional to the fourth power of the temperature, whereas the transverse coordinate stresses depend explicitly on the two wave polarisations. Both the energy density and the spatial components are calculated from the same point-separated operator. The finite weak-field thermal contribution is retained, rather than removed by an additional reference subtraction. The coordinate components of the resulting tensor retain the time dependence of the wave. This formulation connects gravitational thermodynamics to the weak radiative metric probed by interferometers, with temperature remaining an independent state variable rather than being inferred from the measured strain.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09529",
    "title": "Graviton Scattering from a D$p$-brane with Background and Internal Fields",
@@ -14,12 +61,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Computes the tree-level amplitude for a graviton scattering off a static Dp-brane in bosonic string theory, with a U(1) gauge field and Kalb-Ramond background field turned on, using the operator formalism and boundary state method.",
-    "plain": "This paper studies how a particle of gravity, the graviton, bounces off a flat object called a D-brane in a version of string theory. The authors add two extra ingredients to the brane: an internal gauge field and a background field of the type called Kalb-Ramond. They compute the leading-order scattering result and say how it depends on these fields and on the brane's dimension.",
-    "why": "Scattering amplitudes are the basic calculable quantities that connect a theory to observable interactions, so they show how gravity and branes interact in string theory. The text does not claim any particular physical application, so its connection to observation or to other results is unclear from this summary alone.",
+    "ai": true,
     "background": "- String theory models fundamental particles as tiny vibrating strings; this paper uses the simpler bosonic version.\n- A D-brane is a surface on which open strings can end; a Dp-brane has p spatial dimensions plus time.\n- The graviton is the hypothetical quantum of gravity, a closed-string state with spin 2.\n- A scattering amplitude is the quantity that gives the probability-like weight for an incoming particle to become an outgoing one.\n- Tree-level means the leading-order approximation with no quantum loops.\n- A U(1) gauge potential is the field of electromagnetism-like theory; the Kalb-Ramond field is a two-index background field that appears in string theory.\n- The boundary state method and operator formalism are standard tools for computing string amplitudes involving branes.\n- The zero-slope limit (field-theory limit) recovers point-particle physics from string results.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Computes the tree-level amplitude for a graviton scattering off a static Dp-brane in bosonic string theory, with a U(1) gauge field and Kalb-Ramond background field turned on, using the operator formalism and boundary state method.",
+    "plain": "This paper studies how a particle of gravity, the graviton, bounces off a flat object called a D-brane in a version of string theory. The authors add two extra ingredients to the brane: an internal gauge field and a background field of the type called Kalb-Ramond. They compute the leading-order scattering result and say how it depends on these fields and on the brane's dimension.",
+    "why": "Scattering amplitudes are the basic calculable quantities that connect a theory to observable interactions, so they show how gravity and branes interact in string theory. The text does not claim any particular physical application, so its connection to observation or to other results is unclear from this summary alone."
    },
    "abstract": "In the framework of the bosonic string theory, we investigate the scattering of the graviton state from a static $Dp$-brane. The brane has been dressed with a $U(1)$ internal gauge potential and the Kalb-Ramond background field. We employ the operator formalism and the boundary state method to compute the tree-level scattering amplitude. The resultant amplitude depends on the brane dimension, external momenta, polarization tensors, internal and background fields. The zero-slope limit of the amplitude will also be discussed.",
    "source": "arxiv"
@@ -39,12 +86,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A two-loop perturbative calculation of how graviton and ghost exchange shifts the free energy of a massive scalar field on a round sphere, using dimensional regularisation and point-splitting adapted to curved space, compared against a flat-space result and against exact three-dimensional gravity.",
-    "plain": "This paper asks how quantum gravity affects ordinary quantum matter, such as a particle-like field, when the space it lives in is curved like the surface of a ball. The authors calculate the leading quantum corrections to the field's free energy (a measure of its thermodynamic-like behaviour) by summing two-loop diagrams that involve gravitons, the hypothetical quanta of gravity, and ghost particles, which are bookkeeping devices used in gravity calculations. They compare the result with a flat-space version of the same calculation and discuss how their approach lines up with exact results in three-dimensional gravity.",
-    "why": "Quantum gravity is hard to test directly, so calculations that show how gravity modifies matter in a controlled setting help clarify what perturbative methods can and cannot say. The text does not claim a specific physical consequence beyond the comparison with flat space and with exact three-dimensional results.",
+    "ai": true,
     "background": "- Quantum field theory: fields whose quanta are particles; a scalar field is the simplest type (spin zero).\n- Free energy: a quantity from statistical physics and quantum field theory that summarises a system's behaviour; here it is computed on a sphere.\n- Loop diagrams: pictures that stand for quantum corrections; \"two-loop\" means second-order corrections to the simplest process.\n- Graviton: the hypothetical quantum of the gravitational field; ghosts are auxiliary fields needed for consistent gravity calculations.\n- Dimensional regularisation and point-splitting: mathematical techniques for handling infinities that appear in these calculations.\n- Perturbative vs exact methods: perturbative means expanding in small corrections; exact methods solve the full theory, here in a simpler three-dimensional gravity setting.\n- Curved manifold: a space with non-zero curvature, such as a sphere.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A two-loop perturbative calculation of how graviton and ghost exchange shifts the free energy of a massive scalar field on a round sphere, using dimensional regularisation and point-splitting adapted to curved space, compared against a flat-space result and against exact three-dimensional gravity.",
+    "plain": "This paper asks how quantum gravity affects ordinary quantum matter, such as a particle-like field, when the space it lives in is curved like the surface of a ball. The authors calculate the leading quantum corrections to the field's free energy (a measure of its thermodynamic-like behaviour) by summing two-loop diagrams that involve gravitons, the hypothetical quanta of gravity, and ghost particles, which are bookkeeping devices used in gravity calculations. They compare the result with a flat-space version of the same calculation and discuss how their approach lines up with exact results in three-dimensional gravity.",
+    "why": "Quantum gravity is hard to test directly, so calculations that show how gravity modifies matter in a controlled setting help clarify what perturbative methods can and cannot say. The text does not claim a specific physical consequence beyond the comparison with flat space and with exact three-dimensional results."
    },
    "abstract": "We quantify the imprint of quantum gravity on quantum matter by evaluating two-loop diagrams that modify the free energy of a massive scalar field on the round sphere through graviton and ghost exchange. These contributions are evaluated by adapting standard methods in quantum field theory on flat space to a curved manifold; in particular, we implement dimensional regularisation and a point-splitting procedure on the sphere. The results are compared against a flat-space computation, which provides a clear contrast to effects of the curved manifold at the quantum level. We also discuss how the perturbative methods compare against exact methods in three-dimensional gravity.",
    "source": "arxiv"

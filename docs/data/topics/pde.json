@@ -1,7 +1,54 @@
 {
  "slug": "pde",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10614",
+   "title": "Optimal logarithmic stabilization for a weakly degenerate wave equation with boundary feedback",
+   "url": "https://arxiv.org/abs/2612.10614",
+   "authors": [
+    "Dong-Hui Yang",
+    "Mengze Gu",
+    "Ghadir Shokor",
+    "Yuanzhi Zhou"
+   ],
+   "label": "arXiv:2612.10614v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proves strong stability and an optimal logarithmic energy decay rate, [log(2+t)]^(-(2-α)), for a weakly degenerate wave equation on the unit square damped by velocity feedback on its top boundary, with quasimodes showing the rate cannot be improved.",
+    "plain": "The paper studies a vibrating system, modeled by a wave equation, on a square where the damping acts only at one edge and the wave speed weakens in part of the domain. The authors show that the vibrations still die out over time, but only slowly, following a logarithmic curve. They also build special test solutions showing that this slow rate cannot be made faster in general.",
+    "why": "Damping that is applied only at a boundary, and systems whose coefficients degenerate, are common in models of vibrating structures and wave propagation, so the result sheds light on how fast such systems settle. The text does not discuss specific applications, so the wider relevance is uncertain.",
+    "background": "- A wave equation describes vibrations or waves travelling through a medium.\n- \"Degenerate\" means a coefficient (here the wave speed or weight) goes to zero or blows up at some part of the domain, so the usual tools do not directly apply.\n- \"Boundary feedback\" means damping is applied at the edge of the region, here by making the velocity at the top edge decay.\n- Stabilization means the energy of the system goes to zero as time grows; \"strong stability\" means this happens for every starting state.\n- A logarithmic decay rate is much slower than exponential decay: energy shrinks like one over a power of log(time).\n- Weighted Sobolev spaces are function spaces that measure smoothness and size with a weight, used here to handle the degeneracy.\n- The Lumer–Phillips theorem and semigroup theory give the framework for showing the evolution is well-posed and contracts energy.\n- Resolvent analysis and the Batty–Duyckaerts theorem are the main tools for turning spectral estimates into decay rates.\n- Quasimodes are approximate eigenfunctions used to show a rate is sharp (optimal).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper studies the boundary feedback stabilization of a degenerate wave equation on the unit square with velocity damping on the top boundary. Using weighted Sobolev spaces and the Lumer--Phillips theorem, we establish the generation of a contraction $C_0$-semigroup and obtain a modal decomposition. Through resolvent analysis and the Batty--Duyckaerts theorem, we prove strong stability and establish a logarithmic energy decay estimate of order $[\\log(2+t)]^{-(2-\\alpha)}$ for initial data in the domain of the generator. We construct quasimodes to show that this rate is optimal.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10850",
+   "title": "Finite-time blow-up for a dissipative $p$-biharmonic wave equation with logarithmic nonlinearity at arbitrary positive initial energy",
+   "url": "https://arxiv.org/abs/2612.10850",
+   "authors": [
+    "Guangyang Fu",
+    "Yichun Zhao",
+    "Jiang Zhou"
+   ],
+   "label": "arXiv:2612.10850v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Proves that weak solutions of a strongly damped fourth-order p-biharmonic wave equation with logarithmic nonlinearity blow up in finite time from arbitrarily large positive initial energy, using Galerkin local existence, an invariant unstable set and a modified concavity argument, with an explicit bound on the maximal existence time.",
+    "plain": "The paper studies a wave-like equation, with damping and a fourth-order spatial term, on a bounded region. It asks whether the solution can grow without limit and cease to exist within a finite time. The authors show that it does so for any starting energy above zero, and they give an explicit upper bound on how long the solution can last.",
+    "why": "Knowing when solutions of nonlinear wave equations blow up is a basic question in the analysis of partial differential equations, and the result removes a common restriction on initial energy. The text does not say how the result compares with earlier work or which applications it feeds into, so its wider significance is uncertain.",
+    "background": "- Partial differential equation (PDE): an equation relating a function of several variables to its derivatives, here describing how a quantity changes over space and time.\n- Wave equation: a PDE modelling vibrations or waves; the \"p-biharmonic\" and fourth-order terms are generalisations of the usual second-order Laplacian.\n- Strong damping: a term that dissipates energy over time, slowing the motion.\n- Logarithmic nonlinearity: a nonlinear term involving a logarithm, which makes the equation's behaviour differ from simple power-law models.\n- Weak solution: a solution understood in an integrated sense, needed when classical smoothness is not guaranteed.\n- Blow-up: the solution becomes unbounded in finite time, so it no longer exists beyond that time.\n- Galerkin method: an approximation technique that solves the equation in a finite-dimensional subspace and passes to a limit.\n- Concavity argument: a method that shows a suitable auxiliary function is concave and so must reach infinity in finite time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper investigates the initial-boundary value problem for a fourth-order strongly damped $p$-biharmonic wave equation with logarithmic nonlinearity in a bounded smooth domain. We first establish the local existence of weak solutions via the Galerkin method. By constructing an auxiliary functional and an invariant unstable set combined with a modified concavity argument, we prove finite-time blow-up of weak solutions at arbitrarily positive initial energy, and derive an explicit upper bound for the maximal existence time.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09947",
    "title": "On total mean curvature and Morse index for one-phase free boundaries",
@@ -14,12 +61,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper studies the Morse index (a count of independent unstable directions) of global solutions to the one-phase free boundary problem in R^n with respect to the Alt–Caffarelli functional, relating it to stability outside a compact set and to the total mean curvature of the free boundary.",
-    "plain": "The paper looks at a family of shapes that arise as boundaries between a region where a quantity is positive and a region where it is zero, such as the edge of a drop or a flame front in an idealized model. It asks how many independent ways such a shape can be perturbed so that its energy goes down, which is measured by a number called the Morse index. The authors show that a finite count is equivalent to the shape being stable far from the origin, bound that count by the total curvature of the boundary in dimensions three and higher, and show that in three dimensions a finite count forces finite total curvature.",
-    "why": "The results are presented as the one-phase analogues of classical theorems for minimal surfaces, so they show how a well-known body of geometric results carries over to free boundary problems. The text does not claim wider applications, and its connection to physical models is not spelled out beyond the general setting.",
+    "ai": true,
     "background": "- Free boundary problem: a partial differential equation where the solution and the interface separating its regions are both unknown and solved for together.\n- One-phase setting: only one of the two regions carries a nonzero quantity; the other is empty.\n- Alt–Caffarelli functional: an energy whose minimizers describe such one-phase interfaces.\n- Morse index: the number of independent directions in which an energy can be lowered; zero means locally stable.\n- Stability outside a compact set: the shape is stable once you ignore a bounded region around the origin.\n- Total mean curvature: an integral over the boundary of how strongly it bends, a global geometric size measure.\n- Heat kernel method of Li and Yau: a technique from geometry that uses heat diffusion to bound eigenvalue counts, here adapted to a weighted Dirichlet-to-Neumann operator.\n- Sobolev inequalities: bounds relating the size of a function to the size of its derivatives, used here in scale-invariant form.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies the Morse index (a count of independent unstable directions) of global solutions to the one-phase free boundary problem in R^n with respect to the Alt–Caffarelli functional, relating it to stability outside a compact set and to the total mean curvature of the free boundary.",
+    "plain": "The paper looks at a family of shapes that arise as boundaries between a region where a quantity is positive and a region where it is zero, such as the edge of a drop or a flame front in an idealized model. It asks how many independent ways such a shape can be perturbed so that its energy goes down, which is measured by a number called the Morse index. The authors show that a finite count is equivalent to the shape being stable far from the origin, bound that count by the total curvature of the boundary in dimensions three and higher, and show that in three dimensions a finite count forces finite total curvature.",
+    "why": "The results are presented as the one-phase analogues of classical theorems for minimal surfaces, so they show how a well-known body of geometric results carries over to free boundary problems. The text does not claim wider applications, and its connection to physical models is not spelled out beyond the general setting."
    },
    "abstract": "We study the Morse index, with respect to the Alt--Caffarelli functional, of global classical solutions of the one-phase free boundary problem in $\\mathbb{R}^n$. We first establish the equivalence between finite Morse index and stability outside a compact set. Then, for $n\\geq 3$, we bound the Morse index of a solution by the total mean curvature of its free boundary by adapting the heat kernel method of Li and Yau to the weighted Dirichlet-to-Neumann operator associated with the second variation. For this purpose, we develop scale-invariant Sobolev (bulk and trace) inequalities, specific for the one-phase setting. Finally, we prove that in $\\mathbb{R}^3$, finite Morse index implies finite total mean curvature. The results in the paper mirror the corresponding classical theorems in the minimal surface literature.",
    "source": "arxiv"
@@ -36,12 +83,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proves an Alexandrov-Bakelman-Pucci (ABP) estimate for viscosity solutions of cone degenerate quasilinear elliptic equations, built on a new framework using a cone distance to handle the degeneracy.",
-    "plain": "The paper studies a class of equations that describe steady-state behaviour, such as heat or pressure settling in a shape, where the equation becomes degenerate near a \"cone-shaped\" boundary or tip. The authors set up a way to handle this degeneracy and prove an ABP estimate, which is a bound that controls how large a solution can get in terms of its boundary values and the equation's forcing term. The text presents this as an extension of known results for classical equations.",
-    "why": "Estimates of this type are standard tools for showing that solutions exist, are unique, and behave regularly, so a version for cone degenerate equations may help later analysis of such problems. The abstract does not show specific applications or numerical results, so the practical reach is unclear from the text alone.",
+    "ai": true,
     "background": "- Elliptic partial differential equations: equations describing equilibrium states, such as steady temperature or potential, without time.\n- p-Laplacian: a nonlinear generalisation of the Laplace operator used in models of nonlinear diffusion.\n- Degenerate equation: one where the governing operator loses strength in some region, here near a cone-shaped singularity.\n- Cone calculus: a method from analysis on singular spaces (such as shapes with a pointed vertex) for handling such degeneracies.\n- Viscosity solution: a generalised notion of solution that works even when the equation is not smooth enough for classical derivatives.\n- ABP estimate: a classical bound (named after Alexandrov, Bakelman and Pucci) relating a solution's size to its boundary behaviour and forcing; it is a basic tool in fully nonlinear elliptic theory.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves an Alexandrov-Bakelman-Pucci (ABP) estimate for viscosity solutions of cone degenerate quasilinear elliptic equations, built on a new framework using a cone distance to handle the degeneracy.",
+    "plain": "The paper studies a class of equations that describe steady-state behaviour, such as heat or pressure settling in a shape, where the equation becomes degenerate near a \"cone-shaped\" boundary or tip. The authors set up a way to handle this degeneracy and prove an ABP estimate, which is a bound that controls how large a solution can get in terms of its boundary values and the equation's forcing term. The text presents this as an extension of known results for classical equations.",
+    "why": "Estimates of this type are standard tools for showing that solutions exist, are unique, and behave regularly, so a version for cone degenerate equations may help later analysis of such problems. The abstract does not show specific applications or numerical results, so the practical reach is unclear from the text alone."
    },
    "abstract": "This paper concerns the cone degenerate quasilinear elliptic equations driven by the cone degenerate $p$-Laplacian arising from cone calculus. Based on the significant work of L. A. Caffarelli, M. G. Crandall, P. Felmer, and others on classical fully nonlinear elliptic equations, we establish the Alexandrov-Bakelman-Pucci (ABP) estimate for viscosity solutions by developing a framework for cone degenerate operators. The main difficulty arises from the cone degeneracy, which prevents the direct application of techniques developed for classical fully nonlinear elliptic equations. By introducing the cone distance and setting up a framework for cone degenerate operators, we overcome the difficulties caused by the cone degeneracy. This framework provides an approach for studying cone degenerate operators and their associated viscosity solutions. Based on this framework, we derive the ABP estimate for viscosity solutions. The result extends the classical ABP estimate to cone degenerate quasilinear elliptic equations and provides a useful tool for further analysis of viscosity solutions of cone degenerate equations.",
    "source": "arxiv"

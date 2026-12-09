@@ -1,7 +1,50 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11045",
+   "title": "Black Hole Spins from Ringdown Gravitational Waves",
+   "url": "https://arxiv.org/abs/2612.11045",
+   "authors": [
+    "Maximiliano Isi"
+   ],
+   "label": "arXiv:2612.11045v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A review of how the ringdown gravitational waves from merged black holes encode the remnant's spin, comparing analysis methods and published spin measurements for four LIGO-Virgo-KAGRA events (GW150914, GW190521, GW231123, GW250114).",
+    "plain": "When two black holes merge, the new black hole rings like a struck bell, sending out gravitational waves whose pitch and fading rate depend on how fast the new black hole spins. This review explains how scientists read those signals and compares spin estimates for four notable detections. It finds that two events agree well with predictions from the full merger, while two others can be read in more than one way, leading to quite different conclusions.",
+    "why": "Black hole spin is hard to measure, and ringdown offers a separate check on models of how black holes merge. The review is useful for seeing where such measurements are reliable and where they depend on modeling choices; its significance beyond the field is not stated in the text.",
+    "background": "- Gravitational waves: ripples in spacetime produced by accelerating massive objects, detected by LIGO, Virgo and KAGRA.\n- Binary merger: two black holes spiral together and combine into one remnant black hole.\n- Ringdown: the final, decaying oscillation of the remnant, described as a sum of modes, each with a frequency and damping rate.\n- Spin: how fast a black hole rotates; it sets the ringdown frequencies and damping.\n- Mode identification and analysis start time: choices in the analysis that can change the inferred spin.\n- Polarization, amplitude and phase: properties of the waves that may carry information about the original black holes' spins.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Black hole spins are imprinted on the ringdown gravitational waves produced by the remnant in a black hole merger. The frequencies and damping rates of the ringdown waves encode properties of the remnant black hole, while their amplitudes and phases can carry traces of the binary components. I review the basic theory and practice behind these observations, followed by some salient results from exceptional LIGO-Virgo-KAGRA events GW150914, GW190521, GW231123, and GW250114. I compare analysis methods and published spin measurements, emphasizing their dependence on mode identification, analysis start time, and modeling assumptions. GW150914 and GW250114 yield remnant spins broadly consistent with predictions from the full coalescence, whereas GW190521 and GW231123 admit competing mode interpretations that imply substantially different remnant properties. I also discuss how mode excitation and polarization can reveal information about the progenitor spins, and the limitations of current measurements. These observations illustrate the value of ringdown as a complementary probe of black hole spins and a check on models of the full coalescence.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10179",
+   "title": "Quasinormal modes of rotating black holes in astrophysical dark-matter halos",
+   "url": "https://arxiv.org/abs/2612.10179",
+   "authors": [
+    "Leif Lui",
+    "Adrian Ka-Wai Chung"
+   ],
+   "label": "arXiv:2612.10179v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper computes gravitational quasinormal mode frequencies for rotating black holes embedded in dark-matter halos by perturbing both the spacetime metric and the halo fluid on numerical solutions of the full Einstein equations, and finds the halo-induced shift is largely degenerate with a Kerr black hole of different mass and spin.",
+    "plain": "Black holes that ring after they are disturbed, such as after a merger, emit gravitational waves at characteristic tones. This paper asks whether a surrounding cloud of dark matter changes those tones. The authors model rotating black holes inside dark-matter halos and compute how the ringing frequencies shift.",
+    "why": "If dark matter near a black hole measurably changes the ringdown signal, gravitational-wave measurements could be misread as a black hole with a different mass or spin. The paper suggests independent electromagnetic measurements of mass or spin could help separate these effects, though the text does not show that such measurements are feasible in practice.",
+    "background": "- Quasinormal modes: the characteristic damped oscillation frequencies a black hole rings at after being perturbed, analogous to a struck bell's tones.\n- Kerr black hole: a rotating black hole described by just a mass and a spin.\n- Dark-matter halo: a diffuse, invisible mass distribution surrounding a galaxy or black hole.\n- Light ring: the unstable circular photon orbit around a black hole; the halo density there sets the size of the effect described.\n- Degeneracy: when two different physical setups produce the same observable signal, so the data alone cannot tell them apart.\n- Einstein equations: the equations of general relativity that govern spacetime curvature; \"numerical solutions\" means computed by simulation rather than in closed form.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We compute the gravitational quasinormal modes of rotating black holes in dark-matter halos by perturbing both the metric and the halo's fluid about numerical solutions to the full Einstein equations. We find that most of the halo-induced quasinormal-mode frequency shift can be reproduced by a Kerr black hole with a larger inferred mass and a smaller dimensionless spin. Relative to a redshifted Kerr reference frequency constructed from the horizon properties, the residual fractional frequency shift scales approximately with a dimensionless measure of the halo density at the light ring. Independent electromagnetic measurements of the black-hole mass or spin could help break this degeneracy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09223",
    "title": "Seen and Heard: The intrinsic populations of Gaia and LIGO-Virgo-KAGRA black holes",
@@ -22,12 +65,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Hierarchical Bayesian inference of the mass, orbital-period, and eccentricity distributions of Gaia DR4 astrometric black hole binaries (after correcting for Gaia selection effects), compared with the mass distribution of LIGO-Virgo-KAGRA merger black holes.",
-    "plain": "Astronomers have found a catalog of black holes that reveal themselves by gently tugging on a visible star they orbit, which Gaia's precise star-position measurements can detect. This paper estimates the typical masses, orbit lengths, and orbit shapes of these hidden black holes, correcting for the fact that Gaia is more likely to spot some kinds than others. It then compares their masses with those of black holes detected when they collide and merge, as gravitational waves, in the LIGO-Virgo-KAGRA network.",
-    "why": "Two very different ways of finding black holes give similar mass patterns, which bears on how stars collapse into black holes and on how binary evolution shapes them. The authors' conclusion that stellar interior physics, metallicity, and core-collapse physics dominate over binary processes is a suggestion from this analysis, not a settled result.",
+    "ai": true,
     "background": "- Black hole binary: a black hole orbiting a companion star; its mass can be inferred from the star's motion.\n- Astrometry: precise measurement of a star's position on the sky over time; a wobble reveals an unseen companion.\n- Gaia: a European space observatory whose later data release (DR4) is the source of this catalog.\n- LIGO-Virgo-KAGRA (LVK): ground-based gravitational-wave detectors that sense black holes merging.\n- Hierarchical Bayesian analysis: a statistical method that fits a population-level distribution while accounting for measurement uncertainty and detection bias.\n- Selection effects: the fact that a survey detects some objects more easily than others, so the raw sample is biased.\n- Orbital period and eccentricity: how long one orbit takes and how stretched (non-circular) it is.\n- Metallicity: the fraction of elements heavier than helium in a star; it affects how massive stars lose mass before collapsing.\n- Hierarchical mergers: mergers in which a black hole formed from an earlier merger merges again.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Hierarchical Bayesian inference of the mass, orbital-period, and eccentricity distributions of Gaia DR4 astrometric black hole binaries (after correcting for Gaia selection effects), compared with the mass distribution of LIGO-Virgo-KAGRA merger black holes.",
+    "plain": "Astronomers have found a catalog of black holes that reveal themselves by gently tugging on a visible star they orbit, which Gaia's precise star-position measurements can detect. This paper estimates the typical masses, orbit lengths, and orbit shapes of these hidden black holes, correcting for the fact that Gaia is more likely to spot some kinds than others. It then compares their masses with those of black holes detected when they collide and merge, as gravitational waves, in the LIGO-Virgo-KAGRA network.",
+    "why": "Two very different ways of finding black holes give similar mass patterns, which bears on how stars collapse into black holes and on how binary evolution shapes them. The authors' conclusion that stellar interior physics, metallicity, and core-collapse physics dominate over binary processes is a suggestion from this analysis, not a settled result."
    },
    "abstract": "Gaia DR4 has revealed a catalog of black holes in binaries with luminous companions. We infer the mass, period, and eccentricity distributions of astrometrically detected black holes using a hierarchical Bayesian analysis correcting for Gaia selection effects. We find that Gaia black hole binaries favor longer orbital periods than a flat-in-log period distribution, as well as a uniform eccentricity distribution. We compare the mass distribution of Gaia black holes with the black holes detected in binary mergers by the LIGO-Virgo-KAGRA detector network. Despite their different binary evolution histories, we find a striking similarity between the two mass distributions, which display a global maximum around black hole masses of $10\\,M_\\odot$ and a tentative secondary maximum around $30\\,M_\\odot$. Our findings suggest that Gaia and LVK's black hole masses are predominantly shaped by stellar interior physics, metallicity, and/or core-collapse physics, with binary processes and hierarchical mergers only affecting the mass distribution marginally.",
    "source": "arxiv"
@@ -45,12 +88,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Using 68 well-localized short gamma-ray bursts and their host galaxies, the authors fit five parametric and one Gaussian-process model of the binary neutron star delay-time distribution, finding that the inferred minimum delay depends strongly on the assumed functional form and that rapid mergers are not ruled out.",
-    "plain": "Short gamma-ray bursts are brief flashes of high-energy light thought to come mainly from two neutron stars colliding. This paper asks how long after their parent stars formed these collisions happen, by studying the galaxies where the bursts occur. The authors find that the answer for very fast collisions depends heavily on which mathematical model is assumed, and that the data do not rule out very quick mergers.",
-    "why": "Very fast neutron star mergers matter because they may be needed to explain how heavy elements such as gold were already present early in the universe's history. The paper suggests that burst-host observations alone cannot settle this tension, though the text does not say how much further data would be needed.",
+    "ai": true,
     "background": "- Short gamma-ray bursts: very brief, very energetic flashes, widely linked to merging neutron stars.\n- Host galaxy: the galaxy where a burst occurs; its star formation history records when stars were forming.\n- Delay time distribution (DTD): the spread of times between a binary's stars forming and the binary merging.\n- Power law: a relation where one quantity scales as a fixed power of another; the slope describes how fast the rate falls off.\n- Gaussian process: a flexible statistical model that fits a smooth curve without committing to a fixed formula.\n- Bayesian evidence: a score used to compare how well different models explain the data.\n- r-process: rapid neutron-capture nucleosynthesis, the process that forms many heavy elements.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using 68 well-localized short gamma-ray bursts and their host galaxies, the authors fit five parametric and one Gaussian-process model of the binary neutron star delay-time distribution, finding that the inferred minimum delay depends strongly on the assumed functional form and that rapid mergers are not ruled out.",
+    "plain": "Short gamma-ray bursts are brief flashes of high-energy light thought to come mainly from two neutron stars colliding. This paper asks how long after their parent stars formed these collisions happen, by studying the galaxies where the bursts occur. The authors find that the answer for very fast collisions depends heavily on which mathematical model is assumed, and that the data do not rule out very quick mergers.",
+    "why": "Very fast neutron star mergers matter because they may be needed to explain how heavy elements such as gold were already present early in the universe's history. The paper suggests that burst-host observations alone cannot settle this tension, though the text does not say how much further data would be needed."
    },
    "abstract": "Short gamma-ray bursts are thought to originate predominantly from binary neutron star mergers. Thus, the star formation histories of their host galaxies can constrain the delay time distribution (DTD), the distribution of times between progenitor star formation and merger. The DTD is commonly modeled as a power law truncated below a minimum delay time, and the minimum delay previously inferred from short gamma-ray burst hosts is in apparent tension with the rapid mergers needed for early $r$-process enrichment. We analyze 68 well-localized short gamma-ray bursts and their host galaxies using five parametric DTD models and a flexible Gaussian process model. Parametric models with comparable Bayesian evidence predict DTDs that differ by orders of magnitude below $\\sim$100 Myr, showing that the inferred minimum delay depends strongly on the assumed functional form. With the Gaussian process, we infer that a fraction $0.17^{+0.20}_{-0.14}$ of binary neutron star mergers occur within 150 Myr of progenitor star formation. At longer delay times, the DTD is reasonably described by a power law with slope $\\alpha = -1.46^{+0.28}_{-0.29}$, shallower than but still consistent with that inferred under a truncated power law. At shorter delay times the DTD is weakly constrained, but the observations permit rapidly merging binaries that a truncated power law excludes. Overall, our work shows that short gamma-ray burst host observations alone do not rule out binary neutron star mergers as a source of early $r$-process enrichment.",
    "source": "arxiv"

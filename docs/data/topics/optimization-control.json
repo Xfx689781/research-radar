@@ -1,7 +1,55 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.08343",
+   "title": "On Pareto and Nash equilibria for Boussinesq fluids governed by multiplicative controls",
+   "url": "https://arxiv.org/abs/2612.08343",
+   "authors": [
+    "E. Fern\\'andez-Cara",
+    "J. L\\'imaco",
+    "D. Menezes",
+    "Y. Thamsten",
+    "J. C. Barreira"
+   ],
+   "label": "arXiv:2612.08343v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper studies Pareto and Nash equilibrium problems in optimal control for a generalized Boussinesq fluid system (velocity, pressure, temperature) with multiplicative controls acting in both the velocity and temperature equations.",
+    "plain": "The paper looks at how to steer a heated, viscous, incompressible fluid when several parties each want something different from the same system. It considers controls that scale the fluid's velocity and temperature equations, so the velocity and heat effects are tightly linked. The authors report three things: the map from controls to the resulting fluid state is smooth, multiple goals can be combined into one weighted problem whose solutions are Pareto optimal, and a multi-player version admits at least one Nash quasi-equilibrium.",
+    "why": "Settings where several decision-makers act on one physical system, such as heating or flow control, are a natural area for game-theoretic control. The text is limited to the abstract, so it does not show how the results would be applied or tested in practice.",
+    "background": "- Optimal control: choosing inputs (controls) to make a system's behaviour close to a target at low cost.\n- Boussinesq model: a simplified set of equations for fluid flow where temperature changes drive buoyancy, valid when density changes are small.\n- Multiplicative control: an input that scales an existing term in the equations rather than adding a new forcing term.\n- Pareto optimal: a solution where no criterion can be improved without worsening another.\n- Nash equilibrium: a set of strategies where no player can gain by changing only their own strategy; a quasi-equilibrium is a weaker version in which the usual convexity conditions are relaxed.\n- Control-to-state mapping: the function that sends a chosen control to the resulting fluid state.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this work, we analyze Pareto and Nash equilibrium problems in an optimal control setting for a generalized Boussinesq model describing the evolution of the velocity field, the pressure and the temperature of a viscous, incompressible fluid subject to thermal effects. The system features multiplicative controls acting simultaneously in the velocity and temperature equations, thereby creating a tightly coupled dynamical setting in which strategic interactions naturally emerge. The main contributions are as follows: (a) We show that the control-to-state mapping is of class $C^\\infty$ with respect to the $L^\\infty$ norm of the controls; (b) we present and analyze a framework to address multiple control criteria: by assigning positive weights to each criterion, the multi-criteria problem is reduced to a single minimization problem, whose solutions are shown to exist for every choice of the weights and to be Pareto optimal controls; (c) finally, we show that the competitive multiplayer model associated with the system, equipped with quadratic cost functions and appropriate control sets, admits at least one Nash quasi-equilibrium, which can be appropriately characterized by a coupled optimality system.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11217",
+   "title": "Gradient descent algorithm for lower-level constrained bilevel optimisation",
+   "url": "https://arxiv.org/abs/2612.11217",
+   "authors": [
+    "Samuel J. Ward",
+    "Alain B. Zemkoho",
+    "Selin D. Ahipa\\c{s}ao\\u{g}lu"
+   ],
+   "label": "arXiv:2612.11217v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Extends the Approximate Implicit Differentiation (AID) approach for bilevel programs to constrained, nonsmooth lower-level problems by computing generalised gradients (Clarke subdifferential elements) and proving a gradient descent convergence rate to Clarke stationarity under strong semismoothness.",
+    "plain": "This paper looks at \"bilevel\" optimisation, where one decision problem is nested inside another: an outer goal can only be pursued once an inner problem has been solved. The usual shortcut for these problems assumes the inner problem is smooth and unconstrained, which often fails in practice. The authors remove both assumptions by using a generalised notion of slope that still works at sharp corners, and they show how to pick valid slopes in a systematic way.",
+    "why": "Bilevel problems appear in machine learning tasks such as hyperparameter tuning and meta-learning, so a method that handles constrained, nonsmooth inner problems widens what these tools can cover. The text reports competitive results on small and medium problems and clear gains when the inner problem has tens of thousands of variables, though the evidence is limited to the authors' own experiments.",
+    "background": "- Bilevel program: an outer optimisation problem whose constraints are defined by the solution of an inner optimisation problem.\n- Gradient descent: an iterative method that repeatedly steps downhill along the slope of an objective function.\n- Implicit function theorem: a calculus result that gives the derivative of a solution defined implicitly by equations, used here to get the hypergradient.\n- Approximate Implicit Differentiation (AID): solve the inner problem only approximately, then estimate the outer slope from that approximation.\n- Nonsmooth function: one with corners or kinks, so an ordinary derivative may not exist there.\n- Clarke subdifferential / generalised gradient: a set of slopes that plays the role of the derivative at nonsmooth points.\n- Semismoothness: a regularity property ensuring generalised derivatives behave well enough for convergence proofs.\n- Stationarity: a point where no local descent direction is available in the generalised sense.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Finding a descent direction for a bilevel program is very difficult, because its feasible set depends on the optimality of the lower-level problem. A popular way to overcome this challenge is the Approximate Implicit Differentiation (AID) approach: the lower-level problem is first solved inexactly, and the hypergradient is then computed via the implicit function theorem. AID has good theoretical convergence rates and is well suited to parallelisation. However, it has typically been developed only for bilevel programs with unconstrained lower-level problems whose optimal solution mappings are differentiable. We drop both assumptions. Without differentiability, the hypergradient may not exist. We therefore introduce a mechanism for computing a generalised gradient within AID, together with a framework guaranteeing that it lies in the Clarke subdifferential of the implicit objective. We then derive a necessary and sufficient condition on the generalised Jacobians involved, along with an algorithmic procedure for selecting Jacobians that satisfy it. Together, these results extend AID to constrained lower-level problems with nonsmooth optimal solution mappings. Under a strong semismoothness assumption, we establish a gradient descent convergence rate to Clarke stationarity of the same order as in the unconstrained case. We also prove that our assumptions hold for four well-known machine learning applications. Numerical experiments compare our approach with the Karush--Kuhn--Tucker and value function reformulations, and other algorithms from the literature. Our method is competitive on small- and medium-scale problems, but significantly outperforms them once the lower-level problem is scaled up to tens of thousands of variables.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08217",
    "title": "Convergence Rates of Inertial Dynamics under Metric Subregularity",
@@ -14,12 +62,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper derives convergence rates for trajectories of first- and second-order inertial dynamical systems built from the Yosida approximation of a maximally monotone operator, under metric subregularity and, for subdifferentials, a local growth condition.",
-    "plain": "The paper studies smooth, continuous-time \"rolling ball\" style equations that are designed to find a solution of a balance condition (a zero of an operator) in a space of possibly infinitely many dimensions. It asks how quickly the path of the system approaches a solution. The authors show that the speed of convergence depends on how the damping (friction) is tuned over time and on how well-behaved the problem is near its solutions.",
-    "why": "Such dynamics are a continuous-time view of optimization and game-solving algorithms, so rate results indicate how fast those methods can be expected to converge under the stated assumptions. The text does not claim practical impact beyond the theoretical rates and a few numerical experiments on the damping exponent.",
+    "ai": true,
     "background": "- Hilbert space: a generalization of ordinary Euclidean space that can have infinitely many dimensions.\n- Maximally monotone operator: a well-behaved \"direction field\" generalizing gradients of convex functions; its zeros are the solutions sought.\n- Yosida approximation: a smoothed, always-defined version of such an operator, controlled by a regularization parameter.\n- Second-order dynamics with damping: an equation like a ball with inertia and friction; the friction coefficient decides how quickly motion settles.\n- Metric subregularity: a condition saying the distance to the solution set is bounded by a power of the size of the operator's residual, which yields faster rates; the \"order\" is that power.\n- Convergence rates: how fast the distance to a solution shrinks (exponential, stretched exponential, or polynomial in time).\n- Weak vs. strong convergence: weak means convergence when tested against directions; strong means convergence in norm (distance).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives convergence rates for trajectories of first- and second-order inertial dynamical systems built from the Yosida approximation of a maximally monotone operator, under metric subregularity and, for subdifferentials, a local growth condition.",
+    "plain": "The paper studies smooth, continuous-time \"rolling ball\" style equations that are designed to find a solution of a balance condition (a zero of an operator) in a space of possibly infinitely many dimensions. It asks how quickly the path of the system approaches a solution. The authors show that the speed of convergence depends on how the damping (friction) is tuned over time and on how well-behaved the problem is near its solutions.",
+    "why": "Such dynamics are a continuous-time view of optimization and game-solving algorithms, so rate results indicate how fast those methods can be expected to converge under the stated assumptions. The text does not claim practical impact beyond the theoretical rates and a few numerical experiments on the damping exponent."
    },
    "abstract": "We study a family of dynamical systems in a real Hilbert space governed by the Yosida approximation of a maximally monotone operator. First, we study a first-order dynamics and we derive rates of convergence of the trajectories under metric subregularity. Next, we study a second-order dynamical system with time-varying positive damping. The damping coefficient is a power of time which goes from constant to vanishing damping. The regularization parameter grows as the inverse square of the damping coefficient. Under an explicit condition on the parameters, every trajectory converges weakly to a zero of the operator. If, in addition, the operator is metrically subregular, the trajectory converges strongly, and we obtain convergence rates for the distance of the trajectory to a solution, the velocity, the acceleration, and the Yosida residual. When the subregularity orders are greater than or equal to one, the rates are exponential under constant damping, stretched exponential when the damping vanishes more slowly than the inverse of time, and polynomial when it is inversely proportional to time; for smaller orders, the rates are polynomial. Moreover, if the operator is the subdifferential of a proper, convex, and lower semicontinuous function with local growth of order greater than two, we obtain faster polynomial rates for the trajectory and for the objective gap at the proximal point. Numerical experiments illustrate the influence of the damping exponent.",
    "source": "arxiv"
@@ -37,12 +85,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper reformulates unbalanced optimal transport between two measures of different total mass as a controlled branching diffusion, and proves duality and existence results under coercivity conditions.",
-    "plain": "The paper studies how to move a pile of material from one shape to another when the two piles do not weigh the same, so some mass must be created or destroyed along the way. It models this with many particles that drift and jitter randomly, and that can die and be replaced by several offspring at a chosen rate. The authors show that this particle picture matches known versions of the problem, and prove a duality result and the existence of an optimal solution under stated conditions.",
-    "why": "Unbalanced optimal transport is used in areas such as statistics, machine learning and population modelling, where total mass is not conserved. Linking it to branching particle systems gives a probabilistic route to these problems; the text does not show how far this connects to specific applications.",
+    "ai": true,
     "background": "- Optimal transport: finding the cheapest way to rearrange one distribution into another, with a cost for moving mass.\n- Unbalanced case: the two sides may have different total mass, so mass can be created or destroyed at a cost.\n- Diffusion process: a random particle path, like Brownian motion, that can be steered by a control.\n- Branching process: a population model where particles die and produce a random number of children.\n- Duality (Kantorovich-type): a companion maximisation problem whose optimal value equals the minimum cost.\n- Coercivity: a growth condition ensuring optimisers exist and are not lost to infinity.\n- Relaxed formulation: a broader version of the problem, often used to prove existence.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reformulates unbalanced optimal transport between two measures of different total mass as a controlled branching diffusion, and proves duality and existence results under coercivity conditions.",
+    "plain": "The paper studies how to move a pile of material from one shape to another when the two piles do not weigh the same, so some mass must be created or destroyed along the way. It models this with many particles that drift and jitter randomly, and that can die and be replaced by several offspring at a chosen rate. The authors show that this particle picture matches known versions of the problem, and prove a duality result and the existence of an optimal solution under stated conditions.",
+    "why": "Unbalanced optimal transport is used in areas such as statistics, machine learning and population modelling, where total mass is not conserved. Linking it to branching particle systems gives a probabilistic route to these problems; the text does not show how far this connects to specific applications."
    },
    "abstract": "We consider a probabilistic, particle-based formulation of unbalanced optimal transport (OT) between two finite measures on $\\mathbb{R}^d$ with possibly different total masses. In this formulation, the mass is carried by a controlled branching diffusion: each particle follows a controlled diffusion and, at a controlled rate, dies and is replaced by a random number of offspring. The transport cost is the expected running cost of the controls, and the marginal constraints are imposed on the marginal measures induced by the branching process at the initial and terminal times. We first introduce a strong formulation of the problem and an equivalent relaxed formulation. In additive-cost scenarios, we relate the problem to an OT problem for a single diffusion carrying a multiplicative mass process and, for controlled dynamics with zero volatility, to classical dynamic and static formulations of unbalanced OT. Under certain coercivity conditions, we prove that a Kantorovich-type duality holds with continuous dual potentials of polynomial growth, along with the existence of an optimal branching diffusion. Finally, we obtain a dual attainment result in a class of extended-real-valued functions, which characterizes the primal optimizers. A counter-example of non-attainment of the dual problem with finite-valued potentials is provided.",
    "source": "arxiv"

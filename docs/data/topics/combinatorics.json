@@ -1,7 +1,49 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09053",
+   "title": "The maximum degree of H-free process",
+   "url": "https://arxiv.org/abs/2612.09053",
+   "authors": [
+    "Changxiang He"
+   ],
+   "label": "arXiv:2612.09053v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proves the Bollobás–Riordan-era conjecture (as stated in the text, following Invent. Math. 2010) that, for strictly 2-balanced H, the maximum degree of the random maximal H-free graph produced by the H-free process is of the same order n^{1-(v_H-2)/(e_H-1)}(log n)^{1/(e_H-1)} as the known minimum-degree lower bound.",
+    "plain": "Start with n dots and add lines between them one at a time at random, but never add a line that completes a forbidden small shape H. The paper studies how many lines the most-connected dot ends up with at the end of this process. It confirms a conjecture that this maximum is bounded by a specific size, matching the known lower bound on the least-connected dot up to a constant.",
+    "why": "It settles a question left open by an earlier influential study of this random process, giving a tight picture of how evenly edges spread across vertices. The text does not discuss wider applications, so any connection beyond extremal and probabilistic graph theory is unclear from the text alone.",
+    "background": "- Graph: vertices (dots) joined by edges (lines).\n- Degree of a vertex: how many edges touch it.\n- H-free graph: a graph containing no copy of a fixed small graph H.\n- Random graph process: building a graph by adding random edges one at a time, under a rule.\n- Strictly 2-balanced H: a technical condition on how densely the subgraphs of H are connected; it limits which H are covered.\n- With high probability: the statement holds with probability tending to 1 as n grows.\n- Logarithm and exponent notation: (log n) is a slowly growing function; the exponents depend on v_H (number of vertices of H) and e_H (number of edges of H).\n- Conjecture: a claim believed true but unproven until this paper.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The $H$-free process, for some fixed graph $H$, is the random graph process defined by starting with an empty graph on $n$ vertices and then adding edges one at a time, chosen uniformly at random subject to the constraint that no $H$ subgraph is formed. Let $G$ be the random maximal $H$-free graph obtained at the end of the process. When $H$ is strictly $2$ -balanced, (\\textit{ Invent. Math.} 181(2010), 291- 336 ) showed that for some $c> 0$, with high probability as $n\\to\\infty$, the minimum degree in $G$ is at least $cn^{1-\\frac{v_H-2}{e_H-1}}(\\log n)^{\\frac{1}{e_H-1}}$, and conjectured that the maximum degree $\\Delta(G)\\leq c_Hn^{1-\\frac{v_H-2}{e_H-1}}(\\log n)^{\\frac{1}{e_H-1}}$, where $c_H$ is a constant depending only on $H$. In this paper, we verify this conjecture.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11212",
+   "title": "Difference families of block size $6$ over non-abelian groups",
+   "url": "https://arxiv.org/abs/2612.11212",
+   "authors": [
+    "Xiao-Nan Lu"
+   ],
+   "label": "arXiv:2612.11212v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Studies difference families with block size 6 over odd-order groups, showing non-abelian groups are required and building new point-regular and 1-rotational Steiner systems S(2,6,v) for many orders.",
+    "plain": "This paper is about arranging items into small groups of six so that every pair of items appears together in exactly one group, a classic puzzle in combinatorial design. The authors show that, for this block size, the underlying symmetry group has to be non-abelian (the order of operations matters), unlike smaller block sizes. They then construct such arrangements for 15 new sizes of the total set and for 17 new sizes of a related symmetric variant, including ten orders that a standard handbook had listed as unsolved.",
+    "why": "It settles existence questions for these designs below 1000 points by combining new constructions with nonexistence results, which is a concrete, checkable advance in a well-studied area. Its reach beyond combinatorial design theory is not stated in the text.",
+    "background": "- Steiner system S(2,k,v): a collection of k-element blocks on v points where every pair of points lies in exactly one block.\n- Difference family: a way to build such a design from a group by taking differences of base blocks, which makes the construction systematic.\n- Abelian vs non-abelian group: abelian groups commute (a*b = b*a); non-abelian groups do not.\n- Point-regular and 1-rotational: two symmetry conditions that the designs are required to satisfy.\n- Non-normal subgroup: a subgroup that is not preserved under conjugation by the whole group.\n- Handbook of Combinatorial Designs: a standard reference listing known and open cases.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study (relative) difference families of block size $6$ over groups of odd order. Such difference families give point-regular Steiner systems $S(2,6,v)$ with $v \\equiv 21 \\pmod{30}$ and $1$-rotational ones with $v \\equiv 16 \\pmod{30}$. In these two cases, short base blocks are unavoidable. We show that every short base block is a union of two cosets of a non-normal subgroup of order $3$. In contrast to block sizes $3$, $4$, and $5$, the group must be non-abelian. We also determine which odd integers are orders of groups with a non-normal subgroup of order $3$. We construct point-regular designs for $15$ new orders and $1$-rotational designs for $17$ new orders. These include the orders $v \\in \\{231,286,316,351,376,406,471,646,651,676\\}$, which were listed as unsolved in the Handbook of Combinatorial Designs (2007). Together with nonexistence results, our constructions determine the existence of both types of designs for $v<1000$. For $A$ trivial or $A=\\mathbb{Z}_5$, we determine the prime powers $q$ for which there is a difference family with only full base blocks over $A \\times(\\mathbb{F}_q \\rtimes \\mathbb{Z}_3)$ relative to the subgroup $A \\times \\mathbb{Z}_3$. A recursive construction based on these difference families then yields point-regular designs over $\\mathbb{F}_q \\rtimes \\mathbb{Z}_3$ for infinitely many $q \\equiv 7 \\pmod{30}$ and $1$-rotational designs over $\\mathbb{Z}_5 \\times(\\mathbb{F}_q \\rtimes \\mathbb{Z}_3)$ for infinitely many $q \\equiv 1 \\pmod 6$, and more generally over $R \\rtimes \\mathbb{Z}_3$ and $\\mathbb{Z}_5 \\times(R \\rtimes \\mathbb{Z}_3)$, where $R$ is a product of finite fields.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11595",
    "title": "Universality in random graphs via containers",
@@ -16,12 +58,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proves that the random graph G(n,p) with edge probability p above n^(-2/(Δ+2)+ε) contains every n-vertex graph of maximum degree at most Δ, establishing universality down to the 2-density threshold.",
-    "plain": "Imagine building a network by flipping a coin for every possible pair of nodes, keeping the link with some fixed probability. This paper asks how dense that random network must be before it is guaranteed to contain a copy of every possible pattern of connections, as long as no node in the pattern has too many links. The authors show that once the probability passes a specific threshold (slightly above n to the power of minus 2 over Δ+2), the random network almost surely contains all such patterns.",
-    "why": "The result gives a sharp answer to a universality question for random graphs, and the stated threshold matches the 2-density barrier, which the text presents as the natural limit. The text itself does not discuss broader applications, so beyond this specific question its wider significance is unclear from the excerpt alone.",
+    "ai": true,
     "background": "- Random graph G(n,p): n vertices, each pair joined independently with probability p.\n- \"With high probability\": the chance of the statement failing goes to zero as n grows.\n- Universality: a random graph contains every graph from a given family (here, all n-vertex graphs with maximum degree at most Δ).\n- Maximum degree Δ: the largest number of links at any single vertex of the pattern graph.\n- 2-density threshold: a graph-theoretic quantity measuring how dense a small subgraph must be; it sets a lower bound on p for containing spanning patterns.\n- Containers method: a technique that bounds the number of \"almost-independent\" structures, used here to control the proof.\n- Spanning subgraph: a pattern using all n vertices of the host graph.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that the random graph G(n,p) with edge probability p above n^(-2/(Δ+2)+ε) contains every n-vertex graph of maximum degree at most Δ, establishing universality down to the 2-density threshold.",
+    "plain": "Imagine building a network by flipping a coin for every possible pair of nodes, keeping the link with some fixed probability. This paper asks how dense that random network must be before it is guaranteed to contain a copy of every possible pattern of connections, as long as no node in the pattern has too many links. The authors show that once the probability passes a specific threshold (slightly above n to the power of minus 2 over Δ+2), the random network almost surely contains all such patterns.",
+    "why": "The result gives a sharp answer to a universality question for random graphs, and the stated threshold matches the 2-density barrier, which the text presents as the natural limit. The text itself does not discuss broader applications, so beyond this specific question its wider significance is unclear from the excerpt alone."
    },
    "abstract": "In this paper we prove universality in $G(n,p)$ for spanning bounded-degree graphs down to the $2$-density threshold. In particular, it follows from our main result that, for every fixed $\\Delta \\geq 2$ and $\\varepsilon > 0$, if $$p \\geq n^{-2/(\\Delta+2)+\\varepsilon},$$ then with high probability $G(n,p)$ contains every graph with $n$ vertices and $\\Delta(H) \\leq \\Delta$.",
    "source": "arxiv"
@@ -38,12 +80,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper refutes Wormald's conjecture that the random d-process (random graphs with a maximum degree d built edge by edge) is mutually contiguous with the uniform random d-regular graph, for every fixed d ≥ 31, by showing the two are asymptotically singular and distinguished by a cycle count.",
-    "plain": "This paper studies two ways of generating a random network where every node has the same maximum number of connections, d. One way adds links one at a time at random while respecting the limit; the other picks uniformly among all networks where every node has exactly d links. The authors show that these two random models are so different that a simple count of loops of a particular length can almost always tell them apart.",
-    "why": "It settles a conjecture made by Wormald about how close these two standard random-graph models are, which matters for anyone who uses the process to model networks. The text notes the proof was developed through a discussion with ChatGPT, which is worth knowing when judging how the argument was produced; the paper itself is the authoritative source.",
+    "ai": true,
     "background": "- A graph is a set of nodes (vertices) joined by links (edges); the degree of a node is its number of links.\n- A d-regular graph is one where every node has degree exactly d.\n- The random d-process adds random edges one by one, never letting any node exceed degree d, and stops when no more can be added.\n- Contiguity means two random models cannot be told apart by any statistic with high probability; asymptotically singular is the opposite extreme, where some statistic almost surely separates them.\n- A cycle is a closed loop of edges; counting cycles of a given length is a common test statistic.\n- Fluctuations are the random variation of a count around its typical value.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper refutes Wormald's conjecture that the random d-process (random graphs with a maximum degree d built edge by edge) is mutually contiguous with the uniform random d-regular graph, for every fixed d ≥ 31, by showing the two are asymptotically singular and distinguished by a cycle count.",
+    "plain": "This paper studies two ways of generating a random network where every node has the same maximum number of connections, d. One way adds links one at a time at random while respecting the limit; the other picks uniformly among all networks where every node has exactly d links. The authors show that these two random models are so different that a simple count of loops of a particular length can almost always tell them apart.",
+    "why": "It settles a conjecture made by Wormald about how close these two standard random-graph models are, which matters for anyone who uses the process to model networks. The text notes the proof was developed through a discussion with ChatGPT, which is worth knowing when judging how the argument was produced; the paper itself is the authoritative source."
    },
    "abstract": "During the random $d$-process, we start from the empty graph and add edges uniformly at random subject to the restriction that every vertex degree remains at most $d$, stopping when no further edge can be added. We call the final graph the degree-restricted random graph. Wormald conjectured that its law is similar to that of the uniform random $d$-regular graph, in the sense of mutual contiguity. In this paper we refute this conjecture for every fixed $d\\ge31$. In fact, the two models are asymptotically singular. The distinguishing statistic is the number of cycles of a suitably chosen length. In the degree-restricted model, the arrival times of two incident edges are positively correlated. This correlation propagates along paths and decays slowly enough to give rise to an excess of cycles that dominates the fluctuations of the cycle count in the uniform model. The proof was developed through a discussion with ChatGPT.",
    "source": "arxiv"

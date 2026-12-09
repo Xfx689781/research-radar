@@ -1,7 +1,66 @@
 {
  "slug": "systems",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10434",
+   "title": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+   "url": "https://arxiv.org/abs/2612.10434",
+   "authors": [
+    "Rajat Bhattacharjya",
+    "Mike Heddes",
+    "Sing-Yao Wu",
+    "Pratyoy Das",
+    "Hangyeol Jung",
+    "Kapil Agrawal",
+    "Hamidreza Alikhani",
+    "Wenjun Huang",
+    "Tamoghno Das",
+    "Yuqiao Li",
+    "Walaa Amer",
+    "Yerin Cho",
+    "Sitao Huang",
+    "Nalini Venkatasubramanian",
+    "Marco Levorato",
+    "Nikil Dutt"
+   ],
+   "label": "arXiv:2612.10434v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A survey that proposes a unified taxonomy for splitting LLM, VLM, VLA, and agentic AI workloads across end devices, edge servers, and the cloud, and reviews the placement, communication, state, and orchestration trade-offs involved.",
+    "plain": "This paper is a review of how modern AI systems, such as chatbots, systems that understand images and text, robot controllers, and AI agents, can be split between a phone or robot, nearby edge servers, and remote cloud data centers. It organizes existing work into a common framework and looks at the trade-offs in where each part of the work runs, how information is passed along, and how the pieces are coordinated. It ends by listing open challenges and research directions rather than presenting a new experiment.",
+    "why": "As AI models grow too large for a single device, deciding what runs locally and what runs remotely affects speed, privacy, power use, and reliability in robots, vehicles, and mobile apps. The text does not report measured results, so its value lies in the organizing framework and the list of open problems.",
+    "background": "- Split computing: running one neural network in pieces on different machines, with the early layers on a device and later layers on a server.\n- Edge vs. cloud: edge servers sit close to users with low delay but limited power; cloud data centers are large but farther away.\n- LLM / VLM: large language model / vision-language model, which process text (and images) to generate outputs.\n- VLA: vision-language-action model, which maps camera images and instructions to robot motor commands.\n- Agentic AI: systems that plan multi-step tasks, call tools, keep memory, and act over time.\n- Orchestration: deciding in real time which component runs where, given network and device conditions.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The emergence of large language models (LLMs), vision-language models (VLMs), vision-language-action models (VLAs), and agentic AI is reshaping the design of intelligent systems across the end-edge-cloud continuum. While conventional split computing primarily distributes neural network computation across heterogeneous resources, foundation model-based systems expand this design space to encompass perception, reasoning, memory, planning, verification, and action execution. This expansion introduces new interdependencies among model architectures, computational resources, communication conditions, and application requirements, requiring joint decisions about model partitioning, functional decomposition, and runtime orchestration. In this survey, we develop a unified taxonomy of end-edge-cloud split computing and examine the architectural and runtime mechanisms underlying collaborative LLM, VLM, VLA, and agentic systems. We analyze their trade-offs across computational placement, information representation, state management, communication, and execution coordination, highlighting how these trade-offs evolve from language generation and multimodal understanding to agentic reasoning and closed-loop embodied execution. Building on this analysis, we identify fundamental systems challenges and emerging research opportunities in adaptive decomposition and reasoning, semantic communication and distributed state, temporally consistent embodied execution, cross-layer co-design and resilient orchestration, and application-centric evaluation. This survey provides a systems perspective on the transition from distributed model inference toward adaptive hierarchical intelligence.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08075",
+   "title": "Scheduling Multi-Segment Tasks on Preemptive CPU-Accelerator Platforms under EDF",
+   "url": "https://arxiv.org/abs/2612.08075",
+   "authors": [
+    "Yidi Wang",
+    "Yezhou Zhang",
+    "Hyunjong Choi"
+   ],
+   "label": "arXiv:2612.08075v1",
+   "primary_category": "cs.OS",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "This paper derives an EDF schedulability test and an LP-based virtual-deadline search for periodic tasks spread over CPU cores that share one preemptive hardware accelerator, validated with synthetic experiments and a Jetson GPU-driver case study.",
+    "plain": "The paper studies how to guarantee that recurring computing jobs meet their deadlines when they run partly on ordinary processor cores and partly on a shared hardware accelerator, such as a GPU, that can be interrupted mid-task. The authors split each task into segments, give each segment its own internal deadline, and use a test that accounts for the cost of interrupting the accelerator. In synthetic experiments, they report schedulability gains of up to 49% (8.5% on average) over several baseline methods.",
+    "why": "Treating accelerator work as simple waiting time is known to be overly pessimistic, so a tighter analysis could let real-time systems such as robotics or automotive platforms use accelerators more fully. The text reports a Jetson implementation in which the proposed assignment accepts a taskset that two simpler assignments reject, but the wider impact beyond these experiments is not established by the text.",
+    "background": "- Real-time scheduling: each task has a period and deadline; a taskset is schedulable if all jobs always finish on time.\n- EDF (earliest deadline first): a scheduling rule that runs the job with the nearest deadline first.\n- Multi-segment task: a task alternating between CPU work and accelerator work.\n- Self-suspension: the CPU sits idle while waiting for an accelerator; older analyses model this as pure delay.\n- Deadline decomposition: splitting an end-to-end deadline into per-segment virtual deadlines.\n- Release guard: a fixed delay before a segment is allowed to start, enforcing order between segments.\n- Preemption overhead: the extra cost of pausing and resuming accelerator work.\n- Linear programming (LP): a method for optimizing a linear objective under linear constraints.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Real-time tasks on heterogeneous platforms consisting of multiple CPUs and hardware accelerators are conventionally analyzed by treating accelerator segments as self-suspension intervals, ignoring inter-task contention and incurring significant analytical pessimism. Yet recent advances have made preemptive accelerator execution practical, opening the door to a fundamentally different analysis. In this paper, we consider periodic tasks partitioned across CPU cores and sharing one preemptive hardware accelerator (HA). Building on deadline decomposition, per-segment virtual deadlines and fixed release guards enforce precedence and shape resource demand. These assignments also affect accelerator preemption overhead, coupling deadline assignment with schedulability analysis. We develop a sufficient schedulability test that combines offset-aware demand analysis with bounds on assignment-dependent accelerator preemption overhead and non-preemptive blocking. An iterative linear-programming heuristic searches for virtual deadlines using a max-min normalized resource-slack objective, with every accepted assignment checked by the schedulability test. Synthetic experiments show schedulability gains of up to 49% (8.5% on average) over the best of the suspension-based, fixed-priority, and distributed deadline-assignment baselines, andquantify the trade-off between refinement rounds and analysis cost. An implementation and case study on NVIDIA Jetson using a modified preemptive-EDF GPU driver demonstrate practical feasibility, where LP-SB accepts a taskset that the proportional and equal-slack assignments reject and avoids all the accelerator preemptions they incur.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10324",
    "title": "Prism: Agent-Collaborative Hybrid Cost Model Design for AI Accelerators",
@@ -18,12 +77,12 @@
    "primary_category": "cs.AR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Prism is an agent-collaborative framework that automatically builds hybrid analytical-plus-machine-learning cost models for AI accelerator design-space exploration, using LLM agents only when prediction error stays high for unresolved reasons.",
-    "plain": "Chip designers need fast estimates of how well a proposed AI hardware design will perform, but exact simulation is slow. This paper describes Prism, a system that automatically assembles a mix of hand-written performance formulas and machine-learning models to make those estimates, and calls in large language model assistants only when the estimates remain inaccurate. Across six test tasks, the authors report errors of about 0.86% to 7.14% and query speedups of 220 to 6,683 times over cycle-accurate simulation.",
-    "why": "Faster yet accurate performance estimates let designers explore many more hardware options before committing to costly builds. The paper's reported gains over pure machine-learning and fixed hybrid models are relative to baselines the authors chose, so independent validation would be needed to judge how general they are.",
+    "ai": true,
     "background": "- AI accelerator: specialized chip (e.g., for neural networks) whose design is being evaluated.\n- Design space exploration (DSE): systematically trying many hardware configurations to find good ones.\n- Cycle-accurate simulation: detailed, slow simulation of hardware timing, used as ground truth.\n- White-box model: formula derived from known hardware mechanisms.\n- Black-box model: machine-learning model trained on simulation samples without knowledge of internals.\n- Hybrid model: combines formulas with learned corrections.\n- Mean absolute percentage error (MAPE): average size of prediction error as a percentage.\n- Large language model (LLM) agent: AI system that reasons about text and can direct tasks such as choosing the next simulations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Prism is an agent-collaborative framework that automatically builds hybrid analytical-plus-machine-learning cost models for AI accelerator design-space exploration, using LLM agents only when prediction error stays high for unresolved reasons.",
+    "plain": "Chip designers need fast estimates of how well a proposed AI hardware design will perform, but exact simulation is slow. This paper describes Prism, a system that automatically assembles a mix of hand-written performance formulas and machine-learning models to make those estimates, and calls in large language model assistants only when the estimates remain inaccurate. Across six test tasks, the authors report errors of about 0.86% to 7.14% and query speedups of 220 to 6,683 times over cycle-accurate simulation.",
+    "why": "Faster yet accurate performance estimates let designers explore many more hardware options before committing to costly builds. The paper's reported gains over pure machine-learning and fixed hybrid models are relative to baselines the authors chose, so independent validation would be needed to judge how general they are."
    },
    "abstract": "Design space exploration (DSE) for AI accelerators requires cost models that are both accurate and fast to query. White-box methods build analytical formulas from hardware mechanisms and extrapolate reliably across scales, yet often miss complex contention or load imbalance. Black-box methods train machine learning models from simulation samples to capture complex behaviors, yet depend heavily on input feature choice and sample coverage. Hybrid modeling combines both strengths, but existing work typically fixes one formula, feature set, and regression model by hand for a single target architecture, which often breaks down when hardware bottlenecks change. We present \\textbf{Prism}, an agent-collaborative framework that automates hybrid cost model design. Prism organizes basic analytical formulas, multi-level feature sets, and white-box, hybrid, and black-box predictors into a unified \\textbf{feature-model graph}. Numerical tools first rule out overly simplified features that erase real latency differences and select the fastest model that meets target accuracy. Only when prediction error remains high for unresolved reasons does Prism invoke large language model (LLM) agents on demand to analyze the bottleneck and guide the next batch of simulations. Across six tasks spanning dense arrays, on-chip interconnects, and sparse accelerators, Prism achieves $0.86\\%$ to $7.14\\%$ mean absolute percentage error with $220\\times$ to $6{,}683\\times$ query speedups over cycle-accurate simulation, reducing overall mean error by $51.2\\%$ over pure black-box models and $45.1\\%$ over predefined fixed hybrids while cutting LLM calls by $66.7\\%$ and token usage by $67.7\\%$ compared with fixed dual-agent polling.",
    "source": "arxiv"
@@ -45,12 +104,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A position-style survey proposing Tiny Autonomic Computing (TinyAC), a lightweight decentralised MAPE-K self-management loop for microcontroller-based IoT devices, built on TinyML, observability, and multi-agent coordination, and identifying gaps in benchmarking and tooling.",
-    "plain": "Many Internet of Things sensors run on tiny microcontroller chips with very little memory, power, and processing. This paper argues that the \"self-managing\" computer systems idea, which normally runs on large cloud servers, should be brought down to these tiny devices. The authors describe what that would require and mainly consolidate existing research rather than presenting new algorithms or experiments.",
-    "why": "Billions of small devices are being deployed, and keeping them running well without constant human attention is a practical problem. The paper is a roadmap rather than a result, so its value lies in pointing out where research and tools are missing, such as benchmarking closed-loop autonomy on microcontrollers.",
+    "ai": true,
     "background": "- Autonomic computing: systems that monitor themselves and adjust automatically, often described by a loop called MAPE-K (Monitor, Analyse, Plan, Execute, using shared Knowledge).\n- Microcontroller (MCU): a very small, low-power chip that runs simple programs, common in sensors and appliances.\n- TinyML: running machine-learning models on such small chips.\n- Edge and the computing continuum: processing done on devices near the data source, linked to cloud servers.\n- Observability: collecting enough measurements from a system to understand its state.\n- Multi-agent coordination: many small programs cooperating without a central controller.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A position-style survey proposing Tiny Autonomic Computing (TinyAC), a lightweight decentralised MAPE-K self-management loop for microcontroller-based IoT devices, built on TinyML, observability, and multi-agent coordination, and identifying gaps in benchmarking and tooling.",
+    "plain": "Many Internet of Things sensors run on tiny microcontroller chips with very little memory, power, and processing. This paper argues that the \"self-managing\" computer systems idea, which normally runs on large cloud servers, should be brought down to these tiny devices. The authors describe what that would require and mainly consolidate existing research rather than presenting new algorithms or experiments.",
+    "why": "Billions of small devices are being deployed, and keeping them running well without constant human attention is a practical problem. The paper is a roadmap rather than a result, so its value lies in pointing out where research and tools are missing, such as benchmarking closed-loop autonomy on microcontrollers."
    },
    "abstract": "Autonomic Computing (AC) is a foundational paradigm that addresses the growing complexity of modern computing systems by enabling autonomous, self-managing operation. AC has traditionally focused on cloud and middleware environments, where abundant computational and energy resources enable the deployment of complex resource-heavy self-managing control loops. However, the rapid expansion of the Internet of Things exposes a critical gap at the extreme edge, where microcontroller-based devices operate under severe constraints in memory, energy, and compute. This paper examines the convergence of Autonomic Computing and Tiny Machine Learning (TinyML) and argues for extending autonomic principles down to resource-constrained IoT end devices. We introduce the concept of Tiny Autonomic Computing (TinyAC) as a lightweight, decentralised realisation of the MAPE-K paradigm tailored to resource-constrained devices. We identify three crucial enablers of autonomy at the extreme edge: E1) TinyML, E2) Observability, and E3) Multi-agent coordination. Rather than proposing new algorithms, our study consolidates fragmented research and highlights fundamental gaps, particularly in benchmarking, tooling, and evaluation of closed-loop autonomy on MCUs. Moreover, we outline a research roadmap for developing scalable, resilient, and energy-aware autonomic systems across the computing continuum.",
    "source": "arxiv"

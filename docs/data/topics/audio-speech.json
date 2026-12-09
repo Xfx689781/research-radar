@@ -1,7 +1,55 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10604",
+   "title": "Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs",
+   "url": "https://arxiv.org/abs/2612.10604",
+   "authors": [
+    "Chung Tran",
+    "Bagus Tris Atmaja",
+    "Sakriani Sakti"
+   ],
+   "label": "arXiv:2612.10604v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Proposes a Unified Speech Chain, a single decoder-only LLM that handles both text-to-speech and speech recognition over token sequences, plus a multi-stage self-training loop that uses unpaired and unlabeled data, evaluated in low-resource settings.",
+    "plain": "Modern voice generators (text-to-speech) need enormous amounts of recorded speech, which leaves many languages with little data behind. This paper argues that training a system to also do the reverse task, turning speech back into text (speech recognition), helps the speaking side get better. The authors put both tasks inside one language-model-style network instead of two separate models, and add a loop that can learn from text and audio that have no matching pairs.",
+    "why": "The work targets a practical gap: making speech synthesis usable where training data is scarce. The text reports that the joint setup lowers word and character error rates for synthesized speech in low-resource conditions, and that the loop yields further gains, but the summary gives no detailed numbers, so the size of the improvement is unclear from this text alone.",
+    "background": "- Text-to-speech (TTS): software that turns written text into spoken audio.\n- Automatic speech recognition (ASR): software that turns spoken audio into written text.\n- Word/character error rate: the share of words or characters transcribed or produced incorrectly; lower is better.\n- Decoder-only LLM: a large language model that generates output one token at a time; here speech is represented as sequences of tokens, like words.\n- Machine Speech Chain: earlier idea where TTS and ASR models train each other, using two separate models.\n- Low-resource: a language or setting with little labeled training data.\n- Unpaired/unlabeled data: text without matching audio, or audio without transcripts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large Language Models (LLMs) have recently revolutionized text-to-speech (TTS), enabling natural, high-fidelity synthesis. Yet systems like CosyVoice2 and Spark-TTS need over 100,000 hours of training data, limiting low-resource languages. We argue that for TTS to \"speak better,\" the solution is not just adding data but training with its \"listening\" counterpart-automatic speech recognition (ASR). Prior work on the Machine Speech Chain (MSC) shows joint TTS-ASR training improves low-resource performance but relies on two separate models and complex pipelines. To address this, we propose a Unified Speech Chain (USC), a decoder-only LLM that processes text and speech as token sequences within a single architecture. We further introduce a Multi-Stage Chain Loop (MSCL) that leverages unpaired and unlabeled text and speech for self-improvement. Extensive experiments in low-resource settings show USC significantly improves TTS intelligibility, lowering word and character error rates, while MSCL further exploits unlabeled data, yielding additional gains.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10491",
+   "title": "Modality-Decoupled Activation Steering for Hallucination Reduction in Audio-Visual Large Language Models",
+   "url": "https://arxiv.org/abs/2612.10491",
+   "authors": [
+    "Ziqi Zhou",
+    "Yuxin Guo",
+    "Zengrui Jin",
+    "Guangzhi Sun",
+    "Chao Zhang"
+   ],
+   "label": "arXiv:2612.10491v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "MDAS is a training-free activation steering method that computes separate audio and visual correction vectors, using SelfCheckGPT-style pseudo-pairs without references, and blends them layer by layer per input to reduce hallucinations in audio-visual LLMs, evaluated on AVHBench and DVDBench.",
+    "plain": "Audio-visual AI models sometimes describe or answer questions about things that are not actually in the sound or video. This paper proposes a way to nudge the model's internal signals to reduce these errors, by treating the audio and video problems separately rather than with one correction. The authors report consistent gains over a single-correction baseline on question-answering and description tasks, including a 13% relative improvement on one description metric.",
+    "why": "Hallucination is a major obstacle to trusting multimodal AI systems, and separating audio-caused errors from visual-caused ones is a sensible design idea. The text does not say how well the gains hold on other models or datasets, so the practical reach is uncertain.",
+    "background": "- Audio-visual large language model (avLLM): an AI model that takes sound and video as input and produces text.\n- Hallucination: output that sounds plausible but is not supported by the input.\n- Activation steering: adding a learned direction to a model's internal activations during use, to push its behavior toward or away from something, without retraining it.\n- Steering vector: that direction, often computed as the difference between internal states for good and bad outputs.\n- Layer-specific weighting: applying different strengths of the correction at different depths of the network.\n- SelfCheckGPT: a method that checks whether a model's answers are consistent across several samples, used here to build pseudo-pairs without a reference answer.\n- AVHBench and DVDBench: benchmarks for audio-visual hallucination in question answering and detailed description, respectively.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Hallucination remains a critical challenge in audio-visual large language models (avLLMs). Existing activation steering methods typically employ a single correction vector, which cannot distinguish between hallucinations originating from the visual modality and those originating from the auditory modality. In this paper, a Modality-Decoupled Activation Steering (MDAS) framework is proposed for hallucination reduction. MDAS computes steering vectors for audio and visual modalities separated, using a reference-free pseudo-pair construction procedure based on SelfCheckGPT. Moreover, MDAS adopts a layer-specific weighted combination at inference time to apply steering vectors of different modalities at different layers with different strengths based on the modality bias of each input sample. Experiments were performed across both question-answering and open-ended description tasks on AVHBench and DVDBench, respectively. Results showed consistent improvements with MDAS over single-vector steering baselines across all tasks and evaluation metrics. In particular, MDAS achieved a 13% relative improvement on DVDBench description tasks when checked against the reference description compared to the single-vector baseline.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10498",
    "title": "Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation",
@@ -19,12 +67,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "IGA is a frozen-encoder method for continually expanding a multilingual speech recognizer (Whisper-small and Whisper-large-v2) to new languages, using a dual-scale language-ID router, similarity-based loss weighting, and language-conditioned acoustic residual modulation before LoRA decoding, evaluated on the CL-MASR benchmark.",
-    "plain": "Speech recognition systems trained on several languages often struggle to learn a new language without forgetting the old ones. This paper looks at a setting where the system must work without being told which language is being spoken, and it finds two problems: the model can wrongly guess a language that sounds similar to a known one, and the sound features from the frozen front end can drift away from what the decoder expects. The authors propose a method called IGA that addresses both and report that it outperforms existing continual-learning methods on a benchmark.",
-    "why": "Keeping one speech model up to date with new languages without retraining everything is a practical problem for voice assistants and transcription tools. The text reports benchmark gains over prior methods, but the summary gives no specific figures, so the size of the improvement cannot be judged from this text alone.",
+    "ai": true,
     "background": "- Automatic speech recognition (ASR): software that turns spoken audio into text.\n- Multilingual ASR (MASR): one model that handles many languages.\n- Continual learning: adding new skills over time without losing old ones (\"catastrophic forgetting\" is the loss of old skills).\n- Encoder and decoder: the encoder turns audio into internal features; the decoder turns those features into words.\n- Language identification (LID): detecting which language is spoken.\n- LoRA: a cheap way to fine-tune a large model by training small add-on matrices.\n- Whisper: an open speech recognition model from OpenAI, used here as the base.\n- Stability-plasticity balance: the trade-off between keeping old abilities and learning new ones.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "IGA is a frozen-encoder method for continually expanding a multilingual speech recognizer (Whisper-small and Whisper-large-v2) to new languages, using a dual-scale language-ID router, similarity-based loss weighting, and language-conditioned acoustic residual modulation before LoRA decoding, evaluated on the CL-MASR benchmark.",
+    "plain": "Speech recognition systems trained on several languages often struggle to learn a new language without forgetting the old ones. This paper looks at a setting where the system must work without being told which language is being spoken, and it finds two problems: the model can wrongly guess a language that sounds similar to a known one, and the sound features from the frozen front end can drift away from what the decoder expects. The authors propose a method called IGA that addresses both and report that it outperforms existing continual-learning methods on a benchmark.",
+    "why": "Keeping one speech model up to date with new languages without retraining everything is a practical problem for voice assistants and transcription tools. The text reports benchmark gains over prior methods, but the summary gives no specific figures, so the size of the improvement cannot be judged from this text alone."
    },
    "abstract": "Continual multilingual automatic speech recognition (MASR) expansion aims to extend pretrained MASR models to new languages while preserving previously acquired capabilities. Existing methods commonly freeze the encoder and adapt decoder components to reduce update costs and mitigate forgetting. However, we identify two underexplored challenges that become particularly critical under language-agnostic inference. First, decoder-side language identification (LID) may be biased toward acoustically similar seen languages. Second, acoustic shifts may make encoder outputs less aligned with the pretrained decoder. To address these challenges, we propose IGA, an identity-guided acoustic residual modulation framework for continual MASR expansion with a frozen encoder. IGA employs a decoder-independent Dual-Scale Attention (DSA) Router that captures complementary global and local temporal cues for accurate LID, together with Similarity-Defense Dynamic Weighting (SD-DW) to mitigate LID forgetting of confusable historical languages. It further introduces language-specific Acoustic Residual Modulation (ARM), conditioned on the router-derived identity feature, to reduce encoder-decoder mismatch before LoRA-based decoding. Extensive experiments on the CL-MASR benchmark with Whisper-small and Whisper-large-v2 demonstrate that IGA consistently outperforms existing state-of-the-art continual MASR methods while maintaining a favorable stability-plasticity balance.",
    "source": "arxiv"
@@ -46,12 +94,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A small 89.2K-parameter MarbleNet voice activity detector trained from scratch on Tajik read speech and MUSAN noise/music, evaluated on 3,498 short held-out segments against Silero VAD, with the authors flagging the narrowness of the test.",
-    "plain": "This paper is about a tool that decides which parts of a sound recording contain someone talking, a first step in many speech systems. The authors built a very small version of such a tool for the Tajik language, trained on Tajik read speech and on noise and music. On a narrow set of short test clips, it made 7 errors out of 3,498 while the widely used Silero detector made 98.",
-    "why": "It shows that a very small model can learn a low-resource language's speech well when trained on that language's data, which may matter for speech tools in languages that have few of them. The authors are explicit that the test is narrow and that it does not show the model beats Silero on real phone calls.",
+    "ai": true,
     "background": "- Voice activity detection (VAD): deciding, for each short slice of audio, whether it contains speech or not.\n- Speech recognition pipelines usually run VAD first so that silence and noise are not sent to the transcriber.\n- Tajik: a language spoken mainly in Tajikistan, with comparatively few public speech resources.\n- MarbleNet: a compact neural network architecture for audio classification; 89.2K parameters means about 89 thousand adjustable numbers, which is very small.\n- Silero VAD: a widely used, publicly available voice activity detector designed for streaming audio.\n- F1 score: a 0–100 measure combining how many speech segments were found and how many false alarms were raised.\n- MUSAN: a public corpus of noise, music and speech used to train robustness.\n- Training from random weights means the model started with no prior learning and learned only from this data.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A small 89.2K-parameter MarbleNet voice activity detector trained from scratch on Tajik read speech and MUSAN noise/music, evaluated on 3,498 short held-out segments against Silero VAD, with the authors flagging the narrowness of the test.",
+    "plain": "This paper is about a tool that decides which parts of a sound recording contain someone talking, a first step in many speech systems. The authors built a very small version of such a tool for the Tajik language, trained on Tajik read speech and on noise and music. On a narrow set of short test clips, it made 7 errors out of 3,498 while the widely used Silero detector made 98.",
+    "why": "It shows that a very small model can learn a low-resource language's speech well when trained on that language's data, which may matter for speech tools in languages that have few of them. The authors are explicit that the test is narrow and that it does not show the model beats Silero on real phone calls."
    },
    "abstract": "A voice activity detector decides which parts of a recording contain speech, and many speech recognition and voice agent pipelines start with one. We present Saidzoda-Tajik-MarbleNet-VAD, a MarbleNet voice activity detector with 89.2K parameters trained from random weights with NVIDIA NeMo on Tajik read speech and on MUSAN noise and music. It classifies 630 ms segments. We found no other published detector trained on Tajik speech and no published evaluation of Silero VAD on Tajik alone. On 3,498 test segments, half speech from 8 held-out speaker clusters and half background, it reaches an F1 of 99.8 with 7 errors, while the widely used Silero VAD reaches 97.2 with 98 errors on the same segments. This test is narrow, and the comparison favours our model. The speech labels come from a pipeline that itself used Silero VAD and a signal-to-noise gate on whole recordings, not from people. The background segments are MUSAN noise and music only, with no silence and no other speech. Silero, built for streams, is run here on short isolatedsegments. The result shows that a very small model learns this Tajik data well; it does not show that it is a better detector than Silero on real calls, which we did not test. We release the model and describe the test that is still needed.",
    "source": "arxiv"

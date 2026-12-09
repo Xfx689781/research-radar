@@ -1,7 +1,57 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09139",
+   "title": "Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting",
+   "url": "https://arxiv.org/abs/2612.09139",
+   "authors": [
+    "Usman Haider",
+    "Lukasz Szemet",
+    "Daniel Kelly",
+    "Vasileios Sergis",
+    "Andrew C. Daly",
+    "Karl Mason"
+   ],
+   "label": "arXiv:2612.09139v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A lightweight CNN segments live video of an extrusion bioprinter to measure deposition width, which feeds a reinforcement-learning controller (trained in simulation, run on embedded hardware) that is benchmarked across Q-learning, PPO, TD3 and SAC.",
+    "plain": "Bioprinters squeeze a gel-like \"bioink\" through a nozzle to build tissue-like structures, but the flow often drifts, so the printed lines come out too thick or too thin. This paper describes a system that watches the print with a camera, measures the width of each printed line, and uses a learned control policy to adjust extrusion in real time. The authors report that, across hardware tests, their best-performing learning method (SAC) cut the average extrusion error by 45.9% compared with running without correction.",
+    "why": "Consistent extrusion is a practical bottleneck in bioprinting, so a camera-based closed-loop controller could matter for reproducibility. The work is still a feasibility study on one tested system, and the text does not show how well it generalizes to other printers or bioinks.",
+    "background": "- Extrusion-based bioprinting: depositing material through a nozzle, layer by layer, to build 3D structures.\n- Closed-loop control: measuring the output and automatically adjusting the input to correct errors.\n- Semantic segmentation: a computer-vision method that labels each pixel of an image (here, to find the printed strand).\n- Reinforcement learning (RL): an agent learns a control policy by trial and error, guided by a reward signal.\n- Algorithms named: Q-learning, PPO, TD3 and SAC are different RL methods; SAC is the one the authors favour.\n- PID controller: a classical feedback controller using proportional, integral and derivative terms; used here as a baseline in simulation.\n- Simulation vs. hardware: policies were trained in simulation, then tested on physical prints (six per condition).",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Real-time control of extrusion-based bioprinting is important for achieving consistent print fidelity, reproducible strand geometry, and reliable construct fabrication. However, maintaining stable extrusion remains challenging because bioink flow can vary with material properties, nozzle geometry, mechanical imperfections, and environmental conditions.} In this work, we propose a segmentation-based reinforcement learning framework that integrates real-time visual perception with autonomous decision-making for closed-loop process control. A lightweight Convolutional Neural Network (CNN) is used to perform semantic segmentation on live video streams, enabling the extraction of deposition width as a compact state representation for reinforcement learning. Control policies are trained in simulation and deployed for real-time inference on embedded hardware. The proposed framework is implemented and validated on an extrusion-based three-dimensional bioprinting system. Hardware validation involved six independent physical prints per experimental condition. We benchmark multiple RL algorithms, including Q-learning, Proximal Policy Optimization (PPO), Twin Delayed Deep Deterministic Policy Gradient (TD3), and Soft Actor-Critic (SAC), and show that SAC achieves the best trade-off between accuracy, stability, and convergence speed. Moreover, in the combined hardware experiments, SAC reduced mean absolute extrusion error by 45.9\\% relative to the no-correction baseline, while the largest single-condition reduction was 49.4\\% for TD3 under under-extrusion. These results demonstrate the feasibility of embedded vision-based RL closed-loop control for the tested bioprinting system. The proposed RL-based control framework also performs competitively, when compared against traditional proportional and proportional-integral-derivative (PID) controllers in simulation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10100",
+   "title": "Kalman-Based Policy Optimization Algorithms: Theory, Convergence, and Empirical Comparisons",
+   "url": "https://arxiv.org/abs/2612.10100",
+   "authors": [
+    "Hossein Abdi",
+    "Parsa Ghezelbash",
+    "Angelo Cangelosi",
+    "Mingfei Sun"
+   ],
+   "label": "arXiv:2612.10100v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Compares two Kalman-filter-based policy optimization methods, KOALA and Kalman Policy Gradient (KPG), giving theory showing KPG recovers online natural policy gradient, convergence sample-complexity bounds for both, and MuJoCo benchmark results against TRPO, PPO, Online-NPG and K-FAC.",
+    "plain": "Reinforcement learning trains an agent to pick actions that earn rewards, and this paper looks at using a classic estimation tool, the Kalman filter, to update the agent's decision rule more intelligently. The authors compare two ways of doing this, called KOALA and KPG. They report that KPG matches a known update method (online natural policy gradient) in theory, that KPG needs fewer samples than KOALA to reach a given accuracy in their bounds, and that KPG beat KOALA on 7 of 8 robot-simulation tasks.",
+    "why": "The work extends a link between Kalman filtering and second-order optimization, which so far had been applied mainly to training value functions, to policy optimization. It is useful for researchers choosing among training methods, though the empirical evidence is limited to simulated continuous-control benchmarks.",
+    "background": "- Reinforcement learning: an agent learns by trial and error to maximize reward; a \"policy\" is its rule for choosing actions.\n- Policy gradient: adjusting the policy parameters in the direction that increases expected reward.\n- Natural gradient / second-order methods: updates that use curvature information about how the policy changes, often learning faster or more stably than plain gradient steps.\n- Kalman filter: a standard recursive estimator that tracks a hidden quantity from noisy data; the text notes it is equivalent to online natural gradient descent.\n- Sample complexity: how many interactions with the environment are needed to reach an accuracy level epsilon; O(epsilon^-3) is better (fewer samples) than O(epsilon^-4).\n- MuJoCo: a physics simulator used for standard robot-control benchmark tasks.\n- TRPO, PPO, K-FAC: established training methods used here as baselines.</background>\n<parameter name=\"difficulty\">research-level",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "The Kalman filter has recently been shown to be equivalent to the online natural gradient descent, a second-order optimization method that leverages curvature information to accelerate learning. Despite this connection, existing work on Kalman-based second-order optimization in reinforcement learning has been restricted to value-function training, leaving policy optimization with Kalman filtering largely unexplored. In this paper, we study two distinct formulations of Kalman-based policy optimization: \\textbf{KOALA} and \\textbf{Kalman Policy Gradient (KPG)}. We systematically compare these two formulations from theoretical, convergence, and empirical perspectives. On the theoretical side, we prove that the KPG formulation recovers the online natural policy gradient method, whereas the KOALA formulation does not. On the convergence side, we establish global convergence guarantees for both methods, with KPG achieving a sample complexity of $\\mathcal{O}(\\varepsilon^{-3})$ and KOALA requiring $\\mathcal{O}(\\varepsilon^{-4})$ to reach an $\\varepsilon$-global optimality gap (up to function approximation bias). On the empirical side, we evaluate both algorithms on a diverse set of MuJoCo continuous-control benchmarks. Our results show that KPG outperforms KOALA on 7 out of 8 tasks and achieves competitive performance against strong first- and second-order baselines, including TRPO, PPO, Online-NPG, and K-FAC. Together, our theoretical, convergence, and empirical findings establish KPG as a principled and effective Kalman-based formulation for policy optimization, compared with KOALA.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10124",
    "title": "Extreme-Value Calibrated Q-Learning for Diffusion-Based Offline Reinforcement Learning",
@@ -15,12 +65,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proposes an uncertainty-adaptive soft Q-learning method for diffusion-policy offline RL, using extreme value theory on critic-ensemble disagreement to set state-dependent softmax temperatures and guiding diffusion sampling via Contrastive Energy Prediction (CEP) without extra critic calls.",
-    "plain": "Offline reinforcement learning means teaching a decision-making agent only from a fixed log of past experience, without trying things out live. This paper tackles the problem of how cautious the agent should be when its value estimates are uncertain, and it lets that caution vary from one situation to the next. It reports theoretical properties of the proposed update and says that the method performs competitively or better on standard D4RL benchmarks on average.",
-    "why": "Choosing how conservative to be under uncertainty is a central issue in offline RL, and linking it to extreme value statistics is an unusual angle. The text does not show how large the gains are or how the approach compares beyond \"competitive or superior mean performance,\" so its practical weight is still to be judged.",
+    "ai": true,
     "background": "- Offline RL: learning a policy from a fixed dataset of past actions and outcomes, with no new interaction.\n- Diffusion policy: a generative model that produces actions by gradually denoising random noise, here pretrained on behavior data.\n- Critic ensemble: several value-estimating networks; their disagreement serves as an uncertainty signal.\n- Soft Q-learning / softmax temperature: values are combined by a weighted average where a temperature controls how sharply the best option dominates.\n- Extreme Value Theory: statistics on the behavior of maxima of many random variables; here the maximum of ensemble residuals is modeled with a Gumbel distribution.\n- Contraction and fixed point: a mathematical guarantee that repeated application of an update converges to a single unique answer.\n- D4RL: a standard public benchmark suite of offline RL tasks.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes an uncertainty-adaptive soft Q-learning method for diffusion-policy offline RL, using extreme value theory on critic-ensemble disagreement to set state-dependent softmax temperatures and guiding diffusion sampling via Contrastive Energy Prediction (CEP) without extra critic calls.",
+    "plain": "Offline reinforcement learning means teaching a decision-making agent only from a fixed log of past experience, without trying things out live. This paper tackles the problem of how cautious the agent should be when its value estimates are uncertain, and it lets that caution vary from one situation to the next. It reports theoretical properties of the proposed update and says that the method performs competitively or better on standard D4RL benchmarks on average.",
+    "why": "Choosing how conservative to be under uncertainty is a central issue in offline RL, and linking it to extreme value statistics is an unusual angle. The text does not show how large the gains are or how the approach compares beyond \"competitive or superior mean performance,\" so its practical weight is still to be judged."
    },
    "abstract": "Offline reinforcement learning (RL) aims to learn effective policies from fixed datasets under distribution shift and uncertain value estimation. Behavior-pretrained diffusion policies can generate data-supported actions, motivating state-dependent refinement of the conservatism used in value learning. We propose an uncertainty-adaptive soft Q-learning framework for diffusion-based offline RL, using Extreme Value Theory (EVT) to connect ensemble dispersion with value aggregation and policy improvement. Under an independent Logistic model for critic-ensemble residuals, the centered ensemble maximum has an asymptotic Gumbel distribution whose state-dependent scale provides an adaptive softmax temperature. For fixed state-dependent temperatures, we establish contraction and unique-fixed-point properties of the behavior-relative soft Bellman operator. Independent, scale-matched Gumbel residuals yield an exact Logistic difference, while a shared-residual construction satisfies a conditional-mean identity for candidate soft values. These identities motivate a finite-ensemble estimator combining L-moments, residual centering, robust median regression, and a variance adjustment. We incorporate the resulting candidate scores and adaptive temperatures into Contrastive Energy Prediction (CEP), enabling uncertainty-aware diffusion-policy guidance without additional critic evaluations during reverse diffusion. Experiments on D4RL benchmarks demonstrate competitive or superior mean performance against strong offline RL baselines, and controlled diagnostics quantify the location and dispersion of the constructed targets.",
    "source": "arxiv"
@@ -36,12 +86,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper extends the Blackwell-Cover guessing strategy for two Bernoulli arms to settings with more than two arms and/or more than one observation (capped at the number of arms), comparing King of the Hill and tournament methods for picking the best arm via head-to-head matches.",
-    "plain": "This paper looks at a puzzle about choosing the better of several slot-machine-like options when you can only sample them a little. A known guessing rule picks the better of two options using one sample plus a coin flip. The authors test versions of that rule with more options, more samples, or both, and compare two ways of running head-to-head contests to find the best one.",
-    "why": "It extends a clean, theoretical guessing result to the multi-armed bandit setting, a common model for decisions under uncertainty such as testing options online. The provided text does not report the specific results or how the methods perform, so its practical significance cannot be judged from this text alone.",
+    "ai": true,
     "background": "- Multi-armed bandit: a set of options (\"arms\") with unknown payoff chances, where you learn by trying them.\n- Bernoulli trial: a yes/no outcome with a fixed success probability, like a biased coin flip.\n- Blackwell-Cover guessing strategy: a rule that guesses which of two coins is more likely to succeed, using one observation and a random number.\n- Thompson sampling: a common bandit method that updates beliefs after many observations; the paper deliberately sets it aside.\n- King of the Hill: a contest where a current champion faces challengers one at a time.\n- Tournament: a bracket of head-to-head matches that eliminates options round by round.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends the Blackwell-Cover guessing strategy for two Bernoulli arms to settings with more than two arms and/or more than one observation (capped at the number of arms), comparing King of the Hill and tournament methods for picking the best arm via head-to-head matches.",
+    "plain": "This paper looks at a puzzle about choosing the better of several slot-machine-like options when you can only sample them a little. A known guessing rule picks the better of two options using one sample plus a coin flip. The authors test versions of that rule with more options, more samples, or both, and compare two ways of running head-to-head contests to find the best one.",
+    "why": "It extends a clean, theoretical guessing result to the multi-armed bandit setting, a common model for decisions under uncertainty such as testing options online. The provided text does not report the specific results or how the methods perform, so its practical significance cannot be judged from this text alone."
    },
    "abstract": "The Blackwell-Cover Guessing Strategy for Bernoulli trials (which can be thought of as the arms of a multi-armed bandit) allows us to guess which of two Bernoulli trials has the higher success probability by combining a random variable with a single observation of one of the trials. In this paper we investigate variations of this strategy when we have either more than two trials, more than a single observation, or both. We restrict ourselves to situations in which there are at most as many observations as there are bandit arms, as there is an extensive literature on strategies such as Thompson sampling when the number of observations greatly outnumber the number of arms. Two classically-used methods for determining the best competitor via head-on-head matches are King of the Hill and tournament. We investigate both in the context of the Blackwell-Cover Guessing Strategy, and include a tournament simulation program.",
    "source": "arxiv"

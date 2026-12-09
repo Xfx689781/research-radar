@@ -1,7 +1,55 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11368",
+   "title": "The polarization of thermal dileptons emitted in high-energy heavy-ion collisions",
+   "url": "https://arxiv.org/abs/2612.11368",
+   "authors": [
+    "Charles Gale",
+    "Han Gao",
+    "Xiang-Yu Wu",
+    "Greg Jackson",
+    "Sangyong Jeon"
+   ],
+   "label": "arXiv:2612.11368v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Computes the polarization (angular pattern) of thermal lepton pairs from virtual photons emitted in heavy-ion collisions, including next-to-leading-order strong-interaction corrections to the emission rates and considering only partonic sources.",
+    "plain": "When heavy atomic nuclei smash together at very high energies, they briefly create a hot soup of quarks and gluons, and this soup gives off virtual photons that turn into pairs of leptons (such as electron and positron). This paper estimates how those pairs are angled, meaning their polarization, and how that pattern depends on the conditions in the hot matter when they were emitted. The authors find that including a more detailed correction to the strong-force calculation matters for the predicted emission rates.",
+    "why": "Lepton pairs leave the collision without being strongly disturbed, so their yield and angular pattern could offer a window into the earliest, hottest stage of the collision. The text discusses how far the yield and polarization can reveal those early conditions, but it does not report measured data, so the practical payoff remains a prediction to be tested.",
+    "background": "- Heavy-ion collisions: head-on smashes of large nuclei at high energy that create a short-lived, very hot state of matter (quark-gluon plasma).\n- Virtual photon: a short-lived particle carrying electromagnetic force; it can decay into a lepton-antilepton pair.\n- Dilepton: such a pair; its invariant mass and transverse momentum describe its energy and sideways motion.\n- Polarization (here): the preferred angular orientation of the emitted pair, which carries information about the emitting matter.\n- Next-to-leading order (NLO): a more refined term in the perturbative calculation of the strong force; corrections of this size can change predicted rates.\n- Partonic sources: emission from the quarks and gluons themselves, rather than from hadrons.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Part of the electromagnetic radiation which appears during the relativistic collisions of nuclei manifests itself as virtual photons which eventually convert into lepton pairs. The importance of next-to-leading order (NLO) corrections in the strong interaction coupling to the computed electromagnetic thermal emission rates is emphasized. Considering only partonic sources, the polarization of those dileptons is computed in one of the popular reference frames used in such studies. The angular distribution of the thermal dileptons is affected by the local conditions at emission, and the parameter which contains this information is evaluated as a function of dilepton invariant mass and transverse momentum. The extent to which the dilepton yield and polarization distribution reveal conditions prevailing in the early stages of the collision process is discussed.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08875",
+   "title": "Complex momentum representation for nuclear reactions with complex optical potentials",
+   "url": "https://arxiv.org/abs/2612.08875",
+   "authors": [
+    "Jian-You Guo",
+    "Quan Liu",
+    "Xue-Jian Wang"
+   ],
+   "label": "arXiv:2612.08875v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A kernel-free complex momentum representation method, using Gauss-Legendre quadrature on a complex momentum contour with regular Coulomb basis functions and complex optical potentials, is applied to alpha-nucleus scattering and resonance pole extraction.",
+    "plain": "This paper describes a new computational method for predicting how an alpha particle (a helium nucleus) bounces off an atomic nucleus, including the short-lived states that such collisions can form. The authors avoid a mathematically troublesome term that normally appears in these calculations, and they test the method on two example systems. They report that one calculation yields both the scattering predictions and the positions of the short-lived states, and that the results match earlier numerical methods and measured angular patterns.",
+    "why": "Calculating scattering and resonances together from one diagonalization could make such nuclear reaction calculations simpler and more direct. The text does not establish how broadly it will apply beyond the two test cases, and the claim that it extends to coupled channels and breakup is stated only as a possibility.",
+    "background": "- Nuclear reaction: a collision in which a projectile hits a nucleus and the outcome is measured as scattering angles and rates.\n- Optical potential: a complex-valued effective potential standing in for the nuclear interaction; the imaginary part accounts for absorption into other reaction channels.\n- Coulomb interaction: the electric repulsion between charged particles, which has a long range and needs special handling.\n- Partial waves: decomposition of a collision by angular momentum; each partial wave is treated separately.\n- Complex momentum representation: a basis built from momenta on a path in the complex plane, which can capture resonances (short-lived states) as poles.\n- S-matrix poles: mathematical singularities in the scattering description that correspond to resonances.\n- Numerov method and Jost function: standard numerical techniques used here as reference checks.\n- Optical theorem: a conservation relation linking forward scattering to total cross section.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a kernel-free method for nuclear reactions combining the complex momentum representation with complex optical potentials. The momentum contour is discretized by Gauss-Legendre quadrature, with basis functions built from regular Coulomb functions at contour momenta and contour-dependent Sommerfeld parameters. Since all basis states share the point-Coulomb eigenvalue, the kinetic-plus-point-Coulomb Hamiltonian is strictly diagonal and only the short-range residual potential enters the matrix elements, removing the divergent Coulomb kernel. Scattering amplitudes follow from Born decomposition, solved by LU or spectral decomposition, the latter directly yielding resonance poles. For 30 MeV $\\alpha+{}^{28}\\mathrm{Si}$, both routes agree to $10^{-11}$ in amplitude and match Numerov results to the published four-digit precision. For $\\alpha+{}^{113}\\mathrm{In}$ at 16.1-32 MeV, the method reproduces measured angular distributions and satisfies the Coulomb-subtracted optical theorem at round-off level. One diagonalization gives all 25 partial-wave $S$-matrix poles, each verified by an independent Jost-function search to $10^{-13}$. Resonance poles and elastic observables thus emerge from a single calculation, and the contour construction extends naturally to coupled channels and breakup.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11028",
    "title": "M\\\"uller-Israel-Stewart versus Langevin description of charm-quark transport in an expanding quark-gluon plasma",
@@ -15,12 +63,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper checks whether a Müller-Israel-Stewart hydrodynamic description of charm-quark transport is internally consistent on a boost-invariant, radially expanding quark-gluon plasma background, and compares it with a Langevin (kinetic) description for central Pb-Pb collisions.",
-    "plain": "Heavy particles called charm quarks are created in high-energy collisions of lead nuclei and then travel through a very hot soup of free quarks and gluons. This paper compares two mathematical ways of tracking how those charm quarks move and spread through the expanding soup. The authors report that how well the two methods agree depends strongly on how the particles' out-of-equilibrium state is treated at the end of the expansion, and on the charm-quark spatial diffusion coefficient.",
-    "why": "Charm quarks are used as probes of the hot medium, so getting their transport right matters for interpreting heavy-ion data. The text does not show how the results bear on specific experimental measurements, so the wider significance is unclear from this summary alone.",
+    "ai": true,
     "background": "- Quark-gluon plasma (QGP): a very hot, dense state of matter made of unbound quarks and gluons, briefly created in heavy-ion collisions.\n- Heavy-ion collision: smashing heavy nuclei (here lead) at near light speed to create the QGP.\n- Charm quark: a heavy elementary particle produced in these collisions, used as a probe of the medium.\n- Langevin / Fokker-Planck equation: a kinetic description of a particle being pushed around by many small random kicks, like a grain of pollen in water.\n- Hydrodynamics: describing a fluid by its averaged flow, density and similar quantities rather than each particle.\n- Müller-Israel-Stewart (MIS) theory: a relativistic hydrodynamic framework that also tracks how far the system is from equilibrium.\n- Spatial diffusion coefficient (D_sT): a number measuring how quickly a heavy quark spreads through the medium.\n- Freeze-out: the stage where the medium becomes dilute enough that particles stop interacting and fly off to detectors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper checks whether a Müller-Israel-Stewart hydrodynamic description of charm-quark transport is internally consistent on a boost-invariant, radially expanding quark-gluon plasma background, and compares it with a Langevin (kinetic) description for central Pb-Pb collisions.",
+    "plain": "Heavy particles called charm quarks are created in high-energy collisions of lead nuclei and then travel through a very hot soup of free quarks and gluons. This paper compares two mathematical ways of tracking how those charm quarks move and spread through the expanding soup. The authors report that how well the two methods agree depends strongly on how the particles' out-of-equilibrium state is treated at the end of the expansion, and on the charm-quark spatial diffusion coefficient.",
+    "why": "Charm quarks are used as probes of the hot medium, so getting their transport right matters for interpreting heavy-ion data. The text does not show how the results bear on specific experimental measurements, so the wider significance is unclear from this summary alone."
    },
    "abstract": "Heavy quarks are sensitive probes of the quark-gluon plasma (QGP) created in ultrarelativistic heavy-ion collisions. In the limit of multiple soft scatterings of the heavy quark off the light partons of the medium, its dynamics is described by a Fokker-Planck/Langevin equation. The lowest moments of that equation can be cast into a M\\\"uller-Israel-Stewart (MIS) hydrodynamic description of the heavy-quark conserved current. The purpose of this paper is twofold. First, we test the internal consistency of the hydrodynamic description for charm quarks on a boost-invariant, radially expanding QGP background for central Pb-Pb collisions. Second, we compare the kinetic and the hydrodynamic descriptions of charm quarks on the same QGP background during the fluid evolution and for transverse-momentum spectra obtained at freeze-out. We find that the level of agreement depends strongly on the treatment of the out-of-equilibrium distribution function at freeze-out and on the heavy-quark spatial diffusion coefficient $D_sT$.",
    "source": "arxiv"
@@ -39,12 +87,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Using Fisher-matrix forecasts with a TaylorF2 waveform, this paper tests whether three relativistic mean field neutron-star equations of state (Liu, NL3, QMC) can be told apart via the binary tidal deformability for LIGO A+ and the Einstein Telescope.",
-    "plain": "Neutron stars are so dense that how they squeeze under each other's gravity during a merger depends on the physics of matter at extreme density. This paper asks whether future gravitational-wave detectors could tell apart three proposed models of that matter, using a GW170817-like merger as the test case. The authors report that the upgraded LIGO A+ can clearly separate only one of the three models, while the Einstein Telescope can separate all three.",
-    "why": "Gravitational waves offer a way to test theories of dense matter that cannot be reproduced in laboratories, so knowing which detector can resolve which model matters for planning. The result is a forecast from a Fisher-matrix estimate on a single signal type, not a measurement, so its real-world reach depends on the assumptions in the analysis.",
+    "ai": true,
     "background": "- Neutron star: the collapsed core of a massive star, with roughly a solar mass packed into a city-sized ball.\n- Equation of state: the rule relating a material's pressure to its density; different rules predict different star sizes and stiffness.\n- Tidal deformability: how easily a star is stretched by its companion's gravity before the two merge; it leaves a measurable imprint on the gravitational-wave signal.\n- Binary tidal deformability (Λ̃): a combined value summarizing this effect for a pair of stars.\n- Relativistic mean field models: a class of theoretical models of dense nuclear matter named for the approach used to build them.\n- GW170817: the 2017 detection of gravitational waves from two merging neutron stars.\n- LIGO A+ and Einstein Telescope: an upgraded current detector and a planned future detector, respectively.\n- Fisher matrix analysis: a fast statistical estimate of how precisely a signal's parameters could be measured, rather than a full Bayesian fit to data.\n- TaylorF2 waveform: a standard analytic model of the inspiral part of a merger signal.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using Fisher-matrix forecasts with a TaylorF2 waveform, this paper tests whether three relativistic mean field neutron-star equations of state (Liu, NL3, QMC) can be told apart via the binary tidal deformability for LIGO A+ and the Einstein Telescope.",
+    "plain": "Neutron stars are so dense that how they squeeze under each other's gravity during a merger depends on the physics of matter at extreme density. This paper asks whether future gravitational-wave detectors could tell apart three proposed models of that matter, using a GW170817-like merger as the test case. The authors report that the upgraded LIGO A+ can clearly separate only one of the three models, while the Einstein Telescope can separate all three.",
+    "why": "Gravitational waves offer a way to test theories of dense matter that cannot be reproduced in laboratories, so knowing which detector can resolve which model matters for planning. The result is a forecast from a Fisher-matrix estimate on a single signal type, not a measurement, so its real-world reach depends on the assumptions in the analysis."
    },
    "abstract": "The tidal deformability of neutron stars, first constrained by the binary neutron star merger GW170817, provides a direct probe of the dense matter equation of state. In this work, we construct neutron star equations of state from three relativistic mean field parameter sets, Liu, NL3, and QMC, and examine how well they can be distinguished through the binary tidal deformability $\\tilde{\\Lambda}$ with the second-generation LIGO A$+$ and the third-generation Einstein Telescope. The posterior probability density functions of $\\tilde{\\Lambda}$ are obtained for a GW170817-like signal using Fisher matrix analysis with the TaylorF2 waveform. For LIGO A$+$, only the NL3 posterior is clearly separated, while those of Liu and QMC are only marginally resolved; with the Einstein Telescope the posteriors become much narrower and all three equations of state are mutually distinguishable. Taking the Liu-QMC pair as the limiting case, the two models can be distinguished at the $1\\sigma$ level out to approximately 100 Mpc with LIGO A$+$, whereas the Einstein Telescope extends this range to approximately 700 Mpc.",
    "source": "arxiv"

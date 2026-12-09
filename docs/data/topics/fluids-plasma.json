@@ -1,7 +1,52 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09728",
+   "title": "PLASMAFLOW: Data-driven simulation of tokamak plasma diagnostics",
+   "url": "https://arxiv.org/abs/2612.09728",
+   "authors": [
+    "Milan Tresoor",
+    "Mohammadmahdi Mehmanchi",
+    "Simon Martinus Koop",
+    "Vlado Menkovski"
+   ],
+   "label": "arXiv:2612.09728v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A data-driven, flow-matching generative simulator (PlasmaFlow) trained on TCV tokamak experiments reproduces sudden edge-instability (ELM) peaks that deterministic predictors smooth away, and rolls out full discharges up to 2.4 s without collapse.",
+    "plain": "Fusion reactors called tokamaks heat plasma to extreme temperatures, and at their edge the plasma sometimes erupts in sudden bursts called Edge Localized Modes (ELMs) that can damage the machine. Physics-based simulations of these bursts are slow, so the authors built a learned simulator from experimental data from the TCV tokamak. Their main finding is that the timing of these bursts cannot be reliably predicted from the available inputs, which is why ordinary prediction models blur them out; a generative model that samples plausible outcomes instead reproduces the bursts.",
+    "why": "Fast simulators could help researchers test plasma control strategies before running costly experiments, and the paper's point that unpredictable event timing favours generative models may carry over to other fields with unpredictable transients. The text is a short abstract, so the strength of the evidence and how well it generalises beyond TCV cannot be judged from it.",
+    "background": "- Tokamak: a donut-shaped magnetic device that confines hot plasma for fusion energy research.\n- Plasma diagnostics: sensor measurements of the plasma, here five channels.\n- ELM (Edge Localized Mode): a recurring, sudden instability at the plasma edge that releases energy and can damage components.\n- Deterministic predictor: a model giving one single forecast; when event timing is uncertain, it averages out sharp peaks.\n- Flow Matching: a generative modelling method that learns to turn random noise into realistic samples.\n- U-Net: a common neural network architecture for image-like data.\n- Autoregressive rollout: generating the future one step at a time, feeding each output back in as input.\n- Timing-oracle experiment: a test where the model is given the true ELM timing, to check whether timing is the bottleneck.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Simulators of fusion reactors can support the search for plasma control strategies. They must be able to predict Edge Localized Modes (ELMs): instability events that come with the planned operating regime, but can damage reactor components. Physics-based simulation of ELMs is computationally demanding, so we develop a data-driven simulator of tokamak diagnostics, trained on experimental data from TCV. ELM timing cannot be reliably predicted from the available conditioning information, and a timing-oracle experiment shows that this, not model capacity, prevents deterministic predictors from producing ELM peaks. We address this with PlasmaFlow, a Flow Matching model on a U-Net backbone that autoregressively samples five diagnostic channels, conditioned on a history window and three actuator covariates. We introduce timing-tolerant ELM metrics and show that PlasmaFlow reproduces the ELM peaks that deterministic baselines average away, and generates rollouts of full discharges of up to 2.4s without collapse. These results are a baseline toward fast learned plasma simulators, and suggest that generative models suit other domains where transients occur at unpredictable times.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10033",
+   "title": "Imbibition-driven ring formation: colloidal droplets on a permeable porous sheet",
+   "url": "https://arxiv.org/abs/2612.10033",
+   "authors": [
+    "Kenta Ishimoto"
+   ],
+   "label": "arXiv:2612.10033v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A thin-film and Richards-equation model, with matched asymptotic analysis, simulations, and a table-top calligraphy-ink-on-washi-paper test, of how a colloidal droplet imbibing into a permeable porous sheet deposits particles in a ring near the contact line.",
+    "plain": "When a drop of liquid carrying tiny suspended particles soaks into paper, the particles can end up piled in a ring at the edge of the drop. This paper studies that process with computer simulations and mathematical theory, and it is distinct from the more familiar ring left by evaporating coffee. The authors report that the liquid soaks into the paper only through a narrow strip near the drop's edge, which drives an outward flow inside the drop that carries particles to the rim.",
+    "why": "Ring-shaped deposits matter for printing, coatings, and diagnostic test strips, and this work offers a fluid-mechanical explanation for a ring that forms by soaking rather than drying. The text does not say how far the results extend beyond the paper-and-ink setting studied, so broader applications remain a reasonable expectation rather than a demonstrated fact.",
+    "background": "- Imbibition: liquid being drawn into a porous material, like ink into paper by capillary action.\n- Colloidal suspension: a liquid containing tiny solid particles that stay dispersed.\n- Coffee ring effect: the ring left when a drop dries, because evaporation pushes particles to the edge; this paper concerns a different, soaking-driven mechanism.\n- Contact line: the boundary where the drop's edge meets the surface.\n- Thin-film theory: a simplified description of a flat, thin layer of liquid.\n- Richards equation: a standard equation describing how water moves through soil or porous material.\n- Matched asymptotic analysis: a method of solving equations by treating separate regions (here, near the edge and farther out) and joining the solutions.\n- Self-similar profile: a shape that looks the same at different scales once rescaled.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We numerically and theoretically investigate the fluid dynamics of a drop of colloidal suspension imbibing into a permeable porous sheet such as paper. Motivated by recent experimental reports, we study a strong imbibition regime, focusing on ring-like deposit pattern formation, which is distinct from the well-known evaporation-driven coffee ring effect. Using thin-film theory for a droplet and the two-dimensional Richards equation for the porous sheet, we consider a mathematical model, where the water flows in the droplet and in the porous sheet are mechanically coupled. We then find that the fluid flow only penetrates into the porous sheet from a narrow injection layer near the contact line and the associated outward flow is generated inside the droplet, transporting the colloidal particles to form a ring pattern of deposit near the contact line. In addition to numerical simulations, we perform two matched asymptotic analyses: a boundary layer inside the contact line and a self-similar profile of saturation outside the contact line. Our asymptotic theories agree well with the full simulation results, confirming that the imbibition-driven ring formation is a robust fluid phenomenon. We also perform a table-top experiment to demonstrate the validity of the model and theory, using calligraphy ink and washi paper. Our findings provide a fluid mechanical foundation for droplet imbibition into a porous sheet, which will be useful in designing paper-based microfluidic devices.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11571",
    "title": "Towards unification of our understanding of scaling in plasmas: the modified Iroshnikov-Kraichnan model",
@@ -13,12 +58,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A proposed tensorial toy model of plasma turbulence that aims to unify several classical scaling theories (Iroshnikov-Kraichnan, Kolmogorov, Goldreich-Sridhar) as special limits, with the added tensor structure said to produce attracting submanifolds of distinct scaling regimes.",
-    "plain": "This paper proposes a simplified mathematical model of turbulence in plasmas, the hot electrically charged gas found in stars and fusion devices. The authors aim to gather results that are scattered through the literature into one framework. They state that several well-known older models can be recovered as special cases of their model.",
-    "why": "Plasma turbulence is hard to describe, and a single model that reproduces several accepted theories could help organise the field. The text gives no numerical comparisons or validation against data, so how far the unification holds is not something this summary can judge.",
+    "ai": true,
     "background": "- Plasma: an ionised gas whose charged particles respond to magnetic and electric fields.\n- Turbulence: chaotic, swirling motion spanning many sizes of eddies.\n- Scaling: how a quantity (such as energy at a given eddy size) changes with the size of the eddies, usually as a power law.\n- Toy model: a deliberately simplified model used to capture the essential behaviour of a complicated system.\n- Special limits: cases where parameters of a general model are set so it reduces to an older, known model.\n- Tensorial structure: the model uses tensors, mathematical objects that generalise vectors and matrices to describe quantities with several directional components.\n- Attractive submanifolds: in dynamical systems, sets of states toward which the system tends to settle; here, regions where particular scaling behaviour is stable.\n- Kolmogorov and Iroshnikov-Kraichnan are classic turbulence scaling theories for fluids and magnetised plasmas, respectively.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A proposed tensorial toy model of plasma turbulence that aims to unify several classical scaling theories (Iroshnikov-Kraichnan, Kolmogorov, Goldreich-Sridhar) as special limits, with the added tensor structure said to produce attracting submanifolds of distinct scaling regimes.",
+    "plain": "This paper proposes a simplified mathematical model of turbulence in plasmas, the hot electrically charged gas found in stars and fusion devices. The authors aim to gather results that are scattered through the literature into one framework. They state that several well-known older models can be recovered as special cases of their model.",
+    "why": "Plasma turbulence is hard to describe, and a single model that reproduces several accepted theories could help organise the field. The text gives no numerical comparisons or validation against data, so how far the unification holds is not something this summary can judge."
    },
    "abstract": "This study presents a new toy-model of plasma physics, trying to bind together results scattered all over the literature in order to get a better overall understanding of the physics of plasmas as a general physical object, and not just within a very specific context. We show that most of the landmark models of the field (Iroshnikov-Kraichnan, Kolmogorov, Goldreich-Sridhar, ...) can be recovered as special limits of our model. Finally, we show why the newly acquired tensorial structure of the model leads to an overall increase in complexity that allows for the different scaling regimes to have non-trivial attractive submanifolds.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper trains a Kolmogorov-Arnold Network (KAN) on adjoint gradients to correct the turbulent kinetic energy production term in a k-ω SST RANS model, then compresses it into a three-function closed-form expression tested on periodic hill flows at Re = 5600.",
-    "plain": "Engineers use simplified equations to predict how turbulent (chaotic, swirling) fluid flow behaves, and those equations are often somewhat inaccurate. This paper uses a machine-learning model, trained against flow simulations, to correct one part of those equations, then converts the learned model into a short, readable mathematical formula. The authors report that the formula predicts flow about as well as the original learned model, and both beat the standard equations for most of the test shapes, though accuracy drops on the steepest hill.",
-    "why": "Most learned turbulence corrections are black boxes that are hard to interpret or trust, so a compact formula that performs comparably is of interest to people working on physics-informed machine learning. The text does not establish how far the approach generalises beyond the single flow case and Reynolds number studied.",
+    "ai": true,
     "background": "- RANS (Reynolds-Averaged Navier-Stokes) models: simplified equations that predict average turbulent flow without resolving every swirl.\n- Turbulence model corrections: adjustments to a model's terms, here learned from data.\n- A posteriori training: tuning the correction by running the full flow simulation and comparing results to data, rather than fitting local data points.\n- Adjoint gradients: an efficient way to compute how a result changes with each model parameter, making this tuning feasible.\n- Kolmogorov-Arnold Network (KAN): a neural network whose building blocks are one-variable functions, which can be read off and written as formulas.\n- Symbolic extraction: converting a learned model into an explicit mathematical expression.\n- Periodic hill: a standard benchmark flow over a wavy bottom wall, with hill steepness varied across test cases.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper trains a Kolmogorov-Arnold Network (KAN) on adjoint gradients to correct the turbulent kinetic energy production term in a k-ω SST RANS model, then compresses it into a three-function closed-form expression tested on periodic hill flows at Re = 5600.",
+    "plain": "Engineers use simplified equations to predict how turbulent (chaotic, swirling) fluid flow behaves, and those equations are often somewhat inaccurate. This paper uses a machine-learning model, trained against flow simulations, to correct one part of those equations, then converts the learned model into a short, readable mathematical formula. The authors report that the formula predicts flow about as well as the original learned model, and both beat the standard equations for most of the test shapes, though accuracy drops on the steepest hill.",
+    "why": "Most learned turbulence corrections are black boxes that are hard to interpret or trust, so a compact formula that performs comparably is of interest to people working on physics-informed machine learning. The text does not establish how far the approach generalises beyond the single flow case and Reynolds number studied."
    },
    "abstract": "Data-driven corrections to Reynolds-Averaged Navier-Stokes (RANS) turbulence models can be trained $\\textit{a posteriori}$ using adjoint gradients, but this approach has largely been limited to black-box models such as Neural Networks (NNs). We propose a framework that combines $\\textit{a posteriori}$ training of a Kolmogorov-Arnold Network (KAN) with subsequent compression and symbolic extraction to obtain a closed-form turbulence correction. The framework is applied to the Turbulent Kinetic Energy (TKE) production term in the $k$-$\\omega$ Shear Stress Transport (SST) model, using only two flow invariants as inputs. The KAN is trained on one parameterized periodic hill geometry and evaluated on four others with unseen hill steepness, all at $Re = 5600$. It improves the baseline velocity and TKE predictions, despite being trained using only velocity-gradient features, and performs comparably to an NN trained with the same adjoint-based procedure. The resulting symbolic model consists of three univariate functions with 11 coefficients and produces practically identical flow predictions to the original KAN, including on unseen geometries. Both models improve upon the baseline for most geometries, although their accuracy deteriorates on the steepest hill. These results demonstrate that parsimonious symbolic corrections to turbulence models can be discovered through $\\textit{a posteriori}$ training of a KAN using adjoint gradients.",
    "source": "arxiv"

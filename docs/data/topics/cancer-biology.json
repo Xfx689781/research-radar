@@ -1,7 +1,77 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771058",
+   "title": "Functional genomics reveals metabolic vulnerabilities of dhodh-inhibited non-small cell lung cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771058v1",
+   "authors": [
+    "Alghadi, A.",
+    "Jakoube, P.",
+    "Wong Soon, J.",
+    "Hyrossova, P.",
+    "Novotny, O.",
+    "Mitric, I.",
+    "Milosevic, M.",
+    "Shevzov-Zebrun, A.",
+    "Jarousek, R.",
+    "Stanko, R.",
+    "Vander Heiden, M. G.",
+    "Rohlena, J.",
+    "Rohlenova, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771058 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "CRISPR knockout and drug-based screens in NSCLC cells lacking or blocked for DHODH, a pyrimidine-synthesis enzyme, identify synthetic-lethal metabolic dependencies, including N-glycosylation and folate-cycle genes, and show that DHODH loss sensitizes these cells to pemetrexed.",
+    "plain": "Cancer cells need building blocks to copy their genetic material, and one route to make them is blocked by drugs that target an enzyme called DHODH. This study looked for the second weak spots that appear when that route is shut down in lung cancer cells, using genetic screens that switch off many metabolic genes one at a time. It found that losing DHODH made lung cancer cells more vulnerable to pemetrexed, an existing chemotherapy drug, and that this effect held in tumors grown in mice.",
+    "why": "DHODH inhibitors have shown limited effect in solid tumors, and this work suggests a specific partner drug, pemetrexed, that could exploit the compensation cancer cells use to survive. Whether this translates to patients is not shown here; the work is in cell lines and mouse tumors, and the study itself is a functional-genomics resource.",
+    "background": "- Pyrimidines are one of the two main types of DNA/RNA building block; cells make them de novo or reuse them from outside.\n- DHODH is an enzyme in the de novo pyrimidine pathway; inhibiting it starves cells of these building blocks.\n- Uridine is a nutrient cells can use to bypass the blocked pathway; its level in tumor fluid matters here.\n- CRISPR screens knock out genes one by one to see which losses kill cells under a given condition.\n- Synthetic lethality means two genetic or drug hits that are harmless alone but lethal together.\n- Pemetrexed is an antifolate chemotherapy that blocks folate-dependent steps in making nucleotides, including thymidylate synthase (TYMS).\n- N-glycosylation is the attachment of sugar chains to proteins; folate is a cofactor for nucleotide synthesis.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Inhibitors of dihydroorotate dehydrogenase (DHODH), an essential enzyme of de novo pyrimidine synthesis, have shown limited efficacy in solid tumors including non-small cell lung cancer (NSCLC), implying that cancer cells may activate compensatory metabolic programs. To define these, we performed metabolism-focused loss-of-function CRISPR screens in two NSCLC cell lines, using both genetic ablation and pharmacological inhibition of DHODH, at the uridine concentrations we measured in the interstitial fluid of NSCLC tumors. These screens identified synthetic-lethal metabolic vulnerabilities in nucleotide, folate, glycosylation and lipid metabolism, which we validated in three NSCLC cell lines. Most hits belonged to the N-glycosylation pathway. Folate cycle hits contained direct targets of pemetrexed, a first-line antifolate in advanced non-squamous NSCLC whose efficacy is frequently limited by resistance. DHODH loss sensitized all three NSCLC models to pemetrexed, with thymidylate synthase (TYMS), not DHFR or GART, being the primary target. Pemetrexed induced caspase-dependent intrinsic apoptosis that was not affected by environmental factors such as high uric acid or low glucose, known to reduce effectiveness of antifolates or DHODH inhibitors. Pemetrexed suppressed growth of orthotopic DHODH-knockout but not parental NSCLC tumors. Intermittent pharmacological DHODH inhibition was less effective than the genetic knockout, indicating that sustained target engagement is required. Together, these findings identify metabolic vulnerabilities of DHODH-deficient NSCLC and provide a functional-genomics resource of the metabolic weaknesses created by pyrimidine-synthesis blockade.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.02.770488",
+   "title": "BRCA1 mutations drive conserved stromal remodeling and distinctive mesothelial enrichment in high-grade serous ovarian cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770488v1",
+   "authors": [
+    "Lavon, H.",
+    "Stein, Y.",
+    "Agemy, L.",
+    "Barki, D.",
+    "Reznik, E.",
+    "Varice, N.",
+    "Wu, M.",
+    "Green, H.",
+    "Ye, Q.",
+    "Vazquez Garcia, I.",
+    "Walts, A. E.",
+    "Karlan, B. Y.",
+    "Orsulic, S.",
+    "Kelsen, D.",
+    "Shah, S. P.",
+    "Weigelt, B.",
+    "Scherz Shouval, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.02.770488 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "In high-grade serous ovarian cancer, BRCA1 mutations are associated with fewer myofibroblastic cancer-associated fibroblasts and less fibrillar extracellular matrix, more inflammatory fibroblasts and mesothelial cells, and a metabolic and inflammatory cancer-cell state that influences neighboring stromal cells.",
+    "plain": "Ovarian cancer is often driven by faulty BRCA1 or BRCA2 genes, and these faults change the tissue around the tumor, not just the cancer cells. The authors combined single-cell gene activity data, tissue imaging, measurements of the tissue scaffolding (extracellular matrix), metabolite profiling, and lab models grown in 3D to compare BRCA1-mutant and normal-BRCA tumors. They report that BRCA1-mutant tumors have less of a certain fibrous, scar-like supporting tissue and more inflammatory support cells and mesothelial cells (cells lining the abdominal cavity), and that BRCA1-mutant cancer cells can trigger inflammatory signals in nearby normal cells.",
+    "why": "Understanding how BRCA mutations reshape the supporting tissue around tumors may help explain differences in how these cancers behave and respond to treatment. The text does not show clinical outcomes or treatment effects, so the link to patient care remains unclear from this text alone.",
+    "background": "- BRCA1/BRCA2 are genes that help repair damaged DNA; mutations in them raise cancer risk and are common in high-grade serous ovarian cancer.\n- The tumor microenvironment is the non-cancer tissue around a tumor, including connective-tissue cells (stromal cells such as fibroblasts), the extracellular matrix (the fibrous scaffolding between cells), and immune cells.\n- Cancer-associated fibroblasts (CAFs) are altered connective-tissue cells in tumors; myofibroblastic CAFs (myCAFs) are contractile, scar-like types, while inflammatory CAFs (iCAFs) secrete immune-signaling molecules.\n- Mesothelial cells line body cavities such as the abdomen, where ovarian cancer often spreads.\n- Single-cell transcriptomics measures which genes are active in individual cells; metabolomics measures small molecules involved in energy use and redox (oxidative stress) balance.\n- MYC and TGF-beta are signaling pathways controlling growth and tissue remodeling.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "High-grade serous ovarian cancer (HGSOC) accounts for the majority of ovarian cancer deaths, and frequently harbors BRCA1/2 mutations. Although BRCA1/2 mutations are associated with distinct immune microenvironments, their effects on the non-immune tumor microenvironment in HGSOC remain poorly understood. We previously showed that BRCA-mutant breast and pancreatic tumors harbor distinct stromal compositions, suggesting that stromal reprogramming may be a conserved feature of BRCA-mutant cancers. Here, we integrated single-cell transcriptomics, multiplexed tissue imaging and extracellular matrix (ECM) profiling across multiple patient cohorts, together with metabolomic and 3D experimental models, to identify conserved and HGSOC-specific features of BRCA1/2-associated stromal remodeling. BRCA1-mutant tumors exhibited reduced myofibroblastic cancer-associated fibroblasts (myCAFs) and fibrillar ECM compared to BRCA-wild-type (WT) tumors, consistent with a conserved shift away from myofibroblastic stroma observed in other BRCA-associated cancers. Across anatomical sites, they also showed increased representation of inflammatory CAFs (iCAFs) and mesothelial cells within the stromal compartment, identifying mesothelial enrichment as an HGSOC-specific feature. BRCA1-mutant cancer cells displayed increased oxidative phosphorylation, fatty acid metabolism, MYC activity and oxidative stress programs, accompanied by reduced TGF-{beta} signaling, and metabolomic profiling further supported alterations in cellular energetics and redox homeostasis. In 3D non-contact and assembloid models, BRCA1-mutant HGSOC cells induced inflammatory transcriptional and secretory responses in WT mesenchymal stromal and mesothelial cells. Together, these findings identify a conserved BRCA-associated shift away from myofibroblastic stroma and an organ-specific mesothelial component in BRCA1-mutant HGSOC, linking a distinct BRCA1-associated metabolic and inflammatory cancer-cell state to stromal reprogramming.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770421",
    "title": "Recurrent Malignant States and Altered Intercellular Communication in Primary and Lung Metastatic Osteosarcoma",
@@ -20,12 +90,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Single-cell and spatial transcriptomic analysis of primary and lung-metastatic osteosarcoma finds six shared malignant cell states and altered cell-cell signaling (notably VEGF and MHC-II) in metastases.",
-    "plain": "Osteosarcoma is a bone cancer that often spreads to the lungs, and spread is a major cause of death from it. The researchers looked at the activity of individual genes in tens of thousands of tumor and surrounding cells from primary tumors and lung metastases, and used computer models to group the cancer cells into six types of behavior.",
-    "why": "The study suggests that metastases are not made of entirely new cancer cell types but share the same cell states as the primary tumor, with the surrounding tissue signaling changing instead. This may point to where treatments could target spread, but the text is a computational study that does not test any treatment, so its clinical relevance is still unclear.",
+    "ai": true,
     "background": "- Osteosarcoma: a cancer of bone-forming cells, most common in children and young adults.\n- Metastasis: spread of cancer from its original site to other organs, here the lungs.\n- Single-cell RNA sequencing: measures which genes are active in each individual cell, to sort cells into types and states.\n- Malignant states: distinct patterns of gene activity within cancer cells (for example proliferative, meaning actively dividing, or interferon-signaling, meaning responding to an immune-related chemical messenger).\n- Spatial transcriptomics (Visium): gene activity measured on tissue slices, showing where in the tissue each pattern sits.\n- Cell-cell communication (CellChat): a computational estimate of which cells may signal to which others, based on known ligand-receptor pairs. These are inferred, not directly observed.\n- VEGF: a signal that promotes blood vessel growth. MHC-II: a molecule immune cells use to display antigens.\n- Hypoxia: low oxygen conditions. EMT (epithelial-mesenchymal transition): a shift toward a more mobile, invasive cell form.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Single-cell and spatial transcriptomic analysis of primary and lung-metastatic osteosarcoma finds six shared malignant cell states and altered cell-cell signaling (notably VEGF and MHC-II) in metastases.",
+    "plain": "Osteosarcoma is a bone cancer that often spreads to the lungs, and spread is a major cause of death from it. The researchers looked at the activity of individual genes in tens of thousands of tumor and surrounding cells from primary tumors and lung metastases, and used computer models to group the cancer cells into six types of behavior.",
+    "why": "The study suggests that metastases are not made of entirely new cancer cell types but share the same cell states as the primary tumor, with the surrounding tissue signaling changing instead. This may point to where treatments could target spread, but the text is a computational study that does not test any treatment, so its clinical relevance is still unclear."
    },
    "abstract": "Pulmonary metastasis is a leading cause of mortality in osteosarcoma. While single-cell studies have begun to identify malignant transcriptional states and tumor microenvironment populations, it remains unclear whether lung metastasis is characterized by distinct malignant states or changes in states present in primary osteosarcoma. An osteosarcoma single-cell RNA-sequencing cohort of 13 primary and 9 lung metastasis samples were integrated using Seurat and scVI. Malignant cells were identified with SCEVAN and characterized by gene markers and pathway analyses. CellChat was used to assess inferred intercellular signaling between primary and metastatic osteosarcoma. Spatial validation was performed on an independent Visium cohort of 9 primary and 12 lung metastasis samples, and an independent single-cell RNA-sequencing cohort of 2 primary and 2 lung metastasis samples were used to validate the malignant subclusters. The integrated cohort contained 162,802 cells and identified six computational subclusters with distinct transcriptional states, including proliferative, chondroblastic, and interferon-signaling subtypes. These malignant states were represented across primary and lung metastatic OS and differed by pathway activity. Metastatic OS showed a greater inferred number and strength of cell-cell interactions, including lung epithelial cell VEGF signaling with endothelial cells and the reduction of detectable MHC-II signaling with myeloid cells. Spatial transcriptomics demonstrated localized malignant state features, including spatial concordance between the proliferative subcluster and hypoxia, as well as the interferon-associated subcluster and EMT. The recurrent malignant states were further reproduced in the single-cell RNA-sequencing validation cohort using reference mapping and unsupervised analysis. Across human single-cell RNA-sequencing and spatial transcriptomic cohorts, recurrent malignant transcriptional states were reliably detected in both primary and lung metastatic osteosarcoma. Lung metastases were differentiated by altered intercellular communication patterns, suggesting that metastatic progression is associated with remodeling of the tumor microenvironment surrounding shared malignant states.",
    "source": "biorxiv"
@@ -48,12 +118,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "This study tests whether archived formalin-fixed paraffin-embedded (FFPE) osteosarcoma tissue can be profiled with single-nucleus RNA sequencing using the 10x Genomics Flex Fixed RNA Profiling platform, comparing it against matched fixed-frozen samples.",
-    "plain": "Osteosarcoma is a rare bone cancer, and fresh tumor samples are hard to collect for detailed study. This paper asks whether tissue that has been stored routinely in hospital archives (preserved in wax blocks) can still be used to read the activity of individual cell nuclei. The authors found that the archived samples gave fewer nuclei and less detailed data, but still kept the main cell types and genomic changes typical of each subtype.",
-    "why": "If archived clinical tissue can be used this way, researchers could study rare sarcoma subtypes retrospectively, using samples that already exist with linked clinical records. The text supports this as a feasibility and comparison study; its broader practical value depends on testing in larger cohorts, which the abstract does not describe.",
+    "ai": true,
     "background": "- Osteosarcoma: a rare cancer of bone-forming cells, with several subtypes.\n- Bulk sequencing measures averaged activity across a whole tumor; single-nucleus sequencing measures gene activity in each cell's nucleus separately, revealing cell diversity.\n- FFPE (formalin-fixed, paraffin-embedded): the standard hospital method of preserving tissue in wax. It is widely archived but degrades RNA (the molecular messages cells use to make proteins).\n- Fixed-frozen: an alternative preservation method that generally keeps RNA in better condition.\n- Copy-number alterations: gains or losses of chunks of DNA, which can be inferred from expression data using tools such as inferCNV and CopyKAT.\n- Transcript complexity: how many different RNA messages are detected per nucleus; lower complexity means less detailed data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This study tests whether archived formalin-fixed paraffin-embedded (FFPE) osteosarcoma tissue can be profiled with single-nucleus RNA sequencing using the 10x Genomics Flex Fixed RNA Profiling platform, comparing it against matched fixed-frozen samples.",
+    "plain": "Osteosarcoma is a rare bone cancer, and fresh tumor samples are hard to collect for detailed study. This paper asks whether tissue that has been stored routinely in hospital archives (preserved in wax blocks) can still be used to read the activity of individual cell nuclei. The authors found that the archived samples gave fewer nuclei and less detailed data, but still kept the main cell types and genomic changes typical of each subtype.",
+    "why": "If archived clinical tissue can be used this way, researchers could study rare sarcoma subtypes retrospectively, using samples that already exist with linked clinical records. The text supports this as a feasibility and comparison study; its broader practical value depends on testing in larger cohorts, which the abstract does not describe."
    },
    "abstract": "Osteosarcoma comprises a heterogeneous group of primary bone sarcomas characterized by diverse histologic and molecular phenotypes that are not fully captured by bulk sequencing approaches. Single-cell and single-nucleus transcriptomic studies have improved the resolution of tumor heterogeneity; however, their application to rare osteosarcoma subtypes is limited by rarity, which creates challenges when prospectively collecting fresh tissue specimens. To overcome this challenge, we evaluated whether archival formalin-fixed paraffin-embedded (FFPE) tissue could be used for single-nucleus RNA sequencing (snRNA-seq) using the Flex Fixed RNA Profiling (FRP) from 10x Genomics Flex platform. FFPE and Fixed-Frozen osteosarcoma specimens representing osteoblastic, chondroblastic, periosteal, and dedifferentiated low-grade subtypes were profiled and compared. Although FFPE samples yielded fewer nuclei and exhibited lower transcript complexity than matched Fixed-Frozen samples, likely due to RNA degradation and differences in tissue input, they retained the major transcriptional programs and cellular states characteristic of each subtype. Integrated analyses identified osteoblastic, chondroblastic, fibroblastic, periosteal, smooth muscle-like, mesenchymal stem cell-like, and dedifferentiated tumor populations, with strong concordance between matched FFPE and Fixed-Frozen specimens at both the transcriptomic and inferred copy-number levels. Gene expression signatures characteristic of each subtype was preserved across preservation methods, while copy-number analysis using inferCNV and CopyKAT identified recurrent genomic alterations typical of osteosarcoma. Collectively, these findings demonstrate that FRP reliably captures the biological features of osteosarcoma and provides a practical approach for retrospective single-cell studies of rare sarcoma subtypes using routinely archived clinical specimens.",
    "source": "biorxiv"

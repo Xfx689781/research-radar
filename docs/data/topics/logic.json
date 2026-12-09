@@ -1,7 +1,54 @@
 {
  "slug": "logic",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09330",
+   "title": "A solution to the Erd\\H{o}s-Evans-Welsh problem",
+   "url": "https://arxiv.org/abs/2612.09330",
+   "authors": [
+    "G Conant",
+    "J Freitag",
+    "D Mubayi",
+    "C Terry"
+   ],
+   "label": "arXiv:2612.09330v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proves that every finite partial projective plane embeds in a finite projective plane, answering a question posed by Evans, Welsh and Erdős, and confirms a stronger conjecture of Moorhouse and Williford.",
+    "plain": "The paper settles a long-open question about geometric structures called finite planes: whether a small, incomplete version of such a plane can always be filled in to form a complete one. The authors prove that it always can. The text also says the proof was found with help from ChatGPT and uses a known construction from the theory of semifields.",
+    "why": "The question had been open since 1960 and was raised again by Welsh and Erdős, so a full resolution is of interest to specialists in combinatorics and logic. The text also links the result to a model-theory description of \"existentially closed\" projective planes, though the text does not say more about wider applications.",
+    "background": "- A projective plane: a set of points and lines where any two lines meet in exactly one point and any two points lie on exactly one line.\n- A finite partial plane: an incomplete version of such a structure, where some required points or lines are missing.\n- Embedding: showing that the partial structure fits inside a complete one without changing the parts that are already there.\n- Semifield: an algebraic structure similar to a number field but with some properties relaxed; used here as a building tool.\n- Model theory: the branch of logic that studies which mathematical structures satisfy a given set of statements.\n- Existentially closed: a structure that already contains solutions to every finite extension question of a certain type.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that any finite partial plane embeds in a finite projective plane. This answers a question asked by Evans in 1960, Welsh in 1976, and Erd\\H{o}s in 1979. The proof also confirms a stronger conjecture of Moorhouse and Williford from 2009. Via work of the first author and Kruckman, we obtain a prime model for the theory of existentially closed projective planes. The proof of the main result was found with ChatGPT and uses a semifield construction due to Kantor and Williams.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09734",
+   "title": "On computability-theoretic aspects of infinite pictures",
+   "url": "https://arxiv.org/abs/2612.09734",
+   "authors": [
+    "Nikolay Bazhenov",
+    "Manat Mustafa",
+    "Nuraly Yerimbet"
+   ],
+   "label": "arXiv:2612.09734v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper classifies, using index sets from modern computability theory, how hard it is to decide whether infinite one- and two-dimensional patterns (periodic, quasiperiodic, multi-scale quasiperiodic, coverable) have these repetition properties, and shows the first-order theory of the coverability poset of finite pictures is undecidable.</one_liner>\n<parameter name=\"plain\">The paper studies repeating patterns in long sequences and grids of symbols, where a pattern counts as repetitive if smaller copies of a common block can cover the whole thing, even with overlaps. It asks how hard it is, in the sense of computability, to recognise such repetitive infinite words and pictures. It also shows that a certain logical theory about the collection of finite two-dimensional pictures, ordered by this covering relation, cannot be decided by any algorithm.</plain>\n<possibly_wrong_placeholder>\n</possibly_wrong_placeholder>\n<why>Repetition structure underlies data compression and pattern analysis, so knowing the exact computational difficulty of recognising it clarifies what can be done algorithmically. The text does not indicate applications beyond this theoretical setting, so the practical reach is unclear.</why>\n<background>- Infinite word: a sequence of symbols with no end, such as a string that continues forever.\n- Periodic word: a sequence that repeats one block over and over.\n- Quasiperiodic (coverable) word: a sequence that can be covered by copies of a shorter block, where copies may overlap.\n- Infinite picture: a two-dimensional grid of symbols extended without bound.\n- Computability theory: the study of which questions a computer can answer in principle; \"index sets\" measure how hard a class of objects is to identify.\n- Poset: a set with a partial order, here finite pictures ordered by coverability.\n- First-order theory undecidable: no algorithm can settle every true-or-false statement of a certain logical form about that structure.</background>\n<difficulty>research-level</difficulty>\n</invoke>",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Repetitions play an important role in the compact representation of symbolic data. Coverability (or quasiperiodicity) captures a form of repetition in which occurrences of a common pattern may overlap. In this paper we investigate two-dimensional coverability for infinite pictures from the viewpoint of modern computability theory. We use the index sets technique to find the computability-theoretic complexity of the following classes of right-infinite words: periodic words, quasiperiodic words, multi-scale quasiperiodic words. We extend these results to coverable and multi-scale coverable infinite pictures. We also consider algebraic and structural properties of the poset of all finite two-dimensional pictures with respect to the coverability relation. In particular, we prove that the first-order theory of this poset is undecidable.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10708",
    "title": "Homotopy Type Theory as the Internal Language of Elementary $\\infty$-Toposes",
@@ -13,12 +60,12 @@
    "primary_category": "math.CT",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proves that homotopy type theory (with univalent universes) is the internal language of elementary ∞-toposes, establishing the Kapulkin–Lumsdaine internal language conjecture under an assumption of sufficiently many inaccessible cardinals.",
-    "plain": "The paper is about two ways of doing mathematics: a formal logical language built on homotopy type theory, where types behave like spaces, and a categorical setting called ∞-toposes that generalise spaces and their structure. The author(s) show that these two frameworks correspond exactly, in the sense that the logical language can be read inside any such ∞-topos and the ∞-topos can be recovered from the language. This settles a conjecture that had been posed for this correspondence.</plain>\n<parameter name=\"why\">It gives a precise, formal link between a type-theoretic foundation for mathematics and the abstract categorical setting for homotopy theory, which matters for anyone using type theory to reason about spaces or building computer proof tools on it. The text does not say what further applications it leads to, so its wider significance beyond this link is unclear from the abstract alone.</why>\n<parameter name=\"background\">- Homotopy type theory: a formal logic where types are treated like spaces and equalities like paths between points.\n- ∞-category: a generalisation of a category in which there are not only morphisms but also higher morphisms between them, modelling homotopy.\n- Elementary ∞-topos: a well-behaved ∞-category with finite limits and a notion of local function-space structure, which plays the role of a universe of spaces.\n- Internal language: a way of reading a logical theory inside a mathematical structure so its statements have meaning there.\n- Univalence: the principle that equivalent types can be identified, with universes that classify types.\n- Inaccessible cardinals: very large infinite sizes, assumed here as a set-theoretic background to make the constructions work.\n- Localisation: formally inverting a class of maps, here the type-theoretic equivalences, to obtain an equivalence of ∞-categories.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper proves that homotopy type theory (with univalent universes) is the internal language of elementary ∞-toposes, establishing the Kapulkin–Lumsdaine internal language conjecture under an assumption of sufficiently many inaccessible cardinals.",
+    "plain": "The paper is about two ways of doing mathematics: a formal logical language built on homotopy type theory, where types behave like spaces, and a categorical setting called ∞-toposes that generalise spaces and their structure. The author(s) show that these two frameworks correspond exactly, in the sense that the logical language can be read inside any such ∞-topos and the ∞-topos can be recovered from the language. This settles a conjecture that had been posed for this correspondence.</plain>\n<parameter name=\"why\">It gives a precise, formal link between a type-theoretic foundation for mathematics and the abstract categorical setting for homotopy theory, which matters for anyone using type theory to reason about spaces or building computer proof tools on it. The text does not say what further applications it leads to, so its wider significance beyond this link is unclear from the abstract alone.</why>\n<parameter name=\"background\">- Homotopy type theory: a formal logic where types are treated like spaces and equalities like paths between points.\n- ∞-category: a generalisation of a category in which there are not only morphisms but also higher morphisms between them, modelling homotopy.\n- Elementary ∞-topos: a well-behaved ∞-category with finite limits and a notion of local function-space structure, which plays the role of a universe of spaces.\n- Internal language: a way of reading a logical theory inside a mathematical structure so its statements have meaning there.\n- Univalence: the principle that equivalent types can be identified, with universes that classify types.\n- Inaccessible cardinals: very large infinite sizes, assumed here as a set-theoretic background to make the constructions work.\n- Localisation: formally inverting a class of maps, here the type-theoretic equivalences, to obtain an equivalence of ∞-categories.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "We prove the internal language conjecture for homotopy type theory and elementary $\\infty$-toposes as formulated by Kapulkin and Lumsdaine. Assuming sufficiently many inaccessible cardinals, we show that the $\\infty$-localisation induces an equivalence between the $\\infty$-category of models of homotopy type theory, localised at the type-theoretic equivalences, and the $\\infty$-category of elementary $\\infty$-toposes. Here, a model of homotopy type theory has $\\Sigma$-, $\\Pi$-, and intensional identity types, function extensionality, and a cumulative hierarchy of univalent universes containing every type, and, correspondingly, an elementary $\\infty$-topos is a finitely complete, locally cartesian closed $\\infty$-category equipped with a cumulative sequence of univalent morphisms classifying all morphisms. The proof extends the $\\infty$-type theories of Nguyen and Uemura by univalent universes and builds on the fact that models of homotopy type theory present elementary $\\infty$-toposes. As a byproduct, we obtain a complete proof of the corresponding result of Nguyen and Uemura for locally cartesian closed $\\infty$-categories.",
    "source": "arxiv"
@@ -34,12 +81,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper shows that bounded Zermelo set theory, without the Foundation or Infinity axioms, can be axiomatized by a finite list of principles, including a set of unrestricted existence principles, and handles self-membership directly rather than excluding it.",
-    "plain": "Set theory is the standard foundation for mathematics, built from a list of rules (axioms) about what collections exist. This paper studies a restricted version of that theory and asks whether its full rule set can be replaced by a short, finite list of simpler rules. The author claims a finite list works, constructs the needed pieces explicitly, and proves they are correct.",
-    "why": "Finding a short, finite axiom list for a logical theory clarifies exactly which principles do the work, which matters for foundational studies. The text does not indicate wider consequences beyond this area, so its broader significance is uncertain.",
+    "ai": true,
     "background": "- Set theory: mathematics built from collections (\"sets\") and the membership relation between them.\n- Axioms: basic rules assumed true; a theory is \"finitely axiomatizable\" if finitely many such rules suffice.\n- Bounded Separation: a restricted rule for forming subsets of a given set using a property.\n- Foundation: an axiom forbidding infinite descending chains of membership, which in particular excludes self-membership; this paper does not assume it.\n- Infinity, Replacement, Choice: other standard axioms; this paper uses none of them.\n- Extensionality, Power Set, Pairing, Union: standard axioms about equality of sets, collections of subsets, pairs, and unions.\n- Relational composition and filters: operations on relations (sets of pairs) that the proof uses to build the needed sets.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that bounded Zermelo set theory, without the Foundation or Infinity axioms, can be axiomatized by a finite list of principles, including a set of unrestricted existence principles, and handles self-membership directly rather than excluding it.",
+    "plain": "Set theory is the standard foundation for mathematics, built from a list of rules (axioms) about what collections exist. This paper studies a restricted version of that theory and asks whether its full rule set can be replaced by a short, finite list of simpler rules. The author claims a finite list works, constructs the needed pieces explicitly, and proves they are correct.",
+    "why": "Finding a short, finite axiom list for a logical theory clarifies exactly which principles do the work, which matters for foundational studies. The text does not indicate wider consequences beyond this area, so its broader significance is uncertain."
    },
    "abstract": "We prove that bounded Zermelo set theory without Foundation or Infinity is finitely axiomatizable by Extensionality, Power Set, and nine unrestricted existence principles, including unrestricted composition and two filters on unordered-pair relations. With Pairing and Union retained as conventional axioms, the result takes a particularly short form: Extensionality, Power Set, Pairing, Union, and four additional principles suffice, namely relative difference, unordered relational composition, an unordered intersection filter, and an unordered membership filter. The difficult implication constructs arbitrary parameterized bounded-Separation instances using finite-depth fresh markers and finite sets of tagged assignments. Self-membership is handled directly, rather than excluded by Foundation. We give the constructions and their correctness proofs in ordinary set-theoretic language, and explain the reverse implication. No Foundation, Infinity, Replacement, or Choice axiom of the object theory is used.",
    "source": "arxiv"

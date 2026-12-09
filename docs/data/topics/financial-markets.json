@@ -1,7 +1,53 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2310.12406",
+   "title": "FinEntity: Entity-level Sentiment Classification for Financial Texts",
+   "url": "https://arxiv.org/abs/2310.12406",
+   "authors": [
+    "Yixuan Tang",
+    "Yi Yang",
+    "Allen H Huang",
+    "Andy Tam",
+    "Justin Z Tang"
+   ],
+   "label": "arXiv:2310.12406v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper introduces FinEntity, a public dataset of financial news with named financial entities annotated for positive, neutral, or negative sentiment, benchmarks BERT, FinBERT and ChatGPT on it, and includes a cryptocurrency monitoring case study.",
+    "plain": "Financial news often mentions several companies or assets at once, and the overall tone of an article may not reflect how it feels about each one. This paper builds a labeled collection of financial news where each named entity is marked with the sentiment directed at it. The authors then test several existing language models on the task and show a short example of using the data to track sentiment around cryptocurrencies.",
+    "why": "Entity-level sentiment is a more precise signal than whole-document sentiment for anyone tracking how markets view specific firms or assets. The text says no public dataset for this task existed before, so the release may be useful for future research, though the text gives no evidence of its impact beyond the benchmarks shown.",
+    "background": "- Sentiment analysis: automatically labeling text as positive, neutral, or negative.\n- Entity-level sentiment: the tone aimed at one specific named thing (e.g., a company) rather than the whole text.\n- Pre-trained language models: AI models first trained on large text collections, then adapted to a task. BERT is a general one; FinBERT is adapted to financial text.\n- ChatGPT: a general-purpose large language model, here tested as a classifier.\n- Benchmarking: comparing several models on the same labeled data to see how well each performs.\n- Annotation: human labelers marking the entity spans and their sentiment to create ground truth.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "In the financial domain, conducting entity-level sentiment analysis is crucial for accurately assessing the sentiment directed toward a specific financial entity. To our knowledge, no publicly available dataset currently exists for this purpose. In this work, we introduce an entity-level sentiment classification dataset, called \\textbf{FinEntity}, that annotates financial entity spans and their sentiment (positive, neutral, and negative) in financial news. We document the dataset construction process in the paper. Additionally, we benchmark several pre-trained models (BERT, FinBERT, etc.) and ChatGPT on entity-level sentiment classification. In a case study, we demonstrate the practical utility of using FinEntity in monitoring cryptocurrency markets. The data and code of FinEntity is available at \\url{https://github.com/yixuantt/FinEntity}",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08926",
+   "title": "An ISO 23053:2023 inspired framework for analysing computational models and simulations related to economics",
+   "url": "https://arxiv.org/abs/2612.08926",
+   "authors": [
+    "Cristian von Matuschka"
+   ],
+   "label": "arXiv:2612.08926v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A study that checks whether economics papers published on JSTOR in 2025 are replicable and comparable, using a framework inspired by the ISO 23053:2023 standard for machine learning systems.",
+    "plain": "Computer models and simulations are now common in economics, but other researchers often cannot rerun them or compare them with each other. This paper looks at economics articles from 2025 on JSTOR to see whether they can be repeated and compared, using a checklist loosely based on an international standard. The authors report that the articles they examined were, on the whole, highly comparable and replicable, and that this was achieved by following standards.",
+    "why": "Reproducibility problems have been raised across science, and economic models influence policy, so a measured check of how well published work can be repeated is useful. The text gives only the abstract, so it is unclear how the framework was applied or how strong the evidence is.",
+    "background": "- Replicability: whether another team can rerun the same study and get the same results.\n- Comparability: whether different models or studies can be set side by side on equal terms.\n- Simulation: a computer program that imitates how a system behaves, such as an economy, to test \"what if\" questions.\n- ISO 23053:2023: an international standard that describes a framework for machine learning systems, used here as a model for the checklist.\n- JSTOR: an online archive of academic journals.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "A recent phenomenon in computational modelling is the lack of replicability and comparability of studies. The main objective of this work is to determine if the same can be determined in economic sciences circumscribed to scientific articles published during 2025 in the repository JSTOR. It is studied whether the works have replicability and comparability following a framework inspired by ISO 23053:2023. The main result is to demonstrate that the studied population possesses a high degree of comparability and replicability achieved by following standards.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08107",
    "title": "Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?",
@@ -13,12 +59,12 @@
    "primary_category": "q-fin.TR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A two-stage meta-labeling framework for medium-term anticipatory stock trading, where interpretable rules first propose entries near likely price turning points and a learned model then decides which candidates to take, aiming to balance returns against risk and large drawdowns.",
-    "plain": "This paper looks at how to buy or sell stocks just before prices are expected to turn, while holding positions for a medium length of time. The authors split the job in two: simple, explainable rules (based on price indicators, statistics and trading-activity measures) flag possible entry points, and an AI model then decides which of those flagged entries are worth taking. The stated goal is to keep returns reasonable while reducing large losses from sudden market shocks.",
-    "why": "Anticipatory trading is riskier than waiting for a trend to confirm, so a way to filter candidate trades with a learned model could be useful to researchers and practitioners. The text is only an abstract, so it does not show whether the approach actually reduces risk in tests; the connection to real-world performance is unverified.",
+    "ai": true,
     "background": "- Stock trading: buying and selling shares to profit from price moves.\n- Turning point: a moment when a price trend is expected to reverse direction.\n- Medium-term holding: keeping a position for weeks or months rather than seconds (high-frequency trading).\n- Drawdown: the drop from a portfolio's peak value to a later low; large drawdowns are a key risk measure.\n- Stop-loss and profit-taking: preset rules to exit a trade at a set loss or gain.\n- Technical indicators and market microstructure: price-chart statistics and measures of how orders and trades are placed.\n- Meta-labeling: a second model that decides whether to act on signals produced by a first, simpler rule.\n- AI/machine learning: models that learn decision rules from historical data.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A two-stage meta-labeling framework for medium-term anticipatory stock trading, where interpretable rules first propose entries near likely price turning points and a learned model then decides which candidates to take, aiming to balance returns against risk and large drawdowns.",
+    "plain": "This paper looks at how to buy or sell stocks just before prices are expected to turn, while holding positions for a medium length of time. The authors split the job in two: simple, explainable rules (based on price indicators, statistics and trading-activity measures) flag possible entry points, and an AI model then decides which of those flagged entries are worth taking. The stated goal is to keep returns reasonable while reducing large losses from sudden market shocks.",
+    "why": "Anticipatory trading is riskier than waiting for a trend to confirm, so a way to filter candidate trades with a learned model could be useful to researchers and practitioners. The text is only an abstract, so it does not show whether the approach actually reduces risk in tests; the connection to real-world performance is unverified."
    },
    "abstract": "Anticipatory trading aims to buy or sell stocks near potential price turning points to maximize returns or minimize losses in the future, while medium-term holding periods help reduce exposure to unexpected market shocks through timely profit-taking and stop-loss, with lower execution costs than high-frequency trading. However, anticipatory trading is usually riskier because stock prices may continue moving against expectations rather than reversing. To address this challenge, this work develops a two-stage meta-labeling framework that supports transparent market entry decisions and identifies trading opportunities with lower risk. In the primary stage, interpretable event construction methods based on technical indicators, statistical signals, and market microstructure measures are proposed to identify candidate market entries near potential price turning points. In the secondary stage, learning-based (i.e., AI-driven) approaches determine whether each candidate entry should be taken or passed, considering predefined return targets and holding-period constraints. In practice, the proposed approach aims to better manage the trade-off between returns and risk while minimizing large drawdowns caused by unexpected market shocks.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "q-fin.TR",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A paper proposing a formal equilibrium model of world trade, based on \"context trading\" and a market-clearing criterion, applied to China's trade with major European productive economies over 2019–2022.",
-    "plain": "The paper looks at how trade between China and several large European manufacturing economies balanced out between 2019 and 2022. It builds a mathematical model of trade in which every market must clear, meaning supply and demand are matched. The abstract claims the model describes all equilibrium states and includes a method for finding one with the smallest surplus of unsold goods.",
-    "why": "It applies an economic-equilibrium model to a real and policy-relevant trade relationship during a turbulent period. The abstract does not show how the results compare with existing trade models or data, so its practical weight is hard to judge from this text alone.",
+    "ai": true,
     "background": "- Market clearing: a state where the quantity supplied equals the quantity demanded, so nothing is left unsold or unmet.\n- Equilibrium: a balanced state in which no part of the system has a reason to change.\n- Excess supply: goods produced but not bought at the going terms.\n- Trade balance dynamics: how exports and imports between two economies shift over time.\n- The G20 is a forum of major economies; the paper focuses on China and main European productive economies, not the full group.\n- The abstract uses its own terms (\"context trading,\" \"fair\" trade) without defining them, so the full paper is needed to know their exact meaning.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A paper proposing a formal equilibrium model of world trade, based on \"context trading\" and a market-clearing criterion, applied to China's trade with major European productive economies over 2019–2022.",
+    "plain": "The paper looks at how trade between China and several large European manufacturing economies balanced out between 2019 and 2022. It builds a mathematical model of trade in which every market must clear, meaning supply and demand are matched. The abstract claims the model describes all equilibrium states and includes a method for finding one with the smallest surplus of unsold goods.",
+    "why": "It applies an economic-equilibrium model to a real and policy-relevant trade relationship during a turbulent period. The abstract does not show how the results compare with existing trade models or data, so its practical weight is hard to judge from this text alone."
    },
    "abstract": "The paper contains a productive application of original concept for world trading description. The comprehensive model created on this ground with the criterion of complete market clearing, a constructive description of all equilibrium states, an original algorithm for finding equilibrium with the smallest excess supply and a method of coordinating the structures of demand and supply, under which international trade is fair, was used to analyze the trade of China with main European productive economies. We present the results of the dynamics analysis for 2019--2022.",
    "source": "arxiv"

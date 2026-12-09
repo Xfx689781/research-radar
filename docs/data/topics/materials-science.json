@@ -1,7 +1,75 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09210",
+   "title": "Low-Temperature Synthesis of Graphene-Confined Two-Dimensional Metal Iodides",
+   "url": "https://arxiv.org/abs/2612.09210",
+   "authors": [
+    "Viera Sk\\'akalov\\'a",
+    "Thuy An Bui",
+    "Peter Kotrusz",
+    "Marcin Kurpas",
+    "Martin Luk\\'a\\v{c}",
+    "Paulina Jureczko",
+    "Martin Gmitra",
+    "Marian Precner",
+    "Peter Hu\\v{t}ar",
+    "Martin Hulman",
+    "Philipp Kraus",
+    "Janina Maultzsch",
+    "Clemens Mangler",
+    "Igor P\\'i\\v{s}",
+    "Federica Bondino",
+    "Karol Hricovini",
+    "Christine Richter",
+    "Sarath Sasi",
+    "J\\'an Min\\'ar",
+    "Peter Bencok",
+    "Manuel L\\\"angle",
+    "Kimmo Mustonen"
+   ],
+   "label": "arXiv:2612.09210v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper reports a low-temperature wet-chemical method (SinGO) that grows eight 2D metal iodides (mono-, di- and triiodides) sandwiched between graphene layers during graphene oxide reduction, characterized by STEM, EELS and XAS.",
+    "plain": "Many two-dimensional materials, which are single-layer-thin crystals, are hard to make by the usual peeling or surface-growth methods. This paper describes a gentle, liquid-based process that forms thin metal iodide layers directly between sheets of graphene while graphene oxide is being reduced. The authors made eight such compounds by changing the metal salt they started with and used microscopy and X-ray spectroscopy to identify their structures.",
+    "why": "The text presents a new route to making hard-to-access 2D compounds, including some predicted in theory, and suggests the approach could extend to other materials. Its broader usefulness is not yet demonstrated in the text, so the significance should be judged once applications or follow-up work appear.",
+    "background": "- Two-dimensional (2D) materials: crystals only one or a few atomic layers thick, with properties that differ from bulk material.\n- Graphene oxide: a chemically modified form of graphene; reducing it restores a graphene-like sheet structure.\n- Metal iodide: a compound of a metal with iodine; \"mono-\", \"di-\" and \"tri-\" refer to the iodine-to-metal ratio.\n- Confinement: the compound is trapped between graphene layers, which may protect it.\n- Electron microscopy (STEM) and electron energy-loss spectroscopy (EELS): imaging and chemical analysis at the atomic scale.\n- X-ray absorption spectroscopy (XAS): a method for probing the local chemical environment and oxidation state of an element.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two-dimensional (2D) materials are commonly obtained by exfoliation or epitaxial growth, leaving many theoretically predicted compounds difficult to access experimentally. Here, we demonstrate synthesis in graphene oxide (SinGO), a low-temperature wet-chemical approach that produces 2D metal iodides directly between graphene layers during the reduction of graphene oxide. By varying the metal salt precursor, we synthesize eight graphene-confined metal iodides comprising monoiodides, diiodides, and triiodides. Atomic-resolution scanning transmission electron microscopy establishes their distinct crystal structures, complemented by electron energy-loss spectroscopy and X-ray absorption spectroscopy for chemical characterization. By combining material synthesis and encapsulation in a single process, SinGO provides a versatile route to graphene-confined 2D metal iodides, with potential applicability to other material systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.10118",
+   "title": "Correlated Excited States of Solid-State Spin Defects from Quantum Defect Embedding Theory with a Semistochastic Heat-Bath Configuration Interaction Solver",
+   "url": "https://arxiv.org/abs/2612.10118",
+   "authors": [
+    "Shimin Zhang",
+    "Dong-Rong Wu",
+    "Haejung Koh",
+    "Erik Alfredo Perez",
+    "Matthew Otten",
+    "Yuan Ping"
+   ],
+   "label": "arXiv:2612.10118v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "This paper applies semistochastic heat-bath configuration interaction as a high-accuracy impurity solver within quantum defect embedding theory to compare active-space construction strategies and compute excited states of the NV⁻ and SiV⁰ spin defects in diamond.",
+    "plain": "The paper looks at tiny defects in diamond crystals, such as a nitrogen next to a missing carbon atom, that can hold quantum bits of information. Predicting their excited energy levels from first principles is hard because the electrons near the defect interact strongly and the surrounding crystal also reshapes those interactions. The authors use a more accurate calculation method on a small region around the defect and report which ways of choosing that region give reliable energy results.",
+    "why": "Accurate excited-state energies for these defects matter for quantum sensing and quantum information devices built from them, so better computational tools could help guide design. The text reports that some simple ways of choosing the active region converge to a wrong answer, while a hierarchical scheme gives a clearer separation and a physical rule for the cutoff; its broader impact beyond these two test cases is not established in the text.",
+    "background": "- Spin defects: atomic-scale imperfections in a crystal whose electron spin can be read and controlled, used as quantum sensors and qubits.\n- NV⁻ and SiV⁰ centers: specific defects in diamond (nitrogen-vacancy and silicon-vacancy), used here as test cases.\n- Excited states: higher energy arrangements of a system's electrons; the energy gap between them determines optical behavior.\n- Zero-phonon line (ZPL): the sharp optical emission or absorption line at a specific energy, with no energy lost to lattice vibrations.\n- Jahn-Teller distortion: a slight deformation of a molecule or defect that lowers its energy when its electron arrangement is degenerate.\n- Configuration interaction: a method that mixes many possible electron arrangements to capture strong electron correlation; semistochastic heat-bath variant selects important arrangements efficiently.\n- Embedding: treating a small region accurately while approximating the surrounding host material more cheaply (here via GW, a screening approximation).\n- Active space: the set of orbitals (electron-holding states) treated with the accurate method.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Predicting excited states of solid-state spin defects from first principles requires balancing strong local electron correlation with the dynamical dielectric screening of the host crystal, a major challenge for electronic-structure methods. Quantum defect embedding theory (QDET) addresses this by combining correlated wavefunction methods on a defect-centered active space with a GW description of the host crystal, but the systematic convergence of QDET excited states with respect to active-space construction has remained challenging due to its computational cost. We employ semistochastic heat-bath configuration interaction (SHCI) as an efficient impurity solver for QDET, achieving near-full configuration interaction accuracy for active spaces far larger than previously accessible. This enables a systematic comparison of construction strategies beyond conventional energy-based criteria, complemented by wavefunction overlap as a diagnostic for state correspondence and many-body wavefunction convergence. Using the NV$^{-}$ and SiV$^{0}$ centers in diamond as testbeds, we find that within the range of finite active-space sizes tested, localization-only schemes can converge to an incorrect excitation-energy limit by omitting energetically relevant valence bands. Energy-window-based and hierarchical localization-valence-band strategies both recover the correct limit, but the hierarchical scheme yields a cleaner separation between defect-localized and delocalized host states and provides a physically motivated criterion for choosing the localization truncation point. Finally, by incorporating Jahn-Teller distortion of the $^{3}E_u$ excited state, we compare absorption- and emission-based estimates of the zero-phonon line and our SHCI-QDET results are consistent with its assignment to the $^{3}E_u \\to {}^{3}A_{2g}$ transition.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08362",
    "title": "Topological defects in altermagnets in three dimensions",
@@ -14,12 +82,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A classification of all spatial topological defects (domain walls, vortices, monopoles, skyrmions, hopfions) in a classical Landau theory of three-dimensional nematic altermagnets with spin-1, spin-2 and spin-3 order parameters, with analytic and numerical stability checks on selected defects.",
-    "plain": "This paper studies a type of magnetic material called an altermagnet, whose magnetic pattern averages to zero but still splits electron spins depending on their direction of motion. The authors sort all the stable kinds of twisted or wall-like patterns the magnetic order can form in three dimensions. They then check, using calculations and numerical simulations, which of these patterns are energetically stable, and they predict periodic lattices of skyrmion and hopfion textures under added topological terms.",
-    "why": "Altermagnets are a recent focus in spintronics because they can carry spin currents without net magnetization, so knowing which defects are stable could guide device ideas. The text is a theoretical classification and does not report experiments, so any practical link is speculative.",
+    "ai": true,
     "background": "- Magnetic order: the pattern of electron spins (tiny magnetic arrows) in a material.\n- Altermagnet: a magnet whose spins cancel overall, yet electron spin and momentum are coupled so spin-split currents can appear.\n- Landau theory: a general mathematical framework describing phase changes using a small set of order-parameter variables, without modeling every atom.\n- Topological defect: a pattern in the order that cannot be smoothed away continuously; examples include domain walls (boundaries between regions), vortices (swirls), monopoles (point sources), skyrmions and hopfions (knotted-like swirling textures in 2D and 3D).\n- Symmetry group and stabilizer: the set of rotations that leave a given ordered pattern unchanged, used to label phases.\n- Spin-1, spin-2, spin-3 phases: order parameters with triplet, quadrupolar, and octupolar character, meaning increasingly complex spin arrangements.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A classification of all spatial topological defects (domain walls, vortices, monopoles, skyrmions, hopfions) in a classical Landau theory of three-dimensional nematic altermagnets with spin-1, spin-2 and spin-3 order parameters, with analytic and numerical stability checks on selected defects.",
+    "plain": "This paper studies a type of magnetic material called an altermagnet, whose magnetic pattern averages to zero but still splits electron spins depending on their direction of motion. The authors sort all the stable kinds of twisted or wall-like patterns the magnetic order can form in three dimensions. They then check, using calculations and numerical simulations, which of these patterns are energetically stable, and they predict periodic lattices of skyrmion and hopfion textures under added topological terms.",
+    "why": "Altermagnets are a recent focus in spintronics because they can carry spin currents without net magnetization, so knowing which defects are stable could guide device ideas. The text is a theoretical classification and does not report experiments, so any practical link is speculative."
    },
    "abstract": "We classify topological defects in the classical Landau theory of continuous nematic altermagnets in three dimensions. The unconventional magnetic order preserves spatial translation and inversion but breaks rotation and time-reversal symmetries. It has vanishing net spin magnetization in the perturbative limit. We focus on the (spin 1) triplet, (spin 2) quadrupolar, and (spin 3) octupolar phases of altermagnets, where the order parameter minimally couples the electron's spin and momentum. We present all ordered phases and their corresponding rotational stabilizer subgroups. We completely classify all spatial topological defects, where the spatial modulations of the altermagnetic order parameter cannot be continuously removed. This includes domain walls, vortices, monopoles, as well as the topological textures of periodic flux cycles, skyrmions and hopfions. We analytically and numerically address the energetic stability and favorability of some of these defects and textures. In particular, we derive stable solutions of confined vortices of spin current in quadrupolar and octupolar altermagnets. By allowing specific topological terms in the Landau energy, we predict the appearance of periodic skyrmion and hopfion lattices.",
    "source": "arxiv"
@@ -37,12 +105,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "Compact 0.6B–4B \"decision models\" that output class probabilities directly (without generating text) are benchmarked on materials property classification and fused with 3D crystal graph neural networks to improve accuracy, AUROC, and calibrated uncertainty.",
-    "plain": "Scientists screening new materials need fast tools that predict properties, such as whether a material is a good semiconductor, and that also say how confident they are. This paper tests small language-model-based classifiers that give class probabilities directly instead of writing out an answer, and combines them with a model that reads the 3D atomic arrangement of a crystal. The authors report that the combined approach beats each part alone on all six task-model combinations they tested, with better-calibrated confidence scores.",
-    "why": "Relying on large generative language models for screening is costly and slow, so a small, non-generative, uncertainty-aware alternative could matter for materials discovery if the gains hold up. The text reports specific gains (for example, up to 12% lower negative log-likelihood and 27–28% fewer band-gap misclassifications when focusing on the most confident candidates), but I cannot judge how well these generalize beyond the benchmarks described.",
+    "ai": true,
     "background": "- Materials property prediction: using computer models to estimate properties (e.g., band gap, stability) from a material's composition or structure, to avoid costly lab tests.\n- Crystal graph neural network (GNN): a model that represents a crystal as a network of atoms linked by bonds and distances, capturing 3D geometry.\n- Large language model (LLM): a text-trained AI model; \"generative\" means it produces text, which is slower than directly outputting numbers.\n- Class probabilities: the model's estimated chance for each category (e.g., metal vs. insulator).\n- AUROC: a 0–1 score of how well a model ranks positives above negatives; higher is better.\n- Calibration, negative log-likelihood, Brier score: measures of whether predicted confidence matches how often predictions are actually right; lower is better for the last two.\n- Fine-tuning: further training a pretrained model on a specific task.\n- Band gap: the energy needed for a material to conduct electricity; a key property for electronics and solar materials.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Compact 0.6B–4B \"decision models\" that output class probabilities directly (without generating text) are benchmarked on materials property classification and fused with 3D crystal graph neural networks to improve accuracy, AUROC, and calibrated uncertainty.",
+    "plain": "Scientists screening new materials need fast tools that predict properties, such as whether a material is a good semiconductor, and that also say how confident they are. This paper tests small language-model-based classifiers that give class probabilities directly instead of writing out an answer, and combines them with a model that reads the 3D atomic arrangement of a crystal. The authors report that the combined approach beats each part alone on all six task-model combinations they tested, with better-calibrated confidence scores.",
+    "why": "Relying on large generative language models for screening is costly and slow, so a small, non-generative, uncertainty-aware alternative could matter for materials discovery if the gains hold up. The text reports specific gains (for example, up to 12% lower negative log-likelihood and 27–28% fewer band-gap misclassifications when focusing on the most confident candidates), but I cannot judge how well these generalize beyond the benchmarks described."
    },
    "abstract": "Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to decode, and unreliable when class probabilities must be extracted from free text. Here, we evaluate compact (0.6B-4B) decision models, which bypass text generation to output class probabilities directly, and fuse them with 3D crystal graph neural networks (GNNs). Standalone decision models rival specialized predictors and similarly sized generative LLMs across experimental and crystal benchmarks, while scaling from 2B down to 0.6B parameters cuts median inference latency by ~38% and single-GPU fine-tuning time by 27-38%. With 3D structures, lightweight fusion of frozen language and geometric representations surpasses both standalone baselines in accuracy and area under the receiver operating characteristic curve (AUROC) across all six task-model combinations. It also improves temperature-calibrated probability quality, lowering negative log-likelihood by up to 12% and Brier score by up to 13% over text alone. Prioritizing the 80% most confident band-gap candidates cuts misclassifications by 27-28% relative to standalone models. More broadly, these findings challenge the default reliance on generative LLMs for scientific screening, establishing compact, non-generative multimodal fusion as a fast, trustworthy blueprint for resource-efficient materials discovery.",
    "source": "arxiv"

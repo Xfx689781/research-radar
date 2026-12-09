@@ -1,7 +1,50 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.09398",
+   "title": "Mathematical Foundations of Statistical Distances and Divergences",
+   "url": "https://arxiv.org/abs/2612.09398",
+   "authors": [
+    "Zhengqi Lin"
+   ],
+   "label": "arXiv:2612.09398v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A set of mathematical lecture notes that organizes probability metrics, information divergences, integral probability metrics, kernel mean embeddings, energy distance, and optimal transport by the mechanism each uses to compare probability distributions, and relates these to convergence modes, variational forms, and statistical experiments.",
+    "plain": "This is a set of notes about the different mathematical yardsticks statisticians use to measure how far apart two probability distributions are, such as how different two patterns of random outcomes look. The notes sort these yardsticks by the mechanism that defines each one, explain which kinds of convergence each can detect, and separate the abstract measures from the estimators and algorithms used to compute them. They illustrate the distinctions with examples from hypothesis testing, distribution shift, model evaluation, and robust decision-making.",
+    "why": "Choosing the right distance between distributions affects which tests, model checks, and robustness guarantees are valid, so a clear map of these families is useful. The text itself does not report new results; its value lies in organizing existing theory and linking it to applications.",
+    "background": "- A probability distribution assigns likelihoods to possible outcomes; comparing two distributions asks how different their outcome patterns are.\n- A \"distance\" or \"divergence\" is a number that measures this difference; divergences need not be symmetric or satisfy the triangle inequality.\n- Convergence of distributions means a sequence of distributions gets closer to a limit in some specified sense; different distances control different senses.\n- Variational representations express a distance as a maximum or supremum over a family of test functions.\n- Optimal transport asks for the cheapest way to reshape one distribution into another.\n- Basic familiarity with measure-theoretic probability and statistical testing helps considerably.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "These notes develop the mathematics of comparing probability laws. The treatment organizes probability metrics, information divergences, integral probability metrics, kernel mean embeddings, energy distance, and optimal transport by the mechanism that defines each comparison. It distinguishes the modes of convergence controlled by the different families, examines their variational representations, and separates population discrepancies from the estimators and algorithms used to compute them. The notes also treat the comparison of statistical experiments and contraction of Markov operators, and use examples from testing, distribution shift, model evaluation, and robust decision-making to connect the mathematical distinctions to applications.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.09468",
+   "title": "Minimax Optimality of the Moderated MMD and Empirical Moderated MMD Based Two-Sample Test",
+   "url": "https://arxiv.org/abs/2612.09468",
+   "authors": [
+    "Tong Li",
+    "Ming Yuan"
+   ],
+   "label": "arXiv:2612.09468v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper analyzes a moderated maximum mean discrepancy (MMD) two-sample test, introducing the \"maximal marginal degrees of freedom\" to control its variance and establish minimax optimality, with adaptive versions and permutation-based calibration using Monte Carlo sampling.",
+    "plain": "The paper studies a statistical test for deciding whether two groups of data come from the same underlying distribution. The authors introduce a measure of how complex the mathematical space used by the test is, and show that under a stated assumption about this measure the test performs as well as is theoretically possible. They also propose adaptive versions that get close to optimal without needing to know the smoothness of the data in advance.",
+    "why": "Two-sample testing is a basic tool in statistics and machine learning, and minimax optimality gives a benchmark for how well any test can detect differences. The text does not say how these results compare with practical applications or other methods, so its wider significance is unclear from the excerpt alone.",
+    "background": "A two-sample test asks whether two sets of samples come from the same distribution. Maximum mean discrepancy (MMD) is a distance between distributions computed using a kernel, a function that measures similarity between data points inside a mathematical space (a reproducing kernel Hilbert space). \"Moderated\" MMD refers to a variant that adjusts the kernel by choosing it from a family. Minimax optimality means no test can do better in the worst case over a class of problems. Degrees of freedom here measure the effective complexity of the space, similar to how the term is used in regression. Permutation testing shuffles labels to build a null distribution, and Monte Carlo approximation estimates this by random sampling, which keeps the type I error (false alarm rate) under control. Adaptive tests adjust to unknown smoothness of the data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we consider the moderated MMD-based two-sample test. An important quantity called maximal marginal degrees of freedom is introduced. Similar in spirit to the effective degrees of freedom, the maximal marginal degrees of freedom can also represent the complexity of the reproducing kernel Hilbert space. In this work, it plays an important role in the following two aspects. First, it controls the variance of the moderated MMD-based test statistic and therefore determines whether the minimax optimality can be attained. Second, it determines how many samples are required to make the empirical moderated kernel sufficiently close to the moderated kernel. We show that under proper assumption of the maximal marginal degrees of freedom, the moderated MMD-based two-sample test is minimax optimal, and present a condition on the size of the empirical moderated kernel so that the associated test is minimax optimal as well. Adaptive tests are proposed, which achieve an almost optimal rate without having to know the regularity condition of the underlying distributions. All tests are performed using the permutation approach with Monte Carlo approximation so that the type I error rate is controlled rigorously. The number of required Monte Carlo samples is also provided.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10912",
    "title": "Population Robustness and Uncertainty Quantification under Local Tilts",
@@ -16,12 +59,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper develops a local influence-functional framework that maps small distributional tilts of the population to shifts in a statistical parameter, with consistency and confidence-set guarantees for robustness quantification.",
-    "plain": "Statisticians often ask how much an estimate would change if the data were contaminated by outliers, missing values, or deliberate tampering. This paper looks at a version of that question where the whole underlying population shifts slightly, not just a few samples are removed. The authors offer general tools to find the direction of shift that matters most, estimate it, and build confidence sets around the resulting effect.",
-    "why": "Most earlier robustness methods give conservative worst-case bounds or only consider dropping samples, so this work aims for more usable, inference-ready measures of stability. The text does not indicate how widely the approach will be adopted, and its results are stated only for infinitesimal shifts, so its reach beyond that local setting is unclear.",
+    "ai": true,
     "background": "- Estimator: a rule that computes a parameter (such as a mean or regression coefficient) from data.\n- Influence function: a standard measure of how much an estimate moves when one data point is removed or changed.\n- Distributional tilt: a small reweighting of the population's probability distribution, as opposed to changing individual points.\n- Local (infinitesimal) shift: a very small change in the distribution, so that linear approximations apply.\n- Confidence set: a range of plausible parameter values that contains the truth with a stated probability.\n- Hypothesis testing: a procedure for deciding whether data are consistent with a claimed value.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops a local influence-functional framework that maps small distributional tilts of the population to shifts in a statistical parameter, with consistency and confidence-set guarantees for robustness quantification.",
+    "plain": "Statisticians often ask how much an estimate would change if the data were contaminated by outliers, missing values, or deliberate tampering. This paper looks at a version of that question where the whole underlying population shifts slightly, not just a few samples are removed. The authors offer general tools to find the direction of shift that matters most, estimate it, and build confidence sets around the resulting effect.",
+    "why": "Most earlier robustness methods give conservative worst-case bounds or only consider dropping samples, so this work aims for more usable, inference-ready measures of stability. The text does not indicate how widely the approach will be adopted, and its results are stated only for infinitesimal shifts, so its reach beyond that local setting is unclear."
    },
    "abstract": "We study robustness and stability in statistical estimation that deviates from conventional sampling error due to outliers, missing data or adversarial corruption of the samples. Previous works primarily study the consequences of removing portions of the samples, while we focus on robustness quantification in statistical inferential questions when there is a potential population tilt. We provide generic approaches to identify consequences of the tilts, estimate the most influential tilt direction, infer problem-specific parameters and build confidence sets for them. Our methodology amounts to studying local tilts through the influence functional, which---unlike usual influence functions that measure the variation in the parameter due to removal of a sample---maps arbitrary distributional tilts to parameter shifts. Existing approaches often provide conservative worst-case guarantees and fall short of providing inferential power to population-level stability. We address these two limitations in the local sense---that is, when the distribution shift is infinitesimal. Our way of quantifying robustness provides consistency and inferential guarantees, with applications to hypothesis testing and generating confidence sets. We apply this framework to both simulated data and real-world datasets to evaluate the impact of distribution shifts with uncertainty quantification.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper formalizes federated two-sample testing across silos via kernel mean embeddings and MMD, derives nonasymptotic minimax testing rates in terms of silo count, sparsity, and per-silo sample size, and proposes an adaptive test without raw-data sharing that attains these rates up to log factors.",
-    "plain": "Several data holders (called silos) each have samples from two possible distributions, and the question is whether the two distributions are the same everywhere. The paper asks how hard this check is when the difference shows up in only a few silos (sparse) versus many (dense). It derives the best achievable accuracy limits for such tests and proposes a test that gets close to those limits without sharing raw data.",
-    "why": "Federated settings, where data cannot be pooled for privacy or regulatory reasons, make statistical testing harder, and this work gives precise limits on what is achievable. The text does not indicate specific applications or empirical validation, so its practical reach beyond theory is unclear from the excerpt alone.",
+    "ai": true,
     "background": "- Two-sample test: a statistical test deciding whether two samples come from the same distribution.\n- Federated setting: data is split across several holders (silos) who keep their data locally.\n- Kernel mean embedding: a way to represent a whole distribution as a single point in a function space, so distributions can be compared.\n- Maximum mean discrepancy (MMD): a distance between two distributions computed from these embeddings; zero when they are equal.\n- Minimax rate: the best worst-case sample requirement any test can achieve, showing how difficulty scales with parameters.\n- Sparse vs. dense alternatives: the difference appears in few silos versus many.\n- Adaptive test: a test that does not need to know the sparsity level in advance.\n- Nonasymptotic: results hold for finite sample sizes, not only as sizes go to infinity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper formalizes federated two-sample testing across silos via kernel mean embeddings and MMD, derives nonasymptotic minimax testing rates in terms of silo count, sparsity, and per-silo sample size, and proposes an adaptive test without raw-data sharing that attains these rates up to log factors.",
+    "plain": "Several data holders (called silos) each have samples from two possible distributions, and the question is whether the two distributions are the same everywhere. The paper asks how hard this check is when the difference shows up in only a few silos (sparse) versus many (dense). It derives the best achievable accuracy limits for such tests and proposes a test that gets close to those limits without sharing raw data.",
+    "why": "Federated settings, where data cannot be pooled for privacy or regulatory reasons, make statistical testing harder, and this work gives precise limits on what is achievable. The text does not indicate specific applications or empirical validation, so its practical reach beyond theory is unclear from the excerpt alone."
    },
    "abstract": "In this paper, we study a two-sample testing problem in a federated setting, where each silo $v \\in \\{1,\\dots,N\\}$ has access to observations coming from a pair of probability measures $P_v,Q_v$. The goal is to test the global null hypothesis $P_v=Q_v$ at every silo against the alternative under which they differ at one to $k$ of them. As a first contribution, we formalize this testing problem in terms of kernel mean embeddings and the maximum mean discrepancy (MMD). We then derive nonasymptotic minimax rates of testing that quantify the joint effects of the number of silos $N$, the sparsity level $k$, and the number of observations per silo. Finally, we propose an adaptive test that avoids raw-data sharing and achieves minimax rates up to logarithmic factors.",
    "source": "arxiv"

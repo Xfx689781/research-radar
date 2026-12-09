@@ -1,7 +1,52 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.11191",
+   "title": "Semi-admissible toric resolution of Newton non-degenerate surface singularities",
+   "url": "https://arxiv.org/abs/2612.11191",
+   "authors": [
+    "Christophe Eyral",
+    "Mutsuo Oka",
+    "\\\"Oznur Turhan"
+   ],
+   "label": "arXiv:2612.11191v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper introduces a \"semi-admissible\" subdivision procedure for toric resolutions of Newton non-degenerate surface singularities, avoiding the non-compact exceptional divisors that standard admissible subdivisions produce in the non-convenient case.",
+    "plain": "The paper is about how to smooth out a certain kind of pointed or singular shape defined by polynomial equations, by cutting it up with a standard geometric tool called toric resolution. The usual method sometimes adds extra, unnecessary cutting steps when the shape is \"non-convenient\" (roughly, when it fails to meet one of the coordinate axes in the expected way). The authors propose a modified way of subdividing the relevant geometric diagram that avoids those extra steps while remaining practical to compute with.",
+    "why": "The text states only that the new procedure removes an unnecessary drawback of existing methods and stays efficient for computation; it does not give results or examples in the abstract. Its relevance lies in the practical computation of resolutions of singularities, though the text does not say what wider applications it may have.",
+    "background": "- Singularity: a point where a geometric surface fails to be smooth, like the tip of a cone.\n- Resolution of singularities: replacing a singular surface with a smooth one, usually by blowing up points and curves; the new pieces added are called exceptional divisors.\n- Toric geometry: a way of studying shapes using lattice points and convex polygons (Newton diagrams) built from the exponents of a polynomial.\n- Newton non-degenerate: a genericity condition on the polynomial's coefficients and its Newton diagram that makes the toric method work.\n- Admissible vs. semi-admissible subdivision: ways of slicing the Newton diagram into cones that determine the blow-ups; \"compact\" pieces are the bounded, desirable ones.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Toric resolutions of Newton non-degenerate functions and surfaces with isolated singularities based on subdivisions of the dual Newton diagram (known as \"admissible\" subdivisions) typically produce non-compact exceptional divisors in the non-convenient case, thereby introducing unnecessary blow-ups in the resolution of the surface singularity. In the present paper, we introduce a new subdivision procedure, which we refer to as the \"semi-admissible subdivision procedure\", that overcomes this drawback and is still well-suited to effective computations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.08734",
+   "title": "Tropical algebraic dimensions",
+   "url": "https://arxiv.org/abs/2612.08734",
+   "authors": [
+    "Shu Kawaguchi",
+    "Kazuhiko Yamaki"
+   ],
+   "label": "arXiv:2612.08734v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper defines tropical algebraic dimension for certain polyhedral spaces via a tropical version of algebraic independence, and shows that smooth compact irreducible tropical varieties of every dimension n ≥ 2 can realize every tropical algebraic dimension from 0 to n, using real tori with integral structures and universal tropical abelian varieties.",
+    "plain": "Tropical geometry replaces ordinary algebraic shapes with piecewise-linear skeletons made of straight line segments and flat polygonal pieces. This paper sets up a notion of \"dimension\" for such skeletons, based on a tropical analogue of algebraic independence (whether quantities can be varied freely without satisfying a hidden polynomial relation). The authors show that for each dimension n of at least 2 and each value k from 0 to n, there is a compact, smooth, irreducible tropical variety of dimension n whose tropical algebraic dimension equals k.",
+    "why": "The result shows that this new dimension invariant does not always match the ordinary dimension, which is a useful fact for understanding how tropical objects differ from their classical counterparts. The text does not say how widely the notion will be used, so its broader significance is unclear from this abstract alone.",
+    "background": "- Algebraic variety: the solution set of a system of polynomial equations, and its dimension (number of free parameters).\n- Algebraic independence: a set of quantities is independent if no nonzero polynomial relation holds among them; the maximal size of such a set measures an object's algebraic dimension.\n- Tropicalization: a limiting process that turns polynomial equations into piecewise-linear equations, producing a polyhedral skeleton.\n- Polyhedral space / tropical variety: a space built from flat polyhedral pieces glued together, the tropical analogue of a variety.\n- Irreducible, smooth, compact: the object cannot be split into smaller pieces, has no singular points, and is bounded.\n- Real torus and abelian variety: standard examples of group-like spaces; \"integral structure\" refers to a lattice-based way of defining them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Translating algebraic independence into tropical language yields the notion of tropical algebraic independence. Using this, we introduce the notion of tropical algebraic dimensions for certain classes of polyhedral spaces. A compact irreducible polyhedral curve has tropical algebraic dimension one, while the tropicalization of an irreducible projective variety of dimension $n$ has tropical algebraic dimension $n$. For any $n \\geq 2$ and $0 \\leq k \\leq n$, we show the existence of a compact irreducible smooth tropical variety of dimension $n$ with tropical algebraic dimension $k$. In fact, such examples are given by real tori with integral structures. A key ingredient of the proof is universal tropical abelian varieties under real tori with integral structures, which are also of independent interest.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11623",
    "title": "The covering genus of the moduli space of curves",
@@ -13,12 +58,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proves that, for large genus g, the minimal genus of a curve passing through a general point of the moduli space M_g tends asymptotically to g, strengthening the Harris–Mumford result that M_g is of general type.",
-    "plain": "The paper studies the space that parametrizes all smooth curves of a given genus (roughly, how many holes a surface has). Earlier work by Harris and Mumford showed that no simple rational curve (one like a sphere) can pass through a typical point of this space. This paper sharpens that result: it shows that the simplest curve that can pass through a typical point must have genus close to g, the full genus itself.",
-    "why": "It gives a quantitative version of a well-known structural fact about the moduli space, so it says more than the earlier \"no rational curves\" statement. The text also says the result is complementary to work by Landesman and Litt on geometric local systems, via variations of Hodge structures; I am not sure of the details of that connection from the abstract alone.",
+    "ai": true,
     "background": "- Moduli space M_g: the space whose points are smooth algebraic curves of genus g (genus = number of \"handles\" of the curve's surface).\n- Genus of a curve: the count of holes in the surface it traces; a rational curve has genus 0.\n- Covering genus: the smallest genus of a curve that passes through a general (typical) point of the space.\n- General type: a strong positivity property of a variety, implying it has no dense family of rational curves.\n- Variations of Hodge structures and local systems: advanced tools for how geometric data changes as the curve moves; only needed for the connection to Landesman–Litt.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that, for large genus g, the minimal genus of a curve passing through a general point of the moduli space M_g tends asymptotically to g, strengthening the Harris–Mumford result that M_g is of general type.",
+    "plain": "The paper studies the space that parametrizes all smooth curves of a given genus (roughly, how many holes a surface has). Earlier work by Harris and Mumford showed that no simple rational curve (one like a sphere) can pass through a typical point of this space. This paper sharpens that result: it shows that the simplest curve that can pass through a typical point must have genus close to g, the full genus itself.",
+    "why": "It gives a quantitative version of a well-known structural fact about the moduli space, so it says more than the earlier \"no rational curves\" statement. The text also says the result is complementary to work by Landesman and Litt on geometric local systems, via variations of Hodge structures; I am not sure of the details of that connection from the abstract alone."
    },
    "abstract": "Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive. We prove a quantitative strengthening of this result and show that the minimal genus of a curve passing through a general point of M_g tends asymptotically to g. Viewed in terms of variations of Hodge structures, our result is complementary to the results of Landesman and Litt on geometric local systems on very general curves.",
    "source": "arxiv"
@@ -34,12 +79,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper computes the rational cohomology ring and mixed Hodge structure of the space of GIT-stable plane quartic curves (those with at most nodes and cusps), and determines the ring maps induced by quotients, orbit maps, and inclusion of nodal quartics.",
-    "plain": "The paper studies the collection of all four-degree curves drawn on a flat plane that have only mild singularities (nodes and cusps, which are simple pinch-points and kinks). It looks at three related spaces: the equations defining these curves, the curves themselves, and the space of curves considered up to rescaling and change of coordinates. The authors compute the algebraic \"fingerprint\" (cohomology ring) of the curve space and show how the natural maps between these spaces act on it.",
-    "why": "The text reports a contrast with the smooth and nodal-only cases: the orbit map hits only one of three generators, and no division theorem holds. It also states that the moduli space of nodal quartics is the quotient of the GIT-stable cohomology ring by one class of degree four. The text does not say more about wider applications, so the broader significance is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Plane quartic: a curve of degree four given by a polynomial equation in three variables, drawn in the complex projective plane.\n- Node and cusp: simple singular points where a curve crosses itself or comes to a sharp point.\n- GIT-stable (geometric invariant theory): a selection criterion that keeps curves with well-behaved symmetry properties, giving a manageable quotient space.\n- Moduli space: a space whose points are curves up to isomorphism (relabeling of coordinates).\n- Rational cohomology ring: an algebraic invariant that counts holes-like features of a space and how they multiply together.\n- Mixed Hodge structure: extra data refining cohomology with weight and type information.\n- Orbit map: sending a group element to the transformed curve; general and projective linear groups are the symmetry groups of coordinate changes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper computes the rational cohomology ring and mixed Hodge structure of the space of GIT-stable plane quartic curves (those with at most nodes and cusps), and determines the ring maps induced by quotients, orbit maps, and inclusion of nodal quartics.",
+    "plain": "The paper studies the collection of all four-degree curves drawn on a flat plane that have only mild singularities (nodes and cusps, which are simple pinch-points and kinks). It looks at three related spaces: the equations defining these curves, the curves themselves, and the space of curves considered up to rescaling and change of coordinates. The authors compute the algebraic \"fingerprint\" (cohomology ring) of the curve space and show how the natural maps between these spaces act on it.",
+    "why": "The text reports a contrast with the smooth and nodal-only cases: the orbit map hits only one of three generators, and no division theorem holds. It also states that the moduli space of nodal quartics is the quotient of the GIT-stable cohomology ring by one class of degree four. The text does not say more about wider applications, so the broader significance is unclear from this excerpt alone."
    },
    "abstract": "We consider three spaces associated with GIT-stable quartic curves in the complex projective plane, that is, with plane quartics that have at most nodes and cusps: the space of their equations, the space of the curves themselves, and their moduli space. We compute the rational cohomology ring of the space of curves, together with its mixed Hodge structure. We then determine explicitly the ring homomorphisms induced by the quotient maps between the three spaces, by the orbit maps of the general linear and the projective linear group, and by the inclusion of nodal quartics, whose cohomology was computed by Berdnikov, Gorinov and Konovalov. In contrast with smooth and nodal quartics, the orbit map reaches only one of the three generators of the cohomology of the general linear group, the one of degree five, and no division theorem holds. The cohomology ring of the moduli space of nodal quartics turns out to be the quotient of that of GIT-stable quartics by a single class of degree four.",
    "source": "arxiv"

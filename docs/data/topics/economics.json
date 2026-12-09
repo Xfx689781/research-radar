@@ -1,7 +1,53 @@
 {
  "slug": "economics",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "papers": [
+  {
+   "uid": "arxiv:2612.10038",
+   "title": "Generalized Covariance Online Estimator and Sample Split Inference",
+   "url": "https://arxiv.org/abs/2612.10038",
+   "authors": [
+    "Joann Jasiak",
+    "Aryan Manafi Neyazi"
+   ],
+   "label": "arXiv:2612.10038v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "The paper proposes an online, stochastic-gradient-descent version of a generalized covariance estimator for dynamic nonlinear models, plus a sample-split test whose statistic is asymptotically chi-squared for stored multivariate time series and adjusted for departures from that distribution in streaming settings.",
+    "plain": "Many economic and financial data sets arrive continuously, and standard statistical methods need the whole data set at once. This paper develops a way to fit time-dependent nonlinear models and test them as data stream in, by updating estimates step by step rather than all at once. The authors also describe a test that splits the data into partly overlapping training and test parts to check the model.",
+    "why": "Real-time analysis of large streaming data is increasingly important in economics and finance, and the paper offers a way to attach formal tests to such analysis. The text only describes the approach and simulation illustrations, so its practical performance and how it compares with existing methods cannot be judged from this summary alone.",
+    "background": "- Estimator: a rule for computing model parameters from data.\n- Nonlinear dynamic model: a model where current values depend on past values in a non-proportional way, as in many time series.\n- Stochastic gradient descent (SGD): an iterative method that updates estimates using one observation or small batch at a time, useful for streaming data.\n- Generalized covariance (GCov) test: a test of whether a model's leftover errors are unrelated across time and variables, based on their covariances.\n- Chi-squared distribution: a standard reference distribution for test statistics, used to get p-values.\n- Sample split: dividing data into a training part to fit the model and a test part to check it, to avoid biased conclusions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce a Generalized Covariance Online (GCovOnline) estimator with Stochastic Gradient Descent (SGD) algorithm for the estimation of dynamic nonlinear models from streaming and potentially large datasets in real time. For online inference, we propose a sample split-based Generalized Covariance (GCov) test with a test statistic computed from partially overlapping training and test sets. In application to collected and stored datasets of observations on multivariate time series, this method provides GCov test statistics with a known limiting $\\chi^2$ distribution for any consistent estimator of the model. In online applications to streaming data, the sample split improves the inference and adjusts the online GCov test statistic for departures from the limiting $\\chi^2$ distribution. The approach is illustrated by simulations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11288",
+   "title": "Exposed does not mean hosed: understanding AI potential at work",
+   "url": "https://arxiv.org/abs/2612.11288",
+   "authors": [
+    "Morgan R. Frank",
+    "Daniel Rock",
+    "Matthew Beane",
+    "Benjamin Labaschin"
+   ],
+   "label": "arXiv:2612.11288v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A Perspective arguing that AI exposure measures are often over-read as job-loss forecasts, diagnosing four measurement failures and proposing a research agenda that links exposure to adoption, task change, job restructuring and job loss.",
+    "plain": "Many news stories and policy debates treat \"AI exposure\" scores, which rate how much of a job's work AI could in principle do, as proof that AI will eliminate jobs. This paper argues that such scores only show where work could change, not whether, when or how it will change. The authors list four common problems with how these measures are built and described, suggest more careful ways to measure them, and outline research questions and guidance for policymakers and the public.",
+    "why": "Exposure scores feed into public and policy conversations about AI and employment, so misreading them can shape decisions. The paper's main point, that exposure is an input to analysis rather than a forecast, is a useful check for anyone reading claims about AI and jobs; the text itself does not report new empirical results.",
+    "background": "- AI exposure measure: a score estimating how much of a job's tasks overlap with what AI systems can do. It describes possibility, not outcome.\n- Task-based view of work: jobs are seen as bundles of tasks, which can be changed, automated, or left alone separately.\n- Adoption: whether and how firms and workers actually use a technology, which depends on cost, regulation, skills and organisational choices.\n- Uncertainty interval: a range of plausible values around an estimate, rather than a single number.\n- Semantic similarity: a measure of how closely the meaning of task descriptions matches AI capabilities, usually on a continuous scale.\n- Perspective article: an expert opinion and agenda piece, not an empirical study.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "AI exposure measures are widely cited in media and policy discussions as evidence that AI will eliminate jobs, but this reading goes well beyond what they show. Exposure indicates where work could change, not whether, when or how change will occur. In this Perspective, we diagnose four failure modes in how exposure is measured and communicated: ambiguity about what is being measured, unquantified uncertainty, restrictive representations of work and the omission of adoption context. We describe what better measurement looks like, including activity-based representations of work, continuous semantic measures of how closely tasks overlap with AI capabilities, and uncertainty intervals. We then set out a research agenda linking exposure to adoption, task change, job restructuring and job loss, and offer guidance for policy makers and the public on reading exposure evidence. Exposure measures are valuable inputs to downstream analysis, but they are not stand-alone forecasts of wages, employment or training needs.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08511",
    "title": "The evolution of econometric methods: AI-augmented topic modeling",
@@ -20,12 +66,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "A two-stage pipeline, using a large language model to extract and align concept definitions and a biterm topic model to estimate topics, maps how methodological econometrics papers in thirteen economics journals changed from 1980 to 2020.",
-    "plain": "This paper asks how the statistical tools economists use to analyze data have shifted over four decades. The authors read close to 9,000 methods papers from thirteen economics journals and used an AI language model to pull out the key concepts in each paper, then grouped those concepts into broader research topics. They report three overlapping waves: early work on linear regression and on production and demand, time-series research peaking around 2000, and a later rise in methods for estimating treatment effects, whose average topic weight more than tripled.",
-    "why": "It offers a traceable, data-driven way to describe the history of a research field, which could help researchers and editors see where methods attention has moved. The text does not show how well the automated pipeline matches expert judgment, so the exact shares and timings should be read as the authors' estimates.",
+    "ai": true,
     "background": "- Econometrics: the branch of economics that develops and applies statistical methods to economic data.\n- Linear regression: a basic method for estimating how one variable relates to others.\n- Treatment-effect identification: methods for working out the causal impact of a policy or intervention.\n- Time-series: methods for data collected over time, such as prices or GDP by quarter.\n- Structural methods: models built from explicit assumptions about economic behavior, used to simulate or evaluate policies.\n- Top-five journals: the five most prestigious general economics journals, used here as a comparison group.\n- Topic model: an algorithm that finds groups of words or concepts that tend to appear together in documents.\n- Large language model: an AI system trained on large amounts of text, used here to read and summarize paper passages.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A two-stage pipeline, using a large language model to extract and align concept definitions and a biterm topic model to estimate topics, maps how methodological econometrics papers in thirteen economics journals changed from 1980 to 2020.",
+    "plain": "This paper asks how the statistical tools economists use to analyze data have shifted over four decades. The authors read close to 9,000 methods papers from thirteen economics journals and used an AI language model to pull out the key concepts in each paper, then grouped those concepts into broader research topics. They report three overlapping waves: early work on linear regression and on production and demand, time-series research peaking around 2000, and a later rise in methods for estimating treatment effects, whose average topic weight more than tripled.",
+    "why": "It offers a traceable, data-driven way to describe the history of a research field, which could help researchers and editors see where methods attention has moved. The text does not show how well the automated pipeline matches expert judgment, so the exact shares and timings should be read as the authors' estimates."
    },
    "abstract": "We measure how econometric research changed from 1980 to 2020 across nearly 9,000 methodological papers in thirteen economics journals, using a two-stage pipeline that separates concept construction from topic estimation. A large language model groups expressions for the same concept within each paper and defines each in context; explicit similarity rules align these definitions across papers into concept classes that remain traceable to the source texts. A biterm topic model recovers research topics from co-occurring concepts; under mild conditions, the topics are identified when each has at least two concepts of its own. We find three overlapping waves: early emphasis on linear regression and on production and demand, time-series research that peaked around 2000, and a later expansion of treatment-effect identification, whose mean topic weight more than tripled. Many of these shifts appeared earlier in the top-five journals, which late in the sample also concentrated more on structural methods.",
    "source": "arxiv"
@@ -41,12 +87,12 @@
    "primary_category": "stat.CO",
    "date": "2026-12-08",
    "summary": {
-    "one_liner": "The paper proposes \"chat-first\" data analysis, where an LLM only interprets requests and picks from pre-validated econometric tools (implemented in Rust and exposed via the Model Context Protocol), so that only metadata and aggregate results ever leave the user's machine.",
-    "plain": "Many people now upload a dataset to a chatbot and ask it to run statistics, but the chatbot writes and runs its own code on a remote computer, so the results are hard to check, hard to repeat, and may break privacy rules. This paper describes a different setup: the chatbot only understands the question and chooses from a library of ready-made, tested statistical methods, and the raw data never leaves the user's computer. The authors report that their system completed about 96% of scored steps in an end-to-end test, and that small language models could also pick the right tool in a single-turn benchmark.",
-    "why": "It addresses a real and growing concern about trust, reproducibility and data privacy when AI tools analyse sensitive data, and it shows that fully local use on consumer hardware may be feasible. The evidence is still from the authors' own evaluation, so how well it generalises to real users and harder tasks is untested in the text.",
+    "ai": true,
     "background": "- Large language model (LLM): an AI system that generates text and can be connected to tools.\n- Model Context Protocol (MCP): a standard way for an AI model to call external software tools.\n- Econometrics: statistical methods for economic data, such as regression (relating one variable to others), panel data (repeated observations of the same units over time) and time series (data ordered in time).\n- Validation against R: checking that results match those of established statistical software (R) on reference cases.\n- Metadata and aggregates: summary information such as column names, counts, and averages, rather than individual records.\n- Parameter size (e.g. 3B): the number of learned weights in a model; smaller models need less computing power to run locally.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper proposes \"chat-first\" data analysis, where an LLM only interprets requests and picks from pre-validated econometric tools (implemented in Rust and exposed via the Model Context Protocol), so that only metadata and aggregate results ever leave the user's machine.",
+    "plain": "Many people now upload a dataset to a chatbot and ask it to run statistics, but the chatbot writes and runs its own code on a remote computer, so the results are hard to check, hard to repeat, and may break privacy rules. This paper describes a different setup: the chatbot only understands the question and chooses from a library of ready-made, tested statistical methods, and the raw data never leaves the user's computer. The authors report that their system completed about 96% of scored steps in an end-to-end test, and that small language models could also pick the right tool in a single-turn benchmark.",
+    "why": "It addresses a real and growing concern about trust, reproducibility and data privacy when AI tools analyse sensitive data, and it shows that fully local use on consumer hardware may be feasible. The evidence is still from the authors' own evaluation, so how well it generalises to real users and harder tasks is untested in the text."
    },
    "abstract": "Using natural language to drive data analysis is an old idea, but large language models (LLMs) have made it suddenly ubiquitous. A widely observed and concerning workflow has users upload a dataset to ChatGPT and ask for an analysis; the model generates and executes code on a remote virtual machine, producing results that are difficult to verify, difficult to reproduce, and incompatible with data-privacy requirements. This paper presents a different approach: chat-first data analytics. It rests on three principles: First, interpretation and computation are separate. Second, methods are pre-validated, not generated. Third, only metadata and aggregates are transmitted, never the dataset itself. The LLM interprets the user's intent and selects tools; pre-implemented, validated methods compute the results. prompt2analytics implements this approach as an econometrics and data analytics library in pure Rust, exposed through the Model Context Protocol (MCP) for integration with LLMs. The library exposes 143 statistical and econometric methods through the chat interface (such as regression, panel data, and time series), of which the core estimators and tests are validated against established R packages (475 entries pinned to R reference cases). We run an end-to-end evaluation of the deployed system through its web interface. It completes 95.8% of scored steps with perfect context retention across conversations. An additional single-turn benchmark over six models and 96 prompts shows that tool selection, parameter extraction, and numerical correctness can be achieved even by small models. A 3B-parameter model scores 84%, nine points below the best cloud model and within about five points of the next two. Fully private usage of prompt2analytics on modern consumer hardware is thus possible and practical.",
    "source": "arxiv"
