@@ -3,43 +3,6 @@
  "updated": "2026-12-09",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.03.770520",
-   "title": "Physiological lipid peroxidation drives epidermal differentiation and links cornification to ferroptosis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770520v1",
-   "authors": [
-    "Kuprasertkul, N.",
-    "Chen, C.",
-    "Magahis, C. T.",
-    "Anderson, A. S.",
-    "Xu, J. P.",
-    "Huang, S.",
-    "Egolf, S.",
-    "Minzaghi, D.",
-    "Dang, Q.-M.",
-    "Ayers, J. L.",
-    "Wang, L.",
-    "Simpson, C. L.",
-    "Grice, E. A.",
-    "Mesaros, C. A.",
-    "Rompolas, P.",
-    "Wellen, K. E.",
-    "Capell, B. C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.03.770520 v1",
-   "primary_category": "cell biology",
-   "date": "2026-12-09",
-   "summary": {
-    "one_liner": "In human epidermis and keratinocyte models, GPX4 inhibition (and lipoxygenase inhibition) shifts lipid peroxidation, lipid composition and ER calcium handling in ways that promote differentiation and cornification, suggesting cornification may be a physiological form of ferroptosis.",
-    "plain": "Skin's outer layer is made of cells that keep maturing until they die and harden into a waterproof barrier, a process called cornification. This paper asks whether a chemical damage process usually linked to a harmful form of cell death, lipid peroxidation (fats in cell membranes being oxidized), also helps skin cells mature. The authors report that blocking GPX4, an enzyme that normally neutralizes these oxidized fats, pushed skin cells toward differentiation and changed their fats and calcium signaling.",
-    "why": "It proposes a new link between a known cell-death pathway, ferroptosis, and normal tissue development, which could matter for skin disease and for how cell death is understood more broadly. The text presents this as a proposal and conceptual framework; how far the link holds beyond the reported models is not established by the abstract alone.",
-    "background": "- Ferroptosis: a form of regulated cell death driven by iron and oxidized fats (lipid peroxidation).\n- GPX4: an enzyme that protects cells by neutralizing oxidized lipids; blocking it tends to trigger ferroptosis.\n- Lipid peroxidation: damage to fats in cell membranes by oxygen-derived reactive molecules.\n- Cornification: the final step of skin cell maturation, where cells die and become a protective, water-resistant layer.\n- Keratinocytes: the main cells of the epidermis (outer skin).\n- Ceramides and hexosylceramides: fat molecules that help build the skin barrier.\n- Endoplasmic reticulum (ER): a cell compartment that folds proteins and stores calcium; the unfolded protein response is a stress signal from it.\n- Organotypic epidermis: a lab-grown model of skin tissue.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Ferroptosis is an evolutionarily conserved form of regulated cell death driven by iron-dependent lipid peroxidation, yet its contribution to normal tissue physiology remains incompletely understood. Epidermal differentiation culminates in cornification, a specialized form of non-apoptotic cell death essential for skin barrier formation. Here, we identify lipid peroxidation as a physiological regulator of epidermal differentiation and uncover mechanistic links between cornification and ferroptosis. Analysis of normal human epidermis revealed a progressive shift toward a pro-peroxidative state during keratinocyte differentiation. Pharmacological inhibition of glutathione peroxidase 4 (GPX4) induced transcriptional programs associated with cornification and remodeled the keratinocyte lipidome, increasing barrier-associated ceramides and hexosylceramides. Conversely, lipoxygenase inhibition attenuated differentiation-associated gene expression. Mechanistically, GPX4 inhibition induced endoplasmic reticulum (ER) lipid peroxidation, activation of the unfolded protein response, and release of ER calcium stores, with calcium mobilization prevented by the lipid radical-trapping antioxidant liproxstatin-1. In vivo, epidermal deletion of Gpx4 induced cornification-associated gene expression and hyperkeratosis, while topical GPX4 inhibition promoted epidermal differentiation. In human organotypic epidermis, GPX4 inhibition induced premature cornification and dyskeratosis, phenotypes reversed by ferrostatin-1. Collectively, these findings reveal a physiological role for lipid peroxidation in coordinating epidermal differentiation, lipid remodeling, and calcium signaling. We propose that epidermal cornification may represent a physiological form of ferroptotic cell death, whereby the epidermis harnesses potentially lethal lipid oxidation to generate a functional tissue barrier. These findings establish a conceptual framework for investigating lipid peroxidation as a regulator of epithelial cell fate and a potential therapeutic target in skin disease.",
-   "source": "biorxiv"
-  },
-  {
    "uid": "biorxiv:10.64898/2026.12.01.770292",
    "title": "Volume EM imaging across tissue, cellular, and sub-cellular scales reveals differences in lamellar body ultrastructure between normal and neoplastic mouse lung",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770292v1",
@@ -56,14 +19,41 @@
    "primary_category": "cell biology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Multiscale electron microscopy (array tomography, FIB-SEM and electron tomography) of a single sample preparation compares lamellar body ultrastructure in healthy and tumor-bearing mouse lung alveolar type II cells.",
-    "plain": "Lungs make a substance called surfactant, which keeps the tiny air sacs from collapsing, and they store it in small compartments called lamellar bodies. This study used several kinds of electron microscopy to look at these compartments in healthy mouse lungs and in lungs with tumors, from whole-tissue views down to fine membrane details. The authors report differences in how the compartments look and how they mature in cells near lung tumors.",
-    "why": "The work moves beyond picking single representative electron microscope images by counting and measuring organelles across many cells and in 3D. It may help explain how lung tumors change surfactant-producing cells, though the abstract does not establish what those changes mean for disease.",
-    "background": "Alveolar type II (AT2) cells are the lung cells that make and store surfactant. Lamellar bodies are lysosome-related storage organelles inside these cells, and they release surfactant when needed. Electron microscopy uses beams of electrons to image very small structures; scanning EM images block faces, and tomography or FIB-SEM (a focused ion beam that shaves thin slices while a scanning electron beam images each new surface) rebuilds them in 3D. Segmentation means tracing and labeling individual structures in those images so they can be measured. Array tomography cuts serial sections and images them to cover large areas.",
+    "one_liner": "Multiscale electron microscopy (array tomography, FIB-SEM, and electron tomography) of a single sample preparation is used to compare lamellar body ultrastructure in healthy and tumor-bearing mouse lung alveolar type II cells.",
+    "plain": "Lungs store and release a slippery coating fluid called surfactant, using small compartments called lamellar bodies inside certain lung cells. This study looked at those compartments in healthy mouse lungs and in lungs with tumors, using several kinds of electron microscopy that zoom from whole tissue down to the fine membranes inside single cells. The authors report differences in how these compartments look and mature in cells near lung tumors.",
+    "why": "Changes in surfactant-storing organelles in tumor-associated cells may matter for understanding lung disease, though the text alone does not establish what those changes mean functionally. The paper also presents a multiscale imaging workflow that the authors suggest could be applied to other membrane-rich organelles.",
+    "background": "- Alveolar type II (AT2) cells are lung cells in the tiny air sacs that make and secrete surfactant, which keeps air sacs from collapsing.\n- Lamellar bodies are specialized storage compartments in AT2 cells, related to lysosomes (cellular recycling compartments); they hold surfactant before release.\n- Electron microscopy uses beams of electrons instead of light to image very fine structures far beyond the reach of ordinary microscopes.\n- Array tomography cuts a sample into many ultrathin serial sections imaged in 2D and stacked to reconstruct structure.\n- FIB-SEM (focused ion beam scanning electron microscopy) removes thin slices of a block with an ion beam while imaging the face, building a 3D picture of a whole cell.\n- Electron tomography tilts a thin sample to reconstruct fine 3D detail, here used to examine membranes and contacts between lamellar bodies.\n- Segmentation means labeling and tracing each structure in the images so it can be measured.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Lamellar bodies (LBs) are specialized lysosome-related organelles that store and secrete pulmonary surfactant in lung alveoli, yet their ultrastructural organization across tissue, cellular, and sub-cellular scales remains incompletely defined. Here, we integrate multiscale electron microscopy to characterize LBs in healthy and neoplastic mouse lung prepared using a single sample preparation protocol. Large-area 2D SEM array tomography (AT) enabled per-cell quantification and comparisons of LB abundance, size, and shape. 3D imaging of healthy and tumor alveolar type II (AT2) cells by focused ion beam scanning electron microscopy (FIB-SEM) followed by segmentation of LBs and LB precursors permitted organelle classification, 3D morphometrics, and intracellular distribution. Electron tomography further resolved membrane architectures and individual LB contacts. These complementary studies thus link tissue-scale remodeling to cell-level changes in morphology to organellar membrane organization in LBs; together, they reveal intriguing alterations in LBs and LB maturation in AT2 cells associated with lung tumors. This multiscale framework and quantitative analysis of LB ultrastructure reveal insights beyond 'representative EM images' and lays the foundation for a generalizable approach for studying membrane-rich organelles in situ.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.771498",
+   "title": "Genomic insertion sites of the Scl-CreERT and Mx1-Cre transgenes disrupt mitochondrial gene expression",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771498v1",
+   "authors": [
+    "Swann, J. W.",
+    "Stewart, E. M.",
+    "Olson, O. C.",
+    "Wright, B. D.",
+    "Proven, M. A.",
+    "Viny, A. D.",
+    "Passegue, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771498 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Long- and short-read whole genome sequencing maps the insertion sites and structures of the widely used Scl-CreERT and Mx1-Cre transgenes in mouse hematopoietic (blood-forming) cells, reporting an altered Echdc2 expression and reduced Micu1 expression linked to them.",
+    "plain": "Researchers often use genetically engineered mice in which a gene-cutting tool called Cre is inserted into the genome to switch genes on or off in blood stem cells. The exact spot where these inserted pieces of DNA land has often been unclear, which can make breeding plans harder and can hide side effects. This study used two kinds of DNA sequencing to pin down where the two common Cre inserts sit and what they look like.",
+    "why": "Mice carrying these tools are used across many experiments, so an unrecognized disruption of a nearby gene could confound results and should be considered when interpreting them. The paper's findings concern gene expression changes near the insertions; the text does not show how much these changes affect the blood-related experiments themselves.",
+    "background": "- Cre-LoxP: a genetic tool where the Cre enzyme cuts DNA at specific sites, used to delete or switch on genes in chosen cells.\n- Transgene: a foreign DNA piece deliberately inserted into an animal's genome.\n- Hematopoietic stem and progenitor cells (HSPC): immature blood-forming cells in bone marrow.\n- Whole genome sequencing: reading an organism's full DNA; short-read methods are accurate but fragment-sized, long-read methods capture longer stretches needed to resolve complex insertions.\n- Intron: a non-coding segment within a gene that is normally removed before the gene's message is made; intron retention means it is wrongly kept.\n- Micu1: a protein that moves calcium into mitochondria, the cell's energy-producing structures.\n- Echdc2: a gene whose function is less characterized in the text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Mouse Cre-LoxP systems are used widely to test gene functions, including the transgenic Scl-CreERT and Mx1-Cre lines that target hematopoietic stem and progenitor cells (HSPC). However, the genomic locations and structures of many transgenes remain incompletely defined, complicating breeding strategies and obscuring potential insertion-associated effects. Here, we combined short and long read whole genome sequencing to resolve insertion sites and structures of the well-established Scl-CreERT and Mx1-Cre transgenes. We find that the Scl-CreERT transgene is integrated into chromosome 4, ~5kb upstream of the gene Echdc2, causing deletion of native genomic sequence and forming a complex insertion containing multiple transgene copies together with an unexpected 28.5kb fragment of bacterial DNA derived from Streptococcus oralis. This insertion is associated with marked overexpression of Echdc2 in hematopoietic cells. We further show that the Mx1-Cre transgene is inserted within an intron of the gene Micu1 on chromosome 10, where it causes local intron retention and reduced expression of the mitochondrial calcium transporter Micu1. Collectively, these findings resolve the genomic structures of two widely used hematopoietic Cre lines, uncover previously unrecognized insertion-associated genetic alterations, and provide practical tools and important context for future studies using these models.",
    "source": "biorxiv"
   },
   {

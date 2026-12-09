@@ -3,6 +3,41 @@
  "updated": "2026-12-09",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.07.26369883",
+   "title": "Peanut Consumption, Circulating Metabolites, and Coronary Heart Disease: A Two-stage Prospective Metabolomic Study among Multi-ethnic Populations",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369883v1",
+   "authors": [
+    "Wang, L.",
+    "Zhang, Y.",
+    "Qi, Q.",
+    "Shu, X.-O.",
+    "Kaplan, R.",
+    "Yu, B.",
+    "Daviglus, M.",
+    "Thyagarajan, B.",
+    "Cai, H.",
+    "Cai, Q.",
+    "Lipworth, L.",
+    "Gupta, D. K.",
+    "Zheng, W.",
+    "Sterling, S.",
+    "Yu, D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.07.26369883 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A two-stage metabolomic study across several multi-ethnic cohorts that identifies blood metabolites associated with peanut intake, and then with coronary heart disease risk, and tests whether a combined peanut-related metabolite score holds up in external populations.",
+    "plain": "This study asks whether eating peanuts leaves a measurable trace in the blood that relates to heart disease. Researchers compared blood samples and diet records from several groups of adults, first in a discovery set and then in separate validation groups. They found a set of blood chemicals linked to peanut intake, and a combined score built from them was linked to lower coronary heart disease risk in some, but not all, of the groups tested.",
+    "why": "Peanuts are a common food, and the study links a reproducible blood pattern to heart disease outcomes, which may help explain diet-disease links. The authors state that causal pathways still need to be clarified, so this is an association study and does not show that peanuts prevent heart disease.",
+    "background": "- Coronary heart disease (CHD): narrowing or blockage of the arteries that supply the heart, which can cause heart attacks.\n- Metabolomics: measuring many small molecules (metabolites) in blood to see what the body is doing, including traces of food.\n- Metabolite: a small chemical produced by the body or broken down from food.\n- Nested case-control study: researchers pick people who developed a disease and matched people who did not, from within a larger cohort, and compare their stored samples.\n- Discovery and validation: findings from one dataset are tested in separate datasets to check they are not chance results.\n- Odds ratio (OR): a measure of how much more or less likely an outcome is; values below 1 suggest lower risk.\n- False discovery rate (FDR): a correction for the many statistical tests run at once.\n- Ridge regression: a statistical method used to build a weighted score from many measurements.\n- Sphingolipids: a family of fat-like molecules found in cell membranes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Aims: To identify and validate circulating metabolites associated with peanut intake and coronary heart disease (CHD). Methods: Discovery included 1,740 participants from a nested case-control study of incident CHD within the Southern Community Cohort Study (SCCS), Shanghai Women's Health Study (SWHS), and Shanghai Men's Health Study (SMHS); validation was conducted in the Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial (PLCO; N=2,315) and Hispanic Community Health Study/Study of Latinos (HCHS/SOL; N=5,164). Baseline peanut intake was estimated using food frequency questionnaires or dietary recalls, and circulating metabolites were profiled using untargeted metabolomics. Covariate-adjusted linear and conditional logistic regression assessed peanut-metabolite and metabolite-CHD associations, respectively. Significant findings (FDR <0.1) underwent validation in external cohorts. Peanut metabolite signatures (MetSigs) were constructed by summing validated metabolites weighted by ridge regression coefficients. Results: Discovery identified 92 peanut-related metabolites, including 24 associated with CHD risk (FDR <0.1). Of these, 38 were replicated with peanut intake, mainly lipids (e.g., sphingolipids); seven were further replicated for associations with CHD incidence/mortality, including S-carboxyethylcysteine, N-acetylphenylalanine, sphingomyelin (d18:1/24:1, d18:2/24:0), gamma-glutamylvaline (pooled standardized ORs: 1.15-1.25), and three unnamed metabolites (ORs: 0.76-0.83). The SCCS-derived MetSig was associated with 16% lower CHD risk in SCCS (standardized OR [95%CI]: 0.84 [0.73, 0.97]) and 23% lower CHD mortality in PLCO (0.77 [0.63, 0.94]); the SWHS/SMHS-derived MetSig showed inverse but nonsignificant associations with CHD outcomes in SWHS/SMHS, PLCO, and HCHS/SOL. Conclusions: Peanut intake was associated with a reproducible circulating metabolite profile linked to lower CHD risk. Further research should clarify causal pathways and population differences.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.04.26369508",
    "title": "Human Rift Valley fever virus exposure in Gambian communities with documented livestock transmission: a pilot sero-survey",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369508v1",
@@ -22,37 +57,14 @@
    "primary_category": "epidemiology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A 2023 pilot cross-sectional sero-survey of 99 adults with livestock contact in six Gambian districts found 9.1% RVFV IgG seropositivity, rising with age, with no clear livestock-related risk factor and no RT-PCR-positive samples.",
-    "plain": "Rift Valley fever is a disease that spreads from animals to people through mosquito bites. This small study checked blood from 99 adults who work closely with livestock in The Gambia for antibodies, which are signs that the body was infected at some point in the past. About 9 in 100 had these antibodies, and older people were more likely to have them, though no specific animal-related activity clearly stood out.",
-    "why": "The study is the first human serological data for The Gambia, as far as the authors know, and it adds to evidence that the virus circulates in West African livestock and people. Because the sample is small and was recruited by convenience, the findings are preliminary and cannot establish how people are being exposed.",
-    "background": "- Rift Valley fever (RVF) is a mosquito-borne viral disease that affects livestock and people; it is a WHO priority zoonosis (spreads between animals and humans).\n- Serology detects antibodies in blood, showing past infection, not necessarily current infection.\n- RT-PCR detects viral genetic material and indicates active infection; here no sample was positive.\n- Competitive ELISA is a lab test for antibodies; the authors report it against a gold-standard neutralisation test.\n- Firth penalised logistic regression is a statistical method suited to small numbers of cases; odds ratios compare the chance of seropositivity between groups.\n- Wide confidence intervals (e.g., butchers OR 4.34, 95% CI 0.97–18.39) mean the estimates are imprecise and include no effect.",
+    "one_liner": "A 2023 pilot cross-sectional sero-survey of 99 adults with livestock contact in six Gambian districts found 9.1% RVFV-IgG seropositivity, with seropositivity rising with age and no clear livestock-related risk factor.",
+    "plain": "Rift Valley fever is a disease that spreads from animals to people through mosquito bites, and it is a concern in West Africa. This study tested blood samples from 99 adults who work with livestock in The Gambia to see whether they had been infected in the past. About 9% had antibodies showing earlier exposure, and older people were more likely to show them, while no active virus was found in any sample.",
+    "why": "It is the first human serological data for RVF in The Gambia, to the authors' knowledge, and it fills a gap in a region where the virus already circulates in livestock. The small sample and lack of identified risk factors mean the findings are preliminary and mainly point toward the need for larger human, animal and mosquito studies.",
+    "background": "- Rift Valley fever (RVF): a viral disease spread mainly by mosquitoes, affecting livestock such as cattle, sheep and goats, and sometimes people.\n- Serology / sero-survey: testing blood for antibodies, which show whether a person was exposed to a virus in the past, rather than whether they are currently infected.\n- RT-PCR: a lab test that detects the virus's genetic material, indicating active infection; here, no sample was positive.\n- ELISA (IgG): a lab antibody test; the competitive version was reported in the text as very accurate against a gold-standard neutralisation test.\n- Seroprevalence with confidence interval: the share of people with antibodies, with a range showing uncertainty (here 4.2% to 16.6%).\n- Firth logistic regression: a statistical method suited to small numbers of cases; odds ratios compare how likely an outcome is across groups.\n- Convenience sampling: participants were recruited by availability rather than random selection, so results may not represent the wider population.",
     "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "Background: Rift Valley fever (RVF) is a mosquito-borne priority zoonosis. Despite growing evidence of RVF virus (RVFV) circulation in livestock and people across West Africa, no human sero-epidemiological data exist for The Gambia to our knowledge. We investigated evidence of human RVFV exposure in communities where a previous livestock sero-survey found high cattle RVFV force of infection. Methods: In 2023, we conducted a cross-sectional pilot sero-survey of 99 adults with livestock contact in six districts, recruited through convenience sampling. Samples were screened for RVFV and five other arboviruses by a custom multiplex real-time RT-PCR and subsequently tested for RVFV-specific IgG using a competitive-ELISA (reported Se=100% and Sp=98.49% against gold-standard neutralisation test). Seropositivity was described by district and age-group. Univariable Firth penalised-likelihood logistic regression, unadjusted and age-adjusted, were used to explore associations with demographic and livestock-related exposures. Results: No sample was RT-PCR positive. Nine participants were RVFV seropositive (9.1%, 95% exact CI: 4.2-16.6). Seropositivity increased across age-groups (trend test, p=0.033). The odds of seropositivity increased 2.11-fold per standard-deviation of midpoint-derived age (12.92 years; 95% CI: 1.05-4.70, p=0.035). No livestock-related exposure was clearly associated with seropositivity, although butchers had the highest age-adjusted estimated odds (OR=4.34, 95% CI: 0.97-18.39). Conclusions: This pilot provides preliminary serological evidence of past human RVFV exposure at the human-livestock interface in The Gambia. The small number of seropositive participants limits the precision of exposure-specific estimates and prevents identification of independent risk factors. Larger studies that integrate human, livestock and mosquito surveillance are needed to characterise human RVFV exposure and potential transmission pathways.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.04.26369711",
-   "title": "Variant-dependent fecal shedding improves wastewater informed estimation of infectious disease prevalence",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369711v1",
-   "authors": [
-    "Beckett, S. J.",
-    "Cheung, C.",
-    "Weitz, J. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.04.26369711 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-12-09",
-   "summary": {
-    "one_liner": "Using publicly available Scottish data, the paper compares a wastewater-derived COVID-19 prevalence model with household survey prevalence and attributes the remaining gaps to variant-specific differences in fecal viral shedding.",
-    "plain": "Counting confirmed clinical cases gives a distorted picture of how many people in a population have an infection, because testing is uneven and many infected people have no symptoms. This paper asks whether measuring virus in sewage can estimate infection levels directly. Using Scottish data from October 2020 to February 2023, the authors report that a wastewater-based model tracked a large household survey of COVID-19 without adjusting its parameters, and that the differences between the two can be explained by how much virus people shed in their feces for different variants.",
-    "why": "Wastewater monitoring is a cheap way to track disease across a whole population, so showing it can give quantitative prevalence estimates matters for public health planning. The text does not establish how widely the approach would transfer to other countries, pathogens, or sewage systems, so its broader significance is uncertain.",
-    "background": "- Prevalence means the share of a population currently infected at a given time.\n- Community Infection Survey: a large household survey in which randomly selected people are tested regardless of symptoms, used here as the reference.\n- Wastewater surveillance: measuring viral genetic material in sewage to infer infection levels in the contributing population.\n- Shedding rate: how much virus a person releases into feces per unit time; it can differ between viral variants.\n- Quasi-steady state approximation: a simplifying mathematical assumption that a system changes slowly enough to be treated as roughly stable over short periods.\n- \"Zero-shot, parameter-free\" means the model was applied without being fitted or tuned to the comparison data.\n- Genomic surveillance: sequencing viral genomes to track which variants are circulating.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Real-time disease prevalence is challenging to estimate, hampering outbreak response efforts. Clinical cases can under-ascertain disease prevalence because they are biased by test availability, uptake, and towards symptomatic carriers. Community wastewater monitoring offers an alternative approach to estimate disease prevalence at scale. However, there are relatively few direct comparisons between wastewater-inferred and appropriately weighted community surveys, raising questions on whether wastewater signals can be used as more than qualitative indicators of spread and, instead, as real-time proxies for infection prevalence. Here, we utilize publicly available data in Scotland to aggregate and compare wastewater-inferred prevalence against large-scale household surveys of COVID-19. Leveraging a quasi-steady state approximation, we show zero-shot, parameter-free concordance between a wastewater-derived prevalence model compared against Community Infection Survey data in Scotland between October 3, 2020 and February 28, 2023. We then show that differences between wastewater and community survey signals can be explained in terms of differences in shedding rates associated with different viral variants. Our results support the need for calibrating wastewater based epidemiological studies against contemporary viral infections, supporting an integrated wastewater, household survey, and genomic surveillance approach to assessing population-level disease prevalence estimates.",
    "source": "medrxiv"
   },
   {

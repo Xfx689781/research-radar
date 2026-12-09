@@ -3,6 +3,35 @@
  "updated": "2026-12-09",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.07.26369707",
+   "title": "AI-driven ambispective analysis and constrained optimization of phase 3 oncology trial eligibility using historical protocols and real-world patient data",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369707v1",
+   "authors": [
+    "Zhao, K.",
+    "Lin, C. Y.",
+    "Ali, S.",
+    "Yin, Z.",
+    "Li, Y.",
+    "Ge, Y.",
+    "Nieva, J.",
+    "Chen, Y.",
+    "Liu, R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.07.26369707 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "ASPECT, an AI framework combining mining of historical trial protocols, simulated enrollment using real-world patient records, and constrained multi-objective optimization, is applied to redesign eligibility criteria for 249 Phase 3 oncology trials.",
+    "plain": "Cancer clinical trials often struggle to enroll enough patients, partly because their rules about who can join are very strict. This paper describes an AI tool called ASPECT that studies those rules using old trial protocols and records from real patients, then suggests looser rules that would let more people in while keeping safety risks in check. In the authors' simulations, most real patients would have been excluded by typical rules, and in one example trial the simulated enrollment rose sharply under the suggested changes.",
+    "why": "Trials that fail to recruit waste time and money and can leave treatments untested in the people who would actually use them, so the question of how eligibility rules shape enrollment matters. The results are simulations and model predictions rather than actual trial outcomes, so they show a possible direction for redesign rather than proof that the revised criteria would work in practice.",
+    "background": "- Eligibility criteria: rules such as age, lab values, or prior treatment that decide who can join a trial.\n- Phase 3 trial: a large late-stage study comparing a treatment against the standard care to test whether it works.\n- Accrual / enrollment: the process of recruiting enough participants; many trials miss their targets.\n- Primary efficacy endpoint: the main measure of whether the treatment worked; the trials discussed did not meet it.\n- Real-world patient data: health records collected outside controlled studies (here, the All of Us research database).\n- Multi-objective optimization: a method for balancing several goals at once, here more enrolled patients versus a limited safety risk.\n- Simulation: a computer model that estimates outcomes under different rules; it is not a real trial.\n- Ambispective: combining looking back at past records with following patients forward in a simulated setting.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Clinical trial eligibility criteria define study populations in oncology, yet their impact on real-world inclusion remains poorly quantified. A previous study showed that up to 71% of NCI-sponsored Phase 3 cancer trials failed to meet accrual goals, often because of restrictive eligibility criteria. Here, we present ASPECT, an AI-driven ambispective framework that integrates retrospective semantic mining of historical protocols, prospective simulation using real-world patient data, and clinically constrained multi-objective optimization (MOO) to support evidence-based eligibility redesign. Applied to 249 Phase 3 oncology trials spanning five cancer types, with reference to 1,937 historical trials and 20,126 real-world patients, ASPECT showed that frequently used criteria were not associated with improved recruitment efficiency and changed little over two decades. On average, 86% of real-world patients were excluded in simulations using the All of Us patient database, driven by a small subset of highly exclusionary rules, with older adults disproportionately affected. In the ATLANTIS Phase 3 case study, which did not meet its primary efficacy endpoint, constrained MOO increased simulated enrollment from 69 to 243 (252.2%), while the model-predicted trial-level serious-adverse-event occurrence probability remained essentially unchanged (0.989 to 0.986). Furthermore, across 10 additional Phase 3 trials that did not meet their primary efficacy endpoints, MOO produced a mean increase in simulated enrollment of 654.3%, while the model-predicted serious-adverse-event occurrence probability decreased in nine trials and increased slightly in one. These findings offer a practical pathway toward more inclusive, evidence-based oncology trial design.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.02.26369469",
    "title": "Validation of the CARG chemotherapy toxicity tool in a Dutch multicenter cohort of older patients with cancer",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369469v1",

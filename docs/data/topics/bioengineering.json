@@ -3,6 +3,68 @@
  "updated": "2026-12-09",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.04.771456",
+   "title": "Engineering a Dynamic 3D Fibrin-Based Model of Osteosarcoma Hematogenous Dissemination and Metastatic Seeding",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771456v1",
+   "authors": [
+    "Neumiller, H. M.",
+    "Nguyen, A. G.",
+    "Pipis, N.",
+    "Sagi, S.",
+    "Charpentier, G.",
+    "Burr, M.",
+    "Rao, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771456 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A two-stage fibrin-then-collagen 3D hydrogel platform, with cells first cultured under spinner-flask flow, is presented as a New Approach Methodology for modeling osteosarcoma cell dissemination and secondary-matrix seeding.",
+    "plain": "Bone cancer (osteosarcoma) often spreads through the bloodstream, and the cancer cells pass through a blood-clot-like gel before settling into tissue. This study built a lab model that mimics that path: cancer cells were first grown in a fibrin (clot-like) gel while being gently stirred in a spinning flask, then moved onto a collagen gel that resembles tissue. Flow caused many cells to be lost, but the cells that remained were more numerous and more metabolically active later on, with fewer of them dividing.",
+    "why": "Few lab models capture the sequence of environments that cancer cells meet during spread, so a tool that lets flow and matrix change be controlled separately may help researchers study metastasis. The text does not show that the model predicts real patient outcomes, so its usefulness beyond the lab is still unproven.",
+    "background": "- Metastasis: cancer spreading from its original site to other organs; the main cause of treatment failure in osteosarcoma, a bone tumor mostly in young people.\n- Hydrogel: a water-swollen gel network used as a scaffold for growing cells in the lab.\n- Fibrin: the protein mesh that forms blood clots; here it stands in for the provisional matrix cells meet in circulation.\n- Collagen type I: the main structural protein of tissue, used here as the secondary-site matrix.\n- Spinner-flask bioreactor: a flask stirred to create fluid flow around cells.\n- Computational fluid dynamics: computer simulation of how fluid moves.\n- ATP: a molecule that indicates cellular energy and metabolic activity; Ki67 is a marker of cells that are actively dividing.\n- Dynamic mechanical analysis and confocal reflectance microscopy: tests of the gel's stiffness and imaging of its fiber structure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Osteosarcoma (OS) is the most common primary malignant bone tumor in adolescents and young adults, with metastatic disease the primary cause of treatment failure. Few 3D biomaterial models reproduce the successive extracellular environments tumor cells encounter as they transit from a provisional, coagulation-derived matrix to the extracellular matrix (ECM) of a secondary site. We developed a sequential fibrin-collagen (FIB-COL) biomaterial platform that couples dynamic culture of a cell-laden provisional matrix with subsequent transfer onto a distinct secondary matrix, modeling selected features of hematogenous dissemination and metastatic seeding. Human 143B OS cells were encapsulated in FIB hydrogels and maintained under static conditions or exposed to flow in a spinner-flask bioreactor for 24 h, then transferred onto type I COL hydrogels for an additional 72 h. Computational fluid dynamics simulations characterized the bioreactor's bulk hydrodynamic environment, and acellular FIB hydrogels were characterized by dynamic mechanical analysis and confocal reflectance microscopy. FIB hydrogels retained their fibrillar network and macroscopic integrity under flow despite greater compaction than static controls. Flow-exposed constructs contained markedly fewer cells and lower ATP content at the end of dynamic culture, consistent with substantial cell loss during flow. After subsequent COL culture, constructs with prior flow exposure exhibited greater nuclear abundance and ATP content but a lower proportion of Ki67-positive cells. This platform establishes a biomaterials-based New Approach Methodology in which flow exposure and ECM transition can be manipulated as independent variables, and shows OS metabolic activity shifts between dynamic and secondary-matrix phases of culture.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.771467",
+   "title": "Designing de-novo proteins with low host-cell toxicity through protein language model screening",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771467v1",
+   "authors": [
+    "Chang, D. H.",
+    "Zhang, H.",
+    "El-Guindy, A.",
+    "Handojo, M. L.",
+    "Kim, D. W.",
+    "Erwin, K. L.",
+    "Carneiro, P.",
+    "Kothapalli, S.",
+    "Wylie, D. C.",
+    "Iyer, V. R.",
+    "Ma, C.-H.",
+    "Forsberg, K. J.",
+    "Finkelstein, I. J.",
+    "Ellington, A. D.",
+    "Wilke, C. O."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771467 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "A study that uses a protein language model (ESM-C) to predict which computationally designed peptide binders are toxic to host bacteria, and proposes a combined filter (ToxSynFilter) plus a ProteinMPNN sampling-temperature adjustment to reduce such toxicity.",
+    "plain": "Scientists who design new proteins on computers often find that many of them harm the bacteria used to make them, which wastes effort when the proteins are tested. In a library of about 7,000 designed peptides, roughly 30% were toxic in a pooled growth test. The authors trained a predictor that flags likely toxic designs from the amino acid sequence alone, and found that it also works on designs made by other popular design programs.",
+    "why": "Toxicity to the production host is an overlooked cause of failed screens in protein design, so a cheap sequence-based filter could save time and money. Whether the approach generalizes beyond the tested peptide binders and bacterial growth assay is not established by the text provided.",
+    "background": "- De-novo protein design: using computer tools to invent new protein sequences and structures from scratch.\n- Peptide binders: short designed proteins that stick to a chosen target molecule.\n- Host-cell toxicity: a designed protein harming the bacteria that produce it, so the cells grow poorly.\n- Protein language model (ESM-C): a neural network trained on large collections of natural protein sequences; its learned representations can be used to predict properties.\n- Classifier: a model that sorts inputs into categories, here toxic vs. non-toxic.\n- ProteinMPNN: a widely used tool that proposes sequences fitting a given protein shape; sampling temperature controls how varied its outputs are (low temperature gives less varied, more repetitive outputs).\n- Pooled growth assay: many variants grown together in one culture, with toxicity inferred from which variants drop out or grow poorly.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "De-novo protein-design pipelines currently do not account for host-cell toxicity that may arise during and after expression of designed constructs. As a consequence, toxicity of designed constructs can lead to otherwise avoidable attrition during functional screening. We observe that in a library of ~7,000 computationally designed peptide binders, approximately 30% are toxic to host bacteria in a pooled growth assay. Using a classifier built on top of the protein language model ESM-C, we demonstrate that toxicity can be predicted from amino acid sequence alone. Notably, the toxicity of proteins generated by leading binder design programs such as BindCraft, RFdiffusion3, or BoltzGen can be predicted by a classifier trained exclusively on BindCraft-designed sequences. In addition to our toxicity metric, we also develop natural-sequence similarity as a metric that enriches for less-toxic and more recoverable designs. Our combined predictor, which we call ToxSynFilter (Toxicity and Syntheticness Filter), integrates host-toxicity prediction with optional natural-sequence-similarity prediction for identification of the most promising non-toxic candidates. Furthermore, we identify the widely used inverse folding model ProteinMPNN as a major source of toxic designs, and we demonstrate that the default low sampling temperature is particularly problematic. However, toxic sequences can be resurfaced at higher ProteinMPNN sampling temperatures and subsequently scored for toxicity with ToxSynFilter. In combination, these strategies enable the design of de-novo proteins with substantially reduced risk of host-cell toxicity.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.03.771130",
    "title": "Implementation of the core sequence of the synthetic CETCH cycle for CO2-fixation into Escherichia coli rescues cell wall-biosynthesis",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771130v1",

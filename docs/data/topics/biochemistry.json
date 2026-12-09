@@ -3,6 +3,58 @@
  "updated": "2026-12-09",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.04.770990",
+   "title": "A mechanism of bacterial nickel import",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770990v1",
+   "authors": [
+    "Mueller, S. L.",
+    "Wallis, C.",
+    "Pan, J.",
+    "Cox, S. C.",
+    "Brown, S. H. J.",
+    "Corry, B.",
+    "Furlong, E. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.770990 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Cryo-EM and AlphaFold structures of the Proteus mirabilis Ynt Type I ABC nickel importer, including a 2.1 Å structure of its YntBCDE membrane complex, identify residues that bind nickel in the transmembrane region.",
+    "plain": "Bacteria need the metal nickel for several enzymes that help them grow, survive stress, and cause infection. This paper studies the molecular machine that pulls nickel into the bacterial cell, using the urinary-tract bacterium Proteus mirabilis as the model. The authors determined five protein structures, including a detailed 3D picture of the membrane part of the importer at 2.1 ångström resolution, and identified specific amino acids that hold nickel.",
+    "why": "The work offers a structural explanation of how nickel crosses the bacterial inner membrane, which the text describes as providing new insight into the transport mechanism. The text does not discuss applications, and any link to treatment or to other nickel transporters would be speculative beyond what is described.",
+    "background": "- Metals such as nickel are needed in small amounts as cofactors, the non-protein parts that let enzymes work.\n- Cell membranes block most molecules, so importers are needed to move nutrients or metals inside.\n- ABC transporters are protein machines that use energy from ATP (the cell's fuel molecule) to move substances across membranes.\n- Type I ABC importers here have a binding protein outside the membrane, two membrane-spanning parts, and two nucleotide-binding parts that power transport.\n- Cryo-electron microscopy freezes molecules and images them to reveal their 3D shape; AlphaFold is an AI tool that predicts protein structures.\n- An ångström is one ten-billionth of a metre; smaller values mean finer detail.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Nickel is an essential cofactor for the function of widely conserved bacterial enzyme families that drive metabolic and detoxifying processes required for virulence and fitness. In many bacteria, nickel transport across the inner membrane is mediated by Type I ATP-binding cassette (ABC) transporter systems. These systems are composed of five proteins: one periplasmic nickel binding protein, heterodimeric transmembrane domains and heterodimeric nucleotide binding domains. Here we present five experimentally determined structures of the Ynt nickel transport system from the uropathogen Proteus mirabilis, including a 2.1 [A] cryogenic electron microscopy structure of the YntBCDE transmembrane complex. These structures uncover key residues involved in nickel binding within the transmembrane region of nickel ABC transporters and together with AlphaFold modelling, provide new insights into the mechanism for nickel transport across the bacterial inner membrane.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.771209",
+   "title": "Consistent Mesenteric Lymph Incretin Output Across Three Common Wild-Type Mouse Strains: Reference Values for GIP and GLP-1 Secretion",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771209v1",
+   "authors": [
+    "Wills, R.",
+    "Drda, J.",
+    "Goslin, P. D.",
+    "Tso, P.",
+    "Kohan, A. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771209 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "This paper measures lymphatic secretion of the incretin hormones GIP and GLP-1 after nutrient stimulation in three common wild-type mouse strains (C57BL/6J, 129X1/SvJ, FVB/N) using mesenteric lymph cannulation, aiming to provide baseline reference values.",
+    "plain": "The gut releases hormones that help the body handle a meal, and some of them travel through the intestinal lymph (a fluid-carrying vessel system) rather than the blood. Researchers collected this lymph from mice of three commonly used laboratory strains after feeding them nutrients, and measured how much of two hormones, GIP and GLP-1, was present. The text describes the goal as establishing baseline reference values so that scientists can choose a suitable mouse strain for future studies.",
+    "why": "Most incretin measurements have been made in blood, so data on the lymphatic route is comparatively scarce; the reference values may help researchers pick strains and compare results across studies. The provided text does not show how the findings bear on any specific disease or treatment.",
+    "background": "- Incretins (GIP and GLP-1) are hormones released by gut cells after eating; they help control insulin and blood sugar after meals.\n- The intestinal lymph is a fluid drainage system near the gut that carries some of these hormones before they reach the bloodstream.\n- Mesenteric lymph cannulation is a surgical method in which a thin tube is placed in the lymph vessel draining the intestine so its fluid can be collected.\n- Wild-type mouse strains are standard, genetically defined laboratory mice; different strains can differ in physiology, so the choice of strain can affect results.\n- The abstract provided is brief; details such as sample sizes, statistics, and exact values are not in the supplied text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The incretin hormones glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) are released from enteroendocrine K- and L-cells in response to nutrient ingestion, functioning as central regulators of postprandial metabolism. While the majority of incretin hormones are transported systemically via the bloodstream, a significant and highly concentrated amount is secreted directly into the intestinal lymph. Circulating incretin concentrations have been extensively studied in the blood, yet far less is known about their concentrations and secretion kinetics within the intestinal lymphatic compartment, where hormones are secreted directly from the gut prior to dilution, degradation, and hepatic extraction. Using the mesenteric lymph cannulation model, we quantified lymphatic GIP and GLP-1 secretion following nutrient stimulation in three commonly used wild-type mouse strains (C57BL/6J, 129X1/SvJ, and FVB/N). These data establish baseline reference values for lymphatic incretin secretion in commonly used strains and may support specific strain selection in studies of incretin biology and metabolic physiology.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.03.771109",
    "title": "Influence of Intracellular Fatty Acid Binding Protein 1 on the Inhibition of Cytochrome P450 3A4 by Ritonavir",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771109v1",

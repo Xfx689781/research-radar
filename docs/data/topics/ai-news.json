@@ -13,10 +13,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A news item reports that Nori has launched SuperNori, an AI agent meant to handle household tasks such as meal planning, grocery ordering, phone calls, and organizing family documents.",
-    "plain": "A company called Nori has released a digital assistant, named SuperNori, aimed at helping families run their day-to-day lives. According to the article, it can plan meals, order groceries, make phone calls, and sort family paperwork. The text is very short, so it does not say how well any of this works or how it is set up.",
-    "why": "It is a clear example of companies moving AI from simple chat tools toward \"agents\" that take actions for people, such as placing orders or calling businesses. Whether this kind of product proves useful, and how it handles privacy and mistakes, is not addressed in the text.",
-    "background": "- An \"AI agent\" is software that does multi-step tasks on a user's behalf, rather than only answering questions.\n- Tasks like ordering groceries or making calls usually require access to accounts, payment details, and personal documents.\n- Product launch announcements typically describe intended features; independent testing is needed to judge real performance.\n- The article is a brief announcement with no details on pricing, availability, technology, or independent evaluation.",
+    "one_liner": "A news item reports that Nori has launched SuperNori, an AI agent aimed at helping families with everyday tasks such as meal planning, grocery ordering, phone calls, and organizing documents.",
+    "plain": "A company called Nori has released a new AI assistant named SuperNori, designed to help families run day-to-day life. According to the announcement summary, it can plan meals, order groceries, make phone calls, and sort family paperwork. The text is very short, so it does not say how well any of these tasks work or how the product was built.",
+    "why": "It is a product launch in the growing market for AI \"agents,\" programs meant to carry out tasks for a user rather than only answer questions. The available text gives no details on performance, privacy, or pricing, so its wider significance is unclear.",
+    "background": "- AI agent: software that takes actions on a user's behalf, such as ordering items or making calls, instead of only generating text.\n- Consumer AI assistants: chatbots and helper apps aimed at ordinary households rather than businesses.\n- Product launch claims: company announcements describe intended features, which may not match real-world reliability.\n- Missing context: the article is a brief summary with no independent testing, user numbers, or technical details.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -34,10 +34,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Suno, an AI music generation company, has introduced a new label intended to change how \"AI-generated\" music is defined, though the provided text is only one sentence and does not describe the label's criteria.",
-    "plain": "The AI music company Suno has announced a new label for songs, and it wants that label to shape what people think \"AI-generated\" means. The only sentence available says the label does not mean a song had little or no AI involvement. The text does not explain what the label does mean or how it is applied.",
-    "why": "Labels that mark how music was made could affect listeners, streaming platforms, and rules about AI-made content. The text is too thin to say how it would work in practice or whether other companies will adopt it.",
-    "background": "- Suno is a company whose AI tools can generate complete songs from text prompts.\n- \"AI-generated\" can mean anything from fully automated songs to human music with some AI assistance, so labels can be ambiguous.\n- Platforms and regulators are increasingly discussing how to disclose AI use in creative work.\n- The provided text is a single sentence, so details of the label's definition, rules, and reasons are missing.",
+    "one_liner": "Suno, an AI music generator, has introduced a new label meant to redefine what counts as AI-generated music, though the excerpt provided is only one sentence long.",
+    "plain": "The AI music company Suno has announced a new label for songs, and the headline says it aims to change what people consider \"AI-generated\" music. The only text available says the label does not mean there was little or no AI involved in making a song. The article itself is too short to show the label's exact rules or how it will be applied.",
+    "why": "Labels that mark how music was made could affect listeners, streaming platforms, and artists who are deciding how to disclose their use of AI tools. The provided text is too thin to say how much this will matter, so the wider impact remains unclear.",
+    "background": "- Suno is a company whose AI tools can generate complete songs from text prompts.\n- \"AI-generated\" labels are used by platforms and publishers to tell listeners how much AI was involved in a work.\n- A label that says AI was not \"minimal\" or \"absent\" suggests the category is being defined in a particular way, but the excerpt does not give the definition.\n- The excerpt does not say which platforms, rules, or criteria the label uses.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -55,10 +55,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A news report says DeepSeek used Nvidia technology covered by a reported secret arrangement between Nvidia and Chinese government regulators to train a frontier large language model in 2024.",
-    "plain": "The article is about a claim that a Chinese AI company, DeepSeek, trained a leading AI language model in 2024 using chips and technology tied to a private agreement between the chipmaker Nvidia and Chinese authorities. The text is only a single sentence, so it does not give details of the deal, the model, or how the claim was checked.",
-    "why": "Access to advanced AI chips is a central issue in the competition between US and Chinese AI developers and in export controls. The text is too brief to show how much this deal mattered, so it is worth treating as an early report pending fuller reporting.",
-    "background": "- A \"large language model\" (LLM) is the kind of AI system behind chatbots and text generators.\n- \"Frontier\" models are the most capable systems being built at a given time.\n- Nvidia makes the graphics processors (GPUs) most often used to train large AI models.\n- Governments, including the US, restrict which advanced chips can be sold to China, so deals around those chips are politically sensitive.\n- The article only states the claim in one sentence; the deal's terms, its source, and any response from Nvidia or regulators are not included in the text.",
+    "one_liner": "A news report says DeepSeek stated it used Nvidia technology covered by a reported secret arrangement between Nvidia and Chinese government regulators to train a frontier large language model in 2024.",
+    "plain": "The article reports that the Chinese AI company DeepSeek said it used certain Nvidia chip technology to build a leading AI language model in 2024. According to the headline, that use was tied to a secret deal between Nvidia and Beijing regulators, which the article says helped Chinese AI labs catch up with rivals. The text provided is only a single sentence, so the details of the deal and the evidence for the claim are not available here.",
+    "why": "Export controls and chip access shape which AI labs can build the most capable models, so an arrangement of this kind could matter for the competition between US and Chinese AI development. Because the source text is very short and the deal is described as secret, the full scope and accuracy of the claim cannot be judged from this item alone.",
+    "background": "- LLM (large language model): an AI system trained on huge amounts of text to generate and understand language, such as chatbots.\n- Frontier model: one of the most capable, cutting-edge AI models available at a given time.\n- Nvidia: a US company that makes the graphics processing units (GPUs) widely used to train AI models.\n- Export controls: US government limits on selling advanced chips and related technology to China.\n- DeepSeek: a Chinese AI company that develops LLMs.\n- Note: the source is a single sentence; the headline's claims about a secret deal and its effects are not detailed in the text provided.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -76,10 +76,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A short news item reporting a new partnership between Instinct and DoorDash aimed at letting AI agents place food delivery orders, with the text giving few concrete details.",
-    "plain": "The article covers a new partnership between two companies, Instinct and DoorDash, the food delivery service. The idea is that an AI assistant could handle ordering a meal for a customer, such as a burrito, with less manual work from the person. The text is brief and does not explain how the system works or what it has been tested on.",
-    "why": "It points to a possible shift in how people use delivery apps, where software acts on a person's behalf instead of a person tapping through menus. Whether this becomes common is unclear from this text alone, since it gives no details on performance, rollout, or customer use.",
-    "background": "- An \"AI agent\" is software that can carry out multi-step tasks for a user, such as finding a menu, choosing items, and placing an order, rather than only answering questions.\n- DoorDash is a large US-based food and goods delivery platform that connects customers, restaurants, and couriers.\n- Instinct is named in the article as the partner; the text does not describe what it does.\n- The article is a short news item, so it reports an announcement rather than a study or measured results.",
+    "one_liner": "A short news item reporting a new partnership between Instinct and DoorDash aimed at letting AI agents place food delivery orders on a user's behalf.",
+    "plain": "The article covers a new partnership between two companies, Instinct and DoorDash, that would let an AI assistant handle ordering food for you. The text says the deal \"threatens to bring a new level of automation\" to food delivery, but it gives few specifics about how the system works or how it will be offered to customers.",
+    "why": "It is a small example of AI \"agents\" (programs that take actions for a person, not just answer questions) being connected to a real consumer service. The text does not give enough detail to judge how significant it will be in practice.",
+    "background": "- AI agent: software that carries out multi-step tasks, such as placing an order, on a user's behalf.\n- Food delivery platform: a service like DoorDash that connects customers, restaurants and drivers.\n- Partnership announcements often describe plans before products are widely available, so details may change.\n- The article is brief and gives no figures, timelines, or technical description.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -97,10 +97,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Quiver has launched a news reader app that merges articles, podcasts, videos, and social posts into one timeline and uses on-device AI to let users filter that content by topic.",
-    "plain": "A new app called Quiver collects news stories, podcasts, videos, and social media posts into one feed, so you do not have to hop between different apps. It uses AI that runs directly on your phone or computer to sort and filter this mixed content by subject. The text is a short announcement and does not say how well the sorting works.",
-    "why": "It is a small example of AI being used to organize information for individual readers rather than to generate it. Whether it matters more broadly is unclear from this brief note, since no user results or comparisons are given.",
-    "background": "- A \"timeline\" here means a single scrolling feed of mixed content, ordered by time.\n- \"On-device AI\" means the AI model runs on the user's own hardware instead of sending data to a remote server.\n- Filtering by topic means the app groups or hides items based on their subject matter.\n- Newsreaders are apps that aggregate articles from many publishers into one place.\n- The source is a brief product announcement; it gives no technical details, pricing, or performance measures.",
+    "one_liner": "Quiver has launched a news reader app that combines articles, podcasts, videos, and social posts into one timeline and uses on-device AI to let users filter that content by topic.",
+    "plain": "A new app called Quiver puts news stories, podcasts, videos, and social media posts into one single feed. It uses AI that runs directly on your phone or computer, rather than on a remote server, to sort and filter the content by subject. The text is brief and does not say how well the sorting works.",
+    "why": "It is a small example of AI being built into everyday consumer software to deal with information overload. The source does not give details on accuracy, privacy terms, or user uptake, so its wider significance is unclear.",
+    "background": "- A \"news reader\" is an app that gathers content from many sources into one list.\n- \"On-device AI\" means the AI model runs locally on the user's hardware instead of sending data to a company's cloud servers, which can affect privacy and speed.\n- \"Filtering by topic\" means automatically grouping items under subjects such as sports or science so users see only what they choose.\n- The article is a short product announcement, so it reflects the company's own description of the app.",
     "difficulty": "introductory",
     "ai": true
    },

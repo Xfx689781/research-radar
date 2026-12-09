@@ -3,36 +3,53 @@
  "updated": "2026-12-09",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.03.771035",
-   "title": "Polar diatoms converge on a common thylakoid lipid response as light fades towards the polar night",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771035v1",
+   "uid": "biorxiv:10.64898/2026.12.04.771414",
+   "title": "Biochemical constraints limit photosynthesis in cowpea under a heatwave",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771414v1",
    "authors": [
-    "Arthur, P.",
-    "Burke, R.",
-    "Guerin, S.",
-    "Bruyant, F.",
-    "Place, L.",
-    "Schilling, M.",
-    "Simon, M.",
-    "Louwagie, M.",
-    "Bodiguel, L.",
-    "Babin, M.",
-    "Bowler, C.",
-    "Jouhet, J.",
-    "Marechal, E."
+    "Biney, R. E.",
+    "Robertson, I.",
+    "Carmo-Silva, E.",
+    "Taylor, S. H."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.03.771035 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.04.771414 v1",
    "primary_category": "plant biology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Comparative lipidomics of four polar diatoms and one temperate reference shows a shared plastid and endomembrane lipid architecture, and a shift in thylakoid MGDG toward EPA-containing species (notably 20:5/16:4) as irradiance drops to near the growth compensation point.",
-    "plain": "As polar winters approach, the days get darker and the tiny algae living in polar seawater receive less light for making energy. This study grew four polar diatoms, a type of single-celled alga, under progressively dimmer light, down to about 0.3 micromoles of photons per square metre per second, and compared their fats. The authors report that the algae kept the same basic fat-making setup, and that the light membranes inside their cells shifted their fat composition as light fell.",
-    "why": "Polar algae drive a large share of spring and early-season ocean food webs, so how they keep photosynthetic membranes working in very low light matters for understanding their persistence. The text describes three putative control points but does not show how they were tested, so their broader significance is uncertain.",
-    "background": "- Diatoms: single-celled algae with glassy silica shells, abundant in the ocean.\n- Photosynthesis happens in thylakoids, internal membranes inside chloroplasts (the plastid).\n- Glycerolipids: fat-like molecules that build cell membranes; MGDG is a major lipid of thylakoid membranes.\n- Fatty acids are chains of carbon atoms; \"16-carbon\" and \"20-carbon\" refer to chain length, and PUFA means polyunsaturated (multiple double bonds). EPA (20:5) is eicosapentaenoic acid, an omega-3 fat.\n- Growth compensation point: the light level below which photosynthesis no longer covers the cell's energy needs.\n- Endomembrane system: the network of internal membranes outside the plastid.\n- Irradiance: the intensity of light reaching the cells.",
-    "difficulty": "research-level",
+    "one_liner": "A controlled five-day heatwave (38/28°C day/night) during vegetative growth was used to compare leaf gas exchange, Rubisco and electron-transport capacity, and biomass across two heat-tolerant and two heat-sensitive cowpea genotypes.",
+    "plain": "Cowpea is an important protein crop in Sub-Saharan Africa, and heatwaves are expected to reduce its yields. This study grew four cowpea varieties and exposed them to a simulated five-day heatwave, 10°C above normal, while measuring how well their leaves made sugar from sunlight. Heat raised leaf water loss through the pores and lowered a key carbon-fixing enzyme's activity for most varieties, but one tolerant variety (CB27) kept its photosynthesis roughly steady.",
+    "why": "Photosynthesis limits how much plant matter a crop can build, so knowing which internal step fails under heat could guide breeding for heat-tolerant varieties. The authors suggest that keeping Rubisco (the main carbon-fixing enzyme) active is linked to heat tolerance, but this is a small comparison of four genotypes under one simulated heatwave, so the link is suggestive rather than settled.",
+    "background": "- Photosynthesis: plants turn light, water and carbon dioxide into sugars; net photosynthesis (Anet) is the overall rate.\n- Stomata: tiny leaf pores; stomatal conductance (gsw) measures how open they are, which controls gas exchange and water loss.\n- Rubisco: the main enzyme that captures carbon dioxide; Vcmax is a measure of its maximum capacity, normalised to 25°C for comparison.\n- Jmax and TPU: other limits on photosynthesis, tied to light-driven electron transport and sugar export.\n- PhiPSII: a measure of how efficiently photosystem II, the light-capturing machinery, uses absorbed light.\n- Heat-tolerant vs heat-sensitive genotypes: varieties of the same crop that differ in how they cope with high temperature.\n- Vegetative stage: the growth phase before flowering and seed set, distinct from reproductive (flowering/pod) stages that prior cowpea heat work focused on.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "[bullet] In polar oceans, shortening days reduce light availability for phytoplankton. Diatom persistence requires functional photosynthetic membranes as photon supply approaches its lower limit for photosynthetic growth. We asked whether polar diatoms share a common glycerolipid response to declining irradiance. [bullet] We first characterized polar diatoms spanning pennate and centric lineages, Fragilariopsis cylindrus, Chaetoceros neogracile, C. gelidus and Thalassiosira gravida, with Phaeodactylum tricornutum as a temperate reference. The polar species were acclimated across a 30-fold irradiance gradient down to 0.3 {micro}mol photons m-2 s-1, close to the estimated growth compensation point of F. cylindrus. [bullet] Despite contrasting glycerolipidomes, all diatoms retained the same metabolic architecture, with polyunsaturation of 16-carbon acyl chains in the plastid and synthesis of 20+ very-long chain polyunsaturated fatty acids outside it, in the endomembrane system. F. cylindrus differs from by several features, including C20+ PUFA in its storage lipids. [bullet] Declining irradiance shifted monogalactosyldiacylglycerol (MGDG) from species with two 16-carbon chains towards species pairing a 16-carbon chain with eicosapentaenoic acid (EPA, 20:5), in particular 20:5/16:4. EPA was maintained independently of the extraplastidal pool of [&ge;]20-carbon PUFA. [bullet] At the lower limit of phototrophic growth diatoms continue to reconfigure thylakoid lipids, thus ensuring membrane modulation. We have identified three putative molecular control points for this strategy.",
+   "abstract": "Cowpea (Vigna unguiculata (L.) Walp.) is a major source of protein in Sub-Saharan Africa and its crop yield is expected to decline due to exacerbated heatwaves threatening future production. To date, studies on heat resilience in cowpea have focused on reproductive resilience. However, understanding the factors limiting photosynthesis during heatwaves is essential to breed climate resilient highly productive varieties. This study evaluated cowpea leaf physiology (Anet, gsw, PhiPSII), including biochemical capacity (Vcmax,25C, Jmax,25C, TPU25C), and biomass accumulation under a simulated five-day heatwave of 38/28C (day/night), 10C above control temperature, during the vegetative-growth stage. Two heat-tolerant (CB27, Yacine) and two heat-sensitive (IT82E-18, IT86D-1010) genotypes were evaluated. The heatwave impacted net photosynthesis (Anet) by increasing stomatal conductance (gsw) and Photosystem II efficiency (PhiPSII) while decreasing temperature normalised maximum Rubisco carboxylation (Vcmax,25C) and chlorophyll content for most genotypes; however, CB27 showed a marginal improvement in Anet under heat, linked with no significant decline in Vcmax,25C. The among genotype pattern of resilience to heat in photosynthetic performance did not strictly align with their vegetative-stage biomass accumulation but was aligned with expectations of yield resilience in response to heat. These insights into genetic variation in cowpea leaf physiological resilience to heat have potential to inform breeding strategies and suggest a link between maintenance of Rubisco activity and improved heat tolerance in cowpea.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.770011",
+   "title": "Temporal characterization of the pea-Botrytis cinerea interaction reveals coordinated transcriptional responses associated with plant defense and sugar metabolism",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770011v1",
+   "authors": [
+    "Couturier, L.",
+    "Artault, C.",
+    "Gmyr, M.",
+    "Pourtau, N.",
+    "La Camera, S.",
+    "Doidy, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.770011 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-09",
+   "summary": {
+    "one_liner": "Time-course study of pea leaves infected with the grey mould fungus Botrytis cinerea, tracking hydrogen peroxide, lesion growth, and host and fungal gene expression over seven days on detached leaves.",
+    "plain": "Grey mould is a fungal disease that can seriously reduce yields of pea, an important protein-rich crop. The researchers infected cut pea leaves with the fungus and followed the infection for seven days, recording early chemical signals, visible spots, and how the plant and the fungus switched genes on and off over time. They report that the plant's defence and sugar-handling genes changed in a coordinated way during infection.",
+    "why": "Understanding which plant defence and sugar pathways respond to grey mould may point to candidate targets for breeding more resistant pea varieties. The text does not show that these candidates work in practice, so their usefulness for crop protection remains to be tested.",
+    "background": "- Pea (Pisum sativum) is a legume grown for protein; grey mould (Botrytis cinerea) is a necrotrophic fungus, meaning it kills host tissue and feeds on the dead material.\n- Detached leaves are leaves cut from the plant and studied off the plant, a common lab shortcut.\n- Hydrogen peroxide is a reactive oxygen molecule plants produce early in defence and stress.\n- Gene expression means how actively a gene is being read to make its product; measuring it over time shows which genes switch on or off during infection.\n- Jasmonate, phenylpropanoid and isoflavonoid pathways are plant chemical-signalling and defence routes; PR proteins are pathogenesis-related defence proteins.\n- Sugar transporters and cell-wall invertases move and break down sugars, which can matter for both plant and pathogen nutrition.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Fungal diseases threaten agricultural productivity and crop quality, particularly under increasingly variable environmental conditions. Pea (Pisum sativum) is an important protein-rich legume crop, but its production is affected by numerous pathogens. Among them, grey mould, caused by the necrotrophic fungus Botrytis cinerea, is a major disease that can cause substantial yield losses, yet the molecular basis of pea responses to this pathogen remains poorly understood. Elucidating the physiological and molecular mechanisms underlying the pea-B. cinerea interaction may help identify candidate processes that could support the development of more resilient pea varieties. Here, we investigated pea-B. cinerea interaction using detached leaves inoculated with a fungal culture plug and monitored over seven days post-inoculation. Disease development was characterized by early hydrogen peroxide accumulation, followed by visible necrotic symptoms from and progressive lesion expansion. We then examined the expression of pea defense-related genes and fungal genes associated with virulence. In the host, infection was associated with changes in the expression of genes involved in oxidative stress responses (PsOXII), jasmonate-related signaling (PsOPR1), phenylpropanoid metabolism (PsPAL, PsCHS3), isoflavonoid biosynthesis (PsIFS, PsIFR), and pathogenesis-related proteins (PsPR10, PsDRR230). Expression of the sugar transporter PsSTP13.1 and the cell-wall invertase PsCWINV1.3 also varied during infection, highlighting sugar transport and metabolism as potential components of the host response. In parallel, fungal virulence-associated genes displayed distinct temporal expression profiles. Together, these findings provide a temporal overview of physiological and transcriptional changes associated with the pea-B. cinerea interaction and identify candidate defense and sugar-metabolism pathways for further applications in crop protection strategies.",
    "source": "biorxiv"
   },
   {
