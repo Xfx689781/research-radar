@@ -1,7 +1,51 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13081",
+   "title": "Nevanlinna theory for prescribed balls on complex manifolds",
+   "url": "https://arxiv.org/abs/2612.13081",
+   "authors": [
+    "Mingjin Li"
+   ],
+   "label": "arXiv:2612.13081v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper studies how the choice of balls used to count preimages affects the first and second main theorems of Nevanlinna theory on complex manifolds, giving ramified second main theorems, defect and uniqueness results, and criteria for estimates on Riemann surfaces and for Finsler-metric settings.",
+    "plain": "The paper is about a classical way of measuring how often a complex-valued map hits certain values, where the \"counting region\" (a ball defined by a chosen distance-like function) can be changed. The authors show how the error terms in the main theorems depend on that choice, and they identify an exact coefficient for a logarithmic term in one setting. They also give criteria for when certain estimates hold, plus an example on complex space showing a particular discrepancy can occur.",
+    "why": "Nevanlinna theory is a long-standing area that links value distribution of meromorphic functions to geometry, so clarifying how the counting balls affect the error terms is a technical refinement of that theory. The text does not indicate wider applications, so its broader significance is uncertain.",
+    "background": "- Meromorphic map: a function of several complex variables that can have poles, viewed as a map into a projective space.\n- Nevanlinna theory: the study of how often such a map takes given values, measured by counting functions and a characteristic function T.\n- Main theorems: the first and second main theorems are inequalities bounding these counts; the second includes an error term.\n- Ample line bundle: a geometric object giving a notion of positive \"size\" used to define the characteristic.\n- Plurisubharmonic function: a complex analogue of convexity, used here for a squared distance.\n- Exhaustion and compactification: a function growing to infinity toward the edge of a space, and a way of adding boundary to make it compact.\n- Complete metric and Finsler metric: ways of measuring length on a space; a Finsler metric generalises a Riemannian one.\n- Defect and uniqueness: a defect measures values a map misses; a uniqueness theorem says a function is determined by its preimages of a few values.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the dependence of the first and second main theorems on the balls used to count inverse images. On balls of a complex norm whose square is \\(C^2\\) off the origin, we prove a ramified second main theorem for meromorphic maps of maximal rank with error \\(O(\\log(2+T_{f,A}))\\), where \\(T_{f,A}\\) is the characteristic of \\(f\\) for an ample line bundle \\(A\\). Truncating multiplicities gives weighted defect bounds and, for scalar functions, a five-value uniqueness theorem. For an exhaustion with logarithmic growth along the boundary \\(E\\) of a smooth projective compactification \\(X\\), we identify the optimal coefficient of \\(2\\log r\\) in the source term with \\((K_X+E)\\cdot p^{m-1}\\), where \\(p\\) is the boundary class and \\(m=\\dim X\\). Its sign characterizes the bounded-error estimate for extendible maps and the relative estimate for all full-rank holomorphic maps on balls of a compactifiable finite projection. On open Riemann surfaces we give an area and fiber criterion for a fixed function to satisfy the truncated estimate for every complete conformal metric. For a fixed complete complex Finsler metric and center in higher dimension, we characterize the relative estimate for nonextendible equidimensional maps by counts of sections and their first derivatives. An example on \\(\\C^m\\) shows that even a smooth plurisubharmonic squared distance can produce a positive limiting discrepancy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13534",
+   "title": "Bohr radius for Schur-Agler Class",
+   "url": "https://arxiv.org/abs/2612.13534",
+   "authors": [
+    "Vasudevarao Allu",
+    "Ramesh Manna",
+    "Subhadip Pal"
+   ],
+   "label": "arXiv:2612.13534v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper studies the Bohr-Agler radius for the Schur-Agler class on the unit polydisk, giving explicit upper and lower bounds, relating it to the classical Bohr radius, and extending the analysis to p-Bohr-Agler radii, Dixon's constant, the bidisk and the annulus.",
+    "plain": "The paper is about how far into a small region one can look at a bounded function of several complex variables and still be sure its power series has coefficients that add up to a controlled total. It builds on a recent definition by G. Knese for a class of such functions on the polydisk, and gives explicit upper and lower bounds for the associated radius. The authors also say the new lower bound improves an earlier known lower bound for the classical Bohr radius.",
+    "why": "Bohr-type radii are a long-standing topic linking power series coefficients to the size of the function, and sharper explicit bounds are the usual measure of progress in this area. The text reports a bound improvement and an estimate for Dixon's constant, but the size of the improvement and the exact statements are not given in the text provided, so the significance is best judged from the full paper.</why>\n<parameter name=\"background\">- Holomorphic function: a complex-valued function that is smooth in the complex sense, locally given by a power series.\n- Unit polydisk: the set of points in complex d-dimensional space whose coordinates each have absolute value less than 1.\n- Bohr radius: the largest radius r such that, for every bounded function with sup norm at most 1, the sum of absolute values of its power series terms stays at most 1 on the disk of radius r.\n- Schur-Agler class: a class of functions defined via operator-theoretic (matrix-valued) conditions, used as a multivariable analogue of the Schur class of bounded functions.\n- Agler norm: a norm on functions defined through operator realizations, the reference norm for the Schur-Agler class.\n- p-Bohr radius: a variant where the sum of coefficient terms is measured with an exponent p.\n- Dixon's constant: a constant from Bohr-type inequalities for polynomials, here studied in the Agler norm setting.\n- Bidisk and annulus: simpler two-dimensional domains on which analogous radii are studied.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we investigate two radii associated with bounded holomorphic functions on the unit polydisk $\\mathbb{D}^d=\\{z=(z_1,\\dots,z_d)\\in\\mathbb{C}^d: |z_1|,\\dots,|z_d|<1\\}$. More precisely, we study the relationship between the well-known Bohr radius and the Bohr-Agler radius, which was recently introduced by G. Knese [{\\it Proc. Amer. Math. Soc., Ser. B }12 (2025), 48--63] for Schur-Agler class on the polydisk $\\mathbb{D}^d$. We prove explicit upper and lower bound for the Bohr-Agler radius in more general form. As a consequence of our main result, we show that new bound of Bohr-Agler radius improves the earlier known lower bound of Bohr radius. Further, we establish an upper estimate for Dixon's constant in the context of Agler norm of homogeneous polynomials. Inspired by G. Knese, our proof uses operator-theoretic realizations with coefficient estimates. By expressing the transfer-function realization formula through a word expansion, we obtain full control of the coefficients to determine the $p$-Bohr-Agler radius. In the final section, we study the $p$-Bohr radius of bidisk and the annulus.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10102",
    "title": "Approximation in the mean and bounded point evaluations on reduced Stein curves",
@@ -13,12 +57,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "For a finite positive measure with compact support on an open Riemann surface, analytic functions fail to be dense in the L^p space for the measure (1 ≤ p < ∞) exactly when there is a nonempty open set of analytic bounded point evaluations, with extensions to reduced Stein curves and closed analytic curves in affine space.",
-    "plain": "This paper studies when simple \"analytic\" functions (smooth, complex-valued functions of a complex variable) can approximate every function in a given measure-based sense on a curved complex surface. The authors show that the approximation fails exactly when the functions can be pinned down in a strong, point-by-point way on an open region. They build the argument from known planar estimates plus new kernel constructions on curved surfaces, and they extend the result to more general singular curves.",
-    "why": "It gives a clean dichotomy (density fails if and only if bounded point evaluations exist) that extends a planar result to a much wider class of curved spaces. It connects complex analysis, approximation theory and moment problems, though the text alone does not show how far these links reach beyond the stated settings.",
+    "ai": true,
     "background": "- Riemann surface: a one-dimensional complex curve, locally like the complex plane.\n- Analytic function: a function that is complex-differentiable, locally given by a convergent power series.\n- L^p space: functions whose p-th power is integrable with respect to a measure; \"dense\" means any such function can be approximated arbitrarily well by the given class.\n- Bounded point evaluation: a point where the value of an analytic function is controlled by its size in the L^p norm, so approximation pins values down there.\n- Analytic capacity: a planar measure of how large a set is for bounded analytic functions; used here as a known input.\n- Stein curve: a complex curve with enough analytic functions to separate points; reduced means no nilpotent (hidden multiplicity) structure.\n- Cauchy kernel: a function used to reconstruct or represent analytic functions, analogous to the Cauchy integral formula.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For a finite positive measure with compact support on an open Riemann surface, analytic functions fail to be dense in the L^p space for the measure (1 ≤ p < ∞) exactly when there is a nonempty open set of analytic bounded point evaluations, with extensions to reduced Stein curves and closed analytic curves in affine space.",
+    "plain": "This paper studies when simple \"analytic\" functions (smooth, complex-valued functions of a complex variable) can approximate every function in a given measure-based sense on a curved complex surface. The authors show that the approximation fails exactly when the functions can be pinned down in a strong, point-by-point way on an open region. They build the argument from known planar estimates plus new kernel constructions on curved surfaces, and they extend the result to more general singular curves.",
+    "why": "It gives a clean dichotomy (density fails if and only if bounded point evaluations exist) that extends a planar result to a much wider class of curved spaces. It connects complex analysis, approximation theory and moment problems, though the text alone does not show how far these links reach beyond the stated settings."
    },
    "abstract": "Let M be an open Riemann surface and let m be a finite positive measure with compact support in M. For every p finite and greater or equal than 1, the analytic functions on M fail to be dense in Lebesgue space of order p associated to m, if and only if they admit a nonempty open set of analytic bounded point evaluations. The proof combines the planar analytic capacity estimates of Aleman, Richter, Sundberg and Tolsa with a global Cauchy kernel of Scheinberg-Forstneric type on the surface. Analytic normalization and a global conductor transfer the result to reduced Stein curves, allowing infinitely many singular points and atomic measures; on a closed analytic curve in complex affine space the same dichotomy holds for restrictions of polynomials and of entire functions. Explicit kernels on elliptic and transcendental curves, a Swiss-cheese example for unrestricted rational approximation, and a comparison with moment problems on non-compact one-dimensional supports delimit the hypotheses.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proves a spread relation for holomorphic curves from the complex plane into projective space, measured against hypersurfaces that move slowly outside a set of finite measure, and applies it to growth bounds for curves into projective varieties with deficient and radially distributed targets.",
-    "plain": "This is a pure mathematics paper about how fast certain smooth complex-valued maps from the complex plane can grow, and how often they hit a fixed collection of surfaces. The authors study maps that hit \"slowly moving\" surfaces, meaning surfaces whose defining equations change slowly with the radius, except on a set of small total size. They report a relation that limits how these maps spread across the surfaces and use it to derive growth bounds, and they say examples show the bound is sharp and some assumptions are needed.",
-    "why": "Results of this type belong to Nevanlinna-style value distribution theory, which quantifies how often functions take given values; the text does not claim wider importance. It is most relevant to specialists in complex analysis and related areas of geometry.",
+    "ai": true,
     "background": "- Holomorphic curve: a complex-differentiable map from the complex plane C into a space, here projective space.\n- Projective space and hypersurface: the set of complex points of a fixed polynomial equation; a \"target\" that the map may hit.\n- Value distribution theory (Nevanlinna theory): the study of how often a function takes given values and how fast it grows.\n- Slowly moving hypersurface: a target whose equation changes slowly as the radius grows, so its growth is controlled.\n- Finite-measure exception set: the rule only has to hold outside a set of small total radial length.\n- Deficient and radially distributed targets: conditions on how much a hypersurface is missed, and on how the family of targets is spread out in angle/radius.\n- Sharpness: the examples show the bound cannot be improved in general.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a spread relation for holomorphic curves from the complex plane into projective space, measured against hypersurfaces that move slowly outside a set of finite measure, and applies it to growth bounds for curves into projective varieties with deficient and radially distributed targets.",
+    "plain": "This is a pure mathematics paper about how fast certain smooth complex-valued maps from the complex plane can grow, and how often they hit a fixed collection of surfaces. The authors study maps that hit \"slowly moving\" surfaces, meaning surfaces whose defining equations change slowly with the radius, except on a set of small total size. They report a relation that limits how these maps spread across the surfaces and use it to derive growth bounds, and they say examples show the bound is sharp and some assumptions are needed.",
+    "why": "Results of this type belong to Nevanlinna-style value distribution theory, which quantifies how often functions take given values; the text does not claim wider importance. It is most relevant to specialists in complex analysis and related areas of geometry."
    },
    "abstract": "In this paper, we give a spread relation for holomorphic curves from $\\mathbb C$ into a projective space and slowly moving hypersurfaces. The hypersurfaces are slow only outside a set of finite measure. As an application, we study the growth of holomorphic curves from $\\mathbb C$ into a projective variety with a deficient slowly moving hypersurface and an arbitrary family of radially distributed ones. Some consequences are given, and examples show that the bound is sharp and some assumptions cannot be omitted.",
    "source": "arxiv"

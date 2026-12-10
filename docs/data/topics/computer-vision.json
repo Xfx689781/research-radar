@@ -1,7 +1,63 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12581",
+   "title": "Long-Term Textual-Visual Memory for Streaming Video Understanding",
+   "url": "https://arxiv.org/abs/2612.12581",
+   "authors": [
+    "Haijun Xiong",
+    "Junjie Zhou",
+    "Hao Wang",
+    "Minghui Liao",
+    "Ya-Qi Yu",
+    "Wenyu Liu",
+    "Bin Feng"
+   ],
+   "label": "arXiv:2612.12581v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "TriMem proposes a streaming video understanding framework that jointly keeps a recursively updated textual memory and two visual memories (static and dynamic) with distinct update rules under a fixed memory budget.",
+    "plain": "The paper addresses how an AI system can follow a video that keeps arriving, such as a live feed, without running out of storage or computing power. The authors split its memory into three parts: a running text summary of what has happened, a compact store for unchanging scenes, and a store for brief, changing details that is trimmed by how much new information each frame carries. The abstract reports state-of-the-art results on streaming benchmarks and some transfer to offline long-video tests.",
+    "why": "Keeping both high-level meaning and fine visual detail within a fixed memory budget is a practical tension for any system that watches video over long periods, such as monitoring or assistive tools. The claims rest on the abstract alone, so the size of the gains and how they compare to other methods are not clear from this text.",
+    "background": "- Streaming video understanding: a model must process frames as they arrive, without seeing the whole video in advance.\n- Bounded memory: the system can only store a limited amount of past information, so it must decide what to keep.\n- Visual memory: stored image features from earlier frames; textual memory: a running written summary of earlier content.\n- Entropy-aware compression: shrinking data in a way guided by how much information (uncertainty) each piece carries.\n- Backbone: the underlying pretrained model that the method is built on; \"consistent gains across backbones\" means it helped several such models.\n- Benchmark: a standard test dataset used to compare methods.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Streaming video understanding requires models to retain relevant history from continuously arriving observations under bounded memory and computation. Existing methods typically rely on either visual or textual memory, making it difficult to preserve both long-term semantic context and fine-grained visual evidence. To address this limitation, we propose TriMem, which, to the best of our knowledge, is the first framework for streaming video understanding to jointly maintain a recursively updated textual memory and separate persistent static and dynamic visual memories with distinct update rules. The textual memory compactly accumulates historical semantics, while the static visual memory consolidates static content through spatiotemporal merging into region-level representations. In contrast, the dynamic visual memory selectively retains transient evidence through entropy-aware temporal compression and adaptive capacity allocation. Together, the three memories combine high-level semantic context with fine-grained historical visual evidence under a fixed memory budget. Extensive experiments on streaming video understanding benchmarks demonstrate state-of-the-art performance and consistent gains across backbones with different capacities. TriMem also transfers effectively to offline long-video benchmarks, demonstrating its applicability beyond streaming scenarios. Code will be available at https://github.com/Haijun-Xiong/TriMem",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13337",
+   "title": "Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation",
+   "url": "https://arxiv.org/abs/2612.13337",
+   "authors": [
+    "Praveenbalaji Rajendran",
+    "Mingzhe Hu",
+    "Shansong Wang",
+    "Keyur D. Shah",
+    "Hania Al-Hallaq",
+    "Zhen Tian",
+    "Chih-Wei Chang",
+    "Jun Zhou",
+    "Xiaofeng Yang"
+   ],
+   "label": "arXiv:2612.13337v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "MOSAIC is a resolution-flexible, multi-teacher self-supervised distillation framework that combines feature-level distillation from several medical imaging foundation models with an I-JEPA masked-feature prediction objective to learn CT slice representations from about 1.5M 2D slices.",
+    "plain": "Medical imaging AI models are often built for one fixed image size and one narrow job, and training large general ones is expensive. This paper proposes a way to combine several existing expert models for CT scans into one smaller model that can handle images of different sizes. The authors report that across tasks such as question answering about images, classification, segmentation, registration, and survival prediction, it matched or beat the expert models it learned from.",
+    "why": "It offers a lower-cost route to a general-purpose CT model by reusing existing expert models rather than massive new pretraining. The text does not show how well this holds beyond the reported benchmarks, so the practical value is still to be judged.",
+    "background": "- Foundation model: a large model pretrained on broad data that is then adapted to many downstream tasks.\n- Self-supervised learning: training on unlabeled data by hiding part of the input and predicting it.\n- Knowledge distillation: training a student model to reproduce the outputs or internal features of one or more teacher models.\n- I-JEPA: a method that predicts the internal representation of masked image regions, not their raw pixels.\n- CT (computed tomography): 3D X-ray imaging, here handled as a set of 2D slices.\n- Downstream tasks: applications like segmentation or classification that the learned model is later used for.\n- The text gives no details on architectures, teacher models, dataset sources, or exact scores.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In medical imaging, foundation models (FMs) have emerged as powerful backbones for a wide range of downstream tasks.However, existing FMs are constrained by fixed input resolutions, fragmented task-specific knowledge, and the need for large-scale training corpora and substantial computational resources. To address these limitations, we propose multiteacher consolidation through self-supervised agglomerative distillation for computed tomography (MOSAIC), a resolution-flexible multi-teacher self-supervised distillation framework for CT representation learning that consolidates complementary knowledge from diverse medical imaging FMs. Specifically, MOSAIC integrates feature-level distillation from multiple expert teachers with an image-based joint-embedding predictive architecture (I-JEPA) objective, enabling the model to learn robust anatomical, semantic, and contextual representations from multi-resolution computed tomography (CT) slices by predicting masked target features. We evaluated MOSAIC across various clinically relevant validation benchmarks spanning visual question answering (VQA), classification, segmentation, image registration, and survival prediction. Across these tasks, MOSAIC consistently outperformed or matched its teachers, demonstrating the effectiveness of consolidating complementary FMs into a unified, resolution-flexible CT representation model utilizing ~1.5M 2D CT slices rather than massive-scale pretraining.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11552",
    "title": "TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs",
@@ -17,12 +73,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper probes how temporal (over-time) information flows through video multimodal LLMs and proposes TEMPURA, a lightweight add-on that routes intermediate visual-encoder features to the language decoder via relay tokens while keeping pretrained components frozen.",
-    "plain": "Video AI models that answer questions about videos often struggle with fine-grained questions about timing and order of events. The authors checked inside these models and found that the visual part's middle layers carry more time-related information, which fades by the final layers. They then add a small trainable module, about 1.1 million parameters, that passes those middle-layer features directly to the language part of the model.",
-    "why": "It offers a concrete account of where temporal signal gets lost in video models and a cheap way to recover some of it, with reported gains on several benchmarks. The text reports gains of up to 8.2, 5.1 and 3.1 points on three models, but it does not show how general these gains are beyond the paper's own tests.",
+    "ai": true,
     "background": "- Multimodal LLM (MLLM): a language model that also takes images or video as input.\n- Visual encoder and language decoder: the video is first processed by a vision network, then its output is read by a text-generating model.\n- Layers: stacked processing steps inside a neural network; earlier and middle layers often hold more low-level detail than final layers.\n- Linear probing: training a simple classifier on a layer's internal activations to test whether a property (here, timing) is readable from them.\n- Frozen components: the large pretrained parts are not updated; only the small added router is trained.\n- Relay tokens: extra special tokens that carry the routed features into the language model.\n- Temporal reasoning: answering questions about order, timing, or duration of events in a video.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper probes how temporal (over-time) information flows through video multimodal LLMs and proposes TEMPURA, a lightweight add-on that routes intermediate visual-encoder features to the language decoder via relay tokens while keeping pretrained components frozen.",
+    "plain": "Video AI models that answer questions about videos often struggle with fine-grained questions about timing and order of events. The authors checked inside these models and found that the visual part's middle layers carry more time-related information, which fades by the final layers. They then add a small trainable module, about 1.1 million parameters, that passes those middle-layer features directly to the language part of the model.",
+    "why": "It offers a concrete account of where temporal signal gets lost in video models and a cheap way to recover some of it, with reported gains on several benchmarks. The text reports gains of up to 8.2, 5.1 and 3.1 points on three models, but it does not show how general these gains are beyond the paper's own tests."
    },
    "abstract": "We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained temporal reasoning. Interpretability-based linear probing reveals that, across MLLMs, intermediate visual-encoder layers are temporally rich, but this signal dilutes toward the final layers. Motivated by this, we introduce TEMPURA, a lightweight framework that routes intermediate visual representations to the language decoder through relay tokens, leaving the native visual pathway intact. We explore three routing designs within TEMPURA, each using as few as 1.1M parameters with all pretrained MLLM components frozen. Regardless of the router, TEMPURA improves average accuracy across eight temporal reasoning and video understanding benchmarks by up to 8.2 points on InternVideo2-Chat-8B, 5.1 points on VideoChat2-Mistral-7B, and 3.1 points on Qwen2.5-VL-7B. We further compare TEMPURA against competing approaches and demonstrate superior performance in both temporal reasoning and video understanding. Our findings show where and how MLLMs process temporal signal, and offer a computationally efficient way to resurface it for better performance.",
    "source": "arxiv"
@@ -45,12 +101,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proposes OCWM, a world model that tracks each component of an assembled object as absent, in progress, or in place, and combines per-frame visual evidence with learned rules for how states can change, to improve the timing of state transitions in procedural videos.",
-    "plain": "The paper is about watching a video of someone building a machine or cooking a dish and working out where they are in the process: which parts are finished, what state the object is in, and whether something went wrong. The authors argue that tracking the object's physical state is a better way to do this than labeling each frame with an action, because the procedure moves forward when the object changes. Their model recognizes the states about as well as a strong existing baseline but times the moments of change more accurately.",
-    "why": "Reported gains in transition timing are sizable on the IMPACT and IndustReal assembly benchmarks and a cooking benchmark, which suggests that explicit state tracking may matter for procedure monitoring in factories and kitchens. The text does not show how well this transfers beyond these benchmarks, so the practical reach is uncertain.",
+    "ai": true,
     "background": "- Temporal action segmentation: labeling every frame of a video with the step or action happening then.\n- Transition F1: a score for whether the model places state changes within a set time window (here one second) of the annotated change.\n- World model: a model that keeps an internal estimate of the state of the world and predicts how it changes over time.\n- Posterior / exact inference: the updated probability of each hidden state given the evidence seen so far, computed exactly rather than approximated.\n- Frozen features: a pretrained visual encoder whose weights are not retrained for this task.\n- Benchmarks named: IMPACT and IndustReal (industrial assembly videos) and CaptainCook4D (cooking videos).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes OCWM, a world model that tracks each component of an assembled object as absent, in progress, or in place, and combines per-frame visual evidence with learned rules for how states can change, to improve the timing of state transitions in procedural videos.",
+    "plain": "The paper is about watching a video of someone building a machine or cooking a dish and working out where they are in the process: which parts are finished, what state the object is in, and whether something went wrong. The authors argue that tracking the object's physical state is a better way to do this than labeling each frame with an action, because the procedure moves forward when the object changes. Their model recognizes the states about as well as a strong existing baseline but times the moments of change more accurately.",
+    "why": "Reported gains in transition timing are sizable on the IMPACT and IndustReal assembly benchmarks and a cooking benchmark, which suggests that explicit state tracking may matter for procedure monitoring in factories and kitchens. The text does not show how well this transfers beyond these benchmarks, so the practical reach is uncertain."
    },
    "abstract": "A central question in procedural video understanding, for tasks such as assembling a machine or cooking a dish, is where the procedure stands: which steps are complete, what state the object is in, and whether a mistake has occurred. We argue that progress in such procedures is better represented by the state of the manipulated object than by frame-wise action or step labels. The procedure advances when the object changes, whereas many actions leave it unchanged. Recognizing this state well does not mean timing its changes well. On the standard split of the IMPACT assembly benchmark, the strongest temporal action segmentation model on the same frozen video and image features recognizes the component states almost as well as our model. Yet its transition-F1, which scores changes within one second of their annotation, is 8 points lower. We introduce the Object-Configuration World Model (OCWM), a world model whose state is the configuration of the object, with each component absent, in progress, or in place. OCWM separates visual evidence for the current configuration from evidence for its changes and combines both with admissible dynamics induced from the training recordings. Exact inference yields one posterior for component states and completed steps. OCWM improves the best transition-F1 from 50 to 58 on this split and from 13 to 29 on the IndustReal assembly benchmark. On the CaptainCook4D cooking benchmark, it improves step segmentation by 6.6 F1@50 points over the strongest segmentation model. Applied to two other segmentation models, it raises their transition-F1 on IMPACT by 12 and 13 points. These results support persistent object state and explicit change modeling as a foundation for procedural video understanding. The source code is publicly available at https://github.com/Kratos-Wen/OCWM.",
    "source": "arxiv"

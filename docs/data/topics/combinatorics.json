@@ -1,7 +1,49 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12778",
+   "title": "Maximal cliques in random graphs and hypergraphs: asymptotic enumeration, oscillations, localisation, and concentration",
+   "url": "https://arxiv.org/abs/2612.12778",
+   "authors": [
+    "Olivier Bodini (LAGA)"
+   ],
+   "label": "arXiv:2612.12778v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Asymptotic counts, fluctuations, and concentration of maximal cliques in the random r-uniform hypergraph G(r)(n,p), with a sharp treatment for graphs (r = 2) and a claimed disproof of a Sakurai–Tokushige conjecture for r ≥ 3.",
+    "plain": "The paper studies random networks: start with n points and connect each group of r points independently with probability p (r = 2 gives ordinary graphs). It counts \"maximal cliques,\" meaning groups that are fully connected and cannot be extended by adding any other point. The authors give a precise estimate of the expected number of these groups, and show how that expectation wobbles as n grows and that typical counts stay close to their average.",
+    "why": "Counting maximal cliques in random structures is a basic question in probabilistic combinatorics, and the text reports that a previously proposed conjecture about hypergraphs is false for every r ≥ 3. The wider significance beyond this subfield is not discussed in the text, so I am not sure how far the results reach.",
+    "background": "- Graph: points (vertices) joined by links (edges). A clique is a set of points all linked to each other; a maximal clique cannot be enlarged.\n- Random graph G(n,p): each possible link is present independently with probability p.\n- Hypergraph: like a graph but edges can join r points at once (r-uniform).\n- Expected value and concentration: the average of a random count, and whether actual values cluster tightly around that average.\n- Asymptotic (1+o(1) factor): the estimate is correct up to a factor that tends to 1 as n grows.\n- Lattice sum and fractional part: a sum over integer grid points, and the part of a number after its decimal point; oscillation means the quantity rises and falls periodically in this fractional part.\n- L1 convergence: the ratio of the actual count to its expectation tends to 1 on average in absolute difference.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the number M (r) n of maximal cliques of the random r-uniform hypergraph G (r) (n, p), where r $\\ge$ 2 and p $\\in$ ]0, 1[ are fixed; r = 2 is the Erd\\H{o}s-R{\\'e}nyi random graph G(n, p). For graphs, we determine E(M n ) up to a factor 1 + o(1) as an explicit finite lattice sum, refining the estimate of Sakurai and Tokushige; we show that ln E(M n ) oscillates at the scale ln ln n, that almost all maximal cliques have one of two consecutive sizes close to log n -log log log n, where log = log 1/p , and that M n is concentrated. For hypergraphs with r $\\ge$ 3, the picture is different. Let K n be the real solution of ln(1/p) (___ Kn r-1 )___ = ln n. We show that almost all maximal cliques have size n ) up to a factor 1 + o(1) as a sum of two explicit terms, and we show that ln E(M (r) n ) oscillates at the much larger scale (ln n) (r-2)/(r-1) , with a profile 1 2 $\\theta$(1 -$\\theta$) in the fractional part $\\theta$ of K n . The leading term is r-1 r (___ (r-1)! ln(1/p) )___ 1/(r-1) (ln n) r/(r-1) , which disproves a conjecture of Sakurai and Tokushige for every r $\\ge$ 3. Finally, M (r) n /E(M (r) n ) $\\rightarrow$ 1 in L 1 for every r $\\ge$ 2.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13068",
+   "title": "A combinatorial Dold theorem with a combinatorial proof",
+   "url": "https://arxiv.org/abs/2612.13068",
+   "authors": [
+    "Pritam Chandra Pramanik"
+   ],
+   "label": "arXiv:2612.13068v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper states a purely combinatorial version of Dold's theorem for Z_p-simplicial complexes and proves it without homology, homotopy, or other continuous-topology tools, unifying several Z_p-Borsuk-Ulam and Tucker-type results.",
+    "plain": "This paper is about a known topology theorem, Dold's theorem, which is used to prove results about how shapes and symmetric arrangements must behave. The authors restate it in purely counting-and-structure terms, with no appeal to continuous shapes or topology. They prove this restated version directly, and they say it covers several existing results in one statement.",
+    "why": "Many results in topological combinatorics currently rely on topology to be proved, so a self-contained combinatorial proof could make them more accessible and clarify what they really depend on. The text does not say what further consequences this may have, so its wider impact is uncertain.",
+    "background": "- Simplicial complex: a space built from points, line segments, triangles and their higher-dimensional analogues, glued together combinatorially.\n- Z_p (integers modulo a prime p): a symmetry group acting on the complex, where applying the symmetry p times returns to the start.\n- Dold's theorem: a classical topology result about when symmetric maps between spaces must exist or fail to exist.\n- Borsuk-Ulam and Tucker-type results: discrete or topological statements that force a symmetric labelling or map to have a special point or path.\n- Topological combinatorics: the field that uses topological tools to solve discrete counting and existence problems.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The classical Dold theorem is an important topological result with several applications to purely combinatorial problems in topological combinatorics. Therefore, it is of great interest to have a purely combinatorial treatment of Dold's theorem. In this paper, we formulate a combinatorial version of Dold's theorem for $\\mathbb{Z}_p$-simplicial complexes and provide a purely combinatorial proof, that is, our formulation and proof do not involve homology, homotopy, or any notion from continuous topology. This combinatorial version provides a unified combinatorial generalization of several $\\mathbb{Z}_p$-Borsuk-Ulam or Tucker-type results used in topological combinatorics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09053",
    "title": "The maximum degree of H-free process",
@@ -13,12 +55,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "This paper proves the Bollobás–Riordan-style conjecture (from Invent. Math. 2010) that, for strictly 2-balanced H, the maximum degree of the random maximal H-free graph produced by the H-free process is at most c_H n^{1-(v_H-2)/(e_H-1)} (log n)^{1/(e_H-1)} with high probability, matching the known minimum-degree lower bound.</parameter>\n<parameter name=\"plain\">The paper studies a random process that builds a graph on n points by adding edges one at a time, choosing at random among those that do not create a fixed forbidden pattern H. The process stops when no more edges can be added, giving a random \"maximal\" graph. The authors confirm a conjecture about how large the biggest number of connections at any single point can be in that final graph: it stays within a predictable size, matching the already-known lower bound on the smallest number of connections.</parameter>\n<parameter name=\"why\">Pinning down both the smallest and largest degrees shows that the final graph is quite evenly structured, which is useful for understanding extremal and random graph theory. The text does not say beyond this what further applications it has, so any wider connection is unclear from the text alone.</parameter>\n<parameter name=\"background\">- A graph is a set of points (vertices) joined by lines (edges); the degree of a point is how many lines meet it.\n- \"With high probability\" means the statement holds with probability tending to 1 as n grows large.\n- H-free: a graph containing no copy of a fixed small pattern H as a subgraph.\n- The H-free process: random edge-adding that never creates H; it ends at a maximal H-free graph.\n- Strictly 2-balanced: a technical condition on H about how densely its sub-patterns are connected.\n- The expression n^{...}(log n)^{...} gives the typical size of degrees, with n the number of vertices and log the natural logarithm.\n- The conjecture and lower bound come from a 2010 Inventiones Mathematicae paper; this paper's proof details are not included in the given text.</parameter>\n<parameter name=\"difficulty\">research-level",
-    "plain": "",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "This paper proves the Bollobás–Riordan-style conjecture (from Invent. Math. 2010) that, for strictly 2-balanced H, the maximum degree of the random maximal H-free graph produced by the H-free process is at most c_H n^{1-(v_H-2)/(e_H-1)} (log n)^{1/(e_H-1)} with high probability, matching the known minimum-degree lower bound.</parameter>\n<parameter name=\"plain\">The paper studies a random process that builds a graph on n points by adding edges one at a time, choosing at random among those that do not create a fixed forbidden pattern H. The process stops when no more edges can be added, giving a random \"maximal\" graph. The authors confirm a conjecture about how large the biggest number of connections at any single point can be in that final graph: it stays within a predictable size, matching the already-known lower bound on the smallest number of connections.</parameter>\n<parameter name=\"why\">Pinning down both the smallest and largest degrees shows that the final graph is quite evenly structured, which is useful for understanding extremal and random graph theory. The text does not say beyond this what further applications it has, so any wider connection is unclear from the text alone.</parameter>\n<parameter name=\"background\">- A graph is a set of points (vertices) joined by lines (edges); the degree of a point is how many lines meet it.\n- \"With high probability\" means the statement holds with probability tending to 1 as n grows large.\n- H-free: a graph containing no copy of a fixed small pattern H as a subgraph.\n- The H-free process: random edge-adding that never creates H; it ends at a maximal H-free graph.\n- Strictly 2-balanced: a technical condition on H about how densely its sub-patterns are connected.\n- The expression n^{...}(log n)^{...} gives the typical size of degrees, with n the number of vertices and log the natural logarithm.\n- The conjecture and lower bound come from a 2010 Inventiones Mathematicae paper; this paper's proof details are not included in the given text.</parameter>\n<parameter name=\"difficulty\">research-level",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The $H$-free process, for some fixed graph $H$, is the random graph process defined by starting with an empty graph on $n$ vertices and then adding edges one at a time, chosen uniformly at random subject to the constraint that no $H$ subgraph is formed. Let $G$ be the random maximal $H$-free graph obtained at the end of the process. When $H$ is strictly $2$ -balanced, (\\textit{ Invent. Math.} 181(2010), 291- 336 ) showed that for some $c> 0$, with high probability as $n\\to\\infty$, the minimum degree in $G$ is at least $cn^{1-\\frac{v_H-2}{e_H-1}}(\\log n)^{\\frac{1}{e_H-1}}$, and conjectured that the maximum degree $\\Delta(G)\\leq c_Hn^{1-\\frac{v_H-2}{e_H-1}}(\\log n)^{\\frac{1}{e_H-1}}$, where $c_H$ is a constant depending only on $H$. In this paper, we verify this conjecture.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Studies difference families with block size 6 over odd-order groups, showing that non-abelian groups with a non-normal subgroup of order 3 are needed for certain short base blocks, and uses this to construct Steiner systems S(2,6,v) for many new orders.",
-    "plain": "The paper is about arranging teams or groups of six items so that every pair of items appears together in exactly one group, a classic problem in combinatorial design. The authors show that for certain sizes of the underlying symmetric structure, the arrangement must rely on a non-commutative group (one where the order of operations matters). Using this, they build such arrangements for 15 new sizes and report that, with earlier nonexistence results, the question is now settled for all sizes below 1000.",
-    "why": "The work closes a list of open cases from a standard reference handbook, so it resolves a concrete existence question for a well-known family of designs. Its connection to broader areas is not stated in the text, so any wider significance is unclear from this summary alone.",
+    "ai": true,
     "background": "- Steiner system S(2,6,v): a collection of 6-element blocks on v points where every pair of points lies in exactly one block.\n- Difference family: a way of building such a design from a group by taking differences of base blocks; \"point-regular\" means the group acts regularly on the points.\n- 1-rotational design: a variant with a fixed point and a cyclic symmetry, used when the point-regular version does not exist.\n- Group theory basics: abelian (commutative) versus non-abelian groups; normal versus non-normal subgroups; cosets; cyclic groups Z_n and finite fields F_q.\n- Congruence notation: v ≡ 21 (mod 30) means v leaves remainder 21 when divided by 30.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Studies difference families with block size 6 over odd-order groups, showing that non-abelian groups with a non-normal subgroup of order 3 are needed for certain short base blocks, and uses this to construct Steiner systems S(2,6,v) for many new orders.",
+    "plain": "The paper is about arranging teams or groups of six items so that every pair of items appears together in exactly one group, a classic problem in combinatorial design. The authors show that for certain sizes of the underlying symmetric structure, the arrangement must rely on a non-commutative group (one where the order of operations matters). Using this, they build such arrangements for 15 new sizes and report that, with earlier nonexistence results, the question is now settled for all sizes below 1000.",
+    "why": "The work closes a list of open cases from a standard reference handbook, so it resolves a concrete existence question for a well-known family of designs. Its connection to broader areas is not stated in the text, so any wider significance is unclear from this summary alone."
    },
    "abstract": "We study (relative) difference families of block size $6$ over groups of odd order. Such difference families give point-regular Steiner systems $S(2,6,v)$ with $v \\equiv 21 \\pmod{30}$ and $1$-rotational ones with $v \\equiv 16 \\pmod{30}$. In these two cases, short base blocks are unavoidable. We show that every short base block is a union of two cosets of a non-normal subgroup of order $3$. In contrast to block sizes $3$, $4$, and $5$, the group must be non-abelian. We also determine which odd integers are orders of groups with a non-normal subgroup of order $3$. We construct point-regular designs for $15$ new orders and $1$-rotational designs for $17$ new orders. These include the orders $v \\in \\{231,286,316,351,376,406,471,646,651,676\\}$, which were listed as unsolved in the Handbook of Combinatorial Designs (2007). Together with nonexistence results, our constructions determine the existence of both types of designs for $v<1000$. For $A$ trivial or $A=\\mathbb{Z}_5$, we determine the prime powers $q$ for which there is a difference family with only full base blocks over $A \\times(\\mathbb{F}_q \\rtimes \\mathbb{Z}_3)$ relative to the subgroup $A \\times \\mathbb{Z}_3$. A recursive construction based on these difference families then yields point-regular designs over $\\mathbb{F}_q \\rtimes \\mathbb{Z}_3$ for infinitely many $q \\equiv 7 \\pmod{30}$ and $1$-rotational designs over $\\mathbb{Z}_5 \\times(\\mathbb{F}_q \\rtimes \\mathbb{Z}_3)$ for infinitely many $q \\equiv 1 \\pmod 6$, and more generally over $R \\rtimes \\mathbb{Z}_3$ and $\\mathbb{Z}_5 \\times(R \\rtimes \\mathbb{Z}_3)$, where $R$ is a product of finite fields.",
    "source": "arxiv"

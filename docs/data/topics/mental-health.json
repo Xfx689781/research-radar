@@ -1,7 +1,98 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.08.26368981",
+   "title": "PPP2R5D-related parkinsonism: results from a large global multi-ancestry analysis",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26368981v1",
+   "authors": [
+    "Keller Sarmiento, I. J.",
+    "Bovenzi, R.",
+    "Cogan, G.",
+    "Quintana Pena, V.",
+    "Dilliott, A.",
+    "Alcalay, R. N.",
+    "Ahmad-Annuar, A.",
+    "Balck, A.",
+    "Bauer, P.",
+    "Beetz, C.",
+    "Benbir Senel, G.",
+    "Benhassine, T.",
+    "Martin Bornez, M.",
+    "Bozi, M.",
+    "Bustos, B. I.",
+    "Gajos, A.",
+    "Ghosh Galvelis, K.",
+    "Gomez Garre, M. d. P.",
+    "Gunduz, A.",
+    "Gunzler, S.",
+    "Heutink, P.",
+    "Kamel, W. A.",
+    "Kim, H.-J.",
+    "Kleinz, T.",
+    "Lam, E.",
+    "Lange, L. M.",
+    "Lim, S.-Y.",
+    "Lopez Gonzalez del Rey, N.",
+    "Meftahi, S.",
+    "Meneret, A.",
+    "Mir, P.",
+    "Moore, H.",
+    "Morris, H. R.",
+    "Munoz Delgado, L.",
+    "Nance, M.",
+    "Okubadejo, N.",
+    "El Otmani, H.",
+    "Papagiannakis, N.",
+    "Radefeldt, M.",
+    "Rider, J.",
+    "Sklerov, M.",
+    "T"
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.08.26368981 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A multi-ancestry genetic screen of about 50,000 people with Parkinson's disease links rare pathogenic PPP2R5D variants to a early-onset, levodopa-responsive parkinsonism phenotype, often without the features of Jordan syndrome.",
+    "plain": "Researchers looked for rare changes in a gene called PPP2R5D in a very large group of people with Parkinson's disease from many ancestral backgrounds, and compared them with healthy controls. They found harmful versions of the gene in 23 people, who mostly developed movement symptoms before age 50. Most of those with available records responded to levodopa, a standard Parkinson's medicine, and the few treated with deep-brain stimulation (an implanted electrical device) benefited.",
+    "why": "Carrying a PPP2R5D variant is rare here (about 0.046% of the Parkinson's group), but the authors argue it should be checked in people with early-onset Parkinson's, since it may change diagnosis and treatment choices. The link is supported by a sizable cohort, though the small number of carriers and incomplete clinical records limit how firmly the picture can be drawn.",
+    "background": "- Parkinsonism: a group of movement symptoms (slowness, stiffness, tremor) like those of Parkinson's disease.\n- PPP2R5D: a gene that helps regulate protein activity in cells; harmful variants are known to cause Jordan syndrome, a developmental disorder with intellectual disability, autism and epilepsy.\n- Pathogenic / likely pathogenic variant: a genetic change judged likely to cause disease; \"variant of uncertain significance\" means its effect is not yet known.\n- Missense variant: a change that swaps one building block of a protein; loss-of-function variant: one that likely disables the gene.\n- Early-onset: symptoms starting before about age 50.\n- Levodopa: a drug that replaces the brain chemical dopamine; \"levodopa-responsive\" means symptoms improve on it.\n- Deep-brain stimulation: surgically implanted electrodes that send electrical pulses to brain circuits.\n- Cohort study: following or examining a defined group of people to look for patterns.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Pathogenic variants in PPP2R5D are known to cause Jordan syndrome, a neurodevelopmental disorder featuring intellectual disability, autism spectrum disorder, and epilepsy. Parkinsonism has been described in a small number of individuals. Objective: Here, we report the identification of PPP2R5D pathogenic or likely pathogenic variants in a large global Parkinson's disease cohort and define the genetic and clinical spectrum of PPP2R5D-related parkinsonism. Methods: We screened for exonic and splice-site PPP2R5D variants in 50,304 individuals with Parkinson's Disease across 11 ancestries from the Global Parkinson's Genetics Program, the Parkinson's Foundation PD GENEration study, and the Paris Brain Institute cohorts, and 15,312 controls from the Global Parkinson's Genetics Program. Results: Seven pathogenic or likely pathogenic missense variants were identified in 23 unrelated individuals with Parkinson's Disease (0.046%). Three additional missense variants of uncertain significance located within mutational hotspots and two predicted loss-of-function variants were identified in five individuals with PD and prioritized for further phenotypic characterization. Among pathogenic and likely pathogenic variant carriers, 87% (20/23) had early-onset parkinsonism (before age 50 years). Levodopa responsiveness was documented in all individuals with available data. Clinical benefit from deep-brain stimulation was reported in all three treated individuals with available outcome data. Clinical features of Jordan Syndrome were reported in 12 out of 16 individuals with available data (75%). Conclusions: Our study represents a large-scale, multi-ancestry characterization of PPP2R5D-related parkinsonism, showing that it frequently presents as an early-onset, levodopa-responsive parkinsonism phenotype, sometimes in the absence of Jordan syndrome features. These findings support inclusion of PPP2R5D in the diagnostic work-up of early-onset Parkinson's Disease.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.07.26369817",
+   "title": "Fast α-synuclein seeding kinetics and amyloid-β co-pathology predict accelerated cognitive decline in Parkinson's Disease: A Cross-Sectional and Longitudinal Analysis",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369817v1",
+   "authors": [
+    "Zeynali, M.",
+    "Xiao, B.",
+    "Hien Ng, J.",
+    "Zhang, S.",
+    "Ng, A.",
+    "Saffari, S. E.",
+    "CS Tan, L.",
+    "Tan, E.-K.",
+    "Deng, X."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.07.26369817 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "In Parkinson's disease patients from the PPMI cohort, faster cerebrospinal fluid α-synuclein seeding (time to threshold in seed amplification assays) was associated with lower Alzheimer-type CSF biomarkers, and the subgroup with both fast seeding and amyloid-β positivity showed steeper MoCA cognitive decline over 10 years.",
+    "plain": "This study looks at whether how quickly a spinal-fluid test detects abnormal clumps of α-synuclein protein in Parkinson's patients relates to markers of Alzheimer's-type changes in the brain. Across about 931 patients, faster test results were linked to lower levels of several Alzheimer-related spinal-fluid markers. Patients who had both fast results and amyloid-β positivity declined more quickly on a memory and thinking test over 10 years than similar patients with slower results.</plain>\n<parameter name=\"why\">It suggests that measuring the speed of a seeding test, not just whether it is positive, might help sort Parkinson's patients into subgroups with different cognitive outlooks, which could matter for precision medicine. Its relevance to clinical practice is still uncertain: the abstract reports an association within one cohort, and the subgroup difference (-0.34 vs -0.18 points/year) is modest and not yet validated in independent groups.</plain>\n<parameter name=\"background\">- Parkinson's disease (PD) is a brain disorder involving clumping of α-synuclein protein; Alzheimer's disease (AD) involves amyloid-β and tau protein changes.\n- Seed amplification assays (SAAs) copy and amplify misfolded protein \"seeds\" in a lab test; the time it takes to reach a threshold (TTT) is a quantitative measure of how fast seeding happens.\n- Amyloid-β (Aβ42, Aβ40) and tau (t-tau, p-tau181) are measured in cerebrospinal fluid (CSF), the fluid around the brain and spinal cord.\n- MoCA is a standard screening test for cognitive (thinking and memory) function.\n- PPMI is a large public research cohort of Parkinson's patients followed over time.\n- Odds ratios (ORs) below 1 mean lower odds of the marker in the group; linear mixed models track changes over repeated visits.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Background: Parkinson's disease (PD) heterogeneity may stem from interactions between -synuclein aggregation and Alzheimer's disease (AD) co-pathologies. Quantitative kinetic measures from cerebrospinal fluid (CSF) -synuclein seed amplification assays (SAAs), such as time to threshold (TTT), may capture biologically meaningful variation beyond binary positivity. However, the relationship between SAA-derived kinetics and AD biomarkers in PD remains unclear. We investigated cross-sectional and longitudinal associations between TTT and AD biomarkers in PD. We also assessed whether any novel biomarker-based PD subtype shows more severe progression. Methods: Baseline CSF AD biomarkers (A{beta}42, A{beta}40, t-tau, p-tau181) were compared across SAA qualitative (positive/negative) and quantitative (Fast/Slow TTT) groups. Linear mixed models were used to evaluate the longitudinal changes in AD biomarkers across SAA quantitative groups and disease trajectories for the potentially biological PD subtype. Findings: Among 931 idiopathic PD patients (Projects 125 and 159, n = 510; Project 283, n = 890) from the PPMI cohort, lower A{beta}42, A{beta}40, t-tau, and p-tau181 levels were significantly associated with the fast TTT group (all ORs<1, p<0.05). These biomarkers remained significantly lower in the fast TTT group across all available follow-up visits. Clinically, the subgroup with simultaneous A{beta} positivity and fast TTT showed a significantly steeper decline in MoCA scores than the A{beta}-positive/slow TTT group over 10 years of follow-up (-0.34 vs -0.18 points/year, p=0.016). Interpretation: Fast -synuclein seeding kinetics in PD were significantly associated with A{beta} positivity. This may help identify a potentially distinct biological PD subtype with concurrent fast TTT and A{beta} positivity that predicts aggressive cognitive decline over 10 years, supporting biomarker-based stratification for precision medicine.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.07.26369812",
    "title": "Normobaric Hyperoxia Combined with Intravenous Thrombolysis in Patients with Acute Ischemic Stroke",
@@ -16,12 +107,12 @@
    "primary_category": "neurology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A protocol for OPENS-3, a planned multicenter, randomized, open-label, blinded-endpoint trial testing normobaric hyperoxia (breathing high-oxygen air through a mask at normal air pressure) added to standard intravenous thrombolysis in 1,230 acute ischemic stroke patients, with the 90-day utility-weighted modified Rankin Scale as the primary outcome.",
-    "plain": "Ischemic stroke happens when a clot blocks blood flow to part of the brain, and the standard first treatment is a clot-dissolving drug given through a vein. This text describes a planned study that tests whether giving patients extra oxygen through a face mask, on top of that drug, helps them recover better. The text describes only the study design; it does not report any results.",
-    "why": "Brain tissue that is starved of oxygen is a central problem in stroke, so a low-cost add-on that might improve oxygen supply is worth watching. The text does not show whether the approach works, so its value depends on the results, which are not given here.",
+    "ai": true,
     "background": "- Acute ischemic stroke: a stroke caused by a blocked blood vessel in the brain.\n- Intravenous thrombolysis (IVT): a clot-dissolving drug given into a vein, usually within a few hours of symptoms starting.\n- Normobaric hyperoxia (NBO): breathing oxygen-enriched air at normal atmospheric pressure, not in a pressure chamber.\n- Randomized controlled trial: patients are assigned to treatment groups by chance so the groups can be fairly compared.\n- PROBE design: open-label, meaning doctors and patients know which treatment is given, but the outcome assessors are blinded to it.\n- Modified Rankin Scale (mRS): a 0 to 6 scale of how dependent a person is after stroke; the utility-weighted version gives each level a value reflecting how good that state is.\n- Intention-to-treat: results are analyzed by the group patients were originally assigned to, regardless of what they actually received.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A protocol for OPENS-3, a planned multicenter, randomized, open-label, blinded-endpoint trial testing normobaric hyperoxia (breathing high-oxygen air through a mask at normal air pressure) added to standard intravenous thrombolysis in 1,230 acute ischemic stroke patients, with the 90-day utility-weighted modified Rankin Scale as the primary outcome.",
+    "plain": "Ischemic stroke happens when a clot blocks blood flow to part of the brain, and the standard first treatment is a clot-dissolving drug given through a vein. This text describes a planned study that tests whether giving patients extra oxygen through a face mask, on top of that drug, helps them recover better. The text describes only the study design; it does not report any results.",
+    "why": "Brain tissue that is starved of oxygen is a central problem in stroke, so a low-cost add-on that might improve oxygen supply is worth watching. The text does not show whether the approach works, so its value depends on the results, which are not given here."
    },
    "abstract": "OPENS-3 is a prospective, multicenter, randomized, controlled, open-label, blinded-endpoint (PROBE) trial involving 1,230 patients with acute ischemic stroke, designed to evaluate the efficacy and safety of normobaric hyperoxia (NBO) combined with standard intravenous thrombolysis (IVT). Participants were randomized in a 1:1 ratio to receive NBO or control treatment. The primary outcome is the utility-weighted modified Rankin Scale (UW-mRS) score at 90 days. Efficacy analyses will follow the intention-to-treat principle, with prespecified statistical methods for primary and secondary outcomes, safety outcomes, and missing data. The trial is registered at ClinicalTrials.gov (NCT05965687).",
    "source": "medrxiv"
@@ -44,12 +135,12 @@
    "primary_category": "neurology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A single-center randomized feasibility trial (72 patients with Parkinson's disease, 8 weeks) testing home-based LSVT BIG training augmented with a smartphone app giving real-time movement-amplitude feedback and brief remote therapist guidance, versus a conventional home exercise program.",
-    "plain": "Parkinson's disease often makes people shrink their movements without noticing, so exercises done at home tend to lose their effect. This study tested whether a home version of a big-movement exercise program, paired with a phone app that shows how large each movement is and short daily online coaching, could be carried out and help. Compared with a standard home exercise routine, the group using the app scored better on a motor-function scale, walked faster, reported better quality of life, and stayed in the program more often.",
-    "why": "Home-based rehabilitation is a practical way to keep people with Parkinson's active between clinic visits, and the study targets a specific reason home practice fails: patients misjudge how small their movements have become. The text presents the results as hypothesis-generating from a small feasibility trial, so they justify larger confirmatory studies rather than establishing that the approach works.",
+    "ai": true,
     "background": "- Parkinson's disease is a progressive neurological condition affecting movement; UPDRS III is a standard clinical scale of motor symptoms (lower is better).\n- LSVT BIG is an established exercise program that trains patients to make large, deliberate movements (\"amplitude-based\" training).\n- A randomized controlled trial assigns people by chance to groups to compare outcomes; a feasibility trial checks whether the study design, recruitment, adherence and tools work before a full efficacy test.\n- Cohen's d is a standardized effect-size measure; values around 0.8 or above are usually considered large.\n- Intention-to-treat analyzes everyone as originally assigned; per-protocol analyzes only those who followed the protocol. Last-observation-carried-forward fills in missing data by repeating the last value, which can bias results.\n- PDQ-39 is a 39-item questionnaire on quality of life in Parkinson's disease.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A single-center randomized feasibility trial (72 patients with Parkinson's disease, 8 weeks) testing home-based LSVT BIG training augmented with a smartphone app giving real-time movement-amplitude feedback and brief remote therapist guidance, versus a conventional home exercise program.",
+    "plain": "Parkinson's disease often makes people shrink their movements without noticing, so exercises done at home tend to lose their effect. This study tested whether a home version of a big-movement exercise program, paired with a phone app that shows how large each movement is and short daily online coaching, could be carried out and help. Compared with a standard home exercise routine, the group using the app scored better on a motor-function scale, walked faster, reported better quality of life, and stayed in the program more often.",
+    "why": "Home-based rehabilitation is a practical way to keep people with Parkinson's active between clinic visits, and the study targets a specific reason home practice fails: patients misjudge how small their movements have become. The text presents the results as hypothesis-generating from a small feasibility trial, so they justify larger confirmatory studies rather than establishing that the approach works."
    },
    "abstract": "Background:The LSVT BIG program is among the most effective amplitude based exercise interventions for Parkinson's disease(PD),yet its home based implementation has repeatedly fallen short of supervised results.A central reason is a perceptual one:many patients with PD cannot accurately sense how much they are shrinking their movements,so unsupervised practice drifts back toward sub therapeutic amplitude.Objective:This feasibility trial asked whether a home based LSVT BIG protocol,augmented by a smartphone application(APP)providing real time amplitude monitoring and by brief daily online therapist guidance,could close this amplitude perception gap and yield clinically meaningful gains in motor function and quality of life.Methods:In this single center,prospective,parallel group randomized controlled feasibility trial,72 patients with idiopathic PD(Hoehn Yahr stages I-III,aged 50-80 years)were randomly assigned 1:1 to an experimental group receiving 8 weeks of home based LSVT BIG training with APP based real time amplitude feedback,15 minutes of daily online therapist guidance,and face to face reviews every 2 weeks,or to a control group receiving a conventional home exercise program with biweekly telephone follow up.The primary outcome was change in the motor section of the Unified Parkinson's Disease Rating Scale(UPDRS III)from baseline(T0)to post intervention(T1);secondary outcomes were the 10 meter walk test(10MWT),the 39 item Parkinson's Disease Questionnaire(PDQ 39),adherence,dropout,and user satisfaction.Assessments were repeated at 1 month follow up(T2).Analyses followed the intention to treat(ITT)and per protocol(PP)principles,with last observation carried forward imputation.Results:At T1 the experimental group scored better than the control group on UPDRS III(18.23{+/-}5.01 vs.25.34{+/-}6.12,P<0.001,Cohen's d=1.28,95%CI 0.73-1.83),10MWT(7.96{+/-}1.95 vs.10.43{+/-}2.46 s,P<0.001,d=1.05,95%CI 0.52-1.58),and PDQ 39 total score(25.1{+/-}7.8 vs.35.9{+/-}8.4,P<0.001,d=1.08,95%CI 0.54-1.62).During follow up the experimental group continued to improve(UPDRS III 15.67{+/-}4.45 at T2,P<0.05 vs.T1)while the control group plateaued.Training compliance was higher(94.4%vs.66.7%,{chi}2=8.741,P=0.003)and dropout lower(5.6%vs.22.2%,{chi}2=4.153,P=0.042)in the experimental group,and mean APP satisfaction was 83.3{+/-}7.5.No serious adverse events occurred in either group.Conclusion:In this feasibility setting,home based LSVT BIG training supported by smartphone based real time amplitude feedback and remote therapist guidance was feasible,well tolerated,and associated with large,sustained improvements in motor function and quality of life.The findings are hypothesis generating and justify multi center,confirmatory randomized trials with longer follow up and attention matched comparators.",
    "source": "medrxiv"

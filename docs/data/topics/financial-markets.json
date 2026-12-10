@@ -1,7 +1,55 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12578",
+   "title": "Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance",
+   "url": "https://arxiv.org/abs/2612.12578",
+   "authors": [
+    "Huijia Wang",
+    "Angelos Stefanidis",
+    "Zhengyong Jiang",
+    "Jionglong Su"
+   ],
+   "label": "arXiv:2612.12578v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proposes GovE2E, a governed end-to-end portfolio optimization framework that lets training set both how far a portfolio tilts from reference weights and which stocks it overweights, while constraining signal scale drift and style chasing.",
+    "plain": "Investment models often learn a single score per stock and then turn scores into portfolio weights with a fixed formula, which leaves the training process little say over how strongly the portfolio leans away from a neutral benchmark or which stocks it favors. This paper proposes a training setup that lets the model control both of these choices, and adds safeguards so the score stays realistic in size and the portfolio does not pile into popular styles. It reports out-of-sample Sharpe ratio (return per unit of risk) gains over equal weight and four existing methods on the CSI 300 and S&P 500.",
+    "why": "The text claims that a fixed scoring-and-scaling step can make tilt intensity nearly constant, and that freeing it creates two specific problems (signal drift and style chasing), which gives a concrete design lesson for learned portfolio models. Its practical value beyond the reported backtests on two markets is not established by the text.",
+    "background": "- Portfolio weights: the share of money in each stock; a benchmark or reference is often equal weight.\n- Tilt: how far a portfolio deviates from its reference weights, and in which direction (overweight or underweight specific stocks).\n- End-to-end learning: training a model directly on the final investment objective (a decision loss) rather than first predicting returns and then optimizing separately.\n- Two-stage model: a common approach that predicts returns first, then builds the portfolio from those predictions.\n- Sharpe ratio: average excess return divided by volatility; higher means better return per unit of risk.\n- Style exposure: systematic tilts toward factors such as value or momentum; \"style chasing\" means the model leans into styles that happened to pay off in training.\n- Active risk: risk of a portfolio's returns relative to its benchmark.\n- Weight capping: a limit on how large any single position can be.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "End-to-end portfolio optimization trains on a decision loss, so training should decide a portfolio's tilt intensity and direction. The former is how far it tilts from reference weights; the latter, which stocks it overweights. However, if the network outputs only a return signal, which the allocation layer standardizes across stocks with fixed scaling, training cannot set either directly. We show that, before weight capping, tilt intensity is then nearly constant and the direction fixed by the signal. Freeing both requires adjusting weights beyond the signal, raising two problems. First, such adjustments can offset signal changes, letting the signal scale drift from that of realized returns. Second, the portfolio can take larger style exposures, partly by chasing styles rewarded in training. We propose GovE2E (governed end-to-end), a dual-space governance framework that frees both choices while addressing both problems. A direction gate and allocation residual adjust each stock's tilt, an error budget constrains the signal's prediction error, and penalties constrain style exposure and active risk relative to equal weight. On the CSI 300 and S&P 500, GovE2E's out-of-sample Sharpe ratios significantly exceed those of equal weight and four existing methods across seeds. At a common intensity, learned directions outperform those predicted by a two-stage model in all four market-periods, significantly in three. The error budget brings the signal scale from several times that of realized returns to a comparable level; the penalties weaken style chasing and significantly raise the Sharpe ratio when added style exposure loses money.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12087",
+   "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
+   "url": "https://arxiv.org/abs/2612.12087",
+   "authors": [
+    "Chun Hin Cheung",
+    "Guanqiao Feng",
+    "Shravanth Srinivas",
+    "Bhiksha Ramakrishnan"
+   ],
+   "label": "arXiv:2612.12087v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A dynamic competing-risks survival framework jointly models when a passive limit order fills and whether that fill is adversely selected, comparing GRU, Transformer, GRU-Transformer, and Mamba sequence encoders on order book data.",
+    "plain": "When a trader leaves a buy or sell order waiting in the market, it can get filled at the worst moment, just before the price moves against it because someone better informed traded. This paper builds one model that predicts both when such an order will fill and whether that fill will turn out to be \"toxic\" (adversely selected). The authors test four different neural-network designs for reading the stream of order book updates.",
+    "why": "Limit orders are a core part of how electronic markets work, so better timing and toxicity signals bear on trading costs. The paper's main practical claim is that the linear-time Mamba encoder is a strong candidate for live use because it is fast at small batch sizes and cut toxic cost most in a backtest; the text does not show how this generalizes beyond its own setup.",
+    "background": "- Limit order: an instruction to buy or sell at a set price that waits in the order book until someone trades against it.\n- Adverse selection: the risk that a fill happens because a more informed trader knows the price is about to move against you.\n- Markout horizon: how far ahead in time the price move is measured to judge whether a fill was toxic.\n- Competing-risks survival model: a statistical method for predicting the time until one of several possible events happens, here fill versus other outcomes.\n- Sequence encoder: a neural network that turns a history of market updates into a summary; GRU, Transformer and Mamba are different designs.\n- Transformer cost grows with the square of sequence length (O(L²)), which makes frequent re-evaluation expensive; Mamba scales linearly.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Passive limit order execution exposes traders to adverse selection: informed counterparties fill orders just before unfavorable price moves. Prior work models fill timing or toxicity separately, and dominant Transformer-based approaches incur $O(L^{2})$ re-evaluation cost prohibitive for live order management. We present a dynamic competing-risks survival framework that jointly models when an order fills and whether the fill will be adversely selected, re-evaluating both as the limit order book updates. Within this framework, we compare four sequence encoders: GRU, Transformer, GRU-Transformer, and Mamba. All improve fill-timing discrimination substantially over an uninformed baseline, while toxicity detection proves horizon-dependent: gains are large at short markout horizons and vanish where a long horizon coincides with a scarce toxic class. No encoder leads on both objectives. The linear-time Mamba encoder is the strongest operational candidate: it is fastest at the small batch sizes characteristic of live order management, and in a passive-order backtest it delivers the largest reduction in toxic cost.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2310.12406",
    "title": "FinEntity: Entity-level Sentiment Classification for Financial Texts",
@@ -17,12 +65,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper introduces FinEntity, a public dataset of financial news with entity spans annotated for positive, neutral, or negative sentiment, benchmarks BERT, FinBERT and ChatGPT on it, and includes a cryptocurrency monitoring case study.",
-    "plain": "Financial news often mentions several companies or assets in one article, and the tone toward each one can differ. This paper builds a labeled collection of financial news where each named company or financial entity is marked and tagged as positive, neutral, or negative. The authors test several existing language models on this task and show one example of using the labels to track sentiment in cryptocurrency markets.",
-    "why": "The authors say no public dataset existed for entity-level sentiment in finance, so this release may give other researchers a common benchmark. Its practical value for investors or analysts is suggested by the crypto case study, but the text does not report how well that monitoring works in practice.",
+    "ai": true,
     "background": "- Sentiment analysis: automatically labeling text as positive, neutral or negative.\n- Entity-level sentiment: the tone aimed at one specific named thing (e.g., a company), not the whole document.\n- Annotated dataset: texts that humans have labeled with the correct answers, used to train and test software.\n- BERT and FinBERT: language models pre-trained on text; FinBERT is adapted to financial text.\n- ChatGPT: a general-purpose large language model, tested here as a baseline.\n- Benchmarking: comparing models on the same test data to see which performs better.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper introduces FinEntity, a public dataset of financial news with entity spans annotated for positive, neutral, or negative sentiment, benchmarks BERT, FinBERT and ChatGPT on it, and includes a cryptocurrency monitoring case study.",
+    "plain": "Financial news often mentions several companies or assets in one article, and the tone toward each one can differ. This paper builds a labeled collection of financial news where each named company or financial entity is marked and tagged as positive, neutral, or negative. The authors test several existing language models on this task and show one example of using the labels to track sentiment in cryptocurrency markets.",
+    "why": "The authors say no public dataset existed for entity-level sentiment in finance, so this release may give other researchers a common benchmark. Its practical value for investors or analysts is suggested by the crypto case study, but the text does not report how well that monitoring works in practice."
    },
    "abstract": "In the financial domain, conducting entity-level sentiment analysis is crucial for accurately assessing the sentiment directed toward a specific financial entity. To our knowledge, no publicly available dataset currently exists for this purpose. In this work, we introduce an entity-level sentiment classification dataset, called \\textbf{FinEntity}, that annotates financial entity spans and their sentiment (positive, neutral, and negative) in financial news. We document the dataset construction process in the paper. Additionally, we benchmark several pre-trained models (BERT, FinBERT, etc.) and ChatGPT on entity-level sentiment classification. In a case study, we demonstrate the practical utility of using FinEntity in monitoring cryptocurrency markets. The data and code of FinEntity is available at \\url{https://github.com/yixuantt/FinEntity}",
    "source": "arxiv"
@@ -38,12 +86,12 @@
    "primary_category": "econ.GN",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A study that applies a framework inspired by the ISO 23053:2023 standard to assess whether economics papers from 2025 on JSTOR are replicable and comparable as computational models and simulations.",
-    "plain": "Computer models and simulations are often hard to repeat or compare across studies, which makes their results harder to trust. This paper looks at economics articles published in 2025 in the JSTOR archive and asks whether they can be repeated and compared with one another. The authors report that the group of articles they examined was largely comparable and replicable, which they attribute to following standards.",
-    "why": "Repeatability is a central concern for computer-based research, and a standards-based check on economics papers could inform how such work is reported. The text is short and gives no detail on how the assessment was done or how many papers were examined, so the strength of the conclusion is hard to judge from it alone.",
+    "ai": true,
     "background": "- Replicability: whether another team can repeat a study and get the same result using the same methods.\n- Comparability: whether results from different studies can be meaningfully placed side by side.\n- Computational model/simulation: a computer program that imitates an economic system to test ideas or predict outcomes.\n- ISO 23053:2023: an international standard describing a framework for machine learning and artificial intelligence systems; the paper uses a framework inspired by it.\n- JSTOR: an online archive of academic journals and books.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A study that applies a framework inspired by the ISO 23053:2023 standard to assess whether economics papers from 2025 on JSTOR are replicable and comparable as computational models and simulations.",
+    "plain": "Computer models and simulations are often hard to repeat or compare across studies, which makes their results harder to trust. This paper looks at economics articles published in 2025 in the JSTOR archive and asks whether they can be repeated and compared with one another. The authors report that the group of articles they examined was largely comparable and replicable, which they attribute to following standards.",
+    "why": "Repeatability is a central concern for computer-based research, and a standards-based check on economics papers could inform how such work is reported. The text is short and gives no detail on how the assessment was done or how many papers were examined, so the strength of the conclusion is hard to judge from it alone."
    },
    "abstract": "A recent phenomenon in computational modelling is the lack of replicability and comparability of studies. The main objective of this work is to determine if the same can be determined in economic sciences circumscribed to scientific articles published during 2025 in the repository JSTOR. It is studied whether the works have replicability and comparability following a framework inspired by ISO 23053:2023. The main result is to demonstrate that the studied population possesses a high degree of comparability and replicability achieved by following standards.",
    "source": "arxiv"

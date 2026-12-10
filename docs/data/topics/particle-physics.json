@@ -1,7 +1,58 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12540",
+   "title": "Neutral fermion dark matter in the extension of LRSM with three fermion triplets",
+   "url": "https://arxiv.org/abs/2612.12540",
+   "authors": [
+    "Wen Lu",
+    "Wen-Hui Zhang",
+    "Ao Sun",
+    "Zhong-Jun Yang",
+    "Shu-Min Zhao",
+    "Tai-Fu Feng",
+    "Xing-Xing Dong"
+   ],
+   "label": "arXiv:2612.12540v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A proposed extension of the left-right symmetric model with three SU(2)_R triplet Weyl fermions, in which the lightest neutral mass eigenstate serves as a cold dark matter candidate that is claimed to satisfy relic abundance and direct detection bounds while also accommodating a 125 GeV Higgs and a possible 95 GeV scalar.",
+    "plain": "Physicists are looking for what dark matter, the invisible material that makes up most of the matter in the universe, could be made of. This paper extends an existing theory of particles with a new set of heavy, electrically neutral particles that could be that dark matter. The abstract reports that some parameter settings make the candidate consistent with how much dark matter exists and with detection experiments, and that the same model can also fit the known Higgs boson and a possible additional particle near 95 GeV.",
+    "why": "It proposes one model that tries to explain dark matter and a hinted-at extra particle near 95 GeV in the same framework, which is a notable combination to test. The abstract gives only the high-level claims, so how strong the fit is cannot be judged from this text alone.",
+    "background": "- Dark matter: unseen matter whose gravity holds galaxies together; its identity is unknown.\n- Relic abundance: the amount of dark matter left over from the early universe, which a candidate must match.\n- Direct detection: experiments that look for dark matter particles hitting detectors on Earth.\n- Standard Model: the current accepted theory of known particles and forces.\n- Left-right symmetric model (LRSM): an extension of the Standard Model in which left- and right-handed particles are treated symmetrically, adding a second weak-force sector (SU(2)_R).\n- Weyl fermion: a type of particle with a definite handedness; here they form triplets under SU(2)_R.\n- Mass eigenstate: a particle with a definite mass, formed as a mix of the original fields.\n- Higgs boson: the particle found in 2012, with mass about 125 GeV; GeV (giga-electronvolt) is a unit of mass/energy in particle physics.\n- Diphoton excess: an unexpected surplus of events producing two photons, reported at around 95 GeV by CMS and ATLAS; LEP is an earlier collider whose data showed a related excess in Z-boson-plus-bottom-quark events.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "To identify a viable dark matter candidate, we study an extension of the left-right symmetric model (LRSM) with three $SU(2)_R$ triplet Weyl fermions. In this model, the lightest neutral mass eigenstate formed from these fermions can serve as a cold dark matter candidate. For this dark matter candidate, the relic abundance and direct detection constraints can both be satisfied in some viable parameter spaces. At the same time, the model can accommodate not only the observed Higgs boson near $125$ GeV but also an additional scalar state near $95$ GeV that can account for the diphoton excesses reported by CMS and ATLAS, together with the LEP excess in the $Zb\\bar b$ channel at a similar mass.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11978",
+   "title": "Exotic charged multiplets and millicharged dark matter",
+   "url": "https://arxiv.org/abs/2612.11978",
+   "authors": [
+    "E. Castillo-Ruiz",
+    "G. Gambini",
+    "V. Pleitez",
+    "O. P. Ravinez"
+   ],
+   "label": "arXiv:2612.11978v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A study of a scalar electroweak triplet whose electric charges come from a generalized Gell-Mann–Nishijima charge embedding rather than dark-photon kinetic mixing, with its lightest neutral-ish component proposed as a millicharged thermal dark-matter candidate for small κ.",
+    "plain": "The paper looks at a hypothetical new particle family, a set of three related scalar particles that feel the weak force, whose electric charges are assigned in a different way than usual. The authors take the lightest member, which carries a tiny fraction of an electric charge when a small parameter κ is near zero, as a possible form of dark matter. They then calculate how many of these particles would have been left over after the early universe cooled, including extra reaction channels, and report that this can match the observed dark-matter abundance.",
+    "why": "Dark matter is known to exist from its gravitational effects but its particle nature is unknown, so candidates that differ in charge and production history are worth checking. The text only shows that a relic-density calculation can be matched in this model; it does not say how the model would be tested, so its connection to experiments is not established from the text alone.",
+    "background": "- Electric charge and how particle charges are assigned in a model (the Gell-Mann–Nishijima relation links charge to other quantum numbers).\n- Electroweak triplet: a set of three particles that transform together under the weak force, here as scalars (spin-0).\n- Millicharged particle: a particle with a charge much smaller than the electron's charge.\n- Dark photon and kinetic mixing: a hypothetical hidden force carrier that can give particles a small charge through mixing with ordinary photons; this paper contrasts its approach with that.\n- Thermal freeze-out: dark-matter particles are produced and destroyed in the hot early universe until expansion stops the reactions, leaving a fixed relic abundance.\n- Annihilation and co-annihilation: reactions where dark-matter particles (or nearly degenerate partners) destroy each other, which set the leftover amount.\n- Relic density: the present-day amount of dark matter per unit volume.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a scalar electroweak triplet whose charges follow from a generalized Gell-Mann--Nishijima construction rather than from dark-photon kinetic mixing. Familiar left-right, 3-3-1, and left-right 3-3-1 models illustrate other embeddings of the electric-charge operator. For the Standard Model embedding, the triplet has charges $(1+\\kappa,2+\\kappa,\\kappa)$, and its lightest component serves as a millicharged dark-matter candidate for $|\\kappa|\\ll1$. Including annihilation and co-annihilation in the thermal freeze-out calculation, we show that this candidate can explain the observed dark matter relic density of the Universe.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10674",
    "title": "Non-perturbative QCD inputs for axion phenomenology: status and perspectives",
@@ -13,12 +64,12 @@
    "primary_category": "hep-lat",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A conference-style review of lattice QCD results for the non-perturbative quantities (such as topological susceptibility and axion-related couplings) that feed into axion phenomenology, compared against chiral effective theory and semiclassical predictions, with an outlook on future directions.",
-    "plain": "This is a review talk about how physicists calculate certain properties of the strong nuclear force that matter for the axion, a hypothetical particle proposed as a candidate for dark matter. The author summarizes existing supercomputer calculations (lattice QCD), compares them with results from simpler theoretical models, and outlines where the field is heading. The text is an abstract only, so it does not give the specific numbers or conclusions.",
-    "why": "Axion searches and cosmological estimates depend on how strongly these hard-to-compute quantities are known, so a status review helps show how reliable those inputs are. The abstract alone does not say how far the comparisons agree, so the practical significance is unclear from this text.",
+    "ai": true,
     "background": "- Axion: a hypothetical light particle proposed to solve a puzzle about the strong force (the strong CP problem) and a candidate for dark matter.\n- QCD (quantum chromodynamics): the theory of the strong force that binds quarks into protons and neutrons.\n- Non-perturbative: effects that cannot be computed with the usual step-by-step approximation and need other methods.\n- Lattice QCD: computing QCD on a discretized grid of space-time using supercomputers.\n- Topological susceptibility: a measure of how QCD vacuum fluctuations of twisted field configurations behave; a key input for axion mass.\n- Chiral effective theory and semiclassics: simplified theoretical frameworks used to estimate the same quantities analytically.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A conference-style review of lattice QCD results for the non-perturbative quantities (such as topological susceptibility and axion-related couplings) that feed into axion phenomenology, compared against chiral effective theory and semiclassical predictions, with an outlook on future directions.",
+    "plain": "This is a review talk about how physicists calculate certain properties of the strong nuclear force that matter for the axion, a hypothetical particle proposed as a candidate for dark matter. The author summarizes existing supercomputer calculations (lattice QCD), compares them with results from simpler theoretical models, and outlines where the field is heading. The text is an abstract only, so it does not give the specific numbers or conclusions.",
+    "why": "Axion searches and cosmological estimates depend on how strongly these hard-to-compute quantities are known, so a status review helps show how reliable those inputs are. The abstract alone does not say how far the comparisons agree, so the practical significance is unclear from this text."
    },
    "abstract": "I will review the status of non-perturbative QCD inputs for axion phenomenology. I will summarize existing lattice QCD results, and I will outline how they compare with available predictions coming from chiral effective theories and semiclassics. I will conclude delineating the main future directions that are currently being explored to further develop this field.",
    "source": "arxiv"
@@ -36,12 +87,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper argues that dissipation sustaining Standard Model warm inflation, via QCD sphalerons, can generate charge asymmetries that Bose-Einstein condense the Higgs and trigger decay of the electroweak vacuum, excluding part of the CMB-allowed parameter space.",
-    "plain": "The paper looks at whether a hypothetical early-universe inflation driven by a hot particle bath could make the Higgs field's current state unstable. Its proposed mechanism is that the same energy loss that keeps this inflation going can build up imbalances in particle charge, which may cause the Higgs to pile up into a condensate. The authors report that this can either let the Higgs run away or leave it stuck in a local minimum, and that accounting for this rules out some parameter values previously allowed by cosmic microwave background data.",
-    "why": "Whether the electroweak vacuum is stable is a long-standing question in particle physics, and the paper ties it to observations of the early universe through the CMB. The text does not say how robust the exclusion is or how it compares with other constraints, so its significance should be judged after reading the full analysis.",
+    "ai": true,
     "background": "- Warm inflation: a model of the early universe's rapid expansion in which the expanding field continuously loses energy to a hot bath of particles, rather than cooling down separately.\n- Higgs field: the field whose value gives elementary particles their masses; the electroweak vacuum is the state the universe is believed to sit in.\n- Vacuum decay: the possibility that the current state is only metastable and could tunnel to a lower-energy state.\n- Sphalerons: rare, energy-barrier-crossing processes in the hot early universe that shift the balance of particle charges.\n- Bose-Einstein condensation: many bosons (particles like the Higgs) collapsing into the same lowest-energy state when their density or chemical potential gets high enough.\n- Chemical potential and free energy: measures of how much a system's energy changes with added particles; used to decide which state is favored.\n- CMB (cosmic microwave background): the leftover radiation from the early universe, whose patterns constrain inflation models such as through the spectral index n_s.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues that dissipation sustaining Standard Model warm inflation, via QCD sphalerons, can generate charge asymmetries that Bose-Einstein condense the Higgs and trigger decay of the electroweak vacuum, excluding part of the CMB-allowed parameter space.",
+    "plain": "The paper looks at whether a hypothetical early-universe inflation driven by a hot particle bath could make the Higgs field's current state unstable. Its proposed mechanism is that the same energy loss that keeps this inflation going can build up imbalances in particle charge, which may cause the Higgs to pile up into a condensate. The authors report that this can either let the Higgs run away or leave it stuck in a local minimum, and that accounting for this rules out some parameter values previously allowed by cosmic microwave background data.",
+    "why": "Whether the electroweak vacuum is stable is a long-standing question in particle physics, and the paper ties it to observations of the early universe through the CMB. The text does not say how robust the exclusion is or how it compares with other constraints, so its significance should be judged after reading the full analysis."
    },
    "abstract": "We show that the very dissipation that sustains Standard Model warm inflation can trigger the decay of the electroweak vacuum. One might instead expect the thermal bath to protect the vacuum by giving the Higgs a positive thermal mass. However, dissipation through QCD sphalerons can generate charge asymmetries large enough to induce Bose-Einstein condensation of the Higgs. As the Higgs condenses, it takes up part of the charge, reducing the chemical potential that drives condensation. By evaluating the free energy at fixed charge densities, we show that the Higgs can either run away or become trapped in a local minimum. Tracking the evolution of the Higgs condensate and accounting for thermal tunneling, we exclude part of the parameter space previously allowed by CMB observations. The Higgs condensate in turn modifies inflaton dissipation, potentially altering inflationary predictions such as the scalar spectral index $n_s$.",
    "source": "arxiv"

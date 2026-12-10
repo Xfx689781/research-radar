@@ -1,7 +1,54 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.11836",
+   "title": "The Borel complexity of conjugacy for minimal compact systems",
+   "url": "https://arxiv.org/abs/2612.11836",
+   "authors": [
+    "Xinan Dai",
+    "Wenhao Deng",
+    "Yingdong Shi",
+    "Tailin Wu",
+    "Yuchen Yang"
+   ],
+   "label": "arXiv:2612.11836v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper shows that topological conjugacy of minimal compact metrizable systems and the universal orbit equivalence relation from Polish group actions are Borel bireducible, confirming complexity predicted by Sabok's conjecture, via a reduction from the homeomorphism relation on compacta.",
+    "plain": "This paper is about how hard it is to decide when two repeating, mixing-type dynamical systems are essentially the same. The authors show that this question is as hard as possible among a broad class of such comparison problems, which matches a prediction made earlier by Sabok. They do this by encoding arbitrary compact shapes into the systems and tying the sameness question back to whether those shapes are the same.",
+    "why": "It settles, according to the text, a complexity question that was predicted in the literature (Sabok's conjecture), so it matters for anyone studying how classification problems in dynamics compare to those in descriptive set theory. Its wider connections are not discussed in the text, so I am unsure how far the technique reaches beyond this setting.",
+    "background": "- Dynamical system: a rule that moves points of a space forward in time; \"minimal\" means every orbit is dense.\n- Topological conjugacy: two systems are the same if a continuous, invertible change of coordinates maps one onto the other while respecting the dynamics.\n- Compact metrizable space: a bounded, closed, shape-like space with a distance measure; \"compacta\" are such spaces.\n- Borel reduction and bireducibility: a way to say one classification problem is no harder than another, and vice versa, using well-behaved (Borel) maps.\n- Orbit equivalence relation from a Polish group action: points are related when a group action can move one to the other.\n- Cantor minimal system: a minimal dynamical system on the Cantor set (a totally disconnected space).\n- Measure-preserving map: a map that keeps the sizes (measures) of sets unchanged.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We establish the Borel bireducibility of the topological conjugacy relation on minimal compact metrizable systems and the universal orbit equivalence relation arising from Polish group actions, thereby confirming the complexity predicted by Sabok's conjecture. Our proof constructs a Borel reduction from the homeomorphism relation on compacta by encoding compact spaces into nondegenerate connected components of minimal dynamical systems. Using a relative extension theorem, we obtain measure-preserving homeomorphisms between the associated continua. Hall's theorem is applied to construct permutations of representatives of finite partitions of equal measure, with uniformly vanishing approximation errors. These permutations are implemented by symmetries of a fixed Cantor minimal system that commute with its dynamics and are extended to conjugacies via a graph-closure construction associated with an observable. The reverse implication follows by recovering the original compactum from the topology of a nondegenerate connected component.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12807",
+   "title": "Rates of memory loss for infinite measure preserving intermittent maps",
+   "url": "https://arxiv.org/abs/2612.12807",
+   "authors": [
+    "Alexey Korepanov",
+    "YuTong Wei"
+   ],
+   "label": "arXiv:2612.12807v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper estimates rates of memory loss in total variation for Liverani-Saussol-Vaienti intermittent maps, including the case where the physical invariant measure is infinite, with the results conditional on rigorous numerics from a companion work.",
+    "plain": "The paper studies how quickly a simple chaotic map \"forgets\" where it started. Two different starting spread-out distributions of points are pushed forward by the map, and the question is how fast their difference shrinks. The authors do this for a specific family of maps, including the case where the long-run measure of the system has infinite total size, which the text says has not been quantified before for such systems.",
+    "why": "Memory loss is a basic measure of chaos, so sharp rates for systems at the edge between finite and infinite measure are of interest to specialists. The text notes the results depend on rigorous numerical computations from a companion paper, and the proof is described as narrow and complicated, so the scope is limited to these specific maps.",
+    "background": "- Dynamical system: a rule that repeatedly moves points in a space, here a map on an interval.\n- Invariant measure: a way of measuring size of sets that the map leaves unchanged; \"physical\" means it describes typical long-run behaviour.\n- Infinite vs. finite measure: if the total size is infinite, the usual probability tools do not apply directly.\n- Intermittent map: a map that behaves mostly regularly but occasionally gets trapped near a fixed point, so long quiet stretches alternate with bursts of chaos.\n- Total variation distance: a standard way of measuring how different two probability distributions are.\n- Memory loss: the decay of that distance as the map is applied repeatedly.\n- Rigorous numerics: computer calculations with guaranteed error bounds, used here as an input to the proof.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We estimate memory loss for the family of Liverani-Saussol-Vaienti (LSV) intermittent maps, including when the physical invariant measure is infinite. Memory loss is a basic measure of chaos: it describes decay of the distance between two initial probability measures, evolved by the dynamics, in total variation. Memory loss is known to occur in the abstract generality of nonsingular exact dynamical systems, and it has been carefully estimated for probability measure preserving systems. Yet, to the best of our knowledge, this is the first quantification of memory loss for infinite measure preserving systems, other than null recurrent Markov chains. Our results are specific to LSV maps and are conditional on rigorous numerics from Korepanov-Wei-Wormell'26. The proof is thus narrow and complicated, but it implements the only strategy we know to yield sharp and uniform rates at the boundary between the finite and infinite measure regimes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10441",
    "title": "Weighted Entropy and Pressure of Induced Amenable Group Actions",
@@ -13,12 +60,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Studies weighted measure-theoretic and topological entropy, and weighted pressure, for induced actions of countably infinite discrete amenable groups on finite factor towers of compact metrizable systems, including a zero-infinity dichotomy and a counterexample for Feng-Huang weighted entropy of subsets.",
-    "plain": "This paper is about a way of measuring how complicated or unpredictable the behaviour of a symmetry-driven system is, when each part of the system is given its own weight. The setting is a group of symmetries that acts on a stack of linked spaces, and the authors work out the smallest and largest possible weighted entropy for certain averaged measures. They also give exact formulas for a related quantity called pressure, and they show that weighted entropy either vanishes or is infinite in several cases.",
-    "why": "The text supports this only as a technical result in dynamical systems: it extends entropy and pressure theory to weighted and induced settings. Its wider connections are not stated in the text, so any link to other areas would be a guess.",
+    "ai": true,
     "background": "- Group action: a group (here, countable, infinite, and amenable, meaning it has a suitable averaging property) acts on a space by transformations.\n- Entropy: a number measuring how fast a system generates new distinguishable information; measure-theoretic entropy uses a probability measure, topological entropy uses only the space.\n- Weighted entropy: a variant where different parts of the system or sample are counted with nonnegative weights.\n- Factor map / factor tower: a structure-preserving map between systems, stacked into a sequence.\n- Empirical measure: an average of point masses over a sample of fixed size.\n- Barycenter: the average (center of mass) of a measure, used as a constraint.\n- Pressure: a generalisation of entropy that takes a potential function into account.\n- Zero-infinity dichotomy: the quantity is either exactly zero or infinite, with nothing in between.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Studies weighted measure-theoretic and topological entropy, and weighted pressure, for induced actions of countably infinite discrete amenable groups on finite factor towers of compact metrizable systems, including a zero-infinity dichotomy and a counterexample for Feng-Huang weighted entropy of subsets.",
+    "plain": "This paper is about a way of measuring how complicated or unpredictable the behaviour of a symmetry-driven system is, when each part of the system is given its own weight. The setting is a group of symmetries that acts on a stack of linked spaces, and the authors work out the smallest and largest possible weighted entropy for certain averaged measures. They also give exact formulas for a related quantity called pressure, and they show that weighted entropy either vanishes or is infinite in several cases.",
+    "why": "The text supports this only as a technical result in dynamical systems: it extends entropy and pressure theory to weighted and induced settings. Its wider connections are not stated in the text, so any link to other areas would be a guess."
    },
    "abstract": "Let $G$ be a countably infinite discrete amenable group, and let $\\mathbf X$ be a finite factor tower of compact metrizable $G$-systems. For nonnegative weights with a positive first weight, we determine the minimum and maximum weighted measure-theoretic entropies at a prescribed barycenter on empirical measure towers with a fixed sample size, and we obtain exact pressure formulas for barycentric potentials. We establish the zero--infinity dichotomy for the weighted topological entropy of the induced tower and classify its weighted pressure. For $\\mathbb Z$-actions with a single factor map, we prove that the zero--infinity dichotomy of covering weighted entropy of subsets is preserved. For the Feng--Huang weighted entropy of subsets on finite towers, we illustrate that zero weighted entropy result no longer holds.",
    "source": "arxiv"
@@ -35,12 +82,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper asks which dynamical properties of a measure-preserving system can be recovered from a fixed finite-dimensional Koopman model, showing that finite models certify some properties (ergodicity failure, weak mixing failure, common rotation factors) but cannot pin down entropy over a broad class of maps, while restricting to generalized baker maps with bounded branching lets a fixed polynomial observable space identify entropy via eigenvalues.",
-    "plain": "Scientists often approximate a system's behaviour with a small finite matrix built from measurements, called a Koopman model. This paper asks which facts about the underlying system such a small model can actually reveal, as opposed to just converging to the full model in the limit. The authors find that some properties can be read off reliably, while for a broad class of systems the same finite model fits systems with very different entropy (a measure of how unpredictable they are).",
-    "why": "It cautions that a good-looking finite approximation does not by itself justify conclusions about every property of a system, and it proposes a clear framework for deciding when such conclusions are justified. The text does not show how widely these ideas will be adopted or applied beyond the theoretical setting.",
+    "ai": true,
     "background": "- Dynamical system: a rule that evolves a state over time, here studied with a measure that keeps total probability fixed (measure-preserving).\n- Koopman operator: a linear operator that tracks how functions of the state (observables) change under the dynamics, letting nonlinear dynamics be studied with linear algebra.\n- Finite Koopman model: a matrix acting on a fixed, finite set of observables, used as an approximation.\n- Ergodicity and weak mixing: properties saying that, over long times, the system explores its space thoroughly and forgets its starting point, in increasing strength.\n- Kolmogorov–Sinai entropy: a number measuring how quickly a system generates new information, i.e. how unpredictable it is.\n- Baker map: a simple stretch-and-fold model of chaos on the unit square; \"generalized affine\" versions are a parameterized family of such maps.\n- Eigenvalues: special numbers of a matrix that characterise its long-term modes of behaviour.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper asks which dynamical properties of a measure-preserving system can be recovered from a fixed finite-dimensional Koopman model, showing that finite models certify some properties (ergodicity failure, weak mixing failure, common rotation factors) but cannot pin down entropy over a broad class of maps, while restricting to generalized baker maps with bounded branching lets a fixed polynomial observable space identify entropy via eigenvalues.",
+    "plain": "Scientists often approximate a system's behaviour with a small finite matrix built from measurements, called a Koopman model. This paper asks which facts about the underlying system such a small model can actually reveal, as opposed to just converging to the full model in the limit. The authors find that some properties can be read off reliably, while for a broad class of systems the same finite model fits systems with very different entropy (a measure of how unpredictable they are).",
+    "why": "It cautions that a good-looking finite approximation does not by itself justify conclusions about every property of a system, and it proposes a clear framework for deciding when such conclusions are justified. The text does not show how widely these ideas will be adopted or applied beyond the theoretical setting."
    },
    "abstract": "Finite-dimensional approximations of the Koopman operator are widely used to study dynamical systems from data. However, convergence of these approximations to the full Koopman operator does not establish which dynamical properties can be recovered from a fixed finite model. In this work, we formulate a notion of dynamical identification for measure-preserving transformations, asking whether transformations within an admissible class that have identical finite Koopman models necessarily agree on a given dynamical quantity. We first show that a finite Koopman model determines the largest Koopman-invariant subspace contained in its observable space and the action of the Koopman operator on that subspace. These results yield finite certificates for the failure of ergodicity and weak mixing, as well as the identification of common compact rotation factors. In contrast, we show that, for every prescribed finite-dimensional observable space on the unit square, there exists a finite Koopman model compatible with automorphisms of every finite nonnegative Kolmogorov--Sinai entropy. This ambiguity persists even when finitely many exact lagged compressions are retained. However, by restricting the admissible class to generalized affine baker maps with a bounded number of branches, we show that a fixed polynomial observable space identifies entropy through the eigenvalues of the finite model. Together, these results demonstrate that dynamical identification depends jointly on the admissible class, the choice of observable space, and the dynamical quantity of interest. This work advocates for a complementary direction of research in Koopman theory centered on establishing which questions about dynamical systems finite Koopman models can answer, and under what assumptions their use is justified.",
    "source": "arxiv"

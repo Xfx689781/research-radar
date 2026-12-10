@@ -1,7 +1,53 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12014",
+   "title": "Model based clustering of incomplete functional data",
+   "url": "https://arxiv.org/abs/2612.12014",
+   "authors": [
+    "Cristina Anton",
+    "Valeria Cardona Vel\\'asquez",
+    "Mariana Sandoval Garz\\'on"
+   ],
+   "label": "arXiv:2612.12014v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper extends the funHDDC model-based clustering method for functional data to handle values missing at random, using an EM algorithm that imputes missing values and estimates parameters jointly.",
+    "plain": "Many measurements collected over time, such as curves from sensors or gene activity over a series of time points, have gaps where some readings are absent. This paper describes a way to sort such curves into groups even when some readings are missing. The authors fill in the gaps and fit the grouping model at the same time, and they test the approach on simulated data, gene expression data, and Canadian weather data.",
+    "why": "Missing readings are common in real datasets, and methods that can group incomplete curves without discarding or crudely patching them are useful in many fields. The text does not report how the method compares with existing alternatives, so its practical advantage is not established here.",
+    "background": "- Functional data: each observation is a curve (a function over time or another continuum), not a single number.\n- Clustering: sorting observations into groups with similar patterns, without labels given in advance.\n- Model-based clustering: assuming the data come from a mixture of probability distributions, one per group, and fitting that model.\n- Missing at random: the chance that a value is missing does not depend on the value itself.\n- Imputation: estimating plausible values to replace the missing ones.\n- Maximum likelihood and EM algorithm: a standard way to fit such models by repeatedly estimating missing pieces and then updating parameters until they settle.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Missing values occur in many real-world functional data. Here, we extend the funHDDC clustering method to accommodate data sets with values missing at random. We define a family of latent mixture models and perform imputation and maximum-likelihood estimation simultaneously. We develop an Expectation Maximization algorithm for parameter estimation. We illustrate the performance of the proposed method for simulated data, gene expression data, and Canadian weather data.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12798",
+   "title": "Component-specific variable selection in restaurant survival analysis using a penalized finite mixture of accelerated failure-time models",
+   "url": "https://arxiv.org/abs/2612.12798",
+   "authors": [
+    "Junho Ahn",
+    "Byungji Choi",
+    "Sangkon Oh"
+   ],
+   "label": "arXiv:2612.12798v1",
+   "primary_category": "stat.AP",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A penalized finite mixture of accelerated failure-time models with SCAD-based, component-specific variable selection is applied to right-censored restaurant operating durations in Busan, South Korea (5,773 restaurants opened 2021–2022, followed to June 30, 2025).",
+    "plain": "This study looks at how long newly opened restaurants in Busan, South Korea stay in business, and what goes with longer or shorter survival. The researchers linked administrative business records with neighborhood information for 5,773 restaurants and allowed different groups of restaurants to follow different patterns. They found that business size is linked to longer operation in two groups, more strongly in one, and that some neighborhood factors matter only for the group with the most closures.",
+    "why": "Restaurant closures matter for small-business policy and for the health of local commercial areas. The paper's main point is methodological: a single common model can hide differences between groups of businesses, which may matter for how policy is targeted, though the text does not show how the findings would be used in practice.",
+    "background": "- Survival analysis: studies time until an event (here, a restaurant closing).\n- Right-censored data: some restaurants were still open at the end of follow-up, so their full duration is unknown; they are counted only up to that point.\n- Accelerated failure-time model: a regression that relates covariates to how quickly or slowly the event happens, by stretching or shrinking time.\n- Cox regression: the common standard model for survival data, used here as a comparison.\n- Finite mixture model: assumes the data come from several hidden subgroups (components), each with its own regression pattern.\n- Penalized variable selection (SCAD): a statistical penalty that drives weak or irrelevant predictors to zero, so only the relevant ones are kept in each subgroup.\n- Nested active sets: the variables selected in one subgroup are a subset of those selected in another.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding the factors associated with the early-stage survival of restaurants is important for small-business sustainability and the management of local commercial districts. This study examines how establishment-level characteristics and neighborhood conditions are associated with restaurant operating duration in Busan, South Korea. We construct a right-censored dataset of 5,773 restaurants that opened during 2021--2022, with follow-up until June 30, 2025, by linking administrative records with neighborhood-level variables. To account for latent heterogeneity, we employ a penalized finite mixture of accelerated failure-time models that allows component-specific variable selection. The three-component model selected under the smoothly clipped absolute deviation (SCAD) penalty exhibits nested active sets across the latent components. Business size is positively associated with operating duration in two components, with a substantially stronger association in one component. Several neighborhood characteristics that are not statistically significant in the conventional Cox regression are selected in the component with the highest observed closure proportion. These findings highlight heterogeneous patterns of covariate associations with restaurant survival that may be obscured by a common regression structure.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11541",
    "title": "On empirical-measure large deviations for piecewise deterministic Markov processes",
@@ -14,12 +60,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proves empirical-measure large deviation upper and lower bounds for position-velocity piecewise deterministic Markov processes, using the weak convergence approach and a control-theoretic rate function, with explicit results for the zig-zag process in one dimension.",
-    "plain": "The paper studies how unlikely it is for the long-run time average of a randomly moving particle (a continuous-time sampling process) to drift away from its expected long-run distribution. The authors give general conditions under which the probabilities of such deviations decay at a known exponential rate, with an upper bound and a matching lower bound. For the zig-zag process, they confirm the upper-bound conditions in any dimension and the lower-bound conditions in one dimension, where they also compute the optimal controls and an explicit rate function.",
-    "why": "The empirical measure of a sampler is a natural way to judge how well it samples a target distribution, and rate functions can indicate how fast it converges. The text does not say how these results will be used in practice beyond this, so the practical reach is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Markov process: a random process whose next step depends only on its current state.\n- Piecewise deterministic Markov process (PDMP): a process that moves along deterministic paths between random jumps or switches; the zig-zag process is a standard example.\n- Position-velocity process: the state includes both a location and a velocity, as in some Monte Carlo sampling schemes.\n- Invariant measure: the long-run probability distribution the process settles into.\n- Empirical measure: the distribution of time spent in each region over a long run of the process.\n- Large deviations: the theory of how the probability of rare, atypical behaviour decays exponentially, quantified by a rate function.\n- Weak convergence approach and control problems: a technique that expresses deviation probabilities as optimal-control problems.\n- Lyapunov function: an auxiliary function used to show a process is stable and returns to typical behaviour.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves empirical-measure large deviation upper and lower bounds for position-velocity piecewise deterministic Markov processes, using the weak convergence approach and a control-theoretic rate function, with explicit results for the zig-zag process in one dimension.",
+    "plain": "The paper studies how unlikely it is for the long-run time average of a randomly moving particle (a continuous-time sampling process) to drift away from its expected long-run distribution. The authors give general conditions under which the probabilities of such deviations decay at a known exponential rate, with an upper bound and a matching lower bound. For the zig-zag process, they confirm the upper-bound conditions in any dimension and the lower-bound conditions in one dimension, where they also compute the optimal controls and an explicit rate function.",
+    "why": "The empirical measure of a sampler is a natural way to judge how well it samples a target distribution, and rate functions can indicate how fast it converges. The text does not say how these results will be used in practice beyond this, so the practical reach is unclear from the abstract alone."
    },
    "abstract": "In this paper we consider empirical measure large deviations for position-velocity piecewise deterministic Markov processes (PDMPs), arising in applications such as continuous-time Markov chain Monte Carlo (MCMC) sampling. The empirical measures associated with such processes are natural candidates for assessing the performance of a given sampling method, and large deviation results can be used to study for example the speed of convergence to the target measure. We use the weak convergence approach to large deviations and provide a control-theoretic characterisation of deviations from the invariant measure of the underlying process. For a general class of position-velocity PDMPs we prove a large deviation upper bound under assumptions on existence of an appropriate Lyapunov function, and a matching lower bound under an additional approximation condition involving ergodic controlled processes. For the zig-zag process on $\\mathbb{R} ^d$, we verify the assumptions for the upper bound in arbitrary dimension, and the lower-bound assumptions in dimension one. In the one-dimensional setting we also characterise the domain of finite cost for the underlying control problems, compute the optimal controls and derive an explicit formula for the large deviation rate function.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proposes a likelihood-based estimator for survival analysis when censoring times are missing not at random for participants without an observed event, and studies its efficiency, simulated performance, and a fitted breast cancer model.",
-    "plain": "In long clinical studies, some patients are followed up and their last known time is later lost or never recorded, which makes standard survival estimates unreliable. The authors build a new statistical method that uses the times that were recorded, plus how many were missing, and assumes the chance of recording depends on the time itself. Under stated assumptions, they show the method can recover survival from the full cohort's event data and the complete pairs of times for patients who had events.",
-    "why": "Many public cohort datasets drop or impute censoring times, which can bias results, so a method that uses this information directly may matter to people reanalysing such data. The text reports simulations with 800 subjects in which two common alternatives had 1.96 to 2.48 times the proposed estimator's mean squared error, and a breast cancer example; these results are limited to the paper's own settings and assumptions.",
+    "ai": true,
     "background": "- Survival analysis: estimating how long until an event (here, recurrence or death) for a group, when some people are still event-free at the end of follow-up (censored).\n- Censoring time: the time at which a person's follow-up stopped without an event; here some of these are missing.\n- Missing not at random: the chance a value is missing depends on the value itself, so simply ignoring missing cases biases results.\n- Likelihood: a function scoring how well a set of parameters explains the observed data; maximising it gives estimates.\n- Asymptotic variance bound: a theoretical lower limit on how precise an estimator can be with large samples.\n- Inverse probability weighting and multiple imputation: common ways of handling missing data, used here as comparisons.\n- Hazard ratio and standardized risk: measures comparing event rates between groups and an overall risk estimate.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a likelihood-based estimator for survival analysis when censoring times are missing not at random for participants without an observed event, and studies its efficiency, simulated performance, and a fitted breast cancer model.",
+    "plain": "In long clinical studies, some patients are followed up and their last known time is later lost or never recorded, which makes standard survival estimates unreliable. The authors build a new statistical method that uses the times that were recorded, plus how many were missing, and assumes the chance of recording depends on the time itself. Under stated assumptions, they show the method can recover survival from the full cohort's event data and the complete pairs of times for patients who had events.",
+    "why": "Many public cohort datasets drop or impute censoring times, which can bias results, so a method that uses this information directly may matter to people reanalysing such data. The text reports simulations with 800 subjects in which two common alternatives had 1.96 to 2.48 times the proposed estimator's mean squared error, and a breast cancer example; these results are limited to the paper's own settings and assumptions."
    },
    "abstract": "Investigators have excluded patients known to be alive or imputed follow-up for recurrence-free patients when censoring times were missing. To address this problem, which arises in several public clinical cohorts, we develop a new likelihood for estimating survival when censoring times of participants without an observed event may be missing not at random. We use the recorded times and the number missing, allowing recording to depend on the time itself at fixed covariates. Under conditional independent censoring and support conditions, the event status of the full cohort and complete event-censoring pairs for all positives identify survival through the analysis endpoint without censoring times of negatives. Retaining times leaves the asymptotic variance bound unchanged at distributions where unrestricted recording can offset local changes in the censoring-time distribution among negatives. Under a correctly specified structured recording model, we characterize exactly which targets gain precision with estimated recording coefficients. In a two-time example, only the later-risk variance bound falls. In two simulations with 800 subjects and preferential recording of long follow-up, inverse probability weighting and multiple imputation have 1.96-2.48 times the proposed estimator's mean squared error for standardized risk. In the fitted Duke breast cancer model, retaining times lowers the variance bound proportionally more for recurrence risk than for the log hazard ratio comparing oestrogen receptor groups.",
    "source": "arxiv"

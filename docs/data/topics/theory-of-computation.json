@@ -1,7 +1,54 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13388",
+   "title": "The Encoding Complexity of Two Dimensional Range Minimum Data Structures",
+   "url": "https://arxiv.org/abs/2612.13388",
+   "authors": [
+    "Gerth St{\\o}lting Brodal",
+    "Andrej Brodnik",
+    "Pooya Davoodi"
+   ],
+   "label": "arXiv:2612.13388v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper settles the space needed for encoding data structures answering two-dimensional range minimum queries on non-square m×n matrices, showing an O(mn lg m)-bit upper bound that matches the known lower bound.",
+    "plain": "The paper studies how much storage is needed to answer questions about the smallest value in any rectangular region of a grid of numbers. The twist is that the answering side never sees the original grid, so everything needed must be packed into the stored structure ahead of time. The authors show a way to do this using about mn·lg m bits, which matches a previously known lower bound on the storage required.",
+    "why": "It closes a gap that had been open for non-square matrices, so the space needed is now known exactly up to constant factors. The text does not discuss applications beyond this theoretical question, so any wider relevance is unclear from the text alone.",
+    "background": "- Range minimum query: given a region of a table, return the position of its smallest entry.\n- Preprocessing and encoding: the data is processed once into a stored structure; an encoding structure must answer queries without access to the original data.\n- Space measured in bits; lg means base-2 logarithm.\n- Upper bound (an algorithm using at most this much space) versus lower bound (proof that no method can use less); a match between them means the bound is tight.\n- Big-O notation describes growth rate up to constant factors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the two-dimensional range minimum query problem an input matrix $M$ of dimension $m \\times n$, $m\\leq n$, has to be preprocessed into a data structure such that given a query rectangle within the matrix, the index of a minimum value within the query range can be reported. We consider the space complexity of the encoding variant of the problem, where queries have access to the constructed data structure but cannot access the input matrix $M$, i.e., all information must be encoded in the data structure. Previously it was known how to solve the problem with space $O(mn\\cdot\\min\\{m,\\lg n\\})$ bits (and with constant query time), but the best lower bound was $\\Omega(mn\\lg m)$ bits, i.e., leaving a gap between the upper and lower bounds for non-quadratic matrices. We show that this space lower bound is optimal for all values of $m$ and $n$, $m\\leq n$, by presenting an encoding data structure using $O(mn\\lg m)$ bits. Queries in the worst-case have to read the whole encoding to determine the answer to a query.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13406",
+   "title": "After ETH: Subexponential Parameterized Algorithms for Undirected Paths and Cycles",
+   "url": "https://arxiv.org/abs/2612.13406",
+   "authors": [
+    "Ajaykrishnan E S",
+    "Daniel Lokshtanov",
+    "Saket Saurabh",
+    "Jie Xue"
+   ],
+   "label": "arXiv:2612.13406v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper gives a randomized algorithm for finding a simple path on k vertices in undirected graphs that runs in 2^{O(k log log k/(log k)^{1/4})} n^{O(1)} time, which is subexponential in k, and shows that a deterministic Directed k-Path algorithm beating 2^{k/s(k)} for an unbounded function s would imply FPT = W[1].",
+    "plain": "The paper studies a classic puzzle: given a network of points joined by links, is there a route that visits exactly k different points without repeating any? The authors show that, for undirected networks (where links go both ways), this can be solved randomly in a running time that grows a bit more slowly than the usual exponential blow-up in k. They also argue that a similar speedup for directed networks, done deterministically, would have a surprising consequence for complexity theory.",
+    "why": "It addresses whether the exponential cost in the path length k can be made subexponential, which is an open question in parameterized algorithms. The conditional result for directed graphs suggests that the obstacle is tied to major unresolved questions about FPT versus W[1], though the text does not spell out the wider implications.",
+    "background": "- Graph: vertices (points) joined by edges (links); undirected means edges go both ways, directed means one way.\n- Simple path: a route that does not revisit any vertex; k-Path asks for one with k vertices.\n- Parameterized algorithm: running time is measured separately in the size of the input (n) and a parameter (k), so the cost of k can be isolated.\n- Exponential vs. subexponential: 2^k grows explosively in k; 2^{o(k)} grows more slowly than any constant multiple of k in the exponent.\n- Randomized vs. deterministic: randomized algorithms may err with small probability or use random choices; deterministic ones do not.\n- Hamiltonian Path: the special case k = n, visiting every vertex.\n- FPT vs. W[1]: complexity classes in parameterized complexity; FPT = W[1] would collapse a widely believed separation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Finding a simple path on $k$ vertices in an $n$-vertex graph is a classical problem in parameterized algorithms. For undirected graphs, Bj\\\"orklund, Husfeldt, Kaski, and Koivisto gave a randomized algorithm running in $1.66^k n^{O(1)}$ time. For directed graphs, Williams gave a randomized algorithm running in $2^k n^{O(1)}$ time, and Nederlof gave a deterministic algorithm running in $2^{k+o(k)}n^{O(1)}$ time. When $k=n$, the problem is Hamiltonian Path. Recent algorithms for counting satisfying assignments of fixed-width CNF formulas yield a $2^{o(n)}$-time algorithm for Hamiltonian Path, even on directed graphs. Does $k$-Path admit a $2^{o(k)}n^{O(1)}$-time algorithm when $k$ can be much smaller than $n$? We give a randomized algorithm that finds a simple path on $k$ vertices in an undirected graph in $2^{O(k\\log\\log k/(\\log k)^{1/4})}n^{O(1)}$ time. Furthermore, we show that a deterministic algorithm for Directed $k$-Path running in $2^{k/s(k)}n^{O(1)}$ time for some computable, nondecreasing, unbounded function $s\\colon\\mathbb N\\to\\mathbb N_{\\ge1}$ would imply $\\mathsf{FPT}=\\mathsf{W}[1]$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09448",
    "title": "Tight Lower Bound for Randomized Majority Finding",
@@ -15,12 +62,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proves a tight lower bound of 7n/6 minus lower-order terms on the expected number of equality comparisons needed by any Las Vegas algorithm for majority finding among n balls with unlimited colors, matching a known upper bound and settling an open problem.",
-    "plain": "The problem asks how to find a color that makes up more than half of a set of n balls, using only tests that check whether two balls have the same color. The paper shows that any randomized method that always returns the correct answer must, on average, perform about 7n/6 such checks on some fixed arrangement of balls. A previously known method already achieves this number, so the paper establishes that it cannot be improved beyond lower-order terms.",
-    "why": "It closes an open question posed by Gawrychowski, Suomela, and Uznański (SWAT 2016), so the exact cost of this task is now known up to small terms. The text does not say what broader applications it may have.",
+    "ai": true,
     "background": "- Majority: a color held by more than half of the items.\n- Equality comparison: a yes/no test of whether two items match; the only operation allowed here.\n- Las Vegas algorithm: a randomized method that always gives the correct answer, but its running time (here, number of tests) is random.\n- Expected count: the average number of tests over the algorithm's random choices.\n- Lower bound vs. upper bound: a lower bound says no method can do better; an upper bound is a specific method's cost. Matching them means the cost is essentially determined.\n- Lower-order terms: smaller correction terms (here O(n^{99/100})) that vanish in comparison to n.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a tight lower bound of 7n/6 minus lower-order terms on the expected number of equality comparisons needed by any Las Vegas algorithm for majority finding among n balls with unlimited colors, matching a known upper bound and settling an open problem.",
+    "plain": "The problem asks how to find a color that makes up more than half of a set of n balls, using only tests that check whether two balls have the same color. The paper shows that any randomized method that always returns the correct answer must, on average, perform about 7n/6 such checks on some fixed arrangement of balls. A previously known method already achieves this number, so the paper establishes that it cannot be improved beyond lower-order terms.",
+    "why": "It closes an open question posed by Gawrychowski, Suomela, and Uznański (SWAT 2016), so the exact cost of this task is now known up to small terms. The text does not say what broader applications it may have."
    },
    "abstract": "We prove that every Las Vegas algorithm for finding a majority among $n$ balls with an unrestricted number of colors requires at least $7n/6-O(n^{99/100})$ equality comparisons in expectation on some fixed input. This matches the upper bound of Gawrychowski, Suomela, and Uzna\\'nski (SWAT 2016) up to lower-order terms, resolving their open problem.",
    "source": "arxiv"
@@ -39,12 +86,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "This paper studies facility-activation sequencing, where facilities must be opened one at a time in an order that sets each facility's completion time, and gives approximation algorithms and matching-style hardness bounds for min-max and min-sum versions of the problem.",
-    "plain": "The problem asks how to order the building of several facilities, one after another, so that the people who need them wait as little as possible. Each person has their own cost for waiting, and each facility takes a certain amount of time to finish. The paper gives algorithms that find good, though not necessarily optimal, orderings with provable guarantees on how far they can be from the best possible.",
-    "why": "It joins two classic areas, facility location (where to put service sites) and single-machine scheduling (what order to run jobs in), into one model. The hardness results tie the problems to Set Cover and Min-Sum Set Cover, which are well-studied benchmarks, so the paper shows how far these problems can be approximated in principle; the practical reach beyond that is not addressed in the text.",
+    "ai": true,
     "background": "- Approximation algorithm: a fast method that is guaranteed to get within some known factor of the best possible answer, rather than the exact optimum.\n- Scheduling: deciding the order in which jobs run on one machine; here each facility's \"completion time\" is when it finishes in that order.\n- Facility location: choosing where to open facilities and assigning agents to them.\n- Set Cover: a classic problem of covering all items using as few chosen sets as possible; its known hardness limits are used as a benchmark.\n- Min-Sum Set Cover: a variant where you want each item covered as early as possible, summed over all items.\n- Randomized rounding / pipage rounding: techniques that turn a fractional (partial) solution to a relaxed problem into a whole-number solution while controlling cost.\n- O(log n) and (3+2√2+η) factors: how much worse than optimal the algorithm may be, measured relative to the problem size n.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper studies facility-activation sequencing, where facilities must be opened one at a time in an order that sets each facility's completion time, and gives approximation algorithms and matching-style hardness bounds for min-max and min-sum versions of the problem.",
+    "plain": "The problem asks how to order the building of several facilities, one after another, so that the people who need them wait as little as possible. Each person has their own cost for waiting, and each facility takes a certain amount of time to finish. The paper gives algorithms that find good, though not necessarily optimal, orderings with provable guarantees on how far they can be from the best possible.",
+    "why": "It joins two classic areas, facility location (where to put service sites) and single-machine scheduling (what order to run jobs in), into one model. The hardness results tie the problems to Set Cover and Min-Sum Set Cover, which are well-studied benchmarks, so the paper shows how far these problems can be approximated in principle; the practical reach beyond that is not addressed in the text."
    },
    "abstract": "We study a facility-activation sequencing (FAS) problem at the interface of scheduling and facility location, in which facilities cannot be made available simultaneously and must instead be activated sequentially. Each facility $j$ has a building time (or processing time) $p_j$, and a schedule is an ordering of facilities that determines the completion time $C_j$ at which $j$ becomes active. Each agent $i$ has a waiting penalty rate $d_{ij}$ for facility $j$, reflecting how costly it is for agent $i$ to wait for that particular facility. Thus assigning agent $i$ to facility $j$ after it opens incurs a connection-delay cost $d_{ij}C_j$, and the cost of agent $i$ under a schedule is $\\min_j d_{ij}C_j$. This model combines the assignment structure of facility location with the completion-time structure of single-machine scheduling. We consider two natural objectives. The min-max version of FAS (MM-FAS) minimizes the highest individual connection-delay cost, whereas the min-sum version (MS-FAS) minimizes the total connection-delay cost over all agents. For the min-max objective, we give a randomized $O(\\log n)$-approximation using a radius-feasibility relaxation and phase-wise weighted pipage rounding. For the min-sum objective, we give, for every fixed $\\eta>0$, a randomized polynomial-time $(3+2\\sqrt{2}+\\eta)$-approximation. The algorithm is based on a cost-threshold linear relaxation and a logarithmic-kernel rounding scheme that propagates early fractional completion mass to all later times with logarithmic accumulation, while controlling the expected processing load. We further show that the two objectives inherit the hardness barriers of Set Cover and Min-Sum Set Cover, respectively. Unless $\\mathrm{P}=\\mathrm{NP}$, MM-FAS is $\\Omega(\\log n)$-hard to approximate, while MS-FAS admits no polynomial-time $(4-\\varepsilon)$-approximation for any fixed $\\varepsilon>0$.",
    "source": "arxiv"

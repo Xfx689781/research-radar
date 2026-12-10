@@ -1,7 +1,56 @@
 {
  "slug": "quantum",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12728",
+   "title": "Design and Analysis of Quantum Key Distribution Protocols",
+   "url": "https://arxiv.org/abs/2612.12728",
+   "authors": [
+    "Rashi Jain"
+   ],
+   "label": "arXiv:2612.12728v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A thesis that studies extensions and modifications of existing quantum key distribution protocols and analyzes their performance under different eavesdropping conditions.",
+    "plain": "This thesis is about quantum key distribution, a way for two parties to agree on a secret key using quantum physics so that an eavesdropper can be detected. The author modifies and extends some existing versions of these protocols and checks how well they hold up under different kinds of spying. The provided text is only the introduction, so it does not show the specific results.",
+    "why": "Secure key exchange matters as online transactions grow and as quantum computers threaten today's public-key methods. The text does not give specific findings, so its contribution beyond the general topic cannot be judged from this excerpt.",
+    "background": "- Cryptography: methods for keeping messages secret, usually relying on a shared secret key.\n- Key distribution: the hard step of getting both parties the same secret key over a channel others can observe.\n- Quantum key distribution (QKD): uses properties of quantum particles, such as the fact that measuring them can disturb them, so tampering is noticeable.\n- Eavesdropping: an attacker trying to intercept or copy the key; protocols are analyzed by how much they reveal under various attack models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Over the last decade, there has been a significant rise in online transactions, e-commerce activities and digital communication. Along with these, cyber-attacks have also observed a rapid increase. This has questioned the security of sensitive information such as PINs, credit card numbers, etc. being exchanged over the public channel using the methods of classical cryptography, ensuring the security of the key responsible for secure communications. But with the recent development of quantum computers, the classical community has had a shakedown, emphasizing on the urgent need of new cryptographic methods that stand strong against both classical and quantum attackers. The distribution of the secret key which is used for secure communication over a classical channel is the one of the most challenging tasks. The most developed field of quantum information theory today is quantum cryptography, in particular, quantum key distribution (QKD). \\\\ In this thesis, we investigate a few extensions and modifications of existing QKD protocols and analyze their performance under different eavesdropping conditions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13693",
+   "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+   "url": "https://arxiv.org/abs/2612.13693",
+   "authors": [
+    "Joseph Tindall",
+    "Johnnie Gray",
+    "Siddhant Midha",
+    "Matthew T. Fishman",
+    "Michael P. Zaletel",
+    "Dmitry A. Abanin",
+    "Garnet Kin-Lic Chan",
+    "E. Miles Stoudenmire"
+   ],
+   "label": "arXiv:2612.13693v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A perspective framing tensor network belief propagation and its extensions as region-based approximations of the free energy of a tensor network, covering stationary Bethe-type fixed points, generalized message passing (e.g., CTMRG), and loop/cluster corrections.",
+    "plain": "Tensor networks are a way of writing down and calculating with the huge sums that describe quantum many-body systems. This perspective paper explains several methods for approximately evaluating them, such as belief propagation, all as different ways of approximating one quantity called the free energy. It also surveys where these methods have been applied, including quantum dynamics and equilibrium physics of hard quantum models.",
+    "why": "Belief propagation and related message-passing methods are a practical route to simulating quantum systems, so a single unifying view of them may help researchers choose and improve algorithms. The text is a survey and does not report a new single result, and it lists open problems rather than settled answers, so its practical impact remains to be seen.",
+    "background": "- Tensor network: a grid or graph of multi-dimensional arrays used to represent or contract large quantum states or partition sums compactly.\n- Free energy (F = -log Z): a quantity from statistical physics, where Z is a partition function summing over all configurations; approximating F approximates the total weight of the system.\n- Belief propagation (BP): an iterative message-passing rule, originally from statistical inference and error-correcting codes, that passes local information between neighbouring nodes.\n- Bethe approximation: the simplest BP-based free energy estimate, built from pairwise local pieces.\n- Region-based approximation: improving the estimate by using larger overlapping clusters of nodes.\n- CTMRG (corner transfer matrix renormalization group): a standard tensor network contraction algorithm that the paper says can be cast within generalized message passing.\n- Loop/cluster corrections: adjustments to the BP estimate that account for short cycles in the network.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and gate updates at the heart of many practical tensor network algorithms used for quantum simulation. Building the free energy from larger regions opens up two routes beyond the Bethe approximation. One makes the corresponding enlarged free energy stationary, giving generalized message passing procedures within which algorithms such as CTMRG can be formulated. The other route evaluates the larger-region free energy at the BP messages, giving loop and cluster corrections whose convergence can, under suitable conditions, be rigorously established. We survey applications to quantum dynamics and to the equilibrium physics of challenging quantum models, and close with our outlook on the open problems and opportunities in the fields of many-body physics, quantum computation, error correction and statistical physics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10265",
    "title": "Unraveling the structure of topological entanglement entropy through irreducible correlations",
@@ -14,12 +63,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper decomposes topological entanglement entropy in stabilizer codes according to the nonlocality of the irreducible correlations that underlie it, and numerically examines that correlation structure in selected codes.",
-    "plain": "Topological entanglement entropy is a number physicists use to detect exotic \"topological\" order in quantum materials and quantum error-correcting codes. Sometimes this number picks up false, or spurious, contributions. This paper looks at the hidden correlations behind the number and sorts them by how far apart the linked parts of the system are.",
-    "why": "Knowing which correlations genuinely carry the topological signal, and which only mimic it, helps make the diagnostic reliable. The text does not say how far the results extend beyond the stabilizer codes it studied.",
+    "ai": true,
     "background": "- Entanglement entropy: a measure of how strongly a region of a quantum system is linked to the rest of it.\n- Topological order: a phase of matter whose key features depend on global shape rather than local details, and which is robust to local noise.\n- Topological entanglement entropy: a constant correction to entanglement entropy used as a fingerprint of topological order.\n- Stabilizer codes: quantum error-correcting codes defined by commuting Pauli operator checks; they are a common testbed for topological order.\n- Irreducible correlations: correlations between subsystems that cannot be explained by simpler pieces alone; here they are split by how nonlocal they are.\n- Spurious contribution: an apparent topological signal that comes from short-range or local correlations rather than genuine long-range topological structure.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper decomposes topological entanglement entropy in stabilizer codes according to the nonlocality of the irreducible correlations that underlie it, and numerically examines that correlation structure in selected codes.",
+    "plain": "Topological entanglement entropy is a number physicists use to detect exotic \"topological\" order in quantum materials and quantum error-correcting codes. Sometimes this number picks up false, or spurious, contributions. This paper looks at the hidden correlations behind the number and sorts them by how far apart the linked parts of the system are.",
+    "why": "Knowing which correlations genuinely carry the topological signal, and which only mimic it, helps make the diagnostic reliable. The text does not say how far the results extend beyond the stabilizer codes it studied."
    },
    "abstract": "Topological entanglement entropy is an important tool for probing topological order and its long-range correlations. However, the occurrence of spurious topological entanglement entropy calls for a closer examination of the correlations underlying this quantity. Here, we investigate topological entanglement entropy in stabilizer codes using irreducible correlations and decompose it according to the nonlocality of the underlying correlations. This decomposition reveals how long-range correlations contribute to topological entanglement entropy and how localized long-range correlations give rise to spurious contributions. We further analyze the correlation structure of topological entanglement entropy numerically in selected stabilizer codes.",
    "source": "arxiv"
@@ -38,12 +87,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proves a quadratic version of Bogolyubov's lemma over F_2 and uses it to give uniform quantum worst-case-to-average-case reductions for quadratic maps, with a subcubic-time quantum algorithm for the construction.",
-    "plain": "The paper studies how hard it is to compute a fixed type of mathematical function (a \"quadratic map\" on bit strings) on every input, given only an algorithm that works on a fraction of inputs. It shows that a quantum algorithm that is right on a chance-α slice of inputs can be converted into one that is right on every input, at a cost that is only modestly larger. The work relies on a new additive-combinatorics result about sets of bit strings, proved in a way that also yields an efficient quantum procedure.",
-    "why": "Worst-case-to-average-case reductions matter for cryptography and complexity theory, since they show that being hard on typical inputs implies being hard on all inputs. The text does not say how this compares with prior reductions or what concrete cryptographic consequences follow, so the broader significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- F_2^n: all bit strings of length n, with bitwise XOR as addition.\n- Density α: the fraction of all bit strings that a set A contains.\n- Bogolyubov's lemma: a classical result saying a dense set's sums contain a large structured subspace; this paper gives a quadratic (degree-2 polynomial) analogue.\n- Quadratic polynomial/map: functions over bits where each output is a sum of products of pairs of input bits.\n- Worst-case vs. average-case: worst-case means correct on every input; average-case means correct on a fraction α of inputs.\n- Reduction: a method converting an algorithm for one problem into one for another, here turning a partially correct algorithm into a fully correct one.\n- Quantum query model: the algorithm accesses the set A through queries, and counts of queries and running time are the cost measures.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a quadratic version of Bogolyubov's lemma over F_2 and uses it to give uniform quantum worst-case-to-average-case reductions for quadratic maps, with a subcubic-time quantum algorithm for the construction.",
+    "plain": "The paper studies how hard it is to compute a fixed type of mathematical function (a \"quadratic map\" on bit strings) on every input, given only an algorithm that works on a fraction of inputs. It shows that a quantum algorithm that is right on a chance-α slice of inputs can be converted into one that is right on every input, at a cost that is only modestly larger. The work relies on a new additive-combinatorics result about sets of bit strings, proved in a way that also yields an efficient quantum procedure.",
+    "why": "Worst-case-to-average-case reductions matter for cryptography and complexity theory, since they show that being hard on typical inputs implies being hard on all inputs. The text does not say how this compares with prior reductions or what concrete cryptographic consequences follow, so the broader significance is unclear from the abstract alone."
    },
    "abstract": "We prove a quadratic analogue of Bogolyubov's lemma, showing that if $A \\subseteq \\mathbb{F}_2^n$ has density $\\alpha > 0$, then $A+A+A$ contains a quadratic variety $W$ of complexity $\\mathrm{poly}(1/\\alpha)$ such that for every $x \\in W$, there exist $a_1,\\ldots,a_7 \\in A$ satisfying $x = \\sum_{i=1}^7 a_i$ and $q(x) = \\sum_{i=1}^7 q(a_i)$ simultaneously for every quadratic polynomial $q : \\mathbb{F}_2^n \\to \\mathbb{F}_2$. Moreover, for fixed $\\alpha > 0$, we show a subcubic-time quantum algorithm that constructs an implicit representation of $W$ and finds the correction points using $\\mathrm{polylog}(n)$ queries to $A$. As an application, we obtain uniform quantum worst-case to average-case reductions for any quadratic map $Q : \\mathbb{F}_2^n \\to \\mathbb{F}_2^n$. Namely, we show that any uniform $T$-time quantum average-case algorithm computing $Q$ with probability $\\alpha$ can be transformed into a uniform $\\widetilde{O}_{\\alpha}(T+n^{5/2})$-time quantum algorithm that succeeds with high probability on every input.",
    "source": "arxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12149",
+   "title": "SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes",
+   "url": "https://arxiv.org/abs/2612.12149",
+   "authors": [
+    "Ganlin Feng",
+    "Jasper Zhongyuan Zhang",
+    "Yuxi Long",
+    "Lianghong Chen",
+    "Wei Xu",
+    "Pingzhao Hu"
+   ],
+   "label": "arXiv:2612.12149v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "SURE-CP learns which classes should share calibration data from a separate support set, then pools calibration scores within those groups to set class-specific conformal thresholds when each class has very few calibration examples.",
+    "plain": "Machine learning models often output a set of possible answers instead of a single guess, and that set should contain the right answer a stated fraction of the time. When a task has many categories and only a handful of labelled examples per category, the reliability estimate for each category becomes unstable. This paper proposes grouping similar categories so they share their calibration examples, and reports that this reduces the number of categories that are covered too rarely.",
+    "why": "Reliable uncertainty sets matter when data is scarce, such as rare classes in medical or safety settings. The text reports reductions in under-covered classes against standard and clustered baselines on six benchmarks, but it does not say how general these gains are beyond those benchmarks, so their wider significance is unclear.",
+    "background": "- Classification: a model assigns inputs to one of several labelled categories.\n- Conformal prediction: a wrapper that turns a model's scores into prediction sets with a guaranteed average coverage, assuming the data are exchangeable (order does not matter).\n- Calibration set: held-out labelled examples used to choose the threshold that sets how big each prediction set is.\n- Class-conditional (per-class) coverage: whether the sets hit the true label at the target rate for each category, not just on average.\n- Under-coverage: a category whose prediction sets miss the true label more often than the target allows.\n- Support set: a separate labelled set used here only to learn which classes should be grouped.\n- Balanced benchmarks: test datasets where each class has equal numbers of examples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Conformal prediction provides finite-sample prediction sets with marginal coverage guarantees under exchangeability. In many-class classification with only a few calibration examples per class, class-specific thresholds are unstable, whereas a global threshold ignores heterogeneous class difficulty. We propose SURE-CP, a support-driven framework for grouped conformal prediction under extreme data scarcity. SURE-CP learns a calibration-sharing structure from a separate support set, then pools calibration scores within the resulting groups to estimate group-specific thresholds while preserving the split-conformal procedure. Experiments across six balanced many-class benchmarks and three conformal scores show improved empirical class-level reliability. Across the six benchmarks, SURE-CP reduces the fraction of under-covered classes by 16.5% over Standard CP and 6.6% over Clustered CP, and reduces the mean undercoverage gap by 26.5% and 12.4%, respectively, while maintaining competitive coverage-efficiency trade-offs. These results support support-driven calibration sharing as an effective strategy for conformal prediction with extremely scarce calibration data.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11871",
+   "title": "Central Limit Theorem and Gaussian Fluctuations for Mean-Field Transformer Dynamics",
+   "url": "https://arxiv.org/abs/2612.11871",
+   "authors": [
+    "Andrej Srakar"
+   ],
+   "label": "arXiv:2612.11871v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proves a functional central limit theorem for Gaussian fluctuations around the mean-field limit of self-attention dynamics viewed as an interacting particle system on the unit sphere, with the exponential attention kernel, including a stability estimate in negative Sobolev spaces and a characterization of the limit as a linear nonlocal transport equation.",
+    "plain": "The paper studies transformer-style attention, where each token's representation is updated based on how strongly it relates to the others, and treats the many tokens as a crowd of interacting particles. When the number of particles is large, the crowd behaves like a smooth average flow, and the paper asks how far a finite system strays from that average. It shows that the random leftover wobble, which comes only from the randomly drawn starting embeddings, settles into a predictable Gaussian (bell-curve) pattern.",
+    "why": "Understanding how finite-size transformer dynamics deviate from their infinite-size limit is a basic theoretical question about why attention models behave as they do. The text positions the result against neural tangent kernel limits for random finite-width networks, but it does not show any practical consequences, so its connection to real models is unverified.",
+    "background": "- Self-attention: a mechanism where each token's update is a weighted average of other tokens, with weights from query-key similarity, normalized by an exponential (softmax).\n- Mean-field limit: the behavior of a system with infinitely many interacting particles, described by a probability distribution instead of individual particles.\n- Central limit theorem: the fact that averages of many random effects approach a bell-curve (Gaussian) distribution; the functional version describes whole random paths.\n- Fluctuations: the random deviations of a finite system from its mean-field limit.\n- Sobolev spaces: function spaces that measure smoothness; negative Sobolev spaces hold generalized objects like empirical measures.\n- Dobrushin-style stability: a Lagrangian argument bounding how much two particle systems drift apart as a function of their starting positions.\n- Neural tangent kernel: a theory where very wide networks behave like fixed linear models during training; the paper contrasts its setting with this.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study Gaussian fluctuations around the mean-field limit of self-attention dynamics obtained by interpreting token representations as an interacting particle system on the unit sphere. The finite system is deterministic conditional on its initial token embeddings; its randomness is generated by an i.i.d. initial sample. The attention weights are normalized exponentials of query-key interactions, and the value map determines the transported direction. We compute the first variation of the normalized attention velocity with respect to the underlying probability measure, which yields an explicit linear nonlocal operator governing the fluctuations. For the exponential attention kernel we prove, without any further assumption, a stability estimate in negative Sobolev spaces (by a Lagrangian argument in the spirit of Dobrushin), a quadratic bound on the Taylor remainder, tightness, and uniqueness of the limit. The limiting process is the unique centered Gaussian solution of a deterministic linear nonlocal transport equation, with covariance inherited entirely from the initial empirical measure; in particular, no additional time-white noise appears. We give a backward-propagator representation and an explicit space-time covariance formula. The result is a functional central limit theorem in a path space of negative Sobolev distributions. We finally discuss the distinction between this particle-system fluctuation theorem and neural tangent kernel limits for random, finite-width parameterizations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08890",
    "title": "A Sample Complexity Bound for Deep Neural Networks with Frobenius and Operator Norm Constraints",
@@ -13,12 +60,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proves a size-independent Rademacher complexity bound for feedforward networks with Lipschitz coordinate-wise activations and weight matrices constrained in operator and Frobenius norm, where the Frobenius dependence is a sum of squared products of consecutive layer bounds.",
-    "plain": "The paper studies how many training examples a neural network needs before what it learns from them carries over to new data. It gives a mathematical guarantee for a broad family of networks in which each weight matrix is kept within size limits. The main claim is that the guarantee does not depend on how wide the network is and grows in a controlled way as the network gets deeper.",
-    "why": "Bounds that ignore network width help explain why very large networks can still generalize, which is a central open question in learning theory. The text does not say how tight the bound is or how it compares numerically with other bounds in practice, so its practical significance is uncertain from this summary alone.",
+    "ai": true,
     "background": "- Sample complexity: how much training data is needed for a model to generalize reliably.\n- Rademacher complexity: a measure of how well a function class can fit random noise; smaller values imply better generalization guarantees.\n- Feedforward neural network: layers of weight matrices with a nonlinear activation applied between them.\n- Lipschitz activation: a nonlinearity whose output changes by at most a bounded amount when its input changes.\n- Operator norm and Frobenius norm: two ways of measuring the size of a matrix (largest stretching factor versus overall entry size).\n- Size-independent bound: a guarantee that does not grow with the number of parameters or the width of layers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a size-independent Rademacher complexity bound for feedforward networks with Lipschitz coordinate-wise activations and weight matrices constrained in operator and Frobenius norm, where the Frobenius dependence is a sum of squared products of consecutive layer bounds.",
+    "plain": "The paper studies how many training examples a neural network needs before what it learns from them carries over to new data. It gives a mathematical guarantee for a broad family of networks in which each weight matrix is kept within size limits. The main claim is that the guarantee does not depend on how wide the network is and grows in a controlled way as the network gets deeper.",
+    "why": "Bounds that ignore network width help explain why very large networks can still generalize, which is a central open question in learning theory. The text does not say how tight the bound is or how it compares numerically with other bounds in practice, so its practical significance is uncertain from this summary alone."
    },
    "abstract": "We prove a new size-independent Rademacher complexity bound (which implies sample complexity bounds) on the class of feedforward neural networks with Lipschitz activations, and weight matrices with bounded operator and Frobenius norms. For fixed operator norms, its dependence on the Frobenius norms scales as $\\sum_{j}(b_jb_{j+1})^2$, where $b_j$ is a bound on the Frobenius norm of the matrix at layer $j$. Unlike existing bounds, it is simultaneously independent of the network width, has Frobenius-norm dependence that scales gracefully with the network depth, and applies to general Lipschitz coordinate-wise activations.",
    "source": "arxiv"
@@ -34,12 +81,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper shows that estimating the optimal reward value in a linear bandit (without identifying the best action) needs a sample complexity that depends on the geometry of the action set, giving tight minimax rates for the hypercube and the ball and bounds for general action sets, and it refutes a conjectured universal d-fold saving.",
-    "plain": "The question is how much data you need to learn the best possible score in a setting where you choose options and receive noisy feedback, without needing to pin down which option is best. The paper answers this for several shapes of option sets: it shows the earlier claim of a factor-of-d saving holds for a ball-shaped set but not in general, since for a cube-shaped set the saving is only logarithmic. It also compares fixed designs, randomized designs and adaptive learners on the ball.",
-    "why": "It qualifies a recent claim that estimating the optimal value is cheaper than finding the optimal action, showing the size of that saving depends on the shape of the action set. The text does not say how it bears on practical applications.",
+    "ai": true,
     "background": "- Linear bandit: a repeated choice problem where each option is a vector x, and the reward is the inner product of x with an unknown parameter vector theta, observed with Gaussian (bell-curve) noise.\n- Sample complexity: the number of observations needed to reach a target accuracy epsilon with confidence 1 minus delta.\n- Minimax rate: the best worst-case guarantee achievable by any method, up to constant factors.\n- Action set geometry: the shape of the set of allowed options (ball, cube, cross-polytope); the shape changes the answer.\n- Adaptive vs. non-adaptive design: whether later choices can depend on earlier observations.\n- Moment-matching priors (Cai and Low 2011): a standard technique for proving lower bounds by comparing two indistinguishable distributions.\n- Big-O and Theta notation: Theta means the rate is tight up to constants.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that estimating the optimal reward value in a linear bandit (without identifying the best action) needs a sample complexity that depends on the geometry of the action set, giving tight minimax rates for the hypercube and the ball and bounds for general action sets, and it refutes a conjectured universal d-fold saving.",
+    "plain": "The question is how much data you need to learn the best possible score in a setting where you choose options and receive noisy feedback, without needing to pin down which option is best. The paper answers this for several shapes of option sets: it shows the earlier claim of a factor-of-d saving holds for a ball-shaped set but not in general, since for a cube-shaped set the saving is only logarithmic. It also compares fixed designs, randomized designs and adaptive learners on the ball.",
+    "why": "It qualifies a recent claim that estimating the optimal value is cheaper than finding the optimal action, showing the size of that saving depends on the shape of the action set. The text does not say how it bears on practical applications."
    },
    "abstract": "In a linear bandit with a known action set $X\\subset\\mathbb{R}^d$ and Gaussian noise, how many samples are needed to estimate the optimal value $\\max_{x\\in X}\\langle x,\\theta\\rangle$ to accuracy $\\varepsilon$, without finding an optimal action? Maiti, Xu and Jamieson (2026) showed that $O(d\\log(1/\\delta)/\\varepsilon^2)$ samples suffice on the Euclidean ball, a factor of $d$ fewer than identifying an $\\varepsilon$-optimal action, and asked whether this holds for every action set. It does not. On the hypercube $\\{\\pm1/\\sqrt d\\}^d$ the minimax sample complexity at fixed confidence is $\\Theta(d^2/(\\varepsilon^2\\log d))$, and so is that of every full-dimensional affine image of the cube, including $\\{0,1\\}^d$; the saving over identification is a factor of $d$ on the ball, $\\log d$ on the cube and a constant on the cross-polytope. Because every vertex of the cube puts weight $1/\\sqrt d$ on every coordinate, an adaptive learner learns about any single coordinate no faster than a non-adaptive one, so the moment-matching priors of Cai and Low (2011) apply; a projection lemma extends the bound to affine images. On the cube a deterministic design fixed in advance attains the rate. On the ball, by contrast, such a design needs $\\Theta(d^{3/2}/\\varepsilon^2)$ samples, a randomized design fixed in advance $\\Theta(d\\log d/\\varepsilon^2)$, and an adaptive learner $\\Theta(d/\\varepsilon^2)$; the logarithmic factor is the cost of preparing for every scale of $\\|\\theta\\|_2$ at once, and becomes $1+\\log\\min\\{d,(R/\\varepsilon)^2\\}$ when $\\|\\theta\\|_2\\le R$ is known with $R\\ge6\\varepsilon$. For the cube we also settle the joint dependence on $(\\varepsilon,\\delta)$ outside a narrow range of very small $\\delta$, and we give bounds for every action set.",
    "source": "arxiv"

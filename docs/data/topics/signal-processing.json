@@ -1,7 +1,57 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12471",
+   "title": "Paradigm Shift of Cooperative ISAC: From Multi-band to Co-frequency Configuration",
+   "url": "https://arxiv.org/abs/2612.12471",
+   "authors": [
+    "Yining Xu",
+    "Cunhua Pan",
+    "Jun Tang",
+    "Hong Ren",
+    "Dongming Wang",
+    "Yongming Huang",
+    "Jiangzhou Wang"
+   ],
+   "label": "arXiv:2612.12471v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper compares two ways of running cooperative integrated sensing and communication (ISAC) across access points: giving each AP its own frequency band versus letting all APs share one band, and proposes a tensor-based method for the shared-band case that handles co-channel interference.",
+    "plain": "The paper looks at wireless base stations that both send data and sense their surroundings, such as detecting objects by how signals bounce back. One option gives each station its own slice of spectrum, which avoids interference but uses more spectrum as stations are added. The authors propose letting all stations share one frequency band and a signal-processing method that copes with the resulting interference, and they report that in simulations this achieves similar sensing accuracy with less spectrum and computation.",
+    "why": "Spectrum is scarce, and cooperative sensing is a candidate feature for future 6G networks, so reducing the bandwidth needed as more stations cooperate matters for that goal. The text reports only simulation results, so practical performance remains to be shown.",
+    "background": "- ISAC: one radio system that both communicates and senses, e.g. estimating the range, speed, or direction of objects from reflected signals.\n- Access point (AP): a wireless base station or transmitter/receiver node.\n- Co-channel interference: unwanted signals from other nodes using the same frequency at the same time.\n- Tensor: a multi-dimensional array of numbers; tensor decomposition splits such data into simpler structured parts.\n- Data association and information fusion: matching detections seen by different APs to the same object and combining them.\n- Spectrum usage / bandwidth: the width of frequency range a system occupies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper investigates two cooperative integrated sensing and communication (ISAC) paradigms: multi-band coop- erative ISAC and co-frequency cooperative ISAC. In the multi- band paradigm, each access point (AP) is assigned a dedicated frequency band to eliminate co-channel interference. A tensor- decomposition-based method is first introduced to estimate sens- ing parameters locally at each AP, followed by information fusion for cooperative sensing. Although this setup is straightforward to implement, assigning orthogonal frequency bands to different APs causes the total sensing bandwidth to increase linearly with the number of cooperating APs, which limits its scalability in spectrum-constrained 6G networks. To address this limitation, we advocate a co-frequency configuration, where all APs share the same frequency band. In this paradigm, we propose a signal processing method for co-frequency cooperative ISAC. Specifi- cally, the received signal containing co-frequency interference is formulated as a tensor. Then, we exploit the special structure of the received signal tensors across different APs. Based on this structure, we design a tensor-based signal processing algorithm for single-AP parameter estimation which circumvents the impact of co-frequency interference, and then design a co-frequency data association and information fusion method to achieve coopera- tive sensing. Simulation results demonstrate that the proposed co-frequency paradigm achieves comparable sensing accuracy and robustness with lower spectrum usage and computational overhead than the multi-band paradigm.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13473",
+   "title": "ISAC Beampattern Design and Performance Tradeoffs Under Different Propagation Conditions",
+   "url": "https://arxiv.org/abs/2612.13473",
+   "authors": [
+    "Kenan Turbic",
+    "Berkan Kilic",
+    "Slawomir Stanczak"
+   ],
+   "label": "arXiv:2612.13473v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper uses a matrix nearness approach to design transmit covariance matrices for integrated sensing and communication (ISAC) that approximate a desired sensing beampattern under communication constraints, and examines the resulting sensing-communication and inter-path power tradeoffs for LoS and NLoS channels with distributed or concentrated scattering.",
+    "plain": "This paper looks at how a base station with many antennas should aim its radio power so that it can both talk to a user and sense objects, such as detecting reflections from the environment. The authors shape the spread of transmitted power to match a target pattern while keeping communication working. They then compare how this plays out when the user has a direct line of sight versus when signals bounce off scattered surfaces.",
+    "why": "Sharing one set of radio signals for communication and sensing is a central idea for future wireless networks, so how power gets split between the two is a practical design question. The text describes the tradeoffs qualitatively; it does not give the specific numbers or how strong the effects are, so the scope of the findings is unclear from this summary alone.",
+    "background": "- Multi-antenna arrays: several antennas can steer radio energy into chosen directions, called beamforming.\n- Beampattern: a map of how much transmitted power goes in each direction.\n- ISAC: a single system that both communicates and senses (like radar) using the same signals.\n- Transmit covariance matrix: a mathematical object describing how power and signal patterns are distributed across the antennas.\n- Line-of-sight (LoS) vs non-LoS: whether a direct, unobstructed path exists between transmitter and user, or the signal must arrive via reflections and scattering.\n- Matrix nearness: choosing a matrix that is as close as possible to a target matrix under given constraints.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Beampattern design for optimal spatial power distribution and efficient receiver-side processing is one of the key aspects of array processing in multi-antenna communication, radar, and emerging integrated sensing and communication (ISAC) systems. This paper considers ISAC beamforming design based on a matrix nearness approach, optimizing the transmit covariance matrix to approximate a desired sensing beampattern while satisfying communication constraints. We investigate the resulting beamforming characteristics and sensing-communication tradeoffs under different user propagation conditions, including line-of-sight (LoS) and non-LoS scenarios with distributed and concentrated scattering. The results reveal the underlying power tradeoff between sensing and communication, as well as between different propagation paths.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08721",
    "title": "MiLAC Precoding with Multi-Level Power Constraints and Circuit Awareness",
@@ -14,12 +64,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "This paper designs MiLAC (microwave linear analog computer) precoders for multiuser wireless communication under per-RF-chain and per-antenna power limits, and checks whether the resulting precoders can be realized with a series-parallel LC circuit.",
-    "plain": "Wireless base stations often steer signals to several users at once using a stage of analog processing before the antennas. This paper looks at a newer way to do that stage, using a reconfigurable network of microwave circuit components instead of simple phase shifters. The authors develop two optimization algorithms for this setup, find that the ideal designs can map to circuit settings that are not physically realizable, and propose a fix along with an analysis of limited tuning resolution.",
-    "why": "The text positions MiLACs as a possibly more flexible alternative to conventional analog precoding, but says their practical capabilities and limits are still underexplored. The paper's main contribution is identifying an ill-conditioning problem between designed precoders and realizable circuit parameters, which is relevant to whether this hardware can be built as intended. The text does not report measured hardware results, so its practical impact remains to be seen.",
+    "ai": true,
     "background": "- Precoding: adjusting the signals sent from multiple antennas so each user receives its own stream with less interference.\n- Analog precoding: doing that adjustment in the radio-frequency hardware rather than in digital processing.\n- Phase shifters and switches: the usual components used for analog precoding in conventional systems.\n- Multiport microwave network: a circuit with several inputs and outputs whose behavior can be tuned by adjusting component values.\n- LC circuit: a combination of inductors (L) and capacitors (C); tuning these values changes how the network behaves.\n- Power constraints: limits on transmit power per radio chain and per antenna.\n- Ill-conditioning: a mapping that is very sensitive to small errors, so small tuning errors can produce large deviations in the result.\n- Finite-resolution tuning: the circuit components can only be set to a limited set of discrete values.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper designs MiLAC (microwave linear analog computer) precoders for multiuser wireless communication under per-RF-chain and per-antenna power limits, and checks whether the resulting precoders can be realized with a series-parallel LC circuit.",
+    "plain": "Wireless base stations often steer signals to several users at once using a stage of analog processing before the antennas. This paper looks at a newer way to do that stage, using a reconfigurable network of microwave circuit components instead of simple phase shifters. The authors develop two optimization algorithms for this setup, find that the ideal designs can map to circuit settings that are not physically realizable, and propose a fix along with an analysis of limited tuning resolution.",
+    "why": "The text positions MiLACs as a possibly more flexible alternative to conventional analog precoding, but says their practical capabilities and limits are still underexplored. The paper's main contribution is identifying an ill-conditioning problem between designed precoders and realizable circuit parameters, which is relevant to whether this hardware can be built as intended. The text does not report measured hardware results, so its practical impact remains to be seen."
    },
    "abstract": "Microwave linear analog computers (MiLACs) have emerged as a promising approach for analog-domain signal processing and are attractive for multiuser communication precoding. Unlike conventional wireless systems that realize analog precoding using radio-frequency phase shifters or switches, MiLACs can potentially provide more flexible analog processing through reconfigurable multiport microwave networks. Nevertheless, their capabilities and limitations under realistic hardware constraints remain underexplored. To address this gap, this paper studies a MiLAC-based multiuser communication system under practical per-radio frequency chain and per-antenna power constraints while considering the circuit realizability of the underlying MiLAC components. We first develop two optimization algorithms for designing the MiLAC precoder under these constraints for both fully connected and partially connected architectures. Next, based on a series-parallel LC circuit model, we analyze the mapping from the optimized precoder to the tunable circuit parameters. Our analysis reveals an ill-conditioning issue in this mapping, where designed precoders may correspond to unrealizable circuit configurations. To address this problem, a column-phase refinement method is proposed. Furthermore, the impact of finite-resolution circuit tuning is investigated. Overall, the developed algorithms and revealed insights contribute toward the understanding and practical implementation of MiLAC-based precoding in multiuser communications.",
    "source": "arxiv"
@@ -39,12 +89,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A measurement-free, physics-informed method that uses coarse city maps and multipath-feature similarity to pick a small, diverse set of locations for collecting wireless channel training data, evaluated on 16 urban scenarios with three neural network architectures.",
-    "plain": "Training AI models for wireless communication needs large amounts of channel data, which is expensive to collect. This paper proposes choosing which locations to measure in advance, using public rough maps of buildings and a physics-based estimate of how radio signals travel, so that a smaller set of places still represents the variety of channels well.",
-    "why": "Reducing the amount of measured data needed to train wireless AI could lower the cost of building such systems, which matters for future cellular networks. The text reports a reduction of more than 10 dB in 95th-percentile error at moderate budgets, but the details behind that figure are not given here, so its strength is hard to judge from this summary alone.",
+    "ai": true,
     "background": "- Channel data: measurements of how a radio signal changes as it travels from a transmitter to a receiver, shaped by buildings and reflections.\n- Multipath: a signal arriving along several paths after bouncing off surfaces.\n- Heavy-tailed distribution: a few rare, extreme cases dominate, so typical samples alone can miss them.\n- NMSE (normalized mean squared error): a standard error measure for channel prediction; lower is better. A 10 dB drop means the error power falls about tenfold.\n- 95th-percentile error: the error level that 95% of cases fall below, used to capture poor-performing cases.\n- Greedy selection: picking items one at a time by the best immediate gain, with randomness added here.\n- Generalization: how well a model trained in some scenarios works in new ones.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A measurement-free, physics-informed method that uses coarse city maps and multipath-feature similarity to pick a small, diverse set of locations for collecting wireless channel training data, evaluated on 16 urban scenarios with three neural network architectures.",
+    "plain": "Training AI models for wireless communication needs large amounts of channel data, which is expensive to collect. This paper proposes choosing which locations to measure in advance, using public rough maps of buildings and a physics-based estimate of how radio signals travel, so that a smaller set of places still represents the variety of channels well.",
+    "why": "Reducing the amount of measured data needed to train wireless AI could lower the cost of building such systems, which matters for future cellular networks. The text reports a reduction of more than 10 dB in 95th-percentile error at moderate budgets, but the details behind that figure are not given here, so its strength is hard to judge from this summary alone."
    },
    "abstract": "In learning-based wireless communication tasks like predictive or generative channel acquisition, the effective training of AI models usually calls for scaling up in training data due to the complex heavy-tailed distribution of channel data in practical scenarios, especially when generalization across different scenarios is required. This brings unaffordable costs of both data collection and model training. In this paper, we propose a physics-inspired measurement-free proactive sampling framework for channel data collection for wireless AI model training, motivated by the fact that, local similarity among physical scenarios usually means certain similarity in channel characteristics and thus collecting data from some diverse and representative locations may help to scale down the training dataset. Specifically, we utilize publicly available coarse environmental maps to extract the geometric features, with which we further explore a set of location-dependent multipath propagation features under given system configurations. Based on these features, a physically interpretable multipath-feature similarity metric is constructed to characterize the channel structural resemblance across locations. Then a representative sampling problem is formulated as a cardinality-constrained tail-aware similarity-coverage problem, and a stochastic greedy selection heuristic is used to exploit the locality of channel similarity. Experiments over 16 urban scenarios and three mainstream neural network architectures with different training-data budgets demonstrate that, our proposed approach significantly improves both the sampling efficiency and the multi-scenario generalization in comparison with conventional sampling strategies. In particular, it reduces the 95th-percentile NMSE by more than 10 dB at moderate sampling budgets, without any pre-collected measurement to supervise the sampling.",
    "source": "arxiv"

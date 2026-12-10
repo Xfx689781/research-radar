@@ -1,7 +1,67 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.770726",
+   "title": "Retron-mediated reversal of mcr-1 restores colistin susceptibility in Escherichia coli",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.770726v1",
+   "authors": [
+    "Kaur, D.",
+    "MacLean, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.770726 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A retron-based recombineering system (a bacterial-derived DNA-editing tool) is used to rewrite the mcr-1 colistin resistance gene in E. coli, both on the chromosome and on plasmids, and is shown to be transferable between cells on a mobilizable plasmid.",
+    "plain": "Some bacteria resist colistin, a last-resort antibiotic, because they carry a gene called mcr-1, which can also spread between bacteria on small loops of DNA called plasmids. This paper asks whether the resistance gene can be edited directly so the bacteria become susceptible again, instead of killing them off. The authors report that their editing system reduced the share of colistin-resistant cells in mcr-1-carrying populations, with editing efficiencies approaching 99% within 24 hours, and that the editing machinery could itself be passed to other bacteria.",
+    "why": "Most approaches to antibiotic resistance try to kill resistant bacteria, whereas this work tries to rewrite the resistance gene so that surviving cells lose it, which could matter as colistin resistance spreads. The text is a short abstract, so it does not show how well this works outside lab conditions, in other species, or in real-world settings; its practical relevance remains to be tested.",
+    "background": "- Antimicrobial resistance: bacteria evolving to survive antibiotics that once cleared them.\n- Colistin: an older antibiotic used as a last-resort drug for severe infections caused by multi-drug-resistant Gram-negative bacteria such as E. coli.\n- mcr-1: a gene that makes bacteria resistant to colistin; it can sit on mobile plasmids and spread between bacteria.\n- Plasmid: a small, separate loop of DNA in bacteria that can be copied and passed to other cells.\n- Recombineering: a lab technique that uses enzymes to swap or rewrite specific DNA sequences inside cells.\n- Retron: a bacterial system that produces short DNA molecules and can be repurposed to deliver edits to DNA.\n- Mobilizable plasmid: a plasmid that can be transferred from one bacterium to another.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Antimicrobial resistance (AMR) is a growing threat to global health, creating an urgent need for approaches that can directly reverse bacterial resistance. Here, we demonstrate that retron-mediated recombineering can directly rewrite resistance determinants within bacterial populations, providing an alternative to strategies that rely on the elimination of resistant bacteria. Unlike bactericidal genome-editing approaches, retron-mediated editing enables the progressive conversion of resistant populations through targeted genetic modification. Using the mobile colistin resistance gene (mcr-1) as a model target, we engineered a retron-based editing system capable of introducing targeted mutations into both chromosomal and plasmid-encoded copies of mcr-1 in Escherichia coli. Retron-mediated editing rapidly reduced the frequency of colistin- resistant cells in populations carrying mcr-1, with editing efficiencies approaching 99% within 24 hours. We further demonstrate the horizontal transfer of an mcr-1-targeting retron editing system using a mobilizable plasmid, providing proof-of-principle for the dissemination of resistance-targeting editing machinery between bacterial populations. Collectively, these findings establish retron-mediated recombineering as a programmable approach for rewriting antimicrobial resistance determinants.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.06.771716",
+   "title": "Retron ADP-ribosyltransferases target translation release factors to defend against phages",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771716v1",
+   "authors": [
+    "Corona, F.",
+    "Moggridge, S.",
+    "Spatharas, P.",
+    "Xu, W.",
+    "Dobbs, J. M.",
+    "Bartolec, T.",
+    "Jetzinger, K.",
+    "Becher, I.",
+    "Karcher, N.",
+    "Li, K.",
+    "Yang, A. L. J.",
+    "Schwarz, J. J.",
+    "Jensen, J.",
+    "Wilmanns, M.",
+    "Kramer, G.",
+    "Mahamid, J.",
+    "Savitski, M. M.",
+    "Typas, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.06.771716 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Retron toxins (RcaTs) from bacterial anti-phage defense systems ADP-ribosylate a conserved histidine next to the GGQ catalytic motif of release factors RF1 and RF2, arresting translation at stop codons and triggering ribosome collisions, with phage release-factor homologues lacking that histidine able to bypass the defense.",
+    "plain": "Bacteria defend themselves against viruses that infect them (phages) using many tools, and this paper looks at one: a toxin from a bacterial \"retron\" defense system. The toxin attaches a small chemical tag (an ADP-ribose group) to a specific spot on two proteins that tell the cell's protein-making machinery where to stop building a protein. Because those proteins can no longer do their job, the ribosome stalls at the stop signal and the cell effectively shuts down protein production. Some phages carry versions of these proteins that lack the tagged spot, and two of these were shown to get around the defense.",
+    "why": "It describes a bacterial defense that uses chemical tagging of proteins, a mechanism previously reported only for nucleic acid targets, and it links that to a phage counter-strategy. The text supports these findings for the systems studied; wider significance for other defenses or for human biology is not established here.",
+    "background": "- Phages are viruses that infect bacteria; retrons are bacterial defense systems that trigger cell-level defenses when a phage is detected.\n- ADP-ribosylation is the addition of a chemical tag to a protein, which can change its activity; it is known in mammals for targeting viral proteins.\n- Ribosomes build proteins from messenger RNA; release factors (RF1, RF2) recognize stop codons and release the finished protein.\n- The GGQ motif is a short sequence in release factors needed for their release activity.\n- Ribosome collisions occur when stalled ribosomes pile up on the same messenger RNA; ribosome profiling and cryo-electron tomography are methods for mapping and imaging ribosomes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Post-translational modifications play a key role in host-pathogen interactions. Although numerous mammalian ADP-ribosyltransferases are known to target viral proteins during infection, ADP-ribosylation as a bacterial defense mechanism against phages has only been reported for nucleic acid targets. Here, we show that the toxic effectors of the largest family of retron bacterial defense systems, Retron cold-anaerobic toxins (RcaTs), specifically ADP-ribosylate host release factors RF1 and RF2, leading to translation arrest. ADP-ribosylation occurs at a conserved histidine, immediately adjacent to their conserved catalytic GGQ motif required for peptidyl-tRNA hydrolysis. Using Retron-Sen2 as a model, we demonstrate that RcaT is recruited to the ribosome by the ribosomal protein L7/L12, which facilitates access to release factors. Release factor ADP-ribosylation prevents nascent-polypeptide release, arresting translation at the termination codon, and triggers extensive ribosome collisions, as revealed by ribosome profiling and cryo-electron tomography. This specific histidine ADP-ribosylation of release factors also occurs by toxic RcaT retrons during phage infection and is essential for antiviral defense. At the same time, phages encode a plethora of release factors that lack the targeted histidine. We show that two such homologues can bypass RcaT toxicity and thereby circumvent retron-mediated immunity. Together, these findings establish release factor-specific ADP-ribosylation as a strategy to disable ribosome translation termination during host-pathogen interactions.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.04.771430",
    "title": "CCL3 Therapy Boosts Immunotherapy Efficacy Against Glioma through Increased Systemic T-cell Numbers",
@@ -30,12 +90,12 @@
    "primary_category": "immunology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "In mouse models of glioma, the chemokine CCL3 (acting via CCR5) increased dendritic cell vaccine migration to lymph nodes and T-cell numbers in blood and brain, and enhanced survival when combined with DC vaccination, anti-PD-1, or a 4-1BB agonist, though CCL3 alone did not extend survival.",
-    "plain": "Glioblastoma is an aggressive brain cancer that current immune-based treatments rarely overcome. This preclinical study tested whether a signaling protein called CCL3, which helps guide immune cells, could make other immunotherapies work better in mice with brain tumors. The authors report that CCL3 helped vaccine cells reach lymph nodes and raised T-cell counts, and that combined with other treatments it was associated with long-term survival in a share of the mice.",
-    "why": "Glioblastoma has a median survival under 21 months and has resisted immunotherapy, so a way to make existing treatments work better is of clear interest. The results are limited to mice and to a few tumor models, so they show a promising direction rather than evidence that the approach will work in patients.",
+    "ai": true,
     "background": "- Glioblastoma: a fast-growing, usually fatal brain tumor.\n- Immunotherapy: treatments that use the body's own immune system to attack cancer.\n- Dendritic cell (DC) vaccine: immune cells grown in a lab, loaded with tumor-related antigens (targets), and injected to train T cells.\n- T cells: immune cells that can kill tumor cells; a 'tetramer' stain detects T cells that recognize one specific target.\n- Chemokines: small signaling proteins that direct immune cells where to move; CCL3 acts through its receptor CCR5.\n- Transwell assay: a lab test in which cells are watched as they migrate through a membrane toward a chemical signal.\n- Anti-PD-1 and 4-1BB agonists: drugs that release a brake on T cells or stimulate them, respectively.\n- Orthotopic model: tumor cells implanted in the organ of origin (here, the brain) in mice.\n- Preclinical: tested in cells and animals, not yet in human patients.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse models of glioma, the chemokine CCL3 (acting via CCR5) increased dendritic cell vaccine migration to lymph nodes and T-cell numbers in blood and brain, and enhanced survival when combined with DC vaccination, anti-PD-1, or a 4-1BB agonist, though CCL3 alone did not extend survival.",
+    "plain": "Glioblastoma is an aggressive brain cancer that current immune-based treatments rarely overcome. This preclinical study tested whether a signaling protein called CCL3, which helps guide immune cells, could make other immunotherapies work better in mice with brain tumors. The authors report that CCL3 helped vaccine cells reach lymph nodes and raised T-cell counts, and that combined with other treatments it was associated with long-term survival in a share of the mice.",
+    "why": "Glioblastoma has a median survival under 21 months and has resisted immunotherapy, so a way to make existing treatments work better is of clear interest. The results are limited to mice and to a few tumor models, so they show a promising direction rather than evidence that the approach will work in patients."
    },
    "abstract": "Background: Glioblastoma has a median overall survival of less than 21 months and remains resistant to immunotherapy. Dendritic cell (DC) vaccines have shown some promise but ultimately fail due to limited migration and widespread immune suppression in brain tumor patients. Chemokines (e.g., CCL3) play crucial roles in immune cell migration and function and may serve as a safe adjuvant able to enhance immunotherapy efficacy. Methods: We evaluated the effect of CCL3 on bone marrow-derived DC (BMDC) vaccine migration using in vitro transwell assays toward the chemokine CCL19, and in vivo tracking of DsRed BMDC vaccines to draining lymph nodes following local (intradermal) or systemic (intravenous) CCL3 administration in C57Bl/6 mice. BMDCs from CCR5-/- mice were used to confirm the CCL3-CCR5 mechanistic axis. Antigen-specific T cell responses were quantified by tetramer staining and intracellular cytokine staining after OVA-loaded BMDC vaccination. Systemic immunosuppression and T cell sequestration were assessed in CT2A and SMA560 orthotopic glioma models by measuring spleen weight and T cell counts in bone marrow, blood, and brain across single- and multi-dose CCL3 regimens (days 7, 14, and 21 post-tumor implantation). Survival was evaluated in CT2A, SMA560, and GL261-OVA glioma models with CCL3 given as monotherapy or combined with BMDC vaccination, anti-PD-1, or a 4-1BB agonist. Results: CCL3 increased BMDC vaccine migration to lymph nodes by 200% in vitro and 250% in vivo, an effect ablated in CCR5-/- mice. CCL3 also increased vaccine-specific CD8+ T cells 3-fold. In tumor-bearing mice, CCL3 reversed hallmarks of glioma-induced immunosuppression, doubling spleen size, reducing bone marrow T cell sequestration by 50%, and increasing T cells in blood and brain by over 200%, with or without a DC vaccine. While CCL3 monotherapy did not extend survival, it licensed efficacy of otherwise-unsuccessful immunotherapies: combination with BMDC vaccine produced 38-43% long-term survival, and combination with 4-1BB agonist produced 60-90% survival. Conclusions: CCL3 is a promising adjuvant that enhances the efficacy of otherwise ineffective immunotherapies in preclinical glioma models.",
    "source": "biorxiv"
@@ -65,12 +125,12 @@
    "primary_category": "immunology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Spatial transcriptomics (CosMX) of duodenal biopsies from active, treated and control celiac disease patients, including paired pre- and post-gluten-free-diet samples, mapping interferon-gamma responses across crypt-to-villus enterocyte states.",
-    "plain": "Celiac disease is an immune reaction to gluten that damages the lining of the small intestine. This study looked at tiny tissue samples from the duodenum (the first part of the small intestine) of people with active disease, healthy controls, and patients on a gluten-free diet, measuring which genes were active in each cell and where it sat in the tissue. It reports that an immune signal called IFN-gamma becomes stronger as cells move from the crypts (the deep, stem-cell-rich pits) toward the tips of the villi (the finger-like folds that absorb food), while the cells' absorbing functions drop off in active disease.",
-    "why": "The text suggests that after a gluten-free diet the intestinal lining does not fully return to its normal state, which may help explain why some patients keep having symptoms and points toward a possible treatment target. The provided text is an abstract only and is cut off mid-sentence, so the strength of the findings and the size of the effects cannot be judged from it.",
+    "ai": true,
     "background": "- Celiac disease: an autoimmune-type reaction to gluten (a protein in wheat, barley and rye) that injures the small intestine lining.\n- Gluten-free diet (GFD): the only current treatment; some patients still do not fully heal.\n- Duodenum: first section of the small intestine, where biopsies are usually taken.\n- Villi and crypts: villi are absorptive finger-like folds; crypts are the pits at their base that hold stem cells which renew the lining.\n- Enterocytes: the main absorptive cells lining the gut.\n- Intraepithelial cytotoxic T cells: immune cells within the lining that can kill cells; in active disease they release IFN-gamma, a signalling molecule that drives inflammation.\n- Spatial transcriptomics (CosMX): a method that measures gene activity in individual cells while keeping their position in the tissue.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Spatial transcriptomics (CosMX) of duodenal biopsies from active, treated and control celiac disease patients, including paired pre- and post-gluten-free-diet samples, mapping interferon-gamma responses across crypt-to-villus enterocyte states.",
+    "plain": "Celiac disease is an immune reaction to gluten that damages the lining of the small intestine. This study looked at tiny tissue samples from the duodenum (the first part of the small intestine) of people with active disease, healthy controls, and patients on a gluten-free diet, measuring which genes were active in each cell and where it sat in the tissue. It reports that an immune signal called IFN-gamma becomes stronger as cells move from the crypts (the deep, stem-cell-rich pits) toward the tips of the villi (the finger-like folds that absorb food), while the cells' absorbing functions drop off in active disease.",
+    "why": "The text suggests that after a gluten-free diet the intestinal lining does not fully return to its normal state, which may help explain why some patients keep having symptoms and points toward a possible treatment target. The provided text is an abstract only and is cut off mid-sentence, so the strength of the findings and the size of the effects cannot be judged from it."
    },
    "abstract": "Abstract Celiac disease (CeD) is a pathological adaptive immune response to gluten that affects duodenal enterocytes. A gluten-free diet (GFD) is the only current treatment, yet many patients have incomplete clinical, histologic, or molecular recovery. In active disease, IFN-{gamma}-producing intraepithelial cytotoxic T lymphocytes mediate enterocyte injury, but responses vary spatially with loss of villous cells but expansion of crypts. CosMX spatial transcriptomic analysis of duodenal mucosal biopsies from active (18), normal control (17) and GFD-treated (13) celiac patients, including twelve paired pre- and post-GFD samples, reveal an increasing magnitude of IFN-{gamma} responses from crypt stem to transit-amplifying to villous absorptive cells with corresponding reduction in absorptive programs in active disease. Recovery after GFD showed incomplete restoration to epithelial states compared with providing an explanation and a therapeutic target for mucosal dysfunction.",
    "source": "biorxiv"

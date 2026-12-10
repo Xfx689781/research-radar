@@ -1,7 +1,50 @@
 {
  "slug": "pde",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12667",
+   "title": "The Strauss exponent for strongly damped waves: the radial case",
+   "url": "https://arxiv.org/abs/2612.12667",
+   "authors": [
+    "Wenhui Chen"
+   ],
+   "label": "arXiv:2612.12667v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "For the semilinear strongly damped wave equation in radial high dimensions (n ≥ 4), the paper argues that the classical Strauss exponent is the critical exponent, proving global existence above it and blow-up below it when the initial integral is positive.",
+    "plain": "The paper studies a wave-type equation with extra friction-like damping that describes how a disturbance spreads and fades while also being pushed by a nonlinear force. The authors ask at what strength of that nonlinear push the solutions survive forever versus blow up in finite time. For data with radial symmetry in dimensions four and higher, they find the threshold is the same as for the ordinary wave equation.",
+    "why": "The text settles a critical-exponent question posed by D'Abbicco and Reissig (2014) for radial data in dimensions n ≥ 4, so it gives a definite answer within that setting. The text does not say how far the radial restriction can be removed, so its wider reach is unclear.",
+    "background": "- Semilinear wave equation: a wave equation with a nonlinear term |u|^p that can make solutions grow.\n- Strauss exponent: a special power p that marks the boundary between long-time survival and blow-up for the ordinary wave equation.\n- Strong damping: an extra term involving the time derivative of the Laplacian that damps high-frequency oscillations.\n- Critical exponent: the threshold power separating global existence from finite-time blow-up.\n- Radial data: initial conditions that depend only on distance from the origin, which simplifies the analysis.\n- Blow-up condition: the solution becomes infinitely large in finite time; here it is guaranteed when the integral of the initial data is positive.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For the semilinear strongly damped wave equation in high dimensions, that is \\begin{align*} u_{tt}-\\Delta u-\\Delta u_t=|u|^p\\ \\ \\mbox{in}\\ \\ \\mathbb{R}^n\\ (n\\geqslant4), \\end{align*} we identify the Strauss exponent $p_{\\mathrm{Str}}(n)$ of the classical semilinear wave equation as the critical exponent, at least in the radial framework. For $p>p_{\\mathrm{Str}}(n)$, we use a weighted average of the free wave propagator to obtain global in-time Sobolev solutions with pointwise decay for sufficiently small data. For $1<p<p_{\\mathrm{Str}}(n)$, we prove finite-time blow-up whenever $\\int_{\\mathbb R^n}u_1(x)\\,\\mathrm{d} x>0$. We derive a recursive lower bound for the integral of $|u|^p$ over expanding space-time cylinders by testing with a new positive adjoint weight and estimating the weighted contribution of the solution outside the wave front. This answers the critical exponent question of D'Abbicco and Reissig (2014) for radial data in dimensions $n\\geqslant4$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13299",
+   "title": "A space-like Landis theorem for parabolic equations with time-independent potentials",
+   "url": "https://arxiv.org/abs/2612.13299",
+   "authors": [
+    "Vedansh Arya",
+    "Agnid Banerjee"
+   ],
+   "label": "arXiv:2612.13299v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proves a space-like Landis-type uniqueness theorem for ancient solutions of parabolic equations with bounded, time-independent real potentials under a gradient decay assumption, via an elliptic lifting built from time-derivative estimates and a quantitative propagation-of-smallness bound.",
+    "plain": "The paper studies how solutions to a heat-type equation (one that describes things like diffusion or temperature spreading out) behave when they are defined for all past times. Its question is whether such a solution must be zero if it is very small in a suitable sense, which is a uniqueness or \"cannot vanish too fast\" type of statement. The authors answer this for a specific class of equations whose coefficient does not change over time, under an assumption that the coefficient's gradient decays, and they do so by turning the time-dependent problem into a fixed-time elliptic one.",
+    "why": "Landis-type results describe how fast a solution can decay, and sharp versions of them matter for unique continuation questions in PDE theory. The text does not claim wider applications, so its reach beyond this class of equations is unclear from the text alone.",
+    "background": "- Parabolic equation: a diffusion-type PDE in which solutions evolve over time, like heat spreading through a material.\n- Ancient solution: a solution defined for all negative times, i.e. extending infinitely into the past.\n- Potential: a coefficient term in the equation; here it is bounded, real-valued, and does not depend on time.\n- Landis-type theorem: a result saying a solution cannot decay too quickly to zero unless it is identically zero.\n- Space-like: the result concerns decay as one moves in space rather than in time.\n- Elliptic lifting: rewriting a time-dependent problem as a time-independent (elliptic) problem in an extra dimension, a technique attributed in the text to F.-H. Lin.\n- Gradient decay assumption: a condition that the spatial slope of the potential becomes small far away.\n- Propagation of smallness: a quantitative estimate showing that if a solution is small in one region, it stays small in a related region.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We establish a space-like Landis-type uniqueness result for ancient solutions to parabolic equations with bounded, time-independent, real-valued potentials satisfying a suitable gradient decay assumption. Inspired by the work of F.-H. Lin, we use time derivative estimates to construct a global elliptic lifting of the parabolic solution. The desired result is then obtained by adapting the elliptic argument of Lin and Wang in combination with a quantitative propagation-of-smallness estimate.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10614",
    "title": "Optimal logarithmic stabilization for a weakly degenerate wave equation with boundary feedback",
@@ -16,12 +59,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proves strong stability and an optimal logarithmic energy decay rate, [log(2+t)]^{-(2-α)}, for a boundary-damped weakly degenerate wave equation on the unit square, using semigroup theory, resolvent estimates, the Batty–Duyckaerts theorem, and quasimodes.",
-    "plain": "The paper studies a wave-like equation on a square where the material's stiffness weakens near an edge, and damping is applied only at the boundary on one side. It shows that the vibrations still die away over time, but only slowly, on a logarithmic timescale. The authors also build test functions showing that this slow rate cannot be improved.",
-    "why": "It gives a precise answer to how fast a degenerate system can be damped from its boundary, and the optimality result means the rate is sharp rather than just an upper bound. The text does not say which applications it targets, so any link to engineering or physics would be speculative.",
+    "ai": true,
     "background": "- Wave equation: a model for vibrations, where energy is conserved without damping.\n- Degenerate equation: the coefficient controlling the wave speed or stiffness goes to zero at some part of the domain, which makes analysis harder.\n- Boundary feedback/damping: energy is removed only through the edge of the domain, not inside it.\n- Semigroup and generator: a way to write the evolution in time as an operator; the Lumer–Phillips theorem gives conditions for this to be a contraction (energy never grows).\n- Strong stability: every solution eventually decays to zero, though no rate is guaranteed.\n- Logarithmic decay: energy falls like 1/(log t)^p, much slower than exponential or polynomial decay.\n- Resolvent analysis and the Batty–Duyckaerts theorem: standard tools that convert frequency-domain estimates into time-decay rates.\n- Quasimodes: approximate eigenfunctions used to show a bound cannot be improved.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves strong stability and an optimal logarithmic energy decay rate, [log(2+t)]^{-(2-α)}, for a boundary-damped weakly degenerate wave equation on the unit square, using semigroup theory, resolvent estimates, the Batty–Duyckaerts theorem, and quasimodes.",
+    "plain": "The paper studies a wave-like equation on a square where the material's stiffness weakens near an edge, and damping is applied only at the boundary on one side. It shows that the vibrations still die away over time, but only slowly, on a logarithmic timescale. The authors also build test functions showing that this slow rate cannot be improved.",
+    "why": "It gives a precise answer to how fast a degenerate system can be damped from its boundary, and the optimality result means the rate is sharp rather than just an upper bound. The text does not say which applications it targets, so any link to engineering or physics would be speculative."
    },
    "abstract": "This paper studies the boundary feedback stabilization of a degenerate wave equation on the unit square with velocity damping on the top boundary. Using weighted Sobolev spaces and the Lumer--Phillips theorem, we establish the generation of a contraction $C_0$-semigroup and obtain a modal decomposition. Through resolvent analysis and the Batty--Duyckaerts theorem, we prove strong stability and establish a logarithmic energy decay estimate of order $[\\log(2+t)]^{-(2-\\alpha)}$ for initial data in the domain of the generator. We construct quasimodes to show that this rate is optimal.",
    "source": "arxiv"
@@ -39,12 +82,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Proves that weak solutions of a fourth-order strongly damped p-biharmonic wave equation with logarithmic nonlinearity blow up in finite time from arbitrarily large positive initial energy, using Galerkin local existence, an invariant unstable set and a modified concavity argument, and gives an explicit upper bound on the maximal existence time.",
-    "plain": "The paper studies a nonlinear wave-type equation that models vibrations in a bounded region with damping and a particular nonlinear term. It shows that, for any starting energy above a certain level, the solution can grow so large that it stops existing after a finite time, and it gives a computable bound on how long it can last. The text describes this as a mathematical proof rather than a physical experiment.",
-    "why": "Blow-up results show where a nonlinear model stops being valid, which matters for understanding the limits of such equations. The text does not indicate applications beyond this mathematical setting, so its wider relevance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Partial differential equation (PDE): an equation relating a function of several variables to its rates of change in space and time.\n- Wave equation: describes vibrations or waves; here fourth-order, meaning it involves up to fourth spatial derivatives.\n- p-biharmonic: a generalized form of the biharmonic (fourth-order) operator with an exponent p controlling how it behaves.\n- Strong damping: energy loss term that smooths and dissipates the motion.\n- Logarithmic nonlinearity: a nonlinear term involving a logarithm of the solution.\n- Weak solution: a solution understood in an integrated, averaged sense rather than pointwise.\n- Galerkin method: approximating the solution by finite combinations of basis functions and passing to a limit.\n- Blow-up: the solution becomes unbounded in finite time.\n- Initial energy: the total energy of the system at time zero; \"arbitrarily positive\" means it can be chosen as large as desired above zero.\n- Concavity argument: showing a function of time is concave, so it must reach infinity in finite time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proves that weak solutions of a fourth-order strongly damped p-biharmonic wave equation with logarithmic nonlinearity blow up in finite time from arbitrarily large positive initial energy, using Galerkin local existence, an invariant unstable set and a modified concavity argument, and gives an explicit upper bound on the maximal existence time.",
+    "plain": "The paper studies a nonlinear wave-type equation that models vibrations in a bounded region with damping and a particular nonlinear term. It shows that, for any starting energy above a certain level, the solution can grow so large that it stops existing after a finite time, and it gives a computable bound on how long it can last. The text describes this as a mathematical proof rather than a physical experiment.",
+    "why": "Blow-up results show where a nonlinear model stops being valid, which matters for understanding the limits of such equations. The text does not indicate applications beyond this mathematical setting, so its wider relevance is unclear from the abstract alone."
    },
    "abstract": "This paper investigates the initial-boundary value problem for a fourth-order strongly damped $p$-biharmonic wave equation with logarithmic nonlinearity in a bounded smooth domain. We first establish the local existence of weak solutions via the Galerkin method. By constructing an auxiliary functional and an invariant unstable set combined with a modified concavity argument, we prove finite-time blow-up of weak solutions at arbitrarily positive initial energy, and derive an explicit upper bound for the maximal existence time.",
    "source": "arxiv"

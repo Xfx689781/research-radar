@@ -1,7 +1,55 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13331",
+   "title": "Finite-particle bias correction for entropy-regularised mean-field optimisation",
+   "url": "https://arxiv.org/abs/2612.13331",
+   "authors": [
+    "Louis Sharrock",
+    "Yann McLatchie",
+    "David T. Frazier",
+    "Jeremias Knoblauch"
+   ],
+   "label": "arXiv:2612.13331v1",
+   "primary_category": "stat.ML",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper derives the leading term of the finite-particle bias in approximating entropy-regularised mean-field optimisers and proposes two implementable corrections that provably remove that leading-order bias.",
+    "plain": "Some statistical and machine-learning methods need to find a best-fit probability distribution, but the answer is only defined implicitly, so it cannot be computed directly. A common workaround is to use a finite set of sample points (particles) as a stand-in, which works but leaves a systematic error that depends on how many points are used. This paper works out the main part of that error and uses it to build two correction methods that, according to the authors, remove that main part.",
+    "why": "Mean-field neural networks and predictively oriented uncertainty quantification are named as motivating uses, so more accurate finite-particle approximations could matter there. The text does not report numerical experiments or comparisons, so the practical size of the gain is not established from the excerpt alone.",
+    "background": "- Mean-field optimisation: minimising a functional over probability distributions, often for very large systems of interacting components.\n- Entropy regularisation: adding a penalty based on entropy (a measure of spread or randomness) so the minimiser is smoother and well defined.\n- Fixed-point equation: the minimiser is characterised as a solution to an equation it must satisfy, rather than as an explicit formula.\n- Finite-particle approximation: replacing a continuous distribution with a finite collection of sample points, which introduces bias that shrinks as the number of points grows.\n- Bias expansion: writing the error as a series in powers of 1/N (N the number of particles), so the leading term can be identified and subtracted.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Entropy-regularised mean-field optimisation problems arise across computational statistics and machine learning, including in predictively oriented uncertainty quantification and the training of mean-field neural networks. Unfortunately, solving such problems is challenging: the minimiser is generally only characterised implicitly via a fixed-point equation, rather than through an unnormalised density that can be evaluated pointwise. To overcome this challenge, one approach is to construct a suitable finite-particle approximation to the minimiser. Whilst computationally convenient, this approach introduces a systematic bias for any finite number of particles. In this paper, we explicitly characterise the leading term in this bias, and use the resulting expansion to construct two implementable bias corrections. Both provably eliminate the leading-order bias, thus yielding more accurate approximations to the mean-field minimiser.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13351",
+   "title": "Whole-space approximation and regression with ReLU networks",
+   "url": "https://arxiv.org/abs/2612.13351",
+   "authors": [
+    "Hien Duy Nguyen",
+    "Jacob Westerhout",
+    "TrungTin Nguyen",
+    "Xin Guo"
+   ],
+   "label": "arXiv:2612.13351v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proves approximation rates for functions on all of R^d using ReLU networks built from location-scale tent kernels, and derives an adaptive ReLU least-squares regression estimator with near-minimax prediction error under stated design conditions.",
+    "plain": "The paper studies how well simple neural networks with ReLU (a basic \"switch-on-if-positive\" unit) can imitate smooth functions over the whole of d-dimensional space, not just a bounded box. It also uses these networks to fit a curve to noisy data from random inputs. The authors report explicit error rates for approximation, and for regression they report an error that is close to the best achievable, up to a logarithmic factor.",
+    "why": "Most approximation results assume inputs lie in a bounded region, so extending the guarantees to all of R^d matters for unbounded input distributions. The work connects neural network approximation theory with classical nonparametric regression and minimax rates; its practical impact beyond that is not addressed in the text.",
+    "background": "- ReLU network: a function built from layers of units that output max(0, x).\n- Hidden units: the internal units whose count N measures network size.\n- Sobolev space W^{s,p}: functions with bounded smoothness of order s measured in L^p.\n- Approximation rate N^{-s/(2s+d)}: error shrinking as network size grows, slower when dimension d is large.\n- Tent function kernel: a bump shape (a triangle-like function) shifted and scaled, used as a building block.\n- Least squares regression: fitting a function by minimising squared errors on data.\n- Minimax rate: the best worst-case error any estimator can achieve; \"near-minimax\" means close to it up to a log factor.\n- Design density: the probability distribution generating the inputs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study approximation and least squares regression on $\\mathbb R^d$ via rectified linear unit (ReLU) networks. For functions with bounded $\\mathcal W^{s,p}(\\mathbb R^d)$ and $\\mathcal L^1(\\mathbb R^d)$ norms, where $0<s\\le1$ and $1<p<\\infty$, we obtain explicit approximation rates using linear combinations of location-scale tent function kernels constructed from ReLUs. In particular, for $p=2$, these constructions are realised by networks with two hidden layers whose $\\mathcal L^2(\\mathbb R^d)$ approximation error is of order $N^{-s/(2s+d)}$ in the number of hidden units $N$. The rate is sharp over the location-scale family of tent function kernels, whereas a common compact support permits the faster rate of $N^{-s/d}$. Using the same kernels, we propose an adaptive ReLU regression estimator for bounded Sobolev targets and fully supported designs with locally regular log-density and exponential tails. The estimator has expected squared prediction error that is of near-minimax order $n^{-2s/(2s+d)}$ up to a logarithmic factor in sample size $n$. When the design density is known, we can also construct an oracle estimator that attains this minimax rate without the logarithm under an additional integrated second-moment condition. These estimators are realisable as ReLU networks with fixed depth and $O(n)$ hidden units.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09398",
    "title": "Mathematical Foundations of Statistical Distances and Divergences",
@@ -13,12 +61,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A set of mathematical lecture notes that organizes probability metrics, information divergences, integral probability metrics, kernel mean embeddings, energy distance, and optimal transport by the mechanism each uses to compare probability distributions, and relates these to convergence modes, variational forms, and estimation.",
-    "plain": "This is a set of notes on how to measure how different two probability distributions are, such as two sets of outcomes a model might produce or two populations a test might compare. It sorts the many standard yardsticks for this into families, explains what kind of convergence each one controls, and separates the abstract measures from the practical methods used to estimate them from data. The notes also cover comparing statistical experiments and how Markov operators (rules for random step-by-step change) contract distances, with examples from testing, distribution shift, model evaluation, and robust decision-making.",
-    "why": "Many tools in modern statistics and machine learning, such as hypothesis tests and model checks under distribution shift, rely on choosing one of these distance measures, and the choice affects what conclusions are valid. The text is a framework rather than a reported result, so its value lies in clarifying those distinctions; the text does not show specific new findings.",
+    "ai": true,
     "background": "- What a probability distribution is, and what it means for two to be \"close\"\n- Basic ideas of convergence (when a sequence of distributions settles toward a limit)\n- Rough meaning of \"divergence\" (a non-symmetric measure of difference, such as one based on information or likelihood)\n- Basic notion of a supremum or variational formula (a distance defined as a maximum over a class of test functions)\n- Familiarity with hypothesis testing and estimation from samples\n- Optional: the idea of \"optimal transport\" as the cheapest way to move one distribution's mass to match another's",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A set of mathematical lecture notes that organizes probability metrics, information divergences, integral probability metrics, kernel mean embeddings, energy distance, and optimal transport by the mechanism each uses to compare probability distributions, and relates these to convergence modes, variational forms, and estimation.",
+    "plain": "This is a set of notes on how to measure how different two probability distributions are, such as two sets of outcomes a model might produce or two populations a test might compare. It sorts the many standard yardsticks for this into families, explains what kind of convergence each one controls, and separates the abstract measures from the practical methods used to estimate them from data. The notes also cover comparing statistical experiments and how Markov operators (rules for random step-by-step change) contract distances, with examples from testing, distribution shift, model evaluation, and robust decision-making.",
+    "why": "Many tools in modern statistics and machine learning, such as hypothesis tests and model checks under distribution shift, rely on choosing one of these distance measures, and the choice affects what conclusions are valid. The text is a framework rather than a reported result, so its value lies in clarifying those distinctions; the text does not show specific new findings."
    },
    "abstract": "These notes develop the mathematics of comparing probability laws. The treatment organizes probability metrics, information divergences, integral probability metrics, kernel mean embeddings, energy distance, and optimal transport by the mechanism that defines each comparison. It distinguishes the modes of convergence controlled by the different families, examines their variational representations, and separates population discrepancies from the estimators and algorithms used to compute them. The notes also treat the comparison of statistical experiments and contraction of Markov operators, and use examples from testing, distribution shift, model evaluation, and robust decision-making to connect the mathematical distinctions to applications.",
    "source": "arxiv"
@@ -35,12 +83,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper studies a moderated maximum mean discrepancy (MMD) two-sample test, introduces a \"maximal marginal degrees of freedom\" quantity to control its variance and the sample size needed for an empirical kernel, and proves minimax optimality of the test along with adaptive variants and permutation-based Monte Carlo error control.",
-    "plain": "The paper is about a statistical test that asks whether two sets of data come from the same underlying distribution. The authors show that, under a stated assumption about a complexity measure they call the maximal marginal degrees of freedom, this test performs about as well as any test possibly could. They also propose versions that adapt without needing to know how smooth the underlying distributions are, and they say how many random resamples are needed to keep the error rate under control.",
-    "why": "Two-sample testing is a basic tool across science and industry, and \"minimax optimal\" means the test's power cannot be beaten in the worst case, so the result addresses a core question in the theory. The text does not discuss applications, and its significance beyond this theoretical setting is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Two-sample test: deciding whether two samples were drawn from the same distribution.\n- Kernel / reproducing kernel Hilbert space (RKHS): a way of comparing distributions by mapping data into a space of functions where differences can be measured.\n- Maximum mean discrepancy (MMD): a distance between distributions computed in that function space; larger values suggest the distributions differ.\n- Moderated kernel: a kernel built from a family of base kernels, weighted to improve the test.\n- Minimax optimality: the best achievable worst-case performance over a class of problems, up to constant factors or rates.\n- Degrees of freedom (effective): a measure of how complex or flexible a function space is.\n- Permutation test with Monte Carlo approximation: calibrating a test by randomly shuffling labels many times, which keeps the type I error (false alarm) rate under control.\n- Type I error: rejecting the null hypothesis when it is actually true.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies a moderated maximum mean discrepancy (MMD) two-sample test, introduces a \"maximal marginal degrees of freedom\" quantity to control its variance and the sample size needed for an empirical kernel, and proves minimax optimality of the test along with adaptive variants and permutation-based Monte Carlo error control.",
+    "plain": "The paper is about a statistical test that asks whether two sets of data come from the same underlying distribution. The authors show that, under a stated assumption about a complexity measure they call the maximal marginal degrees of freedom, this test performs about as well as any test possibly could. They also propose versions that adapt without needing to know how smooth the underlying distributions are, and they say how many random resamples are needed to keep the error rate under control.",
+    "why": "Two-sample testing is a basic tool across science and industry, and \"minimax optimal\" means the test's power cannot be beaten in the worst case, so the result addresses a core question in the theory. The text does not discuss applications, and its significance beyond this theoretical setting is unclear from the abstract alone."
    },
    "abstract": "In this paper, we consider the moderated MMD-based two-sample test. An important quantity called maximal marginal degrees of freedom is introduced. Similar in spirit to the effective degrees of freedom, the maximal marginal degrees of freedom can also represent the complexity of the reproducing kernel Hilbert space. In this work, it plays an important role in the following two aspects. First, it controls the variance of the moderated MMD-based test statistic and therefore determines whether the minimax optimality can be attained. Second, it determines how many samples are required to make the empirical moderated kernel sufficiently close to the moderated kernel. We show that under proper assumption of the maximal marginal degrees of freedom, the moderated MMD-based two-sample test is minimax optimal, and present a condition on the size of the empirical moderated kernel so that the associated test is minimax optimal as well. Adaptive tests are proposed, which achieve an almost optimal rate without having to know the regularity condition of the underlying distributions. All tests are performed using the permutation approach with Monte Carlo approximation so that the type I error rate is controlled rigorously. The number of required Monte Carlo samples is also provided.",
    "source": "arxiv"

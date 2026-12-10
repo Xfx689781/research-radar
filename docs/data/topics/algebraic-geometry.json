@@ -1,7 +1,50 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12309",
+   "title": "The ADHM construction as an equivalence of derived categories",
+   "url": "https://arxiv.org/abs/2612.12309",
+   "authors": [
+    "S{\\o}ren Gammelgaard"
+   ],
+   "label": "arXiv:2612.12309v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper defines a category of \"freely framable\" sheaves on P^2 and proves it is derived equivalent to the module category of the ADHM quiver algebra, with the equivalence realised by HRS-tilting relative to explicit torsion theories on both sides.",
+    "plain": "This is a pure mathematics paper about two different mathematical settings that describe the same underlying structure: geometric objects (sheaves) on the projective plane, and algebraic objects (modules over a quiver algebra). The authors show that the two settings are equivalent in the derived sense, meaning their associated higher-level structures match, and they build the translation explicitly using a known tilting procedure.",
+    "why": "The ADHM quiver is tied to the classical description of instantons (solutions in gauge theory), so the link between sheaves on P^2 and this quiver algebra may matter to researchers in algebraic geometry and mathematical physics. The abstract alone does not say how far the results reach beyond this setting, so the wider significance is uncertain.",
+    "background": "- Sheaves: a way of attaching algebraic data consistently across a geometric space, such as the projective plane P^2 (the plane with points at infinity added).\n- Quiver: a directed graph with vertices and arrows; a quiver algebra is built from paths along it, and its modules are the algebraic objects of interest.\n- ADHM quiver: a specific quiver introduced to describe instantons (special solutions in gauge theory on four-dimensional space).\n- Derived equivalence: a strong sameness between two categories that preserves their higher homological structure, not just their objects.\n- Tilting (HRS-tilting): a method, due to Happel, Reiten and Smalø, of building a new abelian category from an old one using a pair of compatible subcategories called a torsion theory.\n- Category: a collection of objects and the structure-preserving maps between them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We define the category of freely framable sheaves on $\\mathbb P^2$, and show that this category is derived equivalent to the category of modules of the ADHM quiver algebra. We also show that this derived equivalence is realised through HRS-tilting with respect to explicit torsion theories in either category.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13506",
+   "title": "On log canonical locally free foliations: local characterisation and relative resolution",
+   "url": "https://arxiv.org/abs/2612.13506",
+   "authors": [
+    "Andr\\'e Belotto da Silva",
+    "Calum Spicer"
+   ],
+   "label": "arXiv:2612.13506v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper gives a local characterisation of log canonical, locally free foliation singularities, generalising a criterion of McQuillan and Panazzolo, and reports partial results on reducing foliation singularities to simple or log canonical locally free ones.",
+    "plain": "The paper studies \"foliations,\" which are ways of splitting a space into families of parallel curves or surfaces, and focuses on how they behave at special points where they become messy. The authors find a way to recognise one mild class of such messy points by a local test, extending an earlier known test. They also report partial progress on simplifying the messy points into simpler, well-understood ones.",
+    "why": "Simplifying singularities is a standard goal in algebraic geometry, and foliations link to the classification of spaces and to the study of how families of curves behave. The abstract only states that the results are partial, so the wider reach is unclear from the text alone.",
+    "background": "- Algebraic geometry: the study of shapes defined by polynomial equations.\n- Singularity: a point where a shape is not smooth, like the tip of a cone.\n- Foliation: a decomposition of a space into a family of disjoint sub-shapes (leaves), similar to lines of a flow.\n- Log canonical: a mild condition on how singular a space or foliation is, measured by a standard numerical bookkeeping.\n- Locally free: a condition describing the local algebraic structure of the foliation, requiring it to look simple in small neighbourhoods.\n- Resolution (reduction) of singularities: replacing a messy space with a better-behaved one by a sequence of controlled changes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We provide a characterisation of log canonical and locally free foliation singularities, generalising a well-known criterion due to McQuillan-Panazzolo. We also establish some partial results on reduction of singularities of foliations to simple singularities and to log canonical and locally free foliation singularities.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11191",
    "title": "Semi-admissible toric resolution of Newton non-degenerate surface singularities",
@@ -15,12 +58,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper introduces a \"semi-admissible\" subdivision procedure for toric resolutions of Newton non-degenerate surface singularities, aiming to avoid the non-compact exceptional divisors that standard admissible subdivisions produce in the non-convenient case.",
-    "plain": "This paper is about smoothing out pointed or pinched spots on geometric surfaces defined by polynomial equations. The standard method for doing this sometimes adds unnecessary extra steps when the shape involved is \"non-convenient.\" The authors propose a new way of slicing up the relevant geometric diagram that avoids those extra steps while still being practical to compute with.",
-    "why": "The text presents this as a fix to a known drawback of an existing method, so its value is mainly to specialists who compute resolutions of singularities. The text does not say how large the saving is or what wider applications it may have, so further impact is unclear from this text alone.",
+    "ai": true,
     "background": "- Singularity: a point where a curve or surface fails to be smooth, e.g. a sharp cone tip.\n- Resolution of singularities: replacing a singular point with a smooth shape, usually by blowing up (swapping the point for a larger surface of new points).\n- Toric methods: a technique that turns a polynomial's geometry into a picture of lattice points and polygons, which makes the resolution easier to compute.\n- Newton polygon / dual Newton diagram: a convex shape built from the exponents of a polynomial's terms; its geometry controls the singularity.\n- Non-degenerate: a genericity condition on the polynomial's coefficients.\n- Subdivision: cutting that shape into smaller pieces; \"admissible\" and \"semi-admissible\" name two kinds of allowed cuts.\n- Compact exceptional divisor: the new surface created by the resolution is bounded (finite), which is the desired outcome.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces a \"semi-admissible\" subdivision procedure for toric resolutions of Newton non-degenerate surface singularities, aiming to avoid the non-compact exceptional divisors that standard admissible subdivisions produce in the non-convenient case.",
+    "plain": "This paper is about smoothing out pointed or pinched spots on geometric surfaces defined by polynomial equations. The standard method for doing this sometimes adds unnecessary extra steps when the shape involved is \"non-convenient.\" The authors propose a new way of slicing up the relevant geometric diagram that avoids those extra steps while still being practical to compute with.",
+    "why": "The text presents this as a fix to a known drawback of an existing method, so its value is mainly to specialists who compute resolutions of singularities. The text does not say how large the saving is or what wider applications it may have, so further impact is unclear from this text alone."
    },
    "abstract": "Toric resolutions of Newton non-degenerate functions and surfaces with isolated singularities based on subdivisions of the dual Newton diagram (known as \"admissible\" subdivisions) typically produce non-compact exceptional divisors in the non-convenient case, thereby introducing unnecessary blow-ups in the resolution of the surface singularity. In the present paper, we introduce a new subdivision procedure, which we refer to as the \"semi-admissible subdivision procedure\", that overcomes this drawback and is still well-suited to effective computations.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Introduces tropical algebraic independence and tropical algebraic dimension for polyhedral spaces, computes these for curves and tropicalized varieties, and constructs smooth compact irreducible tropical varieties of every dimension n with every tropical algebraic dimension k from 0 to n, using real tori with integral structures and universal tropical abelian varieties.",
-    "plain": "This paper studies a way of measuring the \"size\" of shapes built from piecewise-straight pieces, called polyhedral spaces, by translating a familiar idea from algebra (whether quantities can be chosen freely without satisfying a hidden relation) into the simpler piecewise-linear setting of tropical geometry. The authors define a dimension of this kind for such shapes and check it on basic examples. They show that for every dimension n of at least 2 and every value k between 0 and n, there is a smooth, compact, irreducible tropical shape whose value is k.",
-    "why": "The result shows that this new dimension can take any value between 0 and the ordinary dimension, so it is a genuinely different invariant from the usual one. The text does not say how far this will lead, so its wider significance is uncertain from the abstract alone.",
+    "ai": true,
     "background": "- Algebraic geometry studies solution sets of polynomial equations (varieties) and their dimension.\n- Algebraic independence: a set of numbers or functions is independent if no nonzero polynomial relation holds among them.\n- Tropical geometry replaces multiplication and addition with addition and minimum (or maximum), turning varieties into piecewise-linear polyhedral complexes; the image of a variety under this process is its tropicalization.\n- Polyhedral space: a shape glued together from flat convex pieces; \"compact\" means bounded and \"irreducible\" means it cannot be split into smaller pieces of the same kind.\n- Tori and abelian varieties: standard examples of geometric objects with a group structure; \"integral structure\" refers to a choice of integer lattice.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Introduces tropical algebraic independence and tropical algebraic dimension for polyhedral spaces, computes these for curves and tropicalized varieties, and constructs smooth compact irreducible tropical varieties of every dimension n with every tropical algebraic dimension k from 0 to n, using real tori with integral structures and universal tropical abelian varieties.",
+    "plain": "This paper studies a way of measuring the \"size\" of shapes built from piecewise-straight pieces, called polyhedral spaces, by translating a familiar idea from algebra (whether quantities can be chosen freely without satisfying a hidden relation) into the simpler piecewise-linear setting of tropical geometry. The authors define a dimension of this kind for such shapes and check it on basic examples. They show that for every dimension n of at least 2 and every value k between 0 and n, there is a smooth, compact, irreducible tropical shape whose value is k.",
+    "why": "The result shows that this new dimension can take any value between 0 and the ordinary dimension, so it is a genuinely different invariant from the usual one. The text does not say how far this will lead, so its wider significance is uncertain from the abstract alone."
    },
    "abstract": "Translating algebraic independence into tropical language yields the notion of tropical algebraic independence. Using this, we introduce the notion of tropical algebraic dimensions for certain classes of polyhedral spaces. A compact irreducible polyhedral curve has tropical algebraic dimension one, while the tropicalization of an irreducible projective variety of dimension $n$ has tropical algebraic dimension $n$. For any $n \\geq 2$ and $0 \\leq k \\leq n$, we show the existence of a compact irreducible smooth tropical variety of dimension $n$ with tropical algebraic dimension $k$. In fact, such examples are given by real tori with integral structures. A key ingredient of the proof is universal tropical abelian varieties under real tori with integral structures, which are also of independent interest.",
    "source": "arxiv"

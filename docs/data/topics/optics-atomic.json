@@ -1,7 +1,53 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12342",
+   "title": "Restoration of Exceptional-Point Response in Dissipatively Coupled Nonlinear Cavities",
+   "url": "https://arxiv.org/abs/2612.12342",
+   "authors": [
+    "Takahiro Uemura",
+    "Kota Yagi",
+    "Kenta Takata",
+    "Masaya Notomi"
+   ],
+   "label": "arXiv:2612.12342v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Shows that gain-saturation nonlinearity can restore exceptional-point-like steady-state responses in dissipatively coupled cavities with broken anti-PT symmetry, without restoring an exact linear degeneracy, and extends the effect to multicavity systems.",
+    "plain": "Exceptional points are special tipping spots in systems that gain and lose energy, where responses can become unusually sensitive, but small imperfections usually destroy them. This paper studies pairs (and larger groups) of coupled optical cavities, which are tiny resonators that trap light, and reports that when the amplifying gain saturates, the system still shows exceptional-point-like behavior even though the exact special condition is not met. The text describes this as an asymptotic approach as gain increases, and separately compares it with exact formation at finite gain under self-consistent gain adjustment.</plain>\n<parameter name=\"why\">It offers a way to keep the strong, sensitive responses associated with exceptional points when perfect symmetry cannot be maintained, which could matter for sensing or laser design. The text is theoretical and gives no experimental validation or application results, so its practical impact is uncertain.</why>\n<parameter name=\"background\">- Non-Hermitian systems: physical systems with net gain and loss, not conserving energy in the usual closed way.\n- Exceptional point (EP): a special condition where two modes merge into one and the system's response becomes highly sensitive.\n- Anti-PT symmetry: a combined parity and time-reversal-type symmetry with gain and loss; breaking it removes the exact degeneracy.\n- Gain saturation: an amplifier's gain drops as the light intensity grows, which introduces nonlinearity.\n- Frequency synchronization and phase locking: coupled oscillators settling to a common frequency and a fixed relative phase (here near pi/2).\n- Eigenvector nonorthogonality: the system's natural modes stop being perpendicular, a signature linked to sensitivity.</background>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Exceptional points (EPs) in non-Hermitian optics promise singular responses, but EP-enhanced functionalities are readily degraded when symmetry-breaking perturbations lift the underlying degeneracy. We show that gain-saturation nonlinearity enables the recovery of EP responses in dissipatively coupled cavities with broken anti-PT symmetry. For equal gain-saturation coefficients, increasing the gain produces nonlinear bifurcations accompanied by frequency synchronization, phase locking near $\\pi/2$, and strongly enhanced eigenvector nonorthogonality, while the state-dependent Hamiltonian approaches an EP asymptotically. We also distinguish this asymptotic mechanism from exact EP formation at finite gain through self-consistent gain compensation. The same nonlinear framework extends to multicavity systems, where bifurcation-assisted synchronization and enhanced nonorthogonality also arise. Our results establish gain saturation as a route to recovering EP-like steady-state signatures without restoring an exact linear degeneracy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12630",
+   "title": "Identification of the thorium defect sites in 229Th:CaF2 nuclear clocks",
+   "url": "https://arxiv.org/abs/2612.12630",
+   "authors": [
+    "Han Wang",
+    "Rundong Zhao"
+   ],
+   "label": "arXiv:2612.12630v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A theoretical study that uses all-electron four-component relativistic calculations to assign the four measured thorium environments in laser-excited 229Th:CaF2 nuclear clock crystals to specific defect structures (a single Th-Ca substitution with charge-compensating fluoride interstitials, which hops among cages, and three symmetric dimers).",
+    "plain": "Researchers are trying to build a very precise clock based on a tiny change in the nucleus of a thorium atom, embedded in a calcium fluoride crystal. The crystal shows four distinct signals, but nobody knew which atomic arrangement in the crystal produces each one, and earlier calculations disagreed. This paper uses detailed quantum calculations to match each signal to a proposed arrangement of thorium atoms and nearby fluoride ions, and describes how these arrangements form as the crystal cools.",
+    "why": "The clock's performance depends on which thorium site is the one that is actually driven by the laser, so identifying the sites is a necessary step toward using these crystals as nuclear clocks. The text does not report measured clock performance, so its direct practical impact is not yet shown.",
+    "background": "- Nuclear clock: a clock that counts oscillations of a transition inside an atomic nucleus rather than in the outer electrons, potentially very stable.\n- Thorium-229 isomer: an unusually low-energy excited state of the thorium nucleus that can be reached with laser light.\n- CaF2 crystal: calcium fluoride host lattice in which thorium atoms sit in place of calcium.\n- Defect site: a location in a crystal where an impurity or missing/extra atom changes the local structure.\n- Interstitial fluoride (Fi): an extra fluoride ion squeezed into a gap between lattice sites, used to balance charge.\n- Electric field gradient and Mössbauer lineshape: measured quantities that reveal how symmetric the electric environment around a nucleus is.\n- Monomer and dimer: a single defect versus a pair of defects; the notation [211] and [110] describes their relative positions.\n- Relativistic treatment: calculations that include effects from electrons moving near the speed of light, important for heavy atoms like thorium.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Laser excitation of the nuclear isomer in 229Th-doped CaF2 (229Th:CaF2) promises solid-state nuclear clocks of exceptional stability and fundamental-physics sensitivity. Precision spectroscopy resolves four reproducible thorium environments, yet their underlying atomic structures remain unknown. Theoretical studies disagree, predicting even opposite electric-field-gradient signs for the simplest fluoride-compensated monomer, due to symmetry-trapped relaxations and incomplete relativistic treatments. Here we resolve these discrepancies and assign all four spectroscopic sites using an all-electron four-component relativistic framework uniting monopole shifts, electric-field-gradient tensors, M\\\"ossbauer lineshape bounds, and cage kinetics. We show that all four sites emerge sequentially from a single ThCa + 2Fi building block: isolated monomers break symmetry and hop rapidly among eight equivalent cages at room temperature, averaging their field gradient to zero to yield cubic Site 1 and its megahertz linewidth. Exothermic pairing during cool-down populates three symmetric dimers matching the quadrupole-split lines: a long-range [211] pair forms primary clock Site 2 without magnetic dipolar broadening, a [200] pair forms Site 4, and a [110] pair forms Site 3 while revealing near-complete cancellation between opposing Dirac spinor densities inside the 229Th nucleus.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08929",
    "title": "Quantum-limited multi-heterodyne measurements using Moir\\'e-synchronized solitons",
@@ -20,12 +66,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper reports Moiré synchronization of solitons in two co-pumped integrated microresonators, enabling quantum-limited dual-comb multi-heterodyne ranging and spectrally resolved interferometry on a photonic chip.",
-    "plain": "The work concerns \"frequency combs\" on small chips: sets of evenly spaced laser colors used as very precise rulers for measuring distance and light absorption. The authors coupled two tiny glass ring resonators so that their light pulses (solitons) locked in step, using a pattern called a Moiré synchronization. They then used these locked combs for distance measurement and for measuring the thickness of a chip, reporting a precision of 6 pm at 4 ms.",
-    "why": "Shot noise, the random noise set by the graininess of light, is the fundamental floor for these measurements, and the paper claims to reach it with integrated chip-based combs, which could make compact precision measurement tools more practical. The text does not show how broadly the approach will transfer beyond these demonstrations.",
+    "ai": true,
     "background": "- Frequency comb: a laser output made of many equally spaced colors, usable as a ruler for light.\n- Microresonator / soliton microcomb: a tiny ring on a chip that generates a comb through a self-sustaining light pulse (soliton).\n- Dual-comb measurement: mixing two combs so their beat signal encodes distance or spectra, without moving parts.\n- Heterodyne / interferogram: an interference pattern from overlapping light waves, used to read out phase and frequency.\n- Shot noise: the irreducible random noise from photons arriving in discrete packets.\n- Phase synchronization: two oscillators locking to a common timing or phase.\n- Moiré pattern: an interference pattern from two slightly mismatched periodic structures; here it describes the locking condition between two resonators.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports Moiré synchronization of solitons in two co-pumped integrated microresonators, enabling quantum-limited dual-comb multi-heterodyne ranging and spectrally resolved interferometry on a photonic chip.",
+    "plain": "The work concerns \"frequency combs\" on small chips: sets of evenly spaced laser colors used as very precise rulers for measuring distance and light absorption. The authors coupled two tiny glass ring resonators so that their light pulses (solitons) locked in step, using a pattern called a Moiré synchronization. They then used these locked combs for distance measurement and for measuring the thickness of a chip, reporting a precision of 6 pm at 4 ms.",
+    "why": "Shot noise, the random noise set by the graininess of light, is the fundamental floor for these measurements, and the paper claims to reach it with integrated chip-based combs, which could make compact precision measurement tools more practical. The text does not show how broadly the approach will transfer beyond these demonstrations."
    },
    "abstract": "Photon quantization gives rise to shot-noise, setting the quantum limit of dual-comb multi-heterodyne measurements. When unleashing integrated soliton microcombs for precision measurements, this fundamental limit becomes increasingly critical but has not been realized yet. Phase-synchronized solitons without complicated interactions are essential to reach this limit. Here we demonstrate Moir\\'e synchronization between two co-pumped microresonators via single-tone coupling and achieved quantum-limited multi-heterodyne measurements for microcombs. Interferograms between the interacting solitons were leveraged to record the transient buildup of Moir\\'e synchronization, unveiling discrete soliton tunneling between trapping wells. The Moir\\'e synchronized microcavity solitons (MS-MSs) enabled high-precision dual-comb ranging (DCR) and validating theory of quantum-limited precision in DCR using soliton microcombs. We further used the MS-MSs to replace bulky spectrometers to demonstrate dual-comb spectrally resolved interferometry ranging, which measured photonic chip thickness with a record precision of 6 pm at 4 ms. Our work establishes a framework for optimizing integrated dual-comb systems towards quantum-limited performance.",
    "source": "arxiv"
@@ -56,12 +102,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper reports a compact, all solid-state continuous-wave vacuum ultraviolet laser at 148.4 nm, made by intracavity second-harmonic generation from a 296.8 nm fundamental, reaching 152 µW for the thorium-229 nuclear clock application.",
-    "plain": "Researchers built a laser that produces a steady beam of very short-wavelength ultraviolet light, which is needed to excite the nucleus of thorium-229 for a possible ultra-precise nuclear clock. The beam is made by doubling the frequency of a 296.8 nm laser inside an optical cavity, and the team reports a maximum output of about 152 microwatts. The paper says this is the highest continuous power at this wavelength the authors know of.",
-    "why": "Current thorium nuclear clock experiments are limited by how much laser power they can get at this wavelength, so more power could enable the performance that has been predicted for such clocks. The text presents the work as relevant to precision metrology, fundamental physics and short-wavelength solid-state lasers, but it does not show how far the power gain will translate into actual clock results.",
+    "ai": true,
     "background": "- Thorium-229 nucleus: unusually low-energy nuclear transition that can be driven by ultraviolet light, making it a candidate for a nuclear clock.\n- Optical clock: a clock that counts oscillations of laser light, far more precise than microwave atomic clocks.\n- Vacuum ultraviolet (VUV): light with wavelengths below about 200 nm, absorbed by air, so it needs vacuum paths.\n- Second harmonic generation: a nonlinear crystal process that turns two photons of one wavelength into one photon at half the wavelength; output power scales with the square of input power, which the paper verifies.\n- Continuous-wave (CW): a steady beam rather than pulses.\n- Conversion efficiency: the fraction of input power turned into output, here given per milliwatt squared.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports a compact, all solid-state continuous-wave vacuum ultraviolet laser at 148.4 nm, made by intracavity second-harmonic generation from a 296.8 nm fundamental, reaching 152 µW for the thorium-229 nuclear clock application.",
+    "plain": "Researchers built a laser that produces a steady beam of very short-wavelength ultraviolet light, which is needed to excite the nucleus of thorium-229 for a possible ultra-precise nuclear clock. The beam is made by doubling the frequency of a 296.8 nm laser inside an optical cavity, and the team reports a maximum output of about 152 microwatts. The paper says this is the highest continuous power at this wavelength the authors know of.",
+    "why": "Current thorium nuclear clock experiments are limited by how much laser power they can get at this wavelength, so more power could enable the performance that has been predicted for such clocks. The text presents the work as relevant to precision metrology, fundamental physics and short-wavelength solid-state lasers, but it does not show how far the power gain will translate into actual clock results."
    },
    "abstract": "The laser excitation of the \\textsuperscript{229}Th nucleus and the first demonstrations of a solid-state nucleus disciplined optical clock mark the beginning of a new era in fundamental physics and precision metrology. Current demonstrations are limited by the available clock laser power and order of magnitude improvements are necessary to reach predicted performance. In this work we address this problem by demonstrating highest powers at this wavelength to date with a compact all solid-state continuous-wave (CW) vacuum ultraviolet (VUV) laser. Intracavity second harmonic generation is performed using an optical cavity resonant at the fundamental wavelength of 296.8~nm. Nonlinear nature of the frequency conversion process is verified by the quadratic scaling of the VUV power at 148.4~nm with the fundamental power at 296.8~nm. A maximum VUV power of {${(152\\pm26)~\\textrm{$\\mu$W}}$} is obtained with a conversion efficiency of {${(3.75\\pm0.13) \\times 10^{-6}~\\mu\\textrm{W/mW}^2}$}. The consequences of this work for the performance of the solid-state \\textsuperscript{229}Th nuclear clock and coherent driving of the nuclear transition in a crystal are presented. This work reaches the highest CW laser powers at 148.4~nm known to the authors to date,which is expected to not only impact optical clocks, precision metrology and fundamental physics, but also the development of high-power short-wavelength solid-state lasers.",
    "source": "arxiv"

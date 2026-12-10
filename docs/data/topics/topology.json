@@ -1,7 +1,53 @@
 {
  "slug": "topology",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13321",
+   "title": "Notions of Rank for Persistent Homotopy",
+   "url": "https://arxiv.org/abs/2612.13321",
+   "authors": [
+    "Neha Kanaginhal",
+    "Yulin Song",
+    "Isaac Ren",
+    "Kamillo Ferry",
+    "Anthea Monod"
+   ],
+   "label": "arXiv:2612.13321v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper defines two new rank-type invariants for persistent fundamental groups, the finite-quotient Q-rank and the free-quotient corank, and studies their structure, stability, algorithms and distinguishing power.",
+    "plain": "The paper is about tracking shapes as they grow, using the fundamental group (a way of recording loops in a space) rather than the more common homology counts. The authors propose two numerical summaries of how these loop structures evolve across a growing sequence of spaces. They describe their properties, show one of them can be summarized in a barcode with stability guarantees like those in standard persistent homology, and report algorithms and computational experiments.",
+    "why": "Standard persistent homology is built on abelian (commutative) structures, which lose information that the nonabelian fundamental group keeps, so extending it is a natural but hard step. The work may matter for topological data analysis that needs finer shape information, though the text alone does not show how widely it will be used.",
+    "background": "- Persistent homology: tracking topological features (components, loops, voids) across a sequence of spaces at increasing scales, summarized in barcodes.\n- Rank invariant: a count of how many features persist between two scales; the classical version uses homology over a field.\n- Fundamental group: the group of loops in a space up to continuous deformation; it is generally nonabelian, meaning the order of combining loops matters.\n- Finite group quotient: simplifying a group by mapping it onto a finite group, losing detail but keeping computable information.\n- Free group and corank: a free group is one with no relations among its generators; corank measures how much free structure a group has in a geometric-group-theory sense.\n- Stability: small changes in input data cause only small changes in the summary.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The rank invariant is a fundamental tool in persistent homology, which provides a numerical summary of the evolution of topological features over a filtration. Extending this notion to persistent homotopy presents theoretical and computational challenges due to the nonabelian structure of fundamental groups. We introduce two complementary notions of rank for persistent fundamental groups based on finite and free group quotients: the $Q$-rank and the corank. The $Q$-rank is parameterized by a finite group $Q$ and extracts information from homomorphisms into $Q$; it generalizes the classical homological rank invariant over prime fields. We give its structural properties and show that it admits a weighted barcode representation satisfying stability guarantees analogous to those of classical persistent homology. We also adapt the notion of corank from geometric group theory to the persistence setting, which captures complementary information through free quotients, but exhibits fundamentally different structural properties. We develop algorithms for computing both invariants, analyze their computational complexity, and study their distinguishing power through theoretical examples and computational experiments. Our work provides mathematical and computational foundations for rank-based approaches to nonabelian persistence.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11876",
+   "title": "Homotopy invariance of configuration spaces I: Highly connected manifolds",
+   "url": "https://arxiv.org/abs/2612.11876",
+   "authors": [
+    "Najib Idrissi"
+   ],
+   "label": "arXiv:2612.11876v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proves that unordered-or-ordered configuration spaces of up to c points in c-connected closed smooth d-manifolds (c≥2, d≥3) are homotopy invariant, with compatible equivalences, extends this to graphical configuration spaces over finite chordal graphs, and identifies equivalent Postnikov truncations in a stated range.",
+    "plain": "This paper studies configuration spaces: the spaces formed by placing a fixed number of distinct points inside a shape (a manifold) without letting them collide. It shows that, for shapes that are highly connected (have no simple holes up to a certain dimension), these spaces depend only on the shape's homotopy type, meaning they stay the same when the shape is deformed by continuous stretching and squeezing that does not tear it. The authors also show that the spaces match in a range of low-dimensional \"shape summaries\" called Postnikov truncations.",
+    "why": "Configuration spaces are a central object in topology, and knowing which features depend only on homotopy type gives a more tractable way to compute them. The text does not say what applications this has beyond the topic itself, so its wider significance is unclear from the text alone.",
+    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a sphere or a surface.\n- Configuration space: the space of ways to place c distinct labelled points in a manifold without collisions.\n- Homotopy equivalence: a continuous deformation-based notion of two spaces having the same essential shape.\n- c-connected: having no nontrivial \"holes\" or loops of dimension up to c.\n- Postnikov truncation: a staged approximation of a space that keeps its homotopy information only up to a given dimension.\n- Chordal graph and clique number: graph-theoretic terms; a clique is a fully connected subset of vertices, and the clique number is the largest such subset size.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove homotopy invariance of configuration spaces up to $c$ points for $c$-connected closed smooth $d$-manifolds, where $c\\geq2$ and $d\\geq3$. The homotopy equivalences we construct are compatible up to homotopy with point-forgetting maps, permutations, and the inclusions into ambient products. It also extends to graphical configuration spaces indexed by finite chordal graphs with clique number at most $c$. For $c\\geq1$, we also prove that the configuration spaces have equivalent Postnikov truncations in degree $(\\max(2,c)+1)(d-2)$ in every arity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08508",
    "title": "Hard knot diagrams and hard triangulations",
@@ -14,12 +60,12 @@
    "primary_category": "cs.CG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper gives procedures that generate knot diagrams and triangulations of the solid torus and 3-sphere that resist simplification by standard software (Regina, SnapPy), including 8720 1-vertex 3-sphere triangulations that counter Burton's conjecture on simplification via excess height at most 2.",
-    "plain": "The paper is about how hard it is, in practice, to simplify mathematical descriptions of knots and of 3D shapes. Knots can be drawn in many ways, and some drawings need extra tangles added before they can be reduced to a simpler one. The authors build procedures that produce such stubborn examples, including ones for the unknot (the plain loop), and show that current computer tools struggle with them.",
-    "why": "It matters because it shows that the computer tools used by topologists can fail on inputs that are hard in theory, and it supplies a public collection of such test cases. The text reports 8720 triangulations that counterexample a conjecture of Burton, so it bears directly on that conjecture; its wider implications beyond this area are not stated in the text.",
+    "ai": true,
     "background": "- Knot: a closed loop tangled in 3D space; a diagram is a 2D drawing of it with crossings.\n- Reidemeister moves: local rewrites of a diagram that keep the knot the same; simplifying means applying them to reduce crossings.\n- Triangulation: a description of a 3D space built by gluing tetrahedra (triangular-pyramid pieces) together.\n- Solid torus and 3-sphere: standard 3D spaces (a doughnut and the 3D analogue of a sphere).\n- 1-vertex triangulation: a triangulation in which all corners are identified to a single point.\n- Excess height: a complexity measure used in simplification algorithms for triangulations, from Burton's work.\n- Regina and SnapPy: widely used software for working with 3-manifolds and knots.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives procedures that generate knot diagrams and triangulations of the solid torus and 3-sphere that resist simplification by standard software (Regina, SnapPy), including 8720 1-vertex 3-sphere triangulations that counter Burton's conjecture on simplification via excess height at most 2.",
+    "plain": "The paper is about how hard it is, in practice, to simplify mathematical descriptions of knots and of 3D shapes. Knots can be drawn in many ways, and some drawings need extra tangles added before they can be reduced to a simpler one. The authors build procedures that produce such stubborn examples, including ones for the unknot (the plain loop), and show that current computer tools struggle with them.",
+    "why": "It matters because it shows that the computer tools used by topologists can fail on inputs that are hard in theory, and it supplies a public collection of such test cases. The text reports 8720 triangulations that counterexample a conjecture of Burton, so it bears directly on that conjecture; its wider implications beyond this area are not stated in the text."
    },
    "abstract": "It is widely known that there exist diagrams of knots which require additional crossings to be simplified using Reidemeister moves. However, these diagrams are hard only in theory, and experimentally they are easily handled by long-refined heuristics. In this work, we provide procedures to generate diagrams of knots, including the trivial knot, that are hard in theory, and also hard in practice for the state-of-the-art software packages Regina and SnapPy. Furthermore, we exhibit the first ever experimentally hard triangulations of the solid torus and the $3$-sphere, together with procedures to generate them; this includes $8720$ triangulations which are counterexamples to Burton's conjecture that all $1$-vertex $3$-spheres can be simplified using excess height at most $2$. We compile thousands of such hard instances, together with implementations of our procedures, in a public repository.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "cs.CG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper gives an exact-arithmetic method, implemented in CGAL, for generating fundamental polygons of closed genus-g hyperbolic surfaces in the Poincaré disk, using Keen-style parametrized generators, and studies how translation length affects the resulting one-vertex Delaunay triangulations.",
-    "plain": "The paper describes a practical way to build exact, explicit models of certain curved surfaces (closed hyperbolic surfaces with genus at least 2, meaning at least two \"holes\"). The builder starts from a point and repeatedly applies carefully chosen geometric moves, with all coordinates kept as exact rational numbers. Experiments show that the translation-length setting must be large enough to get valid shapes, but making it larger further changes little about the resulting triangulations.",
-    "why": "Exact, reproducible instances of hyperbolic surfaces give computational geometers a concrete test set for triangulation studies, which is the stated purpose. The text does not claim wider impact, and its relevance beyond this niche is not established.",
+    "ai": true,
     "background": "- Hyperbolic surface: a surface of constant negative curvature, here closed and of genus g ≥ 2 (g = number of handles).\n- Poincaré disk model: a way to draw the hyperbolic plane inside a circle.\n- Fundamental domain/polygon: a single polygon whose edge-pairings tile the whole surface.\n- Fuchsian group and surface-group relation: the symmetry group that tiles the plane, and the algebraic rule its generators must satisfy.\n- Hyperbolic generator / translation length: a motion along a geodesic axis; its translation length is how far it shifts points.\n- Delaunay triangulation (one-vertex): a triangulation with optimal empty-circle-type properties, here with a single vertex on the surface.\n- Moduli space: the space of all hyperbolic surfaces of a given genus, up to shape-preserving equivalence.\n- Exact arithmetic: computing with rationals rather than floating-point approximations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives an exact-arithmetic method, implemented in CGAL, for generating fundamental polygons of closed genus-g hyperbolic surfaces in the Poincaré disk, using Keen-style parametrized generators, and studies how translation length affects the resulting one-vertex Delaunay triangulations.",
+    "plain": "The paper describes a practical way to build exact, explicit models of certain curved surfaces (closed hyperbolic surfaces with genus at least 2, meaning at least two \"holes\"). The builder starts from a point and repeatedly applies carefully chosen geometric moves, with all coordinates kept as exact rational numbers. Experiments show that the translation-length setting must be large enough to get valid shapes, but making it larger further changes little about the resulting triangulations.",
+    "why": "Exact, reproducible instances of hyperbolic surfaces give computational geometers a concrete test set for triangulation studies, which is the stated purpose. The text does not claim wider impact, and its relevance beyond this niche is not established."
    },
    "abstract": "We present a practical method for generating fundamental domains of closed hyperbolic surfaces of genus $g\\geq 2$ in the Poincar\\'e disk model. Our construction is inspired by Keen's approach to canonical polygons for Fuchsian groups and uses parametrized hyperbolic generators whose translation axes have endpoints distributed around the boundary of the disk. Given a translation length range, we construct corresponding generators and obtain the vertices of a fundamental polygon by successively applying them from a given point according to the surface-group relation. The construction has both rational coordinates and matrix coefficients and is designed with exact arithmetic. We implemented the method using the CGAL library and conducted experiments to study the influence of the translation length on the generated surfaces. The results show that while sufficiently large translation lengths are needed to obtain valid configurations, further increases in translation length have little influence on the geometric characteristics of the resulting one-vertex Delaunay triangulations. We explain that the construction densely explores a restricted, non-degenerate region of the moduli space of hyperbolic surfaces. Our approach provides a simple and effective way to generate exact geometric instances of hyperbolic surfaces for the study of triangulations and other computational geometry problems.",
    "source": "arxiv"

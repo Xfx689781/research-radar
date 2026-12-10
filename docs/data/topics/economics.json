@@ -1,7 +1,50 @@
 {
  "slug": "economics",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.11721",
+   "title": "Testing the Thermodynamics of Order-Book Economies",
+   "url": "https://arxiv.org/abs/2612.11721",
+   "authors": [
+    "Ashrita Padigala",
+    "Robert S. MacKay"
+   ],
+   "label": "arXiv:2612.11721v1",
+   "primary_category": "physics.soc-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper tests whether the thermodynamic framework of thermal macroeconomics holds in order-book markets, where trades are matched through a central exchange, finding an integrable entropy surface under one contact setup, price convergence rather than maximum entropy under another, and temperature equalisation under financial contact via affiliate-based settlement.",
+    "plain": "The paper asks whether the physics-style rules that describe heat and energy can also describe economies in which buyers and sellers are matched through a central order book, rather than trading in pairs. The authors test this empirically, using a measurement method modelled on calorimetry (measuring heat exchange). They report that some of the predicted quantities can be measured and fit together consistently, but that when two order books are fully connected, prices converge to a common midprice instead of the predicted maximum-entropy state.",
+    "why": "It checks whether an axiomatic thermodynamic framework for economies survives a more realistic market structure than the pairwise exchange models used before. The mixed results (a consistent entropy surface, but a failure under full contact that is traced to arbitrage, and recovery under financial contact) are useful for judging where the analogy holds, though the wider significance depends on the framework's broader acceptance, which the text does not establish.",
+    "background": "- Thermal macroeconomics: an approach that borrows the axioms of classical thermodynamics (energy, entropy, temperature) and applies them to exchange economies.\n- Entropy function of state: a quantity fixed by the current condition of a system, not by how it got there; \"integrable\" means it can be consistently reconstructed from measurements.\n- Intensive variables: quantities like temperature that do not depend on system size.\n- Calorimetry: measuring heat exchange between bodies; here, an economic analogue of this measurement.\n- Order book: a central list of buy and sell offers at quoted prices, matched by the exchange.\n- Midprice: the average of the best buy and best sell prices.\n- Price arbitrage: profiting from price differences between markets, which pushes prices together.\n- Maximum entropy: the most probable, most spread-out distribution of wealth or goods, the thermodynamic equilibrium.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Thermal macroeconomics (TM) applies the axiomatic structure of classical thermodynamics to exchange economies, predicting that each economy admits an entropy function of state that governs macroscopic behaviour under contact. Previous tests of the framework have focussed primarily on bilateral exchange models in which agents meet pairwise and the outcome of exchanges is chosen from a probability distribution based on utility functions for the agents. We extend the study to order-book economies, where exchange is mediated through a centralised exchange using quoted prices and order-matching rather than pairwise redistribution. The resulting dynamics are not easy to analyse and it is not even clear that the axioms for thermal macroeconomics hold, so we test thermodynamic behaviour empirically. Using a measurement technique that is economically analogous to calorimetry, we show that intensive variables can be measured, and remarkably they yield an integrable entropy surface. On the other hand, under full contact of two order-book economies, where both money and goods may flow between books, cross-book trading is dominated by price arbitrage rather than wealth distribution, and the books converge to a common midprice rather than to maximum entropy. Nonetheless, under financial contact between two order-books using an affiliate-based settlement mechanism, the standard thermodynamic prediction of temperature equalisation is recovered.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13560",
+   "title": "The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy",
+   "url": "https://arxiv.org/abs/2612.13560",
+   "authors": [
+    "Julia M. Schmidt"
+   ],
+   "label": "arXiv:2612.13560v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A dynamic general-equilibrium model, calibrated to the US, asks how AI adoption changes emissions and the optimal carbon tax when AI uses carbon-intensive compute and unpriced household data, with market power and the data externality left uncorrected.",
+    "plain": "The paper asks whether using AI makes emissions go up, and how a government should price carbon once that is taken into account. The authors build an economic model of the US in which AI services need energy-hungry computing and data that households produce without being paid for it. They report that AI raises emissions in every scenario they consider, and that the best carbon tax is well below the textbook benchmark when other distortions are left in place.",
+    "why": "It connects the fast-growing energy use of AI data centres to standard climate policy, and suggests that carbon pricing alone may not be the whole answer when data and market power are also unpriced. The results depend on the model's calibration and assumptions, so they should be read as model-based estimates rather than settled facts.",
+    "background": "- Carbon tax / Pigouvian benchmark: a tax set equal to the climate damage caused by each tonne of CO2, which would correct the emissions externality on its own.\n- Externality: a cost or benefit that falls on people outside a transaction, here climate damage and uncompensated household data.\n- Social cost of carbon: the estimated monetary damage from emitting one extra tonne of CO2.\n- First best vs. second best: first best means all distortions are fixed; second best means some (like market power or the data externality) remain, so the optimal policy is different.\n- Markup: the gap between a firm's price and its cost, a sign of market power.\n- General-equilibrium model: a model where all markets interact, calibrated by matching its parameters to real US data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "How does AI adoption affect emissions and optimal carbon pricing? We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data. Calibrating the model to the United States, we find that AI raises emissions across all productivity scenarios. At the first best, emissions increase by 6.3-22.9 percent, while the social cost of carbon rises to \\$24-\\$32 per tonne for domestic damages and \\$121-\\$137 for global damages. A government required to introduce a carbon tax while market power and the data externality remain uncorrected faces a trade-off: carbon taxation reduces climate damages but further restricts the productive use of AI. In our baseline calibration, the welfare-maximizing tax is 62 percent below the first-best Pigouvian benchmark. Combining carbon pricing with a subsidy correcting the GenAI markup and a payment for household-generated data generates welfare gains equivalent to \\$152 billion in annual U.S. consumption.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10038",
    "title": "Generalized Covariance Online Estimator and Sample Split Inference",
@@ -14,12 +57,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proposes an online, stochastic-gradient-based estimator for dynamic nonlinear models on streaming data, together with a sample-split Generalized Covariance test whose statistic is claimed to have a known chi-squared limit for multivariate time series.",
-    "plain": "Many economic and financial models are updated as new data arrive, and re-running a full analysis on every new batch is slow. This paper describes a way to fit such models one observation at a time as data stream in, and a way to test whether the model fits, using part of the data to fit and part to check.",
-    "why": "Real-time estimation and testing matter for large streaming datasets, where storing everything and re-fitting is costly. The text only describes the method and says it is illustrated by simulations; it does not report how well it performs against alternatives, so its practical value is not yet established from this text alone.",
+    "ai": true,
     "background": "- Nonlinear dynamic model: a model where current values depend on past values in a non-straight-line way, as in many time-series settings.\n- Stochastic gradient descent (SGD): an iterative method that updates an estimate a little with each new observation instead of using all data at once.\n- Generalized covariance (GCov) test: a statistical test checking whether model residuals are unrelated across time and variables; here it is adjusted so its reference distribution is known.\n- Chi-squared distribution: a standard reference distribution used to judge how surprising a test statistic is.\n- Sample splitting: dividing data into a training part (for fitting) and a test part (for checking), which here partly overlap.\n- Multivariate time series: several variables recorded repeatedly over time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes an online, stochastic-gradient-based estimator for dynamic nonlinear models on streaming data, together with a sample-split Generalized Covariance test whose statistic is claimed to have a known chi-squared limit for multivariate time series.",
+    "plain": "Many economic and financial models are updated as new data arrive, and re-running a full analysis on every new batch is slow. This paper describes a way to fit such models one observation at a time as data stream in, and a way to test whether the model fits, using part of the data to fit and part to check.",
+    "why": "Real-time estimation and testing matter for large streaming datasets, where storing everything and re-fitting is costly. The text only describes the method and says it is illustrated by simulations; it does not report how well it performs against alternatives, so its practical value is not yet established from this text alone."
    },
    "abstract": "We introduce a Generalized Covariance Online (GCovOnline) estimator with Stochastic Gradient Descent (SGD) algorithm for the estimation of dynamic nonlinear models from streaming and potentially large datasets in real time. For online inference, we propose a sample split-based Generalized Covariance (GCov) test with a test statistic computed from partially overlapping training and test sets. In application to collected and stored datasets of observations on multivariate time series, this method provides GCov test statistics with a known limiting $\\chi^2$ distribution for any consistent estimator of the model. In online applications to streaming data, the sample split improves the inference and adjusts the online GCov test statistic for departures from the limiting $\\chi^2$ distribution. The approach is illustrated by simulations.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "econ.GN",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A Perspective that critiques how AI exposure measures of occupations are built and communicated, diagnosing four failure modes and proposing better measurement, a research agenda linking exposure to adoption and job outcomes, and reading guidance for policymakers.",
-    "plain": "Many media and policy discussions treat \"AI exposure\" scores for jobs as proof that AI will eliminate those jobs. This paper argues that such scores only show where work could change, not whether, when, or how it will change. The authors identify four problems in how these scores are made and described, and suggest better approaches, such as measuring work as a set of activities and giving uncertainty ranges, plus a research agenda and guidance for reading the evidence.",
-    "why": "Exposure scores are widely cited in debates about AI and employment, so how they are interpreted affects public and policy expectations. The text does not report new empirical results, so its value rests on the critique and proposed agenda rather than on measured findings.</why>\n<parameter name=\"background\">- \"AI exposure\" usually means how closely an occupation's tasks overlap with what AI systems can currently do; it is a measure of possibility, not a prediction.\n- Occupation-level measures often rely on task lists or job descriptions, so choices about how work is represented shape the result.\n- \"Adoption\" means how far and how fast firms and workers actually use a technology, which is a separate question from capability.\n- Uncertainty intervals show a plausible range around an estimate rather than a single number.\n- Wages, employment and training needs are downstream outcomes that exposure alone does not forecast.</background>\n<parameter name=\"difficulty\">intermediate",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "A Perspective that critiques how AI exposure measures of occupations are built and communicated, diagnosing four failure modes and proposing better measurement, a research agenda linking exposure to adoption and job outcomes, and reading guidance for policymakers.",
+    "plain": "Many media and policy discussions treat \"AI exposure\" scores for jobs as proof that AI will eliminate those jobs. This paper argues that such scores only show where work could change, not whether, when, or how it will change. The authors identify four problems in how these scores are made and described, and suggest better approaches, such as measuring work as a set of activities and giving uncertainty ranges, plus a research agenda and guidance for reading the evidence.",
+    "why": "Exposure scores are widely cited in debates about AI and employment, so how they are interpreted affects public and policy expectations. The text does not report new empirical results, so its value rests on the critique and proposed agenda rather than on measured findings.</why>\n<parameter name=\"background\">- \"AI exposure\" usually means how closely an occupation's tasks overlap with what AI systems can currently do; it is a measure of possibility, not a prediction.\n- Occupation-level measures often rely on task lists or job descriptions, so choices about how work is represented shape the result.\n- \"Adoption\" means how far and how fast firms and workers actually use a technology, which is a separate question from capability.\n- Uncertainty intervals show a plausible range around an estimate rather than a single number.\n- Wages, employment and training needs are downstream outcomes that exposure alone does not forecast.</background>\n<parameter name=\"difficulty\">intermediate"
    },
    "abstract": "AI exposure measures are widely cited in media and policy discussions as evidence that AI will eliminate jobs, but this reading goes well beyond what they show. Exposure indicates where work could change, not whether, when or how change will occur. In this Perspective, we diagnose four failure modes in how exposure is measured and communicated: ambiguity about what is being measured, unquantified uncertainty, restrictive representations of work and the omission of adoption context. We describe what better measurement looks like, including activity-based representations of work, continuous semantic measures of how closely tasks overlap with AI capabilities, and uncertainty intervals. We then set out a research agenda linking exposure to adoption, task change, job restructuring and job loss, and offer guidance for policy makers and the public on reading exposure evidence. Exposure measures are valuable inputs to downstream analysis, but they are not stand-alone forecasts of wages, employment or training needs.",
    "source": "arxiv"

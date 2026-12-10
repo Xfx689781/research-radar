@@ -1,7 +1,55 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13037",
+   "title": "New Results on Codes Derived from $n$ vs. the Rest-Type Binary Classifiers Used for ECOC Methods",
+   "url": "https://arxiv.org/abs/2612.13037",
+   "authors": [
+    "Shigeichi Hirasawa",
+    "Gendo Kumoi",
+    "Hideki Yagi",
+    "Manabu Kobayashi",
+    "Toshiyasu Matsushima"
+   ],
+   "label": "arXiv:2612.13037v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Constructs and analyzes nonlinear, equidistant, mostly constant-weight codes (called nvR codes) from \"n vs. the rest\" binary classifiers for M-class ECOC, including concatenation across n and a minimum-distance optimality claim for a family of them.",
+    "plain": "Computer systems that must sort items into many categories often break the job into many yes/no questions, and a code table decides which questions each category answers. This paper studies one family of such tables, built from questions of the form \"is it class n, or one of the rest?\" It gives a recursive way to build the tables and reports their structural properties and error-tolerance.",
+    "why": "The work sits in coding theory and matters for error-correcting output codes, a method for multi-class machine learning. The text claims a family of these codes maximizes minimum distance among valid tables of the same size, but the summary does not show the proofs or comparisons, so the strength of the performance claims is hard to judge from this text alone.",
+    "background": "- Error-correcting code: a set of codewords (rows of a table) whose differences let you detect and fix errors.\n- Codeword table (M x N): M classes as rows, N binary classifiers as columns; each row is a class's code.\n- ECOC: a machine-learning method that trains one yes/no classifier per column and assigns a class by the nearest codeword.\n- n vs. the rest: a classifier that separates a group of n classes from all others.\n- Minimum distance: the smallest number of positions where two codewords differ; larger means more error tolerance.\n- Equidistant: every pair of codewords differs in the same number of positions.\n- Constant-weight: every codeword has the same number of 1s.\n- Nonlinear: the codewords are not closed under bitwise addition, unlike linear codes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Consider a method to solve the $M$-value ($M \\ge 3$) classification problem by introducing the concept of error-correcting codes, known as the ECOC (Error-Correcting Output Codes) method using $N$ binary $n$ vs. the Rest-type classifiers. Codes obtained utilizing an $M \\times N$ codeword table are called $n$vR codes. We give a recursive construction of their codeword tables and show that the resulting codes are nonlinear, equidistant, and constant-weight except when $n = M/2$ ($M$: even). We further show that concatenating the codeword tables of $n$vR codes for distinct $n$ preserves these properties as well as the validity for ECOC, and that a family of the resulting codes maximizes the minimum distance among all valid codeword tables of the same size. We evaluated the properties of these codes, in particular their minimum distance and asymptotic distance properties, and found that the $n$vR codes have many interesting properties. We conclude that they have excellent performance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12197",
+   "title": "Ultra-Low-Rate Semantic Text Compression with Anchored Language Models",
+   "url": "https://arxiv.org/abs/2612.12197",
+   "authors": [
+    "Jinheng Zhang",
+    "Tara Javidi",
+    "Shirin Saeedi Bidokhti"
+   ],
+   "label": "arXiv:2612.12197v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proposes ACSLM, a two-stage semantic text compression scheme that sends a few anchor tokens to condition a shared masked language model, then selects a shared-randomness candidate reconstruction via an entropy-coded index, evaluated on WikiText and Europarl with embedding cosine similarity and bidirectional entailment.",
+    "plain": "This paper looks at how to send the meaning of a sentence using very few bits, without needing the exact wording to arrive intact. The sender first transmits a handful of key words and where they belong, and both sides use a shared text-generating model to build the same set of candidate sentences. The sender then only needs to name which candidate best matches the original in meaning, and the authors report that this improves meaning preservation at the lowest data rates compared with existing methods.",
+    "why": "Compressing for meaning rather than exact wording is a different goal from classic lossless or lossy coding, and it may matter for low-bandwidth communication and semantic communication research. The text gives only the abstract, so the size of the gains and how well they hold beyond the two corpora tested are not clear from it.",
+    "background": "- Rate: average number of bits sent per sentence or word; \"ultra-low rate\" means very few bits.\n- Semantic compression: the receiver must recover the meaning, not the exact text.\n- Channel simulation: a method where sender and receiver share random numbers so the sender can point to a sample drawn from a target distribution by sending only its index.\n- Shared randomness: both sides generate the same random candidates from a common seed.\n- Masked language model: a neural network that predicts hidden words from surrounding context.\n- Entropy coding: compressing the index so frequently chosen candidates cost fewer bits.\n- Cosine similarity on embeddings: compares sentence meaning vectors; bidirectional entailment checks whether each sentence logically implies the other.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study semantic text compression in the ultra-low-rate regime, where the decoder need not reproduce the source sentence exactly but should preserve its meaning under a semantic similarity measure. We propose Anchored Channel Simulation with Language Models (ACSLM), a two-stage compression scheme that extracts a compact anchor description for shared candidate reconstructions generation. The encoder first transmits selected anchor tokens and their positions, which condition a shared masked language model and concentrate the candidate-generation distribution around the semantic neighborhood of the source sentence. The encoder and decoder then generate a common finite pool of candidate reconstructions using shared randomness, and the encoder transmits an entropy-coded index identifying the candidate that best balances a tradeoff between rate and similarity. We evaluate the resulting rate--semantic-quality tradeoffs on WikiText and European Parliament corpora using embedding-based cosine similarity and bidirectional entailment as semantic quality metrics. Our results show that ACSLM substantially improves semantic quality especially at the ultra-low-rate regime compared with existing works.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11412",
    "title": "Bombe Codes: Generalized Polar Codes Over $\\mathbb{Z}/r\\mathbb{Z}$",
@@ -21,12 +69,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper generalizes binary polar codes to the cyclic group Z/rZ (\"Bombe codes\"), adapting encoding and successive cancellation decoding to modulation schemes of order r, and reports AWGN performance competitive with 5G BICM polar codes.",
-    "plain": "Polar codes are a way of adding structured redundancy to digital messages so they can be recovered after noise corrupts them. This paper extends that method from simple on/off bits to symbols that take r possible values, arranged in a cycle, so they fit more naturally with larger signal constellations. The authors report that their version performs competitively with the polar codes used in 5G mobile standards over a standard Gaussian-noise channel.",
-    "why": "Efficient coding for higher-order modulation matters for faster wireless links, and this offers an alternative to the bit-by-bit approach used in 5G. The text only gives a brief numerical comparison, so how well it holds up under other conditions or at scale is not shown here.",
+    "ai": true,
     "background": "- Channel coding: adding redundancy so errors caused by noise can be corrected.\n- Polar codes: a family of error-correcting codes built by recursively combining and splitting channel uses; decoded by successive cancellation (deciding one symbol at a time).\n- Modulation: mapping coded symbols onto signal points; higher order means more points per symbol.\n- BICM (bit-interleaved coded modulation): coding bits separately and then mapping them to symbols, the approach used in 5G.\n- Cyclic group Z/rZ: the integers modulo r, i.e., symbols that wrap around after r values.\n- AWGN channel: a channel that adds random Gaussian noise, the standard test benchmark.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper generalizes binary polar codes to the cyclic group Z/rZ (\"Bombe codes\"), adapting encoding and successive cancellation decoding to modulation schemes of order r, and reports AWGN performance competitive with 5G BICM polar codes.",
+    "plain": "Polar codes are a way of adding structured redundancy to digital messages so they can be recovered after noise corrupts them. This paper extends that method from simple on/off bits to symbols that take r possible values, arranged in a cycle, so they fit more naturally with larger signal constellations. The authors report that their version performs competitively with the polar codes used in 5G mobile standards over a standard Gaussian-noise channel.",
+    "why": "Efficient coding for higher-order modulation matters for faster wireless links, and this offers an alternative to the bit-by-bit approach used in 5G. The text only gives a brief numerical comparison, so how well it holds up under other conditions or at scale is not shown here."
    },
    "abstract": "Binary polar codes are known for their ability to achieve the capacity of binary-input memoryless channels. They can be extended to higher-order modulations via bit-interleaved coded modulation (BICM) or multilevel coding. Non-binary polar codes generalize traditional polar codes to larger alphabets, providing a new technique for integrating with larger modulation schemes. In this work, we follow the non-binary approach by presenting a framework for implementing polar codes over the cyclic group $\\mathbb{Z}/r\\mathbb{Z}$, which we term Bombe codes. The encoding and successive cancellation algorithms for traditional binary polar codes are generalized to Bombe codes, yielding a new approach to polar coding for modulation schemes of order $r$. Numerical results over the additive white Gaussian noise channel demonstrate that Bombe codes achieve error rate performance competitive with state-of-the-art 5G BICM polar codes.",
    "source": "arxiv"
@@ -43,12 +91,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "This paper studies selected-sample simulation, where a transmitter picks an index into shared i.i.d. samples so the receiver can simulate a distribution q known only to the transmitter, and gives first-order, second-order, strong-converse and noisy-channel results for finite-support cases.",
-    "plain": "Two parties share a list of random samples drawn from a known distribution. One party wants the other to produce samples that statistically resemble a different distribution it alone knows, and it can only send the position of one item in the shared list. The paper shows how many shared samples are needed for this to work well, and that the needed count grows roughly with the KL divergence (a measure of how different the two distributions are) times the sequence length.",
-    "why": "The setup is motivated by compressing communication when both sides have side information, such as federated learning, where a client sends only a selected index to a server. The text does not show how these results would affect practical systems, so the connection should be read as motivation rather than demonstrated impact.",
+    "ai": true,
     "background": "- Total variation: a measure of how far apart two probability distributions are.\n- KL divergence D(q||p): a non-symmetric measure of how much distribution q differs from p; it sets the rate of communication needed.\n- i.i.d. samples: independent draws from the same distribution.\n- Absolute continuity (q relative to p): q only puts probability where p does.\n- First-order vs. second-order term: the leading growth rate versus the finer correction term in the required count.\n- Strong converse: a result showing that using fewer resources than the limit fails with probability approaching one.\n- Noisy channel: the index is sent over a communication link that may corrupt it.\n- Federated learning: many client devices train a shared model and send updates to a central server.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper studies selected-sample simulation, where a transmitter picks an index into shared i.i.d. samples so the receiver can simulate a distribution q known only to the transmitter, and gives first-order, second-order, strong-converse and noisy-channel results for finite-support cases.",
+    "plain": "Two parties share a list of random samples drawn from a known distribution. One party wants the other to produce samples that statistically resemble a different distribution it alone knows, and it can only send the position of one item in the shared list. The paper shows how many shared samples are needed for this to work well, and that the needed count grows roughly with the KL divergence (a measure of how different the two distributions are) times the sequence length.",
+    "why": "The setup is motivated by compressing communication when both sides have side information, such as federated learning, where a client sends only a selected index to a server. The text does not show how these results would affect practical systems, so the connection should be read as motivation rather than demonstrated impact."
    },
    "abstract": "We study the selected-sample simulation problem, in which two terminals observe a fixed number of independent and identically distributed (i.i.d.) common samples with known distribution $p$, while one terminal transmits the index of a sample to the other to simulate a new distribution $q$, only known to the transmitting terminal. This setting is motivated by stochastic compression with side information, including federated learning scenarios, in which a client 1) selects the index of a sample in a list of shared samples generated according to a server-side proposal distribution $p$; and 2) communicates only the selected index to the server. When distributions $p$ and $q$ have finite supports, $q$ is absolutely continuous w.r.t. $p$, and the common samples are i.i.d. sequences of length $n$, the logarithm of the required number of samples to approximate $q$ in total variation is on the order of $nD(q\\|p)$, where $D(\\cdot\\|\\cdot)$ is the Kullback-Leibler divergence. We also characterize the exact second-order term and establish a strong converse. We finally consider a noisy channel extension of the problem and establish a first-order result.",
    "source": "arxiv"

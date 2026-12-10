@@ -1,7 +1,51 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12577",
+   "title": "Dipole-dipole scattering at high energies: An overview",
+   "url": "https://arxiv.org/abs/2612.12577",
+   "authors": [
+    "Carlos Contreras",
+    "Jos\\'e Garrido"
+   ],
+   "label": "arXiv:2612.12577v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "An overview of elastic dipole-dipole scattering in QCD at high energies, covering saturation effects in the wave functions, progress toward a Pomeron-loop-inclusive scattering amplitude, and implications for single and double diffraction.",
+    "plain": "This is a review-style overview of how two tiny colour-charged particle pairs, called dipoles, scatter off each other when collision energies are very high. The author sets out three aims: give an intuitive picture of what happens when the particles become densely packed, report recent theoretical progress on calculating the scattering strength including a effect called Pomeron loops, and discuss what this means for diffractive processes, where particles scatter without breaking apart.",
+    "why": "The text positions this as a survey of recent theory rather than a new measurement, so its main value is as a guide to the state of the field. It may matter for interpreting high-energy collisions in particle accelerators, but the text does not itself report specific results or comparisons with data.",
+    "background": "- QCD (quantum chromodynamics): the theory of the strong force that binds quarks and gluons inside protons and neutrons.\n- Dipole: in this framework, a simplified picture of a fast-moving particle as a quark-antiquark pair (a colour \"dipole\") whose size matters.\n- Parton saturation: at very high energy, gluons multiply so densely that they start to overlap and limit further growth.\n- Pomeron: a theoretical object describing the exchange of many gluons that carries the strong interaction at high energy; \"Pomeron loops\" are corrections where these exchanges branch and recombine.\n- Diffraction: scattering in which the colliding particles survive or only partly break apart, leaving a gap in the outgoing particles.\n- Scattering amplitude: the quantity from which the probability of a given scattering outcome is calculated.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this contribution, we give an overview of elastic dipole-dipole scattering in QCD at high energies. The main goals of this contribution are threefold: (i)~to discuss an intuitive picture of dipole-dipole scattering at high energy, when parton saturation effects become important in both the projectile and target dipole wave functions; (ii)~to report on the theoretical progress that has been made in recent years in high-energy QCD toward calculating the dipole-dipole scattering amplitude including Pomeron loop effects; and (iii)~to discuss the implications of this amplitude for other high-energy processes, such as single and double diffraction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13626",
+   "title": "Nonlinear Quasinormal Modes of Kerr Black Holes",
+   "url": "https://arxiv.org/abs/2612.13626",
+   "authors": [
+    "Neev Khera",
+    "Huan Yang"
+   ],
+   "label": "arXiv:2612.13626v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper develops a perturbative framework that predicts driven nonlinear quasinormal-mode amplitudes of Kerr black holes from parent linear mode amplitudes and mass- and spin-dependent coupling coefficients, applied to third order including remnant mass and spin change.",
+    "plain": "When two black holes merge, the newly formed black hole \"rings\" like a struck bell, giving off gravitational waves at a set of characteristic frequencies. This paper looks at the weaker extra signals that arise because the ringing waves interact with each other, and it sets up a calculation method for predicting their strength. The authors apply the method to third order, including how the new black hole's changing mass and spin feed back into the waves it emits.",
+    "why": "Current ringdown models are mostly built on linear behaviour, and nonlinear effects matter more as models are extended toward the moment of merger, so predicting these extra signals may help future gravitational-wave analyses. The text does not report how large these effects are in practice or compare them with observations, so its practical impact is uncertain from this summary alone.",
+    "background": "- Black hole merger: two black holes combine into one, which then settles down by emitting gravitational waves (ripples in spacetime).\n- Ringdown: the final settling phase, modelled as a sum of decaying tones called quasinormal modes, each with a frequency and a decay rate.\n- Linear vs nonlinear: linear models treat each tone as independent; nonlinear effects are the small extra signals created when tones interact.\n- Kerr black hole: a rotating black hole, described by its mass and spin.\n- Perturbation theory: an approximation method that computes small corrections order by order (first, second, third order), where each order adds a smaller correction.\n- Coupling coefficient: a number saying how strongly one mode feeds another.\n- Backreaction: the effect of the emitted radiation changing the black hole's own mass and spin.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Nonlinear effects of a black hole ringdown become important as ringdown models are extended towards the merger. We develop a perturbative framework for computing nonlinear quasinormal-mode amplitudes of Kerr black holes. The framework predicts each driven nonlinear quasinormal mode amplitude from first principles as a product of the parent linear mode amplitudes and coupling coefficients determined by the mass and spin of the remnant black hole. We apply this framework to third order to compute modes that include the backreaction of the changing mass and spin of the remnant black hole onto the gravitational radiation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10700",
    "title": "Exploring Exotic UV Completions via $\\mathrm{T} \\bar{\\mathrm{T}}$ Perturbations",
@@ -15,12 +59,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper studies how integrable quantum field theories perturbed by the TTbar operator behave at high temperature, providing evidence for a robust Hagedorn singularity in NCDD models and constructing UV-complete \"exotic\" theories with slower-than-conformal ground-state energy scalings via multi-block scattering matrices.",
-    "plain": "The paper looks at a family of simplified physics models in which the energy of the lowest state changes with temperature in an unusual way. Some of these models hit a sharp mathematical limit (a Hagedorn singularity) at a finite temperature, which normally signals that the theory breaks down at very high energies. The authors report that a modified version of the perturbation can remove that breakdown while keeping an unusual temperature dependence, and they support this with numerical results for one specific single-particle model.",
-    "why": "It asks whether a theory can stay well-behaved at arbitrarily high energies while still showing unusual thermal behaviour, a question that touches on string-like Hagedorn physics and UV completion. The text supports the stated results only for a single numerical example and a general construction suggestion, so the wider significance is not yet established from this text alone.",
+    "ai": true,
     "background": "- Integrable quantum field theory: special 2D theories whose scattering of particles is exactly solvable, with a scattering matrix describing outcomes of collisions.\n- Ultraviolet (UV) completion: a theory that remains consistent at arbitrarily high energies or short distances.\n- TTbar perturbation: a specific deformation of a 2D theory built from the energy-momentum tensor; it is an irrelevant operator, meaning its effects grow at high energy.\n- Ground-state energy and temperature: the lowest energy of the system; its dependence on temperature determines thermodynamic behaviour.\n- Hagedorn singularity: a square-root branch point in the energy-temperature relation at a finite temperature, historically tied to string spectra.\n- Conformal scaling: the standard high-temperature behaviour where energy grows linearly with temperature in 2D.\n- NCDD models: a family of integrable theories built from CDD factors (scattering phase factors) with extra structure.\n- Hyperbolic blocks: building-block pieces of the scattering matrix made from hyperbolic functions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies how integrable quantum field theories perturbed by the TTbar operator behave at high temperature, providing evidence for a robust Hagedorn singularity in NCDD models and constructing UV-complete \"exotic\" theories with slower-than-conformal ground-state energy scalings via multi-block scattering matrices.",
+    "plain": "The paper looks at a family of simplified physics models in which the energy of the lowest state changes with temperature in an unusual way. Some of these models hit a sharp mathematical limit (a Hagedorn singularity) at a finite temperature, which normally signals that the theory breaks down at very high energies. The authors report that a modified version of the perturbation can remove that breakdown while keeping an unusual temperature dependence, and they support this with numerical results for one specific single-particle model.",
+    "why": "It asks whether a theory can stay well-behaved at arbitrarily high energies while still showing unusual thermal behaviour, a question that touches on string-like Hagedorn physics and UV completion. The text supports the stated results only for a single numerical example and a general construction suggestion, so the wider significance is not yet established from this text alone."
    },
    "abstract": "The special properties of UV-complete, integrable quantum field theories perturbed by irrelevant operators such as $\\mathrm{T} \\bar{\\mathrm{T}}$ have been known for some time. A salient feature of these theories is the non-standard large-temperature behaviour of the ground-state energy, which develops a square-root branching point. This is known as a Hagedorn singularity. In this paper we provide new analytical and numerical evidence, that a large family of integrable quantum field theories known as $N$CDD models, have a Hagedorn singularity which is robust under parameter changes. Second, we show something remarkable, namely that starting with an integrable quantum field theory which presents a Hagedorn singularity and perturbing it by $\\mathrm{T} \\bar{\\mathrm{T}}$ can restore UV-completion, while retaining a non-standard large temperature behaviour of the ground-state energy. This ``exotic'' scaling is characterized by a ground-state energy that no longer has a branching point at a finite temperature $T_c$ and scales at large temperatures as a third root of temperature, rather than linearly. We support our findings with numerical results for a single-particle theory whose scattering matrix consists of two hyperbolic blocks. Our work suggests that by constructing scattering matrices with increasing numbers of hyperbolic blocks, it is possible to construct a family of UV-complete integrable quantum field theories with a range of new ground-state energy scalings. These are scalings that are ``slower'' than both the Hagedorn and the standard conformal scaling at high energies, meaning that they involve a leading power $\\frac{1}{2\\ell+1}$ of temperature with $\\ell\\in \\mathbb{Z}^+$.",
    "source": "arxiv"
@@ -39,12 +83,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Using teleparallel gravity and thermo field dynamics, the paper sets up a gravitational analogue of the Stefan-Boltzmann law for linearised gravitational waves, retaining the finite weak-field thermal contribution and the wave's time dependence in the coordinate components.",
-    "plain": "Gravitational waves are ripples in spacetime, like the faint signals that detectors such as LIGO measure. This paper asks how such waves carry energy when treated like a warm gas, in the spirit of the classic law that links a hot object's energy to its temperature to the fourth power. The author works within a reformulation of general relativity and reports that the energy density scales with temperature to the fourth power, while the sideways stresses depend on the wave's two polarisations.",
-    "why": "It offers a way to connect the thermodynamics of gravitational radiation to the weak metric that interferometers actually probe, which may matter for how such energy is defined. The text does not show how these results compare with other treatments or what observable consequences follow, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Gravitational waves: small periodic distortions of spacetime, measured as \"strain\" by interferometers.\n- Stefan-Boltzmann law: for thermal radiation, total energy density grows as the fourth power of temperature.\n- Linearised gravity: an approximation for weak fields, where the metric is close to flat spacetime plus a small perturbation.\n- Teleparallel equivalent of general relativity: a reformulation of gravity using a different geometric description (torsion) that yields the same equations.\n- Thermo field dynamics: a method for applying thermal statistics to quantum systems at finite temperature.\n- Energy-momentum tensor: a mathematical object describing density and flow of energy and momentum; gravitational versions are notoriously ambiguous, since gravitational energy is not a local tensor in general relativity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using teleparallel gravity and thermo field dynamics, the paper sets up a gravitational analogue of the Stefan-Boltzmann law for linearised gravitational waves, retaining the finite weak-field thermal contribution and the wave's time dependence in the coordinate components.",
+    "plain": "Gravitational waves are ripples in spacetime, like the faint signals that detectors such as LIGO measure. This paper asks how such waves carry energy when treated like a warm gas, in the spirit of the classic law that links a hot object's energy to its temperature to the fourth power. The author works within a reformulation of general relativity and reports that the energy density scales with temperature to the fourth power, while the sideways stresses depend on the wave's two polarisations.",
+    "why": "It offers a way to connect the thermodynamics of gravitational radiation to the weak metric that interferometers actually probe, which may matter for how such energy is defined. The text does not show how these results compare with other treatments or what observable consequences follow, so its wider significance is uncertain."
    },
    "abstract": "The letter deals with the gravitational Stefan-Boltzmann law and the spatial energy-momentum components of a linearised gravitational wave, obtained using the teleparallel equivalent of general relativity and thermo field dynamics. In a leading local-equilibrium approximation, the thermal energy density is proportional to the fourth power of the temperature, whereas the transverse coordinate stresses depend explicitly on the two wave polarisations. Both the energy density and the spatial components are calculated from the same point-separated operator. The finite weak-field thermal contribution is retained, rather than removed by an additional reference subtraction. The coordinate components of the resulting tensor retain the time dependence of the wave. This formulation connects gravitational thermodynamics to the weak radiative metric probed by interferometers, with temperature remaining an independent state variable rather than being inferred from the measured strain.",
    "source": "arxiv"

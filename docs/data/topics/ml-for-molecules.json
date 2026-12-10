@@ -1,7 +1,68 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12434",
+   "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+   "url": "https://arxiv.org/abs/2612.12434",
+   "authors": [
+    "Jiahao Zhang (Fakhri)",
+    "Shiyu Jiang (Fakhri)",
+    "Xinyue Xu (Fakhri)",
+    "Jiayuan Ding (Fakhri)",
+    "Hao Wang (Fakhri)",
+    "Mohsen Guizani (Fakhri)",
+    "Fakhreddine (Fakhri)",
+    "Karray",
+    "Le Song",
+    "Chenglong Li",
+    "Adrian Weller",
+    "Yanjun Li",
+    "Lijie Hu"
+   ],
+   "label": "arXiv:2612.12434v1",
+   "primary_category": "q-bio.BM",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "RiboLoop is a parameter-efficient RNA foundation model that reuses shared Transformer layers across repeated loops, benchmarked on RNA activity, structure, protein-binding and splicing tasks, with sparse autoencoder and per-loop analyses of what it learns.",
+    "plain": "Scientists are training large AI models on RNA sequences, the molecules that carry genetic information and perform many cellular jobs, without labels, so the models can later predict things like how RNA folds and what it binds to. This paper presents RiboLoop, a family of such models that runs the same layers several times in a loop, which adds computing depth without adding more parameters. The authors report that it ranked near the top on many RNA tests, and that its best version matched or beat a much larger model, Evo 2 (40B), while using about 1/260 as many parameters.",
+    "why": "Getting strong RNA predictions from a much smaller model could make such tools cheaper to run and easier to study, which matters for RNA-targeted drug and therapy design. The loop-by-loop analysis is also a possible way to see how structure and function information build up inside a model, though the text alone does not show how well these findings hold beyond the reported benchmarks.",
+    "background": "- RNA: a single-stranded molecule made from four bases; its shape (secondary structure) and binding partners determine its function.\n- Foundation model: a large AI model pretrained on unlabeled data, then adapted to specific tasks.\n- Transformer: a neural network architecture that processes sequences by letting each position attend to others.\n- Parameters: the adjustable numbers inside a model; fewer parameters means a smaller, cheaper model.\n- Zero-shot prediction: making predictions without any task-specific training.\n- Frozen representations with small predictors: the big model's internal features are kept fixed, and only a small add-on model is trained on them.\n- Sparse autoencoder: a tool that splits a model's internal signals into more readable, separate features for interpretation.\n- Loop / layer tracing: examining the model's intermediate states after each repeated pass to see when information appears.\n- The source gives only the abstract, so details of training, datasets beyond those named, and exact scores are not available here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted secondary structure best on three of four standard test sets, and led in protein-binding prediction (22 data sets), non-coding RNA classification, and splicing-event prediction. Beyond performance, sparse autoencoder analyses identified features associated with RNA function, structure, and molecular interactions. Tracing representations across loops further revealed distinct computational trajectories: RNA function predictions approached final performance within the first few loops, whereas secondary structure predictions improved more gradually. Results establish that RiboLoop is parameter-efficient for RNA property prediction and for investigating how functional and structural information emerges through iterative computation, with potential in drug discovery and therapeutic design.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12825",
+   "title": "GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties",
+   "url": "https://arxiv.org/abs/2612.12825",
+   "authors": [
+    "Jiangnan Zheng",
+    "Tenglong Lu",
+    "Fankai Xie",
+    "Qingchen Li",
+    "Yifan Huang",
+    "Hanwen Kang",
+    "Sheng Meng",
+    "Miao Liu"
+   ],
+   "label": "arXiv:2612.12825v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "GPTFF-metal is a metal-specific machine learning interatomic potential, trained on over 24 million metal and alloy structures from OMat24, that jointly predicts energies, forces and stresses and is checked against DFT and experimental references for several mechanical, thermal and defect properties.",
+    "plain": "Simulating how metals behave at the atomic level usually requires slow quantum calculations. This paper presents a faster, learned stand-in for those calculations, built specifically for metals and alloys. The authors trained it on a very large collection of simulated metal structures and report how accurately it predicts atomic forces and energies on a held-out validation set. They also compare its predictions for stiffness, vibration patterns, heat flow, melting points and vacancy movement against reference values for selected materials.",
+    "why": "Fast and accurate atomic-scale simulation of metals could help engineers and materials scientists screen alloys and study properties like strength and heat conduction without running costly calculations for each case. The text reports agreement with references only for selected systems, so its broader reliability across all metals is not established here.",
+    "background": "- Interatomic potential: a mathematical function that gives the energy of a set of atoms and the forces pushing them, so atom movements can be simulated.\n- DFT (density functional theory): a quantum-mechanical calculation method that is accurate but slow; machine learning potentials are trained to imitate it.\n- OMat24: a large public dataset of computed structures for inorganic materials used for training.\n- MeV (millielectronvolt): a small unit of energy; meV/Å is energy per distance, used for forces.\n- MAE (mean absolute error): the average size of prediction errors; lower is better.\n- Phonons, elastic constants, vacancies: vibrations of the atomic lattice, stiffness, and missing atoms in a crystal, respectively.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV {\\AA}^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predictions for selected systems generally agree with DFT or experimental references for elastic constants, phonon dispersions, lattice thermal conductivities, melting temperatures, and vacancy migration barriers. Trained on a large-scale dataset of metallic configurations, GPTFF-metal provides a domain-specific potential with accurate atomic-force predictions and high computational efficiency for simulating mechanical, thermal, and defect processes in metals and alloys.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08313",
    "title": "Ensemble-IF: Ensemble-IF: Towards Protein Design for Target Conformational Populations",
@@ -15,12 +76,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Ensemble-IF pairs pretrained inverse folding models with machine-learned conformational ensemble generation to design protein sequences that target specific equilibrium populations of conformational states, validated by molecular dynamics on events from reference trajectories.",
-    "plain": "The paper looks at how to design a protein's building blocks (its amino acid sequence) so that the protein spends a chosen share of its time in each of several shapes, not just so that it can take those shapes at all. The authors propose a pipeline called Ensemble-IF that scores candidate sequences across many sampled shapes and suggests mutations that push the balance between shapes in a desired direction. They report that, in computer simulations, the designs cut the average error in hitting the target balance by over 90% compared with baselines while keeping the protein's structure intact.",
-    "why": "Protein function often depends on how much time a protein spends in each shape, which matters for designs such as antibodies and GPCR-targeting molecules, so controlling populations rather than just accessible states could be useful. The evidence here is computational only (molecular dynamics simulations, not wet-lab experiments), so its practical value is not yet established.",
+    "ai": true,
     "background": "- Protein sequence: the chain of amino acids that a protein is built from; mutations change single positions in this chain.\n- Conformation: a particular 3D shape a protein can adopt; proteins are flexible and shift between shapes.\n- Equilibrium population: the fraction of time a protein spends in each shape at steady state.\n- Inverse folding: computational methods that, given a target 3D structure, propose sequences likely to fold into it.\n- Molecular dynamics (MD) simulation: computer simulation of how atoms move over time, used here to check designs.\n- Ensemble generation: machine learning that produces many plausible shapes a protein can take.\n- GPCR (G protein-coupled receptor): a membrane protein family that many drugs target.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Ensemble-IF pairs pretrained inverse folding models with machine-learned conformational ensemble generation to design protein sequences that target specific equilibrium populations of conformational states, validated by molecular dynamics on events from reference trajectories.",
+    "plain": "The paper looks at how to design a protein's building blocks (its amino acid sequence) so that the protein spends a chosen share of its time in each of several shapes, not just so that it can take those shapes at all. The authors propose a pipeline called Ensemble-IF that scores candidate sequences across many sampled shapes and suggests mutations that push the balance between shapes in a desired direction. They report that, in computer simulations, the designs cut the average error in hitting the target balance by over 90% compared with baselines while keeping the protein's structure intact.",
+    "why": "Protein function often depends on how much time a protein spends in each shape, which matters for designs such as antibodies and GPCR-targeting molecules, so controlling populations rather than just accessible states could be useful. The evidence here is computational only (molecular dynamics simulations, not wet-lab experiments), so its practical value is not yet established."
    },
    "abstract": "Designing amino acid sequences that adopt one or more target conformations is an important problem in protein engineering, with applications in antibody and GPCR design. However, many use cases require controlling not only which conformational states are accessible, but also their equilibrium populations, a property that existing inverse folding-based design methods leave unconstrained. In this work, we introduce Ensemble-IF, an inverse folding-based pipeline for designing protein sequences that exhibit target equilibrium populations. Ensemble-IF combines pretrained inverse folding models with machine-learned conformational ensemble generation, scoring sequence-structure compatibility across sampled conformations to identify mutations that directionally reshape the conformational landscape. We validate designs with molecular dynamics simulations on events defined from reference trajectories, achieving an over 90% reduction in mean target-band distance error relative to baselines while maintaining structural integrity.",
    "source": "arxiv"
@@ -44,12 +105,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Using fixed-charge molecular dynamics with a machine-learned potential for a Pt(111)-water interface, the authors show that constant-charge inverse capacitance can be negative while the constant-potential capacitance is a positive peak near 48 µF/cm², and that the two are thermodynamically consistent because of a nonconvex excess free energy and bimodal charge distribution.",
-    "plain": "This paper looks at how a metal electrode in water stores electric charge when a voltage is applied. The researchers ran computer simulations in which the electrode charge was fixed, then combined those runs to estimate the response at fixed voltage. They found that the two standard ways of measuring this response seem to disagree, with one giving negative values, yet both can be consistent with thermodynamics.",
-    "why": "Capacitance at electrode-water interfaces matters for batteries, fuel cells and electrochemical catalysis, so getting it right in simulations matters. The text suggests that simply inverting a fixed-charge result may not give the constant-voltage capacitance for the finite simulation cells usually used, which is a useful caution for this field; its wider impact beyond this system is not established in the text.",
+    "ai": true,
     "background": "- Differential capacitance: how much charge an electrode stores per unit change in voltage, here in microfarads per square centimetre.\n- Constant-charge vs constant-potential ensembles: simulations that fix the electrode charge versus fix the voltage.\n- Inverse capacitance: the change in voltage per unit charge; in principle the reciprocal of capacitance.\n- Free energy reweighting: a statistical method that reuses simulation data from one set of conditions to estimate another.\n- Machine-learned interatomic potential: a fast learned model of atomic forces, used here in place of expensive quantum calculations.\n- Nonconvex free energy and bimodal distribution: the system can sit in two preferred charge states, which breaks simple reciprocal relations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using fixed-charge molecular dynamics with a machine-learned potential for a Pt(111)-water interface, the authors show that constant-charge inverse capacitance can be negative while the constant-potential capacitance is a positive peak near 48 µF/cm², and that the two are thermodynamically consistent because of a nonconvex excess free energy and bimodal charge distribution.",
+    "plain": "This paper looks at how a metal electrode in water stores electric charge when a voltage is applied. The researchers ran computer simulations in which the electrode charge was fixed, then combined those runs to estimate the response at fixed voltage. They found that the two standard ways of measuring this response seem to disagree, with one giving negative values, yet both can be consistent with thermodynamics.",
+    "why": "Capacitance at electrode-water interfaces matters for batteries, fuel cells and electrochemical catalysis, so getting it right in simulations matters. The text suggests that simply inverting a fixed-charge result may not give the constant-voltage capacitance for the finite simulation cells usually used, which is a useful caution for this field; its wider impact beyond this system is not established in the text."
    },
    "abstract": "The differential capacitance describes how an electrode's mean charge responds to the applied potential. Fixed-charge atomistic simulations naturally determine the differential inverse capacitance, the change in mean electrode potential with charge. Here, we obtain both responses for a single Pt(111)-water interface from fixed-charge molecular dynamics simulations, using a RAZOR machine-learned interatomic potential. From the same simulation data, we combine information across imposed charge states via free energy reweighting techniques and use the analytical relation between constant-charge and constant-potential partition functions to obtain both responses with the necessary statistical precision. From this analysis, we find negative constant-charge inverse capacitances as opposed to a broad, positive constant-potential capacitance peak of approximately $48~\\mu{\\rm F\\,cm^{-2}}$. As we show, these apparently conflicting responses remain thermodynamically consistent and are tightly connected with a nonconvex excess free energy and bimodal equilibrium charge distribution in the constant-potential ensemble. This comparison demonstrates that taking the reciprocal of the fixed-charge inverse capacitance does not need to yield the constant-potential capacitance, particularly for the finite simulation cells typically studied.",
    "source": "arxiv"

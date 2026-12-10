@@ -1,7 +1,51 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12545",
+   "title": "Arbitrarily high-order structure-preserving parametric finite element methods for solid-state dewetting in three dimensions",
+   "url": "https://arxiv.org/abs/2612.12545",
+   "authors": [
+    "Dongmin Wang"
+   ],
+   "label": "arXiv:2612.12545v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper builds arbitrarily high-order, structure-preserving parametric finite element schemes for three-dimensional isotropic solid-state dewetting on a flat substrate, using a conformal local pullback reformulation, Runge--Kutta time stepping, and a predictor--corrector variant.",
+    "plain": "The paper studies how a thin solid film on a flat surface can break up and pull back into separate droplets, a process called solid-state dewetting, when it is heated and surface tension drives it. The authors rewrite the moving-boundary equations on a fixed reference surface and compute their evolution with high-accuracy numerical methods. They report that the schemes conserve the film's volume and do not increase the interface energy, though a second, simpler scheme gives up exact volume conservation.",
+    "why": "Simulating how films break up into droplets matters for making thin-film devices and coatings, where the shape of the pattern affects performance. The paper's emphasis on preserving physical quantities such as volume and energy is a numerical-analysis concern; the text does not show how the methods compare with existing approaches in practice.",
+    "background": "- Solid-state dewetting: a solid thin film, when heated, changes shape to reduce surface energy and can split into islands or droplets, without melting.\n- Sharp-interface model: the film's boundary is treated as a thin curve or surface evolving under geometric rules, rather than a smeared-out density field.\n- Finite element method: a standard way to solve partial differential equations by splitting a domain into small pieces (elements) and approximating the solution on each.\n- Parametric / isoparametric elements: the boundary is described by mapping from a simple reference shape, so curved surfaces are represented more accurately.\n- Runge--Kutta collocation methods: a family of time-stepping schemes; their order describes how fast errors shrink as the time step gets smaller.\n- Structure-preserving: the numerical scheme is designed to keep exact properties of the continuous model, such as volume conservation and energy decrease.\n- Conformal pullback: a change of coordinates on a fixed surface that keeps angles locally unchanged, from the cited prior work (Bao et al., 2026).\n- Predictor--corrector: a two-stage step where an approximate guess is refined by a cheaper solve.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop arbitrarily high-order structure-preserving parametric finite element methods for three-dimensional isotropic solid-state dewetting (SSD) on a flat substrate. Using the conformal local pullback framework (Bao et al, 2026), we reformulate the sharp-interface model of SSD on a fixed reference surface. For smooth interfaces of disk topology, we prove that the pullback system enforces conformality and leads to the original sharp-interface model. Isoparametric finite elements and Runge--Kutta collocation methods are used in discretization. With averaged surface and boundary normal--Jacobian vectors, the scheme conserves film volume and dissipates interfacial energy for algebraically stable methods. We also develop a robust, energy-stable predictor--corrector scheme with finitely many Picard steps as predictors, followed by one linear corrector. Its linear systems are well--posed under stated conditions, although exact volume conservation is generally lost. Numerical tests with Gauss--Legendre and Radau IIA methods show the expected orders and evolutions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13032",
+   "title": "Two-level preconditioning with Matrix-free NGOs",
+   "url": "https://arxiv.org/abs/2612.13032",
+   "authors": [
+    "Hugo Melchers",
+    "Michael Abdelmalik",
+    "Barry Koren"
+   ],
+   "label": "arXiv:2612.13032v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proposes a computationally cheaper neural-operator architecture, derived from the Neural Green's Operator, that can be constrained to be symmetric and/or positive-definite and used as a preconditioner for Krylov solvers of discretised linear PDEs, trained via the method of manufactured solutions without generating PDE solution data.",
+    "plain": "Large simulations of physical systems, such as heat flow or pressure in materials, often boil down to solving huge systems of equations, and iterative solvers need a helper called a preconditioner to converge quickly. This paper builds a neural network that learns such a helper for a class of these equations, and it is designed so that it can be used with standard iterative solvers. The authors report that the resulting preconditioners are competitive with standard numerical methods.</plain>\n<parameter name=\"why\">Faster solvers for partial differential equations matter across science and engineering, and training that needs no pre-solved reference solutions could lower the cost of building such tools. The text reports competitiveness with standard methods rather than clear superiority, so its practical gain is not established from this abstract alone.",
+    "why": "",
+    "background": "- Partial differential equation (PDE): an equation relating a function to its rates of change in space, used to model heat, fluid flow, and similar physics.\n- Discretisation: replacing a continuous problem with a finite grid-based system of equations.\n- Iterative (Krylov) solver: a method that refines an approximate answer step by step for large linear systems.\n- Preconditioner: an approximate inverse applied to a system to make an iterative solver converge in fewer steps.\n- Symmetric positive-definite: a matrix property that many solvers require to work reliably.\n- Neural operator: a neural network that learns a mapping between functions, here approximating the solution operator of a PDE.\n- Green's operator: a mathematical tool giving the response of a linear PDE to a source term.\n- Method of manufactured solutions: choosing a solution first and deriving the matching right-hand side, so training data needs no numerical PDE solves.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This work considers the use of neural operators as preconditioners for discretised linear partial differential equations. We present a neural operator architecture that is based on the Neural Green's Operator (NGO), but is computationally more efficient. The operator architecture can be restricted to be symmetric, positive-definite, or both, allowing for effective use in preconditioned Krylov methods that place such requirements on the preconditioner. The neural operators are trained using a training strategy based on the method of manufactured solutions, which does not require solving any PDE as part of the training data generation. The resulting neural-operator-based preconditioners are found to be competitive with standard numerical methods.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08037",
    "title": "Numerical Approximation of Quasilinear Hyperbolic Problems: A Comparison of PINNs and HHT-$\\alpha$ Finite Element Methods",
@@ -14,12 +58,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper compares a finite element method with HHT-α time stepping against physics-informed neural networks (PINNs) for solving one-dimensional, nonlinear strain-limiting elastodynamic problems with manufactured solutions.",
-    "plain": "The paper looks at how to compute the motion of a solid material that vibrates or moves while its stiffness depends on how much it is strained, a setting called strain-limiting elasticity. The authors test two numerical approaches: a standard mesh-based method with a special time-stepping scheme, and a neural network trained to satisfy the governing equations. They check both against exact answers that were built into the test problems.",
-    "why": "Strain-limiting models are an alternative to classical elasticity for materials under large deformation, so reliable solvers matter for that field. The paper is a methods comparison on simple one-dimensional test cases, so its value lies in showing how the two approaches behave, not in a new physical finding; its broader relevance beyond these test cases is not established by the text.",
+    "ai": true,
     "background": "- Elastodynamics: the study of how elastic solids move and vibrate over time.\n- Strain-limiting models: materials whose stress stays bounded even as strain grows, unlike classical linear elasticity.\n- Hyperbolic PDE: a class of equations describing waves and vibrations.\n- Finite element method: splitting a domain into small pieces and solving approximately on each piece.\n- HHT-α scheme: a time-stepping rule that damps spurious high-frequency noise in vibration simulations.\n- PINN: a neural network trained so its output obeys the physical equations and boundary conditions.\n- Manufactured solution: a chosen exact answer used to test a solver, since the true solution is otherwise unknown.\n- Convergence order: how fast the error shrinks as the mesh is refined (second order in L2, first order in H1 seminorm here).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper compares a finite element method with HHT-α time stepping against physics-informed neural networks (PINNs) for solving one-dimensional, nonlinear strain-limiting elastodynamic problems with manufactured solutions.",
+    "plain": "The paper looks at how to compute the motion of a solid material that vibrates or moves while its stiffness depends on how much it is strained, a setting called strain-limiting elasticity. The authors test two numerical approaches: a standard mesh-based method with a special time-stepping scheme, and a neural network trained to satisfy the governing equations. They check both against exact answers that were built into the test problems.",
+    "why": "Strain-limiting models are an alternative to classical elasticity for materials under large deformation, so reliable solvers matter for that field. The paper is a methods comparison on simple one-dimensional test cases, so its value lies in showing how the two approaches behave, not in a new physical finding; its broader relevance beyond these test cases is not established by the text."
    },
    "abstract": "The numerical approximation of a class of quasilinear hyperbolic problems occurring in dynamic strain-limiting elasticity is investigated in this article. To address these problems, two computational approaches are employed: a finite element technique combined with the Hilber-Hughes-Taylor ($HHT-\\alpha$) time-integration scheme and a physics-informed neural network ($PINN$) technique. Furthermore, the lifting technique is utilized for the nonhomogeneous Dirichlet boundary value problem, and spatial discretization is performed using continuous piecewise linear elements. Newton's method is applied to solve the resulting nonlinear algebraic systems. The efficiency of the proposed $HHT-\\alpha$ techniques is demonstrated for two manufactured solutions with both homogeneous and nonhomogeneous Dirichlet boundary conditions, exhibiting good agreement with exact solutions in key quantities such as displacement, velocity, acceleration, strain, stress, tangent wave speed, and mechanical energies. Additionally, roughly second-order convergence in the spatial $L^2$-norm is revealed by the finite element findings, whereas first-order convergence is observed in the $H^1$-seminorm. Excellent agreement with precise solutions is achieved by the PINN approximations, and the effects of network width and collocation points on approximation precision are highlighted through learning history and sensitivity investigations. Finally, the performance of both strategies in resolving the one-dimensional nonlinear strain-limiting elastodynamic challenges discussed in this investigation is confirmed by the numerical results.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper studies how uncertain parameters propagate through a nonlocal traffic flow model, proving differentiability in the parameter and first-order convergence of a truncated Legendre generalized polynomial chaos expansion, and comparing stochastic Galerkin and stochastic collocation methods.",
-    "plain": "Traffic models use data and settings that are never known exactly, so their forecasts carry uncertainty. This paper asks how that uncertainty spreads through a model of traffic flow where each car's behaviour depends on conditions over a stretch of road rather than at a single point. The authors show the solution changes smoothly with the uncertain parameter, and they test two numerical ways of tracking that uncertainty, which converge quickly when the dependence on the parameter is smooth.",
-    "why": "Reliable forecasts from traffic models need honest error bars, so the question of how input uncertainty feeds into predictions matters for planning and control. The text reports only analysis and numerical experiments; it does not say how the methods perform on real traffic data, so practical impact is not established here.",
+    "ai": true,
     "background": "- Traffic flow models: equations describing density and speed of vehicles along a road, often as conservation laws (mass is conserved, so cars are neither created nor lost).\n- Nonlocal model: the speed or flux at one point depends on traffic over a neighbourhood, not just the local value.\n- Uncertainty quantification: estimating how randomness in inputs (here a parameter) affects outputs.\n- Generalized polynomial chaos (gPC): representing a random output as a weighted sum of orthogonal polynomials in the random parameter; Legendre polynomials are used for uniformly distributed parameters.\n- Stochastic Galerkin: builds coupled equations for the polynomial coefficients, solved as one system.\n- Stochastic collocation: solves the deterministic model at chosen parameter values and combines results using quadrature (weighted sums).\n- Hyperbolic equations: a class of PDEs describing wave-like transport; \"symmetric hyperbolic\" refers to a well-behaved structure of the principal part.\n- Convergence rate: how quickly the approximation error shrinks as more polynomial terms are used.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies how uncertain parameters propagate through a nonlocal traffic flow model, proving differentiability in the parameter and first-order convergence of a truncated Legendre generalized polynomial chaos expansion, and comparing stochastic Galerkin and stochastic collocation methods.",
+    "plain": "Traffic models use data and settings that are never known exactly, so their forecasts carry uncertainty. This paper asks how that uncertainty spreads through a model of traffic flow where each car's behaviour depends on conditions over a stretch of road rather than at a single point. The authors show the solution changes smoothly with the uncertain parameter, and they test two numerical ways of tracking that uncertainty, which converge quickly when the dependence on the parameter is smooth.",
+    "why": "Reliable forecasts from traffic models need honest error bars, so the question of how input uncertainty feeds into predictions matters for planning and control. The text reports only analysis and numerical experiments; it does not say how the methods perform on real traffic data, so practical impact is not established here."
    },
    "abstract": "Traffic flow models depend on data and parameters that are inherently uncertain, so assessing the reliability of model forecasts requires understanding how this uncertainty propagates. In this work, we consider a nonlocal traffic flow model and focus on its approximation by generalized polynomial chaos methods. We show that the solution is differentiable with respect to the uncertain parameter. For a uniformly distributed parameter, this yields a first-order convergence rate for the truncated Legendre gPC expansion. Moreover, we consider both the stochastic Galerkin method and stochastic collocation with quadrature-based computation of the coefficients, and show that the stochastic Galerkin system consists of a symmetric hyperbolic principal part and a nonlocal term without derivatives of the modes. Numerical experiments show fast convergence of both methods when the dependence on the parameters is smooth.",
    "source": "arxiv"

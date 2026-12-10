@@ -1,7 +1,54 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12752",
+   "title": "Elastocapillary Dynamics of Twistable Filaments in Multicomponent Fluids",
+   "url": "https://arxiv.org/abs/2612.12752",
+   "authors": [
+    "Sihan Liu",
+    "Andrej Ko\\v{s}mrlj",
+    "Hongbo Zhao"
+   ],
+   "label": "arXiv:2612.12752v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A continuum model couples a twistable elastic rod (a stand-in for supercoiled DNA) to a multicomponent phase-field fluid, using a combined free energy of stretching, bending, twisting, Flory–Huggins mixing and interfacial gradient terms, and reports that torsional stress promotes filament compaction.",
+    "plain": "The paper studies how a flexible, twisted thread, such as a strand of DNA, behaves when it sits in a liquid made of several mixing components, like droplets forming in a cell's nucleus. The authors built a computer model that tracks both the thread's stretching, bending and twisting and how the surrounding fluid separates into phases. Based on the text, their main reported finding is that twisting stress in the filament pulls it into a more compact shape through its interaction with the fluid.",
+    "why": "Genome folding and the formation of protein condensates in cells are active research topics, and this work suggests that twist in DNA could influence them through fluid coupling. The text does not give quantitative results or experimental tests, so the biological significance remains a hypothesis to be checked.",
+    "background": "- Elastocapillary: elastic objects (like a thin rod) interacting with liquid surfaces and interfaces, where surface tension and elasticity both matter.\n- Supercoiling: when DNA is twisted beyond its relaxed state, like an overwound rubber band, during transcription and replication.\n- Multicomponent fluid / phase field: a liquid mixture of several substances that can separate into regions; a phase-field model describes these regions with a smooth variable (volume fraction) rather than sharp boundaries.\n- Flory–Huggins theory: a standard mathematical description of how polymers and solvents mix or separate.\n- Free energy functional: a single expression whose minimization or evolution describes how the system settles over time.\n- Biomolecular condensates: droplet-like assemblies of proteins and nucleic acids inside cells.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The elastocapillary interaction between a flexible filament and a surrounding multicomponent liquid is a fundamental problem in soft matter mechanics. A typical biological realization is DNA, whose semi-flexible structure interacts intimately with complex protein environments during genome organization. Unlike conventional polymer models that neglect torsional elasticity, DNA can store torsional stress due to its double-helical structure. Such stress can be generated during transcription and replication, leading to supercoiling. However, the thermodynamic coupling between supercoiling and the surrounding complex fluid, relevant to processes such as the formation of transcriptional condensates and chromosome segregation, remains largely unexplored. Here, we develop a theoretical continuum framework to simulate the elastocapillary dynamics of a twistable elastic rod coupled to a multicomponent phase field. By constructing a unified free energy functional that integrates the stretching, bending, and twisting elasticity of the filament with Flory--Huggins mixing thermodynamics and interfacial gradient energies, we capture the intricate feedback between mechanical stress and local component volume fractions. Using this model, we demonstrate that torsional stress promotes filament compaction through its coupling to the surrounding fluid. Beyond genome organization, this framework provides a general platform for investigating the interplay of filament elasticity and phase behavior in both microscopic and macroscopic elastocapillary systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13672",
+   "title": "Collective ordering regulates escape in confined active systems",
+   "url": "https://arxiv.org/abs/2612.13672",
+   "authors": [
+    "Ludivine Sanchez Arias",
+    "Horacio Serna",
+    "Marco Polin",
+    "Idan Tuval"
+   ],
+   "label": "arXiv:2612.13672v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Study of how cell-cell interactions that form a dense condensed phase of microswimmers inside spherical, aperture-bounded domains set the kinetics of escape through a narrow opening, with the condensate acting as a slow source of fast escapers until it is depleted.",
+    "plain": "The paper asks how a crowd of tiny swimming cells gets out of a round container through a small hole. The authors find that the cells can bunch together into a dense cluster, and that this cluster slowly 'evaporates', feeding a steady stream of fast swimmers out of the opening. Once the cluster is used up, the escape settles into the simple, memoryless pattern expected when each cell leaves on its own.",
+    "why": "The work offers a physical model for how microbes such as zoospores might be released in a coordinated way from spherical sporangia through openings called opercula, though the text presents this as a framework rather than a tested explanation of that biology. It also adds to understanding of how collective order changes non-equilibrium transport in confined active matter.",
+    "background": "- Microswimmers: self-propelled microscopic organisms or particles that swim on their own.\n- MIPS (motility-induced phase separation): a process where fast-moving particles that interact crowd together and separate into dense and dilute regions, even without attraction between them.\n- Condensate: here, the dense cluster of cells formed by that separation.\n- Non-exponential vs exponential decay: exponential decay means the escape rate is constant over time, as for independent particles; non-exponential means the rate changes, here because the cluster supplies escapers over time.\n- Aperture: the narrow opening in the container's wall.\n- Sporangium and operculum: the spherical spore-producing sac of a parasite and its lid-like opening, used here as the example application.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "How does collective organization control the escape of active particles from confinement? We investigate this question for microswimmers confined in spherical domains with a narrow aperture. Cell-cell interactions drive the population into a dense, MIPS-like condensed phase that fundamentally reshapes the escape dynamics. The condensate generates two dynamically coupled subpopulations: slowly swimming cells trapped in the condensed phase and fast, freely swimming cells that escape efficiently through the aperture. Continuous non-equilibrium evaporation of the condensate therefore acts as a source of escaping swimmers, producing non-exponential escape kinetics governed by the lifetime of the condensed phase. Once the condensate is depleted, the dynamics cross over to simple exponential decay, characteristic of independent escape. We show how this collective-to-independent transition depends on density, confinement geometry and cell-wall interactions. These results reveal condensate evaporation as a mechanism for regulating escape in confined active matter and provide a physical framework for the collective release of microbial parasites through opercula, where motile zoospores emerge from spherical sporangia.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09026",
    "title": "The Mechanical Signature of Energetic Frustration in Proteins",
@@ -20,12 +67,12 @@
    "primary_category": "q-bio.BM",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proposes that energetic frustration in protein native folds leaves a measurable mechanical signature in an elastic-network model, separated from shared low-frequency motions via an extended-contact normal-mode calculation, and tests it across more than 1000 structures against atomistic frustration and language/inverse-folding model signals.",
-    "plain": "Proteins are folded chains whose parts sometimes pull in competing directions; researchers call this \"frustration.\" This paper asks whether that hidden energetic tension also shows up in how the folded structure flexes, using a simple model where every spring is identical. The authors report that a single normal-mode calculation yields a measure, called elastic mismatch, that tracks standard frustration measures across more than 1000 protein structures.",
-    "why": "If mechanical flexibility can stand in for energetic frustration, it offers a fast structural way to flag regions of competing interactions without full energy calculations. The text does not establish how useful this is in practice, and its link to function or design is not shown here.",
+    "ai": true,
     "background": "- Protein folding: a chain folds into a 3D shape held together by many weak contacts.\n- Energetic frustration: some contacts are locally in conflict, so not every interaction can be optimally satisfied.\n- Elastic network model: a protein is modeled as beads joined by identical springs; its vibration patterns (normal modes) are cheap to compute.\n- Low-frequency modes: slow, large-scale collective motions of the whole structure, often shared across similar shapes.\n- Covariance: a statistical measure of how two quantities vary together.\n- Protein language and inverse-folding models: machine-learning models trained on sequences or structures that assign statistical scores to residues.\n- Packing-adjusted association: a correlation checked after accounting for how tightly the residues are packed, so packing is not the sole explanation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes that energetic frustration in protein native folds leaves a measurable mechanical signature in an elastic-network model, separated from shared low-frequency motions via an extended-contact normal-mode calculation, and tests it across more than 1000 structures against atomistic frustration and language/inverse-folding model signals.",
+    "plain": "Proteins are folded chains whose parts sometimes pull in competing directions; researchers call this \"frustration.\" This paper asks whether that hidden energetic tension also shows up in how the folded structure flexes, using a simple model where every spring is identical. The authors report that a single normal-mode calculation yields a measure, called elastic mismatch, that tracks standard frustration measures across more than 1000 protein structures.",
+    "why": "If mechanical flexibility can stand in for energetic frustration, it offers a fast structural way to flag regions of competing interactions without full energy calculations. The text does not establish how useful this is in practice, and its link to function or design is not shown here."
    },
    "abstract": "Energetic frustration characterizes locally competing interactions in proteins and is commonly quantified by comparing native contacts with energetic decoys. We show that it leaves a mechanical signature in the native fold, even in a network of identical springs without amino-acid-specific energies. An extended-contact elastic network separates low-frequency motions shared across nearby contact configurations from the internal response, defining an elastic mismatch covariance through a single normal-mode calculation. In modular proteins, the shared modes dominate the covariance and mask this signature. Across more than 1000 protein structures, elastic mismatch tracks atomistic frustration beyond local packing. Protein language and inverse-folding models recover related frustration trends from statistical pseudo-energies, while elastic mismatch retains the strongest packing-adjusted association. These findings connect local energetic competition to the hierarchical mechanics of the native fold and provide an efficient structural route to probing frustration.",
    "source": "arxiv"
@@ -43,12 +90,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A minimal model couples water permeation and nuclear active-protein concentration, resisted by persistent and decaying Maxwell stresses, to derive how relaxation times after osmotic shock scale with steady-state nuclear radius R*.",
-    "plain": "This paper studies how the nucleus (the compartment holding a cell's DNA) changes size and settles back after its surroundings are made more or less concentrated. In experiments, this change is produced by altering the amount of polyethylene glycol (a large, water-attracting polymer) in the liquid bathing the isolated nucleus. The authors build a simple mathematical model of water flowing in and out, protein levels inside, and the elastic stresses in the nuclear envelope, then solve the linearized equations to find how the relaxation times depend on the final nuclear size.",
-    "why": "The model predicts how the nucleus's several relaxation times should scale with its final size, which the authors suggest could explain the multiple relaxation times seen in osmotic shock experiments on isolated nuclei. The text does not report direct comparisons with experimental data, so how well the model matches real nuclei is not established here.",
+    "ai": true,
     "background": "- Osmotic shock: a sudden change in the solute concentration outside a cell or organelle, which drives water to move across its membrane and changes its volume.\n- Cell nucleus: the organelle enclosing DNA, bounded by a nuclear envelope that can stretch and deform.\n- Polyethylene glycol (PEG): a large polymer used experimentally to set the outside concentration without entering the cell.\n- Relaxation time: how long a system takes to settle toward a new steady state after a disturbance.\n- Maxwell stress (viscoelastic model): a material element that behaves elastically over short times and flows over long times; \"persistent\" and \"decaying\" refer to the parts of the stress that do and do not relax away.\n- Linearization: approximating nonlinear equations near a steady state so they can be solved analytically.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A minimal model couples water permeation and nuclear active-protein concentration, resisted by persistent and decaying Maxwell stresses, to derive how relaxation times after osmotic shock scale with steady-state nuclear radius R*.",
+    "plain": "This paper studies how the nucleus (the compartment holding a cell's DNA) changes size and settles back after its surroundings are made more or less concentrated. In experiments, this change is produced by altering the amount of polyethylene glycol (a large, water-attracting polymer) in the liquid bathing the isolated nucleus. The authors build a simple mathematical model of water flowing in and out, protein levels inside, and the elastic stresses in the nuclear envelope, then solve the linearized equations to find how the relaxation times depend on the final nuclear size.",
+    "why": "The model predicts how the nucleus's several relaxation times should scale with its final size, which the authors suggest could explain the multiple relaxation times seen in osmotic shock experiments on isolated nuclei. The text does not report direct comparisons with experimental data, so how well the model matches real nuclei is not established here."
    },
    "abstract": "We formulate a minimal theoretical model to study the relaxation dynamics of a cell nucleus following osmotic shock. The osmotic shock is envisioned to be generated in experiments by altering the concentration of polyethylene glycol (PEG) molecules in the external buffer surrounding the nucleus. Our model couples water permeation and nuclear active-protein concentration, whose effects on nuclear size are resisted by both persistent and decaying Maxwell stresses. By linearizing the dynamical equations for the nuclear radius, protein concentrations and elastic stresses around their post-shock steady-state values, we analytically quantify the coupled dynamics which capture the time evolution of the system. This allows us to identify the scaling of the relaxation times that govern the dynamics and predict the characteristic scaling of each time on the steady-state nuclear size $R^*$. This dependence can resolve the multiple relaxation times that may be observed in osmotic shock experiments on isolated nuclei.",
    "source": "arxiv"

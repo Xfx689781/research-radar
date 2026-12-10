@@ -1,7 +1,58 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.11873",
+   "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.11873",
+   "authors": [
+    "Adrian Mircea Nenu",
+    "Satya Prakash Dash",
+    "Victor M. Yeom-Song",
+    "Yingxiao Huo",
+    "Beining Zhang",
+    "Yihe Zhou",
+    "Hossein Abdi",
+    "Brendan Bennett",
+    "Samuel Kaski",
+    "Mingfei Sun"
+   ],
+   "label": "arXiv:2612.11873v2",
+   "primary_category": "cs.LG",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A survey that unifies expectation-maximization (EM) methods for deep reinforcement learning policy optimization under a \"materialize-then-project\" framework, organizing them by changes to the E-step and M-step and consolidating practical implementation techniques.",
+    "plain": "This paper reviews a family of training methods that teach an AI agent how to act to get good outcomes, by treating \"being optimal\" as evidence and working out which actions best explain it. It sorts many existing methods into one common recipe: first build a reweighted target for the behavior, then train a model to match it. The authors also test a subset of the practical tricks these methods rely on and share code.",
+    "why": "Many recent systems, including robot controllers, offline learning, and language model fine-tuning, use variants of this approach, so a shared framework may help compare them. The text does not show how much the empirical checks change conclusions, so the practical value is unclear from the abstract alone.",
+    "background": "- Reinforcement learning: an agent learns by trying actions and receiving rewards.\n- Policy: the rule that maps situations to actions.\n- Advantage: how much better an action turned out than average expected from that situation.\n- Expectation-maximization (EM): an iterative method that alternates between guessing hidden quantities (E-step) and refitting a model to those guesses (M-step).\n- Maximum-likelihood estimation: choosing model settings that make observed data most probable.\n- Trust region: a limit on how far each update can change the policy, for stability.\n- Temperature: a setting that controls how sharply the reweighting favors high-advantage actions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preference-based alignment of large language models, self-training with verifiable rewards, learning in world models, diffusion and flow-matching models. In this view, optimality is introduced as observed evidence, and policy optimization is accomplished by inferring which actions are most likely conditioned on achieving future returns. We survey and unify EM-based methods for policy optimization in deep RL through a framework that we term materialize-then-project. In the canonical E-step, a non-parametric target policy is materialized by reweighting an anchor policy by exponentiated advantages, and in the M-step, a parametric policy is projected onto that target through weighted maximum-likelihood estimation. We organize the surveyed literature according to modifications that methods make to the canonical EM loop's E-step or M-step. In addition, we consolidate the practical implementation techniques, including temperature adaptation, advantage estimation and filtering, and trust-region constraints. Finally, we empirically examine a subset of these techniques and provide diagnostics, code-level optimizations, and reproducible implementations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12125",
+   "title": "Beyond Pooled Corruption Scores: A Frozen-Support Audit for Offline Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.12125",
+   "authors": [
+    "Yi Liu"
+   ],
+   "label": "arXiv:2612.12125v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Proposes a frozen-support auditing protocol for corruption-robust offline RL that reports where a method intervenes relative to behavior support, rather than only pooled AUC or policy return, and reports that dense-region reward corruption is systematically missed by several robust methods.",
+    "plain": "Offline reinforcement learning trains a decision-making agent from a fixed log of past experience, and some of that log may be corrupted, for example by wrong reward numbers. This paper argues that the usual way of scoring how well a method catches corrupted entries hides important details. The authors propose an audit that fixes the set of corruptions, estimates which situations the logged data covers densely or rarely, and checks where the method removes or keeps suspicious entries.",
+    "why": "The central claim is that corruption placed in densely covered regions is easier for a model to fit and is less often flagged, a pattern the authors report across nine paired task-corruption settings on D4RL data and in two existing robust methods. This matters for anyone judging robust learning methods by a single summary score, though the text does not show how far the pattern generalizes beyond the benchmarks tested.",
+    "background": "- Offline RL: learning a policy only from a fixed dataset of past actions, with no new interaction with the environment.\n- Behavior support: the set of states and actions that the logged data actually covers; rare-clean entries are valid but uncommon ones.\n- Corruption: deliberately altered training entries (here mainly reward values) used to test robustness.\n- AUC (area under the ROC curve): a 0 to 1 score for how well a detector ranks corrupted entries above clean ones; 0.5 is chance.\n- False-intervention rate: the share of clean entries wrongly removed or down-weighted.\n- D4RL: a standard public benchmark collection of offline RL datasets.\n- Huber loss, Q-learning, Decision Transformer: standard tools for robust value learning and sequence-based policy learning; the paper names RIQL and RDT as examples.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Corruption-robust offline reinforcement learning is commonly evaluated by policy return or pooled corruption ranking. These summaries do not reveal where a method intervenes relative to behavior support. This matters because rare clean transitions provide state-action coverage, while corruption in dense regions can be easy to fit and receive little suppression. We introduce frozen-support auditing, a controlled protocol that estimates behavior support before corruption, holds the perturbation multiset fixed, and measures rare-clean false intervention, dense-corrupt recall, and support-matched ranking. Across three datasets from the Datasets for Deep Data-Driven Reinforcement Learning (D4RL) benchmark, moving reward corruption toward dense support increases pooled area under the receiver operating characteristic curve (AUC) in all nine paired task--corruption units while decreasing dense-corrupt recall in all nine. With scores calibrated separately in each placement arm, recall falls by 5.0 percentage points at a fixed 10\\% rare-clean false-intervention rate. The dense-corrupt miss persists across intervention budgets, a cross-fitted behavior-likelihood support estimator, and support-preserving action corruption. Huber attenuation in robust implicit Q-learning (RIQL) and reward Gaussian attenuation in Robust Decision Transformer (RDT) exhibit the same allocation imbalance. A calibration decomposition isolates an additional rare-clean cost from arm-specific normalization, while Bellman probes connect rare-clean removal to coverage loss and dense-corrupt retention to bias. Frozen-support auditing turns corruption evaluation from a pooled ranking test into a coverage-aware operating-point analysis.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09139",
    "title": "Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting",
@@ -18,12 +69,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A segmentation-based reinforcement learning framework uses a lightweight CNN on live video to extract deposition width as the state for closed-loop control of extrusion-based 3D bioprinting, with policies trained in simulation and run on embedded hardware.",
-    "plain": "The paper addresses a practical problem in 3D bioprinting: the flow of bioink (the printable living material) through a nozzle is hard to keep steady, so printed lines can come out too thin or too thick. The authors use a camera watching the print, a neural network that labels the image to measure the width of each deposited line, and a learning-based controller that adjusts extrusion based on that measurement. Their reported result is that the best-performing learned controller (SAC) reduced average extrusion error by about 46% compared with running with no correction, in the hardware tests described.",
-    "why": "Consistent extrusion matters for reproducible printed tissue constructs, and closed-loop control using a camera is a plausible route to that. The text reports hardware results from a single tested system with six prints per condition, so the findings show feasibility for that setup rather than broad generalization.",
+    "ai": true,
     "background": "- Extrusion-based bioprinting: pushing a living, gel-like \"bioink\" through a nozzle layer by layer.\n- Closed-loop control: measuring the output and automatically adjusting the input to hit a target.\n- Semantic segmentation: a neural network labeling each pixel of an image (here, to find the printed strand).\n- Reinforcement learning (RL): an agent learns by trial and error which actions earn reward; policies are trained in simulation and then transferred to hardware.\n- Algorithms compared: Q-learning, PPO, TD3, and SAC (SAC performed best in the authors' comparison). PID (proportional-integral-derivative) is a classic feedback controller used as a baseline.\n- Mean absolute extrusion error: the average size of the gap between intended and actual extrusion.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A segmentation-based reinforcement learning framework uses a lightweight CNN on live video to extract deposition width as the state for closed-loop control of extrusion-based 3D bioprinting, with policies trained in simulation and run on embedded hardware.",
+    "plain": "The paper addresses a practical problem in 3D bioprinting: the flow of bioink (the printable living material) through a nozzle is hard to keep steady, so printed lines can come out too thin or too thick. The authors use a camera watching the print, a neural network that labels the image to measure the width of each deposited line, and a learning-based controller that adjusts extrusion based on that measurement. Their reported result is that the best-performing learned controller (SAC) reduced average extrusion error by about 46% compared with running with no correction, in the hardware tests described.",
+    "why": "Consistent extrusion matters for reproducible printed tissue constructs, and closed-loop control using a camera is a plausible route to that. The text reports hardware results from a single tested system with six prints per condition, so the findings show feasibility for that setup rather than broad generalization."
    },
    "abstract": "Real-time control of extrusion-based bioprinting is important for achieving consistent print fidelity, reproducible strand geometry, and reliable construct fabrication. However, maintaining stable extrusion remains challenging because bioink flow can vary with material properties, nozzle geometry, mechanical imperfections, and environmental conditions.} In this work, we propose a segmentation-based reinforcement learning framework that integrates real-time visual perception with autonomous decision-making for closed-loop process control. A lightweight Convolutional Neural Network (CNN) is used to perform semantic segmentation on live video streams, enabling the extraction of deposition width as a compact state representation for reinforcement learning. Control policies are trained in simulation and deployed for real-time inference on embedded hardware. The proposed framework is implemented and validated on an extrusion-based three-dimensional bioprinting system. Hardware validation involved six independent physical prints per experimental condition. We benchmark multiple RL algorithms, including Q-learning, Proximal Policy Optimization (PPO), Twin Delayed Deep Deterministic Policy Gradient (TD3), and Soft Actor-Critic (SAC), and show that SAC achieves the best trade-off between accuracy, stability, and convergence speed. Moreover, in the combined hardware experiments, SAC reduced mean absolute extrusion error by 45.9\\% relative to the no-correction baseline, while the largest single-condition reduction was 49.4\\% for TD3 under under-extrusion. These results demonstrate the feasibility of embedded vision-based RL closed-loop control for the tested bioprinting system. The proposed RL-based control framework also performs competitively, when compared against traditional proportional and proportional-integral-derivative (PID) controllers in simulation.",
    "source": "arxiv"
@@ -42,12 +93,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Compares two Kalman-filter-based policy optimization methods (KOALA and Kalman Policy Gradient) for reinforcement learning, with theoretical, convergence, and MuJoCo benchmark results favoring KPG.",
-    "plain": "This paper looks at how to train an AI agent's decision-making policy using a tool borrowed from signal tracking, the Kalman filter, which is known to act like a smarter, curvature-aware version of standard step-by-step learning. The authors compare two ways of doing this and report that one of them (KPG) provably matches a known natural-gradient method while the other (KOALA) does not. On simulated robot-control tasks, KPG beat KOALA on 7 of 8 tasks and was competitive with TRPO, PPO, Online-NPG, and K-FAC.",
-    "why": "Most prior Kalman-style second-order work in reinforcement learning targeted value functions, so extending it to policy optimization fills a gap. The benchmark comparison is limited to MuJoCo continuous-control tasks as described, so its wider significance is not yet clear from this text alone.",
+    "ai": true,
     "background": "- Reinforcement learning: an agent learns by trial and error to pick actions that earn reward.\n- Policy: the agent's rule for choosing actions; policy optimization adjusts this rule to improve reward.\n- Gradient descent: repeatedly nudging parameters in the direction that improves a score.\n- Natural gradient / second-order methods: updates that also use curvature information, which can make learning more efficient.\n- Kalman filter: a classic method for estimating a changing hidden quantity from noisy data; here it is viewed as an online optimizer.\n- Baselines: TRPO, PPO, and K-FAC are established policy-optimization or optimizer methods; MuJoCo is a standard physics simulator for robot-control benchmarks.\n- Sample complexity: how many interactions with the environment are needed to reach a given accuracy (ε is the target error).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Compares two Kalman-filter-based policy optimization methods (KOALA and Kalman Policy Gradient) for reinforcement learning, with theoretical, convergence, and MuJoCo benchmark results favoring KPG.",
+    "plain": "This paper looks at how to train an AI agent's decision-making policy using a tool borrowed from signal tracking, the Kalman filter, which is known to act like a smarter, curvature-aware version of standard step-by-step learning. The authors compare two ways of doing this and report that one of them (KPG) provably matches a known natural-gradient method while the other (KOALA) does not. On simulated robot-control tasks, KPG beat KOALA on 7 of 8 tasks and was competitive with TRPO, PPO, Online-NPG, and K-FAC.",
+    "why": "Most prior Kalman-style second-order work in reinforcement learning targeted value functions, so extending it to policy optimization fills a gap. The benchmark comparison is limited to MuJoCo continuous-control tasks as described, so its wider significance is not yet clear from this text alone."
    },
    "abstract": "The Kalman filter has recently been shown to be equivalent to the online natural gradient descent, a second-order optimization method that leverages curvature information to accelerate learning. Despite this connection, existing work on Kalman-based second-order optimization in reinforcement learning has been restricted to value-function training, leaving policy optimization with Kalman filtering largely unexplored. In this paper, we study two distinct formulations of Kalman-based policy optimization: \\textbf{KOALA} and \\textbf{Kalman Policy Gradient (KPG)}. We systematically compare these two formulations from theoretical, convergence, and empirical perspectives. On the theoretical side, we prove that the KPG formulation recovers the online natural policy gradient method, whereas the KOALA formulation does not. On the convergence side, we establish global convergence guarantees for both methods, with KPG achieving a sample complexity of $\\mathcal{O}(\\varepsilon^{-3})$ and KOALA requiring $\\mathcal{O}(\\varepsilon^{-4})$ to reach an $\\varepsilon$-global optimality gap (up to function approximation bias). On the empirical side, we evaluate both algorithms on a diverse set of MuJoCo continuous-control benchmarks. Our results show that KPG outperforms KOALA on 7 out of 8 tasks and achieves competitive performance against strong first- and second-order baselines, including TRPO, PPO, Online-NPG, and K-FAC. Together, our theoretical, convergence, and empirical findings establish KPG as a principled and effective Kalman-based formulation for policy optimization, compared with KOALA.",
    "source": "arxiv"

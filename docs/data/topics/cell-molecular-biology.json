@@ -1,7 +1,70 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.05.771601",
+   "title": "The age-related decline of germline stem cells in C. elegans is regulated by Notch signaling",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771601v1",
+   "authors": [
+    "Anderson, A. M.",
+    "Nugent, S.",
+    "Schedl, T.",
+    "Kornfeld, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.05.771601 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "In aging C. elegans hermaphrodites, germline stem cells lose activity alongside reduced expression of the Notch target gene sygl-1 at protein, mature mRNA and nascent mRNA levels, and gain-of-function Notch pathway mutations extend stem cell function with age, suggesting the core Notch pathway acts cell-autonomously as a control point for this decline.",
+    "plain": "Stem cells that keep producing new cells tend to slow down as animals get older, and this paper asks why. Using tiny roundworms, the authors tracked a signaling switch called Notch and found that its output gene sygl-1 is systematically less active as the worms age. When they boosted Notch signaling in the stem cells, the cells stayed functional for longer.",
+    "why": "Loss of stem cell activity is a recognized feature of aging in mammals, so a clear genetic lever that slows it in a simple animal is worth noting. The text does not show whether the same mechanism operates in mammals, so any link to human aging remains an open question.",
+    "background": "- Germline stem cells: cells in the reproductive organs of worms (and animals generally) that continually produce eggs or sperm.\n- C. elegans: a microscopic roundworm widely used to study genes and aging because it is simple and short-lived.\n- Notch signaling: a cell-to-cell communication pathway. A signal from a neighboring cell (a ligand) activates a receptor (here GLP-1), which switches on target genes that keep stem cells in a self-renewing state.\n- Target genes lst-1 and sygl-1: genes switched on by Notch; their protein and RNA levels serve as readouts of pathway activity.\n- mRNA: a short-lived copy of a gene used to make protein. Mature mRNA is the finished copy; nascent mRNA is newly made copy still being transcribed, indicating current gene activity.\n- Gain-of-function mutation: a genetic change that makes a gene more active than normal.\n- Cell autonomous: controlled from within the cell itself rather than by outside signals.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A decline in adult stem cell activity is a hallmark of mammalian aging. However, mechanisms that regulate the age-related loss of stem cells are poorly defined. We are leveraging the Caenorhabditis elegans germline stem cell system to understand how adult stem cell fate and activity changes during aging and discover interventions that can preserve stem cell function and promote healthy aging. We previously identified a rapid, age-related reduction in the number and activity of germline stem cells in mated hermaphrodites. Stem cells are maintained in a self-renewal fate through GLP-1/Notch signaling; the GLP-1 receptor promotes transcription of target genes in the stem cells, lst-1 and sygl-1. The extent of LST-1 and SYGL-1 protein expression in the germline is reduced during aging, suggesting that Notch pathway activity declines with age. Here, we documented developmental and age-related expression patterns of the Notch target gene, sygl-1, at the protein, mature mRNA, and nascent mRNA levels. We discovered systematic, age-related reductions in sygl-1 at all levels, suggesting the core Notch pathway is a control point for germline stem cell functional decline. We found that the Notch ligands, lag-2 and dos-3, and receptor, glp-1, were necessary to maintain germline stem cells in adult animals. Increasing Notch pathway activity in germline stem cells with gain-of-function mutations in lst-1, sygl-1, or glp-1 was sufficient to extend their functionality during aging, placing the core Notch pathway in a key regulatory role for germline stem cell aging. We analyzed the abundance of LAG-2 in the distal tip cell, a major source of Notch ligand, and found stable age-related expression levels. Our work supports a model that reduced Notch pathway activity in germline stem cells may be driven by control points downstream or parallel of Notch ligand expression, suggesting germline stem cell aging may be regulated cell autonomously in C. elegans.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.06.771648",
+   "title": "Mapping Organelle Remodeling Dynamics during Viral Infections",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771648v1",
+   "authors": [
+    "Lee, S.-C.",
+    "Pradeep, S.",
+    "Hirata Miyasaki, E.",
+    "Khadka, S.",
+    "Ivanov, I. E.",
+    "Theodoro, T. M.",
+    "Kanwar, S.",
+    "Liu, Z.",
+    "Bhave, M.",
+    "Ferolla Mendonca, C.",
+    "Kalinin, A. A.",
+    "Chandler, T.",
+    "Varra, S. R.",
+    "Awayan, K.",
+    "Sweet, A.",
+    "Anderson, A.",
+    "Nissan, S.",
+    "Mehta, S. B.",
+    "Arias, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.06.771648 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A live-cell imaging atlas of 17 tagged organelles in A549 lung cells during dengue and Zika infection, paired with a deep learning framework (DynaCell) that embeds, phenotypes, and temporally aligns organelle remodeling.",
+    "plain": "Viruses reshape the inner compartments of cells, but earlier studies mostly took snapshots at single time points, averaged across many cells, and looked at one compartment at a time. This paper builds a large set of live-cell movies tracking 17 compartments during dengue and Zika infection, and uses a computer model to measure how each compartment changes and in what order. The authors also report that the model can estimate infection and endoplasmic reticulum (a membrane network inside the cell) changes from ordinary phase-contrast images, and that it detected organelle changes during herpes simplex virus 1 infection without being retrained.</plain>\n<parameter name=\"why\">Ordering and coordinating changes across many organelles in single cells could help explain how viruses take over host cells, and the reusable dataset and tools may serve other perturbation studies. The text does not report how much these findings advance the field or whether they hold beyond the cell line and viruses tested.</plain>\n<parameter name=\"background\">- Organelles: compartments inside cells (for example the endoplasmic reticulum, mitochondria, Golgi), each with specialized jobs.\n- Endogenous GFP-3xHA tag: a fluorescent glowing label added to a native gene so its protein can be seen in living cells.\n- A549: a common human lung cell line used in laboratory research.\n- Dengue (DENV), Zika (ZIKV), herpes simplex virus 1 (HSV-1): viruses that infect human cells and rearrange their internal structures.\n- Quantitative phase imaging: a label-free microscopy method that measures how light bends through cells, revealing structure without dyes.\n- Deep learning embedding: a method that converts images into numerical summaries so that similar cell states can be compared by computer.\n- Trajectory alignment: lining up changes over time across cells so that the sequence of events can be compared.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cells remodel their organelles as they change state, but most studies measure this at fixed endpoints, in population averages, and one organelle at a time. This leaves the order, coordination, and heterogeneity unclear. We report the Infectomics Imaging Atlas: 23 A549 lines with endogenous GFP-3xHA tags across 17 organelles (Organelle Box), imaged live during dengue (DENV) and Zika (ZIKV) infection with an infection sensor and quantitative phase imaging (Infectomics Imaging Dataset). We analyze the cell and organelle morphodynamics with a deep learning framework (DynaCell) for embedding, phenotyping, and alignment of remodeling. Ranking markers by phenotypic shift identified virus-specific remodeling across organelles. We align remodeling trajectories to the infection sensor, resolving order of organelle remodeling. DynaCell enables measurement of infection and ER remodeling from the phase channel alone using fluorescent reporters for supervision. In a test of generalization, DynaCell detected the degree of organelle remodeling during herpes simplex virus 1 (HSV-1) infection without retraining. These tools form a reusable resource for modeling how perturbations rewire cellular organization.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.01.770292",
    "title": "Volume EM imaging across tissue, cellular, and sub-cellular scales reveals differences in lamellar body ultrastructure between normal and neoplastic mouse lung",
@@ -19,12 +82,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Multiscale electron microscopy (array tomography, FIB-SEM, and electron tomography) of a single sample preparation is used to compare lamellar body ultrastructure in healthy and tumor-bearing mouse lung alveolar type II cells.",
-    "plain": "Lungs store and release a slippery coating fluid called surfactant, using small compartments called lamellar bodies inside certain lung cells. This study looked at those compartments in healthy mouse lungs and in lungs with tumors, using several kinds of electron microscopy that zoom from whole tissue down to the fine membranes inside single cells. The authors report differences in how these compartments look and mature in cells near lung tumors.",
-    "why": "Changes in surfactant-storing organelles in tumor-associated cells may matter for understanding lung disease, though the text alone does not establish what those changes mean functionally. The paper also presents a multiscale imaging workflow that the authors suggest could be applied to other membrane-rich organelles.",
+    "ai": true,
     "background": "- Alveolar type II (AT2) cells are lung cells in the tiny air sacs that make and secrete surfactant, which keeps air sacs from collapsing.\n- Lamellar bodies are specialized storage compartments in AT2 cells, related to lysosomes (cellular recycling compartments); they hold surfactant before release.\n- Electron microscopy uses beams of electrons instead of light to image very fine structures far beyond the reach of ordinary microscopes.\n- Array tomography cuts a sample into many ultrathin serial sections imaged in 2D and stacked to reconstruct structure.\n- FIB-SEM (focused ion beam scanning electron microscopy) removes thin slices of a block with an ion beam while imaging the face, building a 3D picture of a whole cell.\n- Electron tomography tilts a thin sample to reconstruct fine 3D detail, here used to examine membranes and contacts between lamellar bodies.\n- Segmentation means labeling and tracing each structure in the images so it can be measured.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Multiscale electron microscopy (array tomography, FIB-SEM, and electron tomography) of a single sample preparation is used to compare lamellar body ultrastructure in healthy and tumor-bearing mouse lung alveolar type II cells.",
+    "plain": "Lungs store and release a slippery coating fluid called surfactant, using small compartments called lamellar bodies inside certain lung cells. This study looked at those compartments in healthy mouse lungs and in lungs with tumors, using several kinds of electron microscopy that zoom from whole tissue down to the fine membranes inside single cells. The authors report differences in how these compartments look and mature in cells near lung tumors.",
+    "why": "Changes in surfactant-storing organelles in tumor-associated cells may matter for understanding lung disease, though the text alone does not establish what those changes mean functionally. The paper also presents a multiscale imaging workflow that the authors suggest could be applied to other membrane-rich organelles."
    },
    "abstract": "Lamellar bodies (LBs) are specialized lysosome-related organelles that store and secrete pulmonary surfactant in lung alveoli, yet their ultrastructural organization across tissue, cellular, and sub-cellular scales remains incompletely defined. Here, we integrate multiscale electron microscopy to characterize LBs in healthy and neoplastic mouse lung prepared using a single sample preparation protocol. Large-area 2D SEM array tomography (AT) enabled per-cell quantification and comparisons of LB abundance, size, and shape. 3D imaging of healthy and tumor alveolar type II (AT2) cells by focused ion beam scanning electron microscopy (FIB-SEM) followed by segmentation of LBs and LB precursors permitted organelle classification, 3D morphometrics, and intracellular distribution. Electron tomography further resolved membrane architectures and individual LB contacts. These complementary studies thus link tissue-scale remodeling to cell-level changes in morphology to organellar membrane organization in LBs; together, they reveal intriguing alterations in LBs and LB maturation in AT2 cells associated with lung tumors. This multiscale framework and quantitative analysis of LB ultrastructure reveal insights beyond 'representative EM images' and lays the foundation for a generalizable approach for studying membrane-rich organelles in situ.",
    "source": "biorxiv"
@@ -46,12 +109,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Long- and short-read whole genome sequencing maps the insertion sites and structures of the widely used Scl-CreERT and Mx1-Cre transgenes in mouse hematopoietic (blood-forming) cells, reporting an altered Echdc2 expression and reduced Micu1 expression linked to them.",
-    "plain": "Researchers often use genetically engineered mice in which a gene-cutting tool called Cre is inserted into the genome to switch genes on or off in blood stem cells. The exact spot where these inserted pieces of DNA land has often been unclear, which can make breeding plans harder and can hide side effects. This study used two kinds of DNA sequencing to pin down where the two common Cre inserts sit and what they look like.",
-    "why": "Mice carrying these tools are used across many experiments, so an unrecognized disruption of a nearby gene could confound results and should be considered when interpreting them. The paper's findings concern gene expression changes near the insertions; the text does not show how much these changes affect the blood-related experiments themselves.",
+    "ai": true,
     "background": "- Cre-LoxP: a genetic tool where the Cre enzyme cuts DNA at specific sites, used to delete or switch on genes in chosen cells.\n- Transgene: a foreign DNA piece deliberately inserted into an animal's genome.\n- Hematopoietic stem and progenitor cells (HSPC): immature blood-forming cells in bone marrow.\n- Whole genome sequencing: reading an organism's full DNA; short-read methods are accurate but fragment-sized, long-read methods capture longer stretches needed to resolve complex insertions.\n- Intron: a non-coding segment within a gene that is normally removed before the gene's message is made; intron retention means it is wrongly kept.\n- Micu1: a protein that moves calcium into mitochondria, the cell's energy-producing structures.\n- Echdc2: a gene whose function is less characterized in the text.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Long- and short-read whole genome sequencing maps the insertion sites and structures of the widely used Scl-CreERT and Mx1-Cre transgenes in mouse hematopoietic (blood-forming) cells, reporting an altered Echdc2 expression and reduced Micu1 expression linked to them.",
+    "plain": "Researchers often use genetically engineered mice in which a gene-cutting tool called Cre is inserted into the genome to switch genes on or off in blood stem cells. The exact spot where these inserted pieces of DNA land has often been unclear, which can make breeding plans harder and can hide side effects. This study used two kinds of DNA sequencing to pin down where the two common Cre inserts sit and what they look like.",
+    "why": "Mice carrying these tools are used across many experiments, so an unrecognized disruption of a nearby gene could confound results and should be considered when interpreting them. The paper's findings concern gene expression changes near the insertions; the text does not show how much these changes affect the blood-related experiments themselves."
    },
    "abstract": "Mouse Cre-LoxP systems are used widely to test gene functions, including the transgenic Scl-CreERT and Mx1-Cre lines that target hematopoietic stem and progenitor cells (HSPC). However, the genomic locations and structures of many transgenes remain incompletely defined, complicating breeding strategies and obscuring potential insertion-associated effects. Here, we combined short and long read whole genome sequencing to resolve insertion sites and structures of the well-established Scl-CreERT and Mx1-Cre transgenes. We find that the Scl-CreERT transgene is integrated into chromosome 4, ~5kb upstream of the gene Echdc2, causing deletion of native genomic sequence and forming a complex insertion containing multiple transgene copies together with an unexpected 28.5kb fragment of bacterial DNA derived from Streptococcus oralis. This insertion is associated with marked overexpression of Echdc2 in hematopoietic cells. We further show that the Mx1-Cre transgene is inserted within an intron of the gene Micu1 on chromosome 10, where it causes local intron retention and reduced expression of the mitochondrial calcium transporter Micu1. Collectively, these findings resolve the genomic structures of two widely used hematopoietic Cre lines, uncover previously unrecognized insertion-associated genetic alterations, and provide practical tools and important context for future studies using these models.",
    "source": "biorxiv"

@@ -1,7 +1,61 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.05.771087",
+   "title": "Modular Engineering of Saccharomyces boulardii toward Programmable Immunotherapy",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771087v1",
+   "authors": [
+    "Son, J.",
+    "Wang, J.",
+    "Wang, W.",
+    "Mondal, B.",
+    "Nguyen, C. M.",
+    "Meinzen, K. R.",
+    "Kim, S.",
+    "Nyffeler, R. P.",
+    "Blazeck, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.05.771087 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper builds a modular set of recognition, effector, and reporter parts into the probiotic yeast Saccharomyces boulardii to display tumor-targeting antibody fragments, secrete cytokines, and track the yeast by bioluminescence in the gut.",
+    "plain": "Researchers worked with a harmless probiotic yeast that is taken by mouth and tried to turn it into a programmable living drug for the gut. They gave it three separable add-on parts: one to recognize cancer-linked targets, one to make and release immune-signaling proteins, and one that glows so the yeast can be detected. The text reports that the yeast displayed antibody fragments on its surface, released three cytokines that could slow colon tumor growth, and produced a detectable light signal recovered from gut samples after oral dosing.",
+    "why": "Oral living therapies that can be reprogrammed and tracked could offer a way to deliver immune-active molecules directly in the gut, which is of interest for cancer and other gut conditions. The text is a laboratory and animal-stage report, so its clinical relevance is not yet shown.",
+    "background": "- Probiotic yeast: a live yeast that is considered safe to eat and is used as a supplement.\n- Chassis: the host organism into which engineered genetic parts are installed, like a base platform.\n- Antibody fragments (scFv, VHH): small pieces of antibodies that bind specific targets; here they are displayed on the yeast's outer surface.\n- Tumor-associated antigens: molecules found on or near cancer cells that the immune system or drugs can target.\n- CD3 and T cell signaling: CD3 is part of the T cell's activation machinery; a surface-displayed CD3 binder can trigger that signaling.\n- Cytokines: signaling proteins that tell immune cells how to respond.\n- Secretion signal peptide: a short tag that directs a protein out of the cell.\n- NanoLuc reporter: a small luciferase enzyme that produces light, used to measure or locate cells.\n- Modular: parts that can be swapped or combined independently.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The probiotic yeast Saccharomyces boulardii is a promising living therapeutic chassis organism owing to its established safety in humans and capacity for mammalian protein expression. Its potential application in gut immunotherapy motivates the development of programmable antigen recognition, delivery of immunomodulatory proteins, and in vivo monitoring. Here, we established a modular engineering framework for S. boulardii comprising three independently implemented functional modules: recognition, effector, and reporter. The recognition module enabled functional surface display of single-chain variable fragments (scFvs) and single-domain antibodies (VHHs) targeting multiple tumor-associated antigens and supported T cell signaling through surface-displayed CD3 scFv. The effector module, after secretory signal peptide engineering, afforded efficient extracellular production of multiple heterologous proteins, including three bioactive cytokines that could suppress colon tumor growth. Finally, intracellular and secretion-associated NanoLuc reporter systems enabled noninvasive detection of yeast-associated bioluminescence and recovery of reporter activity in gastrointestinal samples following oral administration. Collectively, these findings expand the functional programmability of S. boulardii and establish a foundation for developing modular yeast-based gut immunotherapies.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.06.770542",
+   "title": "Peptide Nucleic Acid-Based Biomolecular Condensates Enable Enzyme-Resistant Cargo Retention",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.770542v1",
+   "authors": [
+    "Beauchemin, L. W.",
+    "Sarabia-Castillo, D.",
+    "Loas, A. I.",
+    "Pentelute, B. L.",
+    "Taylor, R. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.06.770542 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper reports the first programmable condensates built with gamma-modified peptide nucleic acid (γPNA) incorporated into DNA nanostar scaffolds, which confers nuclease resistance and stabilizes hybrid droplets in nuclease-rich conditions.",
+    "plain": "Cells sometimes gather molecules into droplet-like compartments without a membrane, and scientists build similar droplets from DNA. DNA droplets break down when enzymes that chop up DNA are present, which limits their use. This paper swaps part of the DNA for a synthetic look-alike called peptide nucleic acid, which enzymes cannot easily break down, and reports that the resulting droplets survive in enzyme-rich conditions.",
+    "why": "Making synthetic droplets that resist enzymes and harsh conditions could matter for designing small reaction chambers that hold and speed up chemical steps. The text only proposes this application (heat-resistant microreactors) as a foresight, so its practical value is not yet shown.",
+    "background": "- Biomolecular condensates: membraneless droplets that concentrate molecules inside cells.\n- DNA nanotechnology: designing DNA strands that self-assemble into shapes and structures; DNA nanostars are branched building blocks.\n- Nucleases: enzymes that cut nucleic acids such as DNA, which is why unprotected DNA degrades.\n- Peptide nucleic acids (PNAs): synthetic DNA-like molecules with a peptide-like backbone instead of the sugar-phosphate backbone; they resist enzymes and still pair with DNA and RNA.\n- Gamma-PNA (γPNA): a variant of PNA with a modified backbone, used here as the stabilizing component.\n- Microreactor: a tiny compartment that holds reactants together to speed up reactions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Biomolecular condensates are membraneless liquid compartments, which concentrate and sequester key molecules to regulate biochemical activity in the cell. Sequence-programmable, highly-modular synthetic condensates can be designed using the principles of molecular programming to mimic cellular condensate functions for recruiting, organizing and protecting unstable reactants. However, these synthetic nucleic acid-based condensates are limited by their susceptibility to nuclease degradation and instability under harsh conditions, obstacles which limit the field of DNA nanotechnology at large. Peptide nucleic acids (PNAs), synthetic DNA analogs with pseudopeptide backbones instead of phosphodiester backbones, are highly stable even in the absence of counterions, enzyme-resistant, and easily conjugated with peptides, giving them the potential to overcome these stability challenges while retaining the self-assembly capabilities of canonical nucleic acids. In this work, we design and construct the first {gamma}PNA-based programmable condensates. We demonstrate that the incorporation of {gamma}PNA into DNA nanostar scaffolds confers nuclease resistance to otherwise degradable DNA components, effectively stabilizing hybrid condensates in nuclease-rich environments and demonstrating a transferable protective effect. We foresee the application of PNA-based condensates as heat-resistant, droplet-based microreactors capable of concentrating key reactants and accelerating reactions in a highly specific, parallel, and environment-insensitive manner. More broadly, this work is the first demonstration of {gamma}PNA-integration as a strategy for fortification of synthetic nucleic acid nanotechnology systems.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.04.771456",
    "title": "Engineering a Dynamic 3D Fibrin-Based Model of Osteosarcoma Hematogenous Dissemination and Metastatic Seeding",
@@ -19,12 +73,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A two-stage fibrin-then-collagen 3D hydrogel platform, with cells first cultured under spinner-flask flow, is presented as a New Approach Methodology for modeling osteosarcoma cell dissemination and secondary-matrix seeding.",
-    "plain": "Bone cancer (osteosarcoma) often spreads through the bloodstream, and the cancer cells pass through a blood-clot-like gel before settling into tissue. This study built a lab model that mimics that path: cancer cells were first grown in a fibrin (clot-like) gel while being gently stirred in a spinning flask, then moved onto a collagen gel that resembles tissue. Flow caused many cells to be lost, but the cells that remained were more numerous and more metabolically active later on, with fewer of them dividing.",
-    "why": "Few lab models capture the sequence of environments that cancer cells meet during spread, so a tool that lets flow and matrix change be controlled separately may help researchers study metastasis. The text does not show that the model predicts real patient outcomes, so its usefulness beyond the lab is still unproven.",
+    "ai": true,
     "background": "- Metastasis: cancer spreading from its original site to other organs; the main cause of treatment failure in osteosarcoma, a bone tumor mostly in young people.\n- Hydrogel: a water-swollen gel network used as a scaffold for growing cells in the lab.\n- Fibrin: the protein mesh that forms blood clots; here it stands in for the provisional matrix cells meet in circulation.\n- Collagen type I: the main structural protein of tissue, used here as the secondary-site matrix.\n- Spinner-flask bioreactor: a flask stirred to create fluid flow around cells.\n- Computational fluid dynamics: computer simulation of how fluid moves.\n- ATP: a molecule that indicates cellular energy and metabolic activity; Ki67 is a marker of cells that are actively dividing.\n- Dynamic mechanical analysis and confocal reflectance microscopy: tests of the gel's stiffness and imaging of its fiber structure.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A two-stage fibrin-then-collagen 3D hydrogel platform, with cells first cultured under spinner-flask flow, is presented as a New Approach Methodology for modeling osteosarcoma cell dissemination and secondary-matrix seeding.",
+    "plain": "Bone cancer (osteosarcoma) often spreads through the bloodstream, and the cancer cells pass through a blood-clot-like gel before settling into tissue. This study built a lab model that mimics that path: cancer cells were first grown in a fibrin (clot-like) gel while being gently stirred in a spinning flask, then moved onto a collagen gel that resembles tissue. Flow caused many cells to be lost, but the cells that remained were more numerous and more metabolically active later on, with fewer of them dividing.",
+    "why": "Few lab models capture the sequence of environments that cancer cells meet during spread, so a tool that lets flow and matrix change be controlled separately may help researchers study metastasis. The text does not show that the model predicts real patient outcomes, so its usefulness beyond the lab is still unproven."
    },
    "abstract": "Osteosarcoma (OS) is the most common primary malignant bone tumor in adolescents and young adults, with metastatic disease the primary cause of treatment failure. Few 3D biomaterial models reproduce the successive extracellular environments tumor cells encounter as they transit from a provisional, coagulation-derived matrix to the extracellular matrix (ECM) of a secondary site. We developed a sequential fibrin-collagen (FIB-COL) biomaterial platform that couples dynamic culture of a cell-laden provisional matrix with subsequent transfer onto a distinct secondary matrix, modeling selected features of hematogenous dissemination and metastatic seeding. Human 143B OS cells were encapsulated in FIB hydrogels and maintained under static conditions or exposed to flow in a spinner-flask bioreactor for 24 h, then transferred onto type I COL hydrogels for an additional 72 h. Computational fluid dynamics simulations characterized the bioreactor's bulk hydrodynamic environment, and acellular FIB hydrogels were characterized by dynamic mechanical analysis and confocal reflectance microscopy. FIB hydrogels retained their fibrillar network and macroscopic integrity under flow despite greater compaction than static controls. Flow-exposed constructs contained markedly fewer cells and lower ATP content at the end of dynamic culture, consistent with substantial cell loss during flow. After subsequent COL culture, constructs with prior flow exposure exhibited greater nuclear abundance and ATP content but a lower proportion of Ki67-positive cells. This platform establishes a biomaterials-based New Approach Methodology in which flow exposure and ECM transition can be manipulated as independent variables, and shows OS metabolic activity shifts between dynamic and secondary-matrix phases of culture.",
    "source": "biorxiv"
@@ -54,12 +108,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A study that uses a protein language model (ESM-C) to predict which computationally designed peptide binders are toxic to host bacteria, and proposes a combined filter (ToxSynFilter) plus a ProteinMPNN sampling-temperature adjustment to reduce such toxicity.",
-    "plain": "Scientists who design new proteins on computers often find that many of them harm the bacteria used to make them, which wastes effort when the proteins are tested. In a library of about 7,000 designed peptides, roughly 30% were toxic in a pooled growth test. The authors trained a predictor that flags likely toxic designs from the amino acid sequence alone, and found that it also works on designs made by other popular design programs.",
-    "why": "Toxicity to the production host is an overlooked cause of failed screens in protein design, so a cheap sequence-based filter could save time and money. Whether the approach generalizes beyond the tested peptide binders and bacterial growth assay is not established by the text provided.",
+    "ai": true,
     "background": "- De-novo protein design: using computer tools to invent new protein sequences and structures from scratch.\n- Peptide binders: short designed proteins that stick to a chosen target molecule.\n- Host-cell toxicity: a designed protein harming the bacteria that produce it, so the cells grow poorly.\n- Protein language model (ESM-C): a neural network trained on large collections of natural protein sequences; its learned representations can be used to predict properties.\n- Classifier: a model that sorts inputs into categories, here toxic vs. non-toxic.\n- ProteinMPNN: a widely used tool that proposes sequences fitting a given protein shape; sampling temperature controls how varied its outputs are (low temperature gives less varied, more repetitive outputs).\n- Pooled growth assay: many variants grown together in one culture, with toxicity inferred from which variants drop out or grow poorly.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A study that uses a protein language model (ESM-C) to predict which computationally designed peptide binders are toxic to host bacteria, and proposes a combined filter (ToxSynFilter) plus a ProteinMPNN sampling-temperature adjustment to reduce such toxicity.",
+    "plain": "Scientists who design new proteins on computers often find that many of them harm the bacteria used to make them, which wastes effort when the proteins are tested. In a library of about 7,000 designed peptides, roughly 30% were toxic in a pooled growth test. The authors trained a predictor that flags likely toxic designs from the amino acid sequence alone, and found that it also works on designs made by other popular design programs.",
+    "why": "Toxicity to the production host is an overlooked cause of failed screens in protein design, so a cheap sequence-based filter could save time and money. Whether the approach generalizes beyond the tested peptide binders and bacterial growth assay is not established by the text provided."
    },
    "abstract": "De-novo protein-design pipelines currently do not account for host-cell toxicity that may arise during and after expression of designed constructs. As a consequence, toxicity of designed constructs can lead to otherwise avoidable attrition during functional screening. We observe that in a library of ~7,000 computationally designed peptide binders, approximately 30% are toxic to host bacteria in a pooled growth assay. Using a classifier built on top of the protein language model ESM-C, we demonstrate that toxicity can be predicted from amino acid sequence alone. Notably, the toxicity of proteins generated by leading binder design programs such as BindCraft, RFdiffusion3, or BoltzGen can be predicted by a classifier trained exclusively on BindCraft-designed sequences. In addition to our toxicity metric, we also develop natural-sequence similarity as a metric that enriches for less-toxic and more recoverable designs. Our combined predictor, which we call ToxSynFilter (Toxicity and Syntheticness Filter), integrates host-toxicity prediction with optional natural-sequence-similarity prediction for identification of the most promising non-toxic candidates. Furthermore, we identify the widely used inverse folding model ProteinMPNN as a major source of toxic designs, and we demonstrate that the default low sampling temperature is particularly problematic. However, toxic sequences can be resurfaced at higher ProteinMPNN sampling temperatures and subsequently scored for toxicity with ToxSynFilter. In combination, these strategies enable the design of de-novo proteins with substantially reduced risk of host-cell toxicity.",
    "source": "biorxiv"

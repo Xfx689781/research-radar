@@ -1,7 +1,59 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.06.771649",
+   "title": "Genome-wide Association Studies for Categorical Traits",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771649v1",
+   "authors": [
+    "Teng, C.-S.",
+    "Chen, G.",
+    "Liu, C.",
+    "Yin, L.",
+    "Zhao, S.",
+    "Zhang, Z.",
+    "Wang, Q.",
+    "Liu, X.",
+    "Xu, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.06.771649 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "This paper proposes an exact and several faster approximate GLMM-based GWAS association tests for nominal and ordinal categorical traits, controlling for relatedness via a genomic relationship matrix, and implements them in the R package CatGWAS.",
+    "plain": "Genome-wide association studies look for genetic variants linked to traits such as disease or crop characteristics. Most such methods handle measurements that are numbers or simple yes/no outcomes, but many traits come in unordered groups or ranked categories. This paper presents a way to test genetic variants against these categorical traits while accounting for family and population relatedness among the samples.",
+    "why": "Many real traits are categories rather than numbers, so a method that handles them directly could be useful in human, plant, and animal genetics. The authors report that their faster approximations give results similar to the exact test in simulations and were applied to rice and human data; the text does not establish broader performance beyond these tests.",
+    "background": "- Genome-wide association study (GWAS): scans many genetic markers across the genome to see which ones go with a trait.\n- Categorical trait: a trait sorted into groups. Nominal means unordered groups (e.g., colour types); ordinal means ranked groups (e.g., mild, moderate, severe).\n- Binary trait: a special case with only two groups, which existing methods handle more readily.\n- Relatedness control: samples that are related or from the same population can look alike for reasons other than the variant being tested; a genomic relationship matrix (GRM) is a table of how similar each pair of individuals is genetically, used to correct for this.\n- Generalized linear mixed model (GLMM): a statistical model that handles non-normal outcomes and random effects such as relatedness.\n- Pseudo response: a transformed stand-in for the outcome that lets the model be fitted more simply.\n- Approximation: a faster calculation that avoids refitting the full model for every marker, at some cost in exactness.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Genome-wide association studies (GWAS) have primarily focused on continuous and binary traits, whereas many phenotypes of interest in human, plant, and animal studies are categorical in nature, including nominal clusters and ordinal scores. Accounting for sample relatedness through a genomic relationship matrix (GRM) is essential in GWAS settings, yet extending generalized linear mixed model (GLMM) association methods to categorical traits is computationally challenging. Existing methods are largely restricted to binary traits or a limited ordinal models. To our knowledge, no current GWAS methods provide GLMM support for nominal and ordinal traits while controlling genetic relatedness through a GRM. We present the first GWAS method for categorical traits with GLMM that accommodates both nominal and ordinal outcomes with polygenic background control. Using a pseudo response approach, we first develop an exact association test for nominal and ordinal traits and then propose several computationally efficient approximations that avoid repeatedly fitting the full model for each scanned marker. Simulation studies show that the approximate methods produce results similar to the exact method but require substantially reduced computational time. Applications to real rice and human data illustrate the practical utility of the proposed methods for categorical trait GWAS. The methods are implemented with an R package named CatGWAS, providing a practical and extensible tool for categorical trait association analysis in structured populations.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.05.766387",
+   "title": "Wide-scale genetic structure, diversity, and connectivity of Asian black bears (Ursus thibetanus) across the range of the Japanese subspecies",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.766387v1",
+   "authors": [
+    "Koido, R.",
+    "Ohnishi, N.",
+    "Tsuda, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.05.766387 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Range-wide analysis of nuclear microsatellite and mitochondrial DNA markers in Japanese Asian black bears, identifying three mtDNA lineages, 16 nuclear genetic clusters, a major barrier across the Japanese Alps, sex-biased dispersal, and regional differences in diversity and effective population size.",
+    "plain": "This study looks at how the Japanese Asian black bear is divided into genetically distinct groups across its range. The researchers analyzed genetic markers from over 1,800 bears and found three broad maternal lineages and 16 nuclear clusters. They report that mountains, certain geological fault lines, and urban areas appear to limit movement between groups, and that bear populations differ in genetic diversity.",
+    "why": "The results give a genetic basis for judging which regional populations are most at risk and how management units might be drawn, which matters for conserving a forest mammal. The text does not report management decisions, so its practical impact is for the authors and wildlife managers to assess.",
+    "background": "- Genetic structure: patterns showing which animal groups breed mostly among themselves.\n- Microsatellites: short, repeated DNA segments used as nuclear genetic markers that are inherited from both parents.\n- Mitochondrial DNA (mtDNA): DNA passed down through mothers, useful for tracing maternal lineages.\n- Haplotype: a distinct mtDNA sequence type.\n- Gene flow and connectivity: movement of genes between populations through animals moving and breeding.\n- Effective population size (Ne): a measure of how many individuals effectively contribute genes to the next generation; small values signal higher risk of losing genetic variation.\n- Philopatry and sex-biased dispersal: tendency of one sex (here, females) to stay near birthplace while the other (males) moves farther.\n- Tectonic line: a geological fault zone, here one that runs through central Honshu.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Wildlife species are integral to forest ecosystems, and characterizing their range-wide genetic variation is essential for preserving the evolutionary potential of both species and ecosystems. Here, we evaluated the population genetic structure and regional genetic status of the Japanese subspecies of the Asian black bear (Ursus thibetanus japonicus) across its distribution. We analyzed 16 nuclear microsatellite loci from 1,857 individuals and mitochondrial DNA (mtDNA) control region sequences from 1,052 individuals. The mtDNA analyses identified 63 haplotypes that formed three major lineages: eastern, western, and southern. Nuclear STRUCTURE analysis revealed 16 biologically meaningful genetic clusters. The main genetic gap occurred across the Japanese Alps, along the Itoigawa-Shizuoka tectonic line in central Honshu, as observed in other organisms, including oak species. Local genetic clusters and estimated effective migration surfaces identified reduced connectivity across several major basins and urbanized landscapes, suggesting that non-forest habitats restrict gene flow. Comparisons of spatial genetic structure across markers and sexes supported female philopatry and male-biased dispersal. Genetic diversity and effective population size (Ne) varied markedly among regions, with relatively high values in central Honshu and low values in several northern and western peripheral populations. Some populations with low diversity nevertheless contributed positively to between-population allelic diversity, highlighting their conservation significance. Together, these findings suggest that historical processes, landscape heterogeneity, and sex-biased dispersal have jointly shaped genetic variation in Japanese black bears, providing a genetic basis for evaluating regional conservation status and refining management units.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.771289",
    "title": "A genome-scale siRNA perturbation atlas mapped by HiMAP-seq",
@@ -37,12 +89,12 @@
    "primary_category": "genomics",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The authors build HiGPA, a large arrayed siRNA knockdown atlas profiled with bulk transcriptomics across 9,286 gene knockdowns, and use it to map gene regulatory networks, test specific regulators, and benchmark AI virtual cell models.",
-    "plain": "Cells can be studied by switching off one gene at a time and watching which other genes change their activity. This paper describes a very large map of these effects, built by turning off about 9,300 human genes one at a time and measuring the resulting gene activity in bulk. The authors use the map to infer how genes regulate each other, to find one regulator of the immune-related protein PD-L1, and to suggest a possible drug target, and they say it can serve as a test set for AI models that predict cell behavior.",
-    "why": "The dataset is large and is offered as a public-style resource, which may help researchers who study gene regulation or look for drug targets. The text does not show how the drug-target or AI benchmark findings hold up outside this study, so those claims need independent checking.",
+    "ai": true,
     "background": "- siRNA (small interfering RNA): short molecules that reduce the activity of a chosen gene, so the gene is \"knocked down.\"\n- Arrayed vs. pooled screens: arrayed means each gene is knocked down in its own separate well; pooled mixes many perturbations together and sorts them afterward.\n- Bulk transcriptome profiling: measuring the overall set of active genes in a sample, averaged over many cells, instead of cell by cell.\n- CRISPR interference and single-cell sequencing: the prior approach the paper contrasts with, which has gaps (dropouts) and can be biased by cell fitness.\n- Gene regulatory network: a map of which genes control which other genes.\n- PD-L1 (CD274): a protein that helps tumors evade the immune system.\n- Virtual cell models: AI systems that try to predict how cells respond to a perturbation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The authors build HiGPA, a large arrayed siRNA knockdown atlas profiled with bulk transcriptomics across 9,286 gene knockdowns, and use it to map gene regulatory networks, test specific regulators, and benchmark AI virtual cell models.",
+    "plain": "Cells can be studied by switching off one gene at a time and watching which other genes change their activity. This paper describes a very large map of these effects, built by turning off about 9,300 human genes one at a time and measuring the resulting gene activity in bulk. The authors use the map to infer how genes regulate each other, to find one regulator of the immune-related protein PD-L1, and to suggest a possible drug target, and they say it can serve as a test set for AI models that predict cell behavior.",
+    "why": "The dataset is large and is offered as a public-style resource, which may help researchers who study gene regulation or look for drug targets. The text does not show how the drug-target or AI benchmark findings hold up outside this study, so those claims need independent checking."
    },
    "abstract": "Although combining single-cell transcriptome sequencing with pooled CRISPR interference has transformed functional mapping, it remains constrained by dropouts and fitness bias. Here, we overcome these limitations using arrayed siRNA knockdown and targeted bulk transcriptome profiling to generate the HiMAP-seq Genetic Perturbation Atlas (HiGPA), encompassing 29,449 transcriptomes from 9,286 gene knockdowns, yielding robust signatures for an unprecedented and confident set of 8,119 perturbed genes. Using this arrayed, bulk and dense dataset, we reconstruct global human gene regulatory networks, identify ZNF816 as a direct transcriptional activator of CD274 (PD-L1), and assign pathway-level annotations to uncharacterized genes. Furthermore, integrative analysis of genetic and chemical perturbations identifies the G protein subunit Gz as a new druggable target. Crucially, HiGPA provides a solid benchmark for Artificial Intelligence Virtual Cell models, improving their predictive accuracy and cross-context generalizability. Collectively, HiGPA offers an information-rich resource for decoding human gene regulation and accelerating therapeutic discovery.",
    "source": "biorxiv"
@@ -63,12 +115,12 @@
    "primary_category": "genomics",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Study of how ploidy (number of chromosome sets) and heat plus acidification stress shape DNA methylation, gene body methylation, and expression variability in diploid versus two triploid clades of the coral Pocillopora acuta.",
-    "plain": "Reef-building corals are struggling as oceans warm and become more acidic. This paper looks at whether differences in how many copies of their chromosomes corals carry, and chemical tags on their DNA called methylation, help them cope. The authors found that the number of chromosome sets mattered more than the stress treatment for methylation patterns, while the corals still bleached and died under extended heat and acidification.",
-    "why": "It links genome structure (extra chromosome sets) to epigenetic regulation of genes in a climate-stressed species, which bears on how reefs may adapt. The text reports that the species still showed substantial bleaching and mortality, so the molecular differences did not translate into clear protection in this experiment; the broader implications for reef resilience remain uncertain.",
+    "ai": true,
     "background": "- Ploidy: the number of full sets of chromosomes in a cell; diploid has two sets, triploid three.\n- DNA methylation: adding a small chemical tag to DNA that can switch genes up or down without changing the DNA sequence (an epigenetic mark).\n- Gene body methylation: methylation within the coding part of a gene, often linked to stable expression.\n- Gene expression variability: how much activity of a gene differs between individuals or samples.\n- Histone modifications: chemical marks on the proteins DNA wraps around, which also regulate genes.\n- Bleaching: loss of the symbiotic algae that give corals color and much of their energy.\n- Ocean acidification: lower seawater pH caused by absorbed carbon dioxide, which stresses calcifying organisms.\n- Eco-evolutionary: concerning the interplay between ecological change and evolutionary adaptation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Study of how ploidy (number of chromosome sets) and heat plus acidification stress shape DNA methylation, gene body methylation, and expression variability in diploid versus two triploid clades of the coral Pocillopora acuta.",
+    "plain": "Reef-building corals are struggling as oceans warm and become more acidic. This paper looks at whether differences in how many copies of their chromosomes corals carry, and chemical tags on their DNA called methylation, help them cope. The authors found that the number of chromosome sets mattered more than the stress treatment for methylation patterns, while the corals still bleached and died under extended heat and acidification.",
+    "why": "It links genome structure (extra chromosome sets) to epigenetic regulation of genes in a climate-stressed species, which bears on how reefs may adapt. The text reports that the species still showed substantial bleaching and mortality, so the molecular differences did not translate into clear protection in this experiment; the broader implications for reef resilience remain uncertain."
    },
    "abstract": "Climate change is creating challenges for coral survival, making it critical to understand the mechanisms of organismal resilience in changing environments. Epigenomic changes may regulate gene expression to alleviate cellular stress, but this capacity is based on genome content and structure. In this study, we evaluated the effects of both environmental stress treatment and polyploidy on DNA methylation patterns in the Hawaiian reef building coral, Pocillopora acuta. Polyploidy primarily explained global DNA methylation levels and gene body DNA methylation patterns, with diploid corals exhibiting the highest levels, in comparison to two clades of triploid P. acuta (triploid 1 and triploid 2). In diploids, higher methylation was associated with DNA maintenance and cell cycle integrity, metabolic processes, and chromatin and transcriptional regulation. Triploids showed higher methylation of functions related to structural organization, buffering cellular imbalance, and maintaining homeostasis. Differential expression analyses revealed that epigenetic machinery related genes, including most types of histone modifications, were more highly expressed in triploids. Overall, polyploidy drove differences in DNA methylation patterns, gene expression variability, and expression of genes involved in epigenetic mechanisms. Despite these molecular pattern differences, P. acuta fragments showed substantial bleaching and mortality in extended heatwave and ocean acidification conditions, suggesting this species will be sensitive to future climate change. Future work focused on uncoupling genetic influences on epigenetic regulation will be critical for eco-evolutionary understanding of reef resilience under climate change.",
    "source": "biorxiv"

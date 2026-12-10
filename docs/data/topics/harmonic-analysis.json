@@ -1,7 +1,51 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12959",
+   "title": "Endpoint sparse bounds for oscillatory singular integrals with rough kernels",
+   "url": "https://arxiv.org/abs/2612.12959",
+   "authors": [
+    "Yanping Chen",
+    "Pengfei Lu"
+   ],
+   "label": "arXiv:2612.12959v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proves a (1,p) sparse domination bound, with constant growing at most linearly in p', for the maximal truncated rough oscillatory singular integral with phase P(x,y) and kernel Omega, including the endpoint p = q' when Omega lies in L^{q,1} log L.",
+    "plain": "The paper studies a averaging-type operator that takes a function, weights it by a rapidly oscillating factor and a rough, direction-dependent kernel, and then takes the largest value over all truncation scales. The authors show this operator can be controlled by a simpler \"sparse\" family of local averages, which makes its size easier to bound in many function spaces. The result is stated for a range of exponents and reaches the boundary case under an extra integrability condition on the kernel.",
+    "why": "Sparse bounds are a standard tool for getting norm estimates on singular integrals, so a sharper version, including the endpoint, is useful to specialists in this area. The text does not say what applications beyond these estimates it might have, so any wider connection is uncertain.",
+    "background": "- Singular integral: an averaging operator whose kernel blows up near the origin, requiring a truncation at scale epsilon.\n- Maximal truncation operator: takes the supremum over all truncation scales epsilon.\n- Oscillatory factor e^{iP(x,y)}: a complex phase from a real polynomial that makes cancellation stronger.\n- Rough kernel Omega: only assumed integrable on the unit sphere with mean zero, not smooth.\n- Sparse bound: domination of the operator by a sum of averages over a sparse family of cubes.\n- Exponents p, q and conjugate p' (1/p + 1/p' = 1); L^{q,1} log L is a refined integrability (Lorentz and log-Orlicz) class.\n- Endpoint: the boundary exponent p = q' where estimates often fail without extra conditions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we study the maximal truncation operator of rough oscillatory singular integrals $$T_{P,\\Omega}^* f(x) = \\sup_{\\varepsilon > 0} \\left| \\int_{|x-y| > \\varepsilon} e^{iP(x,y)} \\frac{\\Omega(x-y)}{|x-y|^n} f(y) dy \\right|,$$ where $P(x,y)$ is a real-valued polynomial, and $\\Omega$ satisfies $\\int_{\\mathbb S^{n-1}}\\Omega d\\sigma=0$ and $\\Omega(r\\theta)=\\Omega(\\theta)$ for all $r>0$, $\\theta\\in\\mathbb S^{n-1}$. We establish a $(1,p)$ sparse bound for $T_{P,\\Omega}^*$, with the sparse constant growing at most linearly in $p'$. When $\\Omega \\in L^{q,1} \\log L$, the estimate includes the endpoint $p=q'$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13653",
+   "title": "Nonconvex Chebyshev sets in real Hilbert spaces",
+   "url": "https://arxiv.org/abs/2612.13653",
+   "authors": [
+    "Ilia Bardamov",
+    "Yury Skvortsov"
+   ],
+   "label": "arXiv:2612.13653v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper constructs nonconvex Chebyshev sets (sets where every point has exactly one nearest point) in the standard nonseparable and separable real Hilbert spaces, each with a bounded open convex complement, and deduces that every infinite-dimensional real Hilbert space contains one.",
+    "plain": "The paper asks whether a shape that is \"unique-nearest-point\" must also be convex, meaning it has no dents or holes. In infinite-dimensional spaces (spaces with infinitely many independent directions, used in analysis and physics), it builds two examples of such non-convex shapes. Both examples have the property that their missing part is a bounded, open, convex region.",
+    "why": "The known fact that in finite dimensions such sets must be convex makes these examples a clear contrast, and they show the situation is different in infinite dimensions. The text does not say more about its wider impact, so further significance is uncertain from this summary alone.",
+    "background": "- Hilbert space: a generalized space with a notion of length and angle, possibly with infinitely many dimensions.\n- Chebyshev set: a set in which every point outside it has exactly one closest point inside the set.\n- Convex set: a set where the straight segment between any two of its points stays inside the set.\n- Complement: everything in the space that is not in the set.\n- Separable vs. nonseparable: whether the space has a countable set of points that is dense; ℓ² denotes a standard space of square-summable sequences.\n- Infinite-dimensional: the space needs infinitely many independent coordinates to describe points.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct two nonconvex Chebyshev sets. The first lies in the nonseparable real Hilbert space $\\ell^2(\\mathbb{R}\\times\\mathbb{R};\\mathbb{R})$ and the second in the separable real Hilbert space $\\ell^2(\\mathbb{N};\\mathbb{R})$, both with their standard norms. Each set has bounded open convex complement. It follows that every infinite-dimensional real Hilbert space contains a nonconvex Chebyshev set.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11307",
    "title": "Gelfand-Shilov Operators and Quantum Time-Frequency Analysis",
@@ -14,12 +58,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Defines Gelfand-Shilov classes of operators (the operator analogue of Gelfand-Shilov test functions), characterizes them via phase-space short-time Fourier transforms of Weyl symbols for polarized Cohen's class operators, and gives a characterization in terms of Garg-Thangavelu Hermite operators.",
-    "plain": "This paper extends a known toolkit for smooth, rapidly decaying functions to the setting of quantum operators, which are the mathematical objects describing quantum states and measurements. The authors define operator versions of the Gelfand-Shilov classes and show they can be described using the short-time Fourier transform, a standard tool that breaks a signal into local frequency content. The text indicates that these descriptions go through the \"Weyl symbol\" of an operator, a function on phase space that encodes the operator.",
-    "why": "It gives a precise way to test how regular and well-localized a quantum operator is, using tools from time-frequency analysis. The text does not state specific applications, so any link to quantum physics or signal processing beyond this framework is speculative.",
+    "ai": true,
     "background": "- Operator: a rule that maps functions to functions; in quantum mechanics, observables and states are operators.\n- Weyl symbol: a function on phase space (position and momentum together) that represents an operator.\n- Short-time Fourier transform: a windowed Fourier transform that shows how frequency content changes locally.\n- Gelfand-Shilov classes: function spaces of very smooth functions that decay very fast, controlled by growth conditions.\n- Cohen's class: a family of time-frequency distributions; the \"polarized\" version is a variant on operators.\n- Hermite operators: operators built from Hermite functions, the standard orthogonal basis tied to the quantum harmonic oscillator.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Defines Gelfand-Shilov classes of operators (the operator analogue of Gelfand-Shilov test functions), characterizes them via phase-space short-time Fourier transforms of Weyl symbols for polarized Cohen's class operators, and gives a characterization in terms of Garg-Thangavelu Hermite operators.",
+    "plain": "This paper extends a known toolkit for smooth, rapidly decaying functions to the setting of quantum operators, which are the mathematical objects describing quantum states and measurements. The authors define operator versions of the Gelfand-Shilov classes and show they can be described using the short-time Fourier transform, a standard tool that breaks a signal into local frequency content. The text indicates that these descriptions go through the \"Weyl symbol\" of an operator, a function on phase space that encodes the operator.",
+    "why": "It gives a precise way to test how regular and well-localized a quantum operator is, using tools from time-frequency analysis. The text does not state specific applications, so any link to quantum physics or signal processing beyond this framework is speculative."
    },
    "abstract": "We introduce the class of Gelfand-Shilov operators that plays the same role as the class of test functions of Gelfand-Shilov plays in harmonic analysis, and the $\\epsilon$-Gelfand-Shilov classes. In the case of functions, there is a characterization of these classes of functions in terms of the short-time Fourier transform. We derive analogous results for the polarized Cohen's class of operators, which rely on expressing the latter in terms of the phase space short-time Fourier transform of their respective Weyl symbols. Finally, we prove a characterization of the Gelfand-Shilov classes of operators in terms of Garg-Thangavelu's Hermite operators.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper determines sharp Lipschitz retraction constants for the Hausdorff hyperspace of bounded closed convex subsets of a closed convex set in a Banach space, including the value 2e universally, √(8e) for Hilbert spaces, and bounds for compact convex values.",
-    "plain": "The paper studies the collection of all bounded closed convex pieces of a convex region in a space of points, and asks how well this collection can be \"folded back\" onto a smaller copy of itself while keeping distances from stretching too much. The authors report that the best possible stretching factor is 2e in general, and that it is √(8e) in Hilbert spaces (the familiar setting of Euclidean-style geometry). The text also gives related bounds for the smaller case of compact convex sets.",
-    "why": "The result pins down exact constants where earlier work would typically give only estimates, which is useful for anyone tracking how geometric structures of sets embed into nicer ones. Its connection to wider areas such as nonlinear functional analysis is plausible from the abstract, but the text alone does not spell out those applications, so I am not certain of the broader reach.",
+    "ai": true,
     "background": "- Banach space: a complete normed vector space, a general setting for measuring length and distance in infinite dimensions.\n- Hilbert space: a Banach space whose norm comes from an inner product, so angles and lengths behave like ordinary Euclidean geometry.\n- Convex set: a set containing the straight segment between any two of its points.\n- Hausdorff hyperspace: the space whose points are themselves sets, with distance between two sets measured by how far apart their points are.\n- Lipschitz map: a map whose output distances are at most a fixed constant times its input distances; the constant measures how much it stretches.\n- Retract / retraction: a continuous map back onto a subset that leaves that subset fixed; an absolute Lipschitz retract is a set that can be retracted in this controlled way inside any space containing it.\n- Sharp constant: the smallest value that works, shown to be optimal rather than just an upper bound.\n- Affine dimension: the number of independent directions a convex set spans, after shifting it to contain the origin.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper determines sharp Lipschitz retraction constants for the Hausdorff hyperspace of bounded closed convex subsets of a closed convex set in a Banach space, including the value 2e universally, √(8e) for Hilbert spaces, and bounds for compact convex values.",
+    "plain": "The paper studies the collection of all bounded closed convex pieces of a convex region in a space of points, and asks how well this collection can be \"folded back\" onto a smaller copy of itself while keeping distances from stretching too much. The authors report that the best possible stretching factor is 2e in general, and that it is √(8e) in Hilbert spaces (the familiar setting of Euclidean-style geometry). The text also gives related bounds for the smaller case of compact convex sets.",
+    "why": "The result pins down exact constants where earlier work would typically give only estimates, which is useful for anyone tracking how geometric structures of sets embed into nicer ones. Its connection to wider areas such as nonlinear functional analysis is plausible from the abstract, but the text alone does not spell out those applications, so I am not certain of the broader reach."
    },
    "abstract": "Let $\\mathcal{H}(C)$ be the Hausdorff hyperspace of nonempty bounded closed convex subsets of a nonempty closed convex set $C$ in a real Banach space. We prove that $2e$ is the sharp universal absolute Lipschitz retract constant of $\\mathcal{H}(C)$. A compact convex subset of a separable reflexive Banach space attains it. For Hilbert spaces the sharp bound is $\\sqrt{8e}$, attained for every closed convex set of infinite affine dimension. For compact convex values the constant is below $14$ in separable Banach spaces and can be infinite in nonseparable ones.",
    "source": "arxiv"

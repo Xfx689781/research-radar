@@ -1,7 +1,54 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12741",
+   "title": "Microscopic model for the global spin polarization of $\\Lambda$ hyperons in low-energy heavy-ion collisions",
+   "url": "https://arxiv.org/abs/2612.12741",
+   "authors": [
+    "Yi-Liang Yin",
+    "Wen-Bo Dong",
+    "Dirk H. Rischke",
+    "Qun Wang"
+   ],
+   "label": "arXiv:2612.12741v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A microscopic calculation, using nonlocal nucleon-nucleon collisions near the Λ production threshold and chiral perturbation theory, derives an analytical spin-dependent cross section and compares the resulting Λ global spin polarization with STAR (Au+Au, 3 GeV) and HADES (Ag+Ag, 2.55 GeV) data.",
+    "plain": "When heavy nuclei such as gold smash into each other at low energies, the strange particles they create (Λ hyperons) can end up with their internal spins lined up with each other. This paper builds a theoretical model of the tiny collisions between individual protons and neutrons that produce these particles, and derives a formula for how much alignment results. The authors report that their numbers match measured data from two experiments, which they take as support for their picture.",
+    "why": "Measured spin alignment of hyperons in low-energy collisions has been hard to explain, so a microscopic model that matches two experiments is of interest to people studying how matter behaves under extreme conditions. The text does not show how sensitive the agreement is to the approximations used, so the strength of the evidence should be judged after checking the full paper.",
+    "background": "- Heavy-ion collisions: nuclei like gold smashed together at high speed to briefly create hot, dense matter.\n- Λ hyperon: a short-lived particle containing a strange quark; its spin direction can be measured from how its decay products are emitted.\n- Global spin polarization: an average alignment of spins across all particles produced in one collision, tied to the collision's angular momentum.\n- Threshold energy: the minimum collision energy needed to create a Λ particle at all; the paper studies collisions just above this.\n- Nonlocal collisions: the model treats the colliding nucleons as spread-out wave packets rather than point particles.\n- Chiral perturbation theory: an effective theory of strong interactions used to describe pions and kaons at low energies.\n- STAR and HADES: particle detector collaborations at the RHIC and GSI facilities, respectively.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The global spin polarization of $\\Lambda$ hyperons in low-energy Au+Au collisions is calculated in the framework of nonlocal $NN\\rightarrow N\\Lambda K$ collisions and chiral perturbation theory, where $N$ denotes the nucleon and $K$ the Kaon. At the threshold energy for $\\Lambda$ production in $NN$ collisions, by employing the narrow wave-packet and near-threshold approximations, an analytical formula can be derived for the spin-dependent cross section at a specific impact parameter and therefore for the global spin polarization of the $\\Lambda$ hyperon. The calculation is extended to $NN$ collisions at 3 GeV, a little above the threshold for $\\Lambda$ production, without using the near-threshold approximation. The numerical results agree with the experimental data for Au+Au collisions at 3 GeV by the STAR collaboration and Ag+Ag collisions at 2.55 GeV by the HADES collaboration, which provides strong evidence for nonlocal $NN$ collisions near (or slightly above) the threshold of $\\Lambda$ production as a possible explanation for the measured global spin polarization of hyperons in low-energy heavy-ion collisions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12842",
+   "title": "Production Rate for Polarised Dileptons from Quark-Gluon Plasma",
+   "url": "https://arxiv.org/abs/2612.12842",
+   "authors": [
+    "Moulindu Kundu",
+    "Aritra Bandyopadhyay",
+    "Victor E. Ambrus"
+   ],
+   "label": "arXiv:2612.12842v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper derives a dilepton production rate from quark-gluon plasma that is resolved by the spin vectors of the lepton and antilepton, and reports that opposite-spin pairs are favoured, with the effect growing with lepton mass.",
+    "plain": "Heavy particles called quarks and gluons briefly form a very hot, dense soup, the quark-gluon plasma, in collisions at particle accelerators. This paper asks how often that soup produces pairs of a lepton and its antiparticle (such as an electron and a positron), and it tracks the spin of each member of the pair, a kind of built-in orientation. The authors report that pairs with opposite spin orientations come out more often than pairs with aligned spins, and that this difference becomes larger for heavier leptons.",
+    "why": "Dileptons are used by researchers as a probe of the plasma's conditions, because they escape the hot medium largely unchanged. Showing that spin orientation changes the rate adds a new detail that measurements could in principle check, though the text alone does not establish how large the effect would be in experiments.",
+    "background": "- Quark-gluon plasma (QGP): a state of matter with free quarks and gluons, thought to exist at extreme temperatures such as those in heavy-ion collisions.\n- Dilepton: a lepton (e.g. electron or muon) paired with its antiparticle, produced in the plasma and measured in detectors.\n- Production rate: how many such pairs are created per unit time and volume at a given temperature.\n- Photon self-energy and current-current correlator: standard theoretical quantities from which the rate is usually computed.\n- Tensors (photonic and leptonic): mathematical objects whose contraction gives the rate; here the leptonic tensor is written using spin vectors.\n- Spin vector and rest frame: a direction describing a particle's spin, defined in the frame moving with the particle.\n- Massless limit: the case where the lepton mass goes to zero; the authors state the rate has a smooth limit there.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Dileptons (lepton-antilepton pairs) are considered to be an important observable, in the context of studying the characteristics of quark gluon plasma (QGP). Historically the Dilepton Production Rate (DPR) is expressed in terms of the thermal expectation value of the current-current correlator or the imaginary part of the photon self-energy. Evaluation of DPR involves contraction of two rank-2 tensors: the Photonic Tensor and the Leptonic Tensor. To account explicitly for individual polarisation states, we express the rate as a function of the local rest frame lepton and antilepton spin vector. We find that lepton-antilepton pairs with opposite spin orientations are produced more abundantly than pairs with aligned spins. This asymmetry in the production rates becomes increasingly pronounced with increasing lepton mass. Even though our formalism defines the spin vector only for massive particles, we show that the massless limit for the rate can be taken smoothly.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11368",
    "title": "The polarization of thermal dileptons emitted in high-energy heavy-ion collisions",
@@ -17,12 +64,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Computes the polarization (angular anisotropy) of thermal lepton pairs from virtual photons emitted in heavy-ion collisions, including next-to-leading-order strong-interaction corrections and partonic sources only.",
-    "plain": "When heavy nuclei collide at very high energy, they briefly create a hot soup of matter, and that soup gives off virtual photons that turn into pairs of leptons (such as electron-positron pairs). This paper looks at the direction pattern of those pairs, which depends on the conditions where they were produced. The authors find that higher-order corrections to the calculated emission rates matter, and they estimate how the pairs' angular pattern varies with their mass and transverse momentum.",
-    "why": "The lepton pairs leave the collision without being strongly disturbed, so their yield and angular pattern may carry information about the earliest, hottest stage of the collision. The text does not say how well this could be measured, so the practical reach of these predictions is uncertain from the abstract alone.",
+    "ai": true,
     "background": "- Heavy-ion collisions: experiments that smash heavy atomic nuclei together at near light speed to create a short-lived hot, dense state of matter.\n- Virtual photon: a transient, unobservable carrier of the electromagnetic force; it can decay into a lepton-antilepton pair.\n- Dilepton: such a pair, here typically electron and positron (or muon pair).\n- Thermal emission: radiation given off by a hot medium in equilibrium-like conditions, rather than from initial hard collisions.\n- Polarization / angular distribution: the preferred direction in which the pair's leptons fly out; it encodes the local conditions where the photon was made.\n- Next-to-leading order (NLO) corrections: refinements to a perturbative calculation that add the next level of terms in the strong-force coupling.\n- Partonic sources: emission computed from quarks and gluons rather than from hadrons.\n- Invariant mass and transverse momentum: standard kinematic variables describing the pair's total mass and its momentum perpendicular to the beam.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Computes the polarization (angular anisotropy) of thermal lepton pairs from virtual photons emitted in heavy-ion collisions, including next-to-leading-order strong-interaction corrections and partonic sources only.",
+    "plain": "When heavy nuclei collide at very high energy, they briefly create a hot soup of matter, and that soup gives off virtual photons that turn into pairs of leptons (such as electron-positron pairs). This paper looks at the direction pattern of those pairs, which depends on the conditions where they were produced. The authors find that higher-order corrections to the calculated emission rates matter, and they estimate how the pairs' angular pattern varies with their mass and transverse momentum.",
+    "why": "The lepton pairs leave the collision without being strongly disturbed, so their yield and angular pattern may carry information about the earliest, hottest stage of the collision. The text does not say how well this could be measured, so the practical reach of these predictions is uncertain from the abstract alone."
    },
    "abstract": "Part of the electromagnetic radiation which appears during the relativistic collisions of nuclei manifests itself as virtual photons which eventually convert into lepton pairs. The importance of next-to-leading order (NLO) corrections in the strong interaction coupling to the computed electromagnetic thermal emission rates is emphasized. Considering only partonic sources, the polarization of those dileptons is computed in one of the popular reference frames used in such studies. The angular distribution of the thermal dileptons is affected by the local conditions at emission, and the parameter which contains this information is evaluated as a function of dilepton invariant mass and transverse momentum. The extent to which the dilepton yield and polarization distribution reveal conditions prevailing in the early stages of the collision process is discussed.",
    "source": "arxiv"
@@ -40,12 +87,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A kernel-free complex momentum representation method, using Gauss-Legendre quadrature on a complex momentum contour and regular Coulomb basis functions, is applied to alpha-nucleus scattering with complex optical potentials to get elastic observables and S-matrix resonance poles from one diagonalization.",
-    "plain": "This paper describes a new numerical way to calculate how a small charged particle (an alpha particle, i.e. a helium nucleus) scatters off an atomic nucleus, and to locate the short-lived resonance states that scattering can reveal. The authors reshape the calculation so that the long-range electric repulsion is handled exactly, which removes a troublesome divergent term from the equations. They test it on alpha scattering from silicon-28 and indium-113 and report agreement with an established method and with measured angular distributions.",
-    "why": "Resonance poles and elastic scattering usually need separate calculations, so getting both from one diagonalization could simplify such work if the approach holds up more widely. The text claims it extends naturally to coupled channels and breakup, but those extensions are stated only as possibilities and are not demonstrated here.",
+    "ai": true,
     "background": "- Scattering: sending a particle at a target and measuring where it goes; the angular distribution is the pattern of outgoing counts versus angle.\n- Optical potential: a complex-valued effective interaction standing in for the many-body nuclear forces; the imaginary part represents loss of flux to other reactions.\n- Coulomb interaction: the long-range electric repulsion between charged particles, which makes naive numerical methods diverge.\n- Partial waves: decomposition of scattering by orbital angular momentum; each gets its own S-matrix.\n- S-matrix poles: complex-energy singularities that correspond to resonances (short-lived states), with the real part giving energy and the imaginary part related to width.\n- Optical theorem: a conservation-of-flux relation linking total scattering to forward scattering.\n- Numerov method and Jost function: established numerical reference techniques for solving the radial scattering equation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A kernel-free complex momentum representation method, using Gauss-Legendre quadrature on a complex momentum contour and regular Coulomb basis functions, is applied to alpha-nucleus scattering with complex optical potentials to get elastic observables and S-matrix resonance poles from one diagonalization.",
+    "plain": "This paper describes a new numerical way to calculate how a small charged particle (an alpha particle, i.e. a helium nucleus) scatters off an atomic nucleus, and to locate the short-lived resonance states that scattering can reveal. The authors reshape the calculation so that the long-range electric repulsion is handled exactly, which removes a troublesome divergent term from the equations. They test it on alpha scattering from silicon-28 and indium-113 and report agreement with an established method and with measured angular distributions.",
+    "why": "Resonance poles and elastic scattering usually need separate calculations, so getting both from one diagonalization could simplify such work if the approach holds up more widely. The text claims it extends naturally to coupled channels and breakup, but those extensions are stated only as possibilities and are not demonstrated here."
    },
    "abstract": "We present a kernel-free method for nuclear reactions combining the complex momentum representation with complex optical potentials. The momentum contour is discretized by Gauss-Legendre quadrature, with basis functions built from regular Coulomb functions at contour momenta and contour-dependent Sommerfeld parameters. Since all basis states share the point-Coulomb eigenvalue, the kinetic-plus-point-Coulomb Hamiltonian is strictly diagonal and only the short-range residual potential enters the matrix elements, removing the divergent Coulomb kernel. Scattering amplitudes follow from Born decomposition, solved by LU or spectral decomposition, the latter directly yielding resonance poles. For 30 MeV $\\alpha+{}^{28}\\mathrm{Si}$, both routes agree to $10^{-11}$ in amplitude and match Numerov results to the published four-digit precision. For $\\alpha+{}^{113}\\mathrm{In}$ at 16.1-32 MeV, the method reproduces measured angular distributions and satisfies the Coulomb-subtracted optical theorem at round-off level. One diagonalization gives all 25 partial-wave $S$-matrix poles, each verified by an independent Jost-function search to $10^{-13}$. Resonance poles and elastic observables thus emerge from a single calculation, and the contour construction extends naturally to coupled channels and breakup.",
    "source": "arxiv"

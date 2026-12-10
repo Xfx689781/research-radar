@@ -1,7 +1,54 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12685",
+   "title": "Comment on \"The dark companion of J0008+0128 need not be a supermassive neutron star\"",
+   "url": "https://arxiv.org/abs/2612.12685",
+   "authors": [
+    "Xinlin Zhao",
+    "Song Wang",
+    "Xiaohong Yang",
+    "Jifeng Liu"
+   ],
+   "label": "arXiv:2612.12685v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A comment disputing Stevenson (2026) argues that the dark companion of the giant star system J0008+0128 is still plausibly a supermassive neutron star, using APOKASC-3 calibration and joint Gaia DR4 astrometry plus radial-velocity fitting.",
+    "plain": "A distant star system called J0008+0128 has an invisible companion that could be an unusually heavy neutron star, the dense collapsed core of a dead star. A earlier paper argued the companion need not be that heavy. This comment re-checks the mass of the visible giant star and fits the motion of the system, and concludes the companion's mass is most likely about twice the Sun's.",
+    "why": "Whether an object this massive is a neutron star or something else matters for how dense matter can get, but the text reports only one system and a mass estimate with a range, so its weight rests on the fit's assumptions. It is a specific back-and-forth between two analyses rather than a broad new finding.",
+    "background": "- Neutron star: the collapsed core left after a massive star explodes; normally about 1.4 times the Sun's mass, so a \"supermassive\" one would be well above that.\n- Dark companion: an object orbiting a visible star that gives off no light we can see, identified by how the visible star wobbles.\n- Radial velocity (RV): how fast a star moves toward or away from us, measured from Doppler shifts of its light.\n- Astrometry: precise measurement of a star's position on the sky over time; Gaia is the space telescope doing this, and DR4 is its upcoming data release.\n- Inclination: the tilt of an orbit relative to our line of sight; it sets how much the companion's true mass exceeds the minimum inferred from RV alone.\n- APOKASC-3: a catalogue of giant stars with well-measured surface temperature, gravity and composition, used here to calibrate mass estimates.\n- DistMass: a method that estimates a star's mass from its distance and brightness; the comment says it underestimates giant masses.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recently, Stevenson (2026) suggested that the dark companion of J0008+0128 need not be a supermassive neutron star. In this comment, we present a more comprehensive analysis of the masses of the visible star and the neutron star in J0008+0128. Based on the APOKASC-3 sample, we find that DistMass, as used by Stevenson (2026), systematically underestimates the masses of giants. Therefore, for an individual giant, the gravitational mass derived from well-calibrated atmospheric parameters is more reliable than the DistMass estimate. In addition, using the {\\it Gaia} DR4 epoch astrometry, we performed a joint fit of the astrometric and RV data, obtaining an inclination of $\\sim$94$^{\\rm o}$ and a neutron star mass of $1.7$--$2.5\\,M_{\\odot}$, with a best estimate of $2\\pm0.1\\,M_{\\odot}$. Consequently, J0008+0128 remains a strong candidate for hosting a supermassive neutron star.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13571",
+   "title": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+   "url": "https://arxiv.org/abs/2612.13571",
+   "authors": [
+    "S. Adduci Faria",
+    "R. Alves Batista",
+    "E. M. de Gouveia Dal Pino"
+   ],
+   "label": "arXiv:2612.13571v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A numerical study of how cosmic rays diffuse through galaxy clusters with different dynamical states, comparing a central injection source against sources traced by the intracluster gas, and how each setup shapes the resulting high-energy neutrino flux.",
+    "plain": "This paper looks at very energetic particles called cosmic rays moving through huge clusters of galaxies. The authors simulated how these particles spread out in clusters at different stages of their history and asked where they were injected. They found that putting the particle sources at the cluster centre yields about four times more neutrinos than spreading the sources in proportion to the gas, even when the total injected power is the same.",
+    "why": "It suggests that where cosmic rays are injected, and the gas they pass through, matter as much as how much energy they carry, which is useful for interpreting future neutrino and gamma-ray maps of clusters. The text does not say how these predictions compare with actual neutrino observations, so the practical link is uncertain.",
+    "background": "- Cosmic rays: fast-moving charged particles, mostly protons, arriving from space.\n- Neutrinos: nearly massless, electrically neutral particles that pass through matter easily; they are made when cosmic rays collide with gas.\n- Galaxy cluster: the largest gravitationally bound objects, containing hot, thin gas (the intracluster medium) and dark matter.\n- Dynamical state: whether a cluster is relaxed (settled), merging with another, or just after a merger.\n- Diffusive transport: particles scattering off magnetic-field irregularities and spreading out in a random-walk-like way.\n- Differential neutrino flux: how many neutrinos arrive per unit area, time and energy, as a function of energy.\n- Simulation-based study: results come from numerical models with assumed inputs, not direct observations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Galaxy clusters stand out as natural laboratories for studying the acceleration and propagation of high-energy cosmic rays. These environments host large-scale shocks and turbulence capable of accelerating cosmic rays to very high energies, while their size and magnetic fields can confine these particles for long periods. This confinement allows cosmic rays to interact with the intracluster gas and produce high-energy neutrinos and gamma rays. In this work, we numerically investigate the diffusive transport of cosmic rays in galaxy clusters with different dynamical states and compare two spatial distributions of sources: a central source and sources distributed in proportion to the baryon density of the intracluster medium. We find that, for the same total injected cosmic-ray luminosity, the central-source configuration produces a differential neutrino flux approximately four times that of the extended-source configuration within the same environment. The projected intensity maps and angular distributions of the flux further show that configurations with comparable production levels can nevertheless exhibit distinct spatial distributions. Among the systems with extended sources, the neutrino flux is higher in the relaxed cluster, while the spectra have similar shapes in all three environments. The merging and post-merger systems produce comparable fluxes but differ in the spatial and angular distributions of the emission. Our results show that neutrino production depends not only on the power injected into cosmic rays, but also on where within the cluster these particles are injected and on the properties of the gas they traverse during transport.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.11045",
    "title": "Black Hole Spins from Ringdown Gravitational Waves",
@@ -13,12 +60,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A review of how black hole spins can be measured from the ringdown gravitational waves of merger remnants, covering GW150914, GW190521, GW231123 and GW250114, and the sensitivity of those spin measurements to mode identification, analysis start time and modeling assumptions.",
-    "plain": "When two black holes merge, the newly formed black hole rings like a struck bell, sending out gravitational waves whose pitch and fade rate depend on how fast the new black hole spins. This review explains the theory and methods used to read those signals and compares published spin estimates for four notable detected events. It finds that two events agree well with predictions from the full merger, while two others can be explained in more than one way, giving quite different results.",
-    "why": "Gravitational-wave ringdown offers an independent way to check the spins of black holes and the models used to describe mergers. The review is useful because it is candid about where the measurements are fragile; the text does not indicate broader implications beyond that.",
+    "ai": true,
     "background": "- Gravitational waves: ripples in spacetime produced by accelerating massive objects, detected by LIGO, Virgo and KAGRA.\n- Binary black hole merger: two black holes spiral together and combine; the final stage is the \"ringdown,\" when the remnant settles down.\n- Quasinormal modes: the characteristic tones of the remnant, each with a frequency (pitch) and damping rate (how quickly it fades); these depend on the remnant's mass and spin.\n- Mode identification: deciding which tone a given signal component corresponds to, which can change the inferred spin.\n- Analysis start time: the moment from which the ringdown model is fitted; choosing it differently can change results.\n- Black hole spin: how fast and in which direction a black hole rotates, often given as a dimensionless number between 0 and 1.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A review of how black hole spins can be measured from the ringdown gravitational waves of merger remnants, covering GW150914, GW190521, GW231123 and GW250114, and the sensitivity of those spin measurements to mode identification, analysis start time and modeling assumptions.",
+    "plain": "When two black holes merge, the newly formed black hole rings like a struck bell, sending out gravitational waves whose pitch and fade rate depend on how fast the new black hole spins. This review explains the theory and methods used to read those signals and compares published spin estimates for four notable detected events. It finds that two events agree well with predictions from the full merger, while two others can be explained in more than one way, giving quite different results.",
+    "why": "Gravitational-wave ringdown offers an independent way to check the spins of black holes and the models used to describe mergers. The review is useful because it is candid about where the measurements are fragile; the text does not indicate broader implications beyond that."
    },
    "abstract": "Black hole spins are imprinted on the ringdown gravitational waves produced by the remnant in a black hole merger. The frequencies and damping rates of the ringdown waves encode properties of the remnant black hole, while their amplitudes and phases can carry traces of the binary components. I review the basic theory and practice behind these observations, followed by some salient results from exceptional LIGO-Virgo-KAGRA events GW150914, GW190521, GW231123, and GW250114. I compare analysis methods and published spin measurements, emphasizing their dependence on mode identification, analysis start time, and modeling assumptions. GW150914 and GW250114 yield remnant spins broadly consistent with predictions from the full coalescence, whereas GW190521 and GW231123 admit competing mode interpretations that imply substantially different remnant properties. I also discuss how mode excitation and polarization can reveal information about the progenitor spins, and the limitations of current measurements. These observations illustrate the value of ringdown as a complementary probe of black hole spins and a check on models of the full coalescence.",
    "source": "arxiv"
@@ -35,12 +82,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Numerical computation of gravitational quasinormal mode frequencies for rotating black holes embedded in dark-matter halos, with both metric and halo fluid perturbed, finding the shift is largely degenerate with a Kerr black hole of altered mass and spin.",
-    "plain": "The paper asks how a surrounding cloud of dark matter would change the \"ringing\" a black hole makes after it is disturbed, the faint gravitational-wave tones that fade away like a struck bell. The authors solved the full Einstein equations numerically for spinning black holes sitting in dark-matter halos, letting both spacetime and the halo's fluid respond. They report that most of the change in the tone frequency can be mimicked by an ordinary spinning black hole with a different inferred mass and spin.",
-    "why": "If dark matter around black holes shifts their ringing tones, future gravitational-wave measurements could be misread as a black hole of the wrong mass or spin. The text suggests independent electromagnetic measurements of mass or spin could help separate these effects; the broader astrophysical implications are not spelled out in the text.",
+    "ai": true,
     "background": "- Quasinormal modes: the decaying gravitational-wave oscillations a black hole emits after a disturbance, set by its mass and spin.\n- Kerr black hole: the standard model of a rotating black hole in general relativity, described by mass and spin alone.\n- Dark-matter halo: a diffuse, invisible mass distribution surrounding a galaxy or black hole, here modeled as a fluid.\n- Light ring: the circular orbit where light can travel around the black hole; its properties largely control the ringing frequency.\n- Degeneracy: when two different physical causes produce the same observable signal, so the data alone cannot tell them apart.\n- Einstein equations: the equations of general relativity linking spacetime geometry to matter and energy.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Numerical computation of gravitational quasinormal mode frequencies for rotating black holes embedded in dark-matter halos, with both metric and halo fluid perturbed, finding the shift is largely degenerate with a Kerr black hole of altered mass and spin.",
+    "plain": "The paper asks how a surrounding cloud of dark matter would change the \"ringing\" a black hole makes after it is disturbed, the faint gravitational-wave tones that fade away like a struck bell. The authors solved the full Einstein equations numerically for spinning black holes sitting in dark-matter halos, letting both spacetime and the halo's fluid respond. They report that most of the change in the tone frequency can be mimicked by an ordinary spinning black hole with a different inferred mass and spin.",
+    "why": "If dark matter around black holes shifts their ringing tones, future gravitational-wave measurements could be misread as a black hole of the wrong mass or spin. The text suggests independent electromagnetic measurements of mass or spin could help separate these effects; the broader astrophysical implications are not spelled out in the text."
    },
    "abstract": "We compute the gravitational quasinormal modes of rotating black holes in dark-matter halos by perturbing both the metric and the halo's fluid about numerical solutions to the full Einstein equations. We find that most of the halo-induced quasinormal-mode frequency shift can be reproduced by a Kerr black hole with a larger inferred mass and a smaller dimensionless spin. Relative to a redshifted Kerr reference frequency constructed from the horizon properties, the residual fractional frequency shift scales approximately with a dimensionless measure of the halo density at the light ring. Independent electromagnetic measurements of the black-hole mass or spin could help break this degeneracy.",
    "source": "arxiv"

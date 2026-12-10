@@ -1,7 +1,50 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13191",
+   "title": "Rings of hyperelliptic and Siegel modular forms of genus three",
+   "url": "https://arxiv.org/abs/2612.13191",
+   "authors": [
+    "Fabien Cl\\'ery",
+    "Gerard van der Geer"
+   ],
+   "label": "arXiv:2612.13191v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper determines the full ring of scalar-valued modular forms on the moduli space of genus-three hyperelliptic curves, giving 26 generators, shows the ring is Cohen-Macaulay, and notes its use for the ring of degree-three Siegel modular forms.",
+    "plain": "The paper studies a family of geometric shapes (curves of genus three that are \"hyperelliptic\", meaning they have a special two-to-one map onto a simple line-shaped curve) and the functions that behave nicely across that family. The authors work out a complete list of 26 basic building-block functions from which all such functions can be built. They also show the resulting algebraic structure has a regularity property called Cohen-Macaulay, which the text says can be used to determine the analogous ring for Siegel modular forms of degree three.",
+    "why": "Finding an explicit generating set and showing good algebraic structure is a concrete, checkable result in this area. Its stated application is to Siegel modular forms of degree three, a central object in number theory, though the text itself does not spell out further consequences.",
+    "background": "- Modular forms: highly symmetric functions on a space of shapes or lattices, studied in number theory.\n- Moduli space: the space whose points are the isomorphism classes of a family of geometric objects (here, curves).\n- Genus: the number of \"holes\" in a surface; genus three curves are the setting here.\n- Hyperelliptic curve: a genus-three curve with a special two-to-one map to the line, which makes it simpler to describe.\n- Ring of modular forms: all such functions, closed under addition and multiplication; a \"generating set\" is a finite list from which every element is built.\n- Cohen-Macaulay: a technical algebraic regularity condition on a ring, indicating it is well-behaved.\n- Siegel modular forms: a higher-dimensional generalization of modular forms.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We determine the ring of scalar-valued modular forms on the moduli space of hyperelliptic curves of genus three. We give 26 generators and show that this ring is a Cohen-Macaulay ring. It can be used to determine the ring of Siegel modular forms of degree three.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12614",
+   "title": "Jacobi forms and Siegel modular forms of half-integral weight for higher levels",
+   "url": "https://arxiv.org/abs/2612.12614",
+   "authors": [
+    "Tomoyoshi Ibukiyama"
+   ],
+   "label": "arXiv:2612.12614v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper extends the known correspondence between index-one Jacobi forms for the full Jacobi group and plus-space Siegel modular forms of half-integral weight and level 4, to congruence subgroups of arbitrary level N, via a Hecke-equivariant isomorphism covering holomorphic and skew-holomorphic forms, any degree, vector-valued weights and characters.",
+    "plain": "This paper deals with two families of special functions that mathematicians use to study symmetries of higher-dimensional shapes and number patterns. For a long time it has been known that one family (Jacobi forms of index one, full level) matches up with a special subspace of the other family (Siegel modular forms of half-integral weight, level 4). The authors extend this matching to a much wider setting, with a general level N and more general types of symmetry, and show the correspondence respects the Hecke operators, which are the standard tools that act on these functions.",
+    "why": "Dictionaries that translate between two families of modular objects let results proved in one setting be transferred to the other, which is why such correspondences are studied. The text itself does not show specific applications, so the broader impact is uncertain from this abstract alone.",
+    "background": "- Modular forms: highly symmetric complex functions under a group of transformations, central to number theory.\n- Level N: a congruence condition that restricts the symmetry group to matrices with certain entries divisible by N; larger level means a more restricted group.\n- Siegel modular forms: generalizations of modular forms to several complex variables (the \"degree\" counts the number of variables).\n- Jacobi forms: functions of both a complex variable and a modular variable, with an \"index\" controlling their transformation behaviour.\n- Half-integral weight: a weight that is a half-odd-integer, a finer grading of how forms transform.\n- Plus-subspace: a special subspace cut out by a symmetry condition, here the one matching Jacobi forms.\n- Hecke equivariant: the correspondence commutes with Hecke operators, the standard families of operators acting on these spaces.\n- Skew-holomorphic: a variant where one part of the function is complex-conjugated.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "It is well known that the space of Jacobi forms of index one for the full Jacobi group of any degree correspond bijectively with the plus-subspace of Siegel modular forms of half-integral weight of level $4$. We generalize this completely to the case of congruence subgroups of any level $N$. That is, we will show a Hecke equivariant correspondence between holomorphic or skew-holomorphic Jacobi forms of $\\Gamma_0(N)$ of index one and the plus-subspace of Siegel modular forms of half-integral weight of $\\Gamma_0(4N)$ of any degree including the case of any vector valued weight and with characters.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10122",
    "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold I: The Prym Map",
@@ -13,12 +56,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper shows that, for cyclic triple covers of a complex elliptic curve branched at four points, the polarized Prym variety with its induced automorphism determines the cover, and that the Prym map identifies the moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold.",
-    "plain": "The paper studies a family of geometric objects: three-sheeted \"wrapped\" surfaces built over a torus-shaped curve, branched at four points. It asks whether a companion object, the Prym variety, carries enough information to recover the original cover and its parameters. The authors show that it does, and they link the space of these covers to a known type of higher-dimensional symmetric space.",
-    "why": "The result gives a precise dictionary between a classification problem about covers and a known family of modular objects, which is the kind of link that can make both sides easier to study. The text does not describe applications beyond this identification, so its wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Elliptic curve: a torus-like smooth curve over the complex numbers, which can be written in Hesse form.\n- Cyclic triple cover: a surface mapping to the curve with three sheets, where going around a branch point cycles the sheets; the cube root defines it.\n- Branch points: points where the sheets come together.\n- Prym variety: a lower-dimensional abelian variety attached to a cover, used to study its structure.\n- Moduli space: the space whose points are the isomorphism classes of the objects being studied.\n- Hermitian modular fourfold: a four-dimensional complex analogue of classical modular forms and symmetric spaces; the paper's title refers to this as \"I\", so it is the first part of a series.\n- Theta functions: special analytic functions on the Prym variety used here to write down explicit coefficients.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that, for cyclic triple covers of a complex elliptic curve branched at four points, the polarized Prym variety with its induced automorphism determines the cover, and that the Prym map identifies the moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold.",
+    "plain": "The paper studies a family of geometric objects: three-sheeted \"wrapped\" surfaces built over a torus-shaped curve, branched at four points. It asks whether a companion object, the Prym variety, carries enough information to recover the original cover and its parameters. The authors show that it does, and they link the space of these covers to a known type of higher-dimensional symmetric space.",
+    "why": "The result gives a precise dictionary between a classification problem about covers and a known family of modular objects, which is the kind of link that can make both sides easier to study. The text does not describe applications beyond this identification, so its wider significance is unclear from the abstract alone."
    },
    "abstract": "We study smooth cyclic triple covers of a complex elliptic curve that are branched at four points. Both the elliptic curve and the four branch points vary. We show that the polarized Prym variety with its induced automorphism determines the cover with its chosen deck generator. Moreover, the Prym map identifies the coarse moduli space of these covers with the complement of an irreducible divisor in a Hermitian modular fourfold. On a dense open subset of the moduli space, we recover the elliptic curve in Hesse form from three lines whose coefficients are values of theta functions on the Prym variety. These lines also recover the branch divisors and the cube root that defines the cover.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper classifies when weight 1/2 and 3/2 (weakly holomorphic and mock) modular forms with rational coefficients have simple congruences at infinitely many primes, showing these are exactly the unary theta series combinations, and applies this to specific mock theta functions and the spt_omega function.",
-    "plain": "The paper studies a pattern in the coefficients of certain infinite series that arise in number theory: whether, for a prime number, all coefficients on some fixed residue class (remainders when divided by that prime) are zero. It proves that for forms of weight 1/2 and 3/2 with rational coefficients, this happens for infinitely many primes exactly when the form is built from unary theta series, a specific simple family. The authors then use these results to determine all such patterns for several named functions from the theory of mock theta functions.",
-    "why": "The result gives a complete answer to a classification question, so it is a clean statement rather than a partial one. It connects to the broader study of congruences for partition-type functions and mock theta functions, though the text does not say more about wider impact.",
+    "ai": true,
     "background": "- Fourier series/coefficients: an infinite series whose terms are the sequence of numbers that encode a function.\n- Congruence modulo a prime: two integers agree when their difference is divisible by the prime; \"vanish modulo l\" means every coefficient on that class is divisible by l.\n- Modular forms: highly symmetric functions on the complex plane; weight is a measure of how they transform under those symmetries.\n- Weakly holomorphic forms: modular forms allowed to have poles at the cusp (a boundary point), giving a broader class.\n- Theta series: sums over integer lattice points of exponentials, the classic example of weight 1/2 and 3/2 forms.\n- Mock modular forms: functions that behave like modular forms up to a correction term called the shadow.\n- Mock theta functions: Ramanujan's 20th-century functions with mock modular properties; the paper treats the third-order ones.\n- Smallest parts function spt: a partition-counting function related to counting smallest parts in integer partitions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies when weight 1/2 and 3/2 (weakly holomorphic and mock) modular forms with rational coefficients have simple congruences at infinitely many primes, showing these are exactly the unary theta series combinations, and applies this to specific mock theta functions and the spt_omega function.",
+    "plain": "The paper studies a pattern in the coefficients of certain infinite series that arise in number theory: whether, for a prime number, all coefficients on some fixed residue class (remainders when divided by that prime) are zero. It proves that for forms of weight 1/2 and 3/2 with rational coefficients, this happens for infinitely many primes exactly when the form is built from unary theta series, a specific simple family. The authors then use these results to determine all such patterns for several named functions from the theory of mock theta functions.",
+    "why": "The result gives a complete answer to a classification question, so it is a clean statement rather than a partial one. It connects to the broader study of congruences for partition-type functions and mock theta functions, though the text does not say more about wider impact."
    },
    "abstract": "A Fourier series has a simple congruence modulo a prime $\\ell$ if its coefficients vanish modulo $\\ell$ on some residue class modulo $\\ell$. We prove that a weakly holomorphic modular form of weight $1/2$ or $3/2$ with rational Fourier coefficients admits simple congruences at infinitely many primes if and only if it is a linear combination of unary theta series. The same characterization holds for mock modular forms with rational Fourier coefficients whose shadows lie in the unary theta subspace. In both weights, we also study simple congruences for linear combinations of a fixed finite family of forms, allowing the scalars to depend on $\\ell$. We apply our general results to determine all simple congruences for the third-order mock theta functions $f_{\\mathrm R}$, $\\omega$, and $\\nu$, as well as for the smallest parts function $\\spt_\\omega$.",
    "source": "arxiv"

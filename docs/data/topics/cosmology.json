@@ -1,7 +1,71 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13654",
+   "title": "A model-independent likelihood for the DES 3x2pt analysis",
+   "url": "https://arxiv.org/abs/2612.13654",
+   "authors": [
+    "Marco Raveri",
+    "Rojin Bayati",
+    "Giulia Campailla",
+    "Neel Shah",
+    "Kazuya Koyama",
+    "Sujeong Lee",
+    "Jo\\~ao Rebou\\c{c}as",
+    "Ot\\'avio Alves",
+    "Agn\\`es Fert\\'e",
+    "Joann Jones",
+    "Meng-Xiang Lin",
+    "Jessica Muir",
+    "Judit Prat",
+    "Paul Rogozenski",
+    "David Sanchez Cid",
+    "Jonathan Blazek",
+    "Aurelio Carnero Rosell",
+    "Anna Porredon",
+    "Eusebio Sanchez",
+    "Noah Weaverdyck"
+   ],
+   "label": "arXiv:2612.13654v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper presents a model-independent likelihood for the DES Year 6 3x2pt analysis in Cobaya, which queries the theory code only for distances and the relevant fields (Weyl potential, density and velocity, Newtonian potential) and is applied to a dark energy fluid with clustering beyond LCDM.",
+    "plain": "Large sky surveys measure how galaxies are spread out and how their shapes are bent by gravity, and those measurements are turned into constraints on the contents of the universe. This paper rebuilds the statistical tool used for one such survey (the Dark Energy Survey) so that it makes fewer built-in assumptions about the underlying physics. The authors report that in the standard model the new version gives the same results and runs faster, while in a more general model it shows that the usual assumptions can noticeably bias the answers.",
+    "why": "Assumptions baked into analysis software can quietly shift cosmological conclusions, so a version that lets the theory be varied more freely is useful for testing alternatives to the standard model of cosmology. The text does not indicate wider implications beyond this analysis pipeline, and I cannot judge from the abstract alone how large the bias is in practice.",
+    "background": "- Cosmology studies the large-scale structure and history of the universe.\n- LCDM is the standard model of cosmology, with dark energy as a cosmological constant and cold dark matter.\n- 3x2pt refers to combining three measurements: galaxy clustering and galaxy-galaxy lensing and cosmic shear (how distant galaxy shapes are distorted by foreground mass).\n- A likelihood is the function that scores how well a model's predictions match the data; a posterior is the resulting range of parameter values consistent with the data.\n- Weyl and Newtonian potentials describe how gravity bends light and pulls matter, respectively.\n- Intrinsic alignments are galaxy shape correlations that are not caused by lensing and must be modeled out.\n- Calibration priors are external constraints on survey systematics, such as redshift distributions and shear biases.\n- Cobaya is a software framework for running Bayesian parameter inference; the CMB is the cosmic microwave background, the early-universe afterglow used as a comparison.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a model-independent likelihood for the Dark Energy Survey Year 6 3x2pt analysis, implemented in Cobaya. It queries the theory code only for distances and the spectra of the fields each observable responds to: the Weyl potential for lensing, density and velocity for clustering and the Newtonian potential for intrinsic alignments. Its defaults reproduce the official pipeline and in LCDM the model-independent options leave the posteriors unchanged, while being faster. We show a worked example beyond LCDM that uses the likelihood to constrain a dark energy fluid with clustering. In this example we find, as expected, that the standard likelihood assumptions can significantly bias the constraints. We then discuss the statistical properties of the posteriors we obtain: their goodness of fit as a whole and in their parts, the compatibility with the calibration priors, their best-measured parameter combinations and their agreement with the cosmic microwave background.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12937",
+   "title": "A systematic test of redshift-dependent luminosity evolution in Type Ia supernovae",
+   "url": "https://arxiv.org/abs/2612.12937",
+   "authors": [
+    "Jian Hu",
+    "Chen Wang",
+    "Yi Liu",
+    "Jianping Hu"
+   ],
+   "label": "arXiv:2612.12937v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A systematic test, using public SH0ES and Pantheon+ data with full covariance propagation, of whether the absolute magnitude of Type Ia supernovae drifts or steps with redshift, and how that affects the inferred Hubble constant.",
+    "plain": "Astronomers use exploding stars called Type Ia supernovae as standard lamps to measure how fast the universe is expanding, but two groups disagree on the answer (the \"Hubble tension\"). One proposed explanation is that these supernovae get intrinsically brighter or dimmer with distance, so this paper checks that idea against public data. It finds no statistically convincing evidence for such a change in the publicly available datasets.",
+    "why": "If supernova brightness changed with cosmic distance, it could partly explain the disagreement over the expansion rate, so testing that claim matters. The paper's main message is caution: apparent signals depend heavily on a few very nearby supernovae and on uncertainty in how galaxies move on their own.",
+    "background": "- Type Ia supernovae: exploding white dwarf stars whose peak brightness is treated as nearly uniform, so their apparent brightness indicates distance.\n- Hubble constant (H0): the current expansion rate of the universe, in km/s/Mpc. The \"Hubble tension\" is the gap between values from nearby distance ladders (SH0ES) and from the early universe.\n- Absolute magnitude M_B: the intrinsic brightness used to calibrate supernovae; a redshift-dependent shift would bias distance estimates.\n- Redshift (z): a measure of how much light is stretched by cosmic expansion, used as a proxy for distance.\n- Pantheon+ and SH0ES: public compilations of supernova data and likelihoods used in the analysis.\n- Covariance propagation: carrying through the statistical correlations between measurement errors.\n- Peculiar velocity: a galaxy's own motion relative to the smooth expansion; it adds scatter to distance estimates at low redshift.\n- Look-elsewhere and multiplicity corrections: adjustments that prevent false positives when many models or cuts are tried.\n- Injection test: inserting simulated signals into the data to measure how often a real effect would be detected.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The possible redshift evolution of the standardized Type Ia supernova absolute magnitude $M_B$ has important implications for the Hubble tension. However, its statistical significance and robustness remain uncertain. We investigate this possibility using the public SH0ES and Pantheon+ likelihood products, with full covariance propagation. For the coupled SH0ES R22 distance ladder ($0.0233<z_{\\rm HD}<0.15$), a linear drift yields $\\epsilon=-0.14\\pm0.24\\;\\mathrm{mag}\\,z^{-1}$ and $H_0=72.80\\pm1.08$ km/s/Mpc. These results remain consistent with constant $M_B$ across different redshift cuts and survey subsets. For the Pantheon+ sample ($z_{\\rm HD}>0.01$), we test three transition templates: a saturating ramp, an abrupt step, and a delayed ramp. Their low-$H_0$ global optima are strongly influenced by 62 light curves in $0.01<z_{\\rm HD}<0.015$. None of the templates reaches statistical significance after look-elsewhere calibration or familywise multiplicity control. Their signals also weaken when the peculiar-velocity dispersion is increased. Injection tests further show limited detection power ($42\\%$--$50\\%$) at the observed low-redshift transition scales. Within the adopted public data products, we find no significant evidence for $M_B$ evolution. These results highlight the sensitivity of transition signals to nearby supernovae and peculiar-velocity uncertainties. Caution is therefore warranted when invoking supernova luminosity evolution to explain the Hubble tension.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09262",
    "title": "Early Dark Energy Realization from a Kination-modified Axion Model",
@@ -13,12 +77,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A phenomenological model in which an axion field has a non-canonical (k-essence) kinetic term, so that it acts as early dark energy during late radiation domination, with the authors showing this numerically but only at a qualitative level.",
-    "plain": "This paper studies a theoretical model of a hypothetical particle-like field, the axion, that might briefly act like a form of \"dark energy\" in the early universe. The authors tune how the field's energy depends on its motion so that it behaves normally during inflation and then changes behavior shortly before matter took over from radiation as the main content of the universe. They report numerical runs showing that, depending on starting conditions and parameter values, the field's overall pressure-to-energy ratio can shift smoothly or in an oscillating way. The authors say they did not check how the model clusters matter or affects the cosmic microwave background, so the work is qualitative.",
-    "why": "Early dark energy is one proposed way to ease a known tension between early-universe and late-universe measurements of how fast the universe expands. This paper offers one possible construction, but the text does not show that it resolves that tension, and the missing checks against cosmic microwave background data mean its observational relevance is uncertain.",
+    "ai": true,
     "background": "- Axion: a hypothetical light field proposed in particle physics, often a candidate for dark matter.\n- Inflation: a brief, very rapid expansion of the early universe.\n- Radiation and matter domination: eras in which radiation or matter, respectively, dominated the universe's energy content.\n- Equation of state parameter w: the ratio of pressure to energy density; 1/3 for radiation, 0 for matter, and negative values for dark-energy-like behavior.\n- Quintessence and k-essence: dynamic dark-energy fields; k-essence has a kinetic term that is not the standard quadratic form.\n- Early dark energy (EDE): a component that briefly contributes before recombination, proposed in connection with the Hubble tension.\n- Cosmic microwave background (CMB): the leftover radiation from the early universe, used to test cosmological models.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A phenomenological model in which an axion field has a non-canonical (k-essence) kinetic term, so that it acts as early dark energy during late radiation domination, with the authors showing this numerically but only at a qualitative level.",
+    "plain": "This paper studies a theoretical model of a hypothetical particle-like field, the axion, that might briefly act like a form of \"dark energy\" in the early universe. The authors tune how the field's energy depends on its motion so that it behaves normally during inflation and then changes behavior shortly before matter took over from radiation as the main content of the universe. They report numerical runs showing that, depending on starting conditions and parameter values, the field's overall pressure-to-energy ratio can shift smoothly or in an oscillating way. The authors say they did not check how the model clusters matter or affects the cosmic microwave background, so the work is qualitative.",
+    "why": "Early dark energy is one proposed way to ease a known tension between early-universe and late-universe measurements of how fast the universe expands. This paper offers one possible construction, but the text does not show that it resolves that tension, and the missing checks against cosmic microwave background data mean its observational relevance is uncertain."
    },
    "abstract": "In this work we present a phenomenological model of a $k$-essence deformed axion, which contains non-canonical kinetic terms. The model is engineered in such a way so that primordially and during the inflationary regime, the canonical kinetic term dominates, however during the late stages of the radiation domination era, and prior to matter/radiation equality, the non-canonical kinetic term dominates and in effect the axion develops an early dark energy quintessential phase. We show numerically that this scenario is realized and also we show that depending on the initial conditions and the values of the free parameters, the total equation of state parameter can deform smoothly from its radiation domination value $w_{tot}=1/3$ to either the matter domination value $w_{tot}=0$ or an early quintessential dark energy value, which in turn deforms in an oscillating way to the matter domination value $w_{tot}=0$. Thus this model shows that a phenomenological realization of the axion early dark energy can be achieved with non-canonical kinetic terms, however we did not examine the clustering properties during the EDE deformation and also the effects on the cosmic microwave background radiation, the analysis stays at a qualitative level.",
    "source": "arxiv"
@@ -40,12 +104,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Forecasts and data analysis showing that fast radio burst dispersion measurements combined with galaxy clustering can help distinguish two dark-energy models (w0waCDM and coupled quintessence) that produce nearly identical expansion histories but differ in how cosmic structure grows.",
-    "plain": "Astronomers have recently seen hints that dark energy, the mysterious force speeding up the universe's expansion, may change over time. Several models can match the expansion history equally well, so this paper asks whether other measurements can tell them apart. The authors show that fast radio bursts, brief flashes of radio waves from distant sources, and the clustering of galaxies both carry information about how matter is distributed, which can separate the models.",
-    "why": "Dark energy is one of the largest open questions in physics, and this work proposes a new kind of observation to test it. The text reports that current data give only modest support from fast radio bursts, while the authors forecast that future surveys with many more bbursts could strongly favour one model; whether that holds in practice depends on future data and on modelling nonlinear effects and baryonic feedback, which the text says is still uncertain.",
+    "ai": true,
     "background": "- Dark energy: the unknown component driving the universe's accelerating expansion; the standard model is a constant value (Lambda CDM).\n- DESI: a large spectroscopic survey that has reported hints that dark energy may evolve over time.\n- w0waCDM: a flexible parameterized model in which dark energy's equation of state changes with time.\n- Coupled quintessence: a model in which dark energy exchanges energy with dark matter, altering how structure grows.\n- Fast radio burst (FRB): a millisecond-long radio flash from far away; its signal is delayed by free electrons along the path (dispersion), which traces the total matter between us and the source.\n- Matter clustering amplitude S8: a measure of how strongly matter clumps together on large scales.\n- Multipole ell: a measure of angular scale on the sky; higher ell means smaller structures.\n- Bayesian evidence: a statistical measure of how strongly data favour one model over another.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Forecasts and data analysis showing that fast radio burst dispersion measurements combined with galaxy clustering can help distinguish two dark-energy models (w0waCDM and coupled quintessence) that produce nearly identical expansion histories but differ in how cosmic structure grows.",
+    "plain": "Astronomers have recently seen hints that dark energy, the mysterious force speeding up the universe's expansion, may change over time. Several models can match the expansion history equally well, so this paper asks whether other measurements can tell them apart. The authors show that fast radio bursts, brief flashes of radio waves from distant sources, and the clustering of galaxies both carry information about how matter is distributed, which can separate the models.",
+    "why": "Dark energy is one of the largest open questions in physics, and this work proposes a new kind of observation to test it. The text reports that current data give only modest support from fast radio bursts, while the authors forecast that future surveys with many more bbursts could strongly favour one model; whether that holds in practice depends on future data and on modelling nonlinear effects and baryonic feedback, which the text says is still uncertain."
    },
    "abstract": "Recent measurements from the Dark Energy Spectroscopic Instrument (DESI), combined with cosmic microwave background and Type Ia supernova observations, suggest dynamical dark energy, but its physical origin remains uncertain. The phenomenological $w_0w_a$CDM model with phantom-divide crossing and coupled quintessence (CQ), in which dark energy interacts with cold dark matter, can exhibit nearly degenerate expansion histories despite their distinct effects on the growth of cosmic structure. We show that the complementary information on baryonic and total matter clustering encoded in fast radio burst (FRB) dispersion and galaxy number densities offers a means of distinguishing these scenarios. Galaxy clustering measurements from the DESI Legacy Imaging Surveys strengthen the Bayesian preference for CQ, while FRB measurements from CHIME/FRB Catalog~2 provide little additional support. Future FRB surveys, however, could substantially enhance model discrimination. Assuming CQ as the fiducial cosmology, we forecast that approximately 200,000 FRBs could yield strong Bayesian evidence for CQ over $\\Lambda$CDM using multipoles up to $\\ell=400$. The preference for CQ over $w_0w_a$CDM approaches the strong-evidence threshold with two million FRBs at the same multipole cutoff and exceeds it with 200,000 FRBs if reliable modeling of nonlinear evolution and baryonic feedback enables the use of the FRB dispersion auto-power spectrum up to $\\ell=1000$. The latter joint forecasts also reduce the posterior uncertainty in the matter clustering amplitude $S_8$ by $50$--$60\\%$ within CQ. These results highlight the potential of FRB dispersion and galaxy clustering to break dark energy degeneracies and probe dark-sector interactions through their imprints on cosmic structure.",
    "source": "arxiv"

@@ -1,7 +1,50 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12506",
+   "title": "Selling Information with Social Learning",
+   "url": "https://arxiv.org/abs/2612.12506",
+   "authors": [
+    "Keita Kuwahara",
+    "Tohya Sugano"
+   ],
+   "label": "arXiv:2612.12506v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A dynamic mechanism-design model in which a seller of information must weigh current revenue against the way buyers' observed past actions erode future demand, with results on commitment and on the revenue of all perfect Bayesian equilibria without commitment.",
+    "plain": "When later customers can watch what earlier customers did, selling them information now can make the product less attractive to customers later. The paper asks how a seller should handle this trade-off: by adding noise to the information, or by serving fewer buyers. The authors find that if the seller can commit to future terms, the best option is to sell full information at a price based only on actions that everyone can see, serving fewer buyers but adding no noise.",
+    "why": "The result speaks to a real tension in markets where buyers learn from each other, such as reviews or observed purchases. The text does not say how far the findings extend beyond this model, so their practical reach is unclear from the abstract alone.",
+    "background": "- Information selling: a seller charges for information about a product's value, not the product itself.\n- Social learning: buyers infer private information from earlier buyers' observed actions, such as purchases.\n- Commitment: the seller can credibly promise future prices or terms, which changes what is optimal.\n- Perfect Bayesian equilibrium: a standard solution concept in games with private information, where each player's strategy is optimal given beliefs updated by Bayes' rule.\n- Revenue equivalence (here): the claim that every such equilibrium without commitment yields the same seller revenue.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "When buyers learn from earlier buyers' actions, selling information today can reduce demand tomorrow. To protect future demand, should a seller provide noisier information or serve fewer buyers? In our model, one buyer arrives each period and sees earlier buyers' actions. We show that, when the seller can commit to future offers, the optimal mechanism sells full information at a posted price that depends only on publicly observed actions. The seller thus serves fewer buyers but never adds noise. We also prove that, without commitment, every perfect Bayesian equilibrium yields the same revenue.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11839",
+   "title": "When Better AI Negotiators Make Worse Markets",
+   "url": "https://arxiv.org/abs/2612.11839",
+   "authors": [
+    "Mikayel Sukiasyan"
+   ],
+   "label": "arXiv:2612.11839v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Theoretical and experimental study of AI delegates in bilateral trade, showing that loyal delegates keep principals candid while socially concerned delegates undermine truthful disclosure, and that frontier language models can reach near-efficient bargaining yet still induce strategic misreporting that lowers welfare under one-sided communication.",
+    "plain": "As AI agents start making economic decisions for people, they need information from those people, but the people may have reasons to shade what they say. The paper builds a general model of this problem and then tests eight leading language models as bargaining agents for buyers and sellers in a simple trading game. When the principals report their values honestly, most of the models get very close to the best possible deal, but once the principals can strategically misreport, the usefulness of talking to the AI drops.",
+    "why": "It matters because evaluations of AI agents often assume users' preferences are fixed and honest, which may overstate the economic value of delegation. The argument links AI design to classic mechanism design and information economics, though the text alone does not show how well the experimental results generalize beyond this trading setting.",
+    "background": "- Delegation: a principal (here a buyer or seller) hands decisions to an agent (the AI delegate) who acts on their behalf.\n- Truthful disclosure: whether principals honestly reveal private information such as their willingness to pay or accept.\n- Mechanism design: designing the rules of an interaction so that self-interested participants produce good outcomes.\n- First best / surplus: the maximum total gain available to buyer and seller combined; capturing 99.5-100% means nearly all of it is realized.\n- Strategic disclosure: shading or distorting reports because the information will change the price or terms.\n- Coarse message: a very simple, low-information signal, here a single message followed by the option to walk away.\n- Bilateral trade: a single buyer and single seller negotiating one exchange.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "As AI agents become capable enough to take over economically meaningful decisions, some of the central challenges of delegation will be economic rather than technological. Delegates must obtain information from principals who have their own incentives over the outcomes that information produces. In a general model of delegation, we show that loyal delegates keep principals candid, whereas adding social concern to AIs undermines truthful disclosure. When mechanism rules can be redesigned, any equilibrium outcome achievable with socially concerned delegates can be implemented with loyal ones and truthful reporting, so social goals belong in the institution. We then examine contemporary language models as an early empirical window into these incentives, testing eight frontier models as delegates in a bilateral trade setting. When principals are candid about their valuations, two rounds of chat bring seven of the eight models close to first best, capturing 99.5-100% of the available surplus, above what human strangers achieve in experiments and on par with human acquaintances in the same game. Yet this cooperative bargaining already creates substantial incentives for strategic disclosure. Because the trading price moves with what a delegate learns, principals gain by shading their reports even when delegates are instructed solely to serve their own side. Holding the seller side and observed bargaining behavior fixed, a one-sided communication equilibrium between buyers and their delegates collapses to a single coarse message plus exit, pushing welfare below what the same models achieve without talking. Evaluations that take user preferences as given may therefore offer an incomplete picture of the economic value of AI delegation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09213",
    "title": "Monopoly Pricing when Consumers Use a Misspecified Model",
@@ -13,12 +56,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A monopolist facing consumers who evaluate quality with a misspecified utility model and learn from market outcomes studies screening with Berk-Nash equilibrium beliefs and worst-case equilibrium payoffs.",
-    "plain": "This paper asks what happens when buyers judge a product's quality using a simplified, slightly wrong model of how they value it, and they correct that model by watching what the market does. A single seller chooses prices knowing this. The author finds that the wrong model can make it best for the seller to offer one low-quality product that all buyers take, and that this can earn the seller more than it would if buyers understood quality correctly.",
-    "why": "It shows that a seller can gain from consumers' mistaken beliefs, which matters for pricing and product-design policy. The text gives only the abstract, so the scope and robustness of the result are not clear from here; it appears to link screening theory with learning models of misspecified beliefs.",
+    "ai": true,
     "background": "- Screening: a seller offers a menu of products or prices so that different buyer types choose different options.\n- Monopoly pricing: a single seller sets prices without competition.\n- Misspecified model: a belief about how the world works that leaves out or distorts part of the true structure.\n- Berk-Nash equilibrium: a solution concept where beliefs are the best fit, within the wrong model, to the data that feedback generates.\n- Vanishing experimentation: learning from the market slows down over time, so beliefs settle.\n- Pooling: different buyer types end up choosing the same product.\n- Incentive compatibility: each buyer type prefers the option meant for it.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A monopolist facing consumers who evaluate quality with a misspecified utility model and learn from market outcomes studies screening with Berk-Nash equilibrium beliefs and worst-case equilibrium payoffs.",
+    "plain": "This paper asks what happens when buyers judge a product's quality using a simplified, slightly wrong model of how they value it, and they correct that model by watching what the market does. A single seller chooses prices knowing this. The author finds that the wrong model can make it best for the seller to offer one low-quality product that all buyers take, and that this can earn the seller more than it would if buyers understood quality correctly.",
+    "why": "It shows that a seller can gain from consumers' mistaken beliefs, which matters for pricing and product-design policy. The text gives only the abstract, so the scope and robustness of the result are not clear from here; it appears to link screening theory with learning models of misspecified beliefs."
    },
    "abstract": "Consumers often evaluate product quality using a misspecified utility model and learn from market feedback. I study a monopolist's screening problem in which consumers' beliefs are determined by a Berk-Nash fit under vanishing experimentation, while the monopolist chooses prices based on the worst equilibrium payoff. Misspecification can make pooling on the low-quality product optimal and raise profit above the correctly specified benchmark. The examples show how the perceived incentive-compatible markup and the dispersion of perceived utility across equilibrium purchases shape profit.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "physics.soc-ph",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Extends Condorcet's majority-correctness framework to a zealot-contrarian voter model in which peer communication and two competing camps (public-interest vs. rent-generating) shift individual and majority correctness, with stationary vote-count results for fully mixed electorates and network simulations.",
-    "plain": "This paper studies how a group vote can go wrong when voters are pushed by organized lobbying and by their peers, rather than relying on their own private information. The authors use a model where some voters are fixed partisans (zealots), others tend to oppose whatever their peers say (contrarians), and voters copy or resist peer positions. They find that peer communication pulls the chance of a correct majority toward one half, which hurts when the influence favors the public-interest option and only partly limits capture when it favors the rent-seeking option.",
-    "why": "It addresses a practical question about whether majority voting reliably picks the better option when influence campaigns and social networks shape votes. The text does not indicate links to specific policy or applied settings beyond the general framing, so its wider relevance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Condorcet jury theorem: a classic result that majority votes of independent, better-than-chance voters tend to be correct; this paper drops the independence and private-information assumptions.\n- Majority correctness: the probability that the majority picks the better alternative.\n- Zealots and contrarians: voters who always hold a fixed position, or who tend to take the opposite of their peers.\n- Stationary distribution: the long-run pattern of vote counts that the model settles into over time.\n- Fully mixed electorate: a setting where every voter is equally likely to interact with every other voter.\n- Rent-generating alternative: an option that benefits a special interest at the public's expense.\n- Complete graph limit: the limiting case of a network where everyone is connected to everyone, used to study large electorates.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Extends Condorcet's majority-correctness framework to a zealot-contrarian voter model in which peer communication and two competing camps (public-interest vs. rent-generating) shift individual and majority correctness, with stationary vote-count results for fully mixed electorates and network simulations.",
+    "plain": "This paper studies how a group vote can go wrong when voters are pushed by organized lobbying and by their peers, rather than relying on their own private information. The authors use a model where some voters are fixed partisans (zealots), others tend to oppose whatever their peers say (contrarians), and voters copy or resist peer positions. They find that peer communication pulls the chance of a correct majority toward one half, which hurts when the influence favors the public-interest option and only partly limits capture when it favors the rent-seeking option.",
+    "why": "It addresses a practical question about whether majority voting reliably picks the better option when influence campaigns and social networks shape votes. The text does not indicate links to specific policy or applied settings beyond the general framing, so its wider relevance is unclear from the abstract alone."
    },
    "abstract": "We extend the Condorcet majority-correctness framework to decisions influenced by organized advocacy and peer communication, without independent private information. Our zealot--contrarian voter model allows decision makers to imitate or oppose positions promoted by peers and competing camps supporting public-interest and rent-generating alternatives. For fully mixed electorates, we derive the stationary vote-count distribution and establish that majority rule amplifies individual voters' tendency toward either alternative, despite dependence among votes. Compared with a no-peer-interaction benchmark, peer communication moves majority correctness toward one half. It reduces correctness when organized influence and voters' responses favor the public-interest alternative, but partially limits capture or backlash when they favor the rent-generating alternative, without reversing that disadvantage. With camp weights held fixed as a fully mixed electorate grows, individual and majority correctness converge to one half under every fixed departure from full conformity. Under full conformity, the stronger camp's advantage persists. Network simulations show that greater independence among votes can improve or worsen majority correctness depending on which alternative the influence process favors. The electronic supplementary material extends the analysis through five numerical studies of influence and network structure and derives complete graph limits when camp influence grows with electorate size. These findings clarify how organized influence, behavioral responses, and communication networks jointly affect collective decisions.",
    "source": "arxiv"

@@ -1,7 +1,53 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13574",
+   "title": "Atmospheric blocking steers atmospheric rivers poleward and fuels polar warm extremes",
+   "url": "https://arxiv.org/abs/2612.13574",
+   "authors": [
+    "Yuan-Bing Zhao",
+    "Lei Wang",
+    "Michael Battalio"
+   ],
+   "label": "arXiv:2612.13574v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Using ERA5 reanalysis and a global atmospheric river catalog for 1979–2019, this study examines how atmospheric blocking shifts atmospheric river occurrence poleward and links AR–blocking overlap to warm temperature extremes at high latitudes in both hemispheres.",
+    "plain": "This paper looks at how large, slow-moving high-pressure weather systems, called atmospheric blocks, change the paths of \"atmospheric rivers,\" which are long bands of concentrated water vapor that carry moisture through the sky. The authors find that blocks push these moisture bands toward the poles and that when they overlap, the nearby polar regions tend to become unusually warm.",
+    "why": "Warm extremes in polar regions matter for ice melt and local impacts, and the text suggests blocking-related moisture transport may be one link in that chain. The reported correlations are across individual events and the text does not establish causation, so the strength of this mechanism remains to be tested by others.",
+    "background": "- Atmospheric blocking: a persistent high-pressure system that stalls or diverts the usual westerly flow of weather in mid-latitudes.\n- Atmospheric river: a narrow, elongated corridor of water vapor in the air that transports large amounts of moisture, often producing heavy rain or snow when it reaches land.\n- ERA5: a widely used global weather dataset that reconstructs past atmospheric conditions from observations and a forecast model.\n- Moist static energy transport: the movement of heat and moisture energy by air flow, measured in petawatts (PW, a unit of power; 1 PW = 10^15 watts).\n- Climatology: the long-term average conditions used as a baseline for judging what counts as unusual.\n- Percentile extreme: e.g., the 99th percentile is a temperature so high that it is exceeded only about 1% of the time under normal conditions.\n- Correlation (r): a measure from -1 to 1 of how closely two quantities move together; it does not by itself prove one causes the other.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Atmospheric blocking reorganizes heat and moisture transport across the extratropics, yet how it redirects atmospheric rivers (ARs) and shapes high-latitude temperature extremes remains poorly understood. Using ERA5 and a global AR catalog for 1979-2019, we investigate blocking-related AR and temperature variability across both hemispheres and seasons. Blocking systematically shifts AR occurrence poleward, increasing its frequency by more than 50% poleward of major blocking regions while decreasing it by more than 50% equatorward. As blocks develop, zonally integrated poleward moist static energy transport strengthens, with winter increases exceeding 0.5 PW. AR occurrence peaks near blocking maturity on the poleward flank, while surface warming peaks later and persists into decay. In both hemispheres during winter, warming exceeds 4 K, and the 99th-percentile warm extremes occur more than four times as frequently as climatology. Across individual blocking events, accumulated AR-blocking overlap is consistently correlated with accumulated poleward-sector warming (r = 0.53-0.63). Events with greater AR overlap exhibit stronger and more persistent warming, with mean peak anomalies reaching approximately 6 K in both hemispheres. Our findings identify blocking-AR interactions as a key link between midlatitude circulation and polar warm extremes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12563",
+   "title": "Strengthened Warm Conveyor Belts Amplify Upper-level Rossby Wave Extremes in a Warming Climate",
+   "url": "https://arxiv.org/abs/2612.12563",
+   "authors": [
+    "Zhaoyu Liu",
+    "Lei Wang",
+    "Tiffany A. Shaw"
+   ],
+   "label": "arXiv:2612.12563v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Using a global link between warm conveyor belts and upper-level Rossby wave events, this paper finds that these moist air streams disproportionately amplify the most extreme waves and may help explain the stronger extreme-wave response to warming in CMIP6 projections.",
+    "plain": "The paper looks at long, wavelike swings in the high-altitude winds that steer weather across the mid-latitudes. It focuses on warm, moist air streams that rise out of storms, and asks how much they shape those wind waves, especially the largest ones, and how this may change as the planet warms. The authors report that these air streams barely affect small or moderate waves but account for roughly 30% of the peak height of the most extreme ones on average.",
+    "why": "Extreme upper-level wave events are linked to heatwaves, cold snaps and flooding, so a mechanism that strengthens only the most extreme waves could matter for how such events change under warming. The text suggests this helps explain why climate models project a larger response for extreme waves than for average ones, but the abstract alone does not show how firm that link is.",
+    "background": "- Rossby waves: large, slow meanders in the high-altitude jet stream that steer weather systems.\n- Warm conveyor belt (WCB): a strip of warm, moist air that rises rapidly out of a storm system, releasing heat and rain as it climbs.\n- Mid-latitudes: the zones between the tropics and the poles, where most of the world's weather systems travel.\n- Percentile: a rank within a distribution; the 99th percentile means waves larger than 99% of all recorded waves.\n- CMIP6: the sixth set of coupled climate model simulations used in international climate assessments.\n- m/s/K: change in wave activity (metres per second) per degree of global warming (kelvin).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Warm Conveyor Belts (WCBs) are coherent warm and moist air streams embedded within traveling midlatitude storms. They transport large amounts of heat and moisture poleward and upward, producing clouds and heavy precipitation while modifying the upper-level atmospheric circulation. However, how WCBs shape Rossby waves and how their influence changes in a warming climate remain unclear. Here, by linking WCBs to upper-level Rossby wave events globally, we show that their influence is strongly nonlinear across the wave amplitude distribution. WCBs have little effect on weak-to-moderate waves but emerge as a key driver for the most extreme waves (e.g. >99th percentile), contributing approximately 30% of their peak amplitude on average. This preferential amplification helps explain the stronger response of extreme upper-level waves to global warming in CMIP6 model projections. In winter, 99th-percentile wave activity increases by up to 10 m/s/K, compared with up to 2 m/s/K for mean wave activity. Averaged across the extratropics, the extreme response exceeds four times the mean response.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08023",
    "title": "A Simple Parameterization of Drag Forces Induced by Large Wind Farms for Numerical Weather Prediction Models",
@@ -15,12 +61,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper presents a simple parameterization that represents the drag that large wind farms exert on the atmosphere inside a state-of-the-art numerical weather prediction model such as WRF, and that also outputs the total power produced by the simulated turbines.",
-    "plain": "Large wind farms slow down the air passing through them, which can change the weather around them. This paper describes a simple way to include that slowing effect in the computer models used for weather forecasting, so the models can show how wind power generation feeds back into the flow of air. The method also estimates how much electricity the simulated turbines would produce.",
-    "why": "Wind farms are growing in size, and their effect on local airflow matters both for forecasting and for estimating how much power they will deliver. The text only summarizes the method at a high level, so it is unclear from this excerpt how accurate it is or how it compares with other approaches.",
+    "ai": true,
     "background": "- Numerical weather prediction (NWP): computer models that forecast weather by solving equations of atmospheric motion on a grid.\n- WRF: the Weather Research and Forecasting model, a widely used NWP model.\n- Parameterization: a simplified rule that stands in for processes too small to resolve directly in a model grid, such as turbine effects.\n- Drag force: the resistance a solid object exerts on moving air, which slows the flow.\n- Wind power feedback: the idea that extracting energy from wind also changes the wind itself downstream.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper presents a simple parameterization that represents the drag that large wind farms exert on the atmosphere inside a state-of-the-art numerical weather prediction model such as WRF, and that also outputs the total power produced by the simulated turbines.",
+    "plain": "Large wind farms slow down the air passing through them, which can change the weather around them. This paper describes a simple way to include that slowing effect in the computer models used for weather forecasting, so the models can show how wind power generation feeds back into the flow of air. The method also estimates how much electricity the simulated turbines would produce.",
+    "why": "Wind farms are growing in size, and their effect on local airflow matters both for forecasting and for estimating how much power they will deliver. The text only summarizes the method at a high level, so it is unclear from this excerpt how accurate it is or how it compares with other approaches."
    },
    "abstract": "A simple parameterziation for the effect of drag forces caused by wind farms on the atmospheric flow is presented, which enables to simulate the feedback of wind power generation to the atmospheric flow in the framework of a state-of-the-art NWP-model (e.g., WRF). A further output of the parameterization is the total wind power production of the simulated turbines.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proposes a dependency-based index that characterizes surface soil moisture through its probabilistic links to atmospheric conditions, so atmospheric observations and forecasts can be used to assess soil moisture.",
-    "plain": "Soil moisture, the water held in the top layer of ground, matters for droughts, floods and landslides, but it is often hard to judge from past records alone. This paper proposes an alternative way to build a monitoring index: instead of relying only on historical soil moisture measurements, it models how soil moisture statistically depends on atmospheric conditions. The authors use these links to suggest that observed or forecast atmospheric data can help assess and anticipate soil moisture.",
-    "why": "Indices that depend on long observation records can struggle to anticipate extremes, so a framework that uses atmospheric information to infer ground conditions could be useful for early warning. The text does not report specific results or validation, so its practical value is not yet shown.",
+    "ai": true,
     "background": "- Soil moisture: the amount of water in the upper layer of soil, which affects drought, flooding and slope stability.\n- Environmental index: a single number that summarizes how severe or unusual conditions are, often compared against historical thresholds.\n- Probabilistic dependence: a statistical relationship in which knowing one quantity changes the likelihood of another (for example, conditional probability).\n- Atmospheric stress: here, loosely, atmospheric conditions (such as weather variables) that drive changes in the land surface.\n- The abstract describes the framework only in general terms; the methods and results are not included in the provided text.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper proposes a dependency-based index that characterizes surface soil moisture through its probabilistic links to atmospheric conditions, so atmospheric observations and forecasts can be used to assess soil moisture.",
+    "plain": "Soil moisture, the water held in the top layer of ground, matters for droughts, floods and landslides, but it is often hard to judge from past records alone. This paper proposes an alternative way to build a monitoring index: instead of relying only on historical soil moisture measurements, it models how soil moisture statistically depends on atmospheric conditions. The authors use these links to suggest that observed or forecast atmospheric data can help assess and anticipate soil moisture.",
+    "why": "Indices that depend on long observation records can struggle to anticipate extremes, so a framework that uses atmospheric information to infer ground conditions could be useful for early warning. The text does not report specific results or validation, so its practical value is not yet shown."
    },
    "abstract": "Environmental indices are widely used to characterize and monitor the occurrence and evolution of extreme events over time. Traditionally, these indices are constructed by transforming one or more observed variables onto a common scale, relying on historical observations collected over an extended period. Although threshold-based indices provide an effective means of identifying and monitoring extreme conditions, their predictive capabilities are often constrained by their dependence on observed data. This study introduces a dependency-based index framework that offers an alternative perspective by characterizing the variable of interest through its probabilistic dependencies on an associated observable system. Rather than constructing an index solely from historical observations of the target variable, the proposed approach establishes a dependency structure between two interconnected systems, allowing information from one system to infer the behavior of the other. Specifically, we investigate soil moisture as a dependent system driven by atmospheric conditions, establishing probabilistic relationships between atmospheric variables and soil moisture. By leveraging these relationships, the framework provides a means of assessing and anticipating soil moisture conditions using observed and forecasted atmospheric information. The proposed framework offers a potential pathway for understanding environmental hazards, including droughts, floods, and landslides, through the characterization of dependencies between interconnected environmental systems.",
    "source": "arxiv"

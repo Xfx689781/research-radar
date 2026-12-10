@@ -1,7 +1,50 @@
 {
  "slug": "logic",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.11825",
+   "title": "An ETCS Foundation for large sets over New Foundations with Ur-elements",
+   "url": "https://arxiv.org/abs/2612.11825",
+   "authors": [
+    "Zuhair Al-Johar"
+   ],
+   "label": "arXiv:2612.11825v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Relative to ZFC's consistency, the paper builds an expansion of New Foundations with urelements (NFU) whose category of coded set-functions satisfies Lawvere's ETCS with Choice, and it reports a Lean formalization and a consistency proof via signed tableaux.",
+    "plain": "This paper is about foundations of mathematics: whether the idea of \"all sets\" can be organized as a category of sets and functions in a well-behaved way, inside a set theory that avoids the usual size restrictions. The authors build an extended version of a set theory called New Foundations with urelements, and show that the category of certain coded set-functions in it behaves like the standard category of sets. The text also says the construction has been formalized in the Lean proof assistant and that the consistency argument uses a proof method called a signed tableau.",
+    "why": "It bears on a long-standing question of how to treat very large collections (such as the collection of all sets) in a principled way, and on whether category-theoretic axiomatizations of sets can coexist with set theories that allow such collections. The text does not establish wider implications, and the reach of the result beyond this specific construction is not stated.",
+    "background": "- Set theory: collections of objects; ZFC is the standard axiom system, and its consistency is assumed as a starting point here.\n- New Foundations (NF): a set theory that allows a universal set and avoids some paradoxes via a restriction on comprehension.\n- Urelements: objects that are not sets but can belong to sets.\n- Category theory: objects and arrows (functions) between them; an elementary topos is a category that behaves like the category of sets.\n- ETCS: Lawvere's axioms characterizing the category of sets and functions; \"with Choice\" adds the axiom of choice.\n- Consistency relative to ZFC: if ZFC is free of contradiction, so is the new theory.\n- Lean: a computer proof assistant used to check the construction mechanically.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Relative to the consistency of Zermelo-Fraenkel set theory with Choice (ZFC), we construct an expansion of New Foundations with urelements (NFU) whose category of coded set-functions is a model of Lawvere's Elementary Theory of the Category of Sets (ETCS) with Choice. Every ambient set of sets is an object of this category, including the set of all ambient sets. In every model of the expansion axioms the coded category is a nondegenerate elementary topos, and for each object there is an object admitting no monomorphism into it. The category satisfies ETCS with Choice whenever ambient splitting Choice holds. In the constructed model this principle follows from Choice in the source ZFC model. The same expansion witnesses consistency of the extended NFU theory in a finite signed-tableau calculus. We give the construction formalized in Lean and document its verification.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11834",
+   "title": "Algebraic Model Building and Approximated Strong Completeness in Continuous Propositional Logic",
+   "url": "https://arxiv.org/abs/2612.11834",
+   "authors": [
+    "Purbita Jana",
+    "Prateek"
+   ],
+   "label": "arXiv:2612.11834v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper gives an algebraic construction of an explicit model (a truth assignment into [0,1]) for any maximally consistent theory in Continuous Propositional Logic, yielding a constructive route to its approximated strong completeness theorem.",
+    "plain": "Continuous Propositional Logic is a version of ordinary logic where statements can be \"partly true,\" with truth measured by a number between 0 and 1. For this logic, a known result says that if a set of statements is consistent, a model exists, but the existing proof does not say what that model looks like. This paper builds the model explicitly, using a sequence of formulas that imitates the binary digits of a number between 0 and 1, and checks that it satisfies the whole set.",
+    "why": "In classical logic, the model for a maximal consistent set of statements can be described simply by which statements it contains, so an explicit model is a natural thing to want here. The text does not discuss applications beyond logic, so its wider relevance is unclear from this summary alone.",
+    "background": "- Propositional logic: statements built from variables and connectives such as \"and\", \"or\", \"not\".\n- Semantics versus proof: a semantics assigns truth values; a proof system derives statements from axioms. Completeness says the two agree.\n- Strong completeness: every consequence of a set of premises is provable from it.\n- Approximated strong completeness: provability holds only up to any small margin 2^(-n), for every n.\n- Truth values in [0,1]: the logic allows degrees of truth, not just true or false.\n- Binary expansion: writing a number between 0 and 1 as a sum of halves, quarters, eighths and so on.\n- Maximally consistent theory: a set of statements that cannot be extended without contradiction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Continuous Propositional Logic (CPL) does not enjoy strong completeness with respect to its standard $[0,1]$-valued semantics; instead it satisfies an approximated strong completeness theorem: $\\Gamma\\vDash\\varphi$ if and only if $\\Gamma\\vdash\\varphi$ $\\dotminus$ $2^{-n}$ for every $n\\in\\mathbb{N}$. The known proof of this result guarantees the existence of a model of any arbitrary consistent set of formulae, without explicitly describing it. This approach contrasts with the classical setting, where the model for a maximally consistent theory admits a simple description in terms of the membership in the theory. Thus, we provide an algebraic approach to the approximated strong completeness theorem, and construct a model for any arbitrary maximally consistent theory in CPL. To this end, we introduce \\emph{resolution sequence}, a sequence of formulae which mimics the binary expansion of a real number $r\\in [0,1]$. Using resolution sequence, we assign a real number in $[0,1]$ to each formula and show that the assignment is indeed a well-defined evaluation satisfying the given theory.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09330",
    "title": "A solution to the Erd\\H{o}s-Evans-Welsh problem",
@@ -16,12 +59,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper proves that every finite partial projective plane embeds in a finite projective plane, answering a long-standing question of Evans, Welsh and Erdős, and confirms a stronger conjecture of Moorhouse and Williford.",
-    "plain": "The paper settles a question about geometric structures called planes, where any two points lie on exactly one line and any two lines meet at one point. The question asks whether an incomplete version of such a plane (a \"partial plane\") can always be filled in to form a complete one. The authors prove that it can, and say the proof was found with help from ChatGPT.",
-    "why": "The question has been open since 1960 and was raised again by Welsh and Erdős, so resolving it is a clear result within finite geometry. The text also links it to model theory, saying it yields a prime model for the theory of existentially closed projective planes, which is a connection to logic; the text does not go further than that.",
+    "ai": true,
     "background": "- Projective plane: a geometry of points and lines where every two lines meet and every two points share exactly one line; a finite one has finitely many points.\n- Partial plane: a structure that satisfies the plane axioms only partly, so some pairs of points may lack a connecting line.\n- Embedding: placing a smaller structure inside a larger one without changing its relations.\n- Model theory: the branch of logic that studies which mathematical structures satisfy a given set of axioms.\n- Existentially closed model and prime model: model-theoretic notions for the most \"complete-looking\" and most basic models of a theory.\n- Semifield: an algebraic structure similar to a field, but with weaker multiplication rules; the proof uses a construction of this kind due to Kantor and Williams.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that every finite partial projective plane embeds in a finite projective plane, answering a long-standing question of Evans, Welsh and Erdős, and confirms a stronger conjecture of Moorhouse and Williford.",
+    "plain": "The paper settles a question about geometric structures called planes, where any two points lie on exactly one line and any two lines meet at one point. The question asks whether an incomplete version of such a plane (a \"partial plane\") can always be filled in to form a complete one. The authors prove that it can, and say the proof was found with help from ChatGPT.",
+    "why": "The question has been open since 1960 and was raised again by Welsh and Erdős, so resolving it is a clear result within finite geometry. The text also links it to model theory, saying it yields a prime model for the theory of existentially closed projective planes, which is a connection to logic; the text does not go further than that."
    },
    "abstract": "We prove that any finite partial plane embeds in a finite projective plane. This answers a question asked by Evans in 1960, Welsh in 1976, and Erd\\H{o}s in 1979. The proof also confirms a stronger conjecture of Moorhouse and Williford from 2009. Via work of the first author and Kruckman, we obtain a prime model for the theory of existentially closed projective planes. The proof of the main result was found with ChatGPT and uses a semifield construction due to Kantor and Williams.",
    "source": "arxiv"
@@ -39,12 +82,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper classifies, using computability-theoretic index sets, how hard it is to decide whether infinite words and two-dimensional pictures are periodic, quasiperiodic, or multi-scale quasiperiodic, and shows the first-order theory of the coverability poset of finite pictures is undecidable.",
-    "plain": "This paper studies repeating patterns in infinite strings of symbols and in infinite two-dimensional grids of symbols, where a repeat may overlap with other copies of itself. The authors ask how hard it is, in the sense of computability, to decide whether such an object has a given kind of repetition. They also study the collection of all finite pictures ordered by this overlapping-repeat relation, and show that the logical theory of that collection cannot be decided by any algorithm.",
-    "why": "Repetition structure underlies compression and the description of symbolic data, so precise limits on how hard it is to detect it are of interest to theoretical computer science. The undecidability result for the ordered collection of pictures connects the study of repetitions to general questions about logic and decidability; the text alone does not show further applications.",
+    "ai": true,
     "background": "- Infinite word: an endless sequence of symbols; a picture is a two-dimensional grid of symbols.\n- Periodic: the object is built by repeating one finite block over and over.\n- Quasiperiodic (coverable): every position is covered by some copy of a fixed block, but copies may overlap.\n- Computability theory: the study of what can and cannot be decided by an algorithm, and how hard a problem is to decide.\n- Index sets technique: a method that measures the difficulty of a class of objects by the logical complexity of the set of indices that describe them.\n- Poset: a set with a partial order; here, finite pictures ordered by the coverability relation.\n- First-order theory undecidable: no algorithm can settle every first-order logical statement about the structure.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies, using computability-theoretic index sets, how hard it is to decide whether infinite words and two-dimensional pictures are periodic, quasiperiodic, or multi-scale quasiperiodic, and shows the first-order theory of the coverability poset of finite pictures is undecidable.",
+    "plain": "This paper studies repeating patterns in infinite strings of symbols and in infinite two-dimensional grids of symbols, where a repeat may overlap with other copies of itself. The authors ask how hard it is, in the sense of computability, to decide whether such an object has a given kind of repetition. They also study the collection of all finite pictures ordered by this overlapping-repeat relation, and show that the logical theory of that collection cannot be decided by any algorithm.",
+    "why": "Repetition structure underlies compression and the description of symbolic data, so precise limits on how hard it is to detect it are of interest to theoretical computer science. The undecidability result for the ordered collection of pictures connects the study of repetitions to general questions about logic and decidability; the text alone does not show further applications."
    },
    "abstract": "Repetitions play an important role in the compact representation of symbolic data. Coverability (or quasiperiodicity) captures a form of repetition in which occurrences of a common pattern may overlap. In this paper we investigate two-dimensional coverability for infinite pictures from the viewpoint of modern computability theory. We use the index sets technique to find the computability-theoretic complexity of the following classes of right-infinite words: periodic words, quasiperiodic words, multi-scale quasiperiodic words. We extend these results to coverable and multi-scale coverable infinite pictures. We also consider algebraic and structural properties of the poset of all finite two-dimensional pictures with respect to the coverability relation. In particular, we prove that the first-order theory of this poset is undecidable.",
    "source": "arxiv"

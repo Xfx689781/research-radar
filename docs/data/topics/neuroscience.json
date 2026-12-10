@@ -1,7 +1,61 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.05.771615",
+   "title": "Trajectory reorientation reflects the dynamics underlying motor-cognitive modulation in working memory",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771615v1",
+   "authors": [
+    "Khanbeigi, A.-A.",
+    "Garg, S.",
+    "Litwinczuk, M. C.",
+    "Parkes, L. M.",
+    "Madadi Asl, M.",
+    "Roudi, Y.",
+    "Lea-Carnall, C. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.05.771615 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Combines trial-by-trial behaviour and fMRI in neurotypical adolescents and adolescents with neurofibromatosis type 1 to show that the sharpness of cortical activity's turn in state space after a button press shrinks under high working-memory load.",
+    "plain": "The study asks how a simple physical action, pressing a button, affects the next moment of a memory task, and whether the brain's activity pattern reflects this. Researchers recorded behaviour and brain scans (fMRI) in two groups of teenagers, one neurotypical and one with neurofibromatosis type 1, a genetic condition linked to neurodiverse profiles. After a press, both groups responded more slowly on the next trial, while changes in accuracy depended on memory load and group.",
+    "why": "It offers a geometric way to measure how movement and memory interact in the brain, which may help guide later mechanistic studies. The text does not show how far the measure generalises beyond these two groups, so its wider importance is still uncertain.",
+    "background": "- Working memory: holding a small amount of information in mind for a short time.\n- Memory load: how many items must be held; higher load is harder.\n- fMRI (functional MRI): a scanner that tracks blood-flow changes as a proxy for brain activity.\n- State space: a mathematical space where each axis is a measured quantity, so brain activity over time traces a path or trajectory.\n- Trajectory reorientation angle: how sharply that path changes direction from one moment to the next.\n- Neurofibromatosis type 1: a genetic condition that can affect brain development and attention.\n- Trial-level analysis: examining each individual trial in sequence, rather than only averages.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Everyday behaviour often engages working memory and motor control together. In working memory tasks that require a motor response, it remains unclear how the preceding action relates to performance as memory load changes. We combine trial-level behavioural analysis with functional MRI in neurotypical adolescents and a neurodiverse cohort of adolescents with neurofibromatosis type 1. Following a button press, both groups respond more slowly on the next trial, whereas changes in accuracy vary with working memory load and participant group. We measure how sharply cortical activity changes direction in state space using the trajectory reorientation angle. Following a press, this angle decreases under higher load, with no detectable reduction under low load. Together, these findings suggest that cortical trajectory geometry is sensitive to the interplay between motor response history and working memory load. This geometric framework can guide mechanistic studies of how working memory and action interact in human cognition.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.05.771433",
+   "title": "Shared behavioral effects conceal distinct neural signatures of MDMA and methylone",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771433v1",
+   "authors": [
+    "Rosado, A. F.",
+    "George, A.",
+    "Aboharb, F.",
+    "Kwan, A. C.",
+    "Pittenger, C.",
+    "Krystal, J. H.",
+    "Kaye, A. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.05.771433 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "In male and female mice, MDMA and methylone produced similar enhancement of fear extinction recall and similar suppression of the serotonin-2A head-twitch response, yet whole-brain immediate-early gene and somatostatin-neuron mapping (with machine-learning analysis) separated them, most notably at hippocampal CA1.",
+    "plain": "Researchers compared MDMA (ecstasy) with methylone, a related drug, in mice. Both drugs helped mice lose a learned fear more effectively and both reduced a serotonin-linked head-twitching behavior, but their effects on brain activity differed. The clearest difference was in a memory-related region of the hippocampus, where MDMA increased activity and methylone decreased it.",
+    "why": "Both drugs are being studied as possible aids for PTSD therapy, so finding that similar behavioral effects hide different brain signatures may help guide the design of next-generation treatments. The link to human therapy is not established here; these are mouse experiments.",
+    "background": "- MDMA and methylone are \"entactogens,\" drugs that produce feelings of empathy and openness; both are structurally related.\n- Fear extinction: a training procedure in which a learned fear response fades; drugs may make this easier to consolidate in therapy.\n- Serotonin-2A head-twitch response: a rapid head movement in rodents used as a marker of serotonin-2A receptor activity, linked to psychedelic-like effects.\n- Immediate-early genes (such as c-Fos): genes switched on in recently active neurons, used as a map of brain activity.\n- Somatostatin (SST) interneurons: a type of inhibitory brain cell that dampens activity in nearby circuits.\n- Machine learning / explainable AI: statistical tools that identify which brain regions most drive the group differences.\n- Hippocampus CA1: a subregion important for contextual memory.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "BACKGROUND: MDMA and methylone are structural analogs in the entactogen class of drugs. Although both compounds show efficacy in the treatment of posttraumatic stress disorder and in facilitating fear extinction, their pharmacological differences, and the necessity of co-administration with therapy are unknown. METHODS: We compared MDMA and methylone in serotonin-2A behavioral effects (head-twitch responses; n = 24) and fear extinction (n = 32) in male and female mice. In a separate cohort (n=48) we administered drug with or without extinction training followed by whole brain mapping of immediate-early gene and somatostatin neuron expression mapping across 315 brain regions. A machine learning platform and multivariate statistical model are used to define multiscale activation patterns that are shared by and distinguish the compounds. RESULTS: Entactogens enhanced fear extinction recall similarly, while suppressing serotonin-2A related head-twitch behavior. Brain regional activation patterns strongly distinguished MDMA, methylone, and vehicle; extinction affected the drug effect for MDMA but not methylone. While thalamic activation characterized the effect of both compounds, significant differences were observed in hippocampal, septal, and thalamic regions. Machine learning (explainable AI) approaches identified hippocampal CA1, a core region in contextual memory, as a significant discrepancy between MDMA (increased) and methylone (decreased). Somatostatin interneuron activation across cortex was suppressed by both drugs, but hippocampal somatostatin neuron suppression was stronger with MDMA then methylone. CONCLUSIONS: Structurally related entactogens MDMA and methylone share effects on learned fear suppression but have distinct brain activity patterns and effects on SST neuron populations. Machine-learning enhanced brain-wide cellular mapping revealed a hippocampal CA1 locus of distinction between these two drugs, which may inform the development of next-generation therapeutics for posttraumatic stress disorder.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771193",
    "title": "Accelerating neuron reconstruction toward whole-brain light-microscopy connectomics",
@@ -13,12 +67,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper speeds up flood-filling networks (FFNs), a neuron-tracing method, for light-microscopy connectomics on the public LICONN expansion-microscopy dataset, reporting accuracy alongside speed for each change.",
-    "plain": "Researchers want to map the wiring of whole brains using ordinary microscopes on specially expanded tissue, but tracing each neuron's branches by computer is very slow. This paper tested several ways to make the tracing software faster and checked how much accuracy each change cost. The main result is that running most of the network at lower numerical precision, with a full-precision final output, sped up the original method nearly fivefold with only small accuracy losses.",
-    "why": "Tracing is the expensive step in building wiring diagrams of brains, and the authors estimate that their faster version would cut the cost of tracing a whole mouse brain from about 21,000 to about 4,400 GPU-years. The text presents this as groundwork for future faster tracers rather than a finished whole-brain map.",
+    "ai": true,
     "background": "- Connectomics: mapping the neurons and the connections between them in a brain.\n- Expansion light microscopy: physically swelling tissue so fine wiring becomes visible on a standard microscope, instead of needing an electron microscope.\n- Neuron reconstruction / tracing: software that follows a neuron's branches through a 3D image to recover its shape.\n- Flood-filling network (FFN): a deep-learning method that grows a neuron's outline step by step from a seed point.\n- GPU-years: the time one graphics processing unit would take to do the job; a common measure of computing cost.\n- Precision: how many bits a computer uses to store each number; 16-bit (half) is cheaper and faster than 32-bit (full).\n- Distillation: training a smaller network to imitate a larger one.\n- Segmentation: labelling which pixels or voxels belong to which object.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper speeds up flood-filling networks (FFNs), a neuron-tracing method, for light-microscopy connectomics on the public LICONN expansion-microscopy dataset, reporting accuracy alongside speed for each change.",
+    "plain": "Researchers want to map the wiring of whole brains using ordinary microscopes on specially expanded tissue, but tracing each neuron's branches by computer is very slow. This paper tested several ways to make the tracing software faster and checked how much accuracy each change cost. The main result is that running most of the network at lower numerical precision, with a full-precision final output, sped up the original method nearly fivefold with only small accuracy losses.",
+    "why": "Tracing is the expensive step in building wiring diagrams of brains, and the authors estimate that their faster version would cut the cost of tracing a whole mouse brain from about 21,000 to about 4,400 GPU-years. The text presents this as groundwork for future faster tracers rather than a finished whole-brain map."
    },
    "abstract": "Expansion light microscopy resolves neural wiring on standard optical microscopes, but reconstructing neurons remains expensive. With the flood-filling networks (FFNs) currently demonstrated for light-microscopy-based connectomics (LICONN), it would take over 20,000 GPU-years to trace a whole mouse brain. To address this, we successively accelerated FFN tracing while measuring the accuracy at each modification on the public LICONN dataset. We tested lower-precision FFNs, smaller networks distilled from the original FFN, and a new encoder-decoder FFN architecture that reduces repeated processing. We also fine-tuned a state-of-the-art dense generalist segmentation model originally trained on electron-microscopy datasets. Our results suggest that careful engineering of mixed-precision layers can accelerate the original LICONN-FFN architecture with minimal accuracy penalties. We demonstrate one such \"fast FFN\" with 16-bit half-precision layers followed by a 32-bit full-precision output head that accelerated the original FFN nearly 5x. We also show that further architectural changes to speed up FFNs come with accuracy penalties, while fine-tuned dense segmentation remains suboptimal compared to most accelerated FFN variants. Scaled to a whole mouse brain, our fast FFN variant would bring the tracing of large objects from about 21,000 to about 4,400 GPU-years, setting the foundation to build faster neural tracers toward whole-brain light-microscopy connectomics in the future.",
    "source": "biorxiv"
@@ -46,12 +100,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "RodeOFlow is an open-source Python toolbox that combines pretrained deep learning keypoint models with region-specific dense optical flow to quantify pupil, eye, whisker, respiration and gait behaviour in head-fixed rodents.",
-    "plain": "Neuroscientists often record brain activity while mice are held still with their heads fixed, and the small movements of the face and body can shape those recordings. This paper presents a free software toolbox that automatically measures pupil size, blinks, whisking, breathing-related facial motion and walking pattern from video. The authors report using it to detect walking problems in a mouse model of Huntington's disease and to link whisking to activity in the thalamus, a brain relay region.",
-    "why": "Accurate, automatic tracking of face and body movement matters because these movements can be confounded with neural signals, and the paper suggests the toolbox could make such measurements more consistent across labs. The text does not give comparisons against other tools or quantitative accuracy figures, so how much it improves on existing methods cannot be judged from this summary alone.",
+    "ai": true,
     "background": "- Head-fixed rodent: a mouse or rat whose head is clamped in place, often so it can run on a treadmill during brain recordings.\n- Optical flow: a computer-vision method that estimates how pixels move between video frames, giving a motion signal across an image region.\n- Dense optical flow vs. keypoints: keypoints track a few marked points (such as an eye corner); dense flow measures motion at every pixel in a region.\n- Pretrained deep learning model: a neural network already trained on other data, used here to locate body features without training from scratch.\n- Whisking and whisking phase: rhythmic back-and-forth movement of the whiskers, and where the animal is within that cycle.\n- Gait: the pattern of limb movement during walking, including stride length and timing.\n- Thalamus: a brain region that relays sensory and motor signals to the cortex.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "RodeOFlow is an open-source Python toolbox that combines pretrained deep learning keypoint models with region-specific dense optical flow to quantify pupil, eye, whisker, respiration and gait behaviour in head-fixed rodents.",
+    "plain": "Neuroscientists often record brain activity while mice are held still with their heads fixed, and the small movements of the face and body can shape those recordings. This paper presents a free software toolbox that automatically measures pupil size, blinks, whisking, breathing-related facial motion and walking pattern from video. The authors report using it to detect walking problems in a mouse model of Huntington's disease and to link whisking to activity in the thalamus, a brain relay region.",
+    "why": "Accurate, automatic tracking of face and body movement matters because these movements can be confounded with neural signals, and the paper suggests the toolbox could make such measurements more consistent across labs. The text does not give comparisons against other tools or quantitative accuracy figures, so how much it improves on existing methods cannot be judged from this summary alone."
    },
    "abstract": "Orofacial movements and locomotion are closely linked to neural population activity, making their precise measurement essential for interpreting neural signals. Yet integrated tools for resolving their rapid dynamics and coordination across behavioural states remain limited. We present RodeOFlow, an open-source Python toolbox combining pretrained deep learning models with region-specific dense optical flow for automated, high-resolution behavioural quantification in head-fixed rodents. RodeOFlow measures pupil size, eye movements and blinks, quantifies whisking, estimates respiration from associated facial movements, and extracts gait parameters across locomotor speeds. We demonstrate its utility by detecting locomotor deficits in a mouse model of Huntington's disease and by relating whisking phase to thalamic activity in independent datasets. Simultaneous measurements reveal locomotor state-dependent coupling between whisking, respiration and stride. By integrating sparse keypoints with distributed motion signals, RodeOFlow provides a scalable, reproducible framework for quantifying coordinated behaviour across face and body and for interpreting neural population activity.",
    "source": "biorxiv"

@@ -1,7 +1,63 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12673",
+   "title": "Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition",
+   "url": "https://arxiv.org/abs/2612.12673",
+   "authors": [
+    "Donghang Wu",
+    "Yizhou Peng",
+    "Aulia Adila",
+    "Kunat Pipatanakul",
+    "Anocha Sutaveephamochanon",
+    "Yixian Tan",
+    "Jonathan Heng",
+    "Eng-Siong Chng"
+   ],
+   "label": "arXiv:2612.12673v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "RSI-ASR proposes an iterative self-training loop in which a speech recognizer re-decodes unlabelled audio with domain-dictionary candidates, keeps high-confidence corrections as pseudo-labels, masks unresolved words in the training loss, and repeats the process over rounds.",
+    "plain": "Speech recognition software often mishears words, especially specialized terms in fields like medicine or law. This paper asks whether a recognizer can improve itself using only raw, unlabelled recordings, without help from other AI systems or human-written transcripts. The method checks its own uncertain words against a list of domain terms, keeps the corrections it is confident about, ignores the rest during training, and then repeats the cycle.",
+    "why": "Most ways of improving a recognizer for a new domain need either labelled data or extra models to filter errors, which are costly. The text reports consistent gains across four models and two domains, but the summary gives no details on the datasets, the size of the gains beyond the stated range, or how well the approach holds up over many rounds, so its wider significance is unclear.",
+    "background": "- Automatic speech recognition (ASR): software that converts spoken audio into text.\n- Word error rate (WER): the share of words transcribed wrongly; a lower number is better. A \"percentage point\" is the difference between two such rates.\n- Pseudo-label: a transcript produced by the model itself, treated as if it were correct for training.\n- Self-training / recursive self-improvement: a model learns from its own outputs, and the process is repeated so each round builds on the last.\n- Domain dictionary: a list of specialized words used to suggest likely corrections.\n- Masking in the training loss: telling the training process to skip uncertain words so they do not teach wrong answers.\n- Decoding: the step where a model turns audio into its most likely word sequence.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "An ideal speech recognizer should get better at listening by listening in the domain it serves. The key is to independently detect its own errors and learn to avoid repeating them in future transcriptions. To this end, we introduce RSI-ASR to investigate whether an automatic speech recognition (ASR) model can achieve recursive self-improvement (RSI) from unlabelled speech without relying on external models for data filtering or training supervision. Specifically, RSI-ASR builds on the ability of an ASR model to recover words it initially misrecognized when given plausible alternatives. With candidates from a domain dictionary, the model re-decodes the original audio, replaces uncertain words with high-confidence corrections, and masks unresolved words in the training loss. The model trained on these refined pseudo-labels then detects and corrects errors in the next round. Experimental results show that RSI-ASR consistently improves recognition across four ASR models and two distinct domains. Without dictionary assistance at inference time, RSI-ASR reduces word error rate by 3.61--10.24 percentage points compared with the original models using dictionary-assisted decoding.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12166",
+   "title": "Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions",
+   "url": "https://arxiv.org/abs/2612.12166",
+   "authors": [
+    "Yijie Li",
+    "Xinyu Liang",
+    "Pol Grau Jurado",
+    "Fredrik Cumlin",
+    "Christoffer Ottersten",
+    "Victor Ungureanu",
+    "Christian Schuldt",
+    "Saikat Chatterjee"
+   ],
+   "label": "arXiv:2612.12166v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proposes an automated pipeline that builds a large synthetic, multilingual speech quality dataset (AutoSQA-1k) with pseudo-labels from pretrained models and LLM-written descriptions, then fine-tunes an audio language model on it and reports gains in Pearson correlation on six unseen human-rated datasets.",
+    "plain": "Judging how good a recording of speech sounds usually requires people to listen and rate it, which is slow and expensive. This paper builds a large collection of speech clips automatically: it adds controlled distortions such as noise, uses existing rating models to label them, and has a language model write plain-language descriptions of the problems. Training an audio AI model on this automatically built data improved how well its scores matched human ratings on six other datasets it had not seen.",
+    "why": "Speech quality checks matter for calls, streaming, and speech technology, and describing the problem in words (not just a number) can help people act on it. The text suggests the approach could make such assessment cheaper to scale, but it does not show how well it works beyond the reported test sets.",
+    "background": "- Speech quality assessment (SQA): automatically predicting how good speech sounds, usually matching average human ratings.\n- Pearson correlation coefficient (PCC): a score from -1 to 1 measuring how closely predictions track human ratings; higher is better.\n- Audio language model: an AI model that takes sound as input and produces text output.\n- Pseudo-labels: labels produced by a model rather than by people; they can be noisy.\n- Synthetic degradation: deliberately adding noise or distortion to clean speech so the true problem is known.\n- Fine-tuning: further training an existing model on a specific dataset.\n- QualiSpeech: a human-annotated speech quality dataset used here as the comparison baseline.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Descriptive speech quality assessment (SQA) bridges numerical ratings with natural-language reasoning but is severely constrained by the cost of human annotation. To overcome this scalability limit, we introduce an automated dataset construction framework, leveraging controlled synthetic degradations, multi-dimensional pseudo-labeling via pretrained SQA models, and LLM-driven text generation. Using this framework, we create AutoSQA-1k, a 1,000-hour multilingual dataset comprising 246k speech clips. We validate this dataset by fine-tuning a large audio language model and compare it against the human-annotated QualiSpeech baseline. Results show that training on AutoSQA-1k yields absolute Pearson correlation coefficient (PCC) gains of 0.055 to 0.312 across six unseen human-rated datasets. Further, our experiments suggest improvement in noise and distortion detection, as well as interval of occurrence.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10604",
    "title": "Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs",
@@ -15,12 +71,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Proposes a Unified Speech Chain, a single decoder-only LLM that handles both text-to-speech and speech recognition over token sequences, plus a multi-stage self-training loop that uses unpaired text and speech, evaluated in low-resource settings.",
-    "plain": "Modern voice generators (text-to-speech, or TTS) need huge amounts of recorded speech to sound natural, which leaves many languages with little data behind. This paper argues that training a system to also do the reverse task, turning speech back into text (speech recognition), helps the speaking side improve. The authors put both tasks inside one language-model-style network instead of two separate systems, and report that this makes generated speech easier to understand in low-resource settings.",
-    "why": "Low-resource languages are often left out of speech technology because data collection is expensive, so approaches that get more from less data matter. The text reports lower word and character error rates for TTS, but the summary gives no exact figures, so the size of the gain is not clear from this text alone. It builds on the earlier Machine Speech Chain idea, and the unified design is meant to remove the complexity of running two models.",
+    "ai": true,
     "background": "- Text-to-speech (TTS): software that turns written text into spoken audio.\n- Automatic speech recognition (ASR): software that turns spoken audio into written text; the reverse of TTS.\n- Decoder-only LLM: the type of large language model that generates output one token at a time; here speech and text are both converted into tokens.\n- Tokens: small units (pieces of words or sound codes) that the model reads and produces.\n- Word/character error rate: the share of words or characters a recognizer gets wrong; used here as a proxy for how intelligible generated speech is.\n- Machine Speech Chain: a prior idea where TTS and ASR models train each other in a loop.\n- Unpaired data: text without matching audio, or audio without transcripts.\n- Low-resource: languages or settings with little labeled data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes a Unified Speech Chain, a single decoder-only LLM that handles both text-to-speech and speech recognition over token sequences, plus a multi-stage self-training loop that uses unpaired text and speech, evaluated in low-resource settings.",
+    "plain": "Modern voice generators (text-to-speech, or TTS) need huge amounts of recorded speech to sound natural, which leaves many languages with little data behind. This paper argues that training a system to also do the reverse task, turning speech back into text (speech recognition), helps the speaking side improve. The authors put both tasks inside one language-model-style network instead of two separate systems, and report that this makes generated speech easier to understand in low-resource settings.",
+    "why": "Low-resource languages are often left out of speech technology because data collection is expensive, so approaches that get more from less data matter. The text reports lower word and character error rates for TTS, but the summary gives no exact figures, so the size of the gain is not clear from this text alone. It builds on the earlier Machine Speech Chain idea, and the unified design is meant to remove the complexity of running two models."
    },
    "abstract": "Large Language Models (LLMs) have recently revolutionized text-to-speech (TTS), enabling natural, high-fidelity synthesis. Yet systems like CosyVoice2 and Spark-TTS need over 100,000 hours of training data, limiting low-resource languages. We argue that for TTS to \"speak better,\" the solution is not just adding data but training with its \"listening\" counterpart-automatic speech recognition (ASR). Prior work on the Machine Speech Chain (MSC) shows joint TTS-ASR training improves low-resource performance but relies on two separate models and complex pipelines. To address this, we propose a Unified Speech Chain (USC), a decoder-only LLM that processes text and speech as token sequences within a single architecture. We further introduce a Multi-Stage Chain Loop (MSCL) that leverages unpaired and unlabeled text and speech for self-improvement. Extensive experiments in low-resource settings show USC significantly improves TTS intelligibility, lowering word and character error rates, while MSCL further exploits unlabeled data, yielding additional gains.",
    "source": "arxiv"
@@ -40,12 +96,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "MDAS proposes computing separate audio and visual activation-steering vectors, built from SelfCheckGPT-style pseudo-pairs without reference labels, and combining them with layer-specific weights per input to reduce hallucinations in audio-visual LLMs.",
-    "plain": "Large AI models that handle both sound and video sometimes describe things that are not actually in the clip, such as hearing a sound that never happened or seeing an object that isn't there. This paper proposes a way to nudge the model's internal workings toward more accurate answers, handling the audio and the video problems separately instead of with one general correction. The authors report consistent gains over a single-correction approach on question-answering and open-ended description tests.",
-    "why": "Hallucination is a main obstacle to trusting multimodal AI, and separating the audio and visual causes may be a more targeted fix than one shared correction. The text reports results on two benchmarks but gives limited detail, so how broadly the gains hold is unclear.",
+    "ai": true,
     "background": "- Large language models (LLMs) generate text; \"audio-visual\" versions also take sound and video as input.\n- Hallucination: confident output that is not supported by the input.\n- Activation steering: adding a learned direction to a model's internal signals during inference to shift its behaviour, without retraining.\n- SelfCheckGPT: a method that detects made-up content by checking whether a model's sampled answers agree with each other, used here to build pairs of accurate and inaccurate examples without human labels.\n- Benchmarks named: AVHBench (question answering) and DVDBench (open-ended descriptions).\n- The \"13% relative improvement\" is a percentage gain relative to the baseline score, not a percentage-point gain.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MDAS proposes computing separate audio and visual activation-steering vectors, built from SelfCheckGPT-style pseudo-pairs without reference labels, and combining them with layer-specific weights per input to reduce hallucinations in audio-visual LLMs.",
+    "plain": "Large AI models that handle both sound and video sometimes describe things that are not actually in the clip, such as hearing a sound that never happened or seeing an object that isn't there. This paper proposes a way to nudge the model's internal workings toward more accurate answers, handling the audio and the video problems separately instead of with one general correction. The authors report consistent gains over a single-correction approach on question-answering and open-ended description tests.",
+    "why": "Hallucination is a main obstacle to trusting multimodal AI, and separating the audio and visual causes may be a more targeted fix than one shared correction. The text reports results on two benchmarks but gives limited detail, so how broadly the gains hold is unclear."
    },
    "abstract": "Hallucination remains a critical challenge in audio-visual large language models (avLLMs). Existing activation steering methods typically employ a single correction vector, which cannot distinguish between hallucinations originating from the visual modality and those originating from the auditory modality. In this paper, a Modality-Decoupled Activation Steering (MDAS) framework is proposed for hallucination reduction. MDAS computes steering vectors for audio and visual modalities separated, using a reference-free pseudo-pair construction procedure based on SelfCheckGPT. Moreover, MDAS adopts a layer-specific weighted combination at inference time to apply steering vectors of different modalities at different layers with different strengths based on the modality bias of each input sample. Experiments were performed across both question-answering and open-ended description tasks on AVHBench and DVDBench, respectively. Results showed consistent improvements with MDAS over single-vector steering baselines across all tasks and evaluation metrics. In particular, MDAS achieved a 13% relative improvement on DVDBench description tasks when checked against the reference description compared to the single-vector baseline.",
    "source": "arxiv"

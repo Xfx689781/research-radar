@@ -1,7 +1,62 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.11943",
+   "title": "Little red dots and N/O rich AGN: the concomitant evolution of a surrounding Nuclear Star Cluster and its AGB stellar winds and dust",
+   "url": "https://arxiv.org/abs/2612.11943",
+   "authors": [
+    "F. D'Antona",
+    "F. Dell'Agli",
+    "P. Ventura",
+    "R. Maiolino",
+    "R. Gilli",
+    "F. Calura",
+    "X. Ji",
+    "A. P. Milone",
+    "M. Tailo",
+    "E. Vesperini",
+    "A. F. Marino"
+   ],
+   "label": "arXiv:2612.11943v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A theoretical proposal that little red dots (compact, reddened early-universe galaxies with accreting black holes) may trace a phase in which a nuclear star cluster's AGB star winds supply the neutral gas and dust, with N-rich, Al-Mg-anticorrelated chemistry explained by hot bottom burning at about [Fe/H] of -2.5.",
+    "plain": "Some very distant, compact galaxies called \"little red dots\" show unusual chemical fingerprints, such as high nitrogen relative to oxygen and an aluminium-magnesium pattern like that seen in old star clusters. This paper argues that these fingerprints can be explained by gas shed from aging, massive stars in a dense star cluster around a growing black hole. It also proposes that the way carbon builds up in that gas could set how long the little red dot phase lasts, about 300 million years after the last burst of star formation.",
+    "why": "If the chemistry and dust picture holds, it would link the growth of black holes in the early universe to the nucleosynthesis that also shaped globular clusters, offering a possible explanation for the dust and gas seen around these objects. The text is a model-based argument, and the claimed Al-Mg detection is described as only provisional (\"if confirmed\"), so the link should be treated as a hypothesis.",
+    "background": "- Little red dots (LRDs): compact, red-looking objects seen in the early universe, thought possibly to host growing supermassive black holes.\n- AGN: active galactic nucleus, a black hole actively pulling in gas and shining brightly.\n- Nuclear star cluster (NSC): a dense cluster of stars at the centre of a galaxy.\n- AGB stars: aging, bright, cool stars that lose gas in slow winds and are a major source of dust and processed elements.\n- Hot bottom burning: nuclear reactions at the base of the outer envelope of massive AGB stars that convert carbon and oxygen into nitrogen and change the Al and Mg levels.\n- Abundances and [Fe/H]: the proportion of elements heavier than helium in a star or gas; [Fe/H] = -2.5 means about 1/300 of the solar iron content.\n- N/O ratio and Al-Mg anticorrelation: chemical signatures of proton-capture processing, also seen in second-generation stars in globular clusters.\n- Redshift z about 7: a look back to roughly 13 billion years ago, when the universe was under 1 billion years old.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Signatures of extreme proton-capture processing in the spectra of high-z systems evoke processing sites similar to those acting during the formation of the second population stars in galactic globular clusters (GC). A high N/O traces these reactions in some galaxies at high redshift and in a fraction of little red dots (LRD), but the recent detection of an Al - Mg anti correlation in four very low metallicity LRDs at z about 7, if confirmed, provides stronger evidence of the connection with nucleosynthesis sites alike those in forming GC. We show that these anomalous abundances are consistent with the nucleosynthesis in the envelopes of massive asymptotic giant branch (AGB) stars at [Fe/H] about -2.5. The coevolution of a nuclear star cluster (NSC) with its central accreting supermassive black hole (SMBH) predicts that these systems collect N-rich gas, processed by hot bottom burning, lost in low velocity winds by the AGB stars of the NSC. This simple scenario helps to identify the source of both the neutral gas and dust necessary to reproduce the spectral shape in models in which LRDs trace a phase of accreting SMBH evolution seen through an equatorial neutral dense gas and dust structure. The evolution of the carbon abundance in the composition of the AGB ejecta in evolving NSC systems may be the key element of the end of the LRDs stage, fixing its whole timescales to about 300 Myr from the last star formation burst.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11883",
+   "title": "HD 155358: A Metal-poor Star's Quest for a Home in the Milky Way",
+   "url": "https://arxiv.org/abs/2612.11883",
+   "authors": [
+    "Deniz Cennet \\c{C}{\\i}nar",
+    "Sel\\c{c}uk Bilir",
+    "Timur \\c{S}ahin",
+    "Olcay Plevne"
+   ],
+   "label": "arXiv:2612.11883v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A spectroscopic, astrometric and orbital characterisation of the metal-poor, high-proper-motion star HD 155358, which finds thick-disk membership and a tentative dynamical link to the bulge globular cluster NGC 5927.",
+    "plain": "This paper studies a single nearby star, HD 155358, to work out where it came from in our galaxy. The authors measured its temperature, composition and age from starlight, then traced its orbit backward in time to see whether it once passed near a known star cluster. They report that it likely belongs to the galaxy's \"thick disk\" and has a strong, though not certain, link to the cluster NGC 5927.",
+    "why": "Stars that may have escaped from globular clusters help astronomers piece together how the Milky Way's halo and disk were built. The authors themselves say the cluster link is only a candidate and not a calibrated probability, so it should be treated as a suggestion to be checked rather than a settled origin.",
+    "background": "- Metallicity: in astronomy, any element heavier than helium; \"[Fe/H] = -0.59\" means the star has about a quarter of the iron of the Sun, so it is metal-poor.\n- Effective temperature (about 5920 K here) and surface gravity (log g) describe a star's surface heat and how compact it is.\n- Thick disk: an older, more puffed-up, metal-poorer population of stars around the galactic plane, distinct from the thin disk where the Sun sits.\n- Globular cluster: a dense, old ball of hundreds of thousands of stars orbiting the galaxy; stars can drift away from them over time.\n- Proper motion and Gaia: the apparent sideways drift of a star across the sky, measured precisely by the Gaia satellite; combined with distance and velocity it gives the star's orbit.\n- Spectroscopy: splitting starlight into its colours to read off temperature and chemical composition.\n- MCMC isochrone fitting: a statistical method that matches a star's brightness and colour to theoretical models of stellar ageing to estimate age.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this study, we present a detailed astrophysical and kinematic characterisation of the high-proper-motion star HD 155358 to investigate its possible Galactic origins. By combining ground-based high-resolution spectroscopy obtained with the NARVAL high-resolution spectropolarimeter, precise astrometric and photometric data from Gaia Data Release 3, and Spectral Energy Distribution modelling, we determine the star's fundamental parameters. Our Local Thermodynamic Equilibrium spectral analysis, complemented by MCMC-based isochrone fitting, yields an effective temperature of $T_{\\mathrm{eff}} = 5920 \\pm 105$ K, a surface gravity of $\\log g = 4.23 \\pm 0.20$ cgs, a metallicity of $[\\mathrm{Fe/H}] = -0.59 \\pm 0.09$ dex, and an age of $12.05 \\pm 0.70$ Gyr. Based on its combined kinematic, orbital, and chemical properties, HD 155358 is consistent with the Galactic thick-disk population. To investigate its dynamical history, we integrated the stellar orbit backward in time and examined potential encounters with Galactic globular clusters. Our analysis reveals a strong spatial ($P(\\theta) = 95\\%$) and kinematic ($P(v) = 86\\%$) association with the bulge globular cluster NGC 5927. The combined spatial and kinematic association measure of $82\\%$ identifies NGC 5927 as the strongest dynamical candidate among the examined clusters. However, this value does not represent a formally calibrated probability of common origin, and the possible association should be interpreted with caution. These findings highlight the potential contribution of globular cluster escapees to the Galactic field-star population.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08244",
    "title": "Same Mass, Different Explosions: Understanding the Progenitor-Supernova Connection through the Simulation of the Explosion of Four 25 Solar Mass Progenitors",
@@ -16,12 +71,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Supernova simulations of four identical 25-solar-mass, solar-metallicity progenitors that differ only in how strongly convective boundary mixing shaped their final silicon-burning phase show that these structural differences produce markedly different 2D explosions, linked to iron-core mass, proto-neutron star mass, and shock revival timing.",
-    "plain": "Massive stars end their lives in core-collapse supernovae, but it is still unclear how a star's internal history determines how its explosion turns out. This paper simulates four stars that start with the same mass but have different internal layouts, caused by how much the gas inside them mixed during the last stage of their life. All four produced successful explosions in the simulations, yet the explosions differed significantly.",
-    "why": "The work tries to connect a star's internal structure before it dies to the energy and behavior of its explosion, a long-standing open question in supernova research. The text reports correlations and mechanisms seen in these four models, so it is best read as a case study rather than a general rule; how far the findings hold for other stars is not established here.",
+    "ai": true,
     "background": "- Core-collapse supernova: explosion of a massive star (roughly 8 or more times the Sun's mass) when its iron core collapses.\n- Progenitor: the star before it explodes; ZAMS mass is its mass when it first starts fusing hydrogen.\n- Solar metallicity: the star has the same proportion of heavy elements as the Sun.\n- Convective boundary mixing: stirring of material at the edge of a convective zone inside a star, which changes its internal layers.\n- Silicon burning: a late fusion stage that builds up the iron core.\n- Proto-neutron star: the hot, dense remnant left after core collapse.\n- Neutrino heating: neutrinos deposit energy behind the stalled shock, helping push it outward and revive the explosion.\n- Shock revival: the point at which the stalled shock wave gains enough energy to drive the explosion.\n- 2D simulation: a model that resolves two dimensions (for example radius and angle), which allows convection to be captured but is simpler than full 3D.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Supernova simulations of four identical 25-solar-mass, solar-metallicity progenitors that differ only in how strongly convective boundary mixing shaped their final silicon-burning phase show that these structural differences produce markedly different 2D explosions, linked to iron-core mass, proto-neutron star mass, and shock revival timing.",
+    "plain": "Massive stars end their lives in core-collapse supernovae, but it is still unclear how a star's internal history determines how its explosion turns out. This paper simulates four stars that start with the same mass but have different internal layouts, caused by how much the gas inside them mixed during the last stage of their life. All four produced successful explosions in the simulations, yet the explosions differed significantly.",
+    "why": "The work tries to connect a star's internal structure before it dies to the energy and behavior of its explosion, a long-standing open question in supernova research. The text reports correlations and mechanisms seen in these four models, so it is best read as a case study rather than a general rule; how far the findings hold for other stars is not established here."
    },
    "abstract": "Core-collapse supernovae are the violent deaths of massive stars. Their explosion properties are determined by their progenitor stars' evolutionary histories; however, understanding the progenitor-supernova connection remains a long-standing problem in supernova research. In this research, we compare supernova simulations for four 25 $\\rm M_{\\odot}$, solar metallicity progenitors with different stellar structures caused by different strength of convective boundary mixing during their last stellar evolution phase, i.e., the Si-burning phase. The expectation is to see the differences in explosions and understand their connection with the progenitor's structure. Our results show four successful 2D explosions, and that these identical ZAMS mass progenitors with different structures lead to significantly different supernova explosions. We find that different masses of the iron core, attributed to differences in the progenitor silicon burning time, due to the different growth rate of the iron core, correlate with the masses of the proto-neutron stars. We also find that the shock crossing the boundary between the iron core and the silicon shell alters the entropy and neutrino heating pattern behind the shock, seeds convection, and shows evidence of a connection with the timing of shock revival. Our further analysis of multi-dimensional processes confirms that convection is essential for the revival of the shock and the successful explosion for these models, and accretion events with stochasticity will alter the neutrino heating rate and modify the explosion energy pattern in these models, in ways that are independent of the stellar structure.",
    "source": "arxiv"
@@ -44,12 +99,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Optical white-light flares on young T Tauri stars in the Taurus region, caught with 1-second-cadence Tomo-e Gozen monitoring, reveal short flares (40 s to ~1000 s FWHM, ~10^32–10^34 erg) that are consistent with a duration–energy scaling of τ ∝ E^(1/3), with decay times about twice those of M-dwarf flares of similar energy.",
-    "plain": "Young, still-forming stars often flare violently, and this paper looks at small, brief flashes of visible light from over 200 of them in the Taurus star-forming region. The team used a wide-field camera that takes a picture every second, which let them see the shape of short flares and estimate their energies. They found seven flares and compared them with earlier observations and with flares on smaller, older stars.",
-    "why": "Flares that are too faint or brief for X-ray surveys to catch can be seen in visible light, which extends the energy range over which flare behaviour is measured. The reported longer decay times may point to larger, more complex magnetic loops on young stars, but the text presents this only as a possible explanation, and the sample is just seven flares.",
+    "ai": true,
     "background": "- T Tauri stars: young, low-mass stars still contracting and surrounded by gas and dust disks.\n- Stellar flare: a sudden burst of energy from a star's magnetic field, released as light and X-rays.\n- White-light flare: a flare seen in visible light, as opposed to X-rays.\n- Erg: a unit of energy (very small; 10^34 erg is a tiny fraction of the Sun's output per second).\n- FWHM (full width at half maximum): a standard way to measure how long a flare's brightness peak lasts.\n- Duration–energy scaling: a theoretical rule that larger flares last longer, here τ ∝ E^(1/3).\n- M-type main-sequence stars: small, cool, long-lived stars such as red dwarfs, often used as flare comparisons.\n- Cadence: how often the camera takes an image; 1 second allows resolving quick flare shapes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Optical white-light flares on young T Tauri stars in the Taurus region, caught with 1-second-cadence Tomo-e Gozen monitoring, reveal short flares (40 s to ~1000 s FWHM, ~10^32–10^34 erg) that are consistent with a duration–energy scaling of τ ∝ E^(1/3), with decay times about twice those of M-dwarf flares of similar energy.",
+    "plain": "Young, still-forming stars often flare violently, and this paper looks at small, brief flashes of visible light from over 200 of them in the Taurus star-forming region. The team used a wide-field camera that takes a picture every second, which let them see the shape of short flares and estimate their energies. They found seven flares and compared them with earlier observations and with flares on smaller, older stars.",
+    "why": "Flares that are too faint or brief for X-ray surveys to catch can be seen in visible light, which extends the energy range over which flare behaviour is measured. The reported longer decay times may point to larger, more complex magnetic loops on young stars, but the text presents this only as a possible explanation, and the sample is just seven flares."
    },
    "abstract": "T Tauri stars (TTSs) exhibit more intense X-ray flares than main-sequence stars, driven by their strong magnetic activity. While X-ray surveys are primarily biased toward energetic events, optical observations of white-light flares (WLFs) are capable of detecting flares with bolometric energies of $E_{\\text{flare}} \\lesssim 10^{36}$ erg. Here, we conducted 1-s cadence monitoring observations of over 200 TTSs toward the Taurus star-forming region using the wide-field Tomo-e Gozen camera on the 1.05 m Kiso Schmidt Telescope. The 1-s cadence enabled us to resolve the temporal structure of short-duration flares and precisely measure their energies. We detected seven flares with FWHM durations of $40$--$10^3$ s and energies of $E_{\\text{flare}} \\sim 10^{32}$--$10^{34}$ erg. These flares, combined with previous optical flare observations, reveal a trend consistent with the theoretical duration-energy scaling $\\tau \\propto E^{1/3}$. Furthermore, compared with flares on M-type main-sequence stars of similar energies, TTS flares exhibit comparable rise times but systematically longer decay times by a factor of $\\sim 2$. This difference might reflect sustained heating supplied by magnetic loops that are larger and more complex than those of main-sequence stars.",
    "source": "arxiv"

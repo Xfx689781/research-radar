@@ -1,7 +1,55 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13611",
+   "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+   "url": "https://arxiv.org/abs/2612.13611",
+   "authors": [
+    "Zijing Hu",
+    "Fengda Zhang",
+    "Kesen Zhao",
+    "Jiachun Pan",
+    "Mingze Zhou",
+    "Weijia Wu",
+    "Kun Kuang"
+   ],
+   "label": "arXiv:2612.13611v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "VAGA proposes a method that uses changes in robot body-part motion to find action boundaries in demonstration videos, then has a vision-language model group those events into subtask labels for training robot planning and control policies.",
+    "plain": "Many robot training datasets only say what the whole task is, such as \"make a sandwich,\" without marking when each smaller step starts and ends. This paper tackles that gap by first spotting moments when the robot's moving parts change how they move, then using the video frames around those moments to help an AI model label the steps. The authors report better timing of these labels on their own human-annotated benchmark and better results when the labels are used to train downstream robot systems.",
+    "why": "Labeled subtasks are a practical bottleneck for training robots that plan in steps, so a more accurate and scalable way to produce them could matter for robot foundation models. The text does not give the size of the gains or compare against every alternative, so how broadly it generalizes is unclear.",
+    "background": "- Robot foundation models: large models trained on many robot demonstrations.\n- High-level policy: a planner that breaks a task into smaller steps.\n- Low-level VLA (vision-language-action) policy: a model that turns an instruction and camera images into motor actions.\n- Subtask annotation: labeling when each smaller step begins and ends in a video.\n- Vision-language model (VLM): an AI that reads images and text together; here it is used to write step labels.\n- World model: a model that predicts how the scene will change after actions.\n- Episode-level instruction: one description for the whole demonstration rather than per step.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.11851",
+   "title": "WorldTruth: Benchmarking Failure Fidelity in Robotic World Models",
+   "url": "https://arxiv.org/abs/2612.11851",
+   "authors": [
+    "WorldMind Team"
+   ],
+   "label": "arXiv:2612.11851v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "WorldTruth is a benchmark of 506 failure-mode templates for testing whether robotic world models faithfully simulate failed manipulation actions, scored across visual, temporal, action, physical, and failure-event consistency.",
+    "plain": "Robot \"world models\" are AI systems that predict what will happen when a robot acts, so robots can practice in imagination before moving for real. This paper points out that these models sometimes show a successful result even when the robot's action would actually fail, which can make a robot's plan look safer than it is. The authors built a test suite of failure cases, covering things like missed grasps, misplacements, and two-arm coordination slips, and used it to check how well existing models show those failures.",
+    "why": "If a simulator hides failures, policies tested inside it may look better than they really are, so a way to measure this matters for safe robot evaluation. The text does not report how large the problem is in practice beyond its evaluation of existing models, so the scale of impact is unclear.",
+    "background": "- World model: an AI that predicts future video or states given past observations and actions.\n- Policy: the control rule a robot uses to choose its actions.\n- Policy evaluation: testing how good a robot's behavior is, often in simulation before real trials.\n- Grasping and bimanual manipulation: picking up objects, including with two arms.\n- Benchmark: a standard set of test cases used to compare systems.\n- Hallucination (here): the model producing a plausible-looking but incorrect outcome, in this case a success that should have been a failure.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Robotic world models simulate action consequences for planning and policy evaluation. When they simulate successful outcomes for failed robot actions, this success hallucination obscures risks and leads to overly optimistic policy assessments. To address this problem, we introduce a benchmark for evaluating whether world models faithfully simulate robot action failures. We propose a failure mode taxonomy comprising approach and localization failures, contact and grasping failures, motion and bimanual coordination failures, and placement failures. Scenarios cover object handling, bimanual manipulation, and other tabletop operations. Building on this taxonomy, an agent-driven harness constructs and reviews robot executions through iterative task-program refinement, yielding a benchmark of 506 task-specific failure-mode templates. We then establish an evaluation framework covering visual fidelity, temporal stability, action consistency, physical consistency, and failure-event consistency. We evaluate text-conditioned and action-conditioned world models on our benchmark alongside successful scenarios for comparison, and analyze the limitations of existing world models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10347",
    "title": "RAMACoBench: A Real-Time Asynchronous Closed-Loop Benchmark for Autonomous Driving under Realistic Temporal Constraints",
@@ -20,12 +68,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "RAMACoBench is a closed-loop autonomous driving benchmark that runs the driving pipeline asynchronously from the simulated environment so that real computation latency affects actuation timing, and adds long-horizon, time-resolved, multidimensional evaluation.",
-    "plain": "Self-driving software is tested in simulators, but many test setups pause the simulated world while the driving software thinks, which hides how slow decisions would affect a real car. This paper presents a testing framework that lets the simulated world keep moving while the driving software computes, so delays show up in the results. The authors report that this setup reveals timing effects that paused testing hides, and that the ranking of some driving methods changes compared with mainstream paused benchmarks.",
-    "why": "Driving software is judged mostly on benchmarks that ignore how long computation takes, so a model that looks good on paper may perform worse when it is slow. The work points to a more realistic way to test such systems, though the text alone does not show how well the results carry over to real vehicles.",
+    "ai": true,
     "background": "- Closed-loop testing: the driving software sees the simulated world, acts, and the world responds, repeatedly.\n- Synchronous (lockstep) execution: the simulator waits for the software to finish each step, so computation time is invisible.\n- Asynchronous execution: the world advances in real time whether or not the software has finished, so latency has consequences.\n- Latency and staleness: decisions based on old sensor data, arriving late.\n- Benchmark: a standard test suite used to compare methods.\n- Long-horizon evaluation: measuring performance over long runs rather than short routes.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "RAMACoBench is a closed-loop autonomous driving benchmark that runs the driving pipeline asynchronously from the simulated environment so that real computation latency affects actuation timing, and adds long-horizon, time-resolved, multidimensional evaluation.",
+    "plain": "Self-driving software is tested in simulators, but many test setups pause the simulated world while the driving software thinks, which hides how slow decisions would affect a real car. This paper presents a testing framework that lets the simulated world keep moving while the driving software computes, so delays show up in the results. The authors report that this setup reveals timing effects that paused testing hides, and that the ranking of some driving methods changes compared with mainstream paused benchmarks.",
+    "why": "Driving software is judged mostly on benchmarks that ignore how long computation takes, so a model that looks good on paper may perform worse when it is slow. The work points to a more realistic way to test such systems, though the text alone does not show how well the results carry over to real vehicles."
    },
    "abstract": "As autonomous driving models become increasingly capable and computationally intensive, balancing model complexity with real-time execution has emerged as a crucial challenge. However, many existing closed-loop benchmarks still rely on synchronous lockstep execution, where the simulation environment remains frozen during algorithm computation. As a result, runtime latency and its impact on actuation timing are largely masked, obscuring temporal misalignment among observation, decision-making, and actuation. Meanwhile, route-level aggregate metrics provide limited insight into how driving performance evolves over sustained operation. To address these limitations, we present RAMACoBench, a real-time asynchronous closed-loop benchmark designed to capture the temporal characteristics of real-world autonomous driving systems. Through process separation and asynchronous execution, RAMACoBench decouples the driving pipeline from environment progression, allowing actual runtime latency to directly affect actuation timing and naturally expose decision delays, information staleness, and other temporal pressures encountered in real-world deployment. On this foundation, RAMACoBench integrates sustained long-horizon operation with online time-resolved evaluation and introduces a hierarchical multidimensional evaluation system for fine-grained performance assessment. Experimental results show that the asynchronous mechanism of RAMACoBench effectively exposes temporal effects obscured by synchronous lockstep execution, while the relative performance of representative driving methods differs from that observed in mainstream synchronous benchmarks. Long-horizon experiments further reveal method-specific performance patterns and bottlenecks during sustained closed-loop operation. Overall, RAMACoBench provides a unified benchmark for system-level closed-loop evaluation under realistic temporal constraints.",
    "source": "arxiv"
@@ -47,12 +95,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "An intent-conditioned fast-slow decision framework pairs LLM reasoning (slow, intention and style inference) with a Bayesian game model of other road users and a fast optimizer for lateral and longitudinal control in autonomous driving.",
-    "plain": "This paper is about how a self-driving car can follow what its passenger asks for, such as a preferred driving style, while still behaving sensibly around other drivers whose intentions it cannot see. The authors split the decision-making into two parts: a slower reasoning part that uses a language model to read passenger instructions and guess what nearby vehicles intend, and a faster part that plans the actual steering and acceleration. The text reports that this improved task success and traffic efficiency in tests while keeping safety and ride comfort, including field trials at Tongji Smart Town.",
-    "why": "Passenger preferences and the unpredictable behavior of other road users both matter for autonomous vehicles moving toward commercial use, and this work tries to handle both in one system. The text does not say how it compares with other approaches in depth, so its wider significance is uncertain; the public code release may help others check it.",
+    "ai": true,
     "background": "- Autonomous driving: a car that plans its own steering and speed without a human driver.\n- Large language model (LLM): an AI text system that can interpret instructions and reason in words.\n- Bayesian game: a model of decisions when each player is unsure which type of player the others are (for example, cautious or aggressive), and updates beliefs from observed behavior.\n- Fast-slow decision-making: a design where a slow, deliberate module sets goals or parameters and a quick module handles moment-to-moment control.\n- Lateral vs. longitudinal: sideways movement (steering, lane changes) vs. forward movement (speed, acceleration).\n- Ride comfort and traffic efficiency: how smooth the ride feels and how well traffic flows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An intent-conditioned fast-slow decision framework pairs LLM reasoning (slow, intention and style inference) with a Bayesian game model of other road users and a fast optimizer for lateral and longitudinal control in autonomous driving.",
+    "plain": "This paper is about how a self-driving car can follow what its passenger asks for, such as a preferred driving style, while still behaving sensibly around other drivers whose intentions it cannot see. The authors split the decision-making into two parts: a slower reasoning part that uses a language model to read passenger instructions and guess what nearby vehicles intend, and a faster part that plans the actual steering and acceleration. The text reports that this improved task success and traffic efficiency in tests while keeping safety and ride comfort, including field trials at Tongji Smart Town.",
+    "why": "Passenger preferences and the unpredictable behavior of other road users both matter for autonomous vehicles moving toward commercial use, and this work tries to handle both in one system. The text does not say how it compares with other approaches in depth, so its wider significance is uncertain; the public code release may help others check it."
    },
    "abstract": "As autonomous driving technology matures and enters commercial deployment, expectations of autonomous vehicles are expanding beyond safe point-to-point transportation to include responsiveness to passengers' personalized needs. However, accommodating passenger preferences while maintaining appropriate interactions with other road users remains a challenge, highlighting the need to integrate intention-driven and interaction-driven decision-making. To address this challenge, this paper proposes an intent-conditioned fast--slow decision-making framework that integrates large language model (LLM) reasoning with Bayesian games to unify intention understanding and interactive decision-making. The slow system processes scene information, motion histories, and passenger instructions, mapping passenger preferences and surrounding-vehicle intentions to driving-style parameters and probability distributions over behavioral types. Conditioned on these outputs, the fast system jointly optimizes lateral maneuvers and longitudinal acceleration under safety and motion constraints. Intention-inference evaluations, multi-scenario comparative and ablation studies, and passenger-instruction response experiments demonstrate that the proposed framework improves task success and traffic efficiency while maintaining safety and ride comfort, and adapts driving strategies to changing passenger requests and surrounding-vehicle behavior. The effectiveness of the system is confirmed in field interactions in Tongji Smart Town. The code is publicly available at https://github.com/RedwhiskeredBulbul/llmgame",
    "source": "arxiv"

@@ -1,7 +1,57 @@
 {
  "slug": "systems",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12894",
+   "title": "Optimizing Compression of OS Images",
+   "url": "https://arxiv.org/abs/2612.12894",
+   "authors": [
+    "Pinki Pinki",
+    "Prathamesh Dubey",
+    "Raja Reddy",
+    "Arnab Kumar Paul",
+    "Vinayak Naik"
+   ],
+   "label": "arXiv:2612.12894v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "An empirical study of how chunk size and compression level affect time, compression ratio, CPU and memory use when compressing cloud VM operating-system images, with and without user data.",
+    "plain": "Cloud providers that host virtual machines (software computers running an operating system) need to back them up, and that is expensive in computing resources. This paper splits OS images into chunks, compresses each chunk separately, and tests how the chunk size and the compression strength affect speed, how much space is saved, and the CPU and memory used. The authors report that a 16 MB chunk size with compression levels 10 to 15 gave the most balanced results across the measures they tested.",
+    "why": "Backup costs in cloud hosting add up at scale, so tuning these settings could matter to operators, though the text does not quantify any savings. It is a fairly narrow engineering tuning study, and its findings may not carry over to other systems or workloads.",
+    "background": "- Virtual machine (VM): a software computer running inside a physical server in the cloud.\n- Operating system (OS) image: a saved copy of the full system software used to start a VM.\n- Compression: shrinking data so it takes less storage and transfer space; it costs CPU time and memory to do.\n- Chunk size: the amount of data compressed at one time; larger chunks can compress better but use more memory.\n- Compression level: a setting trading speed and resource use against how small the output gets.\n- Compression ratio: original size divided by compressed size; higher means smaller output.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "We host virtual machines (VMs) that run operating systems in the cloud. Backing up VMs in the cloud is resource intensive. We can break up the Operating System (OS) into chunks and compress them individually. The other parameter is the compression level of the compression algorithm. The question of selecting the size of the chunks and the compression level in the context of compression of the operating system is novel. We evaluate data compression techniques across operating systems of three sizes, by comparing the effect of chunk size and compression level, both with and without user data. The chunk size is the unit of data that is compressed at a time by the compression algorithm. The evaluation metrics are the time taken, compression ratio, CPU utilization, and memory usage for varying chunk sizes and compression levels. Our findings highlight the importance of balancing these factors based on system constraints and application priorities. We find that a 16MB chunk size combined with compression levels 10-15 offers the most balanced performance in all metrics. When compression speed and ratio are prioritized, we have to expend a lot more CPU and memory. The presence of user data further improves the compression ratio, but leads to increased computational overhead, particularly for large operating systems with smaller chunk sizes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12904",
+   "title": "Optimizing in the Cloud Compression of Files",
+   "url": "https://arxiv.org/abs/2612.12904",
+   "authors": [
+    "Pinki Pinki",
+    "Manthan Kuber",
+    "Omkar Patil",
+    "Arnab K. Paul",
+    "Vinayak Naik"
+   ],
+   "label": "arXiv:2612.12904v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper studies how to choose compression levels and Amazon EC2 instance types to balance compression ratio, compression time, and cost for cloud-stored files.",
+    "plain": "Storing and moving large amounts of data in the cloud costs money and takes time, so files are often squeezed into smaller sizes first. This paper looks at how strongly to compress files and which rented cloud computer to run the squeezing on, to find a good trade-off between size savings, waiting time, and price. The authors report an exhaustive analysis over files of different sizes and types and describe a \"golden mean\" setting that balances these factors.",
+    "why": "Cloud storage and compute bills scale with data volume, so practical guidance on compression settings could matter to anyone running data pipelines. The text gives no concrete numbers, so how general or large the savings are cannot be judged from this summary alone.",
+    "background": "- Compression: shrinking a file so it takes less space; tools usually offer adjustable levels, where higher levels give smaller files but take longer.\n- Compression ratio: original size divided by compressed size (or the reverse convention); higher means more shrinkage.\n- Amazon EC2: Amazon's rentable virtual computers, sold in types with different processing power and price.\n- Trade-off: improving one factor (e.g., size) often worsens another (e.g., time or cost).\n- The text does not specify the compression tools, file types, instance types, or measured results.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "In the era of cloud computing, efficient file compression is essential for optimizing storage space, reducing latency, and improving cost efficiency. Managing and optimizing cloud resources through effective compression techniques is crucial with the ever-growing volumes of data being generated and stored in the cloud. This study aims to optimize the data compression process by balancing the compression ratio, compression time, and associated costs, considering various compression levels and types of Amazon EC2 instances. The higher the compression ratio, the smaller the compressed data size compared to the uncompressed one. The lower the compression time, the lesser the delay. The lower the cost, the better the savings. Through an exhaustive analysis of files of different sizes and extensions, we present a comprehensive trade-off between compression levels, latency, and EC2 instances. We identify a \"golden mean\" regarding the compression level and the selection of the EC2 instance, achieving an optimal balance between the compression ratio, time, and cost. This golden mean is the key for efficient compression processes, optimizing storage, latency, and cost. Our findings emphasize the importance of selecting the appropriate compression level and instance type to minimize cost, reduce compression time, and maximize the compression ratio.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.10434",
    "title": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
@@ -28,12 +78,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "A survey that proposes a unified taxonomy of end-edge-cloud split computing for LLMs, VLMs, VLAs and agentic AI, analyzing trade-offs in placement, representation, state, communication and execution coordination, and outlining open systems challenges.",
-    "plain": "This survey looks at how modern AI systems, such as chatbots, image-and-text models, and robots that act on what they see, can be split across a phone or sensor (the \"end\"), a nearby server (the \"edge\"), and a large data center (the \"cloud\"). It organizes the many ways of splitting the work and the trade-offs each choice brings, such as speed, data privacy, and network limits. It then lists open problems and research directions, including keeping robot actions timely and keeping shared memory consistent across devices.",
-    "why": "As AI agents and robots move from single models to multi-step systems that reason, remember and act, deciding where each part runs becomes a practical systems question. The paper is a broad overview rather than a report of new experimental results, so its value lies mainly in framing the problem for researchers in distributed systems and robotics.",
+    "ai": true,
     "background": "- Split computing: running one neural network in pieces on different machines, with the pieces passing intermediate results over a network.\n- End-edge-cloud continuum: the chain from devices, to nearby edge servers, to remote cloud data centers, each with different speed, memory and connectivity.\n- LLM (large language model): a text-generating AI model; VLM adds image understanding; VLA adds outputs that control physical actions.\n- Agentic AI: systems where a model plans, calls tools, keeps memory and checks its own work over several steps.\n- Latency and orchestration: how quickly responses arrive, and how tasks are scheduled and coordinated across machines.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A survey that proposes a unified taxonomy of end-edge-cloud split computing for LLMs, VLMs, VLAs and agentic AI, analyzing trade-offs in placement, representation, state, communication and execution coordination, and outlining open systems challenges.",
+    "plain": "This survey looks at how modern AI systems, such as chatbots, image-and-text models, and robots that act on what they see, can be split across a phone or sensor (the \"end\"), a nearby server (the \"edge\"), and a large data center (the \"cloud\"). It organizes the many ways of splitting the work and the trade-offs each choice brings, such as speed, data privacy, and network limits. It then lists open problems and research directions, including keeping robot actions timely and keeping shared memory consistent across devices.",
+    "why": "As AI agents and robots move from single models to multi-step systems that reason, remember and act, deciding where each part runs becomes a practical systems question. The paper is a broad overview rather than a report of new experimental results, so its value lies mainly in framing the problem for researchers in distributed systems and robotics."
    },
    "abstract": "The emergence of large language models (LLMs), vision-language models (VLMs), vision-language-action models (VLAs), and agentic AI is reshaping the design of intelligent systems across the end-edge-cloud continuum. While conventional split computing primarily distributes neural network computation across heterogeneous resources, foundation model-based systems expand this design space to encompass perception, reasoning, memory, planning, verification, and action execution. This expansion introduces new interdependencies among model architectures, computational resources, communication conditions, and application requirements, requiring joint decisions about model partitioning, functional decomposition, and runtime orchestration. In this survey, we develop a unified taxonomy of end-edge-cloud split computing and examine the architectural and runtime mechanisms underlying collaborative LLM, VLM, VLA, and agentic systems. We analyze their trade-offs across computational placement, information representation, state management, communication, and execution coordination, highlighting how these trade-offs evolve from language generation and multimodal understanding to agentic reasoning and closed-loop embodied execution. Building on this analysis, we identify fundamental systems challenges and emerging research opportunities in adaptive decomposition and reasoning, semantic communication and distributed state, temporally consistent embodied execution, cross-layer co-design and resilient orchestration, and application-centric evaluation. This survey provides a systems perspective on the transition from distributed model inference toward adaptive hierarchical intelligence.",
    "source": "arxiv"
@@ -51,12 +101,12 @@
    "primary_category": "cs.OS",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Proposes an EDF schedulability test and an LP-based iterative heuristic for assigning per-segment virtual deadlines and release guards to periodic tasks that share one preemptive hardware accelerator across multiple CPU cores.",
-    "plain": "The paper looks at how to guarantee that time-critical programs finish on time when they run partly on ordinary processor cores and partly on a shared hardware accelerator, such as a GPU. Instead of treating each accelerator step as a simple pause, the authors model how tasks compete for the accelerator and how switching between its jobs adds overhead. They set internal deadlines for each step and check the resulting schedule with a sufficient test.",
-    "why": "Real-time systems such as robotics or automotive software increasingly offload work to accelerators, and pessimistic analysis can waste capacity. The text reports up to 49% (8.5% on average) more schedulable tasksets than the baselines in synthetic experiments, plus a small NVIDIA Jetson case study; how well these gains carry over to real workloads is not established by the text.",
+    "ai": true,
     "background": "- Periodic real-time task: a job that repeats on a fixed schedule and must meet a deadline.\n- Partitioned scheduling: each task is assigned to one CPU core.\n- Hardware accelerator (e.g., GPU): a specialized chip that runs some steps of a task.\n- Earliest Deadline First (EDF): a scheduling rule that runs the job with the nearest deadline first.\n- Preemption: pausing one job to run another; preempting an accelerator has a cost.\n- Self-suspension: when a task waits off the CPU for accelerator work, which is the conventional pessimistic model.\n- Virtual deadline and release guard: internal per-step deadlines and start times that enforce the order of a task's steps.\n- Schedulability test: a check that proves a set of tasks will meet deadlines; \"sufficient\" means passing guarantees safety but failing does not prove unschedulability.\n- Linear programming (LP): a mathematical optimization method used here to search for good deadline values.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Proposes an EDF schedulability test and an LP-based iterative heuristic for assigning per-segment virtual deadlines and release guards to periodic tasks that share one preemptive hardware accelerator across multiple CPU cores.",
+    "plain": "The paper looks at how to guarantee that time-critical programs finish on time when they run partly on ordinary processor cores and partly on a shared hardware accelerator, such as a GPU. Instead of treating each accelerator step as a simple pause, the authors model how tasks compete for the accelerator and how switching between its jobs adds overhead. They set internal deadlines for each step and check the resulting schedule with a sufficient test.",
+    "why": "Real-time systems such as robotics or automotive software increasingly offload work to accelerators, and pessimistic analysis can waste capacity. The text reports up to 49% (8.5% on average) more schedulable tasksets than the baselines in synthetic experiments, plus a small NVIDIA Jetson case study; how well these gains carry over to real workloads is not established by the text."
    },
    "abstract": "Real-time tasks on heterogeneous platforms consisting of multiple CPUs and hardware accelerators are conventionally analyzed by treating accelerator segments as self-suspension intervals, ignoring inter-task contention and incurring significant analytical pessimism. Yet recent advances have made preemptive accelerator execution practical, opening the door to a fundamentally different analysis. In this paper, we consider periodic tasks partitioned across CPU cores and sharing one preemptive hardware accelerator (HA). Building on deadline decomposition, per-segment virtual deadlines and fixed release guards enforce precedence and shape resource demand. These assignments also affect accelerator preemption overhead, coupling deadline assignment with schedulability analysis. We develop a sufficient schedulability test that combines offset-aware demand analysis with bounds on assignment-dependent accelerator preemption overhead and non-preemptive blocking. An iterative linear-programming heuristic searches for virtual deadlines using a max-min normalized resource-slack objective, with every accepted assignment checked by the schedulability test. Synthetic experiments show schedulability gains of up to 49% (8.5% on average) over the best of the suspension-based, fixed-priority, and distributed deadline-assignment baselines, andquantify the trade-off between refinement rounds and analysis cost. An implementation and case study on NVIDIA Jetson using a modified preemptive-EDF GPU driver demonstrate practical feasibility, where LP-SB accepts a taskset that the proportional and equal-slack assignments reject and avoids all the accelerator preemptions they incur.",
    "source": "arxiv"

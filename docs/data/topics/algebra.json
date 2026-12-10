@@ -1,7 +1,52 @@
 {
  "slug": "algebra",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.12382",
+   "title": "On a finite group in which every non-supersolvable maximal subgroup is a QTI-subgroup",
+   "url": "https://arxiv.org/abs/2612.12382",
+   "authors": [
+    "Jiangtao Shi",
+    "Fanghua Li"
+   ],
+   "label": "arXiv:2612.12382v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper characterizes finite groups in which every non-supersolvable maximal subgroup is a QTI-subgroup (one whose subgroups all permute, in a sense, with every other subgroup under a quasi-transitive-type condition), and gives a description for even-order groups under analogous conditions on even-order or non-nilpotent maximal subgroups.",
+    "plain": "This is a pure mathematics paper about finite groups, which are collections of symmetries with a finite number of elements. It asks which groups have a particular property for all of their \"large\" building-block subgroups (those that are maximal and not supersolvable, meaning not built up in a simple layered way). The authors give a full classification of such groups, and a more detailed description for groups of even order.",
+    "why": "Classifying groups by how their maximal subgroups behave is a standard way group theorists learn the overall structure of finite groups. The text does not say what wider applications it has, so its significance beyond this area is unclear from the text alone.",
+    "background": "- Finite group: a finite set of symmetries closed under composition.\n- Subgroup, maximal subgroup: a smaller group inside G that cannot be enlarged within G without becoming all of G.\n- Supersolvable group: a group that can be built from simple pieces in a chain with cyclic-type factors; a weaker form of solvability.\n- Nilpotent group: a group whose structure is a direct product of groups of prime-power order.\n- QTI-subgroup: a subgroup H such that for every subgroup K of G, every subgroup of H permutes-or-behaves-well with K in a defined sense; the exact definition is not given in the text, so consult the paper.\n- Even order: the number of elements is divisible by 2.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We provide a complete characterization of a finite group $G$ in which every non-supersolvable maximal subgroup is a QTI-subgroup. Moreover, we obtain a complete description of a finite group $G$ of even order in which every non-supersolvable maximal subgroup of even order (or non-nilpotent maximal subgroup of even order) is a QTI-subgroup.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12991",
+   "title": "Bijectivity of the antipode and Gorenstein properties of noetherian braided Hopf algebras",
+   "url": "https://arxiv.org/abs/2612.12991",
+   "authors": [
+    "Kuok Fai Chao",
+    "Xinan Dai",
+    "Feng Xu"
+   ],
+   "label": "arXiv:2612.12991v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper studies when the antipode of a noetherian braided Hopf algebra R (realized via bosonization R#K) is bijective and establishes Auslander–Gorenstein and AS-Gorenstein properties of R, with injective dimensions tied to Gelfand–Kirillov dimension.",
+    "plain": "This is abstract algebra about structures that combine multiplication and a symmetry-type rule, called braided Hopf algebras. The authors ask when a key map inside these structures (the antipode) is reversible, and under what finiteness conditions the structure behaves well in terms of \"Gorenstein\" properties, which describe how its modules relate to projective building blocks. The text states conditions under which the answers are yes, but it gives no examples or verification details beyond the statements.",
+    "why": "The results give sufficient conditions under which a fairly broad class of noncommutative algebras has tidy homological behavior, with an explicit dimension formula. Its wider significance depends on the full proofs, which the summary does not show, so its reach beyond this setting is uncertain.",
+    "background": "- Hopf algebra: an algebra with extra structure (comultiplication, antipode) generalizing symmetries of groups.\n- Antipode: a map playing the role of taking inverses; \"bijective\" means it is reversible.\n- Braided / Yetter–Drinfeld module: a generalized notion of symmetry that lets one build a Hopf algebra from a braided one via bosonization (R#K).\n- Noetherian: every chain of ideals stabilizes; a finiteness condition.\n- PI (polynomial identity): the algebra satisfies a polynomial rule as if it were commutative-like.\n- Gorenstein / Auslander–Gorenstein: homological duality conditions on how modules have finite-length projective resolutions.\n- Injective dimension and Gelfand–Kirillov dimension (GK dimension): a measure of \"size\" growth for algebras.\n- Uniform dimension: a finiteness measure for modules.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $R$ be a braided Hopf algebra in the Yetter--Drinfeld category ${}^{K}_{K}\\mathcal{YD}$ of a Hopf algebra $K$ over a field $k$. If both regular $R$-modules have finite uniform dimension, then the antipode of $R$ is bijective whenever the antipode of $K$ is bijective or the $K$-action on $R$ is locally finite. Over an arbitrary $K$, the prebraiding on Yetter--Drinfeld modules with locally finite action is invertible, and finite-dimensional Yetter--Drinfeld modules form a rigid braided monoidal category. If the bosonization $R\\# K$ is noetherian PI, then $R$ is noetherian PI and Auslander--Gorenstein and satisfies the AS-Gorenstein condition both with respect to the augmentation and in the sense of Wu and Zhang. Its left and right injective dimensions equal $\\operatorname{GKdim}_k(R\\# K)-\\operatorname{GKdim}_k K$. When $K$ is finite-dimensional, it suffices to assume that $R$ is noetherian PI; in this case $R$ is also GK-Cohen--Macaulay on both sides. We also establish Auslander--Gorenstein ascent and descent and Ext degree shifts for smash products with polycyclic-by-finite group algebras and enveloping algebras of finite-dimensional Lie algebras.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.08520",
    "title": "Post-Lie Structures on the Complex Four-Dimensional Oscillator Lie Algebra",
@@ -15,12 +60,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper classifies, up to automorphisms, all post-Lie algebra structures on the complex four-dimensional oscillator Lie algebra, a solvable Lie algebra carrying a bi-invariant Lorentzian metric, reducing the post-Lie identities to thirty polynomial equations in twenty coefficients.",
-    "plain": "This paper is about a family of algebraic structures, called post-Lie structures, that can be placed on one specific four-dimensional algebraic object, the complex oscillator Lie algebra. The authors sort every such structure into isomorphism classes, meaning versions that are equivalent after relabelling. They do this by splitting the cases according to a central generator's associated operator and the diagonal parts of two other operators, then giving normal forms or torus-action descriptions for each case.",
-    "why": "The text claims a complete classification without an extra assumption on the product, which is what makes it notable for specialists in this area. Its wider relevance beyond algebra is not stated in the text, so I cannot say what it may connect to.",
+    "ai": true,
     "background": "- Lie algebra: a vector space with a bracket operation that measures how elements fail to commute; it encodes continuous symmetries.\n- Solvable Lie algebra: one that can be built up through a chain of simpler pieces, loosely a 'mildly non-commutative' structure.\n- Centre: the elements that commute with everything in the algebra.\n- Bi-invariant Lorentzian metric: a way of measuring lengths and angles compatible with the bracket, with one time-like direction, as in relativity.\n- Post-Lie algebra structure: an extra product built from the bracket and a linear map, used in studying geometry and integration on Lie groups.\n- Automorphism and isomorphism class: a symmetry of the algebra, and a grouping of structures that are equivalent after change of coordinates.\n- Normal form: a standard simplest representative chosen for each class.\n- Semisimple / nilpotent operator: loosely, diagonalisable-type versus eventually-vanishing-type linear maps.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies, up to automorphisms, all post-Lie algebra structures on the complex four-dimensional oscillator Lie algebra, a solvable Lie algebra carrying a bi-invariant Lorentzian metric, reducing the post-Lie identities to thirty polynomial equations in twenty coefficients.",
+    "plain": "This paper is about a family of algebraic structures, called post-Lie structures, that can be placed on one specific four-dimensional algebraic object, the complex oscillator Lie algebra. The authors sort every such structure into isomorphism classes, meaning versions that are equivalent after relabelling. They do this by splitting the cases according to a central generator's associated operator and the diagonal parts of two other operators, then giving normal forms or torus-action descriptions for each case.",
+    "why": "The text claims a complete classification without an extra assumption on the product, which is what makes it notable for specialists in this area. Its wider relevance beyond algebra is not stated in the text, so I cannot say what it may connect to."
    },
    "abstract": "Up to automorphisms, we classify post-Lie algebra structures on the complex four-dimensional oscillator Lie algebra, which is solvable Lie algebras carrying bi-invariant Lorentzian metrics. We determine its derivation algebra and automorphism group, express the post-Lie identities as thirty polynomial equations in twenty coefficients. The classification is organized by the left multiplication associated with a generator of the centre. When this operator is nonzero, the identities force it to be either semisimple or nilpotent of square zero, and we obtain an irredundant list of normal forms. When it vanishes, we stratify the solution set by the diagonal parts of the left multiplications associated with the two noncentral generators of the derived ideal. The strata with one or two nonzero diagonal columns admit unique normal forms. For the remaining stratum, we describe the isomorphism classes by explicit torus actions on quotient vector spaces, together with the identifications induced by the second component of the automorphism group. These results give a complete description of the isomorphism classes without imposing an additional ansatz on the product.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Classifies simple modules of restricted Lie algebras over algebraically closed fields of characteristic p > dim q, reducing them via a Morita-type functor to reductive Lie algebras, and derives the first Kac-Weisfeiler conjecture together with precise corrected forms of the second Kac-Weisfeiler and Humphreys conjectures.</one_liner>\n<parameter name=\"plain\">This paper is about the representation theory of a particular kind of symmetry structure (a restricted Lie algebra) when working in arithmetic where you count modulo a prime p. The authors show that the simple building blocks of these representations can be matched with simpler ones coming from a reductive group, keeping track of dimensions up to a power of p. They use this to confirm the first Kac-Weisfeiler conjecture and to state precise conditions under which two other long-standing conjectures hold.",
-    "plain": "",
-    "why": "Kac-Weisfeiler-type conjectures concern how large representations of these algebras must be in terms of their structure, and resolving or sharpening them is a central goal in modular representation theory. The abstract also claims a partial proof of Kac's conjecture for small subgroups of GL(E), with a sharpness bound on dimension; how far these results extend beyond the stated hypotheses is not something the abstract settles.",
+    "ai": true,
     "background": "- Lie algebra: an algebra of infinitesimal symmetries, here over a field of characteristic p (arithmetic where p = 0 in the field).\n- Restricted Lie algebra: one with a p-th power operation compatible with the bracket.\n- Simple module: a representation with no nontrivial proper subrepresentations, the basic building block.\n- p-character: a linear-form invariant that records how the p-th power map behaves on the algebra.\n- Reductive group: a group built from semisimple parts and a central torus, whose Lie algebra is the simpler target here.\n- Nilradical: the largest nilpotent ideal, the part that acts 'trivially' in the reduction.\n- Kac-Weisfeiler conjectures: bounds relating the dimensions of representations to the half-rank of a form, in characteristic p.\n- Humphreys' conjecture: a related statement about support and dimensions of modules in the same setting.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Classifies simple modules of restricted Lie algebras over algebraically closed fields of characteristic p > dim q, reducing them via a Morita-type functor to reductive Lie algebras, and derives the first Kac-Weisfeiler conjecture together with precise corrected forms of the second Kac-Weisfeiler and Humphreys conjectures.</one_liner>\n<parameter name=\"plain\">This paper is about the representation theory of a particular kind of symmetry structure (a restricted Lie algebra) when working in arithmetic where you count modulo a prime p. The authors show that the simple building blocks of these representations can be matched with simpler ones coming from a reductive group, keeping track of dimensions up to a power of p. They use this to confirm the first Kac-Weisfeiler conjecture and to state precise conditions under which two other long-standing conjectures hold.",
+    "plain": "",
+    "why": "Kac-Weisfeiler-type conjectures concern how large representations of these algebras must be in terms of their structure, and resolving or sharpening them is a central goal in modular representation theory. The abstract also claims a partial proof of Kac's conjecture for small subgroups of GL(E), with a sharpness bound on dimension; how far these results extend beyond the stated hypotheses is not something the abstract settles."
    },
    "abstract": "Let $\\mathfrak{q}$ be a restrictable Lie algebra over an algebraically closed field of characteristic $p>\\dim\\mathfrak{q}$. Then $\\mathfrak{q}=(S\\oplus T)\\ltimes N$, with $N$ the nilradical and $S\\oplus T$ the Lie algebra of a reductive group; $\\mathfrak{q}$ has a $p$-map $P_0$ natural on $S\\oplus T$ and zero on $N$; and every $p$-map is $P_0$ plus a central $p$-semilinear map. We classify the simple $\\mathfrak{q}$-modules. For a linear form $v$ on a Lie algebra, let $d(v)$ be half the rank of the form $v([x,y])$. To every $u\\in\\mathfrak{q}^*$ we attach canonically the Lie algebra $\\mathfrak{l}$ of a reductive group and a linear form $\\psi$ on $\\mathfrak{l}$, and prove that the simple $\\mathfrak{l}$-modules with $p$-character $\\psi$ correspond bijectively to the simple $\\mathfrak{q}$-modules with $p$-character $u$ for $P_0$, with dimensions multiplied by $p^{d(u)-d(\\psi)}$. This bijection comes from an exact, fully faithful functor induced by a surjection, with nilpotent kernel, of the reduced enveloping algebra of $\\mathfrak{q}$ at $u$ onto a matrix algebra over that of $\\mathfrak{l}$ at $\\psi$. For another $p$-map $P$, the simple modules are the same, and an explicit surjective map $\\mathfrak{q}^*\\to\\mathfrak{q}^*$ takes their $P_0$-characters to their $P$-characters. As corollaries we prove the first Kac-Weisfeiler conjecture, and we show that the second Kac-Weisfeiler conjecture and Humphreys' conjecture hold for every $p$-map once the half-rank $d(\\chi)$ of a $p$-character $\\chi$ is replaced by its corrected half-rank, the least $d(u)$ over the $P_0$-characters $u$ sent to $\\chi$ by this map. This gives precise criteria for the original conjectures; for $P_0$, both original conjectures hold at every $p$-character. Finally, we prove Kac's conjecture for connected closed subgroups $G$ of $\\mathrm{GL}(E)$ with $\\dim G<p$ and $\\dim E\\le p$; the bound on $\\dim E$ is sharp.",
    "source": "arxiv"

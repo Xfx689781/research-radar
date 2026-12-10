@@ -1,7 +1,56 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "arxiv:2612.13390",
+   "title": "Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties",
+   "url": "https://arxiv.org/abs/2612.13390",
+   "authors": [
+    "Ibrahim Buba Garba",
+    "Frew Gashaw Asefa",
+    "Saadi Chabane",
+    "Abdulgaffar Abdurrazaq",
+    "Abdullahi Lawal",
+    "Abdulsalam Aji Suleiman",
+    "Mukhtar Lawan Adam"
+   ],
+   "label": "arXiv:2612.13390v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Using a foundation machine-learning interatomic potential for symmetry-constrained random crystal structure prediction, followed by DFT validation, the authors map the polymorph landscape of the recently synthesized chalcohalide CuBiSeCl2 and report eight new low-energy phases with candidate optoelectronic and Rashba spin-splitting properties.",
+    "plain": "The paper looks at CuBiSeCl2, a lead-free material that might absorb sunlight or be used in spin-based electronics. The authors used a machine-learning model to search for many possible arrangements of its atoms, and found the one already made in the lab plus eight new arrangements with similar energy. Computer calculations suggest a few of these new arrangements could be useful for solar cells or spintronics.",
+    "why": "Lead-free absorbers are an active search area for solar and optoelectronic materials, and the paper shows a faster way to scan candidate structures. The results are computational predictions only, based on the text, so whether these phases can be made and perform as predicted remains untested here.",
+    "background": "- Chalcohalide: a compound containing a chalcogen (sulfur, selenium or tellurium group) and a halogen (such as chlorine).\n- Polymorph: the same chemical composition arranged in different crystal structures, which can have different properties.\n- Crystal structure prediction (CSP): computer search for likely stable atomic arrangements.\n- Machine-learning interatomic potential: a trained model that estimates the energy of an atomic arrangement much faster than full quantum calculations.\n- Density functional theory (DFT): a standard quantum-mechanical method used here to check the predicted structures.\n- Band gap: the energy needed for a material to conduct electricity or absorb light; direct vs. indirect gaps affect how efficiently light is absorbed.\n- Rashba spin splitting: a effect where electron spin energy levels split in materials lacking inversion symmetry, relevant to spintronics.\n- Lone pair: a pair of electrons on Bi3+ that is not shared in bonding and distorts the local structure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pnma$ phase and identifies eight previously unreported low-energy polymorphs within 100~meV/atom. Among these, the $Cmc2_1$ and $P2_12_12_1$ phases with direct, and indirect band gaps of 1.22 and 1.10~eV, respectively, with symmetry-allowed band-edge transitions, and optical absorption in the visible range, making them promising photovoltaic absorber candidates. The polar $P3m1$ phase shows sizable Rashba spin splitting at both the valence and conduction band edges, with sizeable $\\alpha_R = 1.71$~eV\\,\\AA\\ at the VBM, suggesting potential for spintronic applications. These results demonstrate that machine-learning-accelerated structure prediction can efficiently uncover functional chalcohalide polymorphs for optoelectronic and spintronic applications.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.12160",
+   "title": "Thermodynamic indicators of electronic chirality and gyrotropy",
+   "url": "https://arxiv.org/abs/2612.12160",
+   "authors": [
+    "Hiroaki Kusunose",
+    "Yuki Yanagi"
+   ],
+   "label": "arXiv:2612.12160v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper derives thermodynamic indicators of electronic chirality and gyrotropy from the static electromagnetic kernel, identifying them with the pseudoscalar and traceless parts of a third-order-in-wave-vector axial tensor conjugate to current helicity, with Bloch-state formulas and a tight-binding demonstration.",
+    "plain": "This work is about how to measure, in a theoretical sense, whether the electrons in a material have a \"handedness\" (chirality), like a left or right glove, and how strongly the material responds to light in a direction-dependent way (gyrotropy). The authors derive quantities from the static electromagnetic response of the electrons, meaning how they react to a slowly varying magnetic field with no time dependence. They give formulas that can be computed from electron band structures and check them on a simple tight-binding model, a standard simplified model of electrons in a crystal.",
+    "why": "Chirality in electronic systems is hard to quantify with a single agreed-upon number, so a thermodynamic indicator that can be computed from first-principles calculations could help compare materials. The text does not state specific applications or experimental results, so any link to particular devices or phenomena is unconfirmed here.",
+    "background": "- Chirality: a property of an object that cannot be superimposed on its mirror image, like a hand.\n- Gyrotropy: a material's direction-dependent optical response, where rotating the polarization of light depends on its propagation direction.\n- Static electromagnetic kernel: the response function describing how electrons respond to a static, spatially varying electromagnetic field, expanded in powers of the wave vector (a measure of spatial variation).\n- Current helicity: the correlation between an electric current's circulation and the magnetic field it produces.\n- Time-reversal-even: the quantity does not change sign when time is run backward.\n- Bloch states: the quantum wavefunctions of electrons in a periodic crystal.\n- Tight-binding model: a simplified model where electrons hop between neighboring atomic sites.\n- First-principles calculation: computing material properties directly from quantum mechanics without fitted parameters.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We derive thermodynamic indicators of electronic chirality and gyrotropy from the static electromagnetic kernel. At third order in the wave vector, it yields a gauge-invariant, time-reversal-even axial tensor whose pseudoscalar and traceless parts are the indicators of chirality and gyrotropy, conjugate to the current helicity, i.e., the static correlation between the magnetization current and the magnetic field. We give Bloch-state expressions suitable for first-principles calculations, clarify the molecular limit, and demonstrate the indicators in a tight-binding model.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.09210",
    "title": "Low-Temperature Synthesis of Graphene-Confined Two-Dimensional Metal Iodides",
@@ -34,12 +83,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "The paper reports SinGO, a low-temperature wet-chemistry method that grows eight kinds of 2D metal iodides (mono-, di-, and triiodides) sandwiched between graphene layers while graphene oxide is reduced, characterized by atomic-resolution STEM, EELS, and XAS.",
-    "plain": "Many two-dimensional materials that theory predicts are hard to make, because the usual methods (peeling layers off bulk crystals or growing them on surfaces at high heat) don't work for them. This paper describes a gentler route: metal salts are reduced inside graphene oxide, so thin metal iodide layers form directly between graphene sheets and are protected by them. The authors made eight such compounds and used microscopy and X-ray techniques to determine their structures and chemistry.",
-    "why": "It offers a simpler, lower-temperature way to access 2D compounds that are otherwise difficult to prepare, and the encapsulation by graphene may help protect them. The text does not show specific applications or performance results, so the practical value remains to be tested.",
+    "ai": true,
     "background": "- Two-dimensional (2D) materials: crystals only a few atoms thick, with properties different from their bulk forms.\n- Graphene: a single-atom-thick carbon sheet; graphene oxide is a chemically modified form that can be reduced back toward graphene.\n- Metal iodides: compounds of a metal with iodine; \"mono-, di-, triiodide\" refers to one, two, or three iodine atoms per metal atom.\n- Exfoliation vs. epitaxial growth: peeling layers from a bulk crystal vs. growing a crystal layer on a matching surface.\n- Scanning transmission electron microscopy (STEM): imaging that can resolve individual atoms.\n- EELS and XAS: techniques that identify which elements are present and their chemical state, using electron energy loss and X-ray absorption.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports SinGO, a low-temperature wet-chemistry method that grows eight kinds of 2D metal iodides (mono-, di-, and triiodides) sandwiched between graphene layers while graphene oxide is reduced, characterized by atomic-resolution STEM, EELS, and XAS.",
+    "plain": "Many two-dimensional materials that theory predicts are hard to make, because the usual methods (peeling layers off bulk crystals or growing them on surfaces at high heat) don't work for them. This paper describes a gentler route: metal salts are reduced inside graphene oxide, so thin metal iodide layers form directly between graphene sheets and are protected by them. The authors made eight such compounds and used microscopy and X-ray techniques to determine their structures and chemistry.",
+    "why": "It offers a simpler, lower-temperature way to access 2D compounds that are otherwise difficult to prepare, and the encapsulation by graphene may help protect them. The text does not show specific applications or performance results, so the practical value remains to be tested."
    },
    "abstract": "Two-dimensional (2D) materials are commonly obtained by exfoliation or epitaxial growth, leaving many theoretically predicted compounds difficult to access experimentally. Here, we demonstrate synthesis in graphene oxide (SinGO), a low-temperature wet-chemical approach that produces 2D metal iodides directly between graphene layers during the reduction of graphene oxide. By varying the metal salt precursor, we synthesize eight graphene-confined metal iodides comprising monoiodides, diiodides, and triiodides. Atomic-resolution scanning transmission electron microscopy establishes their distinct crystal structures, complemented by electron energy-loss spectroscopy and X-ray absorption spectroscopy for chemical characterization. By combining material synthesis and encapsulation in a single process, SinGO provides a versatile route to graphene-confined 2D metal iodides, with potential applicability to other material systems.",
    "source": "arxiv"
@@ -60,12 +109,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "This paper applies semistochastic heat-bath configuration interaction (SHCI) as the impurity solver in quantum defect embedding theory (QDET) to compute excited states of the NV⁻ and SiV⁰ spin defects in diamond, and compares active-space construction strategies.",
-    "plain": "The paper is about predicting the energy levels of tiny defects in diamond, such as missing or swapped atoms, that can act as quantum bits. The authors use a more accurate calculation method for the part of the problem near the defect and test how to choose which electrons and orbitals to include. They report that one simple selection scheme can settle on a wrong energy value, while two other schemes reach the correct one.",
-    "why": "Solid-state spin defects are candidates for quantum sensing and quantum information hardware, so reliable first-principles energy predictions matter for interpreting measurements. The work is a methods study on NV⁻ and SiV⁰ in diamond, and its broader relevance to other defects is not established in the text.",
+    "ai": true,
     "background": "- Spin defect: an atomic-scale imperfection in a crystal whose electron spin can be read and controlled, e.g., the nitrogen-vacancy (NV) center in diamond.\n- Excited state: a higher energy configuration of the defect's electrons; light absorption and emission correspond to transitions between states.\n- Zero-phonon line (ZPL): the sharp optical emission or absorption energy with no lattice vibration involved; a key spectroscopic fingerprint.\n- Electron correlation: the way electrons avoid and influence each other, which simple models handle poorly.\n- Embedding: treating a small region (the defect) with an accurate method while the surrounding crystal is handled with a cheaper approximation (here, GW, a standard many-body approach for screening in solids).\n- Active space: the subset of orbitals and electrons treated accurately; its size and choice strongly affect results.\n- Configuration interaction (CI): a method that expands the wavefunction in many electron configurations; \"full CI\" is exact within a basis, and SHCI is an efficient approximation to it.\n- Jahn-Teller distortion: a geometric change of a molecule or defect that lowers its symmetry and energy in certain electronic states.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper applies semistochastic heat-bath configuration interaction (SHCI) as the impurity solver in quantum defect embedding theory (QDET) to compute excited states of the NV⁻ and SiV⁰ spin defects in diamond, and compares active-space construction strategies.",
+    "plain": "The paper is about predicting the energy levels of tiny defects in diamond, such as missing or swapped atoms, that can act as quantum bits. The authors use a more accurate calculation method for the part of the problem near the defect and test how to choose which electrons and orbitals to include. They report that one simple selection scheme can settle on a wrong energy value, while two other schemes reach the correct one.",
+    "why": "Solid-state spin defects are candidates for quantum sensing and quantum information hardware, so reliable first-principles energy predictions matter for interpreting measurements. The work is a methods study on NV⁻ and SiV⁰ in diamond, and its broader relevance to other defects is not established in the text."
    },
    "abstract": "Predicting excited states of solid-state spin defects from first principles requires balancing strong local electron correlation with the dynamical dielectric screening of the host crystal, a major challenge for electronic-structure methods. Quantum defect embedding theory (QDET) addresses this by combining correlated wavefunction methods on a defect-centered active space with a GW description of the host crystal, but the systematic convergence of QDET excited states with respect to active-space construction has remained challenging due to its computational cost. We employ semistochastic heat-bath configuration interaction (SHCI) as an efficient impurity solver for QDET, achieving near-full configuration interaction accuracy for active spaces far larger than previously accessible. This enables a systematic comparison of construction strategies beyond conventional energy-based criteria, complemented by wavefunction overlap as a diagnostic for state correspondence and many-body wavefunction convergence. Using the NV$^{-}$ and SiV$^{0}$ centers in diamond as testbeds, we find that within the range of finite active-space sizes tested, localization-only schemes can converge to an incorrect excitation-energy limit by omitting energetically relevant valence bands. Energy-window-based and hierarchical localization-valence-band strategies both recover the correct limit, but the hierarchical scheme yields a cleaner separation between defect-localized and delocalized host states and provides a physically motivated criterion for choosing the localization truncation point. Finally, by incorporating Jahn-Teller distortion of the $^{3}E_u$ excited state, we compare absorption- and emission-based estimates of the zero-phonon line and our SHCI-QDET results are consistent with its assignment to the $^{3}E_u \\to {}^{3}A_{2g}$ transition.",
    "source": "arxiv"

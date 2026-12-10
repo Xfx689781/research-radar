@@ -1,7 +1,68 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.06.771715",
+   "title": "Chromosome mis-segregation biases revealed by Micronucleus and same-cell Main nucleus genome analysis (MnM-Seq)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771715v1",
+   "authors": [
+    "Xu, R.",
+    "Kukalev, A.",
+    "Bruckner, L.",
+    "Pateraki, N.",
+    "Herzog, S.",
+    "Dubois, F.",
+    "Florcken, A.",
+    "Pombo, A.",
+    "Papathanasiou, S.",
+    "Henssen, A. G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.06.771715 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "MnM-seq is a laser-microdissection method that sequences the DNA of a micronucleus and the main nucleus from the same single cell, benchmarked with CRISPR-induced fragments, spindle and microtubule drugs, extrachromosomal DNA, and primary liposarcoma samples.",
+    "plain": "Cells sometimes pack chromosome pieces that were left behind during cell division into small extra bubbles called micronuclei, and these pieces can later be scrambled and contribute to cancer. This paper describes a way to read the DNA inside one of these bubbles and, in the same cell, the DNA in the main nucleus, so the two can be compared. The authors tested it on engineered cells and cancer cells, and on tumour samples from patients with liposarcoma, where it detected MDM2 gene amplifications inside micronuclei.",
+    "why": "Micronuclei are linked to how tumours evolve and change their genomes, so a method that shows which chromosome pieces end up in them, and where, could help study chromosomal instability in patient samples. The text reports that the method captured known biases in which chromosomes get packed into micronuclei, but its clinical value is still only suggested by the authors (\"has the potential\"), not shown.",
+    "background": "- Chromosomes: the DNA of a cell, normally held in the main nucleus, split into pieces.\n- Mis-segregation: errors when a dividing cell shares out its chromosomes unevenly.\n- Micronucleus: a small separate compartment outside the main nucleus that holds lost chromosome material.\n- Chromosomal instability: a tendency for chromosomes to keep changing, common in cancer.\n- Laser microdissection: using a focused laser to cut out a single tiny structure under a microscope for DNA sequencing.\n- Sequencing and haplotype: reading DNA letter by letter; a haplotype is the version of a chromosome inherited from one parent.\n- CRISPR-Cas9: a gene-editing tool used here to cut chromosomes on purpose.\n- MDM2 amplification: extra copies of a cancer-related gene, a hallmark of liposarcoma.\n- Extrachromosomal DNA (ecDNA): circular DNA pieces floating outside the normal chromosomes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Mis-segregated chromosomes are frequently encapsulated into micronuclei, spatially distinct extranuclear structures adjacent to the primary (main) nucleus. Micronuclei contribute to tumour evolution through the generation of simple and complex rearrangements, highlighting the need for methods to systematically profile the identity of the micronuclear genomic content. Here, we present micronucleus and main nucleus sequencing (MnM-seq), a laser-microdissection-based method for parallel genomic profiling of the micronuclear and its corresponding primary nuclear content of the same single cell. We benchmarked MnM-seq on micronuclei containing CRISPR-Cas9 cleavage-induced acentric chromosome fragments. MnM-seq accurately resolved the CRISPR-Cas9 mediated breakpoint and targeted haplotype. MnM-seq also captured known chromosome biases of micronucleation induced by pharmacological perturbation of microtubule polymerisation or spindle assembly checkpoint. While both drug classes mainly generated whole chromosome mis-segregation, microtubule depolymerisation induced micronuclei with an increased number of fragments. Moreover, MnM-seq was able to detect micronucleated extrachromosomal DNA (ecDNA) in cancer cells. Finally, MnM-seq was applied to primary liposarcomas and detected pathognomonic MDM2 amplifications in micronuclei. Thus, MnM-seq enables accurate assessment and analysis of paired micronuclear and nuclear genomic content, combined with spatial information in patient samples, which has the potential to uncover clinically relevant insights about chromosomal instability in cancer.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.04.771445",
+   "title": "Progesterone receptor reprograms estrogen signaling in endometrial cancer through altered genomic binding",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771445v1",
+   "authors": [
+    "Rush, C. M.",
+    "Mackamul, R.",
+    "Kitchen, N.",
+    "Vahrenkamp, J. M.",
+    "Polaski, J. T.",
+    "Hagan, C. R.",
+    "Thiel, K. W.",
+    "Maurer, K. A.",
+    "Leslie, K. K.",
+    "Pufall, M. A.",
+    "Gertz, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.04.771445 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "In endometrial cancer cell lines with inducible progesterone receptor (PR), progesterone blunts estrogen-driven gene activation by redistributing estrogen receptor alpha (ER) binding across the genome, in contrast to the cooperative PR-ER behavior reported in breast cancer cells.",
+    "plain": "Hormones like estrogen can fuel some uterine (endometrial) cancers, and progesterone is used to counter that effect, but how the two hormone receptors interact is not well understood. The authors gave cultured endometrial and breast cancer cells a way to switch on the progesterone receptor, then compared which DNA sites the estrogen receptor sits on with and without progesterone. In endometrial cells, progesterone reduced growth and weakened estrogen-driven gene switching, while in breast cancer cells progesterone instead increased growth and the two receptors worked more together.",
+    "why": "It offers a molecular explanation for why progesterone opposes estrogen in endometrial cancer but not in breast cancer, which may matter for hormone-based treatment choices. The text reports cell-line findings only, so how far this applies to patients is unclear.",
+    "background": "- Estrogen receptor alpha (ER) and progesterone receptor (PR) are proteins inside cells that switch genes on or off when bound by their hormone.\n- Once activated, these receptors attach to specific stretches of DNA (\"binding sites\") to control nearby genes; \"chromatin occupancy\" means where they sit on the DNA.\n- Endometrial cancer is a cancer of the uterine lining where estrogen promotes growth and progesterone is often used to counter it.\n- Ishikawa, HCI-EC-23 and T-47D are cell lines (cells grown in dishes) used as models of endometrial and breast cancer.\n- \"Inducible\" expression means the receptor is turned on by a drug or signal, so researchers can control its presence.\n- Results come from laboratory cells, not patients or animals.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Progesterone is effective at opposing estrogen-driven growth in endometrial cancer (EC); however, the molecular basis of progesterone receptor (PR) and estrogen receptor alpha (ER) antagonism remains poorly understood. In breast cancer, where progesterone and estrogen can act cooperatively, ER and PR work together through shared genomic binding sites. To determine how PR and ER influence each other's actions in EC, we established Ishikawa and HCI-EC-23 cells with inducible PR expression. Treatment with progesterone reduced growth specifically in PR-expressing cells. The addition of progesterone to PR-expressing models attenuated estrogen-induced gene expression, while much of the progesterone-associated expression pattern remained unaffected by combined treatment. ER chromatin occupancy was altered at thousands of sites in the combination treatment compared to estrogen alone, with the majority of gained ER sites also occupied by PR. Reduced ER bound sites were found near estrogen-induced genes that lost their induction in the combination treatment, while gained ER sites were found near progesterone-induced genes that maintained expression in the combination treatment. In contrast to EC cells, T-47D breast cancer cells exhibited increased growth with progesterone treatment. T-47D cells showed similar relocalization of ER upon combination treatment, although there was more binding and transcriptional response overlap between estrogen-only and progesterone-only treated samples. PR bound sites differed substantially between cell-types, consistent with the opposite effects on growth. Overall, we found that similar molecular mechanisms underlie ER and PR joint activity in breast and EC cells, but with phenotypic and transcriptional cooperativity observed in breast cancer and antagonism found in EC.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.04.771535",
    "title": "Tumor endothelial cells promote metastasis as functional components of heterotypic tumor clusters",
@@ -31,12 +92,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "In renal cell carcinoma and a melanoma model, tumor-associated endothelial cells inside circulating tumor cell clusters, via TGF-β2 signaling to tumor-cell MMP2, enhance transendothelial migration and lung metastasis.",
-    "plain": "Cancer often spreads when clumps of tumor cells travel through the bloodstream and settle in distant organs such as the lungs. This study looked at whether the blood-vessel lining cells (endothelial cells) that get caught up in these clumps help the cancer spread. The authors found such tumor-plus-vessel-cell clusters in kidney cancer tissue and in patient blood, and in mouse experiments, clusters that included tumor-associated endothelial cells spread to the lungs more than clusters without them.",
-    "why": "It suggests that the blood-vessel cells in these clusters are active helpers of spread rather than bystanders, which could matter for how spread is understood and measured. The text links the clinical finding to shorter progression-free survival only in patients without distant metastasis, so its clinical weight is still to be tested in larger studies.",
+    "ai": true,
     "background": "- Metastasis: cancer spreading from its original site to other organs.\n- Circulating tumor cells (CTCs): cancer cells shed into the blood; clusters are groups of them travelling together.\n- Endothelial cells: the thin cells lining blood vessels.\n- Heterotypic cluster: a clump made of different cell types (here, tumor cells plus vessel cells).\n- Transendothelial migration: cells squeezing through a vessel wall to leave the bloodstream.\n- TGF-β2 and MMP2: a signaling protein secreted by cells and an enzyme that breaks down tissue barriers; here, the signal from endothelial cells raises MMP2 in tumor cells.\n- Renal cell carcinoma (RCC): kidney cancer. Progression-free survival: time before the disease worsens.\n- Mouse models are experiments in animals and do not directly prove effects in people.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In renal cell carcinoma and a melanoma model, tumor-associated endothelial cells inside circulating tumor cell clusters, via TGF-β2 signaling to tumor-cell MMP2, enhance transendothelial migration and lung metastasis.",
+    "plain": "Cancer often spreads when clumps of tumor cells travel through the bloodstream and settle in distant organs such as the lungs. This study looked at whether the blood-vessel lining cells (endothelial cells) that get caught up in these clumps help the cancer spread. The authors found such tumor-plus-vessel-cell clusters in kidney cancer tissue and in patient blood, and in mouse experiments, clusters that included tumor-associated endothelial cells spread to the lungs more than clusters without them.",
+    "why": "It suggests that the blood-vessel cells in these clusters are active helpers of spread rather than bystanders, which could matter for how spread is understood and measured. The text links the clinical finding to shorter progression-free survival only in patients without distant metastasis, so its clinical weight is still to be tested in larger studies."
    },
    "abstract": "Circulating tumor cell (CTC) clusters play an important role in hematogenous metastasis, and interactions with nonmalignant cells can enhance their metastatic potential. However, the presence and functional significance of endothelial cells (ECs) within heterotypic tumor clusters remain unclear. Here, we investigated the clinical relevance and metastatic function of heterotypic tumor-EC clusters in renal cell carcinoma (RCC). Histopathological analysis identified intravascular tumor cell clusters surrounded by ECs in primary RCC specimens, and their presence was associated with shorter progression-free survival in patients without distant metastasis. Using a marker-independent microfluidic device, multicellular clusters containing tumor cells and EC-associated components were detected in the peripheral blood of patients with RCC. To investigate the functional contribution of tumor endothelial cells (TECs), we established an experimental model of heterotypic tumor clusters that recapitulated the endothelial organization observed in clinical specimens. Clusters containing TECs exhibited enhanced pulmonary metastasis compared with tumor-only or normal EC-containing clusters despite comparable initial lung accumulation. This metastatic advantage was accompanied with increased transendothelial migration, survival under nutrient-restricted conditions, and tumorigenic potential. Mechanistically, TEC-derived TGF{beta}2 induced the expression of MMP2 in tumor cells, and the knockdown of either TEC-derived TGF{beta}2 or tumor cell MMP2 suppressed transendothelial migration. Similar metastasis-promoting effects of TECs were observed in a melanoma model. Collectively, these findings indicate the previously underappreciated role of TECs as functional components of heterotypic tumor clusters that promote hematogenous metastasis, thereby highlighting the potential clinical significance of tumor-EC clusters.",
    "source": "biorxiv"
@@ -60,12 +121,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Shotgun metagenomic profiling of paired lung tumour and normal-adjacent tissue from NSCLC patients (with healthy-donor controls) reports tumour-enriched, phylogenetically clustered microbial clades with a denser co-occurrence network and distinct functional pathways.",
-    "plain": "This study asks whether microbes found in lung tumours are really linked to the cancer or are just the normal bacteria that live in the airways. The researchers sequenced all the microbial DNA in tumour tissue and nearby healthy lung tissue from lung cancer patients in New Delhi, and compared both with healthy donor lungs. They report a small set of microbes that were consistently higher in tumours and grouped into related families of microbes rather than appearing at random.",
-    "why": "Earlier reports of lung microbes in cancer may have reflected background airway bacteria, so separating true tumour signals from background matters for any future biomarker or microbe-targeted idea. The paired design of tumour versus nearby tissue from the same patient is a useful way to reduce that confusion, though the text alone does not show whether these microbes affect cancer or are merely present in it.",
+    "ai": true,
     "background": "- NSCLC (non-small cell lung carcinoma): the most common type of lung cancer.\n- Lung microbiome: the community of bacteria, fungi and viruses found in the lungs; lung tissue has very few microbes (low biomass), so contamination is a concern.\n- Shotgun metagenomics: sequencing all DNA in a sample at once and matching it against reference genomes to identify which microbes are present.\n- Paired sampling: comparing tumour and nearby normal tissue from the same patient to control for individual differences.\n- Taxa / clades: groups of related microbes; a clade is a branch of the evolutionary family tree.\n- Co-occurrence network: a map of which microbes tend to appear together, where \"central\" microbes have many connections.\n- Pathway analysis: estimating which metabolic functions the microbial genes perform.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Shotgun metagenomic profiling of paired lung tumour and normal-adjacent tissue from NSCLC patients (with healthy-donor controls) reports tumour-enriched, phylogenetically clustered microbial clades with a denser co-occurrence network and distinct functional pathways.",
+    "plain": "This study asks whether microbes found in lung tumours are really linked to the cancer or are just the normal bacteria that live in the airways. The researchers sequenced all the microbial DNA in tumour tissue and nearby healthy lung tissue from lung cancer patients in New Delhi, and compared both with healthy donor lungs. They report a small set of microbes that were consistently higher in tumours and grouped into related families of microbes rather than appearing at random.",
+    "why": "Earlier reports of lung microbes in cancer may have reflected background airway bacteria, so separating true tumour signals from background matters for any future biomarker or microbe-targeted idea. The paired design of tumour versus nearby tissue from the same patient is a useful way to reduce that confusion, though the text alone does not show whether these microbes affect cancer or are merely present in it."
    },
    "abstract": "Non-small cell lung carcinoma (NSCLC) is the leading cause of cancer-related deaths worldwide. Although the lung microbiome has been linked to NSCLC biology, it remains unclear whether reported microbial signals are truly tumour-associated or reflect background airway microbiota. To address this, we performed shotgun metagenomic sequencing of microbial DNA extracted from resected tumour and matched normal-adjacent lung tissue from NSCLC patients recruited at a tertiary healthcare centre in New Delhi, India, along with healthy-donor lung controls. Taxonomic and functional profiles were generated using Woltka and HUMAnN3, followed by a three-step taxonomic filtering strategy to remove healthy control-enriched taxa and shared disease-associated background signals before paired differential abundance, compositional, phylogenetic, network, and pathway analyses. The filtered paired analysis identified a small but reproducible set of tumour-enriched microbial taxa that distinguished tumour tissue from matched normal-adjacent tissue. These taxa were not randomly distributed across the microbial phylogeny, but grouped into coordinated tumour-associated clades that were elevated across most patient pairs. Tumour tissue also showed a denser co-occurrence network, with tumour-associated taxa occupying more central positions, and these clades were linked to functional programmes distinct from those associated with normal tissue. Together, these findings suggest that the NSCLC tumour microenvironment supports a structured and functionally coherent microbial community rather than a passive collection of colonising microbes. This study also highlights the value of paired resection-based sampling for identifying tumour-associated microbial signals in low-biomass lung tissue. Keywords: NSCLC, Lung Microbiome, Metagenomics, Intratumoural Microbiota, Genomics",
    "source": "biorxiv"

@@ -1,7 +1,97 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.06.771704",
+   "title": "Measuring Spatially Resolved Metabolic Enzyme Activity in Reproductive Tissues",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771704v1",
+   "authors": [
+    "Carrow, E. L.",
+    "Slaughter, M.",
+    "Geyer, C. B.",
+    "Schmidt, C. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.06.771704 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A low-cost histochemical protocol that stains unfixed reproductive tissue sections for oxidoreductase enzyme activity (nitroblue tetrazolium to formazan, co-labeled with fluorescence), demonstrated with lactate dehydrogenase in mouse seminiferous epithelium and succinate dehydrogenase as a test of adaptability.",
+    "plain": "Cells in reproductive tissues work differently depending on where they sit and what neighbors they have, but standard methods often grind the tissue up or only measure how much of a protein is present, not how active it is. This paper describes a simple staining method that shows where an enzyme is actively working inside intact tissue slices, using a color-forming chemical reaction. The authors used it on mouse testis to compare enzyme activity across different zones and stages of sperm development, and in mice lacking one version of a lactate enzyme.",
+    "why": "It offers a cheap, practical way to map enzyme activity in place, which the authors position as a complement to expensive spatial omics methods for generating hypotheses. The text does not report how the results compare with other methods or how broadly the approach has been validated, so its wider impact remains to be seen.",
+    "background": "- Enzymes are proteins that speed up chemical reactions; oxidoreductases move electrons between molecules, which is how cells produce energy.\n- Lactate dehydrogenase (LDH) and succinate dehydrogenase (SDH) are two such enzymes involved in cell energy metabolism.\n- Histochemistry: staining thin tissue slices so that chemical activity appears as a visible color under a microscope.\n- Nitroblue tetrazolium (NBT) is a dye that turns into an insoluble dark purple precipitate (formazan) when enzymes reduce it.\n- Spatial omics: techniques that measure molecules while keeping track of their location in tissue.\n- Seminiferous epithelium: the tissue lining the testis tubules where sperm are produced.\n- Cryopreservation: rapid freezing to preserve tissue structure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reproductive tissues are metabolically heterogeneous, comprising distinct cell populations with physiological states that depend on their spatial organization and interactions with neighboring cells. Current methods for studying cellular metabolism often require tissue dissociation or rely on molecular abundance measurements rather than biochemical activity. Here, we describe a straightforward, low-cost, adaptable histochemical method for spatially resolving oxidoreductase enzyme activity in unfixed reproductive tissues. The method couples substrate-dependent reduction of nitroblue tetrazolium to insoluble formazan with fluorescent co-labeling of cellular or subcellular structures, enabling spatial segmentation and relative quantification of enzyme activity. We describe procedures for cryopreservation of delicate reproductive tissues, endpoint and time-series activity assays, and computational image analysis. Using lactate dehydrogenase (LDH) activity in the mouse seminiferous epithelium as a proof of concept, we demonstrate spatial differences in enzyme activity across spermatogenic compartments and epithelial stages, as well as genotype-associated differences in activity in mice lacking testis-specific lactate dehydrogenase C (LDHC). The method can be readily tailored to investigate alternative oxidoreductase reactions by choosing specific reaction substrates and cofactors. The method's adaptability is demonstrated using succinate dehydrogenase activity staining. This relatively low-cost and straightforward approach provides a practical complement to spatial omics technologies for generating and testing hypotheses concerning the functional metabolic organization of reproductive tissues.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.05.771650",
+   "title": "Designed Binders for Therapeutic Modulation of Tau",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771650v1",
+   "authors": [
+    "Liu, C.",
+    "Han, H. L.",
+    "Axell, E.",
+    "Adaniya, S. M.",
+    "Berkowicz, L. E.",
+    "Zhang, Y.",
+    "Nguyen, V. L.",
+    "Sansaria, S.",
+    "Jensen, J.",
+    "Van Alstyne, M.",
+    "Baum, M.",
+    "Wei, J.",
+    "Bang, J.",
+    "Bera, A. K.",
+    "Kang, A.",
+    "Simma, M. K.",
+    "Michaelis, A. C.",
+    "Grauvogel, L.",
+    "Andrzejewska, E. A.",
+    "Agarwal, T.",
+    "Gonzalez Diaz, A.",
+    "Ortigosa-Pascual, L.",
+    "Meisl, G.",
+    "Haefner, E. S.",
+    "Kenny, S.",
+    "McNamara-Bordewick, N.",
+    "Li, X.",
+    "Yuan, R.",
+    "Ahmed, M. O.",
+    "Mendoza, J.",
+    "Nguyen, H.",
+    "Roullier, N.",
+    "Ruth, G. S.",
+    "Moller, C.",
+    "Lamb, M.",
+    "Gerben, S.",
+    "Murray, A.",
+    "Heine, P.",
+    "Ahn, G.",
+    "Vendruscolo, M.",
+    "Cong, Q.",
+    "Mann, M.",
+    "Lee, D.",
+    "Parker, R.",
+    "Sahtoe, D.",
+    "McShan, A"
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.05.771650 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Deep learning-designed compact binders that target the two hexapeptide aggregation motifs (VQIINK and VQIVYK) in tau's microtubule-binding repeat domain inhibit and reverse tau fibril formation in vitro and promote tau clearance when built into bioPROTACs in cells.",
+    "plain": "Tau is a protein that clumps into tangled fibers in Alzheimer's disease and related brain disorders. Because tau has no fixed shape, it has been hard to design drugs that grab it tightly and selectively. The authors used AI-based protein design to build small binders that attach to two short stretches of tau's sequence that drive clumping; the binders stopped new fibers from forming, broke up existing ones in test tube experiments, and helped remove tau inside cells.",
+    "why": "It offers a new way to target tau's aggregation core, a part of the protein that small molecules have struggled to reach, and it uses designed proteins rather than screening existing compounds. The text reports results only in vitro, in cell models, and one delivery test with mRNA, so whether this works in living animals or people is not shown here.",
+    "background": "- Tau: a brain protein that, when it clumps into fibrils, is linked to Alzheimer's and other tauopathies.\n- Intrinsically disordered protein: one that lacks a stable 3D shape, making it a hard drug target.\n- Hexapeptide motif: a short six-amino-acid sequence that drives aggregation.\n- Binder: a molecule that attaches tightly and selectively to a target.\n- De novo protein design: creating new proteins with computer tools, including deep learning, rather than modifying natural ones.\n- PROTAC / bioPROTAC: a construct that tags a protein for the cell's own disposal machinery; a bioPROTAC uses a protein-based binder.\n- Affinity (nM): how tightly a binder holds its target; lower nanomolar numbers mean tighter binding.\n- Substoichiometric: working at less binder than tau molecules.\n- mRNA / lipid nanoparticle: a genetic message packaged in fatty droplets so cells make the binder themselves.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Tau aggregation, a hallmark of Alzheimer's disease and other tauopathies, is driven by two short hexapeptide motifs, VQIINK and VQIVYK, within the microtubule-binding repeat domain. The intrinsic disorder of tau has made high-affinity selective targeting exceptionally difficult. Using deep learning-based protein design, we created compact binders that engage these sequence motifs with affinities ranging from 4 to 65 nM. The designs bind both monomeric tau and mature fibrils, potently inhibit tau fibril formation at substoichiometric ratios and promote disassembly of preformed fibrils in vitro. In cell models, the designs block fibril formation, and when engineered into bioPROTACs, lead to substantial tau clearance. Lipid nanoparticle delivery of binder-encoding mRNA showed reduction of phosphorylated tau in solution. These results establish de novo design as a programmable strategy for targeting the tau aggregation core and provide a foundation for developing next-generation therapeutics across the spectrum of tauopathies.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.04.770990",
    "title": "A mechanism of bacterial nickel import",
@@ -19,12 +109,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "Cryo-EM and AlphaFold structures of the Proteus mirabilis Ynt Type I ABC nickel importer, including a 2.1 Å structure of its YntBCDE membrane complex, identify residues that bind nickel in the transmembrane region.",
-    "plain": "Bacteria need the metal nickel for several enzymes that help them grow, survive stress, and cause infection. This paper studies the molecular machine that pulls nickel into the bacterial cell, using the urinary-tract bacterium Proteus mirabilis as the model. The authors determined five protein structures, including a detailed 3D picture of the membrane part of the importer at 2.1 ångström resolution, and identified specific amino acids that hold nickel.",
-    "why": "The work offers a structural explanation of how nickel crosses the bacterial inner membrane, which the text describes as providing new insight into the transport mechanism. The text does not discuss applications, and any link to treatment or to other nickel transporters would be speculative beyond what is described.",
+    "ai": true,
     "background": "- Metals such as nickel are needed in small amounts as cofactors, the non-protein parts that let enzymes work.\n- Cell membranes block most molecules, so importers are needed to move nutrients or metals inside.\n- ABC transporters are protein machines that use energy from ATP (the cell's fuel molecule) to move substances across membranes.\n- Type I ABC importers here have a binding protein outside the membrane, two membrane-spanning parts, and two nucleotide-binding parts that power transport.\n- Cryo-electron microscopy freezes molecules and images them to reveal their 3D shape; AlphaFold is an AI tool that predicts protein structures.\n- An ångström is one ten-billionth of a metre; smaller values mean finer detail.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Cryo-EM and AlphaFold structures of the Proteus mirabilis Ynt Type I ABC nickel importer, including a 2.1 Å structure of its YntBCDE membrane complex, identify residues that bind nickel in the transmembrane region.",
+    "plain": "Bacteria need the metal nickel for several enzymes that help them grow, survive stress, and cause infection. This paper studies the molecular machine that pulls nickel into the bacterial cell, using the urinary-tract bacterium Proteus mirabilis as the model. The authors determined five protein structures, including a detailed 3D picture of the membrane part of the importer at 2.1 ångström resolution, and identified specific amino acids that hold nickel.",
+    "why": "The work offers a structural explanation of how nickel crosses the bacterial inner membrane, which the text describes as providing new insight into the transport mechanism. The text does not discuss applications, and any link to treatment or to other nickel transporters would be speculative beyond what is described."
    },
    "abstract": "Nickel is an essential cofactor for the function of widely conserved bacterial enzyme families that drive metabolic and detoxifying processes required for virulence and fitness. In many bacteria, nickel transport across the inner membrane is mediated by Type I ATP-binding cassette (ABC) transporter systems. These systems are composed of five proteins: one periplasmic nickel binding protein, heterodimeric transmembrane domains and heterodimeric nucleotide binding domains. Here we present five experimentally determined structures of the Ynt nickel transport system from the uropathogen Proteus mirabilis, including a 2.1 [A] cryogenic electron microscopy structure of the YntBCDE transmembrane complex. These structures uncover key residues involved in nickel binding within the transmembrane region of nickel ABC transporters and together with AlphaFold modelling, provide new insights into the mechanism for nickel transport across the bacterial inner membrane.",
    "source": "biorxiv"
@@ -44,12 +134,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-09",
    "summary": {
-    "one_liner": "This paper measures lymphatic secretion of the incretin hormones GIP and GLP-1 after nutrient stimulation in three common wild-type mouse strains (C57BL/6J, 129X1/SvJ, FVB/N) using mesenteric lymph cannulation, aiming to provide baseline reference values.",
-    "plain": "The gut releases hormones that help the body handle a meal, and some of them travel through the intestinal lymph (a fluid-carrying vessel system) rather than the blood. Researchers collected this lymph from mice of three commonly used laboratory strains after feeding them nutrients, and measured how much of two hormones, GIP and GLP-1, was present. The text describes the goal as establishing baseline reference values so that scientists can choose a suitable mouse strain for future studies.",
-    "why": "Most incretin measurements have been made in blood, so data on the lymphatic route is comparatively scarce; the reference values may help researchers pick strains and compare results across studies. The provided text does not show how the findings bear on any specific disease or treatment.",
+    "ai": true,
     "background": "- Incretins (GIP and GLP-1) are hormones released by gut cells after eating; they help control insulin and blood sugar after meals.\n- The intestinal lymph is a fluid drainage system near the gut that carries some of these hormones before they reach the bloodstream.\n- Mesenteric lymph cannulation is a surgical method in which a thin tube is placed in the lymph vessel draining the intestine so its fluid can be collected.\n- Wild-type mouse strains are standard, genetically defined laboratory mice; different strains can differ in physiology, so the choice of strain can affect results.\n- The abstract provided is brief; details such as sample sizes, statistics, and exact values are not in the supplied text.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper measures lymphatic secretion of the incretin hormones GIP and GLP-1 after nutrient stimulation in three common wild-type mouse strains (C57BL/6J, 129X1/SvJ, FVB/N) using mesenteric lymph cannulation, aiming to provide baseline reference values.",
+    "plain": "The gut releases hormones that help the body handle a meal, and some of them travel through the intestinal lymph (a fluid-carrying vessel system) rather than the blood. Researchers collected this lymph from mice of three commonly used laboratory strains after feeding them nutrients, and measured how much of two hormones, GIP and GLP-1, was present. The text describes the goal as establishing baseline reference values so that scientists can choose a suitable mouse strain for future studies.",
+    "why": "Most incretin measurements have been made in blood, so data on the lymphatic route is comparatively scarce; the reference values may help researchers pick strains and compare results across studies. The provided text does not show how the findings bear on any specific disease or treatment."
    },
    "abstract": "The incretin hormones glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) are released from enteroendocrine K- and L-cells in response to nutrient ingestion, functioning as central regulators of postprandial metabolism. While the majority of incretin hormones are transported systemically via the bloodstream, a significant and highly concentrated amount is secreted directly into the intestinal lymph. Circulating incretin concentrations have been extensively studied in the blood, yet far less is known about their concentrations and secretion kinetics within the intestinal lymphatic compartment, where hormones are secreted directly from the gut prior to dilution, degradation, and hepatic extraction. Using the mesenteric lymph cannulation model, we quantified lymphatic GIP and GLP-1 secretion following nutrient stimulation in three commonly used wild-type mouse strains (C57BL/6J, 129X1/SvJ, and FVB/N). These data establish baseline reference values for lymphatic incretin secretion in commonly used strains and may support specific strain selection in studies of incretin biology and metabolic physiology.",
    "source": "biorxiv"
