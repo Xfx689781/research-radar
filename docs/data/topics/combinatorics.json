@@ -3,45 +3,47 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12778",
-   "title": "Maximal cliques in random graphs and hypergraphs: asymptotic enumeration, oscillations, localisation, and concentration",
-   "url": "https://arxiv.org/abs/2612.12778",
+   "uid": "arxiv:2612.14648",
+   "title": "Long Cycles in Random Subgraphs under an Average Degree Condition",
+   "url": "https://arxiv.org/abs/2612.14648",
    "authors": [
-    "Olivier Bodini (LAGA)"
+    "Xinmin Hou",
+    "Zhi Yin"
    ],
-   "label": "arXiv:2612.12778v1",
+   "label": "arXiv:2612.14648v1",
    "primary_category": "math.CO",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Asymptotic counts, fluctuations, and concentration of maximal cliques in the random r-uniform hypergraph G(r)(n,p), with a sharp treatment for graphs (r = 2) and a claimed disproof of a Sakurai–Tokushige conjecture for r ≥ 3.",
-    "plain": "The paper studies random networks: start with n points and connect each group of r points independently with probability p (r = 2 gives ordinary graphs). It counts \"maximal cliques,\" meaning groups that are fully connected and cannot be extended by adding any other point. The authors give a precise estimate of the expected number of these groups, and show how that expectation wobbles as n grows and that typical counts stay close to their average.",
-    "why": "Counting maximal cliques in random structures is a basic question in probabilistic combinatorics, and the text reports that a previously proposed conjecture about hypergraphs is false for every r ≥ 3. The wider significance beyond this subfield is not discussed in the text, so I am not sure how far the results reach.",
-    "background": "- Graph: points (vertices) joined by links (edges). A clique is a set of points all linked to each other; a maximal clique cannot be enlarged.\n- Random graph G(n,p): each possible link is present independently with probability p.\n- Hypergraph: like a graph but edges can join r points at once (r-uniform).\n- Expected value and concentration: the average of a random count, and whether actual values cluster tightly around that average.\n- Asymptotic (1+o(1) factor): the estimate is correct up to a factor that tends to 1 as n grows.\n- Lattice sum and fractional part: a sum over integer grid points, and the part of a number after its decimal point; oscillation means the quantity rises and falls periodically in this fractional part.\n- L1 convergence: the ratio of the actual count to its expectation tends to 1 on average in absolute difference.",
+    "one_liner": "The paper proves a conjecture of Krivelevich and Samotij: for any graph with average degree at least a large constant, keeping each edge with probability p above (1+ε)/d yields, with overwhelming probability, a cycle of length linear in d.",
+    "plain": "The paper asks what happens when you randomly delete edges from a network and keep only each connection with some probability p. For a graph with enough connections on average, it shows that once p is above a threshold, the surviving graph almost surely contains a long loop of connections. The result works for arbitrary graphs, including ones where some points have many links and others have none.",
+    "why": "It settles a specific conjecture by Krivelevich and Samotij and extends a known fact about standard random graphs to general graphs, so it sharpens our understanding of when long cycles appear. The text does not say what applications it may have beyond this area of graph theory.",
+    "background": "- Graph: vertices (points) joined by edges (links); a cycle is a closed loop of edges.\n- Average degree: the average number of edges per vertex.\n- Random subgraph G_p: keep each edge independently with probability p.\n- Erdős–Rényi random graph: the standard model of random graphs; above a critical density it develops a giant component.\n- Supercritical threshold: the density (here about 1/d) past which large connected pieces form.\n- Depth-first search and \"excess\" (edges beyond those needed for a tree) are the tools used to find the cycle.\n- Branching processes: a way to model how connections spread, used in the appendix.\n- Probability at least 1 − 2e^(−an) means failure is exponentially unlikely in the number of vertices n.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study the number M (r) n of maximal cliques of the random r-uniform hypergraph G (r) (n, p), where r $\\ge$ 2 and p $\\in$ ]0, 1[ are fixed; r = 2 is the Erd\\H{o}s-R{\\'e}nyi random graph G(n, p). For graphs, we determine E(M n ) up to a factor 1 + o(1) as an explicit finite lattice sum, refining the estimate of Sakurai and Tokushige; we show that ln E(M n ) oscillates at the scale ln ln n, that almost all maximal cliques have one of two consecutive sizes close to log n -log log log n, where log = log 1/p , and that M n is concentrated. For hypergraphs with r $\\ge$ 3, the picture is different. Let K n be the real solution of ln(1/p) (___ Kn r-1 )___ = ln n. We show that almost all maximal cliques have size n ) up to a factor 1 + o(1) as a sum of two explicit terms, and we show that ln E(M (r) n ) oscillates at the much larger scale (ln n) (r-2)/(r-1) , with a profile 1 2 $\\theta$(1 -$\\theta$) in the fractional part $\\theta$ of K n . The leading term is r-1 r (___ (r-1)! ln(1/p) )___ 1/(r-1) (ln n) r/(r-1) , which disproves a conjecture of Sakurai and Tokushige for every r $\\ge$ 3. Finally, M (r) n /E(M (r) n ) $\\rightarrow$ 1 in L 1 for every r $\\ge$ 2.",
+   "abstract": "We prove a conjecture of Krivelevich and Samotij on long cycles in random subgraphs of graphs of large average degree. For every $\\varepsilon>0$, there are constants $d_0,\\gamma,a>0$ with the following property. Let $G$ be an $n$-vertex finite simple graph of average degree $d\\ge d_0$, and let $G_p$ be the subgraph of $G$ obtained by retaining each edge independently with probability $p$. If $p\\in[(1+\\varepsilon)/d,1]$, then $$ \\mathbb{P}\\bigl(G_p\\text{ contains a cycle of length at least }\\gamma d\\bigr) \\ge 1-2e^{-an}. $$ This extends the classical supercritical long-cycle phenomenon in the Erd\\H{o}s--R\\'enyi random graph to arbitrary host graphs under an average-degree assumption, even when the degrees vary widely and many vertices are isolated. We split high-degree vertices to bound the maximum degree at the cost of a small loss in average degree. In the resulting graph, repeated truncated searches turn a local search estimate into a linear lower bound on the expected number of vertices in large components. The method of Krivelevich and Samotij then yields a long cycle via the total excess and depth-first search. The appendix gives an alternative proof of the excess bound using multitype Poisson branching processes and obtains an explicit lower bound on the expected total excess.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.13068",
-   "title": "A combinatorial Dold theorem with a combinatorial proof",
-   "url": "https://arxiv.org/abs/2612.13068",
+   "uid": "arxiv:2612.14165",
+   "title": "$h^*$-polynomial of graphical zonotope",
+   "url": "https://arxiv.org/abs/2612.14165",
    "authors": [
-    "Pritam Chandra Pramanik"
+    "Xinru Jiang",
+    "Yangbiao Zhou"
    ],
-   "label": "arXiv:2612.13068v1",
+   "label": "arXiv:2612.14165v1",
    "primary_category": "math.CO",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper states a purely combinatorial version of Dold's theorem for Z_p-simplicial complexes and proves it without homology, homotopy, or other continuous-topology tools, unifying several Z_p-Borsuk-Ulam and Tucker-type results.",
-    "plain": "This paper is about a known topology theorem, Dold's theorem, which is used to prove results about how shapes and symmetric arrangements must behave. The authors restate it in purely counting-and-structure terms, with no appeal to continuous shapes or topology. They prove this restated version directly, and they say it covers several existing results in one statement.",
-    "why": "Many results in topological combinatorics currently rely on topology to be proved, so a self-contained combinatorial proof could make them more accessible and clarify what they really depend on. The text does not say what further consequences this may have, so its wider impact is uncertain.",
-    "background": "- Simplicial complex: a space built from points, line segments, triangles and their higher-dimensional analogues, glued together combinatorially.\n- Z_p (integers modulo a prime p): a symmetry group acting on the complex, where applying the symmetry p times returns to the start.\n- Dold's theorem: a classical topology result about when symmetric maps between spaces must exist or fail to exist.\n- Borsuk-Ulam and Tucker-type results: discrete or topological statements that force a symmetric labelling or map to have a special point or path.\n- Topological combinatorics: the field that uses topological tools to solve discrete counting and existence problems.",
+    "one_liner": "The paper gives a graph-theoretic description of the h*-polynomial of graphical zonotopes, constructs a regular unimodular triangulation, and uses it to derive the Integer Decomposition Property, unimodality, and a characterization of when the h*-polynomial is palindromic.",
+    "plain": "The paper studies a family of geometric shapes (zonotopes) built from graphs, meaning networks of nodes joined by edges. For each shape, counting the whole-number points inside it when it is scaled up follows a formula, and the paper studies the simplified numerator of that formula. The authors describe that numerator using the structure of the underlying graph, split the shape into simple pieces in a controlled way, and use this to establish several regularity properties of the numerator.",
+    "why": "Ehrhart-type counting formulas and their numerators link discrete counting to geometry, and results of this kind extend a known theorem of Stanley for general zonotopes to a specific graph-based family. The text does not indicate applications beyond combinatorics, so its wider significance is unclear from this text alone.",
+    "background": "- Polytope: a convex, many-sided shape in any number of dimensions.\n- Zonotope: a polytope formed as a Minkowski sum of line segments; graphical zonotopes arise from graphs by assigning a segment to each edge.\n- Ehrhart polynomial: a formula giving the number of whole-number lattice points in a scaled copy of a polytope.\n- h*-polynomial: the numerator of the generating function of the Ehrhart polynomial; its coefficients are nonnegative integers.\n- Triangulation: cutting a shape into simplices (triangles, tetrahedra, and higher analogues) that meet cleanly; \"unimodular\" and \"regular\" are special properties of such cuttings.\n- Integer Decomposition Property: every lattice point in a scaled copy can be written as a sum of lattice points from the original shape.\n- Unimodal: the coefficient sequence rises then falls. Palindromic: the sequence reads the same forwards and backwards.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The classical Dold theorem is an important topological result with several applications to purely combinatorial problems in topological combinatorics. Therefore, it is of great interest to have a purely combinatorial treatment of Dold's theorem. In this paper, we formulate a combinatorial version of Dold's theorem for $\\mathbb{Z}_p$-simplicial complexes and provide a purely combinatorial proof, that is, our formulation and proof do not involve homology, homotopy, or any notion from continuous topology. This combinatorial version provides a unified combinatorial generalization of several $\\mathbb{Z}_p$-Borsuk-Ulam or Tucker-type results used in topological combinatorics.",
+   "abstract": "We study the Ehrhart polynomial of graphical zonotopes, which are classical polytopes whose rich structures establish a connection between graph theory and polyhedral geometry. The $h^*$-polynomial is the numerator of the generating function associated with the Ehrhart polynomial. Stanley \\cite{stanley1990} established a remarkable result concerning the Ehrhart polynomials of general zonotopes. In this paper, we provide a graph-theoretic description of the $h^*$-polynomial of graphical zonotopes and construct a triangulation of their structure. We show that this triangulation is regular and unimodular, and prove that graphical zonotopes possess the Integer Decomposition Property. Consequently, we obtain the unimodality of their $h^*$-polynomials. Moreover, we characterize the graphs for which the $h^*$-polynomial of the corresponding graphical zonotope is palindromic.",
    "source": "arxiv"
   },
   {

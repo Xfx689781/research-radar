@@ -3,53 +3,52 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13645",
-   "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-   "url": "https://arxiv.org/abs/2612.13645",
+   "uid": "arxiv:2612.14756",
+   "title": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
+   "url": "https://arxiv.org/abs/2612.14756",
    "authors": [
-    "Sweta Jena",
-    "Shruthi Muthukumar",
-    "Adithya Casichetty Addepalli",
-    "Likhit Bhogadi",
-    "Ronit Jalihal",
-    "Hemang Jain",
-    "Ponnurangam Kumaraguru"
+    "Lukas Moddemann",
+    "Alexander Diedrich",
+    "Ingo Pill",
+    "Henrik Sebastian Steude",
+    "Oliver Niggemann"
    ],
-   "label": "arXiv:2612.13645v1",
-   "primary_category": "cs.AI",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "The paper applies a sparse autoencoder (SAE) to the weight vectors, rather than the activations, of the OpenVLA-Libero10 vision-language-action robot model to steer its behavior at inference time, comparing it against prompt-based and prior weight-space baselines on long-horizon LIBERO-10 tasks.",
-    "plain": "Robot AI models that take camera images and language instructions and output physical actions are hard to inspect, and their mistakes can have real physical consequences. This paper tries to nudge such a robot's behavior while it runs, without retraining it, by adjusting internal features that an SAE identifies. The authors report that their method shortens execution time by 0.5 to 1.42 seconds and sometimes improves task success for the concept \"fast\" at certain steering strengths.",
-    "why": "Interpretability for robot models is less developed than for language models, and this work offers one concrete way to test whether a concept inside the model can be dialed up or down. The text also mentions \"asymmetries in concept controllability,\" which may matter for safe deployment, but the abstract gives few details on how general these findings are.",
-    "background": "- Vision-Language-Action (VLA) model: a neural network that takes images and text instructions and outputs robot motor commands.\n- Sparse autoencoder (SAE): a method that learns a larger set of simpler, more readable internal features from a model's internal representations.\n- Steering: changing a model's behavior at run time by amplifying or suppressing a chosen internal feature.\n- Weight-space vs. activation-space: activations are signals produced while the model runs on an input; weights are the fixed parameters learned in training. This paper steers the weights.\n- Polysemantic: a single internal unit that responds to several unrelated concepts at once, which SAEs try to separate.\n- LIBERO-10: a benchmark of ten long multi-step robot manipulation tasks in simulation.\n- Inference time: when a trained model is being used, as opposed to during training.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.12941",
-   "title": "Advancing broad learning through structured feature generation",
-   "url": "https://arxiv.org/abs/2612.12941",
-   "authors": [
-    "Mario Mallea",
-    "\\`Angela Nebot",
-    "Francisco Mugica"
-   ],
-   "label": "arXiv:2612.12941v1",
+   "label": "arXiv:2612.14756v1",
    "primary_category": "cs.LG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes Structured Broad Learning System (SBLS), which replaces the independent random features of the classic Broad Learning System with features built from a structured random basis, reporting better accuracy, noise robustness and interpretability than BLS on classification and regression benchmarks.",
-    "plain": "Neural networks usually need long, repeated training to learn well, which is costly when data is scarce. This paper looks at a faster alternative, the Broad Learning System, which builds many hidden features from random settings and only fits the final output step. The authors change how those random features are generated, using a structured rather than purely independent random pattern, and report that this makes individual features more specialized and less redundant.</plain>\n<parameter name=\"why\">The work is a fairly direct attempt to get more out of cheap, randomly initialized models without adding depth or heavy optimization, which may matter for small-data settings. The text does not give enough detail on the benchmarks, sizes of the gains, or comparisons to other methods to judge how large the improvement is, so it should be read as a promising idea rather than a settled result.</plain>\n<parameter name=\"background\">Random feature models: a network whose hidden weights are set randomly and never trained, with only the output layer fitted.\nBroad Learning System (BLS): a random-feature model that stacks many random feature groups (\"nodes\") side by side and solves the output weights in one step, which makes it fast and incremental.\nRedundancy: when many hidden units learn nearly the same thing, wasting capacity.\nInductive bias: built-in assumptions in a model's design that guide what it learns from limited data.\nReservoir computing: a related family of methods that also uses fixed random internal networks.\nInterpretability: how easily a person can understand what each internal unit represents.</plain>\n<difficulty>intermediate</difficulty>\n</invoke>",
-    "why": "",
-    "background": "",
-    "difficulty": "",
+    "one_liner": "DeepAutoDiag learns model-based diagnosis models automatically from cyber-physical system time-series data by combining sequential discretization, anomaly detection, explainability-based component dependency extraction, and SAT-solver root-cause reasoning.",
+    "plain": "Engineered systems such as spacecraft and industrial equipment record streams of sensor readings, but turning those readings into a model that explains which part caused a fault usually requires experts to write that model by hand. This paper proposes a method that builds such a diagnosis model directly from the sensor data. The authors report that it produces diagnostically useful descriptions of the system on two benchmark systems and a real application using International Space Station data.",
+    "why": "Hand-building diagnosis models is costly to create and maintain, so learning them from data that is already collected could matter for monitoring complex systems. The text does not give quantitative results, so how well it performs relative to expert-built models is unclear from this summary alone.",
+    "background": "- Model-based diagnosis: finding which components of a system are faulty by checking observations against a model of how the system should behave.\n- Consistency-based diagnosis: a style of diagnosis that flags components whose assumed-healthy behaviour conflicts with what was observed.\n- Cyber-physical system: a system combining computing with physical machinery, such as spacecraft or plants, monitored by sensors.\n- Time-series data: measurements recorded repeatedly over time.\n- Discretization: turning continuous sensor values into a small set of named states or modes.\n- Explainability (e.g., TimeSHAP): methods that estimate how much each input signal contributed to a model's output.\n- Predicate logic and satisfiability (SAT) solver: a formal logic language and a tool that searches for assignments making all logical statements true; here used to find candidate root causes.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, making them inefficient and suboptimal in scarce data scenarios. Broad Learning System (BLS) has gained popularity as an efficient, effective, and incremental learning model. BLS relies on independent and identically distributed random feature generation. Although efficient, the literature has shown that this approach can lead to suboptimal and redundant representations. This paper introduces Structured BLS (SBLS), a novel reinterpretation of BLS components. SBLS enhances latent features by incorporating a structured random basis, which provides a beneficial inductive bias that promotes neuronal specialization to learn specific patterns in the data while reducing the redundancy issue of the classic BLS. Experimental results in various classification and regression datasets demonstrate that SBLS outperforms BLS in terms of performance, robustness to noise, and interpretability, while remaining efficient and easy to deploy. Our findings emphasize the need for focused feature generation through random weights in neural networks and reservoir computing. In fact, we are transitioning from a chaotic to a controlled exploration of patterns. Moreover, we illustrate how our approach can incorporate task-specific knowledge into neuron behavior by design. SBLS has practical implications for real-world applications that involve data scarcity. By refining the way randomness is exploited in neural networks, our work challenges the conventional wisdom that improved performance requires deeper architectures or complex optimization strategies. Instead, we show that intelligent feature generation can unlock significant gains at minimal additional cost",
+   "abstract": "Model-based diagnosis identifies the underlying causes of abnormal system behavior and requires operational observations and an expressive system representation. However, these representations are typically constructed by domain experts, making their construction and maintenance resource-intensive. Meanwhile, cyber-physical systems continuously generate time-series data that remain largely underutilized for diagnosis model learning. Automatically deriving diagnosis models from these data therefore remains an open challenge. To address this gap, we introduce DeepAutoDiag, an integrated methodology combining sequential discretization, anomaly detection, and component dependency extraction. Building on previous work, DeepAutoDiag introduces topology-oriented sequential state representations and replaces heuristic component mappings with dependencies learned directly from discretization models. Explainability methods, such as TimeSHAP, identify input signals relevant to each learned symbolic state. The relevance scores are combined with state-conditioned deviations from nominal signal behavior to select diagnostically relevant components. The resulting symbolic modes, anomaly symptoms, and component dependencies are encoded in predicate logic and used for root-cause reasoning within a satisfiability solver. We evaluate our methodology on two cyber-physical system benchmarks and a real-world application using data from the International Space Station. The results demonstrate that DeepAutoDiag can derive diagnostically useful system descriptions from time-series data without requiring manually specified diagnosis models, while preserving the interpretability of consistency-based diagnosis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13758",
+   "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+   "url": "https://arxiv.org/abs/2612.13758",
+   "authors": [
+    "Hardik Iyer",
+    "Hetansh Waghela",
+    "Akshat Bhalani",
+    "Ying-Jung Chen"
+   ],
+   "label": "arXiv:2612.13758v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "PIKA is a compact physics-informed Koopman autoencoder that forecasts five years of annual glacier mass balance from in situ observations, climate variables and glacier attributes, without satellite imagery, and is benchmarked on 121 glaciers against an LSTM.",
+    "plain": "Glaciers are shrinking worldwide as the climate warms, which threatens meltwater supplies and adds to sea-level rise. This paper presents PIKA, a small machine-learning model that predicts how much glacier mass each year will be gained or lost over the next five years, using past measurements, weather data and basic glacier details. Across 121 glaciers, it performed about as well as a standard recurrent neural network (an LSTM) while using roughly one-ninth as many parameters.",
+    "why": "Reliable multi-year glacier forecasts matter for water and energy planning, and the model's calibrated uncertainty ranges and readable memory timescale may make it easier to trust. The authors themselves say sparse field observations, not model design, remain the main limit, and the text does not show the approach would generalise beyond this benchmark.",
+    "background": "- Glacier mass balance: the yearly net change in a glacier's ice, from snow gained minus ice and snow melted.\n- Koopman autoencoder: a model that compresses data into a simpler hidden space where patterns evolve in a more linear way over time.\n- Physics-informed: the model is built or constrained using known physical rules rather than learning everything from data alone.\n- LSTM: a common neural network type for sequences, with many more parameters than PIKA.\n- Conformal prediction intervals: a statistical method for attaching error ranges to predictions with a stated coverage level.\n- Seed-paired ablation: removing one part of a model and re-running it with matched random starting points to test whether that part helps.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ observations are sparse and geographically biased. We present PIKA, a compact Physics-Informed Koopman Autoencoder that predicts five years of annual glacier mass balance from historical observations, climate variables, and glacier attributes, without satellite imagery. Across a global benchmark of 121 glaciers, PIKA achieves performance comparable to a standard LSTM while using roughly one-ninth as many parameters. It also provides conformally calibrated prediction intervals and exposes a bounded latent memory with an interpretable timescale of about 3.5 years. Seed-paired ablations do not resolve an IID accuracy advantage for any individual component. Instead, we suggest that the model's compact, structured design provides stability and interpretability without requiring a large recurrent network, while sparse in situ observations remain the main limitation on multi-year forecasting. These findings show that lightweight models trained on standard observational and climate data can provide transparent forecasts with calibrated uncertainty, offering a practical foundation for long-term water and energy planning as observational records expand.",
    "source": "arxiv"
   },
   {

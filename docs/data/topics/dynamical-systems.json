@@ -3,50 +3,52 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.11836",
-   "title": "The Borel complexity of conjugacy for minimal compact systems",
-   "url": "https://arxiv.org/abs/2612.11836",
+   "uid": "arxiv:2612.15141",
+   "title": "Revisiting some main results of infinite ergodic theory through perturbation theory",
+   "url": "https://arxiv.org/abs/2612.15141",
    "authors": [
-    "Xinan Dai",
-    "Wenhao Deng",
-    "Yingdong Shi",
-    "Tailin Wu",
-    "Yuchen Yang"
+    "Ali Akhavi",
+    "Eda Cesaratto",
+    "Fr\\'ed\\'eric Paccaut",
+    "Pablo Rotondo",
+    "Brigitte Vall\\'ee"
    ],
-   "label": "arXiv:2612.11836v1",
-   "primary_category": "math.LO",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "The paper shows that topological conjugacy of minimal compact metrizable systems and the universal orbit equivalence relation from Polish group actions are Borel bireducible, confirming complexity predicted by Sabok's conjecture, via a reduction from the homeomorphism relation on compacta.",
-    "plain": "This paper is about how hard it is to decide when two repeating, mixing-type dynamical systems are essentially the same. The authors show that this question is as hard as possible among a broad class of such comparison problems, which matches a prediction made earlier by Sabok. They do this by encoding arbitrary compact shapes into the systems and tying the sameness question back to whether those shapes are the same.",
-    "why": "It settles, according to the text, a complexity question that was predicted in the literature (Sabok's conjecture), so it matters for anyone studying how classification problems in dynamics compare to those in descriptive set theory. Its wider connections are not discussed in the text, so I am unsure how far the technique reaches beyond this setting.",
-    "background": "- Dynamical system: a rule that moves points of a space forward in time; \"minimal\" means every orbit is dense.\n- Topological conjugacy: two systems are the same if a continuous, invertible change of coordinates maps one onto the other while respecting the dynamics.\n- Compact metrizable space: a bounded, closed, shape-like space with a distance measure; \"compacta\" are such spaces.\n- Borel reduction and bireducibility: a way to say one classification problem is no harder than another, and vice versa, using well-behaved (Borel) maps.\n- Orbit equivalence relation from a Polish group action: points are related when a group action can move one to the other.\n- Cantor minimal system: a minimal dynamical system on the Cantor set (a totally disconnected space).\n- Measure-preserving map: a map that keeps the sizes (measures) of sets unchanged.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We establish the Borel bireducibility of the topological conjugacy relation on minimal compact metrizable systems and the universal orbit equivalence relation arising from Polish group actions, thereby confirming the complexity predicted by Sabok's conjecture. Our proof constructs a Borel reduction from the homeomorphism relation on compacta by encoding compact spaces into nondegenerate connected components of minimal dynamical systems. Using a relative extension theorem, we obtain measure-preserving homeomorphisms between the associated continua. Hall's theorem is applied to construct permutations of representatives of finite partitions of equal measure, with uniformly vanishing approximation errors. These permutations are implemented by symmetries of a fixed Cantor minimal system that commute with its dynamics and are extended to conjugacies via a graph-closure construction associated with an observable. The reverse implication follows by recovering the original compactum from the topology of a nondegenerate connected component.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.12807",
-   "title": "Rates of memory loss for infinite measure preserving intermittent maps",
-   "url": "https://arxiv.org/abs/2612.12807",
-   "authors": [
-    "Alexey Korepanov",
-    "YuTong Wei"
-   ],
-   "label": "arXiv:2612.12807v1",
+   "label": "arXiv:2612.15141v1",
    "primary_category": "math.DS",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper estimates rates of memory loss in total variation for Liverani-Saussol-Vaienti intermittent maps, including the case where the physical invariant measure is infinite, with the results conditional on rigorous numerics from a companion work.",
-    "plain": "The paper studies how quickly a simple chaotic map \"forgets\" where it started. Two different starting spread-out distributions of points are pushed forward by the map, and the question is how fast their difference shrinks. The authors do this for a specific family of maps, including the case where the long-run measure of the system has infinite total size, which the text says has not been quantified before for such systems.",
-    "why": "Memory loss is a basic measure of chaos, so sharp rates for systems at the edge between finite and infinite measure are of interest to specialists. The text notes the results depend on rigorous numerical computations from a companion paper, and the proof is described as narrow and complicated, so the scope is limited to these specific maps.",
-    "background": "- Dynamical system: a rule that repeatedly moves points in a space, here a map on an interval.\n- Invariant measure: a way of measuring size of sets that the map leaves unchanged; \"physical\" means it describes typical long-run behaviour.\n- Infinite vs. finite measure: if the total size is infinite, the usual probability tools do not apply directly.\n- Intermittent map: a map that behaves mostly regularly but occasionally gets trapped near a fixed point, so long quiet stretches alternate with bursts of chaos.\n- Total variation distance: a standard way of measuring how different two probability distributions are.\n- Memory loss: the decay of that distance as the map is applied repeatedly.\n- Rigorous numerics: computer calculations with guaranteed error bounds, used here as an input to the proof.",
+    "one_liner": "The paper gives an alternative, operator-theoretic proof of two Infinite Ergodic Theory results (a Mittag-Leffler limit law for the normalized information function and convergence in probability of the Shannon-McMillan-Breiman ratio) for interval maps with a regularly varying indifferent fixed point, using a generating function built from the secant transfer operator.",
+    "plain": "The paper studies a simple kind of chaotic deterministic motion on an interval, where the system lingers for long stretches near a special \"sticky\" point. For such systems, two probabilistic results were already known, and they are usually derived from Darling-Kac theorems. The authors reprove both results by a different route, using generating functions and perturbation theory of operators instead of those theorems.",
+    "why": "Infinite ergodic theory describes systems that spend very unequal amounts of time in different regions, so ordinary averaging rules fail. Offering a proof that avoids the Darling-Kac route may give new tools for such systems, but the text does not say how far the method extends beyond the interval maps studied.",
+    "background": "- Dynamical system: a rule that moves a point repeatedly through a space, here an interval.\n- Indifferent (neutral) fixed point: a point the system returns to or lingers near without being pushed away strongly.\n- Regularly varying: a tail behaviour that follows a power-law type pattern up to slowly changing factors.\n- Infinite ergodic theory: the branch dealing with systems that have an infinite invariant measure, so time averages do not settle to a fixed value in the usual way.\n- Darling-Kac theorem: a limit theorem describing how time spent in a set is distributed in such systems.\n- Mittag-Leffler law: a probability distribution that generalizes the exponential and appears as a limit here.\n- Shannon-McMillan-Breiman ratio: a ratio comparing information content of long orbits to the entropy of the system.\n- Transfer operator: a linear operator that tracks how densities of points are pushed forward by the map; the secant version is a variant tailored to this setting.\n- Generating function and perturbation theory: standard tools for analysing sums and for how operators change under small modifications.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We estimate memory loss for the family of Liverani-Saussol-Vaienti (LSV) intermittent maps, including when the physical invariant measure is infinite. Memory loss is a basic measure of chaos: it describes decay of the distance between two initial probability measures, evolved by the dynamics, in total variation. Memory loss is known to occur in the abstract generality of nonsingular exact dynamical systems, and it has been carefully estimated for probability measure preserving systems. Yet, to the best of our knowledge, this is the first quantification of memory loss for infinite measure preserving systems, other than null recurrent Markov chains. Our results are specific to LSV maps and are conditional on rigorous numerics from Korepanov-Wei-Wormell'26. The proof is thus narrow and complicated, but it implements the only strategy we know to yield sharp and uniform rates at the boundary between the finite and infinite measure regimes.",
+   "abstract": "The paper studies dynamical systems of the interval with an indifferent fixed point of regularly varying type. Such systems appear in a natural way in Infinite Ergodic Theory as simple instances of systems where Darling-Kac theorems apply. Then, two important probabilistic results -- the convergence in law of the normalized information function towards a Mittag-Leffler law and the convergence in probability of the Shannon-McMillan-Breiman ratio towards the entropy -- are obtained as applications of Darling-Kac theorems. We exhibit an alternative proof for these results without the help of Darling-Kac theorems, via generating functions, functional analysis and perturbation theory of operators. We use as a key tool a generating function that is expressed in terms of the secant transfer operator associated with the dynamical system.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14074",
+   "title": "Stability of non-autonomous linear systems with restricted connectivity",
+   "url": "https://arxiv.org/abs/2612.14074",
+   "authors": [
+    "Mohamed-Ali Belabbas",
+    "Vladyslav Bivziuk",
+    "Daniel Liberzon",
+    "Vadim Zharnitsky"
+   ],
+   "label": "arXiv:2612.14074v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper gives necessary and sufficient conditions for asymptotic stability of discrete- and continuous-time non-autonomous linear systems whose variables are coupled only along a prescribed connectivity graph.",
+    "plain": "The paper studies systems that change over time and whose parts influence one another only through a fixed pattern of allowed links, like a network where some connections are missing by design. The authors work out a complete set of conditions that decide whether such a system settles back to rest over time or not. The abstract states that these conditions are both necessary and sufficient, so they cover every case in either direction.",
+    "why": "Control and communication systems often have only certain components allowed to talk to each other, so a clean stability test for that structure is useful to engineers designing them. The text provided is only the abstract, so I cannot say how the conditions compare with existing results or how they would be applied in practice.",
+    "background": "- Linear dynamical system: a rule where the next state (or rate of change) is a linear function of the current state, updated over time.\n- Non-autonomous: the rules themselves change with time, rather than staying fixed.\n- Asymptotic stability: any starting state eventually decays toward zero.\n- Connectivity graph: a diagram of nodes (variables) and edges (allowed direct interactions).\n- Necessary and sufficient conditions: a test that is both required for stability and enough to guarantee it.\n- Discrete vs continuous time: updates at steps versus smoothly over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Discrete and continuous non-autonomous linear dynamical systems are studied. The coupling between the variables is formulated according to a connectivity graph which models the systems arising in control and communication problems where only certain interactions within the system are permitted. The full set of necessary and sufficient conditions is obtained for the possibility or the lack thereof of asymptotic stability.",
    "source": "arxiv"
   },
   {

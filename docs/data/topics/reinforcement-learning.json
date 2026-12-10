@@ -3,54 +3,55 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.11873",
-   "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2612.11873",
+   "uid": "arxiv:2612.14283",
+   "title": "Non-Stationary Multi-Armed Bandit Algorithms with Time Series Foundation Models",
+   "url": "https://arxiv.org/abs/2612.14283",
    "authors": [
-    "Adrian Mircea Nenu",
-    "Satya Prakash Dash",
-    "Victor M. Yeom-Song",
-    "Yingxiao Huo",
-    "Beining Zhang",
-    "Yihe Zhou",
-    "Hossein Abdi",
-    "Brendan Bennett",
-    "Samuel Kaski",
-    "Mingfei Sun"
+    "Sofia Gilardini",
+    "Kelly W. Zhang"
    ],
-   "label": "arXiv:2612.11873v2",
+   "label": "arXiv:2612.14283v1",
    "primary_category": "cs.LG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A survey that unifies expectation-maximization (EM) methods for deep reinforcement learning policy optimization under a \"materialize-then-project\" framework, organizing them by changes to the E-step and M-step and consolidating practical implementation techniques.",
-    "plain": "This paper reviews a family of training methods that teach an AI agent how to act to get good outcomes, by treating \"being optimal\" as evidence and working out which actions best explain it. It sorts many existing methods into one common recipe: first build a reweighted target for the behavior, then train a model to match it. The authors also test a subset of the practical tricks these methods rely on and share code.",
-    "why": "Many recent systems, including robot controllers, offline learning, and language model fine-tuning, use variants of this approach, so a shared framework may help compare them. The text does not show how much the empirical checks change conclusions, so the practical value is unclear from the abstract alone.",
-    "background": "- Reinforcement learning: an agent learns by trying actions and receiving rewards.\n- Policy: the rule that maps situations to actions.\n- Advantage: how much better an action turned out than average expected from that situation.\n- Expectation-maximization (EM): an iterative method that alternates between guessing hidden quantities (E-step) and refitting a model to those guesses (M-step).\n- Maximum-likelihood estimation: choosing model settings that make observed data most probable.\n- Trust region: a limit on how far each update can change the policy, for stability.\n- Temperature: a setting that controls how sharply the reweighting favors high-advantage actions.",
-    "difficulty": "research-level",
+    "one_liner": "Uses pretrained time series foundation models to forecast each arm's next reward and acts greedily on those forecasts with epsilon-greedy exploration, as a hyperparameter-free approach to non-stationary multi-armed bandits.",
+    "plain": "This paper looks at the problem of repeatedly choosing among several options whose payoffs drift over time, such as a set of ads or prices where the best choice changes. Usually, algorithms for this need settings that depend on how fast things change, and those settings are hard to pick without past data. The authors use large models pretrained on general time series to predict each option's next payoff and then make simple choices based on those predictions.",
+    "why": "The text reports that these simple policies can match or outperform several non-stationary bandit baselines when no environment-specific tuning is possible, which makes it relevant to practitioners facing unknown dynamics. The text does not establish how general this is beyond the synthetic and real-world datasets tested, so the scope of the claim is still open.",
+    "background": "- Multi-armed bandit: a repeated choice among options (\"arms\") where you only see the reward of the option you pick.\n- Non-stationary: the reward patterns change over time, so past averages can become misleading.\n- Epsilon-greedy: mostly pick the option that currently looks best, but occasionally pick at random to keep learning.\n- Hyperparameter: a setting chosen by the user before running an algorithm, which here often depends on how fast the environment changes.\n- Time series foundation model: a large model pretrained on many time series so it can forecast new ones without task-specific training.\n- Partial feedback: you only learn the reward for the option you chose, which makes forecasting harder than with complete data.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preference-based alignment of large language models, self-training with verifiable rewards, learning in world models, diffusion and flow-matching models. In this view, optimality is introduced as observed evidence, and policy optimization is accomplished by inferring which actions are most likely conditioned on achieving future returns. We survey and unify EM-based methods for policy optimization in deep RL through a framework that we term materialize-then-project. In the canonical E-step, a non-parametric target policy is materialized by reweighting an anchor policy by exponentiated advantages, and in the M-step, a parametric policy is projected onto that target through weighted maximum-likelihood estimation. We organize the surveyed literature according to modifications that methods make to the canonical EM loop's E-step or M-step. In addition, we consolidate the practical implementation techniques, including temperature adaptation, advantage estimation and filtering, and trust-region constraints. Finally, we empirically examine a subset of these techniques and provide diagnostics, code-level optimizations, and reproducible implementations.",
+   "abstract": "Non-stationary bandit algorithms commonly require hyperparameters that encode the structure or rate of environmental change, and their empirical performance can be highly sensitive to these choices. Setting such hyperparameters typically requires either sufficient historical data or prior knowledge of the environment, both of which are often unavailable in practice. We investigate whether pretrained time series foundation models can enable robust decision-making across diverse non-stationary bandit environments without environment-specific hyperparameters. A central challenge is that time series foundation models are generally trained with complete time series, whereas bandit policies must select actions to maximize cumulative reward under partial, action-dependent feedback. We use pretrained time series foundation models to forecast each arm's next-step reward and act on the forecasts with a simple epsilon-greedy decision rule. Across environments constructed from synthetic processes and real-world time series datasets, we find that these simple policies can match or outperform a range of non-stationary bandit baselines when environment-specific tuning is not possible.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12125",
-   "title": "Beyond Pooled Corruption Scores: A Frozen-Support Audit for Offline Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2612.12125",
+   "uid": "arxiv:2612.14253",
+   "title": "Variance-Aware Sequence Policy Optimization",
+   "url": "https://arxiv.org/abs/2612.14253",
    "authors": [
-    "Yi Liu"
+    "Fangxun Shu",
+    "Yue Liao",
+    "Lei Zhang",
+    "Yongjie Ye",
+    "Haiyang Guo",
+    "Gengyuan Liu",
+    "Liang Xiao",
+    "Shuicheng Yan",
+    "Julian McAuley",
+    "Chao Feng"
    ],
-   "label": "arXiv:2612.12125v1",
+   "label": "arXiv:2612.14253v1",
    "primary_category": "cs.LG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Proposes a frozen-support auditing protocol for corruption-robust offline RL that reports where a method intervenes relative to behavior support, rather than only pooled AUC or policy return, and reports that dense-region reward corruption is systematically missed by several robust methods.",
-    "plain": "Offline reinforcement learning trains a decision-making agent from a fixed log of past experience, and some of that log may be corrupted, for example by wrong reward numbers. This paper argues that the usual way of scoring how well a method catches corrupted entries hides important details. The authors propose an audit that fixes the set of corruptions, estimates which situations the logged data covers densely or rarely, and checks where the method removes or keeps suspicious entries.",
-    "why": "The central claim is that corruption placed in densely covered regions is easier for a model to fit and is less often flagged, a pattern the authors report across nine paired task-corruption settings on D4RL data and in two existing robust methods. This matters for anyone judging robust learning methods by a single summary score, though the text does not show how far the pattern generalizes beyond the benchmarks tested.",
-    "background": "- Offline RL: learning a policy only from a fixed dataset of past actions, with no new interaction with the environment.\n- Behavior support: the set of states and actions that the logged data actually covers; rare-clean entries are valid but uncommon ones.\n- Corruption: deliberately altered training entries (here mainly reward values) used to test robustness.\n- AUC (area under the ROC curve): a 0 to 1 score for how well a detector ranks corrupted entries above clean ones; 0.5 is chance.\n- False-intervention rate: the share of clean entries wrongly removed or down-weighted.\n- D4RL: a standard public benchmark collection of offline RL datasets.\n- Huber loss, Q-learning, Decision Transformer: standard tools for robust value learning and sequence-based policy learning; the paper names RIQL and RDT as examples.",
+    "one_liner": "VA-SPO proposes an RL policy-optimization method for vision-language models that sets the clipping range per prompt using the variance of the policy ratio, with asymmetric bounds for positive and negative advantages.",
+    "plain": "This paper looks at how to train AI models that read images and reason through math problems using trial-and-error feedback. The authors argue that existing training methods use one fixed limit on how much the model may change per update, which is a poor fit because problems vary widely in difficulty. They propose a method that adjusts that limit on the fly based on how uncertain the model's own predictions are, and report that it beats two standard baselines on four math-reasoning benchmarks with Qwen3-VL models.",
+    "why": "Stabilizing reinforcement learning for multimodal reasoning is an active problem, and a per-prompt adaptive limit is a simple idea that could matter if the gains hold up. The text gives only the abstract, so the size of the improvements and how robust they are cannot be judged from it; the phrase \"new algorithmic paradigm\" is the authors' own framing.",
+    "background": "- Vision-language models (VLMs): AI models that take both images and text as input.\n- Reinforcement learning (RL): training by rewarding good outputs and penalizing bad ones.\n- Policy optimization: updating the model's behavior step by step, with each update kept within a limit so training stays stable.\n- Clipping: a cap on how far one update can move the model; here the cap is set per prompt.\n- Advantage: how much better or worse an answer turned out than expected; positive means better than average.\n- Policy ratio: how much the new model's probability for an answer differs from the old model's.\n- DAPO and GSPO: existing published training methods that use fixed clipping limits and serve as baselines.\n- Benchmarks named: MathVision, MathVista, DynaMath, WeMath (math reasoning tests with images).",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Corruption-robust offline reinforcement learning is commonly evaluated by policy return or pooled corruption ranking. These summaries do not reveal where a method intervenes relative to behavior support. This matters because rare clean transitions provide state-action coverage, while corruption in dense regions can be easy to fit and receive little suppression. We introduce frozen-support auditing, a controlled protocol that estimates behavior support before corruption, holds the perturbation multiset fixed, and measures rare-clean false intervention, dense-corrupt recall, and support-matched ranking. Across three datasets from the Datasets for Deep Data-Driven Reinforcement Learning (D4RL) benchmark, moving reward corruption toward dense support increases pooled area under the receiver operating characteristic curve (AUC) in all nine paired task--corruption units while decreasing dense-corrupt recall in all nine. With scores calibrated separately in each placement arm, recall falls by 5.0 percentage points at a fixed 10\\% rare-clean false-intervention rate. The dense-corrupt miss persists across intervention budgets, a cross-fitted behavior-likelihood support estimator, and support-preserving action corruption. Huber attenuation in robust implicit Q-learning (RIQL) and reward Gaussian attenuation in Robust Decision Transformer (RDT) exhibit the same allocation imbalance. A calibration decomposition isolates an additional rare-clean cost from arm-specific normalization, while Bellman probes connect rare-clean removal to coverage loss and dense-corrupt retention to bias. Frozen-support auditing turns corruption evaluation from a pooled ranking test into a coverage-aware operating-point analysis.",
+   "abstract": "Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and GSPO fundamentally rely on static mechanisms to constrain policy updates. We identify this as a critical \\textit{Static Dilemma}: applying the exact same clipping range across all prompts completely ignores the drastic variations in task difficulty. Consequently, this rigid boundary truncates valuable exploration on complex tasks, while failing to suppress noisy updates on simpler ones. To address this, we propose Variance-Aware Sequence Policy Optimization (VA-SPO), a dynamic RL framework that replaces rigid constraints with a variance-aware, asymmetric clipping mechanism. Utilizing Policy Ratio Variance ($\\sigma_r$) as a real-time confidence monitor, VA-SPO dynamically expands the upper clipping bound for positive advantages to secure rare, correct reasoning paths during high-variance exploration. Conversely, it strictly compresses the lower bound for negative advantages to rigidly filter out incorrect reasoning. Extensive experiments on Qwen3-VL models (2B and 8B) across challenging benchmarks (MathVision, MathVista, DynaMath, and WeMath) demonstrate that VA-SPO significantly outperforms standard static baselines, including DAPO and GSPO, establishing a new algorithmic paradigm for visual reasoning. Our code is publicly available at https://github.com/shufangxun/vaspo",
    "source": "arxiv"
   },
   {

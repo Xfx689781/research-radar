@@ -3,53 +3,52 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12471",
-   "title": "Paradigm Shift of Cooperative ISAC: From Multi-band to Co-frequency Configuration",
-   "url": "https://arxiv.org/abs/2612.12471",
+   "uid": "arxiv:2612.14490",
+   "title": "Explainable Cross-Modal Foundation Model for ISAC Channel Estimation",
+   "url": "https://arxiv.org/abs/2612.14490",
    "authors": [
-    "Yining Xu",
-    "Cunhua Pan",
-    "Jun Tang",
-    "Hong Ren",
-    "Dongming Wang",
-    "Yongming Huang",
-    "Jiangzhou Wang"
+    "Peihao Dong",
+    "Renbin Li",
+    "Shen Gao",
+    "Qihui Wu"
    ],
-   "label": "arXiv:2612.12471v1",
+   "label": "arXiv:2612.14490v1",
    "primary_category": "eess.SP",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper compares two ways of running cooperative integrated sensing and communication (ISAC) across access points: giving each AP its own frequency band versus letting all APs share one band, and proposes a tensor-based method for the shared-band case that handles co-channel interference.",
-    "plain": "The paper looks at wireless base stations that both send data and sense their surroundings, such as detecting objects by how signals bounce back. One option gives each station its own slice of spectrum, which avoids interference but uses more spectrum as stations are added. The authors propose letting all stations share one frequency band and a signal-processing method that copes with the resulting interference, and they report that in simulations this achieves similar sensing accuracy with less spectrum and computation.",
-    "why": "Spectrum is scarce, and cooperative sensing is a candidate feature for future 6G networks, so reducing the bandwidth needed as more stations cooperate matters for that goal. The text reports only simulation results, so practical performance remains to be shown.",
-    "background": "- ISAC: one radio system that both communicates and senses, e.g. estimating the range, speed, or direction of objects from reflected signals.\n- Access point (AP): a wireless base station or transmitter/receiver node.\n- Co-channel interference: unwanted signals from other nodes using the same frequency at the same time.\n- Tensor: a multi-dimensional array of numbers; tensor decomposition splits such data into simpler structured parts.\n- Data association and information fusion: matching detections seen by different APs to the same object and combining them.\n- Spectrum usage / bandwidth: the width of frequency range a system occupies.",
+    "one_liner": "The paper proposes a cross-modal channel estimation foundation model (CM-CEFM) that fuses communication signals with raw radar echoes in integrated sensing and communication (ISAC) systems, uses Shapley-value and gradient-based layer attribution for explainability, and derives a Cramér-Rao lower bound as a performance reference.",
+    "plain": "Wireless networks are starting to use the same signals both to send data and to sense objects such as vehicles or people, and the reflections from those objects can help estimate the wireless channel more accurately. This paper builds a large-language-model-based system that combines the communication signal with the raw radar echo, so it does not need separate prior knowledge about targets. The authors also use analysis tools to show how much each input contributes and which model layers are worth fine-tuning, and they report simulations supporting the approach.",
+    "why": "Joint sensing and communication is a likely feature of future wireless standards, so methods that use sensing data to improve communication are of interest. The explainability analysis and the theoretical bound are the parts that may matter beyond this one model, though the text alone does not show how it compares with other methods in practice.",
+    "background": "- ISAC: one hardware system that both communicates and senses (radar-like detection) at the same time.\n- Channel estimation: working out how a radio signal is distorted on its path, needed to decode data well.\n- Radar echo: the reflected signal received back after a transmitted pulse bounces off objects.\n- Foundation model / LLM: a large pretrained neural network adapted to new tasks through fine-tuning.\n- Shapley value: a fairness-based score for how much each input contributes to an output.\n- Cramér-Rao lower bound: a theoretical limit on how precisely a quantity can be estimated from noisy data.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "This paper investigates two cooperative integrated sensing and communication (ISAC) paradigms: multi-band coop- erative ISAC and co-frequency cooperative ISAC. In the multi- band paradigm, each access point (AP) is assigned a dedicated frequency band to eliminate co-channel interference. A tensor- decomposition-based method is first introduced to estimate sens- ing parameters locally at each AP, followed by information fusion for cooperative sensing. Although this setup is straightforward to implement, assigning orthogonal frequency bands to different APs causes the total sensing bandwidth to increase linearly with the number of cooperating APs, which limits its scalability in spectrum-constrained 6G networks. To address this limitation, we advocate a co-frequency configuration, where all APs share the same frequency band. In this paradigm, we propose a signal processing method for co-frequency cooperative ISAC. Specifi- cally, the received signal containing co-frequency interference is formulated as a tensor. Then, we exploit the special structure of the received signal tensors across different APs. Based on this structure, we design a tensor-based signal processing algorithm for single-AP parameter estimation which circumvents the impact of co-frequency interference, and then design a co-frequency data association and information fusion method to achieve coopera- tive sensing. Simulation results demonstrate that the proposed co-frequency paradigm achieves comparable sensing accuracy and robustness with lower spectrum usage and computational overhead than the multi-band paradigm.",
+   "abstract": "In integrated sensing and communication systems, the information of targets that also act as scatterers can be utilized to improve the channel estimation accuracy. However, it is difficult to efficiently utilize the information due to the heterogeneity between communication and radar signals and the dependence on prior knowledge of overlapping information and target position information. In this article, a cross-modal channel estimation foundation model (CM-CEFM) is proposed to fuse the heterogeneous communication and radar signals. Via elaborating the preprocessing, embedding, and postprocessing modules, the large language model (LLM) module can be effectively incorporated into the backbone of CM-CEFM. Thus CM-CEFM can directly use the raw radar echo signal as the sensing modality input instead of relying on the prior information. The Shapley value is used to analyze the modality contributions of communication and radar sensing inputs, which helps disclose the enhancement mechanism of sensing-aided channel estimation. Then a gradient-based layer attribution method is developed to determine which layers of the LLM module are suitable to fine-tune, which provides the theoretical guidance for the sustainable design of CM-CEFM. With a tractable analytical approach, the Cramer-Rao lower bound of the sensing-aided channel estimation is derived to demonstrate whether the radar sensing information impacts the theoretical bound and to act as a reference bound to evaluate the performance of CM-CEFM. Simulation results visualize and validate the explainability of CM-CEFM, after which the effectiveness of CM-CEFM is verified in terms of the performance superiority, effects of the key modules and training strategy, and robustness to mismatched scenarios.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.13473",
-   "title": "ISAC Beampattern Design and Performance Tradeoffs Under Different Propagation Conditions",
-   "url": "https://arxiv.org/abs/2612.13473",
+   "uid": "arxiv:2612.13999",
+   "title": "High-Dimensional Marginal Behavior of Multivariate Laplace Distributions: Application to Independent Vector Analysis",
+   "url": "https://arxiv.org/abs/2612.13999",
    "authors": [
-    "Kenan Turbic",
-    "Berkan Kilic",
-    "Slawomir Stanczak"
+    "Weixin Wang",
+    "Trung Vu",
+    "Erdem Kumbasar",
+    "Anindya Roy",
+    "T\\\"ulay Adali"
    ],
-   "label": "arXiv:2612.13473v1",
+   "label": "arXiv:2612.13999v1",
    "primary_category": "eess.SP",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper uses a matrix nearness approach to design transmit covariance matrices for integrated sensing and communication (ISAC) that approximate a desired sensing beampattern under communication constraints, and examines the resulting sensing-communication and inter-path power tradeoffs for LoS and NLoS channels with distributed or concentrated scattering.",
-    "plain": "This paper looks at how a base station with many antennas should aim its radio power so that it can both talk to a user and sense objects, such as detecting reflections from the environment. The authors shape the spread of transmitted power to match a target pattern while keeping communication working. They then compare how this plays out when the user has a direct line of sight versus when signals bounce off scattered surfaces.",
-    "why": "Sharing one set of radio signals for communication and sensing is a central idea for future wireless networks, so how power gets split between the two is a practical design question. The text describes the tradeoffs qualitatively; it does not give the specific numbers or how strong the effects are, so the scope of the findings is unclear from this summary alone.",
-    "background": "- Multi-antenna arrays: several antennas can steer radio energy into chosen directions, called beamforming.\n- Beampattern: a map of how much transmitted power goes in each direction.\n- ISAC: a single system that both communicates and senses (like radar) using the same signals.\n- Transmit covariance matrix: a mathematical object describing how power and signal patterns are distributed across the antennas.\n- Line-of-sight (LoS) vs non-LoS: whether a direct, unobstructed path exists between transmitter and user, or the signal must arrive via reflections and scattering.\n- Matrix nearness: choosing a matrix that is as close as possible to a target matrix under given constraints.",
+    "one_liner": "The paper compares how the marginal (single-variable) distributions of two common multivariate Laplace constructions behave as dimension grows, and what this means for independent vector analysis.",
+    "plain": "Statisticians use \"Laplace\" distributions to model signals that are spikier and have heavier tails than the familiar bell curve. This paper points out that two different formulas both called multivariate Laplace behave quite differently when many variables are involved. The authors report that one type keeps Laplace-shaped single-variable behavior regardless of dimension, while the other becomes more Gaussian (bell-curve-like) as dimension rises, and they test this with simulations.",
+    "why": "Many source-separation methods pick one of these models without regard to dimension, so the finding suggests the choice can change results in high-dimensional problems. The text does not show how large the practical effect is across real applications, so its significance beyond the stated IVA example is unclear.",
+    "background": "- Marginal distribution: the probability pattern of a single variable, ignoring the others.\n- Laplace distribution: a sharply peaked, heavy-tailed distribution, unlike the Gaussian (bell curve).\n- Gaussianity: how closely a variable's pattern resembles a bell curve; Gaussian signals carry less higher-order information.\n- Higher-order statistics (HOS) vs. second-order statistics (SOS): HOS describe shape beyond average and spread; SOS are covariances and correlations.\n- Independent vector analysis (IVA): a method that separates mixed signals into groups of sources by exploiting dependence within groups and independence between them.\n- Dimension: the number of variables modeled jointly.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Beampattern design for optimal spatial power distribution and efficient receiver-side processing is one of the key aspects of array processing in multi-antenna communication, radar, and emerging integrated sensing and communication (ISAC) systems. This paper considers ISAC beamforming design based on a matrix nearness approach, optimizing the transmit covariance matrix to approximate a desired sensing beampattern while satisfying communication constraints. We investigate the resulting beamforming characteristics and sensing-communication tradeoffs under different user propagation conditions, including line-of-sight (LoS) and non-LoS scenarios with distributed and concentrated scattering. The results reveal the underlying power tradeoff between sensing and communication, as well as between different propagation paths.",
+   "abstract": "Multivariate Laplace distributions (MLDs) are widely used in statistical signal processing for modeling dependent, non-Gaussian, and heavy-tailed observations. Among their different multivariate constructions, the Type-II MLD is particularly attractive due to its simple exponential-form density, which facilitates modeling and algorithm development. However, different constructions all referred to as MLDs can exhibit fundamentally different statistical properties, particularly in high dimensions. In this work, we compare two commonly used constructions, referred to as Type-I and Type-II MLDs, with emphasis on their dimension-dependent marginal behavior. We show that the Type-I MLD retains Laplacian marginals independently of dimension, whereas the Type-II marginals become increasingly Gaussian-like and approach Gaussianity as the dimension increases. We theoretically characterize this behavior and validate it through numerical simulations. We further demonstrate its practical implications using independent vector analysis (IVA), where the decreasing higher-order statistical (HOS) information of Type-II sources can affect source identification, while sufficient second-order statistical (SOS) diversity can support separation. These results highlight the importance of distinguishing between MLD constructions when modeling and processing high-dimensional non-Gaussian signals.",
    "source": "arxiv"
   },
   {

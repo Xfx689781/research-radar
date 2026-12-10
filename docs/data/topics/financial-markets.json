@@ -3,51 +3,48 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12578",
-   "title": "Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance",
-   "url": "https://arxiv.org/abs/2612.12578",
+   "uid": "arxiv:2612.13723",
+   "title": "Actionable Signals in Prediction Markets: Evaluating Public and Private Information through Systematic Trading",
+   "url": "https://arxiv.org/abs/2612.13723",
    "authors": [
-    "Huijia Wang",
-    "Angelos Stefanidis",
-    "Zhengyong Jiang",
-    "Jionglong Su"
+    "Oriol Saguillo",
+    "Fabio Giacomelli",
+    "Lucianna Kiffer"
    ],
-   "label": "arXiv:2612.12578v1",
-   "primary_category": "q-fin.PM",
+   "label": "arXiv:2612.13723v1",
+   "primary_category": "q-fin.GN",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes GovE2E, a governed end-to-end portfolio optimization framework that lets training set both how far a portfolio tilts from reference weights and which stocks it overweights, while constraining signal scale drift and style chasing.",
-    "plain": "Investment models often learn a single score per stock and then turn scores into portfolio weights with a fixed formula, which leaves the training process little say over how strongly the portfolio leans away from a neutral benchmark or which stocks it favors. This paper proposes a training setup that lets the model control both of these choices, and adds safeguards so the score stays realistic in size and the portfolio does not pile into popular styles. It reports out-of-sample Sharpe ratio (return per unit of risk) gains over equal weight and four existing methods on the CSI 300 and S&P 500.",
-    "why": "The text claims that a fixed scoring-and-scaling step can make tilt intensity nearly constant, and that freeing it creates two specific problems (signal drift and style chasing), which gives a concrete design lesson for learned portfolio models. Its practical value beyond the reported backtests on two markets is not established by the text.",
-    "background": "- Portfolio weights: the share of money in each stock; a benchmark or reference is often equal weight.\n- Tilt: how far a portfolio deviates from its reference weights, and in which direction (overweight or underweight specific stocks).\n- End-to-end learning: training a model directly on the final investment objective (a decision loss) rather than first predicting returns and then optimizing separately.\n- Two-stage model: a common approach that predicts returns first, then builds the portfolio from those predictions.\n- Sharpe ratio: average excess return divided by volatility; higher means better return per unit of risk.\n- Style exposure: systematic tilts toward factors such as value or momentum; \"style chasing\" means the model leans into styles that happened to pay off in training.\n- Active risk: risk of a portfolio's returns relative to its benchmark.\n- Weight capping: a limit on how large any single position can be.",
-    "difficulty": "research-level",
+    "one_liner": "An empirical evaluation of two systematic trading signals, Risk Arbitrage and Information Asymmetry, on the full matched-trade history of Polymarket prediction markets (26,964 markets, January 2024 to January 2026).",
+    "plain": "The paper asks whether the trading activity on betting-style prediction markets can reveal bets that automated traders could profit from. It tests two kinds of signals: one that looks for prices that lag behind an outcome already known from public news, and one that looks for large positions taken while the outcome still seems uncertain. The authors report that the first kind caught real gains but lost more overall to false alarms, while the second earned large gross profits that were heavily concentrated in the 2024 U.S. presidential election.",
+    "why": "It tests whether the trading footprints in prediction markets are reliable enough to act on, which matters for anyone building automated trading or judging how well these markets reflect information. The text does not say how these findings generalize beyond Polymarket or this period.",
+    "background": "- Prediction market: an exchange where people trade contracts that pay out depending on whether an event happens, so prices can be read as probabilities.\n- Polymarket: a prediction market platform; the study uses its complete record of matched trades.\n- Automated trading agent: a program that places trades by following fixed rules, without a person deciding each trade.\n- Risk arbitrage (as used here): trading on an outcome that public information has effectively settled before the price fully moves to match it.\n- Information asymmetry (as used here): large positions taken by some traders while prices still show real uncertainty, possibly reflecting private knowledge.\n- Gross profit vs. net profit: gross is total winnings before losses; net subtracts losses from wrong signals.\n- False positive: a signal that flags an opportunity which turns out not to be one.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "End-to-end portfolio optimization trains on a decision loss, so training should decide a portfolio's tilt intensity and direction. The former is how far it tilts from reference weights; the latter, which stocks it overweights. However, if the network outputs only a return signal, which the allocation layer standardizes across stocks with fixed scaling, training cannot set either directly. We show that, before weight capping, tilt intensity is then nearly constant and the direction fixed by the signal. Freeing both requires adjusting weights beyond the signal, raising two problems. First, such adjustments can offset signal changes, letting the signal scale drift from that of realized returns. Second, the portfolio can take larger style exposures, partly by chasing styles rewarded in training. We propose GovE2E (governed end-to-end), a dual-space governance framework that frees both choices while addressing both problems. A direction gate and allocation residual adjust each stock's tilt, an error budget constrains the signal's prediction error, and penalties constrain style exposure and active risk relative to equal weight. On the CSI 300 and S&P 500, GovE2E's out-of-sample Sharpe ratios significantly exceed those of equal weight and four existing methods across seeds. At a common intensity, learned directions outperform those predicted by a two-stage model in all four market-periods, significantly in three. The error budget brings the signal scale from several times that of realized returns to a comparable level; the penalties weaken style chasing and significantly raise the Sharpe ratio when added style exposure loses money.",
+   "abstract": "Prediction markets aggregate the private beliefs of many participants into publicly observable probability estimates. Beyond prices alone, the trading behavior they generate may reveal public and private signals that are actionable for automated trading agents. We study whether these observable market signals reliably identify profitable trading opportunities. Specifically, we evaluate two complementary classes of trading signals: Risk Arbitrage, which exploits periods where publicly available information has effectively determined an outcome before prices fully converge, and Information Asymmetry, which exploits large positions accumulated while market prices still reflect substantial uncertainty. Using the complete history of matched trades from Polymarket, spanning 26,964 markets between January 2024 and January 2026, we evaluate the reliability of these two classes of signals. We find that they exhibit markedly different levels of reliability. Risk Arbitrage identifies substantial opportunities around effective resolution but suffers significant losses from false positives, yielding a net loss of USD 23.4M despite USD 15.3M in gross profit. Information Asymmetry is considerably more concentrated, generating USD 139.3M in gross profit but only USD 7.8M net, with activity overwhelmingly driven by the 2024 U.S. presidential election. Across both regimes, profits concentrate among a small number of accounts, while position size reflects capital commitment more strongly than predictive skill.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12087",
-   "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
-   "url": "https://arxiv.org/abs/2612.12087",
+   "uid": "arxiv:2612.13753",
+   "title": "Exploring the Performance of Lightweight LLMs for Portfolio Optimization",
+   "url": "https://arxiv.org/abs/2612.13753",
    "authors": [
-    "Chun Hin Cheung",
-    "Guanqiao Feng",
-    "Shravanth Srinivas",
-    "Bhiksha Ramakrishnan"
+    "Deddy Jobson",
+    "Yuichi Takano"
    ],
-   "label": "arXiv:2612.12087v1",
-   "primary_category": "q-fin.TR",
+   "label": "arXiv:2612.13753v1",
+   "primary_category": "q-fin.PM",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A dynamic competing-risks survival framework jointly models when a passive limit order fills and whether that fill is adversely selected, comparing GRU, Transformer, GRU-Transformer, and Mamba sequence encoders on order book data.",
-    "plain": "When a trader leaves a buy or sell order waiting in the market, it can get filled at the worst moment, just before the price moves against it because someone better informed traded. This paper builds one model that predicts both when such an order will fill and whether that fill will turn out to be \"toxic\" (adversely selected). The authors test four different neural-network designs for reading the stream of order book updates.",
-    "why": "Limit orders are a core part of how electronic markets work, so better timing and toxicity signals bear on trading costs. The paper's main practical claim is that the linear-time Mamba encoder is a strong candidate for live use because it is fast at small batch sizes and cut toxic cost most in a backtest; the text does not show how this generalizes beyond its own setup.",
-    "background": "- Limit order: an instruction to buy or sell at a set price that waits in the order book until someone trades against it.\n- Adverse selection: the risk that a fill happens because a more informed trader knows the price is about to move against you.\n- Markout horizon: how far ahead in time the price move is measured to judge whether a fill was toxic.\n- Competing-risks survival model: a statistical method for predicting the time until one of several possible events happens, here fill versus other outcomes.\n- Sequence encoder: a neural network that turns a history of market updates into a summary; GRU, Transformer and Mamba are different designs.\n- Transformer cost grows with the square of sequence length (O(L²)), which makes frequent re-evaluation expensive; Mamba scales linearly.",
-    "difficulty": "research-level",
+    "one_liner": "The paper benchmarks small language models (under 10B parameters, deployable on-premises) on portfolio optimization, comparing them with Markowitz mean-variance and Wasserstein distributionally robust optimization, and uses prompt ablation sensitivity maps to probe their decision-making.",
+    "plain": "Investment firms often want AI tools that run on their own servers so sensitive financial data never leaves the building. This paper tests smaller, lightweight AI language models on the task of choosing how to split money across a set of assets. The authors report that these models beat a classic textbook method (Markowitz mean-variance) on small problems with few assets, and performed about as well as a more advanced robust method when there were many assets.",
+    "why": "It addresses a practical constraint in finance: the need to keep data private while still using modern AI, and it reports how these models compare with established optimization methods. The text does not show how well the results hold beyond the tested scenarios, so the scope of the claim should be read with care.",
+    "background": "- Portfolio optimization: deciding what share of money to put in each asset to balance expected return against risk.\n- Markowitz mean-variance optimization: a classic method from 1952 that uses average returns and their variability (risk) to pick weights.\n- Distributionally robust optimization: a method that plans for uncertainty in the estimated inputs rather than trusting them exactly.\n- Large vs. small language models: LLMs are large AI text models; SLMs here are smaller ones (under 10 billion parameters, the adjustable numbers inside the model) that can run on local hardware.\n- On-prem deployment: running software on an organization's own machines rather than a third-party cloud.\n- Prompt ablation sensitivity maps: a way of removing parts of the input text one at a time to see which parts most influence the model's output.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "Passive limit order execution exposes traders to adverse selection: informed counterparties fill orders just before unfavorable price moves. Prior work models fill timing or toxicity separately, and dominant Transformer-based approaches incur $O(L^{2})$ re-evaluation cost prohibitive for live order management. We present a dynamic competing-risks survival framework that jointly models when an order fills and whether the fill will be adversely selected, re-evaluating both as the limit order book updates. Within this framework, we compare four sequence encoders: GRU, Transformer, GRU-Transformer, and Mamba. All improve fill-timing discrimination substantially over an uninformed baseline, while toxicity detection proves horizon-dependent: gains are large at short markout horizons and vanish where a long horizon coincides with a scarce toxic class. No encoder leads on both objectives. The linear-time Mamba encoder is the strongest operational candidate: it is fastest at the small batch sizes characteristic of live order management, and in a passive-order backtest it delivers the largest reduction in toxic cost.",
+   "abstract": "We investigate the performance of Small Language Models (SLMs) (lightweight LLMs with less than 10B parameters) on the task of portfolio optimization to assess their feasibility for financial tasks that require on-prem deployment of models to ensure the security of sensitive data. We explore a number of SLM providers and sizes to compare the relative performance within SLMs. We find that SLMs can outperform a number of standard methods like Markowitz mean-variance optimization for small-scale problems with few assets, while performing comparably to state-of-the-art methods like Wasserstein Distributionally Robust Optimization (DRO) for scenarios with larger number of assets. We deep dive into the SLM's decision making using prompt ablation sensitivity maps to explain how SLMs perform portfolio optimization. We release our codebase on GitHub to invite others to replicate and extend our work.",
    "source": "arxiv"
   },
   {

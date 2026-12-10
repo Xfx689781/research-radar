@@ -3,50 +3,48 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12685",
-   "title": "Comment on \"The dark companion of J0008+0128 need not be a supermassive neutron star\"",
-   "url": "https://arxiv.org/abs/2612.12685",
+   "uid": "arxiv:2612.13834",
+   "title": "Disk formation and the lifetime of stars hosting small black holes",
+   "url": "https://arxiv.org/abs/2612.13834",
    "authors": [
-    "Xinlin Zhao",
-    "Song Wang",
-    "Xiaohong Yang",
-    "Jifeng Liu"
+    "Nicolas Esser",
+    "Peter Tinyakov"
    ],
-   "label": "arXiv:2612.12685v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "A comment disputing Stevenson (2026) argues that the dark companion of the giant star system J0008+0128 is still plausibly a supermassive neutron star, using APOKASC-3 calibration and joint Gaia DR4 astrometry plus radial-velocity fitting.",
-    "plain": "A distant star system called J0008+0128 has an invisible companion that could be an unusually heavy neutron star, the dense collapsed core of a dead star. A earlier paper argued the companion need not be that heavy. This comment re-checks the mass of the visible giant star and fits the motion of the system, and concludes the companion's mass is most likely about twice the Sun's.",
-    "why": "Whether an object this massive is a neutron star or something else matters for how dense matter can get, but the text reports only one system and a mass estimate with a range, so its weight rests on the fit's assumptions. It is a specific back-and-forth between two analyses rather than a broad new finding.",
-    "background": "- Neutron star: the collapsed core left after a massive star explodes; normally about 1.4 times the Sun's mass, so a \"supermassive\" one would be well above that.\n- Dark companion: an object orbiting a visible star that gives off no light we can see, identified by how the visible star wobbles.\n- Radial velocity (RV): how fast a star moves toward or away from us, measured from Doppler shifts of its light.\n- Astrometry: precise measurement of a star's position on the sky over time; Gaia is the space telescope doing this, and DR4 is its upcoming data release.\n- Inclination: the tilt of an orbit relative to our line of sight; it sets how much the companion's true mass exceeds the minimum inferred from RV alone.\n- APOKASC-3: a catalogue of giant stars with well-measured surface temperature, gravity and composition, used here to calibrate mass estimates.\n- DistMass: a method that estimates a star's mass from its distance and brightness; the comment says it underestimates giant masses.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Recently, Stevenson (2026) suggested that the dark companion of J0008+0128 need not be a supermassive neutron star. In this comment, we present a more comprehensive analysis of the masses of the visible star and the neutron star in J0008+0128. Based on the APOKASC-3 sample, we find that DistMass, as used by Stevenson (2026), systematically underestimates the masses of giants. Therefore, for an individual giant, the gravitational mass derived from well-calibrated atmospheric parameters is more reliable than the DistMass estimate. In addition, using the {\\it Gaia} DR4 epoch astrometry, we performed a joint fit of the astrometric and RV data, obtaining an inclination of $\\sim$94$^{\\rm o}$ and a neutron star mass of $1.7$--$2.5\\,M_{\\odot}$, with a best estimate of $2\\pm0.1\\,M_{\\odot}$. Consequently, J0008+0128 remains a strong candidate for hosting a supermassive neutron star.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.13571",
-   "title": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
-   "url": "https://arxiv.org/abs/2612.13571",
-   "authors": [
-    "S. Adduci Faria",
-    "R. Alves Batista",
-    "E. M. de Gouveia Dal Pino"
-   ],
-   "label": "arXiv:2612.13571v1",
+   "label": "arXiv:2612.13834v1",
    "primary_category": "astro-ph.HE",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A numerical study of how cosmic rays diffuse through galaxy clusters with different dynamical states, comparing a central injection source against sources traced by the intracluster gas, and how each setup shapes the resulting high-energy neutrino flux.",
-    "plain": "This paper looks at very energetic particles called cosmic rays moving through huge clusters of galaxies. The authors simulated how these particles spread out in clusters at different stages of their history and asked where they were injected. They found that putting the particle sources at the cluster centre yields about four times more neutrinos than spreading the sources in proportion to the gas, even when the total injected power is the same.",
-    "why": "It suggests that where cosmic rays are injected, and the gas they pass through, matter as much as how much energy they carry, which is useful for interpreting future neutrino and gamma-ray maps of clusters. The text does not say how these predictions compare with actual neutrino observations, so the practical link is uncertain.",
-    "background": "- Cosmic rays: fast-moving charged particles, mostly protons, arriving from space.\n- Neutrinos: nearly massless, electrically neutral particles that pass through matter easily; they are made when cosmic rays collide with gas.\n- Galaxy cluster: the largest gravitationally bound objects, containing hot, thin gas (the intracluster medium) and dark matter.\n- Dynamical state: whether a cluster is relaxed (settled), merging with another, or just after a merger.\n- Diffusive transport: particles scattering off magnetic-field irregularities and spreading out in a random-walk-like way.\n- Differential neutrino flux: how many neutrinos arrive per unit area, time and energy, as a function of energy.\n- Simulation-based study: results come from numerical models with assumed inputs, not direct observations.",
+    "one_liner": "Analytic study of how accretion onto a small black hole inside a main-sequence star forms a disk, comparing a static black hole with one moving through the stellar core as a dynamically captured primordial black hole.",
+    "plain": "The paper asks what happens when a tiny black hole sits inside a Sun-like star and slowly eats it from the inside. If the black hole stays still and only tiny friction within the star moves angular momentum around, a swirling disk forms only once the black hole reaches about 10^22 grams, and that disk slows the feeding enough to delay the star's destruction by at least about 10 million years. If the black hole moves through the star, as a captured primordial black hole would, the disk only forms at much larger masses (around 10^26 grams), and the delay mostly disappears.",
+    "why": "It bears on whether stars could survive hosting primordial black holes, a hypothesized class of early-universe objects sometimes proposed as dark matter. The authors conclude that stars capturing asteroid-mass primordial black holes are inevitably destroyed on the basic Bondi timescale, which, if correct, would constrain that idea; the text does not show how robust this conclusion is to other assumptions.",
+    "background": "- Main-sequence star: a star in the stable, hydrogen-burning phase of its life, like the Sun.\n- Primordial black hole: a black hole formed in the early universe rather than from a collapsed star; asteroid-mass ones weigh roughly a small asteroid's worth of mass but are squeezed into a tiny size.\n- Accretion: the gradual falling of surrounding gas onto an object.\n- Bondi rate: a standard estimate of the maximum rate at which a compact object can capture gas from its surroundings, set by its mass and the gas conditions.\n- Accretion disk: a rotating, flattened ring of gas that forms when the falling material has enough angular momentum (spin) that it cannot fall in directly; a disk slows the inflow.\n- Angular momentum transport and viscosity: how gas shares out its spin so material can drift inward; here only microscopic viscosity is considered in the core.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Galaxy clusters stand out as natural laboratories for studying the acceleration and propagation of high-energy cosmic rays. These environments host large-scale shocks and turbulence capable of accelerating cosmic rays to very high energies, while their size and magnetic fields can confine these particles for long periods. This confinement allows cosmic rays to interact with the intracluster gas and produce high-energy neutrinos and gamma rays. In this work, we numerically investigate the diffusive transport of cosmic rays in galaxy clusters with different dynamical states and compare two spatial distributions of sources: a central source and sources distributed in proportion to the baryon density of the intracluster medium. We find that, for the same total injected cosmic-ray luminosity, the central-source configuration produces a differential neutrino flux approximately four times that of the extended-source configuration within the same environment. The projected intensity maps and angular distributions of the flux further show that configurations with comparable production levels can nevertheless exhibit distinct spatial distributions. Among the systems with extended sources, the neutrino flux is higher in the relaxed cluster, while the spectra have similar shapes in all three environments. The merging and post-merger systems produce comparable fluxes but differ in the spatial and angular distributions of the emission. Our results show that neutrino production depends not only on the power injected into cosmic rays, but also on where within the cluster these particles are injected and on the properties of the gas they traverse during transport.",
+   "abstract": "We study accretion onto small black holes inside main-sequence stars, focusing on the role of stellar rotation. We first consider a static black hole at the center of the star. If microscopic viscosity is the only mechanism for angular momentum transport in the stellar core, we find, in agreement with previous work, that an accretion disk forms once the black hole reaches a mass $m\\gtrsim10^{22}\\text{ g}$. The disk lowers the accretion rate below the Bondi rate, delaying stellar destruction by $\\gtrsim10^7$ years. We then consider the effect of the black hole's motion within the star, as expected for a dynamically captured primordial black hole. In this case, the angular momentum of the accreted matter with respect to the black hole is reduced, pushing the onset of disk formation to significantly higher masses $m\\gtrsim10^{26}\\text{ g}$. At such masses, the disk no longer causes any significant delay. We conclude that stars capturing asteroid-mass primordial black holes are inevitably destroyed on a Bondi timescale.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14589",
+   "title": "Probing Planets Around Fast Radio Burst Sources through Diffraction",
+   "url": "https://arxiv.org/abs/2612.14589",
+   "authors": [
+    "Yu-Chen Huang",
+    "Song-Bo Zhang",
+    "Zi-Gao Dai"
+   ],
+   "label": "arXiv:2612.14589v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A theoretical study showing that diffraction of a compact fast radio burst by an opaque planet along the line of sight can produce periodic spectral fringes whose spacing varies with orbital phase, offering a possible way to detect AU-scale planets around FRB sources.",
+    "plain": "Fast radio bursts are brief, very bright flashes of radio waves from distant galaxies. The paper asks whether a planet passing in front of such a source could be detected by how it bends and scatters the radio waves, rather than by simply blocking them. The authors report that, under the right conditions, the burst still gets through as a pattern of evenly spaced bands in its spectrum, and that the spacing of these bands changes as the planet orbits.",
+    "why": "If observed, this pattern would give a new way to find planets at distances of about an astronomical unit from a source far outside our galaxy, and it could help distinguish planets from other causes of spectral modulation. The text does not show any actual detection, and the authors themselves say such events are expected to be rare, so the practical payoff remains uncertain.",
+    "background": "- Fast radio burst (FRB): a millisecond-long pulse of radio waves from an extragalactic source, thought to come from compact objects such as neutron stars.\n- Geometric optics vs. wave optics: geometric optics treats light as rays that cast sharp shadows; wave optics accounts for waves bending around edges (diffraction), which can let signal reach regions a ray picture would call dark.\n- Diffraction fringes: alternating bright and dark bands produced when waves pass an edge or obstacle; here they appear as bands across radio frequency.\n- Spectral fringes: the pattern of brightness versus radio frequency in the received signal.\n- AU (astronomical unit): the average Earth–Sun distance, used here as the scale of the orbit.\n- Magnetosphere: the magnetic field region around a neutron star; the paper suggests a compact emission site would lie within it.\n- Occultation: an object passing in front of a source and blocking it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fast radio bursts (FRBs) are extragalactic coherent radio transients with very small emission sizes, which make them excellent probes of wave-optics phenomena during propagation. In this work, we investigate the diffraction of an FRB signal by an opaque object along the line of sight and demonstrate that this wave-optics effect can be sensitive to planets at AU-scale distances from the FRB source. An FRB occulted by a planet would be invisible in the geometric-optics picture. However, in the wave-optics regime, diffraction can allow the signal to remain detectable and produce highly periodic spectral fringes with a constant frequency spacing. As the planet orbits its host, the fringe spacing is expected to vary with the orbital phase, which provides a distinctive signature that can be used to identify planetary occultations and distinguish them from other mechanisms of spectral modulation. We also discuss how to infer the size of the planet and the orbital radius from the observed fringes. For this diffraction signature to be observable, the FRB emission region must be sufficiently compact, potentially pointing to an emission site well within the magnetosphere of a neutron star. Although such events are expected to be rare, their detection in the future could provide valuable insights into the formation and evolutionary history of FRB progenitors.",
    "source": "arxiv"
   },
   {

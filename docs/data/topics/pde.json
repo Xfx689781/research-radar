@@ -3,46 +3,48 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12667",
-   "title": "The Strauss exponent for strongly damped waves: the radial case",
-   "url": "https://arxiv.org/abs/2612.12667",
+   "uid": "arxiv:2612.15092",
+   "title": "Gradient Flows and Evolution Variational Inequalities in Metric Spaces. II: Variational Convergence",
+   "url": "https://arxiv.org/abs/2612.15092",
    "authors": [
-    "Wenhui Chen"
+    "Matteo Muratori",
+    "Giuseppe Savar\\'e"
    ],
-   "label": "arXiv:2612.12667v1",
+   "label": "arXiv:2612.15092v1",
    "primary_category": "math.AP",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "For the semilinear strongly damped wave equation in radial high dimensions (n ≥ 4), the paper argues that the classical Strauss exponent is the critical exponent, proving global existence above it and blow-up below it when the initial integral is positive.",
-    "plain": "The paper studies a wave-type equation with extra friction-like damping that describes how a disturbance spreads and fades while also being pushed by a nonlinear force. The authors ask at what strength of that nonlinear push the solutions survive forever versus blow up in finite time. For data with radial symmetry in dimensions four and higher, they find the threshold is the same as for the ordinary wave equation.",
-    "why": "The text settles a critical-exponent question posed by D'Abbicco and Reissig (2014) for radial data in dimensions n ≥ 4, so it gives a definite answer within that setting. The text does not say how far the radial restriction can be removed, so its wider reach is unclear.",
-    "background": "- Semilinear wave equation: a wave equation with a nonlinear term |u|^p that can make solutions grow.\n- Strauss exponent: a special power p that marks the boundary between long-time survival and blow-up for the ordinary wave equation.\n- Strong damping: an extra term involving the time derivative of the Laplacian that damps high-frequency oscillations.\n- Critical exponent: the threshold power separating global existence from finite-time blow-up.\n- Radial data: initial conditions that depend only on distance from the origin, which simplifies the analysis.\n- Blow-up condition: the solution becomes infinitely large in finite time; here it is guaranteed when the integral of the initial data is positive.",
+    "one_liner": "The paper studies when gradient flows defined by Evolution Variational Inequalities in complete metric spaces remain stable under Gamma-convergence perturbations of the generating functional, extending the Hilbert-space theory to metric settings.",
+    "plain": "The paper looks at how a process that steadily slides downhill on a landscape behaves when the landscape itself is slightly changed. The setting is a general \"space of possible states\" with a notion of distance, not just ordinary Euclidean space. The authors give conditions under which the sliding paths for the changed landscapes converge to the path for the limit landscape, and they show one condition cannot simply be dropped.",
+    "why": "It is a technical contribution to the theory of gradient flows in metric spaces, which underlies parts of geometric analysis and the study of diffusion equations. The text does not indicate impact beyond this theory, so its wider significance is uncertain to me.",
+    "background": "- Gradient flow: the continuous-time path a state follows while steadily decreasing an energy, like a ball rolling downhill.\n- Metric space: a set with a notion of distance, used here instead of flat Euclidean space.\n- Evolution Variational Inequality (EVI): an inequality characterizing such flows in metric spaces without needing derivatives.\n- Gamma-convergence: a way of saying a sequence of energy functionals converges in a sense that preserves minimization behavior.\n- Moreau-Yosida regularization: a smoothed approximation of a functional, used to study it.\n- Lambda-convexity: a curvature-type condition on the energy that gives good behavior of flows.\n- The text is the second part of a series; the first part's results are assumed.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "For the semilinear strongly damped wave equation in high dimensions, that is \\begin{align*} u_{tt}-\\Delta u-\\Delta u_t=|u|^p\\ \\ \\mbox{in}\\ \\ \\mathbb{R}^n\\ (n\\geqslant4), \\end{align*} we identify the Strauss exponent $p_{\\mathrm{Str}}(n)$ of the classical semilinear wave equation as the critical exponent, at least in the radial framework. For $p>p_{\\mathrm{Str}}(n)$, we use a weighted average of the free wave propagator to obtain global in-time Sobolev solutions with pointwise decay for sufficiently small data. For $1<p<p_{\\mathrm{Str}}(n)$, we prove finite-time blow-up whenever $\\int_{\\mathbb R^n}u_1(x)\\,\\mathrm{d} x>0$. We derive a recursive lower bound for the integral of $|u|^p$ over expanding space-time cylinders by testing with a new positive adjoint weight and estimating the weighted contribution of the solution outside the wave front. This answers the critical exponent question of D'Abbicco and Reissig (2014) for radial data in dimensions $n\\geqslant4$.",
+   "abstract": "We study the stability of gradient flows in a (complete) metric space $(X,\\mathsf{d})$ characterized by Evolution Variational Inequalities ($\\mathrm{EVI}_\\lambda$) with respect to $\\Gamma$-convergence perturbations of the generating functional, developing a metric counterpart of the classical theory of Crandall, Liggett, B\\'enilan, Pazy and Attouch in Hilbert spaces. This is the second of a series of papers devoted to a thorough analysis of $\\mathrm{EVI}_\\lambda$-gradient flows in abstract metric spaces. Our main results are threefold. First, we characterize the $\\Gamma$-$\\limsup$ inequality for the metric slopes of a $\\Gamma$-converging sequence of functionals in terms of the convergence of generalized Moreau-Yosida regularizations. Second, for a sequence of functionals all generating $\\mathrm{EVI}_\\lambda$-gradient flows, we identify four equivalent conditions for the convergence of the approximating flows to the limit flow, involving pointwise convergence of semigroups, convergence of Moreau-Yosida regularizations, the $\\Gamma$-$\\limsup$ inequality for the slopes and an asymptotic comparison of the energies along the flows for small times. Third, we prove that the $\\mathrm{EVI}_\\lambda$-gradient flow of the limit functional exists as a consequence of the existence of the approximating flows, under the $\\Gamma$-$\\limsup$ inequality for the slopes complemented by approximate $\\lambda$-convexity of the limit functional. No coercivity assumption is required, and no weak topology needs to be available. An explicit example shows that the $\\Gamma$-$\\limsup$ inequality for the slopes cannot be dropped. Applications include nonincreasing sequences, Mosco-convergent sequences, nonlinear diffusion equations on Riemannian manifolds and a generalization of a result of Sturm on $\\mathrm{EVI}_\\lambda$-gradient flows on $\\mathrm{RCD}(K,\\infty)$ spaces without local compactness assumptions.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.13299",
-   "title": "A space-like Landis theorem for parabolic equations with time-independent potentials",
-   "url": "https://arxiv.org/abs/2612.13299",
+   "uid": "arxiv:2612.13914",
+   "title": "Regularity of $T$-junctions in the optimal partition problem",
+   "url": "https://arxiv.org/abs/2612.13914",
    "authors": [
-    "Vedansh Arya",
-    "Agnid Banerjee"
+    "Daniela De Silva",
+    "Ovidiu Savin",
+    "Henrik Shahgholian"
    ],
-   "label": "arXiv:2612.13299v1",
+   "label": "arXiv:2612.13914v1",
    "primary_category": "math.AP",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves a space-like Landis-type uniqueness theorem for ancient solutions of parabolic equations with bounded, time-independent real potentials under a gradient decay assumption, via an elliptic lifting built from time-derivative estimates and a quantitative propagation-of-smallness bound.",
-    "plain": "The paper studies how solutions to a heat-type equation (one that describes things like diffusion or temperature spreading out) behave when they are defined for all past times. Its question is whether such a solution must be zero if it is very small in a suitable sense, which is a uniqueness or \"cannot vanish too fast\" type of statement. The authors answer this for a specific class of equations whose coefficient does not change over time, under an assumption that the coefficient's gradient decays, and they do so by turning the time-dependent problem into a fixed-time elliptic one.",
-    "why": "Landis-type results describe how fast a solution can decay, and sharp versions of them matter for unique continuation questions in PDE theory. The text does not claim wider applications, so its reach beyond this class of equations is unclear from the text alone.",
-    "background": "- Parabolic equation: a diffusion-type PDE in which solutions evolve over time, like heat spreading through a material.\n- Ancient solution: a solution defined for all negative times, i.e. extending infinitely into the past.\n- Potential: a coefficient term in the equation; here it is bounded, real-valued, and does not depend on time.\n- Landis-type theorem: a result saying a solution cannot decay too quickly to zero unless it is identically zero.\n- Space-like: the result concerns decay as one moves in space rather than in time.\n- Elliptic lifting: rewriting a time-dependent problem as a time-independent (elliptic) problem in an extra dimension, a technique attributed in the text to F.-H. Lin.\n- Gradient decay assumption: a condition that the spatial slope of the potential becomes small far away.\n- Propagation of smallness: a quantitative estimate showing that if a solution is small in one region, it stays small in a related region.",
+    "one_liner": "The paper proves that blow-up limits at tetrahedral (T-junction) points of the optimal partition problem in three dimensions are unique, which yields C^{1,α} regularity of the free boundary near such points, and extends the cylindrical tetrahedral case to higher dimensions.",
+    "plain": "The paper studies how a space can be divided into regions that minimise a shared cost, where the dividing walls meet. It focuses on special points where three walls meet along an edge in a shape like a tetrahedron, and shows that the way the walls look when zoomed in at such a point is uniquely determined. From this, the author(s) conclude that the walls near these points are smooth in a controlled, bending-but-not-jagged way, a deformed version of the tetrahedral corner.",
+    "why": "Knowing how dividing walls meet at junctions is a basic question about optimal partitions, a problem that appears in geometry and in applied settings such as cell or foam-like structures. The text does not say which applications, if any, depend on this result, so any wider connection is unconfirmed.",
+    "background": "- Optimal partition problem: divide a region into pieces so that a total cost (often the total boundary area) is as small as possible.\n- Free boundary: the unknown dividing surface that must be found as part of the solution.\n- Blow-up: zooming in very closely on a point to see the simplest shape the boundary looks like at that scale.\n- Tetrahedral cone: the corner shape formed by a regular tetrahedron's vertex, where three flat-like walls meet at 120-degree-type angles along edges.\n- Uniqueness of blow-ups: showing that only one zoomed-in shape can occur at a point.\n- C^{1,α} regularity: the boundary has a continuous tangent direction that varies in a controlled (Hölder) way, so it is smooth enough to have a well-defined tangent everywhere.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We establish a space-like Landis-type uniqueness result for ancient solutions to parabolic equations with bounded, time-independent, real-valued potentials satisfying a suitable gradient decay assumption. Inspired by the work of F.-H. Lin, we use time derivative estimates to construct a global elliptic lifting of the parabolic solution. The desired result is then obtained by adapting the elliptic argument of Lin and Wang in combination with a quantitative propagation-of-smallness estimate.",
+   "abstract": "We prove uniqueness of blow-ups for the optimal partition problem in three dimensions at tetrahedral junctions ($T$-junctions), that is, at points where one blow-up has tetrahedral symmetry. We then deduce that, near each such point, the free boundary is a $C^{1,\\alpha}$ deformation of the tetrahedral cone. We also consider points in higher dimensions with a cylindrical tetrahedral blow-up.",
    "source": "arxiv"
   },
   {

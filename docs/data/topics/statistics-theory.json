@@ -3,51 +3,47 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13331",
-   "title": "Finite-particle bias correction for entropy-regularised mean-field optimisation",
-   "url": "https://arxiv.org/abs/2612.13331",
+   "uid": "arxiv:2612.14302",
+   "title": "Adaptive Bayesian Learning of Linear Operators",
+   "url": "https://arxiv.org/abs/2612.14302",
    "authors": [
-    "Louis Sharrock",
-    "Yann McLatchie",
-    "David T. Frazier",
-    "Jeremias Knoblauch"
+    "Jiaheng Chen",
+    "Wenwen Li",
+    "Daniel Sanz-Alonso"
    ],
-   "label": "arXiv:2612.13331v1",
-   "primary_category": "stat.ML",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "The paper derives the leading term of the finite-particle bias in approximating entropy-regularised mean-field optimisers and proposes two implementable corrections that provably remove that leading-order bias.",
-    "plain": "Some statistical and machine-learning methods need to find a best-fit probability distribution, but the answer is only defined implicitly, so it cannot be computed directly. A common workaround is to use a finite set of sample points (particles) as a stand-in, which works but leaves a systematic error that depends on how many points are used. This paper works out the main part of that error and uses it to build two correction methods that, according to the authors, remove that main part.",
-    "why": "Mean-field neural networks and predictively oriented uncertainty quantification are named as motivating uses, so more accurate finite-particle approximations could matter there. The text does not report numerical experiments or comparisons, so the practical size of the gain is not established from the excerpt alone.",
-    "background": "- Mean-field optimisation: minimising a functional over probability distributions, often for very large systems of interacting components.\n- Entropy regularisation: adding a penalty based on entropy (a measure of spread or randomness) so the minimiser is smoother and well defined.\n- Fixed-point equation: the minimiser is characterised as a solution to an equation it must satisfy, rather than as an explicit formula.\n- Finite-particle approximation: replacing a continuous distribution with a finite collection of sample points, which introduces bias that shrinks as the number of points grows.\n- Bias expansion: writing the error as a series in powers of 1/N (N the number of particles), so the leading term can be identified and subtracted.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Entropy-regularised mean-field optimisation problems arise across computational statistics and machine learning, including in predictively oriented uncertainty quantification and the training of mean-field neural networks. Unfortunately, solving such problems is challenging: the minimiser is generally only characterised implicitly via a fixed-point equation, rather than through an unnormalised density that can be evaluated pointwise. To overcome this challenge, one approach is to construct a suitable finite-particle approximation to the minimiser. Whilst computationally convenient, this approach introduces a systematic bias for any finite number of particles. In this paper, we explicitly characterise the leading term in this bias, and use the resulting expansion to construct two implementable bias corrections. Both provably eliminate the leading-order bias, thus yielding more accurate approximations to the mean-field minimiser.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.13351",
-   "title": "Whole-space approximation and regression with ReLU networks",
-   "url": "https://arxiv.org/abs/2612.13351",
-   "authors": [
-    "Hien Duy Nguyen",
-    "Jacob Westerhout",
-    "TrungTin Nguyen",
-    "Xin Guo"
-   ],
-   "label": "arXiv:2612.13351v1",
+   "label": "arXiv:2612.14302v1",
    "primary_category": "math.ST",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves approximation rates for functions on all of R^d using ReLU networks built from location-scale tent kernels, and derives an adaptive ReLU least-squares regression estimator with near-minimax prediction error under stated design conditions.",
-    "plain": "The paper studies how well simple neural networks with ReLU (a basic \"switch-on-if-positive\" unit) can imitate smooth functions over the whole of d-dimensional space, not just a bounded box. It also uses these networks to fit a curve to noisy data from random inputs. The authors report explicit error rates for approximation, and for regression they report an error that is close to the best achievable, up to a logarithmic factor.",
-    "why": "Most approximation results assume inputs lie in a bounded region, so extending the guarantees to all of R^d matters for unbounded input distributions. The work connects neural network approximation theory with classical nonparametric regression and minimax rates; its practical impact beyond that is not addressed in the text.",
-    "background": "- ReLU network: a function built from layers of units that output max(0, x).\n- Hidden units: the internal units whose count N measures network size.\n- Sobolev space W^{s,p}: functions with bounded smoothness of order s measured in L^p.\n- Approximation rate N^{-s/(2s+d)}: error shrinking as network size grows, slower when dimension d is large.\n- Tent function kernel: a bump shape (a triangle-like function) shifted and scaled, used as a building block.\n- Least squares regression: fitting a function by minimising squared errors on data.\n- Minimax rate: the best worst-case error any estimator can achieve; \"near-minimax\" means close to it up to a log factor.\n- Design density: the probability distribution generating the inputs.",
+    "one_liner": "The paper proves Bayesian posterior contraction rates for learning bounded linear operators between Sobolev spaces, first under a Gaussian prior and then with a multiscale hierarchical prior that adapts to unknown regularity and attains the minimax rate.",
+    "plain": "The paper looks at how to learn a mathematical rule that turns one function into another, such as a map from an input signal to its output, using Bayesian methods. The authors show how fast the learned guess closes in on the true rule when the prior belief is smooth or rough by a different amount than the truth. They then build a more flexible prior that adjusts to the unknown smoothness and still achieves the best possible rate.",
+    "why": "Learning operators between function spaces is an active topic in scientific machine learning, and the paper ties that work to established Bayesian nonparametric theory. The text itself does not discuss applications, so its practical reach beyond theory is unclear from this abstract alone.",
+    "background": "- Bayesian inference: starting with a prior belief, updating it with data to get a posterior distribution.\n- Posterior contraction rate: how quickly the posterior concentrates around the true answer as data grows.\n- Linear operator: a rule mapping functions to functions that respects addition and scaling.\n- Sobolev space: a family of function spaces measuring smoothness, indexed by how many derivatives are controlled.\n- Minimax rate: the best error rate any method can guarantee in the worst case over a class of problems.\n- Adaptivity: a method that works well without knowing the true smoothness in advance.\n- Nonparametric regression: estimating an unknown function without assuming a fixed finite parametric form.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study approximation and least squares regression on $\\mathbb R^d$ via rectified linear unit (ReLU) networks. For functions with bounded $\\mathcal W^{s,p}(\\mathbb R^d)$ and $\\mathcal L^1(\\mathbb R^d)$ norms, where $0<s\\le1$ and $1<p<\\infty$, we obtain explicit approximation rates using linear combinations of location-scale tent function kernels constructed from ReLUs. In particular, for $p=2$, these constructions are realised by networks with two hidden layers whose $\\mathcal L^2(\\mathbb R^d)$ approximation error is of order $N^{-s/(2s+d)}$ in the number of hidden units $N$. The rate is sharp over the location-scale family of tent function kernels, whereas a common compact support permits the faster rate of $N^{-s/d}$. Using the same kernels, we propose an adaptive ReLU regression estimator for bounded Sobolev targets and fully supported designs with locally regular log-density and exponential tails. The estimator has expected squared prediction error that is of near-minimax order $n^{-2s/(2s+d)}$ up to a logarithmic factor in sample size $n$. When the design density is known, we can also construct an oracle estimator that attains this minimax rate without the logarithm under an additional integrated second-moment condition. These estimators are realisable as ReLU networks with fixed depth and $O(n)$ hidden units.",
+   "abstract": "This paper studies the learning of bounded linear operators between Sobolev spaces from a Bayesian perspective. We first establish posterior contraction rates under a natural Gaussian prior on operators, quantifying the effect of prior--truth regularity mismatch. We then construct a multiscale hierarchical prior whose posterior adapts to unknown regularity parameters and contracts at the minimax rate. These rates are two-sided analogues of those in nonparametric regression, and our results therefore contribute to bringing together operator learning and Bayesian nonparametrics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14140",
+   "title": "Sanity in Gaussianity: Theoretical minimum for Gaussian process modeling",
+   "url": "https://arxiv.org/abs/2612.14140",
+   "authors": [
+    "Mengwu Guo"
+   ],
+   "label": "arXiv:2612.14140v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A set of lecture-style notes that connects Bayesian, variational, reproducing kernel Hilbert space, and approximation-theory views of Gaussian process modeling, including weight-space versus function-space equivalence and the link between posterior uncertainty and interpolation error.",
+    "plain": "This is a set of notes explaining the mathematical foundations of a common tool for making predictions from data, called Gaussian process modeling. It walks through how several different ways of describing the same method (probability-based, optimization-based, and approximation-based) relate to one another. The text is a summary of the theory and does not report new experiments or results.",
+    "why": "Gaussian processes are widely used for prediction and for quantifying uncertainty, so a unified account of their theory may help readers see how the different viewpoints fit together. The text itself gives no evidence of new findings, so its value lies mainly in its teaching role.",
+    "background": "- Gaussian process: a way of defining a probability distribution over functions, where any finite set of values has a joint bell-curve (normal) distribution.\n- Bayesian inference: updating beliefs about unknowns using observed data and a prior assumption.\n- Kernel: a function measuring similarity between inputs, which sets the smoothness and shape of predicted functions.\n- Reproducing kernel Hilbert space: a space of smooth functions tied to a kernel, where the kernel's properties make calculations tractable.\n- Variational formulation: describing a solution as the minimizer of some objective, rather than as a direct formula.\n- Interpolation error: how far a predicted curve can be from the true function between known data points.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "These notes provide a concise treatment of the mathematical foundations of Gaussian process modeling, with an emphasis on the connections between Bayesian inference, variational formulations, reproducing kernel Hilbert spaces, and approximation theory. Particular attention is devoted to the equivalence of weight-space and function-space formulations, the variational characterization of kernel-based predictors, and the relationship between posterior uncertainty and deterministic interpolation error estimates. The aim is to facilitate a coherent mathematical understanding of Gaussian process modeling.",
    "source": "arxiv"
   },
   {

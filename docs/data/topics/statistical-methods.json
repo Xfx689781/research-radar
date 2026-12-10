@@ -3,49 +3,51 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12014",
-   "title": "Model based clustering of incomplete functional data",
-   "url": "https://arxiv.org/abs/2612.12014",
+   "uid": "arxiv:2612.13962",
+   "title": "Weighted Composite Endpoint (WCE) Approach for Time-to-Event Hierarchical Endpoints in the Presence of non-Informative Censoring",
+   "url": "https://arxiv.org/abs/2612.13962",
    "authors": [
-    "Cristina Anton",
-    "Valeria Cardona Vel\\'asquez",
-    "Mariana Sandoval Garz\\'on"
+    "Caroline Falvey",
+    "Huiman Barnhart",
+    "Sarah Rathwell",
+    "Jeffrey Bakal",
+    "Yuliya Lokhnygina",
+    "Cynthia Westerhout"
    ],
-   "label": "arXiv:2612.12014v1",
+   "label": "arXiv:2612.13962v1",
    "primary_category": "stat.ME",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper extends the funHDDC model-based clustering method for functional data to handle values missing at random, using an EM algorithm that imputes missing values and estimates parameters jointly.",
-    "plain": "Many measurements collected over time, such as curves from sensors or gene activity over a series of time points, have gaps where some readings are absent. This paper describes a way to sort such curves into groups even when some readings are missing. The authors fill in the gaps and fit the grouping model at the same time, and they test the approach on simulated data, gene expression data, and Canadian weather data.",
-    "why": "Missing readings are common in real datasets, and methods that can group incomplete curves without discarding or crudely patching them are useful in many fields. The text does not report how the method compares with existing alternatives, so its practical advantage is not established here.",
-    "background": "- Functional data: each observation is a curve (a function over time or another continuum), not a single number.\n- Clustering: sorting observations into groups with similar patterns, without labels given in advance.\n- Model-based clustering: assuming the data come from a mixture of probability distributions, one per group, and fitting that model.\n- Missing at random: the chance that a value is missing does not depend on the value itself.\n- Imputation: estimating plausible values to replace the missing ones.\n- Maximum likelihood and EM algorithm: a standard way to fit such models by repeatedly estimating missing pieces and then updating parameters until they settle.",
+    "one_liner": "The paper proposes a theoretical event-weighted survival framework for weighted composite endpoints (WCE) with time-to-event hierarchical outcomes, extending the existing empirical WCE estimator to handle censored (incomplete follow-up) data.",
+    "plain": "Clinical trials often track several bad outcomes for each patient, such as hospitalization or death, and combine them into one score that counts more serious events more heavily. This paper gives that kind of score a firmer mathematical footing and adapts it so it still works when some patients leave the study before their follow-up ends. The authors report simulation studies of how the method performs and show it on clinical trial data.",
+    "why": "Trials that combine outcomes into one weighted measure are common, so a method with a stated theoretical basis that handles incomplete follow-up could make such results easier to interpret and use. The text does not report how large the practical gain is over existing approaches, so its real-world impact remains to be judged.",
+    "background": "- Composite endpoint: a single outcome made by combining several clinical events (e.g., death or hospital admission).\n- Time-to-event analysis: studies the time until an event happens, not just whether it happens.\n- Kaplan-Meier curve: a standard plot showing the share of patients still event-free over time.\n- Censoring: when a patient's follow-up ends before the event is observed; the paper assumes this censoring is non-informative, meaning it is unrelated to the patient's risk of the event.\n- Win statistics: methods that rank patient pairs by which one did better on a hierarchy of outcomes.\n- Weights: numbers that express how much more important one event is than another.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Missing values occur in many real-world functional data. Here, we extend the funHDDC clustering method to accommodate data sets with values missing at random. We define a family of latent mixture models and perform imputation and maximum-likelihood estimation simultaneously. We develop an Expectation Maximization algorithm for parameter estimation. We illustrate the performance of the proposed method for simulated data, gene expression data, and Canadian weather data.",
+   "abstract": "The use of composite endpoints to estimate treatment efficacy in clinical trials is common, as it provides a way to capture the overall treatment effect across multiple relevant clinical outcomes. Approaches based on ordinal rank endpoints, such as win statistics, do not always utilize all events occurring in a patient's clinical course, nor account for relative magnitude of the importance between these endpoints. In contrast, the weighted composite endpoint (WCE) for time-to-event endpoints incorporates all event timings and relative magnitude on the importance between these events via weights within a weighted-survival framework. While the existing WCE approach is visually appealing as it resembles Kaplan-Meier curves, it is empirically based without underlying theoretical model and its estimation requires all subjects to have complete follow-up. We propose a theoretical event-weighted survival as the base for the WCE approach and extend current WCE estimation approach to incorporate censoring, broadening the applicability and interpretability of the WCE. In-depth simulation studies were conducted to evaluate the performance of the proposed approach, and clinical trial data was used for illustration.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12798",
-   "title": "Component-specific variable selection in restaurant survival analysis using a penalized finite mixture of accelerated failure-time models",
-   "url": "https://arxiv.org/abs/2612.12798",
+   "uid": "arxiv:2612.15400",
+   "title": "Identifying Time Series with Common Transition Probability Matrices and Similar Regime Inferences in Markov-Switching Models",
+   "url": "https://arxiv.org/abs/2612.15400",
    "authors": [
-    "Junho Ahn",
-    "Byungji Choi",
-    "Sangkon Oh"
+    "Edoardo Otranto",
+    "Luca Scaffidi Domianello"
    ],
-   "label": "arXiv:2612.12798v1",
+   "label": "arXiv:2612.15400v1",
    "primary_category": "stat.AP",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A penalized finite mixture of accelerated failure-time models with SCAD-based, component-specific variable selection is applied to right-censored restaurant operating durations in Busan, South Korea (5,773 restaurants opened 2021–2022, followed to June 30, 2025).",
-    "plain": "This study looks at how long newly opened restaurants in Busan, South Korea stay in business, and what goes with longer or shorter survival. The researchers linked administrative business records with neighborhood information for 5,773 restaurants and allowed different groups of restaurants to follow different patterns. They found that business size is linked to longer operation in two groups, more strongly in one, and that some neighborhood factors matter only for the group with the most closures.",
-    "why": "Restaurant closures matter for small-business policy and for the health of local commercial areas. The paper's main point is methodological: a single common model can hide differences between groups of businesses, which may matter for how policy is targeted, though the text does not show how the findings would be used in practice.",
-    "background": "- Survival analysis: studies time until an event (here, a restaurant closing).\n- Right-censored data: some restaurants were still open at the end of follow-up, so their full duration is unknown; they are counted only up to that point.\n- Accelerated failure-time model: a regression that relates covariates to how quickly or slowly the event happens, by stretching or shrinking time.\n- Cox regression: the common standard model for survival data, used here as a comparison.\n- Finite mixture model: assumes the data come from several hidden subgroups (components), each with its own regression pattern.\n- Penalized variable selection (SCAD): a statistical penalty that drives weak or irrelevant predictors to zero, so only the relevant ones are kept in each subgroup.\n- Nested active sets: the variables selected in one subgroup are a subset of those selected in another.",
+    "one_liner": "A two-phase frequentist clustering procedure that groups time series by shared Markov-switching transition probability matrices (using Frobenius distances and Wald tests) and then by similarity of estimated regime paths (using Hamming distances and likelihood comparisons), without fixing the number of groups in advance.",
+    "plain": "Many economic and financial series seem to move between calm and turbulent phases, and a statistical model can estimate those phases and how likely each switch is. This paper offers a method for sorting many series into groups that share the same switching behaviour, and then checking whether they also share the same timing of those phases. The authors report Monte Carlo simulations showing the method performs well, and an application to US stock indices and Treasury bond yields.",
+    "why": "Deciding which series can be modelled together is a practical question for anyone fitting regime-switching models to many assets, and the method aims to choose simpler multivariate models from the data. The text does not report how it compares with existing alternatives, so its relative advantage is unclear from the abstract alone.",
+    "background": "- Markov-switching model: a model where an unobserved \"regime\" (for example calm or volatile) changes over time according to fixed switching probabilities.\n- Transition probability matrix (TPM): a table giving the probability of moving from each regime to each other regime.\n- Frobenius distance: a standard way to measure how far apart two matrices are, by summing squared differences of their entries.\n- Wald test: a statistical test of whether estimated parameters equal specified values, here whether transition probabilities are equal across series.\n- Hamming distance: the count of positions where two sequences differ, here used to compare estimated regime sequences.\n- Frequentist clustering: grouping data using estimates and tests based on repeated-sampling reasoning, rather than Bayesian priors.\n- Monte Carlo experiment: simulated data with known truth, used to check how well a method works.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Understanding the factors associated with the early-stage survival of restaurants is important for small-business sustainability and the management of local commercial districts. This study examines how establishment-level characteristics and neighborhood conditions are associated with restaurant operating duration in Busan, South Korea. We construct a right-censored dataset of 5,773 restaurants that opened during 2021--2022, with follow-up until June 30, 2025, by linking administrative records with neighborhood-level variables. To account for latent heterogeneity, we employ a penalized finite mixture of accelerated failure-time models that allows component-specific variable selection. The three-component model selected under the smoothly clipped absolute deviation (SCAD) penalty exhibits nested active sets across the latent components. Business size is positively associated with operating duration in two components, with a substantially stronger association in one component. Several neighborhood characteristics that are not statistically significant in the conventional Cox regression are selected in the component with the highest observed closure proportion. These findings highlight heterogeneous patterns of covariate associations with restaurant survival that may be obscured by a common regression structure.",
+   "abstract": "We propose a frequentist clustering algorithm to identify groups of time series sharing the same transition probability matrix (TPM) in Markov-Switching (MS) models and to assess whether they also exhibit common regime dynamics. The procedure comprises two sequential phases. First, series with similar TPMs are grouped using the Frobenius distance and Wald tests for transition probability equality. Second, within each group, series with similar regime inferences are identified via Hamming distances and likelihood-based comparisons of alternative multivariate MS specifications. This framework enables data-driven selection of parsimonious multivariate models, ranging from independent Markov chains to common and block-specific regime structures, without pre-specifying the number of groups. Monte Carlo experiments show strong performance across different data-generating processes and sample sizes. An empirical application to US stock indices and Treasury bond yields illustrates its ability to detect common transition dynamics while distinguishing groups with different regime inferences.",
    "source": "arxiv"
   },
   {

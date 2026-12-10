@@ -3,46 +3,46 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.11825",
-   "title": "An ETCS Foundation for large sets over New Foundations with Ur-elements",
-   "url": "https://arxiv.org/abs/2612.11825",
+   "uid": "arxiv:2612.14132",
+   "title": "Local Stability in Infinitary Real-Valued Logic",
+   "url": "https://arxiv.org/abs/2612.14132",
    "authors": [
-    "Zuhair Al-Johar"
+    "Jos\\'e Iovino",
+    "Franklin D. Tall"
    ],
-   "label": "arXiv:2612.11825v1",
+   "label": "arXiv:2612.14132v1",
    "primary_category": "math.LO",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Relative to ZFC's consistency, the paper builds an expansion of New Foundations with urelements (NFU) whose category of coded set-functions satisfies Lawvere's ETCS with Choice, and it reports a Lean formalization and a consistency proof via signed tableaux.",
-    "plain": "This paper is about foundations of mathematics: whether the idea of \"all sets\" can be organized as a category of sets and functions in a well-behaved way, inside a set theory that avoids the usual size restrictions. The authors build an extended version of a set theory called New Foundations with urelements, and show that the category of certain coded set-functions in it behaves like the standard category of sets. The text also says the construction has been formalized in the Lean proof assistant and that the consistency argument uses a proof method called a signed tableau.",
-    "why": "It bears on a long-standing question of how to treat very large collections (such as the collection of all sets) in a principled way, and on whether category-theoretic axiomatizations of sets can coexist with set theories that allow such collections. The text does not establish wider implications, and the reach of the result beyond this specific construction is not stated.",
-    "background": "- Set theory: collections of objects; ZFC is the standard axiom system, and its consistency is assumed as a starting point here.\n- New Foundations (NF): a set theory that allows a universal set and avoids some paradoxes via a restriction on comprehension.\n- Urelements: objects that are not sets but can belong to sets.\n- Category theory: objects and arrows (functions) between them; an elementary topos is a category that behaves like the category of sets.\n- ETCS: Lawvere's axioms characterizing the category of sets and functions; \"with Choice\" adds the axiom of choice.\n- Consistency relative to ZFC: if ZFC is free of contradiction, so is the new theory.\n- Lean: a computer proof assistant used to check the construction mechanically.",
+    "one_liner": "The paper extends local stability theory to infinitary real-valued logic (with countable joins), giving equivalent characterizations of stable formulas via commuting limits, the order property, unique separately continuous extensions, and definability of realized types, and it reports descriptive-set-theoretic limits on the spaces of realized types.",
+    "plain": "The paper studies a branch of mathematical logic that describes how properties of objects can be measured by real numbers rather than just true or false. It asks when a \"stable\" measurement rule behaves predictably when you take repeated limits, and shows that several different-looking ways of defining this stability turn out to be equivalent. It also finds that, even for stable rules, the collections of \"types\" (descriptions of possible points) can be very irregular, including sets that are not Borel.",
+    "why": "The results give a precise, canonical way to define stability in a setting where some limits are not realized by actual points, which may matter for model theory and its links to analysis and probability. The text itself does not indicate wider applications, so the broader significance is uncertain.",
+    "background": "- Model theory: studying mathematical structures through the formulas of a formal language.\n- Real-valued logic: formulas return numbers in an interval instead of true/false.\n- Infinitary logic: formulas may use countably many conjunctions or joins.\n- Types and limits: a type is a description of possible points; some limits of types may not be realized by an actual point in the model.\n- Order property: a combinatorial pattern whose absence is the usual mark of \"tame\" behaviour in model theory.\n- Separately continuous extension: a function extended continuously in each argument separately.\n- Borel and analytic sets: classes of sets in descriptive set theory measuring how definable or regular a set is.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Relative to the consistency of Zermelo-Fraenkel set theory with Choice (ZFC), we construct an expansion of New Foundations with urelements (NFU) whose category of coded set-functions is a model of Lawvere's Elementary Theory of the Category of Sets (ETCS) with Choice. Every ambient set of sets is an object of this category, including the set of all ambient sets. In every model of the expansion axioms the coded category is a nondegenerate elementary topos, and for each object there is an object admitting no monomorphism into it. The category satisfies ETCS with Choice whenever ambient splitting Choice holds. In the constructed model this principle follows from Choice in the source ZFC model. The same expansion witnesses consistency of the extended NFU theory in a finite signed-tableau calculus. We give the construction formalized in Lean and document its verification.",
+   "abstract": "We extend the theory of local stability to infinitary real-valued logic, Keisler's real-valued model theory with countable joins, where some limits of types go unrealized. Over a countable model and for a countable fragment of the logic, we call a formula stable when iterated limits of its values commute along realized limits of types, and prove stability equivalent to the absence of the order property with realized limits, to the existence of a unique separately continuous extension to the realized types, and to the definability of every realized type by a formula of the logic that is continuous on the realized types and compatible with their limits. The definitions are explicit and canonical: the upper limit of the instances along any approximating sequence from the model, with no separability hypothesis for the uniform metric, even when a stable formula has continuum many uniformly separated realized types. The key idea is a double limit criterion along arbitrary prescribed sets of limits, in which a failure of exchange produces an instance of the order property converging to the two prescribed limits at which exchange fails. For relational vocabularies the spaces of realized types are analytic, and even under stability no further regularity holds: every analytic set of binary sequences containing those with finitely many ones is the space of realized types of a stable formula, non-Borel sets included. A characterization of stability by free approximations, inspired by Harnik and Harrington, recovers the canonical value of a pair of realized types even when no joint realization takes that value.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.11834",
-   "title": "Algebraic Model Building and Approximated Strong Completeness in Continuous Propositional Logic",
-   "url": "https://arxiv.org/abs/2612.11834",
+   "uid": "arxiv:2612.14263",
+   "title": "Shelah's bounds at $\\aleph_\\omega$",
+   "url": "https://arxiv.org/abs/2612.14263",
    "authors": [
-    "Purbita Jana",
-    "Prateek"
+    "Mohammad Golshani"
    ],
-   "label": "arXiv:2612.11834v1",
+   "label": "arXiv:2612.14263v1",
    "primary_category": "math.LO",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper gives an algebraic construction of an explicit model (a truth assignment into [0,1]) for any maximally consistent theory in Continuous Propositional Logic, yielding a constructive route to its approximated strong completeness theorem.",
-    "plain": "Continuous Propositional Logic is a version of ordinary logic where statements can be \"partly true,\" with truth measured by a number between 0 and 1. For this logic, a known result says that if a set of statements is consistent, a model exists, but the existing proof does not say what that model looks like. This paper builds the model explicitly, using a sequence of formulas that imitates the binary digits of a number between 0 and 1, and checks that it satisfies the whole set.",
-    "why": "In classical logic, the model for a maximal consistent set of statements can be described simply by which statements it contains, so an explicit model is a natural thing to want here. The text does not discuss applications beyond logic, so its wider relevance is unclear from this summary alone.",
-    "background": "- Propositional logic: statements built from variables and connectives such as \"and\", \"or\", \"not\".\n- Semantics versus proof: a semantics assigns truth values; a proof system derives statements from axioms. Completeness says the two agree.\n- Strong completeness: every consequence of a set of premises is provable from it.\n- Approximated strong completeness: provability holds only up to any small margin 2^(-n), for every n.\n- Truth values in [0,1]: the logic allows degrees of truth, not just true or false.\n- Binary expansion: writing a number between 0 and 1 as a sum of halves, quarters, eighths and so on.\n- Maximally consistent theory: a set of statements that cannot be extended without contradiction.",
+    "one_liner": "Gives self-contained proofs of Shelah's two upper bounds on the cardinal ℵ_ω^{ℵ_0} under the assumption 2^{ℵ_0} < ℵ_ω, avoiding the machinery of pcf theory and using generic ultrapowers for the forcing arguments.",
+    "plain": "This paper is about how large the number ℵ_ω^{ℵ_0} can be, which is a question about infinite sizes (cardinal numbers) in set theory. The author reproves two upper limits that Shelah originally proved, using direct arguments instead of the more specialized theory Shelah built for this purpose. The paper also shows that this number is a successor cardinal, meaning it is the next infinite size after some other one.",
+    "why": "Shelah's bounds are a central result about the behavior of infinite cardinal arithmetic, and making them accessible without the full pcf toolkit may help more researchers follow and use them. The text does not claim further consequences, so the wider significance beyond set theory is unclear from the abstract alone.",
+    "background": "- Cardinal numbers: sizes of infinite sets, such as ℵ_0 (countable infinity), ℵ_1, ℵ_ω (the first size beyond all ℵ_n).\n- Exponentiation of cardinals: ℵ_ω^{ℵ_0} is the size of the set of countable sequences of ordinals below ℵ_ω.\n- The continuum hypothesis-style assumption 2^{ℵ_0} < ℵ_ω limits how big the continuum can be.\n- Singular cardinals: ℵ_ω is a limit of smaller cardinals, which makes its arithmetic subtle.\n- pcf theory: Shelah's theory of possible cofinalities of products of regular cardinals; the paper avoids it.\n- Forcing and generic ultrapowers: techniques for building models of set theory with prescribed properties.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Continuous Propositional Logic (CPL) does not enjoy strong completeness with respect to its standard $[0,1]$-valued semantics; instead it satisfies an approximated strong completeness theorem: $\\Gamma\\vDash\\varphi$ if and only if $\\Gamma\\vdash\\varphi$ $\\dotminus$ $2^{-n}$ for every $n\\in\\mathbb{N}$. The known proof of this result guarantees the existence of a model of any arbitrary consistent set of formulae, without explicitly describing it. This approach contrasts with the classical setting, where the model for a maximally consistent theory admits a simple description in terms of the membership in the theory. Thus, we provide an algebraic approach to the approximated strong completeness theorem, and construct a model for any arbitrary maximally consistent theory in CPL. To this end, we introduce \\emph{resolution sequence}, a sequence of formulae which mimics the binary expansion of a real number $r\\in [0,1]$. Using resolution sequence, we assign a real number in $[0,1]$ to each formula and show that the assignment is indeed a well-defined evaluation satisfying the given theory.",
+   "abstract": "Assume $2^{\\aleph_0}<\\aleph_\\omega$. We give self-contained proofs of Shelah's two bounds on $\\aleph_\\omega^{\\aleph_0}$, namely $ \\aleph_\\omega^{\\aleph_0}<\\min\\{\\aleph_{(2^{\\aleph_0})^+},\\aleph_{\\omega_4}\\}.$ We also show that $\\aleph_\\omega^{\\aleph_0}$ is a successor cardinal. Instead of appealing to the theorems of pcf theory, we work with the cofinalities of products of regular cardinals ordered point-wise. We also give alternative forcing arguments for the main combinatorial steps, using generic ultrapowers.",
    "source": "arxiv"
   },
   {

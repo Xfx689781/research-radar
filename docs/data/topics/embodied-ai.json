@@ -3,51 +3,54 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13611",
-   "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
-   "url": "https://arxiv.org/abs/2612.13611",
+   "uid": "arxiv:2612.14212",
+   "title": "Autonomous Driving as Physical AI Coach for High-Performance Driving",
+   "url": "https://arxiv.org/abs/2612.14212",
    "authors": [
-    "Zijing Hu",
-    "Fengda Zhang",
-    "Kesen Zhao",
-    "Jiachun Pan",
-    "Mingze Zhou",
-    "Weijia Wu",
-    "Kun Kuang"
+    "Makoto Suminaka",
+    "Hiroshi Yasuda",
+    "Jonathan Y. Goh",
+    "Michael Thompson",
+    "John Subosits"
    ],
-   "label": "arXiv:2612.13611v1",
-   "primary_category": "cs.RO",
+   "label": "arXiv:2612.14212v1",
+   "primary_category": "cs.HC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "VAGA proposes a method that uses changes in robot body-part motion to find action boundaries in demonstration videos, then has a vision-language model group those events into subtask labels for training robot planning and control policies.",
-    "plain": "Many robot training datasets only say what the whole task is, such as \"make a sandwich,\" without marking when each smaller step starts and ends. This paper tackles that gap by first spotting moments when the robot's moving parts change how they move, then using the video frames around those moments to help an AI model label the steps. The authors report better timing of these labels on their own human-annotated benchmark and better results when the labels are used to train downstream robot systems.",
-    "why": "Labeled subtasks are a practical bottleneck for training robots that plan in steps, so a more accurate and scalable way to produce them could matter for robot foundation models. The text does not give the size of the gains or compare against every alternative, so how broadly it generalizes is unclear.",
-    "background": "- Robot foundation models: large models trained on many robot demonstrations.\n- High-level policy: a planner that breaks a task into smaller steps.\n- Low-level VLA (vision-language-action) policy: a model that turns an instruction and camera images into motor actions.\n- Subtask annotation: labeling when each smaller step begins and ends in a video.\n- Vision-language model (VLM): an AI that reads images and text together; here it is used to write step labels.\n- World model: a model that predicts how the scene will change after actions.\n- Episode-level instruction: one description for the whole demonstration rather than per step.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.11851",
-   "title": "WorldTruth: Benchmarking Failure Fidelity in Robotic World Models",
-   "url": "https://arxiv.org/abs/2612.11851",
-   "authors": [
-    "WorldMind Team"
-   ],
-   "label": "arXiv:2612.11851v1",
-   "primary_category": "cs.RO",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "WorldTruth is a benchmark of 506 failure-mode templates for testing whether robotic world models faithfully simulate failed manipulation actions, scored across visual, temporal, action, physical, and failure-event consistency.",
-    "plain": "Robot \"world models\" are AI systems that predict what will happen when a robot acts, so robots can practice in imagination before moving for real. This paper points out that these models sometimes show a successful result even when the robot's action would actually fail, which can make a robot's plan look safer than it is. The authors built a test suite of failure cases, covering things like missed grasps, misplacements, and two-arm coordination slips, and used it to check how well existing models show those failures.",
-    "why": "If a simulator hides failures, policies tested inside it may look better than they really are, so a way to measure this matters for safe robot evaluation. The text does not report how large the problem is in practice beyond its evaluation of existing models, so the scale of impact is unclear.",
-    "background": "- World model: an AI that predicts future video or states given past observations and actions.\n- Policy: the control rule a robot uses to choose its actions.\n- Policy evaluation: testing how good a robot's behavior is, often in simulation before real trials.\n- Grasping and bimanual manipulation: picking up objects, including with two arms.\n- Benchmark: a standard set of test cases used to compare systems.\n- Hallucination (here): the model producing a plausible-looking but incorrect outcome, in this case a success that should have been a failure.",
+    "one_liner": "A small between-subject pilot (N = 8) testing whether an autonomous driving system's ride-along, used as an expert demonstration, improves high-performance driving skill more than watching video of the same driving.",
+    "plain": "Learning to drive a car at its physical limits is hard, partly because the feel of acceleration and weight shifting is hard to get from watching. This study asked whether riding along in a self-driving car that drives at the limit can teach people better than watching videos of it. Eight participants were split into two groups, and the ride-along group showed larger improvement, better retention over the short term, and better performance on a reversed track.",
+    "why": "It suggests that physically experiencing a demonstration, rather than just seeing it, may help people build skills that transfer to new situations, which could matter for driver training and other motor-skill coaching. The authors themselves describe the results as exploratory and hypothesis-generating, and with only eight participants the trends are not yet reliable.",
+    "background": "- Between-subject study: each participant is in only one condition (ride-along or video), so groups are compared rather than the same person under both.\n- Vehicle dynamics: how a car's acceleration, braking, and cornering forces change with speed and grip, and how weight shifts between wheels.\n- Lateral acceleration: sideways force felt in a corner; a measure of how hard the car is being pushed.\n- Retention and transfer: retention is how well skill holds after a delay; transfer is how well it carries over to a different task, here a reversed track.\n- Pilot study: a small preliminary study used to decide whether a larger confirmatory study is worth running.\n- Embodied learning: learning that relies on bodily sensation and physical experience, not only on seeing or reading.",
     "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "Robotic world models simulate action consequences for planning and policy evaluation. When they simulate successful outcomes for failed robot actions, this success hallucination obscures risks and leads to overly optimistic policy assessments. To address this problem, we introduce a benchmark for evaluating whether world models faithfully simulate robot action failures. We propose a failure mode taxonomy comprising approach and localization failures, contact and grasping failures, motion and bimanual coordination failures, and placement failures. Scenarios cover object handling, bimanual manipulation, and other tabletop operations. Building on this taxonomy, an agent-driven harness constructs and reviews robot executions through iterative task-program refinement, yielding a benchmark of 506 task-specific failure-mode templates. We then establish an evaluation framework covering visual fidelity, temporal stability, action consistency, physical consistency, and failure-event consistency. We evaluate text-conditioned and action-conditioned world models on our benchmark alongside successful scenarios for comparison, and analyze the limitations of existing world models.",
+   "abstract": "Acquiring high-performance driving skills at the limits of vehicle dynamics is difficult, as it requires precise coordination of control inputs and bodily perception of acceleration and load transfer, which is unavailable outside the actual environment. This study investigates whether autonomous driving (AD) systems can serve as embodied teaching agents by providing physically experienced demonstrations. We compare AD ride-along with video-based observation in a between-subject study (N = 8). Despite the small sample size, results from this pilot study show consistent trends that motivate a larger confirmation study: AD ride-along led to greater performance improvement, better short-term retention, and stronger transfer to a reversed track, along with increased utilization of speed and lateral acceleration. These findings suggest that embodied exposure enabled recalibration of perceived control limits, supporting the development of generalizable skills rather than memorization of the trajectory and control. This highlights the potential of AD systems as an expert demonstration for driving skill acquisition. These results are exploratory and should be interpreted as hypothesis-generating rather than confirmatory.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14899",
+   "title": "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies",
+   "url": "https://arxiv.org/abs/2612.14899",
+   "authors": [
+    "Yifan Liu",
+    "Fangyi Dai",
+    "Shiyuan Wang",
+    "Jiacai Wang",
+    "Changxin Huang",
+    "Yang Cong"
+   ],
+   "label": "arXiv:2612.14899v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "MT-RWM is a learned multi-terrain world model (a neural network that predicts how a quadruped robot's state changes) that, combined with PPO and teacher-student training, lets a proprioceptive locomotion policy be trained with about 4 million simulator interactions instead of 200 million.",
+    "plain": "Training a legged robot to walk usually requires huge numbers of trial runs in a physics simulator, which is slow and costly. This paper builds a learned model that predicts how a four-legged robot's body and feet will move on different kinds of ground, so the controller can practice against that model instead. The authors report that their model predicts more accurately than the baselines they tested, and a walking policy trained with it needed far fewer simulator runs and performed better on a real robot than a standard baseline trained with about 50 times more interactions.",
+    "why": "Cutting the simulation cost of training walking controllers could make learning faster and cheaper for legged robots that must handle varied terrain. The text reports real-robot results, but it is a single paper, and the comparison details (baselines, terrains, variance) are not given in this brief, so the broader significance is uncertain.",
+    "background": "- Quadrupedal locomotion: legged robots with four legs that must walk and balance.\n- Physics simulator: software that imitates physical motion, used to train robot controllers through many trial runs.\n- World model: a learned model that predicts the next state of a system from its past states and actions.\n- Proprioceptive policy: a controller that uses the robot's own internal sensors (joint angles, velocities) rather than cameras or depth maps.\n- PPO (Proximal Policy Optimization): a standard reinforcement learning method for training controllers by trial and reward.\n- Teacher-student framework: a method where a policy with privileged information (the \"teacher\") guides a simpler policy (the \"student\") that runs on real sensors.\n- Transformer and variational autoencoder: neural network architectures; the autoencoder compresses terrain shape into a compact code.\n- Foot contact and touchdown: the moment a foot hits the ground, which causes sudden changes in joint motion that are hard to predict.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies. However, learning accurate world models across diverse terrains remains challenging because of diverse contact dynamics. Terrain geometry also changes foot contact timing, making abrupt joint-velocity changes at touchdown difficult to predict. To address these challenges, this paper presents the Multi-Terrain Robotic World Model (MT-RWM) and an associated policy training framework. MT-RWM comprises a variational autoencoder-based terrain geometry encoder, the Action-Query-Based Primary World Model (AQPWM), and the World Model Local Corrector (WMLC). AQPWM combines encoded terrain representation with recent state-action history through a causal Transformer encoder and an action-query decoder to predict the next robot state, foot contacts, and terrain latent. WMLC then corrects the initial predicted state to improve consistency with foot contact constraints. We further develop the training framework for proprioceptive locomotion policies by integrating MT-RWM, Proximal Policy Optimization (PPO), and the teacher-student framework. Results show that MT-RWM achieves the lowest prediction error among the evaluated baselines and substantially reduces the physics-simulator interactions required for policy training. In real-world experiments, the resulting policy, trained with only 4 million physics-simulator interactions, achieves better control performance than a PPO baseline trained with 200 million interactions.",
    "source": "arxiv"
   },
   {

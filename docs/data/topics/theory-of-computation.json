@@ -3,50 +3,47 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13388",
-   "title": "The Encoding Complexity of Two Dimensional Range Minimum Data Structures",
-   "url": "https://arxiv.org/abs/2612.13388",
+   "uid": "arxiv:2612.13744",
+   "title": "The Computational Complexity of Binary Phase-Mask Design",
+   "url": "https://arxiv.org/abs/2612.13744",
    "authors": [
-    "Gerth St{\\o}lting Brodal",
-    "Andrej Brodnik",
-    "Pooya Davoodi"
+    "Bhilahari Jeevanesan",
+    "Peter Jung"
    ],
-   "label": "arXiv:2612.13388v1",
-   "primary_category": "cs.DS",
+   "label": "arXiv:2612.13744v1",
+   "primary_category": "cs.CC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper settles the space needed for encoding data structures answering two-dimensional range minimum queries on non-square m×n matrices, showing an O(mn lg m)-bit upper bound that matches the known lower bound.",
-    "plain": "The paper studies how much storage is needed to answer questions about the smallest value in any rectangular region of a grid of numbers. The twist is that the answering side never sees the original grid, so everything needed must be packed into the stored structure ahead of time. The authors show a way to do this using about mn·lg m bits, which matches a previously known lower bound on the storage required.",
-    "why": "It closes a gap that had been open for non-square matrices, so the space needed is now known exactly up to constant factors. The text does not discuss applications beyond this theoretical question, so any wider relevance is unclear from the text alone.",
-    "background": "- Range minimum query: given a region of a table, return the position of its smallest entry.\n- Preprocessing and encoding: the data is processed once into a stored structure; an encoding structure must answer queries without access to the original data.\n- Space measured in bits; lg means base-2 logarithm.\n- Upper bound (an algorithm using at most this much space) versus lower bound (proof that no method can use less); a match between them means the bound is tight.\n- Big-O notation describes growth rate up to constant factors.",
+    "one_liner": "The paper shows that the combinatorial optimization problem arising in binary phase-mask design is NP-hard, via a polynomial-time reduction from the CLIQUE decision problem.",
+    "plain": "This paper looks at a design task where you must choose a pattern of two-valued settings (like plus or minus signs) for a mask that shapes light. The authors show that finding the best such pattern is computationally hard in general, even though the problem looks simple. They prove this by showing that a known hard problem about finding groups of mutually connected nodes in a network can be converted into it.",
+    "why": "The result tells designers that they should not expect a fast exact algorithm for the general case and may need approximations or special-case methods. The text does not say which optical applications are affected or how large the practical impact is.",
+    "background": "- Combinatorial optimization: choosing the best option from a huge set of discrete choices.\n- Phase mask: an optical element that shifts the phase of light passing through it; a binary version uses only two phase values.\n- NP-hard: at least as hard as the hardest problems whose solutions can be checked quickly but not, as far as is known, found quickly; no efficient exact method is expected.\n- CLIQUE: given a network and a number k, decide whether k nodes all connect to each other; a classic NP-complete problem.\n- Reduction: a way of translating one problem into another so that solving the second solves the first, used to prove hardness.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In the two-dimensional range minimum query problem an input matrix $M$ of dimension $m \\times n$, $m\\leq n$, has to be preprocessed into a data structure such that given a query rectangle within the matrix, the index of a minimum value within the query range can be reported. We consider the space complexity of the encoding variant of the problem, where queries have access to the constructed data structure but cannot access the input matrix $M$, i.e., all information must be encoded in the data structure. Previously it was known how to solve the problem with space $O(mn\\cdot\\min\\{m,\\lg n\\})$ bits (and with constant query time), but the best lower bound was $\\Omega(mn\\lg m)$ bits, i.e., leaving a gap between the upper and lower bounds for non-quadratic matrices. We show that this space lower bound is optimal for all values of $m$ and $n$, $m\\leq n$, by presenting an encoding data structure using $O(mn\\lg m)$ bits. Queries in the worst-case have to read the whole encoding to determine the answer to a query.",
+   "abstract": "We study the combinatorial optimization problem that appears in the design of binary phase masks. We prove by reduction from the CLIQUE decision problem on graphs that despite its apparent simplicity and structure, the optimization problem is NP-hard.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.13406",
-   "title": "After ETH: Subexponential Parameterized Algorithms for Undirected Paths and Cycles",
-   "url": "https://arxiv.org/abs/2612.13406",
+   "uid": "arxiv:2612.15452",
+   "title": "Unconditional quantum advantage at the Razborov-Smolensky frontier",
+   "url": "https://arxiv.org/abs/2612.15452",
    "authors": [
-    "Ajaykrishnan E S",
-    "Daniel Lokshtanov",
-    "Saket Saurabh",
-    "Jie Xue"
+    "Libor Caha",
+    "Xavier Coiteux-Roy"
    ],
-   "label": "arXiv:2612.13406v1",
-   "primary_category": "cs.DS",
+   "label": "arXiv:2612.15452v1",
+   "primary_category": "quant-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper gives a randomized algorithm for finding a simple path on k vertices in undirected graphs that runs in 2^{O(k log log k/(log k)^{1/4})} n^{O(1)} time, which is subexponential in k, and shows that a deterministic Directed k-Path algorithm beating 2^{k/s(k)} for an unbounded function s would imply FPT = W[1].",
-    "plain": "The paper studies a classic puzzle: given a network of points joined by links, is there a route that visits exactly k different points without repeating any? The authors show that, for undirected networks (where links go both ways), this can be solved randomly in a running time that grows a bit more slowly than the usual exponential blow-up in k. They also argue that a similar speedup for directed networks, done deterministically, would have a surprising consequence for complexity theory.",
-    "why": "It addresses whether the exponential cost in the path length k can be made subexponential, which is an open question in parameterized algorithms. The conditional result for directed graphs suggests that the obstacle is tied to major unresolved questions about FPT versus W[1], though the text does not spell out the wider implications.",
-    "background": "- Graph: vertices (points) joined by edges (links); undirected means edges go both ways, directed means one way.\n- Simple path: a route that does not revisit any vertex; k-Path asks for one with k vertices.\n- Parameterized algorithm: running time is measured separately in the size of the input (n) and a parameter (k), so the cost of k can be isolated.\n- Exponential vs. subexponential: 2^k grows explosively in k; 2^{o(k)} grows more slowly than any constant multiple of k in the exponent.\n- Randomized vs. deterministic: randomized algorithms may err with small probability or use random choices; deterministic ones do not.\n- Hamiltonian Path: the special case k = n, visiting every vertex.\n- FPT vs. W[1]: complexity classes in parameterized complexity; FPT = W[1] would collapse a widely believed separation.",
+    "one_liner": "The paper extends unconditional quantum advantage for constant-depth circuits from AC^0 to AC^0[p] (classical circuits with mod-p gates), proving a relation-problem separation via Razborov-Smolensky and a separation between AC^0[2] and noisy 2D-local QNC^0 circuits.",
+    "plain": "The paper studies whether very shallow quantum circuits can solve certain search-style puzzles that shallow classical circuits provably cannot. Earlier results showed this for classical circuits built from AND, OR and NOT gates; this work extends the gap to classical circuits that also have \"count modulo p\" gates. The authors say the classical hardness comes from a known 1987-era lower bound on how well such circuits can compute a mod-6 function.",
+    "why": "It moves the best known provable quantum-versus-classical gap for shallow circuits to a stronger classical model, which is a concrete result in complexity theory. The text notes that pushing the gap to even slightly stronger classical models such as AC^0[6] would need new lower-bound techniques, so the scope is limited.",
+    "background": "- Circuit complexity: a circuit is a network of logic gates; \"constant depth\" means the number of layers does not grow with input size.\n- AC^0: constant-depth classical circuits with unbounded AND, OR and NOT gates.\n- AC^0[p]: AC^0 plus gates that test whether a count of inputs is divisible by a prime p.\n- QNC^0: constant-depth quantum circuits with small local gates.\n- Relation problem: a task where many outputs are valid answers, and a candidate answer can be checked efficiently.\n- Razborov-Smolensky lower bound: a classical result showing AC^0[p] circuits cannot approximate the MOD_6 function well.\n- Switching lemmas and random restrictions: standard proof tools used in earlier classical lower bounds.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Finding a simple path on $k$ vertices in an $n$-vertex graph is a classical problem in parameterized algorithms. For undirected graphs, Bj\\\"orklund, Husfeldt, Kaski, and Koivisto gave a randomized algorithm running in $1.66^k n^{O(1)}$ time. For directed graphs, Williams gave a randomized algorithm running in $2^k n^{O(1)}$ time, and Nederlof gave a deterministic algorithm running in $2^{k+o(k)}n^{O(1)}$ time. When $k=n$, the problem is Hamiltonian Path. Recent algorithms for counting satisfying assignments of fixed-width CNF formulas yield a $2^{o(n)}$-time algorithm for Hamiltonian Path, even on directed graphs. Does $k$-Path admit a $2^{o(k)}n^{O(1)}$-time algorithm when $k$ can be much smaller than $n$? We give a randomized algorithm that finds a simple path on $k$ vertices in an undirected graph in $2^{O(k\\log\\log k/(\\log k)^{1/4})}n^{O(1)}$ time. Furthermore, we show that a deterministic algorithm for Directed $k$-Path running in $2^{k/s(k)}n^{O(1)}$ time for some computable, nondecreasing, unbounded function $s\\colon\\mathbb N\\to\\mathbb N_{\\ge1}$ would imply $\\mathsf{FPT}=\\mathsf{W}[1]$.",
+   "abstract": "Constant-depth quantum circuits can solve relation problems that their classical counterparts provably cannot solve. Until now, the strongest complexity-theoretic separation for $QNC^0$-circuits was against $AC^0$, the class of constant-depth, polynomial-size classical circuits composed of unbounded fan-in AND and OR gates, as well as NOT gates. The classical lower bounds in all demonstrations of that separation rely on random restrictions and switching lemmas. Here we extend these separations to $AC^0[p]$, the class obtained by augmenting $AC^0$ with unbounded fan-in $MOD_p$ gates. In a first result, we give, for each prime $p$, a relation problem that $QNC^0$-circuits over a fixed finite gate set can solve with probability at least 99/100, but that cannot be solved by $AC^0[p]$-circuits with probability at least 2/3. The validity of a proposed solution can nevertheless be checked in $AC^0[p]$. The classical hardness is proven by deriving a contradiction with the fundamental lower bound by Razborov-Smolensky that $MOD_6$ cannot be approximated by $AC^0[p]$-circuits for any prime $p$. In a second result, we apply the polynomial-approximation method behind this lower bound. Using known fault-tolerant techniques, this yields a separation between $AC^0[2]$ and noisy 2D-local $QNC^0$-circuits. Since no lower bounds comparable to those of Razborov-Smolensky are known for even slightly stronger models such as $AC^0[6]$, extending this unconditional quantum advantage to such models will require a breakthrough in classical circuit complexity.",
    "source": "arxiv"
   },
   {

@@ -3,47 +3,45 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12959",
-   "title": "Endpoint sparse bounds for oscillatory singular integrals with rough kernels",
-   "url": "https://arxiv.org/abs/2612.12959",
+   "uid": "arxiv:2612.13976",
+   "title": "The correspondence of algebras and ideals in quantum harmonic analysis",
+   "url": "https://arxiv.org/abs/2612.13976",
    "authors": [
-    "Yanping Chen",
-    "Pengfei Lu"
+    "Robert Fulsche"
    ],
-   "label": "arXiv:2612.12959v1",
-   "primary_category": "math.CA",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "The paper proves a (1,p) sparse domination bound, with constant growing at most linearly in p', for the maximal truncated rough oscillatory singular integral with phase P(x,y) and kernel Omega, including the endpoint p = q' when Omega lies in L^{q,1} log L.",
-    "plain": "The paper studies a averaging-type operator that takes a function, weights it by a rapidly oscillating factor and a rough, direction-dependent kernel, and then takes the largest value over all truncation scales. The authors show this operator can be controlled by a simpler \"sparse\" family of local averages, which makes its size easier to bound in many function spaces. The result is stated for a range of exponents and reaches the boundary case under an extra integrability condition on the kernel.",
-    "why": "Sparse bounds are a standard tool for getting norm estimates on singular integrals, so a sharper version, including the endpoint, is useful to specialists in this area. The text does not say what applications beyond these estimates it might have, so any wider connection is uncertain.",
-    "background": "- Singular integral: an averaging operator whose kernel blows up near the origin, requiring a truncation at scale epsilon.\n- Maximal truncation operator: takes the supremum over all truncation scales epsilon.\n- Oscillatory factor e^{iP(x,y)}: a complex phase from a real polynomial that makes cancellation stronger.\n- Rough kernel Omega: only assumed integrable on the unit sphere with mean zero, not smooth.\n- Sparse bound: domination of the operator by a sum of averages over a sparse family of cubes.\n- Exponents p, q and conjugate p' (1/p + 1/p' = 1); L^{q,1} log L is a refined integrability (Lorentz and log-Orlicz) class.\n- Endpoint: the boundary exponent p = q' where estimates often fail without extra conditions.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In this paper, we study the maximal truncation operator of rough oscillatory singular integrals $$T_{P,\\Omega}^* f(x) = \\sup_{\\varepsilon > 0} \\left| \\int_{|x-y| > \\varepsilon} e^{iP(x,y)} \\frac{\\Omega(x-y)}{|x-y|^n} f(y) dy \\right|,$$ where $P(x,y)$ is a real-valued polynomial, and $\\Omega$ satisfies $\\int_{\\mathbb S^{n-1}}\\Omega d\\sigma=0$ and $\\Omega(r\\theta)=\\Omega(\\theta)$ for all $r>0$, $\\theta\\in\\mathbb S^{n-1}$. We establish a $(1,p)$ sparse bound for $T_{P,\\Omega}^*$, with the sparse constant growing at most linearly in $p'$. When $\\Omega \\in L^{q,1} \\log L$, the estimate includes the endpoint $p=q'$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.13653",
-   "title": "Nonconvex Chebyshev sets in real Hilbert spaces",
-   "url": "https://arxiv.org/abs/2612.13653",
-   "authors": [
-    "Ilia Bardamov",
-    "Yury Skvortsov"
-   ],
-   "label": "arXiv:2612.13653v1",
+   "label": "arXiv:2612.13976v1",
    "primary_category": "math.FA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper constructs nonconvex Chebyshev sets (sets where every point has exactly one nearest point) in the standard nonseparable and separable real Hilbert spaces, each with a bounded open convex complement, and deduces that every infinite-dimensional real Hilbert space contains one.",
-    "plain": "The paper asks whether a shape that is \"unique-nearest-point\" must also be convex, meaning it has no dents or holes. In infinite-dimensional spaces (spaces with infinitely many independent directions, used in analysis and physics), it builds two examples of such non-convex shapes. Both examples have the property that their missing part is a bounded, open, convex region.",
-    "why": "The known fact that in finite dimensions such sets must be convex makes these examples a clear contrast, and they show the situation is different in infinite dimensions. The text does not say more about its wider impact, so further significance is uncertain from this summary alone.",
-    "background": "- Hilbert space: a generalized space with a notion of length and angle, possibly with infinitely many dimensions.\n- Chebyshev set: a set in which every point outside it has exactly one closest point inside the set.\n- Convex set: a set where the straight segment between any two of its points stays inside the set.\n- Complement: everything in the space that is not in the set.\n- Separable vs. nonseparable: whether the space has a countable set of points that is dense; ℓ² denotes a standard space of square-summable sequences.\n- Infinite-dimensional: the space needs infinitely many independent coordinates to describe points.",
+    "one_liner": "The paper shows that the correspondence between function spaces and operator spaces in quantum harmonic analysis preserves algebra and ideal structure in both directions, and applies this to identify the Buchholz–Grundling resolvent algebra with the classical resolvent algebra in finite dimensions.",
+    "plain": "This paper is about a dictionary that translates between ordinary functions and quantum-style operators, used in a mathematical area called quantum harmonic analysis. The authors show that when a collection of functions is closed under ordinary multiplication, the matching collection of operators is closed under operator composition, and vice versa. They also show that special sub-collections called ideals translate correctly, and use this to show that two versions of a \"resolvent algebra\" describe the same object in any finite number of dimensions.",
+    "why": "The result clarifies when the translation between functions and operators keeps algebraic structure intact, which matters for anyone building quantum models on that dictionary. The text does not say more about wider uses, so the broader significance is best treated as uncertain.",
+    "background": "- Algebra (here): a set closed under a multiplication-like operation, such as pointwise multiplication of functions or composition of operators.\n- Ideal: a special subset of an algebra that absorbs multiplication by any element of the algebra.\n- Operator: a mathematical map acting on functions or vectors, the quantum analogue of a measurement or observable.\n- Quantum harmonic analysis: a framework that maps functions on phase space to operators and back, extending Fourier analysis to quantum settings.\n- Resolvent algebra: an algebra built from resolvents (inverses of shifted operators), used to model quantum systems with position and momentum.\n- Finite dimensions: systems with a finite number of degrees of freedom.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We construct two nonconvex Chebyshev sets. The first lies in the nonseparable real Hilbert space $\\ell^2(\\mathbb{R}\\times\\mathbb{R};\\mathbb{R})$ and the second in the separable real Hilbert space $\\ell^2(\\mathbb{N};\\mathbb{R})$, both with their standard norms. Each set has bounded open convex complement. It follows that every infinite-dimensional real Hilbert space contains a nonconvex Chebyshev set.",
+   "abstract": "We show that the correspondence theory of quantum harmonic analysis preserves the algebra property in both directions: two corresponding spaces are algebras under pointwise multiplication and operator composition, respectively, if and only if one of them is an algebra. Moreover, we establish a corresponding result for ideals, showing that ideals on the function-space side correspond precisely to one-sided, and hence two-sided, ideals on the operator-space side. As an application, we prove that the resolvent algebra in the sense of Buchholz and Grundling corresponds to the classical resolvent algebra in arbitrary finite dimensions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14426",
+   "title": "Parabola Decoupling Inequalities With Constant Loss",
+   "url": "https://arxiv.org/abs/2612.14426",
+   "authors": [
+    "Jiahan Du"
+   ],
+   "label": "arXiv:2612.14426v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper proves an ℓ²(L^p) decoupling inequality for the parabola in the plane with a constant independent of the scale parameter δ for 2 ≤ p < 6, via a weak-type bound obtained from wave packet decomposition and frequency pruning, and gives an O(log δ⁻¹) bound at p = 6.</one_liner>\n<parameter name=\"plain\">The paper studies how a function built from many pieces, each living on a thin strip of frequencies along a curve (a parabola), can be controlled by its separate pieces. The authors show that, for a range of exponents up to but not including 6, the control holds with a fixed constant that does not grow as the strip width shrinks. At the endpoint exponent 6 they get a bound that grows only logarithmically.",
+    "plain": "",
+    "why": "Decoupling inequalities are a central tool in harmonic analysis, used for questions about wave equations and exponential sums, so a constant that does not depend on scale is a sharper statement than the usual losses. The text does not show what downstream results this would affect, so the wider significance is uncertain.",
+    "background": "- Fourier transform: decomposing a function into frequencies (waves of different oscillation rates).\n- Caps / frequency supports: small pieces of frequency space near a curve; δ sets their size.\n- Parabola decoupling: splitting a function into pieces by frequency and bounding the whole by the pieces, measured in L^p norms.\n- L^p norms: ways of measuring the size of a function; larger p emphasises peaks.\n- Weak-type bound: a bound on how often a function exceeds a height α.\n- Wave packet decomposition: writing pieces as localized wave-like bursts; frequency pruning removes parts of frequency sets to simplify the argument.\n- Constant loss: how much a bound grows as the scale parameter shrinks; here the main claim is that it does not grow for 2 ≤ p < 6.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $0<\\delta\\le 1/2$, and let $f_\\theta$ have Fourier supports in $\\delta\\times\\delta^2$ caps along the parabola. We prove an $\\ell^2(L^p)$ decoupling inequality for the parabola in $\\mathbb R^2$, with a constant independent of $\\delta$ for $2\\le p<6$. For $F=\\sum_\\theta f_\\theta$, the main step is the weak bound \\[ \\sup_{\\alpha>0}\\alpha^6|\\{|F|>\\alpha\\}| \\lesssim\\left(\\sum_\\theta\\|f_\\theta\\|_\\infty^2\\right)^2 \\sum_\\theta\\|f_\\theta\\|_2^2, \\] obtained through wave packet decomposition and a frequency pruning procedure. We also establish an $O(\\log \\delta^{-1})$ bound for $\\ell^2(L^6)$ parabola decoupling from the same weak bound.",
    "source": "arxiv"
   },
   {

@@ -3,53 +3,52 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12894",
-   "title": "Optimizing Compression of OS Images",
-   "url": "https://arxiv.org/abs/2612.12894",
+   "uid": "arxiv:2612.15270",
+   "title": "Verifying Distributed Systems with Self-Checking Workloads",
+   "url": "https://arxiv.org/abs/2612.15270",
    "authors": [
-    "Pinki Pinki",
-    "Prathamesh Dubey",
-    "Raja Reddy",
-    "Arnab Kumar Paul",
-    "Vinayak Naik"
+    "Upamanyu Sharma",
+    "Joseph Tassarotti",
+    "M. Frans Kaashoek",
+    "Nickolai Zeldovich"
    ],
-   "label": "arXiv:2612.12894v1",
+   "label": "arXiv:2612.15270v1",
    "primary_category": "cs.DC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "An empirical study of how chunk size and compression level affect time, compression ratio, CPU and memory use when compressing cloud VM operating-system images, with and without user data.",
-    "plain": "Cloud providers that host virtual machines (software computers running an operating system) need to back them up, and that is expensive in computing resources. This paper splits OS images into chunks, compresses each chunk separately, and tests how the chunk size and the compression strength affect speed, how much space is saved, and the CPU and memory used. The authors report that a 16 MB chunk size with compression levels 10 to 15 gave the most balanced results across the measures they tested.",
-    "why": "Backup costs in cloud hosting add up at scale, so tuning these settings could matter to operators, though the text does not quantify any savings. It is a fairly narrow engineering tuning study, and its findings may not carry over to other systems or workloads.",
-    "background": "- Virtual machine (VM): a software computer running inside a physical server in the cloud.\n- Operating system (OS) image: a saved copy of the full system software used to start a VM.\n- Compression: shrinking data so it takes less storage and transfer space; it costs CPU time and memory to do.\n- Chunk size: the amount of data compressed at one time; larger chunks can compress better but use more memory.\n- Compression level: a setting trading speed and resource use against how small the output gets.\n- Compression ratio: original size divided by compressed size; higher means smaller output.",
-    "difficulty": "intermediate",
+    "one_liner": "The paper proposes self-checking workloads, executable end-to-end test programs whose never-failing runs are proven correct via AI-agent-built machine-checked proofs, and applies this (Holt framework) to nine Go distributed systems.",
+    "plain": "Distributed systems, such as databases and coordination services that run across many machines, are hard to get fully right because of crashes, network failures, and many operations happening at once. This paper describes a way to state correctness goals as ordinary test-like programs that send client requests and check the results, and then uses AI agents to produce machine-checked mathematical proofs that these programs never fail. The authors report applying this to nine open-source production and research systems, including a linearizability check of etcd's Raft library.",
+    "why": "Writing the top-level correctness statement is often the hard part of formal verification, and this work suggests that tests people already understand can serve that role. The authors say that some of the code changes needed for the proofs were adopted by the system developers, which is a concrete practical signal, though the text does not describe how broadly the approach would scale to other systems.",
+    "background": "- Distributed system: software running on several machines that must agree on shared data.\n- Linearizability: a correctness rule saying each operation appears to take effect at one instant, in an order consistent with real time.\n- Raft: a widely used consensus algorithm that keeps replicas of data in agreement; etcd is a key-value store built on it.\n- Formal verification: using mathematical proof, checked by a computer, to show a program meets its specification for all possible executions.\n- Self-checking workload: a test-style program that issues operations and asserts properties on the outcomes.\n- Machine-checked proof: a proof whose every step is verified by a proof assistant rather than by a human reader.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We host virtual machines (VMs) that run operating systems in the cloud. Backing up VMs in the cloud is resource intensive. We can break up the Operating System (OS) into chunks and compress them individually. The other parameter is the compression level of the compression algorithm. The question of selecting the size of the chunks and the compression level in the context of compression of the operating system is novel. We evaluate data compression techniques across operating systems of three sizes, by comparing the effect of chunk size and compression level, both with and without user data. The chunk size is the unit of data that is compressed at a time by the compression algorithm. The evaluation metrics are the time taken, compression ratio, CPU utilization, and memory usage for varying chunk sizes and compression levels. Our findings highlight the importance of balancing these factors based on system constraints and application priorities. We find that a 16MB chunk size combined with compression levels 10-15 offers the most balanced performance in all metrics. When compression speed and ratio are prioritized, we have to expend a lot more CPU and memory. The presence of user data further improves the compression ratio, but leads to increased computational overhead, particularly for large operating systems with smaller chunk sizes.",
+   "abstract": "Formal verification can establish the correctness of a distributed system across all executions, including concurrency, crashes, and network failures. While modern LLMs can write formal proofs with little human effort, formulating the right top-level theorems for complex systems remains challenging. We propose formulating correctness theorems for distributed systems using self-checking workloads (SCWs): executable programs that drive a system with client operations and assert end-to-end correctness properties, such as linearizability, on the results. Unlike traditional formal specifications, SCWs are as easy to write and understand as end-to-end tests, yet proving that an SCW never fails guarantees correctness across all concurrent interleavings, crashes, and network failures. Holt is our framework for using AI agents to automatically construct machine-checked proofs of SCW safety for Go distributed systems. Using Holt, we verified correctness properties for nine open-source production and research systems, including linearizability of etcd's production Raft library. Proving these theorems required several code changes to the systems, some of which have since been adopted by their developers.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12904",
-   "title": "Optimizing in the Cloud Compression of Files",
-   "url": "https://arxiv.org/abs/2612.12904",
+   "uid": "arxiv:2612.14617",
+   "title": "Lauberhorn: Bypassing kernel bypass for flexible, ultra-low-overhead RPC",
+   "url": "https://arxiv.org/abs/2612.14617",
    "authors": [
-    "Pinki Pinki",
-    "Manthan Kuber",
-    "Omkar Patil",
-    "Arnab K. Paul",
-    "Vinayak Naik"
+    "Pengcheng Xu",
+    "Sven Glinz",
+    "Jasmin Schult",
+    "Zikai Liu",
+    "Timothy Roscoe"
    ],
-   "label": "arXiv:2612.12904v1",
-   "primary_category": "cs.DC",
+   "label": "arXiv:2612.14617v1",
+   "primary_category": "cs.OS",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper studies how to choose compression levels and Amazon EC2 instance types to balance compression ratio, compression time, and cost for cloud-stored files.",
-    "plain": "Storing and moving large amounts of data in the cloud costs money and takes time, so files are often squeezed into smaller sizes first. This paper looks at how strongly to compress files and which rented cloud computer to run the squeezing on, to find a good trade-off between size savings, waiting time, and price. The authors report an exhaustive analysis over files of different sizes and types and describe a \"golden mean\" setting that balances these factors.",
-    "why": "Cloud storage and compute bills scale with data volume, so practical guidance on compression settings could matter to anyone running data pipelines. The text gives no concrete numbers, so how general or large the savings are cannot be judged from this summary alone.",
-    "background": "- Compression: shrinking a file so it takes less space; tools usually offer adjustable levels, where higher levels give smaller files but take longer.\n- Compression ratio: original size divided by compressed size (or the reverse convention); higher means more shrinkage.\n- Amazon EC2: Amazon's rentable virtual computers, sold in types with different processing power and price.\n- Trade-off: improving one factor (e.g., size) often worsens another (e.g., time or cost).\n- The text does not specify the compression tools, file types, instance types, or measured results.",
-    "difficulty": "intermediate",
+    "one_liner": "Lauberhorn is a cache-coherent smartNIC, tightly integrated with the OS scheduler, that aims to cut RPC dispatch overhead while letting cores be reassigned between services at request granularity, prototyped on a CPU-FPGA research platform.",
+    "plain": "Computers that answer requests from other services spend a lot of effort on overhead: moving data between the network card and the processor, deciding which worker handles a request, and switching between tasks. This paper proposes a network card that works closely with the operating system's scheduler so that much of that overhead is removed, while still letting busy and idle workers share the machine. According to the authors, a prototype shows about half the latency of kernel-bypass networking for small requests, and core reassignment more than twice as fast as the state-of-the-art system Caladan.",
+    "why": "Small remote requests dominate large data centers, so shaving overhead from each one could save latency and energy at scale. The approach is a different path from kernel bypass, which trades away flexibility for speed; it is unclear from the text how well these prototype results carry over to production hardware or workloads.",
+    "background": "- RPC (remote procedure call): one program asking another program on a networked machine to run a function and return the result; the basis of microservices.\n- Kernel bypass: letting applications talk to the network card directly, skipping the operating system, for speed.\n- Core pinning: fixing a program to a specific CPU core, which avoids switching costs but makes sharing machines harder.\n- smartNIC: a network card with its own processor that can run logic such as scheduling or packet handling.\n- Cache-coherent link: a connection where the card and the CPU share a consistent view of memory, so data need not be copied explicitly.\n- OS scheduler: the part of the operating system that decides which task runs on which core and when.\n- Tail latency: the slowest requests (for example the 99th percentile), which matter a lot for user-facing services.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In the era of cloud computing, efficient file compression is essential for optimizing storage space, reducing latency, and improving cost efficiency. Managing and optimizing cloud resources through effective compression techniques is crucial with the ever-growing volumes of data being generated and stored in the cloud. This study aims to optimize the data compression process by balancing the compression ratio, compression time, and associated costs, considering various compression levels and types of Amazon EC2 instances. The higher the compression ratio, the smaller the compressed data size compared to the uncompressed one. The lower the compression time, the lesser the delay. The lower the cost, the better the savings. Through an exhaustive analysis of files of different sizes and extensions, we present a comprehensive trade-off between compression levels, latency, and EC2 instances. We identify a \"golden mean\" regarding the compression level and the selection of the EC2 instance, achieving an optimal balance between the compression ratio, time, and cost. This golden mean is the key for efficient compression processes, optimizing storage, latency, and cost. Our findings emphasize the importance of selecting the appropriate compression level and instance type to minimize cost, reduce compression time, and maximize the compression ratio.",
+   "abstract": "Remote procedure call (RPC) is the backbone of microservices and serverless computing. RPC systems suffer numerous CPU overheads, the data center tax, in addition to executing the desired remote function: CPU-NIC DMA costs, RPC dispatch, marshalling, and scheduler costs due to the need to colocate services. These overheads add latency, cost energy, and limit efficiency in hyperscale data centers, and disproportionately impact small requests -- the common case at hyperscale. In response, production systems use kernel-bypass networking and core pinning to avoid context-switch costs, trading flexibility and co-location for performance. Recent research tries to restore scheduling flexibility to these systems by dedicating CPU cores that re-balance core assignments based on queue observations. We take a radically different approach to low-latency networking with Lauberhorn, a cache-coherent smartNIC deeply integrated with the OS scheduler. Lauberhorn can reduce RPC dispatch to 3 CPU instructions through handler trampolines. Above this low-latency basis, Lauberhorn efficiently co-locates latency-sensitive applications, reassigning worker cores cooperatively according to OS-loaded NIC-side scheduling policies without requiring a dedicated CPU scheduling core. We prototype Lauberhorn on a cache-coherent CPU-FPGA research platform. For small requests, Lauberhorn shows half the latency of kernel-bypass networking yet allows scheduling at request granularity. Lauberhorn can also reassign cores on demand more than twice as fast as state-of-the-art systems like Caladan. Lauberhorn outperforms microsecond-level task schedulers both at median and tail for small requests while maintaining high flexibility, supporting complex RPC and non-RPC applications with specialized scheduling policies.",
    "source": "arxiv"
   },
   {

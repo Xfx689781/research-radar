@@ -3,47 +3,46 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.11924",
-   "title": "On the Calabi-Choe Problem for minimal surfaces of $\\mathbb{S}^3$",
-   "url": "https://arxiv.org/abs/2612.11924",
+   "uid": "arxiv:2612.14670",
+   "title": "Laplace Spectral Indices of Compact Helicoidal Minimal Surfaces in $\\mathbb S^3$",
+   "url": "https://arxiv.org/abs/2612.14670",
    "authors": [
-    "G. Pacelli Bessa",
-    "Leandro F. Pessa"
+    "Shilin Li"
    ],
-   "label": "arXiv:2612.11924v1",
+   "label": "arXiv:2612.14670v1",
    "primary_category": "math.DG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper studies the limit set of a stochastically complete minimal surface in a hemisphere of S^3, showing that if the equatorial part of that limit set has 2-dimensional Hausdorff measure below 4π, the surface has finite mean exit time and is therefore stochastically incomplete.",
-    "plain": "The paper looks at a curved, soap-film-like surface living inside a hemisphere of a three-dimensional sphere, and at the set of points where the surface \"reaches out\" to the boundary. It asks how big the part of that boundary set lying on the equator is. The main finding, as stated in the text, is that if this equatorial part is small enough (less than 4π in a standard size measure), then a random walker on the surface leaves it in finite average time, which means the surface is stochastically incomplete.",
-    "why": "This is a partial result on a named open question (the Calabi-Choe problem) about when minimal surfaces are stochastically complete, a question linking geometry to probability on surfaces. The text gives only the stated threshold result; it does not indicate how far the threshold is from sharp or what further consequences follow.",
-    "background": "- Minimal surface: a surface with zero mean curvature, like a soap film, locally area-minimizing.\n- Hemisphere of S^3: half of the three-dimensional unit sphere, a standard curved ambient space.\n- Limit set: the points at the edge of the region where the surface accumulates, here near the boundary of the hemisphere.\n- Stochastic completeness: a surface is stochastically complete if Brownian motion on it never escapes to infinity in finite time; incomplete means it can escape.\n- Mean exit time: the average time a random walker takes to leave the surface; finiteness implies incompleteness.\n- Hausdorff measure: a generalized way of measuring the size of irregular sets; 2-dimensional measure generalizes area.",
+    "one_liner": "The paper counts eigenvalues below 2 (and the multiplicity of 2) of the Laplace operator on compact positive-pitch helicoidal minimal surfaces in the unit 3-sphere outside the Lawson boundary family, reducing the threshold case to a Lamé operator analysed by Floquet theory.",
+    "plain": "The paper studies a family of special curved surfaces, called helicoidal minimal surfaces, that sit inside a round three-dimensional sphere and are closed up by repeating along a lattice. For the closed ones of positive pitch (a twist parameter) outside one known family, it gives finite formulas for how many natural vibration modes (Laplace eigenvalues) fall below a set threshold of 2, and for how often the threshold itself appears. The method splits the problem into simpler one-dimensional pieces and handles the borderline case with a known equation from physics, the Lamé equation.",
+    "why": "Counting spectral quantities of a surface tells us about its geometry and stability, and the text notes the induced metric is extremal for a normalized eigenvalue functional, which links the count to a variational property. The text does not say how broadly the methods extend beyond this family, so wider significance is uncertain.",
+    "background": "- Minimal surface: a surface with zero mean curvature, locally the shape of a soap film.\n- Unit 3-sphere: the set of points at unit distance from a center in four-dimensional space, a curved analogue of space.\n- Helicoidal: invariant under a combined rotation and translation, like a screw or spiral staircase; pitch measures how tight the twist is.\n- Laplace spectrum: the set of characteristic frequencies of a surface's geometry, analogous to the notes of a drum.\n- Eigenvalue index and multiplicity: how many frequencies lie below a threshold, and how many independent modes share a given frequency.\n- Sturm–Liouville problem: a standard one-dimensional eigenvalue problem for ordinary differential equations.\n- Floquet theory: a method for periodic differential equations that describes their solutions via a monodromy matrix.\n- Lamé operator: a specific periodic differential operator from mathematical physics.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In this note, we investigate the geometry of the limit set of a stochastically complete minimal surface immersed in a hemisphere of $\\mathbb{S}^3$. We show that if the equatorial part of the limit set of the surface has $2$-dimensional Hausdorff measure strictly smaller than $4\\pi$, then the surface has finite mean exit time and, consequently, $M$ is stochastically incomplete.",
+   "abstract": "We study the Laplace spectrum of compact helicoidal minimal surfaces in the unit $3$-sphere. For the compact members of positive pitch outside the Lawson boundary family, we give finite formulas for the number of eigenvalues below $2$, counted with multiplicity, and for the multiplicity of $2$ on the quotient by the full period lattice of the immersion. In the nonflat case, character decomposition and Fourier separation give weighted Sturm--Liouville problems with quasiperiodic boundary conditions. At the threshold $2$, comparison of quadratic forms reduces the count to a Lam\\'e operator, whose eigenvalues we count by Floquet theory. The spectral index is odd, and the multiplicity of $2$ is even. The metric induced by the immersion is extremal for the normalized eigenvalue functional whose index equals the number of eigenvalues below $2$.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12267",
-   "title": "Systolic growth of filiform Lie groups and a sharp bound in fixed dimension",
-   "url": "https://arxiv.org/abs/2612.12267",
+   "uid": "arxiv:2612.13904",
+   "title": "Harmonic Traceless Ricci Flow on Closed Three-Dimensional Manifolds: Local Well-Posedness and Dynamical Stability",
+   "url": "https://arxiv.org/abs/2612.13904",
    "authors": [
-    "Shaoqiang Deng",
-    "Junna Ni"
+    "Sergey Stepanov",
+    "Irina Tsyganok"
    ],
-   "label": "arXiv:2612.12267v1",
+   "label": "arXiv:2612.13904v1",
    "primary_category": "math.DG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper computes the systolic growth of simply connected nilpotent Lie groups with filiform Lie algebras (dimension at least 4) that admit lattices, determines the possible excess exponents in fixed dimension, and gives a sharp bound on that excess together with families of rational examples attaining it.",
-    "plain": "The paper studies how the shortest closed loops in a certain family of curved, symmetric spaces grow as the loops are allowed to become larger. For one specific class of these spaces, it works out the exact growth rate, and shows that the extra term in that rate can take only finitely many values in each fixed dimension. It then finds the largest possible extra term and builds infinitely many examples that reach it.",
-    "why": "The result pins down the least polynomial exponent that bounds systolic growth across all such groups and their lattices in a given dimension, which sharpens a general upper bound. The text does not indicate applications beyond this geometric question, so its wider significance is uncertain.",
-    "background": "- Lie group: a continuous group of symmetries that is also a smooth manifold; its Lie algebra is the associated linear-algebra object describing infinitesimal motions.\n- Nilpotent and filiform: a nilpotent Lie algebra has a finite chain of brackets that eventually vanishes; filiform is a especially \"thin\" nilpotent type with a long chain.\n- Lattice: a discrete subgroup with compact quotient, which gives a closed manifold to study.\n- Systolic growth: how the length of the shortest non-contractible loop (systole) in the space scales as the volume of the space grows, expressed as a power r^exponent.\n- Homogeneous dimension: a weighted dimension count that sets the baseline growth exponent.\n- Structure constants: numbers defining how basis elements of the Lie algebra bracket together; rational means they are rational numbers.",
+    "one_liner": "The paper defines a volume-preserving second-order geometric flow, the harmonic traceless Ricci flow on closed three-manifolds, and studies its local well-posedness, stationary Einstein metrics, and stability of hyperbolic, spherical, flat and Berger-sphere metrics.",
+    "plain": "The paper studies a way of gradually reshaping the geometry of a closed three-dimensional space, so that its curvature evolves while its volume is kept fixed. It proposes a new version of this reshaping, called the harmonic traceless Ricci flow, and checks that it behaves well for a short time. It also reports which shapes stay stable under the flow, including a case of Berger spheres, which the text says settle exponentially to the round sphere.",
+    "why": "Geometric flows such as Ricci flow have been central tools for understanding the shapes of three-dimensional spaces, so new flows with controlled volume and clear equilibria may be of interest to specialists in that area. The text does not compare this flow with existing results in detail, so its wider significance is unclear from the abstract alone.",
+    "background": "- Riemannian metric: a rule for measuring lengths and angles on a curved space.\n- Ricci curvature and scalar curvature: standard measures of how a space bends; the traceless part removes the overall scale-like component.\n- Geometric flow: a rule that changes the metric over time, like a heat equation for shape.\n- Einstein metric: a metric whose Ricci curvature is a constant multiple of the metric; these are the stationary points of the flow.\n- Well-posedness: a solution exists, is unique, and depends continuously on the starting data for a short time.\n- DeTurck gauge: a standard device that adds a correction so the equation becomes elliptic and solvable.\n- Killing fields: symmetries of a metric; their presence complicates the analysis.\n- Hyperbolic, spherical, flat, Berger spheres: standard model geometries with constant or structured curvature.\n- Exponential convergence: the distance to the target shrinks at a rate proportional to a decaying exponential in time.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study the systolic growth of simply connected nilpotent Lie groups. Let $G$ be such a group of dimension $n\\ge4$ whose Lie algebra is filiform. We prove that, if $G$ admits a lattice, the systolic growth of the group and of each of its lattices is equivalent to $r^{D+h}$, where $D$ is the homogeneous dimension. For fixed $n$, there are only finitely many possible rational values of $h$, and the value is determined by polynomial equalities and inequations in the structure constants. The values in dimension six are $0,\\frac{1}{2},1,2$. We then determine the largest possible excess: for $n\\ge 5$ it is $\\lfloor(n-2)^2/8\\rfloor$. Consequently, $1+n(n-1)/2+\\lfloor(n-2)^2/8\\rfloor$ is the least exponent which gives a polynomial upper bound for the systolic growth of all $n$-dimensional simply connected nilpotent Lie groups admitting lattices, and for the growth of their lattices. Finally, for every $n\\ge9$, we construct infinitely many rational filiform Lie algebras attaining this bound. These algebras have the same central quotient and associated graded algebra, but are pairwise nonisomorphic over $\\mathbb{C}$.",
+   "abstract": "The aim of this paper is to construct a volume-preserving second-order geometric flow governed by the Chen--Nagano harmonic variation constraint and to establish its analytical and dynamical properties. We introduce the harmonic traceless Ricci flow $\\partial_tg=-2P_g(\\Ric_g^0)$. Its stationary metrics are precisely the Einstein metrics, and its velocity coincides with the volume-normalized Ricci velocity if and only if scalar curvature is constant (Theorem A). In dimension three we establish exact variational and curvature evolution identities, normal ellipticity after DeTurck gauging, and short-time well-posedness in the absence of Killing fields and in specified invariant classes. A cancellation identity at space forms yields a uniform quadratic $L^2$ remainder on a divergence-free slice even when the Killing kernel changes dimension. The space-form spectrum yields nonlinear stability of closed hyperbolic metrics and normal stability of spherical and flat metrics under explicit symmetry hypotheses. A moving DeTurck gauge establishes stability of a regularized equation near the round sphere without symmetry restrictions. An integral pinching criterion ensures existence of a spherical equilibrium, while the original flow on Berger spheres converges exponentially to the round metric for all positive initial parameters, even though its traceless Ricci energy need not decrease.",
    "source": "arxiv"
   },
   {

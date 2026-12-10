@@ -3,46 +3,45 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13191",
-   "title": "Rings of hyperelliptic and Siegel modular forms of genus three",
-   "url": "https://arxiv.org/abs/2612.13191",
+   "uid": "arxiv:2612.14986",
+   "title": "Carmichael polynomials for Drinfeld modules",
+   "url": "https://arxiv.org/abs/2612.14986",
    "authors": [
-    "Fabien Cl\\'ery",
-    "Gerard van der Geer"
+    "Alexis Lucas"
    ],
-   "label": "arXiv:2612.13191v1",
-   "primary_category": "math.AG",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "The paper determines the full ring of scalar-valued modular forms on the moduli space of genus-three hyperelliptic curves, giving 26 generators, shows the ring is Cohen-Macaulay, and notes its use for the ring of degree-three Siegel modular forms.",
-    "plain": "The paper studies a family of geometric shapes (curves of genus three that are \"hyperelliptic\", meaning they have a special two-to-one map onto a simple line-shaped curve) and the functions that behave nicely across that family. The authors work out a complete list of 26 basic building-block functions from which all such functions can be built. They also show the resulting algebraic structure has a regularity property called Cohen-Macaulay, which the text says can be used to determine the analogous ring for Siegel modular forms of degree three.",
-    "why": "Finding an explicit generating set and showing good algebraic structure is a concrete, checkable result in this area. Its stated application is to Siegel modular forms of degree three, a central object in number theory, though the text itself does not spell out further consequences.",
-    "background": "- Modular forms: highly symmetric functions on a space of shapes or lattices, studied in number theory.\n- Moduli space: the space whose points are the isomorphism classes of a family of geometric objects (here, curves).\n- Genus: the number of \"holes\" in a surface; genus three curves are the setting here.\n- Hyperelliptic curve: a genus-three curve with a special two-to-one map to the line, which makes it simpler to describe.\n- Ring of modular forms: all such functions, closed under addition and multiplication; a \"generating set\" is a finite list from which every element is built.\n- Cohen-Macaulay: a technical algebraic regularity condition on a ring, indicating it is well-behaved.\n- Siegel modular forms: a higher-dimensional generalization of modular forms.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We determine the ring of scalar-valued modular forms on the moduli space of hyperelliptic curves of genus three. We give 26 generators and show that this ring is a Cohen-Macaulay ring. It can be used to determine the ring of Siegel modular forms of degree three.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.12614",
-   "title": "Jacobi forms and Siegel modular forms of half-integral weight for higher levels",
-   "url": "https://arxiv.org/abs/2612.12614",
-   "authors": [
-    "Tomoyoshi Ibukiyama"
-   ],
-   "label": "arXiv:2612.12614v1",
+   "label": "arXiv:2612.14986v1",
    "primary_category": "math.NT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper extends the known correspondence between index-one Jacobi forms for the full Jacobi group and plus-space Siegel modular forms of half-integral weight and level 4, to congruence subgroups of arbitrary level N, via a Hecke-equivariant isomorphism covering holomorphic and skew-holomorphic forms, any degree, vector-valued weights and characters.",
-    "plain": "This paper deals with two families of special functions that mathematicians use to study symmetries of higher-dimensional shapes and number patterns. For a long time it has been known that one family (Jacobi forms of index one, full level) matches up with a special subspace of the other family (Siegel modular forms of half-integral weight, level 4). The authors extend this matching to a much wider setting, with a general level N and more general types of symmetry, and show the correspondence respects the Hecke operators, which are the standard tools that act on these functions.",
-    "why": "Dictionaries that translate between two families of modular objects let results proved in one setting be transferred to the other, which is why such correspondences are studied. The text itself does not show specific applications, so the broader impact is uncertain from this abstract alone.",
-    "background": "- Modular forms: highly symmetric complex functions under a group of transformations, central to number theory.\n- Level N: a congruence condition that restricts the symmetry group to matrices with certain entries divisible by N; larger level means a more restricted group.\n- Siegel modular forms: generalizations of modular forms to several complex variables (the \"degree\" counts the number of variables).\n- Jacobi forms: functions of both a complex variable and a modular variable, with an \"index\" controlling their transformation behaviour.\n- Half-integral weight: a weight that is a half-odd-integer, a finer grading of how forms transform.\n- Plus-subspace: a special subspace cut out by a symmetry condition, here the one matching Jacobi forms.\n- Hecke equivariant: the correspondence commutes with Hecke operators, the standard families of operators acting on these spaces.\n- Skew-holomorphic: a variant where one part of the function is complex-conjugated.",
+    "one_liner": "The paper defines Carmichael polynomials for Drinfeld modules via their L-series, proves prime number theorems for arithmetic progressions and a Brun-Titchmarsh-type bound for non-CM Drinfeld modules, and uses these to show there are infinitely many Carmichael polynomials for non-CM Drinfeld modules.",
+    "plain": "This paper works in a number-theory setting that mirrors elliptic curves but uses Drinfeld modules, which are objects built over function fields rather than the usual whole numbers. The authors define a new kind of \"Carmichael polynomial\" for these objects, using an analogue of the L-series tools that are standard for elliptic curves. They then prove counting results about primes in arithmetic progressions and an upper-bound estimate on how many primes fall in such progressions, and use these to argue that infinitely many such polynomials exist for non-CM Drinfeld modules.",
+    "why": "The work extends ideas from classical and elliptic-curve number theory into the function-field setting of Drinfeld modules, which is a research area of active interest. The text does not state broader applications, so its wider significance beyond this analogue is unclear from the excerpt alone.",
+    "background": "- Prime number theorem for arithmetic progressions: how primes are distributed among residue classes, such as numbers of the form 4k+1 versus 4k+3.\n- Brun-Titchmarsh theorem: an upper bound on how many primes lie in a progression up to a given size.\n- L-series: a generating function that encodes arithmetic data of an object, used to study its primes.\n- Elliptic curves: smooth cubic curves with rich arithmetic, the classical setting that this paper imitates.\n- Drinfeld modules: analogues of elliptic curves over function fields (polynomial rings over finite fields) instead of the integers.\n- CM (complex multiplication): a special, highly symmetric case; \"non-CM\" means the generic case without this symmetry.\n- Carmichael polynomial: the paper's new notion, presumably an analogue of Carmichael numbers; the excerpt does not define it precisely.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "It is well known that the space of Jacobi forms of index one for the full Jacobi group of any degree correspond bijectively with the plus-subspace of Siegel modular forms of half-integral weight of level $4$. We generalize this completely to the case of congruence subgroups of any level $N$. That is, we will show a Hecke equivariant correspondence between holomorphic or skew-holomorphic Jacobi forms of $\\Gamma_0(N)$ of index one and the plus-subspace of Siegel modular forms of half-integral weight of $\\Gamma_0(4N)$ of any degree including the case of any vector valued weight and with characters.",
+   "abstract": "The purpose of this paper is to introduce the notion of Carmichael polynomial for Drinfeld modules. The natural approach will be using the notion of $L$-series associated with Drinfeld modules, following the construction in the setting of elliptic curves. Then, we prove certain prime number theorems for arithmetic progressions and a Brun-Titchmarsh theorem for non-CM Drinfeld modules, which allows us to prove the infinitude of Carmichael polynomials for non-CM Drinfeld modules.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15022",
+   "title": "Modular symbols in arithmetic progressions and the squarefree case",
+   "url": "https://arxiv.org/abs/2612.15022",
+   "authors": [
+    "Svenja zur Verth"
+   ],
+   "label": "arXiv:2612.15022v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper shows that modular symbols, suitably normalized, remain normally distributed when the averaging over denominators is restricted to squarefree denominators, and computes moments in arithmetic progressions with explicit dependence on the modulus.",
+    "plain": "The paper studies a set of rational-number quantities called modular symbols and asks how their values are spread out. A earlier result showed they follow a bell-curve (normal) pattern when averaged over all denominators. This work narrows the average to denominators that are squarefree (not divisible by any square other than 1), and finds the same bell-curve pattern still holds.",
+    "why": "The results refine a distribution question raised by conjectures of Mazur, Rubin and Stein, which concern how these symbols behave in arithmetic. The text does not claim how far these results go toward resolving those conjectures, so their wider significance is uncertain from this summary alone.",
+    "background": "- Modular symbols: arithmetic quantities attached to modular forms and rational numbers, used to study elliptic curves and L-functions.\n- Normal distribution: the bell-shaped pattern of values around an average, described by its mean and spread (moments).\n- Moments: averages of powers of a quantity (second moment, fourth moment, and so on), used to describe a distribution.\n- Arithmetic progressions: sets of integers of the form a + kq for fixed a and q, here used to sort denominators by residue.\n- Squarefree number: an integer not divisible by the square of any prime, e.g. 10 is squarefree but 12 is not.\n- Petridis and Risager: earlier authors who proved the normal distribution result over all denominators.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Motivated by conjectures of Mazur, Rubin and Stein, the distribution of modular symbols has received considerable attention in recent years. Notably Petridis and Risager established their normal distribution on average over all denominators. In this work we restrict this average to squarefree denominators and prove that the modular symbols remain normally distributed. To this end, we compute the moments in arithmetic progressions with explicit dependency on the modulus. We furthermore compute the first two coefficients for all even moments and the full main term of the fourth moment explicitly.",
    "source": "arxiv"
   },
   {

@@ -3,48 +3,63 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12247",
-   "title": "Application Papers in the Age of AI: Towards Greater Impact in the Domain Sciences",
-   "url": "https://arxiv.org/abs/2612.12247",
+   "uid": "arxiv:2612.14118",
+   "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
+   "url": "https://arxiv.org/abs/2612.14118",
    "authors": [
-    "Haichao Miao",
-    "Shusen Liu",
-    "Peer-Timo Bremer"
+    "Anagi Gamachchi (Deakin Business School Deakin University",
+    "Melbourne",
+    "Australia)",
+    "Ruwan Nagahawatta (Sydney International School of Technology",
+    "Commerce Melbourne",
+    "Australia)",
+    "Chandima Wickramatunga (Deakin Business School Deakin University",
+    "Melbourne",
+    "Australia)",
+    "Chintha Kaluarachchi (Deakin Business School Deakin University",
+    "Melbourne",
+    "Australia)",
+    "Kaushalya Nallaperuma (Deakin Business School Deakin University",
+    "Melbourne",
+    "Australia)"
    ],
-   "label": "arXiv:2612.12247v1",
-   "primary_category": "cs.HC",
+   "label": "arXiv:2612.14118v1",
+   "primary_category": "cs.CY",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "This paper proposes \"Application Cards\" (AppCards), a two-part document format for visualization application research that pairs a human-readable summary with a machine-readable specification so that other researchers and AI agents can reproduce and adapt a domain-specific tool.",
-    "plain": "Papers that show how visualization tools solve problems in other scientific fields take a lot of effort to write and often reach few people outside visualization research. The authors propose a companion format: a plain summary of the problem, the design choices and limits, plus a detailed spec listing requirements, dependencies, failed attempts and checks so others can rebuild the tool. They illustrate the idea with one tool for inspecting coil assemblies from photogrammetry (3D photo-based measurement), and report that an AI system reproduced the original workflow more faithfully from the spec than from the paper alone.",
-    "why": "The proposal targets a real gap: application papers are costly to produce and may have limited uptake in the domains they serve, and the authors suggest tracking reuse and downloads instead of one-off user studies. It is a proposal with a single illustrative case, and the text gives no broader evidence yet that AppCards would increase impact or that the AI comparison generalizes.",
-    "background": "- Visualization (VIS) research designs graphical tools for making data understandable.\n- An \"application paper\" describes a tool built for a specific scientific problem, rather than a general technique.\n- Reproduction means another group can rebuild and get the same results from the write-up.\n- Photogrammetry reconstructs 3D shapes from overlapping photographs.\n- AI agents are software systems that can carry out multi-step tasks from written instructions; here, the model \"Astra 6\" is tested on reproducing the tool.\n- Hugging Face is a public platform for sharing machine learning models and datasets; the paper suggests similar hosting for AppCards.\n- Citation counts are a common, imperfect measure of how much a paper is used.",
+    "one_liner": "A qualitative multi-vendor case study of 78 published educational generative AI implementations from OpenAI, Anthropic, Microsoft and Google Cloud, coding them against 18 literature-derived critical success factors and proposing three education-specific candidate factors and a three-layer architecture.",
+    "plain": "Schools and universities are adopting generative AI tools quickly, but there is no shared picture of what makes these rollouts work well. This paper reviewed 78 customer success stories that four AI companies published about education projects and sorted them by the conditions that seemed to matter. The authors report that measuring impact, designing for users, and customising the tools were the most often shown, while responsible-use practices were less often described.",
+    "why": "It offers a structured checklist for institutions, vendors and policymakers planning AI rollouts in education. Because the evidence comes from vendor-published case studies, which tend to highlight successes, the findings may reflect what companies choose to report rather than verified outcomes; the text does not say how independent the evidence is.",
+    "background": "- Critical success factors (CSFs): the conditions that tend to make a project succeed, here drawn from prior literature and then checked against cases.\n- Qualitative coding: reading texts and tagging passages with categories; \"deductive\" means starting from existing categories, \"inductive\" means letting new ones emerge from the material.\n- Sensitivity analysis: rerunning the analysis with different thresholds or subsets to see whether conclusions hold.\n- Vendor case studies: marketing-style reports from technology companies describing customer deployments.\n- Generative AI: systems such as chatbots that produce text, images or code from prompts.",
     "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "VIS application papers demonstrate the relevance of visualization research beyond the VIS community. Yet learning the domain problem, developing a bespoke solution, and preparing the manuscript make these papers labor intensive, and citation counts suggest their reach within the application domain remains limited. We propose Application Cards (AppCards) to extend the scientific impact of visualization application research. Each AppCard pairs a Human-Focused Summary with an Agent-Ready Specification. The summary outlines the domain problem, design rationale, chosen solution, and limitations. The specification records requirements, assumptions, dependencies, failed alternatives, and verification procedures to support reproduction and adaptation. We envision both documents being reviewed, published, and cited, then hosted on platforms such as Hugging Face or a community-maintained AppCard Hub. These platforms would support discovery and adaptation and track usage, reuse, and community engagement as ongoing indicators of utility in place of a confirmatory user study of a fixed interface. With AI-assisted development and writing, AppCards could help researchers develop more solutions, extend their downstream impact, and devote more effort to advancing science. We illustrate the proposal with an AppCard for a tool that supports photogrammetric inspection of cylindrical coil assemblies. We are pursuing deployment with domain experts. Given the same coil dataset, Astra 6 reproduced the original tool's inspection workflow more faithfully from the Agent-Ready Specification alone than from the application paper alone.",
+   "abstract": "Generative artificial intelligence (GenAI) is being implemented rapidly across education, yet the conditions supporting successful, responsible, and sustainable implementation remain fragmented. This study examines critical success factors (CSFs) in 78 educational GenAI implementation cases published by OpenAI, Anthropic, Microsoft, and Google Cloud. Using hybrid deductive-inductive qualitative coding, we evaluated 18 literature-derived CSFs and identified additional education-specific conditions. Impact Evaluation, User-Centric Design, and Customisation were the most frequently evidenced established factors. Three candidate education-specific CSFs were identified: Pedagogical Alignment, Change Management and AI Readiness, and Accessible and Equitable Deployment. Sensitivity analyses showed that the leading patterns remained broadly stable across evidence thresholds and vendor compositions, although responsible implementation factors were less consistently disclosed. The study integrates the 21 CSFs into a three-layer architecture comprising Educational Value and Fit, Operational Embedding and Capability, and Responsible and Adaptive Sustainment, providing guidance for institutions, vendors, and policymakers.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12955",
-   "title": "Artists' Strategies to Circumvent Representational Biases and Censorship in Text-to-Image Generation",
-   "url": "https://arxiv.org/abs/2612.12955",
+   "uid": "arxiv:2612.14541",
+   "title": "AsymmAR: Effects of Asymmetric Augmented Reality Access in Co-located Collaboration",
+   "url": "https://arxiv.org/abs/2612.14541",
    "authors": [
-    "Mijntje de Groote",
-    "Piera Riccio"
+    "Michael Anderson",
+    "Rajas Kejriwal",
+    "Nelusa Pathmanathan",
+    "Kuno Kurzhals",
+    "Alexander Plopski"
    ],
-   "label": "arXiv:2612.12955v1",
+   "label": "arXiv:2612.14541v1",
    "primary_category": "cs.HC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A qualitative user study of 10 artists using Stable Diffusion 3 finds they face persistent representational biases in text-to-image generation and describe the mitigation strategies and extra labor needed to work around them.",
-    "plain": "This paper looks at what happens when artists try to create pictures of people with an AI image generator that turns text descriptions into images. The researchers watched 10 artists work with Stable Diffusion 3, asked them questions before and after, and had them think out loud while they worked. The artists ran into stereotypes, overly polished looks, over-sexualized depictions, and a default toward white and Western appearances, and they worked around these with tactics such as negative prompts, careful wording, and many rounds of trial and error.",
-    "why": "It documents how bias in image generators affects working creators in practice, not just in benchmark tests, and it argues that fixing one bias can create another (\"secondary biases\"). The text does not say how widely these findings apply beyond these 10 artists and one tool, so the scope should be read cautiously.",
-    "background": "- Text-to-image (T2I) model: an AI system that generates pictures from a written description (prompt).\n- Representational bias: when a system consistently portrays some groups or identities in stereotyped, narrow, or skewed ways.\n- Negative prompt / negative constraint: text telling the model what to leave out of the image.\n- Qualitative, user-centered study: a small-sample research method based on observing people and interviewing them, rather than measuring large datasets.\n- Think-aloud protocol: participants narrate their thoughts while doing a task, which reveals their reasoning.\n- Human-computer interaction (HCI): the field that studies how people use and experience computing systems.",
-    "difficulty": "introductory",
+    "one_liner": "A 24-participant user study in which pairs solved tangram puzzles, with one or both partners either using a HoloLens 2 AR outline or a paper poster, examines how asymmetric AR access affects speed, communication, gaze, and engagement in co-located collaboration.",
+    "plain": "This paper looks at what happens when only one person in a pair can see digital overlays through augmented reality (AR) glasses while working on a shared task. Twenty-four people worked in pairs to assemble tangram puzzles, using either an AR outline shown on a see-through headset or a plain outline printed on a wall poster. The authors compared cases where both partners had the same access with cases where only one partner had AR.",
+    "why": "The text reports that AR sped up puzzle assembly even when only one partner had access, but that access to AR overlays also changed how people talked, looked at each other and the task, and how engaged they were. This suggests that uneven access to shared information can create coordination problems that matter for real teamwork with AR tools, though the text alone does not show how far the findings extend beyond puzzles.",
+    "background": "- Augmented reality (AR): digital images or information overlaid on the real world, here viewed through a see-through headset.\n- Optical see-through display: a headset where the user sees the real room directly, with digital content projected over it.\n- Co-located collaboration: people working together in the same physical space, face to face.\n- Asymmetric vs. symmetric collaboration: in asymmetric setups, partners have different access to tools or information; in symmetric setups, they have the same access.\n- Tangram: a traditional Chinese puzzle of flat geometric pieces that must be arranged into a target shape.\n- Gaze behavior: where people look during a task, used as a signal of attention and coordination.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "As generative Text-to-Image (T2I) models become prevalent in creative workflows, users increasingly encounter systemic representational biases. This study investigates the lived experiences of artists interacting with these systems, focusing on how they navigate and circumvent these biases when attempting to depict complex human identities. We employ a qualitative, user-centered methodology with 10 artists. The sessions included using Stable Diffusion 3, integrating pre-task questionnaires, a Think-Aloud protocol, and post-task interviews. The findings highlight prominent representational challenges in the considered tool, including persistent stereotyping, commercialized perfection, hyper-sexualization and a white and Western default. To overcome these limitations, various mitigation strategies were employed by the interviewed artists, such as using \"negative constraints\", linguistic workarounds, self-censorship, prompt specification and extensive trial and error. Notably, the study identifies the emergence of \"secondary biases\", where the mitigation of one stereotype triggers a new one. Ultimately, this research demonstrates that circumventing representational biases demands significant added labor from the user, highlighting how the biased assumptions of models act as barriers to, rather than facilitators of, human-AI co-creativity.",
+   "abstract": "Collaboration is a key application of augmented reality (AR) systems and has been extensively explored for both remote and co-located contexts. Especially in co-located collaboration, embedding information into the environment through AR can improve communication and efficiency. These benefits have been found in symmetric scenarios where everyone had access to AR. Asymmetric collaboration, where the access to AR content is limited, presents unique challenges arising from unequal access to information not present in symmetric scenarios. Nonetheless, this situation remains underexplored, and the impact of AR on communication, role definitions, and teamwork is unclear. To understand the effects of asymmetrical access to AR content, we conducted a user study with 24 participants solving tangram puzzles in pairs. Participants had to solve the task either with access to an AR outline of the puzzle shown on an optical see-through display (HoloLens 2) or only the outline on a poster on the wall. Participants solved the task in a symmetrical condition (both having no access to AR or both having access to AR) or an asymmetrical condition (only 1 partner having access to AR). Our findings show that AR always improved how fast participants assembled the puzzle, even in asymmetrical conditions. Additionally, access to AR overlays significantly affected communication, gaze behavior, and engagement of the participants, highlighting challenges that must be overcome to support smooth collaborations in asymmetric constellations.",
    "source": "arxiv"
   },
   {

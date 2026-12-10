@@ -3,46 +3,47 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12866",
-   "title": "Tensor products of maximal injective subalgebras",
-   "url": "https://arxiv.org/abs/2612.12866",
+   "uid": "arxiv:2612.15272",
+   "title": "Solid group von Neumann algebras beyond biexactness",
+   "url": "https://arxiv.org/abs/2612.15272",
    "authors": [
-    "Lu Cui",
-    "Minghui Ma"
+    "Yanyu Wang"
    ],
-   "label": "arXiv:2612.12866v1",
+   "label": "arXiv:2612.15272v1",
    "primary_category": "math.OA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves that the tensor product of two maximal injective von Neumann subalgebras, each sitting inside a separable type II_1 factor, is itself maximal injective inside the tensor product of the two factors, answering a question of Popa.",
-    "plain": "This paper is about infinite-dimensional \"matrix-like\" algebras of operators, which mathematicians call von Neumann algebras. It concerns a question about when a particular kind of tidy, well-behaved piece sitting inside one such algebra can be combined with a similar piece from another algebra and still stay maximally well-behaved. The authors show that, under the stated conditions, the combined piece does keep this property, which answers a question posed by Popa.",
-    "why": "The result settles an open problem raised by Popa, a leading researcher in this area, so it matters to specialists in the structure of operator algebras. The abstract gives no wider applications, so beyond this specialist question its reach is unclear from the text alone.",
-    "background": "- Von Neumann algebra: an algebra of bounded operators on a Hilbert space, closed under taking limits; think of it as a generalized, infinite-dimensional matrix algebra.\n- Type II_1 factor: a von Neumann algebra with no nontrivial center and a trace that behaves like a continuous notion of dimension.\n- Separable: has a countable dense subset; a mild size restriction.\n- Injective subalgebra: a subalgebra that is \"tame\" in a precise sense, so that its structure is determined in a canonical way.\n- Maximal injective: an injective subalgebra that cannot be enlarged while remaining injective.\n- Tensor product: a way of combining two algebras into one larger algebra, analogous to forming pairs of independent systems.\n- Popa: a researcher whose questions on subalgebras of II_1 factors have driven much of this area.",
+    "one_liner": "The paper constructs finitely generated groups whose group von Neumann algebras are solid, including nonexact groups and exact non-biexact groups, and characterizes relative biexactness for generalized wreath products via Schreier graphs and stabilizers at infinity.",
+    "plain": "This paper is about a question in operator algebra: which infinite groups give rise to \"solid\" algebras of operators, a structural property that is tied to how the group behaves at infinity. The authors build new examples of groups with this property, including some that are not \"nonexact\" in the usual sense of the term and some that are exact but not \"biexact.\" They also give a criterion, in terms of a graph associated with the group, for when one of these properties holds for a class of constructed groups.",
+    "why": "The text only gives the abstract, so the wider significance is not shown here. It seems to extend the known classes of groups with solid group algebras beyond earlier results on biexact groups, which may matter for classification questions in operator algebras, but the abstract does not spell out those consequences.",
+    "background": "- Group von Neumann algebra: an algebra of bounded operators built from a group, linking group theory to functional analysis.\n- Solid: a von Neumann algebra property saying that the algebra's \"diagonal-like\" part behaves nicely; checked through amenability.\n- Amenable group: a group admitting an invariant averaging (mean) over its elements, roughly \"not too expansive.\"\n- Exact group: a group whose action on compact spaces behaves well; nonexact groups fail this.\n- Biexact group: a stronger version of exactness used in solidity results.\n- Magnus embedding, Bernoulli crossed product, generalized wreath product: specialist constructions used to build the examples.\n- Schreier graph: a graph encoding how a group acts on cosets of a subgroup; \"stabilizers at infinity\" refers to subgroups' behaviour far out in this structure.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Let $\\mathcal M_j$ be a separable type $\\mathrm{II}_1$ factor and let $\\mathcal N_j\\subseteq\\mathcal M_j$ be a maximal injective von Neumann subalgebra for $j=1,2$. We show that the von Neumann algebra tensor product $\\mathcal N_1\\otimes\\mathcal N_2$ is maximal injective in $\\mathcal M_1\\otimes\\mathcal M_2$. This answers a problem of Popa for separable type $\\mathrm{II}_1$ factors.",
+   "abstract": "We construct finitely generated nonexact groups with solid group von Neumann algebras, using the Magnus embedding and Chifan-Ioana's theorem on Bernoulli crossed products. We also construct finitely generated exact, non-biexact groups with solid group von Neumann algebras as finite-lamp generalized wreath products over hyperbolic groups. For generalized wreath products over finitely generated groups, we characterize relative biexactness by uniform local amenability of the associated Schreier graph and amenability of stabilizers at infinity.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12414",
-   "title": "A Finitely Generated Inner Amenable Group Whose von Neumann Algebra Does Not Have Property Gamma",
-   "url": "https://arxiv.org/abs/2612.12414",
+   "uid": "arxiv:2612.15450",
+   "title": "Akcoglu's maximal ergodic theorem on non-commutative $L_p$-spaces",
+   "url": "https://arxiv.org/abs/2612.15450",
    "authors": [
-    "Han Li"
+    "Hiranmoy Ghorui",
+    "Guixiang Hong",
+    "Samya Kumar Ray"
    ],
-   "label": "arXiv:2612.12414v1",
+   "label": "arXiv:2612.15450v1",
    "primary_category": "math.OA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper constructs a finitely generated ICC inner amenable group whose group von Neumann algebra lacks property Gamma, answering an expectation of Vaes by modifying his arithmetic-based example using modules over F_2[t] and a single additive shift.",
-    "plain": "The paper is about a question on the borderline of group theory and operator algebras: can a group that is generated by finitely many elements, and that behaves in a certain \"inner amenable\" way, still produce a mathematical object (its group von Neumann algebra) without a specific structural feature called property Gamma. The author builds such a group, confirming a prediction made earlier by Vaes. The construction swaps the number-theoretic setup of Vaes' original example for a different algebraic setting.",
-    "why": "The result settles a question that an expert had flagged as expected, and it shows that finite generation can be achieved without losing inner amenability in this setting. The text does not say how far the method extends beyond this case, so its wider connections are unclear from the abstract alone.",
-    "background": "- Group: a set of symbols with a rule for combining them, such as rotations or permutations.\n- Finitely generated: all elements can be built from a finite list of basic elements.\n- Amenable / inner amenable: a notion of \"averaging\" over a group that can be made fair; inner amenability refers to a version of this using conjugation (rearranging elements by sandwiching them).\n- ICC (infinite conjugacy classes): every non-identity element has infinitely many conjugates.\n- Von Neumann algebra: an algebra of bounded operators built from a group, used to model symmetries in quantum physics and analysis.\n- Property Gamma: a technical condition on a von Neumann algebra saying it has a certain kind of \"spread-out\" central sequence; its absence is a sign of a rigid structure.\n- Property (T): a rigidity property of groups that prevents certain deformations.\n- Stable probability-measure-preserving action: a way a group acts on a probability space while preserving measure, in a stable form.\n- F_2[t]: polynomials in one variable over the field with two elements, a standard algebraic setting.",
+    "one_liner": "The paper proves a maximal ergodic inequality for positive contractions on non-commutative L_p-spaces (1<p<∞, semifinite von Neumann algebras), using a dilation-free argument that also gives a new proof of Akcoglu's theorem in the classical case.",
+    "plain": "The paper studies how the largest values of a repeatedly averaged, well-behaved transformation of a quantity can be controlled. It works in a generalized \"non-commutative\" setting, where the usual numbers are replaced by operators, and it shows that the maximum over all averaging steps stays bounded in size by the original quantity, with a constant depending only on p. The authors do this without a standard tool called dilation, which is not available for general operators here.",
+    "why": "Maximal inequalities like this underpin pointwise convergence results for averages, and extending them to non-commutative spaces is a natural step in the theory. The text also claims a new proof even for the classical case, which may be of interest to specialists, though the text does not say how far the method reaches beyond this setting.",
+    "background": "- Ergodic theory: studies long-run averages of repeated transformations of a space; a \"contraction\" is a map that does not increase size.\n- Maximal ergodic inequality: a bound on the supremum of all running averages, usually in an L_p norm (a way of measuring average size of a function raised to power p).\n- L_p-spaces: spaces of functions whose p-th power is integrable; the non-commutative version replaces functions with operators.\n- von Neumann algebra with a semifinite trace: a generalized measure-theoretic setting from operator algebras, where the trace plays the role of integration.\n- Positive contraction: a linear map preserving positivity and not increasing the norm.\n- Dilation: a standard technique that embeds an operator into a larger, better-behaved setting; the paper avoids it.\n- Akcoglu's theorem: the classical result this generalizes.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We construct a finitely generated ICC inner amenable group whose group von Neumann algebra does not have property Gamma, confirming an expectation of Vaes. The construction replaces the arithmetic in Vaes' example by modules over $\\F_2[t]$ and uses a single additive shift to achieve finite generation while preserving inner amenability. Property (T) and Vaes' large-atom argument rule out property Gamma. We also show that the group admits a free ergodic stable probability-measure-preserving action, preserving a further feature of Vaes' original example established by Kida.",
+   "abstract": "Let $1<p<\\infty$, and let $(\\calM,\\tau)$ be a semifinite von Neumann algebra equipped with a normal faithful semifinite trace $\\tau$. Let $T:L_p(\\calM)\\to L_p(\\calM)$ be a positive contraction on the associated non-commutative $L_p$-space. In this article, we prove the maximal ergodic inequality \\[ \\norm{(M_n(T)x)_{n\\ge1}}_{L_p(\\calM;\\ell_\\infty)}\\le C_p\\norm{x}_p \\] for all $x\\in L_p(\\calM)$, where $C_p$ is a positive constant depending only on $p$. Our argument avoids the use of dilation, which is unavailable for general positive contractions in the non-commutative setting, and yields a completely new proof of Akcoglu's maximal ergodic theorem even in the classical setting.",
    "source": "arxiv"
   },
   {

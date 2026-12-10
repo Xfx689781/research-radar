@@ -3,47 +3,45 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12983",
-   "title": "Reflected Backward Stochastic Differential Equations on Meyer $\\sigma$-Fields and Nonlinear Optimal Stopping",
-   "url": "https://arxiv.org/abs/2612.12983",
+   "uid": "arxiv:2612.14884",
+   "title": "Topological end structure of invariant percolations on planar graphs",
+   "url": "https://arxiv.org/abs/2612.14884",
    "authors": [
-    "Badr Elmansouri",
-    "Anas Ouknine",
-    "Youssef Ouknine"
+    "Tom Garcia-Sanchez"
    ],
-   "label": "arXiv:2612.12983v1",
+   "label": "arXiv:2612.14884v1",
    "primary_category": "math.PR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper develops reflected backward stochastic differential equations on a Meyer σ-field (an information structure between predictable and optional times), with a Lipschitz driver and an arbitrary Λ-measurable obstacle, and identifies the solution as a nonlinear optimal stopping value attained by El Karoui's divided stopping times.",
-    "plain": "The paper studies a mathematical model of making a decision over time when a random process can jump unexpectedly. It distinguishes events that can be acted on the instant they happen from events that can only be acted on just afterwards, and it sets up the tools for finding the best time to stop under a non-standard way of valuing outcomes. The authors show that the problem has a unique solution, that this solution equals the best achievable value, and that the best value can be reached by a particular kind of split stopping rule. The known results for the two extreme cases are recovered as special instances.",
-    "why": "Optimal stopping and reflected equations underpin pricing of American-style options and other decisions under uncertainty, so extending the theory to jumps and to a wider class of information structures may matter to that area. The text does not indicate specific applications, so the practical reach is unclear from the abstract alone.",
-    "background": "- Filtration: a mathematical way of describing information revealed over time.\n- Stopping time: a random time whose occurrence is decided by information available up to that time; optimal stopping asks for the best such time to act.\n- Predictable vs. optional times: predictable times can be foreseen by a small advance warning; optional times may come as complete surprises. Meyer σ-fields sit between these two.\n- Brownian motion and martingales: standard models of continuous random noise and of fair-game random processes; \"discontinuous\" martingales allow sudden jumps.\n- Backward stochastic differential equation (BSDE): an equation solved backward from a fixed final time, whose solution is a random process; \"reflected\" means it is kept above a given obstacle.\n- Nonlinear expectation: a way of valuing random outcomes that is not a simple average, used for risk-sensitive valuation.\n- Lipschitz driver: a condition that the equation's nonlinear term changes at a controlled rate, which guarantees well-posedness.",
+    "one_liner": "The paper classifies, for invariant percolations on quasi-transitive planar graphs, the possible counts of infinite clusters with exactly 1, 2, or infinitely many topological ends, separating amenable from nonamenable cases, and shows when the percolation can be reduced to an invariant forest with the same connectivity and end structure.",
+    "plain": "The paper studies random patterns of connected pieces on an infinite, evenly repeating network drawn in a flat plane. It asks how many infinite connected pieces there can be, and how many \"ends\" each one has (ends describe how a piece escapes to infinity, such as along one path or in many directions). The authors give a full list of the possible combinations, with examples for each, and show when the random pattern can be simplified to a tree-like structure without changing its connections or ends.",
+    "why": "Its results tell us which combinations of infinite connected pieces are possible in random models on regular planar networks, which is a central question in percolation theory. The text does not say which applications or further connections the authors have in mind, so the wider significance is unclear from this summary alone.",
+    "background": "- Percolation: each edge or vertex of a graph is randomly kept or removed, producing connected clusters.\n- Infinite graph and invariance: the random rule looks the same from every vertex of an evenly repeating (quasi-transitive) graph.\n- Planar graph: a network that can be drawn on a plane without edges crossing.\n- Amenable vs. nonamenable: amenable graphs grow slowly (like a grid), nonamenable ones branch out very fast (like a tree).\n- Topological ends: the number of distinct ways an infinite connected piece escapes to infinity, measured in the plane's topology.\n- Forest: a graph with no cycles, made of tree components.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Meyer $\\sigma$-fields $\\Lambda$, lying between the predictable and the optional $\\sigma$-fields of a filtration, describe information structures in which some surprises can be acted upon at the moment they occur and others only immediately afterwards. We develop the theory of reflected backward stochastic differential equations on such a $\\sigma$-field, in a general filtration supporting a Brownian motion and possibly discontinuous martingales, with an arbitrary, possibly completely irregular, $\\Lambda$-measurable obstacle and a Lipschitz driver. The building blocks are as follows. We introduce a $\\Lambda$-nonlinear expectation, generated by a backward equation of a new type in which the orthogonal martingale is replaced by its $\\Lambda$-projection, and prove that it is time consistent along $\\Lambda$-stopping times. We derive an Ito--Mertens formula for the resulting ladlag processes. We then prove existence and uniqueness of the $\\Lambda$-reflected BSDE, together with a priori estimates. Its solution is the value of a nonlinear optimal stopping problem over $\\Lambda$-stopping times, and this value is attained by El Karoui's divided stopping times, for every Lipschitz driver. The predictable and the optional theories are recovered as the two extreme cases.",
+   "abstract": "In this paper, we study the geometry of infinite clusters in invariant percolations on quasi-transitive planar graphs. We investigate the number of infinite clusters having exactly $k$ topological ends, for each $k\\in\\{1,2,\\infty\\}$. We refer to the collection of these numbers as the end structure of the percolation. Our main result classifies the possible end structures in this setting, distinguishing between the amenable and nonamenable cases, with examples realizing all cases. As a byproduct of our proofs, we also determine when the percolation can be reduced to an invariant forest preserving both its connectivity and end structure.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12726",
-   "title": "Cycle Counts in a Geometric Random Graph on the Discrete Circle",
-   "url": "https://arxiv.org/abs/2612.12726",
+   "uid": "arxiv:2612.14129",
+   "title": "Simple pure-jump strict local martingales from continuous-time Markov chains",
+   "url": "https://arxiv.org/abs/2612.14129",
    "authors": [
-    "Xinxu Yao"
+    "Jesse Goodman"
    ],
-   "label": "arXiv:2612.12726v1",
+   "label": "arXiv:2612.14129v1",
    "primary_category": "math.PR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper studies the expected number and Poisson limit of fixed-length cycles in a long-range geometric random graph on the discrete circle Z/NZ, where edge probabilities decay as a power of circular distance with exponent alpha in (0,1).",
-    "plain": "The paper looks at a random network of points placed around a ring, where two points are more likely to be linked the closer they are along the ring, but with a slow fade-off so distant points still connect sometimes. It counts how many closed loops of a fixed length appear in such a network. The reported finding is that this count behaves in three different ways depending on how loop length compares with the fade-off rate: it levels off at a constant, grows like a logarithm, or grows like a power of the network size.",
-    "why": "The count of short loops measures how far a random network is from being tree-like, which matters in areas such as statistical physics and network modeling. The text does not say how these results connect to specific applications, so any wider relevance is uncertain.",
-    "background": "- Random graph: a network where each possible link between two nodes is included independently with some probability.\n- Discrete circle Z/NZ: N points arranged in a ring; graph distance is the shortest number of steps around the ring.\n- Cycle of length k: a closed loop passing through k distinct nodes.\n- Power-law decay: the link probability falls off as a fixed power of distance, here with exponent alpha between 0 and 1.\n- Asymptotic regimes: how the expected count behaves as the network size N grows (constant, logarithmic, or polynomial growth).\n- Poisson distribution: the law for counting rare, roughly independent events; the paper shows this holds when alpha is below 2/3.",
+    "one_liner": "The paper gives simple explicit examples of non-negative pure-jump strict local martingales, built as non-negative harmonic functions of continuous-time discrete-space Markov chains, and a simple test for when such a local martingale is a true martingale.",
+    "plain": "The paper studies random processes that move only by sudden jumps, such as a counter that changes in discrete steps at random times. A \"fair game\" in the probability sense is a martingale, and a local martingale is a weaker version that is fair only locally, so it can drift in a way that breaks the fairness over the long run. The authors build very simple examples of non-negative jumping processes of this weaker kind and give a checkable test for when they do behave as true fair games.",
+    "why": "Knowing when a local martingale is a genuine martingale matters for pricing and risk models in finance, where a model that looks fair locally can give wrong prices if it is not. The text is short, so its wider significance and any links to applications are not shown here.",
+    "background": "- Martingale: a process whose expected future value, given the past, equals its current value (a \"fair game\").\n- Local martingale: a process that is a martingale only up to random stopping times; it can fail to be a true martingale.\n- Strict local martingale: a local martingale that is not a true martingale.\n- Continuous-time Markov chain: a process that jumps between discrete states at random times, where the next move depends only on the current state.\n- Harmonic function: a function whose value at each state equals the average of its values after one random move; here it is used to build the processes.\n- Pure-jump process: one that changes only by jumps, with no smooth drift or diffusion.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "This paper studies a geometric random graph model on the discrete circle $\\mathbb Z/N\\mathbb Z$, in which an edge between distinct vertices $u$ and $v$ is present independently with probability \\[p(u,v)=\\min \\left\\{ \\frac {c}{N^{1-\\alpha} \\rho(u,v)^\\alpha},1 \\right\\},\\quad 0<\\alpha<1, \\] where $\\rho(u,v)$ is the graph distance. The main focus is on the number of cycles of a fixed length, which provides a natural measure of the deviation from a tree-like structure. The expected number of $k$-cycles is shown to exhibit different asymptotic regimes depending on the relationship between $k$ and the decay parameter $\\alpha$. More precisely, it converges to a finite constant when $k(1-\\alpha)>1$, grows logarithmically in the critical case $k(1-\\alpha)=1$, and grows polynomially when $k(1-\\alpha)<1$. In addition, when $\\alpha<2/3$, the number of $k$-cycles is asymptotically Poisson distributed.",
+   "abstract": "We present simple examples of non-negative pure-jump local martingales that are not martingales. These examples are constructed as non-negative harmonic functions applied to continuous-time discrete-space Markov chains. We give a simple test for determining whether such a local martingale will form a martingale.",
    "source": "arxiv"
   },
   {

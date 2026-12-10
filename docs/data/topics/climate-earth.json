@@ -3,49 +3,51 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13574",
-   "title": "Atmospheric blocking steers atmospheric rivers poleward and fuels polar warm extremes",
-   "url": "https://arxiv.org/abs/2612.13574",
+   "uid": "arxiv:2612.14578",
+   "title": "Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements",
+   "url": "https://arxiv.org/abs/2612.14578",
    "authors": [
-    "Yuan-Bing Zhao",
-    "Lei Wang",
-    "Michael Battalio"
+    "Johan Fredrik Agerup",
+    "Kristoffer Aalstad",
+    "Geert Hensgens",
+    "Andrew Hodson",
+    "Mathias Hudoba de Badyn",
+    "Norbert Pirk"
    ],
-   "label": "arXiv:2612.13574v1",
+   "label": "arXiv:2612.14578v1",
    "primary_category": "physics.ao-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Using ERA5 reanalysis and a global atmospheric river catalog for 1979–2019, this study examines how atmospheric blocking shifts atmospheric river occurrence poleward and links AR–blocking overlap to warm temperature extremes at high latitudes in both hemispheres.",
-    "plain": "This paper looks at how large, slow-moving high-pressure weather systems, called atmospheric blocks, change the paths of \"atmospheric rivers,\" which are long bands of concentrated water vapor that carry moisture through the sky. The authors find that blocks push these moisture bands toward the poles and that when they overlap, the nearby polar regions tend to become unusually warm.",
-    "why": "Warm extremes in polar regions matter for ice melt and local impacts, and the text suggests blocking-related moisture transport may be one link in that chain. The reported correlations are across individual events and the text does not establish causation, so the strength of this mechanism remains to be tested by others.",
-    "background": "- Atmospheric blocking: a persistent high-pressure system that stalls or diverts the usual westerly flow of weather in mid-latitudes.\n- Atmospheric river: a narrow, elongated corridor of water vapor in the air that transports large amounts of moisture, often producing heavy rain or snow when it reaches land.\n- ERA5: a widely used global weather dataset that reconstructs past atmospheric conditions from observations and a forecast model.\n- Moist static energy transport: the movement of heat and moisture energy by air flow, measured in petawatts (PW, a unit of power; 1 PW = 10^15 watts).\n- Climatology: the long-term average conditions used as a baseline for judging what counts as unusual.\n- Percentile extreme: e.g., the 99th percentile is a temperature so high that it is exceeded only about 1% of the time under normal conditions.\n- Correlation (r): a measure from -1 to 1 of how closely two quantities move together; it does not by itself prove one causes the other.",
+    "one_liner": "A Bayesian inversion (GEM-UKI workflow) using a stationary advection-diffusion forward model estimates methane source rates at an Arctic pingo in Svalbard from sparse drone-based atmospheric concentration measurements, with calibrated hyperparameters for prior and observation error.",
+    "plain": "Methane leaking from the ground at a small Arctic hill in Svalbard was measured by flying drones through the air above it and working backwards to estimate how much gas is coming out. The authors used a statistical method that also estimates how uncertain the answer is. They report that drone measurements can pick up these hotspots even when the signal is weak, and that they capture bursts of bubbling gas better than the slow, steady seepage.",
+    "why": "Methane from Arctic permafrost is a concern for climate feedback, and emissions from small, uneven hotspots are hard to measure and often biased. The paper suggests combining drone air sampling with chamber measurements, since each method sees different emission processes; the text does not establish how widely this would apply beyond this site.",
+    "background": "- Methane (CH4) is a potent greenhouse gas; Arctic permafrost regions can release it.\n- A pingo is a permafrost-core hill; an \"open-system\" pingo vents gas and water at the surface.\n- Surface flux means the rate at which gas leaves the ground per unit area.\n- Ebullition means gas bubbles released episodically; diffusive flux is slow, steady seepage.\n- Floating chambers are boxes placed on the water/ground to measure local gas release directly.\n- Bayesian inverse problem: inferring hidden causes (here, emission rates) from observations, with uncertainty quantified via probability distributions.\n- Advection-diffusion equation: a model of gas being carried by wind and spreading by mixing.\n- Unscented Kalman inversion (UKI) and generalised expectation-maximisation (GEM) are computational tools for fitting such models and tuning their settings.\n- Hyperparameters: settings governing assumed prior uncertainty and measurement error.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Atmospheric blocking reorganizes heat and moisture transport across the extratropics, yet how it redirects atmospheric rivers (ARs) and shapes high-latitude temperature extremes remains poorly understood. Using ERA5 and a global AR catalog for 1979-2019, we investigate blocking-related AR and temperature variability across both hemispheres and seasons. Blocking systematically shifts AR occurrence poleward, increasing its frequency by more than 50% poleward of major blocking regions while decreasing it by more than 50% equatorward. As blocks develop, zonally integrated poleward moist static energy transport strengthens, with winter increases exceeding 0.5 PW. AR occurrence peaks near blocking maturity on the poleward flank, while surface warming peaks later and persists into decay. In both hemispheres during winter, warming exceeds 4 K, and the 99th-percentile warm extremes occur more than four times as frequently as climatology. Across individual blocking events, accumulated AR-blocking overlap is consistently correlated with accumulated poleward-sector warming (r = 0.53-0.63). Events with greater AR overlap exhibit stronger and more persistent warming, with mean peak anomalies reaching approximately 6 K in both hemispheres. Our findings identify blocking-AR interactions as a key link between midlatitude circulation and polar warm extremes.",
+   "abstract": "Emission estimates from surfaces with large flux variations on small horizontal scales ($\\sim 1\\,\\mathrm{m}$), such as areas in the Arctic with gaseous methane hotspots, are often biased and lack proper uncertainty quantification. Using drone-based atmospheric measurements, we estimate the surface methane flux from an open-system pingo, a known high-Arctic methane hotspot, in Moskus Lagoon in Adventdalen, Svalbard. By formulating a Bayesian inverse problem, we quantify uncertainty in parameters related to surface flux and atmospheric conditions. The approximate posterior was computed with the unscented Kalman inversion (UKI) scheme, using a forward model in which gas dispersion is represented by a stationary advection-diffusion equation. Therein, we use generalised expectation-maximisation (GEM) to calibrate hyperparameters related to the prior and observation error. We show that this GEM-UKI workflow provides a robust and efficient approximate solution to a hierarchical Bayesian inverse problem, demonstrating that methane hotspots can be quantified using drone-based atmospheric measurements despite low background-signal contrast and a low signal-to-noise ratio. The inferred methane source rates $\\sim 1-100 \\, \\mathrm{g}\\, \\mathrm{h}^{-1}$, which are $10^3-10^6$ times higher than the flux we estimated from floating chamber measurements and roughly $10$ times higher than diffusive fluxes previously reported at the site. While the drone measurements were able to capture ebullition, capturing the much weaker but constant diffusive flux was inhibited by its small contribution to the atmospheric concentration. Thus, our results demonstrate the potential of complementing established techniques with drone-based atmospheric measurements, and that representative methane flux estimates require combining measurement techniques apt for specific emission processes.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12563",
-   "title": "Strengthened Warm Conveyor Belts Amplify Upper-level Rossby Wave Extremes in a Warming Climate",
-   "url": "https://arxiv.org/abs/2612.12563",
+   "uid": "arxiv:2612.14612",
+   "title": "Exponential decay of aftershocks following a strong earthquake: On the 10th anniversary of formulation of the inverse problem for aftershock dynamics",
+   "url": "https://arxiv.org/abs/2612.14612",
    "authors": [
-    "Zhaoyu Liu",
-    "Lei Wang",
-    "Tiffany A. Shaw"
+    "A. V. Guglielmi",
+    "O. D. Zotov"
    ],
-   "label": "arXiv:2612.12563v1",
-   "primary_category": "physics.ao-ph",
+   "label": "arXiv:2612.14612v1",
+   "primary_category": "physics.geo-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Using a global link between warm conveyor belts and upper-level Rossby wave events, this paper finds that these moist air streams disproportionately amplify the most extreme waves and may help explain the stronger extreme-wave response to warming in CMIP6 projections.",
-    "plain": "The paper looks at long, wavelike swings in the high-altitude winds that steer weather across the mid-latitudes. It focuses on warm, moist air streams that rise out of storms, and asks how much they shape those wind waves, especially the largest ones, and how this may change as the planet warms. The authors report that these air streams barely affect small or moderate waves but account for roughly 30% of the peak height of the most extreme ones on average.",
-    "why": "Extreme upper-level wave events are linked to heatwaves, cold snaps and flooding, so a mechanism that strengthens only the most extreme waves could matter for how such events change under warming. The text suggests this helps explain why climate models project a larger response for extreme waves than for average ones, but the abstract alone does not show how firm that link is.",
-    "background": "- Rossby waves: large, slow meanders in the high-altitude jet stream that steer weather systems.\n- Warm conveyor belt (WCB): a strip of warm, moist air that rises rapidly out of a storm system, releasing heat and rain as it climbs.\n- Mid-latitudes: the zones between the tropics and the poles, where most of the world's weather systems travel.\n- Percentile: a rank within a distribution; the 99th percentile means waves larger than 99% of all recorded waves.\n- CMIP6: the sixth set of coupled climate model simulations used in international climate assessments.\n- m/s/K: change in wave activity (metres per second) per degree of global warming (kelvin).",
+    "one_liner": "The paper applies an inverse-problem method to aftershock activity after two strong earthquakes, estimating the source's deactivation coefficient and reporting exponential decay of aftershocks when time is measured in the source's own proper time.",
+    "plain": "After a large earthquake, many smaller aftershocks follow over days and weeks. This paper uses a mathematical model of how that activity fades, and works backward from observed aftershock counts to estimate how quickly the fault region \"switches off.\" The authors report that, when time is counted in a source-specific \"proper time\" rather than ordinary clock time, the aftershock decline looks exponential, and they test the method on two strong earthquakes.",
+    "why": "Forecasting how long aftershocks persist matters for hazard planning, so a method that infers this from data is of practical interest. The text does not show how well the proper-time approach compares with established aftershock models, so its wider significance is uncertain.",
+    "background": "- Aftershocks: smaller earthquakes that follow a main quake in the same area.\n- Omori-type decay: the standard empirical pattern in which aftershock rates fall off roughly with the inverse of elapsed time.\n- Exponential decay: a decline where activity drops by a fixed fraction per unit time, a different shape from a power-law fall-off.\n- Forward vs. inverse problem: a forward problem predicts outcomes from known causes; an inverse problem infers the hidden causes (here, the deactivation coefficient) from observed outcomes.\n- Deactivation coefficient: a rate describing how fast a source region stops producing aftershocks.\n- Proper time: the paper's term for a time scale intrinsic to the source, which the authors say runs differently from astronomical (clock) time.\n- Tohoku earthquake: the 2011 magnitude ~9 Japan earthquake, one of the two cases the abstract names as a test case.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Warm Conveyor Belts (WCBs) are coherent warm and moist air streams embedded within traveling midlatitude storms. They transport large amounts of heat and moisture poleward and upward, producing clouds and heavy precipitation while modifying the upper-level atmospheric circulation. However, how WCBs shape Rossby waves and how their influence changes in a warming climate remain unclear. Here, by linking WCBs to upper-level Rossby wave events globally, we show that their influence is strongly nonlinear across the wave amplitude distribution. WCBs have little effect on weak-to-moderate waves but emerge as a key driver for the most extreme waves (e.g. >99th percentile), contributing approximately 30% of their peak amplitude on average. This preferential amplification helps explain the stronger response of extreme upper-level waves to global warming in CMIP6 model projections. In winter, 99th-percentile wave activity increases by up to 10 m/s/K, compared with up to 2 m/s/K for mean wave activity. Averaged across the extratropics, the extreme response exceeds four times the mean response.",
+   "abstract": "The phenomenological theory of aftershocks is based on a postulate from which an equation for the evolution of aftershocks is derived. The concept of the source's proper time has been introduced into the theory. The proper time of a source differs significantly from astronomical time. Forward and inverse problems have been formulated for the aftershock evolution equation. The focus is on solving the inverse problem: calculating the deactivation coefficient of the source based on experimental data regarding aftershock activity. The effectiveness of a methodology based on solving the inverse problem is demonstrated through the study of two strong earthquakes. A logarithmic slowing and an irregularity in the flow of proper time relative to astronomical time have been detected. Exponential decay of aftershocks has been observed when using proper time as the temporal coordinate. Keywords: seismology, earthquake physics, phenomenological theory, source proper time, deactivation coefficient, Tohoku earthquake.",
    "source": "arxiv"
   },
   {

@@ -3,52 +3,52 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12728",
-   "title": "Design and Analysis of Quantum Key Distribution Protocols",
-   "url": "https://arxiv.org/abs/2612.12728",
+   "uid": "arxiv:2612.14806",
+   "title": "Exploiting Network Dynamics for Distributed Quantum Sensing via Cyclic Causal Routing",
+   "url": "https://arxiv.org/abs/2612.14806",
    "authors": [
-    "Rashi Jain"
+    "Binke Xia",
+    "Yuxiang Yang"
    ],
-   "label": "arXiv:2612.12728v1",
+   "label": "arXiv:2612.14806v1",
    "primary_category": "quant-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A thesis that studies extensions and modifications of existing quantum key distribution protocols and analyzes their performance under different eavesdropping conditions.",
-    "plain": "This thesis is about quantum key distribution, a way for two parties to agree on a secret key using quantum physics so that an eavesdropper can be detected. The author modifies and extends some existing versions of these protocols and checks how well they hold up under different kinds of spying. The provided text is only the introduction, so it does not show the specific results.",
-    "why": "Secure key exchange matters as online transactions grow and as quantum computers threaten today's public-key methods. The text does not give specific findings, so its contribution beyond the general topic cannot be judged from this excerpt.",
-    "background": "- Cryptography: methods for keeping messages secret, usually relying on a shared secret key.\n- Key distribution: the hard step of getting both parties the same secret key over a channel others can observe.\n- Quantum key distribution (QKD): uses properties of quantum particles, such as the fact that measuring them can disturb them, so tampering is noticeable.\n- Eavesdropping: an attacker trying to intercept or copy the key; protocols are analyzed by how much they reveal under various attack models.",
+    "one_liner": "The paper proposes a cyclic causal routing protocol that uses the propagation and routing dynamics of a sensor network as a metrological resource for distributed quantum sensing, and reports scaling results under unitary, dissipative, and diffusive propagation.",
+    "plain": "Distributed quantum sensing means several quantum sensors spread across locations work together to measure something more precisely than they could alone. Usually the way signals travel between the sensors is treated as a nuisance or ignored, and the usual gain comes from sharing entangled (linked) quantum states among them. This paper argues that the way information moves through the network can itself help, and describes a cyclic routing scheme that exploits it.",
+    "why": "The idea reframes network travel, which is normally considered a drawback, as a possible source of measurement power, and the text claims it could still help in noisy hardware of the kind available today. Whether this holds up in practice is not something the summary can judge; the claims are theoretical and the text gives no experimental results.",
+    "background": "- Quantum sensing: using quantum states (such as superpositions or entangled states) to measure physical quantities very precisely.\n- Entanglement: a quantum link between particles that can make joint measurements more precise than separate ones.\n- Scaling with sensor number: how precision improves as more sensors are added; the text compares \"exponential\" and \"polynomial\" advantages.\n- Unitary vs. noisy propagation: unitary means signals move without loss or disturbance; dissipation (energy loss) and diffusion (random spreading) are noisy cases.\n- Causal routing: the order and paths in which quantum information is passed between nodes.\n- NISQ: \"noisy intermediate-scale quantum,\" the current era of imperfect quantum devices with tens to hundreds of qubits.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Over the last decade, there has been a significant rise in online transactions, e-commerce activities and digital communication. Along with these, cyber-attacks have also observed a rapid increase. This has questioned the security of sensitive information such as PINs, credit card numbers, etc. being exchanged over the public channel using the methods of classical cryptography, ensuring the security of the key responsible for secure communications. But with the recent development of quantum computers, the classical community has had a shakedown, emphasizing on the urgent need of new cryptographic methods that stand strong against both classical and quantum attackers. The distribution of the secret key which is used for secure communication over a classical channel is the one of the most challenging tasks. The most developed field of quantum information theory today is quantum cryptography, in particular, quantum key distribution (QKD). \\\\ In this thesis, we investigate a few extensions and modifications of existing QKD protocols and analyze their performance under different eavesdropping conditions.",
+   "abstract": "Traditionally, distributed quantum sensing (DQS) focuses on using multipartite entanglement to surpass classical precision limits. By contrast, the network dynamics, including inter-node propagation and routing geometry, is either neglected or regarded as detrimental. Here, we establish network dynamics itself as a metrological resource for DQS. We identify a cyclic causal routing protocol as the key to activate the metrological power of network dynamics. Under suitable unitary propagation, the protocol attains optimal exponential scaling of accessible metrological information with the number of sensors. Under noisy propagation, the protocol can still surpass the optimal entanglement-based DQS benchmark for finite sensor numbers under dissipation and even retain a polynomial scaling advantage under diffusion. These results expand the metrological resources available for DQS and open a route toward practical quantum sensing networks in the noisy intermediate-scale quantum (NISQ) regime.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.13693",
-   "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
-   "url": "https://arxiv.org/abs/2612.13693",
+   "uid": "arxiv:2612.14303",
+   "title": "Quantum Simulation of Non-Markovian Open Quantum Dynamics",
+   "url": "https://arxiv.org/abs/2612.14303",
    "authors": [
-    "Joseph Tindall",
-    "Johnnie Gray",
-    "Siddhant Midha",
-    "Matthew T. Fishman",
-    "Michael P. Zaletel",
-    "Dmitry A. Abanin",
-    "Garnet Kin-Lic Chan",
-    "E. Miles Stoudenmire"
+    "Runyu Ye",
+    "Tianyi Li",
+    "Long Xiong",
+    "Guo Yu",
+    "Xiao Yuan",
+    "Yan Zhou",
+    "Dapeng Yu"
    ],
-   "label": "arXiv:2612.13693v1",
+   "label": "arXiv:2612.14303v1",
    "primary_category": "quant-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A perspective framing tensor network belief propagation and its extensions as region-based approximations of the free energy of a tensor network, covering stationary Bethe-type fixed points, generalized message passing (e.g., CTMRG), and loop/cluster corrections.",
-    "plain": "Tensor networks are a way of writing down and calculating with the huge sums that describe quantum many-body systems. This perspective paper explains several methods for approximately evaluating them, such as belief propagation, all as different ways of approximating one quantity called the free energy. It also surveys where these methods have been applied, including quantum dynamics and equilibrium physics of hard quantum models.",
-    "why": "Belief propagation and related message-passing methods are a practical route to simulating quantum systems, so a single unifying view of them may help researchers choose and improve algorithms. The text is a survey and does not report a new single result, and it lists open problems rather than settled answers, so its practical impact remains to be seen.",
-    "background": "- Tensor network: a grid or graph of multi-dimensional arrays used to represent or contract large quantum states or partition sums compactly.\n- Free energy (F = -log Z): a quantity from statistical physics, where Z is a partition function summing over all configurations; approximating F approximates the total weight of the system.\n- Belief propagation (BP): an iterative message-passing rule, originally from statistical inference and error-correcting codes, that passes local information between neighbouring nodes.\n- Bethe approximation: the simplest BP-based free energy estimate, built from pairwise local pieces.\n- Region-based approximation: improving the estimate by using larger overlapping clusters of nodes.\n- CTMRG (corner transfer matrix renormalization group): a standard tensor network contraction algorithm that the paper says can be cast within generalized message passing.\n- Loop/cluster corrections: adjustments to the BP estimate that account for short cycles in the network.",
+    "one_liner": "A gate-based quantum simulation framework combining coupled-Lindblad pseudomodes with a collision-model embedding, validated on spin-boson models with up to six pseudomodes, with an error budget separating bosonic truncation and Trotter errors.",
+    "plain": "This paper looks at how to run simulations of a small quantum system that is coupled to a surrounding environment, where the environment remembers its past (the \"non-Markovian\" case). The authors build a quantum-circuit method that reuses ancilla qubits at every time step and test it on a standard spin-boson model. They find that encoding the environment's bosonic modes in a finite number of qubits adds an error that can be larger than the error from the circuit steps themselves, and that using two qubits per mode cuts this error by several orders of magnitude.",
+    "why": "Accurate simulation of memory effects in open quantum systems matters for designing and checking quantum hardware and chemistry models, and the paper's main point, that an exact bath description does not guarantee an accurate qubit simulation, is a useful caution for the field. The text does not show how far these results carry beyond the spin-boson models tested.",
+    "background": "- Open quantum system: a quantum system that exchanges energy and information with an environment, which causes decoherence.\n- Non-Markovian: the environment has memory, so its influence depends on the system's past, not only its present.\n- Spin-boson model: a two-level quantum system (a \"spin\") coupled to a bath of harmonic oscillators (bosonic modes); a standard test case.\n- Pseudomode: a small set of extra, effective modes that stand in for a structured environment, with simple damping.\n- Collision model: an approximation where the environment is modeled as ancilla qubits that interact with the system one after another and are then reset.\n- Qubit encoding of bosons: bosonic modes have infinitely many levels, so they must be truncated to finitely many levels, which introduces truncation error.\n- Trotterization: splitting a continuous evolution into many small discrete gate steps; the approximation error is the Trotter error.\n- Ancilla qubit: a helper qubit used during computation and then reset or reused.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and gate updates at the heart of many practical tensor network algorithms used for quantum simulation. Building the free energy from larger regions opens up two routes beyond the Bethe approximation. One makes the corresponding enlarged free energy stationary, giving generalized message passing procedures within which algorithms such as CTMRG can be formulated. The other route evaluates the larger-region free energy at the BP messages, giving loop and cluster corrections whose convergence can, under suitable conditions, be rigorously established. We survey applications to quantum dynamics and to the equilibrium physics of challenging quantum models, and close with our outlook on the open problems and opportunities in the fields of many-body physics, quantum computation, error correction and statistical physics.",
+   "abstract": "Quantum simulation offers a promising route to study non-Markovian open quantum systems, but its practical accuracy depends on both the representation of the environment and the implementation of its dynamics on quantum hardware. Here, we develop a gate-based quantum simulation framework that combines coupled-Lindblad pseudomodes with a collision-model embedding, enabling ancilla qubits to be reset and reused at every time step without increasing the qubit overhead with simulation time. We validate the complete simulation pipeline for spin-boson models with up to six pseudomodes and establish a quantitative framework for identifying its dominant sources of error. In particular, we demonstrate that an exact representation of the bath correlation function does not guarantee an accurate qubit simulation: the finite-dimensional encoding of bosonic modes introduces an independent truncation error that can exceed the algorithmic error of the quantum circuit. Increasing the encoding from one to two qubits per mode reduces this error by several orders of magnitude, bringing it below \\(10^{-4}\\) in the converged regimes studied. By independently resolving the errors associated with the collision-model embedding and Trotterization, we further show that Trotter errors remain bounded in amplitude during long-time evolution, while their cumulative effect continues to grow. These results establish a quantitative accuracy framework for gate-based simulation of non-Markovian dynamics.",
    "source": "arxiv"
   },
   {

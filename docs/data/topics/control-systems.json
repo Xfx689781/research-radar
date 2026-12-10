@@ -3,50 +3,51 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12345",
-   "title": "Economic Nonlinear Model Predictive Control for Vertical-Axis Wind Turbines Across Full Wind Speed Envelope",
-   "url": "https://arxiv.org/abs/2612.12345",
+   "uid": "arxiv:2612.14706",
+   "title": "Data-Driven Predictive Control for Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.14706",
    "authors": [
-    "Tri Ngo",
-    "Dan Bouzolin",
-    "D. Todd Griffith",
-    "Mario A. Rotea"
+    "Julius Beerwerth",
+    "Bassam Alrifaee"
    ],
-   "label": "arXiv:2612.12345v1",
+   "label": "arXiv:2612.14706v1",
    "primary_category": "eess.SY",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes an economic nonlinear model predictive control (ENMPC) scheme that uses only generator torque to maximize energy capture of a vertical-axis wind turbine across the full range of wind speeds, while enforcing rotor-speed and structural load constraints, and evaluates it in the coupled OWENS aerodynamic-structural simulator with OLAF aerodynamics.",
-    "plain": "Wind turbines need to be controlled differently in light, moderate, and strong winds, and most controllers switch between separate rules at set wind speeds. This paper describes a single control method that adjusts the turbine's generator resistance at all wind speeds, aiming to produce as much energy as possible while keeping forces and moments on the structure within limits. The method was tested in a detailed computer simulation under wind conditions defined by international standards, and the authors report consistent power maximization and constraint satisfaction within acceptable tolerances.",
-    "why": "Avoiding switching between control modes could make turbine operation smoother and simpler to design, and limiting structural loads matters for long equipment life, especially for offshore installations. The text reports only simulation results, so how well the approach carries over to real turbines is not established here.",
-    "background": "- Vertical-axis wind turbine (VAWT): a turbine whose rotor spins around a vertical shaft, unlike the common propeller-style design.\n- Model predictive control (MPC): a control method that repeatedly solves an optimization over a short future window, using a mathematical model of the system, and applies the first step of the result.\n- Economic MPC: a variant that optimizes a real-world objective such as energy revenue rather than just tracking a set target.\n- Nonlinear: the system's behavior does not scale in a simple proportional way, so the model is more complex.\n- Generator torque: the resisting turning force the generator applies to the rotor, which is the control input here.\n- Constraints: limits on rotor speed, thrust, side-to-side force, and overturning moment that the controller must respect.\n- Turbulence intensity: a measure of how gusty the wind is; IEC standards define typical values for design testing.\n- OWENS and OLAF: a coupled offshore wind simulation tool and a vortex-filament aerodynamics model used to compute airflow around the blades.",
-    "difficulty": "research-level",
+    "one_liner": "The paper applies data-driven predictive control (DPC), which builds its controller directly from recorded input-output trajectories, to trajectory tracking on a scaled autonomous car, studying how dataset size trades off against tracking accuracy and computation time and benchmarking against a kinematic-bicycle-model MPC baseline.",
+    "plain": "Self-driving controllers usually need a mathematical model of the vehicle, which can be hard to get right in all conditions. This paper looks at a method that skips the explicit model and instead learns directly from recorded driving data, then tests it on a small-scale autonomous car. The authors also show that using more data makes the calculation heavier, so there is a balance between how closely the car follows its path and how fast the controller can compute.",
+    "why": "It addresses a practical tension in data-driven control: more data can improve predictions but slows the real-time optimisation. The text does not report results in detail, so how well the approach compares with the model-based baseline is not something this summary can confirm.",
+    "background": "- Model predictive control (MPC): a controller that repeatedly plans the next few moves by solving an optimisation problem.\n- Kinematic bicycle model: a simple geometric description of a car's motion, treating two wheels as one front and one rear.\n- Input-output trajectories: recorded sequences of what the controller commanded and how the system responded.\n- Trajectory tracking: making a vehicle follow a desired path over time.\n- Scaled vehicle: a small-size research car used to test ideas before full-size deployment.\n- Numerical robustness: how well a calculation stays reliable despite rounding errors and difficult conditions.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "This paper presents an Economic Nonlinear Model Predictive Control (ENMPC) framework to maximize the energy production of vertical-axis wind turbines (VAWTs). The formulation explicitly accounts for power losses and enforces constraints on rotor speed, thrust force, side-to-side force, and overturning moment. Unlike conventional controllers that rely on switching logic as a function of wind speed, the proposed ENMPC achieves seamless operation throughout the wind speed envelope using a single, unified formulation with generator-torque- only actuation. Control performance is evaluated within the high-fidelity Offshore Wind/Water ENergy Simulator (OWENS), with fully coupled aerodynamic and structural degrees of freedom enabled. OWENS uses the cOnvecting LAgrangian Filaments (OLAF) aerodynamics model. The results demonstrate consistent power maximization and robust constraint satisfaction, within acceptable tolerances, across a wide range of wind conditions with turbulence intensities prescribed according to International Electrotechnical Commission (IEC) standards.",
+   "abstract": "Data-driven predictive control (DPC) optimises a system's behaviour directly from measured input--output trajectories without relying on an explicit state-space model. This property is attractive for autonomous driving, where accurate models can be difficult to obtain across operating conditions. In practice, however, more data improves prediction quality at the cost of a larger optimisation problem, creating a tension between tracking accuracy and real-time feasibility. We complement the standard DPC formulation with a set of practical design choices that substantially affect numerical robustness and closed-loop performance in practice. We apply DPC to trajectory tracking on a scaled autonomous vehicle and investigate the trade-off between dataset size, tracking accuracy, and computational effort by varying the number of trajectories through random sampling. A model-based MPC controller using a known kinematic bicycle model serves as a baseline, providing context for the achievable tracking accuracy and computation time.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.13203",
-   "title": "Distributed Control Barrier Functions with Feasibility-Preserving Adaptive Allocation",
-   "url": "https://arxiv.org/abs/2612.13203",
+   "uid": "arxiv:2612.14461",
+   "title": "Decision-Sufficient History Attention for Model Predictive Control",
+   "url": "https://arxiv.org/abs/2612.14461",
    "authors": [
-    "Ming Li",
-    "Nicola De Carli",
-    "Dimos V. Dimarogonas"
+    "Wenqi Cai",
+    "Muhammad Bakr Abdelghany",
+    "Kai Wang",
+    "Kyriakos G. Vamvoudakis",
+    "Sebastien Gros",
+    "Anthony Tzes"
    ],
-   "label": "arXiv:2612.13203v1",
+   "label": "arXiv:2612.14461v1",
    "primary_category": "eess.SY",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes a distributed allocation scheme for CBF-based QPs in multi-agent systems that negotiates coupling-constraint shares via a log-barrier on local feasibility margins, so each agent's local QP stays strictly feasible during the negotiation.",
-    "plain": "Several robots must each obey safety rules that involve more than one robot at once, and each robot can only solve its own small optimization problem. This paper studies how to split those shared safety requirements between the robots so that each robot's local problem stays solvable while the group converges toward the best overall solution. The authors report that, for a frozen state, starting from a strictly feasible split keeps every local problem strictly feasible, and the result lands within a tunable gap of the centralized optimum.",
-    "why": "Safe multi-robot control depends on keeping every local controller solvable, and prior negotiation methods assumed this without guarantee. The paper claims a guarantee of continuous-time safety along closed-loop trajectories under a uniform strict feasibility condition, and demonstrates it on a multi-robot reach-avoid task. Its practical reach beyond that single demonstration is not established in the text.",
-    "background": "- Control barrier function (CBF): a function whose sign-based condition certifies that a system stays in a safe set.\n- Quadratic program (QP): an optimization problem with a quadratic cost and linear constraints, solved at each control step to pick a safe input.\n- Multi-agent / distributed control: several agents each solve part of a shared problem using only local information and limited communication.\n- Coupling constraint: a safety condition involving more than one agent, which must be divided among them.\n- Feasibility: whether a problem has at least one solution satisfying all its constraints; \"strictly feasible\" means a solution exists with some slack.\n- Logarithmic barrier: a penalty term that grows without bound as a quantity approaches zero, keeping iterates away from the boundary of the feasible region.\n- Centralized optimum: the best solution if one controller could see and solve everything at once.",
+    "one_liner": "The paper proposes a deterministic, certificate-based method for choosing which historical data factors an MPC controller should retrieve, using query-key-value attention, with guarantees that a passing certificate preserves the active set, the preferred solution branch, and bounds the first-input deviation.",
+    "plain": "Model predictive control is a method where a controller repeatedly solves an optimization problem to pick its next action, and it can only afford to look at a limited amount of past data in real time. This paper gives a way to decide which pieces of old data actually matter for the current decision, and how many to pull in, with a check that tells you whether leaving the rest out could change the result. In a simple convex test the guarantees held, and in a nonlinear vessel simulation the method closely matched the closed-loop cost of using all the history while using far fewer historical pieces and less computation time.",
+    "why": "It addresses a practical tension in real-time control, namely how much history a controller can afford to process without changing its decisions. The text reports guarantees under stated verifiable conditions and one simulation study; how broadly it generalizes beyond these examples is not shown in the text.",
+    "background": "- Model predictive control (MPC): a controller that solves an optimization problem at each time step over a short future horizon and applies only the first input.\n- Active set: the set of constraints that are tight at the optimal solution.\n- Closed-loop cost: the total performance cost accumulated while the controller runs in feedback with the plant.\n- Attention (query, key, value): a mechanism from machine learning where queries are matched against keys to decide which values to retrieve and how much weight to give them.\n- Sensitivity: how much the optimal decision changes when an input or parameter changes a little.\n- Certificate: a computable test that guarantees a bound on the effect of omitted information.\n- Convex problem: an optimization problem with no spurious local optima, so solutions are easier to certify.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Distributed implementations of control barrier function (CBF)-based quadratic programs (QPs) for multi-agent systems allocate each coupling constraint among the agents involved. Every agent then enforces its own share through a local QP. Recent methods negotiate this allocation online to converge to the centralized optimum. However, they assume that every local QP is feasible for every allocation, which is not guaranteed even when the centralized QP is feasible. In this paper, we propose a feasibility-preserving distributed allocation approach to address this issue. Specifically, we quantify local feasibility through a feasibility margin computed by each agent via a local convex program, and incorporate these margins into the negotiation through a logarithmic barrier. We show that, for a frozen state, when initialized at a strictly feasible allocation, the resulting flow keeps every local QP strictly feasible and converges to within a tunable gap of the centralized optimum. Moreover, along closed-loop trajectories, the continuous-time flow preserves strict feasibility, and hence safety at all times, for every positive gain under uniform strict feasibility of the centralized QP. Finally, the effectiveness of the approach is demonstrated through a multi-robot reach-avoid task with pairwise and collective constraints.",
+   "abstract": "Real-time budgets limit how much history controllers can process, yet data that improve an estimate need not significantly change the current control decision. This paper develops decision-sufficient history attention for model predictive control (MPC) to determine what history to retrieve and how much is sufficient. The construction gives attention a concrete query--key--value interpretation: local MPC sensitivities define query directions, cache-derived factor influences provide keys, and the original nonlinear factors with their raw data serve as values. Matching queries with keys ranks the historical factors to selectively retrieve their raw values. This yields a deterministic omission certificate for how much the MPC decision could change if the omitted history were restored. Under verifiable conditions, a passing certificate preserves the active set and preferred solution branch, and bounds the first-input deviation from the full-history input on that branch. If the certificate fails, a certify--expand algorithm increases the query rank or retrieves more factors. A convex benchmark corroborates the theoretical guarantees, whereas a nonlinear vessel study demonstrates that the method closely matches the full-history closed-loop cost while retrieving substantially fewer historical factors and reducing computation time.",
    "source": "arxiv"
   },
   {

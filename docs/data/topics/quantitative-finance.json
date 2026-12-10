@@ -3,46 +3,48 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13479",
-   "title": "The Fundamental Matrix: Diversification, the Square-Root Formula, and Manifolds of Constant Risk",
-   "url": "https://arxiv.org/abs/2612.13479",
+   "uid": "arxiv:2612.14586",
+   "title": "Portfolio Risk Measurement and Optimization Based on Gaussian Mixture Models",
+   "url": "https://arxiv.org/abs/2612.14586",
    "authors": [
-    "Christiane Scholl",
-    "Joachim Paulusch"
+    "Zhaolin Hu",
+    "Jing Li",
+    "Shushang Zhu",
+    "Wenchu Zhang"
    ],
-   "label": "arXiv:2612.13479v1",
-   "primary_category": "math.SG",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "The paper introduces a matrix-valued \"fundamental matrix\" that encodes the geometry of the manifold of constant-risk portfolios, and uses it to characterise diversification, error bounds for the square-root capital formula, and RORAC-optimal portfolio choice.",
-    "plain": "Banks and insurers often combine the risk capital needed for different business lines using a standard shortcut, the square-root formula, which is only exact in special cases. This paper describes portfolio risk using a geometric object: the set of all portfolio mixes that require exactly one unit of capital, together with a matrix that controls its shape. The authors show how this matrix measures diversification, how far the shortcut can be off, and how it affects choosing a portfolio.",
-    "why": "Capital aggregation is central to insurance regulation and bank risk management, so a precise account of when the standard shortcut fails and how large the error can be is practically relevant. The text does not show how the results have been applied in practice, so their real-world impact is unclear from this summary alone.",
-    "background": "- Risk capital: the amount of money a firm must hold to cover possible losses.\n- Square-root formula: a common shortcut that combines line-by-line capital figures using a correlation matrix.\n- Elliptical risks: a class of loss distributions for which that shortcut is exact.\n- Correlation matrix: a table of how pairs of risks move together.\n- Manifold / curvature: the geometric idea of a curved surface; curvature here measures how the capital cost bends as the portfolio changes.\n- Finsler geometry: a generalisation of Riemannian geometry, from which the name \"fundamental matrix\" is borrowed.\n- RORAC (return on risk-adjusted capital) and Markowitz optimisation: standard portfolio-choice criteria.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Aggregating risk capital with the square-root formula and a matrix of tail correlations is standard in insurance regulation and banking, but the formula is exact only in special cases such as elliptical risks. We describe the diversification structure of a portfolio by its manifold of constant risk, the set of all portfolios that require one unit of capital. Its shape is governed by a single matrix-valued function of the portfolio mix, which we call the fundamental matrix after the fundamental tensor of Finsler geometry. Through the fundamental matrix, geometric notions acquire economic meaning: the normal of the manifold is the vector of marginal capital rates, its tangent vectors are capital-neutral reallocations, and its curvature is the second-order capital cost of such reallocations. A risk function never penalises diversification exactly when its fundamental matrix is positive semi-definite everywhere, and without hedges no unit-capital portfolio holds more than one unit of stand-alone capital in any line. In elliptical models the fundamental matrix is the correlation matrix, whatever the risk measure. How fast it changes with the portfolio mix measures the departure from ellipticity; this yields error bounds for the square-root formula and a third-order correction. Finally, the fundamental matrix characterises the RORAC-optimal portfolio. The sensitivity of the optimum to estimation errors, in expected returns and in the fundamental matrix itself, is governed by the curvature of the manifold of constant risk. Markowitz optimisation with a recalibrated fundamental matrix converges quadratically to the true optimum, and the return forgone by steering with a mis-calibrated correlation matrix depends only on the error in the marginal capital rates it implies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.11941",
-   "title": "Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin",
-   "url": "https://arxiv.org/abs/2612.11941",
-   "authors": [
-    "Matthew Lorig"
-   ],
-   "label": "arXiv:2612.11941v1",
+   "label": "arXiv:2612.14586v1",
    "primary_category": "q-fin.MF",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "This paper extends a stochastic control model of Ethena's delta-neutral stablecoin strategy by adding a crowding effect on the perpetual-spot basis and a fully-invested target driven by investor minting and redemption, and solves the resulting three-dimensional linear-quadratic problem in closed form.",
-    "plain": "This paper studies how Ethena, a crypto protocol that issues the stablecoin USDe, should manage its trading when people constantly mint and redeem that coin. It builds on an earlier model and adds two features: the protocol's own trading is assumed to shrink the profit margin it earns, and the protocol must keep its collateral fully put to work as investor demand changes. The authors solve the model mathematically and describe the optimal trading rule as a simple linear function of the current state.",
-    "why": "The text suggests the model could show a natural limit on how large such a strategy can grow before its own trading erodes its returns, which matters for stablecoin design. The text does not report empirical tests, so how well the model matches real markets is unknown from this text alone.",
-    "background": "- Stablecoin: a crypto token meant to hold a steady value, here USDe, backed by collateral.\n- Delta-neutral strategy: holding a crypto asset (stETH) and an offsetting derivative so that price moves roughly cancel out, leaving income from the funding rate.\n- Perpetual futures and funding rate: perpetual contracts have no expiry; the funding rate is a periodic payment between long and short traders that tracks the gap (basis) between futures and spot prices.\n- Basis mean reversion: the assumption that the basis tends to drift back toward a long-run level.\n- Stochastic control: choosing a trading rate over time under random market moves to optimize an objective.\n- Linear-quadratic problem and HJB equation: a standard class of control problems with linear dynamics and quadratic costs, solved via the Hamilton–Jacobi–Bellman equation.\n- Ansatz: an assumed functional form (here a quadratic) for the value function, whose coefficients are then determined.",
+    "one_liner": "The paper models asset returns with a Gaussian mixture model, derives analytical forms for moments, CVaR and entropic risk, reduces the resulting stochastic problems to deterministic ones for risk measurement and portfolio optimization, and links the Gaussian kernel density input to l2 regularization.",
+    "plain": "The paper looks at how to measure investment risk and choose a mix of assets when returns are random. It assumes those random returns follow a blend of several bell-shaped (Gaussian) distributions, which lets many risk formulas be written in closed form. The authors also report numerical experiments testing the approach, and they connect it to existing techniques used in risk control.",
+    "why": "Replacing hard random-simulation calculations with exact formulas can make portfolio optimization faster and easier to analyze. The stated link between a kernel-density input and l2 regularization may interest researchers who use regularization in finance or machine learning, though the text does not show how large the practical gains are.",
+    "background": "- Asset returns: the percentage gain or loss of an investment over a period, treated here as random.\n- Gaussian (normal) distribution: the familiar bell curve; a Gaussian mixture is a weighted blend of several such curves.\n- Risk measures: CVaR (conditional value-at-risk) is the average loss in the worst fraction of cases; entropic risk is an exponential-weighted penalty on losses.\n- Portfolio optimization: choosing asset weights to balance expected return against risk.\n- l2 regularization: a penalty on the squared size of model parameters, used to stop overfitting.\n- Chance-constrained programs: optimization problems requiring a constraint to hold with high probability.\n- Kernel density: a smooth estimate of a probability distribution built from data points.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We extend the stochastic control framework of arXiv:2605.11263 for the Ethena delta-neutral yield-generating strategy along two directions. First, we introduce a \\textit{crowding effect}: as the protocol's position size $N_t^\\gamma$ grows, its own order flow compresses the perpetual-spot basis $D_t^\\gamma$, reducing the equilibrium funding rate toward which the basis mean-reverts. This is modeled by replacing the constant long-run basis level $m$ with the endogenous level $m - \\beta N_t^\\gamma$, where $\\beta > 0$ is a crowding parameter. Second, we incorporate the protocol's operational obligation to remain \\textit{fully invested} in response to continuous investor minting and redemption of its stablecoin USDe. The target position $Z_t^\\gamma$ --- the number of stETH units needed to fully deploy investor collateral --- evolves as a diffusion driven by the current basis level, $\\mathrm{d} Z_t^\\gamma = (\\nu + \\delta D_t^\\gamma) \\mathrm{d} t + \\sigma \\mathrm{d} B_t$, capturing a constant organic inflow $\\nu \\geq 0$ together with the empirical tendency for investors to mint (redeem) USDe when funding rates are high (low). The three-dimensional state $(D_t^\\gamma, N_t^\\gamma, Z_t^\\gamma)$ yields a linear-quadratic control problem whose value function is solved explicitly via a ten-coefficient quadratic ansatz for the Hamilton--Jacobi--Bellman equation. The optimal trading rate $\\gamma_t^*$ is linear in the state, decomposing into four additive terms: a baseline term, a basis-chasing term, an inventory brake, and a target-tracking term. The crowding parameter $\\beta$ enters all four feedback coefficients and induces a natural capacity limit on the protocol's equilibrium position size.",
+   "abstract": "In this paper, we propose a joint input modeling and computation approach in risk measurement and portfolio optimization. We propose to use the Gaussian mixture model (GMM) to learn the randomness of the asset returns. We show that under GMM, the moments, the conditional value-at-risk (CVaR) and the entropic risk measure (ERM) have analytical structures. Based on the structures, we study how to reduce the stochastic problems to deterministic ones for risk measurement and portfolio optimization. We build interesting connection between using Gaussian kernel density as input distribution and imposing $l_2$ regularization in portfolio optimization models. We also relate the results to the well known CVaR approximation and Bernstein approximation of chance constrained programs. We test our approach via a number of numerical experiments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.13783",
+   "title": "Correlated Risk in Agentic Liability",
+   "url": "https://arxiv.org/abs/2612.13783",
+   "authors": [
+    "Shuo Li Liu"
+   ],
+   "label": "arXiv:2612.13783v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "A theoretical mathematical-finance paper that jointly prices insurance claims and producer compensation for a fixed portfolio under Knightian (unquantifiable) uncertainty, deriving how the affordable cost of enforceable evidence scales as the assessed tail narrows, with bounds on private production and procurement.",
+    "plain": "The paper studies how an insurer might pay for strong, checkable evidence about rare, large losses when the risk itself is only partly known. It works through a mathematical model rather than real data. The main reported findings are that the affordable cost of such evidence falls at an inverse-logarithmic rate as the assessed tail narrows, and that a linear upper bound on private production holds, with an example reaching that rate.",
+    "why": "Insurance and liability pricing under deep uncertainty is a practical concern, and the paper's results are formal bounds on what evidence can cost. The text is a short abstract, so its relevance beyond this model (for example to real agentic or AI-related liability) is not established here.",
+    "background": "- Knightian uncertainty: risk where the probabilities themselves are not known precisely, as opposed to risk with known odds.\n- Tail risk: the chance of rare, very large losses at the extreme end of a distribution.\n- Premium and producer compensation: the price charged for coverage and the payment to the agent or intermediary who sells or produces it.\n- CARA (constant absolute risk aversion): a standard utility function used to model how strongly a decision-maker dislikes risk.\n- Inverse-logarithmic rate: a cost that shrinks very slowly, roughly in proportion to 1 divided by the logarithm of a quantity.\n- Interior maximum: a best value found strictly inside a range, not at its edge.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Insurance finances evidence from premium savings. We price claims and producer compensation jointly for a fixed covered portfolio under Knightian uncertainty. As the assessed tail narrows, the affordable unit cost of enforceable evidence falls at an inverse-logarithmic rate. Nonnegative compensation and a uniform cost-reduction bound give a linear upper bound on private production; an example attains this rate. An expected-loss threshold extends the bound to unequal means. Common-loss ambiguity exhausts the evidence budget before filling the tail. Under CARA participation, the procurement ceiling has a positive interior maximum and tends to zero at high risk aversion. A finite comparison bounds the affordable fee for enforceable delivery.",
    "source": "arxiv"
   },
   {

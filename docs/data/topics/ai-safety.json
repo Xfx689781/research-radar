@@ -3,48 +3,59 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13035",
-   "title": "Agentic AI Red Teaming Framework in the Military Domain",
-   "url": "https://arxiv.org/abs/2612.13035",
+   "uid": "arxiv:2612.15066",
+   "title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+   "url": "https://arxiv.org/abs/2612.15066",
    "authors": [
-    "Clara Maathuis",
-    "Kasper Cools",
-    "Danial Hawari"
+    "Qingyuan Zhong",
+    "Zhan Yu",
+    "Jing Zhao",
+    "Hao Li",
+    "Zhe Zhao",
+    "Yanlin Wang",
+    "Zhenxiang Yan",
+    "Jiachi Chen"
    ],
-   "label": "arXiv:2612.13035v1",
-   "primary_category": "cs.CR",
+   "label": "arXiv:2612.15066v1",
+   "primary_category": "cs.AI",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes a four-layer Agentic AI Red Teaming Framework for military AI, using a socio-technical Systems of Systems approach and an attack taxonomy instantiated on AI-enabled Decision Support Systems and Autonomous Weapon Systems.",
-    "plain": "Militaries are putting AI into decision-making and weapons systems, so they need structured ways to test how those systems could be attacked or fail. This paper describes a framework for doing that: it moves from identifying threats, to generating attack scenarios, running them, and finally judging how they would affect the mission. The text applies its attack categories to two example uses, decision-support tools and autonomous weapons, but it does not report measured test results.",
-    "why": "Red teaming (deliberately trying to break a system to find its weaknesses) is a common safety practice, and applying it to military AI bears on trust, human oversight and governance of these systems. The text is a framework description, so its practical value depends on how it is tested and adopted, which the summary cannot establish.",
-    "background": "- Red teaming: a team plays the attacker to expose weaknesses in a system before real adversaries do.\n- Agentic AI: AI systems that pursue goals and take multi-step actions with some autonomy, not just answer single prompts.\n- Decision Support Systems (DSS): software that helps humans make decisions by analysing information and suggesting options.\n- Autonomous Weapon Systems (AWS): weapons that can select and engage targets with limited or no direct human control.\n- Systems of Systems (SoS): many independent systems working together, so failures can spread in unexpected ways.\n- Socio-technical approach: treating technology, people, organisations and rules as one interacting whole.\n- Attack taxonomy: a classified list of possible kinds of attack used to organise testing.\n- Only the abstract-level text was provided; details of the methods, case results and validation are not available here.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robustness together with the operational trustworthiness of AI systems. It does so by adopting a socio-technical and Systems of Systems (SoS) approach in conditions of uncertainty across four layers: goal and profiling, adversarial scenario generation, execution, and impact assessment which enables a systematic progression from threat identification to mission-level consequence analysis. To this end, the framework is including an attack taxonomy which is further instantiated on AI-enabled DSS (Decision Support Systems) and AWS (Autonomous Weapon Systems) use cases across the process lifecycle that includes phases such as threat modelling and assessment. Through this framework, the research contributes to the development of responsible and trustworthy military AI systems that account for human-AI teaming, operational constraints, and governance obligations under conditions of uncertainty.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.12299",
-   "title": "Robustness in Foundation Models",
-   "url": "https://arxiv.org/abs/2612.12299",
-   "authors": [
-    "Ghassan AlRegib",
-    "Mohit Prabhushankar"
-   ],
-   "label": "arXiv:2612.12299v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "A survey that organizes robustness research for foundation models across their full lifecycle (pretraining, adaptation, deployment) using three paradigms (a priori, a posteriori, post hoc) and extends the topic to socio-technical factors like accountability, fairness, and privacy.",
-    "plain": "This is a review paper about how reliable large general-purpose AI models are, meaning how well they keep working when conditions change or when people try to misuse them. Its main idea is that robustness is not checked once at the end but is built in and maintained at every stage, from training through to everyday use. The authors sort existing research into a shared framework and argue that reliable AI depends on training methods, adaptation methods, transparency tools, and governance processes working together.",
-    "why": "The text frames robustness as a lifecycle property rather than a single technique, which may help researchers and policy readers compare work across stages. The text does not report new experimental results, so its practical value depends on how useful readers find the organizing framework.",
-    "background": "- Foundation model: a large AI model trained on broad data, then adapted to many tasks (e.g., language or image models).\n- Robustness: a model's ability to keep performing reliably under changed inputs, new settings, or adversarial attacks.\n- Pretraining: the initial large-scale training phase before a model is adapted.\n- Alignment: steering a model's behavior toward human goals and values, often via feedback-based training.\n- Red teaming: deliberately probing a model for failures or harmful outputs.\n- Self-supervised learning: training on unlabeled data by predicting parts of the data itself.\n- Uncertainty quantification: estimating how confident a model should be in its outputs.",
+    "one_liner": "SafeGuide is a bilingual (Chinese-English) supervised fine-tuning dataset of about 150,558 samples that trains LLMs to give constructive guidance instead of bare refusals to unsafe queries, built on a 10-domain, 56-category safety taxonomy.",
+    "plain": "Chatbots are trained to avoid harmful requests, but often they just refuse or dodge, which is unhelpful. This paper introduces SafeGuide, a large set of example conversations in Chinese and English that teaches AI models to respond to risky questions with useful, safe advice instead. The authors report that fine-tuning two models (Llama-3.1 and Qwen3) on this data improved safety and helpfulness, and they say it also held up against some adversarial \"jailbreak\" prompts.",
+    "why": "Making safe models less needlessly unhelpful is a practical problem that affects how usable AI assistants are, and the paper targets the training data side, which the authors say has received less attention than benchmarks. The text reports that the method was applied in a Tencent production setting, but it gives no independent evaluation details, so the size of the real-world benefit is unclear from the abstract alone.",
+    "background": "- Supervised fine-tuning: further training a language model on labeled example question-and-answer pairs.\n- Safety alignment: training models to avoid harmful outputs.\n- \"Alignment tax\": the loss of usefulness or capability that can come with added safety training.\n- Refusal vs. guidance: a flat \"I can't help\" versus a response that explains risks and offers safe alternatives.\n- Self-instruct: a method where a model generates new training examples from seed examples.\n- Rejection sampling: generating several candidate answers and keeping only those that pass a quality check.\n- 3H (Helpful, Honest, Harmless): the three quality criteria used to judge responses.\n- Jailbreak attacks: prompts crafted to trick a model into ignoring its safety rules.",
     "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "Foundation models have transformed artificial intelligence by providing general-purpose representations that can be adapted to a wide range of tasks and modalities. As these models become increasingly integrated into real-world systems, robustness can no longer be viewed as a single property evaluated at deployment. Instead, robustness emerges throughout the entire lifecycle of a foundation model, from pretraining and adaptation to deployment, monitoring, and human interaction. This survey presents a unified framework for robustness in foundation models based on three complementary paradigms: a priori robustness, which shapes representations during pretraining; a posteriori robustness, which adapts and aligns models after training; and post hoc robustness, which evaluates and safeguards models during deployment. We introduce primary and secondary robustness as complementary perspectives on the learning problem and use them to analyze self-supervised learning, transformers, multimodal fusion, task-specific adaptation, alignment, representation editing, red teaming, explainability, and uncertainty quantification. We further extend robustness beyond technical model properties to include socio-technical deployment factors such as accountability, fairness, privacy, human-AI interaction, and operational adoption. By organizing existing research through a lifecycle perspective, we show that robust foundation models arise not from a single technique, but from the interaction of learning objectives, adaptation mechanisms, transparency tools, and governance processes that collectively support reliable and trustworthy deployment.",
+   "abstract": "The rapid advancement of Large Language Models (LLMs) has highlighted the importance of ensuring their safety. However, progress in LLM safety alignment is hindered by two limitations: (1) current research mainly focuses on designing safety benchmarks and safety classifiers, with little emphasis on developing training datasets; and (2) existing public safety alignment datasets suffer from limitations, including limited coverage of safety categories, low-quality responses that rely on refusals or evasions, and a monolingual (primarily English) focus. These limitations hinder safety improvements and contribute to an infamous \"alignment tax\". To address these issues, we introduce SafeGuide, a large-scale, high-quality, and bilingual (Chinese-English) dataset designed for LLM safety alignment through Supervised Fine-Tuning. SafeGuide aims to enable models to provide more helpful and constructive positive guidance in response to unsafe queries, rather than issuing simple refusals. We first construct a two-level fine-grained safety taxonomy comprising 10 domains and 56 categories. Based on this, we expand the coverage of data categories using an improved self-instruct method. To ensure high-quality and diverse responses, we utilize a two-stage rejection sampling process guided by a unified 3H (Helpful, Honest, Harmless) Quality Assessment Model. SafeGuide comprises 150,558 samples. Our experiments on Llama-3.1 and Qwen3 demonstrate that fine-tuning on SafeGuide dataset enhances both safety and positive guidance capabilities, while mitigating the alignment tax, and demonstrates generalization to adversarial jailbreak attacks. Our method has been applied in Tencent's safety and trustworthy LLM production environment, demonstrating effective reduction of refusals and improved positive guidance performance. We release the code and data at: https://github.com/qing-yuan233/SafeGuide.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14611",
+   "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
+   "url": "https://arxiv.org/abs/2612.14611",
+   "authors": [
+    "Xi Wang",
+    "Songlei Jian",
+    "Yiming Zhang",
+    "Xiaopeng Li",
+    "Bin Ji",
+    "Ma Jun",
+    "Baosheng Wang",
+    "Jie Yu"
+   ],
+   "label": "arXiv:2612.14611v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "GeoHyper is a proposed jailbreak defense for vision-language models that uses a hypernetwork to generate a per-request LoRA weight update from the joint image-and-text context, constrained to a safety-oriented subspace.",
+    "plain": "Vision-language models are AI systems that read both pictures and text, and attackers can hide harmful requests across both to trick them into answering. The authors first found that these tricks weaken the safety signals that existing defenses rely on. They propose GeoHyper, which builds a small, request-specific adjustment to the model so it refuses harmful inputs while still answering normal ones.",
+    "why": "Jailbreaks that combine image and text are a practical safety concern for deployed AI systems, and the paper reports tests on five models and several attack types. The text reports results only as claims of superior resistance and a better safety-utility balance; without the full experiments, the size and reliability of those gains are not yet clear.",
+    "background": "- Vision-language model (VLM): an AI that takes images and text as input and produces text.\n- Jailbreak: a crafted input meant to make an AI ignore its safety training.\n- Safety alignment: training that makes a model refuse harmful requests.\n- LoRA (low-rank adaptation): a small add-on set of weights that changes a model's behavior without retraining all of it.\n- Hypernetwork: a network that outputs the weights of another network, here producing a LoRA update for each input.\n- Safety-utility trade-off: the tension between refusing harmful requests and remaining helpful on ordinary ones.\n- Refusal redirection: steering the model's internal representations toward refusing when harm is detected.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Despite advances in safety alignment, Vision-Language Models (VLMs) frequently fail to generalize across structurally diverse and evasive attack scenarios. While recent defenses use independently derived safety-reference signals to guide inference-time decisions, they remain vulnerable to diverse jailbreaks. We first conduct an empirical study and discover that complex multimodal attack-context variations significantly weaken the safety-reference signals used for defense decisions, motivating safety interventions derived directly from the joint image--text context rather than from an isolated reference signal. To address this limitation, we propose GeoHyper, the first multimodal jailbreak defense framework that learns to generate an adaptive LoRA update for each request from its full image--text context. GeoHyper learns this mapping through representation-level refusal redirection and benign preservation, while constraining the generated updates to a safety-oriented subspace. Extensive experiments across five VLMs and diverse multimodal jailbreak attacks demonstrate that GeoHyper achieves superior jailbreak resistance over existing defenses, effectively mitigating the safety-utility trade-off and preserving the models' general capabilities.",
    "source": "arxiv"
   },
   {

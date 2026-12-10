@@ -3,48 +3,47 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12382",
-   "title": "On a finite group in which every non-supersolvable maximal subgroup is a QTI-subgroup",
-   "url": "https://arxiv.org/abs/2612.12382",
+   "uid": "arxiv:2612.14909",
+   "title": "Quasi-Noetherian and quasi-Artinian groups",
+   "url": "https://arxiv.org/abs/2612.14909",
    "authors": [
-    "Jiangtao Shi",
-    "Fanghua Li"
+    "Falih A. M. Aldosray",
+    "Ian Stewart"
    ],
-   "label": "arXiv:2612.12382v1",
+   "label": "arXiv:2612.14909v1",
    "primary_category": "math.GR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper characterizes finite groups in which every non-supersolvable maximal subgroup is a QTI-subgroup (one whose subgroups all permute, in a sense, with every other subgroup under a quasi-transitive-type condition), and gives a description for even-order groups under analogous conditions on even-order or non-nilpotent maximal subgroups.",
-    "plain": "This is a pure mathematics paper about finite groups, which are collections of symmetries with a finite number of elements. It asks which groups have a particular property for all of their \"large\" building-block subgroups (those that are maximal and not supersolvable, meaning not built up in a simple layered way). The authors give a full classification of such groups, and a more detailed description for groups of even order.",
-    "why": "Classifying groups by how their maximal subgroups behave is a standard way group theorists learn the overall structure of finite groups. The text does not say what wider applications it has, so its significance beyond this area is unclear from the text alone.",
-    "background": "- Finite group: a finite set of symmetries closed under composition.\n- Subgroup, maximal subgroup: a smaller group inside G that cannot be enlarged within G without becoming all of G.\n- Supersolvable group: a group that can be built from simple pieces in a chain with cyclic-type factors; a weaker form of solvability.\n- Nilpotent group: a group whose structure is a direct product of groups of prime-power order.\n- QTI-subgroup: a subgroup H such that for every subgroup K of G, every subgroup of H permutes-or-behaves-well with K in a defined sense; the exact definition is not given in the text, so consult the paper.\n- Even order: the number of elements is divisible by 2.",
+    "one_liner": "The paper studies quasi-Noetherian and quasi-Artinian groups, defined via chain conditions on normal subgroups, and proves structural results about their radicals, soluble extensions, finite-index normal subgroups, and FC-groups.",
+    "plain": "Mathematicians study groups, which are sets of symmetries with a rule for combining them. This paper looks at a condition on how chains of \"special sub-collections\" (normal subgroups) can behave, a relaxed version of conditions that are already well understood. The authors prove several results about these groups and show that the natural analogues of some theorems for Lie algebras (a related algebraic structure) fail.",
+    "why": "The work extends known results on Noetherian and Artinian groups, and it shows where the parallel with rings and Lie algebras breaks down. It is mainly of interest to specialists in group theory and may connect to structure theory of algebraic objects more broadly; the text does not indicate further applications.",
+    "background": "- Group: a set with an operation obeying basic rules, such as the symmetries of a shape.\n- Normal subgroup: a subgroup that stays unchanged under conjugation by any group element.\n- Noetherian / Artinian: chain conditions saying every ascending (Noetherian) or descending (Artinian) chain of normal subgroups eventually stops.\n- Quasi-Noetherian / quasi-Artinian: the paper's relaxed versions of these conditions.\n- Radical, Fitting subgroup, soluble radical: canonical large normal subgroups that capture a group's \"non-simple\" structure.\n- Prime and semiprime normal subgroups: analogues of prime and semiprime ideals in ring theory.\n- Soluble and finite-by-soluble, soluble-by-finite: group-structure properties built from solvable pieces and finite pieces.\n- FC-group: a group in which every element has finitely many conjugates.\n- Lie algebra: an algebraic structure with a bracket operation, used here only as a comparison point.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We provide a complete characterization of a finite group $G$ in which every non-supersolvable maximal subgroup is a QTI-subgroup. Moreover, we obtain a complete description of a finite group $G$ of even order in which every non-supersolvable maximal subgroup of even order (or non-nilpotent maximal subgroup of even order) is a QTI-subgroup.",
+   "abstract": "We investigate various chain conditions in groups; in particular, quasi-Noetherian and quasi-Artinian groups. These notions generalise the usual Noetherian and Artinian conditions for normal subgroups, and some results are analogous to known theorems about rings and Lie algebras. We establish basic closure properties, study the Fitting and soluble radical, and discuss prime and semiprime normal subgroups. We prove that the radical is the intersection of finitely many prime normal subgroups in both quasi-Noetherian and quasi-Artinian groups; that any soluble extension of a Noetherian group is quasi-Noetherian, with a similar result for quasi-Artinian groups; and that any normal subgroup of finite index in a quasi-Noetherian (respectively quasi-Artinian) group is quasi-Noetherian (respectively quasi-Artinian), analogues of theorems of Wilson for Noetherian and Artinian groups. We give two examples to show that the natural analogues of these theorems for Lie algebras are false. Finally, we prove that for FC-groups the conditions quasi-Noetherian, quasi-Artinian, soluble-by-finite, and finite-by-soluble are equivalent.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12991",
-   "title": "Bijectivity of the antipode and Gorenstein properties of noetherian braided Hopf algebras",
-   "url": "https://arxiv.org/abs/2612.12991",
+   "uid": "arxiv:2612.15392",
+   "title": "First-order criteria for solvability of linear groups",
+   "url": "https://arxiv.org/abs/2612.15392",
    "authors": [
-    "Kuok Fai Chao",
-    "Xinan Dai",
-    "Feng Xu"
+    "Amir Borhani",
+    "Benjamin Martin"
    ],
-   "label": "arXiv:2612.12991v1",
-   "primary_category": "math.QA",
+   "label": "arXiv:2612.15392v1",
+   "primary_category": "math.GR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper studies when the antipode of a noetherian braided Hopf algebra R (realized via bosonization R#K) is bijective and establishes Auslander–Gorenstein and AS-Gorenstein properties of R, with injective dimensions tied to Gelfand–Kirillov dimension.",
-    "plain": "This is abstract algebra about structures that combine multiplication and a symmetry-type rule, called braided Hopf algebras. The authors ask when a key map inside these structures (the antipode) is reversible, and under what finiteness conditions the structure behaves well in terms of \"Gorenstein\" properties, which describe how its modules relate to projective building blocks. The text states conditions under which the answers are yes, but it gives no examples or verification details beyond the statements.",
-    "why": "The results give sufficient conditions under which a fairly broad class of noncommutative algebras has tidy homological behavior, with an explicit dimension formula. Its wider significance depends on the full proofs, which the summary does not show, so its reach beyond this setting is uncertain.",
-    "background": "- Hopf algebra: an algebra with extra structure (comultiplication, antipode) generalizing symmetries of groups.\n- Antipode: a map playing the role of taking inverses; \"bijective\" means it is reversible.\n- Braided / Yetter–Drinfeld module: a generalized notion of symmetry that lets one build a Hopf algebra from a braided one via bosonization (R#K).\n- Noetherian: every chain of ideals stabilizes; a finiteness condition.\n- PI (polynomial identity): the algebra satisfies a polynomial rule as if it were commutative-like.\n- Gorenstein / Auslander–Gorenstein: homological duality conditions on how modules have finite-length projective resolutions.\n- Injective dimension and Gelfand–Kirillov dimension (GK dimension): a measure of \"size\" growth for algebras.\n- Uniform dimension: a finiteness measure for modules.",
+    "one_liner": "The paper gives first-order logical sentences that characterise solvability for linear groups, including a single sentence for linear groups in general, a sentence that works for linear algebraic groups over algebraically closed fields, and negative results for universal sentences and for profinite groups.",
+    "plain": "The paper asks whether \"being solvable\" (a group can be built up step by step from abelian pieces) can be pinned down by a logical rule written in the language of first-order logic. For groups made of matrices (linear groups), the authors show one such rule suffices, and they find a formula that picks out the solvable part of any linear group. They also show that some natural simpler kinds of rule cannot do the job, and that the same fails for a class of profinite groups.",
+    "why": "It connects group theory with model theory, showing how a structural property of groups can be captured by a logical sentence in a uniform way. The text does not indicate applications beyond this logical and algebraic setting, so its wider importance is unclear from the abstract alone.",
+    "background": "- Group: a set with an operation (like multiplication) that is associative, has an identity and inverses; matrices with invertible entries form linear groups.\n- Solvable group: one that can be broken into layers of abelian (commutative) groups; finite groups of this kind are a classical notion.\n- First-order sentence: a logical statement using \"for all\" and \"there exists\" over group elements, with no quantifiers over sets of elements.\n- Axiomatise: find a set of sentences that holds in exactly the groups of a given kind.\n- Centraliser: the set of elements that commute with a given element or subgroup.\n- Universal sentence: a first-order sentence with only \"for all\" quantifiers.\n- Profinite group: a group built as a limit of finite groups, arising in number theory and Galois theory.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Let $R$ be a braided Hopf algebra in the Yetter--Drinfeld category ${}^{K}_{K}\\mathcal{YD}$ of a Hopf algebra $K$ over a field $k$. If both regular $R$-modules have finite uniform dimension, then the antipode of $R$ is bijective whenever the antipode of $K$ is bijective or the $K$-action on $R$ is locally finite. Over an arbitrary $K$, the prebraiding on Yetter--Drinfeld modules with locally finite action is invertible, and finite-dimensional Yetter--Drinfeld modules form a rigid braided monoidal category. If the bosonization $R\\# K$ is noetherian PI, then $R$ is noetherian PI and Auslander--Gorenstein and satisfies the AS-Gorenstein condition both with respect to the augmentation and in the sense of Wu and Zhang. Its left and right injective dimensions equal $\\operatorname{GKdim}_k(R\\# K)-\\operatorname{GKdim}_k K$. When $K$ is finite-dimensional, it suffices to assume that $R$ is noetherian PI; in this case $R$ is also GK-Cohen--Macaulay on both sides. We also establish Auslander--Gorenstein ascent and descent and Ext degree shifts for smash products with polycyclic-by-finite group algebras and enveloping algebras of finite-dimensional Lie algebras.",
+   "abstract": "J. Wilson showed that the first-order sentence $\\psi_{56}$ given by $$ (\\forall g)\\ g\\neq 1 \\implies (\\forall h_1,\\ldots, h_{56})\\,(\\forall k_1,\\ldots, k_{56})\\ \\prod_{i=1}^{56} [g^{h_i}, g^{k_i}]\\neq g $$ axiomatises solvability for the class of finite groups. We prove that solvability is axiomatised for the class of linear groups by a single sentence, and we find a parameter-free formula which characterises the elements of the solvable radical of every linear group. The proof rests on the following result: if $\\Gamma$ is a nonsolvable linear group then, after successively factoring out at most three centralisers of conjugacy classes, we obtain a nontrivial group which is finite and nonsolvable, or has no nontrivial abelian normal subgroups. We prove that $\\psi_{56}$ axiomatises solvability for the class of linear algebraic groups over an algebraically closed field, but that no universal sentence axiomatises solvability for the class of linear groups. We also prove that solvability is not axiomatised for the class of topologically finitely generated profinite groups by any set of sentences.",
    "source": "arxiv"
   },
   {

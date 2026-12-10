@@ -3,57 +3,49 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13565",
-   "title": "W\\\"uNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
-   "url": "https://arxiv.org/abs/2612.13565",
+   "uid": "arxiv:2612.15190",
+   "title": "Pac{\\`i}MT: Advancing Machine Translation for Underserved Eastern Lombard",
+   "url": "https://arxiv.org/abs/2612.15190",
    "authors": [
-    "Ravi Kiran Chikkala",
-    "Jemsungba Walling",
-    "Lennart Keller",
-    "Goran Glava\\v{s}"
+    "Edoardo Signoroni",
+    "Pavel Rychl\\'y"
    ],
-   "label": "arXiv:2612.13565v1",
+   "label": "arXiv:2612.15190v1",
    "primary_category": "cs.CL",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A shared-task submission that fine-tunes Sarvam-30B and Gemma-3-12B with LoRA adapters for direct translation across 12 Indian-language directions, using native scripts, and reports first place in the unconstrained track.",
-    "plain": "This paper is a team's entry in a competition for translating directly between Indian languages, which have far less training data than languages like English. The team tested large language models (AI systems that generate text) in two ways: asking them to translate with a few examples or none, and lightly retraining them on translation data. Their best systems, built on two open models, came out on top in the category that allows retraining.",
-    "why": "Machine translation for under-resourced languages matters for access to information and services in India, and the paper offers a concrete, public recipe with code. The title also points to a cost of romanization (writing languages in Latin letters), but the summary text provided does not show what that finding is, so its significance cannot be judged from this text alone.",
-    "background": "- Machine translation: software that converts text from one language to another.\n- Large language model (LLM): a large AI model trained on text that can generate and translate language.\n- Decoder-only model: a type of LLM that writes text one token at a time.\n- Zero-shot / few-shot prompting: asking a model to do a task with no or a few worked examples, without changing its internal settings.\n- Fine-tuning and LoRA: further training a pretrained model on task data; LoRA does this by updating only a small add-on set of parameters, which is cheaper.\n- Unconstrained track: a shared-task category where any pretrained model may be adapted, as opposed to a restricted category.\n- Native script: writing a language in its own alphabet (e.g., Devanagari), as opposed to romanized Latin spelling.\n- Shared task: a common benchmark competition where teams submit systems scored on the same test data.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models. Within this setting, we evaluate open-source decoder-only large language models (LLMs) using zero-shot and few-shot prompting, as well as LoRA-based fine-tuning approaches. Our submitted systems are based on Sarvam-30B and Gemma-3-12B, fine-tuned jointly across 12 translation directions using native scripts. Our team, W\\\"uNLP, secured first place in the unconstrained track, achieving the best performance across all 12 translation directions. The code for our experiments is publicly available at https://github.com/formallinguist/Icon_2026.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.13684",
-   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-   "url": "https://arxiv.org/abs/2612.13684",
-   "authors": [
-    "Jiaqi Li",
-    "Yutong Bian",
-    "Yanglin Zhang",
-    "Zihao Wang",
-    "Wancheng Niu",
-    "Luoyuan Zhang",
-    "Junjie Ma",
-    "Yingda Shen",
-    "Yuxiang Wang",
-    "Zhizheng Wu"
-   ],
-   "label": "arXiv:2612.13684v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "AmphionLive is an open-source full-duplex voice agent that pairs a fast always-on speech front end with an asynchronous backend LLM for tool calls, releasing a synthetic two-channel dialogue corpus (EmiliaDuplex), 1.7B/4B/9B models, and an agent harness.",
-    "plain": "Most voice assistants take turns: you speak, they wait, then they answer. This paper describes an open system that can listen and talk at the same time, so it can report progress on a longer task, accept interruptions, and take corrections while a background AI model is still working. The authors built a training dataset of about 55.8k hours of generated multilingual two-channel conversation and adapted public text language models into this voice setup.",
-    "why": "The main reported claim is that the 9B model keeps latency low, turns taking natural, and leads other open full-duplex models on tool use in the listed benchmarks; the text does not give the full comparison, so these results need checking against the paper. It may matter for building voice assistants that do real work (such as running code or tools) without going silent, and the release of data, models, and code is useful for others to test that.",
-    "background": "- Full-duplex: speaking and listening at the same time, as in a phone call, rather than alternating turns.\n- LLM (large language model): the text AI system that generates responses.\n- Tool calling: the model triggers outside actions such as running code or looking up information.\n- Barge-in: a user interrupting the system mid-speech.\n- Turn-taking decisions: deciding when to speak, wait, or yield, here made every 80 milliseconds.\n- LoRA: a lightweight way to adapt a large model by training a small add-on, instead of retraining the whole model.\n- Synthetic data: training conversations generated by other systems rather than recorded from people.\n- Benchmarks: standard test suites (e.g., Full-Duplex-Bench, VoiceBench) used to compare models.",
+    "one_liner": "PacìMT is a set of Italian-to-Eastern Lombard machine translation models built from scarce, mostly non-parallel resources, comparing LLM prompting, back-translation, and small trained student models against a fine-tuned NLLB baseline.",
+    "plain": "Eastern Lombard is a regional language spoken in northern Italy that has almost no translated text and no machine translation system, and current AI language models handle it unreliably. The authors built the first Italian-to-Eastern Lombard translators using small sources such as dictionaries, proverbs, a Gospel translation, and about 27,000 untranslated sentences. Small specialized models trained on this data beat the large language model that generated their training data, and two native speakers judged the outputs in line with the automatic scoring.",
+    "why": "It shows a practical route for building translation tools for low-resource languages with little parallel text, using AI-generated and back-translated data. Its relevance beyond this one language is plausible but the text only covers Eastern Lombard and a limited set of features.",
+    "background": "- Machine translation: software that converts text from one language to another.\n- Parallel data: pairs of the same sentence in two languages, used to train translators.\n- Back-translation: translating real text from the target language back into the source language to create synthetic training pairs.\n- Large language model (LLM): a large AI text generator; \"prompting\" means instructing it with written descriptions or example pairs.\n- chrF++: an automatic score that compares character sequences between a system's output and a reference translation; higher is better.\n- ByT5 and NLLB: neural translation models; ByT5 works on individual characters, and NLLB is a large multilingual translation model.\n- Eastern Lombard: a regional Romance language related to Italian, with little written standardization.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $\\tau$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+   "abstract": "Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{\\`i}MT, the first Italian-to-Eastern Lombard machine translation models, from few, readily available data from dictionaries, sayings, a Gospel translation, and 27k untranslated sentences. We compare eight LLMs with seven prompting strategies, and four model types trained on gold data, on our own back-translations, and on translations by the best LLM. Our own back-translation gives most of the gain from authentic text; LLM translations into Lombard add the rest. Two students, ByT5 (60.2 chrF++) and a 23M-parameter character model (58.4), outperform the LLM setup that created their data (57.3), and the character model outperforms a fine-tuned NLLB 27 times its size; the best LLM setup, with examples from the benchmark, reaches 65.0. Two native speakers rank the systems as chrF++ does and cannot distinguish ByT5 from the LLM given benchmark examples. Finally, for the three features we examine, the forms the systems write follow the description given to the LLM, and the students keep them. We release the relevant code, models, and data.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14891",
+   "title": "Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking",
+   "url": "https://arxiv.org/abs/2612.14891",
+   "authors": [
+    "Janek Bevendorff",
+    "Alexandra Kublikova",
+    "Henry Plutz",
+    "Benno Stein"
+   ],
+   "label": "arXiv:2612.14891v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "TraitMark proposes a training-free, post-hoc semantic watermark for existing human-written text, claiming high detection rates, good text quality, robustness, and a theoretically grounded null hypothesis for detection.",
+    "plain": "The paper addresses how to mark text so people can later tell where it came from. Instead of marking only AI output, it proposes adding a hidden signal to genuine human text after it is written. The authors present TraitMark as a method that aims to keep the text readable while still being detectable.",
+    "why": "Watermarks on AI text can be removed and only work for models that use them, so marking human text is an alternative approach that matters for fighting disinformation. The abstract gives only the high-level claims, so how well it performs in practice is not shown in this text.",
+    "background": "- Watermark: a hidden, statistically detectable signal embedded in text that is hard for readers to notice.\n- Generation-time watermark: added while a language model writes text; does not apply to text already written.\n- Post-hoc watermark: added to text after it already exists, such as a finished human-written document.\n- Semantic: works on the meaning of the text rather than only on individual word choices.\n- Training-free: needs no extra model training to apply.\n- Null hypothesis: the default assumption that the text is unmarked; detection tests whether the evidence rejects it.\n- Detection rate and text quality: how often the mark is found, and how natural the marked text still reads.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large language models have increased the need to mark AI-generated text to combat disinformation and other abuses. Watermarking generated text, however, solves only part of the problem, since not all language models are watermarked and watermarks are easy to remove. A better solution to the problem is to mark genuine human text instead. However, that requires embedding a watermark into existing text post hoc. Many suitable text watermarks were proposed before the advent of large language models. Yet, few post-hoc watermarks that use state-of-the-art language technology exist, and generation-time watermarks, while adaptable, are ill-suited to the task. This paper proposes TraitMark, a new training-free and robust semantic post-hoc watermark that combines high detection rates with high text quality and can be detected using a theoretically grounded null hypothesis.",
    "source": "arxiv"
   },
   {

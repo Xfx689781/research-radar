@@ -3,50 +3,47 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13271",
-   "title": "Quantum number based machine learning of observables",
-   "url": "https://arxiv.org/abs/2612.13271",
+   "uid": "arxiv:2612.14467",
+   "title": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
+   "url": "https://arxiv.org/abs/2612.14467",
    "authors": [
-    "Thomas Schnake",
-    "Alastair J. A. Price",
-    "O. Anatole von Lilienfeld"
+    "Yongxian Wu",
+    "Junhao Liu"
    ],
-   "label": "arXiv:2612.13271v1",
-   "primary_category": "physics.chem-ph",
+   "label": "arXiv:2612.14467v1",
+   "primary_category": "q-bio.BM",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes symmetry-based quantum numbers (SQNs) to label diabatic electronic states so that machine-learning models can predict energies and forces across state crossings, and reports error reductions in several test systems.",
-    "plain": "Molecules and materials often have properties that jump or bend sharply when two quantum states cross, which makes them hard for machine learning models to predict smoothly. The authors use labels taken from the symmetry of each state, called quantum numbers, to keep track of which state is which, instead of relying on wavefunction overlap calculations that are costly and sometimes ill-defined. Adding these labels to a mixture-of-experts style model reduced prediction errors, according to the authors, across the test cases they describe.",
-    "why": "Learned models of quantum chemistry are increasingly used to replace expensive calculations, and handling state crossings is a known obstacle. The text reports large error reductions on a particle-in-a-box problem, benzene and BN-doped derivatives, and a cis-2-butene reaction path, but the abstract gives only a summary, so how broadly the approach generalises is not established here.",
-    "background": "- Schrödinger equation: the basic equation whose solutions give a system's allowed energy states and wavefunctions.\n- Quantum numbers: labels (often from symmetry) that identify each solution.\n- Diabatic states: idealised electronic states that keep their identity through a crossing, as opposed to adiabatic states that swap character and produce kinks.\n- Machine learning potentials: models trained on calculated energies and forces to predict them quickly for new geometries.\n- Expert mixture models: systems that route each input to specialised sub-models.\n- Wavefunction overlap tracking: a standard but expensive way to follow a state through changing geometry.",
+    "one_liner": "DynaPB trains a learned correction on top of generalized Born solvent models, using Poisson-Boltzmann solutions for protein structures and GB-sampled conformations, so that conformational energy differences and forces track Poisson-Boltzmann more closely in molecular dynamics.",
+    "plain": "Simulations of proteins in water need a fast way to estimate how the surrounding solvent affects the molecule's energy. The accurate method, Poisson-Boltzmann, is too slow to run at every step, so faster approximations are used, but they can be inaccurate. This paper shows that a learned model trained only on single structures does not beat the faster approximation at comparing energies between shapes, and it proposes a model trained on sampled shapes that does.",
+    "why": "Molecular dynamics depends on energy differences and forces rather than absolute energies of single snapshots, so the paper targets the quantity that actually drives simulations. The reported speedup and energy conservation in short runs suggest practical value for implicit-solvent simulation, though the text does not establish performance beyond the 14 test systems described.",
+    "background": "- Poisson-Boltzmann (PB): a physics equation giving the electrostatic energy of a molecule in a salty solvent; accurate but computationally expensive.\n- Generalized Born (GB): a cheaper approximation to PB used in simulations; many variants exist.\n- Implicit solvent: representing water as a continuous background rather than individual molecules.\n- Molecular dynamics: computer simulation of how atoms move over time by repeatedly computing forces from energies.\n- Conformation: a particular 3D shape a molecule can adopt.\n- Energy conservation: in a good simulation without external input, total energy should stay roughly constant; drift signals numerical errors.\n- Generalization: performance on systems not seen during training, as tested here.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Quantum numbers specify the various solutions to Schr\\\"odinger's equation. Yet their use in common machine learning (ML) electronic ground-state models has remained elusive despite molecular and materials properties exhibiting kinks or discontinuities whenever diabatic quantum states cross spontaneously. We introduce symmetry-based quantum numbers (SQN) in order to identify diabatic states which render the prediction of quantum properties learnable by virtue of guaranteed smoothness. Molecular energies and forces along relevant distortion vectors can be tracked more effectively with SQNs than with more conventional complex, costly, and sometimes ill-defined wavefunction overlap tracking. Inclusion of SQN in expert mixture ML models reduces prediction errors by several orders of magnitude across various downstream learning tasks. We demonstrate the applicability of this approach for excited states of a particle in a box, for molecular orbital energies and forces in benzene and its BN-doped derivatives, and for ground and excited states along the [2+2] condensation reaction path of cis-2-butene.",
+   "abstract": "Solving the Poisson-Boltzmann (PB) equation at every step of molecular dynamics is too costly, so implicit-solvent simulations typically use generalized Born (GB) approximations. Learned models predict PB energies of single structures, but dynamics depends on energy differences between conformations and on forces. Agreement on single structures is not enough: models trained on them were not closer to PB than GB in conformational energy differences on any of 14 test peptides and proteins. DynaPB instead anchors a learned correction on GB and trains it on PB solutions for protein structures and GB-sampled conformations. On the same systems, none seen in training, it was closer to PB than each of 11 GB variants in conformational energy differences and forces, conserved energy in short simulations and, on a GPU, was a median of 417 times faster per evaluation than serial PB on one CPU core.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.13326",
-   "title": "cp2k-rs: Easy, idiomatic Rust and Python access to CP2K and its electronic-structure quantities",
-   "url": "https://arxiv.org/abs/2612.13326",
+   "uid": "arxiv:2612.14894",
+   "title": "Molecules in Neutron-Star Magnetic Fields from a Magnetic Green's Function in Multiresolution Analysis",
+   "url": "https://arxiv.org/abs/2612.14894",
    "authors": [
-    "Nils Holle",
-    "Riccardo Mazzarello",
-    "Thomas D. K\\\"uhne",
-    "Martin Salinga"
+    "Armen Harutyunyan",
+    "Florian A. Bischoff"
    ],
-   "label": "arXiv:2612.13326v1",
-   "primary_category": "cond-mat.mtrl-sci",
+   "label": "arXiv:2612.14894v1",
+   "primary_category": "physics.chem-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "cp2k-rs is a Rust library with Python bindings and an ASE calculator that wraps the CP2K atomistic simulation package, making it easier to install and run, and exposing electronic-structure quantities such as electron density, orbital coefficients, HOMO-LUMO gaps, atomic charges, and overlap and Kohn-Sham matrices at Gamma and arbitrary k-points.",
-    "plain": "CP2K is a widely used free program for simulating how atoms and molecules behave, but it is hard for newcomers to install and use. This paper describes cp2k-rs, a wrapper that can be installed with one pip command and that gives Python and Rust programs direct access to CP2K's results, including internal electronic quantities that normally require editing CP2K's own code. The text describes what the tool offers; it does not report new scientific findings or benchmarks.",
-    "why": "The main value is practical: it lowers the barrier to using a large simulation package and gives scripted access to quantities that would otherwise need changes to the source code. Its impact on research outcomes is not shown in the text, which contains no performance or validation results.",
-    "background": "- Atomistic simulation: computing how atoms move and interact using physics-based models.\n- Density functional theory (DFT): a common quantum-mechanical method for estimating electron distribution and energy in molecules and solids.\n- Electron density and molecular orbitals: descriptions of where electrons are likely to be and the wavefunctions they occupy.\n- HOMO-LUMO gap: the energy difference between the highest occupied and lowest unoccupied orbitals, related to how a material absorbs light and conducts electricity.\n- k-points: sample points in the reciprocal space of a periodic crystal, used to model repeating solids.\n- ASE (Atomic Simulation Environment): a Python toolkit that gives a common interface to many simulation codes.\n- Rust and Python bindings (PyO3): Rust is a programming language valued for memory safety; bindings let Python call Rust code.",
-    "difficulty": "intermediate",
+    "one_liner": "A multiresolution-analysis Green's function method for Hartree–Fock calculations extends electronic-structure treatment of H2 and H3 molecules to neutron-star-strength magnetic fields (above 10^12 G), with several Green's function kernel choices compared for gauge-origin invariance.",
+    "plain": "The paper asks how molecules behave when placed in extremely strong magnetic fields, like those near neutron stars, where ordinary calculation methods break down. The authors use a new mathematical technique based on multiresolution analysis, which represents functions at several zoom levels, to compute the electronic structure of hydrogen molecules (H2 and H3) across a wide range of field strengths. They report that their results reach micro-Hartree accuracy and that the energies do not depend on the choice of coordinate origin, though the text does not give a broader verdict on the physics.",
+    "why": "Molecules in strong fields matter for modelling neutron-star atmospheres and spectra, and the paper claims to extend the feasible field strengths by several orders of magnitude. The text does not show how these results compare with other methods or observations, so their wider significance for astrophysics is not established here.",
+    "background": "- Molecules are bound groups of atoms whose electrons are described by quantum mechanics.\n- Hartree–Fock is a standard approximate method that treats each electron as moving in the average field of the others.\n- A magnetic field changes how electrons move; the kinetic-energy term includes the vector potential A, which depends on the choice of coordinate origin (gauge).\n- A Green's function is a mathematical tool that solves an equation by inverting an operator; here it inverts the magnetic kinetic energy.\n- Multiresolution analysis (MRA) represents functions with adjustable precision across scales, giving a controlled accuracy threshold.\n- B0 is the atomic unit of magnetic field strength (about 2.35 × 10^5 T); 10^12 G is about 425 B0.\n- Neutron stars have surface fields around 10^12 G and above, which is why such fields are of astrophysical interest.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "CP2K is a widely used open-source package for atomistic simulation, ranging from density functional theory and post-Hartree-Fock methods to tight binding, classical force fields and QM/MM. However, this breadth comes with demanding installation and usage, in particular for newcomers. Here, we present cp2k-rs, a safe, native Rust interface to CP2K together with Python bindings built with PyO3 and an Atomic Simulation Environment (ASE) calculator. It installs through a single pip command, fetches a pre-built, self-contained worker binary on first use, and requires only a minimal set of system libraries. As CP2K runs in this separate worker, its failures become typed errors in the calling program. Beyond energies, forces, and the stress tensor, cp2k-rs exposes derived electronic-structure quantities: the electron density, molecular-orbital coefficients, HOMO-LUMO gaps, atomic charges, and the atomic-orbital overlap and Kohn-Sham matrices, at Gamma and at arbitrary k-points. It thus lowers the entry barrier for newcomers while giving experienced users a scriptable route to quantities that would otherwise require modifying CP2K itself.",
+   "abstract": "The electronic structure of molecules in a magnetic field of more than $B=10^{12}\\,\\text{G} = 425\\,B_0$ is computed using a new Green's function approach in multiresolution analysis (MRA) in the Hartree--Fock formalism, extending the treatable field strengths by several orders of magnitude. No specific structure or orientation, e.g. along the magnetic field, of the molecule is required. The results are shown to have \\si{\\micro\\hartree} accuracy. We determine the potential energy surface of triplet $\\mathrm{H}_2$ at $1$, $10$, and $100\\,B_0$ and the equilibrium geometries of quartet $\\mathrm{H}_3$ from $1$ to $1000\\,B_0$. The Green's function ansatz inverts the magnetic kinetic energy $\\pi^2/2m$ with $\\pi = p + eA$ to solve the integral Hartree--Fock equation. Different kernels for the Green's function are derived and discussed: the bound-state Helmholtz kernel inverts on only the canonical kinetic energy operator $p^2/2m$, the Mehler kernel includes the diamagnetic, harmonic potential, and two magnetic kernel variants also include the Zeeman term. All kernels give gauge-origin invariant energies up to the precision threshold of MRA.",
    "source": "arxiv"
   },
   {

@@ -3,59 +3,53 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12673",
-   "title": "Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition",
-   "url": "https://arxiv.org/abs/2612.12673",
+   "uid": "arxiv:2612.13859",
+   "title": "A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels",
+   "url": "https://arxiv.org/abs/2612.13859",
    "authors": [
-    "Donghang Wu",
-    "Yizhou Peng",
-    "Aulia Adila",
-    "Kunat Pipatanakul",
-    "Anocha Sutaveephamochanon",
-    "Yixian Tan",
-    "Jonathan Heng",
-    "Eng-Siong Chng"
+    "Elias Naske",
+    "Ling Sun",
+    "Ben Glidden",
+    "Shuju Shi"
    ],
-   "label": "arXiv:2612.12673v1",
+   "label": "arXiv:2612.13859v1",
    "primary_category": "eess.AS",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "RSI-ASR proposes an iterative self-training loop in which a speech recognizer re-decodes unlabelled audio with domain-dictionary candidates, keeps high-confidence corrections as pseudo-labels, masks unresolved words in the training loss, and repeats the process over rounds.",
-    "plain": "Speech recognition software often mishears words, especially specialized terms in fields like medicine or law. This paper asks whether a recognizer can improve itself using only raw, unlabelled recordings, without help from other AI systems or human-written transcripts. The method checks its own uncertain words against a list of domain terms, keeps the corrections it is confident about, ignores the rest during training, and then repeats the cycle.",
-    "why": "Most ways of improving a recognizer for a new domain need either labelled data or extra models to filter errors, which are costly. The text reports consistent gains across four models and two domains, but the summary gives no details on the datasets, the size of the gains beyond the stated range, or how well the approach holds up over many rounds, so its wider significance is unclear.",
-    "background": "- Automatic speech recognition (ASR): software that converts spoken audio into text.\n- Word error rate (WER): the share of words transcribed wrongly; a lower number is better. A \"percentage point\" is the difference between two such rates.\n- Pseudo-label: a transcript produced by the model itself, treated as if it were correct for training.\n- Self-training / recursive self-improvement: a model learns from its own outputs, and the process is repeated so each round builds on the last.\n- Domain dictionary: a list of specialized words used to suggest likely corrections.\n- Masking in the training loss: telling the training process to skip uncertain words so they do not teach wrong answers.\n- Decoding: the step where a model turns audio into its most likely word sequence.",
+    "one_liner": "A systematic benchmark of TDT and RNN-Transducer speech recognizers, fine-tuned with LoRA or full fine-tuning plus multi-task learning on etiology and severity labels, evaluated on dysarthric speech from the Speech Accessibility Project across five etiologies.",
+    "plain": "Speech recognition software that turns spoken words into text works well for typical speech but often struggles with speech affected by motor disorders, such as after a stroke or with Parkinson's disease. This study tests two recognition designs on recordings from people with five such conditions, and tries training them with extra labels about the speaker's condition and how severe the speech problem is. The best setup lowered the word error rate from 22.78% to 15.54%, and the authors also examine where the remaining errors occur.",
+    "why": "Speech recognition is often most needed by people whose speech is hardest for it to understand, so the gap matters for assistive tools. The paper's error breakdown by condition and severity, and its check on typical speech, may help guide future accessible speech systems, though the text alone does not show how well these gains would hold in real use.",
+    "background": "- Automatic speech recognition (ASR): software that converts speech to text.\n- Word error rate (WER): share of words wrongly transcribed (substitutions, deletions, insertions); lower is better.\n- Dysarthria: slurred or hard-to-control speech caused by weakened or uncoordinated muscles.\n- Etiology: the underlying cause of a condition (here ALS, cerebral palsy, Down syndrome, Parkinson's, stroke).\n- Transducer models (TDT, RNN-T): neural network designs that map audio directly to text sequences.\n- Fine-tuning: further training a pre-trained model on new data; LoRA is a cheaper variant that adjusts only a small set of added parameters.\n- Multi-task learning: training one model on several related goals at once.\n- Speech Accessibility Project: a dataset of recordings from people with speech disorders.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "An ideal speech recognizer should get better at listening by listening in the domain it serves. The key is to independently detect its own errors and learn to avoid repeating them in future transcriptions. To this end, we introduce RSI-ASR to investigate whether an automatic speech recognition (ASR) model can achieve recursive self-improvement (RSI) from unlabelled speech without relying on external models for data filtering or training supervision. Specifically, RSI-ASR builds on the ability of an ASR model to recover words it initially misrecognized when given plausible alternatives. With candidates from a domain dictionary, the model re-decodes the original audio, replaces uncertain words with high-confidence corrections, and masks unresolved words in the training loss. The model trained on these refined pseudo-labels then detects and corrects errors in the next round. Experimental results show that RSI-ASR consistently improves recognition across four ASR models and two distinct domains. Without dictionary assistance at inference time, RSI-ASR reduces word error rate by 3.61--10.24 percentage points compared with the original models using dictionary-assisted decoding.",
+   "abstract": "Automatic speech recognition (ASR) has achieved remarkable accuracy on typical speech. However, performance degrades substantially for speakers with motor speech disorders. This performance gap directly limits the assistive and downstream applications where ASR is needed most. In this work, we present a systematic study of ASR for dysarthric speech using the Speech Accessibility Project dataset, which contains speech from five etiologies: amyotrophic lateral sclerosis (ALS), cerebral palsy, Down syndrome, Parkinson's disease, and stroke. We evaluate two architectures, Token-and-Duration Transducers (TDT) and RNN-Transducers (RNNT), under both low-rank adaptation and full fine-tuning, augmented with multi-task learning over etiology and predicted severity labels to capture different populations alongside speech intelligibility and naturalness. Our best system achieves a word error rate (WER) of 15.54%, representing a 31.8% relative reduction from the 22.78% pre-trained baseline. Beyond benchmark performance, we conduct a detailed error analysis across disorder etiologies and severity levels, examining WER with and without disfluencies, frequent confusion pairs, insertion and deletion errors, as well as performance degradation on typical speech. These analyses provide diagnostic insight into how different approaches generalize across speaker populations, illuminating practical directions for future work on accessible ASR.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12166",
-   "title": "Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions",
-   "url": "https://arxiv.org/abs/2612.12166",
+   "uid": "arxiv:2612.14803",
+   "title": "VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition",
+   "url": "https://arxiv.org/abs/2612.14803",
    "authors": [
-    "Yijie Li",
-    "Xinyu Liang",
-    "Pol Grau Jurado",
-    "Fredrik Cumlin",
-    "Christoffer Ottersten",
-    "Victor Ungureanu",
-    "Christian Schuldt",
-    "Saikat Chatterjee"
+    "Mingjie Chen",
+    "Hengyao Bao",
+    "Xiao Li",
+    "Yuanzhong Zheng",
+    "Youhai Jiang",
+    "Xuemin Zhao"
    ],
-   "label": "arXiv:2612.12166v1",
-   "primary_category": "eess.AS",
+   "label": "arXiv:2612.14803v1",
+   "primary_category": "cs.SD",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes an automated pipeline that builds a large synthetic, multilingual speech quality dataset (AutoSQA-1k) with pseudo-labels from pretrained models and LLM-written descriptions, then fine-tunes an audio language model on it and reports gains in Pearson correlation on six unseen human-rated datasets.",
-    "plain": "Judging how good a recording of speech sounds usually requires people to listen and rate it, which is slow and expensive. This paper builds a large collection of speech clips automatically: it adds controlled distortions such as noise, uses existing rating models to label them, and has a language model write plain-language descriptions of the problems. Training an audio AI model on this automatically built data improved how well its scores matched human ratings on six other datasets it had not seen.",
-    "why": "Speech quality checks matter for calls, streaming, and speech technology, and describing the problem in words (not just a number) can help people act on it. The text suggests the approach could make such assessment cheaper to scale, but it does not show how well it works beyond the reported test sets.",
-    "background": "- Speech quality assessment (SQA): automatically predicting how good speech sounds, usually matching average human ratings.\n- Pearson correlation coefficient (PCC): a score from -1 to 1 measuring how closely predictions track human ratings; higher is better.\n- Audio language model: an AI model that takes sound as input and produces text output.\n- Pseudo-labels: labels produced by a model rather than by people; they can be noisy.\n- Synthetic degradation: deliberately adding noise or distortion to clean speech so the true problem is known.\n- Fine-tuning: further training an existing model on a specific dataset.\n- QualiSpeech: a human-annotated speech quality dataset used here as the comparison baseline.",
+    "one_liner": "The paper releases two sub-30M-parameter open-weight streaming/offline Zipformer transducer ASR models (Chinese and English), a 1,246-hour Chinese-English benchmark called Open VN, and on-device speed profiles across six phones.",
+    "plain": "Most speech-to-text systems either run in the cloud, which costs money and needs an internet connection, or are too large for phones, and the standard tests mostly use clean, read-aloud speech. This paper presents two small models, one for Mandarin Chinese and one for English, that can transcribe as you speak or after a full recording. The authors report that these small models score better than several larger systems on their own mixed-condition benchmark, and that they run faster than real time on six tested phones.",
+    "why": "Small models that work offline on cheap phones could matter for privacy and for users without reliable connectivity, and a benchmark that includes noisy, accented, code-switched and child or senior speech widens how such systems are judged. The results are self-reported by the authors, and the comparisons depend on their own benchmark, so independent checks would be needed before drawing firm conclusions.",
+    "background": "- ASR (automatic speech recognition): software that turns spoken audio into text.\n- WER / CER: word or character error rate; the share of words or characters transcribed wrongly, so lower is better.\n- Streaming vs. offline: streaming transcribes live with little delay (here 0.96 s of look-ahead); offline processes a whole recording at once and is usually more accurate.\n- Transducer / Zipformer: a neural network architecture commonly used for streaming speech recognition.\n- Parameters (e.g., 28M): the number of learned weights in the model; 28M means about 28 million, far smaller than the 1B+ models compared.\n- Real-time factor: processing speed relative to audio length; faster than real time means a minute of speech is processed in under a minute.\n- Quantization: storing model weights at lower numerical precision (e.g., 8-bit) to make them smaller and faster.\n- Code-switching: mixing two languages within one utterance.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Descriptive speech quality assessment (SQA) bridges numerical ratings with natural-language reasoning but is severely constrained by the cost of human annotation. To overcome this scalability limit, we introduce an automated dataset construction framework, leveraging controlled synthetic degradations, multi-dimensional pseudo-labeling via pretrained SQA models, and LLM-driven text generation. Using this framework, we create AutoSQA-1k, a 1,000-hour multilingual dataset comprising 246k speech clips. We validate this dataset by fine-tuning a large audio language model and compare it against the human-annotated QualiSpeech baseline. Results show that training on AutoSQA-1k yields absolute Pearson correlation coefficient (PCC) gains of 0.055 to 0.312 across six unseen human-rated datasets. Further, our experiments suggest improvement in noise and distortion detection, as well as interval of occurrence.",
+   "abstract": "Automatic speech recognition (ASR) faces a dual divide in deployment and evaluation: cloud APIs incur recurring costs and require connectivity, server-scale models exceed mobile budgets, and mainstream benchmarks and compact models remain skewed toward clean read speech -- leaving noisy, far-field, accented, code-switched, and child/senior speech underserved. We show that sub-30M models can narrow this gap across diverse real-world domains while running faster than real time even on budget phones. We make three contributions: (1) we release VoxNexus-ASR-zh-28M-v1 and VoxNexus-ASR-en-24M-v1, open-weight Zipformer transducers supporting 0.96 s causal streaming and offline decoding from one set of weights; (2) we open-source Open VN, a unified Chinese Mandarin and English ASR benchmark (47 components, 1,246 h) scoring 115 streaming and offline configurations across on-device, server-scale, and cloud systems; and (3) we profile on-device efficiency across six phones down to a 2 GB, 32-bit entry device. On Open VN, our models reach 12.76% Chinese Mandarin CER and 13.09% English WER in 0.96 s streaming -- beating 154M X-ASR (0.96 s), 809M Whisper large-v3-turbo, and 4.4B X2Streaming-ASR (0.08 s) -- and 11.35% / 11.81% offline (also beating 980M Canary-1B-v2 on English), with the widest gains outside clean read speech. On the seven public Open ASR Leaderboard sets, VoxNexus-ASR-en-24M-v1 reaches 8.03% offline (9.00% streaming) WER, beating Whisper large-v3-turbo while rivaling Canary-1B-v2. Across all six phones, quantized exports run faster than real time on open-source runtimes, while the VoxNexus-proprietary engine reaches 7.5-185x real time with sub-second English first-word latency. Models (ONNX and 8-bit MNN): https://huggingface.co/collections/voxnexusai/voxnexus-asr Open VN benchmark: https://github.com/VoxNexusAI/voxnexus-asr-bench",
    "source": "arxiv"
   },
   {

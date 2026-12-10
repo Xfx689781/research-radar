@@ -3,51 +3,47 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13037",
-   "title": "New Results on Codes Derived from $n$ vs. the Rest-Type Binary Classifiers Used for ECOC Methods",
-   "url": "https://arxiv.org/abs/2612.13037",
+   "uid": "arxiv:2612.14170",
+   "title": "Efficient Mismatch-Tolerant Coding for Model-Driven Compression",
+   "url": "https://arxiv.org/abs/2612.14170",
    "authors": [
-    "Shigeichi Hirasawa",
-    "Gendo Kumoi",
-    "Hideki Yagi",
-    "Manabu Kobayashi",
-    "Toshiyasu Matsushima"
+    "Aviv Adler",
+    "Jennifer Tang"
    ],
-   "label": "arXiv:2612.13037v1",
+   "label": "arXiv:2612.14170v1",
    "primary_category": "cs.IT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Constructs and analyzes nonlinear, equidistant, mostly constant-weight codes (called nvR codes) from \"n vs. the rest\" binary classifiers for M-class ECOC, including concatenation across n and a minimum-distance optimality claim for a family of them.",
-    "plain": "Computer systems that must sort items into many categories often break the job into many yes/no questions, and a code table decides which questions each category answers. This paper studies one family of such tables, built from questions of the form \"is it class n, or one of the rest?\" It gives a recursive way to build the tables and reports their structural properties and error-tolerance.",
-    "why": "The work sits in coding theory and matters for error-correcting output codes, a method for multi-class machine learning. The text claims a family of these codes maximizes minimum distance among valid tables of the same size, but the summary does not show the proofs or comparisons, so the strength of the performance claims is hard to judge from this text alone.",
-    "background": "- Error-correcting code: a set of codewords (rows of a table) whose differences let you detect and fix errors.\n- Codeword table (M x N): M classes as rows, N binary classifiers as columns; each row is a class's code.\n- ECOC: a machine-learning method that trains one yes/no classifier per column and assigns a class by the nearest codeword.\n- n vs. the rest: a classifier that separates a group of n classes from all others.\n- Minimum distance: the smallest number of positions where two codewords differ; larger means more error tolerance.\n- Equidistant: every pair of codewords differs in the same number of positions.\n- Constant-weight: every codeword has the same number of 1s.\n- Nonlinear: the codewords are not closed under bitwise addition, unlike linear codes.",
+    "one_liner": "The paper generalizes PMATIC, a mismatch-robust interval coding framework, so that tighter theoretical bounds can guide design and parameter choice for model-driven compression that tolerates small prediction differences between encoder and decoder.",
+    "plain": "Compression programs that use a learned predictor, such as a large language model, can fail to decompress if the encoder and decoder machines compute slightly different predictions. This paper builds on an earlier method, PMATIC, that is designed to keep working when such small differences occur. The authors describe a more general version that can use tighter theory and more flexible parameter tuning, and they report that it improves compression efficiency and robustness.",
+    "why": "Using modern predictive models for compression only works reliably if both sides agree exactly, so tolerating small mismatches matters for practical deployment. The text does not give the size of the gains or the experimental setup, so the scale of the improvement cannot be judged from this excerpt alone.",
+    "background": "- Lossless compression: shrinking data so it can be restored exactly.\n- Predictive coding: a model guesses the next symbol, and a coder spends fewer bits on likely symbols.\n- Arithmetic/interval coding: encodes a message as a sub-range of numbers, with sub-range sizes set by the predicted probabilities.\n- Model non-determinism: the same model can give slightly different probabilities on different hardware, which can break decoding.\n- PMATIC: the prior framework (Adler & Tang, 2026) that handles bounded prediction mismatch.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Consider a method to solve the $M$-value ($M \\ge 3$) classification problem by introducing the concept of error-correcting codes, known as the ECOC (Error-Correcting Output Codes) method using $N$ binary $n$ vs. the Rest-type classifiers. Codes obtained utilizing an $M \\times N$ codeword table are called $n$vR codes. We give a recursive construction of their codeword tables and show that the resulting codes are nonlinear, equidistant, and constant-weight except when $n = M/2$ ($M$: even). We further show that concatenating the codeword tables of $n$vR codes for distinct $n$ preserves these properties as well as the validity for ECOC, and that a family of the resulting codes maximizes the minimum distance among all valid codeword tables of the same size. We evaluated the properties of these codes, in particular their minimum distance and asymptotic distance properties, and found that the $n$vR codes have many interesting properties. We conclude that they have excellent performance.",
+   "abstract": "A central insight in lossless data compression is the close connection between probabilistic next- symbol prediction and efficient sequence com- pression, whereby predictive models can be com- bined with classical coding techniques to achieve strong compression performance. Applying this approach with powerful modern learned mod- els, such as LLMs, has been shown to achieve markedly better compression than traditional techniques across a wide range of domains. However, significant practical challenges remain, including model non-determinism, in which a model produces different predictions on differ- ent machines despite identical parameters and in- puts; such mismatches between the encoder and decoder can lead to complete decoding failure. Probability Matching Interval Coding (PMATIC) was recently introduced as a drop-in framework for mismatch-robust coding and shown to enable reliable compression and decompression in the presence of bounded prediction mismatch (Adler & Tang, 2026). In this work, we present a gen- eralization of PMATIC that allows the incorpo- ration of tight theoretical results into the design and more flexible parameter optimization, result- ing in substantial improvements in compression efficiency and robustness.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.12197",
-   "title": "Ultra-Low-Rate Semantic Text Compression with Anchored Language Models",
-   "url": "https://arxiv.org/abs/2612.12197",
+   "uid": "arxiv:2612.14552",
+   "title": "Optimal compression for remote qubit gates",
+   "url": "https://arxiv.org/abs/2612.14552",
    "authors": [
-    "Jinheng Zhang",
-    "Tara Javidi",
-    "Shirin Saeedi Bidokhti"
+    "Yuxiang Yang",
+    "Jinzhao Wang"
    ],
-   "label": "arXiv:2612.12197v1",
-   "primary_category": "cs.IT",
+   "label": "arXiv:2612.14552v1",
+   "primary_category": "quant-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes ACSLM, a two-stage semantic text compression scheme that sends a few anchor tokens to condition a shared masked language model, then selects a shared-randomness candidate reconstruction via an entropy-coded index, evaluated on WikiText and Europarl with embedding cosine similarity and bidirectional entailment.",
-    "plain": "This paper looks at how to send the meaning of a sentence using very few bits, without needing the exact wording to arrive intact. The sender first transmits a handful of key words and where they belong, and both sides use a shared text-generating model to build the same set of candidate sentences. The sender then only needs to name which candidate best matches the original in meaning, and the authors report that this improves meaning preservation at the lowest data rates compared with existing methods.",
-    "why": "Compressing for meaning rather than exact wording is a different goal from classic lossless or lossy coding, and it may matter for low-bandwidth communication and semantic communication research. The text gives only the abstract, so the size of the gains and how well they hold beyond the two corpora tested are not clear from it.",
-    "background": "- Rate: average number of bits sent per sentence or word; \"ultra-low rate\" means very few bits.\n- Semantic compression: the receiver must recover the meaning, not the exact text.\n- Channel simulation: a method where sender and receiver share random numbers so the sender can point to a sample drawn from a target distribution by sending only its index.\n- Shared randomness: both sides generate the same random candidates from a common seed.\n- Masked language model: a neural network that predicts hidden words from surrounding context.\n- Entropy coding: compressing the index so frequently chosen candidates cost fewer bits.\n- Cosine similarity on embeddings: compares sentence meaning vectors; bidirectional entailment checks whether each sentence logically implies the other.",
+    "one_liner": "The paper determines the optimal leading-order communication cost (3 log2 n qubits with interleaved communication, 7/2 log2 n without) for remotely implementing n parallel black-box queries to an unknown qubit gate U, a task called remote qubit gate compression.",
+    "plain": "Two labs are involved: Alice has an unknown quantum operation she wants applied, and Bob owns a device that performs that operation and can use it only as a black box. The paper asks how few quantum bits must be sent between them for Bob to run n uses of the device on Alice's behalf. The stated result is that the optimal cost grows like 3 log2 n qubits if the labs may talk between uses, and (7/2) log2 n qubits if they may not.",
+    "why": "It gives exact leading-order costs for a basic communication task in quantum computing and sensing, so it sets a benchmark for how efficiently remote quantum devices can be shared. The text does not say what practical systems it would affect, so its wider significance is uncertain.",
+    "background": "- Qubit: the quantum analogue of a bit; the basic unit of quantum information.\n- Quantum gate: a quantum operation (a unitary U) applied to qubits.\n- Black-box query: using a device that performs U without seeing how U is built.\n- Communication cost: the number of qubits sent between the two parties.\n- Leading-order cost: the dominant term as n grows large, here proportional to log2 n, ignoring smaller terms.\n- Information theory: the mathematical study of how much information can be stored, sent, and processed.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study semantic text compression in the ultra-low-rate regime, where the decoder need not reproduce the source sentence exactly but should preserve its meaning under a semantic similarity measure. We propose Anchored Channel Simulation with Language Models (ACSLM), a two-stage compression scheme that extracts a compact anchor description for shared candidate reconstructions generation. The encoder first transmits selected anchor tokens and their positions, which condition a shared masked language model and concentrate the candidate-generation distribution around the semantic neighborhood of the source sentence. The encoder and decoder then generate a common finite pool of candidate reconstructions using shared randomness, and the encoder transmits an entropy-coded index identifying the candidate that best balances a tradeoff between rate and similarity. We evaluate the resulting rate--semantic-quality tradeoffs on WikiText and European Parliament corpora using embedding-based cosine similarity and bidirectional entailment as semantic quality metrics. Our results show that ACSLM substantially improves semantic quality especially at the ultra-low-rate regime compared with existing works.",
+   "abstract": "In quantum sensing or computing, it is a fundamental task for Alice, who holds an unknown input, to request the action of a quantum device from a remote party, Bob, with the goal of minimizing the total communication cost. We consider the task of remote qubit gate compression, where Alice's request is $n$ parallel queries of the device, which implements the same unknown qubit gate $U$ in each query, and Bob makes exactly $n$ black-box queries to $U$. We show that the optimal leading-order cost is $3\\log_2 n$ qubits when the laboratories can communicate in between queries and $(7/2)\\log_2 n$ otherwise.",
    "source": "arxiv"
   },
   {

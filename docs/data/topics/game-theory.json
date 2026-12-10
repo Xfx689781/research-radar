@@ -3,48 +3,54 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13114",
-   "title": "The Complexity of Computing a Unique Nash Equilibrium",
-   "url": "https://arxiv.org/abs/2612.13114",
+   "uid": "arxiv:2612.15114",
+   "title": "Tight Approximation Bounds for Clock Auctions",
+   "url": "https://arxiv.org/abs/2612.15114",
    "authors": [
-    "Abheek Ghosh",
-    "Paul W. Goldberg",
-    "Alexandros Hollender"
+    "Mahyar Afshinmehr",
+    "Josh Ascher",
+    "Arash Ashuri",
+    "Vasilis Gkatzelis",
+    "Pouria Mahmoudkhan",
+    "Aviad Rubinstein",
+    "Daniel Schoepflin"
    ],
-   "label": "arXiv:2612.13114v1",
-   "primary_category": "cs.CC",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "The paper shows that computing the Nash equilibrium of a two-player game (bimatrix game) promised to have exactly one equilibrium is UPPAD-complete, i.e., polynomial-time equivalent to the Unique-End-of-Line problem, via a parsimonious reduction from End-of-Line.",
-    "plain": "The paper looks at a standard puzzle in game theory: finding a stable strategy profile (a Nash equilibrium) in a two-player game. Earlier work showed this is hard in general, but that hardness did not cover games guaranteed to have only one such stable point, so it was unclear whether those were easy. The authors show that this special case is also hard, placing it in a specific complexity class (UPPAD) that is tied to a unique-solution version of a known search problem.",
-    "why": "It settles an open question about whether the uniqueness promise makes equilibrium-finding easier, and the text says the result is hard under cryptographic assumptions. It also links this game problem to Unique Sink Orientations and the P-matrix Linear Complementarity Problem, which are studied in optimization and computation; the text does not go beyond these stated links.",
-    "background": "- Nash equilibrium: a set of strategies where no player gains by changing alone.\n- Bimatrix game: a two-player game where each player's payoffs are given in a table.\n- Complexity classes: PPAD and UPPAD are groups of search problems believed hard to solve efficiently; \"complete\" means among the hardest in the group.\n- End-of-Line: a standard search problem about following a path in a graph to find an endpoint; its unique-solution version is Unique-End-of-Line.\n- Parsimonious reduction: a translation between problems that preserves the number of solutions exactly, so uniqueness carries over.\n- Polynomial-time: solvable in a number of steps that grows at a manageable rate with input size.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The problem of computing a Nash equilibrium has been shown to be PPAD-complete, even in bimatrix games. However, this intractability result does not apply to bimatrix games that are promised to have a unique equilibrium. Indeed, existing results do not preclude the existence of a polynomial-time algorithm for such games. In this work, we show that this problem is UPPAD-complete, namely polynomial-time equivalent to the Unique-End-of-Line problem, instances of End-of-Line that are promised to have a unique solution. This establishes that the problem is hard under some cryptographic assumptions, and at least as hard as solving Unique Sink Orientations and the P-matrix Linear Complementarity Problem. Our main technical contribution is a parsimonious reduction from End-of-Line to Nash equilibrium computation in bimatrix games.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.12337",
-   "title": "Truthful in Price, Grounded in Words: Proof-Carrying Context Auctions for LLM Advertising",
-   "url": "https://arxiv.org/abs/2612.12337",
-   "authors": [
-    "Arden Vale",
-    "Mira Hollis"
-   ],
-   "label": "arXiv:2612.12337v1",
+   "label": "arXiv:2612.15114v1",
    "primary_category": "cs.GT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper studies \"semantic bidding\" in LLM advertising auctions, where advertisers can game natural-language context hints alongside their bids, and proposes Proof-Carrying Context Auctions that verify claims against a committed product corpus, rank ads with lower-confidence relevance scores, charge critical prices, and audit claims at random.",
-    "plain": "Some AI chatbots show sponsored ads chosen partly by text the advertiser writes to describe when its ad is relevant, not only by the price it bids. This paper points out that advertisers can word that text to look more relevant without changing how likely a real user is to click, which can help them win and pay less. The authors propose an auction design that checks each advertiser's claims against a fixed product list, scores ads conservatively, and randomly audits claims, and they test the manipulation effect on public benchmark data.",
-    "why": "As ads move into AI-generated answers, the rules for who wins ad slots matter for both platforms and users, and this paper shows that price-only truthfulness is not enough once advertisers can influence language. The reported stress test is a simple retrieval setup on one public dataset, so its results indicate the size of the incentive rather than how real advertising markets would behave.</why>\n<parameter name=\"background\">- Auction basics: a second-price auction means the winner pays the next-highest bid (or here a critical price); truthfulness means bidding your real value is best.\n- Strategyproofness: no advertiser gains by misreporting, and semantic strategyproofness extends this to equivalent wordings.\n- Retrieval and ranking: software that finds and orders candidate ads by how well their text matches a user query.\n- TF-IDF and embeddings (e.g., BGE-small): standard ways of turning text into numbers to measure similarity; word and character TF-IDF count word or character patterns, while embeddings capture meaning.\n- Click probability: the chance a user clicks an ad, which the platform cares about for revenue.\n- Lower-confidence scoring: ranking by a cautious estimate of relevance so that unverified boosts count for less.\n- Audit deterrence: the idea that random checks make false claims risky enough to discourage them.",
-    "background": "",
+    "one_liner": "The paper shows that clock auctions, and any obviously strategyproof auction, must lose a Θ(log n / log log n) factor in welfare in binary single-parameter settings, via a matching randomized prior-free upper bound, and that deterministic prior-free clock auctions lose Ω(log n).",
+    "plain": "This paper studies auctions that sell items by raising a price on a clock until bidders drop out, a format valued for being simple and hard to manipulate. Because a bidder who rejects a price leaves for good, the auction learns little and can lose some value it could have captured. The authors show that the best possible performance of such auctions is worse than what was previously known by a growing factor, and they give a matching method that achieves this.",
+    "why": "The question of whether a constant-factor loss was achievable was the main open question in this line of work, and the paper answers it negatively with tight bounds. It gives a precise measure of the efficiency cost of requiring that strategies be \"obvious\" to participants, which may matter for the design of practical auctions, though the text itself does not discuss applications.",
+    "background": "- Auction welfare: the total value to bidders of the items they win; an approximation factor compares the best achievable welfare to what the auction achieves in the worst case.\n- Clock auction: a price rises over time and bidders drop out when the price exceeds their value; it is simple to describe.\n- Strategyproof: truthfully reporting your value is optimal; \"obviously\" strategyproof means this is easy to see without complex reasoning.\n- Prior-free vs. i.i.d. known distribution: prior-free means no knowledge of how values are distributed; i.i.d. assumes values are independent draws from a known distribution.\n- Downward-closed feasibility: the set of winning groups is closed under removing winners, a common constraint model.\n- Big-O notation: Ω gives a lower bound on growth, O an upper bound, and Θ a matching bound up to constants.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In some large-language-model advertising systems, advertisers submit both a monetary bid and natural-language context hints that influence retrieval and ranking. Truthfulness in the bid alone leaves an incentive to manipulate these hints. In a quality-weighted second-price auction, raising predicted relevance without changing true click probability can increase an advertiser's chance of winning and lower its critical price. We call this \\emph{semantic bidding}. We formalize the problem and identify a failure of semantic strategyproofness when equivalent descriptions of the same type yield different payoffs. We then propose \\emph{Proof-Carrying Context Auctions} (\\PCCA), in which advertisers link targeting claims to a precommitted product corpus. The platform verifies and canonicalizes the claims independently of bids, ranks ads using lower-confidence relevance scores, charges critical prices, and audits accepted claims at random. We establish scalar-bid truthfulness conditional on this processing, an audit deterrence condition, and a welfare bound under calibrated scores. A stress test on 1,548 comparison records from public LLMAdBench data illustrates the incentive to manipulate hints. At equal card/hint weights, copying the user query raises target win rate from 12.5\\% to 95.5\\% for word TF--IDF, from 12.2\\% to 91.9\\% for character TF--IDF, and from 7.7\\% to 18.7\\% for BGE-small. Scoring only committed evidence removes this wording-based gain by construction. We also describe \\textsc{CHO-Guard}, a benchmark for evaluating grounded hints under competition. These results show why auction design must account for advertiser control over language as well as price.",
+   "abstract": "Clock auctions are a central object at the interface of algorithm design and mechanism design. They are attractive in practice because they are obviously strategyproof, credible, and privacy-preserving, but these properties come with an informational restriction: a clock auction learns about a bidder's value only by raising her price, and a bidder who rejects the price offered to her permanently drops out of the auction, so learning is destructive. We ask how much welfare this restriction costs in the canonical single-parameter setting with downward-closed feasibility constraints. The best previously known upper bound for clock auctions with $n$ bidders was $O(\\log n)$, even if the values are drawn i.i.d. from a known distribution, but no super-constant lower bound was known even for randomized prior-free clock auctions. Whether a constant approximation is possible remained the main open question in this line of work. We settle this question by showing that the worst-case approximation factor for any clock auction is $\\Omega\\!\\left(\\frac{\\log(n)}{\\log\\log(n)}\\right)$, even in the known i.i.d.\\ setting. In fact, this super-constant lower bound extends to any auction that is obviously strategyproof. We complement this result with a randomized prior-free clock auction that achieves a matching upper bound. Since plain strategyproofness can be achieved without any welfare loss in this setting, we thereby precisely characterize the welfare cost of making strategyproofness obvious in binary single-parameter allocation problems. We also prove tight bounds with respect to alternative parameterizations, yielding a constant approximation for the well-studied class of instances with disjoint maximal feasible sets. Finally, we prove that the approximation of any deterministic prior-free clock auction is $\\Omega(\\log n)$, matching the best known upper bound.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15329",
+   "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+   "url": "https://arxiv.org/abs/2612.15329",
+   "authors": [
+    "Martin Bichler",
+    "Philip Hierhager",
+    "Kassian K\\\"ock",
+    "Fabian Pieroth"
+   ],
+   "label": "arXiv:2612.15329v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "Using an estimated game over twelve algorithms, four LLM-based pricing deployments and eight tuned standard methods, the paper asks whether firms would adopt LLM pricing agents, whether those agents punish price cuts, and whether they unravel cooperation near a known final period in repeated Bertrand duopolies.",
+    "plain": "Companies increasingly let large language model (AI chatbot-type) programs set their prices, and there is concern these programs could push prices up without any agreement between firms. This paper checks three things with a game-theory model and controlled experiments: whether firms would pick these AI pricers over simpler tools, whether the AIs punish a rival's price cut, and whether they stop holding high prices when the market is about to end. The main reported findings are that one Gemini-based deployment becomes the equilibrium choice in the estimated game, and that the agents often cut prices one or two periods before a known end rather than following the textbook prediction.",
+    "why": "The paper bears on competition policy: if AI pricing tools settle on high prices and are adopted for strategic reasons, regulators may need new tests. The text does not show how far the results extend beyond the specific models, prompts and market-history formats tested, so the external relevance is uncertain.",
+    "background": "- Bertrand duopoly: two sellers of identical goods who compete on price; the standard benchmark predicts prices near marginal cost.\n- Monopoly markup and price elevation: how far prices sit above cost, measured against the joint-profit-maximizing (monopoly) price.\n- Nash equilibrium: a set of strategy choices where no firm gains by switching alone; a best reply is the best choice given what others do.\n- Discount factor: how much future profits count relative to today's; values near 1 mean firms care a lot about the future.\n- Backward induction and unravelling: reasoning from a known last period backward, which in textbook models pushes prices down to marginal cost.\n- Large language model (LLM) agent: an AI system that reads a prompt and market data and outputs a price.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and eight tuned standard methods, and compute all its Nash equilibria. Replacing a standard method by Gemini reading period-by-period histories (GR) raises profit significantly only if the replaced method is a rule-based repricer. Yet GR is a best reply to itself, and mutual adoption is the unique equilibrium of the estimated game. Making GR available raises the equilibrium price elevation, the realized share of the monopoly markup, from 0.35-0.39 to 0.88; under resampling, GR is played in some equilibrium in every replicate, while uniqueness holds in 43%. Second, do the agents punish deviations? Forced price cuts from identical logged states reveal a one-period matching response that deters a cut only for discount factors of at least 0.9; agents reading summaries of the same data do not respond. Third, do they unravel? Given full market rules and an announced end, agents first undercut the monopoly price one or two periods before the end in 78 of 80 runs, at every tested horizon from 2 to 300, although backward induction prescribes marginal-cost pricing. Told that the rival is the same model, they hold the monopoly price through the last period in 57 of 60 runs; we show that, against a rival expected at the monopoly price, this is a best reply only under beliefs in which the rival's price depends on one's own, such as near-certain mirroring.",
    "source": "arxiv"
   },
   {

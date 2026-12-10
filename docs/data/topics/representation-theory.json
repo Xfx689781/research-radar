@@ -3,45 +3,47 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13179",
-   "title": "On the canonical topological basis",
-   "url": "https://arxiv.org/abs/2612.13179",
+   "uid": "arxiv:2612.14051",
+   "title": "A simplified version of OpenAI's proof of the Deligne--Drinfeld conjecture",
+   "url": "https://arxiv.org/abs/2612.14051",
    "authors": [
-    "G. Lusztig"
+    "Benjamin Enriquez",
+    "Leila Schneps"
    ],
-   "label": "arXiv:2612.13179v1",
-   "primary_category": "math.RT",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "This paper proves a property of the canonical topological basis for a completed tensor square of the upper triangular part of a simply laced finite-type Drinfeld-Jimbo quantum group, a property the author had only sketched in his 1993 book.",
-    "plain": "This paper is about a special set of building blocks, called a basis, that mathematicians use to describe a family of algebraic objects called quantum groups. The author introduced this basis in a 1993 book, but only sketched one of its properties there. Here the author gives a full proof of that property.",
-    "why": "The text does not say what the property is or what it leads to, so its wider significance cannot be judged from this excerpt. Canonical bases of this kind are generally studied for their links to representation theory and related areas, but the paper itself does not spell out those connections here.",
-    "background": "- Quantum group: an algebraic structure that deforms a classical symmetry group (such as a Lie group) using a parameter q.\n- Drinfeld-Jimbo quantum group: the standard construction of such a quantum group, built from a Cartan matrix.\n- Cartan matrix, simply laced, finite type: a grid of integers encoding a root system of a Lie algebra; \"simply laced\" and \"finite type\" restrict to the simplest cases.\n- Upper triangular part (f): one of the pieces into which the quantum group is split.\n- Basis: a set of building blocks from which every element can be built uniquely.\n- Completion of a tensor product: enlarging the algebra of pairs of elements so that certain infinite sums make sense.\n- Canonical topological basis: a basis with special invariance properties, adapted to a topology on the completed space.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Let f be the upper triangular part of the Drinfeld-Jimbo quantum group associated to a simply laced Cartan matrix of finite type. A canonical topological basis for a completion of the tensor product of f with itself was introduced in my 1993 book. In this paper we establish a property of this \"basis\" which was only sketched in that book.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.12090",
-   "title": "Irreducibility of Thompson group $F$ representations from quantum $SO(3)$ categories",
-   "url": "https://arxiv.org/abs/2612.12090",
-   "authors": [
-    "Valeriano Aiello"
-   ],
-   "label": "arXiv:2612.12090v1",
+   "label": "arXiv:2612.14051v1",
    "primary_category": "math.QA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper shows that, for loop parameter d at least 2, the through-string vacuum of a unitary quantum SO(3) category generates an irreducible subrepresentation of Thompson's group F built from the normalized trivalent vertex, and that two such subrepresentations are unitarily equivalent exactly when the categories share the same loop parameter.",
-    "plain": "This work studies a way of turning certain algebraic structures from quantum physics and knot-like diagrams into actions of Thompson's group F, a infinite group of symmetries of a certain kind of tree-like diagram. The text reports that, when a key number called the loop parameter is at least 2, the representation obtained is \"irreducible,\" meaning it cannot be split into smaller pieces. It also reports that two such pieces match up (are equivalent in a precise sense) only when their underlying categories have the same loop parameter.",
-    "why": "The result gives a clean criterion for when these group actions are indecomposable and when two of them are the same, which helps classify them. The text does not say what further applications it may have, so any wider connections should be treated as unverified.",
-    "background": "- Thompson's group F: an infinitely generated group of piecewise-linear maps of an interval, often studied through tree diagrams.\n- Unitary representation: a way of letting a group act by reversible, length-preserving transformations on a space of vectors.\n- Irreducible: cannot be broken into smaller invariant pieces; the building block of a representation.\n- Unitary equivalence: two representations are essentially the same up to a change of coordinates that preserves lengths.\n- Quantum SO(3) category: an algebraic framework from quantum groups and knot theory, with diagrams built from strands and trivalent vertices.\n- Loop parameter d: a number (the \"value of a closed loop\") that controls the category; the text's results depend on d being at least 2.\n- Vacuum / through-string: the trivial object and a basic strand diagram that generates the representation.",
+    "one_liner": "A proposed alternative proof of the Deligne–Drinfeld conjecture, built on a Lie subalgebra over F_2 of the primitive elements of the universal enveloping algebra of the infinitesimal braid Lie algebra on four strands, with a u-filtration and a graded-quotient computation, plus an argument adapted from an earlier version of Willwacher's paper.",
+    "plain": "This paper is about the Deligne–Drinfeld conjecture, a statement about the algebraic structure behind braids (ways of intertwining strands, like plaits of hair). The text says OpenAI recently proved it, and that Willwacher later proposed a simpler route in two parts. The authors offer their own version of the first part, which relies on a filtered algebraic structure and a short calculation, and they reuse an argument from an earlier Willwacher version for the second part.",
+    "why": "The conjecture is a known open problem in the algebra of braids and deformation theory, and the paper matters mainly to specialists checking or simplifying a recent proof. The text does not say how far the simplification goes or what further consequences follow, so its wider significance is unclear from this passage alone.",
+    "background": "- Braid groups: mathematical descriptions of strands that can cross and be woven, up to deformation.\n- Lie algebra: an algebraic structure capturing infinitesimal symmetries; here, a version tied to braids.\n- Universal enveloping algebra: a larger associative algebra built from a Lie algebra, used to translate between the two.\n- Primitive elements: a special subset of such an algebra that forms a Lie algebra of its own.\n- Filtration: a nested family of subspaces used to organise an algebra by \"size\"; the associated graded algebra is the simplified version obtained by looking at the leading pieces.\n- Field F_2: arithmetic with only 0 and 1, where 1+1=0.\n- Deligne–Drinfeld conjecture: a claim about the structure of these braid-related algebras, previously an open problem before the recent proof.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Vaughan Jones's machinery associates a unitary representation of Thompson's group $F$ to the normalized trivalent vertex of a unitary quantum $SO(3)$ category. When the loop parameter $d$ is at least $2$, the through-string vacuum generates an irreducible subrepresentation. Two such subrepresentations are unitarily equivalent if and only if the corresponding categories have the same loop parameter.",
+   "abstract": "The Deligne-Drinfeld conjecture was recently proved by OpenAI; later, Willwacher (arXiv:2610.15592) proposed a simplification of this proof consisting in two parts, of which we propose an alternative version. Regarding the first part, our argument, inspired by the OpenAI paper,is based on a Lie subalgebra $T_4$ over $\\mathbb{F}_2$ of the Lie algebra of primitive elements in $U\\mathfrak t_4$ (where $\\mathfrak t_4$ is the infinitesimal braid Lie algebra with four strands) equipped with a certain decreasing filtration (the 'u-filtration'), and an elementary computation in a suitable quotient of the associated graded Lie algebra. For the second part, we adapt an argument from the first version of Willwacher's paper.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14064",
+   "title": "Matrix recursion for exotic realizations",
+   "url": "https://arxiv.org/abs/2612.14064",
+   "authors": [
+    "Ben Elias",
+    "Amit Hazi"
+   ],
+   "label": "arXiv:2612.14064v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "The paper extends a matrix recursion functor to the exotic Hecke category at an l-th root of unity, relating ordinary affine Hecke category objects to \"dilated\" exotic objects and deriving a new lower bound on the l-exotic Kazhdan-Lusztig canonical basis.",
+    "plain": "This paper is about a mathematical framework built from symmetries of shapes and their algebraic \"deformations.\" The authors show how a known construction for one such framework can be carried over to a related version, which is linked to the representation theory of quantum groups. Working through this relationship yields a lower bound on a special canonical set of building blocks in the related version, expressed in terms of the better-understood ordinary version.",
+    "why": "The authors say the result gives strong evidence for a quantum geometric Satake equivalence at a root of unity and for the Lusztig-Williamson \"philosophy of generations\" of tilting characters for SL_n. Whether it settles either conjecture is not stated in the text, so these should be read as supporting evidence rather than proof.",
+    "background": "- Affine Weyl group: a symmetry group of repeating geometric patterns, here of type A (related to SL_n).\n- Hecke category: a categorified version of the Hecke algebra, a deformation of the group algebra of a symmetry group with a parameter q.\n- Exotic realization: a specific q-deformed version of the standard reflection representation of the affine Weyl group.\n- Quantum Satake equivalence: a correspondence linking the Hecke category to representations of the quantum group U_q(sl_n).\n- Root of unity: q is set to a complex number with a finite order l, which changes the algebra's behaviour.\n- Kazhdan-Lusztig basis: a distinguished basis of the Hecke algebra whose coefficients encode representation-theoretic information.\n- Tilting characters: certain representation-theoretic multiplicities; the \"philosophy of generations\" is a conjectural pattern relating them.\n- Decategorification: passing from a categorical structure to its numerical or algebraic shadow (e.g. a Grothendieck group).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The exotic realization is a $q$-deformation of the standard reflection representation of the affine Weyl group of type $\\tilde{A}_{n-1}$. Its corresponding Hecke category is closely connected to the representation theory of Uq (sln) via the quantum Satake equivalence (of the first author and Thomas). We generalize the second author's matrix recursion functor to the exotic Hecke category at an $l$th root of unity. Broadly speaking, this gives a structural relationship between objects of the ordinary affine Hecke category, and \"dilated\" objects in the exotic Hecke category. By decategorifying we obtain a new lower bound on the corresponding canonical basis (the $l$-exotic Kazhdan-Lusztig basis) in terms of the ordinary Kazhdan-Lusztig basis. This provides strong evidence for quantum geometric Satake at a root of unity, and for the Lusztig-Williamson \"philosophy of generations\" of tilting characters for $\\mathrm{SL}_n$.",
    "source": "arxiv"
   },
   {

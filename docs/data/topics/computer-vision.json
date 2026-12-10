@@ -3,59 +3,53 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12581",
-   "title": "Long-Term Textual-Visual Memory for Streaming Video Understanding",
-   "url": "https://arxiv.org/abs/2612.12581",
+   "uid": "arxiv:2612.14518",
+   "title": "Decoupling Seeking from Reasoning for Streaming Video Understanding",
+   "url": "https://arxiv.org/abs/2612.14518",
    "authors": [
-    "Haijun Xiong",
-    "Junjie Zhou",
-    "Hao Wang",
-    "Minghui Liao",
-    "Ya-Qi Yu",
-    "Wenyu Liu",
-    "Bin Feng"
+    "Yupei Guo",
+    "Zongshang Pang",
+    "Mayu Otani",
+    "Junhao Chen",
+    "Zhiqian Yang",
+    "Yuta Nakashima"
    ],
-   "label": "arXiv:2612.12581v1",
+   "label": "arXiv:2612.14518v1",
    "primary_category": "cs.CV",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "TriMem proposes a streaming video understanding framework that jointly keeps a recursively updated textual memory and two visual memories (static and dynamic) with distinct update rules under a fixed memory budget.",
-    "plain": "The paper addresses how an AI system can follow a video that keeps arriving, such as a live feed, without running out of storage or computing power. The authors split its memory into three parts: a running text summary of what has happened, a compact store for unchanging scenes, and a store for brief, changing details that is trimmed by how much new information each frame carries. The abstract reports state-of-the-art results on streaming benchmarks and some transfer to offline long-video tests.",
-    "why": "Keeping both high-level meaning and fine visual detail within a fixed memory budget is a practical tension for any system that watches video over long periods, such as monitoring or assistive tools. The claims rest on the abstract alone, so the size of the gains and how they compare to other methods are not clear from this text.",
-    "background": "- Streaming video understanding: a model must process frames as they arrive, without seeing the whole video in advance.\n- Bounded memory: the system can only store a limited amount of past information, so it must decide what to keep.\n- Visual memory: stored image features from earlier frames; textual memory: a running written summary of earlier content.\n- Entropy-aware compression: shrinking data in a way guided by how much information (uncertainty) each piece carries.\n- Backbone: the underlying pretrained model that the method is built on; \"consistent gains across backbones\" means it helped several such models.\n- Benchmark: a standard test dataset used to compare methods.",
+    "one_liner": "BiSeek is a training-free framework that splits streaming video question answering into a frozen multimodal embedder that seeks relevant evidence for both reactive and proactive queries and a frozen multimodal LLM that reasons over that evidence.",
+    "plain": "Some video assistants watch a live feed and must either answer questions about what already happened (reactive) or speak up when something specific happens later (proactive). This paper proposes BiSeek, which uses one fixed model to search the video for the moments that matter and a second fixed model to reason about what it finds, so neither needs retraining. For proactive questions, the language model first describes what the missing evidence would look like, and the search model checks incoming frames against those descriptions so the language model only runs at promising moments.",
+    "why": "The authors report the best overall results on three streaming benchmarks, including gains on the hour-long StreamArena (reactive accuracy 15.1 to 18.8, proactive 13.4 to 20.3 over the strongest baselines), with a small memory footprint of about 2.27 MiB of past embeddings. Whether this shared-search design generalizes beyond these benchmarks is not shown in the text.",
+    "background": "- Streaming video: video that arrives continuously, so the system cannot see the future and has limited compute.\n- Reactive query: a question about the past, such as \"what did the person pick up earlier?\"\n- Proactive query: a request to respond when a future event occurs, such as \"tell me when the door opens.\"\n- Multimodal embedder: a model that maps frames and text into a shared numeric space so that relevance can be measured by similarity.\n- Multimodal large language model (MLLM): a model that takes images or video plus text and produces a text answer.\n- Training-free / frozen: the models are used as they are, without any further training on this task.\n- Inference budget: the limit on how much computation can be spent answering in real time.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Streaming video understanding requires models to retain relevant history from continuously arriving observations under bounded memory and computation. Existing methods typically rely on either visual or textual memory, making it difficult to preserve both long-term semantic context and fine-grained visual evidence. To address this limitation, we propose TriMem, which, to the best of our knowledge, is the first framework for streaming video understanding to jointly maintain a recursively updated textual memory and separate persistent static and dynamic visual memories with distinct update rules. The textual memory compactly accumulates historical semantics, while the static visual memory consolidates static content through spatiotemporal merging into region-level representations. In contrast, the dynamic visual memory selectively retains transient evidence through entropy-aware temporal compression and adaptive capacity allocation. Together, the three memories combine high-level semantic context with fine-grained historical visual evidence under a fixed memory budget. Extensive experiments on streaming video understanding benchmarks demonstrate state-of-the-art performance and consistent gains across backbones with different capacities. TriMem also transfers effectively to offline long-video benchmarks, demonstrating its applicability beyond streaming scenarios. Code will be available at https://github.com/Haijun-Xiong/TriMem",
+   "abstract": "A streaming video assistant must answer questions about the past (reactive queries) and respond when a certain event occurs (proactive queries), under a limited inference budget. Both types of queries share the same intermediate goal of spotting relevant evidence in the video stream. Nevertheless, prior work mostly handles them with separate pipelines, because the evidence for a reactive query already exists when the query arrives, whereas the evidence for a proactive query has yet to appear. Reactive methods therefore keep a memory of the past, and proactive methods train or prompt a model to decide when to respond. We present BiSeek, a lightweight and training-free framework that decouples evidence seeking from reasoning: one frozen multimodal embedder seeks the evidence for both kinds of query, and a frozen multimodal large language model (MLLM) reasons over it. For a reactive query, the embedder retrieves the past frames that best match the query, and the MLLM answers in one call from these frames and the recent frames. For a proactive query, the MLLM first generates visual evidence targets (VETs), short descriptions of what the evidence would look like. We then use the same frozen embedder to compute the relevance of the incoming frames to the query and its VETs to select candidate moments, and the MLLM answers the query only at these moments instead of at every step. BiSeek achieves the best overall results on three streaming video understanding benchmarks. On the hour-long StreamArena, it raises the accuracy for reactive queries from 15.1 to 18.8 and proactive accuracy from 13.4 to 20.3 over the strongest baselines. It also keeps only 2.27 MiB of embeddings for the past on average and keeps up with a live stream.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.13337",
-   "title": "Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation",
-   "url": "https://arxiv.org/abs/2612.13337",
+   "uid": "arxiv:2612.14474",
+   "title": "Parameter Efficient Domain Adaptive Object Detection via Noise-Guided Layer Selection",
+   "url": "https://arxiv.org/abs/2612.14474",
    "authors": [
-    "Praveenbalaji Rajendran",
-    "Mingzhe Hu",
-    "Shansong Wang",
-    "Keyur D. Shah",
-    "Hania Al-Hallaq",
-    "Zhen Tian",
-    "Chih-Wei Chang",
-    "Jun Zhou",
-    "Xiaofeng Yang"
+    "Tzuhsuan Huang",
+    "I-Sheng Fang",
+    "Pin-Yen Chiu",
+    "Jun-Cheng Chen"
    ],
-   "label": "arXiv:2612.13337v1",
+   "label": "arXiv:2612.14474v1",
    "primary_category": "cs.CV",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "MOSAIC is a resolution-flexible, multi-teacher self-supervised distillation framework that combines feature-level distillation from several medical imaging foundation models with an I-JEPA masked-feature prediction objective to learn CT slice representations from about 1.5M 2D slices.",
-    "plain": "Medical imaging AI models are often built for one fixed image size and one narrow job, and training large general ones is expensive. This paper proposes a way to combine several existing expert models for CT scans into one smaller model that can handle images of different sizes. The authors report that across tasks such as question answering about images, classification, segmentation, registration, and survival prediction, it matched or beat the expert models it learned from.",
-    "why": "It offers a lower-cost route to a general-purpose CT model by reusing existing expert models rather than massive new pretraining. The text does not show how well this holds beyond the reported benchmarks, so the practical value is still to be judged.",
-    "background": "- Foundation model: a large model pretrained on broad data that is then adapted to many downstream tasks.\n- Self-supervised learning: training on unlabeled data by hiding part of the input and predicting it.\n- Knowledge distillation: training a student model to reproduce the outputs or internal features of one or more teacher models.\n- I-JEPA: a method that predicts the internal representation of masked image regions, not their raw pixels.\n- CT (computed tomography): 3D X-ray imaging, here handled as a set of 2D slices.\n- Downstream tasks: applications like segmentation or classification that the learned model is later used for.\n- The text gives no details on architectures, teacher models, dataset sources, or exact scores.",
+    "one_liner": "The paper proposes NGLS, which picks the stable backbone layers of an object detector (by comparing outputs on clean versus noise-injected inputs) to fine-tune when adapting it to a new image domain, reducing trainable parameters and GPU memory.",
+    "plain": "Object detectors trained on one kind of image often perform poorly on another, such as clear street scenes versus foggy ones, and fixing this usually means retraining the whole model, which is costly. This paper shows that updating only a selected part of the model can work as well or better, and it picks that part by checking which layers give stable outputs when the input is slightly noisy. The authors report large savings in trainable parameters and GPU memory, with a small accuracy gain on one example.",
+    "why": "Cutting the cost of adapting detection models to new domains matters for running them on limited hardware, such as in driving or surveillance settings. The text reports results on two adaptation settings and several detectors, but the evidence shown here is limited to the abstract, so the generality of the gains is not yet clear.",
+    "background": "- Object detection: finding and labeling objects (like cars or people) in images.\n- Domain adaptation: adjusting a model trained on one data source (the source domain) so it works on different data (the target domain), here without labels on the target data.\n- Source-free and unsupervised adaptation: the first uses only the trained model, not the original source data; the second uses unlabeled target images.\n- Backbone: the feature-extracting part of a network that the detector builds on; \"layers\" are its stacked processing stages.\n- Fine-tuning: updating a model's weights on new data; fewer trainable parameters means less computation and memory.\n- Faster R-CNN and Deformable DETR: two common detector architectures.\n- mAP: mean average precision, a standard score for detection accuracy.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In medical imaging, foundation models (FMs) have emerged as powerful backbones for a wide range of downstream tasks.However, existing FMs are constrained by fixed input resolutions, fragmented task-specific knowledge, and the need for large-scale training corpora and substantial computational resources. To address these limitations, we propose multiteacher consolidation through self-supervised agglomerative distillation for computed tomography (MOSAIC), a resolution-flexible multi-teacher self-supervised distillation framework for CT representation learning that consolidates complementary knowledge from diverse medical imaging FMs. Specifically, MOSAIC integrates feature-level distillation from multiple expert teachers with an image-based joint-embedding predictive architecture (I-JEPA) objective, enabling the model to learn robust anatomical, semantic, and contextual representations from multi-resolution computed tomography (CT) slices by predicting masked target features. We evaluated MOSAIC across various clinically relevant validation benchmarks spanning visual question answering (VQA), classification, segmentation, image registration, and survival prediction. Across these tasks, MOSAIC consistently outperformed or matched its teachers, demonstrating the effectiveness of consolidating complementary FMs into a unified, resolution-flexible CT representation model utilizing ~1.5M 2D CT slices rather than massive-scale pretraining.",
+   "abstract": "Domain Adaptive Object Detection (DAOD) aims to adapt a detector trained on a labeled source domain so that it generalizes well to an unlabeled target domain with a different data distribution. Existing DAOD methods typically fine-tune the entire source model on the target domain, resulting in unnecessary parameter updates and increased GPU memory consumption. In contrast, we show that fine-tuning only a subset of backbone layers can achieve comparable or even superior performance. In this paper, we propose Noise-Guided Layer Selection, NGLS, to efficiently identify these layers. Specifically, we measure the stability of each backbone layer by assessing the similarity of its outputs on clean inputs and noise-injected inputs, and we select stable layers for fine-tuning. To demonstrate the effectiveness of NGLS, we integrate it into both Source-Free Object Detection (SFOD) and Unsupervised Domain Adaptive Object Detection (UDAOD) methods, which use different detectors such as Faster R-CNN (FRCNN) and Deformable DETR (DeDETR) as the base model. The experimental results demonstrate that our method significantly reduces the number of trainable parameters and GPU memory usage while maintaining comparable or even surpassing performance compared to baseline methods. For example, on the Cityscapes to Foggy Cityscapes adaptation, our method reduces 98% of trainable parameters and 20% of peak memory usage when adapting a DeDETR-based SFOD model, and improves the detection performance by 0.9% mAP.",
    "source": "arxiv"
   },
   {

@@ -3,49 +3,54 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.13240",
-   "title": "Modularity-preserving growth in neural networks",
-   "url": "https://arxiv.org/abs/2612.13240",
+   "uid": "arxiv:2612.13777",
+   "title": "Moving-Interface ODE model: Modeling Spatio-Temporal Heterogeneity in Infectious Disease Transmission",
+   "url": "https://arxiv.org/abs/2612.13777",
    "authors": [
-    "Sarah G\\\"otz",
-    "Hermann Kohlstedt",
-    "Wilhelm Braun"
+    "Yi Lu",
+    "Yanni Xiao",
+    "Zhen Jin",
+    "Biao Tang"
    ],
-   "label": "arXiv:2612.13240v1",
-   "primary_category": "q-bio.NC",
-   "date": "2026-12-10",
-   "summary": {
-    "one_liner": "Numerical study of two simple biologically inspired rules for growing spatially embedded neural networks, examining how external input, recurrent activity, and structural plasticity shape modularity, hubs, degree distributions and clustering.",
-    "plain": "The paper asks how a network of artificial neurons might grow while keeping its groups (modules) intact, and what shape that growth gives the network. The authors simulate two simple growth models on a computer. The first keeps the modules set by its external input as it grows, but does not produce hubs (highly connected nodes). The second adds rules that lead to hubs, with degree and clustering showing power-law behavior, and removing any one growth rule breaks stable growth.",
-    "why": "It links the growth of neural networks to network features often seen in real brains, and the authors suggest it may inform future energy-efficient, materials-based computing. The text does not show that these ideas work for hardware, so that link remains speculative.",
-    "background": "- Modules: groups of nodes that connect densely within themselves and sparsely to others.\n- Hubs: nodes with unusually many connections; their presence is common in empirical neural networks.\n- Degree distribution: how many connections nodes typically have; a power law means a few nodes have very many and most have few.\n- Clustering coefficient: how often a node's neighbours are also connected to each other.\n- Spatial embedding: nodes placed in physical space, so connection likelihood can depend on distance.\n- Structural plasticity: the creation and removal of connections over time, as opposed to only changing connection strengths.\n- Numerical study: results come from computer simulations rather than analytic proofs or experiments.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We numerically study two elementary biologically inspired models for growing neural networks, focusing on the interplay of spatial embedding, recurrent activity, external inputs and structural plasticity. The first model is shown to maintain the modules set by its external input while it grows. We argue that this model, albeit capable of forming stable modules, cannot form hubs and therefore does not show statistical signatures of many empirical neural networks. The second model is designed to alleviate this problem, and we show that the degree distribution and the dependence of the clustering coefficient on degree exhibit power-law behavior. Removing the growth mechanisms one at a time shows that each of them is needed for continued growth with stable mod- ules. Finally, the presented models of neural network growth are discussed in the context of future energy-efficient computing architectures, emphasizing the potential of materials-based networks growing in response to external stimuli. Overall, our results indicate that empirically relevant network organization arises less from any single growth rule than from balancing activity-dependent expansion, functional recruitment of new neurons, and the selective formation of intermodular hub connections.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.12998",
-   "title": "Bioaugmented remediation as an environmentally transmitted infection: Threshold dynamics and dosing control",
-   "url": "https://arxiv.org/abs/2612.12998",
-   "authors": [
-    "Arnav Krishnan",
-    "Mohan Parthasarathy",
-    "Padmanabhan Seshaiyer"
-   ],
-   "label": "arXiv:2612.12998v1",
+   "label": "arXiv:2612.13777v1",
    "primary_category": "q-bio.PE",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A compartmental model treats the pollutant-degrading bacteria in bioaugmented remediation as hosts of an environmentally transmitted infection, with a pollutant-like agent and a lysis-released toxin acting as the transmitting agents, and analyzes threshold dynamics, equilibria, and optimal dosing control.",
-    "plain": "Cleaning up polluted water sometimes involves adding bacteria that eat the pollutant, but the pollutant can poison those same bacteria. This paper builds a mathematical model that treats the poisoning as a kind of disease spreading through the bacterial population via the environment. The authors prove the model's basic behavior, find a threshold that decides whether the poisoning persists, and test dosing strategies for a protective agent and for the pollutant-removal process in simulations.",
-    "why": "Bioaugmentation is a practical environmental cleanup method, and the paper offers a way to think about why it can fail and how to dose it. The results are from a theoretical model with illustrative parameters, so their real-world relevance depends on whether the parameters can be measured in actual systems; the text says identifiability was tested against contaminant measurements, but no field validation is described.",
-    "background": "- Bioaugmentation: adding pollutant-eating microbes to contaminated water to speed cleanup.\n- Compartmental model: a system of equations that tracks groups (here susceptible, intoxicated, and resistant bacteria) and how they move between groups.\n- Environmentally transmitted infection: a disease passed through a shared environment (like water) rather than directly between hosts.\n- Basic reproduction number: a threshold value; if it is above one, the infection can take hold and persist, and if below one, it dies out.\n- Endemic vs. disease-free equilibrium: a steady state where the infection persists, versus one where it is absent.\n- Local vs. global stability: whether the system returns to a steady state after a small nudge, or from any starting point.\n- Pontryagin's maximum principle: a standard optimal-control method for choosing a dosing schedule over time that minimizes a stated cost.\n- Sensitivity and identifiability analysis: checking which parameters most affect results and whether they can be recovered from data.",
+    "one_liner": "The paper introduces a \"moving-interface ODE\" framework that models infectious disease spread in a homogeneous compartmental system whose transmission domain is bounded by an evolving interface, and analyzes an SIR case study with and without demographic dynamics.",
+    "plain": "Disease models often either treat a population as uniformly mixed, which can lose accuracy, or use detailed spatial models that are hard to analyze and fit to data. This paper proposes a middle path: a simple set of equations for the whole population, where the region in which transmission happens grows or shifts over time along a boundary that moves according to a rule. In an SIR (susceptible-infected-recovered) case study, the authors report that uneven spread of susceptible people over space can lower the final epidemic size and the herd immunity threshold.",
+    "why": "It offers a way to bring spatial unevenness into models that stay mathematically tractable, and the text says a specific interface rule recovers the authors' earlier data-driven model, which they present as supporting evidence. Its relevance beyond epidemiology is suggested but not demonstrated in the text.",
+    "background": "- Compartmental model (SIR): the population is split into susceptible, infected and recovered groups, with equations for how people move between them.\n- ODE (ordinary differential equation): equations describing how quantities change over time, without spatial variables.\n- Free-boundary problem: a PDE setting where the boundary of the domain is itself unknown and evolves with the solution.\n- Basic reproduction number (R0): the average number of new infections caused by one case in a fully susceptible population; a threshold for whether an outbreak takes off.\n- Herd immunity threshold: the fraction of the population that must be immune for an outbreak to stop spreading.\n- Final epidemic size: the total fraction of the population infected over an outbreak.\n- Bistability: the system can settle into one of two stable long-run states depending on starting conditions.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Bioaugmentation adds pollutant-degrading bacteria to contaminated water, but the contamination they are meant to remove can also damage them. We model this feedback as an environmentally transmitted infection of the degrader population. Susceptible, intoxicated, and resistant bacteria are coupled to two environmental agents: a pollutant-equivalent agent that intoxicated cells shed and healthy cells consume, and a toxin that intoxicated cells release when they lyse and that decays only abiotically. The pollutant thus behaves like an environmental pathogen whose hosts also remove it. Solutions exist globally, remain nonnegative, and are bounded. The basic reproduction number is the sum of a pollutant contribution and a toxin contribution. A unique endemic equilibrium exists if and only if this number exceeds one, and the disease-free equilibrium is locally stable when it is below one and globally stable under a stronger sufficient condition. Because hosts take up the pollutant, the pollutant contribution increases with host density but stays bounded, whereas the toxin contribution is proportional to host density. In simulations at illustrative parameters, host uptake lowers the pollutant contribution and the toxin pathway accounts for nearly all of the reproduction number. Without treatment, solutions oscillate; removing toxin toxicity alone restores the disease-free state. A protective agent, analogous to vaccination, moves susceptible cells into a resistant class that still degrades pollutant but does not reproduce. Constant dosing can bring the controlled reproduction number below one, but high doses deplete the biomass. A time-varying schedule computed from Pontryagin's maximum principle lowers a finite-horizon objective relative to the best constant dose. Sensitivity and identifiability analyses rank the parameters and test their recovery from contaminant measurements.",
+   "abstract": "Spatially heterogeneous models can capture complex transmission patterns, but pose challenges to theoretical analysis and data integration, whereas homogeneous models may lose accuracy. To address this limitation, we introduce the concept of a moving-interface ODE model inspired by the boundary-evolution idea of free-boundary PDEs, in which a finite-dimensional homogeneous system is formulated over a dynamically evolving transmission domain bounded by a moving interface. For infectious disease transmission, we propose a general compartmental model with a general moving interface, where the interface evolution law encompasses three classical free-boundary conditions. Using an SIR model as a case study, we show that, without demographic dynamics, spatio-temporal heterogeneity of susceptibles can reduce both the final epidemic size and the herd immunity threshold. A specific interface evolution law recovers our previous data-driven model, and the consistency between the present theory and earlier empirical findings supports the proposed framework. With demographic dynamics, the basic reproduction number remains the threshold for disease extinction and persistence, with the interface evolution law determining whether persistence leads to a unique stable equilibrium or bistability. Overall, the proposed framework provides a flexible and analytically tractable approach for incorporating spatio-temporal heterogeneity into homogeneous models, with potential applications beyond infectious disease transmission.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.14062",
+   "title": "Inverse modeling of thermal expansion coefficients in heterogeneous biological tissue, with application to porcine liver",
+   "url": "https://arxiv.org/abs/2612.14062",
+   "authors": [
+    "Prakarsh Pandey",
+    "Alexander McGhee",
+    "Audrey Evans",
+    "Susan Hagness",
+    "Chu Ma",
+    "Christian Franck",
+    "Shiva Rudraraju"
+   ],
+   "label": "arXiv:2612.14062v1",
+   "primary_category": "q-bio.QM",
+   "date": "2026-12-10",
+   "summary": {
+    "one_liner": "An inverse finite-element thermoelasticity framework estimates spatially varying, possibly orthotropic coefficient-of-thermal-expansion tensor fields from full-field DIC strain measurements, demonstrated on numerical tests and on a porcine liver specimen heated from about 35°C to 50°C.",
+    "plain": "Tissues like liver swell or shrink slightly when they are heated, and this matters for treatments that deliver heat, such as ablation. This paper proposes a computer method that works backward from measured surface-strain maps of heated tissue to estimate how strongly, and in which directions, each part of the tissue expands. The authors tested the method on simulated cases and then applied it to a piece of pig liver heated over roughly 35 to 50 degrees Celsius, reporting expansion values on the order of 10^-4 per degree and some directional (anisotropic) behavior.",
+    "why": "Thermal expansion is rarely measured in soft tissue with spatial detail, and it bears on how heat-based therapies deform tissue. The text supports the method's validity only on simulated cases and a single liver specimen, so its general applicability to tissue is not yet shown.",
+    "background": "- Coefficient of thermal expansion (CTE): fractional change in length per degree of temperature change.\n- Tensor field: a direction-dependent quantity that can vary from point to point; \"orthotropic\" means it has three perpendicular preferred axes.\n- Linear thermoelasticity: the standard model of how elastic solids deform under stress and temperature change.\n- Finite element method: a numerical technique that splits a body into small pieces to solve equations approximately.\n- Inverse modeling: inferring hidden parameters from observed effects, here inferring CTE from measured strains.\n- Digital image correlation (DIC): an optical method that tracks surface patterns in photos to compute full-field strain.\n- Equilibrium residual: the mismatch left when the estimated parameters are inserted into the force-balance equations; minimizing it is the fitting criterion.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The thermal expansion of biological tissues is very relevant to energy-based therapeutic interventions, yet the coefficient of thermal expansion (CTE) remains insufficiently characterized, particularly its spatial variation and directional dependence. In this work, we develop an inverse modeling framework based on linear thermoelasticity and the finite element method to estimate CTE tensor fields from experimentally measured strain fields. For prescribed elastic properties and temperature changes, the formulation incorporates mechanical equilibrium and boundary conditions and estimates CTE coefficients by minimizing a discrete equilibrium residual. We evaluate the framework using one- and two-dimensional numerical examples with uniform and spatially varying CTE, including isotropic and orthotropic cases. The verification studies show close agreement for uniform CTE distributions and recover the spatial patterns of heterogeneous distributions. We then apply the framework to experimental measurements of a porcine liver specimen, where full-field strain data are obtained using digital image correlation (DIC) over temperature intervals spanning approximately $35^\\circ C$ to $50^\\circ C$. The computed CTE values are on the order of $10^{-4}$~$^\\circ C^{-1}$ and reveal anisotropic thermal expansion behavior in the porcine liver tissue. This demonstrates a methodology for characterizing the thermal expansion coefficients of biological tissues, and provides a numerical framework to bridge the gap between full-field experimental measurements and mechanistically grounded thermal characterization.",
    "source": "arxiv"
   },
   {

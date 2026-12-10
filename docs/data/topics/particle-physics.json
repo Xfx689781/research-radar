@@ -3,54 +3,48 @@
  "updated": "2026-12-10",
  "papers": [
   {
-   "uid": "arxiv:2612.12540",
-   "title": "Neutral fermion dark matter in the extension of LRSM with three fermion triplets",
-   "url": "https://arxiv.org/abs/2612.12540",
+   "uid": "arxiv:2612.14546",
+   "title": "Non-Abelian Vector Dark Matter via an Axion Portal",
+   "url": "https://arxiv.org/abs/2612.14546",
    "authors": [
-    "Wen Lu",
-    "Wen-Hui Zhang",
-    "Ao Sun",
-    "Zhong-Jun Yang",
-    "Shu-Min Zhao",
-    "Tai-Fu Feng",
-    "Xing-Xing Dong"
+    "Fatemeh Afzalzadeh",
+    "Sepehr Hassanabadi",
+    "Sara Khatibi"
    ],
-   "label": "arXiv:2612.12540v1",
+   "label": "arXiv:2612.14546v1",
    "primary_category": "hep-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A proposed extension of the left-right symmetric model with three SU(2)_R triplet Weyl fermions, in which the lightest neutral mass eigenstate serves as a cold dark matter candidate that is claimed to satisfy relic abundance and direct detection bounds while also accommodating a 125 GeV Higgs and a possible 95 GeV scalar.",
-    "plain": "Physicists are looking for what dark matter, the invisible material that makes up most of the matter in the universe, could be made of. This paper extends an existing theory of particles with a new set of heavy, electrically neutral particles that could be that dark matter. The abstract reports that some parameter settings make the candidate consistent with how much dark matter exists and with detection experiments, and that the same model can also fit the known Higgs boson and a possible additional particle near 95 GeV.",
-    "why": "It proposes one model that tries to explain dark matter and a hinted-at extra particle near 95 GeV in the same framework, which is a notable combination to test. The abstract gives only the high-level claims, so how strong the fit is cannot be judged from this text alone.",
-    "background": "- Dark matter: unseen matter whose gravity holds galaxies together; its identity is unknown.\n- Relic abundance: the amount of dark matter left over from the early universe, which a candidate must match.\n- Direct detection: experiments that look for dark matter particles hitting detectors on Earth.\n- Standard Model: the current accepted theory of known particles and forces.\n- Left-right symmetric model (LRSM): an extension of the Standard Model in which left- and right-handed particles are treated symmetrically, adding a second weak-force sector (SU(2)_R).\n- Weyl fermion: a type of particle with a definite handedness; here they form triplets under SU(2)_R.\n- Mass eigenstate: a particle with a definite mass, formed as a mix of the original fields.\n- Higgs boson: the particle found in 2012, with mass about 125 GeV; GeV (giga-electronvolt) is a unit of mass/energy in particle physics.\n- Diphoton excess: an unexpected surplus of events producing two photons, reported at around 95 GeV by CMS and ATLAS; LEP is an earlier collider whose data showed a related excess in Z-boson-plus-bottom-quark events.",
+    "one_liner": "A theoretical study proposing that dark matter consists of mass-degenerate SU(2)_R non-Abelian vector bosons that reach Standard Model particles only through an axion-like particle portal, and checking the resulting relic abundance against indirect, collider, beam-dump and cooling constraints.",
+    "plain": "This paper asks whether dark matter, the invisible material that makes up most of the universe's mass, could be made of a hidden family of force-carrying particles that interact with ordinary matter only through a light, hypothetical particle called an axion-like particle. The authors calculate how such particles would have been produced and then frozen out in the early universe, and report that the observed amount of dark matter can be reproduced over a wide range of masses. They then compare the allowed settings against several existing experimental and astrophysical limits and point to a few windows that remain unexcluded.",
+    "why": "The model is built so that direct detection experiments, which search for dark matter hitting atoms, are naturally less sensitive to it, which is why the authors bother to test it against other kinds of searches. Whether these windows survive future experiments is not something the text establishes.",
+    "background": "- Dark matter: unseen matter inferred from gravity; its identity is unknown.\n- Relic abundance and thermal freeze-out: dark matter particles were once in equilibrium with the early universe; as it expanded they stopped annihilating, leaving a fixed leftover amount.\n- Non-Abelian gauge group SU(2): a hidden force whose carriers (vector bosons) interact with each other, unlike photons.\n- Axion-like particle (ALP): a light hypothetical particle that can act as a \"portal\" linking hidden and visible sectors.\n- Direct/indirect detection, collider, beam-dump and stellar cooling searches: different experimental ways of looking for dark matter or light new particles.\n- Mass-degenerate: the candidate particles share the same mass.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "To identify a viable dark matter candidate, we study an extension of the left-right symmetric model (LRSM) with three $SU(2)_R$ triplet Weyl fermions. In this model, the lightest neutral mass eigenstate formed from these fermions can serve as a cold dark matter candidate. For this dark matter candidate, the relic abundance and direct detection constraints can both be satisfied in some viable parameter spaces. At the same time, the model can accommodate not only the observed Higgs boson near $125$ GeV but also an additional scalar state near $95$ GeV that can account for the diphoton excesses reported by CMS and ATLAS, together with the LEP excess in the $Zb\\bar b$ channel at a similar mass.",
+   "abstract": "We investigate a multi-component dark matter framework featuring a non-Abelian $SU(2)_R$ hidden sector that communicates with the Standard Model (SM) via an axion-like particle (ALP) portal. In this construction, the massive $SU(2)_R$ gauge bosons are mass-degenerate and serve as viable dark matter candidates. Because ALP interactions with SM fermion fields are loop-induced and suppressed by the symmetry-breaking scale $f_a$, the model naturally evades stringent direct detection limits. Assuming thermal equilibrium in the early universe, we evaluate dark matter production via the thermal freeze-out mechanism and demonstrate that the observed relic abundance can be successfully reproduced across a wide range of dark matter and ALP masses. Finally, we confront the viable parameter space with a comprehensive set of constraints from indirect detection, terrestrial collider searches, beam-dump experiments, and astrophysical cooling bounds, identifying promising near-resonant and unexcluded windows.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.11978",
-   "title": "Exotic charged multiplets and millicharged dark matter",
-   "url": "https://arxiv.org/abs/2612.11978",
+   "uid": "arxiv:2612.14439",
+   "title": "Regarding the Nature of Neutrinos and Quantum Magic",
+   "url": "https://arxiv.org/abs/2612.14439",
    "authors": [
-    "E. Castillo-Ruiz",
-    "G. Gambini",
-    "V. Pleitez",
-    "O. P. Ravinez"
+    "Hieu The Pham",
+    "Martin Spinrath"
    ],
-   "label": "arXiv:2612.11978v1",
+   "label": "arXiv:2612.14439v1",
    "primary_category": "hep-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A study of a scalar electroweak triplet whose electric charges come from a generalized Gell-Mann–Nishijima charge embedding rather than dark-photon kinetic mixing, with its lightest neutral-ish component proposed as a millicharged thermal dark-matter candidate for small κ.",
-    "plain": "The paper looks at a hypothetical new particle family, a set of three related scalar particles that feel the weak force, whose electric charges are assigned in a different way than usual. The authors take the lightest member, which carries a tiny fraction of an electric charge when a small parameter κ is near zero, as a possible form of dark matter. They then calculate how many of these particles would have been left over after the early universe cooled, including extra reaction channels, and report that this can match the observed dark-matter abundance.",
-    "why": "Dark matter is known to exist from its gravitational effects but its particle nature is unknown, so candidates that differ in charge and production history are worth checking. The text only shows that a relic-density calculation can be matched in this model; it does not say how the model would be tested, so its connection to experiments is not established from the text alone.",
-    "background": "- Electric charge and how particle charges are assigned in a model (the Gell-Mann–Nishijima relation links charge to other quantum numbers).\n- Electroweak triplet: a set of three particles that transform together under the weak force, here as scalars (spin-0).\n- Millicharged particle: a particle with a charge much smaller than the electron's charge.\n- Dark photon and kinetic mixing: a hypothetical hidden force carrier that can give particles a small charge through mixing with ordinary photons; this paper contrasts its approach with that.\n- Thermal freeze-out: dark-matter particles are produced and destroyed in the hot early universe until expansion stops the reactions, leaving a fixed relic abundance.\n- Annihilation and co-annihilation: reactions where dark-matter particles (or nearly degenerate partners) destroy each other, which set the leftover amount.\n- Relic density: the present-day amount of dark matter per unit volume.",
+    "one_liner": "The paper asks whether neutrinos are Dirac or Majorana particles by comparing the \"quantum magic\" (a measure of computational complexity of the state) produced in a simplified early-Universe production setup for each case.",
+    "plain": "Neutrinos are tiny, nearly massless particles, and physicists do not yet know whether they are their own antiparticles (Majorana) or are distinct from them (Dirac). This paper looks at that question through a quantity called \"magic,\" which measures how hard a quantum state is to simulate on a normal computer. The authors compare how much magic is produced when neutrinos are created in a simplified model of the early Universe, and report that for realistic parameters Dirac neutrinos come with much less magic.",
+    "why": "The idea that nature may favor physically \"simpler\" parameter choices is a speculative hint, so the result is worth noting as an unusual way to frame a open question. The text does not show how strongly the magic measure constrains the real neutrino nature, so its wider significance remains unclear.",
+    "background": "- Dirac vs Majorana: two possible kinds of neutrino; a Majorana neutrino is its own antiparticle, a Dirac neutrino is not.\n- Neutrinos: nearly massless, weakly interacting particles produced abundantly in the early Universe and in nuclear reactions.\n- Quantum magic (non-stabilizer resource): a measure of how far a quantum state is from states that are easy to simulate classically; higher magic means harder to simulate.\n- Early-Universe production: the idea that particles were created in the hot, dense early cosmos, here used as a simplified test setup.\n- The text is a short abstract; it gives no equations, numbers, or full method, so details cannot be checked from it.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study a scalar electroweak triplet whose charges follow from a generalized Gell-Mann--Nishijima construction rather than from dark-photon kinetic mixing. Familiar left-right, 3-3-1, and left-right 3-3-1 models illustrate other embeddings of the electric-charge operator. For the Standard Model embedding, the triplet has charges $(1+\\kappa,2+\\kappa,\\kappa)$, and its lightest component serves as a millicharged dark-matter candidate for $|\\kappa|\\ll1$. Including annihilation and co-annihilation in the thermal freeze-out calculation, we show that this candidate can explain the observed dark matter relic density of the Universe.",
+   "abstract": "The question if neutrinos are Dirac or Majorana fermions is an open issue. Recently, there have been hints that Nature might prefer parameters which are computationally less complex which can be measured in terms of a quantity called magic. In this paper we discuss the question if the production of Dirac or Majorana neutrinos in a simplified setup motivated by the early Universe leads to more magic. For realistic parameters Dirac neutrinos are associated with much less magic.",
    "source": "arxiv"
   },
   {
