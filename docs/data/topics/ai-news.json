@@ -11,10 +11,10 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "A news item titled \"Phonon TTS now speaks 15 languages,\" which suggests an update to a text-to-speech system called Phonon, but the body text is missing, so its details cannot be verified.",
-    "plain": "The item appears to be about Phonon, a text-to-speech tool (software that turns written text into spoken audio), now supporting 15 languages. The article body is empty, so I cannot say how it was built, how well it works, or who made it.",
-    "why": "Expanding a speech tool to more languages can make it useful to more people, but the text gives no evidence of quality or reach, so its importance is unclear. It may relate to wider efforts to make voice technology work across languages, but that is an inference, not something the item states.",
-    "background": "- Text-to-speech (TTS): software that reads written text aloud in a synthetic voice.\n- Languages supported: a tool may be trained on each language separately, so adding languages takes data and testing.\n- Speech quality for less common languages is often weaker than for widely spoken ones.\n- The title alone is the only reliable information here; check the original source for details.",
+    "one_liner": "A news item titled \"Phonon TTS now speaks 15 languages,\" about a text-to-speech system's expansion to 15 languages, but the body text is missing so its details cannot be verified.",
+    "plain": "The item says a text-to-speech tool, called Phonon TTS, can now produce spoken audio in 15 languages. The article body is empty, so there is no information about how it was built, how well it performs, or who made it.",
+    "why": "Expanding a voice tool to more languages can matter for accessibility and for people who read or hear content in languages with fewer resources. The text is too thin to say whether this is a significant step or a minor update, so treat the claim as unconfirmed.",
+    "background": "- Text-to-speech (TTS): software that turns written text into spoken audio.\n- Languages: each one needs its own sound patterns, pronunciation rules, and training data, so supporting more of them is real work.\n- The title alone is the only confirmed content; no methods, results, or company claims are available in the source.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -31,13 +31,34 @@
    "date": "2026-12-11",
    "summary": {
     "one_liner": "A news item titled \"The Open Data Behind Nemotron Models\" that, as provided, has no body text, so its specific content about the datasets used for NVIDIA's Nemotron models cannot be confirmed.",
-    "plain": "This item appears to be about the publicly shared training data used to build Nemotron, a family of AI language models. The text itself is missing, so I cannot say what data was released, how it was collected, or what results were reported. Only the title is available.",
-    "why": "Open training data for AI models matters to people who study how these systems learn and whether their outputs can be checked or reproduced. Without the article text, I cannot say what it claims or how significant it is.",
-    "background": "- Language models are AI systems trained on large collections of text to predict and generate language.\n- Training data is the material a model learns from; whether it is public affects how others can inspect or repeat the work.\n- \"Open data\" usually means datasets that anyone can download and reuse, subject to a license.\n- Nemotron is the name of a model family associated with NVIDIA; the title suggests its training data is publicly described or released.\n- The full article would be needed to judge the specifics.",
-    "difficulty": "introductory",
+    "plain": "This item appears to be about the public data used to train a family of AI language models called Nemotron. The text supplied with it is empty, so I cannot tell what data was released, how it was used, or what was found. Treat this as a headline only until the full article is available.",
+    "why": "Openly shared training data for AI models matters to researchers who want to check or reproduce results, and to companies deciding what they can legally and safely build on. Beyond the title, I cannot say what it connects to, so the weight of this item is unclear.",
+    "background": "- Nemotron: a series of AI language models; the title suggests they were released with open data, but the text does not say which.\n- Training data: the large collections of text or other material an AI model learns from. Its source and licensing often affect how transparent and reusable a model is.\n- Open data: data that is published so others can inspect, reuse or check it, usually under stated license terms.\n- Limitation: this brief is based only on the title, so no claims about specific datasets, results or numbers are made.",
+    "difficulty": "intermediate",
     "ai": true
    },
    "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:63f70c8cec8df998",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "authors": [
+    "Ivan Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A short news item reporting that the AI agent Instinct is launching its own standalone app after being removed from WhatsApp, with the startup Twin also said to be pushed off the platform.",
+    "plain": "The article is about AI \"agents\" (programs that carry out tasks for a user, such as answering messages or booking things) that had been running inside WhatsApp, the messaging app. According to the text, Instinct is being removed from WhatsApp and is responding by offering its own app. The article says other startups, naming Twin, face the same removal. The text does not explain why the removals are happening.",
+    "why": "It points to a possible tension between independent AI services and the large messaging platforms that host them, which could affect how people reach AI assistants in everyday apps. The text is very brief, so the wider significance is unclear from this piece alone.",
+    "background": "- An AI agent is software that acts on a user's behalf, not just a chatbot that answers questions.\n- WhatsApp is a messaging app owned by Meta, and it has rules about which automated services may operate on it.\n- Startups often build AI tools that rely on a platform's messaging channel to reach users.\n- Being removed from a platform can force a company to build its own app to keep users.\n- The article gives no reasons or policy details, so the cause of the removals is not known from this text.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
    "source": "rss"
   },
   {
@@ -49,10 +70,10 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "A short news item titled \"Accelerating Color's beta development with open models,\" but the body text is missing, so its specific content cannot be confirmed.",
-    "plain": "The article appears to be about how a company named Color used open AI models to speed up the testing stage of a product it is building. The text itself is empty, so I cannot say which models were used, what was built, or what results were reached.",
-    "why": "Using openly available AI models to speed up product development is a topic of wide interest in the industry, but this item gives too little to judge its significance. It may connect to debates about open versus closed AI models, though this is an inference from the title only.",
-    "background": "- \"Beta\" means an early test version of a product, released to a limited group before full launch.\n- \"Open models\" are AI models whose underlying code or weights are publicly available, so companies can adapt them rather than rely only on a provider's service.\n- The title alone does not show what Color makes or how much speed-up, if any, was achieved.",
+    "one_liner": "A news item titled \"Accelerating Color's beta development with open models\" that, as provided, has no body text, so its specific content cannot be confirmed.",
+    "plain": "The item's title suggests a company called Color used open AI models to speed up the testing stage of a beta (an early, pre-release version) of its product. The text itself is missing, so I cannot say which models were used, how much faster development became, or what the product does.",
+    "why": "Open models, which anyone can download and adapt, are a growing alternative to closed commercial AI, so a report on one team's switch could be of interest. However, with no body text, I cannot judge how significant the work is.",
+    "background": "- \"Beta\" means an early version of software released for testing before the full launch.\n- \"Open models\" are AI models whose trained files are publicly available, so developers can run and modify them, unlike closed services accessed only through a company's interface.\n- Companies often publish such pieces to show how they use AI tools internally or to promote a product.\n- Without the full article, treat the title as the only reliable information.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -70,35 +91,14 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "Instinct's AI agent is now reachable through Google Messages via RCS messaging, using a Google partnership and requiring no separate app.",
-    "plain": "An AI assistant called Instinct can now be reached through the standard messaging app on Android phones, Google Messages. Users can chat with it over RCS, the newer texting system that replaces basic SMS, without installing anything new. The article describes this as a partnership with Google and says little beyond that.",
-    "why": "It is a small example of AI tools being built into everyday messaging instead of separate apps, which may matter for how people access AI assistants. The article gives no usage figures or details of what the agent can do, so its wider significance is unclear.",
-    "background": "- AI agent: a software assistant that can carry out tasks for a user, not just answer questions.\n- RCS (Rich Communication Services): an upgraded version of standard text messaging that supports features like read receipts and richer media.\n- Google Messages: Google's default texting app on many Android phones.\n- Partnership: a business arrangement between Instinct and Google; the article does not describe its terms.",
+    "one_liner": "Instinct's AI agent is now reachable through Google Messages via RCS, through a Google partnership, without requiring a separate app download.",
+    "plain": "A company called Instinct has made its AI assistant available inside Google Messages, the default texting app on many Android phones. Users can talk to the assistant through RCS, the newer version of text messaging, so they don't need to install anything new. The article is short and mainly describes this partnership and access route.",
+    "why": "It shows one way AI assistants may reach people: inside messaging apps they already use, rather than through separate downloads. The text gives no details on usage, performance, or how many people will use it, so its wider importance is unclear.",
+    "background": "- AI agent: a software assistant that can carry out tasks for a user, not just answer questions.\n- RCS (Rich Communication Services): an upgraded form of SMS texting that supports features like read receipts and richer media; it is the standard successor to standard text messages on Android.\n- Google Messages: Google's messaging app, preinstalled on many Android phones.\n- Partnership: a business agreement under which the two companies work together; the article does not describe its terms.\n- The article is a brief announcement with little technical detail.",
     "difficulty": "introductory",
     "ai": true
    },
    "abstract": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:df4c6874f5362530",
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "authors": [
-    "Ivan Mehta"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-11",
-   "summary": {
-    "one_liner": "Nothing CEO Carl Pei says the company aims to be a challenger, not a leader, in AI wearables, and that Nothing is not yet an AI-native company in its internal processes.",
-    "plain": "Carl Pei, who runs the consumer electronics company Nothing (known for its transparent-design phones and earbuds), says the firm does not plan to lead the market for AI-powered wearable devices, only to compete as a challenger. He also admits the company is not yet built around AI in how it works internally, and says he wants it to move faster. The text is a short excerpt, so it gives no details on specific products or timelines.",
-    "why": "It is a candid statement about strategy from a well-known startup in a crowded market for AI gadgets such as smart earbuds and glasses. Beyond that, the excerpt offers little detail, so its wider significance is unclear.",
-    "background": "- Nothing is a consumer tech company founded by Carl Pei, a former OnePlus executive, that sells phones, earbuds and other gadgets.\n- \"AI wearables\" means body-worn devices, such as earbuds, watches or glasses, that use artificial intelligence features like voice assistants.\n- \"Challenger\" is a business term for a smaller firm trying to take share from market leaders rather than dominating the market itself.\n- \"AI-native\" describes a company whose products and daily operations are built around AI from the start, rather than adding AI later.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
    "source": "rss"
   },
   {
