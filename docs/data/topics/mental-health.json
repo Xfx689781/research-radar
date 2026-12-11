@@ -1,7 +1,98 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.06.26369716",
+   "title": "A Multi-Cohort Modeling Framework for Parkinson's Disease Motor Progression Using Hoehn & Yahr Staging",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369716v1",
+   "authors": [
+    "Jones, L.",
+    "Kuznetsov, N.",
+    "Markopolou, K.",
+    "Chase, B. A.",
+    "Lange, L. M.",
+    "Pihlstrom, L.",
+    "Lie, I. H.",
+    "Real, R. A.",
+    "Navarro-Jones, E.",
+    "Albin, R. L.",
+    "Kanel, P.",
+    "Espay, A.",
+    "Marsili, L.",
+    "Boura, I.",
+    "Spanaki, C.",
+    "Stamelou, M.",
+    "Brockmann, K.",
+    "Gasser, T.",
+    "Schulte, C.",
+    "Krüger, R.",
+    "Corvol, J.-C.",
+    "Brice, A.",
+    "Bouhajja, E.",
+    "Cakmak, O. O.",
+    "Ertan, S.",
+    "Groppa, S.",
+    "Schröter, N.",
+    "Chinchihualpa Paredes, MD, N. O.",
+    "Standaert, D. G.",
+    "Yacoubian, T.",
+    "Ruffrage, L.",
+    "Balck, A.",
+    "Klein, C.",
+    "Brueggemann, N.",
+    "Mir, P.",
+    "Martin-Bornez, M.",
+    "Pitcher, T.",
+    "Anderson, T.",
+    "Myall, D.",
+    "Lin, C.-H.",
+    "Okubadejo, N. U.",
+    "Ojo, O.",
+    "Mata, I.",
+    "Par"
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.06.26369716 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "An exploratory multi-cohort study that uses time to reaching Hoehn & Yahr stage 3 as an outcome to model motor progression in Parkinson's disease, pooling 38 cohorts from the GP2 consortium with logistic and Cox models and meta-analysis.",
+    "plain": "Parkinson's disease worsens at different speeds for different people, and doctors use a simple 1-to-5 scale (Hoehn & Yahr) to rate how far along someone is. This study pooled data from many research groups, about 14,250 people in total, to see how age, sex and years since diagnosis relate to when people reach stage 3, a point where daily function becomes more affected. The authors report that whether patients were on or off their medication made no significant difference to time to stage 3 in early disease, and that age showed very different effects across cohorts.",
+    "why": "Reliable ways to measure how fast Parkinson's progresses matter for choosing patients for clinical trials and for later genetic studies. The paper is framed as exploratory and proposes a modeling approach, so its value depends on whether the approach holds up in other datasets; the abstract alone does not show that.",
+    "background": "- Parkinson's disease is a progressive brain disorder that mainly affects movement, such as tremor, stiffness and slowness.\n- Hoehn & Yahr (HY) is a rough staging scale from stage 1 (one side of the body) to stage 5 (needing a wheelchair or bed).\n- Stage 3 (HY3) marks a noticeable loss of balance and independence, and is used here as a milestone.\n- GP2 and PPMI are large research databases of people with Parkinson's.\n- Logistic regression estimates the chance of an outcome at one point in time; Cox models estimate how quickly an event happens over time.\n- Meta-analysis combines results from several studies; I-squared measures how much the studies disagree beyond chance (88.8% here is high).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Objective Using the Hoehn & Yahr (HY) staging scale, we sought to evaluate the longitudinal trajectory of HY staging following motor symptom onset and diagnosis and identify critical variables for robust analysis of clinical disease progression. The broader aim of this exploratory analysis is to identify reproducible approaches for motor progression modeling and provide insight into patient stratification that can facilitate participation in clinical trials. Background Motor progression in Parkinson's disease is heterogeneous, and factors influencing patient trajectories are not well characterized. Reaching HY Stage 3 (HY3) is a time-sensitive marker for PD functional status, thus making it a useful clinical outcome to monitor progression. A reproducible modeling framework for motor progression utilizing HY3 as an endpoint has not yet been established. Methods 38 cohorts with a total of 14,250 individuals with Hoehn & Yahr scores and clinical data in GP2 Release 12 were available for assessment. We validated HY3 as a clinically meaningful outcome in our models, and assessed its robustness against medication effects by measuring time-to-HY3 differences between medication ON and OFF states in PPMI data. To assess whether critical variables such as age, sex, and disease duration are associated with a higher probability of a HY3 outcome, we performed logistic regression on cross-sectional data. Cox proportional hazard models were used to determine which of these variables influence disease progression. A total of 31 cohorts and 13,727 individuals were analyzed in the cross-sectional model while 16 cohorts with 6,936 were analyzed in the longitudinal model. Final models were selected via a multivariate meta-analysis, excluding non-significant terms. Results There was no significant difference in time-to-HY3 between ON and OFF states suggesting that medication status has a limited impact on the HY3 outcome in early disease. In the logistic regression analysis, age, sex, and disease duration were significant with low heterogeneity. The squared terms for age and disease duration were also significant indicating a non-linear pattern at baseline. In Cox proportional hazard models, age and disease duration at baseline were significantly associated with time to HY3, but the effect of age showed heterogeneity across cohorts (I-squared = 88.8%), and was therefore not suitable for pooled cross-cohort analyses. Conclusion We found that for a baseline severity analysis, HY3 could be analyzed by a model with age, sex and disease duration plus squared terms of age and disease duration in a pooled single-model analysis. In contrast, for longitudinal analysis, the base model of age, sex and disease duration without a higher order term is sufficient, but should be analyzed at a cohort-level. The analytical framework established by this study using a relatively stable clinical outcome such as HY3 is designed to be transferable to multi-ancestry, multi-cohort consortia to enable reliable motor progression modeling for downstream genetic analyses.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.06.26369768",
+   "title": "LSVT BIG Combined with Repetitive Transcranial Magnetic Stimulation for Gait Function and Neuroplasticity in Parkinson's Disease: A Randomized Controlled Trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369768v1",
+   "authors": [
+    "Xu, X. J.",
+    "Wei, X. C.",
+    "Qi, L.",
+    "Xian, L. Z.",
+    "Xiu, L. X.",
+    "Xue, L. Y.",
+    "He, S. X."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.06.26369768 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A single-centre, single-blind randomised trial (60 Parkinson's patients, per-protocol n=55) comparing LSVT BIG gait training with or without 10 Hz rTMS over motor cortex, with 3-month follow-up and behavioural, muscle and brain-imaging measures, reporting larger and more durable gait gains with the combination but without a sham rTMS control.",
+    "plain": "Walking problems are among the hardest symptoms of Parkinson's disease to treat. This study tested whether adding gentle magnetic brain stimulation (rTMS) to a standard big-movement exercise programme (LSVT BIG) helps people walk better and keep those gains. Patients who got both did better than those who got exercise alone, and the gains held up three months later, though the authors call the findings preliminary.",
+    "why": "Gait problems respond poorly to current treatments, so a way to make training gains last longer would matter if it holds up. The paper links walking changes to brain activity and muscle coordination, which may help explain the mechanism, but the lack of a sham stimulation control and the single hospital limit how much weight the result can bear.",
+    "background": "- Parkinson's disease: a brain disorder affecting movement, partly from loss of dopamine-producing cells.\n- Gait disturbance: slowed, shuffling or freezing walking, which often resists medication.\n- LSVT BIG: an intensive exercise programme that trains large, forceful movements.\n- rTMS (repetitive transcranial magnetic stimulation): a magnetic coil placed on the scalp that repeatedly stimulates a brain area; here 10 Hz over the motor cortex.\n- Motor cortex and supplementary motor area: brain regions that plan and start movement.\n- Surface EMG: electrodes on the skin that record muscle activity; co-contraction means opposing muscles firing together, which wastes effort.\n- fNIRS: a light-based method that tracks blood oxygen changes as a proxy for brain activity.\n- Per-protocol vs intention-to-treat: analysing only those who completed the study versus everyone originally randomised.\n- Single-blind: participants or assessors are masked to group, but here training was unblinded.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Abstract Background: Gait disturbance is among the most disabling and treatment refractory motor symptoms of Parkinson's disease (PD). Stand alone LSVT BIG improves amplitude and gait performance, yet its benefits often attenuate after training ends, and the program does not directly address the cortical circuit dysfunction that underlies disordered locomotion. Repetitive transcranial magnetic stimulation (rTMS) offers a top down means of priming the motor cortex, but whether pairing it with LSVT BIG produces genuinely synergistic, durable effects has not been tested. Objective: To evaluate the efficacy, 3 month durability, and neurophysiological correlates of LSVT BIG combined with rTMS, versus LSVT BIG alone, in PD patients with gait dysfunction, using a multimodal \"behavior~muscle~brain\" assessment platform. Methods: In this prospective, single blind, randomized controlled trial conducted at the rehabilitation department of a single Chinese hospital, 60 patients with idiopathic PD (Hoehn~Yahr stage 2~3) were randomized 1:1 to LSVT BIG plus rTMS (10 Hz, 100% resting motor threshold, M1 and supplementary motor area, 1,200 pulses per side per session) or LSVT BIG alone; both groups trained 5 days per week for 8 weeks and were followed for 3 months. Clinical scales, three dimensional gait analysis, surface electromyography, and functional near infrared spectroscopy were administered at baseline, post intervention, and follow up. The reported outcome statistics are based on the per protocol completer set (28 experimental, 27 control); intention to treat analysis with last observation carried forward imputation was performed for the primary outcome as a sensitivity check. Results: Both groups improved, but the combined intervention produced larger gains in motor function, balance, mobility, and freezing of gait, with large between group effect sizes for UPDRS III at post intervention and further separation at follow up . Gait speed, stride length, and hip range of motion improved more in the experimental group, together with lower muscle co contraction and higher M1 and SMA oxygenated hemoglobin during walking . Gait gains correlated moderately with both cortical activation and reduced co contraction . Experimental group benefits remained stable at 3 months, whereas control group gains attenuated significantly. Only mild, self limiting headache (n = 3) and dizziness (n = 2) occurred in the experimental group. Conclusion: Adding rTMS to LSVT BIG yielded superior and more durable gait outcomes accompanied by coherent cortical and neuromuscular changes, supporting a central~peripheral closed loop framework for PD locomotor rehabilitation. Given the single center design, the unblinded nature of training, and the absence of a sham rTMS comparator, these findings should be read as hypothesis generating pending multi center, sham controlled confirmation. Keywords: Parkinson's disease; LSVT BIG; repetitive transcranial magnetic stimulation; gait disorder; neuroplasticity; functional near infrared spectroscopy; surface electromyography; multimodal rehabilitation",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.08.26368981",
    "title": "PPP2R5D-related parkinsonism: results from a large global multi-ancestry analysis",
@@ -54,12 +145,12 @@
    "primary_category": "neurology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A large multi-ancestry genetic screen of Parkinson's disease cohorts links rare PPP2R5D gene variants to an early-onset, levodopa-responsive parkinsonism, with some carriers lacking the features of Jordan syndrome.",
-    "plain": "Researchers looked for rare changes in a gene called PPP2R5D in tens of thousands of people with Parkinson's disease and in a smaller group of people without it. They found seven changes judged likely to cause disease, carried by 23 unrelated people, and most of these people developed symptoms before age 50. The group's symptoms generally responded to levodopa, the standard Parkinson's medicine.",
-    "why": "The gene is already known to cause Jordan syndrome, a developmental disorder, so this links it to a movement disorder that could be missed without genetic testing. The authors suggest PPP2R5D should be included in testing for early-onset Parkinson's, though the rarity (about 0.046% of those screened) means its overall impact on clinical practice is likely modest.",
+    "ai": true,
     "background": "- Parkinsonism: a group of movement problems (tremor, slowness, stiffness) like those of Parkinson's disease.\n- Early-onset: symptoms starting before age 50.\n- Levodopa: a drug that replaces the brain chemical dopamine; \"responsive\" means symptoms improve on it.\n- Deep-brain stimulation: a surgically implanted electrode that modulates brain activity to ease symptoms.\n- Gene variant: a change in a person's DNA sequence; \"pathogenic/likely pathogenic\" means judged to cause disease; \"variant of uncertain significance\" means its effect is not yet known.\n- Missense vs loss-of-function: a missense change swaps one building block of a protein; a loss-of-function change likely disables the gene's protein.\n- Jordan syndrome: a neurodevelopmental condition with intellectual disability, autism features and epilepsy, caused by PPP2R5D variants.\n- Multi-ancestry: the study included people from many different genetic backgrounds.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A large multi-ancestry genetic screen of Parkinson's disease cohorts links rare PPP2R5D gene variants to an early-onset, levodopa-responsive parkinsonism, with some carriers lacking the features of Jordan syndrome.",
+    "plain": "Researchers looked for rare changes in a gene called PPP2R5D in tens of thousands of people with Parkinson's disease and in a smaller group of people without it. They found seven changes judged likely to cause disease, carried by 23 unrelated people, and most of these people developed symptoms before age 50. The group's symptoms generally responded to levodopa, the standard Parkinson's medicine.",
+    "why": "The gene is already known to cause Jordan syndrome, a developmental disorder, so this links it to a movement disorder that could be missed without genetic testing. The authors suggest PPP2R5D should be included in testing for early-onset Parkinson's, though the rarity (about 0.046% of those screened) means its overall impact on clinical practice is likely modest."
    },
    "abstract": "Background: Pathogenic variants in PPP2R5D are known to cause Jordan syndrome, a neurodevelopmental disorder featuring intellectual disability, autism spectrum disorder, and epilepsy. Parkinsonism has been described in a small number of individuals. Objective: Here, we report the identification of PPP2R5D pathogenic or likely pathogenic variants in a large global Parkinson's disease cohort and define the genetic and clinical spectrum of PPP2R5D-related parkinsonism. Methods: We screened for exonic and splice-site PPP2R5D variants in 50,304 individuals with Parkinson's Disease across 11 ancestries from the Global Parkinson's Genetics Program, the Parkinson's Foundation PD GENEration study, and the Paris Brain Institute cohorts, and 15,312 controls from the Global Parkinson's Genetics Program. Results: Seven pathogenic or likely pathogenic missense variants were identified in 23 unrelated individuals with Parkinson's Disease (0.046%). Three additional missense variants of uncertain significance located within mutational hotspots and two predicted loss-of-function variants were identified in five individuals with PD and prioritized for further phenotypic characterization. Among pathogenic and likely pathogenic variant carriers, 87% (20/23) had early-onset parkinsonism (before age 50 years). Levodopa responsiveness was documented in all individuals with available data. Clinical benefit from deep-brain stimulation was reported in all three treated individuals with available outcome data. Clinical features of Jordan Syndrome were reported in 12 out of 16 individuals with available data (75%). Conclusions: Our study represents a large-scale, multi-ancestry characterization of PPP2R5D-related parkinsonism, showing that it frequently presents as an early-onset, levodopa-responsive parkinsonism phenotype, sometimes in the absence of Jordan syndrome features. These findings support inclusion of PPP2R5D in the diagnostic work-up of early-onset Parkinson's Disease.",
    "source": "medrxiv"
@@ -83,12 +174,12 @@
    "primary_category": "neurology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "In Parkinson's disease patients from the PPMI cohort, faster cerebrospinal fluid α-synuclein seeding (time to threshold in seed amplification assays) was associated with lower Alzheimer-type CSF markers, and the subgroup with both fast seeding and amyloid-β positivity showed steeper MoCA decline over 10 years.</one_liner>\n<parameter name=\"plain\">Parkinson's disease is very varied from person to person, and some of that variation may come from the interaction between abnormal α-synuclein protein clumping and Alzheimer-type changes in the brain. The researchers used spinal fluid tests from about 931 patients, measuring how quickly the α-synuclein clumping reaction reaches a threshold and comparing this with Alzheimer-related markers. They found that faster reactions went with lower levels of several Alzheimer-type markers, and that patients with both fast reactions and amyloid-β positivity declined faster on a cognitive test over 10 years.</plain>\n<parameter name=\"why\">If confirmed, this suggests that measuring how fast a spinal fluid test turns positive could help separate Parkinson's patients who are more likely to develop cognitive decline, which matters for stratifying patients in research and trials. The text does not show whether this subtype is causal or whether it would hold in other cohorts, so it should be treated as an early association.</het>\n<parameter name=\"background\">- Parkinson's disease (PD): a movement disorder with abnormal α-synuclein protein clumps in the brain.\n- Alzheimer's disease (AD) co-pathology: amyloid-β and tau protein changes that can occur alongside PD.\n- Seed amplification assay (SAA): a lab test that multiplies tiny amounts of misfolded protein to detect them; \"time to threshold\" is how long the reaction takes to become positive.\n- Fast vs slow time to threshold: a continuous measure of how quickly the reaction turns positive, used here to split patients into two groups.\n- CSF biomarkers: measurements in spinal fluid, such as amyloid-β42/40 and tau/p-tau181.\n- MoCA: a widely used 30-point cognitive screening test.\n- PPMI: the Parkinson's Progression Markers Initiative, a large observational study that provided the data.\n- Linear mixed models: statistical methods for tracking repeated measures over time within individuals.</background>\n<parameter name=\"difficulty\">research-level",
-    "plain": "",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "In Parkinson's disease patients from the PPMI cohort, faster cerebrospinal fluid α-synuclein seeding (time to threshold in seed amplification assays) was associated with lower Alzheimer-type CSF markers, and the subgroup with both fast seeding and amyloid-β positivity showed steeper MoCA decline over 10 years.</one_liner>\n<parameter name=\"plain\">Parkinson's disease is very varied from person to person, and some of that variation may come from the interaction between abnormal α-synuclein protein clumping and Alzheimer-type changes in the brain. The researchers used spinal fluid tests from about 931 patients, measuring how quickly the α-synuclein clumping reaction reaches a threshold and comparing this with Alzheimer-related markers. They found that faster reactions went with lower levels of several Alzheimer-type markers, and that patients with both fast reactions and amyloid-β positivity declined faster on a cognitive test over 10 years.</plain>\n<parameter name=\"why\">If confirmed, this suggests that measuring how fast a spinal fluid test turns positive could help separate Parkinson's patients who are more likely to develop cognitive decline, which matters for stratifying patients in research and trials. The text does not show whether this subtype is causal or whether it would hold in other cohorts, so it should be treated as an early association.</het>\n<parameter name=\"background\">- Parkinson's disease (PD): a movement disorder with abnormal α-synuclein protein clumps in the brain.\n- Alzheimer's disease (AD) co-pathology: amyloid-β and tau protein changes that can occur alongside PD.\n- Seed amplification assay (SAA): a lab test that multiplies tiny amounts of misfolded protein to detect them; \"time to threshold\" is how long the reaction takes to become positive.\n- Fast vs slow time to threshold: a continuous measure of how quickly the reaction turns positive, used here to split patients into two groups.\n- CSF biomarkers: measurements in spinal fluid, such as amyloid-β42/40 and tau/p-tau181.\n- MoCA: a widely used 30-point cognitive screening test.\n- PPMI: the Parkinson's Progression Markers Initiative, a large observational study that provided the data.\n- Linear mixed models: statistical methods for tracking repeated measures over time within individuals.</background>\n<parameter name=\"difficulty\">research-level",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Parkinson's disease (PD) heterogeneity may stem from interactions between -synuclein aggregation and Alzheimer's disease (AD) co-pathologies. Quantitative kinetic measures from cerebrospinal fluid (CSF) -synuclein seed amplification assays (SAAs), such as time to threshold (TTT), may capture biologically meaningful variation beyond binary positivity. However, the relationship between SAA-derived kinetics and AD biomarkers in PD remains unclear. We investigated cross-sectional and longitudinal associations between TTT and AD biomarkers in PD. We also assessed whether any novel biomarker-based PD subtype shows more severe progression. Methods: Baseline CSF AD biomarkers (A{beta}42, A{beta}40, t-tau, p-tau181) were compared across SAA qualitative (positive/negative) and quantitative (Fast/Slow TTT) groups. Linear mixed models were used to evaluate the longitudinal changes in AD biomarkers across SAA quantitative groups and disease trajectories for the potentially biological PD subtype. Findings: Among 931 idiopathic PD patients (Projects 125 and 159, n = 510; Project 283, n = 890) from the PPMI cohort, lower A{beta}42, A{beta}40, t-tau, and p-tau181 levels were significantly associated with the fast TTT group (all ORs<1, p<0.05). These biomarkers remained significantly lower in the fast TTT group across all available follow-up visits. Clinically, the subgroup with simultaneous A{beta} positivity and fast TTT showed a significantly steeper decline in MoCA scores than the A{beta}-positive/slow TTT group over 10 years of follow-up (-0.34 vs -0.18 points/year, p=0.016). Interpretation: Fast -synuclein seeding kinetics in PD were significantly associated with A{beta} positivity. This may help identify a potentially distinct biological PD subtype with concurrent fast TTT and A{beta} positivity that predicts aggressive cognitive decline over 10 years, supporting biomarker-based stratification for precision medicine.",
    "source": "medrxiv"

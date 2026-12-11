@@ -1,7 +1,55 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772266",
+   "title": "Contingency, parallelism, and polygenic adaptation underlie insecticide resistance in laboratory Drosophila populations",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772266v1",
+   "authors": [
+    "Darwin, L. J.",
+    "Brown, C. P.",
+    "Lemieux, F. A.",
+    "Bachtel, R. Z.",
+    "Raynes, Y.",
+    "Rand, D. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772266 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Experimental evolution in replicate Drosophila population pairs under insecticide or control conditions, tracked by whole-genome sequencing and expression, to test how population history shapes polygenic adaptation to insecticide.",
+    "plain": "Researchers asked whether two populations that started from the same source and split apart will adapt the same way when both face a poison. They grew twelve pairs of large fruit fly populations, some exposed to insecticide and some kept as controls, and sequenced their genomes at several points over 60 generations. They report that partial sweeps (where a gene variant rises in frequency but does not fully take over) were the main pattern, that the path depended partly on each population's history, and that several similar detoxification genes showed changes in activity.</plain>\n<parameter name=\"why\">It offers a controlled look at how past events and existing genetic variation can steer evolution toward different outcomes, which matters for understanding resistance to pesticides in pest species. The text does not indicate how far the findings extend beyond fruit flies in the lab.</plain>\n<parameter name=\"background\">- Experimental evolution: growing populations under controlled conditions over many generations and watching how they change.\n- Selective sweep: when a beneficial gene variant spreads through a population, dragging nearby DNA with it. A partial sweep means it has not yet reached fixation.\n- Polygenic adaptation: a trait changed by many genes, each with a small effect, rather than one large-effect gene.\n- Historical contingency: the idea that past events and chance shape which evolutionary path is taken.\n- Parallel evolution: independent populations arriving at similar genetic changes.\n- Standing variation: genetic differences already present in a population before selection begins.\n- Paralogous genes: duplicated genes that arose from a common ancestor and may share related functions.\n- Gene expression: how actively a gene is being used to make its product.</plain>\n<parameter name=\"difficulty\">research-level",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Adaptive evolution fundamentally depends on the genetic architecture of the trait under selection and the genetic variation available within a population. Accordingly, our understanding of the genetic basis of adaptation now spans a wide spectrum, from selective sweeps at a few independent loci to coordinated polygenic shifts across many. How this process unfolds across recently diverged populations is complicated by their unique demographic histories that form the genetic landscape from which evolution proceeds. Here, we use experimental evolution of increasingly divergent replicate populations of Drosophila to characterize the role of historical contingency in polygenic adaptation. Twelve pairs of large experimental populations, which shared a defined history of population splitting, were exposed to either control or insecticide selection and whole-genome sequenced at intermediate time points over 60 generations of evolution. We show that partial selective sweeps were the dominant mode of evolution and were contingent on a population's history, though many additional sweeps were parallel across diverged populations. Additionally, associated changes in gene expression implicated several paralogous detoxification genes in the evolution of insecticide resistance. Our results highlight how functional redundancy among genes and differences in standing variation create opportunity for historical contingency. This work more broadly contributes to our understanding of the genetic response to directional selection across closely related, but divergent populations and the factors that contribute to differences in their adaptive outcome.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772239",
+   "title": "Detecting constraints on mammalian gene order with a neutral model of genome evolution",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772239v1",
+   "authors": [
+    "Moffett, A. S.",
+    "Di Pierro, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772239 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper introduces SASQUATCH, a method that uses a branch-dependent correlated breakage model of neutral gene-order evolution, fit to microsynteny block sizes, to flag human–possum gene blocks that may be constrained in therian mammals.",
+    "plain": "Genes sit along chromosomes in an order that tends to get shuffled over evolutionary time as chromosomes break and rearrange. This paper builds a statistical model of how that shuffling should happen by chance, then looks for gene blocks in humans and opossum-like marsupials (possums) that are arranged more consistently than chance would predict. Those unusually stable blocks are proposed as regions where the gene order may have been preserved by natural selection.",
+    "why": "It offers a way to test whether gene order itself, not just gene sequence, is kept by selection, and the authors report that most mammalian gene-order change looks neutral, which fits earlier reports. The text does not show how broadly these candidate regions will hold up, so the predictions should be treated as hypotheses.",
+    "background": "- Synteny: genes that lie in the same order on chromosomes in two species, a sign they descend from a common stretch of ancestral genome.\n- Microsynteny block: a short run of such shared-order genes; its length distribution is used to fit the model.\n- Neutral model: a baseline describing change that happens by chance with no selection; deviations from it suggest selection.\n- Correlated breakage model: a model where chromosome breaks are not independent, so nearby breaks can be linked.\n- Purifying selection: natural selection that removes variants harmful to a trait, here gene arrangement, keeping it stable.\n- Therian mammals: placental mammals plus marsupials.\n- Gene co-expression: genes switching on and off together, used here as one of the features linked to constrained blocks.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present a method, called SASQUATCH, which detects potential evolutionary constraints on gene order from comparative analyses of genomes. SASQUATCH relies on an analytical neutral model of gene order evolution, the branch-dependent correlated breakage model (CBM), which we develop here, fit to microsynteny block size distributions. SASQUATCH then detects deviations from the expected behavior under the neutral CBM to identify evolutionary constraints on gene order. Among microsynteny blocks between human and possum, we identify candidate blocks of genes that may be under evolutionary constraint throughout all therian mammals. As compared with unconstrained gene blocks, constrained gene blocks have shorter inter-gene distances, a higher degree of gene conservation, and a higher degree of gene co-expression. Our results are consistent with previous reports that gene order evolution in mammals is mostly neutral, while predicting regions of the ancestral mammalian genome that may be under purifying selection for their gene order. The branch-dependent CBM and SASQUATCH provide powerful tools to study many other aspects of genome evolution and gene-order based phylogenetics.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.05.771630",
    "title": "Genomic insights into population structure and migratory connectivity in a Palearctic passerine,Blyth's reed warbler (Acrocephalus dumetorum)",
@@ -19,12 +67,12 @@
    "primary_category": "ecology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A genotyping-by-sequencing study of 308 neutral SNPs in Blyth's reed warbler finds low but significant genetic differentiation between Finnish and Kazakh breeding populations and Indian non-breeding birds, indicating that most wintering birds come from unsampled breeding populations.",
-    "plain": "This study looks at a small songbird, Blyth's reed warbler, that breeds across Eurasia and flies south to spend the winter almost entirely in India. The researchers used DNA markers to compare birds from breeding sites in Finland and Kazakhstan with birds caught in India during migration and winter. They found that most Indian birds have genetic profiles that differ from the Finnish and Kazakh birds, so most likely they came from breeding areas that were not sampled.",
-    "why": "The paper suggests that birds from a wide breeding range may all depend on a much smaller wintering area, so harm there could affect the whole species disproportionately. This is a plausible conservation point, but the text is based on a limited set of markers and sampling sites, so the strength of the conclusion should be treated with some caution.",
+    "ai": true,
     "background": "- Migratory connectivity: how well the birds from one breeding area link to one wintering area.\n- SNPs (single nucleotide polymorphisms): single-letter differences in DNA sequence used as genetic markers.\n- Genotyping-by-sequencing (GBS): a cheap method that reads DNA at many selected sites across the genome.\n- Population structure and genetic differentiation: how much groups of animals differ genetically; \"low but significant\" means the differences are small but statistically detectable.\n- Neutral markers: DNA variants assumed not to be under natural selection, so they reflect population history and movement.\n- Palearctic and Indo-European flyway: the Eurasian breeding region and the migration route linking Europe/Central Asia with South Asia.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A genotyping-by-sequencing study of 308 neutral SNPs in Blyth's reed warbler finds low but significant genetic differentiation between Finnish and Kazakh breeding populations and Indian non-breeding birds, indicating that most wintering birds come from unsampled breeding populations.",
+    "plain": "This study looks at a small songbird, Blyth's reed warbler, that breeds across Eurasia and flies south to spend the winter almost entirely in India. The researchers used DNA markers to compare birds from breeding sites in Finland and Kazakhstan with birds caught in India during migration and winter. They found that most Indian birds have genetic profiles that differ from the Finnish and Kazakh birds, so most likely they came from breeding areas that were not sampled.",
+    "why": "The paper suggests that birds from a wide breeding range may all depend on a much smaller wintering area, so harm there could affect the whole species disproportionately. This is a plausible conservation point, but the text is based on a limited set of markers and sampling sites, so the strength of the conclusion should be treated with some caution."
    },
    "abstract": "The Blyth's reed warbler (BRW; Acrocephalus dumetorum) is a long-distance Palearctic migrant whose global population almost entirely winters in the Indian subcontinent. In migrating species, understanding population structure, genetic variation, and migratory connectivity between breeding and non-breeding areas is vital to predict population dynamics under global change. We used a genotyping-by-sequencing (GBS) approach to identify single nucleotide polymorphisms (SNPs) to explore the genetic structure and migratory connectivity between two breeding populations (Finland and Kazakhstan) and samples from stopover and wintering sites (India) of the BRW. A total of 308 unlinked, putatively neutral, genome-wide SNPs were identified. Our study found low, but significant, levels of genetic differentiation among the sampled BRW populations and a clear population structure. We show that the majority of BRW individuals sampled from North and South India display genetic profiles that are different from populations in Finland and Kazakhstan. This pattern suggests that some individuals from the Finland/Kazakhstan populations overwinter at these sites, whereas most of the birds may originate from unsampled breeding populations of this widely distributed species. The novel SNP markers provide a first insight into the population ecology and inform the conservation needs of an understudied species using the Indo-European flyway. Specifically, our data align with previous predictions that birds from across a broad breeding range converge in a substantially smaller wintering region. Thus, adverse changes at wintering sites may have a disproportionate impact on the whole species.",
    "source": "biorxiv"
@@ -41,12 +89,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "An individual-based simulation of Aedes mosquitoes and human dengue transmission that compares suppression and modification homing gene drives, including effects of drive failure and resistance.",
-    "plain": "Dengue is a viral illness spread by mosquitoes, and there is no specific antiviral treatment for it. This paper uses a computer model of Aedes mosquitoes and people to ask whether \"gene drives,\" which are genetic tools that push a modified gene through a mosquito population, could reduce dengue. The authors report that these drives cut transmission substantially when they work well, and still offered some protection when they performed worse or mosquitoes developed resistance.",
-    "why": "Gene drives are being studied as a possible way to control disease vectors with fewer repeated releases than methods like the Sterile Insect Technique. The paper's main caution is that protection can be temporary, with dengue cases rebounding above baseline after the drive fails, which matters for any real-world planning. The text does not give details on how realistic the model's assumptions are, so its practical weight is uncertain.",
+    "ai": true,
     "background": "- Dengue is spread mainly by Aedes mosquitoes, and its number of at-risk regions is growing.\n- Genetic control: releasing mosquitoes or genes to reduce or change a wild population.\n- Sterile Insect Technique (SIT): releasing sterilized males so wild females produce no offspring; needs sustained large releases.\n- Gene drive: a genetic element that is copied into most offspring, so it spreads through a population faster than normal inheritance.\n- Suppression drive reduces the population; modification drive aims to make mosquitoes unable to carry the virus.\n- Resistance: mutations that stop the drive from copying, letting the drive fail.\n- Individual-based model: a simulation that tracks each mosquito and person rather than averages.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "An individual-based simulation of Aedes mosquitoes and human dengue transmission that compares suppression and modification homing gene drives, including effects of drive failure and resistance.",
+    "plain": "Dengue is a viral illness spread by mosquitoes, and there is no specific antiviral treatment for it. This paper uses a computer model of Aedes mosquitoes and people to ask whether \"gene drives,\" which are genetic tools that push a modified gene through a mosquito population, could reduce dengue. The authors report that these drives cut transmission substantially when they work well, and still offered some protection when they performed worse or mosquitoes developed resistance.",
+    "why": "Gene drives are being studied as a possible way to control disease vectors with fewer repeated releases than methods like the Sterile Insect Technique. The paper's main caution is that protection can be temporary, with dengue cases rebounding above baseline after the drive fails, which matters for any real-world planning. The text does not give details on how realistic the model's assumptions are, so its practical weight is uncertain."
    },
    "abstract": "Dengue fever, primarily transmitted by Aedes mosquitoes, is a global health threat. No specific antiviral treatments are available, and the number of regions at risk is increasing. Genetic control strategies such as the Sterile Insect Technique have shown effectiveness in mosquito population management but require sustained and large-scale releases, necessitating investment of substantial labor and economic resources. Gene drives represent a promising alternative with possibly greater efficiency and lower resource requirements. However, their potential effects on Aedes population dynamics and dengue transmission remain poorly understood. Here, we developed an Aedes-specific individual-based model incorporating human populations and dengue transmission to evaluate different gene drive systems. Both suppression and modification homing drives substantially reduced dengue transmission under favorable parameters and provided considerable protection even with reduced performance and increased vulnerability to resistance. However, temporary protection was followed by a rebound in dengue infections after drive failure, potentially exceeding baseline transmission. These findings highlight the potential of gene drives for dengue control while emphasizing the need for detailed evaluation of their long-term epidemiological consequences.",
    "source": "biorxiv"

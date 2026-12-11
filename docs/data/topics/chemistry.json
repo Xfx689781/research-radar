@@ -1,7 +1,52 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15591",
+   "title": "When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry",
+   "url": "https://arxiv.org/abs/2612.15591",
+   "authors": [
+    "Kalman Szenes",
+    "Markus Reiher"
+   ],
+   "label": "arXiv:2612.15591v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper reports VibeMaquis, a spin-adapted, GPU-accelerated DMRG quantum chemistry program that the authors say was written entirely by AI agents under domain-expert guidance, and benchmarks it against other open-source multi-GPU DMRG codes and a 1024-core CPU code.",
+    "plain": "Researchers built a specialized program for simulating the electrons in molecules, and they say AI coding agents wrote essentially all of its code, with a human expert steering the work. The authors report it was built in a few months, a job they say usually takes years. On their test molecules, run on one computer node with four graphics processors, they report it is several times faster than other open-source multi-GPU programs of this kind and more than ten times faster than a CPU-based alternative using 1024 cores.",
+    "why": "It is a concrete, measured case of AI agents producing a large piece of scientific software, which bears on how research code may be written and how scientists are trained. The speed comparisons are reported by the authors on standard benchmarks; the text does not show how broadly they hold across other problems or how the code's accuracy was checked in detail.",
+    "background": "- Quantum chemistry: computing how electrons arrange themselves in molecules, which determines chemical properties.\n- DMRG (density matrix renormalization group): a numerical method for handling strongly correlated electrons, where many electrons interact strongly and simple methods struggle.\n- Spin-adapted: the code respects the spin (a quantum property of electrons) symmetry, which reduces computational work.\n- GPU: a graphics processor used for highly parallel numerical computing; GH200 is a specific NVIDIA chip model.\n- Open-source: source code is publicly available for others to read and reuse.\n- Benchmark: a standard test problem used to compare programs' speed.\n- AI agents: software systems that carry out multi-step coding tasks with limited step-by-step human instruction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Autonomous artificial intelligence (AI) agents are rapidly changing how scientific research and software are produced. We present VibeMaquis, an open-source, spin-adapted, and GPU-accelerated density matrix renormalization group (DMRG) program for quantum chemistry written entirely by AI agents. Guided by domain expertise with comparatively little effort, the agents built the package from scratch in a few months, a task that has traditionally required years of dedicated development. In our measurements on standard benchmark systems, executed on a single node with four GH200 GPUs, VibeMaquis is several times faster than other open-source multi-GPU DMRG programs and more than an order of magnitude faster than the a CPU alternative executed on 1024 cores. Finally, we discuss what this new mode of software development, prompted by a domain expert and facilitated by AI agents, implies for the future quantum chemical software development and the training of domain experts.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15586",
+   "title": "Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials",
+   "url": "https://arxiv.org/abs/2612.15586",
+   "authors": [
+    "Moin Uddin Maruf",
+    "Sungmin Kim",
+    "Zeeshan Ahmad"
+   ],
+   "label": "arXiv:2612.15586v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper introduces uncertainty-driven dynamics with active learning (UDD-AL), which biases molecular dynamics toward structures where an ensemble of machine-learning interatomic potentials disagrees, to efficiently generate training data for transition states and reaction barriers, tested on Li+ migration in Li3OCl and benzotriazole deprotonation on Cu(111).</one_liner>\n<parameter name=\"plain\">Machine-learned models that stand in for expensive quantum calculations of atomic forces tend to get the energy wrong for the distorted, bond-breaking arrangements that sit at the peak of a chemical reaction. This paper proposes steering simulations toward the atomic arrangements where several such models disagree, so the training data covers those peaks. On a lithium-ion conductor the method reduced the barrier error from 53.8% to 2.6% relative to density functional theory, and on a surface reaction it reproduced the barrier to within 0.05 eV when the simulations were started from interpolated reactant-to-product structures.</plain>\n<why>Reaction barriers set how fast chemical processes run, so cheaper and more accurate models of them matter for battery materials and surface catalysis. The text reports gains in data efficiency on two specific systems; whether the approach generalizes to other reactions is not shown here.</why>\n<background>\n- Potential energy surface (PES): how a system's energy changes with atomic positions; reactions proceed over its saddle points.\n- Transition state: the highest-energy configuration along the lowest-energy path between reactant and product; the barrier is the energy needed to reach it.\n- Machine learning interatomic potential (MLIP): a fitted model that predicts atomic energies and forces much faster than quantum calculations.\n- Ab initio molecular dynamics (AIMD): simulating atomic motion with forces computed from quantum mechanics; accurate but costly.\n- Ensemble disagreement: training several models and using their spread in predictions as a signal of where the model is unreliable.\n- Active learning: iteratively choosing new training data where the model is weakest.\n- Farthest point sampling: selecting structures that are spread out from one another so the training set is diverse.\n- Density functional theory (DFT): a common quantum-mechanical method used as the reference for energies.\n</background>\n<difficulty>research-level</difficulty>",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Transition states and reaction barriers govern the rates of chemical transformations, yet they remain among the most difficult features of the potential energy surface (PES) for machine learning interatomic potentials (MLIPs) to reproduce. Trained mostly on near-equilibrium configurations, MLIPs tend to underestimate the energies of the distorted, bond-breaking and bond-forming structures that control reactivity. Here, we show that uncertainty-driven dynamics with active learning (UDD-AL), which biases molecular dynamics toward configurations on which an ensemble of MLIPs disagrees, efficiently generates the data needed to describe transition states. For Li$^+$ migration in the solid electrolyte Li$_3$OCl, MLIPs trained on ab initio molecular dynamics (AIMD) data underestimate the migration barrier unless trained at 700 K, whereas UDD-AL samples the relevant configurations even at 300 K, reducing the barrier error relative to density functional theory from 53.8% to 2.6% and improving the transition-state geometry. Selecting uncertain structures that are also diverse, through farthest point sampling, further reduces the number of active learning iterations required. For the deprotonation of benzotriazole (BTAH) on Cu(111), which couples proton transfer with Cu-N bond formation and molecular reorientation, the uncertainty bias alone is insufficient, but seeding the biased dynamics from images interpolated between reactant and product reproduces the barrier to within 0.05 eV with fewer training structures and iterations. The improved PES also yields MD trajectories that track AIMD more closely. These results show that UDD-AL mitigates the systematic softening of MLIPs and offers a data-efficient route to modeling reaction pathways and the PES away from equilibrium.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14467",
    "title": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
@@ -14,12 +59,12 @@
    "primary_category": "q-bio.BM",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "DynaPB trains a learned correction, anchored on generalized Born, to Poisson-Boltzmann solvation energies and forces on sampled conformations so it can be used in molecular dynamics.",
-    "plain": "Simulating a protein in water means modeling how the surrounding solvent pulls on it, and the most accurate standard method (Poisson-Boltzmann) is too slow to compute at every step of a simulation. Cheaper approximations exist but can be inaccurate. This paper reports that a model trained to match Poisson-Boltzmann results, and built on top of a cheaper approximation, tracked the reference more closely on the energy differences and forces that drive simulations.",
-    "why": "Accurate and fast solvent models matter for simulating how biomolecules move and change shape, which underlies drug binding and protein function. The text reports results on 14 test peptides and proteins not seen in training, but it is a single preprint-style description and I cannot judge how it holds up on other systems or in longer simulations.",
+    "ai": true,
     "background": "- Molecular dynamics: computer simulation of how atoms move over time, using forces derived from an energy function.\n- Implicit solvent: representing water as a continuous background rather than explicit molecules, to save computing time.\n- Poisson-Boltzmann (PB) equation: a physics equation for electrostatic energy of a charged molecule in salty water; accurate but expensive.\n- Generalized Born (GB): a cheaper approximation to PB that many simulation packages use.\n- Conformation: a particular 3D shape of a molecule; dynamics depends on energy differences between shapes and on forces.\n- Learned model / surrogate: a machine-learning model trained to reproduce the output of a slower calculation.\n- Conserved energy: in a stable simulation, total energy should stay roughly constant; drift signals errors in forces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "DynaPB trains a learned correction, anchored on generalized Born, to Poisson-Boltzmann solvation energies and forces on sampled conformations so it can be used in molecular dynamics.",
+    "plain": "Simulating a protein in water means modeling how the surrounding solvent pulls on it, and the most accurate standard method (Poisson-Boltzmann) is too slow to compute at every step of a simulation. Cheaper approximations exist but can be inaccurate. This paper reports that a model trained to match Poisson-Boltzmann results, and built on top of a cheaper approximation, tracked the reference more closely on the energy differences and forces that drive simulations.",
+    "why": "Accurate and fast solvent models matter for simulating how biomolecules move and change shape, which underlies drug binding and protein function. The text reports results on 14 test peptides and proteins not seen in training, but it is a single preprint-style description and I cannot judge how it holds up on other systems or in longer simulations."
    },
    "abstract": "Solving the Poisson-Boltzmann (PB) equation at every step of molecular dynamics is too costly, so implicit-solvent simulations typically use generalized Born (GB) approximations. Learned models predict PB energies of single structures, but dynamics depends on energy differences between conformations and on forces. Agreement on single structures is not enough: models trained on them were not closer to PB than GB in conformational energy differences on any of 14 test peptides and proteins. DynaPB instead anchors a learned correction on GB and trains it on PB solutions for protein structures and GB-sampled conformations. On the same systems, none seen in training, it was closer to PB than each of 11 GB variants in conformational energy differences and forces, conserved energy in short simulations and, on a GPU, was a median of 417 times faster per evaluation than serial PB on one CPU core.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A multiresolution-analysis Green's function method for Hartree–Fock calculations extends electronic-structure treatment of H2 and H3 molecules to neutron-star-scale magnetic fields (above 10^12 G), comparing several kernel choices for the magnetic kinetic-energy inverse.",
-    "plain": "The paper asks how molecules behave when placed in extremely strong magnetic fields, like those near neutron stars, where ordinary chemistry rules no longer hold. The authors use a new mathematical technique that works without assuming a special orientation of the molecule and reports that it reaches very high precision. They apply it to hydrogen molecules and three-hydrogen clusters across a wide range of field strengths.",
-    "why": "Molecules in such fields are relevant to the atmospheres of magnetars and other neutron stars, which are hard to model with existing methods. The text claims the method extends feasible field strengths by several orders of magnitude, but its applicability beyond the hydrogen cases shown is not established in the given text.",
+    "ai": true,
     "background": "- Magnetic field strength is often given in gauss (G); the paper uses units of B0, the atomic unit of magnetic field, with 10^12 G ≈ 425 B0.\n- Hartree–Fock: an approximate method for computing how electrons are arranged in a molecule.\n- Green's function: a mathematical tool for solving equations by inverting an operator; here it inverts the kinetic energy of electrons in a magnetic field.\n- Multiresolution analysis (MRA): a way of representing functions at multiple scales, giving controllable numerical precision.\n- Gauge-origin invariance: the physical energy should not depend on the arbitrary choice of origin in the vector potential used to describe the field.\n- Potential energy surface: how a molecule's energy changes with the positions of its atoms; equilibrium geometries are its minima.\n- Zeeman term: the energy shift of electron spin in a magnetic field; diamagnetic and harmonic terms come from the orbital motion.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A multiresolution-analysis Green's function method for Hartree–Fock calculations extends electronic-structure treatment of H2 and H3 molecules to neutron-star-scale magnetic fields (above 10^12 G), comparing several kernel choices for the magnetic kinetic-energy inverse.",
+    "plain": "The paper asks how molecules behave when placed in extremely strong magnetic fields, like those near neutron stars, where ordinary chemistry rules no longer hold. The authors use a new mathematical technique that works without assuming a special orientation of the molecule and reports that it reaches very high precision. They apply it to hydrogen molecules and three-hydrogen clusters across a wide range of field strengths.",
+    "why": "Molecules in such fields are relevant to the atmospheres of magnetars and other neutron stars, which are hard to model with existing methods. The text claims the method extends feasible field strengths by several orders of magnitude, but its applicability beyond the hydrogen cases shown is not established in the given text."
    },
    "abstract": "The electronic structure of molecules in a magnetic field of more than $B=10^{12}\\,\\text{G} = 425\\,B_0$ is computed using a new Green's function approach in multiresolution analysis (MRA) in the Hartree--Fock formalism, extending the treatable field strengths by several orders of magnitude. No specific structure or orientation, e.g. along the magnetic field, of the molecule is required. The results are shown to have \\si{\\micro\\hartree} accuracy. We determine the potential energy surface of triplet $\\mathrm{H}_2$ at $1$, $10$, and $100\\,B_0$ and the equilibrium geometries of quartet $\\mathrm{H}_3$ from $1$ to $1000\\,B_0$. The Green's function ansatz inverts the magnetic kinetic energy $\\pi^2/2m$ with $\\pi = p + eA$ to solve the integral Hartree--Fock equation. Different kernels for the Green's function are derived and discussed: the bound-state Helmholtz kernel inverts on only the canonical kinetic energy operator $p^2/2m$, the Mehler kernel includes the diamagnetic, harmonic potential, and two magnetic kernel variants also include the Zeeman term. All kernels give gauge-origin invariant energies up to the precision threshold of MRA.",
    "source": "arxiv"

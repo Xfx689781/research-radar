@@ -1,7 +1,90 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.772100",
+   "title": "CD40 agonism and epigenetic reprogramming enhance immunotherapy response in high-risk neuroblastoma",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772100v1",
+   "authors": [
+    "Gao, A.",
+    "Reinthaler, S. N.",
+    "Feils, A. S.",
+    "Heaton, A. R.",
+    "Neal, X.",
+    "Fredericks, G. J.",
+    "Boyenga, S.",
+    "Matthews, J. A.",
+    "Tedjakusuma, N.",
+    "Ahmad, A.",
+    "Winn, N. B.",
+    "Hampton, A. A.",
+    "Nielsen, M.",
+    "Kennedy, E.",
+    "Heimstreet, K.",
+    "Hess, N. P.",
+    "Shahi, A.",
+    "Felder, M. A.",
+    "Buxbaum, C.",
+    "Shaked, Y.",
+    "Skala, M. C.",
+    "Dinh, H. Q.",
+    "Rakhmilevich, A. L.",
+    "Sondel, P.",
+    "Erbe, A. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.772100 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "In mouse models of high-risk neuroblastoma, adding CD40 agonism and the epigenetic drugs guadecitabine and entinostat to anti-GD2 immunotherapy improved tumor control and survival, with single-cell and imaging analyses showing broad tumor and immune remodeling.",
+    "plain": "Neuroblastoma is a childhood cancer that often survives standard antibody treatment that targets the GD2 marker on tumor cells. This study tested whether two drugs that reset how genes are switched on and off, plus a immune-stimulating signal called CD40 agonism, could help the immune system attack these tumors. In mouse models, the combination improved tumor control and survival, and the authors report that it restored molecules the immune system uses to recognize tumor cells.",
+    "why": "Treatment resistance in high-risk neuroblastoma is a serious unmet problem, so a strategy that makes tumors more visible to immune cells is worth following. The findings come from mouse models and cell analyses; the text does not report human trial data, so clinical relevance remains untested here.",
+    "background": "- Neuroblastoma: a cancer of immature nerve cells, mostly in young children; high-risk cases often return despite treatment.\n- Anti-GD2 immunotherapy: antibody treatment that marks a sugar molecule (GD2) on tumor cells so the immune system can target them.\n- Immunogenicity and MHC-I: how visible a tumor is to immune cells; MHC-I is a display system that shows fragments of proteins on a cell surface for T-cells to inspect.\n- CD40 agonism: activating the CD40 receptor on immune cells to boost their anti-tumor response.\n- Epigenetic reprogramming: changing how genes are turned on or off without altering the DNA sequence, here using DNA methyltransferase and histone deacetylase inhibitors.\n- Tumor microenvironment: the surrounding tissue, including fibroblasts, immune cells and extracellular matrix, that can either help or block immune attack.\n- Single-cell transcriptomics: measuring gene activity in individual cells to map cell types and states.\n- Syngeneic models: mice with immune systems matched to the implanted tumor, allowing immune responses to be studied.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "High-risk neuroblastoma remains a leading cause of pediatric cancer mortality despite anti-GD2 immunotherapy, owing in part to poor immunogenicity, defective antigen presentation, and an immunosuppressive tumor microenvironment. Here, we investigated whether CD40 agonism and epigenetic reprogramming could overcome mechanisms of immune resistance in high-risk neuroblastoma. In syngeneic flank and orthotopic high-risk neuroblastoma models, CD40 agonism augmented the antitumor activity of anti-GD2 therapy, while the addition of the DNA methyltransferase inhibitor guadecitabine and the histone deacetylase inhibitor entinostat further improved tumor control and survival. These epigenetic modifier inhibitors restored tumor expression of antigen-processing machinery and MHC-I in murine and human neuroblastoma models, consistent with reversal of immune-evasion programs. Single-cell transcriptomics, ex vivo live-tissue metabolic imaging, and flow cytometric analyses revealed extensive remodeling of tumor, stromal, and immune compartments, including shifts in tumor-cell states, fibroblast composition, extracellular matrix organization, and myeloid-cell activation programs. These changes were accompanied by broad metabolic reprogramming and preceded the delayed accumulation activated, cytotoxic CD8+ T-cells required for therapeutic efficacy. Collectively, these findings identify epigenetic reprogramming as a strategy that restores tumor immunogenicity and promotes coordinated remodeling of the tumor microenvironment, thereby enabling effective anti-GD2/CD40-based immunotherapy in high-risk neuroblastoma.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.769866",
+   "title": "Patient-derived neuroendocrine tumour organoids reveal apoptotic vulnerabilities targeted by Cabozantinib and Pelcitoclax",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.769866v1",
+   "authors": [
+    "Wang, Z. Z.",
+    "Kale, J.",
+    "Kulathunga, N.",
+    "Schormann, W.",
+    "Le, P. U.",
+    "Sagnak, S.",
+    "Chakraborty, R.",
+    "Lens-Pardo, A.",
+    "Li, B. B.",
+    "Misura, A.",
+    "Khazaee, T.",
+    "Garcia-Carbonero, R.",
+    "Law, C.",
+    "Tsui, H.",
+    "Singh, S.",
+    "Hallet, J.",
+    "Andrews, D. W.",
+    "Michael, I. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.769866 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Patient-derived organoids from gastroenteropancreatic neuroendocrine tumours show apoptosis (programmed cell death) sensitivity to BH3-mimetics, and Cabozantinib combined with Pelcitoclax drives apoptosis via ERK suppression and BIM upregulation.",
+    "plain": "Slow-growing hormone-producing tumours of the gut and pancreas are hard to shrink with current drugs, partly because there are few good lab models of them. The researchers grew small 3D tumour models (\"organoids\") from patient samples that kept the tumours' hormone-related features and slow growth. They screened drugs on these models and found that a cell-death-promoting drug, Pelcitoclax, worked together with the standard drug Cabozantinib to kill the tumour cells.",
+    "why": "The text reports a plausible new combination for a hard-to-treat tumour type and suggests it could be tested in clinical trials. Whether it helps patients is not shown here; the work is preclinical, and the abstract gives no patient outcome data.",
+    "background": "- Neuroendocrine tumours (NETs): slow-growing tumours arising from hormone-producing cells, here in the gut and pancreas (GEP-NETs).\n- Organoids: small 3D clusters of cells grown in the lab from a patient's tumour, used as a stand-in for testing drugs.\n- Apoptosis: programmed, self-directed cell death; cancers often evade it.\n- BH3-mimetics: drugs that block proteins that protect cells from apoptosis, pushing them toward death.\n- BIM: a pro-apoptotic protein that triggers cell death; MAPK/ERK: a growth-signalling pathway that tends to keep cells alive and dividing.\n- Cabozantinib: an approved multi-target cancer drug; Pelcitoclax: a BH3-mimetic described as clinically well tolerated.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Regression of low-grade, well-differentiated gastroenteropancreatic neuroendocrine tumours (GEP-NETs) remains challenging with current therapies, and therapeutic advancements have been hindered by a lack of robust preclinical models. Here, we established a large-scale, reproducible platform for generating GEP-NET patient-derived organoids (PDOs) that faithfully retain neuroendocrine marker expression and low proliferation rate. Functional drug screening revealed that GEP-NET PDOs are apoptosis-competent and sensitive to BH3-mimetics. Pelcitoclax, a clinically well-tolerated BH3-mimetic, synergised with the standard-of-care agent Cabozantinib to induce robust apoptosis in GEP-NET PDOs. Mechanistically, we show that Cabozantinib lowers the apoptotic threshold of NETs by suppression of MAPK/ERK signalling and upregulation of the BH3-only, pro-apoptotic protein BIM. Together, our findings highlight a novel therapeutic vulnerability of low-grade, well-differentiated GEP-NETs, prompting future clinical studies of combination regimens involving BH3-mimetics.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.06.771715",
    "title": "Chromosome mis-segregation biases revealed by Micronucleus and same-cell Main nucleus genome analysis (MnM-Seq)",
@@ -22,12 +105,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "MnM-seq is a laser-microdissection method that sequences the genome of a micronucleus and the main nucleus from the same single cell, benchmarked with CRISPR-induced fragments, drug-induced mis-segregation, extrachromosomal DNA, and primary liposarcoma samples.",
-    "plain": "Cells sometimes lose pieces of their chromosomes during division, and these pieces can get wrapped in small extra bubbles called micronuclei next to the main nucleus. This paper describes a way to read the DNA inside a micronucleus and the main nucleus from the same cell, using a laser to cut out each part. The authors tested it on cells where chromosome fragments were made on purpose, on cells treated with drugs that disturb cell division, and on tumour samples.",
-    "why": "Micronuclei are thought to help tumours evolve by scrambling DNA, so a way to see exactly which chromosome pieces end up in them could help study chromosomal instability in cancer. The text reports that the method picked up a known cancer gene amplification (MDM2) in patient micronuclei, but its clinical usefulness is not shown in the text and remains to be tested.",
+    "ai": true,
     "background": "- Chromosomes: the threadlike DNA packages in a cell's nucleus; each cell normally has a fixed set.\n- Mis-segregation: when chromosomes fail to divide evenly between the two daughter cells during cell division.\n- Micronucleus: a small separate compartment formed around lost chromosome pieces, outside the main nucleus.\n- Chromosomal instability: a state where chromosomes are frequently gained or lost, common in cancer.\n- Extrachromosomal DNA (ecDNA): circular DNA pieces floating outside the normal chromosomes, which can carry cancer genes.\n- MDM2 amplification: extra copies of the MDM2 gene, a marker found in some liposarcomas.\n- Laser microdissection: using a laser to cut out tiny selected cell regions for analysis.\n- Single-cell sequencing: reading the DNA of individual cells rather than averages from many cells.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MnM-seq is a laser-microdissection method that sequences the genome of a micronucleus and the main nucleus from the same single cell, benchmarked with CRISPR-induced fragments, drug-induced mis-segregation, extrachromosomal DNA, and primary liposarcoma samples.",
+    "plain": "Cells sometimes lose pieces of their chromosomes during division, and these pieces can get wrapped in small extra bubbles called micronuclei next to the main nucleus. This paper describes a way to read the DNA inside a micronucleus and the main nucleus from the same cell, using a laser to cut out each part. The authors tested it on cells where chromosome fragments were made on purpose, on cells treated with drugs that disturb cell division, and on tumour samples.",
+    "why": "Micronuclei are thought to help tumours evolve by scrambling DNA, so a way to see exactly which chromosome pieces end up in them could help study chromosomal instability in cancer. The text reports that the method picked up a known cancer gene amplification (MDM2) in patient micronuclei, but its clinical usefulness is not shown in the text and remains to be tested."
    },
    "abstract": "Mis-segregated chromosomes are frequently encapsulated into micronuclei, spatially distinct extranuclear structures adjacent to the primary (main) nucleus. Micronuclei contribute to tumour evolution through the generation of simple and complex rearrangements, highlighting the need for methods to systematically profile the identity of the micronuclear genomic content. Here, we present micronucleus and main nucleus sequencing (MnM-seq), a laser-microdissection-based method for parallel genomic profiling of the micronuclear and its corresponding primary nuclear content of the same single cell. We benchmarked MnM-seq on micronuclei containing CRISPR-Cas9 cleavage-induced acentric chromosome fragments. MnM-seq accurately resolved the CRISPR-Cas9 mediated breakpoint and targeted haplotype. MnM-seq also captured known chromosome biases of micronucleation induced by pharmacological perturbation of microtubule polymerisation or spindle assembly checkpoint. While both drug classes mainly generated whole chromosome mis-segregation, microtubule depolymerisation induced micronuclei with an increased number of fragments. Moreover, MnM-seq was able to detect micronucleated extrachromosomal DNA (ecDNA) in cancer cells. Finally, MnM-seq was applied to primary liposarcomas and detected pathognomonic MDM2 amplifications in micronuclei. Thus, MnM-seq enables accurate assessment and analysis of paired micronuclear and nuclear genomic content, combined with spatial information in patient samples, which has the potential to uncover clinically relevant insights about chromosomal instability in cancer.",
    "source": "biorxiv"
@@ -53,12 +136,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "In endometrial cancer cell lines with inducible progesterone receptor (PR), progesterone blunts estrogen-driven gene expression by redistributing estrogen receptor alpha (ER) binding, whereas breast cancer T-47D cells show a cooperative, growth-promoting response instead.",
-    "plain": "Hormones like estrogen and progesterone steer cell growth by switching genes on and off, and they do this by docking onto DNA at specific spots. This study compared how progesterone receptors and estrogen receptors interact in uterine (endometrial) cancer cells and in breast cancer cells. In the uterine cells, progesterone slowed growth and changed where estrogen receptors sit on DNA, which weakened estrogen's effect on genes; in breast cells, the same kind of change did not slow growth and the two hormones worked together.",
-    "why": "Progesterone is already used to oppose estrogen in endometrial cancer, so the paper offers a possible molecular explanation for why this works and why the same hormone behaves differently in breast cancer. The text does not show clinical consequences, and its findings come from cell lines, so any link to treatment is unproven.",
+    "ai": true,
     "background": "- Estrogen receptor alpha (ER) and progesterone receptor (PR) are proteins that bind hormones and then attach to DNA to control gene activity.\n- \"Genomic binding\" or \"chromatin occupancy\" means where these receptors sit on the DNA packed inside a cell's nucleus.\n- Endometrial cancer is a cancer of the uterine lining; progesterone is a standard hormone approach to counter estrogen's growth signal.\n- Ishikawa and HCI-EC-23 are endometrial cancer cell lines; T-47D is a breast cancer cell line, used as a comparison.\n- \"Inducible\" PR expression means researchers switched the receptor on in the lab cells, so effects could be compared with and without it.\n- Studies like this use gene expression profiling and binding-site mapping to see which genes change and where receptors act.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In endometrial cancer cell lines with inducible progesterone receptor (PR), progesterone blunts estrogen-driven gene expression by redistributing estrogen receptor alpha (ER) binding, whereas breast cancer T-47D cells show a cooperative, growth-promoting response instead.",
+    "plain": "Hormones like estrogen and progesterone steer cell growth by switching genes on and off, and they do this by docking onto DNA at specific spots. This study compared how progesterone receptors and estrogen receptors interact in uterine (endometrial) cancer cells and in breast cancer cells. In the uterine cells, progesterone slowed growth and changed where estrogen receptors sit on DNA, which weakened estrogen's effect on genes; in breast cells, the same kind of change did not slow growth and the two hormones worked together.",
+    "why": "Progesterone is already used to oppose estrogen in endometrial cancer, so the paper offers a possible molecular explanation for why this works and why the same hormone behaves differently in breast cancer. The text does not show clinical consequences, and its findings come from cell lines, so any link to treatment is unproven."
    },
    "abstract": "Progesterone is effective at opposing estrogen-driven growth in endometrial cancer (EC); however, the molecular basis of progesterone receptor (PR) and estrogen receptor alpha (ER) antagonism remains poorly understood. In breast cancer, where progesterone and estrogen can act cooperatively, ER and PR work together through shared genomic binding sites. To determine how PR and ER influence each other's actions in EC, we established Ishikawa and HCI-EC-23 cells with inducible PR expression. Treatment with progesterone reduced growth specifically in PR-expressing cells. The addition of progesterone to PR-expressing models attenuated estrogen-induced gene expression, while much of the progesterone-associated expression pattern remained unaffected by combined treatment. ER chromatin occupancy was altered at thousands of sites in the combination treatment compared to estrogen alone, with the majority of gained ER sites also occupied by PR. Reduced ER bound sites were found near estrogen-induced genes that lost their induction in the combination treatment, while gained ER sites were found near progesterone-induced genes that maintained expression in the combination treatment. In contrast to EC cells, T-47D breast cancer cells exhibited increased growth with progesterone treatment. T-47D cells showed similar relocalization of ER upon combination treatment, although there was more binding and transcriptional response overlap between estrogen-only and progesterone-only treated samples. PR bound sites differed substantially between cell-types, consistent with the opposite effects on growth. Overall, we found that similar molecular mechanisms underlie ER and PR joint activity in breast and EC cells, but with phenotypic and transcriptional cooperativity observed in breast cancer and antagonism found in EC.",
    "source": "biorxiv"

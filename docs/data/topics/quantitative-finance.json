@@ -1,7 +1,51 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15979",
+   "title": "Exact Simulation of the SABR Model: The General Case",
+   "url": "https://arxiv.org/abs/2612.15979",
+   "authors": [
+    "Haodong Gao",
+    "Siyi Wang"
+   ],
+   "label": "arXiv:2612.15979v1",
+   "primary_category": "q-fin.RM",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper gives an exact Monte Carlo sampling method for the SABR stochastic volatility model under general parameters (with absorbing or reflecting zero boundary), extending earlier exact methods that covered only beta=1 or rho=0.",
+    "plain": "The SABR model is a standard formula used in banking to describe how interest rates and currency exchange rates move, including how their volatility changes. Computers estimate risk by simulating many random future paths from such models, but exact simulation for the general case had stayed unsolved for about twenty years. This paper builds an exact simulation method for the general case by deriving a transform of the needed probability distribution, and it reports that the method beats competing approaches in the cases where exact simulation was previously unavailable.",
+    "why": "Risk management and model calibration in interest rate and currency markets rely on simulating this model, so a method that samples it exactly, with errors that can be made as small as wanted, could matter to practitioners. The text does not show how widely it will be adopted, and its claims rest on the authors' numerical experiments.",
+    "background": "- Monte Carlo simulation: estimating quantities by generating many random samples of a process on a computer.\n- Stochastic volatility: a model where the size of random price swings itself changes randomly over time.\n- SABR model: a widely used stochastic volatility model with parameters alpha (volatility level), beta (how price level affects volatility), and rho (correlation between the two random drivers).\n- Exact simulation: sampling directly from the true distribution rather than from a discretized approximation.\n- Absorbing vs. reflecting boundary: what happens when the process hits zero; it either stops there or bounces back.\n- Fourier-Laplace transform: a mathematical tool that converts a distribution into a function that is easier to work with; an ordinary differential equation (ODE) is an equation relating a function to its rates of change.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The stochastic alpha-beta-rho (SABR) model is widely used in interest rate and foreign exchange markets, where practitioners rely on Monte Carlo simulation for risk management and model calibration. The exact simulation of the SABR model has remained an open problem for over two decades since its introduction by Hagan et al. (2002). Cai et al. (2017) proposed an exact simulation method when the elasticity $\\beta=1$ or the correlation $\\rho=0$; otherwise, their method serves as an interesting approximation. In this paper, we provide a complete solution to this problem by developing an exact simulation method under general parameter settings, with either the absorbing or the reflecting boundary condition at zero. We construct a Fourier-Laplace transform of the conditional distribution function required for sampling and derive an exact formula for the resulting transform by solving a second-order linear ordinary differential equation (ODE). We quantify various sources of error that are conventionally treated as negligible in the exact simulation literature, and theoretically show that their combined effect can be easily made arbitrarily small. The numerical experiments demonstrate that our method outperforms other competing simulation methods when the exact simulation of the SABR model has previously been unavailable.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16151",
+   "title": "Robust Stochastic Optimization in Diffusion Markets",
+   "url": "https://arxiv.org/abs/2612.16151",
+   "authors": [
+    "Jaehyun Kim",
+    "Hoi Ying Wong"
+   ],
+   "label": "arXiv:2612.16151v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A unified framework for robust stochastic optimization over diffusion markets with nondominated model uncertainty, covering regular and singular controls, stopping, and path-dependent objectives, with a saddle-point characterization and an application to robust consumption and investment with shortfall aversion.",
+    "plain": "This paper studies how to make investment and spending decisions when you are not sure which probability model describes how prices move over time. Instead of picking one model, the author considers the worst case among a whole set of plausible models and looks for a strategy that does best against that worst case. The authors report a general method that handles several kinds of decisions (gradual adjustments, sudden jumps in control, and choosing when to stop), and they apply it to consumption and investment where falling short of a target is penalized.",
+    "why": "Robust decision-making under model uncertainty matters for finance and for any planning problem where the true model is unknown. The text does not show how broadly the framework applies beyond the examples given, and the set-theoretic assumptions it needs (the Continuum Hypothesis or a càdlàg volatility condition) are technical conditions whose practical importance is unclear from the summary alone.",
+    "background": "- Diffusion market: asset prices modeled as continuous random paths, as in Brownian motion-driven models.\n- Model uncertainty (nondominated): a set of candidate probability models, none of which is assumed to be the true one.\n- Robust optimization: choosing a strategy that performs best under the worst model in the set.\n- Saddle point: a pair (strategy, worst-case model) where neither side can improve by changing unilaterally.\n- Regular vs. singular control: gradual adjustments versus instantaneous jumps or lump actions.\n- Stopping decision: choosing a time to end or act.\n- Shortfall aversion: penalizing outcomes that fall below a target level.\n- Continuum Hypothesis: a standard but unprovable-from-the-usual-axioms statement in set theory, used here as a technical assumption.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop a unified framework for solving a broad class of robust stochastic optimization problems in diffusion markets with nondominated model uncertainty. The framework accommodates regular and singular controls, stopping decisions, and path-dependent objectives and constraints. We characterize the robust value and identify a saddle point consisting of an optimal strategy and a worst-case law. A common strategy construction allows the method to accommodate different objectives, control structures, and pathwise admissibility requirements under suitable conditions. The required aggregation is established under either the Continuum Hypothesis or a c\\`adl\\`ag volatility assumption. We apply the framework to robust consumption and investment with shortfall aversion, with and without discounting.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14586",
    "title": "Portfolio Risk Measurement and Optimization Based on Gaussian Mixture Models",
@@ -16,12 +60,12 @@
    "primary_category": "q-fin.MF",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper models asset returns as a Gaussian mixture, derives closed-form expressions for moments, CVaR and entropic risk, and uses them to turn stochastic portfolio problems into deterministic ones, linking Gaussian kernel density inputs to l2 regularization.",
-    "plain": "The paper looks at how to measure investment risk and choose portfolios when returns are uncertain. The authors describe the randomness of asset returns with a Gaussian mixture, which is a weighted blend of several bell-shaped distributions. They show that several standard risk measures can be written in closed form under this model, which lets the random problem be replaced by a simpler fixed one; they also run numerical tests.",
-    "why": "Replacing random portfolio problems with deterministic ones can make risk-based optimization easier to compute and analyze. The stated link between kernel density inputs and l2 regularization, and the connections to CVaR approximation and Bernstein approximation, place the work among known techniques in robust and chance-constrained optimization; the text does not show how well it performs against other methods beyond its own numerical experiments.",
+    "ai": true,
     "background": "- Asset returns: the percentage gain or loss of an investment over a period, treated as random.\n- Gaussian (normal) distribution: the familiar bell curve; a Gaussian mixture is a weighted sum of several such curves.\n- Risk measures: CVaR (conditional value-at-risk) is the average loss in the worst tail of outcomes; entropic risk is an exponential-utility-based penalty for losses.\n- Portfolio optimization: choosing asset weights to balance expected return against risk.\n- l2 regularization: a penalty on the squared size of model parameters, commonly used to prevent overfitting.\n- Chance-constrained programs: optimization problems requiring a constraint to hold with high probability; Bernstein approximation is a tractable way to handle them.\n- Kernel density estimation: estimating a probability distribution from samples by placing smooth bumps (here Gaussian) on each data point.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper models asset returns as a Gaussian mixture, derives closed-form expressions for moments, CVaR and entropic risk, and uses them to turn stochastic portfolio problems into deterministic ones, linking Gaussian kernel density inputs to l2 regularization.",
+    "plain": "The paper looks at how to measure investment risk and choose portfolios when returns are uncertain. The authors describe the randomness of asset returns with a Gaussian mixture, which is a weighted blend of several bell-shaped distributions. They show that several standard risk measures can be written in closed form under this model, which lets the random problem be replaced by a simpler fixed one; they also run numerical tests.",
+    "why": "Replacing random portfolio problems with deterministic ones can make risk-based optimization easier to compute and analyze. The stated link between kernel density inputs and l2 regularization, and the connections to CVaR approximation and Bernstein approximation, place the work among known techniques in robust and chance-constrained optimization; the text does not show how well it performs against other methods beyond its own numerical experiments."
    },
    "abstract": "In this paper, we propose a joint input modeling and computation approach in risk measurement and portfolio optimization. We propose to use the Gaussian mixture model (GMM) to learn the randomness of the asset returns. We show that under GMM, the moments, the conditional value-at-risk (CVaR) and the entropic risk measure (ERM) have analytical structures. Based on the structures, we study how to reduce the stochastic problems to deterministic ones for risk measurement and portfolio optimization. We build interesting connection between using Gaussian kernel density as input distribution and imposing $l_2$ regularization in portfolio optimization models. We also relate the results to the well known CVaR approximation and Bernstein approximation of chance constrained programs. We test our approach via a number of numerical experiments.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A theoretical model of joint pricing of insurance claims and producer compensation for a fixed portfolio under Knightian (unquantifiable) uncertainty, deriving how the affordable cost of enforceable evidence scales as tail risk narrows, with bounds on private production and procurement ceilings under CARA preferences.",
-    "plain": "The paper studies how an insurer might pay for solid evidence about claims when the chance of very large losses is uncertain and hard to pin down. Its main result is that, as the assessed tail of losses narrows, the affordable cost per unit of enforceable evidence falls at an inverse-logarithmic rate, and it gives a linear upper bound on private production along with an example that reaches that rate. The text also covers unequal expected losses, common-loss ambiguity, and a fee bound for enforceable delivery.",
-    "why": "The question of how much it is worth paying for verifiable evidence in liability settings is practically relevant to insurance and to AI-agent liability, but the text alone does not show how the results would be applied or tested. Its link to those areas is a plausible reading rather than something the abstract establishes.",
+    "ai": true,
     "background": "- Knightian uncertainty: risk where probabilities themselves are not known precisely, as opposed to risk with known odds.\n- Tail risk: the chance of rare, very large losses.\n- Premium and producer compensation: the price an insurer charges and the pay given to the agent or producer who sells or delivers coverage.\n- Enforceable evidence: documentation that can be legally verified and relied on in a dispute.\n- CARA (constant absolute risk aversion): a standard utility function in economics describing how people weigh risk.\n- Inverse-logarithmic rate: a cost that shrinks in proportion to 1 divided by the logarithm of a quantity, so it falls slowly.\n- Upper bound and attainment: a limit on how large a quantity can be, and an example showing the limit can be reached.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A theoretical model of joint pricing of insurance claims and producer compensation for a fixed portfolio under Knightian (unquantifiable) uncertainty, deriving how the affordable cost of enforceable evidence scales as tail risk narrows, with bounds on private production and procurement ceilings under CARA preferences.",
+    "plain": "The paper studies how an insurer might pay for solid evidence about claims when the chance of very large losses is uncertain and hard to pin down. Its main result is that, as the assessed tail of losses narrows, the affordable cost per unit of enforceable evidence falls at an inverse-logarithmic rate, and it gives a linear upper bound on private production along with an example that reaches that rate. The text also covers unequal expected losses, common-loss ambiguity, and a fee bound for enforceable delivery.",
+    "why": "The question of how much it is worth paying for verifiable evidence in liability settings is practically relevant to insurance and to AI-agent liability, but the text alone does not show how the results would be applied or tested. Its link to those areas is a plausible reading rather than something the abstract establishes."
    },
    "abstract": "Insurance finances evidence from premium savings. We price claims and producer compensation jointly for a fixed covered portfolio under Knightian uncertainty. As the assessed tail narrows, the affordable unit cost of enforceable evidence falls at an inverse-logarithmic rate. Nonnegative compensation and a uniform cost-reduction bound give a linear upper bound on private production; an example attains this rate. An expected-loss threshold extends the bound to unequal means. Common-loss ambiguity exhausts the evidence budget before filling the tail. Under CARA participation, the procurement ceiling has a positive interior maximum and tends to zero at high risk aversion. A finite comparison bounds the affordable fee for enforceable delivery.",
    "source": "arxiv"

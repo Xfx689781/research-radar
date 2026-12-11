@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "language": "en",
  "fields": [
   "Mathematics",
@@ -857,7 +857,7 @@
    "categories": [
     "oncology"
    ],
-   "new_today": 1
+   "new_today": 0
   },
   {
    "slug": "health-informatics",

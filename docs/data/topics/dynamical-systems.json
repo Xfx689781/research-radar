@@ -1,7 +1,51 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15962",
+   "title": "Second-Type Carleman Linearization of equivariant Dynamical Systems with Permutation Symmetry",
+   "url": "https://arxiv.org/abs/2612.15962",
+   "authors": [
+    "Panpan Chen",
+    "Nader Motee",
+    "Qiyu Sun"
+   ],
+   "label": "arXiv:2612.15962v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper introduces a symmetry-aware second-type Carleman linearization for analytic nonlinear dynamical systems with permutation symmetry, proves exponential convergence of its finite-section approximation over a finite time interval when the initial state is not too far from the linearization point, and tests it on the Lorenz-96 system against conventional Carleman linearization.",
+    "plain": "The paper studies a way to turn a nonlinear system of equations, the kind that describes weather or fluid-like behaviour, into a larger linear system that a computer can handle more easily. Carleman linearization does this by adding extra auxiliary variables, and this work reduces how many are needed by using the system's symmetry. The authors prove the approximation gets better at an exponential rate for a limited time when the starting point is close enough, and test the method on the Lorenz-96 model.",
+    "why": "Reducing the number of auxiliary variables while keeping a provable convergence guarantee matters for simulating large nonlinear systems on computers, including quantum-computing approaches that rely on linear formulations. The text does not establish how broadly the gains apply beyond the Lorenz-96 experiments, so the practical scope is uncertain.",
+    "background": "- A dynamical system: a rule describing how a state (a list of numbers) changes over time.\n- Nonlinear vs. linear: linear systems are far easier to solve; nonlinear ones are harder.\n- Carleman linearization: rewrites a nonlinear system as an infinite linear one by adding products of variables as new variables, then truncates it to a finite size.\n- Two types: one expands around an equilibrium (a steady state), the other around the initial state of the system.\n- Symmetry and equivariance: the rules look the same after certain relabelings of the variables (here, permutations), which can reduce the effective number of unknowns.\n- Analytic vector field: the governing rule is smooth enough to be written as a convergent power series near the expansion point.\n- Lorenz-96: a standard test model of chaotic atmospheric-like dynamics with cyclic symmetry.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Equivariant dynamical systems, whose dynamics are equivariant under the action of a symmetry group, arise naturally in numerous applications and exhibit rich structures in which symmetries reduce the effective dimensionality, organize solutions into invariant subspaces, and constrain the possible bifurcation behaviors. In this paper, we propose a symmetry-aware Carleman linearization that incorporates the symmetry structure of the dynamical system to reduce the number of auxiliary variables introduced during linearization, while retaining the exponential convergence of its finite-section approximation. Carleman linearization is commonly classified into two types: one performed around an equilibrium point and the other around the initial state of the dynamical system. In this paper, we introduce a novel Carleman linearization of the second type for nonlinear dynamical systems whose governing vector field is analytic in a neighborhood of the linearization point, and prove that its finite-section approximation converges exponentially over a finite time interval whenever the initial state lies not too far away from the linearization point. Numerical experiments on the Lorenz-96 system are performed to demonstrate the effectiveness of the proposed Carleman linearization and to compare its performance with that of the conventional Carleman linearization.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15809",
+   "title": "Computing freezing potentials from prescribed ergodic measures",
+   "url": "https://arxiv.org/abs/2612.15809",
+   "authors": [
+    "C. Evans Hedges"
+   ],
+   "label": "arXiv:2612.15809v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "For a given ergodic measure and its entropy, the paper constructs a continuous potential whose unique equilibrium state is that measure at every inverse temperature β ≥ 1, with the construction computable as a function of the pair (μ, h(μ)) for countable amenable group actions with bounded upper semicontinuous entropy.",
+    "plain": "This paper is about a question in the statistical mechanics of dynamical systems: given a particular long-run pattern of behaviour (an ergodic measure), can we find an energy-like rule under which that pattern is the only stable state at low temperature? The authors show that such a rule, called a \"freezing potential,\" can be built from the pattern and its entropy (a measure of how much disorder it carries). They also show the construction can be carried out by a computable search, given some basic assumptions.",
+    "why": "It addresses when a system's equilibrium states can be made to lock into one chosen behaviour as temperature drops, which is a central theme in thermodynamic formalism. The computability aspect links the question to what can be effectively constructed, a theme that may matter for computable dynamics; the text alone does not show how far the results extend beyond the stated setting.",
+    "background": "- Ergodic measure: a probability description of long-run behaviour of a system that cannot be split into smaller invariant pieces.\n- Entropy of a measure: how much unpredictability or information rate the pattern carries.\n- Potential (energy function): a continuous function on the space of configurations; equilibrium state: the pattern that maximises pressure (entropy plus energy) at a given inverse temperature β.\n- Freezing: as β grows (temperature falls), the equilibrium state stays fixed at the chosen measure.\n- Amenable group: a generalised notion of time-symmetry allowing averaging over large regions; here the \"time\" is a countably infinite discrete group.\n- Upper semicontinuous entropy and uniform norm: technical regularity and distance conditions on the entropy and on the functions.\n- Computable / overt sets: notions from computability theory describing when a search over open balls can effectively find an answer.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Given an ergodic measure $\\mu$ and its entropy, we compute a continuous potential for which the measure is the unique equilibrium state at every inverse temperature $\\beta\\geq1$. We can choose this potential as a computable continuous function of the pair $(\\mu,h(\\mu))$, where the space of potentials carries the uniform norm. We consider continuous actions of countably infinite discrete amenable groups on compact metric spaces with bounded upper semicontinuous entropy. We assume that, given a basic potential, we can compute its norm and approximate its pressure from above. Overt choice gives a freezing potential by a search through open balls.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.15141",
    "title": "Revisiting some main results of infinite ergodic theory through perturbation theory",
@@ -17,12 +61,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper gives an alternative, operator-theoretic proof of two infinite ergodic theory results (convergence in law of the normalized information function to a Mittag-Leffler law, and convergence in probability of the Shannon-McMillan-Breiman ratio to the entropy) for interval maps with a regularly varying indifferent fixed point, using a generating function built from the secant transfer operator.",
-    "plain": "The paper studies simple chaotic-style systems on an interval where a point is \"sticky,\" so the system spends very long stretches near it. For such systems, the authors look at two probabilistic limit results that were previously derived from Darling-Kac theorems. They reprove both results by a different route, using generating functions and perturbation theory of operators, rather than relying on those theorems.",
-    "why": "The text presents this as an alternative proof method, not a new result, so its main value is in offering a different path to known conclusions. It may matter for researchers who want tools that do not depend on Darling-Kac theorems, but the text does not say more about wider applications.",
+    "ai": true,
     "background": "- Dynamical system: a rule that repeatedly maps points of a space (here an interval) to new points.\n- Indifferent (neutral) fixed point: a point the map leaves nearly in place, so orbits linger near it.\n- Infinite ergodic theory: the study of such systems where the usual invariant measure has infinite total mass, so time averages behave unusually.\n- Darling-Kac theorem: a limit theorem describing how occupation times behave in these infinite-measure settings, typically giving Mittag-Leffler limits.\n- Mittag-Leffler law: a probability distribution generalizing the exponential, arising as a limit for such waiting-time-like quantities.\n- Shannon-McMillan-Breiman ratio: a measure of how information content of long symbol sequences relates to the entropy of the system.\n- Transfer (Perron-Frobenius) operator: an operator describing how densities evolve under the map; the secant version is a variant tailored to this setting.\n- Generating function and perturbation theory: standard tools for extracting asymptotics from operator families.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives an alternative, operator-theoretic proof of two infinite ergodic theory results (convergence in law of the normalized information function to a Mittag-Leffler law, and convergence in probability of the Shannon-McMillan-Breiman ratio to the entropy) for interval maps with a regularly varying indifferent fixed point, using a generating function built from the secant transfer operator.",
+    "plain": "The paper studies simple chaotic-style systems on an interval where a point is \"sticky,\" so the system spends very long stretches near it. For such systems, the authors look at two probabilistic limit results that were previously derived from Darling-Kac theorems. They reprove both results by a different route, using generating functions and perturbation theory of operators, rather than relying on those theorems.",
+    "why": "The text presents this as an alternative proof method, not a new result, so its main value is in offering a different path to known conclusions. It may matter for researchers who want tools that do not depend on Darling-Kac theorems, but the text does not say more about wider applications."
    },
    "abstract": "The paper studies dynamical systems of the interval with an indifferent fixed point of regularly varying type. Such systems appear in a natural way in Infinite Ergodic Theory as simple instances of systems where Darling-Kac theorems apply. Then, two important probabilistic results -- the convergence in law of the normalized information function towards a Mittag-Leffler law and the convergence in probability of the Shannon-McMillan-Breiman ratio towards the entropy -- are obtained as applications of Darling-Kac theorems. We exhibit an alternative proof for these results without the help of Darling-Kac theorems, via generating functions, functional analysis and perturbation theory of operators. We use as a key tool a generating function that is expressed in terms of the secant transfer operator associated with the dynamical system.",
    "source": "arxiv"
@@ -41,12 +85,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper gives necessary and sufficient conditions for asymptotic stability of discrete and continuous non-autonomous linear systems whose variable couplings are restricted by a connectivity graph.",
-    "plain": "The paper studies systems whose parts change over time and influence each other only through certain permitted links, such as in control or communication networks. It asks when such a system is guaranteed to settle back to rest after being disturbed. The authors state they found a complete set of conditions that decide, in either the discrete-time or continuous-time setting, whether this settling is possible or not.",
-    "why": "Networks where only some components can talk to each other are common in engineering, so knowing exactly when they stay stable is useful for design. The abstract does not say how the conditions are applied in practice, so their reach beyond the theory is unclear from the text given.",
+    "ai": true,
     "background": "- Linear dynamical system: a set of variables that evolve over time by a linear rule, so each new state is a weighted combination of the old ones.\n- Non-autonomous: the rules change with time rather than staying fixed.\n- Asymptotic stability: after a disturbance, the system returns to zero over time.\n- Connectivity graph: a diagram of nodes (variables) and lines (allowed interactions); missing lines mean forbidden couplings.\n- Discrete vs continuous time: updates at steps versus smooth flow.\n- Necessary and sufficient conditions: a test that is both required and enough for stability.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives necessary and sufficient conditions for asymptotic stability of discrete and continuous non-autonomous linear systems whose variable couplings are restricted by a connectivity graph.",
+    "plain": "The paper studies systems whose parts change over time and influence each other only through certain permitted links, such as in control or communication networks. It asks when such a system is guaranteed to settle back to rest after being disturbed. The authors state they found a complete set of conditions that decide, in either the discrete-time or continuous-time setting, whether this settling is possible or not.",
+    "why": "Networks where only some components can talk to each other are common in engineering, so knowing exactly when they stay stable is useful for design. The abstract does not say how the conditions are applied in practice, so their reach beyond the theory is unclear from the text given."
    },
    "abstract": "Discrete and continuous non-autonomous linear dynamical systems are studied. The coupling between the variables is formulated according to a connectivity graph which models the systems arising in control and communication problems where only certain interactions within the system are permitted. The full set of necessary and sufficient conditions is obtained for the possibility or the lack thereof of asymptotic stability.",
    "source": "arxiv"

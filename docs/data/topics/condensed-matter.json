@@ -1,7 +1,57 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16934",
+   "title": "Quantum metrology with time-reversed interactions in Rydberg atom arrays",
+   "url": "https://arxiv.org/abs/2612.16934",
+   "authors": [
+    "Qian Liang",
+    "Chenxi Huang",
+    "Mingsheng Tian",
+    "Ruiyu Li",
+    "Ethan Springhorn",
+    "Matthew A. Krebs",
+    "Bryce Gadway"
+   ],
+   "label": "arXiv:2612.16934v1",
+   "primary_category": "cond-mat.quant-gas",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Experimental demonstration of time-reversing many-body spin dynamics in dipolar-interacting Rydberg atom arrays by switching between two spin encodings with opposite exchange interactions, applied to quantum metrology.",
+    "plain": "The paper is about running the interactions between many tiny quantum particles (here, neutral atoms held in a grid of laser traps) backwards in time. The researchers do this by switching each atom between two internal encodings whose interactions have opposite signs. They use this reversal before taking a measurement, which lets them pick up extra information stored in the links between atoms and make a more sensitive measurement that is less affected by experimental flaws.",
+    "why": "Using entangled correlations to measure small signals is a central goal of quantum sensing, so a way to recover hidden information from complex many-body dynamics is of interest. The text reports enhanced sensitivity and reduced sensitivity to imperfections, but the size of these gains and their comparison with other methods are not given in the abstract, so the practical significance is still open.",
+    "background": "- Entanglement: a quantum link between particles so that their measurements are correlated beyond what classical physics allows.\n- Many-body dynamics: how a large group of interacting particles evolves over time; it can scramble information so it is hard to read out.\n- Spin: a quantum property of particles (like a tiny magnet) that can point in different directions; used here as the qubit encoding.\n- Rydberg atoms: atoms excited to very high energy levels, which interact strongly at long range and can be arranged in programmable arrays by lasers.\n- Dipolar interaction: an interaction between particles that falls off with distance, similar in form to the force between two magnets.\n- Time reversal: reversing the evolution so the system returns toward its starting state; here achieved by flipping the sign of the interaction.\n- Quantum metrology: using quantum states to measure a quantity (like a field or a phase) more precisely than classical methods allow.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Many-body dynamics can generate quantum entanglement, yet the resulting complex correlations make this resource challenging to harness efficiently for quantum technologies. Here, we realize time reversal of many-body dynamics in programmable arrays of dipolar-interacting Rydberg atoms by coherently switching between two spin encodings with opposite exchange interactions. As a metrological application, we show that reversing the dynamics prior to measurement enables access to additional signal information encoded in spin correlations. By characterizing both the signal response and its fluctuations, we demonstrate enhanced metrological sensitivity with reduced susceptibility to experimental imperfections. Our work establishes reversible control of dipolar interactions as a tool for exploring quantum correlations and many-body dynamics in neutral atom arrays.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16299",
+   "title": "Proposal of a Topological Space-Time Crystal in the Honeycomb Lattice Fermion System Driven by Surface Acoustic Waves",
+   "url": "https://arxiv.org/abs/2612.16299",
+   "authors": [
+    "Naoki Itsui",
+    "Masafumi Udagawa",
+    "Takashi Oka"
+   ],
+   "label": "arXiv:2612.16299v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A theoretical proposal for noninteracting fermions on a honeycomb lattice whose hoppings are periodically modulated by a surface acoustic wave, showing polarization-dependent gapping of Dirac points and an anomalous Floquet phase with chiral edge modes in a space-time crystal.",
+    "plain": "This paper proposes a way to shake a honeycomb-shaped electron system (the lattice found in graphene) using a surface sound wave, which stretches and squeezes the material in a rippling pattern. The authors calculate how the allowed energies of electrons change with the wave's polarization, wavelength, strength and frequency. They report that circularly polarized waves open an energy gap at the Dirac points, and that at certain frequencies the edges carry one-way edge states across both the zero and pi energy gaps even though the bulk bands have zero Chern number.",
+    "why": "It extends the idea of periodically driven quantum matter to a moving wave that makes a space-time crystal, and it links the effect to graphene and Kitaev spin liquids such as alpha-RuCl3, where it is suggested a Majorana gap could be opened. The text is a theory proposal only; no experiment is reported, so the practical relevance remains to be tested.",
+    "background": "- Honeycomb lattice: a hexagonal arrangement of atoms, as in graphene, where electrons behave like massless Dirac particles at special points (Dirac points).\n- Floquet systems: periodically driven systems whose energies are described by \"quasienergies\" defined modulo the drive frequency.\n- Chern number and chiral edge modes: a topological count of how bands twist; nonzero values imply one-way currents along edges.\n- Space-time crystal: a state periodic in both space and time jointly, though not in either alone, as produced by a traveling wave.\n- Surface acoustic wave (SAW): a sound wave travelling along a solid surface that strains the material locally.\n- Van Vleck expansion: a high-frequency approximation that yields an effective static Hamiltonian, here including a next-nearest-neighbor hopping.\n- Kitaev spin liquid and Majorana fermions: exotic magnetic states whose excitations are Majorana particles; alpha-RuCl3 is a candidate material.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Periodic driving is a powerful tool for controlling quantum matter and realizing phases without equilibrium counterparts. Most studies consider spatially uniform drives; a propagating wave instead breaks spatial and temporal translations separately while preserving a combined space-time translation, thereby realizing a space-time crystal. Here we study noninteracting fermions on the honeycomb lattice whose nearest-neighbor hoppings are modulated by the strain field of a surface acoustic wave (SAW), a setting motivated by graphene and Kitaev quantum spin liquids. Using the generalized Floquet--Bloch theory of space-time crystals, we compute the bulk and edge quasienergy spectra as functions of the SAW polarization, wave vector, amplitude, and frequency. Circularly polarized SAWs gap out the Dirac points, whereas linearly polarized SAWs leave them gapless. When the SAW frequency is comparable to the bandwidth, the system enters an anomalous Floquet phase, in which chiral edge modes traverse both the zero- and $\\pi$-quasienergy gaps while all bulk Floquet bands have zero Chern number. A van Vleck expansion traces the gap to an effective Haldane-type next-nearest-neighbor hopping and relates its magnitude to the strain amplitude, wave vector, and frequency. Finally, we discuss applications to graphene and Kitaev quantum spin liquids and show that a SAW-induced Majorana gap in $\\alpha$-RuCl$_3$ can be opened.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14288",
    "title": "Triplet Pairing in an Altermagnetic Hubbard Model for Ultracold Atoms",
@@ -16,12 +66,12 @@
    "primary_category": "cond-mat.supr-con",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Using a random-phase approximation study of an altermagnetic Hubbard model proposed for ultracold atoms, the paper finds that spin-triplet p-wave pairing can dominate over singlet pairing in a finite parameter window, with the competition controlled by Fermi-surface evolution toward a Lifshitz transition.",
-    "plain": "The paper studies how atoms in a certain magnetic-like lattice might pair up to flow without resistance, a state called superfluidity. The authors report that, for some settings, the paired atoms prefer a \"triplet\" arrangement (spins lined up together) over the usual \"singlet\" one. They link this choice to how the shape of the electron or atom energy pockets changes as they shrink, which shifts the magnetic fluctuations that drive the pairing.",
-    "why": "The text suggests tuning the Fermi-surface shape as a way to control which pairing state forms, and it points toward topological triplet superfluids in ultracold atoms. Whether these candidate states are realized experimentally is not established by the text; it is a theoretical proposal.",
+    "ai": true,
     "background": "- Superfluidity: a state where particles pair up and flow without friction.\n- Hubbard model: a simple lattice model of particles hopping between sites and interacting on the same site.\n- Ultracold atoms: atoms cooled near absolute zero and held in optical lattices, used as controllable quantum simulators.\n- Altermagnet: a magnetic order with alternating spin patterns that is not simply ferromagnetic or antiferromagnetic.\n- Random-phase approximation (RPA): a standard approximation for estimating how fluctuations drive pairing.\n- Singlet vs triplet pairing: singlet pairs have opposite spins; triplet pairs have parallel spins and an orbital angular momentum (p-wave here).\n- Fermi surface and Lifshitz transition: the boundary between occupied and empty momentum states; a Lifshitz transition is when the pocket topology changes, e.g. a pocket vanishes.\n- Topological superfluid: a paired state whose quantum properties are protected by a topological invariant, such as the Z_2 index in class DIII.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using a random-phase approximation study of an altermagnetic Hubbard model proposed for ultracold atoms, the paper finds that spin-triplet p-wave pairing can dominate over singlet pairing in a finite parameter window, with the competition controlled by Fermi-surface evolution toward a Lifshitz transition.",
+    "plain": "The paper studies how atoms in a certain magnetic-like lattice might pair up to flow without resistance, a state called superfluidity. The authors report that, for some settings, the paired atoms prefer a \"triplet\" arrangement (spins lined up together) over the usual \"singlet\" one. They link this choice to how the shape of the electron or atom energy pockets changes as they shrink, which shifts the magnetic fluctuations that drive the pairing.",
+    "why": "The text suggests tuning the Fermi-surface shape as a way to control which pairing state forms, and it points toward topological triplet superfluids in ultracold atoms. Whether these candidate states are realized experimentally is not established by the text; it is a theoretical proposal."
    },
    "abstract": "We study pairing in an altermagnetic Hubbard model proposed for ultracold atoms within the random-phase approximation. We find that diagonal-bond spin-triplet p-wave pairing dominates over singlet pairing in a finite parameter regime. This competition is governed by Fermi-surface evolution: as the {\\alpha} pockets shrink toward the Lifshitz transition, the dominant wave vector of the magnetic response shifts toward {\\Gamma} in the folded Brillouin zone, increasing the relative importance of small-momentum altermagnetic fluctuations. Near the magnetic instability, these fluctuations favor triplet pairing. The leading triplet channel belongs to the two-dimensional Eu representation, which supports two topologically distinct candidate configurations: a chiral state with |C_tot| = 6 and a helical state with a nontrivial Z_2 invariant in class DIII, {\\nu}_DIII = 1. Our results establish Fermi-surface evolution as a means to control pairing and point to topological triplet superfluidity in ultracold atoms.",
    "source": "arxiv"
@@ -38,12 +88,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper develops a Green's-function plus dynamical mean-field theory approach to compute intrinsic anomalous Hall and Nernst conductivities in correlated electron systems, tests it on the Haldane-Hubbard model, and examines when the Mott relation between Nernst response and chemical-potential derivative of Hall response holds.",
-    "plain": "Electrons moving through a crystal can produce a sideways voltage (Hall effect) or a sideways voltage from heat flow (Nernst effect) even without an external magnetic field, and these effects depend on the quantum shape of the electron bands. This paper builds a new calculation method that also accounts for strong electron-electron interactions, which standard band-based methods cannot handle systematically. Tested on a simple model of interacting electrons, the authors find that a common rule linking these effects to how the current changes with chemical potential can fail in strongly interacting cases, while a generalized version of the rule still holds.",
-    "why": "Strong electron interactions are central to frustrated lattices and twisted multilayer materials, where these transverse transport effects are used to probe electronic topology. The text suggests the method and the Mott-relation result offer guidance for interpreting such measurements, but it does not show experimental comparisons, so the practical impact is not established here.",
+    "ai": true,
     "background": "- Anomalous Hall effect: a transverse voltage from current in a magnet, without an applied magnetic field, arising from the electrons' band geometry (Berry curvature).\n- Anomalous Nernst effect: the analogous transverse voltage produced by a temperature gradient.\n- Band topology: a mathematical classification of how electron energy bands are twisted over momentum space, which sets these transport responses.\n- Mott relation: an approximate link between thermoelectric response and how conductivity changes with chemical potential (electron filling level).\n- Electron correlations: interactions between electrons that a simple band picture misses; strongly correlated systems are where it matters most.\n- Dynamical mean-field theory (DMFT): a standard method that approximates strong local electron interactions by a self-consistent impurity problem.\n- Haldane-Hubbard model: a toy lattice model combining a topological band structure (Haldane model) with on-site electron repulsion (Hubbard term).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops a Green's-function plus dynamical mean-field theory approach to compute intrinsic anomalous Hall and Nernst conductivities in correlated electron systems, tests it on the Haldane-Hubbard model, and examines when the Mott relation between Nernst response and chemical-potential derivative of Hall response holds.",
+    "plain": "Electrons moving through a crystal can produce a sideways voltage (Hall effect) or a sideways voltage from heat flow (Nernst effect) even without an external magnetic field, and these effects depend on the quantum shape of the electron bands. This paper builds a new calculation method that also accounts for strong electron-electron interactions, which standard band-based methods cannot handle systematically. Tested on a simple model of interacting electrons, the authors find that a common rule linking these effects to how the current changes with chemical potential can fail in strongly interacting cases, while a generalized version of the rule still holds.",
+    "why": "Strong electron interactions are central to frustrated lattices and twisted multilayer materials, where these transverse transport effects are used to probe electronic topology. The text suggests the method and the Mott-relation result offer guidance for interpreting such measurements, but it does not show experimental comparisons, so the practical impact is not established here."
    },
    "abstract": "Recent progress on frustrated lattice systems and twisted multilayer systems has highlighted the importance of the interplay between electron correlations and electronic band topology in transport phenomena. However, theoretical analyses of anomalous Hall conductivity (AHC) and anomalous Nernst conductivity (ANC) are commonly based on the Bloch-wavefunction representation, which cannot systematically incorporate correlation effects. Here, we develop a Green's-function-based approach combined with dynamical mean-field theory (DMFT) for calculating the intrinsic AHC and ANC in correlated systems. By employing a recently proposed finite-temperature formulation of orbital magnetization, we efficiently include the magnetization-current correction required for the ANC. We apply the method to the Haldane-Hubbard model and demonstrate its validity in the noninteracting limit as well as its applicability to correlated regimes. We find that the conventional Mott relation based on the chemical-potential derivative of the AHC can break down in interacting systems, whereas the generalized relation between the ANC and the corresponding spectral Hall conductivity remains valid. These results provide useful guidance for discussing the Mott relation for transverse transport in strongly correlated electron systems.",
    "source": "arxiv"

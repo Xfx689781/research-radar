@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16103",
+   "title": "Minimal surfaces associated with stable harmonic convex mappings",
+   "url": "https://arxiv.org/abs/2612.16103",
+   "authors": [
+    "B. Bhowmik",
+    "S. Majee"
+   ],
+   "label": "arXiv:2612.16103v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper shows that minimal surfaces built as graphs over the range of stable harmonic convex mappings, and their associated surfaces obtained by a convolution operation, are graphs over convex domains and hence globally area-minimizing.",
+    "plain": "The paper studies \"minimal surfaces,\" which are the soap-film-shaped surfaces that take up the least area for their boundary. It starts from a surface drawn as a graph over the image of a special kind of planar map, and it generates new surfaces from it by a mathematical blending operation. The authors show that these new surfaces remain well-behaved graphs over convex regions, so they are guaranteed to be the least-area choice, and they give some explicit examples.",
+    "why": "Results that guarantee a surface is globally area-minimizing are rare and useful, since local minimality alone is much weaker. The link between harmonic mappings and minimal surfaces is a established research theme, so the work extends a known line of results; the text itself does not indicate wider applications.",
+    "background": "- Minimal surface: a surface with locally zero mean curvature, like a soap film; globally area-minimizing means it has the least area among all surfaces with the same boundary.\n- Graph over a domain: a surface described as z = f(x, y) over a region in the plane.\n- Harmonic mapping: a map between planes whose coordinate functions satisfy Laplace's equation; harmonic maps are linked to minimal surfaces via the Weierstrass-type representations.\n- Convex domain: a region where any segment joining two points stays inside it.\n- Stable harmonic mapping: one that is locally optimal under small perturbations, in the sense of second-variation of energy.\n- Convolution operation: a way of combining two functions by sliding and averaging one over the other, here used to produce new associated surfaces.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that if a minimal surface $X$ is represented as a graph over the range of a stable harmonic convex mapping, then the minimal surfaces generated from $X$ by means of a certain convolution operation are graphs over convex domains, and therefore, are globally area-minimizing. We also derive that all associated minimal surfaces of a minimal graph over the range of stable harmonic convex mappings are globally area-minimizing. Furthermore, we generate examples of stable harmonic convex mappings and associated globally area-minimizing surfaces.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16757",
+   "title": "A class of compact complex manifolds covered by Lie groups",
+   "url": "https://arxiv.org/abs/2612.16757",
+   "authors": [
+    "Kexiang Cao",
+    "Fangyang Zheng"
+   ],
+   "label": "arXiv:2612.16757v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper gives necessary and sufficient conditions for simply-connected solvable Lie groups with an abelian codimension-two ideal and a complex structure (in the non-abelian quotient case, step 2 or 3) to admit cocompact lattices, across the generic, half-generic, degenerate, and J-invariant cases.",
+    "plain": "The paper studies a certain family of smooth shapes of even real dimension that carry a complex structure, a way of making the space behave like complex numbers locally. It asks when such a shape can be quotiented by a discrete symmetry group to produce a compact (finite-sized, closed-off) complex manifold. For each of the three kinds of complex structure in this family, the authors state a precise condition that decides whether this is possible.",
+    "why": "Compact complex manifolds built from Lie groups are a classic testing ground in complex geometry, since they give explicit examples of compact complex spaces. The text does not say how far the results reach beyond this family, so their wider significance is unclear from the abstract alone.",
+    "background": "- Lie group: a smooth space that is also a group, such as rotations, with an algebra of infinitesimal motions (the Lie algebra).\n- Solvable and nilpotent: increasingly tame ways a Lie algebra can be built from commutators; \"step\" measures how many layers of commutators are needed.\n- Abelian ideal of codimension two: a subspace whose elements commute with each other and which is preserved by the whole algebra, leaving a two-dimensional remainder.\n- Complex structure J: a linear map on the tangent space with J squared equal to minus one, which makes the space locally look like complex coordinates.\n- Cocompact lattice: a discrete subgroup whose quotient is compact, giving a compact manifold.\n- Complex solvmanifold: a compact complex manifold obtained as a quotient of a solvable Lie group.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $G$ be a simply-connected Lie group of real dimension $2n$, whose Lie algebra $\\g$ contains an abelian ideal $\\aaa$ of codimension two and admits a complex structure $J$. We study the existence of cocompact lattices in $G$ when $\\g/\\aaa$ is non-abelian, in this case $\\g$ is not nilpotent but is solvable of step at most $3$. Cao and Zheng studied the complex structures $J$ on such $\\g$ and divided them into three cases when $J\\aaa \\neq \\aaa$: the generic, the half-generic, and the degenerate cases. When $J\\aaa = \\aaa$, the situation is simpler and was studied by Guo and Zheng earlier. For each type of $J$, we give in this paper the necessary and sufficient condition for $G$ to admit a cocompact lattice. We will discuss the biholomorpism type of $(G,J)$ and the topology of the compact quotients, and will also give a number of explicit examples. They form a special class of complex solvmanifolds of step $2$ or $3$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14670",
    "title": "Laplace Spectral Indices of Compact Helicoidal Minimal Surfaces in $\\mathbb S^3$",
@@ -13,12 +57,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper counts eigenvalues of the Laplace operator below 2 (and the multiplicity of 2) for compact positive-pitch helicoidal minimal surfaces in the unit 3-sphere, outside the Lawson boundary family, reducing the threshold case to a Lamé operator analysed by Floquet theory.",
-    "plain": "The paper studies special curved surfaces, called minimal surfaces, that spin in a helix-like way inside the three-dimensional sphere. For a certain family of these closed surfaces it gives explicit formulas for how many vibration-type modes (eigenvalues of the Laplace operator) fall below the value 2, and for how often the value 2 itself appears. The analysis splits the problem into simpler one-dimensional pieces and handles the borderline value 2 using a known equation, the Lamé operator.",
-    "why": "The result gives exact counts rather than estimates for a specific class of surfaces, and it links the spectral index to the surface being extremal for a normalized eigenvalue functional. The text does not show wider applications beyond this geometric setting, so its reach beyond differential geometry is unclear.",
+    "ai": true,
     "background": "- Minimal surface: a surface that locally minimizes area, like a soap film, with zero mean curvature.\n- The unit 3-sphere: the set of points at distance 1 from a center in four-dimensional space; a closed, curved 3D space.\n- Helicoidal: invariant under a combined rotation and translation, like a spiral staircase.\n- Pitch: how steeply the surface twists along the helix.\n- Laplace spectrum: the list of characteristic frequencies of a surface's geometry, analogous to the notes of a drum; the index counts how many lie below a threshold.\n- Multiplicity: how many independent modes share the same frequency.\n- Sturm–Liouville problem and Floquet theory: standard tools for one-dimensional differential equations with periodic-type conditions.\n- Lamé operator: a classical periodic differential operator from mathematical physics.\n- Extremal: the surface is a critical point of a geometric functional, i.e., a best or balanced configuration in that sense.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper counts eigenvalues of the Laplace operator below 2 (and the multiplicity of 2) for compact positive-pitch helicoidal minimal surfaces in the unit 3-sphere, outside the Lawson boundary family, reducing the threshold case to a Lamé operator analysed by Floquet theory.",
+    "plain": "The paper studies special curved surfaces, called minimal surfaces, that spin in a helix-like way inside the three-dimensional sphere. For a certain family of these closed surfaces it gives explicit formulas for how many vibration-type modes (eigenvalues of the Laplace operator) fall below the value 2, and for how often the value 2 itself appears. The analysis splits the problem into simpler one-dimensional pieces and handles the borderline value 2 using a known equation, the Lamé operator.",
+    "why": "The result gives exact counts rather than estimates for a specific class of surfaces, and it links the spectral index to the surface being extremal for a normalized eigenvalue functional. The text does not show wider applications beyond this geometric setting, so its reach beyond differential geometry is unclear."
    },
    "abstract": "We study the Laplace spectrum of compact helicoidal minimal surfaces in the unit $3$-sphere. For the compact members of positive pitch outside the Lawson boundary family, we give finite formulas for the number of eigenvalues below $2$, counted with multiplicity, and for the multiplicity of $2$ on the quotient by the full period lattice of the immersion. In the nonflat case, character decomposition and Fourier separation give weighted Sturm--Liouville problems with quasiperiodic boundary conditions. At the threshold $2$, comparison of quadratic forms reduces the count to a Lam\\'e operator, whose eigenvalues we count by Floquet theory. The spectral index is odd, and the multiplicity of $2$ is even. The metric induced by the immersion is extremal for the normalized eigenvalue functional whose index equals the number of eigenvalues below $2$.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper introduces a volume-preserving second-order geometric flow on closed 3-manifolds, the harmonic traceless Ricci flow, and studies its variational structure, short-time well-posedness, and stability near hyperbolic, spherical, flat, and Berger-sphere metrics.",
-    "plain": "The paper studies a way of smoothly reshaping the geometry of a closed three-dimensional space, so that it gradually settles into a balanced, \"Einstein\" shape. The authors define a new version of this reshaping process, built to keep the volume fixed and to respect a harmonic constraint, and they check that it behaves well mathematically. They also report which shapes stay stable under it, and show that on Berger spheres (stretched spheres) the flow reaches the round sphere exponentially fast.",
-    "why": "The text claims that the flow's stationary points are exactly the Einstein metrics and that it coincides with a known volume-normalized Ricci flow only when scalar curvature is constant, so it is a variant of a known tool rather than a new field. Its value depends on the technical proofs, which the summary does not show, and its connections to other work are not stated in the text.",
+    "ai": true,
     "background": "- Riemannian metric: a rule for measuring lengths and angles on a curved space.\n- Geometric flow: a process that evolves a metric over time, as heat spreads through a plate; Ricci flow is the best-known example.\n- Ricci curvature and traceless part: Ricci curvature measures how volume shrinks or grows along geodesics; the traceless part removes the average (scalar) component.\n- Einstein metric: a metric whose Ricci curvature is a constant multiple of the metric; these are the balanced \"equilibrium\" shapes.\n- Well-posedness: the equation has a unique solution for a short time that depends continuously on the starting data.\n- DeTurck gauge: a standard trick that adds a term to make a geometric flow behave like a standard parabolic equation.\n- Killing fields: symmetries of a metric; their presence complicates the analysis.\n- Berger sphere: a sphere stretched evenly along one direction; the round sphere is the symmetric case.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces a volume-preserving second-order geometric flow on closed 3-manifolds, the harmonic traceless Ricci flow, and studies its variational structure, short-time well-posedness, and stability near hyperbolic, spherical, flat, and Berger-sphere metrics.",
+    "plain": "The paper studies a way of smoothly reshaping the geometry of a closed three-dimensional space, so that it gradually settles into a balanced, \"Einstein\" shape. The authors define a new version of this reshaping process, built to keep the volume fixed and to respect a harmonic constraint, and they check that it behaves well mathematically. They also report which shapes stay stable under it, and show that on Berger spheres (stretched spheres) the flow reaches the round sphere exponentially fast.",
+    "why": "The text claims that the flow's stationary points are exactly the Einstein metrics and that it coincides with a known volume-normalized Ricci flow only when scalar curvature is constant, so it is a variant of a known tool rather than a new field. Its value depends on the technical proofs, which the summary does not show, and its connections to other work are not stated in the text."
    },
    "abstract": "The aim of this paper is to construct a volume-preserving second-order geometric flow governed by the Chen--Nagano harmonic variation constraint and to establish its analytical and dynamical properties. We introduce the harmonic traceless Ricci flow $\\partial_tg=-2P_g(\\Ric_g^0)$. Its stationary metrics are precisely the Einstein metrics, and its velocity coincides with the volume-normalized Ricci velocity if and only if scalar curvature is constant (Theorem A). In dimension three we establish exact variational and curvature evolution identities, normal ellipticity after DeTurck gauging, and short-time well-posedness in the absence of Killing fields and in specified invariant classes. A cancellation identity at space forms yields a uniform quadratic $L^2$ remainder on a divergence-free slice even when the Killing kernel changes dimension. The space-form spectrum yields nonlinear stability of closed hyperbolic metrics and normal stability of spherical and flat metrics under explicit symmetry hypotheses. A moving DeTurck gauge establishes stability of a regularized equation near the round sphere without symmetry restrictions. An integral pinching criterion ensures existence of a spherical equilibrium, while the original flow on Berger spheres converges exponentially to the round metric for all positive initial parameters, even though its traceless Ricci energy need not decrease.",
    "source": "arxiv"

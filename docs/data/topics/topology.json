@@ -1,7 +1,51 @@
 {
  "slug": "topology",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16806",
+   "title": "Chern-Simons invariants of statistical 3-manifolds",
+   "url": "https://arxiv.org/abs/2612.16806",
+   "authors": [
+    "Taiju Suzuki"
+   ],
+   "label": "arXiv:2612.16806v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper defines an R/Z-valued Chern-Simons invariant for closed oriented statistical 3-manifolds using their torsion-free connection, shows it is invariant under conformal-projective changes, and proves its critical points are exactly the conformally-projectively flat statistical structures.",
+    "plain": "The paper studies a geometric quantity, the Chern-Simons invariant, defined on a three-dimensional shape that carries an extra structure called a statistical structure, a generalization of how a shape measures distances. The authors show the quantity does not change under certain allowed rescalings and reshapings of that structure. They also show that the places where this quantity is \"stationary\" are exactly the structures that look locally flat in a specific sense.",
+    "why": "It extends a known result by Chern and Simons, who characterized locally conformally flat metrics, to the broader setting of statistical manifolds. This is a specialist contribution; the text does not say what applications it may have beyond extending that classical characterization.",
+    "background": "- A 3-manifold: a closed, three-dimensional curved space with no boundary, oriented (has a consistent sense of handedness).\n- Connection: a rule for comparing directions and transporting vectors from point to point on a curved space.\n- Torsion-free connection: a connection without a certain twisting term; the statistical structure here is tied to such a connection.\n- Statistical manifold: a space with a metric plus a paired connection, used in information geometry.\n- Conformal-projective change: a reshaping of the connection that preserves angles and the shape of geodesics (straight-like paths) up to rescaling.\n- Chern-Simons invariant: a number, taken modulo 1 (hence R/Z), computed from the geometry of a 3-manifold; critical point means a point where the functional's first variation vanishes.\n- Locally conformally flat: locally looks like flat space up to angle-preserving rescaling.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we define an $\\mathbb{R}/\\mathbb{Z}$-valued Chern-Simons invariant of a closed oriented statistical 3-manifold from the associated torsion-free connection. We first show that this invariant is preserved under conformal-projective changes. Next, viewing this invariant as a functional on the space of all statistical structures on a closed oriented 3-manifold, we prove that its critical points are precisely the conformally-projectively flat statistical structures. This extends the characterization of locally conformally flat metrics by Chern and Simons to statistical manifolds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16744",
+   "title": "Counterexamples to Rognes' connectivity conjecture",
+   "url": "https://arxiv.org/abs/2612.16744",
+   "authors": [
+    "Benjamin Br\\\"uck",
+    "Jeremy Miller",
+    "Kevin Ivan Piterman"
+   ],
+   "label": "arXiv:2612.16744v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper disproves Rognes' conjecture that the common basis complex is highly connected for all Euclidean domains and local rings, by exhibiting 15 counterexample rings of integers in quadratic number fields, and finds nonzero high-dimensional rational cohomology of special linear groups for the same rings.",
+    "plain": "This paper is about a conjectured pattern in algebra that relates to how certain number-like systems behave when studied through topology. The authors show the pattern fails for 15 specific rings (systems of integers built from quadratic number fields). For these same rings they also find nonzero structures in a high-dimensional part of a group's cohomology, which answers a question posed by Brück, Santos Rego and Sroka in the negative.",
+    "why": "It shows that a conjecture made in the 1990s by Rognes does not hold in the cases tested, so researchers working on algebraic K-theory must be more cautious about extending it. The text does not say how far the failure reaches beyond these 15 rings.",
+    "background": "- Algebraic K-theory: a family of invariants that assign topological objects (spectra) to rings.\n- Rank filtration: a way of sorting the pieces of K-theory by a rank-like quantity.\n- Common basis complex: a simplicial complex (a topological space built from triangles and higher analogues) whose structure encodes bases of modules over a ring.\n- Connectivity: a measure of how many dimensions of the space have no holes; \"highly connected\" means it has few low-dimensional holes.\n- Euclidean domain: a ring where a division-with-remainder procedure exists, generalizing the integers.\n- Special linear group and rational cohomology: matrix groups of determinant one and a standard algebraic-topology invariant of them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the 1990s, Rognes proved that the associated graded of the rank filtration of the algebraic $K$-theory spectrum of a ring is given by the homotopy orbits of the general linear group acting on the suspension of the suspension spectrum of a simplicial complex called the common basis complex. He conjectured that this complex is highly connected for all Euclidean domains and local rings. We disprove this conjecture for 15 Euclidean rings of integers of quadratic number fields. For the same rings, we find nonzero classes in the high-dimensional rational cohomology of special linear groups, which gives a negative answer to a question of Br\\\"uck--Santos Rego--Sroka.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14189",
    "title": "Topology of Kaliman modifications",
@@ -15,12 +59,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper recasts Kaliman modifications (blow-up based operations that build contractible complex algebraic varieties) as 2-handle attachments on a standard handle decomposition, and uses this to produce a Kirby diagram for the tom Dieck–Petrie surface A_{2,3} when M is C^2.",
-    "plain": "This paper looks at a specific geometric construction in algebraic geometry, called a Kaliman modification, which takes a complex algebraic shape and produces a new one by a \"blow-up\" (replacing a point with a larger curved piece). The authors describe this construction in the language of differential topology, which studies smooth shapes by gluing simple pieces together. Using that description, they give a method for drawing a Kirby diagram (a standard picture-code for 4-dimensional shapes) of the resulting object in the plane case, and apply it to a known contractible surface, the tom Dieck–Petrie surface A_{2,3}.",
-    "why": "The text presents this as a simpler, explicit picture of a known contractible algebraic surface, which can help in studying such surfaces with topological tools. The text does not state broader consequences, so further impact is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Complex algebraic variety: a shape defined by polynomial equations over complex numbers.\n- Hypersurface: a shape of codimension one inside a space (e.g., a curve inside a plane).\n- Blow-up: an operation that replaces a point with the set of directions through it, changing the shape locally.\n- Contractible: a space that can be continuously shrunk to a point; it has no holes in the topological sense.\n- Handle decomposition: building a shape by attaching pieces (\"handles\") of increasing dimension.\n- 2-handle attachment: gluing a 2-dimensional handle onto a 4-dimensional shape along a circle.\n- Kirby diagram: a link drawing with framings that encodes a 4-manifold.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper recasts Kaliman modifications (blow-up based operations that build contractible complex algebraic varieties) as 2-handle attachments on a standard handle decomposition, and uses this to produce a Kirby diagram for the tom Dieck–Petrie surface A_{2,3} when M is C^2.",
+    "plain": "This paper looks at a specific geometric construction in algebraic geometry, called a Kaliman modification, which takes a complex algebraic shape and produces a new one by a \"blow-up\" (replacing a point with a larger curved piece). The authors describe this construction in the language of differential topology, which studies smooth shapes by gluing simple pieces together. Using that description, they give a method for drawing a Kirby diagram (a standard picture-code for 4-dimensional shapes) of the resulting object in the plane case, and apply it to a known contractible surface, the tom Dieck–Petrie surface A_{2,3}.",
+    "why": "The text presents this as a simpler, explicit picture of a known contractible algebraic surface, which can help in studying such surfaces with topological tools. The text does not state broader consequences, so further impact is unclear from this abstract alone."
    },
    "abstract": "A Kaliman modification is an operation that produces a new complex algebraic variety from a given one by means of a blow-up, and provides an effective method for constructing contractible algebraic varieties. In this paper, we study Kaliman modifications from the viewpoint of differential topology. Let $M$ be a smooth complex algebraic variety of dimension $n$, $F\\subset M$ an irreducible hypersurface, and $a\\in F$ a smooth point. We give an explicit differential-topological description of Kaliman modifications as $2$-handle attachments, using the standard handle decomposition of $\\overline {\\mathbb{C} P^n}$ associated with a blow-up. When $M=\\mathbb{C}^2$, combining this description with a result of the third author, we give a method for constructing a Kirby diagram of $\\mathrm{Kalmod}(M,F,a)$ as a $4$-manifold. As an application, we obtain a simple Kirby diagram for the tom Dieck--Petrie surface $A_{2,3}$, a well-known contractible algebraic surface.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper gives an algorithm, with implementation, for computing free presentations of homology modules from 3-parameter filtrations, adapting Lesnick–Wright's 2-parameter reduction and Kerber–Rolle's skipping strategy, and reports experiments against Macaulay2 and Singular.",
-    "plain": "The paper is about a way to describe shape information in data that is sorted by three settings at once, such as three scale or time parameters. A \"presentation\" is a compact list of generators (building blocks) and the relations between them, which is a standard summary used before further analysis. The authors propose a computation method for this summary in the three-parameter case and report that it runs faster than two existing computer algebra systems on their tests.",
-    "why": "Two-parameter persistence has received much more attention than three-parameter persistence, so faster tools for the harder case may matter for topological data analysis. The text reports only timing comparisons against two named systems and does not say how broadly the speedup holds on other data.",
+    "ai": true,
     "background": "- Persistent homology: a method that tracks holes and connected pieces in data as a scale parameter grows.\n- Multiparameter persistence: the same idea with two or more scale parameters at once, which is much harder to handle than one parameter.\n- Persistence module: the algebraic object (a family of vector spaces with maps between them) that records this tracking.\n- Free presentation: a matrix listing generators and the relations among them, which summarizes the module compactly.\n- Matrix reduction: row and column operations on a matrix to simplify it, the core computational step.\n- Macaulay2 and Singular: general computer algebra software used here as baselines.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives an algorithm, with implementation, for computing free presentations of homology modules from 3-parameter filtrations, adapting Lesnick–Wright's 2-parameter reduction and Kerber–Rolle's skipping strategy, and reports experiments against Macaulay2 and Singular.",
+    "plain": "The paper is about a way to describe shape information in data that is sorted by three settings at once, such as three scale or time parameters. A \"presentation\" is a compact list of generators (building blocks) and the relations between them, which is a standard summary used before further analysis. The authors propose a computation method for this summary in the three-parameter case and report that it runs faster than two existing computer algebra systems on their tests.",
+    "why": "Two-parameter persistence has received much more attention than three-parameter persistence, so faster tools for the harder case may matter for topological data analysis. The text reports only timing comparisons against two named systems and does not say how broadly the speedup holds on other data."
    },
    "abstract": "A free presentation of a persistence module ${\\sf M}$ is a morphism (matrix) from a free module representing relations to another free module representing a set of generators for ${\\sf M}$. Computing presentation of a homology module induced by an input filtration or a chain complex is an essential step in multiparameter persistence for further postprocessing in topological data analysis (TDA). Considerable progress has been made in this respect for $2$-parameter persistence modules. The scenario for $3$-parameter is not settled as much. We propose and implement an algorithm for computing this presentation efficiently. This efficiency is derived from (i) a non-trivial adaptation of an algorithm by Lesnick and Wright~\\cite{lensickwright} for $2$-parameter that reduces matrices with a traversal order in tandem with its storage order, and (ii) a strategy akin to Kerber and Rolle~\\cite{Kerber2020FastMP} for identifying and skipping unnecessary reductions at certain grades. We present experimental results that significantly outperform {\\sc Macaulay2} and {\\sc Singular} for computing homology presentation in $3$-parameter.",
    "source": "arxiv"

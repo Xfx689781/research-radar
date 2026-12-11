@@ -1,7 +1,53 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16890",
+   "title": "Interaction in Private Estimation for Gaussian Time Series: More Pain, No Gain",
+   "url": "https://arxiv.org/abs/2612.16890",
+   "authors": [
+    "Yann Issartel",
+    "Timoth\\'ee Ly",
+    "Fran\\c{c}ois Roueff"
+   ],
+   "label": "arXiv:2612.16890v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Shows that for spectral density and fixed-lag autocovariance estimation of Gaussian time series under local differential privacy, sequentially interactive mechanisms do not beat non-interactive ones, so the effective sample size stays at N·α⁴.",
+    "plain": "The paper studies how accurately one can learn the statistical structure of a repeating or correlated signal (such as a time series) when each data point is scrambled to protect the person who produced it. A previous study suggested that letting the data collector ask follow-up questions in rounds could recover much of the accuracy lost to this scrambling. This paper argues that, for these problems, such back-and-forth designs do not help, and simple one-shot methods are already as good as possible.",
+    "why": "It is a theoretical result that tells researchers not to spend effort on more complicated interactive privacy schemes for these problems, if the lower bounds hold as stated. Its wider relevance depends on whether the same KL-divergence technique carries over to other private estimation tasks; the text does not say.",
+    "background": "- Local differential privacy (LDP): each person adds noise to their own data before sending it, so the collector never sees raw values. The noise level is set by a privacy parameter α; smaller α means stronger privacy and more noise.\n- Effective sample size: the number of independent observations that would give the same accuracy. Here the usual scaling is N·α² for independent data, but the paper's setting gives only N·α⁴, which is much smaller when α is small.\n- Non-interactive vs. sequentially interactive: in non-interactive schemes each person's report is sent independently; in interactive schemes the collector can use earlier reports to shape later questions.\n- Minimax rate: the best worst-case error any estimator can achieve.\n- Spectral density: the frequency-domain description of how a stationary process's variance is spread across frequencies. Autocovariance measures how a signal correlates with a time-shifted copy of itself.\n- KL divergence: a measure of how distinguishable two probability distributions are, used here to prove lower bounds.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study two estimation problems for centered stationary Gaussian processes under local differential privacy (LDP): spectral density estimation and fixed-lag autocovariance estimation. When restricted to non-interactive LDP mechanisms, the minimax rates for both problems are known to involve an effective sample size $N\\alpha^4$. For small $\\alpha$, this is much smaller than the usual $N\\alpha^2$ for independent observations. Interestingly, previous work reports that allowing sequentially interactive mechanisms restores the larger effective sample size $N\\alpha^2$. Our main result, however, shows that no such improvement is possible: for both problems, the effective sample size remains $N\\alpha^4$. Thus, the extra effort of designing sequentially interactive estimators brings no gain: simple non-interactive estimators are already minimax optimal. Our lower bounds rely on a new control of the KL divergence between privatized Gaussian laws, valid uniformly over all sequentially interactive LDP mechanisms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17155",
+   "title": "Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression",
+   "url": "https://arxiv.org/abs/2612.17155",
+   "authors": [
+    "Thomas Anato",
+    "Mana Sakai",
+    "Masaaki Imaizumi"
+   ],
+   "label": "arXiv:2612.17155v1",
+   "primary_category": "stat.ML",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proves that softmax-attention Transformers can, in-context, adaptively learn regression functions whose smoothness varies across the input domain over Besov classes (including small integrability index), reaching a minimax rate up to a log factor by approximating a multiscale bandwidth-selection kernel estimator.",
+    "plain": "The paper asks whether a Transformer, the kind of neural network behind modern language models, can learn a curve or surface from example input-output pairs given in its prompt, even when the curve is smooth in some places and rough in others. The authors show that it can, and that it does about as well as theory allows, up to a logarithmic factor. Their argument rests on the idea that the attention mechanism can imitate a procedure that tries several local window sizes and picks the best one at each location.",
+    "why": "It is a theoretical result about what Transformers can provably learn from context, extending earlier work that handled only uniformly smooth functions. Its relevance beyond statistics theory is uncertain; the text does not discuss practical implications.",
+    "background": "- Nonparametric regression: estimating an unknown function from noisy data without assuming a fixed formula.\n- In-context learning: a model learns a task from examples supplied in its input, with no weight updates.\n- Transformer and softmax attention: the neural architecture where each input position weighs others via normalized scores.\n- Smoothness and Besov classes: a way of measuring how regular a function is, including spatially varying regularity.\n- Minimax rate: the best achievable worst-case error rate for an estimation problem.\n- Kernel estimator and bandwidth: a local averaging method where the bandwidth sets the neighborhood size; choosing it adaptively trades bias against variance.\n- Integrability index: a parameter describing how the smoothness norm is measured; small values allow more irregular functions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the generalization performance of Transformers in an in-context nonparametric regression setting. While Transformers have been shown to learn general classes of smooth functions in-context, it remains unclear whether Transformers can learn functions whose smoothness varies across the input domain. In this study, we show that softmax Transformers can adapt to spatially heterogeneous smoothness in in-context nonparametric regression over Besov classes, including those with a small integrability index. Specifically, we prove that Transformers can achieve a minimax optimal rate up to a logarithmic factor by adapting to local variations in smoothness across the input domain. A key aspect of our proof is that softmax attention enables Transformers to approximate a multiscale estimation procedure that selects among bandwidths of a fixed-order kernel.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14302",
    "title": "Adaptive Bayesian Learning of Linear Operators",
@@ -15,12 +61,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper derives Bayesian posterior contraction rates for learning bounded linear operators between Sobolev spaces, first under a Gaussian prior and then under a multiscale hierarchical prior that adapts to unknown regularity and attains the minimax rate.",
-    "plain": "The paper studies how to learn a rule that maps one kind of smooth function to another (a \"linear operator\") from data, using Bayesian methods that start with a guess about the answer and update it as data arrive. The authors show how quickly the learned rule gets close to the truth when the guess is smooth to a different degree than the truth. They then build a layered prior that works out the smoothness level on its own and reaches the best achievable accuracy.",
-    "why": "Operator learning is an active area in scientific machine learning, and the paper ties it to established theory from Bayesian nonparametric regression. The text itself does not discuss applications or practical performance, so its practical reach beyond theory is unclear from this summary alone.",
+    "ai": true,
     "background": "- Linear operator: a rule that takes a function and returns another function, in a linear way (e.g., differentiation or integration).\n- Sobolev space: a family of function spaces where \"regularity\" (how smooth a function is, measured by derivatives) is quantified.\n- Bayesian prior and posterior: a prior is the belief before seeing data; the posterior is the updated belief after data.\n- Posterior contraction rate: how fast the posterior concentrates around the true answer as data grow.\n- Minimax rate: the best error rate any estimator can guarantee in the worst case over a class of problems.\n- Adaptivity: a method that automatically performs well without knowing the unknown smoothness parameter in advance.\n- Nonparametric regression: estimating an unknown function from noisy samples without assuming a fixed parametric form.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives Bayesian posterior contraction rates for learning bounded linear operators between Sobolev spaces, first under a Gaussian prior and then under a multiscale hierarchical prior that adapts to unknown regularity and attains the minimax rate.",
+    "plain": "The paper studies how to learn a rule that maps one kind of smooth function to another (a \"linear operator\") from data, using Bayesian methods that start with a guess about the answer and update it as data arrive. The authors show how quickly the learned rule gets close to the truth when the guess is smooth to a different degree than the truth. They then build a layered prior that works out the smoothness level on its own and reaches the best achievable accuracy.",
+    "why": "Operator learning is an active area in scientific machine learning, and the paper ties it to established theory from Bayesian nonparametric regression. The text itself does not discuss applications or practical performance, so its practical reach beyond theory is unclear from this summary alone."
    },
    "abstract": "This paper studies the learning of bounded linear operators between Sobolev spaces from a Bayesian perspective. We first establish posterior contraction rates under a natural Gaussian prior on operators, quantifying the effect of prior--truth regularity mismatch. We then construct a multiscale hierarchical prior whose posterior adapts to unknown regularity parameters and contracts at the minimax rate. These rates are two-sided analogues of those in nonparametric regression, and our results therefore contribute to bringing together operator learning and Bayesian nonparametrics.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A set of lecture-style notes that connects Bayesian, variational, reproducing kernel Hilbert space, and approximation-theory views of Gaussian process modeling, including weight-space versus function-space equivalence and the link between posterior uncertainty and interpolation error.",
-    "plain": "This is a set of concise study notes about the mathematical foundations of Gaussian process models, a common tool for making predictions from data while stating how uncertain those predictions are. The notes explain how several different ways of describing these models relate to one another. The text summarizes the material as a coherent overview; it does not report new experiments or results.",
-    "why": "It is useful as a unified reference for readers who know the practical use of Gaussian processes but want the underlying theory. The text does not claim new findings, and its broader impact beyond teaching and consolidation is not stated.",
+    "ai": true,
     "background": "- Gaussian process: a way of defining a random function so that any finite set of its values follows a normal (bell-curve) distribution.\n- Bayesian inference: updating beliefs about unknown quantities using observed data.\n- Kernel: a function measuring similarity between inputs, which shapes the predictions.\n- Reproducing kernel Hilbert space: a space of functions whose geometry is controlled by the kernel.\n- Variational formulation: describing a solution as the minimizer of some objective.\n- Interpolation error: how far a predicted function can be from the true one at points between observations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A set of lecture-style notes that connects Bayesian, variational, reproducing kernel Hilbert space, and approximation-theory views of Gaussian process modeling, including weight-space versus function-space equivalence and the link between posterior uncertainty and interpolation error.",
+    "plain": "This is a set of concise study notes about the mathematical foundations of Gaussian process models, a common tool for making predictions from data while stating how uncertain those predictions are. The notes explain how several different ways of describing these models relate to one another. The text summarizes the material as a coherent overview; it does not report new experiments or results.",
+    "why": "It is useful as a unified reference for readers who know the practical use of Gaussian processes but want the underlying theory. The text does not claim new findings, and its broader impact beyond teaching and consolidation is not stated."
    },
    "abstract": "These notes provide a concise treatment of the mathematical foundations of Gaussian process modeling, with an emphasis on the connections between Bayesian inference, variational formulations, reproducing kernel Hilbert spaces, and approximation theory. Particular attention is devoted to the equivalence of weight-space and function-space formulations, the variational characterization of kernel-based predictors, and the relationship between posterior uncertainty and deterministic interpolation error estimates. The aim is to facilitate a coherent mathematical understanding of Gaussian process modeling.",
    "source": "arxiv"

@@ -1,7 +1,50 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16919",
+   "title": "Trilinear Rankin--Cohen Brackets via Representation Theory",
+   "url": "https://arxiv.org/abs/2612.16919",
+   "authors": [
+    "Andrei Mandelshtam",
+    "Shaul Zemel"
+   ],
+   "label": "arXiv:2612.16919v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper constructs minimal trilinear operators on modular forms using vector-valued modular forms, and defines maps intended for a follow-up paper on multilinear operators involving more modular forms.",
+    "plain": "This paper is about a way of combining three special functions, called modular forms, to produce a new function of the same kind. Such combinations are a classical tool in number theory, and the authors build the simplest version of a three-input combination using a related family of objects called vector-valued modular forms. The text says these maps will be used in a later paper that extends the idea to more than three inputs.",
+    "why": "Rankin–Cohen brackets are established tools for building modular forms from others, so extending them to three inputs is a natural step in the theory. The abstract does not say what new results follow from these operators, so their wider importance is unclear from this text alone.",
+    "background": "- Modular forms: highly symmetric complex functions on the upper half-plane that transform in a specific way under a group of matrix actions; central to number theory.\n- Rankin–Cohen brackets: known operations that take two modular forms and produce a new one, generalizing a derivative-based product.\n- Trilinear operator: a rule that takes three inputs and is linear in each one separately.\n- Vector-valued modular forms: modular forms whose outputs are vectors rather than single numbers.\n- Representation theory: the study of how symmetry groups act on vector spaces, used here to organise the constructions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct minimal trilinear operators on modular forms using vector-valued modular forms, and define maps that will be used in a sequel paper for considering multilinear operators of more modular forms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17278",
+   "title": "Integral of meromorphic modular forms via a two-variable kernel",
+   "url": "https://arxiv.org/abs/2612.17278",
+   "authors": [
+    "Kam Cheong Au"
+   ],
+   "label": "arXiv:2612.17278v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper evaluates real parts of integrals of meromorphic modular forms with poles at CM points, in terms of real-analytic Eisenstein series and Dirichlet L-functions when the cusp space is trivial and the class group is small, using a two-variable integration kernel and a creative-telescoping identity.",
+    "plain": "This paper is about a family of integrals involving special symmetric functions on the complex plane called modular forms, which are studied in number theory. The authors find closed-form expressions for the real parts of these integrals in terms of other known functions (Eisenstein series and Dirichlet L-functions), under certain conditions on the structure of the space the forms live in. They also say the examples they compute include some not previously recorded in the literature.",
+    "why": "Explicit evaluations of such integrals link analytic objects (integrals and L-values) to arithmetic data about imaginary quadratic fields, which is the kind of connection number theorists care about. The abstract also names links to magnetic modular forms, Shintani L-functions and polylogarithms, but the text does not show how far those connections go, so their significance is unclear from this abstract alone.",
+    "background": "- Modular forms: highly symmetric functions on the upper half of the complex plane, with a transformation rule under a group of matrices.\n- Meromorphic: allowed to have isolated poles (points where the function blows up), here placed at special points called CM points.\n- CM points: points tied to imaginary quadratic number fields; the class group measures how many essentially different such fields/forms arise.\n- Cusp space: a space of modular forms that vanish at the boundary; \"trivial\" means there are none, which simplifies the result.\n- Eisenstein series: standard explicit modular objects, here in a real-analytic (non-holomorphic) version.\n- Dirichlet L-functions: infinite series generalising the zeta function, central to counting in number fields.\n- Creative telescoping: a technique for turning a sum or integral into an exact identity by finding a telescoping difference.\n- Non-critical L-values, Shintani L-functions, polylogarithms: related advanced topics the paper says it connects to; the text does not explain these links.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We evaluate the real parts of a class of integrals of meromorphic modular forms in terms of real-analytic Eisenstein series, provided the corresponding cusp space is trivial. When the poles lie at CM points and the class group is small, we obtain explicit evaluations in terms of Dirichlet $L$-functions, including examples that have not yet been recorded in the literature. Our method uses a two-variable integration kernel and a creative-telescoping style identity. We also discuss connections to magnetic modular forms, non-critical $L$-values of CM forms, Shintani $L$-functions, and the algebraic theory of polylogarithms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14986",
    "title": "Carmichael polynomials for Drinfeld modules",
@@ -13,12 +56,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper defines Carmichael polynomials for Drinfeld modules via their L-series, proves prime number theorems for arithmetic progressions and a Brun-Titchmarsh-type bound for non-CM Drinfeld modules, and uses these to show there are infinitely many Carmichael polynomials for non-CM Drinfeld modules.",
-    "plain": "This paper works in a number-theory setting that resembles the study of elliptic curves, but with Drinfeld modules, which are analogues built over function fields rather than the usual integers. The author introduces a new kind of object called a \"Carmichael polynomial\" for these modules, using a generalized counting function (an L-series) as the main tool. The text reports proofs of several results about how primes are distributed, which are then used to show that there are infinitely many such polynomials for the non-CM case.",
-    "why": "Prime number theorems and their refinements are central tools in number theory, and this paper extends them to a function-field analogue of elliptic curves. The text does not say what applications the Carmichael polynomials have beyond this infinitude result, so their wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Prime number theorem: a statement about how densely primes occur, and in arithmetic progressions (numbers of a fixed form such as 4k+1).\n- Brun-Titchmarsh theorem: an upper bound on how many primes lie in such progressions over a range.\n- Function fields: number systems built from polynomials over a finite field, playing the role the integers play in ordinary number theory.\n- Drinfeld modules: objects over function fields that act as analogues of elliptic curves.\n- CM vs non-CM: \"complex multiplication\" is a special symmetry; CM modules are the special ones, non-CM are the generic ones.\n- L-series: an analytic function encoding arithmetic data, used to study prime distribution.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper defines Carmichael polynomials for Drinfeld modules via their L-series, proves prime number theorems for arithmetic progressions and a Brun-Titchmarsh-type bound for non-CM Drinfeld modules, and uses these to show there are infinitely many Carmichael polynomials for non-CM Drinfeld modules.",
+    "plain": "This paper works in a number-theory setting that resembles the study of elliptic curves, but with Drinfeld modules, which are analogues built over function fields rather than the usual integers. The author introduces a new kind of object called a \"Carmichael polynomial\" for these modules, using a generalized counting function (an L-series) as the main tool. The text reports proofs of several results about how primes are distributed, which are then used to show that there are infinitely many such polynomials for the non-CM case.",
+    "why": "Prime number theorems and their refinements are central tools in number theory, and this paper extends them to a function-field analogue of elliptic curves. The text does not say what applications the Carmichael polynomials have beyond this infinitude result, so their wider significance is unclear from the abstract alone."
    },
    "abstract": "The purpose of this paper is to introduce the notion of Carmichael polynomial for Drinfeld modules. The natural approach will be using the notion of $L$-series associated with Drinfeld modules, following the construction in the setting of elliptic curves. Then, we prove certain prime number theorems for arithmetic progressions and a Brun-Titchmarsh theorem for non-CM Drinfeld modules, which allows us to prove the infinitude of Carmichael polynomials for non-CM Drinfeld modules.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper restricts Petridis and Risager's average normal-distribution result for modular symbols to squarefree denominators, computing moments in arithmetic progressions with explicit dependence on the modulus.",
-    "plain": "The paper studies how certain number-theoretic quantities called modular symbols are spread out as their denominators vary. The authors show that when the denominators are restricted to squarefree numbers (numbers not divisible by any square other than 1), these quantities still follow a normal, bell-curve-shaped distribution on average. They do this by computing statistical moments over arithmetic progressions, and they also work out the leading terms of the fourth moment explicitly.",
-    "why": "The work refines a known result by restricting it to a natural subset of denominators, and it is motivated by conjectures of Mazur, Rubin and Stein about these distributions. The text does not say how far these conjectures are advanced by the result, so its wider significance is uncertain from the abstract alone.",
+    "ai": true,
     "background": "- Modular symbols: arithmetic quantities attached to modular forms and rational numbers, used to study elliptic curves and L-functions.\n- Normal distribution: the bell-curve pattern of values around an average.\n- Moments: averages of powers of a quantity (for example the mean of its squares or fourth powers); matching moments is a standard way to identify a distribution.\n- Arithmetic progressions: sets of numbers of the form a + kq, here used to split denominators into classes.\n- Squarefree number: an integer not divisible by any perfect square greater than 1, such as 6 or 15 but not 12.\n- Explicit dependence on the modulus: the error and main terms are tracked with clear formulas in terms of the modulus, not just shown to exist.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper restricts Petridis and Risager's average normal-distribution result for modular symbols to squarefree denominators, computing moments in arithmetic progressions with explicit dependence on the modulus.",
+    "plain": "The paper studies how certain number-theoretic quantities called modular symbols are spread out as their denominators vary. The authors show that when the denominators are restricted to squarefree numbers (numbers not divisible by any square other than 1), these quantities still follow a normal, bell-curve-shaped distribution on average. They do this by computing statistical moments over arithmetic progressions, and they also work out the leading terms of the fourth moment explicitly.",
+    "why": "The work refines a known result by restricting it to a natural subset of denominators, and it is motivated by conjectures of Mazur, Rubin and Stein about these distributions. The text does not say how far these conjectures are advanced by the result, so its wider significance is uncertain from the abstract alone."
    },
    "abstract": "Motivated by conjectures of Mazur, Rubin and Stein, the distribution of modular symbols has received considerable attention in recent years. Notably Petridis and Risager established their normal distribution on average over all denominators. In this work we restrict this average to squarefree denominators and prove that the modular symbols remain normally distributed. To this end, we compute the moments in arithmetic progressions with explicit dependency on the modulus. We furthermore compute the first two coefficients for all even moments and the full main term of the fourth moment explicitly.",
    "source": "arxiv"

@@ -1,7 +1,50 @@
 {
  "slug": "algebra",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16475",
+   "title": "Every finite-dimensional Lie algebra is a deformation of the abelian Lie algebra",
+   "url": "https://arxiv.org/abs/2612.16475",
+   "authors": [
+    "A. L. Agore"
+   ],
+   "label": "arXiv:2612.16475v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper shows that every n-dimensional Lie algebra arises as a complement of the subalgebra of formal vector fields vanishing at the origin in W_n, describes these as deformations of the abelian algebra of constant vector fields, and relates the linear case to right-symmetric algebras and relative Rota–Baxter operators.",
+    "plain": "The paper studies a classification-style question in algebra: how can all small \"symmetry structures\" (Lie algebras of a given dimension) be built from one standard object, the algebra of formal vector fields (smooth-style rules for flows in space, written as power series). The authors show that every structure of dimension n can be obtained by bending the simplest case, where all the fields are constant, using a map they call a deformation map. They also report related results for universal enveloping algebras and a negative result for finite-dimensional Hopf algebras.",
+    "why": "The result gives a single, explicit way to produce every Lie algebra of a fixed dimension from the abelian case, which is a structural statement about the whole class rather than a single example. The connections to pre-Lie and right-symmetric algebras and to Rota–Baxter operators suggest links to deformation theory and to other areas of algebra, though the text does not say how far these links extend.",
+    "background": "- Lie algebra: a vector space with a bracket operation that is antisymmetric and satisfies the Jacobi identity; it encodes infinitesimal symmetries.\n- Abelian Lie algebra: one where all brackets are zero.\n- Formal vector fields: vector fields whose coefficients are formal power series in n variables, over a field of characteristic zero.\n- Subalgebra and complement: a complement of a subalgebra L_0 in W_n is a subalgebra K with W_n = L_0 ⊕ K as vector spaces.\n- Deformation (Chevalley–Eilenberg cocycle): a way of slightly changing a bracket; the paper generalizes the 1-cocycle notion.\n- Hopf algebra and universal enveloping algebra: algebraic structures built from Lie algebras; Hopf algebras also carry compatible multiplication and comultiplication.\n- Pre-Lie (left-symmetric) and right-symmetric algebras, and Rota–Baxter operators: algebraic structures related to Lie brackets.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $W_n$ denote the Lie algebra of formal vector fields in $n$ variables over a field $\\kk$ of characteristic zero and $L_0$ its subalgebra of vector fields vanishing at the origin. We show that the complements of $L_0$ in $W_n$ are, up to isomorphism, precisely the $n$-dimensional Lie algebras. The Lie bracket of any $n$-dimensional Lie algebra is thereby described as a deformation of the abelian Lie algebra of constant vector fields using deformation maps, a notion that generalizes the Chevalley--Eilenberg $1$-cocycles. Moreover, isomorphic complements are conjugate by a formal change of coordinates, and every isomorphism between them is induced by a unique formal change of coordinates. Similar results hold for universal enveloping algebras, but not for finite-dimensional Hopf algebras: in general, no factorization of a Hopf algebra has all $n$-dimensional Hopf algebras as complements. Finally, we show that the deformation maps with values in the linear vector fields correspond bijectively to the right-symmetric algebra structures on $\\kk^n$ and to the relative Rota--Baxter operators of weight zero on $\\mathfrak{gl}_n(\\kk)$ with respect to its natural module $\\kk^n$. The Lie algebras they realize are exactly those admitting a left-symmetric (pre-Lie) structure.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16816",
+   "title": "Double Poisson pseudoalgebras over cocommutative Hopf algebras",
+   "url": "https://arxiv.org/abs/2612.16816",
+   "authors": [
+    "Youjun Tan",
+    "Yong Zheng"
+   ],
+   "label": "arXiv:2612.16816v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper introduces double Poisson H-pseudoalgebras over a cocommutative Hopf algebra H, builds a noncommutative Schouten–Nijenhuis bracket and Dorfman-type closure criteria for the double Jacobi identity, and applies these to Hamiltonian equations and integrable hierarchies.",
+    "plain": "This is a theoretical algebra paper that extends a known algebraic framework, Poisson-type structures on noncommutative algebras, to a more general setting with extra symmetry data (a Hopf algebra acting as a kind of \"differentiation\" operator). The authors show that the algebras of representations of such structures inherit a Poisson-type structure, and that a key consistency condition (the double Jacobi identity) can be checked in several equivalent ways. They then use these tools to write down Hamiltonian equations and build integrable hierarchies of equations from operators in a smash product.",
+    "why": "It unifies several earlier frameworks (double Poisson algebras, double Poisson vertex algebras, and double multiplicative Poisson vertex algebras) under one definition, and the text suggests links to integrable systems. The text does not establish how far these results will reach beyond this framework, so the broader significance is uncertain.",
+    "background": "- Poisson algebra: an algebra with a bracket that is a Lie bracket and also satisfies a product rule; it underlies Hamiltonian mechanics.\n- Noncommutative setting: the order of multiplication matters, so ordinary tensor-based calculus must be replaced by noncommutative versions.\n- Hopf algebra: an algebraic structure that generalizes symmetry groups; a cocommutative Hopf algebra is one with a symmetric coproduct.\n- Pseudoalgebra / lambda-bracket: a generalization of algebras in which the bracket depends on a formal parameter, used in vertex algebra theory.\n- Jacobi identity: the consistency rule a bracket must satisfy.\n- Schouten–Nijenhuis bracket: a bracket on multivector fields used to test Poisson structures.\n- Integrable hierarchy: a family of compatible nonlinear evolution equations with conserved structure, as in soliton theory.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce double Poisson $H$-pseudoalgebras over a cocommutative Hopf algebra $H$, generalizing double Poisson algebras, double Poisson vertex algebras and double multiplicative Poisson vertex algebras, and prove that their representation algebras carry Poisson $H$-pseudoalgebra structures. To relate double Poisson $H$-pseudoalgebra structures to noncommutative bivectors, we construct a double Schouten--Nijenhuis $H$-pseudobracket on the tensor algebra of double $H$-pseudoderivations for finitely generated $H$-differential algebras and relate this tensor algebra to multi-fold $H$-pseudobrackets. The associated noncommutative differential calculus shows that the double Jacobi identity is equivalent both to closure of the graph under the Dorfman $H$-pseudobracket and to compatibility of the double Koszul and Schouten--Nijenhuis $H$-pseudobrackets. As an application, we use the Lie algebra of local functionals induced by a double Poisson $H$-pseudobracket and its action on the underlying algebra to formulate Hamiltonian equations associated to double Poisson $H$-pseudoalgebras and construct integrable hierarchies from operators in a smash product.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14909",
    "title": "Quasi-Noetherian and quasi-Artinian groups",
@@ -14,12 +57,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper studies quasi-Noetherian and quasi-Artinian groups, which generalise the Noetherian and Artinian chain conditions on normal subgroups, and proves structural results about their radicals, soluble extensions, finite-index subgroups and FC-groups.",
-    "plain": "The paper looks at groups, which are collections of symmetries or transformations that can be combined, and at rules about how long chains of their special sub-collections can go on. It introduces and studies two related versions of these rules, called quasi-Noetherian and quasi-Artinian. The authors prove several results, such as that certain key subgroups can be written as intersections of finitely many prime subgroups, and that these conditions carry over to soluble extensions and to finite-index subgroups.",
-    "why": "The results parallel known theorems about rings and Lie algebras, which suggests a common structure across algebra, though the text does not claim wider applications. The authors also show that the Lie algebra analogues of some of these theorems are false, which is a useful boundary marker for how far the analogy goes.",
+    "ai": true,
     "background": "- Group: a set with an operation (like combining symmetries) that is associative, has an identity and inverses.\n- Normal subgroup: a subgroup that stays the same under conjugation by any group element.\n- Noetherian / Artinian: chain conditions saying every ascending (Noetherian) or descending (Artinian) chain of normal subgroups eventually stops.\n- Fitting and soluble radical: the largest nilpotent or soluble normal subgroups, used as measures of a group's structure.\n- Prime and semiprime normal subgroups: analogues of prime and semiprime ideals in ring theory.\n- Soluble-by-finite / finite-by-soluble: groups built from a soluble group and a finite group in a particular order.\n- FC-group: a group in which every element has finitely many conjugates.\n- Lie algebra: an algebraic structure with a bracket operation, used to study continuous symmetries.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies quasi-Noetherian and quasi-Artinian groups, which generalise the Noetherian and Artinian chain conditions on normal subgroups, and proves structural results about their radicals, soluble extensions, finite-index subgroups and FC-groups.",
+    "plain": "The paper looks at groups, which are collections of symmetries or transformations that can be combined, and at rules about how long chains of their special sub-collections can go on. It introduces and studies two related versions of these rules, called quasi-Noetherian and quasi-Artinian. The authors prove several results, such as that certain key subgroups can be written as intersections of finitely many prime subgroups, and that these conditions carry over to soluble extensions and to finite-index subgroups.",
+    "why": "The results parallel known theorems about rings and Lie algebras, which suggests a common structure across algebra, though the text does not claim wider applications. The authors also show that the Lie algebra analogues of some of these theorems are false, which is a useful boundary marker for how far the analogy goes."
    },
    "abstract": "We investigate various chain conditions in groups; in particular, quasi-Noetherian and quasi-Artinian groups. These notions generalise the usual Noetherian and Artinian conditions for normal subgroups, and some results are analogous to known theorems about rings and Lie algebras. We establish basic closure properties, study the Fitting and soluble radical, and discuss prime and semiprime normal subgroups. We prove that the radical is the intersection of finitely many prime normal subgroups in both quasi-Noetherian and quasi-Artinian groups; that any soluble extension of a Noetherian group is quasi-Noetherian, with a similar result for quasi-Artinian groups; and that any normal subgroup of finite index in a quasi-Noetherian (respectively quasi-Artinian) group is quasi-Noetherian (respectively quasi-Artinian), analogues of theorems of Wilson for Noetherian and Artinian groups. We give two examples to show that the natural analogues of these theorems for Lie algebras are false. Finally, we prove that for FC-groups the conditions quasi-Noetherian, quasi-Artinian, soluble-by-finite, and finite-by-soluble are equivalent.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper gives first-order (logic-sentence) axiomatisations of solvability for linear groups and linear algebraic groups, shows no universal sentence works for all linear groups, and shows solvability is not axiomatisable for topologically finitely generated profinite groups.",
-    "plain": "This paper is about when a group of symmetries (a mathematical object made of transformations that can be combined) can be taken apart in a series of simple steps, a property called solvability. The authors ask whether a single logical statement, written in the language of quantifiers \"for all\" and \"there exists\", can capture exactly which groups have this property. They show that it can for linear groups and for linear algebraic groups, but not with the simpler \"for all\" statements alone, and that it cannot be done for a certain class of profinite groups.",
-    "why": "It sharpens what logic can and cannot say about a basic structural property of groups, which matters for model theory, the study of how mathematical structures are described by logical formulas. The text does not indicate applications beyond this area.",
+    "ai": true,
     "background": "- Group: a set of invertible operations closed under combining them.\n- Solvable group: one that can be built up from abelian (order-independent) pieces through a chain of normal subgroups.\n- Linear group: a group realised as invertible matrices.\n- First-order sentence: a logical statement using \"for all\" and \"there exists\" over group elements, with no quantifiers over sets.\n- Universal sentence: a first-order statement using only \"for all\" quantifiers.\n- Axiomatisation: a set of sentences whose models are exactly the groups in a given class.\n- Profinite group: a group built as a limit of finite groups, carrying a topology.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives first-order (logic-sentence) axiomatisations of solvability for linear groups and linear algebraic groups, shows no universal sentence works for all linear groups, and shows solvability is not axiomatisable for topologically finitely generated profinite groups.",
+    "plain": "This paper is about when a group of symmetries (a mathematical object made of transformations that can be combined) can be taken apart in a series of simple steps, a property called solvability. The authors ask whether a single logical statement, written in the language of quantifiers \"for all\" and \"there exists\", can capture exactly which groups have this property. They show that it can for linear groups and for linear algebraic groups, but not with the simpler \"for all\" statements alone, and that it cannot be done for a certain class of profinite groups.",
+    "why": "It sharpens what logic can and cannot say about a basic structural property of groups, which matters for model theory, the study of how mathematical structures are described by logical formulas. The text does not indicate applications beyond this area."
    },
    "abstract": "J. Wilson showed that the first-order sentence $\\psi_{56}$ given by $$ (\\forall g)\\ g\\neq 1 \\implies (\\forall h_1,\\ldots, h_{56})\\,(\\forall k_1,\\ldots, k_{56})\\ \\prod_{i=1}^{56} [g^{h_i}, g^{k_i}]\\neq g $$ axiomatises solvability for the class of finite groups. We prove that solvability is axiomatised for the class of linear groups by a single sentence, and we find a parameter-free formula which characterises the elements of the solvable radical of every linear group. The proof rests on the following result: if $\\Gamma$ is a nonsolvable linear group then, after successively factoring out at most three centralisers of conjugacy classes, we obtain a nontrivial group which is finite and nonsolvable, or has no nontrivial abelian normal subgroups. We prove that $\\psi_{56}$ axiomatises solvability for the class of linear algebraic groups over an algebraically closed field, but that no universal sentence axiomatises solvability for the class of linear groups. We also prove that solvability is not axiomatised for the class of topologically finitely generated profinite groups by any set of sentences.",
    "source": "arxiv"

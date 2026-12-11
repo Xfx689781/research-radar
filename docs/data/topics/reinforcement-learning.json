@@ -1,7 +1,53 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16560",
+   "title": "Context-Aware Intrinsic Reward for LLM Exploration",
+   "url": "https://arxiv.org/abs/2612.16560",
+   "authors": [
+    "Ruiqi Shi",
+    "Sinno Jialin Pan"
+   ],
+   "label": "arXiv:2612.16560v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "CaIR adds an intrinsic reward to LLM reinforcement learning, where an auxiliary LLM clusters training rollouts by pattern and rewards responses in smaller groups to counter premature convergence.",
+    "plain": "Training language models with reward-based trial and error often makes them settle on a few familiar answer styles and stop trying new ones. This paper proposes a bonus signal that pays the model more for producing unusual kinds of answers. The authors report that it reduces this early settling across math, coding, and professional question-answering tasks, with a 15.0% gain in Pass@16 on Codeforces.",
+    "why": "Limited exploration is a known obstacle to getting more out of LLM training, so a practical fix is worth watching. The text does not show how the bonus compares with other exploration methods or how robust the gains are across models, so the broader significance is uncertain.",
+    "background": "- Reinforcement learning (RL): training by rewarding good outputs and penalizing bad ones.\n- Large Language Model (LLM): a text-generating AI model being trained here.\n- Rollout: one complete sampled response the model produces during training.\n- Premature convergence: the model locks onto a narrow set of answers too early.\n- Intrinsic reward: an extra self-generated bonus that encourages exploration, separate from the task's correctness reward.\n- Pass@k: the chance that at least one of k sampled attempts solves a problem.\n- Codeforces: a competitive programming contest platform used as a coding benchmark.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reinforcement Learning (RL) has significantly advanced the capabilities of Large Language Models (LLMs) across a variety of complex tasks. However, RL training for LLMs often suffers from premature convergence to a narrow set of patterns or solutions, which limits the effective exploration of the vast generation space, and restricts further performance gains. In this paper, we propose Context-aware Intrinsic Reward (CaIR), a method designed to motivate LLMs to discover diverse patterns and solutions. CaIR uses an auxiliary LLM to adaptively cluster training rollouts into distinct pattern groups, with respect to the context or task. Intrinsic rewards are then assigned based on group sizes, thereby encouraging the discovery of novel and diverse behaviors. We conduct experiments across different domains including mathematics, coding, and professional QA. Results show that CaIR effectively alleviates the convergence problem. Notably, CaIR improves Pass@16 on Codeforces by 15.0%.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16076",
+   "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+   "url": "https://arxiv.org/abs/2612.16076",
+   "authors": [
+    "Yeyao Tao",
+    "Liaoyaqi Wang",
+    "Elias Stengel-Eskin",
+    "Hong Xu"
+   ],
+   "label": "arXiv:2612.16076v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Video-CER trains video question-answering models with reinforcement learning, using counterfactual sufficiency and necessity rewards from a frozen evidence scorer, so they learn to cite the right time segments without any timestamp annotations.",
+    "plain": "Video AI systems can often answer a question about a clip without showing which moment in the clip supports the answer, which makes their answers hard to check. This paper proposes a training method that teaches a model to point to the relevant time segments using only the question and correct answer, with no hand-labeled timestamps. The authors report gains of 7.6 points on NExT-GQA and 7.2 points on ReXTime in grounded answer accuracy over the base model.",
+    "why": "Being able to see which part of a video backs up an answer makes AI video answers easier to verify, which matters for areas like surveillance or medical video review. Avoiding expensive timestamp labels could make this kind of grounding easier to scale, though the text does not show how well it transfers beyond the benchmarks it reports.",
+    "background": "- Video question answering (VideoQA): a model answers a question about a video.\n- Temporal grounding: identifying the specific time span in a video that supports an answer.\n- Reinforcement learning (RL): a model improves by receiving reward signals for its outputs, rather than learning from labeled examples alone.\n- GRPO (Group Relative Policy Optimization): an RL method that compares several sampled answers to the same question to decide which ones to reinforce.\n- Counterfactual reward: a score based on what happens when evidence is kept or removed. Sufficiency asks whether a segment alone supports the answer; necessity asks whether removing it weakens support.\n- Frozen evidence scorer: a fixed (not updated during training) model that judges how well the cited segments support the answer.\n- Benchmarks: NExT-GQA and ReXTime are standard test sets for grounded video question answering and temporal grounding.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy Optimization (GRPO) training, the policy cites temporal segments alongside its answer, and a frozen evidence scorer evaluates them with two counterfactual rewards. The sufficiency reward favors segments that alone support the answer, and the necessity reward favors segments whose removal weakens support for the answer. Across grounded VideoQA, temporal grounding, and general VideoQA benchmarks, Video-CER improves localization without any temporal supervision: over the base model, grounded answer accuracy improves by 7.6 points on NExT-GQA and 7.2 points on ReXTime.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14283",
    "title": "Non-Stationary Multi-Armed Bandit Algorithms with Time Series Foundation Models",
@@ -14,12 +60,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Uses pretrained time series foundation models to forecast each arm's next reward and acts greedily on those forecasts with epsilon-greedy exploration, aiming to avoid per-environment hyperparameter tuning in non-stationary bandits.",
-    "plain": "This paper looks at a repeated decision problem: choosing among several options, each giving rewards that drift over time, while only seeing the reward of the option you picked. Instead of hand-tuning settings for how fast things change, the authors use large models pretrained on general time series data to predict each option's next reward. They report that this simple approach can match or beat several existing methods on synthetic and real-world data when no tuning is possible.",
-    "why": "Many adaptive decision methods are sensitive to settings that are hard to pick in practice, so a way to skip that tuning is practically relevant. It is an open question how well this carries over beyond the tested environments, and the summary text does not give details on the scale of the gains.",
+    "ai": true,
     "background": "- Multi-armed bandit: repeatedly choosing one of several options (arms) to maximize total reward, learning only from the option you pick.\n- Non-stationary: the reward patterns change over time, so old data can become misleading.\n- Epsilon-greedy: usually pick the option with the best predicted reward, but occasionally pick at random (with probability epsilon) to keep learning.\n- Time series foundation model: a large model pretrained on many time series so it can forecast new sequences without task-specific training.\n- Hyperparameter: a setting chosen by the designer, not learned from data, that controls how an algorithm behaves.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Uses pretrained time series foundation models to forecast each arm's next reward and acts greedily on those forecasts with epsilon-greedy exploration, aiming to avoid per-environment hyperparameter tuning in non-stationary bandits.",
+    "plain": "This paper looks at a repeated decision problem: choosing among several options, each giving rewards that drift over time, while only seeing the reward of the option you picked. Instead of hand-tuning settings for how fast things change, the authors use large models pretrained on general time series data to predict each option's next reward. They report that this simple approach can match or beat several existing methods on synthetic and real-world data when no tuning is possible.",
+    "why": "Many adaptive decision methods are sensitive to settings that are hard to pick in practice, so a way to skip that tuning is practically relevant. It is an open question how well this carries over beyond the tested environments, and the summary text does not give details on the scale of the gains."
    },
    "abstract": "Non-stationary bandit algorithms commonly require hyperparameters that encode the structure or rate of environmental change, and their empirical performance can be highly sensitive to these choices. Setting such hyperparameters typically requires either sufficient historical data or prior knowledge of the environment, both of which are often unavailable in practice. We investigate whether pretrained time series foundation models can enable robust decision-making across diverse non-stationary bandit environments without environment-specific hyperparameters. A central challenge is that time series foundation models are generally trained with complete time series, whereas bandit policies must select actions to maximize cumulative reward under partial, action-dependent feedback. We use pretrained time series foundation models to forecast each arm's next-step reward and act on the forecasts with a simple epsilon-greedy decision rule. Across environments constructed from synthetic processes and real-world time series datasets, we find that these simple policies can match or outperform a range of non-stationary bandit baselines when environment-specific tuning is not possible.",
    "source": "arxiv"
@@ -44,12 +90,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "VA-SPO is a reinforcement learning method for training vision-language models that replaces fixed policy-update clipping bounds with bounds adjusted by the policy ratio variance, expanding the upper bound for positive advantages and tightening the lower bound for negative ones.",
-    "plain": "This paper looks at how to train AI models that read images and solve reasoning problems using trial-and-error feedback. The authors argue that existing methods use one fixed limit on how much the model can change per update, even though some problems are much harder than others. Their proposed method, VA-SPO, adjusts those limits on the fly using a measure of how spread out the model's probability ratios are, and reports better results than the fixed-limit baselines DAPO and GSPO on four math-style visual benchmarks.",
-    "why": "Choosing how far a model is allowed to move per training step affects both stability and learning from rare successes, so a dynamic rule could matter for training reasoning models. The text reports gains over DAPO and GSPO on Qwen3-VL models at 2B and 8B sizes, but it gives no detail on the size of gains or how broadly they hold, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Reinforcement learning (RL): training by rewarding good outputs and penalizing bad ones.\n- Policy optimization: updating a model's behavior step by step, usually with a cap on how much each update may change it.\n- Clipping: a limit that stops a single update from moving the model too far; here the limit is set by a fixed range.\n- Advantage: how much better or worse an output turned out than expected; positive means better than average.\n- Policy ratio: how much the updated model's probability for an output has changed compared with the old model.\n- Vision-language model (VLM): an AI model that takes both images and text as input.\n- Benchmarks named: MathVision, MathVista, DynaMath, WeMath (visual math reasoning tests).\n- DAPO and GSPO: existing published RL methods used as baselines.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "VA-SPO is a reinforcement learning method for training vision-language models that replaces fixed policy-update clipping bounds with bounds adjusted by the policy ratio variance, expanding the upper bound for positive advantages and tightening the lower bound for negative ones.",
+    "plain": "This paper looks at how to train AI models that read images and solve reasoning problems using trial-and-error feedback. The authors argue that existing methods use one fixed limit on how much the model can change per update, even though some problems are much harder than others. Their proposed method, VA-SPO, adjusts those limits on the fly using a measure of how spread out the model's probability ratios are, and reports better results than the fixed-limit baselines DAPO and GSPO on four math-style visual benchmarks.",
+    "why": "Choosing how far a model is allowed to move per training step affects both stability and learning from rare successes, so a dynamic rule could matter for training reasoning models. The text reports gains over DAPO and GSPO on Qwen3-VL models at 2B and 8B sizes, but it gives no detail on the size of gains or how broadly they hold, so its wider significance is uncertain."
    },
    "abstract": "Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and GSPO fundamentally rely on static mechanisms to constrain policy updates. We identify this as a critical \\textit{Static Dilemma}: applying the exact same clipping range across all prompts completely ignores the drastic variations in task difficulty. Consequently, this rigid boundary truncates valuable exploration on complex tasks, while failing to suppress noisy updates on simpler ones. To address this, we propose Variance-Aware Sequence Policy Optimization (VA-SPO), a dynamic RL framework that replaces rigid constraints with a variance-aware, asymmetric clipping mechanism. Utilizing Policy Ratio Variance ($\\sigma_r$) as a real-time confidence monitor, VA-SPO dynamically expands the upper clipping bound for positive advantages to secure rare, correct reasoning paths during high-variance exploration. Conversely, it strictly compresses the lower bound for negative advantages to rigidly filter out incorrect reasoning. Extensive experiments on Qwen3-VL models (2B and 8B) across challenging benchmarks (MathVision, MathVista, DynaMath, and WeMath) demonstrate that VA-SPO significantly outperforms standard static baselines, including DAPO and GSPO, establishing a new algorithmic paradigm for visual reasoning. Our code is publicly available at https://github.com/shufangxun/vaspo",
    "source": "arxiv"

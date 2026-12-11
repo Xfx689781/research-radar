@@ -1,7 +1,67 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.771965",
+   "title": "Temporal adaptations of neural stem cells drive brain sparing during fetal growth restriction",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771965v1",
+   "authors": [
+    "Zhang, Y.",
+    "Serpente, P.",
+    "Mau, T.",
+    "Iwata, R.",
+    "Broncel, M.",
+    "Boeing, S.",
+    "Charoy, C.",
+    "Candia, A. A.",
+    "Zubkowski, A.",
+    "Sferruzzi-Perri, A. N.",
+    "Vanderhaeghen, P.",
+    "Gould, A. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.771965 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "In mouse-style maternal malnutrition and hypoxia models of fetal growth restriction, slowed embryonic neurogenesis preserves radial glia, and an Atf4-Ddr2 pathway in these cells supports later catch-up neurogenesis during brain sparing.",
+    "plain": "Some babies grow more slowly in the womb, and their brains often get priority for nutrients and oxygen over other organs; this is called brain sparing. The authors studied two experimental models of slow fetal growth, one caused by maternal malnutrition and one by low oxygen, and found that the developing brain slows the pace at which it produces new nerve cells early on. This keeps a reserve of stem-like cells, called radial glia, which later help the brain catch up.",
+    "why": "The text describes a specific molecular chain (Atf4 switching on Ddr2) that it links to keeping the brain's stem cells working under stress, which could matter for understanding growth-restricted pregnancies. The text does not show whether these findings apply to human pregnancies, so that connection remains untested here.",
+    "background": "- Fetal growth restriction: a baby growing smaller than expected in the womb; the text says it affects about one in seven pregnancies.\n- Brain sparing: the body diverting growth resources to the brain at the expense of other organs.\n- Neurogenesis: the production of new nerve cells during development.\n- Radial glia: neural stem cells that both divide to make more cells and give rise to neurons and glia.\n- Atf4 and Ddr2: a gene-regulating protein and a cell-surface receptor that the paper links in a chain; the text does not describe their wider roles.\n- Metabolic stress: a cell's strain from shortages of nutrients or oxygen.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Fetal growth restriction affects one in seven pregnancies. It is often accompanied by brain sparing - a compensatory redistribution of growth that prioritizes the brain over peripheral organs. This is a critical adaptive response but its underlying mechanisms remain unclear. Here, we examine brain sparing in maternal malnutrition and hypoxia models of fetal growth restriction. In both models, we find that the embryonic tempo of neurogenesis is slowed. This strategy conserves proliferative neural stem cells (radial glia), enabling late-born progeny neurons and glia to catch up during subsequent development. Mechanistically, brain sparing requires induction of Activating Transcription Factor 4 (Atf4) in radial glia. In turn, Atf4 upregulates Discoidin Domain Receptor Tyrosine Kinase 2 (Ddr2), which is critical for sustaining radial glial proliferation and catch-up neurogenesis. These findings identify a molecular mechanism for brain sparing, revealing how neural stem cells temporally adapt to metabolic stress to safeguard the developing brain.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.766550",
+   "title": "Cryo-EM and cryo-ET reveal organelle-scale spiral filaments of a malaria parasite dynamin-related protein for membrane fission",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.766550v1",
+   "authors": [
+    "Riccio, A. A.",
+    "Rahman, A.",
+    "Bouvette, J.",
+    "Cassity, M.",
+    "Zupa, E.",
+    "Vandavasi, V. G.",
+    "Mwendwa, P.",
+    "Jimah, J. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.766550 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Cryo-EM and cryo-ET structures show that the malaria parasite dynamin-related protein PfDyn2 assembles into large spiral filaments with an offset \"rung\" arrangement, sized to match organelles it helps split, and that it is sufficient for membrane fission.",
+    "plain": "Cells constantly pinch off and divide membranes, the thin fatty envelopes around compartments inside them. This paper studies a protein from the malaria parasite that wraps itself into long spiral coils that can squeeze membranes apart. Using freezing-based imaging methods, the authors determined its molecular structure and imaged the coils inside cells, finding that they are roughly as wide as the organelles they divide.",
+    "why": "It explains how these proteins can build coils of different widths to split both tiny vesicle necks and much larger organelles, which is a structural question the text says is still open. The text does not establish any medical application, so links to malaria treatment are speculative.",
+    "background": "- Dynamin-related proteins (Drps): a family of proteins that cut membranes by forming rings or spirals that tighten around them.\n- Membrane fission: splitting one membrane into two, as when a vesicle pinches off a cell membrane or an organelle divides.\n- Cryo-electron microscopy (cryo-EM): freezing samples and using electron beams to determine 3D molecular structures at near-atomic detail.\n- Cryo-electron tomography (cryo-ET): taking many electron images at different tilts to build a 3D picture of structures within intact cells.\n- Oligomerization: proteins linking together into repeating assemblies, here forming spirals.\n- Organelle: a compartment inside a cell with its own membrane, such as a mitochondrion or apicoplast.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Dynamin-related proteins (Drps) catalyze membrane fission in key processes including endocytosis and organelle division, acting at sites ranging from narrow necks of endocytic vesicles to large multi-membrane organelles. However, the structural principles governing how Drps assemble large-diameter filaments for organelle fission remain unknown. Here, we show the malaria parasite Drp, PfDyn2, forms large spiral filaments and is sufficient for fission. A cryo-electron microscopy structure identifies oligomerization interfaces, and comparative analysis suggests that repositioning of -helices is associated with increased diameter. Cryo-electron tomography reveals spiral filaments in a rung-offset organization with diameters comparable to target organelles, with implications for membrane constriction and fission. Together, these findings provide structural insight into how Drps assemble spiral filaments of distinct diameters for fission across membrane substrates of different scales.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.05.771601",
    "title": "The age-related decline of germline stem cells in C. elegans is regulated by Notch signaling",
@@ -16,12 +76,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "In C. elegans, age-related loss of germline stem cells tracks with reduced activity of the Notch pathway, and boosting Notch activity in those stem cells extends their function during aging, with ligand expression in the distal tip cell found to be stable.",
-    "plain": "Stem cells that make eggs in tiny roundworms become less active as the worms age, and this paper asks why. The authors measured a gene called sygl-1, a readout of a cell-signaling pathway called Notch, at the protein and RNA levels, and found it drops with age. When they boosted Notch activity in the stem cells with specific genetic changes, the stem cells kept working longer into old age.",
-    "why": "It points to the core Notch signaling pathway as a control point for stem cell decline, which may matter for understanding stem cell aging in general, including in mammals. The text does not show whether these findings carry over to mammals, and the signal source (the ligand LAG-2) being stable suggests the regulation may act inside the stem cells themselves rather than through the surrounding cells.</why>\n<parameter name=\"background\">- C. elegans is a tiny roundworm widely used to study aging and development.\n- Germline stem cells produce eggs (or sperm) and can keep dividing to replace themselves.\n- Notch is a cell-to-cell signaling pathway: a ligand on one cell binds a receptor (GLP-1) on another, switching on target genes.\n- Target genes such as lst-1 and sygl-1 act as readouts of how active the pathway is.\n- Protein levels, mature mRNA (finished messenger RNA), and nascent mRNA (newly made transcripts) measure gene activity at different points.\n- Gain-of-function mutations make a gene more active; \"cell autonomous\" means the effect acts within the cell itself.",
+    "ai": true,
     "background": "",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In C. elegans, age-related loss of germline stem cells tracks with reduced activity of the Notch pathway, and boosting Notch activity in those stem cells extends their function during aging, with ligand expression in the distal tip cell found to be stable.",
+    "plain": "Stem cells that make eggs in tiny roundworms become less active as the worms age, and this paper asks why. The authors measured a gene called sygl-1, a readout of a cell-signaling pathway called Notch, at the protein and RNA levels, and found it drops with age. When they boosted Notch activity in the stem cells with specific genetic changes, the stem cells kept working longer into old age.",
+    "why": "It points to the core Notch signaling pathway as a control point for stem cell decline, which may matter for understanding stem cell aging in general, including in mammals. The text does not show whether these findings carry over to mammals, and the signal source (the ligand LAG-2) being stable suggests the regulation may act inside the stem cells themselves rather than through the surrounding cells.</why>\n<parameter name=\"background\">- C. elegans is a tiny roundworm widely used to study aging and development.\n- Germline stem cells produce eggs (or sperm) and can keep dividing to replace themselves.\n- Notch is a cell-to-cell signaling pathway: a ligand on one cell binds a receptor (GLP-1) on another, switching on target genes.\n- Target genes such as lst-1 and sygl-1 act as readouts of how active the pathway is.\n- Protein levels, mature mRNA (finished messenger RNA), and nascent mRNA (newly made transcripts) measure gene activity at different points.\n- Gain-of-function mutations make a gene more active; \"cell autonomous\" means the effect acts within the cell itself."
    },
    "abstract": "A decline in adult stem cell activity is a hallmark of mammalian aging. However, mechanisms that regulate the age-related loss of stem cells are poorly defined. We are leveraging the Caenorhabditis elegans germline stem cell system to understand how adult stem cell fate and activity changes during aging and discover interventions that can preserve stem cell function and promote healthy aging. We previously identified a rapid, age-related reduction in the number and activity of germline stem cells in mated hermaphrodites. Stem cells are maintained in a self-renewal fate through GLP-1/Notch signaling; the GLP-1 receptor promotes transcription of target genes in the stem cells, lst-1 and sygl-1. The extent of LST-1 and SYGL-1 protein expression in the germline is reduced during aging, suggesting that Notch pathway activity declines with age. Here, we documented developmental and age-related expression patterns of the Notch target gene, sygl-1, at the protein, mature mRNA, and nascent mRNA levels. We discovered systematic, age-related reductions in sygl-1 at all levels, suggesting the core Notch pathway is a control point for germline stem cell functional decline. We found that the Notch ligands, lag-2 and dos-3, and receptor, glp-1, were necessary to maintain germline stem cells in adult animals. Increasing Notch pathway activity in germline stem cells with gain-of-function mutations in lst-1, sygl-1, or glp-1 was sufficient to extend their functionality during aging, placing the core Notch pathway in a key regulatory role for germline stem cell aging. We analyzed the abundance of LAG-2 in the distal tip cell, a major source of Notch ligand, and found stable age-related expression levels. Our work supports a model that reduced Notch pathway activity in germline stem cells may be driven by control points downstream or parallel of Notch ligand expression, suggesting germline stem cell aging may be regulated cell autonomously in C. elegans.",
    "source": "biorxiv"
@@ -55,12 +115,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A live-cell imaging atlas of 17 tagged organelles in A549 cells during dengue and Zika infection, paired with a deep learning framework (DynaCell) that embeds, phenotypes, and temporally aligns organelle remodeling.",
-    "plain": "Viruses reshape the parts inside our cells, such as the membranes and compartments that handle energy, transport, and waste, but past studies mostly took snapshots at single time points or looked at one compartment at a time. This paper builds a large set of cell lines, each with one compartment glowing under a fluorescent tag, and filmed them as dengue and Zika viruses spread through the cells. A computer model then tracked how each compartment changed shape over time and how those changes lined up with the moment of infection.",
-    "why": "The work aims to show the order in which different organelles change during infection, rather than only their end state, which could help explain how viruses take over cells. The text reports that the same model also measured remodeling during herpes simplex virus 1 infection without retraining, but the text does not show how broadly this will hold, so its general usefulness is still to be tested.",
+    "ai": true,
     "background": "- Organelles: compartments inside a cell (for example the endoplasmic reticulum, which makes and folds proteins, and the Golgi, which sorts them).\n- GFP tag: a gene for a green fluorescent protein attached to a cell's own protein, so the labeled structure glows and can be filmed.\n- A549 cells: a standard human lung cell line used in laboratories.\n- Dengue and Zika: mosquito-borne viruses; HSV-1 is herpes simplex virus 1.\n- Quantitative phase imaging: a microscope method that measures how light bends through cells, visible without fluorescent dyes.\n- Deep learning embedding: a neural network turns images into numerical descriptions so that similar cell states can be compared and grouped.\n- Trajectory alignment: lining up time-series of changes from different cells or organelles so their sequence can be compared.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A live-cell imaging atlas of 17 tagged organelles in A549 cells during dengue and Zika infection, paired with a deep learning framework (DynaCell) that embeds, phenotypes, and temporally aligns organelle remodeling.",
+    "plain": "Viruses reshape the parts inside our cells, such as the membranes and compartments that handle energy, transport, and waste, but past studies mostly took snapshots at single time points or looked at one compartment at a time. This paper builds a large set of cell lines, each with one compartment glowing under a fluorescent tag, and filmed them as dengue and Zika viruses spread through the cells. A computer model then tracked how each compartment changed shape over time and how those changes lined up with the moment of infection.",
+    "why": "The work aims to show the order in which different organelles change during infection, rather than only their end state, which could help explain how viruses take over cells. The text reports that the same model also measured remodeling during herpes simplex virus 1 infection without retraining, but the text does not show how broadly this will hold, so its general usefulness is still to be tested."
    },
    "abstract": "Cells remodel their organelles as they change state, but most studies measure this at fixed endpoints, in population averages, and one organelle at a time. This leaves the order, coordination, and heterogeneity unclear. We report the Infectomics Imaging Atlas: 23 A549 lines with endogenous GFP-3xHA tags across 17 organelles (Organelle Box), imaged live during dengue (DENV) and Zika (ZIKV) infection with an infection sensor and quantitative phase imaging (Infectomics Imaging Dataset). We analyze the cell and organelle morphodynamics with a deep learning framework (DynaCell) for embedding, phenotyping, and alignment of remodeling. Ranking markers by phenotypic shift identified virus-specific remodeling across organelles. We align remodeling trajectories to the infection sensor, resolving order of organelle remodeling. DynaCell enables measurement of infection and ER remodeling from the phase channel alone using fluorescent reporters for supervision. In a test of generalization, DynaCell detected the degree of organelle remodeling during herpes simplex virus 1 (HSV-1) infection without retraining. These tools form a reusable resource for modeling how perturbations rewire cellular organization.",
    "source": "biorxiv"

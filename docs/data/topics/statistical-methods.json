@@ -1,7 +1,52 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16878",
+   "title": "Conditional Gaussian Graphical Models for Replicated Multivariate Time Series",
+   "url": "https://arxiv.org/abs/2612.16878",
+   "authors": [
+    "Zeda Li",
+    "Qi Xia"
+   ],
+   "label": "arXiv:2612.16878v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A frequency-domain conditional graphical model for replicated multivariate time series that estimates covariate-dependent spectral precision matrices by jointly smoothing across frequencies and covariates, with double-asymptotic convergence rates and an EEG application.",
+    "plain": "The paper studies how the web of connections between several signals recorded over time (such as brain activity from many EEG channels) changes depending on a person's characteristics, like age or clinical status. The authors extend an existing method, which only works for one time series at a time, so that it can handle many people's recordings at once and let the connections vary smoothly with each person's covariates. They report simulations showing better accuracy and efficiency than existing alternatives, and an application to resting EEG from patients with first-episode psychosis.",
+    "why": "Relating brain connectivity to covariates and to cognition is a common goal in neuroscience and public health, so a method that borrows information across similar subjects could be useful. The text reports theoretical convergence rates and simulation gains, but the strength of the clinical findings can only be judged from the full paper.",
+    "background": "- Multivariate time series: several signals measured over time, such as EEG channels.\n- Graphical model: a network in which nodes are variables and edges show direct, conditional dependence between them.\n- Spectral (frequency-domain) view: describes a signal by how its power is spread across frequencies, such as slow or fast brain rhythms.\n- Spectral precision matrix: the frequency-by-frequency analogue of the inverse covariance matrix; its nonzero off-diagonal entries indicate conditional connections in that frequency band.\n- Replicated time series: one time series recorded for each subject, so many subjects are observed.\n- Covariate-dependent: the network itself changes with a measured trait, such as age or symptom score.\n- Smoothing: estimates are pooled across neighboring frequencies and neighboring subjects so that noisy single estimates are stabilized.\n- Double-asymptotic regime: theory where both the series length and the number of subjects grow.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding how conditional dependence structures in multivariate time series vary with covariates is essential in many scientific fields, including neuroscience, public health, and economics. Existing frequency-domain approaches based on the spectral precision (inverse spectral) matrix are effective for graphical modeling but are typically limited to a {\\it single multivariate time series} and cannot accommodate subject-level heterogeneity. We introduce a frequency-domain conditional graphical model for {\\it replicated multivariate time series} that allows estimation of covariate-dependent conditional networks. The proposed method facilitates not only the estimation of covariate-dependent spectral precision matrices but also inference on summary measures such as frequency-band-specific connectivity. Model estimates are obtained by jointly smoothing spectral matrices across both frequencies and covariates, efficiently borrowing information across neighboring subjects. We establish convergence rates under a double-asymptotic regime, demonstrating the efficiency gains from joint estimation across subjects. Simulation studies confirm the accuracy and efficiency of the proposed method compared with existing alternatives. An application to resting-state EEG data from patients with first-episode psychosis reveals clinically meaningful associations between brain connectivity and cognitive performance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17081",
+   "title": "Discrete HAR models for persistent count time series",
+   "url": "https://arxiv.org/abs/2612.17081",
+   "authors": [
+    "Keerthi Venkatesh",
+    "Luiza Piancastelli",
+    "Wagner Barreto-Souza"
+   ],
+   "label": "arXiv:2612.17081v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proposes discrete HAR (dHAR) models for count time series, extending Corsi's continuous HAR framework with an observation-driven discrete conditional distribution whose mean combines daily, weekly and monthly lag averages, and establishes stationarity and ergodicity, conditional maximum likelihood estimation, and simulation checks on standard errors.",
+    "plain": "Many real-world quantities come as whole-number counts, such as deaths per day or trades per minute, and these counts tend to stay high or low for stretches of time. This paper builds a model for such counts that looks at short-term, weekly and monthly patterns together. The authors test it on daily New York City COVID-19 deaths and on daily trading counts for Boeing stock, and report that it captures persistence across these different time spans.",
+    "why": "Count data with long memory show up in public health, finance and other fields, so a simple way to model persistence at several horizons may be useful. The text does not indicate how the model compares with existing count-data models beyond its own simulations and two applications, so its wider value is uncertain.",
+    "background": "- Time series: data recorded in sequence over time, where past values help predict future ones.\n- Count data: whole numbers (0, 1, 2, ...), so ordinary continuous-data methods often do not fit well.\n- HAR model (Corsi, 2009): a model that averages recent values over day, week and month to capture persistence; this paper adapts it to counts.\n- Stationarity: the statistical behaviour of the series does not drift over time; ergodicity means long averages settle to stable values.\n- Conditional maximum likelihood: estimating parameters by finding the values that make the observed sequence most probable, given the past.\n- Standard errors and bootstrap: measures of how uncertain the estimated parameters are; the paper compares two ways of computing them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper introduces discrete Heterogeneous AutoRegressive (dHAR) models designed to capture persistent dependencies in count time series inspired by the continuous HAR models by Corsi (2009). The proposed observation-driven framework assumes a discrete conditional distribution given the past observations and incorporates short-term (daily), medium-term (weekly) and long-term (monthly) dependencies into the conditional mean using lag averages of past observations and conditional means. Stationarity and ergodicity of the dHAR models are established. Model parameters are estimated via conditional maximum likelihood, with finite-sample properties evaluated through Monte Carlo simulations alongside a comparison of Hessian-based and parametric bootstrap standard errors. Empirical applications to daily New York City COVID-19 mortality counts (public health) and Boeing trading intensity counts (finance) demonstrate that the dHAR model effectively captures multi-horizon temporal persistence across distinct fields.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.13962",
    "title": "Weighted Composite Endpoint (WCE) Approach for Time-to-Event Hierarchical Endpoints in the Presence of non-Informative Censoring",
@@ -18,12 +63,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes a theoretical event-weighted survival basis for the weighted composite endpoint (WCE) for time-to-event hierarchical endpoints and extends its estimation to handle non-informative censoring.",
-    "plain": "In many clinical trials, patients can experience several different bad outcomes, such as hospital visits, complications, or death, and researchers want one combined measure of treatment benefit. This paper refines a method that combines these outcomes using importance weights and plots them like survival curves. The authors give it a formal mathematical foundation and extend it so it still works when some patients leave the study before their follow-up ends.",
-    "why": "Trials often need a single summary of several outcomes, and this work aims to make an existing, visually intuitive approach theoretically grounded and usable with incomplete follow-up. The text reports simulation studies and a clinical trial illustration, but it does not give the specific performance results, so its practical advantage cannot be judged from this text alone.",
+    "ai": true,
     "background": "- Composite endpoint: one outcome that combines several events (e.g., death or hospitalization) into a single measure.\n- Hierarchical endpoint: events are ranked by importance, and a more important event counts more than less important ones.\n- Win statistics: a family of methods that compare patients pairwise on ranked outcomes; the text notes they may not use every event's timing.\n- Time-to-event / survival analysis: studies the time until an event occurs, often displayed as Kaplan-Meier curves.\n- Censoring: when a patient's follow-up ends before their event is observed; \"non-informative\" means dropout is assumed unrelated to the outcome.\n- Simulation study: computer experiments with artificial data used to test how well a method performs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a theoretical event-weighted survival basis for the weighted composite endpoint (WCE) for time-to-event hierarchical endpoints and extends its estimation to handle non-informative censoring.",
+    "plain": "In many clinical trials, patients can experience several different bad outcomes, such as hospital visits, complications, or death, and researchers want one combined measure of treatment benefit. This paper refines a method that combines these outcomes using importance weights and plots them like survival curves. The authors give it a formal mathematical foundation and extend it so it still works when some patients leave the study before their follow-up ends.",
+    "why": "Trials often need a single summary of several outcomes, and this work aims to make an existing, visually intuitive approach theoretically grounded and usable with incomplete follow-up. The text reports simulation studies and a clinical trial illustration, but it does not give the specific performance results, so its practical advantage cannot be judged from this text alone."
    },
    "abstract": "The use of composite endpoints to estimate treatment efficacy in clinical trials is common, as it provides a way to capture the overall treatment effect across multiple relevant clinical outcomes. Approaches based on ordinal rank endpoints, such as win statistics, do not always utilize all events occurring in a patient's clinical course, nor account for relative magnitude of the importance between these endpoints. In contrast, the weighted composite endpoint (WCE) for time-to-event endpoints incorporates all event timings and relative magnitude on the importance between these events via weights within a weighted-survival framework. While the existing WCE approach is visually appealing as it resembles Kaplan-Meier curves, it is empirically based without underlying theoretical model and its estimation requires all subjects to have complete follow-up. We propose a theoretical event-weighted survival as the base for the WCE approach and extend current WCE estimation approach to incorporate censoring, broadening the applicability and interpretability of the WCE. In-depth simulation studies were conducted to evaluate the performance of the proposed approach, and clinical trial data was used for illustration.",
    "source": "arxiv"
@@ -40,12 +85,12 @@
    "primary_category": "stat.AP",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A two-phase frequentist clustering procedure that groups time series sharing a common transition probability matrix in Markov-switching models, then checks within each group whether their estimated regime paths also match, with Monte Carlo evaluation and an application to US stock indices and Treasury yields.",
-    "plain": "Many economic and financial series seem to switch between calm and turbulent \"regimes,\" but the rules governing those switches may be shared across several series or may differ. This paper proposes a statistical method that sorts many series into groups that share the same switching rules, and then checks whether series in each group also show the same regime timing. The authors test the method with simulated data and apply it to US stock indices and Treasury bond yields.",
-    "why": "Deciding which series can be modeled together can make multivariate regime models simpler and more reliable, which matters for portfolio and macro-financial analysis. The text does not show how widely the approach has been adopted or how it compares with competing methods, so its practical reach is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Time series: data recorded over time, such as daily prices or yields.\n- Markov-switching model: a model in which an unobserved \"regime\" (for example, calm or volatile) switches over time according to probabilities that depend only on the current regime.\n- Transition probability matrix (TPM): a table of the probabilities of moving from each regime to each other regime.\n- Frobenius distance: a single number measuring how different two TPMs are, computed from their entries.\n- Wald test: a standard statistical test of whether estimated parameters equal specified values, here used to test whether transition probabilities are equal.\n- Hamming distance: the count of time points at which two series' estimated regime labels disagree, divided by length or left as a count.\n- Frequentist clustering: grouping items using estimates and tests based on repeated-sampling reasoning, without Bayesian priors.\n- Monte Carlo experiment: simulating artificial data with known properties to check how well a method performs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A two-phase frequentist clustering procedure that groups time series sharing a common transition probability matrix in Markov-switching models, then checks within each group whether their estimated regime paths also match, with Monte Carlo evaluation and an application to US stock indices and Treasury yields.",
+    "plain": "Many economic and financial series seem to switch between calm and turbulent \"regimes,\" but the rules governing those switches may be shared across several series or may differ. This paper proposes a statistical method that sorts many series into groups that share the same switching rules, and then checks whether series in each group also show the same regime timing. The authors test the method with simulated data and apply it to US stock indices and Treasury bond yields.",
+    "why": "Deciding which series can be modeled together can make multivariate regime models simpler and more reliable, which matters for portfolio and macro-financial analysis. The text does not show how widely the approach has been adopted or how it compares with competing methods, so its practical reach is unclear from this abstract alone."
    },
    "abstract": "We propose a frequentist clustering algorithm to identify groups of time series sharing the same transition probability matrix (TPM) in Markov-Switching (MS) models and to assess whether they also exhibit common regime dynamics. The procedure comprises two sequential phases. First, series with similar TPMs are grouped using the Frobenius distance and Wald tests for transition probability equality. Second, within each group, series with similar regime inferences are identified via Hamming distances and likelihood-based comparisons of alternative multivariate MS specifications. This framework enables data-driven selection of parsimonious multivariate models, ranging from independent Markov chains to common and block-specific regime structures, without pre-specifying the number of groups. Monte Carlo experiments show strong performance across different data-generating processes and sample sizes. An empirical application to US stock indices and Treasury bond yields illustrates its ability to detect common transition dynamics while distinguishing groups with different regime inferences.",
    "source": "arxiv"

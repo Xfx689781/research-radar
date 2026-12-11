@@ -1,7 +1,51 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15913",
+   "title": "Connections between Information Theory and Estimation Theory in Noisy Coded Networks: Precoding on Network Level",
+   "url": "https://arxiv.org/abs/2612.15913",
+   "authors": [
+    "Samah A. M. Ghanem",
+    "Muriel Medard"
+   ],
+   "label": "arXiv:2612.15913v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proposes a precoding scheme for noisy linear network-coded flows, piggy-backing strong source inputs on weaker ones, which the authors say is necessary and sufficient to reach the cut-set upper bound in high and high/low mixed SNR regimes, with the estimation order at sink nodes guiding which input carries which.",
+    "plain": "This paper looks at how to send several data streams through a network of relay nodes where the signals get corrupted by noise, and how to pre-encode them so the receivers can recover them as efficiently as possible. It builds on recent results linking how much information can be sent reliably with how well the receivers can estimate the sent signals. The authors describe a design where a stronger stream is combined with (\"piggy-backed\" onto) a weaker one, and they state that the order in which the receivers estimate the signals determines which stream should carry which.",
+    "why": "The work sits where communication theory and statistical estimation meet, a link that could matter for designing noisy networks. The text gives only the abstract, so the strength of the results and their practical reach are not clear from it.",
+    "background": "- Network coding: relay nodes combine incoming data packets rather than only forwarding them.\n- Precoding: encoding signals before transmission so the receiver can decode them more easily.\n- SNR (signal-to-noise ratio): how strong the desired signal is compared with background noise; \"high\" and \"low\" SNR regimes are limiting cases.\n- Cut-set upper bound: a theoretical ceiling on the data rate a network can achieve, set by its bottleneck cuts.\n- Estimation theory: methods for inferring an unknown signal from noisy observations, such as minimum mean-square error estimation.\n- Mutual information: a measure of how much knowing one signal reduces uncertainty about another.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, a new class of problems are high- lighted capitalizing on recent proofs of fundamental relations between information theory and estimation theory in noisy linear network-coded flows. Capitalizing on such relations, we provide precoding designs that are adapted to the equivalent network level. In particular, the scheme proposes piggy-backing strong source inputs the weaker ones, a precoding scheme necessary and sufficient to achieve the cut-set upper bound at the high- and high/low mixed-snr regimes. We show that the order of estimation at the sink nodes is fundamental to the selection of which input to piggyback the other.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15748",
+   "title": "Quantum Channel Simulation With Unreliable Resources",
+   "url": "https://arxiv.org/abs/2612.15748",
+   "authors": [
+    "Husein Natur",
+    "Uzi Pereg"
+   ],
+   "label": "arXiv:2612.15748v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper extends quantum reverse Shannon channel simulation to the case where the shared entanglement and quantum communication may be unavailable, with the transmitter unaware of availability and the receiver aware, and gives one-shot achievability bounds plus regularized inner and outer bounds on the asymptotic rate region using sequential decoding built from blind source compression and quantum state redistribution.",
+    "plain": "Quantum communication often assumes two parties share fragile entanglement and a reliable quantum channel. This paper asks how to simulate a target quantum channel when those resources may or may not be present, while the sender does not know which case holds and the receiver does. The authors give a single encoding scheme that works in both cases, with a receiver that decodes in two stages.",
+    "why": "Entanglement generation is often probabilistic and heralded, so a scheme that does not depend on whether it succeeded is practically motivated for quantum networks. The text does not report experiments or numerical comparisons, so its practical impact is unclear; it also contributes a side result on the optimal rate for universal transfer of a quantum system to a receiver with side information.",
+    "background": "- Quantum channel: a way of sending quantum states, which can be simulated by using communication and shared entanglement.\n- Entanglement: a correlation between quantum systems shared by two parties, used as a resource.\n- Quantum reverse Shannon theorem: the known result that quantum channels can be simulated at a rate set by quantum communication and entanglement.\n- Achievability/converse bounds: limits showing what rates can be reached (achievability) and what cannot be exceeded (outer bounds).\n- One-shot versus asymptotic: single use of a resource versus many uses in the limit of large blocks.\n- Quantum state redistribution and source compression: protocols for moving and compressing quantum information using side information.\n- Sequential decoding: the receiver recovers information in stages, using earlier results to decode later ones.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the quantum reverse Shannon problem with unreliable resources. In the conventional setting, quantum channel simulation relies on noiseless quantum communication and pre-shared entanglement. However, these resources may not always be available, particularly since entanglement is fragile and difficult to generate and maintain. We consider a model in which the transmitter does not know whether the unreliable resources are available, whereas the receiver knows their status. This asymmetry is motivated by heralded entanglement generation. When the unreliable resources are unavailable, the receiver is required to reconstruct a guaranteed output of the target channel. When the resources are available, the receiver reconstructs an extended output. The challenge is to satisfy both reconstruction requirements using a common encoding scheme that is independent of resource availability. We derive one-shot achievability bounds for a fixed input state and establish regularized inner and outer bounds on the asymptotic quantum communication rate region. Our coding scheme employs sequential decoding. In the first stage, blind quantum source compression enables the receiver to reconstruct the guaranteed output along with auxiliary quantum information. In the second stage, quantum state redistribution enables the reconstruction of the extended output when the unreliable resources are available, using the systems reconstructed in the first stage and the receiver's share of the entanglement resource as side information. As a tool of independent interest, we determine the optimal rate for the universal transfer of a quantum system to a receiver whose quantum side information is generated from the input by a given isometry.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14170",
    "title": "Efficient Mismatch-Tolerant Coding for Model-Driven Compression",
@@ -14,12 +58,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper generalizes Probability Matching Interval Coding (PMATIC), a mismatch-robust entropy-coding framework, so that tighter theoretical bounds can guide design and parameter tuning for model-driven lossless compression.",
-    "plain": "When a learned model such as a large language model is used to compress data, the encoder and decoder must make identical predictions, but different machines can produce slightly different predictions, which can break decoding entirely. This paper builds on an existing method that tolerates such small prediction differences and proposes a generalized version that can use sharper theoretical results and be tuned more flexibly. The text reports that this yields substantial gains in compression efficiency and robustness, though the details of those gains are not given in the excerpt.",
-    "why": "Model-driven compression is an emerging use of predictive AI models, and reliability across hardware is a practical obstacle to it. The work may matter for anyone deploying learned compressors, but the excerpt gives no benchmark figures, so the size of the improvement is unverified here.",
+    "ai": true,
     "background": "- Lossless compression: shrinking data so it can be restored exactly.\n- Next-symbol prediction: a model guesses the probability of each next symbol; a coder (such as arithmetic coding) turns those guesses into short bit strings, with likely symbols costing fewer bits.\n- Model non-determinism: the same model, with the same weights and input, can output slightly different probabilities on different hardware or software, so the decoder may diverge from the encoder.\n- Bounded mismatch: the assumption that prediction differences stay within a known limit.\n- Interval coding: a method that encodes a message as a sub-range of numbers between 0 and 1, narrowed by each symbol's probability.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper generalizes Probability Matching Interval Coding (PMATIC), a mismatch-robust entropy-coding framework, so that tighter theoretical bounds can guide design and parameter tuning for model-driven lossless compression.",
+    "plain": "When a learned model such as a large language model is used to compress data, the encoder and decoder must make identical predictions, but different machines can produce slightly different predictions, which can break decoding entirely. This paper builds on an existing method that tolerates such small prediction differences and proposes a generalized version that can use sharper theoretical results and be tuned more flexibly. The text reports that this yields substantial gains in compression efficiency and robustness, though the details of those gains are not given in the excerpt.",
+    "why": "Model-driven compression is an emerging use of predictive AI models, and reliability across hardware is a practical obstacle to it. The work may matter for anyone deploying learned compressors, but the excerpt gives no benchmark figures, so the size of the improvement is unverified here."
    },
    "abstract": "A central insight in lossless data compression is the close connection between probabilistic next- symbol prediction and efficient sequence com- pression, whereby predictive models can be com- bined with classical coding techniques to achieve strong compression performance. Applying this approach with powerful modern learned mod- els, such as LLMs, has been shown to achieve markedly better compression than traditional techniques across a wide range of domains. However, significant practical challenges remain, including model non-determinism, in which a model produces different predictions on differ- ent machines despite identical parameters and in- puts; such mismatches between the encoder and decoder can lead to complete decoding failure. Probability Matching Interval Coding (PMATIC) was recently introduced as a drop-in framework for mismatch-robust coding and shown to enable reliable compression and decompression in the presence of bounded prediction mismatch (Adler & Tang, 2026). In this work, we present a gen- eralization of PMATIC that allows the incorpo- ration of tight theoretical results into the design and more flexible parameter optimization, result- ing in substantial improvements in compression efficiency and robustness.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper determines the optimal leading-order communication cost (3 log2 n qubits with interleaved communication, (7/2) log2 n without) for compressing n parallel black-box queries to an unknown qubit gate U held by a remote party.",
-    "plain": "Two labs need to use a quantum device that performs an unknown operation on a quantum bit. One lab wants that device run many times, and the question is how little quantum information must be sent between the labs to make this happen. The paper gives the best possible amount of communication for this task, measured for large numbers of runs, under two settings: one where the labs can talk between runs and one where they cannot.",
-    "why": "Cutting the communication needed to run a remote quantum device matters for distributed quantum computing and sensing. The text gives only the headline cost results, so I cannot say how they would be applied in practice.",
+    "ai": true,
     "background": "- Qubit: the quantum version of a bit, which can hold superpositions of 0 and 1.\n- Qubit gate: a reversible quantum operation acting on one qubit, written U here.\n- Black-box query: using a device that performs U without seeing how it works inside.\n- Remote gate compression: packing many requested uses of a remote device into as little communication as possible.\n- log2 n: the number of bits needed to label n items, so the cost grows slowly as n grows.\n- \"Leading-order cost\": the main term of the cost as n becomes large, ignoring smaller terms.\n- Interleaved communication: the two parties may exchange messages between successive uses of the device.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper determines the optimal leading-order communication cost (3 log2 n qubits with interleaved communication, (7/2) log2 n without) for compressing n parallel black-box queries to an unknown qubit gate U held by a remote party.",
+    "plain": "Two labs need to use a quantum device that performs an unknown operation on a quantum bit. One lab wants that device run many times, and the question is how little quantum information must be sent between the labs to make this happen. The paper gives the best possible amount of communication for this task, measured for large numbers of runs, under two settings: one where the labs can talk between runs and one where they cannot.",
+    "why": "Cutting the communication needed to run a remote quantum device matters for distributed quantum computing and sensing. The text gives only the headline cost results, so I cannot say how they would be applied in practice."
    },
    "abstract": "In quantum sensing or computing, it is a fundamental task for Alice, who holds an unknown input, to request the action of a quantum device from a remote party, Bob, with the goal of minimizing the total communication cost. We consider the task of remote qubit gate compression, where Alice's request is $n$ parallel queries of the device, which implements the same unknown qubit gate $U$ in each query, and Bob makes exactly $n$ black-box queries to $U$. We show that the optimal leading-order cost is $3\\log_2 n$ qubits when the laboratories can communicate in between queries and $(7/2)\\log_2 n$ otherwise.",
    "source": "arxiv"

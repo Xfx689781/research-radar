@@ -1,7 +1,52 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15790",
+   "title": "Distributed Proximal Parameterized Optimization with Applications to Safe Distributed Control",
+   "url": "https://arxiv.org/abs/2612.15790",
+   "authors": [
+    "Sze Zheng Yong",
+    "Tarun Pati"
+   ],
+   "label": "arXiv:2612.15790v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A continuous-time distributed algorithm, built on contraction theory, for parameterized constraint-coupled optimization that claims constraint satisfaction, efficient communication, and exponential convergence, applied to safe distributed control and simulated on a multi-agent coordination task.",
+    "plain": "This paper looks at how a group of connected agents (such as robots or devices) can jointly pick the best action while staying within shared safety limits, even when the goal changes over time. The authors propose a method that runs continuously in time, keeps the limits satisfied, and converges quickly to near-optimal solutions. They test it on a simulated safe coordination task for multiple agents.",
+    "why": "Coordinating many agents while guaranteeing safety in real time is a practical problem for networked robots and power or transport systems. The text reports simulations only, so its value for real deployments is not yet shown.",
+    "background": "- Optimization: finding the best choice under constraints, here a cost to minimize.\n- Constraint-coupled: each agent's choices affect shared limits that involve other agents.\n- Parameterized / time-varying: the problem's goal or limits change over time.\n- Distributed algorithm: each agent computes using only local information and communication with neighbors.\n- Continuous time: the method updates smoothly rather than in discrete steps.\n- Contraction theory: a stability tool showing that trajectories from different starting points converge together.\n- Exponential convergence: the error shrinks at a fast, steady rate.\n- Proximal method: an optimization technique that takes regularized steps toward a solution.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This work presents a novel distributed algorithm for solving parameterized constraint-coupled optimization problems in continuous time. Our approach, based on contraction theory, guarantees constraint satisfaction with continuous solutions, maintains efficient communication, and achieves exponential convergence arbitrarily close to the optimal solution, even when parameters change rapidly. We also apply our algorithm to safe distributed control problems, ensuring both safety and optimal performance while the system states evolve continuously. Furthermore, our method can be seen as a new distributed and violation-free approach for a class of time-varying convex optimization problems in networked systems. Simulations of a safe coordination problem in a multi-agent system demonstrate the effectiveness and efficiency of our proposed approach.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16753",
+   "title": "Asymptotically Optimal Sampling Grids for Bilinear Control Systems with Application to Open Quantum Systems",
+   "url": "https://arxiv.org/abs/2612.16753",
+   "authors": [
+    "Leonardo J. Colombo",
+    "Asier Ibeas",
+    "Pedro Balaguer"
+   ],
+   "label": "arXiv:2612.16753v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Derives asymptotically optimal time-grid placements for piecewise-constant controls in multivariable bilinear systems, gives the sharp N^-2 excess-cost coefficient, and applies the results to Hamiltonian-controlled Lindblad (open quantum) systems with a dissipative qubit example.",
+    "plain": "The paper studies how to best place the switching points when a control signal, such as a laser or field pulse, is chopped into a limited number of constant pieces to steer a system toward a goal. It shows that near a well-behaved optimum the pieces should get shorter where the control is changing fastest, with the best spacing following a specific density rule. The authors also apply this to quantum systems that leak energy to their surroundings and check the predicted behaviour with numerical experiments on a single dissipative qubit.",
+    "why": "Choosing where to switch a control signal affects how accurately and cheaply it can be implemented, so a precise rule for the cost penalty of using N pieces is practically useful for quantum control. The text does not say how widely these results will be adopted, and its main evidence is a single qubit example.",
+    "background": "- Control system: a rule (control signal) that steers a dynamical system toward a goal at minimum cost.\n- Bilinear system: dynamics where the control multiplies the state, common in quantum control.\n- Piecewise-constant control: the control signal is held fixed over short intervals, then changed; N is the number of intervals.\n- Grid refinement and cell density: where the interval boundaries are placed and how tightly packed they are.\n- Hessian (second derivative of cost): a measure of how curved the cost is near its minimum; \"coercivity\" means the curvature is safely positive.\n- Bang-bang control: an optimal control that switches abruptly between extreme values.\n- Lindblad equation: the standard model of an open quantum system losing coherence to its environment; a completely positive, trace-preserving map is a physically valid evolution of the quantum state.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study asymptotically optimal sampling grids for multivariable bilinear systems with piecewise-constant controls on at most $N$ intervals. Near a smooth interior minimizer, under second order coercivity and a nondegeneracy condition on the control derivative, near optimal grids refine endogenously with maximum cell length $O(N^{-2/3})$. Their cell densities converge strongly in $L^1$ to a density proportional to the cube root of the squared control derivative weighted by the local part of the reduced Hessian. This density determines the sharp leading coefficient of the $N^{-2}$ excess cost. Under joint regularity and coercivity, these results extend to free terminal time. Finite bang-bang optima admit exact representations, and we establish local switching time stability on prescribed patterns. For Hamiltonian controlled Lindblad systems with fixed dissipators, each constant pulse generates an exact completely positive, trace-preserving map. Numerical experiments for a dissipative qubit support the predicted asymptotic law and provide evidence consistent with the second order coercivity assumptions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14706",
    "title": "Data-Driven Predictive Control for Autonomous Driving",
@@ -14,12 +59,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper applies data-driven predictive control (DPC), which uses recorded input-output trajectories instead of an explicit state-space model, with added practical design choices, to trajectory tracking on a scaled autonomous vehicle, and studies how dataset size affects tracking accuracy and computation time against a kinematic-bicycle-model MPC baseline.",
-    "plain": "This paper looks at a way of steering a vehicle using past recorded driving data rather than a detailed mathematical model of the car. The authors add several practical design tweaks to make the method numerically stable and accurate, then test it on a small-scale autonomous car that follows a path. They vary how much data is used and measure the trade-off: more data tends to predict better but makes the computation heavier.",
-    "why": "Driving conditions change (grip, load, weather), and hand-built models can be hard to keep accurate, so controllers that learn directly from data are of interest for autonomous vehicles. The text does not report the size of the tracking or timing differences, so its practical strength against the model-based baseline cannot be judged from this summary alone.",
+    "ai": true,
     "background": "- Predictive control (MPC): at each moment, the controller plans several steps ahead by solving an optimisation problem, then applies only the first step and repeats.\n- State-space model: a set of equations describing how a system's internal state evolves over time under its inputs.\n- Kinematic bicycle model: a simple geometric model of a car treating the two axles as single wheels; it is the known-model baseline here.\n- Input-output trajectories: recorded sequences of what the controller commanded and how the system responded.\n- Trajectory tracking: making the vehicle follow a specified path over time.\n- Numerical robustness: how well a computation stays reliable despite rounding errors and noise.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper applies data-driven predictive control (DPC), which uses recorded input-output trajectories instead of an explicit state-space model, with added practical design choices, to trajectory tracking on a scaled autonomous vehicle, and studies how dataset size affects tracking accuracy and computation time against a kinematic-bicycle-model MPC baseline.",
+    "plain": "This paper looks at a way of steering a vehicle using past recorded driving data rather than a detailed mathematical model of the car. The authors add several practical design tweaks to make the method numerically stable and accurate, then test it on a small-scale autonomous car that follows a path. They vary how much data is used and measure the trade-off: more data tends to predict better but makes the computation heavier.",
+    "why": "Driving conditions change (grip, load, weather), and hand-built models can be hard to keep accurate, so controllers that learn directly from data are of interest for autonomous vehicles. The text does not report the size of the tracking or timing differences, so its practical strength against the model-based baseline cannot be judged from this summary alone."
    },
    "abstract": "Data-driven predictive control (DPC) optimises a system's behaviour directly from measured input--output trajectories without relying on an explicit state-space model. This property is attractive for autonomous driving, where accurate models can be difficult to obtain across operating conditions. In practice, however, more data improves prediction quality at the cost of a larger optimisation problem, creating a tension between tracking accuracy and real-time feasibility. We complement the standard DPC formulation with a set of practical design choices that substantially affect numerical robustness and closed-loop performance in practice. We apply DPC to trajectory tracking on a scaled autonomous vehicle and investigate the trade-off between dataset size, tracking accuracy, and computational effort by varying the number of trajectories through random sampling. A model-based MPC controller using a known kinematic bicycle model serves as a baseline, providing context for the achievable tracking accuracy and computation time.",
    "source": "arxiv"
@@ -40,12 +85,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes a selective-retrieval scheme for model predictive control that chooses which past data factors to reload, with a deterministic certificate bounding how much the control decision could change if omitted history were restored.",
-    "plain": "Controllers that steer machines in real time have limited computing time, so they cannot use all of their past data. This paper describes a way to pick the small subset of older data that actually matters for the current control action, and to check with a formal test whether the omitted data could have changed that action. In a simple convex benchmark the guarantees hold as stated, and in a nonlinear vessel simulation the method nearly matches the closed-loop cost of using all history while retrieving substantially fewer factors and cutting computation time.",
-    "why": "Keeping real-time controllers fast while still using relevant past information is a practical constraint in engineering systems. The attention-style ranking and the certify-then-expand fallback could connect to other settings where only a subset of stored data must be loaded for a decision, though the text does not address those applications.",
+    "ai": true,
     "background": "- Model predictive control (MPC): at each time step, the controller solves an optimization over a short future horizon and applies only the first input.\n- Active set: the set of constraints that are tight at the solution; preserving it means the same constraints govern the decision.\n- Sensitivity: how much the optimal decision moves when an input or parameter changes slightly.\n- Attention (query, key, value): a mechanism from machine learning that scores stored items against a request and retrieves the most relevant ones.\n- Omission certificate: a check that guarantees a reduced-data decision stays close to the full-data decision.\n- Closed-loop cost: the total performance cost accumulated while the controller runs in feedback with the plant.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a selective-retrieval scheme for model predictive control that chooses which past data factors to reload, with a deterministic certificate bounding how much the control decision could change if omitted history were restored.",
+    "plain": "Controllers that steer machines in real time have limited computing time, so they cannot use all of their past data. This paper describes a way to pick the small subset of older data that actually matters for the current control action, and to check with a formal test whether the omitted data could have changed that action. In a simple convex benchmark the guarantees hold as stated, and in a nonlinear vessel simulation the method nearly matches the closed-loop cost of using all history while retrieving substantially fewer factors and cutting computation time.",
+    "why": "Keeping real-time controllers fast while still using relevant past information is a practical constraint in engineering systems. The attention-style ranking and the certify-then-expand fallback could connect to other settings where only a subset of stored data must be loaded for a decision, though the text does not address those applications."
    },
    "abstract": "Real-time budgets limit how much history controllers can process, yet data that improve an estimate need not significantly change the current control decision. This paper develops decision-sufficient history attention for model predictive control (MPC) to determine what history to retrieve and how much is sufficient. The construction gives attention a concrete query--key--value interpretation: local MPC sensitivities define query directions, cache-derived factor influences provide keys, and the original nonlinear factors with their raw data serve as values. Matching queries with keys ranks the historical factors to selectively retrieve their raw values. This yields a deterministic omission certificate for how much the MPC decision could change if the omitted history were restored. Under verifiable conditions, a passing certificate preserves the active set and preferred solution branch, and bounds the first-input deviation from the full-history input on that branch. If the certificate fails, a certify--expand algorithm increases the query rank or retrieves more factors. A convex benchmark corroborates the theoretical guarantees, whereas a nonlinear vessel study demonstrates that the method closely matches the full-history closed-loop cost while retrieving substantially fewer historical factors and reducing computation time.",
    "source": "arxiv"

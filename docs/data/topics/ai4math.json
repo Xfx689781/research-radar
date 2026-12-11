@@ -1,7 +1,63 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16713",
+   "title": "LeanNTBench: A Lean 4 Benchmark of Textbook and Monograph Number Theory",
+   "url": "https://arxiv.org/abs/2612.16713",
+   "authors": [
+    "Dakai Guo",
+    "Ruichen Qiu",
+    "Yunfei Li",
+    "Yichuan Cao",
+    "Jiaqi Wang",
+    "Junqi Liu",
+    "Jinzhao Pan",
+    "Lilu Zhao",
+    "David Kurniadi Angdinata",
+    "Filippo A. E. Nuccio Mortarino Majno di Capriglio",
+    "Jujian Zhang",
+    "Sirui Liu",
+    "Ruyong Feng",
+    "Lihong Zhi",
+    "Xiao-Shan Gao"
+   ],
+   "label": "arXiv:2612.16713v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "LeanNTBench is a Lean 4 benchmark of 474 number theory problems (707 public proof obligations) drawn from 12 textbooks and monographs, used to measure how four automated proof systems cover different subareas of number theory under a fixed context and a two-hour per-problem budget.",
+    "plain": "This paper introduces a test set of 474 advanced number theory problems, each taken from a published textbook and written in a formal proof language (Lean 4) that a computer can check. The authors ran four automated proof-writing systems on it and recorded which problems each system could fully complete. Simpler topics such as divisibility and congruences were solved by all four systems, while most of the problems none of them solved came from algebraic number theory and arithmetic geometry.",
+    "why": "A benchmark that spans many subfields within one area of mathematics makes it possible to see where automated provers are strong and where they fall short, rather than relying on a single overall score. The paper's results are specific to the evaluated systems and supplied contexts, so they describe current coverage gaps rather than general capability; the text does not say how these results will be used beyond the benchmark itself.",
+    "background": "- Formal proof assistant (Lean 4): software that checks each step of a mathematical proof mechanically, so a proof either compiles or it does not.\n- Autoformalization: translating an informal, human-written statement or proof into the formal language.\n- Proof obligation: a single claim that must be proved for a problem to count as solved; a problem can contain several.\n- Number theory subfields: elementary (divisibility, congruences), algebraic (number fields), elliptic curves, Iwasawa theory, and p-adic Hodge theory are progressively more advanced and abstract.\n- Benchmark coverage: the share of problems a system fully completes within the time limit.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Evaluating mathematical reasoning within a single subject requires problems that span different mathematical objects, prerequisites, and proof methods. We introduce \\bench{}, a Lean~4 benchmark of 474 source-attributed problems with 707 public proof obligations from 12 textbooks and monographs. The collection covers elementary and analytic number theory, algebraic and local number theory, elliptic curves, Iwasawa theory, and $p$-adic Hodge theory, together with supporting commutative algebra. Every problem includes paired informal and formal statements and reference proofs, supporting statement autoformalization, informal and formal proof generation, and proof autoformalization on the same mathematical content. Our experiments evaluate formal proof generation in a fixed supplied context, with reference proofs withheld and success requiring completion of every public obligation of a problem, including constructions and instances. Four proof-generating systems achieve whole-problem coverage of 54.9--92.4\\% under a two-hour per-problem solving budget. All four solve all 46 divisibility, congruence, and residue problems, whereas 33 of the 36 problems left unsolved by all four belong to algebraic number theory or arithmetic geometry. The strongest system solves every problem solved by any of the other three. These results identify differences and remaining gaps in coverage within number theory under the evaluated system configurations and supplied contexts. The accompanying materials provide source attribution, formal targets, reference proofs, and problem-level solver outcomes and checkpoint evidence.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17067",
+   "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+   "url": "https://arxiv.org/abs/2612.17067",
+   "authors": [
+    "Matteo Fischetti"
+   ],
+   "label": "arXiv:2612.17067v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A black-box multi-agent prompting protocol (CG-Lateral) for frontier LLMs that combines parallel solver waves, counterexample-only auditing, Lean 4 checking and stall-triggered \"provocation\" prompts, reported on open conjectures and in controlled open-weight ablations.",
+    "plain": "The paper describes a way of organizing several AI language models to work on hard math problems, so they are less likely to keep retreating to the same familiar approach. Each result is checked with a formal proof assistant (Lean 4) where possible, and the authors report 28 resulting preprints. On smaller open models, though, the authors found that many of the apparent gains over simpler baselines disappeared once compute was matched, and only the speed-up from running solvers in parallel held up.",
+    "why": "It is a careful attempt to say what actually helps when AI is used for mathematical discovery, including a negative result about the headline advantage. Its real-world weight is still unclear: the case series is curated by the authors, and the ablations use small open models rather than the frontier systems used in the main deployment.",
+    "background": "- LLM (large language model): an AI system that generates text, here used to attempt proofs and constructions.\n- Multi-agent prompting: several model instances working in parallel or passing results between each other, guided by written instructions.\n- Lean 4: a programming language and proof assistant that mechanically checks whether a proof is valid.\n- Conjecture: a mathematical statement believed to be true but not yet proven.\n- Ablation: a controlled experiment that removes or changes one part of a system to see whether it matters.\n- Matched caps: giving each compared method the same computation budget, so comparisons are fair.\n- Majority voting (Maj@8): sampling eight answers and picking the most common one.\n- De Bono provocation: a lateral-thinking technique of deliberately introducing an unexpected prompt to break a rut.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar \"idea basins.\" We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i) verification-disciplined orchestration combining parallel waves, counterexample-only auditing, hard answer quarantine vs. conditional framing tabu memory, and--for open conjectures--a cumulative certified ledger with parallel cross-family dual auditing; and (ii) stall-gated de Bono Provocation Operations (PO). Deployed on publicly available frontier Google Gemini, Anthropic Claude, and OpenAI GPT models (as of Dec. 6, 2026) across instances from AlphaEvolve, FrontierMath, geometric covering catalogues, and classical conjectures, the open-research protocol yielded a curated existence case series of 28 Zenodo preprints (13 closed, 15 proved subcases; median active wall-clock 3.8 h; author-logged PO attribution on 10/28). Every archive carries a Lean 4 kernel check (27 zero-dependency Pure Lean 4.36.0; 7 pure + 1 Mathlib/native_decide full statements, 18 finite/algebraic certificate cores, 2 axiomatic interfaces with external DRAT checkers). Five end-to-end journeys trace verbatim cues, audit catches, and Lean 4 formalization alongside non-PO contrast cases. Controlled open-weight ablations (Qwen3.5-9B, Qwen3-32B-FP8; 2,560 matched-cap plus 280 nominal-budget evaluations per method) show that under matched caps accuracy differences vs. Adaptive-Consistency, Wave44-Simple, and Maj@8 are non-significant (not replicating the nominal Block 1 lead over Maj@8), static automated PO templates remain indistinguishable from zero, and 4-wide wave parallelism cuts solver latency by 1.5-2.1x vs. sequential Adaptive-Consistency (while remaining slower than Maj@8 and Wave44-Simple).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.15368",
    "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
@@ -13,12 +69,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "HyperLean builds a multi-repository Lean 4 proof hypergraph with frozen, taint-tagged data splits and tests topology-guided fine-tuning of Qwen3-8B for multi-hop premise composition in theorem proving.",
-    "plain": "Computer proof assistants store mathematical proofs as code, and large collections of this code now come from research-level projects. This paper organizes about 72 such collections into one linked map of which results depend on which others, and labels parts that rely on unfinished proofs so they can be excluded. The authors then fine-tune an AI language model on pieces of this map and report gains on tasks that require combining several earlier results, without a drop on proving with no helper lemmas.",
-    "why": "Research-level formal mathematics is harder than competition problems, and training data that is clean and leak-free matters for fair evaluation. Whether the reported gains hold beyond this setup is not established by the text, which gives only a summary of results.",
+    "ai": true,
     "background": "- Lean 4: a programming language and proof assistant in which mathematical statements and proofs are checked by a computer.\n- Declaration: a named theorem, lemma or definition in Lean code.\n- Hypergraph: a network where one node can depend on a set of inputs together, which suits proofs needing several premises at once (AND-OR structure).\n- Premise: an earlier result a proof relies on.\n- Sorry / axiom taint: placeholders for unfinished proofs or assumed statements; tainted items can contaminate training or testing.\n- Data leakage: when test material appears in training, inflating scores.\n- Fine-tuning: further training a pretrained model on a targeted dataset.\n- Multi-hop composition: combining results that are several dependency steps apart.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "HyperLean builds a multi-repository Lean 4 proof hypergraph with frozen, taint-tagged data splits and tests topology-guided fine-tuning of Qwen3-8B for multi-hop premise composition in theorem proving.",
+    "plain": "Computer proof assistants store mathematical proofs as code, and large collections of this code now come from research-level projects. This paper organizes about 72 such collections into one linked map of which results depend on which others, and labels parts that rely on unfinished proofs so they can be excluded. The authors then fine-tune an AI language model on pieces of this map and report gains on tasks that require combining several earlier results, without a drop on proving with no helper lemmas.",
+    "why": "Research-level formal mathematics is harder than competition problems, and training data that is clean and leak-free matters for fair evaluation. Whether the reported gains hold beyond this setup is not established by the text, which gives only a summary of results."
    },
    "abstract": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repository builds (17.24M declarations and 164.3M proof-premise records). We construct frozen whole-paper splits (train, val, test, and live-audited open_conjectures) with full provenance, domain, hop-depth, difficulty, and uniform sorry/axiom taint tags, releasing both a strictly leak-free training graph and a complete research graph. Over this hypergraph, we study controlled topological dependency-cone supervised fine-tuning on Qwen3-8B under a four-stage canonical Lean 4 kernel and declaration-signature verification gate, demonstrating substantial multi-hop composition gains over flat supervision without degrading bare no-premise proving, alongside a leak-free interactive hypergraph tool interface for active lemma extraction.",
    "source": "arxiv"
@@ -37,12 +93,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes counterexample-based faithfulness (CEF), a reference-free metric for checking whether a formal repository translation between proof systems preserves meaning, and an LLM agent (Transformal) that searches for counterexamples using program-analysis tools.",
-    "plain": "Mathematicians and computer scientists have built large bodies of machine-checked proofs in different systems (Coq, Isabelle, Lean), and moving them between systems would let people reuse that work. The problem is knowing whether a translated version still means the same thing as the original. The authors check faithfulness by hunting for a \"counterexample\": an input in each system that should represent the same object but gives different results.",
-    "why": "Reliable checks on translation would make cross-system reuse of verified mathematics safer, and the counterexamples can also point translators to where a translation goes wrong. The reported gains come from the authors' own benchmarks (TF-judge with 297 expert-labeled pairs, and TF-translation), so their wider applicability is not yet shown.",
+    "ai": true,
     "background": "- Proof assistants (Coq, Isabelle, Lean): software where mathematical statements and proofs are written and checked by a computer.\n- Logics: the underlying formal rules each system uses; differences between them make translation hard.\n- Faithfulness: whether a translation preserves the meaning of its source.\n- Counterexample: a concrete case that shows two statements disagree.\n- LLM agent: a large language model that runs tools in a loop to complete a task.\n- Balanced accuracy: an accuracy score that weighs both kinds of error equally, useful when classes are uneven.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes counterexample-based faithfulness (CEF), a reference-free metric for checking whether a formal repository translation between proof systems preserves meaning, and an LLM agent (Transformal) that searches for counterexamples using program-analysis tools.",
+    "plain": "Mathematicians and computer scientists have built large bodies of machine-checked proofs in different systems (Coq, Isabelle, Lean), and moving them between systems would let people reuse that work. The problem is knowing whether a translated version still means the same thing as the original. The authors check faithfulness by hunting for a \"counterexample\": an input in each system that should represent the same object but gives different results.",
+    "why": "Reliable checks on translation would make cross-system reuse of verified mathematics safer, and the counterexamples can also point translators to where a translation goes wrong. The reported gains come from the authors' own benchmarks (TF-judge with 297 expert-labeled pairs, and TF-translation), so their wider applicability is not yet shown."
    },
    "abstract": "Large verified developments are scattered across proof systems with different logics, such as Coq, Isabelle, and Lean. Formal repository translation enables their reuse across systems, but checking translation faithfulness, i.e., whether a translation preserves the meaning of its source, is difficult. Most existing faithfulness metrics check a statement against a reference or an informal description within a single logic, so they do not directly apply to translation. To bridge this gap, we propose counterexample-based faithfulness (CEF), a reference-free metric that reduces faithfulness checking to counterexample finding. A counterexample consists of source and target inputs that semantically represent the same object but lead to incompatible observations. To make counterexample search more reliable and efficient, we build Transformal, an LLM agent supported by four stages of program-analysis tools. The stages extract dependencies and elaborated signatures from the compilers, derive candidate inputs from branch conditions, and replay each candidate in both proof systems. To evaluate Transformal, we construct TF-judge, a benchmark of 297 expert-labeled declaration pairs from 18 real-world Coq and Isabelle repositories translated into Lean. With GPT-5.6 Sol, Transformal reaches 94.92% accuracy and 93.30% balanced accuracy, compared with 80.54% and 78.33% for the same model judging directly. The counterexamples of Transformal also provide precise feedback for translation by showing where a translation diverges. On our translation benchmark TF-translation, using Transformal judge as feedback raises GPT-5.6 Sol's pass rate from 80.25% to 92.48%, four times the gain of compiler feedback. Counterexamples thus make translation faithfulness both measurable and repairable, and Transformal finds them more reliably and efficiently than baselines.",
    "source": "arxiv"

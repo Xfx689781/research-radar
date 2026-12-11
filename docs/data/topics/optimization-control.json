@@ -1,7 +1,51 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16997",
+   "title": "A Fully Adaptive Method for the Optimal Control of Semilinear Elliptic PDEs Under Uncertainty Using Low-Rank Tensors",
+   "url": "https://arxiv.org/abs/2612.16997",
+   "authors": [
+    "Sebastian Garreis",
+    "Michael Ulbrich"
+   ],
+   "label": "arXiv:2612.16997v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper develops an adaptive, inexact trust-region optimal control algorithm for semilinear elliptic PDEs with uncertain coefficients, using low-rank tensor representations and balancing spatial, stochastic, and solver errors.",
+    "plain": "The paper studies how to steer a system described by equations with random inputs, such as material properties that are only known approximately, so that it behaves as desired. The authors prove a solution exists, derive the gradient needed for optimization, and build a computational method that automatically decides how accurately to compute each part. The text reports that numerical experiments illustrate how the algorithm works and behaves.",
+    "why": "Optimal control under uncertainty matters wherever engineering designs must perform well despite unknown parameters. The main contribution is an error-controlled way to keep the computational cost manageable, which may be relevant to high-dimensional uncertainty problems; the text does not show how broadly it would transfer.",
+    "background": "- Optimal control: choosing an input (control) to make a system's output as close as possible to a goal.\n- Elliptic PDE: a partial differential equation describing steady states, such as heat or pressure settling in a material.\n- Semilinear: the equation is linear in its highest-order terms but includes a nonlinear term.\n- Uncertain coefficients: some parameters in the equation are random, so the solution is a function of both space and randomness.\n- Reduced gradient and adjoint equation: a standard trick that gives the slope of the objective with respect to the control using one extra PDE solve.\n- Trust-region method: an optimization method that takes steps only within a region where a local model is trusted; \"inexact\" means the function and gradient are evaluated only to a set accuracy.\n- Low-rank tensors: a compressed way to store high-dimensional arrays, here used for the combined spatial and random variables.\n- Discretization: replacing a continuous problem with a finite grid or set of basis functions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, an adaptive algorithm for the numerical solution of optimal control problems under uncertainty is presented. A class of semilinear elliptic partial differential equations (PDEs) with uncertain coefficients is analyzed. It governs an optimal control problem, for which the existence of a solution is shown and an adjoint-based expression of the reduced gradient is derived. Error estimates for a deterministic problem are generalized to the stochastic setting to apply an inexact trust-region algorithm to the problem. This method requires the evaluation of the objective function of the optimal control problem and its gradient up to a certain accuracy. These error bounds are transferred to bounds on the solution of the state and adjoint equation. An adaptive solution technique with low-rank tensors for the arising PDEs is presented. It balances the error contributions stemming from the discretization of the physical and stochastic spaces as well as from the inexact solution of the discrete system. Numerical results illustrate the operation and the properties of the algorithm.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16978",
+   "title": "An Inexact Trust-Region Algorithm for Constrained Problems in Hilbert Space and Its Application to the Adaptive Solution of Optimal Control Problems with PDEs",
+   "url": "https://arxiv.org/abs/2612.16978",
+   "authors": [
+    "Sebastian Garreis",
+    "Michael Ulbrich"
+   ],
+   "label": "arXiv:2612.16978v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "An adaptive inexact trust-region method for minimizing a smooth function over a closed convex set in Hilbert space, with global convergence proved and applied to a semilinear elliptic PDE optimal control problem using a posteriori error estimators.",
+    "plain": "This paper is about finding the best setting for a system described by a partial differential equation (a rule for how something like heat or pressure spreads through space), when the controls must stay within limits. The authors design a step-by-step search method that tolerates approximate function values, approximate gradients (slopes), and approximate projections onto the allowed set. They also show how error estimates can be used to decide how finely to discretize the problem, so the accuracy requirements of the method are met.",
+    "why": "The method is aimed at optimization problems where exact computations are too expensive, so approximation is built in and its convergence is proven rather than assumed. The authors note the framework is meant to extend to settings such as optimal control under uncertainty, but the text does not show results for those settings.",
+    "background": "- Optimization: minimizing a function, here subject to constraints (a closed convex set of allowed choices).\n- Trust-region method: at each step, the method trusts a simple local model only within a limited radius, and adjusts that radius based on how well the model predicted the real change.\n- Hilbert space: an infinite-dimensional space of functions, used to treat unknowns that are functions rather than finite lists of numbers.\n- Optimal control with PDEs: choosing a control input so that a system governed by a partial differential equation behaves as desired.\n- Semilinear elliptic PDE: a steady-state equation (no time variable) with a nonlinear term, e.g. describing equilibrium temperature or potential.\n- A posteriori error estimator: a computable quantity, calculated after a numerical solution is found, that bounds how wrong that solution may be.\n- Adaptive discretization: refining a numerical mesh only where needed, to save computation.\n- Inexact evaluation: using approximations of the objective, gradient, or projection with controlled error.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper investigates an adaptive, inexact trust-region algorithm for minimizing a continuously differentiable function on a closed convex set in a Hilbert space. It allows for inexact objective function and gradient evaluations as well as an inexactly computed projection onto the feasible set. The global convergence of the method is proved and the implementation of the algorithm is discussed. The method is applied to the reduced formulation of an optimal control problem governed by a semilinear elliptic partial differential equation. A posteriori error estimators for the state and the adjoint state are developed and it is shown how they can be used to control the adaptive discretization such that all error bounds required by the algorithm are satisfied. The investigations of this paper are carried out in a way that makes them extendible to other settings, such as optimal control problems under uncertainty. Numerical experiments illustrate the adaptive behavior of the method.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14350",
    "title": "A proximal gradient algorithm for entropy-regularized stochastic control: a convergence rate analysis",
@@ -15,12 +59,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves convergence rates for a proximal gradient method applied to entropy-regularized stochastic control problems with arbitrary state dimension and control-dependent diffusion, under smallness and discounting conditions.",
-    "plain": "This paper studies how to find a good strategy for steering a randomly evolving system over time, where the strategy is chosen step by step and a small amount of randomness is deliberately added to the choices. The authors use an iterative improvement scheme and show that, under stated conditions, its guesses approach the best strategy quickly: faster than any polynomial rate in general, and exponentially fast in the finite-horizon case under a mild regularity assumption. They also run one numerical experiment, which suggests the conditions they need may be stronger than necessary.",
-    "why": "Reinforcement-learning-style methods for control often lack proven speed guarantees, so rate results like these add theoretical grounding. The text does not show how far the results extend beyond the stated assumptions, so the practical reach is uncertain.",
+    "ai": true,
     "background": "- Stochastic control: choosing a decision rule (policy) over time for a system subject to random noise.\n- Entropy regularization: adding a penalty for overly deterministic policies, which encourages exploration and makes the problem smoother.\n- Proximal gradient method: an iterative update that moves toward better policies while staying close to the previous one.\n- Convergence rate: how quickly the iterates approach the optimum; \"superpolynomial\" is faster than any fixed power of the iteration count, and \"exponential\" is faster still.\n- Diffusion coefficient: the factor setting how strongly random noise affects the system's movement.\n- Discount factor: how much future rewards are weighted relative to present ones.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves convergence rates for a proximal gradient method applied to entropy-regularized stochastic control problems with arbitrary state dimension and control-dependent diffusion, under smallness and discounting conditions.",
+    "plain": "This paper studies how to find a good strategy for steering a randomly evolving system over time, where the strategy is chosen step by step and a small amount of randomness is deliberately added to the choices. The authors use an iterative improvement scheme and show that, under stated conditions, its guesses approach the best strategy quickly: faster than any polynomial rate in general, and exponentially fast in the finite-horizon case under a mild regularity assumption. They also run one numerical experiment, which suggests the conditions they need may be stronger than necessary.",
+    "why": "Reinforcement-learning-style methods for control often lack proven speed guarantees, so rate results like these add theoretical grounding. The text does not show how far the results extend beyond the stated assumptions, so the practical reach is uncertain."
    },
    "abstract": "We propose a proximal gradient method for solving entropy-regularized stochastic control problems, in which the state space has arbitrary dimension and the control may enter the diffusion coefficient nonlinearly. Under a smallness condition on the effect of the control on the diffusion coefficient, on the terminal reward in the finite-horizon case, and for a sufficiently large discount factor, we show that the iterates of the proximal method converge at a superpolynomial rate to the optimal policy. In the finite-horizon case, under a mild assumption on the regularity of the density of the initial condition, we show that the rate of convergence is exponential. Our assumptions concern only the model data, the initial policy, and the step sizes. Finally, we present a numerical experiment that suggests that our assumptions may be stronger than necessary.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "For risk-averse stochastic control with a law-invariant coherent risk measure on the state cost and an expected control-effort penalty, the paper shows that for any ε > 0 there is an O(ε)-optimal Markov feedback that is Lipschitz in the state and accumulated cost and 1/2-Hölder in time, given as the gradient of a classical solution to a degenerate HJB equation.",
-    "plain": "This paper studies how to steer a system over time when the cost is judged with a cautious, worst-case-leaning measure of risk rather than a simple average. The authors show that a near-best control rule exists that changes smoothly with the current situation and with the cost already accumulated, and that it is also the exact best rule for a smoothed version of the risk measure. The smoothness is quantified, with constants that grow as the allowed suboptimality shrinks.",
-    "why": "Knowing that good controls are smooth functions of the state makes them easier to compute, analyse, and implement reliably. The text does not indicate specific applications, so the practical reach is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Stochastic optimal control: choosing actions over time under randomness to minimise a cost.\n- Coherent risk measure: a way of valuing uncertain losses that emphasises bad outcomes, with formal consistency properties.\n- Law-invariant: the risk depends only on the distribution of the outcome, not on how it is labelled.\n- Time inconsistency: an optimal plan made at one time may stop being optimal later, because risk is not evaluated additively over time.\n- Markov feedback: a rule that depends only on the current state and accumulated cost, not the full history.\n- Lipschitz and Hölder continuity: mathematical measures of how smooth a function is in its inputs.\n- Hamilton-Jacobi-Bellman (HJB) equation: a partial differential equation whose solution gives the value of the control problem; \"degenerate\" means it lacks diffusion in some directions.\n- Moreau envelope: a smoothed approximation of a function.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For risk-averse stochastic control with a law-invariant coherent risk measure on the state cost and an expected control-effort penalty, the paper shows that for any ε > 0 there is an O(ε)-optimal Markov feedback that is Lipschitz in the state and accumulated cost and 1/2-Hölder in time, given as the gradient of a classical solution to a degenerate HJB equation.",
+    "plain": "This paper studies how to steer a system over time when the cost is judged with a cautious, worst-case-leaning measure of risk rather than a simple average. The authors show that a near-best control rule exists that changes smoothly with the current situation and with the cost already accumulated, and that it is also the exact best rule for a smoothed version of the risk measure. The smoothness is quantified, with constants that grow as the allowed suboptimality shrinks.",
+    "why": "Knowing that good controls are smooth functions of the state makes them easier to compute, analyse, and implement reliably. The text does not indicate specific applications, so the practical reach is unclear from the abstract alone."
    },
    "abstract": "We study risk-averse stochastic optimal control problems in which the state cost is evaluated through a law-invariant coherent risk measure $\\rho$ and the control effort in expectation. Optimal relaxed controls of such time-inconsistent problems can be chosen Markov in the state and the accumulated running cost, but their regularity is unknown. We show that, for every $\\epsilon$ > 0, there exists a feedback which is Lipschitz continuous in the state and the accumulated cost, 1/2-H{\\\"o}lder continuous in time, with constants of order O(1/$\\epsilon$), and which is also O($\\epsilon$)-optimal. Importantly, this feedback is optimal for the problem in which $\\rho$ is replaced by its Moreau envelope, and it is given by the gradient of a classical solution to a degenerate Hamilton-Jacobi-Bellman equation.",
    "source": "arxiv"

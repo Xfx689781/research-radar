@@ -1,7 +1,60 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15964",
+   "title": "BAE: Machine Translation Evaluation Beyond Semantic Adequacy",
+   "url": "https://arxiv.org/abs/2612.15964",
+   "authors": [
+    "Ching Wing Kwok",
+    "Yichen Lu",
+    "Yuxuan Wang",
+    "Beining Zhang",
+    "Wei Dai",
+    "Jiaen Liu",
+    "Bo Li",
+    "Yixu Huang",
+    "Bingxi Zhao",
+    "Jie Min",
+    "Shucheng Fang",
+    "Chen Chen"
+   ],
+   "label": "arXiv:2612.15964v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "BAE proposes a reference-free, rubric-grounded and interpretable method for machine translation evaluation that goes beyond semantic adequacy, with a benchmark (BAE-Bench) and a family of 4B–9B evaluator models (BAE-Series).",
+    "plain": "Automatic tools that grade machine translations often check mainly whether the meaning was kept, and they rarely explain their scores. This paper introduces a grading scheme (a hierarchical rubric) covering translation quality beyond meaning, a benchmark built by deliberately modifying good translations to create graded examples, and a set of models trained to score translations and explain the reasons. According to the abstract, the models beat the baselines tested on the authors' benchmark and show some transfer to another dataset.",
+    "why": "Judging translation quality automatically is a practical problem for anyone who relies on machine translation, and explainable scores could make such judgments easier to check. The reported gains are from the authors' own benchmark, so how well they hold up on independent data is not yet established.",
+    "background": "- Machine translation (MT): software that translates text between languages.\n- Evaluation metrics: automatic scores that estimate how good a translation is, often compared against human ratings.\n- Semantic adequacy: whether the translation keeps the original meaning.\n- COMET: a widely used learned metric for translation quality.\n- LLM-based evaluator: a large language model asked to grade a translation.\n- Reference-free: scores a translation without needing a human-written reference translation.\n- Correlation (Spearman, Pearson): measures of how closely automatic scores track human judgments; higher is better.\n- MQM24: a human-annotated translation error dataset used here for cross-lingual testing.\n- Zero-shot: applied to a new setting without extra training on it.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Machine translation metrics and LLM-based evaluators have made substantial progress in translation evaluation. However, existing methods such as COMET primarily focus on translation correctness and offer limited interpretability. Evaluating overall translation quality beyond semantic adequacy remains challenging. We present BeyondAdeEval (BAE), a reference-free and interpretable method for evaluating translation quality from semantic adequacy to finer-grained quality beyond semantic adequacy. We design BAE-Rubric, a principled, human-aligned hierarchical rubric that formalizes translation quality, guides data construction, and enables our model to learn structured, rubric-grounded rationales. Building on this rubric, we introduce (i) BAE-Bench, a preference-graded translation benchmark constructed through controlled modification of high-quality translations, with 6,960 training samples and a human-annotated test set supporting pointwise scoring and pairwise ranking; and (ii) BAE-Series, a family of evaluation models from 4B to 9B parameters that produces human-aligned, multidimensional, and explainable translation evaluations. On BAE-Bench, our models outperform all evaluated baselines, achieving relative improvements of 28% and 24% in Spearman and Pearson correlation over the strongest learned metrics. We also achieve state-of-the-art performance on T-index (Human) and demonstrate zero-shot cross-lingual generalization on MQM24. Our code and data are available at https://github.com/SeleiXi/BAE",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17084",
+   "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+   "url": "https://arxiv.org/abs/2612.17084",
+   "authors": [
+    "Curtis Siemens"
+   ],
+   "label": "arXiv:2612.17084v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A training-free method (Semantic Gravity Fields) replaces a transformer's growing key-value cache with a fixed-size field plus an on-disk \"orbital memory\" for exact recall, evaluated on an unmodified Gemma 4 E2B model on RULER tasks up to 4M tokens.",
+    "plain": "Language models normally need more and more memory the longer a conversation or document gets, so very long inputs are costly or need extra machinery. This paper proposes a way to keep the model's working memory at a fixed small size, saving the exact details to disk and pulling them back in when they are needed. On one small model, the authors report that the method holds up on long-context tests at lengths where a standard memory cache would be far too large.",
+    "why": "If the reported results hold up, it suggests long-context memory can be handled without retraining the model, which matters for running models on ordinary hardware. The text is a single preprint with its own benchmarks, so independent replication would be needed before drawing wider conclusions; the authors themselves say the remaining errors lie in how the model uses recalled information.",
+    "background": "- Key-value (KV) cache: the stored intermediate data a transformer keeps for every token it has read; it grows with input length.\n- RULER: a benchmark of long-context tasks (such as finding and reasoning over facts buried in long text) used to test how well models use long inputs.\n- Training-free: the method changes how memory is handled at run time and does not retrain the model's weights.\n- Streaming cache: a baseline that keeps only a fixed window of recent tokens.\n- Effective parameters: the model's size measure (Gemma 4 E2B is described as about 2B effective parameters, trained to 128K tokens).\n- Retrieval pipeline: an external search system that fetches relevant text for a model to read.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field that represents the whole history the model has read, not a window of recent tokens. Beside the field it writes the exact details it may need later to an orbital memory on disk, and brings them back into the model's context when a later turn needs them (orbital recall). On Gemma 4 E2B, a model of about 2B effective parameters trained to 128K tokens, SGF's resident state, what it holds in RAM and GPU memory, is about 19 MB at every length from 4K to 4M tokens. On the 13 RULER tasks SGF matches or beats full KV at five of six lengths up to the trained context, finishing at 87.1 against 72.5 at 128K, and keeps going: 86.3 at 1M, 80.7 at 2M and 82.4 at 4M, where a full-KV cache would need 25.8 GB. The decline from 128K to 4M is not distinguishable from zero. A streaming cache of the same size falls to 10.6 by 128K. At 2M the curve is within a point of the strongest published result, from a 9B model retrained on about 2T tokens. These are the highest scores we found at 1M and 2M for a method that does not train the model. At 4M it is the only full RULER result we found for a method that does not train the model. Two 20,000-turn conversations (8.4M and 9.2M tokens, two model families) run with flat memory, speed and hand-checked failure rate. In a four-year, 2M-token conversation with 424 questions about facts mentioned in passing, E2B answers 71% correctly with thinking on. Most of the remaining misses come from how the model uses what orbital recall gives it, so these scores should rise with larger models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.15190",
    "title": "Pac{\\`i}MT: Advancing Machine Translation for Underserved Eastern Lombard",
@@ -14,12 +67,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "PacìMT presents the first Italian-to-Eastern Lombard machine translation models, built from scarce resources via LLM prompting, back-translation, and training small student models on the resulting data.",
-    "plain": "Eastern Lombard is a regional language with almost no translated text and no machine translation tool, and large AI chatbots do not write it reliably. The authors gathered a small amount of available material (dictionaries, proverbs, a Gospel translation, and about 27,000 Italian sentences) and used it to build Italian-to-Eastern Lombard translation models. They report that small trained models outperformed the chatbot setup that generated their training data, and that native speakers judged the outputs in line with the automatic scores.",
-    "why": "It shows a way to build translation tools for languages with very little data, which may matter for other endangered or regional languages. The reported gains are from automatic scores and two native-speaker raters on one language pair, so how well this carries over to other languages is not established by the text.",
+    "ai": true,
     "background": "- Machine translation: software that converts text from one language to another.\n- Parallel data: pairs of the same text in two languages; this is what translation systems usually learn from, and it is scarce here.\n- Back-translation: translating text into the target language by machine and then using the pairs as training data.\n- LLM (large language model): a large AI text generator, here prompted with instructions or example sentences.\n- chrF++: an automatic score comparing character sequences between a system's output and a reference translation; higher is better.\n- ByT5 and character models: models that work on individual characters or bytes rather than whole words, which can help with spelling variation in small languages.\n- NLLB: a large multilingual translation model from Meta, fine-tuned here as a comparison.\n- Eastern Lombard: a regional Romance language spoken in northern Italy, related to but distinct from standard Italian.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PacìMT presents the first Italian-to-Eastern Lombard machine translation models, built from scarce resources via LLM prompting, back-translation, and training small student models on the resulting data.",
+    "plain": "Eastern Lombard is a regional language with almost no translated text and no machine translation tool, and large AI chatbots do not write it reliably. The authors gathered a small amount of available material (dictionaries, proverbs, a Gospel translation, and about 27,000 Italian sentences) and used it to build Italian-to-Eastern Lombard translation models. They report that small trained models outperformed the chatbot setup that generated their training data, and that native speakers judged the outputs in line with the automatic scores.",
+    "why": "It shows a way to build translation tools for languages with very little data, which may matter for other endangered or regional languages. The reported gains are from automatic scores and two native-speaker raters on one language pair, so how well this carries over to other languages is not established by the text."
    },
    "abstract": "Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{\\`i}MT, the first Italian-to-Eastern Lombard machine translation models, from few, readily available data from dictionaries, sayings, a Gospel translation, and 27k untranslated sentences. We compare eight LLMs with seven prompting strategies, and four model types trained on gold data, on our own back-translations, and on translations by the best LLM. Our own back-translation gives most of the gain from authentic text; LLM translations into Lombard add the rest. Two students, ByT5 (60.2 chrF++) and a 23M-parameter character model (58.4), outperform the LLM setup that created their data (57.3), and the character model outperforms a fine-tuned NLLB 27 times its size; the best LLM setup, with examples from the benchmark, reaches 65.0. Two native speakers rank the systems as chrF++ does and cannot distinguish ByT5 from the LLM given benchmark examples. Finally, for the three features we examine, the forms the systems write follow the description given to the LLM, and the students keep them. We release the relevant code, models, and data.",
    "source": "arxiv"
@@ -38,12 +91,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "TraitMark proposes a training-free, post-hoc semantic watermark for existing human-written text, claiming high detection rates, good text quality, robustness, and a theoretically grounded null hypothesis for detection.",
-    "plain": "The paper addresses how to mark text so that people can later tell it apart from AI-generated text, with a focus on marking genuine human writing after it already exists. The authors propose a method called TraitMark that adds a hidden marker to finished text without retraining any model. According to the abstract, it aims to keep the text readable while still being detectable.",
-    "why": "Marking human text, rather than only AI output, could help against disinformation if the approach works in practice. The abstract is brief, however, and gives no experimental numbers, so its claims about detection rates and robustness can't be checked from this text alone.",
+    "ai": true,
     "background": "- Watermarking text: hiding a statistical signal in wording so a detector can later spot it, usually invisible to readers.\n- Generation-time watermark: a mark added while an AI model writes text; it only works for models that use it.\n- Post-hoc watermark: a mark added to text after it has already been written, by anyone.\n- Semantic watermark: one that relies on meaning rather than exact word choices, which may make it harder to remove by rewording.\n- Training-free: the method needs no extra training of a language model.\n- Null hypothesis: the default assumption (here, that the text is unmarked); a theoretical basis lets detection be stated as a statistical test.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "TraitMark proposes a training-free, post-hoc semantic watermark for existing human-written text, claiming high detection rates, good text quality, robustness, and a theoretically grounded null hypothesis for detection.",
+    "plain": "The paper addresses how to mark text so that people can later tell it apart from AI-generated text, with a focus on marking genuine human writing after it already exists. The authors propose a method called TraitMark that adds a hidden marker to finished text without retraining any model. According to the abstract, it aims to keep the text readable while still being detectable.",
+    "why": "Marking human text, rather than only AI output, could help against disinformation if the approach works in practice. The abstract is brief, however, and gives no experimental numbers, so its claims about detection rates and robustness can't be checked from this text alone."
    },
    "abstract": "Large language models have increased the need to mark AI-generated text to combat disinformation and other abuses. Watermarking generated text, however, solves only part of the problem, since not all language models are watermarked and watermarks are easy to remove. A better solution to the problem is to mark genuine human text instead. However, that requires embedding a watermark into existing text post hoc. Many suitable text watermarks were proposed before the advent of large language models. Yet, few post-hoc watermarks that use state-of-the-art language technology exist, and generation-time watermarks, while adaptable, are ill-suited to the task. This paper proposes TraitMark, a new training-free and robust semantic post-hoc watermark that combines high detection rates with high text quality and can be detected using a theoretically grounded null hypothesis.",
    "source": "arxiv"

@@ -1,7 +1,62 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16162",
+   "title": "Polymer Dynamics in Low-$cis$ Polybutadiene Probed by Diamagnetic Muon Spin Relaxation: Molecular Weight Dependence",
+   "url": "https://arxiv.org/abs/2612.16162",
+   "authors": [
+    "S. Takeshita",
+    "H. Okabe",
+    "M. Hiraishi",
+    "K. M. Kojima",
+    "A. Koda",
+    "H. Seto",
+    "F. L. Pratt",
+    "T. Masui",
+    "N. Wakabayashi",
+    "R. Kadono"
+   ],
+   "label": "arXiv:2612.16162v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Muon spin relaxation measurements of local chain dynamics and packing in amorphous low-cis polybutadiene across its entanglement threshold (Mn 0.45k to 3.3M Da), including Johari-Goldstein-type relaxation modes in shorter chains.",
+    "plain": "This study looks at how the length of rubber-like polymer chains (polybutadiene) affects how their small local parts move and how tightly the chains pack together. The researchers used muons, tiny charged particles implanted in the material, as probes that sense the magnetic surroundings and how they fluctuate. They report that shorter chains show stronger signals consistent with denser local packing, and that the temperature where motion becomes visible shifts upward as chains get shorter.",
+    "why": "The text suggests that muon spin relaxation can give microscopic, local information on polymer dynamics that is hard to get otherwise, which may matter for understanding glass transitions in polymers. The text does not show how broadly these findings apply beyond this one polymer, so the wider significance is uncertain.",
+    "background": "- Polybutadiene: a synthetic rubber; \"low-cis\" means it is mostly amorphous (no ordered crystal structure).\n- Molecular weight (Mn): the average size of the polymer chains; longer chains become entangled, and the paper studies the threshold where this starts.\n- Glass transition temperature (Tg): the temperature where a polymer changes from rubbery to glassy and stiff.\n- Muon spin relaxation: implanted muons act as tiny magnetic probes; how their spin decays reveals the local magnetic environment and how fast nearby molecular motions fluctuate.\n- Johari-Goldstein (JG) process: a secondary, local relaxation motion found in glass-forming materials, distinct from the main structural relaxation.\n- Elemental (E) process: a more local motion with a spread of energy barriers, as described in the text.\n- Linewidth and fluctuation frequency: measures of how broad the muon signal is and how quickly the surroundings fluctuate.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The molecular weight ($M_{\\rm n}$) dependence of local polymer dynamics and molecular packing in low-$cis$ (amorphous) polybutadiene across the entanglement threshold ($M_{\\rm n} = 0.45$k--3.3M Da) was systematically investigated via spin relaxation of diamagnetic muons bonded to the polymer chains. The observed effective linewidth $\\Lambda_{\\rm eff}(T)$ at the low-temperature limit exhibits a remarkable increase with decreasing $M_{\\rm n}$, providing direct microscopic evidence for an increased spatial density of surrounding proton nuclear moments due to the enhanced local packing density in shorter chain systems. With increasing $T$, $\\Lambda_{\\rm eff}(T)$ exhibits a sharp decrease above $T^*$ due to the molecular motion, where $T^*$ shifts upward from $\\approx$100 K to 150 K with decreasing $M_{\\rm n}$ (opposite to the glass transition temperature $T_{\\rm g}$). Furthermore, the effective fluctuation frequency $\\nu_{\\rm eff}(T)$ reveals a distinct dichotomy in relaxation modes: while a broad fluctuation mode attributed to the elemental (E) process featuring a distribution of activation energies persists across all molecular weights, highly cooperative multiple modes attributed to the Johari-Goldstein (JG) process emerges predominantly in the shorter-chain regime. These findings demonstrate the unique capability of muon spin relaxation to unravel spatial and temporal correlation of relaxation dynamics in polymers.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16800",
+   "title": "SOFIA: An AI agent for dynamical particle simulations, from scientific objective to validated complex materials",
+   "url": "https://arxiv.org/abs/2612.16800",
+   "authors": [
+    "Narges Mirdamadi",
+    "Paniz Haghighi",
+    "Achuth Chandrasekhar",
+    "Amir Barati Farimani",
+    "Safa Jamali"
+   ],
+   "label": "arXiv:2612.16800v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "SOFIA is an LLM-agent framework that turns natural-language objectives into validated Brownian and dissipative particle dynamics simulations in HOOMD-blue, with physics-based checks on results, tested on solvent calibration, colloidal gel formation, invalid requests, and faulty-trajectory diagnosis.",
+    "plain": "Computer simulations of tiny particles suspended in liquids, which help explain how soft materials like gels behave, usually need expert setup and judgment about when the results can be trusted. This paper describes an AI agent that takes a plain-language research goal, builds and runs such simulations on a computing cluster using vetted templates and checks, and then judges whether the output looks physically valid. The authors report that the agent caught all ten faulty simulation runs in a blind test, though it named the exact cause in six of them.",
+    "why": "The work matters for anyone hoping to automate simulation workflows, since it reports that the main sources of error were protocol choices such as stopping criteria, run length and system size rather than the code the agent wrote. It may be relevant to computational materials design more broadly, but the text covers only a limited set of tasks and four commercial LLMs, so how far it generalises is unclear.",
+    "background": "- Particle-based simulation: modelling each particle explicitly to predict bulk material behaviour.\n- Brownian dynamics: simulating particles jostled by a surrounding fluid, with random kicks.\n- Dissipative particle dynamics (DPD): a coarse-grained simulation method for fluids that conserves momentum.\n- Colloidal gel: a network of tiny particles linked together, giving a jelly-like solid, as in paints or foods.\n- Coordination number: the average count of neighbours each particle touches; a structural measure.\n- Percolation: whether a connected network spans the whole sample.\n- Large language model (LLM) agent: an AI system that plans and runs multi-step tasks, here by calling software tools.\n- Model Context Protocol (MCP): a standard way for an AI model to connect to external tools and servers.\n- Seed-to-seed variation: differences between repeated runs that start from different random numbers.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Particle-based simulations connect microscopic interactions to the macroscopic behavior of soft materials; however, setting up a physically meaningful simulation and deciding when its results can be trusted still rely heavily on human expertise. Here, we develop SOFIA (SOFt-matter Intelligent Agent), an agentic framework in which a large language model (LLM) agent translates a scientific objective stated in natural language into Brownian dynamics (BD) and dissipative particle dynamics (DPD) workflows in HOOMD-blue, through a Model Context Protocol server that provides validated templates, pre-flight parameter checks, fixed analysis routines, and access to a high-performance computing cluster. We evaluate SOFIA on tasks of increasing complexity: calibrating a DPD solvent against experimental self-diffusion coefficients, forming colloidal gels in implicit and explicit solvent, handling invalid requests, and diagnosing faulty simulations from their trajectories alone. With four commercial LLMs, SOFIA reproduces the coordination number of a converged reference gel within its seed-to-seed variation once a physical stopping criterion replaces a fixed run length, whereas percolation and dynamical observables remain sensitive to run length and system size. In a blind test, SOFIA detected all ten faulted trajectories and identified the exact cause in six; given invalid requests, it caught all seven confidently wrong automated verdicts and never accepted a wrong result. Our results show that the dominant sources of error lie in protocol choices, such as stopping criteria, run length, and system size, rather than in agent-written code, and that physically grounded validation is the key ingredient for autonomous particle-based simulation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14998",
    "title": "Field-driven structure formation in colloidal polymers of magnetic nanoparticles",
@@ -15,12 +70,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Large-scale Brownian-dynamics simulations with the egg model show that magnetic fields can drive irreversible aggregation of finite-anisotropy magnetic nanoparticle colloidal polymers into globular or prolate clusters, and that cluster morphology and particle-level structure are largely insensitive to anisotropy while polymer persistence length and orientation are not.",
-    "plain": "This paper uses computer simulations to study how tiny magnetic particles suspended in a liquid stick together into chains and clumps when a magnetic field is applied. The particles are only weakly attracted to each other on their own, so the field is what sets the assembly in motion. The authors report that the field produces either round clusters or elongated ones, depending on how strong the magnetic pull is compared with the attraction from the surrounding liquid.",
-    "why": "Controlling how magnetic nanoparticles self-assemble could matter for materials whose response to magnetic fields is tuned by structure. The text does not say which applications it targets, so any link to practical uses is unconfirmed here.",
+    "ai": true,
     "background": "- Magnetic nanoparticles: particles tens of nanometres across that respond to magnetic fields.\n- Colloid: fine particles dispersed in a liquid, which stay suspended and jiggle from collisions with the liquid molecules.\n- Colloidal polymer: a chain or cluster of such particles linked together, behaving somewhat like a polymer.\n- Magnetic anisotropy: the preference of a particle's magnetization to point along certain directions; \"finite\" means it is neither absent nor infinitely strong.\n- Dipole-dipole interaction: the magnetic attraction or repulsion between two small magnets.\n- Brownian dynamics simulation: a computer method that moves particles according to random thermal jiggling and their forces.\n- Structure factor, Voronoi tessellation: standard tools for measuring spacing and local neighbourhoods of particles in a cluster.\n- Persistence length: how far a chain stays straight before bending.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Large-scale Brownian-dynamics simulations with the egg model show that magnetic fields can drive irreversible aggregation of finite-anisotropy magnetic nanoparticle colloidal polymers into globular or prolate clusters, and that cluster morphology and particle-level structure are largely insensitive to anisotropy while polymer persistence length and orientation are not.",
+    "plain": "This paper uses computer simulations to study how tiny magnetic particles suspended in a liquid stick together into chains and clumps when a magnetic field is applied. The particles are only weakly attracted to each other on their own, so the field is what sets the assembly in motion. The authors report that the field produces either round clusters or elongated ones, depending on how strong the magnetic pull is compared with the attraction from the surrounding liquid.",
+    "why": "Controlling how magnetic nanoparticles self-assemble could matter for materials whose response to magnetic fields is tuned by structure. The text does not say which applications it targets, so any link to practical uses is unconfirmed here."
    },
    "abstract": "Colloidal polymers of magnetic nanoparticles (MNPs) with finite magnetic anisotropy are studied using large-scale Brownian-dynamics simulations and the egg model. Such systems exhibit enhanced magnetic response relative to conventional magnetic fluids. The MNPs interact via magnetic dipole-dipole and attractive central potentials, the latter mimicking solvent-mediated interactions in the suspension. The dipole-dipole interaction strength is sufficiently low that aggregation is not spontaneous; applied magnetic fields are used to drive and control self-assembly. The colloidal polymers exhibit irreversible, field-induced aggregation to form either globular or prolate clusters, depending on the balance between the magnetic and solvent-mediated interactions. The static structure factor reveals layering in the elongated clusters perpendicular to the field. Voronoi tessellation shows field-induced swelling and that the local environments of the MNPs can be resolved into distinct geometries forming core, shell, intermediate, and surface layers. To determine which structural properties are sensitive to magnetic anisotropy, the results are compared with zero- and infinite-anisotropy limiting cases. The field-induced cluster morphology and particle-level internal structure are largely independent of anisotropy, whereas the persistence length and orientation of the polymers within the clusters are not. These results identify the structural scale where finite anisotropy must be retained.",
    "source": "arxiv"
@@ -36,12 +91,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "In two-dimensional Beris–Edwards active nematics, a heteroclinic cycle between orthogonal aligned states governs the dynamics between the first instability and chaos, with a parameter-free eigenvalue theory predicting its stability loss, a size-dependent existence window of 15–87 correlation lengths, and noise-induced switching.",
-    "plain": "Active nematics are materials made of self-driven units, such as cell skeletons, swimming bacteria or cell layers, that flow on their own and can become chaotic when pushed hard. This paper studies the calm-then-burst pattern that appears just before that chaos: the material sits almost still, then suddenly rotates its molecular alignment by 90 degrees, and repeats. The authors give a theory based on the stability numbers of the two aligned states that predicts when this pattern breaks down, and they check it with detailed simulations.",
-    "why": "The work offers a predictive, parameter-free account of how order gives way to chaos in active matter, and it shows how the size of the confining box controls whether the pattern exists. The text does not establish links to specific experiments, so any application to real biological or synthetic systems remains open.",
+    "ai": true,
     "background": "- Active nematic: a fluid of rod-like units with local alignment (a director) that is driven to flow by its own internal activity.\n- Beris–Edwards theory: a continuum model that tracks both the flow and the alignment (the tensor order parameter) of such a fluid.\n- Heteroclinic cycle: a loop of unstable states, each leading to the next, so the system repeatedly visits them in turn.\n- Eigenvalues: numbers describing whether a small disturbance grows or decays near a state; they set when the cycle loses stability.\n- Correlation length: the typical distance over which the alignment stays coherent; the box size is measured in these units.\n- Period doubling: a standard route in which a repeating pattern splits into one with twice the period, leading toward chaos.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In two-dimensional Beris–Edwards active nematics, a heteroclinic cycle between orthogonal aligned states governs the dynamics between the first instability and chaos, with a parameter-free eigenvalue theory predicting its stability loss, a size-dependent existence window of 15–87 correlation lengths, and noise-induced switching.",
+    "plain": "Active nematics are materials made of self-driven units, such as cell skeletons, swimming bacteria or cell layers, that flow on their own and can become chaotic when pushed hard. This paper studies the calm-then-burst pattern that appears just before that chaos: the material sits almost still, then suddenly rotates its molecular alignment by 90 degrees, and repeats. The authors give a theory based on the stability numbers of the two aligned states that predicts when this pattern breaks down, and they check it with detailed simulations.",
+    "why": "The work offers a predictive, parameter-free account of how order gives way to chaos in active matter, and it shows how the size of the confining box controls whether the pattern exists. The text does not establish links to specific experiments, so any application to real biological or synthetic systems remains open."
    },
    "abstract": "Active nematics, such as cytoskeletal networks, bacterial suspensions and cell monolayers, flow spontaneously and become chaotic at high activity. What governs the dynamics between the first instability and chaos, and how confinement shapes it, remains poorly understood. Here, in the Beris--Edwards theory of two-dimensional active nematics, we show this regime is governed by a heteroclinic cycle between two orthogonally aligned states: quiescent intervals alternate with bursts rotating the director by $90^\\circ$. An exact, parameter-free theory based on the eigenvalues of the aligned states predicts where the cycle loses stability and how the burst period diverges beyond it. Resolved simulations confirm the return-map slope to four digits and the predicted period divergence. Under noise, the cycle turns into nearly periodic switching whose interval grows logarithmically with inverse noise strength, at a rate set by these eigenvalues. The cycle exists only below a critical size of 15--87 correlation lengths, because in larger domains localized shear bands persist up to an intrinsic activity. Contractile activity gives a cycle born at onset, and a box with free-slip walls also supports one; both are limited by transverse eigenvalues. Beyond the cycle, period doubling leads to chaos whose unstable directions multiply with domain size.",
    "source": "arxiv"

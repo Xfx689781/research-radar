@@ -1,7 +1,52 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772170",
+   "title": "Genotype-dependent differential chromatin accessibility and gene expression under salinity stress in chickpea",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772170v1",
+   "authors": [
+    "Singh, S.",
+    "Garg, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772170 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "ATAC-seq mapping of open chromatin, integrated with gene expression and activating histone marks, compares salt-sensitive and salt-tolerant chickpea genotypes under control and salt-stress conditions.",
+    "plain": "Salt in soil harms crops such as chickpea, and some varieties cope with it better than others. The researchers compared a salt-sensitive and a salt-tolerant chickpea variety, looking at which parts of the DNA are open and accessible (a sign that genes there can be switched on) with and without salt. They then linked those open regions to which genes were active.",
+    "why": "Understanding why some varieties tolerate salt better could help breeders or researchers pick or engineer more resilient crops. The text reports candidate genes linked to root growth, transport, cell wall remodelling and detoxification, but it does not show that these genes cause the tolerance, so the link to crop performance remains to be tested.",
+    "background": "- Chromatin: DNA wrapped around protein spools (histones); how tightly it is packed affects whether genes can be read.\n- Chromatin accessibility: regions that are loosely packed and open, often where regulatory switches sit.\n- ATAC-seq: a sequencing method that maps these open regions across the genome.\n- Histone marks: chemical tags on histone proteins; \"activating\" marks are usually linked to active genes.\n- Gene expression: how much a gene is being used to make its product, often measured from RNA.\n- Genotype: the genetic makeup of a specific variety or line within a species.\n- Abiotic stress: non-living stress such as salt, drought or heat.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Upon exposure to abiotic stresses plants induce stress responses which in turn confers tolerance and better chances of survival. Within the same species, these responses can vary among different genotypes making them either susceptible or resilient to the stress conditions. Chickpea is one of the major crop plant whose growth and yield is impacted by various biotic or abiotic stresses with salinity being one of the major contributors. In this study, we selected salt-sensitive and salt-tolerant genotypes to understand the molecular mechanisms underlying salinity stress responses and the difference between the two genotypes that might contribute towards the differential response to salinity stress. We performed ATAC-seq to identify genome-wide accessible regions in both genotypes under control as well as salt-stressed conditions followed by integration with gene expression data to observe the role of regulatory elements in gene expression. We have also associated activating histone marks to investigate their association with accessible chromatin regions in the two genotypes under control and salt-stress conditions. The analyses identified few candidate genes associated with root growth, transporter activity, cell wall remodelling and detoxification processes that highlight the genotype-dependent stress responses in chickpea.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772465",
+   "title": "Thermal acclimation sustains photosynthesis in cotton through increased carboxylation capacity per unit Rubisco under low water availability",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772465v1",
+   "authors": [
+    "Devkota, P.",
+    "Smith, N.",
+    "van Gestel, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772465 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "In two cotton species grown at two temperatures and two water levels, high growth temperature raised the thermal optimum of photosynthesis and increased Rubisco carboxylation capacity per unit of Rubisco, with species-specific Rubisco activase isoform shifts under water limitation.",
+    "plain": "Plants that grow in hot conditions often adjust how they make sugar from sunlight so they keep working well. This study grew two cotton species in warmer and cooler conditions, with more or less water, and measured how their leaves photosynthesize. The main finding is that the hotter-grown plants got more out of each unit of their key carbon-fixing enzyme, Rubisco, rather than making more of it.",
+    "why": "Hot, dry periods often happen together and can limit crop yield, so understanding how cotton adjusts its photosynthesis could inform breeding or management for warmer climates. The text reports results for two cotton species under controlled growth conditions; it does not show field performance or yield, so its relevance to real crops is an open question.",
+    "background": "- Photosynthesis: the process by which plants turn light, water and carbon dioxide into sugars.\n- Rubisco: the main enzyme that captures carbon dioxide in photosynthesis; it is costly for plants to make.\n- Thermal acclimation: a plant's long-term adjustment of its physiology after growing at a new temperature.\n- Thermal optimum: the temperature at which photosynthesis works best.\n- Vcmax and Jmax: standard measures of how fast Rubisco can fix carbon dioxide and how fast the light-driven electron transport step can run; both are reported at a standard 25 °C.\n- Rubisco activase (RCA): a helper protein that keeps Rubisco active; it occurs in isoforms (variants), here named RCA-alpha and RCA-beta.\n- Field capacity: the amount of water soil holds after draining freely; 40% versus 80% means drier versus wetter soil.\n- Pima and Upland: two cultivated cotton species, Gossypium barbadense and G. hirsutum.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "High temperature and low water availability frequently co-occur, yet how they jointly shape the biochemical basis of photosynthetic thermal acclimation is poorly studied. We grew Pima (Gossypium barbadense) and Upland (G. hirsutum) cotton at two growth temperatures (32/24 and 40/32 {degrees}C, day/night) and two water levels (80% and 40% field capacity), and measured temperature responses of light-saturated photosynthesis (Asat), maximum Rubisco carboxylation (Vcmax) and electron transport (Jmax) rates, together with Rubisco content and Rubisco activase (RCA) isoform expression. High growth temperature raised the thermal optimum of Asat by 1.3 {degrees}C and maintained Asat at growth temperature. Vcmax25 and Jmax25 increased by 49% and 40% without any change in Rubisco content, so apparent carboxylation capacity per unit Rubisco increased, while RCA- expression decreased 2.7-fold. Low water availability did not reduce Vcmax25 or Jmax25, but it constrained the upward shift in the thermal optimum of Vcmax and reduced Rubisco content only in plants grown at low temperature. Under low water availability, Upland shifted RCA expression from RCA- towards RCA-{beta}, whereas Pima did not. Thermal acclimation in cotton therefore relies on greater carboxylation capacity per unit Rubisco rather than greater Rubisco investment, with species-specific RCA regulation under water limitation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.03.771177",
    "title": "Engineering conditional interference of gibberellin signalling to enhance warm-submergence tolerance in plants",
@@ -18,12 +63,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "In Arabidopsis, warm submergence worsens flooding injury and drives growth-promoting gibberellin signalling; a synthetic genetic circuit (SynGAI) that represses gibberellin responses only under warm, oxygen-poor conditions improved survival, with a proof-of-concept extension to Camelina sativa.",
-    "plain": "Plants that are flooded often die, and this study asks how temperature changes that risk. The authors found that cold water let Arabidopsis plants survive flooding much better than warm water did, and that warm flooding pushed plants to keep growing, which hurt them. They built a genetic switch that holds back growth only when it is both warm and flooded, and it helped plants survive flooding while leaving normal growth alone.",
-    "why": "Flooding is a growing concern for crops as climate becomes less predictable, and the paper points to a way of balancing growth against stress survival. The text reports results in Arabidopsis and a single extension to Camelina; it does not show field performance, so its practical reach is still unclear.",
+    "ai": true,
     "background": "- Submergence (flooding) starves plant tissues of oxygen, which is the core stress here.\n- Gibberellin is a plant hormone that promotes stem and petiole elongation; GAI is a protein that represses gibberellin signalling when it is active.\n- A synthetic genetic circuit is an engineered set of genes that switches on or off in response to chosen inputs, here temperature and oxygen.\n- Starch retention matters because stored starch fuels plant survival when oxygen and light are limited.\n- Arabidopsis thaliana is a small model plant; Camelina sativa is an oilseed crop.\n- Growth-versus-stress trade-off: a plant that grows fast under flooding often uses up energy it needs to survive.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In Arabidopsis, warm submergence worsens flooding injury and drives growth-promoting gibberellin signalling; a synthetic genetic circuit (SynGAI) that represses gibberellin responses only under warm, oxygen-poor conditions improved survival, with a proof-of-concept extension to Camelina sativa.",
+    "plain": "Plants that are flooded often die, and this study asks how temperature changes that risk. The authors found that cold water let Arabidopsis plants survive flooding much better than warm water did, and that warm flooding pushed plants to keep growing, which hurt them. They built a genetic switch that holds back growth only when it is both warm and flooded, and it helped plants survive flooding while leaving normal growth alone.",
+    "why": "Flooding is a growing concern for crops as climate becomes less predictable, and the paper points to a way of balancing growth against stress survival. The text reports results in Arabidopsis and a single extension to Camelina; it does not show field performance, so its practical reach is still unclear."
    },
    "abstract": "Flooding threatens plant survival, yet how temperature influences submergence tolerance remains poorly understood. Here, we identify temperature-dependent growth regulation as a potential determinant of flooding tolerance. In Arabidopsis thaliana, low temperature markedly improved survival, whereas elevated temperature intensified injury despite broadly conserved hypoxia-responsive transcription. Warm submergence enhanced growth-promoting hormone responses and stimulated growth, whereas constitutive repression of GA signalling improved survival, suggesting a trade-off between growth and flooding tolerance. To overcome this trade-off, we engineered SynGAI (Synthetic GAI system), a multilayer synthetic genetic circuit integrating temperature and oxygen signals to preferentially restrict growth during warm submergence. SynGAI restricted petiole elongation and promoted starch retention during warm submergence, improving flooding tolerance in Arabidopsis while maintaining normal growth under favourable conditions. Its application in the oilseed crop Camelina sativa further demonstrated the potential to extend this synthetic biology approach beyond model plants. Together, our findings highlight the potential of synthetic biology to integrate multiple environmental signals into adaptive plant responses, providing a versatile strategy for engineering crop resilience.",
    "source": "biorxiv"
@@ -43,12 +88,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "This paper examines the ZIP family of metal transporters in the liverwort Marchantia polymorpha and proposes MpZIP1 and MpZIP2 as the main candidates for zinc uptake in an early-diverging land plant.",
-    "plain": "Plants need zinc, a trace mineral, but we know much more about how flowering plants and green algae take it up from soil or water than about how the earliest land plants do it. This paper looks at a family of membrane proteins called ZIP transporters in Marchantia polymorpha, a small green liverwort, and flags two of them, MpZIP1 and MpZIP2, as the most likely zinc carriers. The summary text does not describe the experiments in detail, so the strength of the evidence cannot be judged from it.",
-    "why": "Liverworts are among the earliest-diverging land plant lineages, so understanding their mineral nutrition may help explain how plants adapted to life on land. The text does not show how far these findings extend beyond this one species.",
+    "ai": true,
     "background": "- Zinc is an essential micronutrient: plants need it in small amounts for enzymes and growth.\n- Transporters are proteins embedded in cell membranes that move ions or minerals into cells.\n- ZIP proteins are a known family of transporters that move zinc and related metals into cells; they have been well studied in flowering plants and green algae.\n- Marchantia polymorpha is a liverwort, a simple non-flowering land plant often used as a model for early land plant biology.\n- \"Terrestrialization\" means the transition of plants from water to land, roughly 470 million years ago.\n- Evolutionary analysis compares gene families across species to infer function and origin.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper examines the ZIP family of metal transporters in the liverwort Marchantia polymorpha and proposes MpZIP1 and MpZIP2 as the main candidates for zinc uptake in an early-diverging land plant.",
+    "plain": "Plants need zinc, a trace mineral, but we know much more about how flowering plants and green algae take it up from soil or water than about how the earliest land plants do it. This paper looks at a family of membrane proteins called ZIP transporters in Marchantia polymorpha, a small green liverwort, and flags two of them, MpZIP1 and MpZIP2, as the most likely zinc carriers. The summary text does not describe the experiments in detail, so the strength of the evidence cannot be judged from it.",
+    "why": "Liverworts are among the earliest-diverging land plant lineages, so understanding their mineral nutrition may help explain how plants adapted to life on land. The text does not show how far these findings extend beyond this one species."
    },
    "abstract": "Zinc is an essential micronutrient for plant growth and development. While zinc uptake in angiosperms and green algae has been well characterized, the mechanisms underlying zinc acquisition in earliest-diverging land plant lineages, particularly liverworts, remain largely unknown. Characterizing metal transporters in these lineages is crucial to understanding the mineral nutrition in early land plants and the key evolutionary innovations that contributed to terrestrialization. Here, we investigated the ZIP family of metal transporters in Marchantia polymorpha and identified MpZIP1 and MpZIP2 as prime candidates for zinc acquisition.",
    "source": "biorxiv"

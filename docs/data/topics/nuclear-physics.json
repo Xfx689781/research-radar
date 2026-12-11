@@ -1,7 +1,55 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16131",
+   "title": "Experimental Reevaluation of the 68.75 keV $\\gamma$-Ray Energy in $^{73}$Ge and Recommended Nuclear Data Value",
+   "url": "https://arxiv.org/abs/2612.16131",
+   "authors": [
+    "Ethan Todd",
+    "Valentin Fondement",
+    "Alexander Kavner",
+    "Igor Jovanovic"
+   ],
+   "label": "arXiv:2612.16131v1",
+   "primary_category": "nucl-ex",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper remeasures the energy of the 68.75 keV gamma ray from the 7/2+ to 9/2+ transition in germanium-73 with a CdZnTe detector, and recommends an updated nuclear data value of 68.7544 ± 0.0037 keV.",
+    "plain": "Detectors made of germanium are used to look for rare particle events, such as possible dark matter or neutrino collisions. A recent experiment hinted that germanium responds more strongly than expected to very small nuclear bumps, but that result relied on an old reference value for a gamma ray emitted by germanium-73. This paper re-measures that gamma-ray energy with a more modern type of detector.",
+    "why": "If the old reference value is off, the reported high sensitivity of germanium at low energies could change, which matters for neutrino and dark matter detector calibration. The text says the higher sensitivity \"may be genuine\" and calls for further systematic studies, so it does not settle the question.",
+    "background": "- Germanium detectors are used in dark matter and neutrino searches; they detect energy deposited by particles.\n- A \"nuclear recoil\" is the small kick an atomic nucleus receives when hit by a particle; detectors must convert this into a measurable signal.\n- \"Ionization yield\" is the fraction of deposited energy that becomes an electrical signal the detector can read.\n- A gamma ray is a high-energy photon emitted when a nucleus drops from one energy state to a lower one; its energy is a fixed fingerprint of that transition.\n- Germanium-73 is an isotope of germanium; the 68.75 keV gamma ray is a calibration reference in this context.\n- CdZnTe is a semiconductor radiation detector material; the measurement uses it in place of germanium.\n- Nuclear data evaluations are compiled reference tables of nuclear properties that other experiments rely on.\n- keV (kilo-electronvolt) is a unit of energy; 68.75 keV is a very low energy for gamma rays.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding the response of radiation detectors to nuclear recoils is crucial for coherent elastic neutrino-nucleus scattering measurements and dark matter direct detection experiments. Recent measurements of the response of high-purity germanium to 255 eV$_\\mathrm{nr}$ nuclear recoils suggest a substantially higher-than-expected ionization yield in this low-energy regime. However, these results are directly dependent on a decades-old nuclear data value for the $\\gamma$ ray corresponding to the $^{73}$Ge $7/2^+ \\rightarrow 9/2^+$ transition. We remeasure the $\\sim$68.75 keV $\\gamma$ ray with a modern CdZnTe detector to avoid systematic effects that may have affected past reported measurements. We find a value of $68.7523 \\pm 0.0144$ keV and ultimately recommend a value of $68.7544 \\pm 0.0037$ keV for future nuclear data evaluations. The result suggests that the higher-than-expected sensitivity of germanium to low-energy recoils may be genuine and motivates future systematic studies of detector sensitivity to neutrinos and WIMP dark matter.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16201",
+   "title": "Sampling correlated nucleons in $^{16}$O with flow matching generative model",
+   "url": "https://arxiv.org/abs/2612.16201",
+   "authors": [
+    "Jia-Nan Lu",
+    "Yu-Jing Huang",
+    "Long-Gang Pang",
+    "Kai Zhou"
+   ],
+   "label": "arXiv:2612.16201v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "This paper benchmarks normalizing flows, diffusion models and Transformer-based flow matching for generating realistic correlated nucleon positions in oxygen-16, using a Monte Carlo sampler built from two- and three-body correlations of VMC ab initio configurations.",
+    "plain": "Atomic nuclei are made of protons and neutrons whose positions are tightly linked to one another, and nuclear collision simulations need many realistic snapshots of those positions. This paper tests several machine-learning \"generator\" models on the oxygen-16 nucleus to see which ones can produce such snapshots accurately. It reports that a Transformer-based flow-matching model captures the close-range links between nucleons better than the other models tried, and that it samples nucleon positions about 32 times faster.",
+    "why": "Faster and more faithful sampling of nuclear shapes could make Monte Carlo simulations of high-energy nuclear collisions and Bayesian parameter fitting less costly. The text does not show how these gains carry over to full collision simulations, so the practical impact remains to be tested.",
+    "background": "- Monte Carlo sampling: generating many random configurations to estimate averages over a complicated system.\n- Ab initio / VMC: first-principles nuclear structure calculations using variational Monte Carlo, starting from the forces between nucleons.\n- Generative models: neural networks that learn a distribution from examples and then produce new samples (normalizing flows, diffusion models, flow matching).\n- Transformer / attention: a neural-network design that lets each element of an input weigh its relation to all others, useful for capturing pairwise links.\n- Short-range correlations: nucleons that sit close together and strongly influence each other's positions.\n- Nuclear collision geometry: the fluctuating shape of the overlap region in heavy-ion collisions, which depends on where the nucleons are.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Correlated nucleon configurations are needed to describe the fluctuating geometry of nuclear collisions. Generative models have demonstrated potential in accelerating Monte Carlo sampling for physical simulations, yet their capability to handle strongly correlated point cloud data, such as atomic nuclei structures, remains unclear, which directly affects their reliability in nuclear physics simulations. Taking the oxygen-16 nucleus as an example, this paper systematically evaluates the performance of generative models-including normalizing flows, diffusion models, and flow matching(FM)-in learning nuclear structures. To construct suitable training data, we developed a Monte Carlo sampler that extracts and reproduces the two- and three-body correlation structures of VMC-based ab initio configurations. By analyzing the single-nucleon distributions, two-nucleon relative-distance densities, and three-nucleon midpoint densities, we find that conventional models face difficulties in precisely reproducing short-range correlations among nucleons. In contrast, Transformer-based flow-matching models are able to effectively capture the underlying patterns of nucleon correlations. The study indicates that the choice of neural network architecture is crucial: the attention mechanism in Transformers provides a key pathway for modeling two-body and three-body correlations. Using the optimized generative model, we achieved a sampling speed improvement of approximately 32 times for nucleon positions. This offers a more efficient solution for Monte Carlo simulations of high-energy nuclear collisions and holds promise for advancing subsequent Bayesian analysis and refined quantitative estimation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14179",
    "title": "A Fractional Power Law for Binary Neutron Star Tides",
@@ -13,12 +61,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper derives a fractional power-law scaling for the binary tidal contrast near a sharp phase transition in dense neutron-star matter, with the onset coefficient fixed by the threshold star and the density jump, and checks it against two SFHo sequences.",
-    "plain": "Neutron stars are extremely dense stellar remnants, and when two of them orbit each other, they stretch one another by tides; how easily they stretch depends on what their interior is made of. This paper looks at a hypothetical sudden change in the interior's matter, which would make two linked changes in tidal stretching as the pair's mass increases. The authors find a formula for how the size of this effect grows near the point where the two stars have equal masses, and they report that independent numerical calculations match their predicted coefficient to within 0.30% for two model equations of state.",
-    "why": "Tidal deformability in neutron star mergers is one of the signals gravitational-wave detectors can measure, so a predicted signature of a phase transition could in principle be searched for. The text does not show how far the result carries beyond the two model sequences, so its practical relevance to real observations is unclear.",
+    "ai": true,
     "background": "- Neutron star: a collapsed star about 1.4 times the Sun's mass packed into roughly 20 km across.\n- Tidal deformability: how much a star's shape is stretched by a companion's gravity; a measure of how squishy its interior is.\n- Equation of state: the rule relating pressure and density inside a star; SFHo is one specific model of it.\n- Phase transition: a sudden change in the state of matter, like water freezing, here possibly at very high density in the core.\n- Chirp mass and mass ratio: combinations of the two stars' masses that set the binary's inspiral signal; the symmetric mass ratio eta is 0.25 when the masses are equal and smaller when they are unequal.\n- Fractional power law: a relation where the output scales with a non-whole exponent, here 3/4 of the mass-asymmetry measure.\n- Curvature estimator: a numerical way of locating sharp bends in a curve computed at two mass steps.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives a fractional power-law scaling for the binary tidal contrast near a sharp phase transition in dense neutron-star matter, with the onset coefficient fixed by the threshold star and the density jump, and checks it against two SFHo sequences.",
+    "plain": "Neutron stars are extremely dense stellar remnants, and when two of them orbit each other, they stretch one another by tides; how easily they stretch depends on what their interior is made of. This paper looks at a hypothetical sudden change in the interior's matter, which would make two linked changes in tidal stretching as the pair's mass increases. The authors find a formula for how the size of this effect grows near the point where the two stars have equal masses, and they report that independent numerical calculations match their predicted coefficient to within 0.30% for two model equations of state.",
+    "why": "Tidal deformability in neutron star mergers is one of the signals gravitational-wave detectors can measure, so a predicted signature of a phase transition could in principle be searched for. The text does not show how far the result carries beyond the two model sequences, so its practical relevance to real observations is unclear."
    },
    "abstract": "A sharp phase transition in dense matter predicts two linked crossings in the tidal deformability of a neutron star binary. At fixed mass ratio the heavier star reaches the threshold first as the chirp mass increases, followed by the lighter star. We derive the stellar law behind this pattern on a connected stable branch. Comparing stars at the same gravitational mass removes the regular shift along the dilute sequence and leaves a tidal contribution cubic in the core radius. For a nonzero coefficient, the residual grows as the three halves power of the mass excess above threshold. The threshold star and the density jump fix the coefficient and thereby fix both crossing amplitudes. As the crossings approach equal masses, the binary tidal contrast at the threshold chirp mass scales as $(1-4\\eta)^{3/4}$ for a nonzero onset coefficient, where $\\eta$ is the symmetric mass ratio. Independent integrations recover the predicted coefficient within $0.30\\%$ for two SFHo sequences. A curvature estimator at two mass steps resolves both sharp crossings and quantifies their suppression by pressure rounding.",
    "source": "arxiv"
@@ -34,12 +82,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes a higher-twist calculation of photon emission from jet-medium interactions at O(e²g_s²) that includes Glauber gluon and Glauber quark rescatterings, to probe flavor hydrodynamization, and introduces the JETSMITH Monte Carlo event generator with first vacuum results.",
-    "plain": "When heavy nuclei collide at very high energies, they briefly form a hot, dense soup of quarks and gluons, and energetic particle showers (jets) pass through it. This paper proposes a way to use photons (particles of light) produced when those jets interact with the soup to learn how the soup's quark and gluon population settles down over time. It also describes a new simulation tool, JETSMITH, and reports first results from it in vacuum, meaning without the medium.",
-    "why": "Photons escape the collision almost unchanged, so they could offer a window into the early stages of the medium that other signals cannot show. The text is a proposal and groundwork paper, so its usefulness depends on later comparisons with experimental data, which the text does not report.",
+    "ai": true,
     "background": "- Heavy-ion collisions: nuclei smashed at near light speed to create quark-gluon plasma (QGP), a short-lived hot fluid.\n- Jets: sprays of particles from a high-energy quark or gluon, used as probes of the medium.\n- Photons: electromagnetic probes that leave the medium without strong interaction, so they carry information about where they were made.\n- Glasma: an early, strongly colored field state before the medium becomes a fluid.\n- Flavor hydrodynamization: the process by which different quark types (flavors) come into equilibrium in the medium.\n- Glauber scattering: multiple soft momentum exchanges between a fast particle and the nuclear medium.\n- Higher twist and next-to-leading twist: a systematic expansion used to calculate how jets lose energy and radiate in a medium.\n- Monte Carlo event generator: a simulation program that produces random, physics-based collision events for comparison with data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a higher-twist calculation of photon emission from jet-medium interactions at O(e²g_s²) that includes Glauber gluon and Glauber quark rescatterings, to probe flavor hydrodynamization, and introduces the JETSMITH Monte Carlo event generator with first vacuum results.",
+    "plain": "When heavy nuclei collide at very high energies, they briefly form a hot, dense soup of quarks and gluons, and energetic particle showers (jets) pass through it. This paper proposes a way to use photons (particles of light) produced when those jets interact with the soup to learn how the soup's quark and gluon population settles down over time. It also describes a new simulation tool, JETSMITH, and reports first results from it in vacuum, meaning without the medium.",
+    "why": "Photons escape the collision almost unchanged, so they could offer a window into the early stages of the medium that other signals cannot show. The text is a proposal and groundwork paper, so its usefulness depends on later comparisons with experimental data, which the text does not report."
    },
    "abstract": "Modern simulations of relativistic heavy-ion collisions describe the nuclear medium using a multi-stage approach. Photons produced from jet-medium interactions can be used to constrain flavor hydrodynamization, thus exposing the dynamics of quark occupation number as the medium transitions from early-time Glasma to the viscous QGP fluid. A comprehensive calculation of electromagnetic radiation from jet-medium interactions at $O(e^2 g^2_s)$ and at next-to-leading twist, incorporating both Glauber gluon and Glauber quark scatterings with the nuclear medium, is proposed to study flavor hydrodynamization. Photon production from underexplored jet-medium transport coefficients associated with Glauber quark interactions is also presented. Thus, the necessary groundwork is in place to enable a new Monte Carlo event generator called JETSMITH (Jet and Electromagnetic Tomography in Strongly interacting Medium Inferred Through Higher-twist), to study jets in nuclear matter. First results of JETSMITH in the vacuum are also presented.",
    "source": "arxiv"

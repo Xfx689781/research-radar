@@ -1,7 +1,51 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16128",
+   "title": "Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach",
+   "url": "https://arxiv.org/abs/2612.16128",
+   "authors": [
+    "Yuan Zhao",
+    "Atah Abdi",
+    "Ali Abdi"
+   ],
+   "label": "arXiv:2612.16128v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proposes an information transmission framework that treats daily information-event states as inputs and buy/sell order counts as outputs, defining new measures of how accurately event types can be estimated and how much they can be inferred from order flow, and applies them to 17 years of data on over 500 US stocks alongside the standard probability of informed trading (PIN).",
+    "plain": "Some traders act on private information that others do not have, which can make markets feel unfair. Existing methods estimate how often this happens, but not what kind of news was behind trading on a given day. This paper treats the daily market as a communication channel: hidden information events go in, and the counts of buy and sell orders come out, and it asks how well those counts reveal the events.",
+    "why": "It offers a day-by-day view of informed trading that a single probability does not, and it is tested on a long history of US stock data. The text does not show how the new measures will be used beyond this study, so its wider practical value is uncertain.",
+    "background": "- Informed trading: trades made by people with private information the market lacks.\n- Information asymmetry: unequal access to information between market participants.\n- PIN (probability of informed trading): a standard estimate of the share of trades driven by private information, computed from buy and sell order counts.\n- Information transmission channel: a borrowed idea from communication theory, where a hidden input (here, the type of daily news) is sent through a noisy channel and observed as an output (order counts).\n- Estimation accuracy and inferred information: the paper's two new measures of how reliably event types can be guessed from order counts and how much information the counts carry about them.</background>\n<parameter name=\"difficulty\">research-level",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Informed trading, where some participants act on private information unavailable to others, creates information asymmetries that undermine fairness in financial markets. Several models have been developed to estimate the probability of informed trading (PIN) from trading data. While PIN quantifies the fraction of trades based on private information, it does not offer detailed insights on daily information events. In this paper, we introduce an information transmission framework to model and analyze informed trading. Within this framework, the transmission channel inputs are the underlying states of information events on trading days, while its outputs are the number of buy and sell orders. We define and calculate two parameters that shed more light on informed trading: the probability of correct estimation of various information event types and the amount of information about the event types that can be inferred from the number of buy and sell orders. Using seventeen years of trading history of over five hundred US stocks, we calculate these parameters and explore their trends, as well as their possible relations with PIN. The results demonstrate that the introduced approach complements and expands the existing methods for better understanding and characterizing information asymmetry and informed trades in financial markets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15702",
+   "title": "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance",
+   "url": "https://arxiv.org/abs/2612.15702",
+   "authors": [
+    "Victor Olkhov"
+   ],
+   "label": "arXiv:2612.15702v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper argues that Markowitz portfolio variance holds only if trade volumes are constant, derives a market-based variance with random trade volumes, and claims that reliable forecasts of portfolio risk need higher-moment predictions of prices, volumes and macroeconomic variables that are largely unavailable.",
+    "plain": "The paper looks at why it is hard to predict how risky a mix of investments will be, which is the basic task of choosing a portfolio. The author says the standard formula assumes that the number of shares traded in each step stays fixed, which real markets do not do. He proposes a version that lets trade sizes vary randomly, and argues that good risk forecasts would also require predictions of several higher-order statistics that are rarely available.",
+    "why": "Portfolio risk forecasts feed directly into how large investment funds are allocated, so questioning their foundations matters for practice. The text is only an abstract with no reported empirical tests, so its strength of argument cannot be judged from it alone; the claim that optimal selection becomes \"more of an artwork\" is the author's opinion.",
+    "background": "- Portfolio variance: a standard measure of how much the combined value of a set of investments can swing, built from each asset's variance and how assets move together.\n- Markowitz portfolio theory: the classic 1950s framework that picks portfolios by balancing expected return against variance.\n- Statistical moments: summary properties of a distribution. The mean is the first moment, variance the second, and skewness and kurtosis the third and fourth. Higher moments describe tail risk and asymmetry.\n- Trade volume: the number of shares or units exchanged in a trade; treating it as random rather than fixed changes how price variation adds up.\n- Macroeconomic variables: economy-wide quantities such as growth, inflation or interest rates that influence market risk.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We discuss three obstacles that forbid deriving economically justified forecasts of portfolio variance and risks and thus bar optimal portfolio selection. 1. We show that Markowitz's variance describes the portfolios traded at the exchange only in the approximation of constant volumes of consecutive trades. We derive the market-based variance that accounts for random volumes of consecutive trades. 2. We show that the measure of risks that actual future returns and variances may deviate from their current forecasts depends on the predictions of up to 4th statistical moments of values and volumes of successive trades with portfolio securities. 3. We explain that the assessments of these market risks depend on corresponding forecasts of up to the 4th statistical moments of macroeconomic variables, which are almost absent. That essentially limits the econometric basis and theoretical economic rationale of the predictions of portfolio variance and market risks. Without econometrically and economically justified forecasts of market risks, optimal portfolio selection becomes more of an investment artwork of empirical anticipations and AI methods.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.13723",
    "title": "Actionable Signals in Prediction Markets: Evaluating Public and Private Information through Systematic Trading",
@@ -15,12 +59,12 @@
    "primary_category": "q-fin.GN",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "An empirical study testing whether two trading signals derived from Polymarket trade histories (Risk Arbitrage and Information Asymmetry) reliably identify profitable opportunities across 26,964 markets from January 2024 to January 2026.",
-    "plain": "Prediction markets are online markets where people bet on real-world outcomes, and their prices act as public estimates of how likely each outcome is. This paper asks whether patterns in who trades what, and when, can tell an automated trading program where to make money. The authors found the two patterns behaved very differently: one lost money overall on false alarms, while the other earned large gross profits that were heavily concentrated in the 2024 U.S. presidential election.",
-    "why": "It offers a measured, data-based check on whether trading activity in prediction markets carries usable information, which matters for anyone building automated trading or judging how efficient these markets are. The text does not say how the findings generalize beyond Polymarket or this period.",
+    "ai": true,
     "background": "- Prediction market: a market where shares pay out depending on whether an event happens, so the share price reads as a probability.\n- Trading signal: an observable pattern (such as a large position or prices that have nearly settled) that a trader might act on.\n- Risk Arbitrage here: buying outcomes that public information has effectively already decided, before prices fully reach the final value.\n- Information Asymmetry here: large positions taken while prices still show real uncertainty, possibly reflecting private knowledge.\n- Gross profit vs. net profit: gross is total winnings from good calls; net subtracts losses from wrong calls.\n- False positive: a signal that appears to identify an opportunity but does not pay off.\n- Concentration: a small number of accounts earn most of the profit.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "An empirical study testing whether two trading signals derived from Polymarket trade histories (Risk Arbitrage and Information Asymmetry) reliably identify profitable opportunities across 26,964 markets from January 2024 to January 2026.",
+    "plain": "Prediction markets are online markets where people bet on real-world outcomes, and their prices act as public estimates of how likely each outcome is. This paper asks whether patterns in who trades what, and when, can tell an automated trading program where to make money. The authors found the two patterns behaved very differently: one lost money overall on false alarms, while the other earned large gross profits that were heavily concentrated in the 2024 U.S. presidential election.",
+    "why": "It offers a measured, data-based check on whether trading activity in prediction markets carries usable information, which matters for anyone building automated trading or judging how efficient these markets are. The text does not say how the findings generalize beyond Polymarket or this period."
    },
    "abstract": "Prediction markets aggregate the private beliefs of many participants into publicly observable probability estimates. Beyond prices alone, the trading behavior they generate may reveal public and private signals that are actionable for automated trading agents. We study whether these observable market signals reliably identify profitable trading opportunities. Specifically, we evaluate two complementary classes of trading signals: Risk Arbitrage, which exploits periods where publicly available information has effectively determined an outcome before prices fully converge, and Information Asymmetry, which exploits large positions accumulated while market prices still reflect substantial uncertainty. Using the complete history of matched trades from Polymarket, spanning 26,964 markets between January 2024 and January 2026, we evaluate the reliability of these two classes of signals. We find that they exhibit markedly different levels of reliability. Risk Arbitrage identifies substantial opportunities around effective resolution but suffers significant losses from false positives, yielding a net loss of USD 23.4M despite USD 15.3M in gross profit. Information Asymmetry is considerably more concentrated, generating USD 139.3M in gross profit but only USD 7.8M net, with activity overwhelmingly driven by the 2024 U.S. presidential election. Across both regimes, profits concentrate among a small number of accounts, while position size reflects capital commitment more strongly than predictive skill.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "q-fin.PM",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper benchmarks small language models (under 10B parameters, deployable on-premises) against classical and robust portfolio optimization methods, and uses prompt ablation sensitivity maps to probe how they make allocation decisions.",
-    "plain": "Investors often want to pick how to split money across stocks, but many powerful AI models run on outside company servers, which can be risky for sensitive financial data. This paper tests smaller AI language models that can run on a firm's own computers for this task. The authors report that these models did better than a standard textbook method on portfolios with few assets, and about as well as a strong modern method when there were more assets.",
-    "why": "It addresses a practical question for finance firms: whether models small enough to host privately can be useful for portfolio construction without sending data to third parties. The text does not show how robust these results are across markets or time periods, so the findings should be treated as preliminary. The authors also release their code, which lets others check the claims.",
+    "ai": true,
     "background": "- Portfolio optimization: choosing how much to invest in each asset to balance expected return against risk.\n- Markowitz mean-variance optimization: a classic 1950s method that balances average return against the variance (spread) of returns.\n- Wasserstein Distributionally Robust Optimization (DRO): a modern method that plans for a range of possible return scenarios rather than one estimate, to guard against bad assumptions.\n- Large language models (LLMs): AI systems trained on huge text collections; \"small\" versions here have fewer than 10 billion parameters (adjustable internal weights) and can run on modest hardware.\n- On-prem deployment: running software on an organization's own servers rather than a cloud provider's.\n- Prompt ablation sensitivity maps: a way of removing or altering parts of the input text to see which parts most influence the model's output.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper benchmarks small language models (under 10B parameters, deployable on-premises) against classical and robust portfolio optimization methods, and uses prompt ablation sensitivity maps to probe how they make allocation decisions.",
+    "plain": "Investors often want to pick how to split money across stocks, but many powerful AI models run on outside company servers, which can be risky for sensitive financial data. This paper tests smaller AI language models that can run on a firm's own computers for this task. The authors report that these models did better than a standard textbook method on portfolios with few assets, and about as well as a strong modern method when there were more assets.",
+    "why": "It addresses a practical question for finance firms: whether models small enough to host privately can be useful for portfolio construction without sending data to third parties. The text does not show how robust these results are across markets or time periods, so the findings should be treated as preliminary. The authors also release their code, which lets others check the claims."
    },
    "abstract": "We investigate the performance of Small Language Models (SLMs) (lightweight LLMs with less than 10B parameters) on the task of portfolio optimization to assess their feasibility for financial tasks that require on-prem deployment of models to ensure the security of sensitive data. We explore a number of SLM providers and sizes to compare the relative performance within SLMs. We find that SLMs can outperform a number of standard methods like Markowitz mean-variance optimization for small-scale problems with few assets, while performing comparably to state-of-the-art methods like Wasserstein Distributionally Robust Optimization (DRO) for scenarios with larger number of assets. We deep dive into the SLM's decision making using prompt ablation sensitivity maps to explain how SLMs perform portfolio optimization. We release our codebase on GitHub to invite others to replicate and extend our work.",
    "source": "arxiv"

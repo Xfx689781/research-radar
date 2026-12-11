@@ -1,7 +1,62 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16474",
+   "title": "Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor",
+   "url": "https://arxiv.org/abs/2612.16474",
+   "authors": [
+    "Michael D. Randle",
+    "Omar Concepci\\'on",
+    "Patrick Zellekens",
+    "Marti Cabre Crawford",
+    "Prateek Kaul",
+    "Ambrishkumar J. Devaiya",
+    "Jonas Buchhorn",
+    "Koji Ishibashi",
+    "Thomas Sch\\\"apers",
+    "Detlev Gr\\\"utzmacher",
+    "Norio Kumada",
+    "Dan Buca"
+   ],
+   "label": "arXiv:2612.16474v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Dilute carbon alloying of GeSn films produces negative longitudinal magnetoresistance and a planar Hall effect whose field, angle, temperature and composition dependence match chiral-anomaly transport reported in topological materials, though the paper does not establish the underlying topological band structure.",
+    "plain": "Chip-compatible semiconductors normally do not show the electrical signatures that appear in exotic \"topological\" metals and semimetals, which are hard to make and process. This paper reports that adding a small amount of carbon to germanium-tin films gives these signatures: the electrical resistance drops when a magnetic field is aligned with the current, and a related sideways voltage appears. The authors say these responses follow the same pattern seen in known topological materials.",
+    "why": "If confirmed, this would suggest a route to chiral-anomaly effects in a material compatible with the silicon-style CMOS manufacturing used in computing, which could matter for future electronics. The text itself says the microscopic theory is not yet worked out and the global topology of the material is unexplored, so the link to practical devices remains speculative.",
+    "background": "- CMOS: the standard silicon-based chip manufacturing process.\n- Chiral anomaly: a quantum effect in certain materials where electrons of opposite \"handedness\" transfer under parallel electric and magnetic fields, lowering electrical resistance.\n- Negative longitudinal magnetoresistance: resistance falling when the magnetic field runs parallel to the current; a hallmark of the chiral anomaly.\n- Planar Hall effect: a sideways voltage that depends on the angle between the magnetic field and current within a flat film.\n- Topological materials: solids whose electron band structure has protected features that give unusual transport.\n- GeSn: germanium-tin alloy, a group-IV semiconductor; carbon is added here in small (dilute) amounts.\n- Only the abstract-level text was provided; no device details, data values or error analyses were available.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Integration of chiral transport phenomena into the CMOS platform underlying modern computation has the potential to transform information processing. However, transport signatures associated with the chiral-anomaly have remained confined largely to low-symmetry, difficult to process materials and have been essentially unexplored in conventional CMOS-compatible semiconductors. Here we show that dilute carbon alloying drives the group-IV semiconductor germanium-tin (GeSn) into a distinct magnetotransport regime. Carbon-alloyed GeSn (CGeSn) films exhibit pronounced negative longitudinal magnetoresistance together with a robust planar Hall effect. The magnetic field, angular, temperature, and composition dependence of these responses follow the transport phenomenology of the chiral-anomaly and closely mirror that reported for established topological materials. Remarkably, these signatures emerge in a material whose global topological electronic structure is as of yet unexplored, revealing an unexpected transport regime beyond current theoretical descriptions of GeSn based alloys. The systematic evolution of this behavior with carbon incorporation demonstrates that material design approaches focused on dilute alloy engineering provide a powerful route to realizing chiral-anomaly transport signatures in conventional semiconductors. These results establish CGeSn as a CMOS-compatible platform for exploring emergent chiral transport phenomena and motivate the development of a microscopic theory capable of explaining their origin.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16008",
+   "title": "Large electrostrain ~ 1% in thin polycrystalline BaTiO3 piezoceramic without defect dipoles",
+   "url": "https://arxiv.org/abs/2612.16008",
+   "authors": [
+    "Getaw Abebe Tina",
+    "Gobinda Das Adhikary",
+    "Rajeev Ranjan"
+   ],
+   "label": "arXiv:2612.16008v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Thin polycrystalline BaTiO3 ceramics reach about 1% electrostrain without defect dipoles, with the effect attributed to reduced intergranular clamping at small thickness and a deterministic role for oxygen vacancies.",
+    "plain": "Some materials change shape slightly when an electric field is applied, and this is useful for tiny precise actuators. Recent reports claimed that lead-free ceramics can reach about 1% shape change only when chemical tweaks create certain charged defect pairs. This paper uses classic lead-free barium titanate as a test case and reports that about 1% shape change can occur without those defect pairs, when the ceramic is made thin enough.",
+    "why": "Lead-free alternatives to lead-based actuator materials are of practical interest, and the paper offers a design route (thickness and oxygen-vacancy control) for miniaturized multiaxial sensors and actuators. Its broader significance depends on whether the thickness-driven effect holds up across other materials and devices, which the text alone does not establish.",
+    "background": "- Electrostrain: the strain (fractional change in size or shape) produced by an applied electric field.\n- Ferroelectric: a material with a spontaneous electric polarization that can be flipped or reoriented by a field; switching domains (regions with uniform polarization) changes shape.\n- Polycrystalline ceramic: many small randomly oriented crystal grains; neighboring grains constrain each other (intergranular clamping).\n- Barium titanate (BaTiO3): a classic lead-free ferroelectric oxide.\n- Defect dipoles: pairs of charged point defects in the crystal that align with the field and are thought to boost strain.\n- Oxygen vacancies: missing oxygen atoms that form during high-temperature processing.\n- Thin-film/thickness effect: thinner samples have grains less confined in three directions, so they can switch more freely.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Ferroelectric materials exhibit electric field driven electric field driven phase change and/or reorientation of the ferroelectric-ferroelastic domains. The strain developed in this process makes them useful in the design of compact and energy efficient precision actuators. Recently claims have been made that certain types of chemical modifications which create defect dipoles in Pb-free oxide ferroelectrics can enable them exhibit very large electrostrain ~1% or higher. Using the classical Pb-free BaTiO3 as a model example, we demonstrate here that such large electrostrain can be achieved even without defect dipoles. We show that large electrostrain of ~1% or higher is rather enabled when the thickness is reduced to such an extent that a large fraction of the grains becomes less triaxially constrained and increase their domain switching capability. We also show that the often-ignored oxygen vacancies, formed inevitably during high temperature synthesis of such oxides, play a deterministic role in influencing the electrodeformation behaviour in such a thickness regime. Our results confirm that large electrostrain in Pb-free polycrystalline piezoceramics is primarily caused by the decrease in the intergranular clamping in small thickness regime and is not driven by defect dipoles (created deliberately through chemical modifications or formed unintentionally due to escape of lattice oxygen during the synthesis process). The understanding developed here regarding the control of the electrodeformation behaviour of Pb-free piezoceramics through the control of the thickness and oxygen vacancies can be used for the design and development of miniaturized monolithic multiaxial sensors/actuators",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14883",
    "title": "Microscopic Origin of Avoided Crossings and Tunable Spin Hall Response in Bilayer Altermagnet Ni2I4",
@@ -14,12 +69,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "First-principles and symmetry-constrained tight-binding study of bilayer Ni2I4 as a compensated A-type altermagnet, tracing its spin-split avoided crossings to interlayer hybridization and reporting a finite, Fermi-level-tunable spin Hall response with spin-orbit coupling.",
-    "plain": "Magnets usually have electron spins that line up in one direction, but some antiferromagnets have opposite spins arranged so that electron bands still split by spin even though the net magnetization cancels out. This paper studies a two-layer nickel iodide material (Ni2I4) that behaves this way. The authors combine computer calculations of the material's energy and electronic structure with a simplified model, and report that the spin-split band gaps come from electrons hopping between the two layers, and that the spin Hall response can be increased by changing the Fermi level (the energy cutoff that sets which electron states are filled).",
-    "why": "Altermagnets are a recently studied class of magnets that may allow spin-dependent electronic effects without a net magnetic field, which is of interest for spintronics. The text supports the specific findings about this material's band structure and tunability, but it does not show device performance or experimental confirmation, so its broader significance is still uncertain.",
+    "ai": true,
     "background": "- Antiferromagnet: a magnet whose neighboring atomic spins point in opposite directions, so the net magnetization is roughly zero.\n- Altermagnet: a class of compensated magnets in which electron bands are spin-split even without spin-orbit coupling, yet the net magnetization is zero.\n- Spin-orbit coupling (SOC): a relativistic interaction linking an electron's spin to its motion, needed for effects like the spin Hall response.\n- Spin Hall effect: a sideways flow of spin-up and spin-down electrons produced by an applied electric current; conductivity measures its strength.\n- Band structure and avoided crossings: electron energy levels plotted against momentum; when two bands would cross but instead repel, the gap at the crossing is an avoided crossing.\n- Tight-binding / Slater-Koster model: a simplified model in which electrons hop between atomic orbitals, with hopping strengths fitted to calculations.\n- Wannier functions: localized orbital-like functions built from the calculated electron states, used to compute properties such as conductivity.\n- Fermi level: the energy up to which electron states are filled; shifting it changes which states contribute to transport.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "First-principles and symmetry-constrained tight-binding study of bilayer Ni2I4 as a compensated A-type altermagnet, tracing its spin-split avoided crossings to interlayer hybridization and reporting a finite, Fermi-level-tunable spin Hall response with spin-orbit coupling.",
+    "plain": "Magnets usually have electron spins that line up in one direction, but some antiferromagnets have opposite spins arranged so that electron bands still split by spin even though the net magnetization cancels out. This paper studies a two-layer nickel iodide material (Ni2I4) that behaves this way. The authors combine computer calculations of the material's energy and electronic structure with a simplified model, and report that the spin-split band gaps come from electrons hopping between the two layers, and that the spin Hall response can be increased by changing the Fermi level (the energy cutoff that sets which electron states are filled).",
+    "why": "Altermagnets are a recently studied class of magnets that may allow spin-dependent electronic effects without a net magnetic field, which is of interest for spintronics. The text supports the specific findings about this material's band structure and tunability, but it does not show device performance or experimental confirmation, so its broader significance is still uncertain."
    },
    "abstract": "We investigate bilayer Ni2I4 as a compensated A-type altermagnet using first-principles calculations, spin-group symmetry analysis, and a symmetry-constrained multiorbital Slater-Koster model. First-principles total-energy calculations reveal that the A-type antiferromagnetic (AFM) configuration is energetically favored among the magnetic configurations considered. In the absence of spin-orbit coupling (SOC), the antiunitary spin-group operation TC2(110) enforces degeneracy along the Gamma-M diagonals of the Brillouin zone while allowing nonrelativistic spin splitting along Gamma-X and Gamma-Y. Along these spin-split directions, orbital-resolved first-principles calculations reveal avoided crossings involving hybridized Ni 3d_xy, 3d_xz, and 3d_yz states and I 5p_x and 5p_y states. A Slater-Koster model fitted to the Gamma-X dispersion reproduces the avoided crossings, while the corresponding Gamma-Y bands follow from symmetry without independent refitting. The avoided crossings originate from interlayer hybridization. Staggered exchange modifies the orbital character of the electronic states, producing different effective couplings and unequal gaps in the two spin channels. We verify the interlayer origin of the gaps by varying the interlayer hopping strength in the tight-binding model and the layer separation in first-principles calculations. Compression enhances the spin-resolved gaps, while increasing the layer separation suppresses them. With SOC, the relativistic magnetic symmetry forbids a net linear anomalous Hall response while allowing a finite spin Hall response. Wannier-based calculations show that the spin Hall conductivity sigma_xy is strongly enhanced upon lowering the Fermi level.",
    "source": "arxiv"
@@ -37,12 +92,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper presents DefectLevelDB, a curated database of 32,118 point-defect energy levels in 446 semiconductors, extracted from 1,256 papers with large language models and checked against sources for a 130-level sample.",
-    "plain": "Semiconductors, the materials inside computer chips and solar cells, often contain tiny flaws in their crystal structure that can give up or grab electric charge. Researchers have measured and calculated the energy levels of these flaws in many papers, but the numbers are hard to compare because each study uses different methods and conventions. The authors used AI language models to read the literature and pull out about 32,000 of these levels, recording for each one the reference points and method used, and they released the results as data files and a searchable website.",
-    "why": "A single, consistently organized collection of defect levels could help researchers compare calculated and measured values, match an experimental signal to candidate defects, and choose dopants. The text does not report how much these uses improve actual device work, and the accuracy of the AI-extracted records rests on a manual check of only 130 levels from 26 papers.",
+    "ai": true,
     "background": "- Point defect: a single atom missing, out of place, or swapped in a crystal lattice.\n- Defect level: an energy value, measured inside the band gap, at which a defect can gain or lose an electron.\n- Band gap: the energy window between the filled and empty electron bands of a semiconductor; levels are usually reported relative to these band edges.\n- Charge states: the electrical states a defect can take on, which affect how its energy level is defined.\n- Dopant: an impurity added on purpose to change a semiconductor's electrical behavior.\n- Large language model (LLM) extraction: using AI text models to read papers and pull out structured data; the paper reports both an initial extraction and independent re-reading by several models, with a manual spot check.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper presents DefectLevelDB, a curated database of 32,118 point-defect energy levels in 446 semiconductors, extracted from 1,256 papers with large language models and checked against sources for a 130-level sample.",
+    "plain": "Semiconductors, the materials inside computer chips and solar cells, often contain tiny flaws in their crystal structure that can give up or grab electric charge. Researchers have measured and calculated the energy levels of these flaws in many papers, but the numbers are hard to compare because each study uses different methods and conventions. The authors used AI language models to read the literature and pull out about 32,000 of these levels, recording for each one the reference points and method used, and they released the results as data files and a searchable website.",
+    "why": "A single, consistently organized collection of defect levels could help researchers compare calculated and measured values, match an experimental signal to candidate defects, and choose dopants. The text does not report how much these uses improve actual device work, and the accuracy of the AI-extracted records rests on a manual check of only 130 levels from 26 papers."
    },
    "abstract": "Point defects can supply charge carriers or trap them in semiconductors. However, published defect levels are difficult to compare because studies use different calculation methods, band gaps, energy references, and defect labels. Here, we present \\texttt{DefectLevelDB}, a database of 32,118 defect levels from 1,256 papers for 446 semiconductors, including 1,712 experimental levels. Each record links the reported energy to its reference band edge, band gap, calculation or measurement method, charge states, and the passage or table cell of the source from which it was read. We used Opus~5.0 to collect the levels from papers and published datasets, and four additional models, GPT Sol~6.1, Opus~5.5, Muse Spark~1.3, and Fable~5.2, to read every source again without seeing the stored values. A manual check of 130 levels named in 26 papers compared each record with its source. The records are released as data files and a searchable website for comparing calculated and measured levels, finding candidate defects for an experimental signal, and selecting dopants.",
    "source": "arxiv"

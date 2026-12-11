@@ -1,7 +1,51 @@
 {
  "slug": "pde",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15869",
+   "title": "Global Well-Posedness for the Quintic Neumann Wave Equation in the 3D Friedlander Model",
+   "url": "https://arxiv.org/abs/2612.15869",
+   "authors": [
+    "Len Meas"
+   ],
+   "label": "arXiv:2612.15869v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proves global-in-time well-posedness in the energy space for the defocusing energy-critical quintic wave equation with Neumann boundary conditions on the 3D Friedlander cylindrical model domain, using dispersive/Strichartz estimates, Neumann elliptic regularity, localized Morawetz multipliers, and boundary trace estimates.",
+    "plain": "This is about how a wave, such as a ripple or vibration, moves inside a region with a curved, cylinder-like wall, where the wall reflects it without letting anything leak out. The authors show that, for a particular nonlinear wave equation in this setting, solutions with finite energy exist and stay well-behaved for all time rather than blowing up. They do this by combining several estimates from analysis, including ones that control how waves spread and how they behave at the boundary.",
+    "why": "Global existence results for nonlinear waves at the critical energy level are technically hard, and extending them to domains with boundaries tests how far the existing tools reach. The text does not discuss applications, so any wider connection is uncertain; the work is best seen as a contribution to the mathematical theory of wave equations on curved domains.",
+    "background": "- Wave equation: a rule describing how vibrations or disturbances spread over time.\n- Nonlinear wave equation: the wave's behavior feeds back on itself, so the rule includes a power term (here, a quintic, fifth-power term).\n- Well-posedness: solutions exist, are unique, and depend continuously on the starting data.\n- Energy space: the class of starting conditions with finite energy, which is the natural setting for the problem.\n- Energy-critical: the nonlinearity is at the borderline where energy alone controls the solution; this is what makes the global result delicate.\n- Defocusing: the nonlinear term tends to spread waves out rather than concentrate them, which helps prevent blow-up.\n- Neumann boundary condition: the rate of change perpendicular to the wall is set to zero, so the wall reflects rather than absorbs.\n- Friedlander model: a standard test domain, a half-space with a cylindrical-type geometry in the x, y, z coordinates.\n- Strichartz estimates and Morawetz multipliers: standard analytic tools that bound how waves disperse and how their energy moves in space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We establish global-in-time well-posedness in the energy space $\\mathcal{H}^1_N(\\Omega) \\times L^2(\\Omega)$ for the defocusing energy-critical quintic nonlinear wave equation with homogeneous Neumann boundary conditions in the three-dimensional Friedlander cylindrical model $\\Omega = \\big\\{ \\mathbf{x} = (x, y, z) \\in \\mathbb{R}^3 : x \\geq 0, \\; (y, z) \\in \\mathbb{R}^2 \\big\\}$ equipped with $\\Delta = \\partial_x^2 + (1+x)\\partial_y^2 + \\partial_z^2$, which serves as the canonical normal form for cylindrical convex boundaries. The proof combines sharp dispersive and Strichartz estimates without loss of derivatives \\cite{Meas2026Neumann}, $L^p$ Neumann elliptic regularity, localized Morawetz multiplier arguments, and boundary trace estimates adapted from Burq, Lebeau, and Planchon \\cite{BLP2008} and Burq and Planchon \\cite{BP2009}.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16117",
+   "title": "Direct proofs of Harnack inequalities for elliptic and parabolic equations in double divergence form",
+   "url": "https://arxiv.org/abs/2612.16117",
+   "authors": [
+    "Hongjie Dong",
+    "Seick Kim",
+    "Sungjin Lee"
+   ],
+   "label": "arXiv:2612.16117v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper gives direct, compactness-free proofs of Harnack inequalities and Gaussian bounds for nonnegative solutions of elliptic and parabolic equations in double divergence form with Dini mean oscillation coefficients, and shows the L^1 Dini condition is strictly weaker than its L^p counterpart.",
+    "plain": "This is about mathematical equations that describe how quantities such as heat or concentration spread out and smooth over space and time. The Harnack inequality says that a positive solution cannot vary too wildly from one nearby point to another. The authors prove these results with more direct arguments that avoid some heavier machinery, and they give alternative proofs of Gaussian bounds, which describe how a spreading source looks over time.",
+    "why": "Harnack inequalities are foundational tools in the theory of partial differential equations, so simpler proofs can make the theory easier to use and extend. The text also reports a counterexample separating two versions of a regularity condition, which clarifies how weak the assumptions can be; the broader impact beyond this area is not stated in the text.",
+    "background": "- Partial differential equations (PDEs): equations relating a function to its rates of change in space and time.\n- Elliptic vs. parabolic equations: elliptic ones describe steady states (no time), parabolic ones describe evolution such as heat flow.\n- Double divergence form: a specific structured way of writing the equation's operator.\n- Nonnegative solution: a solution that never takes negative values.\n- Harnack inequality: a bound saying positive solutions are comparable at nearby points.\n- Dini mean oscillation: a mild regularity condition on how much the coefficients vary locally, weaker than continuity.\n- Fundamental solution: the basic solution produced by a point source; Gaussian bounds control its size.\n- Compactness argument: a proof technique using limits of sequences of functions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We give direct proofs of the Harnack inequalities for nonnegative solutions of elliptic and parabolic equations in double divergence form without relying on the theory of normalized adjoint solutions or compactness arguments. The coefficients are assumed to have Dini mean oscillation, only in the spatial variables in the parabolic case. We also give alternative proofs of Gaussian bounds for the fundamental solution. The proof of the upper bound uses only an exponential decay estimate and the semigroup property and applies equally to systems. We also construct a counterexample showing that the $L^1$ Dini mean oscillation condition is strictly weaker than its $L^p$ counterpart for every $p>1$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.15092",
    "title": "Gradient Flows and Evolution Variational Inequalities in Metric Spaces. II: Variational Convergence",
@@ -14,12 +58,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper studies when gradient flows defined by Evolution Variational Inequalities in complete metric spaces remain stable under Gamma-convergence perturbations of the driving functional, extending the Hilbert-space theory of Crandall, Liggett, Bénilan, Pazy and Attouch.",
-    "plain": "The paper is about how a process that moves steadily downhill on a landscape (a \"gradient flow\") behaves when the landscape itself is slightly changed, in a very general setting where points can be any objects with a notion of distance. The authors give several equivalent conditions under which the new flows converge to the flow for the limit landscape, and they show that the limit flow exists under suitable assumptions. They also include an example showing that one of the required conditions cannot be dropped.",
-    "why": "Gradient flows are a common tool for describing diffusion and evolution equations, so stability results of this kind matter for approximating hard equations by simpler ones. The text applies the results to nonlinear diffusion on Riemannian manifolds and to a generalization of a result of Sturm on RCD(K,∞) spaces, but the wider reach of these methods beyond these settings is not stated in the text.",
+    "ai": true,
     "background": "- A gradient flow: a curve of points that continuously decreases a given energy, the metric analogue of rolling downhill.\n- Metric space: a set with a distance function, with no need for coordinates or a linear structure.\n- Gamma-convergence: a notion of convergence for functionals (energies) that preserves minimizers in the limit.\n- Evolution Variational Inequality (EVI): an inequality characterizing gradient flows in metric spaces, with a parameter λ related to convexity.\n- Moreau-Yosida regularization: a smoothed approximation of a functional, used to study its flows.\n- Slope (metric slope): a measure of how steeply the energy decreases at a point.\n- Riemannian manifold and RCD(K,∞) spaces: curved geometric spaces with lower Ricci curvature bounds in a synthetic sense.\n- This is the second part of a series; the first paper is needed for full context.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies when gradient flows defined by Evolution Variational Inequalities in complete metric spaces remain stable under Gamma-convergence perturbations of the driving functional, extending the Hilbert-space theory of Crandall, Liggett, Bénilan, Pazy and Attouch.",
+    "plain": "The paper is about how a process that moves steadily downhill on a landscape (a \"gradient flow\") behaves when the landscape itself is slightly changed, in a very general setting where points can be any objects with a notion of distance. The authors give several equivalent conditions under which the new flows converge to the flow for the limit landscape, and they show that the limit flow exists under suitable assumptions. They also include an example showing that one of the required conditions cannot be dropped.",
+    "why": "Gradient flows are a common tool for describing diffusion and evolution equations, so stability results of this kind matter for approximating hard equations by simpler ones. The text applies the results to nonlinear diffusion on Riemannian manifolds and to a generalization of a result of Sturm on RCD(K,∞) spaces, but the wider reach of these methods beyond these settings is not stated in the text."
    },
    "abstract": "We study the stability of gradient flows in a (complete) metric space $(X,\\mathsf{d})$ characterized by Evolution Variational Inequalities ($\\mathrm{EVI}_\\lambda$) with respect to $\\Gamma$-convergence perturbations of the generating functional, developing a metric counterpart of the classical theory of Crandall, Liggett, B\\'enilan, Pazy and Attouch in Hilbert spaces. This is the second of a series of papers devoted to a thorough analysis of $\\mathrm{EVI}_\\lambda$-gradient flows in abstract metric spaces. Our main results are threefold. First, we characterize the $\\Gamma$-$\\limsup$ inequality for the metric slopes of a $\\Gamma$-converging sequence of functionals in terms of the convergence of generalized Moreau-Yosida regularizations. Second, for a sequence of functionals all generating $\\mathrm{EVI}_\\lambda$-gradient flows, we identify four equivalent conditions for the convergence of the approximating flows to the limit flow, involving pointwise convergence of semigroups, convergence of Moreau-Yosida regularizations, the $\\Gamma$-$\\limsup$ inequality for the slopes and an asymptotic comparison of the energies along the flows for small times. Third, we prove that the $\\mathrm{EVI}_\\lambda$-gradient flow of the limit functional exists as a consequence of the existence of the approximating flows, under the $\\Gamma$-$\\limsup$ inequality for the slopes complemented by approximate $\\lambda$-convexity of the limit functional. No coercivity assumption is required, and no weak topology needs to be available. An explicit example shows that the $\\Gamma$-$\\limsup$ inequality for the slopes cannot be dropped. Applications include nonincreasing sequences, Mosco-convergent sequences, nonlinear diffusion equations on Riemannian manifolds and a generalization of a result of Sturm on $\\mathrm{EVI}_\\lambda$-gradient flows on $\\mathrm{RCD}(K,\\infty)$ spaces without local compactness assumptions.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves that blow-ups of the optimal partition problem at tetrahedral (T-junction) points in three dimensions are unique, and deduces that the free boundary near such points is a C^{1,α} deformation of the tetrahedral cone, with a partial extension to higher dimensions.",
-    "plain": "The paper studies how several regions meet when a space is divided up as efficiently as possible, such as soap films or cell boundaries. It looks at special points where three boundary walls meet in a tetrahedral, pyramid-like arrangement. The authors show that the shape of the boundary near such a point is well behaved and smooth enough to be described as a gently bent version of the ideal tetrahedral corner.",
-    "why": "The result gives a precise local description of singular points in an optimal partition problem, which is a known difficulty in this area. The text does not say how far the method extends beyond this setting, so its wider connections are uncertain.",
+    "ai": true,
     "background": "- Optimal partition problem: dividing a space into regions that minimise total interface length or surface area, subject to constraints.\n- Free boundary: the unknown dividing surface between regions, whose shape is part of the answer.\n- Blow-up: zooming in very closely on a point to see the simplest shape the boundary looks like at that scale.\n- Tetrahedral cone: the corner shape of a regular tetrahedron (pyramid) with its vertex at the point, the local pattern of three walls meeting at equal angles.\n- C^{1,α} regularity: the boundary has a continuous tangent direction that varies in a controlled, Hölder-continuous way, which is smoother than merely continuous but less than fully smooth.\n- Uniqueness of blow-ups: at a singular point, there is only one possible limiting cone shape, which is what allows a precise local description.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that blow-ups of the optimal partition problem at tetrahedral (T-junction) points in three dimensions are unique, and deduces that the free boundary near such points is a C^{1,α} deformation of the tetrahedral cone, with a partial extension to higher dimensions.",
+    "plain": "The paper studies how several regions meet when a space is divided up as efficiently as possible, such as soap films or cell boundaries. It looks at special points where three boundary walls meet in a tetrahedral, pyramid-like arrangement. The authors show that the shape of the boundary near such a point is well behaved and smooth enough to be described as a gently bent version of the ideal tetrahedral corner.",
+    "why": "The result gives a precise local description of singular points in an optimal partition problem, which is a known difficulty in this area. The text does not say how far the method extends beyond this setting, so its wider connections are uncertain."
    },
    "abstract": "We prove uniqueness of blow-ups for the optimal partition problem in three dimensions at tetrahedral junctions ($T$-junctions), that is, at points where one blow-up has tetrahedral symmetry. We then deduce that, near each such point, the free boundary is a $C^{1,\\alpha}$ deformation of the tetrahedral cone. We also consider points in higher dimensions with a cylindrical tetrahedral blow-up.",
    "source": "arxiv"

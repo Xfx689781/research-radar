@@ -1,7 +1,78 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.771854",
+   "title": "PIP3-mediated relief of autoinhibition licenses PDK1 autoactivation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771854v1",
+   "authors": [
+    "Piëch, L.",
+    "Antonioli, S.",
+    "De Guzman, L. I.",
+    "Winkler, A.",
+    "Leonard, T. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.771854 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "This paper proposes a structural model in which the PH domain of PDK1 autoinhibits its kinase domain, and shows that PIP3 lipid binding relieves this inhibition, freeing the PH-kinase linker to drive dimerization, membrane engagement, and autophosphorylation of PDK1.",
+    "plain": "Cells use a messenger fat molecule called PIP3 to switch on an enzyme named PDK1, which then helps relay growth signals. The authors propose that in its resting state PDK1 folds so that one of its own parts blocks its active site, and that PIP3 pulls this part away. They report that a few single-point changes break the blocking contact, and that in test-tube experiments on lipid discs, self-activation of PDK1 depended on PIP3.",
+    "why": "PDK1 is often called a master regulator of growth-signalling kinases, yet the text notes it is still debated how its own activity is controlled. The work offers a mechanistic framework and a structural basis that the authors suggest could guide more specific allosteric inhibitors; the therapeutic value is their suggestion, not something tested here.",
+    "background": "- Kinases are enzymes that attach phosphate groups to other proteins, acting as on/off switches in signalling.\n- PDK1 is a kinase in the PI3K pathway, which controls cell growth and division.\n- PIP3 (phosphatidylinositol-3,4,5-trisphosphate) is a lipid on the inner surface of the cell membrane that acts as a docking signal.\n- PH domain: a small protein module that often binds membrane lipids.\n- Autoinhibition: a protein's own domain blocks its active site until a signal removes the block.\n- Autophosphorylation: an enzyme phosphorylating itself; dimerization means two copies pairing up.\n- Allosteric inhibitor: a drug that binds away from the active site to change enzyme activity.\n- Nanodiscs: small synthetic lipid bilayer patches used to study membrane proteins in a test tube.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "3-phosphoinositide-dependent kinase 1 (PDK1) is a key signal transducer in the PI3K pathway, which regulates cellular growth and proliferation. Despite its designation as a master kinase that regulates several downstream effector kinases, it remains controversial how PDK1 activity itself is regulated. In this study, we elucidate how phosphatidylinositol-3,4,5-trisphosphate (PIP3) drives kinase activation by relieving PDK1 autoinhibition. We present a structural model of the autoinhibited conformation in which the Pleckstrin homology (PH) domain inhibits the kinase domain and demonstrate that single point mutations are sufficient to disrupt the inhibitory interface. We establish a direct mechanistic link between relief of autoinhibition and activation of PDK1 via dual, but mutually exclusive roles of the PH-kinase interdomain linker. Relief of autoinhibition liberates the linker from its autoinhibitory conformation, thereby promoting dimerization and activation of PDK1. We demonstrate that the autoinhibited conformation is sterically incompatible with membrane engagement, establishing a direct link between PIP3 binding and PDK1 activation. In vitro reconstitution of PDK1 activation on lipid nanodiscs demonstrates that autophosphorylation is strictly dependent on PIP3. In cells, we show that autoinhibited PDK1 is primarily cytoplasmic, while a constitutively active point mutant is localized to the plasma membrane. Our findings establish a mechanistic framework for the activation of PDK1 by PIP3 and provide a structural foundation for the development of more specific allosteric inhibitors with both chemical biology and therapeutic potential.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.06.771785",
+   "title": "Local Destabilization Yields Substrate-Specific Alterations in Disease Variants of Human Glutamine Synthetase",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771785v1",
+   "authors": [
+    "Mejia, E.",
+    "Tecson, M. C. B.",
+    "Martinez, K.",
+    "Leyva Roman, R.",
+    "Bazan, N.",
+    "Gurung, L.",
+    "Yamamura, H.",
+    "Trinh, A.",
+    "Bhattacharya, A.",
+    "Leung, R.",
+    "Jacobs, R.",
+    "Arada, A.",
+    "Bautista, A. A.",
+    "Bakhit, R. J.",
+    "Bovell, T. N.",
+    "Gutierrez, N. Y.",
+    "Money, S. A.",
+    "Nguyen, J.",
+    "Robles, V.",
+    "Rosello-Duenas, K. C.",
+    "To, A. K. H.",
+    "Vasquez-Portillo, E. S.",
+    "Zaghoul, H. W.",
+    "Thompson, E.",
+    "Carroll, E. C.",
+    "Greene, E. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.06.771785 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Cryo-EM structures and kinetics of four disease-linked variants at R324 and R341 in human glutamine synthetase show that each raises the Michaelis constant for one specific substrate through local, state-specific disorder rather than global destabilization.",
+    "plain": "Some inherited mutations in glutamine synthetase, an enzyme that makes glutamine and helps the body clear ammonia, cause severe and often fatal disease. The authors looked at four such mutations and found the enzyme still works fairly well overall, but each one makes it bind one particular ingredient much more weakly. Using matched 3D molecular snapshots taken at several stages of the reaction, they traced this weakening to small, localized floppy regions near where that ingredient docks.",
+    "why": "It suggests that disease-causing mutations in large enzymes can act by disturbing one step of the reaction cycle rather than by unfolding the whole protein, which may matter for how such variants are understood or treated. The text does not report clinical outcomes or treatments, so any link to therapy is speculative.",
+    "background": "Enzymes are protein catalysts that speed up chemical reactions; they bind specific ingredients called substrates. KM (Michaelis constant) is a measure of how tightly an enzyme grabs its substrate; a higher KM means weaker binding. kcat measures how fast the enzyme turns over once substrate is bound. Glutamine synthetase assembles into a ring of ten subunits (a decamer) and combines glutamate with ammonia to make glutamine. Cryo-electron microscopy (cryo-EM) freezes molecules and images them to build near-atomic 3D structures. Differential scanning fluorimetry measures how much heat it takes to unfold a protein. Arginine (R) residues at positions 324 and 341 are the mutated sites.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Disease-associated variants of essential enzymes diminish, but do not eliminate, activity, making them natural probes of how sequence shapes the conformational landscape that governs catalysis. Human glutamine synthetase (GS), the sole enzyme of de novo glutamine synthesis and a major route of ammonia detoxification, carries pathogenic variants that cause severe, often fatal, disease. Here, we combined steady-state kinetics, differential scanning fluorimetry, and matched cryo-electron microscopy (cryo-EM) structures of apo, turnover, and transition-state complexes between 2.2 - 2.8 [A] resolution to define how four variants at R324 and R341 impair GS. All variants assembled into decameric complexes with kcat values within 3.3-fold of wild-type and displayed only modest changes in thermal stability;yet, each mutation raised the KM for a specific substrate by up to 36-fold. The R341C variant led to disorder in Helix8, the substrate-gating E-flap, and adjacent regions, which form the glutamate binding site, in the apo and turnover states, but, adopted a wild-type-like transition state, accounting for its 28-fold increase in KM,Glu with unimpaired kcat. R324C instead largely preserved wild-type-like apo ground state but induced heterogeneity in the {beta}-grasp loop covering the ammonia binding site specifically in the transition state, consistent with its 36-fold increase in KM,NH4+. Additionally, R324C partially dissociated the decamer into constituent pentamers. These results show that these pathogenic GS variants act through local, state-specific structural disorder rather than global destabilization, and they illustrate how matched, multi-state cryo-EM datasets can resolve the local conformational changes that underlie disease in large enzymes.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.06.771704",
    "title": "Measuring Spatially Resolved Metabolic Enzyme Activity in Reproductive Tissues",
@@ -16,12 +87,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A low-cost histochemical protocol that stains unfixed reproductive tissue sections with nitroblue tetrazolium to map oxidoreductase enzyme activity (demonstrated with lactate dehydrogenase and succinate dehydrogenase) alongside fluorescent cell labels, with image-based quantification.",
-    "plain": "Cells in reproductive tissues work at different metabolic rates depending on where they sit in the tissue. This paper describes a simple staining method that shows where enzymes are actually active in thin slices of unfixed tissue, rather than only measuring how much of each enzyme is present. The authors tested it on mouse testis, comparing regions of sperm-producing tissue and mice lacking a testis-specific lactate dehydrogenase enzyme.",
-    "why": "Most tools either break tissue apart or measure enzyme amounts, which can miss what the enzymes are doing in place. The method is presented as a cheap complement to spatial omics, aimed at generating hypotheses about metabolic organization; the text does not show how well it performs against other methods, so its wider value is not established here.",
+    "ai": true,
     "background": "- Metabolism: cells convert sugars and fuels into energy using enzymes.\n- Oxidoreductase enzymes: enzymes that move electrons between molecules; lactate dehydrogenase (LDH) and succinate dehydrogenase (SDH) are examples.\n- Histochemistry: staining thin tissue slices so activity can be seen under a microscope.\n- Nitroblue tetrazolium (NBT): a colourless dye that turns into an insoluble dark purple deposit (formazan) when enzymes reduce it, marking where activity occurs.\n- Fluorescent co-labelling: extra dyes that show cell structures so the activity can be assigned to specific cell types or compartments.\n- Spermatogenesis: the process by which sperm are produced in the testis, organised into stages.\n- Cryopreservation: freezing tissue to preserve it for sectioning.\n- Knockout mice: animals lacking a specific gene, here LDHC, used to test the enzyme's role.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A low-cost histochemical protocol that stains unfixed reproductive tissue sections with nitroblue tetrazolium to map oxidoreductase enzyme activity (demonstrated with lactate dehydrogenase and succinate dehydrogenase) alongside fluorescent cell labels, with image-based quantification.",
+    "plain": "Cells in reproductive tissues work at different metabolic rates depending on where they sit in the tissue. This paper describes a simple staining method that shows where enzymes are actually active in thin slices of unfixed tissue, rather than only measuring how much of each enzyme is present. The authors tested it on mouse testis, comparing regions of sperm-producing tissue and mice lacking a testis-specific lactate dehydrogenase enzyme.",
+    "why": "Most tools either break tissue apart or measure enzyme amounts, which can miss what the enzymes are doing in place. The method is presented as a cheap complement to spatial omics, aimed at generating hypotheses about metabolic organization; the text does not show how well it performs against other methods, so its wider value is not established here."
    },
    "abstract": "Reproductive tissues are metabolically heterogeneous, comprising distinct cell populations with physiological states that depend on their spatial organization and interactions with neighboring cells. Current methods for studying cellular metabolism often require tissue dissociation or rely on molecular abundance measurements rather than biochemical activity. Here, we describe a straightforward, low-cost, adaptable histochemical method for spatially resolving oxidoreductase enzyme activity in unfixed reproductive tissues. The method couples substrate-dependent reduction of nitroblue tetrazolium to insoluble formazan with fluorescent co-labeling of cellular or subcellular structures, enabling spatial segmentation and relative quantification of enzyme activity. We describe procedures for cryopreservation of delicate reproductive tissues, endpoint and time-series activity assays, and computational image analysis. Using lactate dehydrogenase (LDH) activity in the mouse seminiferous epithelium as a proof of concept, we demonstrate spatial differences in enzyme activity across spermatogenic compartments and epithelial stages, as well as genotype-associated differences in activity in mice lacking testis-specific lactate dehydrogenase C (LDHC). The method can be readily tailored to investigate alternative oxidoreductase reactions by choosing specific reaction substrates and cofactors. The method's adaptability is demonstrated using succinate dehydrogenase activity staining. This relatively low-cost and straightforward approach provides a practical complement to spatial omics technologies for generating and testing hypotheses concerning the functional metabolic organization of reproductive tissues.",
    "source": "biorxiv"
@@ -82,12 +153,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Deep learning-designed compact binders that target the aggregation-prone VQIINK and VQIVYK motifs of tau show nanomolar affinity, inhibit and reverse tau fibril formation in vitro, and reduce tau in cell models when built into degradation-tagging constructs.",
-    "plain": "Tau is a protein that clumps into tangled fibers inside brain cells in Alzheimer's disease and related conditions. The authors used AI-based protein design to build small molecules, made of protein, that grab onto two short stretches of tau that drive this clumping. In lab and cell experiments, these binders slowed fiber formation, helped break up existing fibers, and when attached to a tag that marks proteins for destruction, led to substantial removal of tau.",
-    "why": "Tau has been hard to drug because it lacks a stable shape, so designing binders that work against its aggregation core is a notable step if it holds up. The text reports only in vitro and cell-model work plus a limited mRNA delivery result, so whether this applies to living brains or patients is not shown here.",
+    "ai": true,
     "background": "- Tau: a brain protein that normally stabilizes internal cell tracks but can misfold and clump into fibers in Alzheimer's and other tauopathies.\n- Hexapeptide motifs: short six-amino-acid sequences within tau that seed aggregation.\n- Intrinsically disordered protein: one without a fixed 3D shape, making it hard for drugs to bind selectively.\n- Binder affinity (nM): how tightly a molecule grips its target; lower nanomolar numbers mean tighter binding.\n- Substoichiometric: working at less than one binder per tau molecule.\n- bioPROTAC: a designed protein that links a target to the cell's garbage-disposal machinery to remove it.\n- mRNA/lipid nanoparticles: a delivery method that gets genetic instructions into cells so they make the binder themselves.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Deep learning-designed compact binders that target the aggregation-prone VQIINK and VQIVYK motifs of tau show nanomolar affinity, inhibit and reverse tau fibril formation in vitro, and reduce tau in cell models when built into degradation-tagging constructs.",
+    "plain": "Tau is a protein that clumps into tangled fibers inside brain cells in Alzheimer's disease and related conditions. The authors used AI-based protein design to build small molecules, made of protein, that grab onto two short stretches of tau that drive this clumping. In lab and cell experiments, these binders slowed fiber formation, helped break up existing fibers, and when attached to a tag that marks proteins for destruction, led to substantial removal of tau.",
+    "why": "Tau has been hard to drug because it lacks a stable shape, so designing binders that work against its aggregation core is a notable step if it holds up. The text reports only in vitro and cell-model work plus a limited mRNA delivery result, so whether this applies to living brains or patients is not shown here."
    },
    "abstract": "Tau aggregation, a hallmark of Alzheimer's disease and other tauopathies, is driven by two short hexapeptide motifs, VQIINK and VQIVYK, within the microtubule-binding repeat domain. The intrinsic disorder of tau has made high-affinity selective targeting exceptionally difficult. Using deep learning-based protein design, we created compact binders that engage these sequence motifs with affinities ranging from 4 to 65 nM. The designs bind both monomeric tau and mature fibrils, potently inhibit tau fibril formation at substoichiometric ratios and promote disassembly of preformed fibrils in vitro. In cell models, the designs block fibril formation, and when engineered into bioPROTACs, lead to substantial tau clearance. Lipid nanoparticle delivery of binder-encoding mRNA showed reduction of phosphorylated tau in solution. These results establish de novo design as a programmable strategy for targeting the tau aggregation core and provide a foundation for developing next-generation therapeutics across the spectrum of tauopathies.",
    "source": "biorxiv"

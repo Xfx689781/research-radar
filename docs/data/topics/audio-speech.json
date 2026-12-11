@@ -1,7 +1,55 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.17066",
+   "title": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",
+   "url": "https://arxiv.org/abs/2612.17066",
+   "authors": [
+    "Yushi Wang",
+    "Xiaobin Rong",
+    "Zeyan Song",
+    "Jun Gao",
+    "Jing Lu"
+   ],
+   "label": "arXiv:2612.17066v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "FAME adapts pretrained speech foundation models for target-speaker ASR by prepending enrollment speech frames to mixture frames so that existing self-attention layers handle cross-sequence interaction, with no new parameters, and compares HuBERT, WavLM, Whisper and AuT backbones on LibriMix-style and meeting data.",
+    "plain": "This paper is about transcribing one specific person's speech when several people talk at once. The system is given a short sample of that person's voice (the \"enrollment\") and tries to write down only what they said from the mixed recording. The authors found that WavLM, a speech model trained mostly on sound rather than text, did better than the other models they tried, including Whisper, and that their method reached a low word error rate on simulated mixtures.",
+    "why": "Picking out one voice in a crowded room is a practical problem for meeting transcription and voice assistants, so the work is relevant to that area. The text suggests that the choice of pretrained backbone matters more than elaborate conditioning add-ons, but the evidence is limited to the datasets named, and results on real meetings are described only as competitive.",
+    "background": "- Speech foundation model: a large neural network pretrained on lots of unlabeled or transcribed audio, then reused for specific tasks.\n- Target-speaker ASR: speech recognition that transcribes only a chosen speaker, using a sample of their voice as a guide.\n- Enrollment: the short reference recording of the target speaker.\n- Self-attention: a mechanism that lets each part of an input sequence look at every other part; here it is reused to let enrollment and mixture audio interact.\n- Frozen LLM decoder: a large language model whose weights are kept fixed while it turns the audio representation into text.\n- Word error rate (WER): share of words transcribed incorrectly; speaker error rate (SER) is the paper's added measure of picking the wrong speaker.\n- Probing vs. adaptation: probing tests a frozen model's features directly; adaptation updates the model for the task.\n- Datasets: LibriMix and LibriSpeechMix are simulated overlapping-speech corpora; AMI-SDM and NOTSOFAR-1 are real meeting recordings.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Target-speaker automatic speech recognition (TS-ASR) requires a model to identify a designated speaker and recognize their speech within an acoustic mixture. Adapting speech foundation models (SFMs) for TS-ASR has largely focused on designing intricate conditioning modules, while overlooking a fundamental question: what makes a pretrained SFM inherently suitable for TS-ASR? To investigate this, we propose FAME (Foundation model Adaptation for Enrollment-Mixture Encoding), a straightforward and effective framework for adapting an SFM to produce target-speaker-conditioned representations for transcription by a frozen large language model decoder. Its core mechanism, Prefix-based Enrollment-Mixture Attention (PEMA), prepends enrollment frames to mixture frames and repurposes the pretrained self-attention layers for bidirectional cross-sequence interaction, leveraging pretrained speech modeling capabilities without introducing any new parameters. We systematically compare four speech foundation models across acoustically self-supervised (HuBERT, WavLM) and text-supervised (Whisper, AuT) paradigms. Notably, WavLM consistently outperforms the other backbones--including Whisper--under different conditioning methods. Probing and adaptation experiments further show that frozen representations perform poorly, highlighting the importance of adapting pretrained speech modeling capabilities to the target task. We also introduce a transcript-based speaker error rate (SER) to complement word error rate (WER) in assessing target-speaker selection. On LibriMix and LibriSpeechMix, FAME-WavLM achieves an overall WER of 4.64% and SER of 0.45%, with the lowest WER across all six test conditions among the evaluated systems. Further evaluation on AMI-SDM and NOTSOFAR-1 demonstrates competitive performance on real-world meeting transcription.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16446",
+   "title": "MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration",
+   "url": "https://arxiv.org/abs/2612.16446",
+   "authors": [
+    "Wataru Nakata",
+    "Yuki Saito",
+    "Hiroshi Saruwatari"
+   ],
+   "label": "arXiv:2612.16446v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "MT-Sidon extends a speech restoration model with speaker-activity guidance from a diarization model and speaker kernels, so it can extract and restore one speaker's track per pass from monaural multi-speaker recordings.",
+    "plain": "Recordings of real conversations often mix several voices, are noisy or degraded, and do not say how many people are talking. Spoken dialogue systems need clean audio for each person separately, and getting that is hard. The paper proposes MT-Sidon, which uses a model that estimates when each speaker is active to pull out and clean up one speaker's voice at a time.",
+    "why": "Clean per-speaker audio is a practical bottleneck for training conversational voice systems, so a tool that works on messy, unknown-speaker-count recordings could be useful. The text reports competitive results on single-speaker restoration and improved results on extraction from multi-speaker conversations, but gives no detailed figures in the summary, so the size of the gain is unclear.</please>\n<parameter name=\"background\">- Speech separation: splitting a mixed recording into one track per speaker.\n- Speech restoration: cleaning up degraded audio (noise, reverberation, compression) so it sounds clear.\n- Diarization: a model that works out who is speaking when, without knowing identities.\n- Target speech extraction: pulling out one chosen speaker's voice from a mixture.\n- Monaural audio: a single-channel recording, with no separate microphones to help.\n- Spoken dialogue models: AI systems that talk with people by voice.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Spoken dialogue models need clean per-speaker audio. Collecting such data from in-the-wild monaural audio is challenging. This is because not only is the speech degraded, but the number of speakers is also often unknown. To acquire per-speaker clean audio from such recordings, we need a separation and restoration model that is robust to in-the-wild recordings with an unknown number of speakers. To this end, we propose MT-Sidon. MT-Sidon extends the speech restoration model Sidon to speaker-activity-guided joint target speech extraction and restoration, with the speaker activity estimated by a diarization model. To achieve this, we use speaker kernels that condition the restoration model on the estimated activity to restore one speaker's track per forward pass. We evaluated MT-Sidon on tasks ranging from single-speaker restoration to speech extraction from multi-speaker conversations. The results show competitive performance on single-speaker restoration and improved performance on speech extraction from multi-speaker conversations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.13859",
    "title": "A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels",
@@ -16,12 +64,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A systematic benchmark of TDT and RNN-Transducer speech recognizers, adapted with LoRA or full fine-tuning and multi-task learning over etiology and severity, on the Speech Accessibility Project dataset, with error analysis across five dysarthria etiologies and severity levels.",
-    "plain": "Automatic speech recognition, the technology behind voice assistants and captioning, works well for typical speech but often fails for people whose speech is slurred or hard to understand because of neurological or motor conditions. This paper studies how well such systems can be adapted to that kind of speech, using recordings from people with ALS, cerebral palsy, Down syndrome, Parkinson's disease, and stroke. The best system reduced the word error rate from 22.78% to 15.54%, a relative improvement of about 31.8%.",
-    "why": "Speech recognition that fails for people with speech disorders limits the accessibility tools they most need, so measuring where and why errors happen is useful for future work. The paper's error analysis across conditions and severity levels, and its check on typical speech, are what make the findings informative beyond a single score; the text does not show how these systems perform in real-world use.",
+    "ai": true,
     "background": "- Word error rate (WER): the share of words the system transcribes wrongly; lower is better.\n- Dysarthria: weakened or poorly controlled speech caused by damage to the nerves or muscles used for talking.\n- Etiology: the underlying cause of a condition (here, ALS, cerebral palsy, Down syndrome, Parkinson's, stroke).\n- Transducer models (TDT, RNN-T): common neural network designs for converting audio into text word by word.\n- Fine-tuning: further training a pre-built model on a new, specialized dataset. LoRA is a cheaper version that changes only a small set of added parameters.\n- Multi-task learning: training one model on several related goals at once, here also predicting cause and severity labels.\n- Disfluencies: stumbles, repetitions, and filler sounds in speech.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A systematic benchmark of TDT and RNN-Transducer speech recognizers, adapted with LoRA or full fine-tuning and multi-task learning over etiology and severity, on the Speech Accessibility Project dataset, with error analysis across five dysarthria etiologies and severity levels.",
+    "plain": "Automatic speech recognition, the technology behind voice assistants and captioning, works well for typical speech but often fails for people whose speech is slurred or hard to understand because of neurological or motor conditions. This paper studies how well such systems can be adapted to that kind of speech, using recordings from people with ALS, cerebral palsy, Down syndrome, Parkinson's disease, and stroke. The best system reduced the word error rate from 22.78% to 15.54%, a relative improvement of about 31.8%.",
+    "why": "Speech recognition that fails for people with speech disorders limits the accessibility tools they most need, so measuring where and why errors happen is useful for future work. The paper's error analysis across conditions and severity levels, and its check on typical speech, are what make the findings informative beyond a single score; the text does not show how these systems perform in real-world use."
    },
    "abstract": "Automatic speech recognition (ASR) has achieved remarkable accuracy on typical speech. However, performance degrades substantially for speakers with motor speech disorders. This performance gap directly limits the assistive and downstream applications where ASR is needed most. In this work, we present a systematic study of ASR for dysarthric speech using the Speech Accessibility Project dataset, which contains speech from five etiologies: amyotrophic lateral sclerosis (ALS), cerebral palsy, Down syndrome, Parkinson's disease, and stroke. We evaluate two architectures, Token-and-Duration Transducers (TDT) and RNN-Transducers (RNNT), under both low-rank adaptation and full fine-tuning, augmented with multi-task learning over etiology and predicted severity labels to capture different populations alongside speech intelligibility and naturalness. Our best system achieves a word error rate (WER) of 15.54%, representing a 31.8% relative reduction from the 22.78% pre-trained baseline. Beyond benchmark performance, we conduct a detailed error analysis across disorder etiologies and severity levels, examining WER with and without disfluencies, frequent confusion pairs, insertion and deletion errors, as well as performance degradation on typical speech. These analyses provide diagnostic insight into how different approaches generalize across speaker populations, illuminating practical directions for future work on accessible ASR.",
    "source": "arxiv"
@@ -42,12 +90,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Releases two sub-30M-parameter open-weight Zipformer transducer ASR models (Mandarin and English) that support both 0.96 s causal streaming and offline decoding, along with the Open VN bilingual benchmark and an on-device efficiency profile across six phones.",
-    "plain": "This paper is about speech-to-text software that runs directly on a phone instead of sending audio to a cloud service. The authors built two small models, one for Chinese Mandarin and one for English, and a benchmark that tests them on many kinds of speech, such as noisy, distant, accented, mixed-language, and child or senior speech. They report that the small models score better than several larger models on their test set and run faster than real time on the phones they tried.",
-    "why": "Small models that work offline could cut cloud costs and keep audio on the device, which matters for privacy and for places with poor connectivity. The reported gains are on the authors' own benchmark and a public leaderboard, so independent checks would be needed before drawing firm conclusions about real-world performance.",
+    "ai": true,
     "background": "- ASR (automatic speech recognition): software that turns spoken audio into text.\n- Streaming vs. offline: streaming transcribes as you speak with a short delay; offline waits for the full recording and can be more accurate.\n- Transducer / Zipformer: a neural network architecture commonly used for streaming speech recognition.\n- Parameters (e.g., 28M): the number of learned weights in a model; 28M means about 28 million, far smaller than the billions in large models.\n- CER / WER: character or word error rate; lower is better.\n- Real-time factor: processing speed relative to audio length; faster than real time means it processes audio quicker than it lasts.\n- On-device / quantization: running on the phone itself, with weights stored at lower numerical precision (e.g., 8-bit) to save memory and compute.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Releases two sub-30M-parameter open-weight Zipformer transducer ASR models (Mandarin and English) that support both 0.96 s causal streaming and offline decoding, along with the Open VN bilingual benchmark and an on-device efficiency profile across six phones.",
+    "plain": "This paper is about speech-to-text software that runs directly on a phone instead of sending audio to a cloud service. The authors built two small models, one for Chinese Mandarin and one for English, and a benchmark that tests them on many kinds of speech, such as noisy, distant, accented, mixed-language, and child or senior speech. They report that the small models score better than several larger models on their test set and run faster than real time on the phones they tried.",
+    "why": "Small models that work offline could cut cloud costs and keep audio on the device, which matters for privacy and for places with poor connectivity. The reported gains are on the authors' own benchmark and a public leaderboard, so independent checks would be needed before drawing firm conclusions about real-world performance."
    },
    "abstract": "Automatic speech recognition (ASR) faces a dual divide in deployment and evaluation: cloud APIs incur recurring costs and require connectivity, server-scale models exceed mobile budgets, and mainstream benchmarks and compact models remain skewed toward clean read speech -- leaving noisy, far-field, accented, code-switched, and child/senior speech underserved. We show that sub-30M models can narrow this gap across diverse real-world domains while running faster than real time even on budget phones. We make three contributions: (1) we release VoxNexus-ASR-zh-28M-v1 and VoxNexus-ASR-en-24M-v1, open-weight Zipformer transducers supporting 0.96 s causal streaming and offline decoding from one set of weights; (2) we open-source Open VN, a unified Chinese Mandarin and English ASR benchmark (47 components, 1,246 h) scoring 115 streaming and offline configurations across on-device, server-scale, and cloud systems; and (3) we profile on-device efficiency across six phones down to a 2 GB, 32-bit entry device. On Open VN, our models reach 12.76% Chinese Mandarin CER and 13.09% English WER in 0.96 s streaming -- beating 154M X-ASR (0.96 s), 809M Whisper large-v3-turbo, and 4.4B X2Streaming-ASR (0.08 s) -- and 11.35% / 11.81% offline (also beating 980M Canary-1B-v2 on English), with the widest gains outside clean read speech. On the seven public Open ASR Leaderboard sets, VoxNexus-ASR-en-24M-v1 reaches 8.03% offline (9.00% streaming) WER, beating Whisper large-v3-turbo while rivaling Canary-1B-v2. Across all six phones, quantized exports run faster than real time on open-source runtimes, while the VoxNexus-proprietary engine reaches 7.5-185x real time with sub-second English first-word latency. Models (ONNX and 8-bit MNN): https://huggingface.co/collections/voxnexusai/voxnexus-asr Open VN benchmark: https://github.com/VoxNexusAI/voxnexus-asr-bench",
    "source": "arxiv"

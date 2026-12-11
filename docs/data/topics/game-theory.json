@@ -1,7 +1,55 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16431",
+   "title": "Policy Gradient Methods for Continuous-Time Linear Quadratic Games",
+   "url": "https://arxiv.org/abs/2612.16431",
+   "authors": [
+    "Felix Th\\\"ommes",
+    "Lucas G\\\"unther",
+    "Karl Handwerker",
+    "Paul Kr\\\"uger",
+    "Balint Varga",
+    "S\\\"oren Hohmann"
+   ],
+   "label": "arXiv:2612.16431v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper formulates three gradient-based policy learning schemes (vanilla, natural, quasi-Newton) for continuous-time linear quadratic games, shows their stationary points are the feedback Nash equilibria, compares convergence numerically, and builds counterexamples with saddle-induced divergence and attracting limit cycles.",
+    "plain": "The paper studies how several decision-makers, each adjusting their strategy over time, can learn a stable outcome when their choices affect each other. It works in continuous time, where changes happen smoothly rather than in steps, and uses a simple class of games in which costs are quadratic and dynamics are linear. The authors report that three learning rules all settle only at the same equilibrium points, compare how fast they converge, and give examples where learning fails to settle: it either diverges or cycles endlessly.",
+    "why": "Learning dynamics in multi-agent settings matter for economics, robotics and AI systems where several learners interact. The claim that non-convergence is not just an artifact of discretizing time is the main point of interest, though the text alone does not show how broadly it generalizes beyond the examples given.",
+    "background": "- Game theory: a setting where several players choose strategies and each one's payoff depends on the others' choices.\n- Nash equilibrium: a set of strategies where no player gains by changing alone.\n- Feedback strategy: a rule that picks an action based on the current state of the system, not a fixed plan.\n- Linear quadratic control: a model where system dynamics are linear and costs are quadratic (squared deviations), which makes analysis tractable.\n- Policy gradient: a learning method that adjusts a strategy by moving it in the direction that improves payoff, as in training neural networks.\n- Continuous-time vs discrete-time: whether changes happen smoothly over time or in fixed steps.\n- Limit cycle and saddle point: behaviours where a learning process circles forever or gets stuck on an unstable point rather than converging.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper presents the vanilla, natural, and quasi-Newton policy gradients for continuous-time linear quadratic games, providing the first formulation of gradient-based adaptation in this setting. We show that all variants share exactly the set of feedback Nash equilibria as their stationary points and complement the theory with a numerical comparison of convergence rates and computational costs. We further construct counterexamples exhibiting saddle-induced divergence and attracting limit cycles known from discrete-time games, demonstrating that such non-convergent phenomena are not artifacts of temporal discretization but inherent to multi-agent gradient-based learning itself.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15847",
+   "title": "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
+   "url": "https://arxiv.org/abs/2612.15847",
+   "authors": [
+    "Mahdi Ebrahimi Kahou",
+    "Lilia Maliar"
+   ],
+   "label": "arXiv:2612.15847v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper uses neural networks trained with a \"best-response gradient\" (treating the future self's investment rule as fixed while optimizing the current self) to compute Markov perfect equilibria in an optimal growth model with quasi-geometric discounting and in a fish-war dynamic game.",
+    "plain": "The paper looks at a long-standing computing problem: how a society or a person who keeps changing their mind about patience (valuing the near future much more than the distant future) should save and invest over time, when today's self and future selves are effectively playing a game against each other. The authors train neural networks to satisfy the equilibrium condition, and they report that the method reproduces the exact answer where one is known. They also say the same approach works for a second game, a \"fish war\" in which several players share a fishery.",
+    "why": "Computing these equilibria has been hard for about 25 years, so a method that handles them reliably is of interest to economists and game theorists. The text does not show how widely the method will carry over beyond the two models it tests, so its general reach is an open question.",
+    "background": "- Markov perfect equilibrium: a stable outcome in a repeated game where each player's best choice depends only on the current state, not on history.\n- Quasi-geometric (hyperbolic-style) discounting: a way of modeling people who value the next period much more than later ones, so their preferences shift over time.\n- Euler equation: a condition from optimal-planning math saying that the cost of saving one more unit now equals its expected payoff later.\n- Best-response gradient: the idea of holding the future self's behavior fixed while adjusting the current self, as in a game where each player responds to the others.\n- Spectral bias: the tendency of neural networks to learn smooth, low-frequency patterns first; the paper contrasts this with polynomials and splines, which can oscillate.\n- Closed-form solution: an exact formula for the answer, used here as a check.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The optimal growth model with quasi-geometric discounting, as a dynamic game, has resisted reliable computation for a quarter century. We solve it with two ingredients, the best-response gradient and the spectral bias of neural networks. The equilibrium condition, a generalized Euler equation, contains the future self's marginal propensity to invest, the term that reflects the game between the selves. In minimizing the residual of this equation, the best-response gradient takes this term as given, as the current self does. It recovers the closed-form solution where one exists. Ordinary and Chebyshev polynomials and splines oscillate, while neural networks do not, due to their spectral bias. We show the same results hold in another dynamic game, the great fish war.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.15114",
    "title": "Tight Approximation Bounds for Clock Auctions",
@@ -19,12 +67,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper shows that clock auctions, and any obviously strategyproof auction, must lose a super-constant Omega(log n / log log n) factor of welfare in the worst case, and matches this with a randomized prior-free clock auction, with tight bounds under alternative parameterizations and a constant approximation for disjoint maximal feasible sets.",
-    "plain": "This paper studies auctions where a price goes up over time and bidders drop out once the price exceeds what they will pay. Such auctions are simple and hard to manipulate, but they can only learn about a bidder's value by raising the price, and a bidder who drops out cannot come back. The authors measure how much total value (welfare) this costs and find that the loss grows slowly with the number of bidders, at a rate of log n over log log n, with a matching guarantee from a randomized design.",
-    "why": "It settles a question the authors describe as the main open problem in this line of work: whether a constant approximation is possible for clock auctions. It also quantifies the price of making strategyproofness \"obvious,\" which matters for designers who want auctions that participants can easily understand and trust.",
+    "ai": true,
     "background": "- Auction and mechanism design: designing rules so bidders gain by reporting their true values.\n- Strategyproof: truthful bidding is the best strategy, no matter what others do.\n- Obviously strategyproof: truthfulness is easy to see, requiring no complicated reasoning.\n- Clock auction: a descending or ascending price is announced; bidders stay in or drop out, and dropping out is permanent.\n- Welfare and approximation factor: total value achieved by the auction compared with the best possible; a factor of c means the auction gets at least 1/c of the optimum in the worst case.\n- Single-parameter, downward-closed feasibility: each bidder has one number (value) and the set of winners must satisfy a monotone constraint.\n- Prior-free versus i.i.d. known distribution: whether the designer knows the distribution of values.\n- Big-O and Omega notation: asymptotic upper and lower bounds on how the factor grows with n.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that clock auctions, and any obviously strategyproof auction, must lose a super-constant Omega(log n / log log n) factor of welfare in the worst case, and matches this with a randomized prior-free clock auction, with tight bounds under alternative parameterizations and a constant approximation for disjoint maximal feasible sets.",
+    "plain": "This paper studies auctions where a price goes up over time and bidders drop out once the price exceeds what they will pay. Such auctions are simple and hard to manipulate, but they can only learn about a bidder's value by raising the price, and a bidder who drops out cannot come back. The authors measure how much total value (welfare) this costs and find that the loss grows slowly with the number of bidders, at a rate of log n over log log n, with a matching guarantee from a randomized design.",
+    "why": "It settles a question the authors describe as the main open problem in this line of work: whether a constant approximation is possible for clock auctions. It also quantifies the price of making strategyproofness \"obvious,\" which matters for designers who want auctions that participants can easily understand and trust."
    },
    "abstract": "Clock auctions are a central object at the interface of algorithm design and mechanism design. They are attractive in practice because they are obviously strategyproof, credible, and privacy-preserving, but these properties come with an informational restriction: a clock auction learns about a bidder's value only by raising her price, and a bidder who rejects the price offered to her permanently drops out of the auction, so learning is destructive. We ask how much welfare this restriction costs in the canonical single-parameter setting with downward-closed feasibility constraints. The best previously known upper bound for clock auctions with $n$ bidders was $O(\\log n)$, even if the values are drawn i.i.d. from a known distribution, but no super-constant lower bound was known even for randomized prior-free clock auctions. Whether a constant approximation is possible remained the main open question in this line of work. We settle this question by showing that the worst-case approximation factor for any clock auction is $\\Omega\\!\\left(\\frac{\\log(n)}{\\log\\log(n)}\\right)$, even in the known i.i.d.\\ setting. In fact, this super-constant lower bound extends to any auction that is obviously strategyproof. We complement this result with a randomized prior-free clock auction that achieves a matching upper bound. Since plain strategyproofness can be achieved without any welfare loss in this setting, we thereby precisely characterize the welfare cost of making strategyproofness obvious in binary single-parameter allocation problems. We also prove tight bounds with respect to alternative parameterizations, yielding a constant approximation for the well-studied class of instances with disjoint maximal feasible sets. Finally, we prove that the approximation of any deterministic prior-free clock auction is $\\Omega(\\log n)$, matching the best known upper bound.",
    "source": "arxiv"
@@ -43,12 +91,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Game-theoretic analysis of whether firms would adopt LLM pricing agents in repeated Bertrand duopolies, how such agents respond to deviations, and how they behave near a finite end date.",
-    "plain": "Companies increasingly let software set their prices, and some of that software now runs on large language models (AI chatbots). This paper asks three questions: would competing firms choose such AI pricing agents, do the agents punish rivals who undercut them, and do they stop charging high prices when the market is about to end. The authors report that an AI reader of full price histories is a best reply to itself and becomes the unique equilibrium in their estimated game, that agents punish price cuts only when future profits matter enough (discount factor of at least 0.9), and that agents undercut the monopoly price one or two periods before a known end in 78 of 80 runs.",
-    "why": "The paper touches a live policy question about whether AI pricing tools could sustain high prices without explicit coordination, and it tests this with several kinds of game-theoretic checks rather than a single simulation. Its findings depend on specific model, prompt and data-format choices, so the broader implications are uncertain from the text alone.",
+    "ai": true,
     "background": "- Bertrand duopoly: two sellers of an identical product who compete by setting prices.\n- Nash equilibrium: a set of strategies where no firm gains by changing its choice alone.\n- Best reply: the choice that does best given what rivals are doing.\n- Monopoly markup and price elevation: how far prices sit above the competitive (marginal cost) level, scaled from 0 to 1 here.\n- Discount factor: how much future profits count relative to today's; near 1 means the future matters a lot.\n- Backward induction: reasoning from the last period backward; in a known finite game it predicts competitive prices at the end.\n- Finite-horizon unraveling: cooperation breaking down near a known end date.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Game-theoretic analysis of whether firms would adopt LLM pricing agents in repeated Bertrand duopolies, how such agents respond to deviations, and how they behave near a finite end date.",
+    "plain": "Companies increasingly let software set their prices, and some of that software now runs on large language models (AI chatbots). This paper asks three questions: would competing firms choose such AI pricing agents, do the agents punish rivals who undercut them, and do they stop charging high prices when the market is about to end. The authors report that an AI reader of full price histories is a best reply to itself and becomes the unique equilibrium in their estimated game, that agents punish price cuts only when future profits matter enough (discount factor of at least 0.9), and that agents undercut the monopoly price one or two periods before a known end in 78 of 80 runs.",
+    "why": "The paper touches a live policy question about whether AI pricing tools could sustain high prices without explicit coordination, and it tests this with several kinds of game-theoretic checks rather than a single simulation. Its findings depend on specific model, prompt and data-format choices, so the broader implications are uncertain from the text alone."
    },
    "abstract": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and eight tuned standard methods, and compute all its Nash equilibria. Replacing a standard method by Gemini reading period-by-period histories (GR) raises profit significantly only if the replaced method is a rule-based repricer. Yet GR is a best reply to itself, and mutual adoption is the unique equilibrium of the estimated game. Making GR available raises the equilibrium price elevation, the realized share of the monopoly markup, from 0.35-0.39 to 0.88; under resampling, GR is played in some equilibrium in every replicate, while uniqueness holds in 43%. Second, do the agents punish deviations? Forced price cuts from identical logged states reveal a one-period matching response that deters a cut only for discount factors of at least 0.9; agents reading summaries of the same data do not respond. Third, do they unravel? Given full market rules and an announced end, agents first undercut the monopoly price one or two periods before the end in 78 of 80 runs, at every tested horizon from 2 to 300, although backward induction prescribes marginal-cost pricing. Told that the rival is the same model, they hold the monopoly price through the last period in 57 of 60 runs; we show that, against a rival expected at the monopoly price, this is a best reply only under beliefs in which the rival's price depends on one's own, such as near-certain mirroring.",
    "source": "arxiv"

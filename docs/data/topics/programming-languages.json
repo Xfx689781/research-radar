@@ -1,7 +1,57 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.17282",
+   "title": "How AI Agents Refactor, and How We Perceive It",
+   "url": "https://arxiv.org/abs/2612.17282",
+   "authors": [
+    "Eman Abdullah AlOmar",
+    "Vaansh Virral Sanghrajka",
+    "Xing Qian",
+    "Anthony Peruma",
+    "Mohamed Wiem Mkaouer",
+    "Christian D. Newman",
+    "Ali Ouni"
+   ],
+   "label": "arXiv:2612.17282v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "An empirical study of refactoring-related pull requests from human developers and five AI coding agents (drawn from the AIDev dataset, 11,345 PRs), examining what is documented, why changes are made, which refactoring operations are used, and how much review effort they require.",
+    "plain": "Software teams increasingly ask AI coding agents to tidy up code, which programmers call refactoring: restructuring code so it works the same but is cleaner. This paper looks at how people ask for these changes in GitHub pull requests (proposed code edits sent for review) and how AI agents respond, compared with human-written ones. The authors mined 11,345 such requests from the AIDev dataset, covering five AI tools such as OpenAI Codex, Devin, GitHub Copilot, Cursor and Claude Code.",
+    "why": "AI agents are being used for more routine maintenance work, so it matters whether their refactorings are understandable and easy to review. The text does not report the study's findings, so its conclusions cannot be assessed from this summary alone.",
+    "background": "- Refactoring: changing the internal structure of code without changing what it does, such as renaming or splitting a function.\n- Pull request (PR): a proposed set of code changes submitted on GitHub for others to review before merging.\n- AI coding agent: a tool that writes and submits code changes with little step-by-step human direction.\n- AIDev dataset: a collection of GitHub pull requests made by humans and AI agents, used here as the source data.\n- Text mining: automatically searching written content (here, PR descriptions and changes) for patterns.\n- Review effort: how much time and attention human reviewers must spend checking a change.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers articulate their refactoring needs when interacting with these agents in GitHub pull requests (PRs), as well as how AI agents process and respond to such refactoring-related PRs. Aims. To address this gap, our objective is to understand the practice of refactoring in human and AI agent PRs, from what (documentation), why (intent), how (refactoring operation), and finally impact (review effort). Method. This paper investigates PRs created by human developers and five widely-used AI agents, includ- ing OpenAI Codex, Devin, GitHub Copilot, Cursor, and Claude Code, analyzing 11,345 refactoring-related PRs derived from the AIDev dataset. Our method involves text mining GitHub PRs for refactoring-related changes and examining developers' and agents' refactoring practices.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17115",
+   "title": "Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation",
+   "url": "https://arxiv.org/abs/2612.17115",
+   "authors": [
+    "Md Zahidul Haque",
+    "Saima Afrin",
+    "Antonio Mastropaolo"
+   ],
+   "label": "arXiv:2612.17115v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A study of single-question clarification for code generation, comparing an initial question-asking system (InfoGain) with a later \"read-back\" variant that describes the draft program's behavior and invites correction, evaluated on HumanEval-style tasks with a turn-discounted success metric.",
+    "plain": "When a request to write a program is vague, a coding AI may need to ask the user one question before writing code. This paper asks what that single question should be, and reports that the authors' first approach sometimes left a wrong assumption in the code. Their revised approach has the AI describe what its draft does and invite the user to correct it, which scored better in their tests on a small set of programming tasks.",
+    "why": "It addresses a practical question about how AI coding assistants handle ambiguous instructions, with results from a shared competition. The text reports ranking and scores only on one benchmark with one model, so how well these gains carry over to other settings is unclear.",
+    "background": "- Code generation: an AI model writes a program from a natural-language description.\n- Underspecified prompt: the description leaves some behavior open to interpretation.\n- HumanEval: a common benchmark of small programming problems with automated tests.\n- Turn-discounted success (TDS): a score that rewards passing code but reduces credit for each question asked.\n- Function signature: the function's name and parameter list, given in the prompt.\n- Clarification Challenge: a shared competition at ICSE 2027 where teams submitted clarification systems; the paper reports a sixth-place ranking among 17 entries on a hidden test.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A natural-language prompt can leave the behavior of a program open to interpretation. If a code model can ask the user one question to clarify that behavior, what should it ask? In the Clarification Challenge at the 2027 International Conference on Software Engineering (ICSE), our initial system, InfoGain, asked a simulated user to choose between plausible behaviors. Failed tests and clarification exchanges showed that answering the question could leave a mistaken assumption in the code. Drawing on two other entries, we tried read-back, describing the draft's behavior and inviting a correction. On HumanEval-style validation tasks, one version combined revised coding instructions with read-back when the prompt supplied a function signature (name and parameters). In two paired comparisons with GPT-4.1-mini, it outscored the initial system by 11.25 and 8.51 points in turn-discounted success (TDS), which discounts passing solutions for each question asked. The final system also used read-back without signatures and adapted calls to generated functions. It scored 78.07% TDS on validation and 75.43% on the organizers' hidden test, sixth among 17 ranked entries. It solved 44 of 121 validation tasks whose prompts omitted at least three requirements.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14747",
    "title": "From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming",
@@ -14,12 +64,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A perspective article arguing that multi-modal LLM coding agents differ in kind from earlier programming tools, and proposing the Cognitive Software Engineering (CogSE) framework, which grounds AI coding tools in cognitive science via instance-based cognitive modeling.",
-    "plain": "Programmers have long been defined as people who reason analytically and understand logic, and that idea shapes how software engineers are trained and how teams work. This article argues that new AI coding agents, which can write programs from instructions, including the informal \"vibe coding\" style, change that picture more fundamentally than earlier tools such as high-level languages did. It lists the ways these agents differ from earlier tools and proposes a research agenda, CogSE, for studying them using ideas from cognitive science.",
-    "why": "Changes to who writes software raise open questions about security, maintainability, and who is accountable for code, and these affect education and team design. The text is a perspective piece without experiments, so its claims are arguments and a proposed agenda rather than demonstrated results.",
+    "ai": true,
     "background": "- Software engineering: the work of designing, building and maintaining software.\n- Large language model (LLM): an AI system trained on large amounts of text (and here, code) that generates human-like output.\n- Multi-modal LLM: a model that handles more than one input type, such as text and images.\n- Coding agent: an AI tool that writes, edits and runs code with some autonomy.\n- Vibe coding: describing what you want in natural language and accepting AI-written code with little reading or checking of its internals.\n- Cognitive science: the study of how people think, learn and reason, used here as a lens on how programmers and AI work.\n- Instance-based modeling: explaining or predicting behaviour by comparing new cases to stored examples (the article's exact method is not detailed in the abstract).",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A perspective article arguing that multi-modal LLM coding agents differ in kind from earlier programming tools, and proposing the Cognitive Software Engineering (CogSE) framework, which grounds AI coding tools in cognitive science via instance-based cognitive modeling.",
+    "plain": "Programmers have long been defined as people who reason analytically and understand logic, and that idea shapes how software engineers are trained and how teams work. This article argues that new AI coding agents, which can write programs from instructions, including the informal \"vibe coding\" style, change that picture more fundamentally than earlier tools such as high-level languages did. It lists the ways these agents differ from earlier tools and proposes a research agenda, CogSE, for studying them using ideas from cognitive science.",
+    "why": "Changes to who writes software raise open questions about security, maintainability, and who is accountable for code, and these affect education and team design. The text is a perspective piece without experiments, so its claims are arguments and a proposed agenda rather than demonstrated results."
    },
    "abstract": "This perspective article reframes computer programming in response to multi-modal large language model (MLLM) coding agents. Past definitions of the programmer emphasized analytical reasoning, pattern recognition, and logical understanding, and these definitions shaped how software engineers are educated and how teams organize their work. Earlier shifts in software engineering, such as the move from machine code to high-level languages, changed which skills were valued, but they did not displace the human author of the program. We argue that MLLM coding agents are different in kind, not only in degree, and that the rise of vibe coding makes this difference clearly visible. Vibe coding has introduced new concerns about security, maintainability, and accountability. We propose the Cognitive Software Engineering (CogSE) framework that provides a novel research agenda by grounding AI coding tools in cognitive science. The concrete contributions of this article are an analysis of the dimensions along which MLLM coding agents differ in kind from earlier tools, and the CogSE framework itself, which operationalizes reasoning understanding prediction through instance-based cognitive modeling. The article is intended for researchers and practitioners working in software engineering education, automated program generation, and human-AI interaction.",
    "source": "arxiv"
@@ -37,12 +87,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper shows that an existing operational semantics for quantum-controlled measurement generalizes earlier denotational semantics (Bădescu–Panangaden and Ying) when parameters are chosen appropriately, and that the idempotent law \"if q then S else S ≡ S\" fails for quantum-controlled measurement, contrary to published claims.",
-    "plain": "In quantum programming, you may want an \"if\" statement whose condition is a quantum bit, so that both branches run in superposition. This paper looks at how such a construct behaves when a branch includes a measurement, which can break rules that hold for ordinary programs. The authors show that a recent formal rulebook for this case covers earlier approaches as a special setting, and that a common simplifying rule, that an if-statement with identical branches equals just running one branch, does not always hold.</plain>\n<parameter name=\"why\">Getting the meaning of quantum programs right matters for writing and verifying them correctly, and the paper corrects a claimed result in the literature. The text does not indicate wider practical consequences beyond this formal correction.",
-    "why": "",
+    "ai": true,
     "background": "- Quantum bit (qubit): a unit of quantum data that can be in a superposition of 0 and 1.\n- Superposition: a combination of several states at once; branches of a quantum-controlled \"if\" can run together.\n- Measurement: reading a qubit, which yields a definite classical result and disturbs the quantum state.\n- Denotational semantics: defining what a program means as a mathematical object.\n- Operational semantics: defining what a program means by the step-by-step way it executes.\n- Kraus decomposition: a standard mathematical way to describe a quantum operation or measurement as a set of operators.\n- Idempotent law: a rule that doing something twice in a row gives the same result as doing it once; here, that an if-statement with identical branches can be replaced by one branch.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that an existing operational semantics for quantum-controlled measurement generalizes earlier denotational semantics (Bădescu–Panangaden and Ying) when parameters are chosen appropriately, and that the idempotent law \"if q then S else S ≡ S\" fails for quantum-controlled measurement, contrary to published claims.",
+    "plain": "In quantum programming, you may want an \"if\" statement whose condition is a quantum bit, so that both branches run in superposition. This paper looks at how such a construct behaves when a branch includes a measurement, which can break rules that hold for ordinary programs. The authors show that a recent formal rulebook for this case covers earlier approaches as a special setting, and that a common simplifying rule, that an if-statement with identical branches equals just running one branch, does not always hold.</plain>\n<parameter name=\"why\">Getting the meaning of quantum programs right matters for writing and verifying them correctly, and the paper corrects a claimed result in the literature. The text does not indicate wider practical consequences beyond this formal correction.",
+    "why": ""
    },
    "abstract": "In a high-level quantum programming language, it is convenient to expose an if or case statement controlled on quantum data, so that the branches are executed in coherent superposition. The semantics for such a construct are relatively well understood when restricted to unitary branches, but its interaction with measurement introduces significant challenges. B\\u{a}descu and Panangaden proposed a denotational semantics for quantum-controlled measurement based on Kraus decompositions, and Ying gave an equivalent formulation. Barsse et al. gave a denotational semantics based on coherent quantum operations, as well as an operational semantics. We show that this operational semantics is a generalization of the previous work, as a specific choice of parameters recovers the earlier semantics. Regardless of the semantics chosen, we investigate how quantum-controlled measurement violates classical intuitions. In particular, the idempotent law, that \"if q then S else S\" is equivalent to \"S\", does not hold in general, contrary to published results.",
    "source": "arxiv"

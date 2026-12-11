@@ -1,7 +1,50 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16767",
+   "title": "Quantum and $\\imath$quantum dualities for metaplectic Gelfand--Graev spaces",
+   "url": "https://arxiv.org/abs/2612.16767",
+   "authors": [
+    "Valentin Buciumas"
+   ],
+   "label": "arXiv:2612.16767v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper builds actions of the quantum group U_q(sl-hat_m) (for metaplectic GL_r) and of an affine iquantum group of type AIII (for metaplectic Sp_2r) on the Iwahori and spherical components of Gelfand-Graev spaces, compatible with the Hecke algebra action, and uses these to relate p-adic intertwining operators to R- and K-matrices and to compute Whittaker model dimensions.",
+    "plain": "This is a paper in pure algebra about symmetry groups that arise from the p-adic numbers, a number system used in number theory. The authors study certain spaces attached to \"metaplectic\" covers of two classical groups, which are built from functions that encode how these groups act on special solutions called Whittaker models. They show these spaces carry the structure of known quantum symmetry objects, and use that link to count dimensions of these models.",
+    "why": "The paper ties together representation theory of p-adic groups with quantum groups and Fock spaces from mathematical physics, giving a new framework and new proofs of some earlier type A results. The text does not indicate wider applications beyond this area, so its reach outside representation theory is uncertain.",
+    "background": "- p-adic field: a number system (completing the rationals differently from the real numbers) used as the base field for groups studied here.\n- Metaplectic cover: a larger group that double-covers or n-covers a classical group such as GL_r or Sp_2r, with extra structure.\n- Gelfand-Graev space / Whittaker model: a space of functions encoding a group's representation via a special character; its dimension counts a type of representation-theoretic data.\n- Iwahori and spherical components: two standard pieces of a group's representations, tied to specific subgroups.\n- Hecke algebra: an algebra of operators acting on these representations.\n- Quantum group and iquantum group: deformations of Lie algebra symmetries, with \"affine\" meaning an infinite extension; iquantum groups are a twisted variant.\n- Schur-Weyl duality: a correspondence between actions of a group on tensor spaces and of another algebra, here used in an affine form.\n- Intertwining operator, R-matrix, K-matrix: maps between representations and solutions of algebraic equations from integrable systems.\n- Fock space: a space of states from physics, here the finite version studied by Kashiwara-Miwa-Stern.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the Iwahori and spherical components of the Gelfand-Graev space associated to Savin's metaplectic $n$-cover of $\\operatorname{GL}_r$ and the metaplectic $n$ cover of $\\operatorname{Sp}_{2r}$ over a local non-archimedean field. The structure of these spaces as modules over the corresponding Hecke algebras has been described by the work of Gao-Gurevich-Karasiewicz and the author and Patnaik. Using affine Schur-Weyl dualities, we endow these spaces with actions of quantum group $U_q(\\widehat{\\mathfrak{sl}}_{m})$ in the case of $\\operatorname{GL}_r$ and of an affine $\\imath$quantum group $U_q^{\\mathfrak{c}}(\\widehat{\\mathfrak{sl}}_{m})$ of type AIII in the case of $\\operatorname{Sp}_{2r}$; the actions commute with the action of the corresponding Hecke algebra. Under these identifications, $p$-adic intertwining operators can be connected to R-matrices and K-matrices. As applications, we identify the endomorphism algebras of the Iwahori Gelfand-Graev space over the Iwahori Hecke algebra in terms of quantum affine Schur algebras of type A or C, and we identify the spherical Gelfand-Graev module with the finite Fock space of Kashiwara-Miwa-Stern or with a new type C analogue. We show that dimensions of Whittaker models for Iwahori-spherical representations of the two metaplectic groups can be identified with dimensions of certain representations of affine ($\\imath$)quantum groups. In type A, these dimensions are computable by the work of Frenkel-Mukhin and Nakajima. Some of the results in type A are proved by Gao-Gurevich-Karasiewicz, for which we give new proofs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16197",
+   "title": "Regularity of vertex operator algebras and their fixed-point subalgebras",
+   "url": "https://arxiv.org/abs/2612.16197",
+   "authors": [
+    "Jiancai Sun",
+    "Ruochen Yang"
+   ],
+   "label": "arXiv:2612.16197v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "For a simple vertex operator algebra of CFT type with a finite group of automorphisms, the paper proves (without assuming self-contragredience) that V is regular if and only if its fixed-point subalgebra V^G is regular.",
+    "plain": "This paper is about a particular algebraic structure that mathematicians use to model symmetries in two-dimensional quantum field theory. It asks when such a structure is \"regular,\" a strong niceness property, and whether that property survives when you keep only the part that is unchanged by a finite group of symmetries. The authors show that the original structure is regular exactly when this symmetric part is regular.",
+    "why": "Regularity is a key condition in the theory of vertex operator algebras, because it tends to make the representation theory well behaved. The result removes an earlier extra assumption (self-contragredience), so it applies more widely; the text does not say what further consequences it has.",
+    "background": "- Vertex operator algebra (VOA): an algebraic model of chiral conformal field theory, the two-dimensional quantum field theory relevant to string theory and statistical physics.\n- CFT type: the grading is non-negative with a one-dimensional lowest piece, the vacuum.\n- Automorphism: a structure-preserving relabeling of the algebra; a finite group G of automorphisms acts on V.\n- Fixed-point subalgebra V^G: the elements left unchanged by every symmetry in G.\n- Regular: a strong finiteness and completeness property of the module category, implying every module is a direct sum of simple ones.\n- Self-contragredient: a condition relating the algebra to its dual module; the paper drops this assumption.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $(V,Y,\\mathbf{1},\\omega)$ be a simple vertex operator algebra of CFT type, and let $G$ be a finite subgroup of $\\mathrm{Aut}(V,\\omega)$. We prove, without assuming that $V$ is self-contragredient, that $V$ is regular if and only if the fixed-point subalgebra $V^G$ is regular. In particular, the fixed-point subalgebra of a regular vertex operator algebra of CFT type under any finite group of automorphisms is regular.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14051",
    "title": "A simplified version of OpenAI's proof of the Deligne--Drinfeld conjecture",
@@ -14,12 +57,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "This paper gives an alternative proof of the Deligne–Drinfeld conjecture, using a Lie subalgebra over F_2 of primitive elements in the universal enveloping algebra of the infinitesimal braid Lie algebra on four strands, equipped with a decreasing \"u-filtration,\" together with a second part adapted from an earlier version of Willwacher's argument.",
-    "plain": "Mathematicians recently proved a long-standing conjecture of Deligne and Drinfeld, and a later paper by Willwacher proposed a simpler route to that proof. This paper offers a different version of the first half of that simplified route, which relies on a concrete calculation in a carefully chosen algebraic structure built from four-strand braids. The second half follows an argument from an earlier version of Willwacher's paper.",
-    "why": "The text presents this as a streamlining of a recently announced proof, so its value lies in offering a potentially more elementary path to the same result. I cannot tell from the text how much simpler it is in practice or what wider consequences the conjecture has, so the significance beyond this proof is unclear to me.",
+    "ai": true,
     "background": "- Deligne–Drinfeld conjecture: a conjecture about the structure of a certain Lie algebra arising from braids (the text does not state it explicitly).\n- Braid Lie algebra: an algebraic object encoding how strands can be braided and how they interact; the \"infinitesimal\" version is a linearised form.\n- Lie algebra: a vector space with a bracket operation, used to capture symmetries and infinitesimal change.\n- Universal enveloping algebra: a larger associative algebra built from a Lie algebra, in which the Lie algebra sits.\n- Primitive elements: elements of that enveloping algebra behaving additively under the coproduct; they form a Lie subalgebra.\n- Filtration and associated graded: a nested family of subspaces used to break a structure into simpler graded pieces.\n- F_2: the field with two elements, so the argument works in characteristic 2 arithmetic.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper gives an alternative proof of the Deligne–Drinfeld conjecture, using a Lie subalgebra over F_2 of primitive elements in the universal enveloping algebra of the infinitesimal braid Lie algebra on four strands, equipped with a decreasing \"u-filtration,\" together with a second part adapted from an earlier version of Willwacher's argument.",
+    "plain": "Mathematicians recently proved a long-standing conjecture of Deligne and Drinfeld, and a later paper by Willwacher proposed a simpler route to that proof. This paper offers a different version of the first half of that simplified route, which relies on a concrete calculation in a carefully chosen algebraic structure built from four-strand braids. The second half follows an argument from an earlier version of Willwacher's paper.",
+    "why": "The text presents this as a streamlining of a recently announced proof, so its value lies in offering a potentially more elementary path to the same result. I cannot tell from the text how much simpler it is in practice or what wider consequences the conjecture has, so the significance beyond this proof is unclear to me."
    },
    "abstract": "The Deligne-Drinfeld conjecture was recently proved by OpenAI; later, Willwacher (arXiv:2610.15592) proposed a simplification of this proof consisting in two parts, of which we propose an alternative version. Regarding the first part, our argument, inspired by the OpenAI paper,is based on a Lie subalgebra $T_4$ over $\\mathbb{F}_2$ of the Lie algebra of primitive elements in $U\\mathfrak t_4$ (where $\\mathfrak t_4$ is the infinitesimal braid Lie algebra with four strands) equipped with a certain decreasing filtration (the 'u-filtration'), and an elementary computation in a suitable quotient of the associated graded Lie algebra. For the second part, we adapt an argument from the first version of Willwacher's paper.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper extends a matrix recursion functor to the exotic Hecke category at an l-th root of unity, relating ordinary affine Hecke category objects to \"dilated\" exotic objects and deriving a lower bound on the l-exotic Kazhdan-Lusztig basis in terms of the ordinary one.",
-    "plain": "This is about a mathematical framework built from symmetry transformations (the affine Weyl group) and the algebra of quantum groups. The authors take a known tool that links two such structures and adapt it to a version of the framework that works when a parameter is a root of unity, a special number whose powers cycle back to 1. By translating this into counting problems, they obtain a bound that relates the new objects to the older, better-understood ones.",
-    "why": "The text says the results give strong evidence for quantum geometric Satake at a root of unity and for the Lusztig-Williamson \"philosophy of generations\" of tilting characters for SL_n. Whether these connections are fully established rests on the full paper, which the given text does not include.",
+    "ai": true,
     "background": "- Affine Weyl group: an infinite family of symmetries (reflections and shifts) tied to the root system of a Lie group, here of type A.\n- Hecke category: a categorified version of the Hecke algebra, a deformation of the group algebra of a symmetry group with a parameter q.\n- Kazhdan-Lusztig basis: a special basis of the Hecke algebra with positivity and combinatorial properties; the \"canonical basis\" here is its exotic analogue.\n- Quantum group U_q(sl_n): a deformation of the Lie algebra sl_n, whose representations are related to the exotic Hecke category via the quantum Satake equivalence.\n- Root of unity: a value of q for which some power equals 1; the paper works at an l-th root of unity.\n- Tilting characters: certain special representations of reductive groups whose multiplicities are studied via the Lusztig-Williamson generation idea.\n- Decategorification: passing from a category of objects to a numerical or algebraic shadow (e.g., counting classes), which yields the bases above.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends a matrix recursion functor to the exotic Hecke category at an l-th root of unity, relating ordinary affine Hecke category objects to \"dilated\" exotic objects and deriving a lower bound on the l-exotic Kazhdan-Lusztig basis in terms of the ordinary one.",
+    "plain": "This is about a mathematical framework built from symmetry transformations (the affine Weyl group) and the algebra of quantum groups. The authors take a known tool that links two such structures and adapt it to a version of the framework that works when a parameter is a root of unity, a special number whose powers cycle back to 1. By translating this into counting problems, they obtain a bound that relates the new objects to the older, better-understood ones.",
+    "why": "The text says the results give strong evidence for quantum geometric Satake at a root of unity and for the Lusztig-Williamson \"philosophy of generations\" of tilting characters for SL_n. Whether these connections are fully established rests on the full paper, which the given text does not include."
    },
    "abstract": "The exotic realization is a $q$-deformation of the standard reflection representation of the affine Weyl group of type $\\tilde{A}_{n-1}$. Its corresponding Hecke category is closely connected to the representation theory of Uq (sln) via the quantum Satake equivalence (of the first author and Thomas). We generalize the second author's matrix recursion functor to the exotic Hecke category at an $l$th root of unity. Broadly speaking, this gives a structural relationship between objects of the ordinary affine Hecke category, and \"dilated\" objects in the exotic Hecke category. By decategorifying we obtain a new lower bound on the corresponding canonical basis (the $l$-exotic Kazhdan-Lusztig basis) in terms of the ordinary Kazhdan-Lusztig basis. This provides strong evidence for quantum geometric Satake at a root of unity, and for the Lusztig-Williamson \"philosophy of generations\" of tilting characters for $\\mathrm{SL}_n$.",
    "source": "arxiv"

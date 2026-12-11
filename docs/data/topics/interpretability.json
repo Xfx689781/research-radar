@@ -1,7 +1,56 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16837",
+   "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+   "url": "https://arxiv.org/abs/2612.16837",
+   "authors": [
+    "Niki van Stein"
+   ],
+   "label": "arXiv:2612.16837v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper applies mechanistic interpretability (reading and editing a language model's internal activations) to the LLM used as a variation operator in LLM-driven automated design of metaheuristics, probing what it encodes, what its prompt inputs it uses, and whether steering it can control exploration versus exploitation.",
+    "plain": "Researchers use AI language models to automatically write search procedures for hard optimization problems, but the model's internal workings have been a black box. This paper looks inside the model while it writes these procedures, checking whether it can tell if its code will crash and what parts of its input it pays attention to. They also nudge its internal state to make the generated procedures either more exploratory or more focused on refining what already works.",
+    "why": "It offers a way to understand and control the language model step in automated algorithm design, which the text describes as otherwise opaque. The findings are reported on specific benchmarks (MA-BBOB) and the text does not show how broadly they generalize beyond them.",
+    "background": "- Metaheuristics: general-purpose search methods (like evolutionary algorithms) for hard optimization problems.\n- Variation operator: the step that creates new candidate solutions from existing ones; here a language model writes new code.\n- Mechanistic interpretability: studying a neural network's internal activations to find what information it represents and how it is used.\n- Activation steering: adding a direction to internal activations to shift the model's behavior without changing its prompt.\n- AUROC: a 0 to 1 score for how well a signal separates two classes; 0.85 means fairly good separation, 0.5 is chance.\n- AOCC: area over the convergence curve, a performance score for optimizers where higher is better.\n- Exploration vs. exploitation: searching widely for new options versus refining the best known ones.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model's activations while it generates optimization heuristics. We investigate what it knows, what it listens to and how to control it. We can read from the model's state of the code it writes, if a generated algorithm will crash or not (AUROC 0.85) and this transfers to an unseen problem. We also show that the models do not act on the score of a single parent, they mostly follow the parent code and the error trace in the prompt. Finally, we propose to steer the language model mechanistically to generate either more exploration or exploitation focused algorithms. Steering towards exploitation narrows the design space and lowers performance on MA-BBOB (-0.19 AOCC), while exploring after an unsteered start improves it. Which steering strength and direction help depends on the problem. Steering gives us a continuous parameter to control next to the prompt and the temperature.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16160",
+   "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+   "url": "https://arxiv.org/abs/2612.16160",
+   "authors": [
+    "Philine L. Bommer",
+    "Marlene Kretschmer",
+    "Anna Hedstr\\\"om",
+    "Emma Kasteleyn",
+    "Ana Lucic",
+    "Fiona R. Spuler",
+    "Fanny Lehmann",
+    "Marina Marie-Claire H\\\"ohne"
+   ],
+   "label": "arXiv:2612.16160v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper applies linear probing and four mechanistic interventions (vanilla, multi-layer, and MERA steering, plus probe-initialized LoRA) to the deep learning weather model Aurora, testing them on ENSO phase steering and tropical cyclone wind-bias correction, and releases the open-source MISTIC toolkit.",
+    "plain": "Weather forecasting AI models are very accurate but work like black boxes, so it is hard to check whether they have learned real atmospheric physics. This paper borrows tools from language-model research: it looks for internal \"concepts\" inside the Aurora model and then nudges them directly. Nudging the El Niño/La Niña signal shifted predicted events in ways that matched known ocean-atmosphere patterns, and a targeted adjustment reduced wind-speed errors for tropical cyclones by 24% overall.",
+    "why": "It offers a way to test whether a weather AI has learned physical dynamics and to correct its forecasts without retraining or extra post-processing. The results are reported for specific events and basins, so how far they generalize is not established by this text alone.",
+    "background": "- Deep learning weather prediction (DLWP): neural networks trained on past weather data to forecast it, as an alternative to physics-based numerical models.\n- Aurora: the specific DLWP model studied here.\n- Interpretability: methods for understanding what a model has internally learned.\n- Linear probe: a simple readout that checks whether a concept (e.g., a climate phase) can be decoded from the model's internal activations.\n- Steering: adding a direction to internal activations to push the model's output toward a target behavior.\n- LoRA (low-rank adaptation): a lightweight way to adjust a trained model by training a small add-on, rather than the whole network.\n- ENSO: El Niño–Southern Oscillation, a periodic warming (El Niño) and cooling (La Niña) of the tropical Pacific that affects weather worldwide.\n- Tropical cyclone (TC) maximum sustained wind: the peak wind speed of a hurricane or typhoon, a key forecast quantity.\n- Teleconnection: a link where a climate change in one region affects weather far away.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Ni\\~no-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Ni\\~no and La~Ni\\~na phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14756",
    "title": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
@@ -17,12 +66,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "DeepAutoDiag learns model-based diagnosis models automatically from cyber-physical system time-series data by combining sequential discretization, anomaly detection, explainability-based component dependency extraction, and SAT-based root-cause reasoning.",
-    "plain": "Engineered systems such as spacecraft and industrial plants record streams of sensor readings, but building the expert models needed to find the cause of a fault is slow and costly. This paper proposes a method that builds those diagnosis models directly from the recorded sensor data. It turns the readings into a small set of named operating states, flags anomalies, and works out which components each state depends on, then uses logical reasoning to point at likely causes.",
-    "why": "Hand-built diagnosis models are a bottleneck for maintaining complex systems, so learning them from data that is already collected could reduce that effort. The text claims the method works on two benchmarks and on data from the International Space Station, but the abstract gives no quantitative results, so its practical reach is not yet clear.",
+    "ai": true,
     "background": "- Model-based diagnosis: finding which components are faulty by checking observations against a model of how the system should behave.\n- Consistency-based diagnosis: a variant that asks which set of components being faulty would make the observations logically consistent with the model.\n- Cyber-physical system: a system where computing controls physical hardware, such as spacecraft or plants.\n- Time-series data: sensor measurements recorded over time.\n- Discretization: converting continuous readings into a finite set of labelled states.\n- Explainability methods (e.g., TimeSHAP): techniques that score how much each input signal contributed to a model's output.\n- Predicate logic and satisfiability (SAT) solver: a formal way to encode facts and rules and have a program search for consistent explanations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "DeepAutoDiag learns model-based diagnosis models automatically from cyber-physical system time-series data by combining sequential discretization, anomaly detection, explainability-based component dependency extraction, and SAT-based root-cause reasoning.",
+    "plain": "Engineered systems such as spacecraft and industrial plants record streams of sensor readings, but building the expert models needed to find the cause of a fault is slow and costly. This paper proposes a method that builds those diagnosis models directly from the recorded sensor data. It turns the readings into a small set of named operating states, flags anomalies, and works out which components each state depends on, then uses logical reasoning to point at likely causes.",
+    "why": "Hand-built diagnosis models are a bottleneck for maintaining complex systems, so learning them from data that is already collected could reduce that effort. The text claims the method works on two benchmarks and on data from the International Space Station, but the abstract gives no quantitative results, so its practical reach is not yet clear."
    },
    "abstract": "Model-based diagnosis identifies the underlying causes of abnormal system behavior and requires operational observations and an expressive system representation. However, these representations are typically constructed by domain experts, making their construction and maintenance resource-intensive. Meanwhile, cyber-physical systems continuously generate time-series data that remain largely underutilized for diagnosis model learning. Automatically deriving diagnosis models from these data therefore remains an open challenge. To address this gap, we introduce DeepAutoDiag, an integrated methodology combining sequential discretization, anomaly detection, and component dependency extraction. Building on previous work, DeepAutoDiag introduces topology-oriented sequential state representations and replaces heuristic component mappings with dependencies learned directly from discretization models. Explainability methods, such as TimeSHAP, identify input signals relevant to each learned symbolic state. The relevance scores are combined with state-conditioned deviations from nominal signal behavior to select diagnostically relevant components. The resulting symbolic modes, anomaly symptoms, and component dependencies are encoded in predicate logic and used for root-cause reasoning within a satisfiability solver. We evaluate our methodology on two cyber-physical system benchmarks and a real-world application using data from the International Space Station. The results demonstrate that DeepAutoDiag can derive diagnostically useful system descriptions from time-series data without requiring manually specified diagnosis models, while preserving the interpretability of consistency-based diagnosis.",
    "source": "arxiv"
@@ -41,12 +90,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "PIKA is a compact physics-informed Koopman autoencoder that forecasts five years of annual glacier mass balance from in situ records, climate variables and glacier attributes (no satellite imagery), benchmarked on 121 glaciers against an LSTM.",
-    "plain": "Glaciers are losing ice as the climate warms, which affects meltwater supplies and sea level. This paper describes a small forecasting model that predicts glacier mass balance (the yearly gain or loss of ice) up to five years ahead, using past measurements, weather data and basic glacier features. The authors report that it performs about as well as a standard, much larger neural network while using roughly one-ninth as many parameters, and that its uncertainty ranges are calibrated.",
-    "why": "Long-range glacier forecasts matter for water and energy planning, and a small, transparent model is easier to inspect than a large black-box network. The text does not show how well it would hold up outside its 121-glacier benchmark, and the authors themselves say sparse observations remain the main limit.",
+    "ai": true,
     "background": "- Glacier mass balance: the net yearly change in a glacier's ice, from snow gained minus ice and snow lost.\n- Forecasting with LSTM: a long short-term memory network, a common type of neural network for sequences over time.\n- Koopman autoencoder: a model that compresses data into a latent space where complex dynamics are approximated by simpler, linear-like evolution.\n- Physics-informed: the model is shaped by physical constraints or structure, not just fitted to data.\n- Conformal prediction intervals: statistically calibrated ranges around a forecast, meant to contain the true value at a stated rate.\n- Parameters: the adjustable numbers in a model; fewer parameters usually means a smaller, cheaper model.\n- Ablation: testing a model with components removed to see what each contributes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PIKA is a compact physics-informed Koopman autoencoder that forecasts five years of annual glacier mass balance from in situ records, climate variables and glacier attributes (no satellite imagery), benchmarked on 121 glaciers against an LSTM.",
+    "plain": "Glaciers are losing ice as the climate warms, which affects meltwater supplies and sea level. This paper describes a small forecasting model that predicts glacier mass balance (the yearly gain or loss of ice) up to five years ahead, using past measurements, weather data and basic glacier features. The authors report that it performs about as well as a standard, much larger neural network while using roughly one-ninth as many parameters, and that its uncertainty ranges are calibrated.",
+    "why": "Long-range glacier forecasts matter for water and energy planning, and a small, transparent model is easier to inspect than a large black-box network. The text does not show how well it would hold up outside its 121-glacier benchmark, and the authors themselves say sparse observations remain the main limit."
    },
    "abstract": "Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ observations are sparse and geographically biased. We present PIKA, a compact Physics-Informed Koopman Autoencoder that predicts five years of annual glacier mass balance from historical observations, climate variables, and glacier attributes, without satellite imagery. Across a global benchmark of 121 glaciers, PIKA achieves performance comparable to a standard LSTM while using roughly one-ninth as many parameters. It also provides conformally calibrated prediction intervals and exposes a bounded latent memory with an interpretable timescale of about 3.5 years. Seed-paired ablations do not resolve an IID accuracy advantage for any individual component. Instead, we suggest that the model's compact, structured design provides stability and interpretability without requiring a large recurrent network, while sparse in situ observations remain the main limitation on multi-year forecasting. These findings show that lightweight models trained on standard observational and climate data can provide transparent forecasts with calibrated uncertainty, offering a practical foundation for long-term water and energy planning as observational records expand.",
    "source": "arxiv"

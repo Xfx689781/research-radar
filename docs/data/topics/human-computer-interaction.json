@@ -1,7 +1,55 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16150",
+   "title": "Heads-Up Agentic Interactions: Opportunities and Challenges",
+   "url": "https://arxiv.org/abs/2612.16150",
+   "authors": [
+    "Shengdong Zhao",
+    "Hai-Ning Liang",
+    "Haiming Liu",
+    "Nuwan Janaka",
+    "Ian Oakley"
+   ],
+   "label": "arXiv:2612.16150v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A position paper proposing a Specify-Monitor-Evaluate cycle for delegating work to AI agents and arguing that optical see-through smart glasses could support it, while listing three open research challenges.",
+    "plain": "As AI systems move from answering questions to carrying out multi-step tasks on their own, people need to tell them what to do, check on them, and judge the results. This paper describes those three human steps as a repeating cycle and suggests smart glasses, which show information over the real world, as a way to do this without pulling people away from what they are physically doing. The text is a set of arguments and research questions rather than a report of experiments or measured results.",
+    "why": "Many people will soon run several AI agents at once while doing other things, so how they stay in the loop matters for usability and safety. The idea of pairing agent oversight with heads-up displays is a plausible direction, but the paper offers no tests showing it works.",
+    "background": "- AI \"agents\": language-model systems that plan steps, use tools, and work over long periods without constant input.\n- Human-AI collaboration: the framing here splits it into specification (saying what is wanted), process (how work is done), and evaluation (judging the output).\n- Optical see-through smart glasses: wearable glasses where digital content is overlaid on a clear view of the real world.\n- Glanceable display: information designed to be taken in within a quick look.\n- Position paper: an argument about a research direction, not an empirical study.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Large language models are moving from question-answering systems toward agents that plan, call tools, and execute tasks over extended periods. Building on recent work that decomposes human-AI collaboration into specification, process, and evaluation alignment, we describe three recurring human actions in delegated work: specifying a goal, monitoring progress, and evaluating output. We refer to this pattern as the Specify-Monitor-Evaluate (S-M-E) cycle. When users coordinate multiple concurrent agents, the cycle creates an intermittent rhythm of attention, with high involvement at the beginning and end of a task and lighter monitoring during autonomous execution. The interaction problem is therefore not only how to control an agent, but how to support repeated specification, monitoring, and evaluation without drawing users away from ongoing physical activity. We argue that optical see-through smart glasses are a promising platform for this problem because they combine persistent availability with situated presentation in the physical world. We identify three research challenges for heads-up agentic interaction: low-friction specification, glanceable but information-rich monitoring, and precise correction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17106",
+   "title": "Is it Explanation or Control? An Experimental Study of Counterfactual Explanations and User Control in News Recommender Systems",
+   "url": "https://arxiv.org/abs/2612.17106",
+   "authors": [
+    "Fehmican Aydemir",
+    "Jasmin Kareem",
+    "Martijn C. Willemsen"
+   ],
+   "label": "arXiv:2612.17106v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A 2x2 between-subjects study (pilot N=70, main N=258 on Prolific) of a custom news recommender that varies counterfactual explanations and reading-history control, modeling how agency, transparency, trust and satisfaction relate.",
+    "plain": "Personalized news feeds pick stories using rules people often cannot see or change. The authors built a test news app, NewsFlow, that could show \"what would change this recommendation\" explanations and let users edit their reading history, then compared how people responded across four versions of the app. They report that explanations made people feel more in control, which in turn made the system seem more transparent and boosted trust and satisfaction, while giving control alone seemed to reduce transparency.",
+    "why": "It addresses a practical question for news platforms: whether showing explanations or giving users control better supports trust, and it suggests explanations may be the better priority. The text does not show how well these findings generalize beyond the studied interface and sample, and the authors note that recommendation quality and longer-term behavior were not settled.",
+    "background": "- Recommender system: software that ranks items (here, news articles) for each user based on past behavior.\n- Counterfactual explanation: an explanation of the form \"if you had done X differently, the recommendation would have changed to Y.\"\n- Transparency and agency: how well users understand why they see what they see, and how much they feel able to affect it.\n- Between-subjects design: each participant sees only one version of the system, so versions are compared across different people.\n- 2x2 design: two factors (explanation on/off, control on/off), giving four combinations.\n- Pilot study: a small preliminary test used to refine the design before the larger main study.\n- Prolific: an online platform where researchers recruit paid participants.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Personalized news recommender systems shape what information users encounter online, yet they often operate according to criteria that users cannot easily understand or control. Prior work has studied transparency and control mechanisms in recommender systems, but it remains unclear which of the two drives better user outcomes, and whether counterfactual explanations in particular support user agency. We investigate this through NewsFlow, a custom news recommender interface supporting counterfactual explanations and reading-history control. In a $2 \\times 2$ between-subjects design, we vary explanation and control features to evaluate their individual and joint effects on user satisfaction and engagement. We report a pilot study (N=70) that informed our design, followed by a main study (N=258) on Prolific. Combining self-report measures with behavioral interaction data, we model the relationships between perceived transparency, agency, personalization, trust, and satisfaction. Across both studies, we find converging evidence for the role of counterfactual explanations and control in shaping trust and transparency. Explanations increased users' sense of agency, which in turn drove perceived transparency, and transparency positively predicted both trust and satisfaction. Control showed the opposite pattern, reducing rather than enhancing transparency. Combining explanations with control further reduced satisfaction in the main study, but not in the pilot, possibly due to recommendation quality. These results suggest that explanations, more than control, should be prioritized to build trust in news recommender systems, and motivate future work on the role of recommendation quality and longer-term user behavior in explanation and control mechanisms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14118",
    "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
@@ -27,12 +75,12 @@
    "primary_category": "cs.CY",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A qualitative multi-vendor case study of 78 published educational generative AI implementations that codes evidence against 18 literature-derived critical success factors, proposes three candidate education-specific factors, and organizes 21 factors into a three-layer architecture.",
-    "plain": "This paper looks at how schools and universities are putting generative AI tools (like chatbots) into use, and what seems to make those efforts succeed. The authors read 78 case-study write-ups that the big AI companies OpenAI, Anthropic, Microsoft, and Google Cloud published about education projects. They coded each case for factors that past research says matter, and found that evaluating impact, designing around users, and customising tools were the most often mentioned.",
-    "why": "Many institutions are adopting these tools quickly with little shared guidance, so a structured list of success conditions could help planners and policymakers. The evidence is vendor-published success stories, which tend to highlight positive outcomes, so the findings describe what vendors choose to report rather than independently verified results.",
+    "ai": true,
     "background": "- Generative AI: software (such as large language model chatbots) that produces text, images, or code in response to prompts.\n- Critical success factors (CSFs): conditions that research suggests are needed for a project to work well.\n- Qualitative coding: reading documents and tagging passages by theme; \"deductive\" means starting from a preset list, \"inductive\" means letting new themes emerge from the text.\n- Sensitivity analysis: rechecking whether results hold when key choices, such as the evidence threshold or which vendors are included, are changed.\n- Vendor case studies: marketing-style reports published by a company about customers' projects, which are useful for detail but not independent evaluations.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A qualitative multi-vendor case study of 78 published educational generative AI implementations that codes evidence against 18 literature-derived critical success factors, proposes three candidate education-specific factors, and organizes 21 factors into a three-layer architecture.",
+    "plain": "This paper looks at how schools and universities are putting generative AI tools (like chatbots) into use, and what seems to make those efforts succeed. The authors read 78 case-study write-ups that the big AI companies OpenAI, Anthropic, Microsoft, and Google Cloud published about education projects. They coded each case for factors that past research says matter, and found that evaluating impact, designing around users, and customising tools were the most often mentioned.",
+    "why": "Many institutions are adopting these tools quickly with little shared guidance, so a structured list of success conditions could help planners and policymakers. The evidence is vendor-published success stories, which tend to highlight positive outcomes, so the findings describe what vendors choose to report rather than independently verified results."
    },
    "abstract": "Generative artificial intelligence (GenAI) is being implemented rapidly across education, yet the conditions supporting successful, responsible, and sustainable implementation remain fragmented. This study examines critical success factors (CSFs) in 78 educational GenAI implementation cases published by OpenAI, Anthropic, Microsoft, and Google Cloud. Using hybrid deductive-inductive qualitative coding, we evaluated 18 literature-derived CSFs and identified additional education-specific conditions. Impact Evaluation, User-Centric Design, and Customisation were the most frequently evidenced established factors. Three candidate education-specific CSFs were identified: Pedagogical Alignment, Change Management and AI Readiness, and Accessible and Equitable Deployment. Sensitivity analyses showed that the leading patterns remained broadly stable across evidence thresholds and vendor compositions, although responsible implementation factors were less consistently disclosed. The study integrates the 21 CSFs into a three-layer architecture comprising Educational Value and Fit, Operational Embedding and Capability, and Responsible and Adaptive Sustainment, providing guidance for institutions, vendors, and policymakers.",
    "source": "arxiv"
@@ -52,12 +100,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A 24-participant study in which pairs solved tangram puzzles co-located, with AR overlay access either symmetric or asymmetric between partners, reports that AR sped up assembly even when only one partner had it, while changing communication, gaze, and engagement.",
-    "plain": "Augmented reality (AR) shows digital information over the real world, for example through smart glasses. This paper asks what happens when only one person in a two-person team can see the AR guide while the other sees only a paper poster. Twenty-four participants solved tangram puzzles (shape-fitting puzzles) in pairs under different access setups.",
-    "why": "Teams often will not all have the same equipment, so uneven access to information is a practical concern for workplaces and training. The text reports that AR helped speed in every condition, but also that communication, gaze, and engagement shifted, which the authors frame as challenges to solve. The text does not say how these findings would transfer to other tasks or settings.",
+    "ai": true,
     "background": "- Augmented reality (AR): digital graphics overlaid on the physical world.\n- Optical see-through display: smart glasses (here, a HoloLens 2) that let the wearer see the real room with graphics added.\n- Co-located collaboration: people working together in the same physical space.\n- Asymmetric vs. symmetric access: in asymmetric conditions only one partner has the AR guide; in symmetric ones both have it or both lack it.\n- Tangram: a puzzle of flat geometric pieces that must be fitted into an outline.\n- Gaze behavior: where people look, often used to infer attention during teamwork.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A 24-participant study in which pairs solved tangram puzzles co-located, with AR overlay access either symmetric or asymmetric between partners, reports that AR sped up assembly even when only one partner had it, while changing communication, gaze, and engagement.",
+    "plain": "Augmented reality (AR) shows digital information over the real world, for example through smart glasses. This paper asks what happens when only one person in a two-person team can see the AR guide while the other sees only a paper poster. Twenty-four participants solved tangram puzzles (shape-fitting puzzles) in pairs under different access setups.",
+    "why": "Teams often will not all have the same equipment, so uneven access to information is a practical concern for workplaces and training. The text reports that AR helped speed in every condition, but also that communication, gaze, and engagement shifted, which the authors frame as challenges to solve. The text does not say how these findings would transfer to other tasks or settings."
    },
    "abstract": "Collaboration is a key application of augmented reality (AR) systems and has been extensively explored for both remote and co-located contexts. Especially in co-located collaboration, embedding information into the environment through AR can improve communication and efficiency. These benefits have been found in symmetric scenarios where everyone had access to AR. Asymmetric collaboration, where the access to AR content is limited, presents unique challenges arising from unequal access to information not present in symmetric scenarios. Nonetheless, this situation remains underexplored, and the impact of AR on communication, role definitions, and teamwork is unclear. To understand the effects of asymmetrical access to AR content, we conducted a user study with 24 participants solving tangram puzzles in pairs. Participants had to solve the task either with access to an AR outline of the puzzle shown on an optical see-through display (HoloLens 2) or only the outline on a poster on the wall. Participants solved the task in a symmetrical condition (both having no access to AR or both having access to AR) or an asymmetrical condition (only 1 partner having access to AR). Our findings show that AR always improved how fast participants assembled the puzzle, even in asymmetrical conditions. Additionally, access to AR overlays significantly affected communication, gaze behavior, and engagement of the participants, highlighting challenges that must be overcome to support smooth collaborations in asymmetric constellations.",
    "source": "arxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15984",
+   "title": "Proof of the girth conjecture for $D(k,q)$ in characteristic 2",
+   "url": "https://arxiv.org/abs/2612.15984",
+   "authors": [
+    "Chen Zhang",
+    "Lingchao Meng",
+    "Xiaoyan Cheng",
+    "Yuansheng Tang",
+    "Zechen Ji"
+   ],
+   "label": "arXiv:2612.15984v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proves the Füredi et al. girth conjecture for the Lazebnik-Ustimenko graphs D(k,q) when the field has characteristic 2, settling the conjecture in that case.",
+    "plain": "This paper is about a family of highly symmetric networks, built from arithmetic over finite fields, whose \"girth\" (the length of the shortest cycle) is conjectured to follow an exact formula. The author shows that this formula holds in the special case where the underlying field has characteristic 2, which is the case where arithmetic is done modulo 2. The general conjecture, made in 1995, remains open.",
+    "why": "Graphs with large girth and high symmetry matter in coding theory and in the design of networks, so an exact formula for their shortest cycles is useful to those fields. The text does not claim wider consequences, and it only resolves a special case of the conjecture.",
+    "background": "- A graph is a set of points (vertices) joined by lines (edges); a cycle is a closed loop of edges.\n- The girth of a graph is the length of its shortest cycle.\n- D(k,q) is a family of bipartite graphs (vertices split into two sides, edges only across) built from a finite field with q elements.\n- A finite field of characteristic 2 is one where 1+1=0, such as arithmetic modulo 2 and its extensions.\n- The Füredi et al. (1995) conjecture predicts the exact girth of D(k,q); the paper proves it only for characteristic 2.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Lazebnik-Ustimenko graphs $D(k,q)$ are a well-known family of bipartite graphs with high symmetry and large girth, widely studied in algebraic graph theory and coding theory. In 1995 F\\\"{u}redi et al. put forward a celebrated conjecture concerning the exact girth of $D(k,q)$, which is still unresolved in full generality. In this paper we settle the conjecture in characteristic 2.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17329",
+   "title": "Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number",
+   "url": "https://arxiv.org/abs/2612.17329",
+   "authors": [
+    "Roman Pervutinskiy",
+    "Oleg R. Musin"
+   ],
+   "label": "arXiv:2612.17329v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper defines dim_2({n_1,...,n_c}), the minimum dimension of a two-distance embedding of a graph whose clique sizes and clique covering number are prescribed, and proves several bounds on it while relating it to combinatorial designs.",
+    "plain": "This paper asks how few dimensions are needed to place the points of a certain kind of network so that only two different distances appear between connected-type pairs. The graph is specified by how large its tightly interconnected groups (cliques) are and how many groups are needed to cover it. The authors define a function that gives this minimum dimension and report several bounds on it, along with observations about the constructions.",
+    "why": "Two-distance sets are a classical question in discrete geometry, and the authors link their new function to combinatorial designs, a well-studied area. The text given is only the abstract, so I cannot say how strong the bounds are or how central the connection will prove to be.",
+    "background": "- Graph: a set of vertices joined by edges.\n- Clique: a set of vertices where every pair is joined; clique size is how many vertices it has.\n- Clique covering number: the fewest cliques needed so that every vertex belongs to at least one.\n- Two-distance embedding: placing the vertices as points in space so that only two distinct distances occur among the relevant pairs.\n- Embedding dimension: the number of coordinates needed for the points.\n- Combinatorial designs: arrangements of elements into blocks with balance properties, studied for their own sake and for applications.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We introduce the function $\\dim_2(\\{n_1, \\dots, n_c\\})$ that gives the minimum dimension of a two-distance embedding of a graph with prescribed clique sizes and clique covering number. We give several bounds on this function and observations on the corresponding constructions and relate it to known problems in combinatorial designs.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14648",
    "title": "Long Cycles in Random Subgraphs under an Average Degree Condition",
@@ -14,12 +61,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves a conjecture of Krivelevich and Samotij: in a random edge-subgraph of any n-vertex graph with average degree d at least a constant, once the retention probability exceeds (1+ε)/d, the subgraph contains a cycle of length at least γd with probability at least 1 − 2e^(−an).",
-    "plain": "The paper studies what happens when you keep each connection in a network independently with some probability p. It shows that if the network is well connected on average and p is above a threshold of roughly 1/d (d being the average number of connections per point), the thinned network almost surely contains a long loop, of length proportional to d. The result holds for arbitrary networks, including ones where some points have many connections and others have none.",
-    "why": "It settles a conjecture of Krivelevich and Samotij and extends a known fact about classical random graphs to general host graphs, so it matters mainly to specialists in random graphs. The text does not claim applications beyond this setting.",
+    "ai": true,
     "background": "- Random graph: a graph where each edge is kept independently with probability p.\n- Average degree: the average number of edges touching a vertex.\n- Supercritical threshold: a p-value above which a giant connected cluster and long cycles appear; here about (1+ε)/d.\n- Cycle: a closed loop of connections passing through distinct points.\n- Excess: edges beyond a spanning tree in a component; used as a tool to find long cycles.\n- Depth-first search: a standard systematic way of exploring a graph.\n- Multitype Poisson branching process: a probabilistic model of growing clusters, used in the appendix.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a conjecture of Krivelevich and Samotij: in a random edge-subgraph of any n-vertex graph with average degree d at least a constant, once the retention probability exceeds (1+ε)/d, the subgraph contains a cycle of length at least γd with probability at least 1 − 2e^(−an).",
+    "plain": "The paper studies what happens when you keep each connection in a network independently with some probability p. It shows that if the network is well connected on average and p is above a threshold of roughly 1/d (d being the average number of connections per point), the thinned network almost surely contains a long loop, of length proportional to d. The result holds for arbitrary networks, including ones where some points have many connections and others have none.",
+    "why": "It settles a conjecture of Krivelevich and Samotij and extends a known fact about classical random graphs to general host graphs, so it matters mainly to specialists in random graphs. The text does not claim applications beyond this setting."
    },
    "abstract": "We prove a conjecture of Krivelevich and Samotij on long cycles in random subgraphs of graphs of large average degree. For every $\\varepsilon>0$, there are constants $d_0,\\gamma,a>0$ with the following property. Let $G$ be an $n$-vertex finite simple graph of average degree $d\\ge d_0$, and let $G_p$ be the subgraph of $G$ obtained by retaining each edge independently with probability $p$. If $p\\in[(1+\\varepsilon)/d,1]$, then $$ \\mathbb{P}\\bigl(G_p\\text{ contains a cycle of length at least }\\gamma d\\bigr) \\ge 1-2e^{-an}. $$ This extends the classical supercritical long-cycle phenomenon in the Erd\\H{o}s--R\\'enyi random graph to arbitrary host graphs under an average-degree assumption, even when the degrees vary widely and many vertices are isolated. We split high-degree vertices to bound the maximum degree at the cost of a small loss in average degree. In the resulting graph, repeated truncated searches turn a local search estimate into a linear lower bound on the expected number of vertices in large components. The method of Krivelevich and Samotij then yields a long cycle via the total excess and depth-first search. The appendix gives an alternative proof of the excess bound using multitype Poisson branching processes and obtains an explicit lower bound on the expected total excess.",
    "source": "arxiv"
@@ -36,12 +83,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper gives a graph-theoretic description of the h*-polynomial of graphical zonotopes, builds a regular unimodular triangulation of them, proves the Integer Decomposition Property, deduces unimodality of the h*-polynomial, and characterizes which graphs give palindromic h*-polynomials.",
-    "plain": "The paper studies a family of geometric shapes (called graphical zonotopes) that are built from a network of points and connections, as described by graph theory. It counts the lattice points inside these shapes, using a polynomial that encodes that count, and describes that polynomial in terms of the underlying graph. The authors also cut the shapes into simple pieces in a controlled way and use this to establish several structural properties of the polynomial.",
-    "why": "Ehrhart and h*-polynomials link counting lattice points in shapes to their algebraic structure, so results about when these polynomials are symmetric (palindromic) or unimodal (rising then falling) are of interest in combinatorics. The text does not indicate applications beyond this area, so broader significance is unclear from the text alone.",
+    "ai": true,
     "background": "- Zonotope: a convex shape formed as the Minkowski sum of line segments; graphical zonotopes come from the edges of a graph.\n- Ehrhart polynomial: a polynomial that counts the integer lattice points in a scaled copy of a shape.\n- h*-polynomial: the numerator of the generating function of the Ehrhart polynomial; its coefficients carry the counting information in a more refined form.\n- Triangulation: cutting a shape into simplices (triangle-like pieces) that fit together without overlap; \"regular\" and \"unimodular\" are technical conditions on how these pieces sit in the lattice.\n- Integer Decomposition Property: every lattice point multiple of the shape can be written as a sum of lattice points from the shape.\n- Unimodality and palindromicity: properties of the sequence of coefficients (rising then falling; reading the same forwards and backwards).\n- Stanley's 1990 result: a foundational theorem on Ehrhart polynomials of zonotopes, cited as background.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a graph-theoretic description of the h*-polynomial of graphical zonotopes, builds a regular unimodular triangulation of them, proves the Integer Decomposition Property, deduces unimodality of the h*-polynomial, and characterizes which graphs give palindromic h*-polynomials.",
+    "plain": "The paper studies a family of geometric shapes (called graphical zonotopes) that are built from a network of points and connections, as described by graph theory. It counts the lattice points inside these shapes, using a polynomial that encodes that count, and describes that polynomial in terms of the underlying graph. The authors also cut the shapes into simple pieces in a controlled way and use this to establish several structural properties of the polynomial.",
+    "why": "Ehrhart and h*-polynomials link counting lattice points in shapes to their algebraic structure, so results about when these polynomials are symmetric (palindromic) or unimodal (rising then falling) are of interest in combinatorics. The text does not indicate applications beyond this area, so broader significance is unclear from the text alone."
    },
    "abstract": "We study the Ehrhart polynomial of graphical zonotopes, which are classical polytopes whose rich structures establish a connection between graph theory and polyhedral geometry. The $h^*$-polynomial is the numerator of the generating function associated with the Ehrhart polynomial. Stanley \\cite{stanley1990} established a remarkable result concerning the Ehrhart polynomials of general zonotopes. In this paper, we provide a graph-theoretic description of the $h^*$-polynomial of graphical zonotopes and construct a triangulation of their structure. We show that this triangulation is regular and unimodular, and prove that graphical zonotopes possess the Integer Decomposition Property. Consequently, we obtain the unimodality of their $h^*$-polynomials. Moreover, we characterize the graphs for which the $h^*$-polynomial of the corresponding graphical zonotope is palindromic.",
    "source": "arxiv"

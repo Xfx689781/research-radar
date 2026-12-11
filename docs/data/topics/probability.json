@@ -1,7 +1,51 @@
 {
  "slug": "probability",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15945",
+   "title": "Convergence of Particle Systems to the Porous Medium Equation in the Full Moderate Interaction Regime",
+   "url": "https://arxiv.org/abs/2612.15945",
+   "authors": [
+    "Inwon Kim",
+    "Sangmin Park"
+   ],
+   "label": "arXiv:2612.15945v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "This paper proves convergence of interacting particle systems with anti-crowding (pressure-like) interactions to the porous medium equation and related free-boundary problems in the joint limit of many particles and short interaction range, claiming the optimal scaling in both parameters.",
+    "plain": "The paper studies systems of many particles that push away from crowded neighbors, so they resist piling up. When the number of particles becomes very large and the distance over which they interact becomes very small, the overall particle density is known to follow a spreading-type equation with a moving edge. The authors show this limit holds under the best possible relation between the particle count and the interaction range.",
+    "why": "Getting the sharpest relation between particle number and interaction range matters for justifying the continuum equations that model crowding and pressure. The abstract does not say what applications or follow-up results it directly enables, so its wider significance is uncertain from this text alone.",
+    "background": "- Interacting particle system: many random particles whose motion depends on their neighbours.\n- Macroscopic limit: the description of the system when the particle count goes to infinity and the interaction range shrinks to zero.\n- Porous medium equation: a diffusion equation where density spreads but cannot exceed a set level, so it has degenerate behaviour and a free boundary.\n- Relative entropy and free energy: measures of how far the particle distribution is from a reference (Gibbs) distribution; a dissipation estimate shows this distance shrinks over time.\n- Gradient flow: a process that moves steadily downhill along an energy landscape.\n- Prior work: Oelschläger (1985) pioneered this line; Serfaty and Bresch–Jabin–Wang developed the modulated energy method used here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper we study interacting particle systems that exhibit anti-crowding effects by pressure from nearby neighbors. The particle distribution then converges to degenerate diffusion and free-boundary problems in the macroscopic limit, where the number of particles $N$ goes to infinity and interaction length $\\varepsilon$ tends to zero. Our results establish the optimal version of convergence results in terms of $N$ and $\\varepsilon$, which have been actively pursued since the pioneering work of Oelschl\\\"{a}ger [Z. Wahrsch. Verw. Gebiete 69 (1985), 279--322]. Our approach builds on the notion of generalized modulated free energy, which approximates the relative entropy between the particle distribution and a modulated Gibbs measure. The core of our argument is then a dissipation estimate of this energy along the particle flow, taking advantage of its gradient flow structure. Our approach is inspired by the work of Oelschl\\\"{a}ger as well as the modulated (free) energy method of Serfaty and Bresch--Jabin--Wang.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16942",
+   "title": "Propagation of chaos for normalized Gaussian attention: noncompact laws and joint limits",
+   "url": "https://arxiv.org/abs/2612.16942",
+   "authors": [
+    "Soumya Ganguly",
+    "Anirvan M. Sengupta"
+   ],
+   "label": "arXiv:2612.16942v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Establishes well-posedness, Wasserstein stability, and propagation of chaos (particles behaving as independent copies of a mean-field limit) for a normalized Gaussian attention dynamics on R^d, across discrete and continuous time and several joint limits, with explicit conditions on inverse temperature and an empirical Bayes application.",
+    "plain": "The paper studies a system of many interacting particles that move under a softmax-style \"attention\" rule, where each particle is pulled toward others with weights set by Gaussian similarity. It asks when, as the number of particles grows, the system behaves like a single predictable average (propagation of chaos), and under which conditions on the starting distribution and a temperature-like parameter this holds. The abstract reports sharp approximation bounds and convergence results for several classes of starting distributions, and also applies the analysis to estimating a hidden signal from noisy data using a Bayesian method.",
+    "why": "Attention is the core operation in modern transformer models, and viewing it as an interacting particle system offers a mathematical lens on why it behaves as it does at scale. The text is a long abstract with many specific results, so its practical reach beyond the stated settings is something a reader should check against the full paper rather than assume.",
+    "background": "- Interacting particle system: many objects whose motion depends on each other; here, points in space pulled by attention weights.\n- Propagation of chaos: as particle count grows, any few particles become statistically independent and follow a single limiting law.\n- Wasserstein distance: a way to measure how far apart two probability distributions are, roughly the cost of moving mass to reshape one into the other.\n- Inverse temperature: a parameter controlling how sharply the attention weights concentrate on nearby particles; higher means sharper.\n- Well-posedness: the system has a unique solution that depends continuously on the initial data.\n- Empirical Bayes: estimating a prior from the data itself, then using it to compute posterior estimates.\n- Stopping rule: a rule for when to halt an iterative procedure, here used to control estimation error.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study propagation of chaos for normalized Gaussian attention on R^d in discrete and continuous time. For initial laws with finite first moment, we prove global well-posedness, quantitative Wasserstein stability, and fixed-bandwidth propagation of chaos. We give sharp empirical approximation bounds in truncated Wasserstein distances for laws with bounded first moment. We obtain quantitative propagation of chaos in joint limits where particle number, inverse temperature, and time may grow. Admissible inverse-temperature ranges depend on the initial law and improve for compactly supported and Gaussian laws, certain orthogonal products, and Gaussian mixtures. Results include uniform-in-time convergence for compactly supported laws at fixed bandwidth and for products of uniform laws on positive-dimensional spheres at logarithmic inverse temperatures. For Gaussian laws, we obtain convergence on polynomially growing time intervals and uniform-in-time convergence of the maximum coupled trajectory error under explicit conditions. For atomic, mixed, and singular continuous initial laws, propagation of chaos holds on bounded rescaled time intervals for arbitrary vanishing bandwidths. Conversely, for every such initial law, the maximum particle displacement vanishes in mean and almost surely when inverse temperature grows sufficiently rapidly relative to particle number. We give dimension-dependent conditions for failure of chaos for Gaussian and spherical laws. For empirical Bayes estimation, we prove quantitative reconstruction and posterior-mean bounds for Gaussian priors with arbitrary covariance. We construct data-dependent stopping rules and determine optimal orders of reconstruction error and excess squared risk among common scalar stopping rules for positive-definite anisotropic and intermediate-rank priors, including dependence on the admissible stopping horizon.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14884",
    "title": "Topological end structure of invariant percolations on planar graphs",
@@ -13,12 +57,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper classifies the possible \"end structures\" (how many topological ends each infinite cluster has, for k in {1, 2, infinity}) of invariant percolations on quasi-transitive planar graphs, separating amenable from nonamenable cases, and characterizes when the percolation can be reduced to an invariant forest with the same connectivity and end structure.</one_liner>\n<parameter name=\"plain\">The paper studies random networks in which each connection is kept or removed at random, in a way that looks the same from every location in the network. It asks how many infinite connected pieces there are and how many distinct ways each piece \"escapes\" to infinity, such as one way or two ways. The authors give a full list of the combinations that can occur, with examples for each case.",
-    "plain": "",
-    "why": "Results like this clarify which geometric shapes random structures on symmetric planar networks can take, a question of interest in probability and statistical physics. The text does not say how far the results reach beyond this setting, so any wider significance is uncertain.",
+    "ai": true,
     "background": "- Percolation: randomly keeping or deleting edges of a graph, leaving connected clusters.\n- Invariant percolation: a random pattern whose statistics look the same from every vertex (a symmetry condition).\n- Quasi-transitive graph: a graph with a finite number of vertex types that look alike up to symmetry.\n- Planar graph: a graph that can be drawn on a plane without crossing edges.\n- Topological end: a way an infinite graph can run off to infinity, roughly the number of \"directions\" of escape when the graph is viewed as a surface.\n- Amenable vs. nonamenable: amenable graphs grow slowly (boundary small relative to volume); nonamenable graphs branch out rapidly.\n- Invariant forest: a cycle-free random subgraph with the same symmetry property.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies the possible \"end structures\" (how many topological ends each infinite cluster has, for k in {1, 2, infinity}) of invariant percolations on quasi-transitive planar graphs, separating amenable from nonamenable cases, and characterizes when the percolation can be reduced to an invariant forest with the same connectivity and end structure.</one_liner>\n<parameter name=\"plain\">The paper studies random networks in which each connection is kept or removed at random, in a way that looks the same from every location in the network. It asks how many infinite connected pieces there are and how many distinct ways each piece \"escapes\" to infinity, such as one way or two ways. The authors give a full list of the combinations that can occur, with examples for each case.",
+    "plain": "",
+    "why": "Results like this clarify which geometric shapes random structures on symmetric planar networks can take, a question of interest in probability and statistical physics. The text does not say how far the results reach beyond this setting, so any wider significance is uncertain."
    },
    "abstract": "In this paper, we study the geometry of infinite clusters in invariant percolations on quasi-transitive planar graphs. We investigate the number of infinite clusters having exactly $k$ topological ends, for each $k\\in\\{1,2,\\infty\\}$. We refer to the collection of these numbers as the end structure of the percolation. Our main result classifies the possible end structures in this setting, distinguishing between the amenable and nonamenable cases, with examples realizing all cases. As a byproduct of our proofs, we also determine when the percolation can be reduced to an invariant forest preserving both its connectivity and end structure.",
    "source": "arxiv"
@@ -34,12 +78,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper gives simple explicit examples of non-negative pure-jump strict local martingales built as non-negative harmonic functions of continuous-time discrete-space Markov chains, together with a simple test for when such a local martingale is a true martingale.",
-    "plain": "The paper studies random processes that move only by sudden jumps, such as a counter that hops between whole-number states at random times. A \"fair game\" in the probability sense is a martingale, and a local martingale is a weaker version that looks fair locally but can fail globally. The authors build very simple examples of non-negative jump processes that look fair locally but are not truly fair, and they give a straightforward check for telling when a given one is genuinely fair.",
-    "why": "Knowing when a locally fair process is truly fair matters for pricing and risk arguments in finance and for other stochastic models, where local-to-true fairness is a common stumbling point. The text here is only the abstract, so I cannot judge how far the simple test reaches beyond the examples given.",
+    "ai": true,
     "background": "- Random process: a quantity that changes over time with chance involved.\n- Markov chain: a random process on discrete states (like whole numbers) where the next step depends only on the current state.\n- Continuous-time: changes can happen at any moment, not only at fixed ticks.\n- Pure-jump: the process changes only by sudden jumps, not smooth drift.\n- Martingale: a process whose expected future value, given the past, equals its current value (a \"fair game\").\n- Local martingale: a process that is a martingale over short stretches of time but may fail this property over the long run.\n- Strict local martingale: a local martingale that is not a true martingale.\n- Harmonic function: a function whose value at each state equals the average of its values after one random step, in the sense of the chain's dynamics.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives simple explicit examples of non-negative pure-jump strict local martingales built as non-negative harmonic functions of continuous-time discrete-space Markov chains, together with a simple test for when such a local martingale is a true martingale.",
+    "plain": "The paper studies random processes that move only by sudden jumps, such as a counter that hops between whole-number states at random times. A \"fair game\" in the probability sense is a martingale, and a local martingale is a weaker version that looks fair locally but can fail globally. The authors build very simple examples of non-negative jump processes that look fair locally but are not truly fair, and they give a straightforward check for telling when a given one is genuinely fair.",
+    "why": "Knowing when a locally fair process is truly fair matters for pricing and risk arguments in finance and for other stochastic models, where local-to-true fairness is a common stumbling point. The text here is only the abstract, so I cannot judge how far the simple test reaches beyond the examples given."
    },
    "abstract": "We present simple examples of non-negative pure-jump local martingales that are not martingales. These examples are constructed as non-negative harmonic functions applied to continuous-time discrete-space Markov chains. We give a simple test for determining whether such a local martingale will form a martingale.",
    "source": "arxiv"

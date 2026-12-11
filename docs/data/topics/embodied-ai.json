@@ -1,7 +1,62 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2607.26579",
+   "title": "ContactFlow: A video action conditioning that transfers across embodiments",
+   "url": "https://arxiv.org/abs/2607.26579",
+   "authors": [
+    "Sami Azirar",
+    "Enrico Pallotta",
+    "Jan Nogga",
+    "J\\\"urgen Gall",
+    "Sven Behnke",
+    "Hermann Blum"
+   ],
+   "label": "arXiv:2607.26579v2",
+   "primary_category": "cs.RO",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "ContactFlow proposes an embodiment-agnostic action representation, the 3D spatiotemporal trajectories of contact points between an actor and its environment, to condition video world models so that learned dynamics transfer across robots, humans, and simulated actors.",
+    "plain": "Robots that learn by watching often get tied to the exact body that produced the motion, so what they learn does not carry over to a different robot. This paper describes a way to describe a manipulation by tracking where contact happens in 3D and how those contact points move over time, instead of by joint angles or the actor's shape. A video model conditioned on this description, trained on human and simulated data, is reported to predict how a scene will evolve and to transfer to unseen robots better than a model trained on real-robot data using actor-specific controls.",
+    "why": "Being able to share one action description across different bodies could reduce the need to collect new robot data for every new machine, which matters for scaling robot learning. The text reports zero-shot and sim-to-real results, but the strength of these gains and the benchmark details are not described in the given text, so the practical impact remains to be checked.",
+    "background": "- World model: a learned model that predicts how a scene will look in the future, often from video, given an initial view and an action.\n- Conditioning: giving the model extra input (here, the action description) that steers its predictions.\n- Embodiment: the physical body doing the task (a particular robot arm, a human hand, etc.).\n- Kinematics and poses: descriptions of joint angles and body positions, which are specific to one body.\n- Contact point: the place where the manipulating body touches an object.\n- Zero-shot: working on a new setting without any additional training for it.\n- Sim-to-real: transferring a model learned in simulation to the real physical world.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose ContactFlow, an embodiment-agnostic action representation for video world models that encodes manipulation through the spatiotemporal trajectories of 3D contact points between an actor and the environment. We introduce the ContactFlow-335K dataset and a cross-embodiment benchmark, where a ContactFlow-conditioned video world model outperforms published world models zero-shot. Existing approaches condition on embodiment-specific actions, poses, or kinematics, tying the learned dynamics to a particular actor or control space. ContactFlow captures where contact occurs and how it moves over time, which determines how actions affect the environment, providing a common interface across different embodiments. We condition a video world model on ContactFlow to predict future scene evolution from an initial observation. Leveraging human and simulated data alone, the model transfers to unseen robots better than actor-centric conditioning trained with real-robot data. ContactFlow can also be obtained at inference time, which we validate for sim-to-real transfer and action selection.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16385",
+   "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+   "url": "https://arxiv.org/abs/2612.16385",
+   "authors": [
+    "Zirui Li",
+    "Zhiqi Mao",
+    "Dongming Wu",
+    "Qihang Huang",
+    "Zhan Chen",
+    "Zhidong Wang",
+    "Zitong Shan",
+    "Ziwei Liu",
+    "Chen Lv"
+   ],
+   "label": "arXiv:2612.16385v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "DriveSurgeon uses an LLM agent to repair a frozen end-to-end driving policy by directly editing about 265 of its 69 million weights in closed form, guided by closed-loop CARLA and MetaDrive tests and retention checks, without backpropagation or expert actions in the failing situation.",
+    "plain": "Self-driving car software sometimes fails in a specific situation, such as a car cutting in front and needing to brake. The usual fix is retraining on expert examples, which needs correct behaviour for that exact case and can damage skills the car already had. This paper instead has an AI agent make a small number of targeted changes to the network's internal numbers, test them in simulated drives, and keep a change only if ordinary driving still works.",
+    "why": "The paper reports that in simulation the repaired policy handled unseen cut-in-and-brake routes much better (strict success from 25.0% to 83.3%) while ordinary routes stayed largely intact, which suggests a repair route that does not need new expert data. These results are simulator-only and from a specific set of towns and environments, so how well they transfer to real vehicles is not established by the text.",
+    "background": "- End-to-end driving policy: a neural network that maps sensor input directly to driving actions.\n- Weights: the numbers inside a network that determine its behaviour; \"editing weights\" means changing these numbers rather than retraining the whole model.\n- Fine-tuning and backpropagation: the standard way to retrain a network from examples, which this method avoids.\n- Closed-loop rollout: testing the policy by letting it drive in a simulator and reacting to what happens, rather than scoring single predictions.\n- CARLA and MetaDrive: driving simulators used for testing.\n- Retention check: verifying that the fix does not break behaviour that already worked.\n- Weight-space programming: the general idea of writing new weight values directly, here applied to driving for the first time according to the authors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A driving policy that fails in a specific situation is usually repaired by fine-tuning on demonstrations, which needs expert actions where it fails and can erode behaviour that worked before. We present DriveSurgeon, to our knowledge the first application of weight-space programming (WSP) to end-to-end autonomous driving: a large language model (LLM) agent repairs a frozen driving policy by editing a few of its weights directly. The agent reads weights and recorded features, writes new values in closed form, tests them in budgeted closed-loop rollouts, and may submit only a candidate that passes retention checks on ordinary driving; it uses no backpropagation and no expert actions in the failing situation. In CARLA, the agent edits 265 of the 69 million parameters of a TransFuser v6 policy, turning a never-active neuron into a detector of a car cutting in and wiring it to the brake. On cut-in-and-brake routes in two towns the agent never drove, strict success rises from 25.0 % to 83.3 %, and to 75.0 % in a repeat pass, with no route broken, and on 141 ordinary routes it completes 93.6 % in a single pass with no reproducible regression and unchanged route times; an agent that practised only on the failing scenario instead stalled the car on 27.7 % of them. In MetaDrive, all 18 sessions significantly improve a policy under localization drift; with retention checks, drifted success doubles from 21.0 % to 42.9 % while clean success stays at 98.8 %.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14212",
    "title": "Autonomous Driving as Physical AI Coach for High-Performance Driving",
@@ -17,12 +72,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A small pilot between-subject study (N = 8) testing whether an autonomous driving system's ride-along demonstrations teach high-performance driving better than watching video of the same track.",
-    "plain": "The paper asks whether a self-driving car could act as a teacher for people learning to drive near the physical limits of a car, such as hard cornering and braking. Eight participants were split into two groups: one rode along in the autonomous car, and the other watched video of it. The authors report that the ride-along group showed larger improvement, kept more of it over a short period, and did somewhat better on a reversed track, but they stress the sample is too small to confirm this.",
-    "why": "It offers a concrete test of whether physically feeling a car's forces teaches skills that watching does not, which is relevant to how embodied AI systems might train people. Because the study has only eight participants and is labeled exploratory, it should be read as a hypothesis for a larger follow-up, not as evidence that the approach works.",
+    "ai": true,
     "background": "- Vehicle dynamics: how a car's acceleration, braking, and sideways (lateral) force change as it moves, especially near grip limits.\n- Load transfer: weight shifting between wheels during braking or cornering, which drivers sense through their body.\n- Embodied learning: the idea that physical experience, not only seeing or describing an action, shapes skill.\n- Between-subject study: each participant is in only one group, so comparisons are between different people.\n- Pilot / exploratory study: a small early study used to generate hypotheses rather than prove them.\n- Retention and transfer: how much of a skill remains after a delay, and whether it carries over to a new situation (here, a reversed track).",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A small pilot between-subject study (N = 8) testing whether an autonomous driving system's ride-along demonstrations teach high-performance driving better than watching video of the same track.",
+    "plain": "The paper asks whether a self-driving car could act as a teacher for people learning to drive near the physical limits of a car, such as hard cornering and braking. Eight participants were split into two groups: one rode along in the autonomous car, and the other watched video of it. The authors report that the ride-along group showed larger improvement, kept more of it over a short period, and did somewhat better on a reversed track, but they stress the sample is too small to confirm this.",
+    "why": "It offers a concrete test of whether physically feeling a car's forces teaches skills that watching does not, which is relevant to how embodied AI systems might train people. Because the study has only eight participants and is labeled exploratory, it should be read as a hypothesis for a larger follow-up, not as evidence that the approach works."
    },
    "abstract": "Acquiring high-performance driving skills at the limits of vehicle dynamics is difficult, as it requires precise coordination of control inputs and bodily perception of acceleration and load transfer, which is unavailable outside the actual environment. This study investigates whether autonomous driving (AD) systems can serve as embodied teaching agents by providing physically experienced demonstrations. We compare AD ride-along with video-based observation in a between-subject study (N = 8). Despite the small sample size, results from this pilot study show consistent trends that motivate a larger confirmation study: AD ride-along led to greater performance improvement, better short-term retention, and stronger transfer to a reversed track, along with increased utilization of speed and lateral acceleration. These findings suggest that embodied exposure enabled recalibration of perceived control limits, supporting the development of generalizable skills rather than memorization of the trajectory and control. This highlights the potential of AD systems as an expert demonstration for driving skill acquisition. These results are exploratory and should be interpreted as hypothesis-generating rather than confirmatory.",
    "source": "arxiv"
@@ -43,12 +98,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "MT-RWM is a learned multi-terrain world model (a neural network that predicts how a quadruped robot's state changes) that combines a terrain encoder, a causal Transformer predictor, and a contact-based correction step to train proprioceptive locomotion policies with far fewer simulator interactions.",
-    "plain": "Training robot dogs to walk with trial-and-error in physics simulators takes a huge number of simulated steps. This paper builds a learned model that predicts how the robot's body and feet will move across different kinds of ground, so the policy can practice on that model instead. The authors report lower prediction error than the baselines they tested, and a real robot policy trained with 4 million simulator steps that performs better than a standard method trained with 200 million.",
-    "why": "Cutting the simulation cost of training legged robots could make learning faster and cheaper to iterate on. The text does not show how broadly the results generalize beyond the terrains and robot tested, so the practical impact is still uncertain.",
+    "ai": true,
     "background": "- Quadrupedal locomotion: legged robots with four legs, such as robot dogs.\n- Proprioceptive policy: a controller that uses only the robot's own sensors (joint angles, velocities, body motion), not cameras or maps.\n- World model: a learned predictive model of how the world responds to the robot's actions, used to generate practice data instead of a physics simulator.\n- Reinforcement learning and PPO (Proximal Policy Optimization): trial-and-error training where a policy is improved from rewards; PPO is a standard algorithm for this.\n- Teacher-student framework: a policy with privileged information (the \"teacher\") guides a simpler policy (the \"student\") that uses only onboard sensors.\n- Variational autoencoder: a neural network that compresses data, here terrain geometry, into a compact representation.\n- Transformer: a neural network architecture that processes sequences, here the recent history of states and actions.\n- Foot contact and touchdown: the moment a foot hits the ground, which causes sudden changes in joint velocities that are hard to predict.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MT-RWM is a learned multi-terrain world model (a neural network that predicts how a quadruped robot's state changes) that combines a terrain encoder, a causal Transformer predictor, and a contact-based correction step to train proprioceptive locomotion policies with far fewer simulator interactions.",
+    "plain": "Training robot dogs to walk with trial-and-error in physics simulators takes a huge number of simulated steps. This paper builds a learned model that predicts how the robot's body and feet will move across different kinds of ground, so the policy can practice on that model instead. The authors report lower prediction error than the baselines they tested, and a real robot policy trained with 4 million simulator steps that performs better than a standard method trained with 200 million.",
+    "why": "Cutting the simulation cost of training legged robots could make learning faster and cheaper to iterate on. The text does not show how broadly the results generalize beyond the terrains and robot tested, so the practical impact is still uncertain."
    },
    "abstract": "Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies. However, learning accurate world models across diverse terrains remains challenging because of diverse contact dynamics. Terrain geometry also changes foot contact timing, making abrupt joint-velocity changes at touchdown difficult to predict. To address these challenges, this paper presents the Multi-Terrain Robotic World Model (MT-RWM) and an associated policy training framework. MT-RWM comprises a variational autoencoder-based terrain geometry encoder, the Action-Query-Based Primary World Model (AQPWM), and the World Model Local Corrector (WMLC). AQPWM combines encoded terrain representation with recent state-action history through a causal Transformer encoder and an action-query decoder to predict the next robot state, foot contacts, and terrain latent. WMLC then corrects the initial predicted state to improve consistency with foot contact constraints. We further develop the training framework for proprioceptive locomotion policies by integrating MT-RWM, Proximal Policy Optimization (PPO), and the teacher-student framework. Results show that MT-RWM achieves the lowest prediction error among the evaluated baselines and substantially reduces the physics-simulator interactions required for policy training. In real-world experiments, the resulting policy, trained with only 4 million physics-simulator interactions, achieves better control performance than a PPO baseline trained with 200 million interactions.",
    "source": "arxiv"

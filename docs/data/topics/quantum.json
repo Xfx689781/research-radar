@@ -1,7 +1,59 @@
 {
  "slug": "quantum",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16200",
+   "title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations",
+   "url": "https://arxiv.org/abs/2612.16200",
+   "authors": [
+    "Remmy Zen",
+    "Giacomo Pantaleoni",
+    "Omprakash Chandra",
+    "John F. Kam",
+    "Fazeleh S. Kazemian",
+    "Thomas M. Stace",
+    "Gavin K. Brennen",
+    "Kavan Modi",
+    "Angus Southwell"
+   ],
+   "label": "arXiv:2612.16200v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper presents a framework that adapts quantum error-correcting codes (surface, color, and bivariate bicycle) to biased, spatially non-uniform, and correlated noise via patch Clifford deformation, global deformation, and direct code search, and benchmarks the trade-offs at code-capacity and circuit level.",
+    "plain": "Quantum computers store information in fragile physical bits that get corrupted by noise, and error-correcting codes are the usual protection. This paper asks whether those codes can be tailored to the specific, lopsided noise a real device has, instead of being designed for idealized random noise. The authors describe three tailoring methods of increasing cost and report that the cheapest one, which tunes a small repeating unit of qubits, still gives a large improvement, reaching 30 to 90 times better logical performance for the largest codes they tested under strong bias.",
+    "why": "Most quantum error-correction results assume uniform, uncorrelated noise, so a low-cost way to match codes to measured device noise could matter for near-term experiments. The text reports that the gains depend on having an accurate noise model, so the practical value hinges on how well a device can be characterized.",
+    "background": "- Qubit: a quantum bit, the basic unit of quantum information; physically fragile.\n- Quantum error correction (QEC): spreading one logical bit across many physical qubits so errors can be detected and fixed.\n- Code capacity vs. circuit level: idealized noise on data qubits only, versus noise during the actual gates and measurements used to run the code.\n- Pauli errors: the basic error types (bit flip X, phase flip Z, and both Y); \"biased\" noise means one type dominates.\n- Clifford deformation: a transformation that reshapes a code's structure while keeping it a valid code.\n- Surface, color, bivariate bicycle codes: families of QEC codes, the first two well established, the third a more recent family.\n- Logical error rate: how often the protected information is still corrupted after correction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantum error correction (QEC) codes are often designed and evaluated using independent and identically distributed noise. In physical devices, however, the noise is often biased toward one Pauli error, varies across the device, and can be correlated between qubits. We introduce a framework that tailors QEC codes to such noise in both the code-capacity and circuit-level settings. It combines three approaches of increasing cost: patch Clifford deformation, which optimizes a small repeating unit of qubits; global Clifford deformation; and direct code search. We test our framework on the surface, color, and bivariate bicycle codes. First, we find that the optimization needs an accurate model of the target noise. Deformations optimized in the code-capacity setting transfer poorly to the circuit-level setting, the code size matters, and the bias strength need not be known exactly but should not be underestimated. Second, the more costly approaches can give larger gains, but the cheapest one still gives a large gain. Direct code search often finds the best small codes, while patch deformation comes close to global deformation with a search space that does not grow with the code size. The patch improves the logical performance of the largest codes we study by 30-90$\\times$ under strong bias. These results suggest that tailoring codes to a characterized device, at least with a patch, is a low-cost way to improve QEC experiments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16230",
+   "title": "A simple route to Heisenberg-limited sensing beyond weak static signals",
+   "url": "https://arxiv.org/abs/2612.16230",
+   "authors": [
+    "Anjun Chu",
+    "Martin Koppenh\\\"{o}fer",
+    "Aashish A. Clerk"
+   ],
+   "label": "arXiv:2612.16230v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A proposed continuous sensing protocol in which cavity-based dissipative spin squeezing and signal acquisition happen simultaneously, with information read out by homodyne monitoring of emitted light, aiming at near-Heisenberg-limited estimation of quasi-static and weak time-dependent signals.",
+    "plain": "The paper proposes a way to measure faint signals using a large group of tiny quantum spins, such as atoms, whose measurement noise is reduced (\"squeezed\") below the usual limit. Instead of first preparing the squeezed state and then measuring, the scheme does both at once: the signal is picked up while the spins are continuously squeezed by light leaking out of a cavity, and the result is read from that light. The authors report that this should work over a wider range of signal strengths and for signals that change over time.",
+    "why": "Spin squeezing is a known way to beat standard measurement limits, and this work argues it can be extended beyond very small static signals, which may matter for precision sensing. The text is a theoretical proposal, so the claimed sensitivity is not yet confirmed by experiment, and the strength of the claims depends on the detailed analysis in the full paper, which was not provided here.",
+    "background": "- Spin squeezing: correlating many quantum spins so that one measured quantity has less noise than the usual quantum limit, at the cost of more noise in a conjugate quantity.\n- Heisenberg limit: the best precision allowed by quantum mechanics, which improves in proportion to the number of particles or time, faster than the usual square-root scaling.\n- Dissipative squeezing: using controlled loss (light leaking from a cavity) to drive the spins into a squeezed steady state, rather than using coherent unitary dynamics.\n- Homodyne measurement: a standard optical technique that mixes the emitted light with a reference beam to read out one quadrature of the light's field.\n- Quasi-static vs. time-dependent signals: slowly varying or constant parameters versus signals whose waveform changes in time, which the scheme aims to estimate.\n- Steady state: the long-time state a system settles into when driving and loss balance out.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Spin squeezing is a powerful resource for quantum-enhanced metrology, but its high sensitivity to small, static signals is usually viewed as incompatible with more general sensing tasks involving a large dynamic range, or truly broadband, time-dependent signals. Here we propose a continuous sensing protocol that extends cavity-based dissipative spin squeezing to address these more challenging regimes. Rather than the usual approach of separating squeezed-state preparation from signal interrogation, we combine these steps: signal acquisition and dissipative squeezing occur simultaneously. Information is extracted through continuous monitoring of the emitted light via a simple homodyne measurement. For quasi-static signals, our scheme produces a family of parameter-dependent spin-squeezed steady states, enabling quantum-enhanced estimation over an extended dynamic range with sensitivity near the $\\pi$-corrected Heisenberg limit. For weak time-dependent signals, the same sensing framework provides broadband quantum-enhanced sensitivity for waveform estimation with Heisenberg scaling. Our results establish dissipative spin squeezing as a dynamical sensing resource rather than solely a state-preparation tool, providing a unified approach to continuous quantum sensing beyond local estimation of static parameters.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14806",
    "title": "Exploiting Network Dynamics for Distributed Quantum Sensing via Cyclic Causal Routing",
@@ -14,12 +66,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes a cyclic causal routing protocol that treats inter-node propagation and routing geometry in a distributed quantum sensor network as a metrological resource, and reports scaling results under unitary, dissipative and diffusive propagation.",
-    "plain": "Distributed quantum sensors are devices spread across several locations that work together to measure something very precisely. Usually, the way signals travel between these sensors is treated as a nuisance or ignored, and the sensors are linked mainly through shared quantum entanglement. This paper argues that the movement of signals through the network can itself be used to improve measurement, and describes a specific routing scheme that does this.",
-    "why": "It suggests a new kind of resource for quantum sensing networks beyond entanglement, which may matter for near-term devices. The text is an abstract only, so the practical scope, assumptions, and how far the claimed advantages hold outside the paper's model are not yet clear.",
+    "ai": true,
     "background": "- Quantum sensing: using quantum states (superposition, entanglement) to measure quantities like fields or phases more precisely than classical methods allow.\n- Distributed quantum sensing: several sensors at different locations cooperating on one measurement.\n- Entanglement: a correlation between quantum systems that can boost measurement precision; the \"entanglement-based benchmark\" is the best performance achievable with it.\n- Scaling with sensor number: how precision improves as more sensors are added; \"exponential\" and \"polynomial\" describe different growth rates.\n- Unitary, dissipative and diffusive propagation: ideal lossless transfer of quantum information, transfer with energy loss, and transfer with random spreading/noise.\n- NISQ: \"noisy intermediate-scale quantum,\" the current era of imperfect quantum hardware with modest qubit counts.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a cyclic causal routing protocol that treats inter-node propagation and routing geometry in a distributed quantum sensor network as a metrological resource, and reports scaling results under unitary, dissipative and diffusive propagation.",
+    "plain": "Distributed quantum sensors are devices spread across several locations that work together to measure something very precisely. Usually, the way signals travel between these sensors is treated as a nuisance or ignored, and the sensors are linked mainly through shared quantum entanglement. This paper argues that the movement of signals through the network can itself be used to improve measurement, and describes a specific routing scheme that does this.",
+    "why": "It suggests a new kind of resource for quantum sensing networks beyond entanglement, which may matter for near-term devices. The text is an abstract only, so the practical scope, assumptions, and how far the claimed advantages hold outside the paper's model are not yet clear."
    },
    "abstract": "Traditionally, distributed quantum sensing (DQS) focuses on using multipartite entanglement to surpass classical precision limits. By contrast, the network dynamics, including inter-node propagation and routing geometry, is either neglected or regarded as detrimental. Here, we establish network dynamics itself as a metrological resource for DQS. We identify a cyclic causal routing protocol as the key to activate the metrological power of network dynamics. Under suitable unitary propagation, the protocol attains optimal exponential scaling of accessible metrological information with the number of sensors. Under noisy propagation, the protocol can still surpass the optimal entanglement-based DQS benchmark for finite sensor numbers under dissipation and even retain a polynomial scaling advantage under diffusion. These results expand the metrological resources available for DQS and open a route toward practical quantum sensing networks in the noisy intermediate-scale quantum (NISQ) regime.",
    "source": "arxiv"
@@ -41,12 +93,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A gate-based quantum simulation framework combining coupled-Lindblad pseudomodes with a collision-model embedding, validated on spin-boson models with up to six pseudomodes, with an error budget separating bosonic truncation and Trotter errors.",
-    "plain": "This paper looks at how to simulate, on a quantum computer, a small quantum system whose memory of its surroundings lasts a while, so it does not simply lose information in one step. The authors build a full simulation pipeline in which the environment is represented by extra modes and ancilla qubits are reset and reused at each time step. They report that the way bosonic modes are encoded on qubits can cause errors larger than the circuit's own step-by-step errors, and that using two qubits per mode instead of one cut this error by several orders of magnitude.",
-    "why": "Simulating non-Markovian dynamics is hard for classical computers, so a method that tracks accuracy source by source is useful for judging when quantum hardware results can be trusted. The main finding is about where errors come from, not a new application, and the text does not show results on real hardware.",
+    "ai": true,
     "background": "- Open quantum system: a quantum system exchanging energy or information with an environment it cannot fully track.\n- Non-Markovian: the environment \"remembers\" past interactions, so the system's evolution is not a simple memoryless process.\n- Spin-boson model: a standard toy model of a two-level system (qubit-like spin) coupled to a bath of harmonic oscillators.\n- Pseudomode: an extra, artificial mode that stands in for a part of the environment, letting a memory-laden bath be written as a Markovian (memoryless) system of modes.\n- Collision model: an embedding where the environment is built from a sequence of small, repeated interactions with fresh ancillas.\n- Ancilla qubit: a helper qubit used during computation and reset afterward.\n- Trotterization: approximating a continuous evolution by a sequence of small discrete steps; the step-size approximation error is the Trotter error.\n- Bosonic truncation: representing an infinite-dimensional oscillator with a finite number of qubits, which introduces its own error.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A gate-based quantum simulation framework combining coupled-Lindblad pseudomodes with a collision-model embedding, validated on spin-boson models with up to six pseudomodes, with an error budget separating bosonic truncation and Trotter errors.",
+    "plain": "This paper looks at how to simulate, on a quantum computer, a small quantum system whose memory of its surroundings lasts a while, so it does not simply lose information in one step. The authors build a full simulation pipeline in which the environment is represented by extra modes and ancilla qubits are reset and reused at each time step. They report that the way bosonic modes are encoded on qubits can cause errors larger than the circuit's own step-by-step errors, and that using two qubits per mode instead of one cut this error by several orders of magnitude.",
+    "why": "Simulating non-Markovian dynamics is hard for classical computers, so a method that tracks accuracy source by source is useful for judging when quantum hardware results can be trusted. The main finding is about where errors come from, not a new application, and the text does not show results on real hardware."
    },
    "abstract": "Quantum simulation offers a promising route to study non-Markovian open quantum systems, but its practical accuracy depends on both the representation of the environment and the implementation of its dynamics on quantum hardware. Here, we develop a gate-based quantum simulation framework that combines coupled-Lindblad pseudomodes with a collision-model embedding, enabling ancilla qubits to be reset and reused at every time step without increasing the qubit overhead with simulation time. We validate the complete simulation pipeline for spin-boson models with up to six pseudomodes and establish a quantitative framework for identifying its dominant sources of error. In particular, we demonstrate that an exact representation of the bath correlation function does not guarantee an accurate qubit simulation: the finite-dimensional encoding of bosonic modes introduces an independent truncation error that can exceed the algorithmic error of the quantum circuit. Increasing the encoding from one to two qubits per mode reduces this error by several orders of magnitude, bringing it below \\(10^{-4}\\) in the converged regimes studied. By independently resolving the errors associated with the collision-model embedding and Trotterization, we further show that Trotter errors remain bounded in amplitude during long-time evolution, while their cumulative effect continues to grow. These results establish a quantitative accuracy framework for gate-based simulation of non-Markovian dynamics.",
    "source": "arxiv"

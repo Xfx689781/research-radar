@@ -1,7 +1,51 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15620",
+   "title": "The 2-local derivations of C$^{\\ast}$-algebras and group algebras",
+   "url": "https://arxiv.org/abs/2612.15620",
+   "authors": [
+    "Wenbo Huang",
+    "Jiankui Li",
+    "Shan Li"
+   ],
+   "label": "arXiv:2612.15620v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proves that every 2-local derivation on any C*-algebra or group algebra is an ordinary derivation.",
+    "plain": "The paper studies a rule for how \"rates of change\" can be assigned to the elements of certain mathematical systems built from operators or group actions. A 2-local derivation is a looser version of such a rule, one that only needs to behave correctly on any pair of elements at a time. The paper shows that this looser rule always turns out to be a full, standard derivation in these systems.",
+    "why": "The result settles a classification question for a broad class of algebras, which is the kind of structural fact specialists rely on. The provided text is only a one-sentence abstract, so its wider significance and techniques cannot be judged from it.",
+    "background": "- Algebra: a collection of objects (here, operators or group elements) that can be added and multiplied.\n- C*-algebra: a closed algebra of bounded operators on a Hilbert space, central to quantum physics and functional analysis.\n- Group algebra: an algebra built from a group, where group elements are multiplied linearly.\n- Derivation: a map that obeys the product rule, D(xy) = D(x)y + xD(y), the algebraic analogue of differentiation.\n- k-local map: a map that agrees with a derivation on every set of k elements at a time, a weaker condition than being a derivation globally.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we prove that every 2-local derivation on any C$^{\\ast}$-algebra or group algebra is a derivation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17058",
+   "title": "Ulam stability characterizes nuclearity for $C^*$-algebras",
+   "url": "https://arxiv.org/abs/2612.17058",
+   "authors": [
+    "Jean Roydor"
+   ],
+   "label": "arXiv:2612.17058v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proves that a C*-algebra is Ulam stable with respect to von Neumann algebras exactly when it is nuclear, mirroring the known characterization of amenable discrete groups by strong Ulam stability.",
+    "plain": "The paper studies whether a mathematical object called a C*-algebra stays close to a true structure-preserving map when a map only approximately preserves multiplication. The authors show that this \"approximate map stays near an exact one\" property holds exactly for the nuclear C*-algebras, a well-behaved class. For algebras outside that class, they build approximate maps that cannot be corrected into exact ones, which shows the instability.",
+    "why": "It gives an operator-algebra version of a known link between stability of approximate maps and amenability for groups, and so places the nuclear class on a new footing. The text does not say what further consequences follow beyond this equivalence.",
+    "background": "- C*-algebra: an algebra of bounded operators on a Hilbert space (a space of quantum-style measurements), closed under adjoints and norm limits.\n- Nuclearity: a tameness condition on a C*-algebra, roughly that it can be approximated by simple finite-dimensional pieces in a consistent way.\n- Ulam stability: whether an approximate solution (here, a map that almost preserves multiplication) is always close to an exact one.\n- Von Neumann algebra: a C*-algebra closed in the weak operator topology, the setting for many quantum systems.\n- Amenability: a property of groups that allows a kind of averaging; nuclear and amenable are the operator-algebra and group-theoretic analogues.\n- Free group factor and local lifting property: specialized objects from the theory of von Neumann algebras and lifting of maps; the text uses them as tools without defining them.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that a $C^*$-algebra is Ulam stable with respect to von Neumann algebras if and only if it is nuclear. This is the $C^*$-algebraic analogue of the characterization of amenability by strong Ulam stability for countable discrete groups. For nuclear $C^*$-algebras, we show that approximate $*$-homomorphisms almost preserve convex combinations in order to approximate them by linear maps. For each nonnuclear $C^*$-algebra $A$, we obtain a measure equivalence embedding of the free group factor $L(\\mathbb F_\\infty)$ into $A^{**}$. Using this embedding and the failure of the local lifting property for $C^*(\\mathbb F_2\\times\\mathbb F_2)$, we construct almost multiplicative complete contractions from $A$ into a semifinite factor that witness instability.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.15272",
    "title": "Solid group von Neumann algebras beyond biexactness",
@@ -13,12 +57,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper constructs finitely generated groups whose group von Neumann algebras are solid, including nonexact groups and exact non-biexact groups, and characterizes relative biexactness for generalized wreath products via Schreier graphs and stabilizers at infinity.",
-    "plain": "This paper is about a question in operator algebra: which infinite groups give rise to \"solid\" algebras, a strong structural property of the operator algebra built from the group. The authors build new examples of finitely generated groups with this property, including some that are not exact and some that are exact but not biexact. They also give a criterion, phrased in terms of a graph and certain group behaviour at infinity, for when one family of constructed groups has the relative biexactness property.",
-    "why": "Solidity and exactness-type properties sit at the boundary between group theory and operator algebras, and new examples help map which property goes with which group structure. The text does not say how far these examples extend the known classification, so the wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- A group: a set of symmetries with a combining rule; \"finitely generated\" means a few elements suffice to build all of it.\n- Group von Neumann algebra: an algebra of bounded operators built from a group, acting on a Hilbert space (a space of possible quantum states).\n- Solidity: a rigidity property saying that certain subalgebras must be close to amenable (roughly, \"averageable\" in a measure-theoretic sense).\n- Exactness and biexactness: stability properties of groups under taking certain limits or actions; exact groups are the ones with a well-behaved reduced group C*-algebra, and biexactness is a stronger two-sided version.\n- Amenability: a group is amenable if it admits an invariant mean, a notion of averaging over the group.\n- Wreath products, Schreier graphs, and the Magnus embedding: standard constructions for building new groups from old ones, graphs recording group actions, and a specific embedding technique.\n- Bernoulli crossed products and Chifan–Ioana theorem: a tool from the theory of von Neumann algebra actions used to derive solidity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs finitely generated groups whose group von Neumann algebras are solid, including nonexact groups and exact non-biexact groups, and characterizes relative biexactness for generalized wreath products via Schreier graphs and stabilizers at infinity.",
+    "plain": "This paper is about a question in operator algebra: which infinite groups give rise to \"solid\" algebras, a strong structural property of the operator algebra built from the group. The authors build new examples of finitely generated groups with this property, including some that are not exact and some that are exact but not biexact. They also give a criterion, phrased in terms of a graph and certain group behaviour at infinity, for when one family of constructed groups has the relative biexactness property.",
+    "why": "Solidity and exactness-type properties sit at the boundary between group theory and operator algebras, and new examples help map which property goes with which group structure. The text does not say how far these examples extend the known classification, so the wider significance is unclear from the abstract alone."
    },
    "abstract": "We construct finitely generated nonexact groups with solid group von Neumann algebras, using the Magnus embedding and Chifan-Ioana's theorem on Bernoulli crossed products. We also construct finitely generated exact, non-biexact groups with solid group von Neumann algebras as finite-lamp generalized wreath products over hyperbolic groups. For generalized wreath products over finitely generated groups, we characterize relative biexactness by uniform local amenability of the associated Schreier graph and amenability of stabilizers at infinity.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves a maximal ergodic inequality for positive contractions on non-commutative L_p-spaces (1<p<∞, semifinite von Neumann algebras), using an argument that avoids dilation and also gives a new proof of Akcoglu's theorem in the classical commutative case.",
-    "plain": "The paper studies how averages of repeated applications of a \"well-behaved\" operator on a space of generalized functions can be controlled by the size of the starting input. It shows that the largest of these running averages, measured in a standard size norm, is bounded by a constant times the input's size. The authors reach this without the usual trick of enlarging the setting into a larger system, which is not available in this more general setting, and their route also gives a fresh proof of the classical result.",
-    "why": "Maximal ergodic theorems are basic tools for showing that averages of dynamical processes converge almost everywhere, so extending Akcoglu's theorem to non-commutative spaces, where the dilation method fails, is a meaningful step. The text does not discuss applications, so any wider connection is uncertain.",
+    "ai": true,
     "background": "- Ergodic theorems: long-run averages of repeated operations (like a Markov chain or measure-preserving map) and their convergence.\n- Maximal inequality: a bound on the supremum of all running averages, not just one, which is what gives pointwise convergence.\n- L_p-spaces: spaces of functions whose p-th power is integrable; p measures the type of size norm.\n- Von Neumann algebras: a noncommutative generalization of spaces of bounded functions; \"non-commutative\" means the order of multiplication matters.\n- Trace and semifiniteness: a generalized notion of integration on such algebras.\n- Positive contraction: a linear map that keeps positive elements positive and does not increase the norm.\n- Dilation: embedding an operator into a larger space where it becomes a simpler, measure-preserving action; the paper avoids this.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves a maximal ergodic inequality for positive contractions on non-commutative L_p-spaces (1<p<∞, semifinite von Neumann algebras), using an argument that avoids dilation and also gives a new proof of Akcoglu's theorem in the classical commutative case.",
+    "plain": "The paper studies how averages of repeated applications of a \"well-behaved\" operator on a space of generalized functions can be controlled by the size of the starting input. It shows that the largest of these running averages, measured in a standard size norm, is bounded by a constant times the input's size. The authors reach this without the usual trick of enlarging the setting into a larger system, which is not available in this more general setting, and their route also gives a fresh proof of the classical result.",
+    "why": "Maximal ergodic theorems are basic tools for showing that averages of dynamical processes converge almost everywhere, so extending Akcoglu's theorem to non-commutative spaces, where the dilation method fails, is a meaningful step. The text does not discuss applications, so any wider connection is uncertain."
    },
    "abstract": "Let $1<p<\\infty$, and let $(\\calM,\\tau)$ be a semifinite von Neumann algebra equipped with a normal faithful semifinite trace $\\tau$. Let $T:L_p(\\calM)\\to L_p(\\calM)$ be a positive contraction on the associated non-commutative $L_p$-space. In this article, we prove the maximal ergodic inequality \\[ \\norm{(M_n(T)x)_{n\\ge1}}_{L_p(\\calM;\\ell_\\infty)}\\le C_p\\norm{x}_p \\] for all $x\\in L_p(\\calM)$, where $C_p$ is a positive constant depending only on $p$. Our argument avoids the use of dilation, which is unavailable for general positive contractions in the non-commutative setting, and yields a completely new proof of Akcoglu's maximal ergodic theorem even in the classical setting.",
    "source": "arxiv"

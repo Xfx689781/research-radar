@@ -1,7 +1,51 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.17048",
+   "title": "Social influence and collective wisdom in sequential estimation",
+   "url": "https://arxiv.org/abs/2612.17048",
+   "authors": [
+    "Marina Kontalexi",
+    "Alexandros Gelastopoulos",
+    "Pantelis P. Analytis"
+   ],
+   "label": "arXiv:2612.17048v1",
+   "primary_category": "cs.SI",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A theoretical and experimental study showing that in sequential estimation tasks, displaying the mean of past responses leads to a unique equilibrium with no loss of collective accuracy, whereas displaying the median yields path-dependent equilibria and can degrade crowd performance when many people copy the signal, with excluding copiers from the displayed signal proposed as a fix.",
+    "plain": "This paper asks when seeing other people's answers makes a group's combined guess worse. The authors build a general model of people who update their own estimate using a shared summary of earlier answers, and they test predictions on data from a large experiment covering 399 estimation tasks. They report that when many people simply copy the displayed median, the group settles quickly on a shared answer and its accuracy drops noticeably; a simple fix is to leave out the answers of people who only copied the signal before showing the summary.",
+    "why": "It speaks to a practical concern about crowds that see each other's answers, such as online ratings, forecasts and polls, where a common summary can quietly erase the independent information the crowd would otherwise provide. The text does not say how far the proposed correction would work outside the experiment, so its wider applicability is unclear.",
+    "background": "- Collective wisdom: the idea that the average of many independent guesses is often more accurate than most individual guesses.\n- Social influence: people revising their answers after seeing others' answers, which can reduce the independence that makes crowds accurate.\n- Sequential estimation: people answer one after another, each able to see a summary of earlier answers.\n- Mean vs. median: the mean is the arithmetic average; the median is the middle value when answers are sorted. The median is less sensitive to extreme answers.\n- Equilibrium: a state where further rounds of revision no longer change the group's answer.\n- Path-dependent: the final result depends on the order or history of answers, not only on the underlying facts.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Social influence is widely believed to undermine collective wisdom in sequential decision making, yet so far we lack a theoretical account of when it does so in estimation settings. Here, we develop a general framework for studying how the aggregate signal shown to people affects the accumulation of collective wisdom in sequential estimation. We prove that social systems displaying the mean of previous responses converge to a unique equilibrium, and collective performance is no worse than if people answered independently. By contrast, social systems displaying the median are path-dependent with a continuum of possible equilibria, the size of which depends only on the proportion of people who copy the signal. We test a set of new predictions for social systems displaying the median using data from a large-scale experiment on crowd wisdom covering 399 estimation tasks. We find that in settings where many people copy the observed median, the social system converges quickly to an equilibrium response and collective performance deteriorates substantially compared with independent responses. We then propose a simple correction that preserves both the social signal and collective performance, namely excluding from the displayed signal the responses of people who simply copied the signal. Our framework allows for arbitrary continuous rules by which people combine their own belief with the social signal and can be extended to other aggregation metrics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.17088",
+   "title": "Coarse Learning in Markov Decision Problems",
+   "url": "https://arxiv.org/abs/2612.17088",
+   "authors": [
+    "Aviman Satpathy"
+   ],
+   "label": "arXiv:2612.17088v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper studies coarse Q-learning in finite communicating Markov decision processes, where a decision maker groups state-action pairs into similarity classes, derives continuous-time learning dynamics whose steady states are smooth Markov valuation equilibria, and characterizes long-run behavior (convergence, cycles, and effects of patience and feedback).",
+    "plain": "The paper asks how a decision maker who lumps similar situations into coarse categories learns the value of her choices over time. She updates each category's value from the reward she actually gets plus her discounted estimate of what comes next, and her own choices determine which situations she sees. The authors show that the resting points of this learning process are well defined equilibria, and that under some feedback conditions learning settles down while under others it can keep cycling.",
+    "why": "It connects reinforcement-style learning with bounded or coarse perception in economic models, a link relevant to behavioral and learning theory. The text illustrates applications to adoption of a technology, job markets, medical home visits, and AI benchmarks, but the abstract alone does not show how broadly these results apply.",
+    "background": "- Markov decision process: a model where an agent picks actions in states, receives rewards, and the state moves according to probabilities.\n- Q-learning: a method where an agent learns the value of each state-action pair from experience.\n- Coarse choice: treating several similar options as one category, so valuations are assigned per category rather than per option.\n- Discounting and patience: future rewards count for less; greater patience means a higher weight on the future.\n- Steady state / equilibrium: a configuration where the learning dynamics stop changing; an attracting cycle is a repeating loop that the dynamics converge to.\n- Almost-sure convergence: the process settles to the stated outcome with probability one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study coarse Q-learning in finite communicating Markov decision processes. A decision maker partitions state-action pairs into similarity classes and updates the chosen class's valuation using its realized reward and the discounted continuation value she assigns to the next menu. Her stochastic choices shape both the observations she pools today and the states she learns from tomorrow. We derive continuous-time dynamics for valuations and class visit frequencies. Their steady states are precisely the smooth Markov valuation equilibria, which exist at every finite sensitivity. In equilibrium, valuations guide choices, and each valuation equals the expected dynamic payoff conditional on choosing its class under the stationary state distribution those choices induce. As exploration vanishes, a rarely chosen class is assessed where the combined rarity of reaching a state and choosing the class is lowest. This can sustain both adoption and non-adoption of a profitable technology, since infrequent trials primarily reveal what the technology pays a novice. Under self-correcting feedback, as when overtime improves the performance of subsequent regular shifts, learning converges almost surely to a unique equilibrium. In a three-state economy, learning can instead approach a cycle almost surely despite a unique equilibrium. Greater patience can lower long-run reward and, in a two-state job market, destabilize a unique equilibrium and give rise to an attracting cycle. Even when the coarse representation admits the Bellman-optimal policy, learning with a more informative diagnostic can worsen patient outcomes by concentrating home visits on patients already in a flare, and a public benchmark can become less informative about the skills LLMs bring to training as an AI lab learns to fine-tune to it.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.15000",
    "title": "Lim-Average Equilibrium in Stochastic Games",
@@ -13,12 +57,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper defines a long-run average-payoff equilibrium concept (lim-average ε-equilibrium) for stochastic games and proves existence under affine payoff and transition structure with convex semialgebraic action sets.",
-    "plain": "The paper studies games where several players repeatedly make choices, the situation changes randomly from round to round, and each player cares about the average payoff over a very long time. It introduces a new kind of \"almost-best-response\" stable outcome for such games, called a lim-average ε-equilibrium, where no player can gain more than a small amount ε by deviating. The authors show that such an outcome always exists under stated conditions, including all finite games where players can use mixed (randomized) strategies that others can see.",
-    "why": "Long-run average payoffs are a standard way to evaluate repeated strategic situations, and different papers use different definitions of them, so a concept that holds across four common criteria at once is useful for comparing results. The text does not discuss applications beyond the theoretical setting, so its practical reach is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Stochastic game: a repeated game in which the current state of the world changes randomly depending on players' actions.\n- Equilibrium: a profile of strategies where no single player gains by switching alone; an ε-equilibrium allows gains of at most a small amount ε.\n- Stage payoff: the payoff in one round; the average payoff is the mean over many rounds, and the limit asks what happens as the number of rounds grows.\n- Limit inferior / limit superior: the smallest and largest values an average payoff sequence approaches in the long run.\n- Mixed action: a randomized choice among possible actions, described by probabilities.\n- Affine: a relationship in which payoffs and transition probabilities change linearly (no squared or product terms) with each player's own action.\n- Semialgebraic set: a set described by polynomial inequalities and equalities; a broad, tractable class of shapes.\n- Patient valuation: a way of discounting future payoffs where players care about the future almost as much as the present.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper defines a long-run average-payoff equilibrium concept (lim-average ε-equilibrium) for stochastic games and proves existence under affine payoff and transition structure with convex semialgebraic action sets.",
+    "plain": "The paper studies games where several players repeatedly make choices, the situation changes randomly from round to round, and each player cares about the average payoff over a very long time. It introduces a new kind of \"almost-best-response\" stable outcome for such games, called a lim-average ε-equilibrium, where no player can gain more than a small amount ε by deviating. The authors show that such an outcome always exists under stated conditions, including all finite games where players can use mixed (randomized) strategies that others can see.",
+    "why": "Long-run average payoffs are a standard way to evaluate repeated strategic situations, and different papers use different definitions of them, so a concept that holds across four common criteria at once is useful for comparing results. The text does not discuss applications beyond the theoretical setting, so its practical reach is unclear from this excerpt alone."
    },
    "abstract": "We introduce a notion of long-run average equilibrium for stochastic games, called a lim-average $\\varepsilon$-equilibrium. We prove existence for every $\\varepsilon>0$ in stochastic games with finitely many players and states, bounded convex semialgebraic action sets in finite-dimensional Euclidean spaces, and stage payoffs and transition probabilities that are affine in each player's action. In particular, the result applies to finite stochastic games with observable mixed actions. Every lim-average $\\varepsilon$-equilibrium is an $\\varepsilon$-equilibrium under each of four familiar payoff criteria. One may take the expectation of the limit inferior or the limit superior of the realized average payoffs, or take the limit inferior or the limit superior of the expected average payoffs. For every player and every unilateral deviation, the limit superior, as $n\\to\\infty$, of the gain in expected $n$-stage average payoff is at most $\\varepsilon$. Equivalently, the same profile is an $\\varepsilon$-equilibrium for every patient valuation of the stream of expected stage payoffs.",
    "source": "arxiv"
@@ -34,12 +78,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A microeconomic model treats generative AI as a production technology that learns from existing works, and uses it to study how intellectual property rights (input rights and output protection) should be assigned when AI competes with human creators.",
-    "plain": "This paper asks how copyright-style rules should work when AI systems are trained on human-made creative works and then compete with those same creators. The authors build an economic model in which an AI's skill depends on how much and what kind of training material it sees. They use it to compare different ways of granting rights over that training material and over the AI's outputs.",
-    "why": "Debates over AI training data and creators' pay are active in law and policy, and this paper offers a formal economic framework for them. The abstract states its findings as conditional results, so the practical weight of any specific rule depends on the model's assumptions, which the summary here does not cover.",
+    "ai": true,
     "background": "- Intellectual property (IP): legal rights over creative and inventive works, such as copyright.\n- Generative AI: software that produces new text, images or other content in response to prompts.\n- Differentiated-product competition: a market model where similar but not identical products compete, so each seller has some niche.\n- Statistical learning: how a system improves its predictions or outputs by being trained on data.\n- Input rights: rights over using existing works as training material. \"Individual\" means each creator controls their own work; \"collective\" means rights are pooled.\n- Output protection: rights over the works an AI or person produces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A microeconomic model treats generative AI as a production technology that learns from existing works, and uses it to study how intellectual property rights (input rights and output protection) should be assigned when AI competes with human creators.",
+    "plain": "This paper asks how copyright-style rules should work when AI systems are trained on human-made creative works and then compete with those same creators. The authors build an economic model in which an AI's skill depends on how much and what kind of training material it sees. They use it to compare different ways of granting rights over that training material and over the AI's outputs.",
+    "why": "Debates over AI training data and creators' pay are active in law and policy, and this paper offers a formal economic framework for them. The abstract states its findings as conditional results, so the practical weight of any specific rule depends on the model's assumptions, which the summary here does not cover."
    },
    "abstract": "This paper develops a microeconomic framework for generative AI as a prompt-responsive production technology whose productive capabilities are learned from existing intellectual works. The quantity and composition of the training corpus determine how accurately the technology can produce works with particular characteristics. By integrating statistical learning with a model of differentiated-product competition, the paper examines the economic foundations and optimal design of intellectual property rights. Under individual input rights, competition from AI can reduce intellectual production sufficiently to constrain its own learning. Collective input rights sustain production incentives but can make the acquisition of training information commercially infeasible. Output protection can simultaneously increase human production and improve AI accuracy by inducing the production of informative works. The optimal assignment of intellectual property rights depends on the differentiation of intellectual works, the efficiency of learning, and the commercial feasibility of compensating creators.v `b",
    "source": "arxiv"

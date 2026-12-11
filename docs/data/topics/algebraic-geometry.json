@@ -1,7 +1,51 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15810",
+   "title": "A $(-2)$-shifted symplectic structure for the $PU(r)$ monopole equations",
+   "url": "https://arxiv.org/abs/2612.15810",
+   "authors": [
+    "Martijn Kool",
+    "Jan Manschot",
+    "Richard P. Thomas"
+   ],
+   "label": "arXiv:2612.15810v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper builds a new enumerative invariant on algebraic surfaces from nonabelian Seiberg-Witten equations and (-2)-shifted symplectic structures, with a C* action splitting the moduli space into instanton and monopole fixed loci, and reduces instanton invariants to Hilbert scheme integrals.",
+    "plain": "This work is about counting-type invariants that mathematicians attach to smooth shapes called algebraic surfaces, which are used to study four-dimensional spaces. The authors set up a new version of these invariants using equations from physics (Seiberg-Witten equations, for a gauge group PU(r)). They report that the calculation can be reduced to integrals over simpler spaces called Hilbert schemes, and they use this to re-derive a known formula more simply.",
+    "why": "The text claims the approach gives a shorter proof of Mochizuki's formula, two generalisations, and links to Segre invariants, Donaldson and Seiberg-Witten invariants, and Vafa-Witten calculations. It also proposes that the invariants give a mathematical definition of a physics partition function for SQCD on algebraic surfaces. Whether these claims hold in full detail is not something the abstract alone can show.",
+    "background": "- Algebraic surface: a complex-geometry analogue of a smooth 4-dimensional space, studied with polynomial equations.\n- Moduli space: a space whose points are classes of geometric objects (here, sheaves or bundles) of a given type.\n- Enumerative invariant: a number or class extracted from a moduli space that counts or measures its objects, often invariant under deformation.\n- Seiberg-Witten and Donaldson invariants: invariants of 4-manifolds, the first from physics-inspired equations and the second from instanton (gauge field) moduli spaces.\n- Shifted symplectic structure: a derived-geometry generalisation of the symplectic form used to build virtual invariants; (-2)-shifted is the version relevant to surfaces.\n- C* action: a rotation-like symmetry by complex scalars whose fixed points localise the calculation.\n- Hilbert scheme: a space parametrising subschemes (e.g. points) of a surface, whose integrals are known.\n- Partition function / topological twist: physics quantity from a quantum field theory; the twist makes it depend only on topology.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We define a new enumerative sheaf theory on algebraic surfaces using nonabelian Seiberg-Witten equations and $(-2)$-shifted symplectic structures. The compact moduli space admits a $\\mathbb C^*$ action with two fixed loci: the instanton locus (the moduli space of stable sheaves) and the monopole locus parametrising lower rank objects. This ultimately reduces all instanton invariants to known integrals over Hilbert schemes. It gives a much simpler proof of Mochizuki's formula and proves two generalisations. It has applications to the universality of Segre invariants, the equivalence of Donaldson and Seiberg-Witten invariants, and it extends known Vafa-Witten calculations. We argue the invariants provide a mathematical definition of the partition function of topologically twisted $\\mathcal N=2$ supersymmetric Yang-Mills theory with gauge group $SU(r)$ and a hypermultiplet in the fundamental representation (SQCD), formulated on an algebraic surface.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16531",
+   "title": "Cuspic representation of class-three curves and the attainment problem for numerical ranges",
+   "url": "https://arxiv.org/abs/2612.16531",
+   "authors": [
+    "Petr Blaschke"
+   ],
+   "label": "arXiv:2612.16531v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper completely solves the attainment problem for 3×3 matrices, characterizing which compact subsets of the complex plane arise as numerical ranges, via class-three Kippenhahn curves and a new \"cuspic\" representation of them.",
+    "plain": "The question is which shapes in the flat complex plane can be produced as \"numerical ranges\" of small grids of numbers called matrices. The paper answers this completely for 3-by-3 grids. It does so by studying a family of curves linked to these shapes and introducing a new way of describing them.",
+    "why": "The numerical range of a matrix is a basic tool linking matrix algebra, geometry and operator theory, so a full answer for the 3×3 case settles a long-standing question for that size. The text does not say how it extends to larger matrices, so any wider impact is uncertain.",
+    "background": "- Matrix: a rectangular array of numbers that acts on vectors.\n- Numerical range: the set of all values obtained by sandwiching a matrix between a unit vector and its conjugate transpose; for a matrix it is a closed, bounded region in the complex plane.\n- Attainment problem: deciding which regions can be exactly the numerical range of some matrix of a given size.\n- Kippenhahn curve: an algebraic curve (defined by a polynomial equation) associated with a matrix whose region is the matrix's numerical range.\n- Class three: a curve of degree-type complexity counted by how many tangent lines pass through a generic point.\n- Cusp: a sharp point on a curve where it folds back on itself.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The attainment problem asks which closed and bounded subsets of the complex plane can be realized as numerical ranges of finite matrices. In this paper, we provide a complete solution to this problem for $3\\times3$ matrices. Our approach is based on the study of algebraic curves of class three arising as Kippenhahn curves. We introduce a new representation of these curves, called the cuspic representation, which allows us to formulate necessary and sufficient conditions for attainability in simple geometric terms. Moreover, we explicitly construct a matrix attaining any admissible curve and provide a geometric characterization of the flat portions of its numerical range.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14163",
    "title": "The moduli space of admissible $A_r$-stable curves",
@@ -15,12 +59,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper builds proper good moduli spaces (modular compactifications of the moduli of smooth pointed curves) from stacks of admissible A_r-stable curves, proving separatedness for r ≤ 5 via the valuative criteria of Alper, Halpern-Leistner and Heinloth, and showing these spaces are proper but not projective for r = 5 and not schemes for large genus with no marked points.</one_liner>\n<parameter name=\"plain\">The paper is about the space of all possible smooth curves (shapes like smooth loops with marked points), which mathematicians want to complete by adding limiting shapes so the space has no gaps. The authors build such completed spaces from a family of \"admissible A_r-stable\" curves they defined earlier. They show the resulting spaces are well-behaved for small values of r, and that for some cases they are not the simplest kind of geometric object.",
-    "plain": "",
-    "why": "Compactifying the moduli space of curves is a central problem in algebraic geometry, and the paper gives concrete results on when a particular construction works and what kind of space it yields. The text does not say how these spaces compare with existing compactifications, so the wider significance is unclear from the abstract alone.</why>\n<parameter name=\"background\">- A \"curve\" here is a one-dimensional algebraic variety, roughly a smooth or singular loop-like shape; \"smooth pointed curve\" means a curve with chosen marked points.\n- A moduli space parametrizes all such curves up to isomorphism; a \"compactification\" adds limiting objects so the space is complete.\n- \"Stacks\" and \"good moduli spaces\" are tools that handle objects with symmetries; a good moduli space is a coarse quotient that remembers the essential geometry.\n- \"Separated\" and \"proper\" are topological completeness and no-escape-to-infinity conditions; \"projective\" means embeddable in projective space.\n- Valuative criteria test these properties by checking limits along families over a discrete valuation ring.\n- \"Genus\" is the number of holes in the curve's surface; \"not a scheme\" means the space lacks the standard property that makes it a classical geometric space.</background>\n<parameter name=\"difficulty\">research-level",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "The paper builds proper good moduli spaces (modular compactifications of the moduli of smooth pointed curves) from stacks of admissible A_r-stable curves, proving separatedness for r ≤ 5 via the valuative criteria of Alper, Halpern-Leistner and Heinloth, and showing these spaces are proper but not projective for r = 5 and not schemes for large genus with no marked points.</one_liner>\n<parameter name=\"plain\">The paper is about the space of all possible smooth curves (shapes like smooth loops with marked points), which mathematicians want to complete by adding limiting shapes so the space has no gaps. The authors build such completed spaces from a family of \"admissible A_r-stable\" curves they defined earlier. They show the resulting spaces are well-behaved for small values of r, and that for some cases they are not the simplest kind of geometric object.",
+    "plain": "",
+    "why": "Compactifying the moduli space of curves is a central problem in algebraic geometry, and the paper gives concrete results on when a particular construction works and what kind of space it yields. The text does not say how these spaces compare with existing compactifications, so the wider significance is unclear from the abstract alone.</why>\n<parameter name=\"background\">- A \"curve\" here is a one-dimensional algebraic variety, roughly a smooth or singular loop-like shape; \"smooth pointed curve\" means a curve with chosen marked points.\n- A moduli space parametrizes all such curves up to isomorphism; a \"compactification\" adds limiting objects so the space is complete.\n- \"Stacks\" and \"good moduli spaces\" are tools that handle objects with symmetries; a good moduli space is a coarse quotient that remembers the essential geometry.\n- \"Separated\" and \"proper\" are topological completeness and no-escape-to-infinity conditions; \"projective\" means embeddable in projective space.\n- Valuative criteria test these properties by checking limits along families over a discrete valuation ring.\n- \"Genus\" is the number of holes in the curve's surface; \"not a scheme\" means the space lacks the standard property that makes it a classical geometric space.</background>\n<parameter name=\"difficulty\">research-level"
    },
    "abstract": "In this paper we construct new modular compactifications of the moduli space of smooth pointed curves. These arise as proper good moduli spaces of the stacks of admissible \\(A_r\\)-stable curves we introduced in a previous paper. We use a beyond GIT approach for the construction, showing the existence of a separated good moduli space for $r \\leq 5$, via valuative criteria introduced by Alper, Halpern-Leistner and Heinloth. The constructed moduli spaces are proper but not projective for $r=5$. Furthermore, we show that for big genera and no marked points, these moduli spaces are not schemes.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves that the rational Chow ring of the moduli space of genus 5 curves with 10 marked points is generated by tautological classes.",
-    "plain": "The paper studies the space of all possible smooth curves of a given complexity (genus 5, with 10 labeled points marked on them), a kind of catalogue of shapes. It asks whether the algebraic \"building blocks\" that describe this space can all be built from a standard family of natural pieces, called tautological classes. The text reports that the answer is yes for this case.",
-    "why": "Knowing whether the Chow ring is tautological tells specialists how far the simple, well-understood classes go in describing the moduli space, which is a central question in the field. The text itself gives only the main claim, so its wider significance and links to other results cannot be judged from it alone.",
+    "ai": true,
     "background": "- Moduli space: a geometric space whose points correspond to families of mathematical objects, here smooth algebraic curves.\n- Genus: the number of \"holes\" in a curve's surface; genus 5 means five holes.\n- Marked points: labeled points chosen on the curve; 10 here.\n- Chow ring: an algebraic structure that organizes the subvarieties of a space up to equivalence, used to measure its geometry.\n- Rational coefficients: the calculation uses fractions, not integers.\n- Tautological ring: the subring generated by natural classes built from the curve's geometry, such as psi-classes and kappa-classes.\n- Background in algebraic geometry and intersection theory is needed to follow the proof.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that the rational Chow ring of the moduli space of genus 5 curves with 10 marked points is generated by tautological classes.",
+    "plain": "The paper studies the space of all possible smooth curves of a given complexity (genus 5, with 10 labeled points marked on them), a kind of catalogue of shapes. It asks whether the algebraic \"building blocks\" that describe this space can all be built from a standard family of natural pieces, called tautological classes. The text reports that the answer is yes for this case.",
+    "why": "Knowing whether the Chow ring is tautological tells specialists how far the simple, well-understood classes go in describing the moduli space, which is a central question in the field. The text itself gives only the main claim, so its wider significance and links to other results cannot be judged from it alone."
    },
    "abstract": "In this paper, we prove that the rational Chow ring $A^*(\\mathcal{M}_{5,10})$ is tautological.",
    "source": "arxiv"

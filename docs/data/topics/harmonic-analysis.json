@@ -1,7 +1,50 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.17219",
+   "title": "A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group",
+   "url": "https://arxiv.org/abs/2612.17219",
+   "authors": [
+    "R. Lakshmi Lavanya"
+   ],
+   "label": "arXiv:2612.17219v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proves a pointwise identity linking the classical Weyl transform and the Strichartz Weyl transform, specialises it to the operator-valued group Fourier transform and the Strichartz Fourier transform on the Heisenberg group, and uses it to transport known results in both directions, including sharp Bochner-Riesz thresholds for the sublaplacian.",
+    "plain": "This paper is about two ways of decomposing functions on a particular curved mathematical space, the Heisenberg group, which is a standard setting for studying waves and quantum-style position and momentum. The authors show a precise formula connecting the classical transform and a newer one (the Strichartz transform), where earlier work had only linked their sizes. Because of this link, facts proved for one transform can be carried over to the other, and the authors use this to re-derive several known results more simply.",
+    "why": "The identity gives a shared route between two transforms that were previously studied separately, so results proved on one side can be read off on the other. The text presents this as a tool for transferring results rather than as a new headline theorem; its wider impact beyond harmonic analysis is not discussed.",
+    "background": "- Fourier transform: a way of rewriting a function in terms of frequencies; generalised here to non-commutative groups.\n- Heisenberg group: a non-commutative group that models position-momentum structure, central to quantum mechanics and analysis.\n- Group Fourier transform (GFT): the operator-valued version of the Fourier transform on such a group.\n- Strichartz Fourier transform (SFT): a different transform on the same group, built from the Weyl transform, used in the analysis of dispersive equations.\n- Weyl transform: a map from functions to operators that underlies both transforms.\n- Hardy/Ingham theorems, Pitt and Paley inequalities, Bochner-Riesz thresholds: classical results on decay, weighted norms and multiplier boundedness that the paper transports between the two sides.\n- Sublaplacian: the natural second-order differential operator on the Heisenberg group.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We record a pointwise identity relating the classical Weyl transform and the Strichartz Weyl transform, and show that it specialises to an analogous identity relating the classical, operator-valued group Fourier transform(GFT) on the Heisenberg group to the Strichartz Fourier transform(SFT). This sharpens the previously known relation between these two transforms, which held only at the level of squared norms. This bridging identity transports results in both directions. From the GFT-side, it yields simplified, unified proofs of existing SFT results, including Hardy's and Ingham's theorems. It also yields a kernel-free proof that Strichartz Fourier multiplier operators coincide with classical joint spectral multipliers, recovering the $L^p$-boundedness and translation-invariance results of Dasgupta and Gulia without the explicit convolution-kernel computation. The same mechanism yields a positivity transfer and a weighted Plancherel identity linking the SFT to Sobolev norms. Conversely, the same identity transports a family of weighted norm inequalities for the SFT, including Pitt's inequality, a Heisenberg-Pauli-Weyl uncertainty principle, and Paley's inequality, into corresponding statements for the GFT, previously unavailable outside the case $p=q=2$. We carry both the classical and the recent sharp Bochner-Riesz boundedness thresholds for the sublaplacian to the SFT-side, where this result was previously obtained via the Strichartz Weyl transform. We show that interpolation, the natural argument available on the SFT- side alone, cannot reproduce the sharp threshold. We do not reprove the existing theorems on either side. Our contribution is the bridging identity itself, and the two-directional transport of results between the group Fourier transform and the Strichartz Fourier transform.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16154",
+   "title": "Strong comparison principles for the homogeneous fractional $p$-Laplace equation and applications",
+   "url": "https://arxiv.org/abs/2612.16154",
+   "authors": [
+    "Jiang Li",
+    "Zhuang Wang"
+   ],
+   "label": "arXiv:2612.16154v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper proves a strong comparison principle for fractional p-harmonic functions (solutions of a nonlocal, nonlinear generalization of the Laplace equation), and uses it for three applications concerning maxima, gradients, and Lipschitz rigidity.",
+    "plain": "The paper studies a family of \"smooth-as-possible\" balanced functions governed by a nonlocal rule, where the value at each point depends on values across the whole space rather than only nearby points. It shows that if one such function lies below another and they touch at a single point inside a region, then they must coincide everywhere. The authors then use this rule to answer three related questions about when maxima, gradients, and slopes of these functions behave in controlled ways.",
+    "why": "Comparison principles are basic tools in the theory of partial differential equations, so a strong version for this nonlocal, nonlinear setting is a useful structural fact. The text does not indicate wider consequences beyond the three listed applications, so further impact is unclear from this text alone.",
+    "background": "- Laplace equation: the basic equation whose solutions are \"harmonic\" (balanced, with no local peaks or dips).\n- p-Laplacian: a nonlinear version of the Laplace equation, with an exponent p controlling the nonlinearity.\n- Fractional (nonlocal) operators: rules where a point's behaviour depends on values far away, typically weighted by a power s between 0 and 1.\n- Comparison principle: if one solution lies below another and they agree at one point, they must agree everywhere.\n- Sobolev-type spaces W^{s,p}: classes of functions with controlled fractional smoothness and integrability.\n- Lipschitz function: a function whose slope is bounded.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this paper, we establish a strong comparison principle for fractional $p$-harmonic functions. More precisely, for $n\\ge1$, $0<s<1$, $1<p<\\infty$ and a nonempty open set $\\Omega\\subset\\mathbb R^n$, let \\[ u,v\\in W^{s,p}_{\\mathrm{loc}}(\\Omega) \\cap L_{sp}^{p-1}(\\mathbb R^n), \\qquad u\\le v\\quad\\text{a.e. in }\\mathbb R^n, \\] be fractional $p$-harmonic functions in $\\Omega$. We prove that if $u(x_0)=v(x_0)$ at some $x_0\\in\\Omega$, then $u=v$ almost everywhere in $\\mathbb R^n$ and pointwise in $\\Omega$. {Furthermore, we present three applications of our comparison principles. First, we give a necessary and sufficient condition for finite maxima of fractional \\(p\\)-harmonic functions to remain fractional \\(p\\)-harmonic. Second, we establish a maximum principle for the gradients of fractional $p$-harmonic functions. Third, we establish an affine rigidity result for Lipschitz fractional \\(p\\)-harmonic functions attaining their Lipschitz constant at two distinct points, with at least one of the points lying in \\(\\Omega\\).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.13976",
    "title": "The correspondence of algebras and ideals in quantum harmonic analysis",
@@ -13,12 +56,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper shows that the correspondence between function spaces and operator spaces in quantum harmonic analysis preserves algebra and ideal structure in both directions, and applies this to identify the Buchholz–Grundling resolvent algebra with the classical resolvent algebra in finite dimensions.",
-    "plain": "This paper is about a dictionary that links ordinary functions to operators (the mathematical objects that describe quantum measurements and motion). The authors show that this dictionary keeps two kinds of structure intact: the \"algebra\" property, meaning the collection is closed under its natural multiplication, and the \"ideal\" property, a more restrictive kind of closure. As a use of this, they show that two versions of a quantum \"resolvent algebra\" are the same object in any finite number of dimensions.",
-    "why": "The result gives a precise way to move questions between classical functions and quantum operators without losing algebraic structure, which may help in studying quantum systems. The text does not say more about wider impact, so the broader significance is uncertain from this summary alone.",
+    "ai": true,
     "background": "- Harmonic analysis: the study of expressing functions as combinations of waves (Fourier-type tools).\n- Quantum harmonic analysis: a framework that maps functions to operators on quantum-mechanical Hilbert spaces and back.\n- Algebra (in this sense): a set of objects closed under addition, scaling and multiplication; for functions this is pointwise multiplication, for operators it is composition.\n- Ideal: a special subset of an algebra that absorbs multiplication by any element of the algebra; one-sided and two-sided ideals differ in which side the absorption happens.\n- Resolvent algebra: an algebra built from resolvents, which are inverses of shifted operators like (H - z)^{-1}, used in quantum mechanics to describe dynamics.\n- Finite dimensions: systems with a finite number of degrees of freedom.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that the correspondence between function spaces and operator spaces in quantum harmonic analysis preserves algebra and ideal structure in both directions, and applies this to identify the Buchholz–Grundling resolvent algebra with the classical resolvent algebra in finite dimensions.",
+    "plain": "This paper is about a dictionary that links ordinary functions to operators (the mathematical objects that describe quantum measurements and motion). The authors show that this dictionary keeps two kinds of structure intact: the \"algebra\" property, meaning the collection is closed under its natural multiplication, and the \"ideal\" property, a more restrictive kind of closure. As a use of this, they show that two versions of a quantum \"resolvent algebra\" are the same object in any finite number of dimensions.",
+    "why": "The result gives a precise way to move questions between classical functions and quantum operators without losing algebraic structure, which may help in studying quantum systems. The text does not say more about wider impact, so the broader significance is uncertain from this summary alone."
    },
    "abstract": "We show that the correspondence theory of quantum harmonic analysis preserves the algebra property in both directions: two corresponding spaces are algebras under pointwise multiplication and operator composition, respectively, if and only if one of them is an algebra. Moreover, we establish a corresponding result for ideals, showing that ideals on the function-space side correspond precisely to one-sided, and hence two-sided, ideals on the operator-space side. As an application, we prove that the resolvent algebra in the sense of Buchholz and Grundling corresponds to the classical resolvent algebra in arbitrary finite dimensions.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves an ℓ²(L^p) decoupling inequality for the parabola in the plane with a constant independent of the scale parameter δ for 2 ≤ p < 6, via a weak-type bound obtained from wave packet decomposition and frequency pruning, and derives an O(log δ⁻¹) bound at p = 6.",
-    "plain": "The paper studies how a function built from pieces that each live in a thin band of frequencies can be controlled by the sizes of those pieces. It shows that, for a range of exponents up to 6, the loss in this control stays bounded no matter how fine the pieces are (the scale δ). At the endpoint exponent 6, the loss grows only logarithmically as δ shrinks.",
-    "why": "Decoupling inequalities are a central tool in harmonic analysis, linked to Fourier restriction and to PDE estimates and number-theory problems, so a constant-loss result is of interest to specialists. The text does not say how far the result extends beyond the parabola in the plane, so broader impact is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Fourier transform: decomposing a function into waves of different frequencies.\n- Decoupling inequality: a bound comparing the size of a sum of pieces (each with frequencies in a small region) to the sizes of the individual pieces.\n- Parabola caps: the parabola is split into small arcs of width δ, each giving a frequency region of size δ by δ².\n- L^p norms: measures of a function's size; p controls how strongly large values are weighted.\n- Weak-type bound: a bound on how often a function exceeds a height α, used as a stepping stone.\n- Wave packets: localized pieces of waves; frequency pruning removes parts of frequency content to make counting work.\n- Constant versus logarithmic loss: a constant loss does not grow as δ shrinks; a logarithmic loss grows slowly.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves an ℓ²(L^p) decoupling inequality for the parabola in the plane with a constant independent of the scale parameter δ for 2 ≤ p < 6, via a weak-type bound obtained from wave packet decomposition and frequency pruning, and derives an O(log δ⁻¹) bound at p = 6.",
+    "plain": "The paper studies how a function built from pieces that each live in a thin band of frequencies can be controlled by the sizes of those pieces. It shows that, for a range of exponents up to 6, the loss in this control stays bounded no matter how fine the pieces are (the scale δ). At the endpoint exponent 6, the loss grows only logarithmically as δ shrinks.",
+    "why": "Decoupling inequalities are a central tool in harmonic analysis, linked to Fourier restriction and to PDE estimates and number-theory problems, so a constant-loss result is of interest to specialists. The text does not say how far the result extends beyond the parabola in the plane, so broader impact is unclear from this excerpt alone."
    },
    "abstract": "Let $0<\\delta\\le 1/2$, and let $f_\\theta$ have Fourier supports in $\\delta\\times\\delta^2$ caps along the parabola. We prove an $\\ell^2(L^p)$ decoupling inequality for the parabola in $\\mathbb R^2$, with a constant independent of $\\delta$ for $2\\le p<6$. For $F=\\sum_\\theta f_\\theta$, the main step is the weak bound \\[ \\sup_{\\alpha>0}\\alpha^6|\\{|F|>\\alpha\\}| \\lesssim\\left(\\sum_\\theta\\|f_\\theta\\|_\\infty^2\\right)^2 \\sum_\\theta\\|f_\\theta\\|_2^2, \\] obtained through wave packet decomposition and a frequency pruning procedure. We also establish an $O(\\log \\delta^{-1})$ bound for $\\ell^2(L^6)$ parabola decoupling from the same weak bound.",
    "source": "arxiv"

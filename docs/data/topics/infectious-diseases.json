@@ -1,7 +1,63 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.09.26370017",
+   "title": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370017v1",
+   "authors": [
+    "Patel, P. D.",
+    "Driscoll, A. J.",
+    "Liang, Y.",
+    "Meiring, J. E.",
+    "Jafali, J.",
+    "Ndeketa, L.",
+    "Henrion, M. Y. R.",
+    "Manganda, G. D.",
+    "Mwakiseghile, F.",
+    "Wachepa, R.",
+    "Datta, S.",
+    "French, N.",
+    "Gordon, M. A.",
+    "Neuzil, K. M.",
+    "Laurens, M. B."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.09.26370017 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A test-negative case-control study estimating single-dose typhoid conjugate vaccine (TCV) effectiveness against blood-culture-confirmed typhoid in Malawian children after national rollout in 2023.",
+    "plain": "Typhoid is a serious fever caused by bacteria that spread through contaminated food and water. Malawi began giving a typhoid vaccine to children nationally in May 2023, and this study checked how well one dose worked in real-world conditions in the city of Blantyre. Among 2,998 children with fever, 37 had typhoid confirmed by blood culture; the vaccine was estimated to cut the odds of typhoid by about 59%.",
+    "why": "Most earlier vaccine evidence came from controlled trials, so estimates from routine programmes in sub-Saharan Africa are useful for judging whether the vaccine works once it is rolled out. The confidence intervals are wide (roughly 15% to 80% in the main analysis), and the number of cases was small (37), so the figure should be read as a useful early estimate rather than a settled value.",
+    "background": "- Typhoid: a bacterial infection (Salmonella Typhi) causing prolonged fever; diagnosed by growing bacteria from blood culture.\n- Typhoid conjugate vaccine (TCV): a vaccine that trains the immune system against the typhoid bacterium; here a single dose was studied.\n- Vaccine effectiveness (VE): how much a vaccine reduces disease in real-world use, usually estimated as (1 minus odds ratio) times 100%.\n- Test-negative design: compares vaccination among children who test positive with those who have fever but test negative, which helps account for people who seek care.\n- Odds ratio: a ratio comparing the odds of vaccination in cases versus controls.\n- Confidence interval: the range within which the true value is likely to lie given the data.\n- Catch-up and routine immunisation: one-off campaign for older children plus ongoing vaccination at scheduled visits.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background While randomised trials demonstrate high typhoid conjugate vaccine (TCV) efficacy, post introduction effectiveness estimates remain limited, particularly in sub Saharan Africa. Malawi introduced TYPHIBEV TCV nationally in May 2023 through catch up and routine immunisation. We estimated the effectiveness of a single dose against blood culture confirmed typhoid. Methods We conducted a test negative case control study nested within a prospective facility based surveillance in Blantyre. Children aged 9 months to <15 years at campaign start who presented with fever between 22 June 2023 and 29 May 2025 were included. Cases were blood culture positive for Salmonella Typhi; controls were culture negative for S. Typhi. Vaccine effectiveness (VE) was estimated as (1- odds ratio) x100% using two participant-based samples (TND A and TND B) and one specimen-based sample (TND C). Primary analyses combined documented and caregiver reported vaccination; sensitivity analyses required documentation of vaccination. Findings Overall, 2998 children contributed 3067 specimens; 37 (1{middle dot}2%) were S{middle dot} Typhi positive. Vaccination coverage was lower among cases than controls (27{middle dot}0% vs 47{middle dot}3%). In the primary specimen based analysis, VE was 58{middle dot}8% (95% CI 14{middle dot}5-80{middle dot}1) and remained similar after adjustment (59{middle dot}3%, 95% CI 15{middle dot}5-80{middle dot}4). Estimates were consistent across primary participant based analyses (58{middle dot}5%, 95% CI 13{middle dot}9 - 80{middle dot}0 for TND A; 58{middle dot}5%, 95% CI 14{middle dot}0 - 80{middle dot} 0 for TND B). In sensitivity analyses restricted to documented vaccination, VE was 79{middle dot}5% (95% CI 32{middle dot}2 - 93{middle dot}8). TCV was not associated with bacteraemia caused by pathogens other than S{middle dot} Typhi. Interpretation A single TCV dose protected against culture confirmed typhoid under programmatic conditions, supporting continued TCV introduction and routine post introduction monitoring in high burden settings.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.09.26370038",
+   "title": "malariafwd: a genetically explicit forward simulator of Plasmodium vivax transmission with known parasite genealogies",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370038v1",
+   "authors": [
+    "Ruybal-Pesantez, S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.09.26370038 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "malariafwd is an R package that runs forward simulations of Plasmodium vivax transmission, tracking meiotic recombination in mosquitoes and the accumulation and reactivation of hypnozoite lineages in humans, while recording each parasite's origin and genealogy.",
+    "plain": "This is a software tool for building computer simulations of how the malaria parasite Plasmodium vivax spreads between people and mosquitoes. Because the simulated parasites are labelled with where they came from, researchers can trace their family trees and see how dormant liver-stage parasites shape infections. The text describes it as a way to test genomic surveillance methods when the true answer is known.",
+    "why": "Real parasite samples rarely show their full ancestry, so a simulator where the true genealogy is known can help check whether analysis methods work. The text does not report validation results or specific findings, so its practical impact is best judged from the full paper.",
+    "background": "- Plasmodium vivax is a malaria parasite that can stay dormant in the liver as hypnozoites, which can later reactivate and cause new infections.\n- Forward simulation means generating synthetic populations step by step over time, rather than fitting a model to existing data.\n- Meiotic recombination is the shuffling of parental genetic material that happens when the parasite reproduces in mosquitoes.\n- A parasite genealogy is the family tree showing which parasites descended from which.\n- Genomic surveillance uses genetic sequencing of parasite samples to track transmission and drug resistance.\n- R is a widely used programming language for statistics; this is a package (add-on library) for it.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "malariafwd is an R package for forward simulation of Plasmodium vivax transmission and genome-wide parasite ancestry, linking meiotic recombination in mosquitoes with the accumulation and reactivation of genetically explicit hypnozoite lineages in humans. By recording the origin and genealogy of each parasite, malariafwd enables users to examine infection histories, trace parasite genealogies and generate marker genotypes to investigate how dormancy and transmission shape infection burden and parasite relatedness, or to evaluate genomic surveillance methods under known simulated conditions.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.07.26369868",
    "title": "Rapid LAMP Assay Development for Diverse Viral Threats using Machine Learning-Guided Primer Design",
@@ -56,12 +112,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "This paper describes GLAMP, a machine-learning-guided platform for designing loop-mediated isothermal amplification (LAMP) primers that accommodate sequence diversity, tested on Mpox and Lassa virus assays and a synthetic library of over 100,000 LAMP reactions.",
-    "plain": "Diagnostic tests need to be designed quickly when a new outbreak starts, and viruses mutate so the test has to cope with variation. This paper reports a way to design a simple, portable virus test that works without lab equipment, which the authors used during a 2025 Mpox outbreak in Sierra Leone and for Lassa virus. They also ran a very large set of test reactions to learn which design features make the test work well, and used that data to train a model that predicts which designs will give a fast result.",
-    "why": "Fast, equipment-light tests matter most where outbreaks happen and labs are scarce, so a faster way to design them could help outbreak response. The text reports mixed results: strong agreement with the standard lab test for Mpox, but only 53% overall agreement for the highly variable Lassa virus, so the approach is promising rather than proven across pathogens.",
+    "ai": true,
     "background": "- Nucleic acid test: detects a virus by finding its genetic material (DNA or RNA).\n- qPCR: the standard lab method for this; it needs a thermal cycler and lab setup, and is used here as the reference.\n- LAMP: a method that copies a short genetic target at a single constant temperature, so it needs less equipment than qPCR.\n- Primers: short synthetic DNA pieces that tell the test which sequence to copy; LAMP uses several at once, which makes them hard to design.\n- Mismatch: a difference between the primer and the virus sequence, which can weaken detection; the position matters.\n- Concordance: the share of samples where the new test and the reference test agree.\n- Ct value: the cycle number at which qPCR detects the virus; a lower Ct means more virus present.\n- ROC-AUC: a score from 0 to 1 for how well a model separates good from poor cases; 0.5 is chance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper describes GLAMP, a machine-learning-guided platform for designing loop-mediated isothermal amplification (LAMP) primers that accommodate sequence diversity, tested on Mpox and Lassa virus assays and a synthetic library of over 100,000 LAMP reactions.",
+    "plain": "Diagnostic tests need to be designed quickly when a new outbreak starts, and viruses mutate so the test has to cope with variation. This paper reports a way to design a simple, portable virus test that works without lab equipment, which the authors used during a 2025 Mpox outbreak in Sierra Leone and for Lassa virus. They also ran a very large set of test reactions to learn which design features make the test work well, and used that data to train a model that predicts which designs will give a fast result.",
+    "why": "Fast, equipment-light tests matter most where outbreaks happen and labs are scarce, so a faster way to design them could help outbreak response. The text reports mixed results: strong agreement with the standard lab test for Mpox, but only 53% overall agreement for the highly variable Lassa virus, so the approach is promising rather than proven across pathogens."
    },
    "abstract": "Diagnostics for effective outbreak response must be rapidly designed and deployed at the point-of-need while accommodating pathogen sequence diversity. Loop-mediated isothermal amplification (LAMP) offers rapid, low-equipment nucleic acid detection, but its complex primer architecture makes assay design challenging. Here, we optimized a high-throughput platform to accelerate LAMP assay development and generate large-scale experimental datasets for understanding and predicting LAMP primer performance. During the 2025 Mpox outbreak in Sierra Leone, we rapidly designed primers and incorporated them into an extraction-free, portable LAMP assay that achieved 97.8% and 87.5% concordance with the gold-standard qPCR on extracted DNA and direct clinical lesion swabs respectively. For Lassa virus, a highly diverse diagnostic challenge, iterative empirical screening and sequence-guided optimization achieved 53% overall concordance and up to 92.9% concordance to gold-standard RT-qPCR on samples with high viral loads (Ct <30). To identify general determinants of LAMP performance, we designed and tested a synthetic library of over 100,000 LAMP reactions, and found that target abundance, primer identity, and mismatch position strongly influence amplification. We leveraged these data to train a machine-learning (ML) model to predict rapid amplification (Tp <30 min) with ROC-AUC of 0.875 (95% CI, 0.866-0.883) and rank primer sets by amplification speed (Spearman {rho} = 0.739, 95% CI, 0.724-0.754). Together, these advances establish the GLAMP (Guided LAMP) primer design platform, an empirically informed framework for scalable diversity-aware LAMP assay design across any pathogen.",
    "source": "medrxiv"
@@ -81,12 +137,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A nationwide Peruvian analysis of 2017–2026 death certificates estimates tropical-disease mortality, adjusted for unregistered deaths, and compares it with surveillance counts, focusing on dengue, leptospirosis, snakebite and yellow fever.",
-    "plain": "The paper asks how many people in Peru die from tropical infections and related causes, and how many of those deaths public health surveillance actually picks up. The authors went through about 1.6 million death certificates from 2017 to 2026 and found 2,528 deaths from eight tropical diseases, more than half of them from dengue. They also report that the two sources of counts disagree a lot: death certificates recorded more leptospirosis and dengue deaths than surveillance did, but only a third as many yellow fever deaths.",
-    "why": "Dengue deaths rose during the 2023–2024 El Niño and the authors say this rise is larger than better registration of deaths can explain, which matters because another strong El Niño is reported to be under way in Peru. The text suggests that relying on one data source would miss many deaths, though how well the findings generalise beyond Peru is not something the summary can judge.",
+    "ai": true,
     "background": "- El Niño: a periodic warming of Pacific Ocean waters off South America that brings heavier rain and warmer temperatures, which can increase mosquito-borne and water-related diseases.\n- Dengue: a mosquito-borne viral infection; the 2023–2024 epidemic in the Americas was the largest recorded.\n- Leptospirosis: a bacterial infection spread through water or soil contaminated by animal urine, often after flooding.\n- Death certificates vs. surveillance: certificates record causes of death registered by civil authorities; surveillance is the health system's case-reporting. They can count different deaths.\n- Age-standardised rate: a death rate adjusted for the age structure of the population so that groups can be compared fairly.\n- Confidence interval (CI): the range of values consistent with the data; wider intervals mean more uncertainty.\n- Case fatality: the share of people with a disease who die from it.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A nationwide Peruvian analysis of 2017–2026 death certificates estimates tropical-disease mortality, adjusted for unregistered deaths, and compares it with surveillance counts, focusing on dengue, leptospirosis, snakebite and yellow fever.",
+    "plain": "The paper asks how many people in Peru die from tropical infections and related causes, and how many of those deaths public health surveillance actually picks up. The authors went through about 1.6 million death certificates from 2017 to 2026 and found 2,528 deaths from eight tropical diseases, more than half of them from dengue. They also report that the two sources of counts disagree a lot: death certificates recorded more leptospirosis and dengue deaths than surveillance did, but only a third as many yellow fever deaths.",
+    "why": "Dengue deaths rose during the 2023–2024 El Niño and the authors say this rise is larger than better registration of deaths can explain, which matters because another strong El Niño is reported to be under way in Peru. The text suggests that relying on one data source would miss many deaths, though how well the findings generalise beyond Peru is not something the summary can judge."
    },
    "abstract": "Background. The 2023-2024 coastal El Nino coincided with the largest dengue epidemic recorded in the Americas, and since March 2026 Peru has been going through another El Nino of extraordinary magnitude. Yet it is not known how many people die from tropical diseases in the country, or how many of these deaths surveillance detects. Methodology/Principal findings. We analysed 1,595,155 death certificates from 2017 to 2026 using age-standardised rates corrected for unregistered deaths. Of 2,528 deaths from eight tropical diseases, dengue caused more than half (1,360). During the 2023-2024 El Nino, 527 more dengue deaths than expected were registered (95% CI 481-563), 801 after correcting for unregistered deaths, and they rose with the number of cases, not with case fatality. In 2025, even after accounting for improved registration, dengue mortality was 2.28 times that of 2018-2019 (1.68-3.09); for leptospirosis, the apparent doubling (2.01) fell to 1.25 (0.85-1.83). Death certificates recorded twice as many leptospirosis deaths as surveillance (224 versus 109) and 32% more dengue deaths, but only one third of yellow fever deaths. In Loreto, in the rainforest, adjusted mortality was 15.56 times that of the rest of Peru for snakebite envenoming (5.98-40.53) and 11.56 times for leptospirosis (5.72-23.38), and people who died from dengue were 30 years younger (median 30 versus 60). Conclusions/Significance. Dengue mortality in Peru increased beyond what improved registration explains, and no single source captures all deaths from tropical diseases. With a new El Nino under way, combining death certificates and surveillance would provide the baseline for preparing the response.",
    "source": "medrxiv"

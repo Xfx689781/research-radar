@@ -1,7 +1,50 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15893",
+   "title": "Rouch\\'e's theorem for meromorphic functions: two proofs and a pointwise caveat",
+   "url": "https://arxiv.org/abs/2612.15893",
+   "authors": [
+    "Marco C. Mandap (Bulacan State University)"
+   ],
+   "label": "arXiv:2612.15893v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Gives two complete proofs of a meromorphic version of Rouché's theorem (poles allowed inside the disk, analytic perturbation), reducing it to the holomorphic case by clearing poles with a polynomial, and explains why the naive pointwise boundary-inequality formulation fails without a normal-form hypothesis, illustrated by an elementary counterexample.",
+    "plain": "This paper is about a standard counting result in complex analysis: Rouché's theorem says that if one function is small compared with another on the edge of a circle, the two functions have the same number of zeros inside. The authors extend this to functions that may blow up (have poles) inside the circle, and give two independent proofs. They also show that a simple, pointwise version of the statement can be false, and give a small example that shows why.",
+    "why": "The result is a classical tool for locating roots of equations, so a careful extension to functions with poles is of interest to specialists. The text does not indicate connections beyond complex analysis, and the paper's main new content appears to be the clarification of the pointwise caveat rather than a new theorem.",
+    "background": "- Holomorphic (analytic) function: a complex function differentiable everywhere in a region; it can be written as a power series locally.\n- Meromorphic function: like holomorphic, but allowed to have isolated poles, points where its values blow up.\n- Zeros and poles: a zero is a point where the function equals zero; the \"divisor\" records zeros (positive) and poles (negative) with multiplicities.\n- Argument principle: the number of zeros minus poles inside a closed curve equals how many times the function's image winds around the origin.\n- Contour integral: integral of a function along a closed loop in the complex plane, used to count zeros.\n- Germ: the behaviour of a function near a single point, as opposed to its values on a whole set.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Rouch\\'e's theorem is usually stated for holomorphic functions: if $|g| < |f|$ on the boundary of a disk, then $f$ and $f+g$ have the same number of zeros inside. We give two complete proofs of the meromorphic zero-count form, in which $f$ may have poles inside the disk and $g$ is analytic, and in which the conclusion is the equality of the positive parts of the divisors. The first proof uses a homotopy of contour integrals and a contour-divisor bridge; the second uses a principal logarithm and the argument principle. Both reduce the meromorphic case to the analytic one by clearing the poles with an explicit polynomial. We then explain a pointwise caveat: the boundary inequality is a statement about values, while the divisor is germ-determined, and the naive pointwise formulation is false without a normal-form hypothesis. An elementary counterexample isolates the mechanism. We close with a survey of the argument principle and related Rouch\\'e-type theorems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15783",
+   "title": "Holomorphic retracts of Cartan domains of type IV",
+   "url": "https://arxiv.org/abs/2612.15783",
+   "authors": [
+    "Gargi Ghosh",
+    "W{\\l}odzimierz Zwonek"
+   ],
+   "label": "arXiv:2612.15783v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper classifies, up to automorphism, all holomorphic retracts of the type IV Cartan domain (Lie ball) L_n and writes down the associated holomorphic retractions, showing each such retract is biholomorphic to a smaller Lie ball L_k or to a complex unit ball B_k with k at most n/2.",
+    "plain": "The paper studies a special bounded region in complex space, called the Lie ball, which is a higher-dimensional cousin of a disc. It asks which smaller regions sit inside it as \"smooth, structure-preserving slices\" that can be reached by a smooth map that folds the big region onto the slice without moving points already in it. The authors give a complete list of these slices and the folding maps, and show each slice is shaped like a smaller Lie ball or a smaller ball.",
+    "why": "This is a complete classification result for a specific family of domains in several complex variables, so it settles the question for this case rather than offering a partial step. Its wider connection is to the geometry of bounded symmetric domains and their automorphisms; the text does not discuss applications beyond that area.",
+    "background": "- Complex analysis in several variables: functions of several complex numbers, and \"holomorphic\" meaning complex-differentiable in each variable.\n- Holomorphic retract: a subregion S of a domain D such that a holomorphic map from D onto S leaves points of S fixed.\n- Biholomorphic: two regions are equivalent if there is a holomorphic one-to-one onto map (with holomorphic inverse) between them.\n- Cartan domains: a classical family of bounded, highly symmetric domains in complex space; type IV is the Lie ball.\n- Unit ball B_k: the set of complex k-vectors with Euclidean length less than 1.\n- Automorphism: a self-map of a domain that is biholomorphic onto itself; results are stated up to these symmetries.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $L_n$ denote the Cartan domain of type IV or Lie ball of dimension $n.$ In this article, we explicitly describe all holomorphic retracts (up to an automorphism) of $L_n$ and determine the associated holomorphic retractions. Any holomorphic retract $L_n$ is biholomorphic either to the lower dimensional Lie ball $L_k$ for $1\\leq k \\leq n$ or to the open unit ball $\\mb B_k$ (with respect to the Euclidean norm) in $\\mb C^k$ for $1\\leq k \\le \\frac{n}{2}.$",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.04909",
    "title": "Entire functions of small order with escaping sets of measure zero",
@@ -14,12 +57,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper shows that for every preassigned positive order there is a transcendental entire function whose escaping set (points whose iterates tend to infinity) has Lebesgue measure zero.",
-    "plain": "The paper studies functions that take a complex number and repeatedly apply a rule, asking which starting points send the results off to infinity. It shows that, for any chosen positive \"growth rate\" (order), one can build such a function whose set of escaping starting points is so small it has zero area. The text given is only a one-sentence summary, so details of the construction are not available here.",
-    "why": "It answers a question about how large the escaping set can be for functions of a given growth rate, which is a topic of active interest in the iteration theory of entire functions. The connection to wider applications is not stated in the text, so its broader significance is unclear.",
+    "ai": true,
     "background": "- Entire function: a function of a complex variable that is differentiable everywhere in the complex plane (no poles), such as e^z.\n- Order: a measure of how fast an entire function grows; a function of order rho grows roughly like exp(|z|^rho) for large |z|.\n- Iteration: applying a function repeatedly, f(f(f(z))), and watching where the sequence goes.\n- Escaping set: the set of starting points whose iterates tend to infinity.\n- Measure zero: a set with no \"area\" in the complex plane, so it is negligible in the sense of area, though it can still be infinite or dense.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that for every preassigned positive order there is a transcendental entire function whose escaping set (points whose iterates tend to infinity) has Lebesgue measure zero.",
+    "plain": "The paper studies functions that take a complex number and repeatedly apply a rule, asking which starting points send the results off to infinity. It shows that, for any chosen positive \"growth rate\" (order), one can build such a function whose set of escaping starting points is so small it has zero area. The text given is only a one-sentence summary, so details of the construction are not available here.",
+    "why": "It answers a question about how large the escaping set can be for functions of a given growth rate, which is a topic of active interest in the iteration theory of entire functions. The connection to wider applications is not stated in the text, so its broader significance is unclear."
    },
    "abstract": "It is shown that there exists an entire function of any preassigned positive order for which the escaping set has measure zero.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proves weak factorizations for holomorphic Hardy-type tent spaces on the unit ball (for 1 ≤ p, q < ∞ and α > −n−1), using an atomic decomposition and sequence tent space factorization, and applies this to characterize bounded Hankel forms and small Hankel operators, including the endpoint cases p = 1 and q = 1.",
-    "plain": "This is a result in pure mathematics about certain families of analytic functions (functions that are smooth in the complex sense) defined on a ball in complex space. The authors show that every function in these spaces can be written as a combination of simpler pieces in a controlled way, which is a \"weak factorization.\" They use this to describe exactly when a certain kind of bilinear pairing, called a Hankel form, is bounded.",
-    "why": "Factorization theorems of this kind are standard tools in function theory and operator theory, and they tie together questions about function spaces and operators acting on them. The text does not discuss applications beyond Hankel forms, so any wider connection is uncertain.",
+    "ai": true,
     "background": "- Holomorphic function: a complex-valued function that is differentiable in the complex sense, here on the unit ball in complex n-dimensional space.\n- Hardy-type spaces: spaces of functions whose size is measured by an integral norm with exponent p; tent spaces are a related family that measure functions via an integral over a cone-shaped region above the boundary.\n- Atomic decomposition: writing a function as a sum of basic building blocks (\"atoms\") with controlled size.\n- Weak factorization: expressing a function as a sum of products of two functions from specified spaces, with control on the total size.\n- Hankel form/operator: a bilinear or linear map built from a product of functions, whose boundedness is a standard question in analysis.\n- Exponents p, q and parameter α: indices that set the integrability and the weight of the measure.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves weak factorizations for holomorphic Hardy-type tent spaces on the unit ball (for 1 ≤ p, q < ∞ and α > −n−1), using an atomic decomposition and sequence tent space factorization, and applies this to characterize bounded Hankel forms and small Hankel operators, including the endpoint cases p = 1 and q = 1.",
+    "plain": "This is a result in pure mathematics about certain families of analytic functions (functions that are smooth in the complex sense) defined on a ball in complex space. The authors show that every function in these spaces can be written as a combination of simpler pieces in a controlled way, which is a \"weak factorization.\" They use this to describe exactly when a certain kind of bilinear pairing, called a Hankel form, is bounded.",
+    "why": "Factorization theorems of this kind are standard tools in function theory and operator theory, and they tie together questions about function spaces and operators acting on them. The text does not discuss applications beyond Hankel forms, so any wider connection is uncertain."
    },
    "abstract": "We establish weak factorizations for holomorphic Hardy type tent spaces $\\HT_{q,\\alpha}^p$ on the unit ball for $1\\leq p,q<\\infty$ and $\\alpha>-n-1$. The proof uses an atomic decomposition valid for all $0<p,q<\\infty$, together with factorization of sequence tent spaces and finite sign averaging. As an application, we characterize bounded Hankel forms and the associated small Hankel operators, including the cases $p=1$ and $q=1$.",
    "source": "arxiv"

@@ -1,7 +1,67 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15965",
+   "title": "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models",
+   "url": "https://arxiv.org/abs/2612.15965",
+   "authors": [
+    "Zhengqing Wang",
+    "Samuel Li",
+    "Pujith Kachana",
+    "Jiahui Huang",
+    "Fuyang Zhang",
+    "Jiezhi Yang",
+    "Daniel Rebain",
+    "Prajwal Chidananda",
+    "Saurabh Nair",
+    "Matthew Brown",
+    "Yasutaka Furukawa"
+   ],
+   "label": "arXiv:2612.15965v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A self-supervised method that learns geometry- and motion-focused video representations by encoding cross-frame attention maps as spatiotemporal latent tokens, with asymmetric latent spaces and appearance-free attention to keep appearance out of the representation.",
+    "plain": "This paper is about teaching a computer vision model to understand how the scene in a video moves and how its shape is laid out, without relying on labeled data or on how things look. The authors build on earlier \"latent action\" models and represent dense motion as a grid of hidden codes that capture which points in one frame match points in the next. They report that this gives strong results on standard geometry and motion benchmarks under their controlled test setup.",
+    "why": "Learning geometry and motion without labels could reduce the need for expensive annotated data in tasks like optical flow and camera pose estimation. The text reports competitive optical flow results with far fewer labeled pairs and gains on out-of-distribution camera videos, but these are claims from the authors under controlled settings, and their broader significance as a \"new paradigm\" remains to be shown by independent work.",
+    "background": "- Self-supervised learning: training a model on unlabeled data by having it predict parts of its own input.\n- Optical flow: estimating how each pixel moves between two video frames.\n- Camera pose estimation: working out where a camera was and how it was oriented.\n- Latent action models: models that infer the hidden \"action\" or change linking one frame to the next.\n- Attention maps: grids showing which parts of one image a model links to parts of another; here they reveal point-to-point correspondences.\n- Latent tokens: compact learned codes representing parts of the data.\n- Benchmarks such as Sintel Final (a standard optical flow test set) and out-of-distribution tests (data unlike the training data).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose Latent Attention Models, a novel self-supervised learning method for geometry- and motion-focused representations disentangled from appearance in videos. Going beyond latent action models (LAMs), we represent dense scene dynamics using a spatiotemporal array of latent tokens that directly encode the cross-frame attention maps computed in standard LAMs, thereby capturing dense correspondences. To prevent appearance leakage, we introduce two key techniques: asymmetric latent spaces between inverse and forward dynamics models, and appearance-free KQ attention for structure-appearance disentanglement. Under controlled evaluation settings, our approach outperforms leading self-supervised methods on nearly all geometry and motion benchmarks. On Sintel Final, we achieve competitive optical flow accuracy against state-of-the-art UFM with 444x fewer labeled training pairs, while reducing error by 29% under matched supervision. For camera pose estimation, our approach outperforms all existing state-of-the-art methods, including VGGT-Omega, on out-of-distribution hand-mounted camera videos. Our results position Latent Attention Models as a potential new paradigm for self-supervised representation learning focused on geometry and motion.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16990",
+   "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+   "url": "https://arxiv.org/abs/2612.16990",
+   "authors": [
+    "Jiaxing Yu",
+    "Dongyang Ren",
+    "Yishuo Xu",
+    "Xiaoyu Zhan",
+    "Dongjie Fu",
+    "Xiaohong Zhang",
+    "Yuanqi Li",
+    "Jie Guo",
+    "Yanwen Guo"
+   ],
+   "label": "arXiv:2612.16990v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "PersistentMem adds a continually updated RGB-D (color plus depth) 3D memory, aligned geometrically, to a video world model so that generated video stays spatially consistent over long rollouts, especially when revisiting earlier scenes.",
+    "plain": "This paper is about AI systems that generate video of a virtual world in response to user actions, such as moving a camera through a scene. These systems tend to drift: when they return to a place they already showed, the layout can look different than before, and the problem gets worse the longer the video runs. The authors propose a memory that stores a 3D picture of the scene, including depth, and keeps it updated as the video is generated.",
+    "why": "Keeping a scene consistent over long periods is a core obstacle for using generated video as a stand-in for an interactive environment, such as for simulation or training agents. The text reports that the method is more stable than existing approaches over extended rollouts, but it gives no further quantitative detail in the summary, so the size of the gain is unclear.",
+    "background": "- Video world model: a generative model that predicts the next video frames given past frames and actions, acting like a simulated environment.\n- Spatial consistency: whether objects and layouts stay in the same place and look the same when the camera revisits them.\n- RGB-D: images that store color (RGB) plus depth, the distance from the camera to each point.\n- Geometric alignment: lining up new views with stored 3D information so they match the same physical space.\n- Rollout: running a model forward step by step, feeding its own outputs back in, to produce a long sequence.\n- Training strategy: the specific way the model is taught to use the memory; the summary does not describe it in detail.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Video world models predict future states through video generation conditioned on scene history and interactive controls.Maintaining spatial consistency remains challenging over long-horizons, particularly when revisiting previously established scenes. Recent advances in memory mechanisms have improved generation consistency, yet their effectiveness degrades as generation extends. We present PersistentMem, a continual 3D memory mechanism for long-horizon video world models. Our method maintains a persistent RGB-D memory through geometric alignment and constructs 3D geometry for subsequent video generation. We further introduce a training strategy to effectively integrate this memory into long-term video generation. Extensive experiments demonstrate that PersistentMem maintains more stable spatial consistency than existing methods over extended rollouts.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14518",
    "title": "Decoupling Seeking from Reasoning for Streaming Video Understanding",
@@ -18,12 +78,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "BiSeek is a training-free streaming video framework that uses one frozen multimodal embedder to seek evidence for both reactive (past-looking) and proactive (wait-and-respond) queries, while a frozen multimodal LLM does the reasoning.",
-    "plain": "Some video assistants watch a live feed and must either answer questions about what already happened or speak up when something specific shows up later. BiSeek handles both by first using a fixed model to find the video moments that matter, then having a second fixed model reason over only those moments. The authors report better accuracy than the strongest baselines on the hour-long StreamArena benchmark, using a very small amount of stored memory.",
-    "why": "Streaming video assistants need to balance answer quality against limited compute and memory, and this paper argues that both query types share the same search step. The reported gains come from one benchmark and the text gives no details on how the approach fares elsewhere, so its wider significance is unclear.",
+    "ai": true,
     "background": "- Streaming video: video that arrives continuously, so the system cannot see the whole clip at once.\n- Reactive query: a question about the past, where the evidence already exists.\n- Proactive query: a request to respond when a future event happens, so the evidence has not yet appeared.\n- Multimodal embedder: a model that maps frames and text into a shared numeric space so they can be compared for similarity.\n- Multimodal large language model (MLLM): a model that reads images or video frames together with text and produces answers.\n- Training-free / frozen: the models are used as they are, without any further training on the task.\n- Inference budget: the limit on computation and memory available at answer time.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "BiSeek is a training-free streaming video framework that uses one frozen multimodal embedder to seek evidence for both reactive (past-looking) and proactive (wait-and-respond) queries, while a frozen multimodal LLM does the reasoning.",
+    "plain": "Some video assistants watch a live feed and must either answer questions about what already happened or speak up when something specific shows up later. BiSeek handles both by first using a fixed model to find the video moments that matter, then having a second fixed model reason over only those moments. The authors report better accuracy than the strongest baselines on the hour-long StreamArena benchmark, using a very small amount of stored memory.",
+    "why": "Streaming video assistants need to balance answer quality against limited compute and memory, and this paper argues that both query types share the same search step. The reported gains come from one benchmark and the text gives no details on how the approach fares elsewhere, so its wider significance is unclear."
    },
    "abstract": "A streaming video assistant must answer questions about the past (reactive queries) and respond when a certain event occurs (proactive queries), under a limited inference budget. Both types of queries share the same intermediate goal of spotting relevant evidence in the video stream. Nevertheless, prior work mostly handles them with separate pipelines, because the evidence for a reactive query already exists when the query arrives, whereas the evidence for a proactive query has yet to appear. Reactive methods therefore keep a memory of the past, and proactive methods train or prompt a model to decide when to respond. We present BiSeek, a lightweight and training-free framework that decouples evidence seeking from reasoning: one frozen multimodal embedder seeks the evidence for both kinds of query, and a frozen multimodal large language model (MLLM) reasons over it. For a reactive query, the embedder retrieves the past frames that best match the query, and the MLLM answers in one call from these frames and the recent frames. For a proactive query, the MLLM first generates visual evidence targets (VETs), short descriptions of what the evidence would look like. We then use the same frozen embedder to compute the relevance of the incoming frames to the query and its VETs to select candidate moments, and the MLLM answers the query only at these moments instead of at every step. BiSeek achieves the best overall results on three streaming video understanding benchmarks. On the hour-long StreamArena, it raises the accuracy for reactive queries from 15.1 to 18.8 and proactive accuracy from 13.4 to 20.3 over the strongest baselines. It also keeps only 2.27 MiB of embeddings for the past on average and keeps up with a live stream.",
    "source": "arxiv"
@@ -42,12 +102,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes NGLS, which picks which backbone layers of an object detector to fine-tune by checking how stable each layer's outputs stay under injected noise, to cut trainable parameters and GPU memory in domain-adaptive detection.",
-    "plain": "Object detectors trained on one set of images (for example, clear city scenes) often perform worse on images from a different setting (for example, foggy scenes). The usual fix retrains the whole model on the new images, which uses a lot of memory and updates many parameters. This paper proposes a way to pick only a subset of the model's layers to retrain, choosing the layers that respond stably to added noise, and reports that this can match or slightly beat full retraining.",
-    "why": "Reducing how much of a model must be retrained makes domain adaptation cheaper in memory and compute, which matters for deploying detectors on limited hardware. The text reports specific gains on one benchmark (Cityscapes to Foggy Cityscapes) but the wider significance beyond the reported experiments is not established from this text alone.",
+    "ai": true,
     "background": "- Object detection: finding and labeling objects (such as cars or people) in images.\n- Domain adaptation: adjusting a model trained on one data distribution so it works on another, here without labels on the new data.\n- Source-free and unsupervised adaptation: SFOD works without access to the original training data; UDAOD uses both source and unlabeled target data.\n- Backbone: the part of a neural network that extracts features from images; \"layers\" refers to its stages.\n- Fine-tuning: updating some or all of a trained model's weights on new data.\n- Trainable parameters and peak GPU memory: how many weights are updated and how much graphics memory training needs.\n- Faster R-CNN and Deformable DETR: two common detector architectures.\n- mAP: mean average precision, the standard accuracy score for detection.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes NGLS, which picks which backbone layers of an object detector to fine-tune by checking how stable each layer's outputs stay under injected noise, to cut trainable parameters and GPU memory in domain-adaptive detection.",
+    "plain": "Object detectors trained on one set of images (for example, clear city scenes) often perform worse on images from a different setting (for example, foggy scenes). The usual fix retrains the whole model on the new images, which uses a lot of memory and updates many parameters. This paper proposes a way to pick only a subset of the model's layers to retrain, choosing the layers that respond stably to added noise, and reports that this can match or slightly beat full retraining.",
+    "why": "Reducing how much of a model must be retrained makes domain adaptation cheaper in memory and compute, which matters for deploying detectors on limited hardware. The text reports specific gains on one benchmark (Cityscapes to Foggy Cityscapes) but the wider significance beyond the reported experiments is not established from this text alone."
    },
    "abstract": "Domain Adaptive Object Detection (DAOD) aims to adapt a detector trained on a labeled source domain so that it generalizes well to an unlabeled target domain with a different data distribution. Existing DAOD methods typically fine-tune the entire source model on the target domain, resulting in unnecessary parameter updates and increased GPU memory consumption. In contrast, we show that fine-tuning only a subset of backbone layers can achieve comparable or even superior performance. In this paper, we propose Noise-Guided Layer Selection, NGLS, to efficiently identify these layers. Specifically, we measure the stability of each backbone layer by assessing the similarity of its outputs on clean inputs and noise-injected inputs, and we select stable layers for fine-tuning. To demonstrate the effectiveness of NGLS, we integrate it into both Source-Free Object Detection (SFOD) and Unsupervised Domain Adaptive Object Detection (UDAOD) methods, which use different detectors such as Faster R-CNN (FRCNN) and Deformable DETR (DeDETR) as the base model. The experimental results demonstrate that our method significantly reduces the number of trainable parameters and GPU memory usage while maintaining comparable or even surpassing performance compared to baseline methods. For example, on the Cityscapes to Foggy Cityscapes adaptation, our method reduces 98% of trainable parameters and 20% of peak memory usage when adapting a DeDETR-based SFOD model, and improves the detection performance by 0.9% mAP.",
    "source": "arxiv"

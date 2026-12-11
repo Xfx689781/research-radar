@@ -1,7 +1,61 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.17161",
+   "title": "Three-dimensional hydrodynamical simulations of an eccentric main-sequence star merger: implications for blue straggler formation",
+   "url": "https://arxiv.org/abs/2612.17161",
+   "authors": [
+    "Jing-Qi Chen",
+    "Chen Wang",
+    "Taeho Ryu",
+    "Pavan Vynatheya",
+    "Dengkai Jiang",
+    "Facundo D. Moyano",
+    "Zhengwei Liu",
+    "Xuefei Chen",
+    "Zhanwen Han"
+   ],
+   "label": "arXiv:2612.17161v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A 3D smoothed-particle hydrodynamics simulation (Gadget-4) of a 2 + 1 solar-mass main-sequence binary on an eccentric (e = 0.75) orbit, tracking its coalescence and the structure and rotation of the resulting remnant as a possible blue straggler progenitor.",
+    "plain": "Blue stragglers are stars that look younger and hotter than their neighbours in a star cluster, so they are thought to be made by stars merging or swapping mass. This paper simulates two ordinary Sun-like stars, of 2 and 1 solar masses, that orbit each other closely and collide on their first close approach. It finds the merged star is flattened like a pancake, spins unevenly, and loses only a small amount of mass during the merger.",
+    "why": "Blue stragglers are abundant in some intermediate-age open clusters, and this study offers one concrete merger route to them and describes the merged star's initial shape and spin, which later evolution models could use. The text does not show how well this route accounts for the observed population, so its wider significance is still open.",
+    "background": "- Main-sequence star: a star fusing hydrogen into helium in its core, like the Sun.\n- Star cluster and main-sequence turnoff: stars in a cluster of one age all lie on a common sequence; the bright end where stars are just starting to evolve off it is the turnoff.\n- Blue straggler: a star that sits above and bluer than that turnoff, so it appears younger than the cluster's age; usually explained by merger or mass transfer.\n- Eccentric orbit: an elongated orbit; here e = 0.75 means the stars pass very close at closest approach.\n- Smoothed particle hydrodynamics (SPH): a simulation method that represents gas as moving particles to model fluid flow.\n- Angular momentum and Keplerian velocity: spin, and the speed a particle would need to orbit at its radius under gravity alone; spinning below this means the material is not flung off.\n- Mass loss fraction: the share of the original mass that is ejected; the paper gives a modest dynamical loss and an upper estimate if rotational energy unbinds more.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Blue straggler stars (BSSs) are found above the main-sequence turnoff (MSTO) of star clusters and are thought to form through mass transfer, stellar mergers, or collisions. Recent Gaia surveys show BSSs are abundant in intermediate-age open clusters with MSTO masses of 1.7 to 2.2 M_sun. Mergers of MS stars on eccentric orbits offer a possible pathway to BSSs formation, but the associated mass loss, angular-momentum redistribution, and remnant structure remain poorly understood. We carry out three dimensional (3D) smoothed particle hydrodynamics (SPH) simulations with the Gadget-4 code of the dynamical coalescence of a 2 M_sun and a 1 M_sun MS binary. The binary is initialized on a bound eccentric orbit (e = 0.75), leading to deep contact and coalescence during the first periastron passage. The merger remnant is strongly oblate and differentially rotating. It contains \\sim 72% of its angular momentum contained within a cylindrical radius of 3 R_sun, and its angular velocity remains below about 60% of the local Keplerian value. The dynamical mass loss is modest (\\sim 0.037 M_sun, or 1.2% of the initial binary mass). If the full rotational energy adopted in our spin down estimate goes into unbinding material, the total mass loss could reach \\sim 8.4%. Our results explore a possible pathway to BSS formation through the dynamical coalescence of an eccentric MS binary and the immediate structural and rotational properties of a potential BSS progenitor.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16140",
+   "title": "How Low Can You Go? Gaia Black Hole Companions Constrain the Binary Mass Ratio Distribution for Extremely Low Values of q",
+   "url": "https://arxiv.org/abs/2612.16140",
+   "authors": [
+    "D. M. Rowan",
+    "Serat M. Saad",
+    "K. Z. Stanek",
+    "C. S. Kochanek",
+    "Todd A. Thompson"
+   ],
+   "label": "arXiv:2612.16140v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Using 21 black hole binaries found by Gaia DR4, the paper infers the initial mass ratio distribution of massive binaries at very low companion-to-progenitor mass ratios (q about 0.01 to 0.1), fitting a power law while modeling Gaia's selection effects with mock catalogs.",
+    "plain": "Massive stars often come in pairs, and the ratio of the partner's mass to the original star's mass shows how such pairs formed. This paper uses newly discovered Gaia black hole systems, whose black holes are assumed to come from helium cores of their progenitor stars, to estimate that ratio at values far lower than earlier studies of O-type stars could reach. The authors find that a flat pattern (every ratio equally likely) would predict too many heavy companions, while a steeply falling pattern fits better if stars formed at a constant rate; if the population is instead mostly older than about 8 billion years, a flat pattern becomes consistent.",
+    "why": "It extends measurements of how binary partners are distributed into a range that was previously hard to observe, which bears on how black hole binaries form and survive. The authors also note that counting black holes paired with white dwarfs could tell the two competing scenarios apart; the text does not show whether that test has been carried out.",
+    "background": "- Binary star: two stars orbiting each other; their mass ratio is the partner's mass divided by the primary's mass.\n- Initial mass ratio: the ratio at birth, before the more massive star evolved and possibly exchanged mass.\n- Black hole progenitor: the massive star that collapsed to form the black hole; here its mass is inferred from the helium core left after its outer layers were lost.\n- Power-law distribution: a pattern where the chance of a value scales as a power of that value; the exponent gamma sets whether low or high values are favored (gamma = 0 is flat).\n- Gaia: a European space telescope measuring precise star positions and motions; its data reveal companions through wobble, and selection effects must be modeled to avoid bias.\n- Star formation history: how the rate of star birth changed over cosmic time, here modeled as constant or exponentially declining.\n- White dwarf: the dense remnant of a low-mass star.\n- Au-scale orbit: an orbit roughly the size of the Earth–Sun distance, scaled to astronomical units.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The black holes (BHs) discovered in Gaia DR4 allow us to constrain the mass ratio distribution of massive binaries in a regime that was previously inaccessible to observations. Assuming that observed BH masses are set by the helium core masses of their progenitors, we construct the initial mass ratios $q$, the companion mass divided by the initial mass of the BH progenitor, for 21 of the Gaia BH binaries. These mass ratios lie between $q \\approx 0.01$ and $0.1$, below the range where the distribution has been measured for O-stars. We fit a power-law distribution, $p(q) \\propto q^{\\gamma}$, after modeling the Gaia selection function with mock astrometric catalogs of analogs of each system. For a constant star formation rate, we find that a flat distribution ($\\gamma = 0$) predicts too many companions more massive than the Sun, and the sample favors $\\gamma=-1.46^{+0.42}_{-0.40}$. In this case, reconciling a flat initial mass ratio distribution with the observations would require a binary evolution mechanism where binaries with low-mass companions preferentially survive as star+BH binaries in au-scale orbits. If we instead jointly fit an exponential star formation history and $\\gamma$, we find the Gaia BH sample prefers a population that is mostly older than $\\sim8$ Gyr with a slope of $\\gamma=+0.9^{+1.2}_{-1.1}$, consistent with a flat distribution. The number of BHs with white dwarf (WD) companions can distinguish these two cases: an old population with a flat mass ratio distribution predicts about four times more WD+BH binaries for each star+BH binary than the fit with a constant star formation rate.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.15407",
    "title": "Ultramassive white dwarf models for asteroseismology",
@@ -20,12 +74,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper presents two new grids of fully evolutionary models for ultra-massive white dwarfs (above about 1.05 solar masses), with oxygen-neon and carbon-oxygen cores, computed with the LPCODE code including time-dependent diffusion and phase separation on crystallization, to support asteroseismic tests of core composition.",
-    "plain": "White dwarfs are the dense, burnt-out cores left behind when Sun-like stars die, and the heaviest of them may have cores made of different elements depending on how they formed. Pulsating white dwarfs ring like bells, and the pattern of their pulsations can in principle reveal what is inside. This paper builds two new sets of computer models of these very heavy white dwarfs, one for oxygen-neon cores and one for carbon-oxygen cores, so that observed pulsations can be compared against them.",
-    "why": "Telling apart the possible core compositions would reveal which evolutionary paths produced these stars, which is a open question in the field. The text argues that asteroseismology is the most powerful route to this, but it does not show that the models already settle the question.",
+    "ai": true,
     "background": "- White dwarf: the dense leftover core of a star, roughly the mass of the Sun squeezed to the size of Earth.\n- Ultra-massive white dwarf: one heavier than about 1.05 times the Sun's mass.\n- Core composition: oxygen-neon (ONe), carbon-oxygen (CO), or a mix (CONe); these may come from different progenitor stars.\n- Asteroseismology: studying the vibration frequencies of a star to infer its interior structure, much as seismology does for Earth.\n- ZZ Ceti stars: pulsating white dwarfs with hydrogen atmospheres.\n- Model grid: a table of computed models over a range of masses and hydrogen amounts, used for comparison with observations.\n- Element diffusion and phase separation: slow settling of heavier elements and separation of components as the core crystallizes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper presents two new grids of fully evolutionary models for ultra-massive white dwarfs (above about 1.05 solar masses), with oxygen-neon and carbon-oxygen cores, computed with the LPCODE code including time-dependent diffusion and phase separation on crystallization, to support asteroseismic tests of core composition.",
+    "plain": "White dwarfs are the dense, burnt-out cores left behind when Sun-like stars die, and the heaviest of them may have cores made of different elements depending on how they formed. Pulsating white dwarfs ring like bells, and the pattern of their pulsations can in principle reveal what is inside. This paper builds two new sets of computer models of these very heavy white dwarfs, one for oxygen-neon cores and one for carbon-oxygen cores, so that observed pulsations can be compared against them.",
+    "why": "Telling apart the possible core compositions would reveal which evolutionary paths produced these stars, which is a open question in the field. The text argues that asteroseismology is the most powerful route to this, but it does not show that the models already settle the question."
    },
    "abstract": "The composition of ultra-massive white dwarfs (UMWD, MWD > 1.05M) has been subject of debate in recent years. These objects can emerge from distinct progenitor channels, leading to cores composed of either oxygen-neon (ONe), carbon-oxygen (CO), or even a hybrid carbon-oxygen-neon (CONe) composition. By means of asteroseismology, it would be possible to discern the internal composition of pulsating white dwarfs, thus differentiating their origins. Therefore, the development of an extended range of robust numerical models with up-to-date input physics that encompass the possible interior compositions is essential to disentangle their chemical structure and, in consequence, its diverse evolutionary pathways and origins. We present two extended grids of fully evolutionary UMWD models designed for asteroseismic studies. Our goal is to provide a theoretical framework to characterize the growing population of ultra-massive ZZ Ceti stars identified primarly through dedicated ground-based photometric campaigns. We focus on disentangling the differences between ONe and CO core compositions. We computed evolutionary sequences for stellar masses between 1.05 . MWD/M 1.29 and total hydrogen content in the range 10-11 . MH/MWD . 10-6 , for both CO- and ONe-core compositions using the LPCODE stellar evolutionary code, incorporating a self-consistent treatment of crucial physical processes such as time-dependent element diffusion and phase separation during core crystallization. These updated models provide a substantial improvement over existing ones, offering a denser and updated grid of in the case of the ONe-core composition and a completely new grid for CO-core compositions, resulting from a rotating progenitor scenario. Our results highlight that asteroseismology remains the most powerful tool for probing the internal composition of these stars.",
    "source": "arxiv"
@@ -55,12 +109,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "Using Gaia DR4 astrometry and spectroscopy, the paper argues that a nearby A0V star about 18 arcsec from the X-ray-emitting post-interaction Be binary MWC 656 is probably a physical companion, and constrains the inner binary's astrometric orbit against stripped-companion and black-hole scenarios.",
-    "plain": "The study looks at MWC 656, a pair of stars that emits X-rays and includes a hot, fast-spinning star that has already exchanged mass with its partner. While checking it, the authors found a third star nearby that appears to move through space in the same way and sits at about the same distance. Their spectra and distance estimates suggest the two are probably physically bound together, though the authors note that the stars' motions are not yet fully consistent with that.",
-    "why": "A wide third star that is genuinely bound to the system would help explain how such X-ray binaries form and what kind of companion sits inside them. The inner-orbit limits also bear on whether the hidden partner is a stripped star or a black hole, though the text does not settle that question.",
+    "ai": true,
     "background": "- Be star: a rapidly rotating, hot massive star that often has a disc of gas around it.\n- Post-interaction binary: two stars where one has transferred mass to the other, changing both.\n- Gaia: a European space telescope measuring positions, distances (parallax) and sideways motion (proper motion) of stars very precisely.\n- Parallax and proper motion: a star's distance and apparent drift across the sky; stars that are truly paired should show similar values.\n- Chance alignment: two unrelated stars appearing close together on the sky by coincidence; the paper estimates how unlikely that is.\n- Radial velocity: speed along the line of sight, measured from spectra (light split into colours).\n- Photocentre orbit: the small wobble of a star's apparent light centre caused by a hidden companion, measured in milliarcseconds.\n- Sigma (2.6σ): a statistical measure of how far two measurements differ, in units of their uncertainty.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using Gaia DR4 astrometry and spectroscopy, the paper argues that a nearby A0V star about 18 arcsec from the X-ray-emitting post-interaction Be binary MWC 656 is probably a physical companion, and constrains the inner binary's astrometric orbit against stripped-companion and black-hole scenarios.",
+    "plain": "The study looks at MWC 656, a pair of stars that emits X-rays and includes a hot, fast-spinning star that has already exchanged mass with its partner. While checking it, the authors found a third star nearby that appears to move through space in the same way and sits at about the same distance. Their spectra and distance estimates suggest the two are probably physically bound together, though the authors note that the stars' motions are not yet fully consistent with that.",
+    "why": "A wide third star that is genuinely bound to the system would help explain how such X-ray binaries form and what kind of companion sits inside them. The inner-orbit limits also bear on whether the hidden partner is a stripped star or a black hole, though the text does not settle that question."
    },
    "abstract": "During an investigation of the nature of the X-ray-emitting post-interaction Be binary MWC 656, we serendipitously identified a candidate tertiary star at an angular separation of $\\approx$18 arcsec with very similar parallax as well as proper-motion magnitude and direction. Spectroscopic follow-up classifies this as a likely A0V star with a spectroscopic distance and mean radial velocity compatible with MWC 656. The catalogue parallaxes differ by $2.6\\sigma$, but calibration against a sample of known visual binaries shows this tolerance to be within astrometric systematic uncertainties. Field densities give a chance-alignment probability of up to $9\\times10^{-5}$ for a similarly bright astrometric match within 18 arcsec, and only two of 1002 displaced search positions yield an equally good match for fainter candidates. These facts together favour a physical association. At a common distance of 1.98 kpc, the projected separation is $3.5\\times10^4$ au and the relative transverse speed is $0.49\\pm0.05$ km s$^{-1}$ (formal error). For the adopted mass and measured transverse speed, binding requires an absolute radial-velocity difference below 0.57 km s$^{-1}$, beyond the precision of current spectra. We find some evidence for a wide and sparse co-moving population around MWC 656. For the inner binary, the 95 per cent upper limit on the photocentre orbit is 0.061 mas at the 59-d period, consistent with a stripped companion. In an alternative black-hole companion scenario, the predicted 0.120-mas orbit of the representative model exceeds the upper limit of the astrometric-orbit fits.",
    "source": "arxiv"

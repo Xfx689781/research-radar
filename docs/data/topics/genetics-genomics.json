@@ -1,7 +1,66 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772432",
+   "title": "LD score regression estimates are biased when indirect genetic effects contribute to trait variation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772432v1",
+   "authors": [
+    "Hatton, A.",
+    "EVANS, D. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772432 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper shows that LD score regression, a method for estimating SNP heritability and genetic correlation from GWAS summary statistics, gives predictably biased results when indirect genetic effects contribute to trait variation, and proposes genomic structural equation modelling to obtain unbiased variance component estimates.",
+    "plain": "Researchers use a statistical shortcut, called LD score regression, to estimate how much of a trait's variation comes from genes, using summary data from large genetic association studies. This paper argues that the shortcut assumes only a person's own genes matter, and that it gives systematically skewed answers when the genes of relatives also influence the trait. The authors show how a different modelling approach can correct this and recover the direct and indirect contributions.",
+    "why": "Heritability and genetic correlation estimates from LD score regression are widely used, so a predictable bias would affect many published results. The text does not show how large the bias is in practice, so its real-world impact is still an open question.",
+    "background": "- SNP heritability: the share of trait variation explained by common genetic variants across the genome.\n- Genetic correlation: how much two traits share genetic influences.\n- GWAS (genome-wide association study): a scan of many genetic variants across many people to find links with a trait.\n- Summary statistics: the per-variant results from a GWAS, used without the raw individual data.\n- Linkage disequilibrium (LD): the tendency of nearby genetic variants to be inherited together; LD score measures how many neighbouring variants each one is tied to.\n- Direct vs indirect genetic effects: direct effects are a person's own genes acting on the trait; indirect effects come through relatives' genes, for example via parents' genotypes shaping the family environment.\n- Cryptic relatedness: hidden genetic relationships between study participants that were not recorded.\n- Structural equation modelling: a framework for fitting networks of relationships among variables, here used to separate the variance components.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Linkage disequilibrium (LD) score regression is a method to estimate SNP heritability and genetic correlation between traits using summary results genome-wide association study (GWAS) data. However, the LD score estimator was derived under the assumption that only direct genetic effects contribute to heritable trait variation. In this manuscript we show that LD score estimators are biased by predictable amounts in the presence of indirect genetic effects. We demonstrate how genomic structural equation modelling can be used to obtain unbiased estimates of the variance components and their standard errors even in the presence of cryptic relatedness. The corollary is that unbiased estimates of the proportion of trait variance due to direct and indirect genetics effects and their covariances can be obtained from marginal summary results GWAS data.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.772082",
+   "title": "A genome-scale cis-regulatory atlas of human endoderm development",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772082v1",
+   "authors": [
+    "Luo, R.",
+    "Turhan, B.",
+    "Yang, Y.",
+    "Torre, D.",
+    "Wang, X.",
+    "Hu, N.",
+    "Fabiha, T.",
+    "Yan, J.",
+    "Cho, H.",
+    "Guruvayurappan, K.",
+    "Zhong, A.",
+    "Vierbuchen, T.",
+    "Studer, L.",
+    "Zhou, T.",
+    "Dey, K. K.",
+    "Beer, M. A.",
+    "Huangfu, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.772082 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A CRISPRi Perturb-seq screen of more than 10,000 candidate cis-regulatory elements during human definitive endoderm differentiation yields a developmental cis-element-to-gene atlas, benchmarked against ENCODE, eQTL data, and the egNexus and CRISProg predictive models.",
+    "plain": "Genes are switched on and off by stretches of DNA that sit near or far from them, often called regulatory elements. This paper maps which elements control which genes while human stem cells turn into definitive endoderm, the embryonic layer that later gives rise to organs such as the gut and liver. The researchers switched off more than 10,000 candidate elements one at a time and read out the effects on gene activity, finding 1,770 links between elements and genes.",
+    "why": "The authors report that their developmental map contains far more validated links than an existing cancer-cell-line benchmark (1,770 versus 471), and that a model trained on these data outperformed scE2G and AlphaGenome, especially for distant interactions. This may help interpret disease-linked noncoding variants and train better gene-regulation AI, but the text does not show clinical impact, and the results come from one differentiation system.",
+    "background": "- Cis-regulatory element (CRE): a stretch of non-coding DNA that controls when and how strongly a nearby or distant gene is expressed.\n- CRISPRi: a method using a modified, catalytically inactive Cas9 protein to silence a DNA region without cutting it.\n- Perturb-seq: pairing CRISPR perturbations with single-cell RNA sequencing, so each cell shows which perturbation it received and how its gene activity changed.\n- Definitive endoderm: an early embryonic cell layer that forms the gut tube and organs derived from it.\n- eQTL (expression quantitative trait locus): a genetic variant linked to differences in how much a gene is expressed across individuals.\n- Pluripotent stem cells: cells that can become many cell types; here used as a model of early human development.\n- ENCODE: a large public project cataloguing functional DNA elements, used here as a reference benchmark.\n- AlphaGenome and scE2G: computational models that predict regulatory links from DNA sequence or single-cell data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Reconstructing gene regulatory networks during human development requires identifying functional cis-regulatory elements (CREs) and their target genes, yet current large-scale regulatory maps derive largely from steady-state cell lines and miss dynamic interactions that emerge during developmental transitions. Here, we establish a cis-regulatory atlas of human definitive endoderm differentiation by integrating the largest CRE CRISPRi Perturb-seq screen to date in a human developmental system with single-cell multiomics, natural genetic variation, and predictive modeling. Perturbation of more than 10,000 candidate CREs identified 1,770 cis-element-to-gene (cis-E2G) links, compared with 471 in the current ENCODE CRISPR benchmark aggregated from multiple studies in a cancer cell line (K562). Expression quantitative trait locus mapping in a village of 44 genetically diverse human pluripotent stem cell lines provided independent genetic support for these links. We developed egNexus, trained on these perturbation data, which predicted more than 20,000 cis-E2G links and outperformed scE2G and AlphaGenome, particularly for distal interactions, highlighting the importance of context-matched training data, particularly perturbation data. Finally, we developed CRISProg to link CRE perturbations through their target genes to downstream developmental programs. This study provides a foundation for reconstructing developmental regulatory networks, interpreting noncoding variation, and training AI models of gene regulation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.06.771649",
    "title": "Genome-wide Association Studies for Categorical Traits",
@@ -21,12 +80,12 @@
    "primary_category": "genetics",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper introduces a GWAS method built on generalized linear mixed models that tests genetic markers against nominal and ordinal categorical traits while adjusting for relatedness via a genomic relationship matrix, with exact and faster approximate tests and an R package (CatGWAS).",
-    "plain": "Genome-wide association studies look for small stretches of DNA that go along with a trait, such as disease or crop type. Most such studies handle yes/no traits or numbers, but many traits come in categories, such as groups with no order or scores like mild, moderate, severe. This paper presents a way to run these scans on categorical traits while accounting for the fact that people or plants in a study are often related to each other.",
-    "why": "Categorical traits are common in human, plant and animal research, and the text says existing GWAS tools mostly cannot handle both unordered and ordered categories while correcting for relatedness. The reported simulations suggest the faster approximations give results close to the exact test, and the authors released an R package; the text does not show how widely it will be adopted.",
+    "ai": true,
     "background": "- GWAS: scanning the genome marker by marker to see which ones associate with a trait.\n- Categorical trait: outcome in discrete groups; nominal means unordered groups, ordinal means ordered scores.\n- Generalized linear mixed model (GLMM): a statistical model that handles non-numeric outcomes and random effects, such as shared ancestry.\n- Genomic relationship matrix (GRM): a table estimating how genetically similar each pair of individuals is, used to avoid false associations caused by relatedness.\n- Pseudo response: a transformed stand-in outcome used to make the model computationally tractable.\n- Approximation: a faster calculation that avoids refitting the full model for every marker.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces a GWAS method built on generalized linear mixed models that tests genetic markers against nominal and ordinal categorical traits while adjusting for relatedness via a genomic relationship matrix, with exact and faster approximate tests and an R package (CatGWAS).",
+    "plain": "Genome-wide association studies look for small stretches of DNA that go along with a trait, such as disease or crop type. Most such studies handle yes/no traits or numbers, but many traits come in categories, such as groups with no order or scores like mild, moderate, severe. This paper presents a way to run these scans on categorical traits while accounting for the fact that people or plants in a study are often related to each other.",
+    "why": "Categorical traits are common in human, plant and animal research, and the text says existing GWAS tools mostly cannot handle both unordered and ordered categories while correcting for relatedness. The reported simulations suggest the faster approximations give results close to the exact test, and the authors released an R package; the text does not show how widely it will be adopted."
    },
    "abstract": "Genome-wide association studies (GWAS) have primarily focused on continuous and binary traits, whereas many phenotypes of interest in human, plant, and animal studies are categorical in nature, including nominal clusters and ordinal scores. Accounting for sample relatedness through a genomic relationship matrix (GRM) is essential in GWAS settings, yet extending generalized linear mixed model (GLMM) association methods to categorical traits is computationally challenging. Existing methods are largely restricted to binary traits or a limited ordinal models. To our knowledge, no current GWAS methods provide GLMM support for nominal and ordinal traits while controlling genetic relatedness through a GRM. We present the first GWAS method for categorical traits with GLMM that accommodates both nominal and ordinal outcomes with polygenic background control. Using a pseudo response approach, we first develop an exact association test for nominal and ordinal traits and then propose several computationally efficient approximations that avoid repeatedly fitting the full model for each scanned marker. Simulation studies show that the approximate methods produce results similar to the exact method but require substantially reduced computational time. Applications to real rice and human data illustrate the practical utility of the proposed methods for categorical trait GWAS. The methods are implemented with an R package named CatGWAS, providing a practical and extensible tool for categorical trait association analysis in structured populations.",
    "source": "biorxiv"
@@ -44,12 +103,12 @@
    "primary_category": "genetics",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A range-wide population genetics study of the Japanese subspecies of Asian black bear, combining nuclear microsatellite and mitochondrial DNA data to map genetic structure, connectivity, sex-biased dispersal, and effective population size.",
-    "plain": "This study looks at how the Japanese Asian black bear is divided into genetically distinct groups across its range. The researchers analyzed DNA from over 1,800 bears for nuclear markers and over 1,000 for maternally inherited mitochondrial DNA. They found three major maternal lineages, 16 genetic clusters, and a main genetic break across the Japanese Alps.",
-    "why": "The work gives a genetic basis for judging how well each regional bear population is doing and for drawing management boundaries. Its findings that low-diversity peripheral populations still add distinct genetic variety may matter for conservation planning; the text does not address direct policy outcomes.",
+    "ai": true,
     "background": "- Microsatellites: short, repeated DNA segments that vary between individuals, used to measure relatedness and population structure.\n- Mitochondrial DNA (mtDNA): DNA passed down through the mother only, so it traces female lineages.\n- Haplotype: a distinct mtDNA sequence type; related haplotypes group into lineages.\n- Genetic clusters (STRUCTURE analysis): statistical grouping of individuals by genetic similarity.\n- Gene flow and connectivity: movement of genes between populations, here linked to landscape features such as mountains and cities.\n- Philopatry: staying near one's birthplace; sex-biased dispersal means one sex moves farther than the other.\n- Effective population size (Ne): the size of an idealized population that would lose genetic diversity at the same rate as the real one.\n- Allelic diversity: the number of gene variants present in a population.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A range-wide population genetics study of the Japanese subspecies of Asian black bear, combining nuclear microsatellite and mitochondrial DNA data to map genetic structure, connectivity, sex-biased dispersal, and effective population size.",
+    "plain": "This study looks at how the Japanese Asian black bear is divided into genetically distinct groups across its range. The researchers analyzed DNA from over 1,800 bears for nuclear markers and over 1,000 for maternally inherited mitochondrial DNA. They found three major maternal lineages, 16 genetic clusters, and a main genetic break across the Japanese Alps.",
+    "why": "The work gives a genetic basis for judging how well each regional bear population is doing and for drawing management boundaries. Its findings that low-diversity peripheral populations still add distinct genetic variety may matter for conservation planning; the text does not address direct policy outcomes."
    },
    "abstract": "Wildlife species are integral to forest ecosystems, and characterizing their range-wide genetic variation is essential for preserving the evolutionary potential of both species and ecosystems. Here, we evaluated the population genetic structure and regional genetic status of the Japanese subspecies of the Asian black bear (Ursus thibetanus japonicus) across its distribution. We analyzed 16 nuclear microsatellite loci from 1,857 individuals and mitochondrial DNA (mtDNA) control region sequences from 1,052 individuals. The mtDNA analyses identified 63 haplotypes that formed three major lineages: eastern, western, and southern. Nuclear STRUCTURE analysis revealed 16 biologically meaningful genetic clusters. The main genetic gap occurred across the Japanese Alps, along the Itoigawa-Shizuoka tectonic line in central Honshu, as observed in other organisms, including oak species. Local genetic clusters and estimated effective migration surfaces identified reduced connectivity across several major basins and urbanized landscapes, suggesting that non-forest habitats restrict gene flow. Comparisons of spatial genetic structure across markers and sexes supported female philopatry and male-biased dispersal. Genetic diversity and effective population size (Ne) varied markedly among regions, with relatively high values in central Honshu and low values in several northern and western peripheral populations. Some populations with low diversity nevertheless contributed positively to between-population allelic diversity, highlighting their conservation significance. Together, these findings suggest that historical processes, landscape heterogeneity, and sex-biased dispersal have jointly shaped genetic variation in Japanese black bears, providing a genetic basis for evaluating regional conservation status and refining management units.",
    "source": "biorxiv"

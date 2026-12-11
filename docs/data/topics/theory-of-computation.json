@@ -1,7 +1,52 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.16418",
+   "title": "Improved Approximation Algorithms for Two Spanning Tree Problems",
+   "url": "https://arxiv.org/abs/2612.16418",
+   "authors": [
+    "Zhenrui Zhang",
+    "An Zhang"
+   ],
+   "label": "arXiv:2612.16418v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Deterministic approximation algorithms improving the previous 1/2-approximation for Maximum Weight Internal Spanning Tree (to 7/10) and Maximum Leaf Spanning Tree (to 2/3+ε), using fractional relaxations, rounding, and derandomization by conditional expectations.",
+    "plain": "The paper looks at two ways of picking a tree (a connected, cycle-free subset of links) inside a network so that the tree scores as high as possible. One version rewards the tree for having many non-end points, the other for having many endpoints (leaves). For each, the authors give a procedure that is guaranteed to get close to the best possible score, and they improve on the previous guarantee of half of the optimum.",
+    "why": "Both problems are standard benchmarks in combinatorial optimization, and better guarantees with a deterministic (repeatable, no coin-flips) method are a measured step forward rather than a dramatic change. The text does not discuss applications, so any wider connection is uncertain.",
+    "background": "- Spanning tree: a set of edges that connects all vertices of a graph with no cycles.\n- Approximation algorithm: a fast method that is guaranteed to reach at least a stated fraction of the best possible answer (e.g., 7/10 of optimum), without necessarily finding the exact best.\n- Graph: vertices (points) joined by edges (links).\n- Internal vertex: a tree vertex with degree at least 2 (not an endpoint); leaf: a vertex with degree 1.\n- Fractional relaxation: solving a version where choices can be partial fractions, then converting (\"rounding\") back to whole choices.\n- Derandomization: replacing random choices with deterministic ones while keeping the same guarantee, via the method of conditional expectations.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We present deterministic approximation algorithms for two spanning tree problems on connected undirected graphs, improving upon the previous $1/2$-approximation for both. For Maximum Weight Internal Spanning Tree with nonnegative vertex weights, we obtain a $7/10$-approximation algorithm. For Maximum Leaf Spanning Tree, we obtain a $(2/3+\\epsilon)$-approximation algorithm. For the first problem, we optimize a concave function of the fractional degrees and use a maximum-entropy rounding scheme on a sparse support with the same degrees. For the second, we round a fractional cover by small rooted trees via a random ordering of the trees followed by cycle repair. To exceed the local $2/3$ bound, we compare additional trees obtained from high-degree vertices, short cycles, and a large-girth leaf bound. Both rounding schemes are derandomized by the method of conditional expectations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16669",
+   "title": "Optimal Bounds for Differentially Private All-Pairs Shortest Paths",
+   "url": "https://arxiv.org/abs/2612.16669",
+   "authors": [
+    "Anders Aamand",
+    "Rasmus Pagh",
+    "Lukas Retschmeier"
+   ],
+   "label": "arXiv:2612.16669v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper gives a differentially private algorithm for releasing a synthetic weighted graph whose shortest-path distances approximate the true ones with additive error O(n/ε), matching a previously known lower bound up to constant factors.",
+    "plain": "The paper is about publishing a version of a road-style network (a graph with distances on its links) that reveals useful travel times without exposing the exact length of any single link. The authors show that a simple recipe works: add random noise to each link's length, then floor each result at a minimum value. They prove that the resulting distances are off by at most a error that scales with the number of places in the network, and that this matches the best possible error from an earlier lower-bound result.",
+    "why": "It closes a gap between an earlier upper bound (with an extra log factor) and an earlier lower bound, so the question of the optimal error for this private-release problem is settled up to constant factors. It is mainly relevant to researchers in private data analysis and graph algorithms; the text does not discuss practical deployments.",
+    "background": "- Differential privacy: a guarantee that the released output barely changes if any one underlying data value is changed, so no individual's data can be inferred from it.\n- Epsilon (ε): the privacy parameter; smaller means stronger privacy and typically more noise.\n- Graph with weights: a network of nodes joined by links, each with a non-negative length.\n- Shortest path: the minimum total length of links needed to travel between two nodes.\n- Additive error: how far a computed distance may sit from the true one, as a fixed amount added to it.\n- Laplace noise: random noise drawn from a distribution with a sharp peak at zero, commonly used to add privacy.\n- Big-O notation: describes how the error grows with graph size n, up to constant factors.\n- Lower bound: a proof that no algorithm can do better than a given error.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "For an $n$-vertex graph $G=(V,E,w)$, we consider the problem of privately releasing a synthetic graph $\\tilde G=(V,E,\\tilde w)$ under the $\\ell_1$ neighboring relationship on the vector $w$ of non-negative weights, such that the shortest paths in $\\tilde G$ are approximate shortest paths in $G$ within some additive error. This problem was introduced by Sealfon [PODS 2016] who showed that there exists an $\\varepsilon$-differentially private algorithm for the problem with error $O(n\\log(n)/\\varepsilon)$ and provided a worst-case lower bound which, after a simple rescaling, implies $\\Omega(n/\\varepsilon)$ expected maximum error for any $\\varepsilon$-differentially private algorithm. We show that the private algorithm which draws independent $Z_e\\sim \\operatorname{Lap}(1/\\varepsilon)$ for each $e\\in E$ and defines \\[\\tilde w(e)=\\max(1/\\varepsilon,w(e)+Z_e),\\] yields a synthetic graph that, with probability $1-\\exp(-\\Omega(n))$, has maximum error $O(n/\\varepsilon)$, thus matching Sealfon's lower bound within constant factors.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.13744",
    "title": "The Computational Complexity of Binary Phase-Mask Design",
@@ -14,12 +59,12 @@
    "primary_category": "cs.CC",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper shows, by reduction from the CLIQUE decision problem on graphs, that the combinatorial optimization problem arising in binary phase-mask design is NP-hard.",
-    "plain": "The paper looks at a puzzle-like design problem that comes up when choosing patterns for binary phase masks, which are devices that shape light by flipping its phase between two states. The authors show that finding the best pattern is computationally hard in general, even though the problem looks simple and structured. They prove this by showing that a known hard problem about finding groups of mutually connected points in a network (CLIQUE) can be translated into it.",
-    "why": "The result tells designers that there is probably no fast, always-exact method for this problem as the sizes grow, so practical work should rely on approximations or special cases. The text does not say what specific applications or follow-up results it connects to, so beyond this its wider impact is unclear.",
+    "ai": true,
     "background": "- NP-hard: a class of problems for which no fast exact algorithm is known, and which are believed to have none; a proof of hardness means the problem is at least as hard as those.\n- Reduction: a way of proving hardness by showing that a known hard problem can be converted into the new one.\n- CLIQUE: a classic hard graph problem asking whether a network contains a set of k nodes that are all linked to each other.\n- Graph: a set of nodes (points) joined by edges (links).\n- Binary phase mask: an optical element whose effect on light takes only two phase values, used to shape light patterns.\n- Combinatorial optimization: choosing the best option from a large finite set of discrete choices.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows, by reduction from the CLIQUE decision problem on graphs, that the combinatorial optimization problem arising in binary phase-mask design is NP-hard.",
+    "plain": "The paper looks at a puzzle-like design problem that comes up when choosing patterns for binary phase masks, which are devices that shape light by flipping its phase between two states. The authors show that finding the best pattern is computationally hard in general, even though the problem looks simple and structured. They prove this by showing that a known hard problem about finding groups of mutually connected points in a network (CLIQUE) can be translated into it.",
+    "why": "The result tells designers that there is probably no fast, always-exact method for this problem as the sizes grow, so practical work should rely on approximations or special cases. The text does not say what specific applications or follow-up results it connects to, so beyond this its wider impact is unclear."
    },
    "abstract": "We study the combinatorial optimization problem that appears in the design of binary phase masks. We prove by reduction from the CLIQUE decision problem on graphs that despite its apparent simplicity and structure, the optimization problem is NP-hard.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper extends unconditional quantum advantage over constant-depth classical circuits from AC^0 to AC^0[p] by proving a relation-problem separation via the Razborov-Smolensky polynomial-approximation method, and also separates AC^0[2] from noisy 2D-local QNC^0 circuits.",
-    "plain": "The paper asks whether very shallow quantum circuits can solve some problems that shallow classical circuits provably cannot. Earlier results covered one standard class of classical circuits; this work extends the separation to a somewhat stronger class that also allows counting-modulo-a-prime gates. The authors give a problem that shallow quantum circuits solve with high probability while the stronger classical class cannot solve it with reasonable probability, and they also get a related separation for noisy quantum hardware.",
-    "why": "It strengthens the known set of provable quantum-versus-classical gaps for very restricted circuit models, and it ties those gaps to a classical lower bound from 1987. The text notes that pushing the result to even slightly larger classical classes would need a major advance in classical circuit complexity, so the scope is clearly limited.",
+    "ai": true,
     "background": "- Circuit complexity: studies how many simple logic gates (AND, OR, NOT, etc.) are needed to compute a function; \"constant depth\" means the number of layers does not grow with input size.\n- AC^0: constant-depth classical circuits with unbounded fan-in AND/OR gates and NOT gates.\n- AC^0[p]: AC^0 plus gates that report whether a count of ones is divisible by a prime p (MOD_p gates).\n- QNC^0: constant-depth quantum circuits built from local gates.\n- Relation problem: a task where many outputs are acceptable for each input, and the answer is checked rather than uniquely computed.\n- Razborov-Smolensky: a classical lower bound showing certain modular-counting functions cannot be well approximated by AC^0[p] circuits.\n- Unconditional separation: proven without relying on unproven complexity assumptions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends unconditional quantum advantage over constant-depth classical circuits from AC^0 to AC^0[p] by proving a relation-problem separation via the Razborov-Smolensky polynomial-approximation method, and also separates AC^0[2] from noisy 2D-local QNC^0 circuits.",
+    "plain": "The paper asks whether very shallow quantum circuits can solve some problems that shallow classical circuits provably cannot. Earlier results covered one standard class of classical circuits; this work extends the separation to a somewhat stronger class that also allows counting-modulo-a-prime gates. The authors give a problem that shallow quantum circuits solve with high probability while the stronger classical class cannot solve it with reasonable probability, and they also get a related separation for noisy quantum hardware.",
+    "why": "It strengthens the known set of provable quantum-versus-classical gaps for very restricted circuit models, and it ties those gaps to a classical lower bound from 1987. The text notes that pushing the result to even slightly larger classical classes would need a major advance in classical circuit complexity, so the scope is clearly limited."
    },
    "abstract": "Constant-depth quantum circuits can solve relation problems that their classical counterparts provably cannot solve. Until now, the strongest complexity-theoretic separation for $QNC^0$-circuits was against $AC^0$, the class of constant-depth, polynomial-size classical circuits composed of unbounded fan-in AND and OR gates, as well as NOT gates. The classical lower bounds in all demonstrations of that separation rely on random restrictions and switching lemmas. Here we extend these separations to $AC^0[p]$, the class obtained by augmenting $AC^0$ with unbounded fan-in $MOD_p$ gates. In a first result, we give, for each prime $p$, a relation problem that $QNC^0$-circuits over a fixed finite gate set can solve with probability at least 99/100, but that cannot be solved by $AC^0[p]$-circuits with probability at least 2/3. The validity of a proposed solution can nevertheless be checked in $AC^0[p]$. The classical hardness is proven by deriving a contradiction with the fundamental lower bound by Razborov-Smolensky that $MOD_6$ cannot be approximated by $AC^0[p]$-circuits for any prime $p$. In a second result, we apply the polynomial-approximation method behind this lower bound. Using known fault-tolerant techniques, this yields a separation between $AC^0[2]$ and noisy 2D-local $QNC^0$-circuits. Since no lower bounds comparable to those of Razborov-Smolensky are known for even slightly stronger models such as $AC^0[6]$, extending this unconditional quantum advantage to such models will require a breakthrough in classical circuit complexity.",
    "source": "arxiv"

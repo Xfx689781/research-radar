@@ -1,7 +1,106 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "news:349bca1a08ccae47",
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A news item titled \"Phonon TTS now speaks 15 languages,\" which suggests an update to a text-to-speech system called Phonon, but the body text is missing, so its details cannot be verified.",
+    "plain": "The item appears to be about Phonon, a text-to-speech tool (software that turns written text into spoken audio), now supporting 15 languages. The article body is empty, so I cannot say how it was built, how well it works, or who made it.",
+    "why": "Expanding a speech tool to more languages can make it useful to more people, but the text gives no evidence of quality or reach, so its importance is unclear. It may relate to wider efforts to make voice technology work across languages, but that is an inference, not something the item states.",
+    "background": "- Text-to-speech (TTS): software that reads written text aloud in a synthetic voice.\n- Languages supported: a tool may be trained on each language separately, so adding languages takes data and testing.\n- Speech quality for less common languages is often weaker than for widely spoken ones.\n- The title alone is the only reliable information here; check the original source for details.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:d144f5d457deb607",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A news item titled \"The Open Data Behind Nemotron Models\" that, as provided, has no body text, so its specific content about the datasets used for NVIDIA's Nemotron models cannot be confirmed.",
+    "plain": "This item appears to be about the publicly shared training data used to build Nemotron, a family of AI language models. The text itself is missing, so I cannot say what data was released, how it was collected, or what results were reported. Only the title is available.",
+    "why": "Open training data for AI models matters to people who study how these systems learn and whether their outputs can be checked or reproduced. Without the article text, I cannot say what it claims or how significant it is.",
+    "background": "- Language models are AI systems trained on large collections of text to predict and generate language.\n- Training data is the material a model learns from; whether it is public affects how others can inspect or repeat the work.\n- \"Open data\" usually means datasets that anyone can download and reuse, subject to a license.\n- Nemotron is the name of a model family associated with NVIDIA; the title suggests its training data is publicly described or released.\n- The full article would be needed to judge the specifics.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:f213d469e56914e6",
+   "title": "Accelerating Color’s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A short news item titled \"Accelerating Color's beta development with open models,\" but the body text is missing, so its specific content cannot be confirmed.",
+    "plain": "The article appears to be about how a company named Color used open AI models to speed up the testing stage of a product it is building. The text itself is empty, so I cannot say which models were used, what was built, or what results were reached.",
+    "why": "Using openly available AI models to speed up product development is a topic of wide interest in the industry, but this item gives too little to judge its significance. It may connect to debates about open versus closed AI models, though this is an inference from the title only.",
+    "background": "- \"Beta\" means an early test version of a product, released to a limited group before full launch.\n- \"Open models\" are AI models whose underlying code or weights are publicly available, so companies can adapt them rather than rely only on a provider's service.\n- The title alone does not show what Color makes or how much speed-up, if any, was achieved.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:b8e631073d925bcb",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "authors": [
+    "Sarah Perez"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Instinct's AI agent is now reachable through Google Messages via RCS messaging, using a Google partnership and requiring no separate app.",
+    "plain": "An AI assistant called Instinct can now be reached through the standard messaging app on Android phones, Google Messages. Users can chat with it over RCS, the newer texting system that replaces basic SMS, without installing anything new. The article describes this as a partnership with Google and says little beyond that.",
+    "why": "It is a small example of AI tools being built into everyday messaging instead of separate apps, which may matter for how people access AI assistants. The article gives no usage figures or details of what the agent can do, so its wider significance is unclear.",
+    "background": "- AI agent: a software assistant that can carry out tasks for a user, not just answer questions.\n- RCS (Rich Communication Services): an upgraded version of standard text messaging that supports features like read receipts and richer media.\n- Google Messages: Google's default texting app on many Android phones.\n- Partnership: a business arrangement between Instinct and Google; the article does not describe its terms.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:df4c6874f5362530",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "authors": [
+    "Ivan Mehta"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Nothing CEO Carl Pei says the company aims to be a challenger, not a leader, in AI wearables, and that Nothing is not yet an AI-native company in its internal processes.",
+    "plain": "Carl Pei, who runs the consumer electronics company Nothing (known for its transparent-design phones and earbuds), says the firm does not plan to lead the market for AI-powered wearable devices, only to compete as a challenger. He also admits the company is not yet built around AI in how it works internally, and says he wants it to move faster. The text is a short excerpt, so it gives no details on specific products or timelines.",
+    "why": "It is a candid statement about strategy from a well-known startup in a crowded market for AI gadgets such as smart earbuds and glasses. Beyond that, the excerpt offers little detail, so its wider significance is unclear.",
+    "background": "- Nothing is a consumer tech company founded by Carl Pei, a former OnePlus executive, that sells phones, earbuds and other gadgets.\n- \"AI wearables\" means body-worn devices, such as earbuds, watches or glasses, that use artificial intelligence features like voice assistants.\n- \"Challenger\" is a business term for a smaller firm trying to take share from market leaders rather than dominating the market itself.\n- \"AI-native\" describes a company whose products and daily operations are built around AI from the start, rather than adding AI later.",
+    "difficulty": "introductory",
+    "ai": true
+   },
+   "abstract": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+   "source": "rss"
+  },
   {
    "uid": "news:4fd2cc89ad01d2aa",
    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -11,12 +110,12 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A news item, titled as a 24-hour build challenge, about what can be built with small language models on a Lenovo ThinkStation PGX workstation using NVIDIA's GB10 chip, but the article body is empty so its actual content cannot be verified.",
-    "plain": "The title suggests an article about what developers can make in one day using smaller AI language models on a desktop computer from Lenovo that carries an NVIDIA chip. The text itself is missing, so I cannot tell what projects were built, how they performed, or what claims were made. Treat this as a headline only.",
-    "why": "Running capable AI models on small, local hardware instead of large cloud data centers is a topic of interest to developers and businesses. However, with no article text, I cannot say whether this piece offers anything substantive beyond a product promotion.",
+    "ai": true,
     "background": "- Language models: AI systems trained on large amounts of text that can read, write and answer questions.\n- Small language models: smaller versions that need less computing power, so they can run on a local machine rather than a remote server.\n- Workstation: a powerful desktop computer used for demanding professional work.\n- GPU/chip: specialized processors, here NVIDIA's GB10, commonly used to run AI models quickly.\n- Hackathon-style build: a short, time-limited project to produce a working prototype.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A news item, titled as a 24-hour build challenge, about what can be built with small language models on a Lenovo ThinkStation PGX workstation using NVIDIA's GB10 chip, but the article body is empty so its actual content cannot be verified.",
+    "plain": "The title suggests an article about what developers can make in one day using smaller AI language models on a desktop computer from Lenovo that carries an NVIDIA chip. The text itself is missing, so I cannot tell what projects were built, how they performed, or what claims were made. Treat this as a headline only.",
+    "why": "Running capable AI models on small, local hardware instead of large cloud data centers is a topic of interest to developers and businesses. However, with no article text, I cannot say whether this piece offers anything substantive beyond a product promotion."
    },
    "abstract": "",
    "source": "rss"
@@ -32,12 +131,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A Y Combinator-backed startup, AgentPhone, has raised $4.5 million to let AI agents sign themselves up for phone numbers and communicate across several messaging platforms.",
-    "plain": "A small company called AgentPhone says it has raised $4.5 million to help AI programs get their own phone numbers. The idea is that these AI \"agents,\" which act on a user's behalf, can register for a number themselves and send and receive messages through several chat and messaging services. The article is brief and does not describe how the system works in detail.",
-    "why": "As AI agents take on more tasks like booking, messaging, and making contact with other services, they need ways to be reachable and identifiable. This story is a small example of that trend, though the article alone does not show how widely the product is used or how it will perform.",
+    "ai": true,
     "background": "- AI agent: a software program that carries out multi-step tasks on its own, rather than only answering one question at a time.\n- Y Combinator (YC): a well-known startup accelerator that funds and mentors early-stage companies.\n- Seed funding round: an early investment round; $4.5 million is a modest amount for a startup.\n- Phone number as identity: many online services use phone numbers to verify accounts and send texts, so an agent with a number can sign up for and use these services.\n- Messaging platforms: apps such as SMS text and other chat services through which people and businesses exchange messages.\n- The article is a short funding announcement and gives few technical or business details.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A Y Combinator-backed startup, AgentPhone, has raised $4.5 million to let AI agents sign themselves up for phone numbers and communicate across several messaging platforms.",
+    "plain": "A small company called AgentPhone says it has raised $4.5 million to help AI programs get their own phone numbers. The idea is that these AI \"agents,\" which act on a user's behalf, can register for a number themselves and send and receive messages through several chat and messaging services. The article is brief and does not describe how the system works in detail.",
+    "why": "As AI agents take on more tasks like booking, messaging, and making contact with other services, they need ways to be reachable and identifiable. This story is a small example of that trend, though the article alone does not show how widely the product is used or how it will perform."
    },
    "abstract": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
    "source": "rss"
@@ -53,12 +152,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A former product chief at X has launched Foil, a startup offering trust infrastructure meant to help companies distinguish good bots from bad bots as AI agents spread across online services.",
-    "plain": "A former product leader at X (the social media platform) has started a company called Foil. The article says it aims to help businesses tell helpful automated programs, or \"bots,\" apart from harmful ones, as AI agents become a more common part of everyday online activity. The text is brief and does not describe how the product works or what results it has.",
-    "why": "Telling legitimate automated software from abusive software is a growing concern for websites and apps, so a new company focused on it is worth noting. The article is too short to show whether Foil's approach is effective or distinct from existing tools.",
+    "ai": true,
     "background": "- \"Bot\": a software program that performs tasks automatically online; some are useful (search indexing, customer service) and some are abusive (spam, fraud, fake accounts).\n- \"AI agent\": an AI system that can take actions on a user's behalf, such as browsing or making purchases.\n- \"Trust infrastructure\": the underlying tools and systems that let services verify who or what they are interacting with.\n- The article gives no details on Foil's technology, funding, customers, or the former executive's name.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A former product chief at X has launched Foil, a startup offering trust infrastructure meant to help companies distinguish good bots from bad bots as AI agents spread across online services.",
+    "plain": "A former product leader at X (the social media platform) has started a company called Foil. The article says it aims to help businesses tell helpful automated programs, or \"bots,\" apart from harmful ones, as AI agents become a more common part of everyday online activity. The text is brief and does not describe how the product works or what results it has.",
+    "why": "Telling legitimate automated software from abusive software is a growing concern for websites and apps, so a new company focused on it is worth noting. The article is too short to show whether Foil's approach is effective or distinct from existing tools."
    },
    "abstract": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
    "source": "rss"
@@ -72,12 +171,12 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A news item titled \"Can Your Agent's Memory Find the Answer? Introducing recall-eval\" presents a tool called recall-eval, apparently for testing whether an AI agent's memory can retrieve the right information, but the body text is missing so the details cannot be confirmed.",
-    "plain": "The title suggests a new testing tool for AI assistants that keep notes or memories of past interactions. The question it raises is whether such an assistant can actually find the right stored information when it needs it. The article text is not available, so I cannot say how the tool works or what it found.",
-    "why": "Reliable memory is a practical concern for AI agents that handle multi-step tasks, so a dedicated way to measure it could matter to developers. However, the text is empty, so I cannot confirm its scope, results, or adoption.",
+    "ai": true,
     "background": "- An \"AI agent\" is a program that carries out multi-step tasks on a user's behalf, often using tools or stored notes.\n- \"Memory\" in this context usually means information the agent saves from earlier sessions and looks up later, often via search over stored text.\n- \"Recall\" means successfully retrieving that stored information when it is needed.\n- An \"eval\" (evaluation) is a standardized test used to measure how well a system performs.\n- The article body is missing, so the tool's design, methods, and results are unknown.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A news item titled \"Can Your Agent's Memory Find the Answer? Introducing recall-eval\" presents a tool called recall-eval, apparently for testing whether an AI agent's memory can retrieve the right information, but the body text is missing so the details cannot be confirmed.",
+    "plain": "The title suggests a new testing tool for AI assistants that keep notes or memories of past interactions. The question it raises is whether such an assistant can actually find the right stored information when it needs it. The article text is not available, so I cannot say how the tool works or what it found.",
+    "why": "Reliable memory is a practical concern for AI agents that handle multi-step tasks, so a dedicated way to measure it could matter to developers. However, the text is empty, so I cannot confirm its scope, results, or adoption."
    },
    "abstract": "",
    "source": "rss"
@@ -91,12 +190,12 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A news item titled \"Agents That Wake Up: How CUGA Listens, Acts and Reports Back\" appears to cover CUGA, an AI agent system, but no body text was provided, so its technical claims cannot be checked.",
-    "plain": "The item seems to be about CUGA, a software system that acts as an \"AI agent,\" meaning a program that can take actions on a user's behalf rather than only answering questions. The title suggests it can receive requests, carry out tasks, and report results, but the article text itself is missing. Nothing about its methods or outcomes can be confirmed from what was supplied.",
-    "why": "AI agents that complete multi-step tasks are an active area of industry interest, so a description of how one listens, acts, and reports could matter to people building or evaluating such tools. Because the body text is absent, the significance of CUGA specifically is unclear.",
+    "ai": true,
     "background": "- AI agent: a program that plans and carries out actions (such as running tools or software steps) toward a goal, not just generating text.\n- \"Wake up\" in the title likely means the agent starts working in response to a trigger or request, but this is an inference from the title alone.\n- The article text was not available, so details on CUGA's design, performance, or availability are unknown.\n- Claims in industry news are often promotional; treat any statements about capability as unverified until checked against the original source.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A news item titled \"Agents That Wake Up: How CUGA Listens, Acts and Reports Back\" appears to cover CUGA, an AI agent system, but no body text was provided, so its technical claims cannot be checked.",
+    "plain": "The item seems to be about CUGA, a software system that acts as an \"AI agent,\" meaning a program that can take actions on a user's behalf rather than only answering questions. The title suggests it can receive requests, carry out tasks, and report results, but the article text itself is missing. Nothing about its methods or outcomes can be confirmed from what was supplied.",
+    "why": "AI agents that complete multi-step tasks are an active area of industry interest, so a description of how one listens, acts, and reports could matter to people building or evaluating such tools. Because the body text is absent, the significance of CUGA specifically is unclear."
    },
    "abstract": "",
    "source": "rss"

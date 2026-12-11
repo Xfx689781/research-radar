@@ -1,7 +1,56 @@
 {
  "slug": "economics",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.17164",
+   "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments",
+   "url": "https://arxiv.org/abs/2612.17164",
+   "authors": [
+    "Santiago Acerenza",
+    "Ot\\'avio Bartalotti",
+    "Hannah Wich",
+    "Brent Kreider"
+   ],
+   "label": "arXiv:2612.17164v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "The paper derives explicit, analytical bounds on the average treatment effect when the instrument is allowed to relate to potential outcomes within each treatment-resistance type, using known directional restrictions and, for discrete instruments, monotone assumptions on average potential outcomes.",
+    "plain": "Researchers often want to know how much a treatment changes outcomes, but people who are offered an instrument (such as a nudge or an encouragement) do not always follow through, which muddies the comparison. This paper studies a setting where the instrument can be linked to outcomes within groups of people who respond the same way to treatment, and it shows how to compute a range of plausible values for the average effect rather than a single point. The bounds come from simple formulas that need no assumed dependence structure between variables and no numerical optimization.",
+    "why": "Bounds that stay valid under weaker assumptions than standard instrumental-variable methods can be useful when the usual exclusion requirement is doubtful. The text does not show empirical applications or comparisons with other methods, so its practical reach is unclear from this description alone.",
+    "background": "- Instrumental variable (IV): a variable that nudges people toward treatment but is meant to affect outcomes only through that nudge.\n- Treatment resistance / latent type: an unobserved trait describing how a person responds to the instrument's push toward treatment.\n- Potential outcomes: the result a person would have under treatment and without it; only one is ever observed.\n- Average treatment effect (ATE): the average difference between those two outcomes across the population.\n- Marginal treatment effect (MTE): the effect for people at a particular level of resistance.\n- Partial identification / bounds: estimating a range of possible values instead of one exact number, when data cannot pin it down.\n- Copula: a mathematical device for describing how two variables depend on each other; the paper avoids needing one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study instruments that are independent of latent treatment resistance but remain associated with potential outcomes within resistance type. Known directional restrictions then yield outer bounds on the average treatment effect. With continuous variation, the treated and untreated local instrumental variable components bound diagonal marginal responses and hence the marginal treatment effect from above or below. With discrete variation, average potential outcomes are additionally assumed to move in a known direction with resistance, extending local response bounds to the full population. The analytical bounds are explicit and require neither copula specification nor functional set optimization; an optional refinement imposes all observed discrete outcome levels.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.15701",
+   "title": "Robust US climate migration projections from a multi-disciplinary model comparison",
+   "url": "https://arxiv.org/abs/2612.15701",
+   "authors": [
+    "Tom Bearpark",
+    "Jordan Rosenthal-Kay",
+    "Nic Choquette-Levy",
+    "Tingyin Xia",
+    "Michael Oppenheimer"
+   ],
+   "label": "arXiv:2612.15701v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A multi-approach ensemble comparing causal-inference, agent-based, gravity and general-equilibrium models of temperature-driven US state-to-state migration, finding broad agreement on the size of warming-driven redistribution but disagreement on which states and corridors are affected, with researcher implementation choices contributing more variance than statistical uncertainty.",
+    "plain": "The paper asks how a warming climate will shift where Americans live, moving people between states. Four different modelling traditions from economics and related fields were run side by side, using over a hundred models each. They broadly agree that roughly 2°C of warming would move between about half a million and two million people from hot states to cold ones over 25 years, but they disagree about which specific states and routes absorb those moves.",
+    "why": "Climate-driven migration projections are used in policy and planning, and this paper shows how much of their spread comes from analysts' modelling choices rather than from the data or the core approach. The framework is offered as a reproducible way to separate robust findings from method-specific ones, and the authors suggest it could extend to other regions and hazards. Its practical influence on planning is not something the text establishes.",
+    "background": "- Climate migration: people moving in response to heat, drought or other climate stresses.\n- Causal inference: statistical methods that try to estimate the effect of one factor (temperature) on an outcome (moves) rather than just correlation.\n- Agent-based model: a simulation where many simulated individuals or households follow rules and their interactions produce aggregate patterns.\n- Gravity model: a standard approach that predicts flows between two places from their sizes and the distance or costs between them.\n- General equilibrium model: an economic model in which prices and markets adjust together across the whole economy.\n- Model ensemble / intercomparison: running many versions of several models to see where they agree and where they diverge.\n- Statistical uncertainty: the sampling noise in estimates, which studies usually report; the paper compares it with researcher choices.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "How will climate change reshape migration patterns? Different disciplines answer this question with different modelling assumptions, and often reach divergent results. Here, we present a systematic intercomparison of four leading approaches to modelling climate migration: causal inference, agent-based, gravity, and general equilibrium. We introduce a conceptual framework that nests the four approaches as estimators of a common target, and use it to produce the first multi-approach ensemble projection of temperature-driven internal migration across U.S. states, built from over one hundred models per approach. Despite their structural differences, the approaches agree on the pattern and magnitude of warming-driven redistribution. Under roughly 2C of warming, climate change moves between half a million and two million people from hot states to cold ones over a 25-year horizon. However, the models disagree over which states and corridors carry them. Residual disagreement is dominated by researcher implementation choices: these contribute as much variance as the choice of approach and roughly twice as much as statistical uncertainty, the only source that studies conventionally report. Our framework offers a transparent, reproducible way to identify the characteristics of climate migration that are robust across modelling traditions. Like the intercomparison efforts that transformed climate and crop science, it can be extended to other regions, hazards beyond heat, and new modelling approaches.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.13858",
    "title": "Structural density estimation under endogeneity",
@@ -14,12 +63,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper develops estimation and uniform inference for the structural density (the derivative of the structural distribution function) in a triangular model with endogenous regressors, comparing two distribution-regression-based estimators and showing they coincide asymptotically under local cubic specifications with robust bias correction.",
-    "plain": "The paper studies how to estimate the full shape of an outcome's distribution (how likely each value is) when the factor of interest is tangled up with unobserved influences, so simple comparisons would be misleading. The authors compare two related estimation methods and show that, under a particular smoothing choice, they give the same answer in large samples. They also build confidence bands around the estimated shape that are designed to hold their stated coverage, and test them in simulations and in applications to Engel curves (spending on goods as income changes) and to a distributional Mincer earnings equation (the wage-schooling-experience relationship).",
-    "why": "Reliable confidence bands for a whole density under endogeneity are a practical need in applied microeconomics, where researchers often report only averages. The text does not indicate how the methods compare with existing alternatives beyond what is stated, so the broader significance is best judged by specialists.",
+    "ai": true,
     "background": "- Endogeneity: a explanatory variable is correlated with unobserved factors, so naive regression is biased.\n- Triangular model: an instrument-based setup where the endogenous variable is first explained by instruments, then the outcome is explained by it and the first-stage residual.\n- Distribution function and density: the distribution function gives the chance the outcome is below a value; the density is its slope, showing where outcomes concentrate.\n- Distribution regression: modeling the probability that the outcome falls below each threshold as a function of covariates.\n- Local polynomial smoothing: fitting simple polynomial curves over small windows of data to estimate a function.\n- Robust bias correction and uniform confidence bands: adjusting for smoothing bias so that a band covering the whole curve has the stated probability of containing the true curve.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops estimation and uniform inference for the structural density (the derivative of the structural distribution function) in a triangular model with endogenous regressors, comparing two distribution-regression-based estimators and showing they coincide asymptotically under local cubic specifications with robust bias correction.",
+    "plain": "The paper studies how to estimate the full shape of an outcome's distribution (how likely each value is) when the factor of interest is tangled up with unobserved influences, so simple comparisons would be misleading. The authors compare two related estimation methods and show that, under a particular smoothing choice, they give the same answer in large samples. They also build confidence bands around the estimated shape that are designed to hold their stated coverage, and test them in simulations and in applications to Engel curves (spending on goods as income changes) and to a distributional Mincer earnings equation (the wage-schooling-experience relationship).",
+    "why": "Reliable confidence bands for a whole density under endogeneity are a practical need in applied microeconomics, where researchers often report only averages. The text does not indicate how the methods compare with existing alternatives beyond what is stated, so the broader significance is best judged by specialists."
    },
    "abstract": "We develop techniques for estimation and inference on the structural density, the derivative of the distribution structural function, in a triangular model. We compare two estimators built on the same distribution regression: one smooths the estimated distribution structural function with local polynomials, the other differentiates the moment conditions. Both estimators coincide asymptotically for the local cubic specifications for which robust bias correction yields uniform confidence bands with asymptotically exact coverage. Simulations and applications to Engel curves and to a distributional Mincer earnings equation show the usefulness in finite samples.",
    "source": "arxiv"
@@ -36,12 +85,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper extends difference-in-differences causal methods to curve-valued outcomes, covering identification under pointwise parallel trends, a function-valued central limit theorem, multiplier-bootstrap simultaneous confidence bands, and equivalence tests for pre-trends in sup, mean, or RMS norms.",
-    "plain": "Difference-in-differences is a common way to estimate the effect of a policy or event by comparing how treated and untreated groups change over time. This paper adapts that method to outcomes that are whole curves, such as a household's electricity use across the day, rather than single numbers. The authors show how to estimate the average effect on the treated as a curve, build confidence bands around it, and test whether the groups were on similar paths before the event.",
-    "why": "Many datasets now record full profiles (daily load shapes, wage distributions by quantile) rather than one summary number, and this gives a way to study policy effects on those profiles directly. The text illustrates the methods with a London time-of-use electricity tariff and Monte Carlo experiments; it does not report how large or how general the gains are beyond these examples.",
+    "ai": true,
     "background": "- Difference-in-differences: compares change over time between a treated group and a comparison group.\n- Parallel trends: the key assumption that, without the event, both groups would have changed in the same way.\n- Event study: regression showing effects in each period before and after the event; pre-period effects serve as placebo checks.\n- Functional data: each observation is a curve (a function), analysed point by point along its domain.\n- Central limit theorem and bootstrap: standard tools for approximating the distribution of estimates; the multiplier bootstrap is a resampling method for building confidence bands.\n- Simultaneous confidence band: a band that covers the whole true curve with stated probability, not just one point.\n- Equivalence test: tests whether an effect is small enough to be negligible, rather than merely not significant.\n- Nadaraya-Watson smoothing: a kernel method that turns noisy grid measurements into a smooth curve.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends difference-in-differences causal methods to curve-valued outcomes, covering identification under pointwise parallel trends, a function-valued central limit theorem, multiplier-bootstrap simultaneous confidence bands, and equivalence tests for pre-trends in sup, mean, or RMS norms.",
+    "plain": "Difference-in-differences is a common way to estimate the effect of a policy or event by comparing how treated and untreated groups change over time. This paper adapts that method to outcomes that are whole curves, such as a household's electricity use across the day, rather than single numbers. The authors show how to estimate the average effect on the treated as a curve, build confidence bands around it, and test whether the groups were on similar paths before the event.",
+    "why": "Many datasets now record full profiles (daily load shapes, wage distributions by quantile) rather than one summary number, and this gives a way to study policy effects on those profiles directly. The text illustrates the methods with a London time-of-use electricity tariff and Monte Carlo experiments; it does not report how large or how general the gains are beyond these examples."
    },
    "abstract": "We develop difference-in-differences methods for panel data with curve-valued outcomes. In the canonical simultaneous-adoption design, the functional average treatment effect on the treated is identified under parallel trends imposed pointwise along the curve, and the estimator coincides with the usual two-way fixed effects event-study regression run at every point of the curve. We establish a function-valued central limit theorem for the multi-period event-study process and construct multiplier-bootstrap simultaneous confidence bands. To assess parallel trends, we extend equivalence tests for pre-trends from scalars to curves, allowing researchers to test whether placebo deviations are negligible in the supremum, mean, or root-mean-square norm. The asymptotic theory remains valid when curves are observed on a discrete grid with measurement error after Nadaraya-Watson smoothing. Monte Carlo experiments and an application to London household half-hourly load curves around a time-of-use tariff illustrate the methods. A supplement illustrates staggered cohort contrasts of state wage quantile curves.",
    "source": "arxiv"

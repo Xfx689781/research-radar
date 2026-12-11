@@ -1,7 +1,72 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "papers": [
+  {
+   "uid": "arxiv:2612.15744",
+   "title": "Tunable Optical Forces in Anisotropic ENZ Pore Metamaterials",
+   "url": "https://arxiv.org/abs/2612.15744",
+   "authors": [
+    "Atefeh Habibpourmoghadam",
+    "Bharan Jac Benny",
+    "Thomas Herzog",
+    "Sebastian Polarz",
+    "Antonio Cal\\`a Lesina",
+    "Giuseppe Strangi"
+   ],
+   "label": "arXiv:2612.15744v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "Numerical study of how porous indium-tin-oxide (ITO) metamaterials operating near and away from their epsilon-near-zero regime, optionally with a tungsten underlayer, shape and tune optical forces on dielectric nanoparticles, using Maxwell stress tensor calculations.",
+    "plain": "This paper looks at a engineered porous material that can use light to pull or push tiny particles at the nanoscale. The authors show that the pores create light-trapping modes, so the force on a particle can be switched between pulling and pushing by changing the light's wavelength, polarization, or angle. Adding a tungsten layer under the material changes how strongly the trap holds the particle and how stable it is.",
+    "why": "Light-driven sorting of nanoparticles and molecules is a possible tool for nanoscale manufacturing, sensing, and separation, and this work proposes a way to tune that control. The text describes calculations only, so its practical value depends on experimental confirmation that is not reported here.",
+    "background": "- Optical force: light can exert a small push or pull on matter; at the nanoscale this can trap particles.\n- Epsilon-near-zero (ENZ): a material condition where its response to light changes sharply, which can concentrate light strongly.\n- Metamaterial: an engineered structure whose properties come from its geometry rather than its chemistry alone.\n- Pores: small holes in the material that can host particles and trap light.\n- Plasmon: a collective wobble of electrons that couples strongly to light.\n- Maxwell stress tensor: a standard calculation method for finding the force that electromagnetic fields exert on an object.\n- Trap stiffness: how strongly a trap holds a particle in place.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Porous epsilon near zero (ENZ) metamaterials can act as light-driven sieves by trapping or repelling nanoparticles and selective molecules at the nanoscale range. Here, we present novel platforms to actively control optical forces acting on dielectric nanoparticles founded on ITO pore-based metamaterials operating in and out of their ENZ regime. In contrast to flat ENZ substrates, where optical levitation is primarily governed by optical field confinement between a nanoparticle and substrate, the porous nanostructures support formation of plasmon-modulated cavity modes as a function of incident beam properties. These modes strongly modify the optical force landscape inside and above the pores and enable tunable transitions between attractive and repulsive force regimes, while illumination wavelength, polarization, and incidence angle tune the location and stability of optical traps. Using Maxwell stress tensor calculations, we analyze the influence of the structural composition and anisotropy of the introduced metamaterial on the electrodynamic behaviour of dielectric nanoparticles. Introducing a tungsten underlayer in the substrate further modifies the balance between field confinement and optical loss, leading to modulation of trap stiffness, stability, and spectral conditions for effective force switching and tuning in the near-IR. These results establish a new design principle for optically controlled metamaterials capable of effectively reshaping the force landscape both inside and above pore structures.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.16615",
+   "title": "Low-noise erbium-doped NALM fiber laser with dispersion wedges for precision applications",
+   "url": "https://arxiv.org/abs/2612.16615",
+   "authors": [
+    "N. A. Koliada (Institute of Laser Physics SB RAS",
+    "Novosibirsk",
+    "Russia",
+    "Institute of Automation",
+    "Electrometry SB RAS",
+    "Novosibirsk",
+    "Russia)",
+    "A. A. Filonov (Institute of Laser Physics SB RAS",
+    "Novosibirsk",
+    "Russia)",
+    "V. S. Pivtsov (Institute of Laser Physics SB RAS",
+    "Novosibirsk",
+    "Russia",
+    "Novosibirsk State Technical University",
+    "Novosibirsk",
+    "Russia)",
+    "S. V. Chepurov (Institute of Laser Physics SB RAS",
+    "Novosibirsk",
+    "Russia)"
+   ],
+   "label": "arXiv:2612.16615v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-11",
+   "summary": {
+    "one_liner": "A figure-9 erbium-doped fiber laser mode-locked by a nonlinear amplifying loop mirror is characterized across three net cavity dispersion settings, reporting a ~90 dB intermode beat-note SNR at near-zero dispersion and the first use of intracavity dispersion wedges to tune pulse duration and spectral width.",
+    "plain": "This paper describes a compact pulsed laser built from optical fiber that emits a steady train of very short light pulses. The authors tested how the laser's overall dispersion (how much different colors of light travel at different speeds inside the cavity) changes its output, and they found a setting where the pulse-to-pulse electrical noise signal is unusually clean. They also show that adding wedge-shaped optical elements lets them shorten the pulses from about 200 to 110 femtoseconds and widen the spectrum from 25 to 40 nm without changing the repetition rate or average power.</plain>\n<parameter name=\"why\">Lower-noise, tunable pulse sources matter for precision timing, optical measurement, and microwave signal generation, and the text suggests use in metrology, spectroscopy, remote sensing, and navigation. The text itself does not show any field-level impact or direct application tests, so these links are the authors' stated possibilities rather than demonstrated results.</dimension>\n<parameter name=\"background\">- Mode-locked laser: a laser that locks many internal frequency modes together so it emits a regular train of ultrashort pulses.\n- Erbium-doped fiber: a glass fiber containing erbium ions that amplify light near 1.5 micrometers, a standard telecom wavelength.\n- Nonlinear amplifying loop mirror (NALM): a fiber loop whose intensity-dependent behavior acts as an artificial saturable mirror that starts and sustains pulsing.\n- Net cavity dispersion: the total amount by which the cavity makes different colors arrive at different times per round trip; \"normal\" means red-shifted components travel faster in this sense, and values are in ps^2.\n- Intermode beat-note SNR: a measure of how clean the electrical signal at the pulse repetition rate is; higher means lower intrinsic noise.\n- Dispersion wedges: prism-like glass elements whose thickness varies, used to adjust dispersion inside the cavity.\n- Femtosecond: one quadrillionth of a second; spectral width in nm relates to how many colors the pulse contains.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this work, we propose and experimentally investigate a low-noise figure-9 erbium-doped fiber laser mode-locked via a nonlinear amplifying loop mirror (NALM). We studied the effect of the net cavity dispersion (NCD) on the laser output characteristics. Cavity configurations with NCD values near zero, 0.18 ps^2, and 1.9 ps^2 were realized. At near-zero NCD, a record intermode beat-note signal-to-noise ratio (SNR) of approximately 90 dB was achieved at a 10 kHz resolution bandwidth (RBW), indicating an extremely low level of intrinsic laser noise. To the best of our knowledge, this is the first study of an erbium-doped NALM fiber laser operating at a pulse repetition rate exceeding 50 MHz with a normal NCD greater than 0.18 ps^2, as well as the first demonstration of such a laser with a record-high normal NCD of 1.9 ps^2. In all cases, stable self-starting mode-locking was observed upon increasing the pump laser diode power. Furthermore, intracavity dispersion wedges (DW) were applied for the first time to control the NCD in such lasers, compressing the pulse duration from 200 fs to 110 fs and broadening the optical spectrum from 25 nm to 40 nm while maintaining the pulse repetition rate and average output power. Thus, the laser parameters can be flexibly tailored to specific applications without compromising self-starting mode-locking or output quality. Owing to these capabilities, the developed laser can advance precision optical metrology, microwave photonics, high-resolution spectroscopy, optical remote sensing, and precision navigation and communication systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.14965",
    "title": "Spinning metamaterial branes",
@@ -16,12 +81,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "The paper proposes optical metamaterials, engineered structures whose light-propagation behavior is set by a designed \"optical metric,\" that mimic spin-1/2 particles moving in several brane-world models, and it claims the approach works in two or three dimensions.",
-    "plain": "This paper describes how to build artificial materials that make light behave like certain particles with spin moving through theoretical \"brane\" universes, which are models where our world is imagined as a sheet embedded in a higher-dimensional space. The authors start from a mathematical description (an ansatz for an optical metric) that they say lets such materials imitate spin-1/2 particles. The text states that this can be done in two or three dimensions.",
-    "why": "Lab metamaterials can serve as analogue simulators, letting researchers test predictions of hard-to-access gravity or particle theories with light on a table. The text does not give results or experiments, so its practical value and link to real brane-world physics are unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Metamaterial: a human-made structure, often patterned at sub-wavelength scale, whose optical properties come from its design rather than its chemistry.\n- Optical metric: a mathematical description of how light travels through a material, chosen so light paths resemble paths of particles in curved spacetime.\n- Analogue simulation: using one physical system (here light in a material) to mimic the equations of another (particles in curved space).\n- Spin-1/2: the intrinsic angular momentum of particles such as electrons; described by Dirac-type equations.\n- Brane model: a theory in which our universe is a lower-dimensional membrane inside a larger space.\n- Ansatz: an assumed starting form for a solution, which is then checked against the equations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes optical metamaterials, engineered structures whose light-propagation behavior is set by a designed \"optical metric,\" that mimic spin-1/2 particles moving in several brane-world models, and it claims the approach works in two or three dimensions.",
+    "plain": "This paper describes how to build artificial materials that make light behave like certain particles with spin moving through theoretical \"brane\" universes, which are models where our world is imagined as a sheet embedded in a higher-dimensional space. The authors start from a mathematical description (an ansatz for an optical metric) that they say lets such materials imitate spin-1/2 particles. The text states that this can be done in two or three dimensions.",
+    "why": "Lab metamaterials can serve as analogue simulators, letting researchers test predictions of hard-to-access gravity or particle theories with light on a table. The text does not give results or experiments, so its practical value and link to real brane-world physics are unclear from this excerpt alone."
    },
    "abstract": "In this work, we describe new optical metamaterials that simulate spinning particles in distinct brane models. For this purpose, we start from an ansatz for an optical metric that allows us to simulate the behavior of spin $1/2$ particles in metamaterials. A significant advantage of this approach is the possibility of creating two-dimensional or three-dimensional metamaterials, without loss of generality.",
    "source": "arxiv"
@@ -47,12 +112,12 @@
    "primary_category": "cond-mat.quant-gas",
    "date": "2026-12-10",
    "summary": {
-    "one_liner": "A study of how dipole-dipole interactions in two-dimensional Rydberg atom arrays, extended by a synthetic dimension built from Rydberg states, produce an order-disorder transition from frozen \"quantum membrane\" states to a free gas, followed by thermalizing dynamics.",
-    "plain": "Researchers study tiny arrays of highly excited atoms in which the atoms pull on one another through their electric dipoles. They look at how a competition between these pulls and a hopping process between different excitation levels (treated as an extra dimension) can freeze the system into ordered \"membrane\" patterns or melt it into a disordered gas. They also look at how these patterns, once they come apart, settle into a state that spreads out and looks thermal.",
-    "why": "The work extends predictions of quantum membrane states into a higher-dimensional setting and describes how order forms and dissolves in such systems. The text itself does not say what practical applications it may lead to, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Rydberg atoms: atoms with an electron excited to a very high energy level, so they are large and interact strongly with neighbors.\n- Dipole-dipole interaction: a long-range pull between objects with separated positive and negative charge distributions, here between atoms.\n- Atom arrays: atoms held in regular grids, often by laser light, that can be controlled one by one.\n- Synthetic dimension: an extra \"direction\" created from a set of internal states rather than physical space; hopping between states acts like moving along that direction.\n- Order-disorder transition: a sudden change from an ordered arrangement to a disordered one, similar to water freezing or melting.\n- Thermalization: a system's internal energy spreading out until it reaches a statistically steady, heat-like state.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A study of how dipole-dipole interactions in two-dimensional Rydberg atom arrays, extended by a synthetic dimension built from Rydberg states, produce an order-disorder transition from frozen \"quantum membrane\" states to a free gas, followed by thermalizing dynamics.",
+    "plain": "Researchers study tiny arrays of highly excited atoms in which the atoms pull on one another through their electric dipoles. They look at how a competition between these pulls and a hopping process between different excitation levels (treated as an extra dimension) can freeze the system into ordered \"membrane\" patterns or melt it into a disordered gas. They also look at how these patterns, once they come apart, settle into a state that spreads out and looks thermal.",
+    "why": "The work extends predictions of quantum membrane states into a higher-dimensional setting and describes how order forms and dissolves in such systems. The text itself does not say what practical applications it may lead to, so its wider significance is uncertain."
    },
    "abstract": "Dipole-dipole interactions drive collective phenomena across biology, chemistry, and physics -- from resonant energy transfer in biomolecular assemblies to quantum optical effects in metallic nanostructures. In cold atoms and molecules, these long-range couplings between dipolar spins can produce emergent quantum magnetism with unconventional properties. Here, we extend the study of dipolar spins, exploring the dynamics of recently predicted quantum membrane states in two-dimensional atom arrays augmented by an additional Rydberg state synthetic dimension. We study how the competition between dipolar interactions and synthetic-space tunneling drives an order-disorder transition between frozen quantum membrane states and a free gas of Rydberg electrons. We further investigate how the unbinding of quantum membrane states leads to thermalizing dynamics in the synthetic dimension, ushered in by rapid correlation spreading in real space. These studies demonstrate the rich quantum dynamics driven by interacting dipoles in higher-dimensional systems.",
    "source": "arxiv"
