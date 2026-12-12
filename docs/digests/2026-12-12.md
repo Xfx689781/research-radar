@@ -7,16 +7,9 @@ New papers posted from about 2026-12-11 to 2026-12-12 (UTC).
 
 ## Highlights
 
-- **[Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer](https://www.biorxiv.org/content/10.64898/2026.12.07.771916v1)** (Computational and systems biology): Cells control which gene messages get used partly by splicing them into forms that carry an early stop signal, and those messages are then destroyed by a cleanup process (nonsense-mediated decay). This paper studies how these "dead-end" splicing events and the proteins that control splicing are linked in cancer. The authors built a network of how these regulator proteins tend to rise and fall together in tumour data, and knocked down six of them to see which genes respond.
-- **[A theory of dynamic inference under biological constraint explains neural error patterns during spatial navigation](https://www.biorxiv.org/content/10.64898/2026.12.09.772636v1)** (Neuroscience): The paper asks how the brain keeps track of hidden quantities, such as which way an animal is facing, when it must combine noisy signals and when the groups of neurons handling those quantities can only share information in limited ways. The authors derive the best strategy under that limit and find it resembles a one-way wiring: self-motion signals feed into spatial estimates, but not back. They then re-analyze recordings from mouse brain cells that encode head direction and report that the observed coupling between head-direction and head-velocity estimates fits this one-way network better than a fully connected one.
-- **[Host-specific variation in the faecal culturome and microbiome of healthy cats and dogs.](https://www.biorxiv.org/content/10.64898/2026.12.10.772943v1)** (Immunology and microbiology): Cats and dogs are often treated as if their gut bacteria are alike, but this study tested that assumption in healthy animals. The researchers grew bacteria from faeces in the lab and also read bacterial DNA from the same samples, and found clear differences between the two species. They also found that which section of the bacterial marker gene was read changed the results noticeably.</plain>
-<parameter name="why">It challenges the common practice of giving cats and dogs similar gut-related veterinary care, and it suggests that DNA sequencing method choices can shape what researchers conclude. The text does not report clinical outcomes, so any link to treatment is a possibility rather than a demonstrated finding.</why>
-<parameter name="background">- The gut microbiome is the community of bacteria and other microbes living in the intestines.
-- Culturomics means growing microbes on many different lab media to identify those that can be cultured, as opposed to only detecting their DNA.
-- 16S rRNA is a gene found in bacteria; its variable regions act like barcodes, and sequencing them is a common way to identify bacteria.
-- Alpha diversity measures how many different types of microbes are in one sample; beta diversity measures how much the communities differ between samples or groups.
-- Genus-level assignment means identifying bacteria down to their genus, a group above species.
-- The abstract gives no sample sizes, statistics or specific values, so the strength of the findings cannot be judged from this text alone.
+- **[Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer](https://www.biorxiv.org/content/10.64898/2026.12.07.771916v1)** (Computational and systems biology): Cells often switch genes into versions that get destroyed by a cellular quality-control system, which controls how much of a gene's output is made. This paper maps how a set of gene-regulating proteins are linked to one another in cancer samples and in lab experiments. The authors report that these links form a network without clear central hubs, and that knocking down single regulators tends to affect the same set of genes that respond to several regulators.
+- **[A theory of dynamic inference under biological constraint explains neural error patterns during spatial navigation](https://www.biorxiv.org/content/10.64898/2026.12.09.772636v1)** (Neuroscience): The paper asks how the brain should estimate hidden quantities, such as where an animal is facing, when the groups of neurons handling related estimates can only share information in limited ways. The authors derive the best strategy under that limit, which turns out to be a one-way network: self-motion feeds into spatial estimates, but spatial estimates do not feed back. They then check this against recordings from mouse brain cells that track head direction, and report that the one-way model fits the data better than a fully connected one.
+- **[Host-specific variation in the faecal culturome and microbiome of healthy cats and dogs.](https://www.biorxiv.org/content/10.64898/2026.12.10.772943v1)** (Immunology and microbiology): Cats and dogs are often treated as if their gut bacteria are alike, but this study tested that assumption in healthy animals. The researchers combined growing bacteria in the lab with DNA-based sequencing of stool samples. They found clear differences between the two species, and also found that the DNA region chosen for sequencing changed which bacteria were detected.
 
 ## Probability
 
@@ -99,13 +92,14 @@ Nothing notable this time.
 ### [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 ** · `openai.com` · OpenAI News · relevance 0.09
 
-- **In one sentence**: A short announcement introducing GPT-6.3 Astra, described by its maker as a new flagship AI model aimed at the most demanding tasks.
-- **In plain words**: An AI company has announced a new model called GPT-6.3 Astra, which it calls its top-tier model for "your hardest work." The text is only a one-line teaser, so it gives no details on what the model can do, how it was built, or how well it performs.
-- **Why it matters**: New flagship models from major AI labs draw attention because they set the tools that businesses and individuals may use next. This text is too thin to judge its actual capabilities, so any significance would depend on details not included here.
-- **Background needed**: - A "flagship model" is a company's most capable and usually most expensive AI system, offered above its smaller or cheaper versions.
-- AI language models are programs trained on large amounts of text to read, write, and reason about tasks.
-- Company announcements often report benchmark scores or pricing, which this text does not include.
-- Claims like "hardest work" are marketing language and have not been tested by the text. · level: introductory
+- **In one sentence**: A short announcement introducing "GPT-6.3 Astra," described by its maker as a new flagship AI model aimed at the hardest tasks.
+- **In plain words**: The article is a brief announcement that a company has released a new top-tier AI model called GPT-6.3 Astra. The company says it is meant for its most demanding work. The text gives no details about what the model can do, how it was built, or how well it performs.
+- **Why it matters**: It signals another step in the rapid release cycle of large AI systems, which matters to businesses and users deciding which tools to rely on. Beyond the name and the claim of being a flagship, the text offers too little to judge its real significance.
+- **Background needed**: - "Flagship model" means the company's most capable and expensive version of its AI, meant to sit above smaller or cheaper options.
+- Large AI models are software systems trained on huge amounts of text and data to answer questions, write, and reason.
+- Version names like "6.3" are the company's own labels; they do not by themselves show how much better the model is than earlier ones.
+- Claims of being best at "hard work" are the maker's own framing and usually need independent testing to verify.
+- The text is a very short promotional note, so it should be read as an announcement, not as evidence of performance. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -116,14 +110,14 @@ We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest wor
 ### [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
 *Amanda Silberling* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.08
 
-- **In one sentence**: A news piece reporting that Nvidia CEO Jensen Huang testified before Congress for the third time this month and outlined a plan to curb diversion of Nvidia AI chips.
-- **In plain words**: Nvidia makes the advanced chips used to train and run AI systems, and some of them reportedly get diverted, meaning routed to buyers or places they were not meant to go. This article says the company's chief executive went before lawmakers for the third time this month to discuss this and describes his plan to stop it. The text provided is only a headline and one sentence, so the details of the plan are not available here.
-- **Why it matters**: Chip diversion touches on export controls and national security rules for AI hardware, which matter to governments, chipmakers and AI companies. The text is too thin to say what the plan contains or how it would be enforced, so its likely impact is uncertain.
-- **Background needed**: - Nvidia designs graphics processors (GPUs) that are the main hardware for modern AI.
-- "Chip diversion" means high-end chips ending up in countries or companies that US export rules are meant to restrict.
-- Export controls are government limits on selling certain technology abroad, often aimed at China.
-- Congressional testimony is when executives answer questions from lawmakers under oath, often at hearings.
-- The article's text is only one sentence, so it does not describe the plan's specifics. · level: introductory
+- **In one sentence**: A news piece reporting that Nvidia CEO Jensen Huang testified before Congress for the third time this month and outlined a plan to curb the diversion of Nvidia chips.
+- **In plain words**: The article is about Nvidia, the company that makes most of the powerful chips used to train AI systems, and worries that its chips are being diverted, meaning they reach buyers or places they were not meant to go. Nvidia's chief executive, Jensen Huang, has been called before Congress again and described a plan to address this. The text is very short, so it does not give the details of that plan.
+- **Why it matters**: Export controls on advanced chips are a central part of US policy toward China and the global AI race, so how a major supplier tries to stop diversion matters to policymakers and the industry. The text is too thin to say how much the plan would change anything, and I cannot confirm its contents from this piece alone.
+- **Background needed**: - Nvidia designs graphics processors (GPUs) that are the main hardware for training and running large AI models.
+- US export controls restrict sales of the most advanced AI chips to certain countries, such as China, to limit military and technological advantage.
+- "Chip diversion" means controlled chips are resold or shipped through third countries or intermediaries to restricted buyers.
+- Congress holds hearings where company executives answer lawmakers' questions and can face pressure to change practices.
+- The article's headline calls Huang "embattled," suggesting ongoing scrutiny, but the text does not explain the reasons. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -134,14 +128,14 @@ The embattled Nvidia CEO testified in Congress for the third time this month.
 ### [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
 *Ivan Mehta* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.08
 
-- **In one sentence**: Nothing CEO Carl Pei says the company does not aim to lead AI wearables and that Nothing is not yet an "AI-native" company in its internal processes, which he wants to speed up.
-- **In plain words**: Carl Pei, who runs the consumer electronics company Nothing (known for its transparent-design phones and earbuds), says the firm plans to be a challenger rather than a leader in AI-powered wearable devices. He also admits Nothing does not yet operate as a company built around AI in its day-to-day work, and says he wants it to move faster.
-- **Why it matters**: The article is a short statement of strategy from one company's leader, so it mainly shows how a hardware maker positions itself in the crowded AI gadget market. It is worth noting as a sign of how smaller device makers are judging their own position, but the text gives no sales figures or product details to judge further.
-- **Background needed**: - Nothing is a consumer tech company, founded by Carl Pei, a former OnePlus executive; its products include phones and earbuds.
-- "Wearables" means devices worn on the body, such as earbuds, watches, or glasses, often with built-in AI assistants.
-- "AI-native" means a company whose products and internal workflows are designed around AI from the start, rather than adding AI later.
-- A "challenger" is a smaller player trying to take share from larger, established competitors.
-- The source is a brief news item; it contains only a few sentences, so details of plans and products are not available. · level: introductory
+- **In one sentence**: Nothing CEO Carl Pei says the company does not aim to lead AI wearables and that Nothing is not yet an AI-native company in its internal processes, which he wants to speed up.
+- **In plain words**: Carl Pei, the head of the consumer electronics company Nothing, says the firm does not plan to be more than a challenger in AI-powered wearable gadgets. He also admits the company is not yet built around AI in how it works internally, and says he wants it to move faster. The text is a short excerpt, so it gives no details on products, timelines, or sales.
+- **Why it matters**: It is a candid statement from a company leader about its position in a fast-growing product area, which may signal how smaller device makers are pricing their ambitions against larger rivals. The article is too brief to show what concrete steps Nothing will take.
+- **Background needed**: - Nothing is a consumer electronics company known for its phones and earbuds with transparent designs.
+- Carl Pei is Nothing's co-founder and leader, and he has spoken publicly about the company's direction.
+- "AI wearables" means devices worn on the body, such as earbuds, watches, or glasses, that include artificial intelligence features.
+- "Challenger" means a smaller player trying to win share from established market leaders rather than dominating the market.
+- "AI-native" means a company designed from the start around AI tools in its products and everyday work, not just adding AI features later. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -152,15 +146,14 @@ Pei said that Nothing is not an AI-native company yet in its processes and he wa
 ### [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
 ** · `openai.com` · OpenAI News · relevance 0.07
 
-- **In one sentence**: A news item reporting that Mazda and OpenAI are exploring AI agents for automotive design, using simulations to test crash components and improve aerodynamics, under a project called Astra.
-- **In plain words**: Car maker Mazda and the AI company OpenAI are testing whether AI "agents" can help design cars. According to the short summary, the work uses computer simulations to check parts meant to protect people in a crash and to refine how air flows around a vehicle. The text does not give results or numbers.
-- **Why it matters**: It shows one example of AI being applied to engineering work that normally relies on costly physical tests, which may matter for how car designs are developed. The text is brief, so it is unclear how far the project has progressed or how much it will change production.
-- **Background needed**: - AI agent: software that can carry out multi-step tasks with some autonomy, rather than answering a single question.
-- Simulation: a computer model that predicts how a physical object behaves, such as how a bumper deforms in a crash.
-- Crash components: parts designed to absorb energy and protect occupants during a collision.
-- Aerodynamics: how air moves around a moving object; it affects fuel use, stability and noise.
-- Astra: the name given in the title for this effort; the text does not explain it further.
-- The source is a short promotional-style summary, so its claims are not independently verified. · level: introductory
+- **In one sentence**: A news piece describing how Mazda and OpenAI are using AI agents, called Astra, in automotive design work such as crash-component simulation and aerodynamics testing.
+- **In plain words**: Car makers design vehicles by building virtual models and running computer simulations before making physical prototypes. This article says Mazda and OpenAI are testing AI agents, software that can carry out multi-step tasks, to help with that work. According to the summary, the effort covers simulating crash parts, looking at how air flows around a car, and informing future research.
+- **Why it matters**: It shows one concrete way generative AI is being tried inside an industrial engineering process. The text does not report measured results, so its practical impact is unclear from this summary alone.
+- **Background needed**: - AI agent: an AI system that can plan and carry out a sequence of tasks, not just answer a single question.
+- Crash simulation: computer models that predict how parts deform in a collision, used to reduce physical crash tests.
+- Aerodynamics: how air flows around a vehicle, which affects drag, fuel use, and stability.
+- Astra: the name given in the title to the AI effort; the text gives no further technical detail.
+- The article is a short summary, so it does not describe the methods, data, or outcomes in depth. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -171,14 +164,14 @@ Mazda and OpenAI explore AI agents for automotive design, using simulations to t
 ### [Global models, local rivers: our flood forecasting pilot with the WMO](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/)
 ** · `research.google` · The latest research from Google · relevance 0.07
 
-- **In one sentence**: A news piece describing a flood-forecasting pilot run with the World Meteorological Organization (WMO) that applies global AI-style models to river flooding, though the supplied text is only a section label and title.
-- **In plain words**: The article appears to be about a trial project in which a global forecasting model was used to predict floods in local rivers, with the World Meteorological Organization involved. The text provided is only a category label ("Climate & Sustainability") and the title, so I cannot say what was done, how well it worked, or what was found.
-- **Why it matters**: Flood forecasting affects many communities, and a pilot with a UN weather body could matter if it shows that large models can help warn people about local rivers. The supplied text is too thin to judge its results, so its significance is unclear.
-- **Background needed**: - Flood forecasting: predicting when and how high rivers will rise, so warnings can be issued in advance.
-- World Meteorological Organization (WMO): a United Nations agency that coordinates weather and climate services across countries.
-- Global vs. local models: a global model covers the whole planet at coarser detail; a local model covers a small area in finer detail. The title suggests the pilot tries to combine the two.
-- Pilot project: a small-scale trial to test whether an approach works before wider use.
-- Note: the source text is missing the article body, so details must come from the full article. · level: introductory
+- **In one sentence**: A news piece describing a pilot project in which a company tested AI-based river flood forecasting in partnership with the World Meteorological Organization (WMO), though the supplied text is only a section label and title.
+- **In plain words**: The article is about a pilot project to predict river floods using AI models, run with the World Meteorological Organization, the UN weather agency. The text provided is only a heading and a section label, so I cannot tell what was built, how well it worked, or what was found.
+- **Why it matters**: Flood warnings matter for public safety and disaster planning, and AI forecasting tools are being tested as a way to supplement traditional hydrology models. Beyond the title, I can't confirm results or scale, so its significance is unclear.
+- **Background needed**: - Flood forecasting: predicting when and how high a river will rise, so people can be warned in advance.
+- WMO: the United Nations agency that coordinates national weather and climate services.
+- Pilot project: a small trial run to test whether an approach works before wider use.
+- AI forecasting model: a machine-learning system trained on past weather and river data to predict future conditions.
+- Global vs. local models: global models cover the whole world at coarser detail; local models focus on specific rivers or regions with finer detail. · level: introductory
 
 <details><summary>Original abstract</summary>
 
@@ -327,15 +320,16 @@ Nothing notable this time.
 ### [A glycation-sensitive DJ-1-CYB5B axis drives steatotic liver disease](https://www.biorxiv.org/content/10.64898/2026.12.09.772666v1)
 *Kumari, R.; Ciobu, N.; Nishikawa, K. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.09.772666 v1 · relevance 0.09
 
-- **In one sentence**: In mice, loss of the protein DJ-1, which normally clears the reactive sugar-derived molecule methylglyoxal, protects against diet-induced fatty liver by destabilizing a small set of glycated lipid-handling proteins, most notably CYB5B, which is needed for the MASLD-linked enzyme mARC1.
-- **In plain words**: Fatty liver disease is common in people with obesity, and this study looks at a counterintuitive result: mice without a protein called DJ-1, which normally helps remove a harmful sugar byproduct called methylglyoxal, gained less weight and developed less liver fat, scarring and liver cancer on a high-fat Western diet. The authors trace this to a few liver proteins that are damaged by the sugar byproduct and then become unstable, especially one called CYB5B. They also report that a drug-like compound that binds DJ-1 reduced CYB5B and fat build-up in liver cells.
-- **Why it matters**: The work challenges the expectation that blocking a sugar-detoxifying protein would worsen metabolic disease, and it points to a possible drug target for a liver enzyme pathway (mARC1) that genetics links to fatty liver but that has been hard to drug. Whether this translates to people is not shown by the text, which is limited to mice and cell experiments.
-- **Background needed**: - Methylglyoxal is a reactive byproduct of sugar metabolism; it can stick to proteins (glycation) and alter their function.
-- DJ-1 is a protein that helps defend cells against this kind of damage.
-- MASLD (metabolic dysfunction-associated steatotic liver disease) is fatty liver disease not caused by alcohol; it is linked to obesity and can progress to scarring and cancer.
-- Heme-binding proteins such as CYB5B carry an iron-containing group and pass electrons to partner enzymes; mARC1 is one such enzyme that depends on CYB5B.
-- Mouse and cell-culture work cannot by itself show the same effect in humans.
-- A "covalent" inhibitor forms a permanent chemical bond with its target protein. · level: research-level
+- **In one sentence**: In mice, loss of the MGO-detoxifying enzyme DJ-1 paradoxically protects against Western diet-driven steatotic liver disease by destabilizing a small set of methylglyoxal-modified client proteins, most notably CYB5B, which is required for mARC1 activity.
+- **In plain words**: Fatty liver disease is a growing problem linked to obesity. This paper looks at a sugar-derived reactive molecule, methylglyoxal, which sticks to proteins and is usually expected to worsen metabolic disease. The authors found the opposite for the protein DJ-1, which normally clears this molecule: mice without it were protected from fat build-up, scarring, and liver tumours on a Western diet.
+- **Why it matters**: The work suggests a counterintuitive route to fatty liver disease in which a specific protein, CYB5B, is damaged by the sugar-derived molecule and affects fat handling in liver cells. It also proposes a covalent DJ-1 inhibitor as a possible drug approach to the mARC1 pathway, which the authors describe as genetically validated but hard to target; these are claims from the abstract and their translational value is not established here.
+- **Background needed**: - Methylglyoxal (MGO): a reactive by-product of sugar metabolism that chemically attaches to proteins (glycation), altering their function.
+- DJ-1: an enzyme that helps neutralize MGO, so losing it would normally be expected to increase damage.
+- Steatotic liver disease (MASLD): fat accumulation in the liver not caused by alcohol, often linked to obesity; can progress to scarring and cancer.
+- CYB5B and mARC1: CYB5B is a small heme-containing electron-carrying protein that serves as a required partner for mARC1, an enzyme linked to fatty liver disease by genetic studies.
+- Cross-linking: abnormal bonding between protein molecules, which can make a protein non-functional.
+- Covalent inhibitor: a drug that binds permanently to its target protein.
+- Abstract-only source: the summary is based solely on the abstract text provided, without full methods or data. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -346,18 +340,16 @@ Methylglyoxal (MGO) drives non-enzymatic protein glycation, accumulates in obesi
 ### [ODD-CHAIN FATTY ACIDS IN THE CYSTIC FIBROSIS SPUTUM METABOLOME CORRELATE WITH BETTER LUNG FUNCTION INDEPENDENTLY OF CFTR MODULATORS](https://www.biorxiv.org/content/10.64898/2026.12.10.772674v1)
 *Agrella, V.; Karunarathne, H.; Brave, K. M. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.10.772674 v1 · relevance 0.09
 
-- **In one sentence**: Untargeted metabolomics and biochemical assays of 88 cystic fibrosis sputum samples (64 people, with and without elexacaftor-tezacaftor-ivacaftor treatment) link odd-chain fatty acid-containing phospholipids to better lung function, and isotope tracing suggests these lipids are remodeled rather than newly synthesized.
-- **In plain words**: Cystic fibrosis causes thick, sticky mucus in the airways that traps germs and makes breathing harder. This study analyzed the chemical makeup of coughed-up mucus (sputum) from people with the disease, both those taking a modern triple-drug treatment and those not taking it. The researchers found that higher levels of certain amino acids went with poorer lung function, while a group of fats with an unusual chain structure, called odd-chain fatty acids, went with better lung function.
-- **Why it matters**: The sputum profile tracked lung function much more strongly than whether people were on the newer treatment, which is a useful pointer for monitoring. The odd-chain fatty acid link is intriguing, but the text shows only an association; it does not show that these fats help the lungs, and the authors themselves call for further study.
-- **Background needed**: - Cystic fibrosis is an inherited disease caused by faulty CFTR protein, which leads to thick mucus in the lungs.
-- Elexacaftor-tezacaftor-ivacaftor (ETI) is a modern drug combination that partly corrects the CFTR protein.
-- Sputum is mucus coughed up from the lungs; it can be analyzed chemically.
-- Metabolomics is a method that measures many small molecules (metabolites) at once; "untargeted" means it scans broadly without looking for specific named molecules.
-- Amino acids are the building blocks of proteins; fatty acids are chains of carbon that form fats.
-- Odd-chain fatty acids have an odd number of carbon atoms, unlike most fats in the body; they are linked to diet and some bacteria.
-- Phospholipids are fat molecules that form cell membranes.
-- Stable isotope tracing uses a heavier, non-radioactive form of carbon (13C) added to glucose to track where carbon atoms end up in molecules.
-- Association does not prove cause: a correlation with lung function does not show that a molecule helps or harms the lungs. · level: research-level
+- **In one sentence**: Untargeted metabolomics and biochemical assays of 88 cystic fibrosis sputum samples from 64 people, comparing lung function and elexacaftor-tezacaftor-ivacaftor (ETI) treatment status, with tracing of odd-chain fatty acid origins in neutrophils, plasma, bacteria and 13C-glucose labelling.
+- **In plain words**: Cystic fibrosis causes thick, sticky mucus in the airways that traps germs and makes breathing harder. The authors analysed the chemical makeup of coughed-up mucus (sputum) from people with the disease, looking at proteins, amino acids, DNA and many small molecules. They found that the chemical profile tracked closely with lung function, and that certain fat molecules with an odd number of carbon atoms were linked to better lung function, largely regardless of whether patients were taking a modern CFTR modulator drug.
+- **Background needed**: - Cystic fibrosis (CF): an inherited disease caused by faulty CFTR protein, leading to thick mucus in the lungs and chronic infection.
+- CFTR modulators: drugs that partly correct the faulty protein; ETI is a three-drug combination.
+- Sputum: mucus coughed up from the lungs, used to study what is happening in the airways.
+- Lung function: how much air a person can breathe out, usually measured by a spirometry test.
+- Metabolomics: measuring many small molecules at once to get a chemical snapshot of a sample.
+- Fatty acids and lipids: fats; most have an even number of carbon atoms, while odd-chain fatty acids (OCFAs) have an odd number and are often tied to diet and gut or other microbes.
+- Stable isotope tracing (13C-glucose): feeding cells sugar with a heavy carbon atom to see which molecules are built from it, showing how they are made.
+- Lipid remodeling: swapping fat pieces within existing lipid molecules, as opposed to building new fatty acids from scratch. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -374,17 +366,16 @@ Nothing notable this time.
 ### [Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer](https://www.biorxiv.org/content/10.64898/2026.12.07.771916v1)
 *Chernyavskaya, E.; Kuznetsova, A.; Zavileyskiy, L. et al.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.07.771916 v1 · relevance 0.13
 
-- **In one sentence**: Using TCGA cancer data and RBP knockdown RNA-seq under NMD-active and NMD-inhibited conditions, this paper maps a coexpression network of RNA-binding proteins and unproductive splicing and proposes that small autoregulatory disruptions propagate through it to shape cancer gene expression.
-- **In plain words**: Cells control which gene messages get used partly by splicing them into forms that carry an early stop signal, and those messages are then destroyed by a cleanup process (nonsense-mediated decay). This paper studies how these "dead-end" splicing events and the proteins that control splicing are linked in cancer. The authors built a network of how these regulator proteins tend to rise and fall together in tumour data, and knocked down six of them to see which genes respond.
-- **Why it matters**: The work suggests cancer may be better understood as many small regulatory shifts amplified through a connected network, rather than a few single driver faults. The text does not establish how general or clinically useful this view is, so its significance beyond these datasets is uncertain.
-- **Background needed**: - Alternative splicing: a single gene can produce several mRNA variants by including or skipping pieces.
-- Unproductive splicing: some variants contain a premature stop codon and are typically degraded.
-- Nonsense-mediated mRNA decay (NMD): the cell's surveillance pathway that destroys such faulty messages.
-- RNA-binding proteins (RBPs): proteins that control how RNA is spliced, stabilised or translated; they often regulate their own and each other's production.
-- Coexpression network: a map linking genes whose activity levels tend to change together across samples.
-- Hub: a highly connected node; the paper reports that the RBP network lacks distinct hubs unlike transcriptional networks.
-- TCGA: The Cancer Genome Atlas, a large public archive of tumour molecular data.
-- Knockdown: experimentally reducing a gene's expression to observe downstream effects. · level: research-level
+- **In one sentence**: Using TCGA cancer data and RNA-binding protein perturbation panels, this paper builds a coexpression network of RBPs linked to unproductive (NMD-targeted) splicing and tests, via knockdowns of six RBPs with and without NMD inhibition, how disruptions spread to shared downstream genes.
+- **In plain words**: Cells often switch genes into versions that get destroyed by a cellular quality-control system, which controls how much of a gene's output is made. This paper maps how a set of gene-regulating proteins are linked to one another in cancer samples and in lab experiments. The authors report that these links form a network without clear central hubs, and that knocking down single regulators tends to affect the same set of genes that respond to several regulators.
+- **Why it matters**: It offers a network-level view of how small changes in gene regulation in cancer could add up across many genes, which could matter for understanding tumor behavior. The text does not show direct clinical consequences, so the practical impact is uncertain.
+- **Background needed**: - Alternative splicing: a cell can cut a gene's RNA message in different ways, producing different versions.
+- Premature stop codon: a faulty "stop" signal in a transcript that flags it for destruction.
+- Nonsense-mediated mRNA decay (NMD): the cell's quality-control pathway that degrades such flagged transcripts.
+- RNA-binding proteins (RBPs): proteins that attach to RNA and control its processing; they can regulate their own production and that of other RBPs.
+- Coexpression network: a map linking genes whose activity levels rise and fall together across samples.
+- Knockdown: experimentally reducing a gene's expression to see what changes.
+- TCGA: a large public database of cancer patient genomic data. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -395,16 +386,16 @@ Unproductive splicing is a form of post-transcriptional gene regulation in which
 ### [A surface-conditioned drifting model for predicting orderedwater in protein structures](https://www.biorxiv.org/content/10.64898/2026.12.09.772535v1)
 *Shi, Z.; Jiang, X.; zheng, X. et al.* · `biophysics` · bioRxiv doi:10.64898/2026.12.09.772535 v1 · relevance 0.10
 
-- **In one sentence**: MasifWater is a generative model that predicts crystallographically ordered water sites on protein surfaces from surface shape and atom-type information alone, without sequence, and reports better accuracy than existing learned predictors on held-out and newer structures.
-- **In plain words**: Water molecules that stay fixed in place on a protein are important for how it folds and how it binds other molecules, but they only show up in very high-resolution crystal structures and are usually missing from computer-predicted models. This paper presents MasifWater, a model that guesses where these fixed water molecules sit using only the protein's surface shape and the types of atoms underneath, without using the amino acid sequence. According to the text, it places these waters more accurately than other learned predictors, and its confidence scores track physical factors such as surface concavity and hydrogen-bonding partners.
-- **Why it matters**: Predicted protein models often lack the water layer that shapes binding, so a tool that restores it could help structural analysis and molecular design. The text claims gains on both older and newer structures and at protein-protein interfaces, but the summary does not show how large or how general those gains are in practice.
-- **Background needed**: - Ordered water: water molecules held in fixed positions on a protein by its shape and by hydrogen bonds, seen in crystal structures.
-- Crystal structure: a protein's 3D atomic layout measured by X-ray diffraction; high resolution is needed to see water.
-- Generative model: a machine-learning model that proposes new candidate outputs (here, water positions) rather than classifying existing ones.
-- Drifting objective: a training rule that pulls generated points toward true water sites and pushes them apart so they do not cluster.
-- Hydrogen bond: a weak attraction between a hydrogen atom and an oxygen or nitrogen atom, which anchors water.
-- Sequence identity: how similar a protein's amino acid sequence is to others; used here to test whether the model only memorizes near-duplicates.
-- Protein-protein interface: the contact region where two proteins bind each other. · level: research-level
+- **In one sentence**: MasifWater is a generative model that predicts ordered (crystallographic-like) water sites in proteins from the protein's molecular surface and atom-type description alone, using a drifting training objective followed by a ranker and two site-level refinement models.
+- **In plain words**: Water molecules that stay fixed in place on proteins are visible only in very detailed crystal structures and are usually missing from computer-predicted protein models. This paper presents MasifWater, a computer model that guesses where these fixed water molecules sit using only the protein's surface shape and the types of atoms underneath, without using the amino acid sequence. The authors report that it places these waters more accurately than other learned predictors they compared, including on structures released after its training data.
+- **Why it matters**: Fixed water often matters for how proteins fold, how drugs and partner proteins bind, and how molecules are designed, so a better map of it could help structural analysis and design. The text reports accuracy comparisons and interface results, but it does not show practical use in drug design, so the wider impact is still to be tested.
+- **Background needed**: - Ordered water: water molecules held in fixed positions on a protein by its shape and by hydrogen bonds (weak attractions between hydrogen atoms and nearby oxygen or nitrogen atoms).
+- Crystal structure: a protein's 3D atomic map from X-ray diffraction; only high-resolution ones show these waters.
+- Predicted models: computer-generated protein structures (e.g., from AI folding tools) that usually omit these waters.
+- Generative model: a model that proposes new candidate 3D positions, here candidate water sites.
+- Drifting objective: a training method that pulls generated points toward real water sites and pushes them apart so they do not cluster (as described in the text; details are not given).
+- Protein-protein interface: the contact region where two proteins bind, which can be bridged by water.
+- Sequence identity: how similar a protein's amino acid sequence is to others; used to test whether the model only works on near-copies of its training data. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -417,15 +408,15 @@ Ordered water molecules are part of protein structure and of every binding inter
 ### [A theory of dynamic inference under biological constraint explains neural error patterns during spatial navigation](https://www.biorxiv.org/content/10.64898/2026.12.09.772636v1)
 *Chen, A.; Drugowitsch, J.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.09.772636 v1 · relevance 0.12
 
-- **In one sentence**: A normative theory of dynamic Bayesian-style inference under constraints on information exchange between neural populations, applied to a path-integration network for head direction and angular velocity, and tested against mouse anterodorsal thalamus recordings.
-- **In plain words**: The paper asks how the brain keeps track of hidden quantities, such as which way an animal is facing, when it must combine noisy signals and when the groups of neurons handling those quantities can only share information in limited ways. The authors derive the best strategy under that limit and find it resembles a one-way wiring: self-motion signals feed into spatial estimates, but not back. They then re-analyze recordings from mouse brain cells that encode head direction and report that the observed coupling between head-direction and head-velocity estimates fits this one-way network better than a fully connected one.
-- **Why it matters**: It proposes that biological cost of communication, not only optimality, shapes neural computation, which is a useful framing for systems neuroscience. The fit to recorded data is the main evidence, and its strength depends on how well the constrained model is distinguished from alternatives, which the summary alone does not show.
-- **Background needed**: - Latent state: a hidden quantity (like head direction) that the brain must estimate from noisy senses.
-- Path integration: estimating current position or heading by accumulating self-motion signals over time.
-- Head-direction system: neurons, including in the anterodorsal thalamus, whose activity tracks which way the head points.
-- Optimal inference: combining evidence and prior predictions in the statistically best way (Bayesian reasoning).
-- Fully connected vs. one-way network: whether every group of neurons can exchange information in both directions or only one.
-- Population recordings: simultaneous measurements from many neurons, decoded to estimate a variable. · level: research-level
+- **In one sentence**: A normative framework derives optimal dynamic inference strategies when information exchange between neural populations is limited, and applies it to head-direction and path-integration networks in navigation.
+- **In plain words**: The paper asks how the brain should estimate hidden quantities, such as where an animal is facing, when the groups of neurons handling related estimates can only share information in limited ways. The authors derive the best strategy under that limit, which turns out to be a one-way network: self-motion feeds into spatial estimates, but spatial estimates do not feed back. They then check this against recordings from mouse brain cells that track head direction, and report that the one-way model fits the data better than a fully connected one.
+- **Why it matters**: It suggests that wiring limits, not just optimal computation, may explain why neural circuits look the way they do, which is a useful idea for studying brain organization. The text supports the fit to one mouse dataset; how far the idea generalises beyond navigation is not shown here.
+- **Background needed**: - Latent state: a hidden quantity (such as head direction) that the brain must infer from noisy senses.
+- Path integration: estimating current position by accumulating self-motion signals over time.
+- Head-direction system: neurons whose activity tracks which way the head is pointing.
+- Anterodorsal thalamus: a brain region containing head-direction cells.
+- Optimal inference: combining noisy evidence with predictions in the statistically best way.
+- Feedback connection: information flowing back from one estimate to another; here the constrained network lacks it. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -436,18 +427,17 @@ Animals continuously infer task-relevant latent states from noisy sensory eviden
 ### [Cross-session Neural Data Augmentation using Demixed Principal Component Analysis for Population Decoding](https://www.biorxiv.org/content/10.64898/2026.12.09.772559v1)
 *Attya, P. N.; Goolsby, B.; Abdullah, B. A. et al.* · `neuroscience` · bioRxiv doi:10.64898/2026.12.09.772559 v1 · relevance 0.09
 
-- **In one sentence**: A data augmentation method that uses demixed PCA to map two-photon calcium imaging recordings from different mouse sessions into a shared neuron space, generating synthetic trials to train an LSTM decoder of stimulus and decision categories in posterior parietal cortex.
-- **In plain words**: Brain recordings from lab animals are often too small and too different from session to session to train computer models well. This paper proposes a way to borrow data from other recording sessions and animals, translating it into the layout of one reference session, so a neural network decoder has more training examples. The authors report that this augmented training improved how well the decoder predicted the tone category and the animal's decision, compared with training only on real data.</plain>
-<parameter name="why">Neural recordings from different sessions involve different sets of neurons, which makes pooling data hard, so a practical way to share training data could help decoding work in brain-computer interfaces and systems neuroscience. The text reports validation and test improvements but does not show how large or general the gains are beyond this one task and dataset.</why>
-<parameter name="background">- Two-photon calcium imaging: a microscope method that records activity of many individual neurons over time by detecting fluorescence from calcium signals.
+- **In one sentence**: A data augmentation method that uses demixed PCA to map two-photon calcium imaging recordings from different sessions and mice into a shared neuron space, so that an LSTM decoder can be trained on synthetic plus real trials from a reference session.
+- **In plain words**: Brain recordings from a single session capture only a small number of neurons, and the neurons differ from session to session, so there is often too little data to train a model that predicts behavior from brain activity. This paper proposes a way to borrow data from other sessions and animals by translating it into the reference session's format and generating extra training examples. The authors report that training a neural network on this augmented data improved decoding of the stimulus and the animal's decision in a mouse auditory task, compared with training on real data alone.
+- **Why it matters**: Recording limits and shifting neural signals are a common obstacle in systems neuroscience and brain-computer interface work, so a way to pool data across sessions and animals could reduce how much recording is needed. The text reports improvements on one brain area and one task, and it does not show how well the approach generalizes to other areas, tasks, or recording methods.
+- **Background needed**: - Two-photon calcium imaging: a microscope method that records activity from many individual neurons in a live animal, via fluorescent signals that track neural firing.
 - Posterior parietal cortex (PPC): a brain region involved in linking sensory input to decisions and actions.
-- Head-fixed mice performing an auditory categorization task: mice are held still while listening to tone sequences and must report which frequency category a tone belongs to.
-- Principal component analysis (PCA): a standard method that finds the main patterns of variation in many measurements at once; demixed PCA (dPCA) separates those patterns by task variables such as stimulus and decision.
-- Latent space: a compressed, summarized representation of the data.
-- Recurrent neural network (RNN) and LSTM: neural network models designed for sequences, here used to decode the stimulus and decision from neural activity.
-- Data augmentation: creating extra synthetic training examples to make a model learn better from limited data.
-- Non-stationarity: the fact that the same neurons' signals drift over time or across sessions.</background>
-<parameter name="difficulty">research-level
+- Head-fixed mice: mice held in place so the microscope can image the same brain area reliably.
+- Decoding: using recorded brain activity to predict an outcome, here the tone category (stimulus) and the animal's choice (decision).
+- Principal component analysis (PCA): a way to summarize many correlated measurements into a smaller set of main patterns; demixed PCA separates these patterns by task variables such as stimulus and decision.
+- Recurrent neural network (RNN) and LSTM: machine-learning models that process sequences over time, such as a series of neural recordings within a trial.
+- Data augmentation: creating extra training examples from existing data to improve learning when data is scarce.
+- Non-stationarity: brain signals that change over time or across sessions, making models trained on one session less reliable on another. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -460,17 +450,16 @@ Neural population recordings provide unprecedented opportunities for understandi
 ### [Long-read sequencing reveals recurrent and tissue-specific somatic variants in adult mouse tissues](https://www.biorxiv.org/content/10.64898/2026.12.09.772496v1)
 *Ansaloni, F.; Simi, A.; Antinucci, M. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.09.772496 v1 · relevance 0.09
 
-- **In one sentence**: Long-read whole-genome sequencing of brain (cortex, hippocampus) and kidney tissue from five adult C57BL/6N mice identifies two classes of somatic structural variants, including a set of recurrent variants enriched in simple repeats.
-- **In plain words**: Every cell in the body can pick up small genetic changes after birth, so no two cells are quite genetically identical. This study looked for these changes in brain and kidney tissue from adult mice using long DNA reads, which can capture larger rearrangements that shorter reads often miss. The authors found over 120,000 candidate changes, split into those unique to each animal and tissue and those shared across tissues.
-- **Why it matters**: It suggests that somatic variation is broader than single-letter DNA changes and that certain repeated DNA sequences may be prone to repeated changes. The text does not show whether these variants affect function, so their biological significance remains open.
-- **Background needed**: - Somatic variant: a genetic change that arises in body cells after conception and is not inherited by offspring.
-- Somatic mosaicism: the presence of cells with different genomes within one individual.
-- Long-read sequencing: DNA sequencing that reads long stretches at once, helpful for detecting large rearrangements and repeated regions.
-- Short-read sequencing: older, cheaper method reading short fragments; it can miss some large or repetitive changes.
-- Structural variant: a large DNA change such as a deletion, insertion, or rearrangement, as opposed to a single-letter substitution.
-- Simple repeats: short DNA sequences repeated many times in a row (e.g., CACACA...).
-- Gene ontology enrichment: a statistical check of whether genes in a list share particular functional labels, here neuronal functions.
-- Study scale: only five mice, so the findings are preliminary. · level: research-level
+- **In one sentence**: Long-read whole-genome sequencing of cortex, hippocampus and kidney from five adult C57BL/6N mice identifies two classes of somatic structural variants, including recurrent short nano-deletions enriched in simple repeats.
+- **In plain words**: Every cell in the body can pick up small genetic changes after birth, so tissues are mosaics of slightly different genomes. This study looked for such changes in brain regions and kidney of adult mice, using a sequencing method that reads long stretches of DNA at once. It found about 124,000 candidate changes, most of them unique to individual animals, and a smaller set of about 8,000 that appeared in every mouse and clustered in repetitive DNA sequences.
+- **Why it matters**: Most earlier work on these body-wide genetic changes looked only at single-letter DNA edits using short reads, so larger rearrangements were poorly mapped. The finding that repeated DNA stretches are repeatedly hit, and that genes linked to these changes are enriched for neuronal functions, may matter for understanding brain cell diversity, though the text does not establish any functional consequence.
+- **Background needed**: - Somatic variant: a genetic change that arises in some body cells after conception and is not inherited by the whole organism.
+- Mosaicism: a body made of cells with slightly different genomes.
+- Long-read sequencing: a method that reads long DNA fragments, making large rearrangements easier to detect than short-read methods.
+- Structural variants: changes such as deletions, insertions or rearrangements of large DNA segments, as opposed to single-letter edits.
+- Simple repeats: short DNA sequences repeated many times in a row, which are prone to copying errors.
+- Gene ontology: a standard labeling system for gene functions used to test whether a gene set is enriched for a theme such as neuronal activity.
+- Sample size is small (five mice, one strain), so results may not generalize. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -481,17 +470,16 @@ Somatic mosaicism in non-tumor cells has been suggested to play a major role in 
 ### [Genomics of heifer pregnancy, days to conception, and days open in Red Angus heifers](https://www.biorxiv.org/content/10.64898/2026.12.09.772639v1)
 *Tuyishimire, E.; Rowan, T. N.; King, E. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.09.772639 v1 · relevance 0.08
 
-- **In one sentence**: A genomic study of 18,039 Red Angus heifers estimating heritability, genetic correlations, genomic predictions and SNP/gene associations for three fertility traits (heifer pregnancy, days open, days to conception).
-- **In plain words**: This paper looks at how well young beef cattle heifers (female cows that have not yet had a calf) get pregnant, and how much of that is inherited through their DNA. The researchers used records from about 18,000 Red Angus heifers to measure three simple fertility measures and scanned their genomes for DNA markers linked to them. They report that the traits are only weakly inherited, but that genetic selection based on them could still work to some degree.
-- **Why it matters**: Fertility strongly affects how profitable a cattle operation is, and these traits have been hard to improve through breeding because records are scarce and the traits are weakly heritable. The reported gene candidates (such as BSCL2, ABCG2 and GRID2) may guide future work, but the text does not establish their causal roles, so their practical value is still uncertain.
-- **Background needed**: - Heritability: the share of variation in a trait across animals that is due to genes rather than environment; low values mean genes explain little, so progress by breeding is slow.
-- Genetic correlation: how strongly two traits share genetic influences; the sign shows whether they move in the same or opposite direction.
-- Genomic prediction: estimating an animal's breeding value from its DNA marker profile.
-- SNP (single nucleotide polymorphism): a single-letter variation in DNA used as a marker.
-- GWAS (genome-wide association study): scanning the genome for markers statistically linked to a trait.
-- FDR (false discovery rate): a statistical control on the expected share of false positives among reported hits.
-- Breeding value reliability/accuracy: how well a predicted genetic merit matches the true value.
-- Liability scale: a method for treating yes/no outcomes as an underlying continuous risk. · level: research-level
+- **In one sentence**: Genetic correlations, heritability, genomic prediction accuracy, and de-regressed GWAS for three fertility traits (heifer pregnancy, days open, days to conception) in 18,039 Red Angus heifers.
+- **In plain words**: This study looks at how well cattle breeding can improve how quickly young female cows (heifers) become pregnant. The researchers used records from about 18,000 Red Angus heifers, measured three fertility traits, and searched their DNA for markers linked to those traits. They found that the traits are only weakly inherited, and that only the pregnancy measure showed clear genetic markers, with a set of 109 associated genes.
+- **Why it matters**: Fertility strongly affects how profitable a cattle operation is, but these traits are hard to improve by breeding because they are weakly inherited and records are scarce. The work suggests simple, easy-to-record measures can support genetic selection, and it names a few candidate genes (BSCL2, ABCG2, GRID2) for follow-up; the paper itself calls these only likely influences, so their real role still needs testing.
+- **Background needed**: - Heritability: the share of variation in a trait that comes from genetics rather than environment; low values mean breeding gains are slow.
+- Genetic correlation: how much two traits share the same genetic influences; a negative value means one tends to go up as the other goes down.
+- Genomic prediction and accuracy: estimating an animal's breeding value from its DNA markers; accuracy shows how reliable that estimate is.
+- GWAS (genome-wide association study): scanning the genome for DNA markers (SNPs) that statistically track with a trait.
+- De-regressed breeding values: adjusted animal-level estimates used as the input to the GWAS.
+- FDR (false discovery rate) cutoff: a statistical threshold that limits how many chance findings are accepted.
+- Liability scale: a way of analysing yes/no outcomes (like pregnant or not) as an underlying continuous scale. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -504,14 +492,14 @@ Background: Although genetic predictions of reproductive traits have historicall
 ### [HMGB2 stabilizes RNA-DNA triplexes and facilitates triplex-dependent gene expression control](https://www.biorxiv.org/content/10.64898/2026.12.10.772813v1)
 *Bayer, M. E.; Braun, M.; Stoetzel, J. et al.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.10.772813 v1 · relevance 0.15
 
-- **In one sentence**: HMGB2 binds and raises the melting temperature of the MEG3-TGFBR1 RNA-DNA triplex, and its depletion or loss of the HMG-box 2 domain changes triplex target gene expression in human endothelial cells.
-- **In plain words**: Cells sometimes pair a strand of RNA with a double-stranded DNA helix to form a three-stranded structure, called a triplex, that can switch genes on or off. These triplexes fall apart at low temperatures outside the cell, so the authors asked whether cell proteins help hold them together. They screened for proteins that bind the triplex and focused on one, HMGB2, which stabilized the MEG3-TGFBR1 triplex and affected the expression of its target genes.</plain>
-<parameter name="why">It suggests that proteins, not just RNA and DNA alone, may help determine whether these triplexes form and work inside cells, which could matter for how gene control is understood. The text reports binding and stability results in cultured cells and in vitro, but it does not show how general this is beyond the MEG3-TGFBR1 example.
-- **Background needed**: - DNA normally exists as a double helix; a triplex adds a third strand (here RNA) that binds in the major groove.
-- Melting temperature is the temperature at which a helix separates into single strands; a higher value means a more stable structure.
-- MEG3 is a long non-coding RNA; TGFBR1 and TGFB2 are genes involved in cell signaling.
-- HMGB2 is an abundant architectural protein that bends and organizes DNA; its HMG-box domains are the parts that bind DNA or nucleic acids.
-- Methods named in the text: EMSA and MST (binding assays), proximity ligation (detects nearby proteins), circular dichroism and thermal melting (structure and stability measurements).
+- **In one sentence**: The paper reports that the protein HMGB2 binds and stabilizes the MEG3-TGFBR1 RNA-DNA triplex in human endothelial cells, raising its melting temperature from 43 to 47 °C, and that HMGB2 depletion and loss of its HMG-box 2 domain alter expression of the triplex target genes TGFBR1 and TGFB2.
+- **In plain words**: Cells sometimes pair a strand of RNA with a DNA double helix, forming a three-stranded structure called a triplex that can switch genes on or off. These triplexes are normally unstable, so the authors asked whether cell proteins help hold them together. They found that the protein HMGB2 binds the MEG3-TGFBR1 triplex, makes it more stable, and that removing HMGB2 changes the activity of the genes it controls.
+- **Why it matters**: It suggests that proteins, not only RNA, may shape how these DNA-RNA structures work inside living cells, which could matter for understanding gene control more generally. The text reports only one triplex and one protein in one cell type, so how widely this applies is not yet clear.
+- **Background needed**: - DNA normally exists as a double helix; a single RNA strand can sometimes join it to form a three-stranded triplex.
+- A triplex's melting temperature is the temperature at which it falls apart; a higher value means it is more stable.
+- MEG3 is a long non-coding RNA; TGFBR1 and TGFB2 are genes for signalling proteins involved in cell growth and vessel biology.
+- HMGB2 is an abundant protein that binds DNA and bends or organizes it; its HMG-box 2 domain is the part that binds DNA-like structures.
+- Methods named in the text include EMSA and MST (binding assays), proximity ligation (detects nearby proteins), and CD and thermal melting (structure measurements).
 - Endothelial cells line blood vessels. · level: research-level
 
 <details><summary>Original abstract</summary>
@@ -523,16 +511,16 @@ RNA-DNA triplexes impact gene expression despite low melting temperatures ex viv
 ### [Translation Stress Tolerance Shapes Haematopoietic Stem Cell Clonal Fitness](https://www.biorxiv.org/content/10.64898/2026.12.09.772397v1)
 *Rubio-Lara, J. A.; Harimoto, H.; Haltalli, M. L. et al.* · `cell biology` · bioRxiv doi:10.64898/2026.12.09.772397 v1 · relevance 0.14
 
-- **In one sentence**: Single-cell transcriptomics and longitudinal clonal barcoding in matched split cultures of haematopoietic stem cells under chronic sublethal translation elongation stress identify a tolerant versus affected clonal dichotomy that is reported to be conserved in mouse and human and enriched in pre-leukaemic stem cells.
-- **In plain words**: Blood-forming stem cells make all our blood, and each one's descendants form a "clone." This study gave these cells a mild, non-lethal problem with protein-making (the step where the cell's machinery builds proteins from a genetic template is slowed). Although the population as a whole looked normal, tracking individual clones showed that some coped well while others changed how fast they matured.
-- **Why it matters**: It suggests that how well a stem cell tolerates protein-making stress may influence which clones grow and persist, which could matter for ageing blood and early leukaemia. The text reports conservation in mouse and human and enrichment in pre-leukaemic cells, but how strong or general these links are cannot be judged from this abstract alone.
-- **Background needed**: - Haematopoietic stem cells (HSCs): rare cells in bone marrow that generate all blood cell types.
-- Clone: a family of cells descended from one original cell, often tagged with a unique DNA barcode so it can be tracked over time.
-- Transcriptomics: measuring which genes are active in cells; single-cell versions profile each cell separately.
-- Translation elongation: the stage of protein production where the building chain of amino acids is extended; slowing it is a form of cellular stress.
-- Differentiation: the process by which stem cells mature into specialised blood cell types.
-- Pre-leukaemic stem cells: stem cells carrying changes that may precede leukaemia but do not yet cause it.
-- Abstract only: the summary gives no detailed numbers or methods, so the specifics of the findings are not available here. · level: research-level
+- **In one sentence**: Single-cell transcriptomics combined with longitudinal clonal barcoding in split cultures of mouse and human haematopoietic stem cells under sublethal translation elongation stress identifies translation-stress-tolerant and -affected clonal states that are conserved across species and enriched in pre-leukaemic stem cells.
+- **In plain words**: Blood-forming stem cells in the bone marrow each produce families of descendant cells, and some families do better than others. This paper asks whether a cell's built-in gene activity pattern predicts how well its family copes with mild, long-lasting trouble in making proteins. The authors grew matched pairs of cells, one stressed and one not, and tracked individual cell lineages over time. They report that some lineages tolerate this stress while others are affected, with the affected ones changing their rate of specialising.
+- **Why it matters**: If the tolerance pattern is real, it could help explain why some stem cell clones expand over time, and it touches on the link between normal stress adaptation and early cancer-related change. The text does not show how strong or general these links are, so they remain suggestive until further evidence is available.
+- **Background needed**: - Haematopoietic stem cells (HSCs): rare cells in bone marrow that generate all blood and immune cell types.
+- Clonal barcoding: tagging each cell with a unique DNA label so that its descendants can be traced over time.
+- Single-cell transcriptomics: measuring which genes are active in each individual cell.
+- Translation elongation: the step where a cell's protein-making machinery (ribosomes) builds a protein chain; slowing it is a form of cellular stress.
+- Split-culture, matched-pair design: the same starting cells are divided, with one half stressed and the other kept as control, so differences can be attributed to the stress.
+- Pre-leukaemic stem cells: stem cells carrying early changes that may later lead to leukaemia, but that do not yet cause disease.
+- Stemness and dormancy: classic signatures describing how "stem-like" or resting a cell is. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -545,16 +533,15 @@ Molecular heterogeneity within the haematopoietic stem cell (HSC) compartment is
 ### [Host-specific variation in the faecal culturome and microbiome of healthy cats and dogs.](https://www.biorxiv.org/content/10.64898/2026.12.10.772943v1)
 *Chatterley, L.; Lonsdale, Z.; Croft, J. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.12.10.772943 v1 · relevance 0.14
 
-- **In one sentence**: A comparison of faecal culturomics and 16S rRNA amplicon sequencing in healthy cats and dogs, finding host-species differences in gut microbiome composition and diversity and showing that the choice of hypervariable region (V4 vs V1-V2) changes genus-level assignments and alpha diversity estimates.
-- **In plain words**: Cats and dogs are often treated as if their gut bacteria are alike, but this study tested that assumption in healthy animals. The researchers grew bacteria from faeces in the lab and also read bacterial DNA from the same samples, and found clear differences between the two species. They also found that which section of the bacterial marker gene was read changed the results noticeably.</plain>
-<parameter name="why">It challenges the common practice of giving cats and dogs similar gut-related veterinary care, and it suggests that DNA sequencing method choices can shape what researchers conclude. The text does not report clinical outcomes, so any link to treatment is a possibility rather than a demonstrated finding.</why>
-<parameter name="background">- The gut microbiome is the community of bacteria and other microbes living in the intestines.
-- Culturomics means growing microbes on many different lab media to identify those that can be cultured, as opposed to only detecting their DNA.
-- 16S rRNA is a gene found in bacteria; its variable regions act like barcodes, and sequencing them is a common way to identify bacteria.
-- Alpha diversity measures how many different types of microbes are in one sample; beta diversity measures how much the communities differ between samples or groups.
-- Genus-level assignment means identifying bacteria down to their genus, a group above species.
-- The abstract gives no sample sizes, statistics or specific values, so the strength of the findings cannot be judged from this text alone.
-- **Background needed**:  · level: intermediate
+- **In one sentence**: A study comparing the faecal culturome (microbes grown in lab culture) and 16S rRNA-based microbiome profiles of healthy cats and dogs, finding strong host-species differences and showing that the choice of 16S hypervariable region (V4 vs V1-V2) changes genus-level results and diversity estimates.
+- **In plain words**: Cats and dogs are often treated as if their gut bacteria are alike, but this study tested that assumption in healthy animals. The researchers combined growing bacteria in the lab with DNA-based sequencing of stool samples. They found clear differences between the two species, and also found that the DNA region chosen for sequencing changed which bacteria were detected.
+- **Why it matters**: It bears on whether veterinary care and research can treat dogs and cats as interchangeable when studying gut health. The finding that the sequencing method itself alters results is also a practical point for anyone comparing microbiome studies; the text does not say how these differences affect clinical outcomes.
+- **Background needed**: - The gut microbiome is the community of bacteria and other microbes living in the digestive tract.
+- Culturomics means growing many different microbes on varied lab media to identify them, rather than only reading their DNA.
+- 16S rRNA sequencing reads a bacterial gene to identify and count types of bacteria; the gene has variable regions (such as V4 or V1-V2), and different regions can give different results.
+- Alpha diversity measures how varied the community is within one sample; beta diversity measures how different communities are from one another.
+- Genus-level assignment means identifying bacteria to the level of their genus (a group of closely related species).
+- The abstract gives no sample sizes, statistics or specific values, so the strength of the findings cannot be judged from this text alone. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -565,15 +552,16 @@ The gut microbiome plays a critical role in host health, digestion and immunity 
 ### [Evolution-Informed De Novo Computation-Guided Design of RBD-Based Universal Mucosal Vaccine Strategy Against SARS-CoV-2 Variants](https://www.biorxiv.org/content/10.64898/2026.12.10.773134v1)
 *Varma, A.; Yadav, S.; Yadav, S. et al.* · `immunology` · bioRxiv doi:10.64898/2026.12.10.773134 v1 · relevance 0.13
 
-- **In one sentence**: A mouse-style vaccine study (as described in the abstract) that designs a computationally derived "master" SARS-CoV-2 receptor-binding domain (RBD) antigen and delivers it orally/nasally via engineered Lactococcus lactis bacteria, reporting mucosal IgA and systemic IgG responses and neutralization of the Wuhan and Omicron JN.1 strains.
-- **In plain words**: Current COVID-19 vaccines are often less effective as the virus keeps mutating. This paper describes a new vaccine design that uses computer analysis of how the virus has evolved to build a single protein piece meant to cover many variants, and delivers it through the nose and mouth using a harmless food-grade bacterium. According to the abstract, this produced antibodies in the nose-and-mouth lining and in the blood that could neutralize both the original virus and the JN.1 Omicron variant.
-- **Why it matters**: It addresses a real problem: vaccines matched to older strains lose effectiveness as variants arise, and the virus enters through the respiratory lining, where mucosal immunity may matter. The text is only an abstract, so the strength of the results, the animal details, and how well they would carry over to people are not something it can establish.
-- **Background needed**: - SARS-CoV-2 is the virus that causes COVID-19; its spike protein's receptor-binding domain (RBD) is the part that attaches to human cells and is a main target for neutralizing antibodies.
-- Omicron JN.1 is a later, highly mutated variant; "neutralizing" means antibodies block the virus from infecting cells.
-- Mucosal vaccination means delivery to nose or mouth linings, aiming to create secretory IgA (an antibody type that guards surfaces) as well as blood IgG.
-- Lactococcus lactis is a lactic-acid bacterium recognized as safe (GRAS) for food use, here used as a carrier that produces the antigen.
-- Evolution-informed design uses patterns of natural mutation to choose antigen sequences expected to stay relevant to future variants.
-- The abstract gives no sample sizes, animal model details, or comparison data, so the findings should be read as preliminary. · level: research-level
+- **In one sentence**: A mouse-style preclinical study (as described in the abstract) reports an evolution-guided, computationally designed SARS-CoV-2 receptor-binding domain antigen delivered orally/nasally via engineered Lactococcus lactis, eliciting mucosal IgA and systemic IgG with neutralizing activity against the ancestral Wuhan strain and Omicron JN.1.
+- **In plain words**: The COVID-19 virus keeps changing, and vaccines based on older versions of its spike protein work less well against new variants. This paper describes a new vaccine design: a computer-built version of the virus's receptor-binding part, made to reflect how the virus has been evolving, carried by a harmless bacterium that is given through the nose and mouth. The authors report that this produced antibodies in the nose and mouth lining and in the blood, and that these antibodies neutralized both the original strain and the JN.1 Omicron variant.
+- **Why it matters**: Vaccines that protect the airway lining against a fast-changing respiratory virus are an active goal, and a design that anticipates variant changes could matter for future vaccine planning. The abstract alone gives no details on sample sizes, protection against infection, or durability, so the broader claims remain to be tested.
+- **Background needed**: - Receptor-binding domain (RBD): the part of the SARS-CoV-2 spike protein that attaches to human cells; it is a main target for neutralizing antibodies.
+- Neutralizing antibodies: immune proteins that block the virus from infecting cells.
+- Mucosal vaccination: giving a vaccine through nose or mouth to trigger immunity in airway linings.
+- Secretory IgA: an antibody type that guards mucosal surfaces; IgG is the main antibody type in blood.
+- Lactococcus lactis: a food-grade bacterium (GRAS, generally recognized as safe) used here as a carrier to deliver the antigen.
+- Omicron JN.1: a later SARS-CoV-2 variant, used here as a test of cross-variant protection.
+- Computational design: using models of evolutionary mutation patterns to choose the antigen sequence rather than copying a single existing strain. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -586,15 +574,14 @@ Highly transmissible respiratory viruses remain a major global health challenge,
 ### [Tahoe Signatures: a validated gene-set resource for interpreting perturbation transcriptomics](https://www.biorxiv.org/content/10.64898/2026.12.03.771174v1)
 *Sababi, A. M.; Thomas, N.; Chegini, A. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.03.771174 v1 · relevance 0.05
 
-- **In one sentence**: The paper releases Tahoe Signatures, a compact set of 37 curated gene-sets (drawn from MSigDB and other published sources) for interpreting transcriptomic responses to perturbations in cancer cell lines, with 34 of the 37 processes reported as having a validated readout.
-- **In plain words**: Researchers often describe what a cell is doing by checking which groups of genes become more or less active, using pre-made lists called gene-sets. The authors found, while analysing large drug and perturbation datasets, that some widely used lists from the MSigDB database do not always behave as expected. They publish a smaller selection of 37 gene-sets that they say were checked against data and do better than randomly chosen lists.
-- **Why it matters**: Gene-set lists shape how many biologists and increasingly AI tools read drug-response experiments, so a validated, compact list could make those interpretations more reliable. The text does not show how widely the set will be adopted or how it performs beyond the authors' own tests, so its practical impact is still uncertain.
-- **Background needed**: - Gene expression (transcriptomics): measuring how strongly each gene is switched on in a cell sample.
-- Gene-set: a named list of genes thought to work together, such as a pathway or biological process.
-- MSigDB: a widely used public library of gene-sets, including 50 "hallmark" and 189 "oncogenic signature" sets.
-- Perturbation experiment: testing what happens to cells after a drug or genetic change.
-- Cell line: a population of cancer cells grown in the lab as a model.
-- Validation here means the authors checked that each set gives a measurable, meaningful signal; the text does not detail the exact criteria. · level: intermediate
+- **In one sentence**: The paper releases Tahoe Signatures, a curated panel of 37 gene-sets, drawn from MSigDB and other published sources, validated for interpreting cancer-cell perturbation transcriptomics, with 34 of 37 processes showing a validated readout in cancer cell lines.
+- **In plain words**: Researchers who test drugs or other disruptions on cells measure which genes switch on or off, and they group those genes into named sets to explain what the cells are doing. This paper says that widely used sets from the MSigDB database do not always respond the way their names suggest, so the authors built a smaller, checked selection of 37 sets. In cancer cell lines, 34 of the 37 processes had a readout that could be validated.
+- **Why it matters**: Gene-set libraries are used by biologists and increasingly by AI agents to interpret experiments, so unreliable sets could mislead conclusions about drug response. The text reports that the selected sets beat random sets and capture more than simple changes in cell proliferation, but it gives no further detail on the validation, so its practical impact is not yet clear.
+- **Background needed**: - Transcriptomics: measuring the activity levels of thousands of genes in cells, often before and after a drug or genetic change.
+- Gene-set: a named list of genes thought to share a biological process or response; enrichment analysis checks whether a set is unusually active in an experiment.
+- MSigDB: a widely used public library of gene-sets, including 50 "hallmark" sets and 189 "oncogenic signature" sets.
+- Proliferation: how fast cells divide; many gene-sets partly just track this, which makes them less informative.
+- Validation here means checking that a gene-set's score moves as expected under known conditions; the paper's exact methods are in its supplementary tables, not in the summary text. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -605,17 +592,17 @@ We present Tahoe Signatures, a compact panel of 37 gene-sets for interpreting ce
 ### [Targeting Aging-Associated GDF-15 Enhances Antitumor Immunity in Pancreatic Cancer](https://www.biorxiv.org/content/10.64898/2026.12.06.767341v1)
 *Kartalia, E.; Young, S. E.; DeBetta, J. D. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.06.767341 v1 · relevance 0.05
 
-- **In one sentence**: In mouse models, human datasets, and patient samples, the study links aging and the cytokine GDF-15 to weaker antitumor immunity in pancreatic cancer, and reports that blocking GDF-15 slowed tumors most in aged hosts, especially when combined with a mutant KRAS vaccine and checkpoint inhibitors.
-- **In plain words**: Pancreatic cancer mostly strikes older people, but it is not well understood how aging changes the immune system's ability to fight it. This study looked at a signaling protein called GDF-15, which rises with age, and found that aging and GDF-15 were both tied to weaker immune attacks on tumors. In mice, blocking GDF-15 slowed tumor growth more in older animals, and adding this block to a cancer vaccine and immune checkpoint drugs further reduced tumor burden in aged mice.
-- **Why it matters**: Pancreatic cancer responds poorly to immunotherapy, and most patients are older, so a way to remove an age-linked brake on the immune system could matter. The text does not establish clinical benefit: the patient evidence is limited to an association between higher baseline GDF-15, older age, and shorter survival in vaccine-treated patients, and the main efficacy data come from mice.</ref>
-<parameter name="background">- Pancreatic ductal adenocarcinoma (PDAC): the most common form of pancreatic cancer, usually diagnosed in older adults.
-- Antitumor immunity: the immune system's ability to recognize and attack tumor cells, largely through T-cells (a type of white blood cell); CD8+ T-cells are the cytotoxic, killer subtype.
-- GDF-15: a secreted signaling protein (a cytokine) that rises with age and stress and can dampen immune responses.
-- Mutant KRAS vaccine: a vaccine that trains the immune system against a cancer-specific mutated form of the KRAS gene, which drives many pancreatic cancers.
-- Immune checkpoint inhibitors: drugs that release natural immune brakes so T-cells can keep attacking tumors.
+- **In one sentence**: In mouse models, human datasets and patient samples, aging and the immune-signaling protein GDF-15 are linked to weaker antitumor immunity in pancreatic cancer, and blocking GDF-15 slowed tumor growth most in aged hosts.
+- **In plain words**: Pancreatic cancer mostly strikes older people, but it is unclear how aging changes the immune system's ability to fight it. This paper links a protein called GDF-15 to that age-related weakening: in mice, blocking GDF-15 slowed tumors more in older hosts, and the effect depended on the host's own GDF-15 and on T-cells. Adding GDF-15 blockade to a cancer vaccine and two checkpoint-inhibitor drugs also reduced tumor burden in aged mice.
+- **Why it matters**: Pancreatic cancer is hard to treat, and most patients are older, so an age-linked immune brake that can be blocked could matter for treatment design. The text reports associations in patients (higher baseline GDF-15 with older age and shorter survival among vaccine-treated patients), but the sample size and strength of these links are not given in the summary, so the clinical relevance is still unproven.
+- **Background needed**: - Pancreatic ductal adenocarcinoma (PDAC): the most common form of pancreatic cancer.
+- Antitumor immunity: the immune system's ability to attack tumor cells.
+- T-cells, and CD8+ T-cells: immune cells that can directly kill cancer cells.
+- GDF-15: a secreted signaling protein that rises with age and stress and can dampen immune responses.
 - Neutralization/blockade: using an antibody or similar agent to block a protein's activity.
-- Preclinical vs clinical: mouse experiments versus studies in human patients; mouse results do not guarantee human effects.
-- **Background needed**:  · level: research-level
+- Checkpoint inhibitors: drugs that release immune "brakes" so T-cells can keep attacking.
+- Mutant KRAS vaccination: a vaccine targeting a common cancer-driving mutation to prompt an immune response against it.
+- Mouse models and human datasets: experiments in mice and analyses of existing human data and samples; results in mice do not guarantee the same in people. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -628,16 +615,13 @@ Pancreatic ductal adenocarcinoma (PDAC) predominantly affects older adults, yet 
 ### [MOLA and bl-toolkit: an integrated human-in-the-loop system for efficient labelling of multimodal animal bio-logging data](https://www.biorxiv.org/content/10.64898/2026.12.09.772408v1)
 *Otsuka, R.; Kuroiwa, T.; Katayama, K. et al.* · `animal behavior and cognition` · bioRxiv doi:10.64898/2026.12.09.772408 v1 · relevance 0.11
 
-- **In one sentence**: MOLA and bl-toolkit are an open-source labelling interface and backend for annotating synchronised video, sensor and GPS bio-logger recordings, with iterative human-in-the-loop support for prediction, rare-behaviour retrieval and label quality checks.
-- **In plain words**: Scientists who track animals with small sensors often need someone to watch video and mark what the animal is doing at each moment, which is slow. This paper presents a software tool that lines up video, sensor readings and GPS on one timeline, and uses the labels already made to suggest labels for new footage. The authors tested the suggestion features on a Japanese macaque dataset using simulated sessions, and report that they helped for some behaviours but not all.</plain>
-<parameter name="why">Good labelled data is the main bottleneck for training machine learning models that classify animal behaviour from sensor data, so tools that cut annotation time could matter for movement and behavioural ecology. The evidence so far comes from retrospective simulations on one primate dataset, and the text reports gains for only some behaviours, so the practical benefit in wider use is still unclear.</plain>
-<parameter name="background">- Bio-logger: a small sensor attached to an animal that records motion, position or other signals.
-- Supervised machine learning: a model learns to predict categories (here, behaviours) from examples that people have labelled.
-- Labelling/annotation: marking time segments of a recording with the behaviour being shown.
-- Human-in-the-loop: the software repeatedly suggests results, a person checks them, and the corrected labels feed the next round.
-- Macro-F1: an accuracy score that averages performance across behaviour classes, so rare behaviours count as much as common ones.
-- Retrospective simulation: testing the tool on already-labelled data by replaying how labels would have accumulated, rather than in a live study.</arguments>
-<parameter name="difficulty">intermediate
+- **In one sentence**: MOLA and bl-toolkit are an open-source labelling interface and backend for annotating synchronised video, sensor, and GPS bio-logging data, with an iterative human-in-the-loop workflow (prediction assist, candidate retrieval, consistency alerts) evaluated by retrospective simulation on a Japanese macaque dataset.
+- **In plain words**: Scientists who attach sensors to animals need people to label what the animal is doing (for example, feeding or resting) by watching video and reading sensor traces, which is slow. This paper describes a software tool, MOLA, that shows video, sensor data, labels and GPS on one shared timeline, and a companion toolkit that uses the labels already made to suggest labels for new footage, find rare behaviours, and flag likely mistakes.
+- **Background needed**: - Bio-logger: a small sensor (accelerometer, GPS, etc.) attached to an animal to record its movement and surroundings.
+- Supervised machine learning: a model learns to label new data from examples that people have already labelled.
+- Human-in-the-loop: a workflow where a person and a model take turns, with the model's output reviewed and the corrected labels fed back in.
+- Macro-F1: a score for classification accuracy that weights all behaviour classes equally, so rare behaviours count as much as common ones.
+- Retrospective simulation: testing the tool by replaying past, already-labelled data as if the labels were being made in sequence, rather than in a live study. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -648,15 +632,14 @@ Classifying animal behaviour from bio-logger data using supervised machine learn
 ### [Sex-linked variability in mouse decision-making](https://www.biorxiv.org/content/10.64898/2026.12.07.771920v1)
 *Laurie, V.-J.; Magen, N.; Shaker, S. et al.* · `animal behavior and cognition` · bioRxiv doi:10.64898/2026.12.07.771920 v1 · relevance 0.09
 
-- **In one sentence**: A large repeated-measures study of 104 mice (52 female) performing an uncertain sequential decision task, analysing how male and female behaviour varies within animals, across sessions, and during learning using manifold-based geometry.
-- **In plain words**: Researchers asked whether male and female mice differ not just in their average decision-making but in how much their behaviour varies. They trained 104 mice on the same uncertain multi-step choice task many times and used a geometric method to map the patterns of variation. They report that males were more variable than females on all the axes they measured, which they suggest means female decision-making is more tightly constrained and more resistant to disruption.
-- **Why it matters**: Most sex-difference studies compare averages, and the authors argue that this focus may explain why prior results have been mixed. Whether variability itself differs by sex could matter for understanding sex biases in behaviour and mental health, though the text alone does not show how far these findings generalise beyond this task and these mice.
-- **Background needed**: - Mice are common stand-ins for studying the brain and behaviour.
-- "Sequential decision-making" means making a series of choices where each one affects later options, often with uncertain outcomes.
-- "Variability" here means how much an animal's behaviour fluctuates: between animals, across sessions, and over time or learning.
-- "Manifold-based analysis" is a method that represents many behavioural measurements as points in a lower-dimensional shape (a manifold), so that differences in its geometry can be compared.
-- "State" variability is short-term fluctuation, "trait" is stable differences between individuals, and "learning" variability concerns how animals change over training.
-- The field is ecology and evolution, but the study is a neuroscience and behaviour study of lab mice. · level: research-level
+- **In one sentence**: A large repeated-measures study of 104 mice (52 female) performing an uncertain sequential decision task, using manifold-based geometry to compare sex differences in state, trait and learning variability.
+- **In plain words**: Researchers asked whether male and female mice differ not just in their average decision-making but in how much their choices vary. They trained 104 mice, half of them female, on the same uncertain multi-step decision task many times and analyzed how the variation was structured. The reported finding is that male mice varied more on every measure they looked at, which the authors read as female decision-making being more tightly constrained and more resistant to disruption.
+- **Why it matters**: Most sex-difference studies compare averages, and the authors suggest that differences in variability could explain why earlier averages-based results are mixed. Whether this links to sex biases in mental health conditions is a suggestion the text raises, not something it tests.
+- **Background needed**: - Mice are often used as models for studying behaviour and decision-making.
+- "Variability" here means how much an animal's behaviour changes, both between animals, across sessions, and over time.
+- "Manifold-based analysis" is a method that describes the overall shape or geometry of many behaviour measurements at once, rather than one number at a time.
+- "Sequential decision-making" means making a series of choices where each one affects later options, under uncertainty.
+- The abstract gives no effect sizes, statistics, or task details, so the strength of the sex difference cannot be judged from this summary alone. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -669,16 +652,16 @@ Sex differences in decision-making could help explain broader sex differences in
 ### [Geometric control of cell division patterns during early embryogenesis in Marchantia polymorpha](https://www.biorxiv.org/content/10.64898/2026.12.10.769399v1)
 *Wang, Y.; Osada, A.; Kimata, Y. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.10.769399 v1 · relevance 0.07
 
-- **In one sentence**: In early Marchantia polymorpha embryos, division planes follow a minimum-area geometric rule to varying degrees, with the zygote's and second division's behaviour and the inward-pointed cell case producing inner and outer cells, contrasting with Arabidopsis inner-outer divisions.
-- **In plain words**: Plant cells divide by splitting in two along a line, and where that line falls shapes the body plan. This study filmed and rebuilt in 3D the earliest embryos of a liverwort, a simple land plant without seeds, to see how each cell chose where to split. The authors found the embryo does not follow one fixed rule: it leans on a "cut the smallest area" rule more or less strongly depending on the stage and the cell's shape.
-- **Why it matters**: It tests whether the division rule worked out in flowering-plant (Arabidopsis) embryos is shared across land plants, and the text suggests it is not fully shared. The text does not establish wider implications beyond this comparison.
-- **Background needed**: - Plant cells are walled in, so their division plane is set in place and fixes the layout of tissues.
-- Apical-basal axis: the axis running from the growing tip to the base of the embryo.
-- Inner-outer axis: the split between cells that end up inside the embryo and those on the surface.
-- Centroid: the geometric centre of a cell.
-- Minimum-area plane: the shortest possible cut through a cell, the model used to predict division planes.
-- Two-photon imaging: a deep-tissue microscopy method used to film living embryos in 3D.
-- Liverwort (Marchantia polymorpha): a non-seed land plant, used as a comparison with seed plants like Arabidopsis. · level: research-level
+- **In one sentence**: Two-photon imaging and 3D reconstruction of early Marchantia polymorpha embryos test whether the minimum-area division rule known from Arabidopsis also governs division planes in this non-seed land plant, finding a stage-dependent and shape-dependent use of that rule.
+- **In plain words**: Plant cells divide by putting a new wall along a particular plane, and this study asks how an early liverwort embryo decides where that plane goes. The researchers imaged young embryos in three dimensions and compared the actual division planes with the smallest-area planes predicted from each cell's shape. They found the first division follows this rule only weakly, the second follows it more strongly, and cells with an inward-pointed shape divide inward of their center, which differs from what is seen in Arabidopsis.
+- **Why it matters**: The work asks whether a geometric rule for cell division, described in a seed plant, is shared with a distant group of land plants; the answer appears to be only partly. It may help explain how body axes and inner and outer cell layers are set up across land plants, though the text does not go beyond that comparison.
+- **Background needed**: - Marchantia polymorpha is a liverwort, a non-seed land plant, used as a model for early land plant evolution.
+- Arabidopsis thaliana is a flowering plant, the standard model for seed plants, and serves as the comparison here.
+- Apical-basal axis: the top-to-bottom orientation of an embryo, with the growing tip on one end.
+- Inner-outer axis: the split between cells that end up inside and cells that end up on the surface of the embryo.
+- Minimum-area plane: the smallest possible dividing wall through a cell, which a cell can use to split with the least new membrane.
+- Centroid: the geometric center of a cell; the model compares divisions against planes through it.
+- Two-photon imaging: a microscopy method that images deep inside living tissue; 3D reconstruction builds a model of each cell from image slices. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -689,16 +672,17 @@ Division-plane determination is fundamental to plant development. In embryos of 
 ### [Quantitative proteomic investigation of field pea (Pisum sativum) responses to Humalite application in the field](https://www.biorxiv.org/content/10.64898/2026.12.07.772056v1)
 *Grubb, L. E.; Guerrero-Zurita, F.; Gorim, L. Y. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.07.772056 v1 · relevance 0.06
 
-- **In one sentence**: A two-site field study using label-free BoxCarDIA proteomics finds that Humalite, a low-metal humic acid soil amendment, reprograms the leaf proteome of field pea in a site-dependent way without changing yield, seed weight or nodule number.
-- **In plain words**: Farmers and researchers often add humic-rich materials to soil to help crops grow better, but it is unclear what these materials do inside plants grown in real fields. This study tested five application rates of a humic product called Humalite on field peas at two sites with different soils and rainfall. The team measured crop yield and growth, and also counted the proteins in the leaves, which are the molecules that carry out the plant's work.
-- **Why it matters**: The yield and growth results were flat, yet the leaf proteins shifted substantially, which suggests that plant-level measurements alone can miss real biological effects. The authors also link the changes to abscisic acid (a plant stress hormone) and drought signaling, which they compare with an earlier wheat field study; that connection is suggestive rather than settled.
-- **Background needed**: - Humic substances: carbon-rich compounds from decayed organic matter, used as soil conditioners or "biostimulants."
-- Biostimulant: a material that aims to boost plant health or nutrient use rather than acting as a fertilizer itself.
-- Proteomics: measuring the many proteins in a tissue sample; here, about 7,300 proteins were quantified in leaves.
-- Label-free quantification: estimating protein amounts from instrument signals without chemical tags.
-- Field pea (Pisum sativum): a legume that fixes nitrogen with root nodules, so nodule number is a measure of that partnership.
-- Abscisic acid (ABA): a plant hormone involved in stress responses such as drought.
-- Site-dependent: the effect differed between the two field locations, so results do not transfer neatly from one site to another. · level: research-level
+- **In one sentence**: A label-free BoxCarDIA proteomics study of leaves from field-grown pea treated with five Humalite (humic acid-rich) rates at two sites, finding large leaf-proteome shifts without yield or seed-weight changes, and site-dependent responses linked to ABA and drought signaling.
+- **In plain words**: Farmers and researchers use humic-rich materials as "biostimulants" to try to help crops grow better, but it is unclear what these materials do inside plants growing in real fields. This study grew field pea at two sites with different soils and rainfall, applied Humalite at several rates, and measured thousands of leaf proteins (the molecules that carry out a plant's work). The leaf proteins changed a lot, but yield, seed weight and nodule number did not measurably change.
+- **Why it matters**: It shows that a soil amendment can reshape a crop's internal biology even when the harvest looks the same, which matters for judging whether such products really work. The authors also link the responses to ABA and drought signaling seen in an earlier wheat study, but the text does not establish how general that link is.
+- **Background needed**: - Humic substances: carbon-rich organic material from decayed plant matter, used as soil or crop additives.
+- Biostimulant: a product meant to boost plant growth or stress tolerance, not a fertilizer or pesticide.
+- Proteomics: measuring the many proteins in a tissue sample to see which are more or less abundant.
+- Label-free BoxCarDIA: a mass-spectrometry method for counting proteins without chemical tags.
+- Proteome: the full set of proteins in a plant or tissue at a given time.
+- Field pea (Pisum sativum): a legume that fixes nitrogen with root nodules.
+- ABA (abscisic acid): a plant hormone involved in stress responses such as drought.
+- Field trial vs. controlled conditions: field results reflect real weather and soils, which can change outcomes. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -711,17 +695,16 @@ Humic substances are increasingly being used as biostimulants to improve crop pr
 ### [Synthetic 3' Untranslated Regions Derived from Endogenous Motifs Enhance Protein Expression in Mammalian Cells](https://www.biorxiv.org/content/10.64898/2026.12.08.770166v1)
 *Fernholz, M.; Vandermeulen, C.; Thom, G. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.08.770166 v1 · relevance 0.09
 
-- **In one sentence**: The paper builds synthetic mammalian 3' UTRs (non-coding tails on mRNA) from 49 endogenous sequence motifs linked to mRNA stability and translation, and screens a library of over 3 million such designs to boost transgene protein output in CHO cells.
-- **In plain words**: Cells make proteins by reading messenger RNA copies of genes, and the untranslated tail at the end of each mRNA affects how long that message lasts and how much protein it yields. This study designs new artificial versions of these tails by combining short sequence pieces that were found to be linked to stable, well-translated messages in hamster cells. The authors screened a very large library of these designs and report that the best ones raised protein expression up to about twofold compared with controls.
-- **Why it matters**: Hamster ovary (CHO) cells are widely used to manufacture therapeutic proteins, so a way to raise yields through the genetic design of the mRNA could be useful for biomanufacturing. The text reports gains across several coding sequences, transient and stable systems, and different CHO host lines, but the abstract alone does not show how these gains compare with other expression-boosting methods or whether they translate to commercial production.</why>
-<parameter name="background">- mRNA: a temporary copy of a gene that the cell reads to build a protein.
-- 3' UTR: the untranslated region at the mRNA's end; it does not code for protein but controls stability and translation.
-- Motif: a short recurring sequence pattern that acts as a regulatory signal.
-- Translation efficiency: how effectively ribosomes turn an mRNA into protein.
-- Transgene: a gene deliberately introduced into cells, such as for making a drug protein.
-- CHO cells: Chinese hamster ovary cells, a standard workhorse for producing recombinant proteins.
-- High-throughput screening: testing very many designs at once and measuring which perform best.</why>
-<parameter name="difficulty">research-level
+- **In one sentence**: The paper builds synthetic mammalian 3' UTRs (non-coding mRNA tails) from motifs enriched in endogenous sequences linked to mRNA stability and translation, and reports up to twofold higher recombinant protein output in CHO cells.
+- **In plain words**: Cells that make drugs such as antibodies often need the genetic message for a protein to be read out more efficiently. This paper looks at the untranslated tail of that message, a region that controls how long the message lasts and how much protein it yields. The authors identified 49 short sequence motifs linked to better stability and output, combined them into a library of over 3 million candidate tails, and screened them in hamster ovary cells.
+- **Why it matters**: Higher protein yield from the same cells could matter for biomanufacturing, where CHO cells are a common production host. The text reports gains across several coding sequences, expression systems and host backgrounds, but the practical impact beyond these experiments is not established here.
+- **Background needed**: - mRNA: a temporary copy of a gene that the cell's machinery reads to make a protein.
+- 3' UTR: the untranslated region at the end of an mRNA; it does not encode protein but affects how stable the mRNA is and how efficiently it is translated.
+- Translation: the step where the cell's ribosomes build protein from mRNA.
+- Motif: a short recurring sequence pattern that binds regulatory factors.
+- CHO cells: Chinese hamster ovary cells, widely used to make therapeutic proteins.
+- Transient vs stable expression: short-term versus long-term introduction of a gene into cells.
+- High-throughput screening: testing very large numbers of variants in parallel. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -732,17 +715,19 @@ Mammalian 3' untranslated regions (3' UTRs) encode post-transcriptional regulato
 ### [EasyClone-Dh: Establishing Debaryomyces hansenii as a Chassis for Synthetic Biology and Industrial Bioproduction](https://www.biorxiv.org/content/10.64898/2026.12.08.772188v1)
 *Hoch-Schneider, E. E.; Larsen, U. L.; Saltepe, B. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.08.772188 v1 · relevance 0.08
 
-- **In one sentence**: The paper presents EasyClone-Dh, a set of USER-cloning-compatible plasmids for CRISPR/Cas9CUG-assisted, marker-free insertion of genes into defined sites in the yeast Debaryomyces hansenii, and characterises seven integration sites and a betaxanthin-producing strain.
-- **In plain words**: Researchers built a genetic toolkit for a salt-tolerant yeast that could be used to make useful chemicals in industrial settings. The toolkit lets them insert new genes at specific, tested spots in the yeast's DNA without leaving behind selection markers. They tested seven insertion sites, showed five fluorescent proteins could be produced from them, and used the system to build a yeast that makes betaxanthin, a yellow pigment, from a multi-step pathway.
-- **Why it matters**: Yeast that tolerates very salty conditions and can use many food sources could be a cheaper, more sustainable host for producing chemicals, but it has been hard to engineer. This work offers the kind of basic tools that make such engineering faster, though the text only reports lab demonstrations with fluorescent proteins and one pigment, not industrial-scale production.
-- **Background needed**: - Synthetic biology: redesigning living cells by adding genes so they make useful products.
-- Chassis: a host organism used as the base for engineered production.
-- Debaryomyces hansenii: a non-disease-causing yeast that grows in up to 25% salt.
-- Plasmid: a small circular piece of DNA used to carry new genes into cells.
-- CRISPR/Cas9: a gene-editing system that cuts DNA at a chosen location so new DNA can be inserted there.
-- Marker-free integration: inserting genes without leaving behind extra antibiotic or selection genes.
-- Fluorescent proteins: light-emitting proteins used as visible reporters of gene activity; flow cytometry and microscopy measure them.
-- Betaxanthin: a yellow pigment used here as a test product for a multi-enzyme pathway. · level: intermediate
+- **In one sentence**: The paper presents EasyClone-Dh, a set of USER-cloning-compatible plasmids for CRISPR/Cas9CUG-assisted, marker-free integration of genes into defined sites in the halotolerant yeast Debaryomyces hansenii, and validates it with fluorescent proteins and a betaxanthin pathway.
+- **In plain words**: Researchers wanted to use a salt-tolerant yeast, Debaryomyces hansenii, as a small living factory for making useful chemicals, but it has lacked reliable genetic tools for inserting new genes. They built a toolkit that places new genes at seven specific spots on the yeast's chromosomes without leaving selection markers behind. They tested it by making the yeast glow in five colours and by building a multi-step pathway that produces a yellow pigment (betaxanthin).
+- **Why it matters**: Engineering tools are the main bottleneck for turning an organism into a production platform, so a documented toolkit for this yeast could help industrial bioproduction work that needs salt-tolerant hosts. The text reports stable expression without a measurable fitness cost at the tested sites, but it does not show production yields or comparisons with other hosts, so its practical value remains to be seen.
+- **Background needed**: - Synthetic biology: engineering cells by adding or rewiring genes to make useful products.
+- Chassis: the host organism used as the base for engineering.
+- Yeast: a single-celled fungus widely used in brewing, baking, and industrial production.
+- Halotolerant: able to grow in salty conditions (this yeast tolerates up to 25% NaCl, per the text).
+- Plasmid: a small circular piece of DNA used to carry new genes into a cell.
+- CRISPR/Cas9: a gene-editing system that cuts DNA at a chosen site so new genes can be inserted there.
+- USER cloning: a DNA assembly method used to build plasmids.
+- Marker-free integration: inserting genes without leaving behind antibiotic or selection genes.
+- Fluorescent proteins: proteins that glow under light, used as visible reporters of gene activity.
+- Betaxanthin: a yellow plant-type pigment, used here as a test of a multi-enzyme pathway. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -759,16 +744,16 @@ Nothing notable this time.
 ### [Cultural engagement and hospital-treated cardiovascular diseases: A 20-year prospective cohort analysis of the English Longitudinal Study of Ageing](https://www.medrxiv.org/content/10.64898/2026.12.10.26370058v1)
 *Qin, P.; Steptoe, A.; Fancourt, D.* · `epidemiology` · medRxiv doi:10.64898/2026.12.10.26370058 v1 · relevance 0.07
 
-- **In one sentence**: In a 20-year prospective cohort of older English adults (ELSA, linked to hospital and mortality records), frequent engagement with arts and culture was associated with lower hazards of incident cardiovascular disease, cardiovascular mortality and heart failure, with cancer used as a negative control outcome that showed no association.
-- **In plain words**: This study asks whether older people who regularly go to museums, galleries, theatre, concerts or the opera are less likely to develop heart and blood-vessel disease later. Researchers followed about 6,800 people in England for roughly 20 years, linking their survey answers to hospital and death records. Those who went frequently, at least monthly, had lower rates of cardiovascular disease, cardiovascular death and heart failure than those who never went, though this is an observational association and not proof of cause.
-- **Why it matters**: Few studies have examined cultural engagement and heart disease, and the authors used a cancer negative control and several sensitivity checks to test whether the link might be an artefact. It may connect to the broader idea that social and leisure activities support health, but the text does not establish a causal mechanism and the authors frame the findings as a reason for further study.
-- **Background needed**: - Cohort study: follows the same people over time and records who develops an outcome.
-- ELSA (English Longitudinal Study of Ageing): a nationally representative survey of people aged 50 and over in England.
-- Cardiovascular disease (CVD): conditions of the heart and blood vessels, including coronary heart disease, stroke, heart failure and peripheral artery disease.
-- Hazard ratio (HR): a measure of how much faster or slower an outcome occurs in one group versus another; 0.71 means about 29% lower rate, with the confidence interval showing uncertainty.
-- Negative control outcome: an outcome that should not be linked to the exposure (here, cancer); if an association appears there, it may signal bias.
-- Reverse causation: the possibility that early illness reduces cultural activity, rather than activity affecting health.
-- Confounding: other factors, such as income or education, that could explain the link. · level: intermediate
+- **In one sentence**: A 20-year prospective cohort analysis of English older adults finds that frequent engagement with museums, galleries, theatre, concerts or opera is associated with lower hospital-recorded cardiovascular disease and cardiovascular mortality, with cancer used as a negative control outcome.
+- **In plain words**: This study asks whether older people who regularly go to cultural events, such as museums, theatre or concerts, are less likely to develop heart and blood vessel disease. Researchers followed about 6,800 people in England for roughly 20 years, using hospital and death records to track illness. They found that people who went frequently (about monthly or more) had lower rates of heart disease events and heart-related death than those who never went, though the link did not hold for every specific condition.
+- **Why it matters**: Most work on lifestyle and heart health focuses on diet, exercise and smoking, so a link to cultural activity is a less-studied angle. The authors also tested their results against cancer, which should not be linked to culture, as a check for hidden bias; the text reports no link there. Because this is an observational study, it cannot show that culture causes the lower risk, so it is best read as a reason for further study, including the clinical trials the authors mention.
+- **Background needed**: - Cardiovascular disease (CVD): conditions of the heart and blood vessels, such as heart attacks, strokes and heart failure.
+- Prospective cohort study: a group of people is followed over time and outcomes are recorded as they happen.
+- English Longitudinal Study of Ageing (ELSA): a long-running survey of a representative sample of older adults in England.
+- Hazard ratio (HR): a comparison of how quickly an event happens in one group versus another; below 1 means fewer events.
+- Negative control outcome: an outcome that should not be affected by the exposure; if the exposure seems linked to it, hidden bias may be present.
+- Confounding: when another factor, such as income or health, explains an apparent link.
+- Reverse causation: when the illness itself reduces going out, rather than going out reducing illness. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -779,15 +764,16 @@ Background: The links between cultural engagement and cardiovascular disease (CV
 ### [Prior Acute-Care Use and Costs Across Selective Serotonin Reuptake Inhibitor Adherence Trajectories in Adults With Major Depressive Disorder](https://www.medrxiv.org/content/10.64898/2026.12.08.26369960v1)
 *Chiu, M.-C.; Tran, T. H.* · `epidemiology` · medRxiv doi:10.64898/2026.12.08.26369960 v1 · relevance 0.05
 
-- **In one sentence**: A retrospective claims-based cohort study that uses group-based trajectory modeling to identify monthly SSRI adherence patterns in adults with major depressive disorder, linking them to prior acute-care use and first-year costs.
-- **In plain words**: This study looks at how well adults with depression keep taking their antidepressant pills (a type called SSRIs) month by month, rather than only as a yearly average. It used insurance records from 19,600 adults and found four typical patterns, including groups whose use dropped off early or later in the year. Patients who had five or more recent emergency or hospital episodes were more likely to fall into the early-decline group, and the groups differed in what they cost the health system.
-- **Why it matters**: Yearly averages can hide when people stop taking medicine, so tracking timing may help spot patients at risk of treatment gaps. The cost findings are mixed, with lower total costs in some declining groups but higher emergency and inpatient costs, so the practical meaning for care programs is not yet clear.
-- **Background needed**: - SSRIs: a common class of antidepressant medicines.
-- Adherence (proportion of days covered): the share of days in a month a patient has medicine on hand; lower values mean gaps in treatment.
+- **In one sentence**: A retrospective claims-based cohort study that uses group-based trajectory modeling to identify monthly SSRI adherence patterns in adults with major depressive disorder, and links those patterns to prior emergency and inpatient use and first-year costs.
+- **In plain words**: This study looks at whether people taking antidepressants (a common type called SSRIs) keep taking them steadily, or start skipping doses at different points in the first year. It tracks about 19,600 adults with depression in insurance records and finds four common patterns of taking or stopping the medicine. It also finds that people with many hospital or emergency visits before starting treatment were more likely to show an early drop-off, and that the groups with declining use had different healthcare bills.
+- **Why it matters**: Yearly averages of adherence can hide when a patient's gaps begin, so a month-by-month view may help identify who is at risk of stopping treatment. The link between prior acute-care use and early decline may be useful for planning outreach, though the study is observational and cannot show cause.
+- **Background needed**: - SSRIs: a widely prescribed class of antidepressant medicines.
+- Adherence (here): the share of days in a month a patient has medicine on hand, measured as "proportion of days covered."
 - Group-based trajectory modeling: a statistical method that sorts people into groups that follow similar patterns over time.
-- Multinomial logistic regression: a method for estimating how likely someone is to belong to one group versus another, here expressed as odds ratios.
-- Two-part cost models: statistical models that first estimate whether someone has any cost, then how much.
-- Claims data: insurance records of billed care and payments; the study is observational, so it shows associations, not cause. · level: research-level
+- Acute-care use: emergency department visits, urgent care, or hospital stays for sudden needs.
+- Multinomial logistic regression: a method for estimating how factors relate to membership in one of several groups; odds ratios above 1 mean higher odds of that group.
+- Two-part cost models: models that separately estimate whether any cost occurs and how large it is, common for skewed spending data.
+- Retrospective cohort: following a group of patients using existing records rather than a new trial. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -800,17 +786,18 @@ Background and Objective: Annual measures of antidepressant adherence do not dis
 ### [seropredictor: an open-source tool for the joint estimation of antibody kinetics and time-since-infection from serological data](https://www.medrxiv.org/content/10.64898/2026.12.07.26369621v1)
 *Bongiovanni, F.; Yman, V.; Smith, L. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.07.26369621 v1 · relevance 0.08
 
-- **In one sentence**: The paper introduces seropredictor, an open-source R package that uses a hierarchical Bayesian model in Stan with a bi-phasic antibody decay model to jointly estimate antibody kinetics and time-since-infection from serological data, validated on Plasmodium falciparum and typhoidal Salmonella samples plus simulations.
-- **In plain words**: Antibody levels in a blood sample can show whether someone was infected with a germ in the past, but not exactly when. This paper presents a free, open software tool that estimates how long ago an infection happened by modelling how antibody levels rise and fall over time across a group of people. The authors report that the tool recovered infection timing reasonably well on two real patient datasets and on simulated data, and they note that sample timing, the gap between samples, and the choice of prior assumptions can bias the results.
-- **Why it matters**: Estimating when infections happened from antibody data could help public health teams work out past incidence and attack rates, and help plan vaccine timing. The text presents this mainly as a potential application; its real-world value depends on how well the tool performs on other datasets, which the text does not test.
-- **Background needed**: - Antibodies are immune proteins; their level in blood (titre) tends to rise after infection and then fall over time.
-- Time-since-infection (TSI): how long ago someone was infected, inferred from antibody levels.
-- Serological data: measurements from blood samples, here taken at two time points for each person.
-- Bayesian hierarchical model: a statistical method that estimates patterns for a group while allowing each individual to differ, and that combines prior assumptions with data.
-- Prior: an assumption set before looking at the data; the paper shows that the choice of prior can shift TSI estimates.
+- **In one sentence**: The paper introduces seropredictor, an open-source R package that uses a hierarchical Bayesian model in Stan with a bi-phasic antibody decay model to jointly estimate antibody kinetics and time since infection from serological data, tested on Plasmodium falciparum and typhoidal Salmonella samples and simulations.
+- **In plain words**: Antibody levels in a blood sample can show whether and roughly when a person was infected, because antibodies rise after infection and then fade. This paper presents a free, open-source software package that estimates how long ago someone was infected from antibody measurements, while also modelling how antibody levels change over time. The authors report that it recovered time since infection reasonably well on two patient datasets and on simulated data, and they list factors that can bias the estimates, such as when samples are taken and the choice of prior assumptions.
+- **Why it matters**: Estimating when infections happened from antibody levels can help researchers work out incidence and attack rates and plan vaccine timing, but existing tools are often disease-specific or hard to use. A flexible, documented tool could widen access to these methods, though the text does not show how it performs beyond the datasets tested.
+- **Background needed**: - Serology: measuring antibodies in blood to learn about past exposure to a pathogen.
+- Titre: the measured antibody concentration, usually reported on a dilution scale.
+- Time since infection (TSI): how long ago a person was infected, inferred from antibody levels.
+- Antibody kinetics: how antibody levels rise and fall over time after infection.
 - Bi-phasic decay: antibody levels fall quickly at first and then more slowly.
-- Stan: a widely used open software language for Bayesian statistics. R: a common programming language for statistics.
-- Plasmodium falciparum causes malaria; Salmonella Typhi causes typhoid fever. · level: research-level
+- Bayesian hierarchical model: a statistical approach that estimates individual-level and group-level patterns together, using prior assumptions that are updated by data.
+- Stan: a widely used open-source software language for Bayesian statistical modelling.
+- Plasmodium falciparum (malaria parasite) and typhoidal Salmonella (causes typhoid fever): the two pathogens used as test cases.
+- Attack rate: the proportion of a population that becomes infected during an outbreak. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -821,16 +808,16 @@ Serological measures of antibody titres can provide information on immunity to d
 ### [Carrageenan-enabled Dynamic Multiphase Reaction System for One-pot RPA-CRISPR Detection of Respiratory Co-infections at Point-of-need](https://www.medrxiv.org/content/10.64898/2026.12.09.26369901v1)
 *Feng, T.; Yu, Z.; Wang, H. et al.* · `infectious diseases` · medRxiv doi:10.64898/2026.12.09.26369901 v1 · relevance 0.06
 
-- **In one sentence**: A carrageenan-based multiphase reaction system that delays premature Cas12a activity in a one-pot RPA-CRISPR assay, enabling closed-tube detection of five pediatric respiratory pathogens in a 3D-printed microfluidic chip read by a smartphone device.
-- **In plain words**: Doctors often need to know which germ is causing a child's breathing infection, and fast tests that can run outside a hospital lab are still hard to make reliable. This paper describes a test that uses a seaweed-derived thickener, carrageenan, to keep two chemical steps apart so that a gene-detecting enzyme does not switch on too early. The team reports that the test can check five common childhood respiratory germs in about 40 minutes in one sealed tube.
-- **Why it matters**: Simple, low-cost tests that can be run at the bedside or in low-resource settings could help with diagnosis and outbreak tracking. The text reports 96.97% sensitivity and 100% specificity against qPCR on 124 clinical samples, but this is a single-study validation with a small sample size and does not show how the test performs across wider populations or real clinical workflows.
-- **Background needed**: - Nucleic acid tests detect a germ by copying (amplifying) its genetic material and then finding it.
-- RPA is an isothermal amplification method that copies DNA or RNA at one constant temperature, without a thermal cycler.
-- CRISPR-Cas12a is a gene-targeting enzyme that, once activated by a matching sequence, cuts reporter molecules to produce a readable signal.
-- "One-pot" means all steps happen in a single tube; the problem is that the enzyme can activate before amplification is complete.
-- qPCR is the standard laboratory reference method the new test was compared against.
-- Sensitivity is the share of true positives detected; specificity is the share of true negatives correctly cleared.
-- Microfluidic chips route tiny liquid volumes through channels; the summary does not detail the chip design beyond "3D-printed multi-channel." · level: research-level
+- **In one sentence**: A carrageenan-based one-pot RPA-CRISPR assay that separates amplification and Cas12a detection steps in space and time, run on a 3D-printed microfluidic chip with a smartphone reader, to detect five pediatric respiratory pathogens in 40 minutes.
+- **In plain words**: Doctors need fast, cheap tests that can be run outside a hospital lab, but current gene-detection tests often need several separate steps. This paper describes a single-tube test that uses a seaweed-derived gel (carrageenan) to keep two chemical reactions apart until the right time, so they do not interfere with each other. The authors used it to look for five common children's respiratory germs at once and reported 96.97% sensitivity and 100% specificity against standard lab PCR testing on 124 samples.
+- **Why it matters**: Simpler, one-step molecular tests that work without a full lab could help with testing in clinics with limited resources and with tracking outbreaks. The text does not show how the assay performs beyond these 124 samples, so its wider usefulness remains to be tested by others.
+- **Background needed**: - Isothermal amplification (here RPA): copies a small piece of a pathogen's genetic material at one constant temperature, without the heating cycles PCR needs.
+- CRISPR-Cas12a: a bacterial-derived enzyme that, once it finds its target DNA, cuts nearby reporter molecules, producing a readable signal.
+- One-pot assay: all steps run in a single closed tube, reducing contamination and handling.
+- Premature activation: the problem where the detection enzyme starts working before enough target has been copied, causing false signals.
+- Sensitivity and specificity: the share of true positives and true negatives the test correctly identifies, here judged against qPCR, the standard lab method.
+- Microfluidics: systems that handle tiny fluid volumes in small channels; here printed in 3D and read by a phone-based device.
+- Validation is limited: 124 samples from one study, with results reported as the paper states them. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -843,16 +830,16 @@ Integrating isothermal amplification with CRISPR systems offers immense potentia
 ### [Inequalities in mental health among adolescents in the North of England: A mixed methods and intersectional approach using I-MAIHDA](https://www.medrxiv.org/content/10.64898/2026.12.10.26370138v1)
 *Tinner, L.; Leckie, G.; Evans, C. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.10.26370138 v1 · relevance 0.13
 
-- **In one sentence**: A mixed methods study applying I-MAIHDA (an intersectional multilevel model) to adolescent anxiety, depression and wellbeing data from Bradford, England, combined with qualitative accounts from young people aged 16-25.
-- **In plain words**: This paper looks at why teenagers and young adults in Bradford, England, differ in mental health, and asks how their overlapping backgrounds (such as gender, ethnicity, religion, school meal eligibility and migration status) combine to shape those differences. The researchers analysed survey data from about 9,700 to 11,700 adolescents and also used workshops and interviews with young people to help interpret the numbers. Most of the variation in scores was explained by people's overlapping characteristics added together rather than by unusual combinations of them.
-- **Why it matters**: It contributes to work on how health inequalities arise from several social positions at once, rather than one factor at a time, and it pairs that with the lived experience of young people. The findings are specific to one city's survey, so they are best read as evidence for this setting, not as a general rule; the text does not show how the findings would apply elsewhere.
-- **Background needed**: - Intersectionality: the idea that overlapping social categories (gender, ethnicity, class, religion, migration) combine in ways that can't be fully seen by looking at each one alone.
-- Multilevel model: a statistical method that accounts for people being grouped into subgroups ("strata") defined by combinations of characteristics.
-- I-MAIHDA: a specific version of this approach that estimates how much outcomes vary between these subgroups and how much of that is explained by the characteristics added together versus interactions between them.
-- Anxiety, depression and wellbeing are measured with questionnaire scores; "B" values are estimated differences in those scores, with 95% confidence intervals showing the plausible range.
-- Free school meal eligibility is used as a marker of family income.
-- Born in Bradford Age of Wonder is a long-running cohort study of children and families in Bradford.
-- Mixed methods: combining numerical data with qualitative material such as interviews and workshops. · level: research-level
+- **In one sentence**: A mixed methods study applying intersectional multilevel analysis (I-MAIHDA) to anxiety, depression and wellbeing in adolescents in Bradford, England, combining survey strata with qualitative accounts from young people.
+- **In plain words**: This study looks at why mental health differs between teenagers and young adults in Bradford, a city in northern England, depending on combinations of their background such as gender, ethnicity, religion, school meal eligibility and migration status. The researchers analysed survey data from about 10,000 young people and also held workshops and interviews with 22 young people aged 16 to 25. Boys reported fewer anxiety and depression symptoms and better wellbeing, and the qualitative accounts showed that community support and discrimination often existed side by side.
+- **Why it matters**: Mental health gaps between groups are often studied one factor at a time, so looking at overlapping identities and circumstances is a useful step toward a fuller picture. The mix of survey numbers and young people's own accounts may help explain patterns that the numbers alone cannot, though the study's small qualitative sample limits how far its findings generalise.
+- **Background needed**: - Intersectionality: the idea that overlapping social positions (such as gender plus ethnicity plus income) combine in ways that are not just the sum of each one alone.
+- Multilevel analysis: a statistical method that accounts for people being grouped into categories, here called "strata" (each a unique combination of the five characteristics).
+- I-MAIHDA: a specific method that estimates how much outcome variation lies between these strata and how much is explained by each factor added together.
+- Mixed methods: combining numerical data with interviews and workshops.
+- Born in Bradford Age of Wonder: a long-running local birth-cohort study whose data were used here.
+- Free school meal eligibility: used as a rough marker of family low income.
+- Wellbeing and symptom scores: the paper reports regression coefficients (B) and 95% confidence intervals, which show the size and uncertainty of differences. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -863,17 +850,17 @@ Background: Adolescent mental health inequalities are shaped by intersecting soc
 ### [Bounding the investment in HIV treatment innovation: a cost-effectiveness analysis of lenacapavir and antiretroviral therapy scale-up options for accelerating epidemic control in South Africa](https://www.medrxiv.org/content/10.64898/2026.12.09.26370084v1)
 *Meyer-Rath, G.; Jamieson, l.; Johnson, L. F. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.09.26370084 v1 · relevance 0.08
 
-- **In one sentence**: A cost-effectiveness modelling study using the Thembisa 5.0 transmission model finds that, in South Africa, improving antiretroviral therapy (ART) coverage and viral suppression could cost up to several times today's per-person ART cost and still match the value of the planned lenacapavir (LEN) injectable prevention rollout.
-- **In plain words**: South Africa has cut HIV infections and deaths a lot with daily-pill treatment, but it has not yet reached the global targets for finding, treating and suppressing the virus in people living with HIV. This study asks how much more the country could pay for better treatment options (such as long-acting drugs or new delivery models) before they become less good value than the government's planned twice-yearly injectable prevention drug, lenacapavir. It compares 24 rollout scenarios in a computer model of HIV spread and costs.</plain>
-<parameter name="why">The question of how to spend limited HIV money between new prevention products and better treatment reach matters for funders and national programmes. The text reports that the best value for money comes from improving treatment coverage and suppression, but the findings depend on model assumptions that the excerpt does not fully describe, so they should be read as model estimates rather than settled policy advice.</plain>
-<parameter name="background">- ART (antiretroviral therapy): daily or long-acting medicines that keep HIV suppressed in people who have it; "viral suppression" means the amount of virus in blood is kept very low.
-- PLHIV: people living with HIV.
-- 95-95-95 targets: UNAIDS goals that 95% of people with HIV know their status, 95% of those are on treatment, and 95% of those on treatment are suppressed.
-- Lenacapavir (LEN): a twice-yearly injection used to prevent HIV infection (pre-exposure prophylaxis).
-- Cost-effectiveness: cost compared with health outcomes, here cost per infection averted and per life-year saved.
+- **In one sentence**: A cost-effectiveness modelling study, using the Thembisa 5.0 transmission model for South Africa, that estimates the maximum price at which improved HIV treatment (ART) coverage or viral suppression would be as cost-effective as the planned scale-up of injectable lenacapavir prevention.
+- **In plain words**: South Africa has cut HIV infections and deaths a lot with antiretroviral (HIV medicine) treatment, but it has not yet reached its targets. This study asks how much more a new, possibly pricier treatment approach could cost per person and still be a good use of money compared with the government's plan to roll out a twice-yearly injected HIV prevention drug, lenacapavir. The researchers ran 24 model scenarios and found that improving treatment coverage and viral suppression could be worth paying more per person, if the extra effort targets people who are not yet on treatment or not yet suppressed.
+- **Why it matters**: The text suggests this matters for how funders split limited HIV budgets between prevention and treatment innovations, at a time when long-acting drugs are being introduced. It is a model-based projection built on assumptions, so its figures are estimates rather than observed outcomes, and the abstract does not show how sensitive the thresholds are to those assumptions.
+- **Background needed**: - HIV: a virus that weakens the immune system; untreated, it can be fatal.
+- Antiretroviral therapy (ART): daily or long-acting medicines that keep HIV in check.
+- Viral suppression: HIV viral load is kept below a detectable level, so the person stays healthy and cannot transmit it sexually.
+- 95-95-95 targets: UNAIDS goals that 95% of people with HIV know their status, 95% of those are on treatment, and 95% of those are suppressed.
+- Pre-exposure prophylaxis (PrEP): medicine taken by HIV-negative people to prevent infection; lenacapavir is a twice-yearly injection.
+- Cost-effectiveness analysis: compares extra cost with health gained, here as cost per infection averted and cost per life-year saved.
 - Transmission model: a computer simulation of how HIV spreads through a population over time.
-- Incremental: the extra cost and extra benefit of one option compared with another.</plain>
-<parameter name="difficulty">research-level
+- Incremental: the extra cost and benefit compared with a baseline scenario. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -886,17 +873,18 @@ Introduction: HIV antiretroviral therapy (ART) scale-up in South Africa has dram
 ### [Normative Multi-Featural Profiling of Time Series in Focal Epilepsy](https://www.medrxiv.org/content/10.64898/2026.12.08.26369910v1)
 *Karimi-Rouzbahani, H.; McGonigal, A.* · `neurology` · medRxiv doi:10.64898/2026.12.08.26369910 v1 · relevance 0.08
 
-- **In one sentence**: Retrospective study testing whether normative, high-dimensional time-series features (HCTSA, over 6,000 per channel) from interictal intracranial EEG improve seizure onset zone localisation and prediction of post-surgical seizure-free outcome, compared with standard spectral metrics and clinical predictors.
-- **In plain words**: People with drug-resistant focal epilepsy sometimes have brain surgery to remove or disconnect the area where seizures start. This study looked at electrode recordings taken between seizures from patients who had such surgery, and used a large set of mathematical measures of signal shape and dynamics, compared against a reference atlas of normal brain recordings. The authors report that these measures located the seizure start zone about as well as standard frequency-based methods, and predicted seizure-free outcome with an AUC of 0.75 and 70.0% accuracy.
-- **Why it matters**: Better tools to pinpoint the seizure zone and predict surgical success could help decide who benefits from surgery, and the authors suggest the approach might later be used to study cognitive and psychiatric features of epilepsy. The text does not test those wider links, so these remain suggestions only.
-- **Background needed**: - Focal epilepsy: seizures starting in one region of the brain; drug-resistant cases may be treated by surgery.
-- Seizure onset zone (SOZ): the area where seizures begin; surgeons aim to remove or disconnect it.
-- Intracranial EEG (iEEG): electrodes placed inside the skull to record brain electrical activity, with interictal meaning recordings taken between seizures.
-- Engel Class I: the best surgical outcome grade, meaning seizure-free or nearly so; Class II+ means some seizures persisted.
-- Normative atlas: a reference set of normal recordings used to judge how unusual a patient's signal is (expressed as Z-scores, i.e., standard deviations from the norm).
-- HCTSA: a software toolbox that computes thousands of mathematical descriptors of a time series.
-- AUC: a 0 to 1 score of how well a model separates two outcomes (0.5 is chance).
-- Leave-one-patient-out cross-validation: the model is trained on all patients but one, then tested on the held-out patient, repeated for each patient. · level: research-level
+- **In one sentence**: Retrospective study testing whether high-dimensional, normative time-series profiling (HCTSA, over 6,000 features per channel, Z-scored against the MNI iEEG atlas) of interictal intracranial EEG improves seizure-onset-zone localisation and prediction of post-surgical seizure freedom over spectral and clinical predictors.
+- **In plain words**: Surgery can cure some people with drug-resistant focal epilepsy, but doctors need better ways to find the brain area causing seizures and to predict who will become seizure-free. This study analysed brain recordings taken between seizures from patients who had surgery, and turned thousands of signal measurements into comparisons against a reference atlas of normal brain activity. The authors report that this approach matched standard frequency-based methods for locating the seizure zone, and did better for predicting surgical outcome, reaching an AUC of 0.75 and 70.0% accuracy under leave-one-patient-out testing.
+- **Why it matters**: Better tools for choosing the right surgical target and forecasting outcome could matter for patients with drug-resistant epilepsy, though the abstract reports a modest accuracy from a retrospective cohort and the authors' claim of a "powerful tool" is not yet tested prospectively. The mention of links to cognitive and psychiatric comorbidities is a stated possibility for future work, not a finding of this study.
+- **Background needed**: - Focal epilepsy: seizures that start in one region of the brain; surgery removes or disconnects that region (the seizure onset zone, SOZ).
+- Intracranial EEG (iEEG): electrodes placed inside the skull that record electrical activity from the brain surface or depths.
+- Interictal: the period between seizures, as opposed to ictal (during a seizure).
+- Engel Class I: the best surgical outcome grade, meaning essentially seizure-free; Class II+ means some seizures persist.
+- Spectral power and coherence: standard measures of how much signal occurs at each frequency and how well regions move together.
+- HCTSA: a software toolbox that computes thousands of generic statistics describing a time series' shape, randomness and dynamics.
+- Normative Z-score: how far a patient's value deviates from the typical value in a reference group.
+- Machine learning with leave-one-patient-out cross-validation: a model is trained on all patients but one and tested on the held-out patient, repeated for each patient, to estimate performance on new people.
+- AUC: a 0–1 score of how well a model separates two outcomes; 0.5 is chance. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -907,16 +895,17 @@ Precise localisation of the seizure onset zone (SOZ) and accurate prediction of 
 ### [Midlife Insomnia, Suvorexant Treatment, and Risk of Dementia and Mild Cognitive Impairment: Sex-Specific Associations with Time to ADRD Diagnosis](https://www.medrxiv.org/content/10.64898/2026.12.07.26369776v1)
 *Vetter, K.; Hou, Y.; Cheung, K. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.07.26369776 v1 · relevance 0.08
 
-- **In one sentence**: Retrospective cohort and matched virtual-trial analysis of claims and EHR-style data linking midlife insomnia, and newly prescribed suvorexant versus other hypnotics, to later ADRD and MCI diagnoses, with sex-specific timing differences.
-- **In plain words**: This study looks at whether having trouble sleeping in middle age is linked to later memory disorders such as dementia and mild cognitive impairment, and whether differences exist between men and women. The researchers used two large health databases: one compared people diagnosed with insomnia at ages 45 to 60 against matched people without it, and the other compared people newly prescribed suvorexant, a sleep medication, against people given other sleep pills. People with midlife insomnia had higher rates of these diagnoses, and those taking suvorexant had fewer diagnoses overall than those on other sleep medications.</plain>
-<parameter name="why">Midlife sleep problems are a possible, modifiable risk factor for later cognitive decline, and the sex differences could matter for who is most at risk. The medication comparison is intriguing, but the study is observational, so it cannot show that suvorexant prevents or slows dementia; the authors say prospective trials are needed.</plain>
-<parameter name="background">- ADRD (Alzheimer disease and related dementias) is an umbrella term for dementias; MCI (mild cognitive impairment) is an earlier stage of memory and thinking decline that does not yet stop daily life.
-- Insomnia is persistent difficulty falling or staying asleep.
-- Suvorexant is a DORA (dual orexin receptor antagonist), a drug that blocks orexin, a brain chemical that promotes wakefulness; non-DORA hypnotics are older or different sleep drug classes.
-- Hazard ratio (HR) compares how fast an event happens between groups; HR above 1 means higher risk.
-- Propensity score matching pairs people with similar characteristics to make groups more comparable, but it cannot remove all differences (confounding).
-- Claims databases record insurance billing, so diagnoses and prescriptions are only as complete as coding allows.</background>
-<parameter name="difficulty">research-level
+- **In one sentence**: Retrospective cohort study using All of Us and MarketScan claims data that compares dementia (ADRD) and mild cognitive impairment (MCI) risk in people with midlife insomnia, by sex, and in patients newly prescribed suvorexant versus other hypnotics.
+- **In plain words**: This study asks whether trouble sleeping in middle age is linked to later memory disease, dementia, and mild cognitive impairment, and whether it matters if the person is a man or a woman. The researchers looked at health records of adults, comparing people diagnosed with insomnia between ages 45 and 60 with matched people who did not have it. They also compared patients started on suvorexant, a sleep medicine, with patients started on older sleep drugs.
+- **Why it matters**: Dementia is a major health concern, and sleep problems are thought to feed into it, so a sex-specific link would be worth following up. The drug comparison is a notable question, but this is observational: the text itself says it does not show that suvorexant prevents or slows the disease, so the findings should be read as hints for future trials.
+- **Background needed**: - Insomnia: persistent difficulty falling or staying asleep.
+- ADRD: Alzheimer disease and related dementias, a group of brain disorders that cause progressive memory and thinking decline.
+- MCI: mild cognitive impairment, noticeable memory or thinking problems that are not severe enough to count as dementia; it is sometimes, but not always, a step toward dementia.
+- Orexin: a brain chemical that promotes wakefulness; suvorexant blocks it (a dual orexin receptor antagonist, or DORA).
+- Hazard ratio (HR): how much faster an event happens in one group than another; HR 2.6 means roughly 2.6 times the rate.
+- Propensity score matching: pairing people with similar characteristics to make groups more comparable, though hidden differences can remain.
+- Observational study: it records what happened in existing data and cannot prove cause and effect.
+- Claims databases: records of insurance billing and prescriptions, which capture diagnoses and drugs but not everything about a patient. · level: research-level
 
 <details><summary>Original abstract</summary>
 
@@ -929,16 +918,16 @@ ImportanceThe relationship between midlife insomnia and Alzheimer disease and re
 ### ["What do you feel most impacts your Quality of Life?". A content analysis of responses to the EUonQoL-Kit open-ended question by sociodemographic and clinical characteristics of people living with and beyond cancer](https://www.medrxiv.org/content/10.64898/2026.12.10.26370128v1)
 *Iadecola, S.; Engelaar, M.; Minnee-van Braak, I. et al.* · `oncology` · medRxiv doi:10.64898/2026.12.10.26370128 v1 · relevance 0.05
 
-- **In one sentence**: A cross-sectional study coding free-text answers to an open-ended quality-of-life question from 3,350 people living with or beyond cancer across Europe, comparing the themes raised by sociodemographic and clinical subgroups.
-- **In plain words**: Standard quality-of-life questionnaires only ask about topics their designers chose in advance. This study asked cancer patients and survivors in many European countries an open question about what affects their quality of life most, and sorted their written answers into themes. Physical symptoms, overall health, relationships, emotions and the care pathway came up most often, and the main themes differed by age, sex, palliative-care need, education, disability and region.</plain>
-<parameter name="why">The text suggests that fixed questionnaires can miss what patients themselves consider important, which bears on how quality of life is measured in cancer care and policy. Whether open-ended answers should change routine assessment is not settled by this study alone, and the paper itself only proposes they may complement standard tools.
-- **Background needed**: - Quality of life (QoL): a person's own sense of well-being and daily functioning, measured with questionnaires.
-- "Living with and beyond cancer": people currently in treatment or who have finished it.
-- Palliative care: care focused on comfort and symptom relief, often for serious illness.
-- Content analysis: systematically labelling free-text answers into categories.
-- Chi-square test: a statistical check of whether categories are linked to group membership; Benjamini-Hochberg correction adjusts for running many such tests at once.
+- **In one sentence**: A cross-sectional multicentre study coding free-text answers to an open-ended quality-of-life question from 3,350 people living with or beyond cancer across Europe, comparing the themes raised by age, sex, care stage, region, education and disability.
+- **In plain words**: Cancer patients and survivors across Europe were asked, in their own words, what most affects their quality of life. Researchers sorted the answers into themes and checked whether the themes differed by age, sex, illness stage and other traits. Physical symptoms were the most common theme, followed by overall health, relationships, emotions and the care pathway.
+- **Why it matters**: Standard quality-of-life questionnaires only ask about items chosen in advance, so they may miss what matters most to individual people. The study suggests that adding a free-text question could reveal priorities that differ between groups, which may inform more inclusive assessment tools and health policy, though the text does not show that this changes outcomes.
+- **Background needed**: - Quality of life (QoL): a person's own sense of wellbeing and how well daily life is going, often measured with questionnaires.
+- Living with and beyond cancer: people currently in treatment or who have finished it.
+- Palliative care: care focused on comfort and symptom relief, often for serious illness, not only end of life.
+- Content analysis: systematically labelling free-text answers with categories (here, co-developed with people who have cancer experience).
 - Cross-sectional study: data collected at one point in time, so it shows associations, not cause and effect.
-- EUonQoL: a European project that developed a cancer quality-of-life toolkit. · level: intermediate
+- Chi-square test with Benjamini-Hochberg correction: a statistical check for whether groups differ, adjusted for running many comparisons at once.
+- EUonQoL: a European project developing a cancer quality-of-life toolkit; the open question is one part of it. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -951,16 +940,16 @@ Background: Standardised quality of life (QoL) questionnaires rely primarily on 
 ### [Predicting Complex Hospital Admissions: A Comparative Analysis of Machine Learning Models Using ICD-10-CM versus ICD-10-CM Plus SNOMED CT](https://www.medrxiv.org/content/10.64898/2026.12.09.26370055v1)
 *Sanchez Barcenilla, D.; Frid, S.; Pastor Duran, X. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.09.26370055 v1 · relevance 0.09
 
-- **In one sentence**: A retrospective study of 4,369 adult hospital episodes at Hospital Clinic de Barcelona finds that adding SNOMED CT coded medical history to ICD-10-CM codes modestly improves four machine learning models' ability to flag complex admissions.
-- **In plain words**: Hospitals record patients' diagnoses using standard codes, and this paper asks whether a more detailed coding system, SNOMED CT, that also captures early signs and symptoms, helps a computer predict which admissions will turn out to be complicated. Complex was defined as a stay of 7 days or more, ICU admission, or death in hospital. The authors found that adding the detailed codes made the predictions slightly but measurably better across all four models they tested.
-- **Why it matters**: Predicting which patients will become complex cases could help hospitals plan beds and staff, so better early warning matters. The gains reported are modest, and the authors themselves note that inconsistent recording of SNOMED CT limits its practical use, so this is best read as a promising signal rather than a proven clinical tool.
-- **Background needed**: - ICD-10-CM: a standard billing and diagnosis code system widely used for hospital records.
-- SNOMED CT: a much larger clinical terminology that describes symptoms, findings and diagnostics in more detail.
-- Machine learning models: computer methods that learn patterns from past records to predict outcomes. The four used were Random Forest, Logistic Regression, XGBoost and LinearSVC.
-- AUC: a score from 0 to 1 for how well a model separates cases from non-cases; higher is better, 0.5 is chance.
-- F1-score: a score balancing how many flagged cases are correct against how many true cases are caught.
-- DeLong test: a statistical test for whether two AUC scores differ by more than chance.
-- Retrospective study: an analysis of existing records rather than a new trial. · level: intermediate
+- **In one sentence**: A retrospective study of 4,369 adult hospital episodes at Hospital Clinic de Barcelona comparing four supervised machine learning models for predicting complex admissions, with and without SNOMED CT medical-history variables added to ICD-10-CM codes.
+- **In plain words**: Hospitals record patients' diagnoses using standard billing-style codes, which can miss early signs and symptoms. This study asks whether adding a more detailed clinical vocabulary (SNOMED CT) about a patient's past health problems helps computer models predict which admissions turn out to be complex, defined as a stay of 7 or more days, ICU admission, or death in hospital. The authors report that adding this detail gave small but statistically significant gains in prediction accuracy across all four models tested.
+- **Why it matters**: Better early prediction of complex admissions could help with planning beds and staff, but the gains reported are modest, and the authors themselves note that the detailed records are recorded unevenly, which limits their use. The text does not show how the models would perform in other hospitals or in routine clinical use.
+- **Background needed**: - ICD-10-CM: a standard system of diagnosis codes used for billing and hospital statistics; coarser than clinical records.
+- SNOMED CT: a large, detailed clinical terminology covering signs, symptoms, diagnoses and tests.
+- Supervised machine learning: training a model on past labelled cases so it can predict outcomes for new cases.
+- AUC: a 0 to 1 score of how well a model ranks high-risk cases above low-risk ones (0.5 is chance, 1.0 is perfect).
+- F1-score: a score balancing how many flagged cases are correct and how many true cases are caught.
+- DeLong test: a statistical test for whether two AUC values differ significantly.
+- Retrospective study: analysis of existing records rather than a prospective trial. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
@@ -971,17 +960,16 @@ Background: ICD-10-CM is widely used for predicting hospital outcomes but lacks 
 ### [Multimodal, At-home Sleep Monitoring in Children: Feasibility, Cross-modal Agreement, and Complementary Measures of Sleep and Rest-Activity Rhythms using Consumer Devices](https://www.medrxiv.org/content/10.64898/2026.12.09.26369851v1)
 *Saka, A.; Attwood, M.; Clayton, J. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.09.26369851 v1 · relevance 0.05
 
-- **In one sentence**: A pilot study of 26 children (of 30 enrolled) wearing a consumer Fitbit, a Muse-S EEG headband and keeping an electronic sleep diary over eight home nights, comparing feasibility and agreement among the three measures of sleep.
-- **In plain words**: Researchers tested whether school-aged children could be monitored for sleep at home using a consumer activity tracker, a headband that records brain activity, and a sleep diary. The families could mostly do it, but only 97 of 165 headband nights (59%) gave usable data. The three methods agreed closely on when children fell asleep, but they disagreed more on when children woke and on how sleep stages were labelled.
-- **Why it matters**: Consumer wearables are cheap and easy to use, so they may make large studies of children's sleep practical. The paper's main point is that devices with similar names (such as "sleep stages" or "wake after sleep onset") do not measure the same thing, and that studies should report how much usable data they actually get, not just how often the device was worn.
-- **Background needed**: - Actigraphy: estimating sleep from wrist movement sensors worn like a watch.
-- EEG (electroencephalography): recording the brain's electrical activity; here via a headband worn at night.
-- Sleep diary: a child's or parent's own record of bedtime and wake time.
-- Bland-Altman analysis: a method for showing how far two measurements differ from each other on average.
-- Epoch: a short fixed time slice (often 30 seconds) that each sleep stage is assigned to.
-- Wake after sleep onset: minutes awake between first falling asleep and final waking.
-- Rest-activity rhythm: the daily cycle of movement and rest, seen in activity data.
-- Pilot study: a small early study to test whether a method is workable before a larger one. · level: intermediate
+- **In one sentence**: A pilot study of 26 children (aged 7-13) wearing a consumer Fitbit, a Muse-S EEG headband and a sleep diary at home for eight nights, testing feasibility and how well the three measures agree.
+- **In plain words**: Researchers wanted to know whether children's sleep could be tracked at home using consumer gadgets instead of a sleep lab. They had school-age children wear a fitness tracker and a headband that records brain signals for about a week, and also keep an electronic sleep diary. The gadgets were usable overall, but the headband produced usable recordings on only 59% of nights, and the three methods often disagreed on details such as sleep stages and time awake.
+- **Why it matters**: Consumer devices are cheap and easy for families to use, so they could make large child sleep studies more practical. The paper's main caution is that similarly named measures from different devices are not interchangeable, and that wearing a device does not guarantee usable data. This is a small pilot, so it mainly informs how future studies should be designed and reported.
+- **Background needed**: - Actigraphy: estimating sleep from wrist movement recorded by a wearable device.
+- EEG (electroencephalography): recording the brain's electrical activity; a headband version can estimate sleep stages.
+- Bland-Altman analysis: a standard way to see how far two measurement methods differ and whether the difference is consistent.
+- Sleep diary: a self-reported log of when a person went to bed, fell asleep and woke up.
+- Sleep onset, sleep offset, wake after sleep onset (WASO): time of falling asleep, time of final waking, and time awake between those points.
+- Rest-activity rhythms: the daily cycle of movement and rest, often summarised from wrist-worn data.
+- Feasibility pilot: a small study checking whether a method can be carried out, not whether it gives final answers. · level: intermediate
 
 <details><summary>Original abstract</summary>
 
