@@ -3,6 +3,47 @@
  "updated": "2026-12-12",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.10.772980",
+   "title": "Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1",
+   "authors": [
+    "Bonny, A. R.",
+    "Castellanos, J. G.",
+    "Babakhodjaeva, R.",
+    "Thompson, E. A.",
+    "Parigi, S. M.",
+    "Gola, A.",
+    "Kim, H.",
+    "Kenworthy, M.",
+    "Novak, J. S.",
+    "Fleming, R.",
+    "Abdelmassih, M.",
+    "Cheuk, C. H. S.",
+    "Steinkamp, M. L.",
+    "Nahmiyas, G.",
+    "Schaufele, K.",
+    "Lodin, D.",
+    "Swanson, C.",
+    "Bennett, L.",
+    "Harris, K. E.",
+    "Chang, P. H.",
+    "Fuchs, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772980 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A mouse skin-wound study using the uLIPSTIC lineage-interaction tool and single-cell transcriptomics reports that epidermal stem cells at the migrating wound edge recruit GFRA1+ fibroblasts and Schwann cells in a GDNF-linked signaling axis that coordinates re-epithelialization with nerve re-innervation.",
+    "plain": "When skin is injured, the outer layer has to regrow while the layer beneath it, which contains connective-tissue cells and nerve endings, is also repaired. This paper follows how stem cells at the advancing edge of a wound signal to nearby connective-tissue cells and to glial cells (the support cells that guide nerve fibers). The authors report that these cells arrive in a set order, with connective-tissue cells first reshaping the surrounding scaffolding and glial cells later helping nerves grow back.",
+    "why": "Coordinating skin surface repair with nerve regrowth matters for wounds such as burns, where both function and sensation are lost. The text says the same markers and cell types were also found in human wounds, which suggests possible relevance to burn healing, but the text does not show any clinical test or outcome, so that link remains a proposal.",
+    "background": "- Epidermis: the outer layer of skin, which forms a protective barrier.\n- Dermis: the layer beneath it, rich in fibroblasts (cells that build connective tissue) and sensory nerve endings.\n- Epithelial stem cells: cells that produce new skin cells and drive regrowth after injury.\n- Re-epithelialization: the process of new skin covering a wound.\n- Extracellular matrix: the scaffolding around cells that gives tissue structure.\n- Schwann cells: glial cells that wrap and guide nerve fibers (axons).\n- GDNF and GFRA1: a signaling molecule and its receptor, used here as markers for the cell types involved.\n- Single-cell transcriptomics: measuring which genes are active in individual cells.\n- uLIPSTIC: a lineage-tracing method that labels cells that directly contact stem cells, as described in the text.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "At the skin surface, the epidermis produces and maintains the physical barrier of the body. Following injury, epidermal repair must be coordinated with the underlying dermis rich in fibroblasts and sensory nerve endings. To understand how, we use uLIPSTIC, a powerful technology to spatiotemporally monitor direct interactions with epithelial stem cells during mobilization and repair. Adding single cell transcriptomics and functional genetics, we show that stem cells at the migrating wound front activate a multicellular signaling axis between stem cells, neighboring fibroblasts and axon-guiding Schwann cells. We demonstrate that GFRA1+ fibroblasts are recruited early to a GDNF+ re-epithelializing front, where they remodel the local extracellular matrix. As neo-epidermis forms, GFRA1+ Schwann cells come into contact, coupling repair with glial-neuronal re-innervation. Notably, these same markers and cell types appear in human wounds, opening new avenues for healing burn patients. Altogether, our findings provide a conceptual framework for how tissues couple disparate programs to ensure that fidelity and function are re-established in tandem.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.10.772813",
    "title": "HMGB2 stabilizes RNA-DNA triplexes and facilitates triplex-dependent gene expression control",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772813v1",
@@ -34,43 +75,14 @@
    "primary_category": "molecular biology",
    "date": "2026-12-12",
    "summary": {
-    "one_liner": "The paper reports that the protein HMGB2 binds and stabilizes the MEG3-TGFBR1 RNA-DNA triplex in human endothelial cells, raising its melting temperature from 43 to 47 °C, and that HMGB2 depletion and loss of its HMG-box 2 domain alter expression of the triplex target genes TGFBR1 and TGFB2.",
-    "plain": "Cells sometimes pair a strand of RNA with a DNA double helix, forming a three-stranded structure called a triplex that can switch genes on or off. These triplexes are normally unstable, so the authors asked whether cell proteins help hold them together. They found that the protein HMGB2 binds the MEG3-TGFBR1 triplex, makes it more stable, and that removing HMGB2 changes the activity of the genes it controls.",
-    "why": "It suggests that proteins, not only RNA, may shape how these DNA-RNA structures work inside living cells, which could matter for understanding gene control more generally. The text reports only one triplex and one protein in one cell type, so how widely this applies is not yet clear.",
-    "background": "- DNA normally exists as a double helix; a single RNA strand can sometimes join it to form a three-stranded triplex.\n- A triplex's melting temperature is the temperature at which it falls apart; a higher value means it is more stable.\n- MEG3 is a long non-coding RNA; TGFBR1 and TGFB2 are genes for signalling proteins involved in cell growth and vessel biology.\n- HMGB2 is an abundant protein that binds DNA and bends or organizes it; its HMG-box 2 domain is the part that binds DNA-like structures.\n- Methods named in the text include EMSA and MST (binding assays), proximity ligation (detects nearby proteins), and CD and thermal melting (structure measurements).\n- Endothelial cells line blood vessels.",
+    "one_liner": "The paper reports that the protein HMGB2 binds to and stabilizes the MEG3-TGFBR1 RNA-DNA triplex in human endothelial cells, and that HMGB2 depletion raises expression of the triplex target genes TGFBR1 and TGFB2.",
+    "plain": "Cells sometimes pair a strand of RNA with a DNA double helix, forming a three-stranded structure called a triplex that can switch genes on or off. These triplexes are fragile on their own, so the authors asked whether proteins help hold them together. They found that a protein called HMGB2 binds the MEG3-TGFBR1 triplex, raises its melting temperature from 43 to 47 degrees Celsius, and, when removed, changes the levels of the genes the triplex controls.",
+    "why": "It offers a possible mechanism for how RNA-DNA triplexes act inside cells, where they would otherwise be expected to be unstable. The claim that proteins generally help triplexes function in vivo is a broader idea that the text presents as a hypothesis pointing to future work; the evidence shown is for one triplex and one protein.",
+    "background": "- DNA is normally a double helix; a triplex adds a third strand (here an RNA) into the major groove of DNA.\n- Melting temperature is the temperature at which a structure falls apart; a higher value means a more stable structure.\n- HMGB2 is a abundant architectural protein that bends and organizes DNA and chromatin.\n- MEG3 is a long non-coding RNA that forms a triplex with the TGFBR1 gene region; TGFBR1 and TGFB2 are genes involved in cell signaling.\n- Methods named in the text: EMSA and MST (binding assays), proximity ligation (detects proteins close together in cells), CD and thermal melting (biophysical measurements of structure).\n- Human endothelial cells line blood vessels.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "RNA-DNA triplexes impact gene expression despite low melting temperatures ex vivo. We hypothesize that in cellular systems, proteins might facilitate triplex-dependent gene expression. By proteomic screening, genomic co-localization and affinity purification, numerous potential triplex-interacting proteins were identified in human endothelial cells. As a particularly strong interacting candidate, subsequent analyses focused on the high mobility group box 2 (HMGB2) protein. HMGB2 associated with the well-studied MEG3-TGFBR1 triplex. Biochemical (EMSA, MST, proximity ligation assays) and biophysical assays (CD and thermal melting) support direct binding. Importantly, HMGB2 increases the melting temperature of the MEG3-TGFBR1 RNA-DNA triplex from 43 to 47 degrees Celsius, suggesting a triplex stabilizing function. Importantly, depletion of HMGB2 had the same effect on target gene expression as depletion of the triplex forming RNA MEG3: It increased the expression of TGFBR1 and TGFB2 in human endothelial cells. Deletion of the HMG-box 2 domain of HMGB2 not only impaired triplex association but also blocked the effect on the expression of the triplex target genes. These findings identify HMGB2 as a triplex-stabilizing architectural factor pointing at a general function of proteins to affect triplex biology in vivo.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.09.772397",
-   "title": "Translation Stress Tolerance Shapes Haematopoietic Stem Cell Clonal Fitness",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772397v1",
-   "authors": [
-    "Rubio-Lara, J. A.",
-    "Harimoto, H.",
-    "Haltalli, M. L.",
-    "Kucinski, I.",
-    "Beechey-Newman, O.",
-    "Kent, D. G.",
-    "Barile, M.",
-    "Wilson, N. K.",
-    "Gottgens, B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.09.772397 v1",
-   "primary_category": "cell biology",
-   "date": "2026-12-12",
-   "summary": {
-    "one_liner": "Single-cell transcriptomics combined with longitudinal clonal barcoding in split cultures of mouse and human haematopoietic stem cells under sublethal translation elongation stress identifies translation-stress-tolerant and -affected clonal states that are conserved across species and enriched in pre-leukaemic stem cells.",
-    "plain": "Blood-forming stem cells in the bone marrow each produce families of descendant cells, and some families do better than others. This paper asks whether a cell's built-in gene activity pattern predicts how well its family copes with mild, long-lasting trouble in making proteins. The authors grew matched pairs of cells, one stressed and one not, and tracked individual cell lineages over time. They report that some lineages tolerate this stress while others are affected, with the affected ones changing their rate of specialising.",
-    "why": "If the tolerance pattern is real, it could help explain why some stem cell clones expand over time, and it touches on the link between normal stress adaptation and early cancer-related change. The text does not show how strong or general these links are, so they remain suggestive until further evidence is available.",
-    "background": "- Haematopoietic stem cells (HSCs): rare cells in bone marrow that generate all blood and immune cell types.\n- Clonal barcoding: tagging each cell with a unique DNA label so that its descendants can be traced over time.\n- Single-cell transcriptomics: measuring which genes are active in each individual cell.\n- Translation elongation: the step where a cell's protein-making machinery (ribosomes) builds a protein chain; slowing it is a form of cellular stress.\n- Split-culture, matched-pair design: the same starting cells are divided, with one half stressed and the other kept as control, so differences can be attributed to the stress.\n- Pre-leukaemic stem cells: stem cells carrying early changes that may later lead to leukaemia, but that do not yet cause disease.\n- Stemness and dormancy: classic signatures describing how \"stem-like\" or resting a cell is.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Molecular heterogeneity within the haematopoietic stem cell (HSC) compartment is well-documented, yet how baseline transcriptomic states dictate clonal fitness under physiological stress remains obscure. Here, we couple single-cell transcriptomics with longitudinal clonal barcoding in a matched-pair split-culture system to trace clonal HSC trajectories under chronic, sublethal translation elongation stress. Although growth and differentiation remain largely unchanged at population level under translation stress, high-resolution clonal tracking reveals a striking divergence into Translation Stress Tolerant (TST) and Translation Stress Affected (TSA) clones, the latter exhibiting either accelerated or delayed differentiation compared to their matched control counterparts. Molecular profiling shows that this previously unrecognised TSA/TST dichotomy represents a lineage-transcendent axis of resilience that operates independently of classical stemness or dormancy signatures. We further demonstrate that this translation resilience program is evolutionarily conserved across mouse and human primary haematopoiesis, and that the TST state is enriched in pre-leukemic stem cells. Together, our findings identify tolerance of translation stress as a fundamental determinant of clonal behaviour, uncovering a molecular axis where physiological stress adaptation intersects with malignant transformation.",
    "source": "biorxiv"
   },
   {
