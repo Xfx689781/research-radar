@@ -1,7 +1,64 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.09.26370055",
+   "title": "Predicting Complex Hospital Admissions: A Comparative Analysis of Machine Learning Models Using ICD-10-CM versus ICD-10-CM Plus SNOMED CT",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370055v1",
+   "authors": [
+    "Sanchez Barcenilla, D.",
+    "Frid, S.",
+    "Pastor Duran, X.",
+    "Penafiel Macias, P. A.",
+    "Brunet Villarejo, C.",
+    "Asensio Blasco, E.",
+    "Macia, N.",
+    "Garrido Bejar, R.",
+    "Conesa Gonzalez, A.",
+    "Borrat, X."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.09.26370055 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A retrospective study of 4,369 adult hospital episodes at Hospital Clinic de Barcelona finds that adding SNOMED CT coded medical history to ICD-10-CM codes modestly improves four machine learning models' ability to flag complex admissions.",
+    "plain": "Hospitals record patients' diagnoses using standard codes, and this paper asks whether a more detailed coding system, SNOMED CT, that also captures early signs and symptoms, helps a computer predict which admissions will turn out to be complicated. Complex was defined as a stay of 7 days or more, ICU admission, or death in hospital. The authors found that adding the detailed codes made the predictions slightly but measurably better across all four models they tested.",
+    "why": "Predicting which patients will become complex cases could help hospitals plan beds and staff, so better early warning matters. The gains reported are modest, and the authors themselves note that inconsistent recording of SNOMED CT limits its practical use, so this is best read as a promising signal rather than a proven clinical tool.",
+    "background": "- ICD-10-CM: a standard billing and diagnosis code system widely used for hospital records.\n- SNOMED CT: a much larger clinical terminology that describes symptoms, findings and diagnostics in more detail.\n- Machine learning models: computer methods that learn patterns from past records to predict outcomes. The four used were Random Forest, Logistic Regression, XGBoost and LinearSVC.\n- AUC: a score from 0 to 1 for how well a model separates cases from non-cases; higher is better, 0.5 is chance.\n- F1-score: a score balancing how many flagged cases are correct against how many true cases are caught.\n- DeLong test: a statistical test for whether two AUC scores differ by more than chance.\n- Retrospective study: an analysis of existing records rather than a new trial.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: ICD-10-CM is widely used for predicting hospital outcomes but lacks granularity to capture early clinical manifestations. SNOMED CT offers a richer representation of patient history through detailed encoding of health problems from signs and symptoms to diagnostics. Objective: To assess whether incorporating SNOMED CT medical history improves the prediction of complex hospital admissions compared to ICD-10-CM-based models alone. Methods: A retrospective study was conducted on 4,369 adult hospital episodes from Hospital Clinic de Barcelona. Complexity was defined as hospital stay >= 7 days, ICU admission or in-hospital mortality. Four supervised machine learning models (Random Forest, Logistic Regression, XGBoost, LinearSVC) were trained using pre-admission data with and without SNOMED CT variables. Performance was evaluated using AUC and F1-score with statistical comparison via the DeLong test. Results: Including SNOMED CT consistently improved model performance across all algorithms with modest but statistically significant increases in AUC (e.g., Random Forest: 0.8503 vs. 0.8666; Logistic Regression: 0.8353 vs. 0.8554; p < 0.05). The XGBoost model with SNOMED CT achieved the best performance (F1-score: 0.7428). Conclusions: SNOMED CT provides complementary predictive information beyond ICD-10-CM, enhancing model performance. However, its potential is limited by non-systematic recording, highlighting the need for standardized documentation to maximize its clinical utility.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.09.26369851",
+   "title": "Multimodal, At-home Sleep Monitoring in Children: Feasibility, Cross-modal Agreement, and Complementary Measures of Sleep and Rest-Activity Rhythms using Consumer Devices",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369851v1",
+   "authors": [
+    "Saka, A.",
+    "Attwood, M.",
+    "Clayton, J.",
+    "Rennie, J.",
+    "van den Bree, M. B. M.",
+    "Abdallah, Z.",
+    "Jones, M. W."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.09.26369851 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A pilot study of 26 children (of 30 enrolled) wearing a consumer Fitbit, a Muse-S EEG headband and keeping an electronic sleep diary over eight home nights, comparing feasibility and agreement among the three measures of sleep.",
+    "plain": "Researchers tested whether school-aged children could be monitored for sleep at home using a consumer activity tracker, a headband that records brain activity, and a sleep diary. The families could mostly do it, but only 97 of 165 headband nights (59%) gave usable data. The three methods agreed closely on when children fell asleep, but they disagreed more on when children woke and on how sleep stages were labelled.",
+    "why": "Consumer wearables are cheap and easy to use, so they may make large studies of children's sleep practical. The paper's main point is that devices with similar names (such as \"sleep stages\" or \"wake after sleep onset\") do not measure the same thing, and that studies should report how much usable data they actually get, not just how often the device was worn.",
+    "background": "- Actigraphy: estimating sleep from wrist movement sensors worn like a watch.\n- EEG (electroencephalography): recording the brain's electrical activity; here via a headband worn at night.\n- Sleep diary: a child's or parent's own record of bedtime and wake time.\n- Bland-Altman analysis: a method for showing how far two measurements differ from each other on average.\n- Epoch: a short fixed time slice (often 30 seconds) that each sleep stage is assigned to.\n- Wake after sleep onset: minutes awake between first falling asleep and final waking.\n- Rest-activity rhythm: the daily cycle of movement and rest, seen in activity data.\n- Pilot study: a small early study to test whether a method is workable before a larger one.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Study Objectives: Consumer devices designed for adults afford opportunities to study children's sleep. This pilot study evaluated the feasibility of concurrent home monitoring with consumer actigraphy, a wearable electroencephalography (EEG) headband and an electronic sleep diary in school-aged children, and agreement between them. Methods: Thirty children aged 7-13 years were enrolled in a seven-day (eight-night) home study using a Fitbit Inspire 3, a Muse-S EEG headband and an electronic diary. Feasibility was assessed from device wear, data yield and family feedback; agreement was assessed with Bland-Altman analyses, generalised estimating equations and epoch-level staging comparisons. Results: Twenty-six children completed the protocol. Only 97 of 165 Muse-S nights (59%) passed quality control. Headband and diary lights-off differed by 2.8 min (d = 0.08), and sleep-onset estimates differed by under 5 min across all three modalities (d [&le;] 0.10); Fitbit records no bedtime, and its sleep-period start reflects sleep onset. Sleep offset agreed least, largely because 21% of headband recordings stopped before the child woke; excluding these, headband and diary wake times differed by 3.9 min. Fitbit and Muse-S sleep stages agreed moderately ( = 0.40), and Fitbit scored 32 min more wake after sleep onset. No rest-activity measure was robustly associated with independently measured sleep. Conclusions: Concurrent home monitoring was feasible, but wearing the EEG headband did not guarantee usable data. Similarly named measures differed across devices and are not interchangeable, and a second device helped explain lost data. Studies should report usable-data yield alongside device wear.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.09.26370043",
    "title": "Simple linear models match automated machine learning and a tabular foundation model for detecting cognitive impairment from routine clinical data",
@@ -17,12 +74,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "On NHANES data (n=3,014 adults aged 60+), AutoML-Multiverse, the TabPFN tabular foundation model, 12 default classifiers and a stacked ensemble all reached similar balanced accuracy (about 0.76) for flagging cognitive impairment, with simple linear models chosen most often and sociodemographic variables dominating the predictions.",
-    "plain": "Researchers asked whether fancy automated machine-learning tools and a newer AI model beat simple statistical methods at spotting possible cognitive impairment (memory and thinking decline) using routine health survey data. They tested these methods on about 3,000 older U.S. adults over 100 repeated splits of the data. The simple linear models performed about as well as everything else, and the strongest signals were education, age, race and ethnicity, income relative to poverty level, and sex.",
-    "why": "It is a useful reality check on the assumption that more complex AI automatically improves clinical prediction, and it raises fairness concerns because the predictions lean heavily on social factors rather than cognition alone. The text reports only one dataset and one outcome measure, so its reach beyond this setting is uncertain.",
+    "ai": true,
     "background": "- Cognitive impairment: reduced memory or thinking ability; here defined by a score below 44 on the Digit Symbol Substitution Test, a timed symbol-matching task.\n- NHANES: a large, nationally representative U.S. health survey run by the government (2011-2014 cycle used here).\n- AutoML: software that automatically tries many machine-learning pipelines and picks the best one.\n- TabPFN: a pretrained AI model designed for spreadsheet-style (tabular) data, used without task-specific training.\n- Linear models (e.g., logistic regression, linear SVM): simple methods that weigh each input and add them up.\n- Balanced accuracy: the average of how well the model catches true cases and correctly clears non-cases; 0.5 is chance.\n- Resampled t-test: a significance test adjusted for repeated random splits of the data.\n- Shapley values (SHAP): a way of estimating how much each input contributed to a prediction.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "On NHANES data (n=3,014 adults aged 60+), AutoML-Multiverse, the TabPFN tabular foundation model, 12 default classifiers and a stacked ensemble all reached similar balanced accuracy (about 0.76) for flagging cognitive impairment, with simple linear models chosen most often and sociodemographic variables dominating the predictions.",
+    "plain": "Researchers asked whether fancy automated machine-learning tools and a newer AI model beat simple statistical methods at spotting possible cognitive impairment (memory and thinking decline) using routine health survey data. They tested these methods on about 3,000 older U.S. adults over 100 repeated splits of the data. The simple linear models performed about as well as everything else, and the strongest signals were education, age, race and ethnicity, income relative to poverty level, and sex.",
+    "why": "It is a useful reality check on the assumption that more complex AI automatically improves clinical prediction, and it raises fairness concerns because the predictions lean heavily on social factors rather than cognition alone. The text reports only one dataset and one outcome measure, so its reach beyond this setting is uncertain."
    },
    "abstract": "Background: Automated machine learning and tabular foundation models are increasingly used for clinical prediction, but it is unclear whether they improve on simple models for detecting cognitive impairment from routine clinical data. Methods: We studied 3,014 adults aged 60 years or older from the National Health and Nutrition Examination Survey (2011-2014). Cognitive impairment was defined as a Digit Symbol Substitution Test score below 44, and 41 demographic, socioeconomic, anthropometric and laboratory variables were used as predictors. We compared AutoML-Multiverse, which searches thousands of machine learning pipelines, the tabular foundation model TabPFN, 12 default classifiers and a stacked ensemble of default classifiers across 100 resampling runs with identical train/test splits. We also examined pipeline selection, error overlap and feature importance with Shapley additive explanations. Results: Balanced accuracy was practically identical for TabPFN (0.763), logistic regression (0.761), a linear support vector machine (0.760) and AutoML-Multiverse (0.759); none of these differences was significant with a corrected resampled t-test. AutoML-Multiverse selected a linear classifier in 94% of runs and never formed an ensemble of more than one model. AutoML-Multiverse, the linear support vector machine and TabPFN shared 72% of their errors and relied on the same main predictors: education, age, race and ethnicity, poverty-to-income ratio and sex. Conclusion: Simple linear models matched a tabular foundation model, and automated machine learning selected such models without an a priori choice of algorithm. The dominance of sociodemographic predictors suggests that the outcome reflects educational and social factors as well as cognition, with implications for fair screening.",
    "source": "medrxiv"
@@ -42,12 +99,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "A study measuring whether an AI tool for co-morbidities in Type II diabetes gives less accurate predictions for more socio-economically deprived patients, and whether data imputation (filling in missing values) worsens this gap.",
-    "plain": "This paper looks at an AI tool that helps doctors spot other health conditions in people with Type 2 diabetes. The researchers checked whether the tool made more mistakes for patients from poorer areas than for patients from wealthier ones. They found that the tool was less accurate for the most deprived group, and that filling in missing patient records made this unfairness larger.",
-    "why": "Unequal error rates in medical AI can quietly lead to worse care for already disadvantaged patients, so this is a concrete example of how a tool that looks good overall can still fail some groups. The text does not say how widely this pattern holds in other tools or settings.",
+    "ai": true,
     "background": "- Type II diabetes: a long-term condition where the body does not use insulin well; it often comes with other conditions (co-morbidities).\n- Machine learning model: a program that learns patterns from past patient records to make predictions.\n- False positive: the tool flags a condition that is not there. False negative: the tool misses a condition that is there.\n- Index of Multiple Deprivation (IMD): a UK measure of how deprived a local area is, based on income, employment, health, and similar factors.\n- Data imputation: estimating and filling in missing values in a dataset, rather than discarding incomplete records.\n- Training data vs. test data: the first is used to build the model, the second to check how it performs on new cases.\n- Algorithmic bias: systematically different performance for different groups of people.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A study measuring whether an AI tool for co-morbidities in Type II diabetes gives less accurate predictions for more socio-economically deprived patients, and whether data imputation (filling in missing values) worsens this gap.",
+    "plain": "This paper looks at an AI tool that helps doctors spot other health conditions in people with Type 2 diabetes. The researchers checked whether the tool made more mistakes for patients from poorer areas than for patients from wealthier ones. They found that the tool was less accurate for the most deprived group, and that filling in missing patient records made this unfairness larger.",
+    "why": "Unequal error rates in medical AI can quietly lead to worse care for already disadvantaged patients, so this is a concrete example of how a tool that looks good overall can still fail some groups. The text does not say how widely this pattern holds in other tools or settings."
    },
    "abstract": "ObjectiveTo determine whether an AI-based Type II diabetes (T2D) co-morbidity decision support tool exhibited bias for patients with different socio-economic backgrounds. Methods and AnalysisTraining and test data was extracted including information on the Index of Multiple Deprivation (IMD) for T2D patients. Test sets were divided across two groups of the most deprived and more affluent patients. Two different versions of the AI model were created, one used data imputation to compensate for missing data across a large data set, the second used a much smaller number of complete records. Tests were run for both models to measure the false positive (FP) and false negative (FN) rates across both patient groups. ResultsTests indicated that the most deprived patients had a higher proportion of FP and FN predictions i.e., worse performance for those patients. The bias appeared greater when using data imputation. ConclusionsA plausible AI model with good performance can hide different error rates across different deprivation groups, leading to less accurate diagnoses hence less positive outcomes for one group of patients. Transparency about the AIs uneven performance should be provided to clinicians and patients prior to deployment. Improvements in data collection, particularly for more deprived patients, could increase training data available, thus reducing the need for imputation and, hence, the risk of bias. Key MessageO_ST_ABSWhat is already known on this topicC_ST_ABSO_LIThe performance of Artificial Intelligence (AI) and Machine Learning (ML) systems is dependent on the quality of training data used for its development. Imbalanced data can lead to bias, meaning the AI has better performance for some demographics than others. C_LI What this study addsO_LIThe study demonstrated that the AI tool had a measurably poorer performance for patients with a background of higher deprivation in testing. The use of data imputation may inflate the rate of bias. C_LI How this study might affect research, practice or policyO_LIProvides a method for quantitative assessment of bias, supporting transparency about known risks and bias to inform clinicians, patients and decision makers. Data collection practice could be improved to reduce the problems of missing data. C_LI",
    "source": "medrxiv"

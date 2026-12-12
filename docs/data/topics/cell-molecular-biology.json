@@ -1,7 +1,78 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772813",
+   "title": "HMGB2 stabilizes RNA-DNA triplexes and facilitates triplex-dependent gene expression control",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772813v1",
+   "authors": [
+    "Bayer, M. E.",
+    "Braun, M.",
+    "Stoetzel, J.",
+    "Warwick, T.",
+    "Krueger, A. Y.",
+    "Guenther, S.",
+    "Schaubruch, K.",
+    "Oo, J. A.",
+    "Brandl, A.",
+    "Tirunagari, P.",
+    "Mineev, K.",
+    "Keller, L.-E.",
+    "Dumbovic, G.",
+    "Cabrera-Orefice, A.",
+    "Laengst, G.",
+    "Bierhoff, H.",
+    "Wirmer-Bartoschek, J.",
+    "Heermann, R.",
+    "Wittig, I.",
+    "Leisegang, M. S.",
+    "Schwalbe, H.",
+    "Brandes, R. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772813 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "HMGB2 binds and raises the melting temperature of the MEG3-TGFBR1 RNA-DNA triplex, and its depletion or loss of the HMG-box 2 domain changes triplex target gene expression in human endothelial cells.",
+    "plain": "Cells sometimes pair a strand of RNA with a double-stranded DNA helix to form a three-stranded structure, called a triplex, that can switch genes on or off. These triplexes fall apart at low temperatures outside the cell, so the authors asked whether cell proteins help hold them together. They screened for proteins that bind the triplex and focused on one, HMGB2, which stabilized the MEG3-TGFBR1 triplex and affected the expression of its target genes.</plain>\n<parameter name=\"why\">It suggests that proteins, not just RNA and DNA alone, may help determine whether these triplexes form and work inside cells, which could matter for how gene control is understood. The text reports binding and stability results in cultured cells and in vitro, but it does not show how general this is beyond the MEG3-TGFBR1 example.",
+    "why": "",
+    "background": "- DNA normally exists as a double helix; a triplex adds a third strand (here RNA) that binds in the major groove.\n- Melting temperature is the temperature at which a helix separates into single strands; a higher value means a more stable structure.\n- MEG3 is a long non-coding RNA; TGFBR1 and TGFB2 are genes involved in cell signaling.\n- HMGB2 is an abundant architectural protein that bends and organizes DNA; its HMG-box domains are the parts that bind DNA or nucleic acids.\n- Methods named in the text: EMSA and MST (binding assays), proximity ligation (detects nearby proteins), circular dichroism and thermal melting (structure and stability measurements).\n- Endothelial cells line blood vessels.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "RNA-DNA triplexes impact gene expression despite low melting temperatures ex vivo. We hypothesize that in cellular systems, proteins might facilitate triplex-dependent gene expression. By proteomic screening, genomic co-localization and affinity purification, numerous potential triplex-interacting proteins were identified in human endothelial cells. As a particularly strong interacting candidate, subsequent analyses focused on the high mobility group box 2 (HMGB2) protein. HMGB2 associated with the well-studied MEG3-TGFBR1 triplex. Biochemical (EMSA, MST, proximity ligation assays) and biophysical assays (CD and thermal melting) support direct binding. Importantly, HMGB2 increases the melting temperature of the MEG3-TGFBR1 RNA-DNA triplex from 43 to 47 degrees Celsius, suggesting a triplex stabilizing function. Importantly, depletion of HMGB2 had the same effect on target gene expression as depletion of the triplex forming RNA MEG3: It increased the expression of TGFBR1 and TGFB2 in human endothelial cells. Deletion of the HMG-box 2 domain of HMGB2 not only impaired triplex association but also blocked the effect on the expression of the triplex target genes. These findings identify HMGB2 as a triplex-stabilizing architectural factor pointing at a general function of proteins to affect triplex biology in vivo.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772397",
+   "title": "Translation Stress Tolerance Shapes Haematopoietic Stem Cell Clonal Fitness",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772397v1",
+   "authors": [
+    "Rubio-Lara, J. A.",
+    "Harimoto, H.",
+    "Haltalli, M. L.",
+    "Kucinski, I.",
+    "Beechey-Newman, O.",
+    "Kent, D. G.",
+    "Barile, M.",
+    "Wilson, N. K.",
+    "Gottgens, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772397 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "Single-cell transcriptomics and longitudinal clonal barcoding in matched split cultures of haematopoietic stem cells under chronic sublethal translation elongation stress identify a tolerant versus affected clonal dichotomy that is reported to be conserved in mouse and human and enriched in pre-leukaemic stem cells.",
+    "plain": "Blood-forming stem cells make all our blood, and each one's descendants form a \"clone.\" This study gave these cells a mild, non-lethal problem with protein-making (the step where the cell's machinery builds proteins from a genetic template is slowed). Although the population as a whole looked normal, tracking individual clones showed that some coped well while others changed how fast they matured.",
+    "why": "It suggests that how well a stem cell tolerates protein-making stress may influence which clones grow and persist, which could matter for ageing blood and early leukaemia. The text reports conservation in mouse and human and enrichment in pre-leukaemic cells, but how strong or general these links are cannot be judged from this abstract alone.",
+    "background": "- Haematopoietic stem cells (HSCs): rare cells in bone marrow that generate all blood cell types.\n- Clone: a family of cells descended from one original cell, often tagged with a unique DNA barcode so it can be tracked over time.\n- Transcriptomics: measuring which genes are active in cells; single-cell versions profile each cell separately.\n- Translation elongation: the stage of protein production where the building chain of amino acids is extended; slowing it is a form of cellular stress.\n- Differentiation: the process by which stem cells mature into specialised blood cell types.\n- Pre-leukaemic stem cells: stem cells carrying changes that may precede leukaemia but do not yet cause it.\n- Abstract only: the summary gives no detailed numbers or methods, so the specifics of the findings are not available here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Molecular heterogeneity within the haematopoietic stem cell (HSC) compartment is well-documented, yet how baseline transcriptomic states dictate clonal fitness under physiological stress remains obscure. Here, we couple single-cell transcriptomics with longitudinal clonal barcoding in a matched-pair split-culture system to trace clonal HSC trajectories under chronic, sublethal translation elongation stress. Although growth and differentiation remain largely unchanged at population level under translation stress, high-resolution clonal tracking reveals a striking divergence into Translation Stress Tolerant (TST) and Translation Stress Affected (TSA) clones, the latter exhibiting either accelerated or delayed differentiation compared to their matched control counterparts. Molecular profiling shows that this previously unrecognised TSA/TST dichotomy represents a lineage-transcendent axis of resilience that operates independently of classical stemness or dormancy signatures. We further demonstrate that this translation resilience program is evolutionarily conserved across mouse and human primary haematopoiesis, and that the TST state is enriched in pre-leukemic stem cells. Together, our findings identify tolerance of translation stress as a fundamental determinant of clonal behaviour, uncovering a molecular axis where physiological stress adaptation intersects with malignant transformation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.771965",
    "title": "Temporal adaptations of neural stem cells drive brain sparing during fetal growth restriction",
@@ -24,12 +95,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "In mouse-style maternal malnutrition and hypoxia models of fetal growth restriction, slowed embryonic neurogenesis preserves radial glial neural stem cells, and an Atf4-Ddr2 pathway in these cells is reported to underlie brain sparing and later catch-up neurogenesis.",
-    "plain": "Some babies grow more slowly in the womb, and their brains often still get priority for nutrients and oxygen over the rest of the body. This paper studies that protective shift, called brain sparing, using two experimental models of slowed fetal growth. The authors report that the brain's stem-like cells slow the pace at which they produce new neurons, which keeps more of them in reserve, and that a specific gene chain (Atf4 switching on Ddr2) helps them keep dividing.",
-    "why": "Fetal growth restriction affects about one in seven pregnancies, and the text describes brain sparing as a critical adaptive response whose mechanism was unclear. The findings may point to how the developing brain protects itself under stress, though the text does not say whether these results carry over to humans.",
+    "ai": true,
     "background": "- Fetal growth restriction: a fetus that grows smaller than expected in the womb.\n- Brain sparing: the body redirecting resources so the brain grows relatively well while other organs lag.\n- Neurogenesis: the production of new nerve cells during development.\n- Radial glia: stem-like cells in the developing brain that both divide to make new cells and guide newborn neurons.\n- Atf4: a protein that switches on genes in response to metabolic stress such as low nutrients or low oxygen.\n- Ddr2: a cell-surface receptor that the paper reports Atf4 turns on, needed for radial glia to keep proliferating.\n- Models: the study used animal experiments (maternal malnutrition and hypoxia), not human patients.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse-style maternal malnutrition and hypoxia models of fetal growth restriction, slowed embryonic neurogenesis preserves radial glial neural stem cells, and an Atf4-Ddr2 pathway in these cells is reported to underlie brain sparing and later catch-up neurogenesis.",
+    "plain": "Some babies grow more slowly in the womb, and their brains often still get priority for nutrients and oxygen over the rest of the body. This paper studies that protective shift, called brain sparing, using two experimental models of slowed fetal growth. The authors report that the brain's stem-like cells slow the pace at which they produce new neurons, which keeps more of them in reserve, and that a specific gene chain (Atf4 switching on Ddr2) helps them keep dividing.",
+    "why": "Fetal growth restriction affects about one in seven pregnancies, and the text describes brain sparing as a critical adaptive response whose mechanism was unclear. The findings may point to how the developing brain protects itself under stress, though the text does not say whether these results carry over to humans."
    },
    "abstract": "Fetal growth restriction affects one in seven pregnancies. It is often accompanied by brain sparing - a compensatory redistribution of growth that prioritizes the brain over peripheral organs. This is a critical adaptive response but its underlying mechanisms remain unclear. Here, we examine brain sparing in maternal malnutrition and hypoxia models of fetal growth restriction. In both models, we find that the embryonic tempo of neurogenesis is slowed. This strategy conserves proliferative neural stem cells (radial glia), enabling late-born progeny neurons and glia to catch up during subsequent development. Mechanistically, brain sparing requires induction of Activating Transcription Factor 4 (Atf4) in radial glia. In turn, Atf4 upregulates Discoidin Domain Receptor Tyrosine Kinase 2 (Ddr2), which is critical for sustaining radial glial proliferation and catch-up neurogenesis. These findings identify a molecular mechanism for brain sparing, revealing how neural stem cells temporally adapt to metabolic stress to safeguard the developing brain.",
    "source": "biorxiv"
@@ -52,12 +123,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "Structural study showing that the malaria parasite dynamin-related protein PfDyn2 assembles into large spiral filaments, with cryo-EM revealing oligomerization interfaces and cryo-ET showing a rung-offset spiral organization whose diameter matches target organelles, and that it is sufficient for membrane fission.",
-    "plain": "Cells use protein rings and spirals to pinch membranes apart, for example when a compartment splits in two. This paper looks at a protein from the malaria parasite, PfDyn2, and reports that it forms large spiral filaments capable of cutting membranes. The authors used electron microscopy imaging, including 3D images of whole structures inside the cell, to see how the spirals are built and how their width relates to the size of the organelle they act on.",
-    "why": "It explains how one family of membrane-splitting proteins can build spirals of different diameters to handle membranes of different sizes, which is a question of basic cell biology. The text does not establish any medical application, so any link to malaria treatment would be speculative.",
+    "ai": true,
     "background": "- Membrane fission: splitting one membrane into two, as when a vesicle buds off or an organelle divides.\n- Dynamin-related proteins (Drps): a family of proteins that wrap around membrane necks and constrict them, often by assembling into spirals.\n- Oligomerization: proteins linking together into larger repeating assemblies.\n- Cryo-electron microscopy (cryo-EM): imaging frozen samples with electrons to determine protein atomic structures.\n- Cryo-electron tomography (cryo-ET): building 3D images of structures inside frozen cells or samples from tilted 2D views.\n- Organelle: a membrane-bound compartment inside a cell, such as a mitochondrion or apicoplast.\n- Alpha-helices: spiral-shaped segments of protein chains; the paper reports they reposition as the filament diameter grows.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Structural study showing that the malaria parasite dynamin-related protein PfDyn2 assembles into large spiral filaments, with cryo-EM revealing oligomerization interfaces and cryo-ET showing a rung-offset spiral organization whose diameter matches target organelles, and that it is sufficient for membrane fission.",
+    "plain": "Cells use protein rings and spirals to pinch membranes apart, for example when a compartment splits in two. This paper looks at a protein from the malaria parasite, PfDyn2, and reports that it forms large spiral filaments capable of cutting membranes. The authors used electron microscopy imaging, including 3D images of whole structures inside the cell, to see how the spirals are built and how their width relates to the size of the organelle they act on.",
+    "why": "It explains how one family of membrane-splitting proteins can build spirals of different diameters to handle membranes of different sizes, which is a question of basic cell biology. The text does not establish any medical application, so any link to malaria treatment would be speculative."
    },
    "abstract": "Dynamin-related proteins (Drps) catalyze membrane fission in key processes including endocytosis and organelle division, acting at sites ranging from narrow necks of endocytic vesicles to large multi-membrane organelles. However, the structural principles governing how Drps assemble large-diameter filaments for organelle fission remain unknown. Here, we show the malaria parasite Drp, PfDyn2, forms large spiral filaments and is sufficient for fission. A cryo-electron microscopy structure identifies oligomerization interfaces, and comparative analysis suggests that repositioning of -helices is associated with increased diameter. Cryo-electron tomography reveals spiral filaments in a rung-offset organization with diameters comparable to target organelles, with implications for membrane constriction and fission. Together, these findings provide structural insight into how Drps assemble spiral filaments of distinct diameters for fission across membrane substrates of different scales.",
    "source": "biorxiv"

@@ -1,7 +1,63 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772496",
+   "title": "Long-read sequencing reveals recurrent and tissue-specific somatic variants in adult mouse tissues",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772496v1",
+   "authors": [
+    "Ansaloni, F.",
+    "Simi, A.",
+    "Antinucci, M.",
+    "Henzen, E.",
+    "Castillo, Y.",
+    "Vozzi, D.",
+    "Spirito, G.",
+    "Mangoni, D.",
+    "Persichetti, F.",
+    "Sanges, R.",
+    "Pandolfini, L.",
+    "Gustincich, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772496 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "Long-read whole-genome sequencing of brain (cortex, hippocampus) and kidney tissue from five adult C57BL/6N mice identifies two classes of somatic structural variants, including a set of recurrent variants enriched in simple repeats.",
+    "plain": "Every cell in the body can pick up small genetic changes after birth, so no two cells are quite genetically identical. This study looked for these changes in brain and kidney tissue from adult mice using long DNA reads, which can capture larger rearrangements that shorter reads often miss. The authors found over 120,000 candidate changes, split into those unique to each animal and tissue and those shared across tissues.",
+    "why": "It suggests that somatic variation is broader than single-letter DNA changes and that certain repeated DNA sequences may be prone to repeated changes. The text does not show whether these variants affect function, so their biological significance remains open.",
+    "background": "- Somatic variant: a genetic change that arises in body cells after conception and is not inherited by offspring.\n- Somatic mosaicism: the presence of cells with different genomes within one individual.\n- Long-read sequencing: DNA sequencing that reads long stretches at once, helpful for detecting large rearrangements and repeated regions.\n- Short-read sequencing: older, cheaper method reading short fragments; it can miss some large or repetitive changes.\n- Structural variant: a large DNA change such as a deletion, insertion, or rearrangement, as opposed to a single-letter substitution.\n- Simple repeats: short DNA sequences repeated many times in a row (e.g., CACACA...).\n- Gene ontology enrichment: a statistical check of whether genes in a list share particular functional labels, here neuronal functions.\n- Study scale: only five mice, so the findings are preliminary.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Somatic mosaicism in non-tumor cells has been suggested to play a major role in driving cellular diversity. Yet, most studies have focused on single-nucleotide variants and have relied on short-read sequencing technologies. As such, the landscape of somatic variation across tissues and individuals remains poorly characterized. Here, by using long-read whole-genome sequencing, we investigated somatic variants across neural (cortex and hippocampus) and non-neural (kidney) tissues from adult C57BL/6N mice. We identified a total of 124,049 candidate somatic variant loci across our cohort of five mice and found that these segregate into two major classes. The first class consisted of 82,641 tissue-specific variants that were largely private to individual animals and predominantly represented by break-end rearrangements. The second class consisted of 33,637 variants shared across all the analyzed tissues and mostly composed of 20-30 bp nano-deletions. Notably, 8,164 of these common somatic variants were detected recurrently in all mice and were enriched in simple repeat sequences, supporting the existence of genomic regions that are particularly prone to somatic variation. Genes associated with both tissue-specific and recurrent variants were enriched for neuronal gene ontology terms, irrespective of the tissue in which the variants were detected. These results reveal distinct patterns of somatic variation in adult mouse tissues and identify simple repeats as candidate hotspots of recurrent somatic variability.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772639",
+   "title": "Genomics of heifer pregnancy, days to conception, and days open in Red Angus heifers",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772639v1",
+   "authors": [
+    "Tuyishimire, E.",
+    "Rowan, T. N.",
+    "King, E.",
+    "Decker, J. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772639 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A genomic study of 18,039 Red Angus heifers estimating heritability, genetic correlations, genomic predictions and SNP/gene associations for three fertility traits (heifer pregnancy, days open, days to conception).",
+    "plain": "This paper looks at how well young beef cattle heifers (female cows that have not yet had a calf) get pregnant, and how much of that is inherited through their DNA. The researchers used records from about 18,000 Red Angus heifers to measure three simple fertility measures and scanned their genomes for DNA markers linked to them. They report that the traits are only weakly inherited, but that genetic selection based on them could still work to some degree.",
+    "why": "Fertility strongly affects how profitable a cattle operation is, and these traits have been hard to improve through breeding because records are scarce and the traits are weakly heritable. The reported gene candidates (such as BSCL2, ABCG2 and GRID2) may guide future work, but the text does not establish their causal roles, so their practical value is still uncertain.",
+    "background": "- Heritability: the share of variation in a trait across animals that is due to genes rather than environment; low values mean genes explain little, so progress by breeding is slow.\n- Genetic correlation: how strongly two traits share genetic influences; the sign shows whether they move in the same or opposite direction.\n- Genomic prediction: estimating an animal's breeding value from its DNA marker profile.\n- SNP (single nucleotide polymorphism): a single-letter variation in DNA used as a marker.\n- GWAS (genome-wide association study): scanning the genome for markers statistically linked to a trait.\n- FDR (false discovery rate): a statistical control on the expected share of false positives among reported hits.\n- Breeding value reliability/accuracy: how well a predicted genetic merit matches the true value.\n- Liability scale: a method for treating yes/no outcomes as an underlying continuous risk.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Although genetic predictions of reproductive traits have historically been lacking in beef industry, fertility traits significantly affect profitability of producers. Genetic predictions of fertility traits can be less accurate due to scarce records and the traits' low heritability. Some breed associations have become more conscientious about collecting reproductive data; however, quantitative measures rather than more difficult binary measures, are still needed. Heifer Pregnancy--the ability of a heifer to conceive by the end of the breeding season and remain pregnant; Days Open--days of breeding season a heifer remained open; and Days to Conception--the number of days it took to become pregnant, are easy to measure fertility traits with enough information to make genetic improvement of reproduction in the beef industry. The current study aims to find the genetic relationship among the three traits in 18,039 Red Angus heifers, to create genomic predictions, and to identify DNA markers tagging genes influencing these traits. Results: Heritability estimates were low ranging from 0.119 to 0.131, 0.10 to 0.102, and 0.0749 to 0.112 for Heifer Pregnancy, Days Open, and Days to Conception, respectively. Heifer Pregnancy and Days Open were strongly correlated (rg = - 0.61 and 0.85 from a linear model and a liability scale model, respectively). Days to Conception model resulted in higher model accuracy than other traits. However, Days Open provided the largest estimated breeding value reliabilities. The de-regressed estimated breeding value genome-wide association yielded 185 significant SNPs at the cutoff of 5% FDR for Heifer Pregnancy, while there were no significant SNPs for Days Open and Days to Conception. This study found 109 genes from de-regressed GWAS to be associated with heifer pregnancy in which some of those influence body mass index and hip growth, however BSCL2, ABCG2, and GRID2 genes likely have a direct influence on fertility. Conclusion: The present study confirms the low heritability status of fertility traits and shows the potential of genetic selection based on the obtained accuracies. The identified genes will pave the way for future studies of fertility traits.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.10.773003",
    "title": "Genome-wide CRISPR Screens Link β-glucocerebrosidase Regulators to the Genetic Architecture of Parkinson's Disease",
@@ -28,12 +84,12 @@
    "primary_category": "genomics",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "Parallel genome-wide CRISPR knockout screens in wild-type and GBA1 E326K cells identify regulators of β-glucocerebrosidase (GCase) activity, which are then linked to Parkinson's disease GWAS loci and to rare-variant burden in whole-genome sequencing cohorts.",
-    "plain": "Carrying a faulty copy of the GBA1 gene raises the risk of Parkinson's disease, but most carriers never get the disease, so other genetic factors must matter. This study searched the whole genome, gene by gene, for cellular factors that speed up or slow down the GBA1 enzyme (GCase) in normal cells and in cells carrying a disease-linked version of it. It then checked whether people with Parkinson's carry more or fewer rare harmful variants in the genes found.",
-    "why": "The work connects a known genetic risk factor for Parkinson's to the regulation of one enzyme, and suggests that genetic variation that boosts that enzyme's activity may protect against the disease. The text reports this as the first evidence of such a protective effect; its strength depends on the screen and cohort analyses, which a reader should check in the full paper.",
+    "ai": true,
     "background": "- Parkinson's disease (PD) is a progressive brain disorder involving loss of nerve cells that make dopamine.\n- GBA1 encodes the enzyme β-glucocerebrosidase (GCase), which works inside lysosomes, the cell's recycling compartments, to break down fats.\n- Heterozygous means a person carries one altered copy of a gene; GBA1 variants are the most common known genetic risk factor for PD.\n- Incomplete penetrance means a risk variant often does not lead to disease.\n- CRISPR knockout screens switch off genes one at a time across the genome to see which ones change a measured trait.\n- GWAS (genome-wide association studies) find common DNA variants linked to disease across populations.\n- Rare damaging variants are uncommon changes to genes that disrupt their function; \"burden\" compares how many such variants people with and without disease carry.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Parallel genome-wide CRISPR knockout screens in wild-type and GBA1 E326K cells identify regulators of β-glucocerebrosidase (GCase) activity, which are then linked to Parkinson's disease GWAS loci and to rare-variant burden in whole-genome sequencing cohorts.",
+    "plain": "Carrying a faulty copy of the GBA1 gene raises the risk of Parkinson's disease, but most carriers never get the disease, so other genetic factors must matter. This study searched the whole genome, gene by gene, for cellular factors that speed up or slow down the GBA1 enzyme (GCase) in normal cells and in cells carrying a disease-linked version of it. It then checked whether people with Parkinson's carry more or fewer rare harmful variants in the genes found.",
+    "why": "The work connects a known genetic risk factor for Parkinson's to the regulation of one enzyme, and suggests that genetic variation that boosts that enzyme's activity may protect against the disease. The text reports this as the first evidence of such a protective effect; its strength depends on the screen and cohort analyses, which a reader should check in the full paper."
    },
    "abstract": "Heterozygous GBA1 variants are the most common genetic risk factor for Parkinson's disease (PD), yet only a minority of GBA1 variant carriers develop disease. This incomplete penetrance suggests that additional factors, including genetic modifiers, ultimately determine individual disease risk. One contributing factor may be endolysosomal GCase activity itself, whose regulation remains poorly understood. To identify positive and negative regulators of GCase activity, we performed parallel genome-wide CRISPR knockout screens in wild type cells and cells expressing a PD-linked GBA1 variant (E326K) that has reduced GCase activity, revealing shared and divergent genetic modifiers, including some that rescue variant activity. Screen hits define regions enriched for PD GWAS heritability and nominate potential causal genes at PD loci. Across several whole-genome sequencing cohorts, PD cases exhibit evidence of increased burden of rare, damaging variants in GCase enhancer genes and decreased burden of these variants in E326K-specific suppressor genes. Taken together, our results implicate GCase activity in PD through both common and rare genetic drivers, providing the first evidence that genetic variation boosting GCase activity is protective against PD.",
    "source": "biorxiv"
@@ -50,12 +106,12 @@
    "primary_category": "genetics",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper shows that LD score regression, which estimates SNP heritability and genetic correlation from GWAS summary statistics, is biased when indirect genetic effects (e.g., from relatives' genotypes) contribute to trait variation, and proposes genomic structural equation modelling to obtain unbiased variance component estimates.",
-    "plain": "Researchers use a statistical tool called LD score regression to estimate how much of a trait's variation comes from genes, using only summary results from large genetic association studies. This paper argues that the tool assumes only a person's own genes matter, so it gives skewed answers when effects from relatives' genes also play a role. The authors say the bias can be predicted, and that a different modelling approach can correct it, including estimates of how much variation comes from direct versus indirect genetic effects.",
-    "why": "Many heritability estimates from GWAS summary data rely on this method, so a systematic bias would affect how much genetic contribution is reported for traits. The text does not say how large the bias is in practice or which published results are affected, so the practical impact is unclear from this abstract alone.",
+    "ai": true,
     "background": "- GWAS (genome-wide association study): scans many people's DNA to find genetic variants linked to a trait.\n- SNP heritability: the share of trait variation explained by common single-letter DNA differences (SNPs) across the genome.\n- Linkage disequilibrium (LD): nearby genetic variants tend to be inherited together; LD score measures how many others a variant is correlated with.\n- Genetic correlation: how much two traits share genetic influences.\n- Direct vs indirect genetic effects: direct effects are from an individual's own alleles; indirect effects come via relatives' genotypes (for example, parental genes shaping a child's environment), often arising in cryptic relatedness.\n- Structural equation modelling: a framework for fitting networks of relationships between latent variables; genomic SEM applies it to genetic data.\n- Summary statistics: aggregated per-variant results, not individual-level data.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that LD score regression, which estimates SNP heritability and genetic correlation from GWAS summary statistics, is biased when indirect genetic effects (e.g., from relatives' genotypes) contribute to trait variation, and proposes genomic structural equation modelling to obtain unbiased variance component estimates.",
+    "plain": "Researchers use a statistical tool called LD score regression to estimate how much of a trait's variation comes from genes, using only summary results from large genetic association studies. This paper argues that the tool assumes only a person's own genes matter, so it gives skewed answers when effects from relatives' genes also play a role. The authors say the bias can be predicted, and that a different modelling approach can correct it, including estimates of how much variation comes from direct versus indirect genetic effects.",
+    "why": "Many heritability estimates from GWAS summary data rely on this method, so a systematic bias would affect how much genetic contribution is reported for traits. The text does not say how large the bias is in practice or which published results are affected, so the practical impact is unclear from this abstract alone."
    },
    "abstract": "Linkage disequilibrium (LD) score regression is a method to estimate SNP heritability and genetic correlation between traits using summary results genome-wide association study (GWAS) data. However, the LD score estimator was derived under the assumption that only direct genetic effects contribute to heritable trait variation. In this manuscript we show that LD score estimators are biased by predictable amounts in the presence of indirect genetic effects. We demonstrate how genomic structural equation modelling can be used to obtain unbiased estimates of the variance components and their standard errors even in the presence of cryptic relatedness. The corollary is that unbiased estimates of the proportion of trait variance due to direct and indirect genetics effects and their covariances can be obtained from marginal summary results GWAS data.",
    "source": "biorxiv"

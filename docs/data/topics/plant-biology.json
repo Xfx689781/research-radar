@@ -1,7 +1,58 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.769399",
+   "title": "Geometric control of cell division patterns during early embryogenesis in Marchantia polymorpha",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.769399v1",
+   "authors": [
+    "Wang, Y.",
+    "Osada, A.",
+    "Kimata, Y.",
+    "Kamamoto, N.",
+    "Matsushita, K.",
+    "Fujimoto, K.",
+    "Ueda, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.769399 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "In early Marchantia polymorpha embryos, division planes follow a minimum-area geometric rule to varying degrees, with the zygote's and second division's behaviour and the inward-pointed cell case producing inner and outer cells, contrasting with Arabidopsis inner-outer divisions.",
+    "plain": "Plant cells divide by splitting in two along a line, and where that line falls shapes the body plan. This study filmed and rebuilt in 3D the earliest embryos of a liverwort, a simple land plant without seeds, to see how each cell chose where to split. The authors found the embryo does not follow one fixed rule: it leans on a \"cut the smallest area\" rule more or less strongly depending on the stage and the cell's shape.",
+    "why": "It tests whether the division rule worked out in flowering-plant (Arabidopsis) embryos is shared across land plants, and the text suggests it is not fully shared. The text does not establish wider implications beyond this comparison.",
+    "background": "- Plant cells are walled in, so their division plane is set in place and fixes the layout of tissues.\n- Apical-basal axis: the axis running from the growing tip to the base of the embryo.\n- Inner-outer axis: the split between cells that end up inside the embryo and those on the surface.\n- Centroid: the geometric centre of a cell.\n- Minimum-area plane: the shortest possible cut through a cell, the model used to predict division planes.\n- Two-photon imaging: a deep-tissue microscopy method used to film living embryos in 3D.\n- Liverwort (Marchantia polymorpha): a non-seed land plant, used as a comparison with seed plants like Arabidopsis.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Division-plane determination is fundamental to plant development. In embryos of the seed plant Arabidopsis thaliana, after the apical-basal axis is established, division planes follow the geometric rule, dividing along the minimum-area plane through the mother-cell centroid, and deviations from this rule form the inner-outer axis; whether this strategy is shared among diverse land plants remains unclear. We used two-photon imaging and three-dimensional reconstruction of early embryos of the liverwort Marchantia polymorpha, a non-seed plant, to quantify division-plane orientation from the first zygotic division to inner-outer layer formation, and compared actual division planes with minimum-area planes predicted by a minimum plane model based on the shape and centroid of each mother cell. The zygote divided weakly following the geometric rule and roughly set the apical-basal axis, whereas the second division followed it more strongly. Cells that consequently had an inwardly pointed shape divided along a minimum-area plane passing not through the centroid but inward of it, producing inner and outer cells. By contrast, inner-outer divisions in Arabidopsis deviate from both criteria. Marchantia embryos achieve apical-basal and inner-outer axis formation through a distinct strategy of changing the degree of geometric-rule constraint according to developmental stage and mother-cell shape.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.772056",
+   "title": "Quantitative proteomic investigation of field pea (Pisum sativum) responses to Humalite application in the field",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772056v1",
+   "authors": [
+    "Grubb, L. E.",
+    "Guerrero-Zurita, F.",
+    "Gorim, L. Y.",
+    "Uhrig, R. G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.772056 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A two-site field study using label-free BoxCarDIA proteomics finds that Humalite, a low-metal humic acid soil amendment, reprograms the leaf proteome of field pea in a site-dependent way without changing yield, seed weight or nodule number.",
+    "plain": "Farmers and researchers often add humic-rich materials to soil to help crops grow better, but it is unclear what these materials do inside plants grown in real fields. This study tested five application rates of a humic product called Humalite on field peas at two sites with different soils and rainfall. The team measured crop yield and growth, and also counted the proteins in the leaves, which are the molecules that carry out the plant's work.",
+    "why": "The yield and growth results were flat, yet the leaf proteins shifted substantially, which suggests that plant-level measurements alone can miss real biological effects. The authors also link the changes to abscisic acid (a plant stress hormone) and drought signaling, which they compare with an earlier wheat field study; that connection is suggestive rather than settled.",
+    "background": "- Humic substances: carbon-rich compounds from decayed organic matter, used as soil conditioners or \"biostimulants.\"\n- Biostimulant: a material that aims to boost plant health or nutrient use rather than acting as a fertilizer itself.\n- Proteomics: measuring the many proteins in a tissue sample; here, about 7,300 proteins were quantified in leaves.\n- Label-free quantification: estimating protein amounts from instrument signals without chemical tags.\n- Field pea (Pisum sativum): a legume that fixes nitrogen with root nodules, so nodule number is a measure of that partnership.\n- Abscisic acid (ABA): a plant hormone involved in stress responses such as drought.\n- Site-dependent: the effect differed between the two field locations, so results do not transfer neatly from one site to another.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Humic substances are increasingly being used as biostimulants to improve crop productivity and nutrient use efficiency, yet the molecular responses underpinning the effects they elicit in field-grown crops, especially leguminous crops, remains poorly resolved from a field perspective. Humalite is a naturally oxidized, humic acid-rich substance low in heavy metals. Under controlled conditions it has been shown to enhance the growth and yield of several crops, but its molecular effects on field-grown pulse crops remains unresolved. Here, we combine agronomic measurements with label-free BoxCarDIA quantitative proteomics to examine field pea (Pisum sativum) responses to five Humalite application rates ranging from 0 - 800 kg ha-1 across two field sites differing in soil properties and growing-season precipitation. Although yield, seed weight and nodule number differed between sites, Humalite was found to have no significant effect on these growth traits at either site. However, Humalite was found to have a substantial effect on the leaf proteome, where a total of 2,081 and 2,154 of the 7,327 quantified proteins significantly changed at each site, respectively. Proteome changes were largely balanced at the site experiencing more precipitation, with Humalite inducing more growth- and development-related processes, whereas at the drier site there was an overall trend of proteome down-regulation, with up-regulated processes having more to do with stress response priming. Additionally, we uncover a general role for Humalite in ABA- and drought-response signaling when comparing data acquired here to that previously acquired as part of a wheat field study. Overall, our findings suggest that Humalite reprograms the pea proteome in a site-dependent manner without a measurable difference in yield, underscoring the importance of evaluating soil amendments using different crops and under field conditions.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.08.772170",
    "title": "Genotype-dependent differential chromatin accessibility and gene expression under salinity stress in chickpea",
@@ -14,12 +65,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "ATAC-seq mapping of open chromatin, combined with gene expression and activating histone marks, compares salt-sensitive and salt-tolerant chickpea genotypes under control and salinity conditions.",
-    "plain": "Salt in soil harms crops, and some varieties of the same plant cope with it better than others. This study compared a salt-sensitive and a salt-tolerant chickpea variety, looking at which parts of their DNA are \"open\" (easy for the cell's machinery to read) with and without salt stress. The authors linked those open regions to which genes were switched on, and found a few candidate genes tied to root growth, transport, cell wall changes and detoxification.",
-    "why": "Chickpea is an important food crop, and salinity is one of the main limits on its yield, so knowing why some varieties tolerate salt better could inform breeding. The text names candidate genes but does not show that they cause tolerance, so these are leads rather than established mechanisms.",
+    "ai": true,
     "background": "- Chromatin: DNA wrapped around proteins; how tightly it is packed affects whether genes can be read.\n- Chromatin accessibility: how open a region is; ATAC-seq is a sequencing method that maps open regions genome-wide.\n- Histone marks: chemical tags on the proteins DNA wraps around; \"activating\" marks are generally linked to active genes.\n- Gene expression: how much a gene's RNA is produced, used here to see which genes respond to salt.\n- Genotype: the specific genetic variety of a plant; comparing genotypes shows which differences matter.\n- Abiotic stress: non-living stress such as salt, drought or heat.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "ATAC-seq mapping of open chromatin, combined with gene expression and activating histone marks, compares salt-sensitive and salt-tolerant chickpea genotypes under control and salinity conditions.",
+    "plain": "Salt in soil harms crops, and some varieties of the same plant cope with it better than others. This study compared a salt-sensitive and a salt-tolerant chickpea variety, looking at which parts of their DNA are \"open\" (easy for the cell's machinery to read) with and without salt stress. The authors linked those open regions to which genes were switched on, and found a few candidate genes tied to root growth, transport, cell wall changes and detoxification.",
+    "why": "Chickpea is an important food crop, and salinity is one of the main limits on its yield, so knowing why some varieties tolerate salt better could inform breeding. The text names candidate genes but does not show that they cause tolerance, so these are leads rather than established mechanisms."
    },
    "abstract": "Upon exposure to abiotic stresses plants induce stress responses which in turn confers tolerance and better chances of survival. Within the same species, these responses can vary among different genotypes making them either susceptible or resilient to the stress conditions. Chickpea is one of the major crop plant whose growth and yield is impacted by various biotic or abiotic stresses with salinity being one of the major contributors. In this study, we selected salt-sensitive and salt-tolerant genotypes to understand the molecular mechanisms underlying salinity stress responses and the difference between the two genotypes that might contribute towards the differential response to salinity stress. We performed ATAC-seq to identify genome-wide accessible regions in both genotypes under control as well as salt-stressed conditions followed by integration with gene expression data to observe the role of regulatory elements in gene expression. We have also associated activating histone marks to investigate their association with accessible chromatin regions in the two genotypes under control and salt-stress conditions. The analyses identified few candidate genes associated with root growth, transporter activity, cell wall remodelling and detoxification processes that highlight the genotype-dependent stress responses in chickpea.",
    "source": "biorxiv"
@@ -37,12 +88,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "In two cotton species grown at two temperatures and two water levels, high growth temperature raised the thermal optimum of photosynthesis and increased Rubisco carboxylation capacity per unit of Rubisco without adding Rubisco, while low water altered the temperature response of Vcmax and shifted RCA isoform expression in Upland cotton only.",
-    "plain": "Heat and drought often arrive together, and this study asks how cotton plants adjust their leaf chemistry to keep making sugar from sunlight when it is hot. The researchers grew two cotton species (Pima and Upland) under warm and hot conditions and with well-watered or dry soil, then measured how fast their leaves photosynthesize at different temperatures. Plants grown hot kept photosynthesis at a steady level by making their existing main carbon-fixing enzyme work harder, rather than by making more of it.",
-    "why": "Photosynthesis is a major limit on crop yield under heat and drought, so understanding how plants acclimate at the enzyme level is useful for crop breeding. The text reports that the acclimation depends on the enzyme's efficiency rather than its amount, and that the two species differed in how they regulated the RCA helper protein under water limitation. Whether these findings hold in field crops or other species is not addressed in the text.",
+    "ai": true,
     "background": "- Photosynthesis: the process by which plants turn light, water and carbon dioxide into sugar.\n- Rubisco: the main enzyme that captures carbon dioxide in photosynthesis; it is often the most abundant protein in leaves.\n- Vcmax and Jmax: measures of how fast Rubisco can fix carbon and how fast the light-driven electron transport can supply energy, both standardized to 25 °C.\n- Thermal optimum: the temperature at which a process runs fastest; thermal acclimation is the shift of this optimum after growing at a different temperature.\n- Rubisco activase (RCA): a helper protein that keeps Rubisco active; the text names two isoforms, RCA-alpha and RCA-beta.\n- Field capacity: the amount of water soil holds after drainage; 40% means drier soil than 80%.\n- Pima and Upland: two cultivated cotton species (Gossypium barbadense and G. hirsutum).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In two cotton species grown at two temperatures and two water levels, high growth temperature raised the thermal optimum of photosynthesis and increased Rubisco carboxylation capacity per unit of Rubisco without adding Rubisco, while low water altered the temperature response of Vcmax and shifted RCA isoform expression in Upland cotton only.",
+    "plain": "Heat and drought often arrive together, and this study asks how cotton plants adjust their leaf chemistry to keep making sugar from sunlight when it is hot. The researchers grew two cotton species (Pima and Upland) under warm and hot conditions and with well-watered or dry soil, then measured how fast their leaves photosynthesize at different temperatures. Plants grown hot kept photosynthesis at a steady level by making their existing main carbon-fixing enzyme work harder, rather than by making more of it.",
+    "why": "Photosynthesis is a major limit on crop yield under heat and drought, so understanding how plants acclimate at the enzyme level is useful for crop breeding. The text reports that the acclimation depends on the enzyme's efficiency rather than its amount, and that the two species differed in how they regulated the RCA helper protein under water limitation. Whether these findings hold in field crops or other species is not addressed in the text."
    },
    "abstract": "High temperature and low water availability frequently co-occur, yet how they jointly shape the biochemical basis of photosynthetic thermal acclimation is poorly studied. We grew Pima (Gossypium barbadense) and Upland (G. hirsutum) cotton at two growth temperatures (32/24 and 40/32 {degrees}C, day/night) and two water levels (80% and 40% field capacity), and measured temperature responses of light-saturated photosynthesis (Asat), maximum Rubisco carboxylation (Vcmax) and electron transport (Jmax) rates, together with Rubisco content and Rubisco activase (RCA) isoform expression. High growth temperature raised the thermal optimum of Asat by 1.3 {degrees}C and maintained Asat at growth temperature. Vcmax25 and Jmax25 increased by 49% and 40% without any change in Rubisco content, so apparent carboxylation capacity per unit Rubisco increased, while RCA- expression decreased 2.7-fold. Low water availability did not reduce Vcmax25 or Jmax25, but it constrained the upward shift in the thermal optimum of Vcmax and reduced Rubisco content only in plants grown at low temperature. Under low water availability, Upland shifted RCA expression from RCA- towards RCA-{beta}, whereas Pima did not. Thermal acclimation in cotton therefore relies on greater carboxylation capacity per unit Rubisco rather than greater Rubisco investment, with species-specific RCA regulation under water limitation.",
    "source": "biorxiv"

@@ -1,6 +1,6 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
   {
    "uid": "arxiv:2612.15810",
@@ -15,12 +15,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper builds a new enumerative invariant on complex algebraic surfaces from nonabelian Seiberg-Witten equations and a (-2)-shifted symplectic structure, using a C* action to reduce instanton invariants to Hilbert scheme integrals.",
-    "plain": "This work is about counting special geometric objects on surfaces, the kind of counting that mathematicians use to build invariants (numbers that describe a surface's shape). The authors use equations borrowed from physics, the nonabelian Seiberg-Witten equations, to set up a new counting framework. They report that it reduces these counts to integrals over Hilbert schemes (spaces that parametrise collections of points), and that it recovers and extends several known results.",
-    "why": "The text claims a simpler proof of Mochizuki's formula, two generalisations, and links to Donaldson and Seiberg-Witten invariants, which are central to the study of four-dimensional spaces. It also proposes that the invariants give a mathematical definition of a physics partition function for a supersymmetric gauge theory with matter, a connection whose strength the abstract does not establish.",
+    "ai": true,
     "background": "- Algebraic surfaces: two-dimensional complex geometric spaces.\n- Moduli space: a space whose points are classified families of geometric objects, here sheaves (generalised bundles).\n- Invariants (Donaldson, Seiberg-Witten, Vafa-Witten): numbers attached to a surface that are unchanged under deformation, used to distinguish surfaces.\n- Seiberg-Witten equations: equations from physics whose solutions give invariants of four-dimensional spaces.\n- Shifted symplectic structure: an advanced derived-geometry notion generalising the symplectic form that makes moduli spaces behave like objects with a built-in duality.\n- C* action: a rescaling symmetry of a space whose fixed points simplify calculations (localisation).\n- Partition function: a quantity from physics encoding the total contribution of all configurations of a theory.\n- Hilbert scheme: a space parametrising subschemes (finite point configurations) of a given space.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds a new enumerative invariant on complex algebraic surfaces from nonabelian Seiberg-Witten equations and a (-2)-shifted symplectic structure, using a C* action to reduce instanton invariants to Hilbert scheme integrals.",
+    "plain": "This work is about counting special geometric objects on surfaces, the kind of counting that mathematicians use to build invariants (numbers that describe a surface's shape). The authors use equations borrowed from physics, the nonabelian Seiberg-Witten equations, to set up a new counting framework. They report that it reduces these counts to integrals over Hilbert schemes (spaces that parametrise collections of points), and that it recovers and extends several known results.",
+    "why": "The text claims a simpler proof of Mochizuki's formula, two generalisations, and links to Donaldson and Seiberg-Witten invariants, which are central to the study of four-dimensional spaces. It also proposes that the invariants give a mathematical definition of a physics partition function for a supersymmetric gauge theory with matter, a connection whose strength the abstract does not establish."
    },
    "abstract": "We define a new enumerative sheaf theory on algebraic surfaces using nonabelian Seiberg-Witten equations and $(-2)$-shifted symplectic structures. The compact moduli space admits a $\\mathbb C^*$ action with two fixed loci: the instanton locus (the moduli space of stable sheaves) and the monopole locus parametrising lower rank objects. This ultimately reduces all instanton invariants to known integrals over Hilbert schemes. It gives a much simpler proof of Mochizuki's formula and proves two generalisations. It has applications to the universality of Segre invariants, the equivalence of Donaldson and Seiberg-Witten invariants, and it extends known Vafa-Witten calculations. We argue the invariants provide a mathematical definition of the partition function of topologically twisted $\\mathcal N=2$ supersymmetric Yang-Mills theory with gauge group $SU(r)$ and a hypermultiplet in the fundamental representation (SQCD), formulated on an algebraic surface.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper completely solves the attainment problem for 3×3 matrices by using a new \"cuspic\" representation of class-three Kippenhahn curves to give geometric conditions for which convex-type planar sets arise as numerical ranges, and constructs explicit attaining matrices.",
-    "plain": "The paper asks which closed, bounded regions of the complex plane can be produced as the \"numerical range\" of a small grid of numbers (a 3 by 3 matrix). A numerical range is the set of values you get by taking a matrix, averaging it against a unit vector in a specific way, and recording the complex results. The authors claim a full answer for 3 by 3 matrices, using a new way of describing the boundary curves involved.",
-    "why": "Numerical ranges link matrix theory, operator theory and quantum mechanics, so a complete answer for the 3 by 3 case is a clean, concrete result. The text does not say how far the method extends to larger matrices, so its wider reach is uncertain.",
+    "ai": true,
     "background": "- Matrix: a rectangular array of numbers that represents a linear map.\n- Complex plane: the plane of numbers a + bi, with a real and b imaginary part.\n- Numerical range: the set of complex numbers <x, Ax> over unit vectors x, for a matrix A; it is always convex (a single filled, bounded shape).\n- Kippenhahn curve: an algebraic curve (defined by a polynomial equation) that bounds the numerical range of a matrix.\n- Algebraic curve and \"class\": a curve given by a polynomial; its class is the number of tangent lines through a generic point, a measure of its complexity here.\n- Attainment problem: deciding which shapes can be realized exactly as numerical ranges.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper completely solves the attainment problem for 3×3 matrices by using a new \"cuspic\" representation of class-three Kippenhahn curves to give geometric conditions for which convex-type planar sets arise as numerical ranges, and constructs explicit attaining matrices.",
+    "plain": "The paper asks which closed, bounded regions of the complex plane can be produced as the \"numerical range\" of a small grid of numbers (a 3 by 3 matrix). A numerical range is the set of values you get by taking a matrix, averaging it against a unit vector in a specific way, and recording the complex results. The authors claim a full answer for 3 by 3 matrices, using a new way of describing the boundary curves involved.",
+    "why": "Numerical ranges link matrix theory, operator theory and quantum mechanics, so a complete answer for the 3 by 3 case is a clean, concrete result. The text does not say how far the method extends to larger matrices, so its wider reach is uncertain."
    },
    "abstract": "The attainment problem asks which closed and bounded subsets of the complex plane can be realized as numerical ranges of finite matrices. In this paper, we provide a complete solution to this problem for $3\\times3$ matrices. Our approach is based on the study of algebraic curves of class three arising as Kippenhahn curves. We introduce a new representation of these curves, called the cuspic representation, which allows us to formulate necessary and sufficient conditions for attainability in simple geometric terms. Moreover, we explicitly construct a matrix attaining any admissible curve and provide a geometric characterization of the flat portions of its numerical range.",
    "source": "arxiv"

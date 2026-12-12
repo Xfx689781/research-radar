@@ -1,7 +1,74 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772666",
+   "title": "A glycation-sensitive DJ-1-CYB5B axis drives steatotic liver disease",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772666v1",
+   "authors": [
+    "Kumari, R.",
+    "Ciobu, N.",
+    "Nishikawa, K.",
+    "Nawer, F.",
+    "Senthil Kumar, J.",
+    "Guttula, P.",
+    "Agrawal, K.",
+    "M. Phoebe, A.",
+    "Sarrar, R.",
+    "Chapel, V.",
+    "Rodriguez-Silva, M.",
+    "Pardo Andres, M.",
+    "Xiao, Y.",
+    "Ogidigo, J.",
+    "Meng, Z.",
+    "Galligan, J. J.",
+    "David, Y.",
+    "Gartia, M. R.",
+    "Sanghvi, V. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772666 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "In mice, loss of the protein DJ-1, which normally clears the reactive sugar-derived molecule methylglyoxal, protects against diet-induced fatty liver by destabilizing a small set of glycated lipid-handling proteins, most notably CYB5B, which is needed for the MASLD-linked enzyme mARC1.",
+    "plain": "Fatty liver disease is common in people with obesity, and this study looks at a counterintuitive result: mice without a protein called DJ-1, which normally helps remove a harmful sugar byproduct called methylglyoxal, gained less weight and developed less liver fat, scarring and liver cancer on a high-fat Western diet. The authors trace this to a few liver proteins that are damaged by the sugar byproduct and then become unstable, especially one called CYB5B. They also report that a drug-like compound that binds DJ-1 reduced CYB5B and fat build-up in liver cells.",
+    "why": "The work challenges the expectation that blocking a sugar-detoxifying protein would worsen metabolic disease, and it points to a possible drug target for a liver enzyme pathway (mARC1) that genetics links to fatty liver but that has been hard to drug. Whether this translates to people is not shown by the text, which is limited to mice and cell experiments.",
+    "background": "- Methylglyoxal is a reactive byproduct of sugar metabolism; it can stick to proteins (glycation) and alter their function.\n- DJ-1 is a protein that helps defend cells against this kind of damage.\n- MASLD (metabolic dysfunction-associated steatotic liver disease) is fatty liver disease not caused by alcohol; it is linked to obesity and can progress to scarring and cancer.\n- Heme-binding proteins such as CYB5B carry an iron-containing group and pass electrons to partner enzymes; mARC1 is one such enzyme that depends on CYB5B.\n- Mouse and cell-culture work cannot by itself show the same effect in humans.\n- A \"covalent\" inhibitor forms a permanent chemical bond with its target protein.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Methylglyoxal (MGO) drives non-enzymatic protein glycation, accumulates in obesity, and worsens metabolic disease - predicting that impairing MGO detoxification should aggravate it further. We find the opposite for DJ-1, which guards against MGO adduction: its loss protects mice from Western diet-induced obesity, hepatic steatosis, fibrosis, and steatosis-driven hepatocarcinogenesis. Protection is hepatocyte-autonomous and reflects destabilization of a small set of MGO client proteins rather than global glycative stress. These clients are enriched for lipid uptake and storage, and germline Dj-1 loss reduces intestinal lipid assimilation while its hepatic loss selectively depletes triglycerides - predominantly mono- and polyunsaturated long-chain species. Foremost, however, is CYB5B, the obligate electron donor for the MASLD determinant mARC1: MGO adducts R28 and R35 within its heme-binding region, driving cross-linking at the expense of the functional monomer and impairing mARC1 activity. Glycation-resistant CYB5B restores lipid accumulation in DJ-1-deficient hepatocytes, whereas a glycation-mimetic mutant does not, and hepatic Cyb5b silencing phenocopies Dj-1 loss. A covalent DJ-1 inhibitor depletes CYB5B and blocks hepatocyte triglyceride accumulation, offering druggable access to the genetically validated but intractable mARC1 axis.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772674",
+   "title": "ODD-CHAIN FATTY ACIDS IN THE CYSTIC FIBROSIS SPUTUM METABOLOME CORRELATE WITH BETTER LUNG FUNCTION INDEPENDENTLY OF CFTR MODULATORS",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772674v1",
+   "authors": [
+    "Agrella, V.",
+    "Karunarathne, H.",
+    "Brave, K. M.",
+    "McClelland, M.",
+    "Tirouvanziam, R.",
+    "Chandler, J. D.",
+    "Conrad, D.",
+    "Quinn, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772674 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "Untargeted metabolomics and biochemical assays of 88 cystic fibrosis sputum samples (64 people, with and without elexacaftor-tezacaftor-ivacaftor treatment) link odd-chain fatty acid-containing phospholipids to better lung function, and isotope tracing suggests these lipids are remodeled rather than newly synthesized.",
+    "plain": "Cystic fibrosis causes thick, sticky mucus in the airways that traps germs and makes breathing harder. This study analyzed the chemical makeup of coughed-up mucus (sputum) from people with the disease, both those taking a modern triple-drug treatment and those not taking it. The researchers found that higher levels of certain amino acids went with poorer lung function, while a group of fats with an unusual chain structure, called odd-chain fatty acids, went with better lung function.",
+    "why": "The sputum profile tracked lung function much more strongly than whether people were on the newer treatment, which is a useful pointer for monitoring. The odd-chain fatty acid link is intriguing, but the text shows only an association; it does not show that these fats help the lungs, and the authors themselves call for further study.",
+    "background": "- Cystic fibrosis is an inherited disease caused by faulty CFTR protein, which leads to thick mucus in the lungs.\n- Elexacaftor-tezacaftor-ivacaftor (ETI) is a modern drug combination that partly corrects the CFTR protein.\n- Sputum is mucus coughed up from the lungs; it can be analyzed chemically.\n- Metabolomics is a method that measures many small molecules (metabolites) at once; \"untargeted\" means it scans broadly without looking for specific named molecules.\n- Amino acids are the building blocks of proteins; fatty acids are chains of carbon that form fats.\n- Odd-chain fatty acids have an odd number of carbon atoms, unlike most fats in the body; they are linked to diet and some bacteria.\n- Phospholipids are fat molecules that form cell membranes.\n- Stable isotope tracing uses a heavier, non-radioactive form of carbon (13C) added to glucose to track where carbon atoms end up in molecules.\n- Association does not prove cause: a correlation with lung function does not show that a molecule helps or harms the lungs.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Cystic fibrosis (CF) causes buildup of thick airway mucus that promotes chronic microbial infection. Sputum biochemical composition remains poorly characterized, particularly in the era of highly effective CFTR modulator therapies. Here, we combined biochemical assays and untargeted metabolomics to characterize CF sputum composition and its associations with lung function and CFTR modulators. We analyzed 88 sputum samples from 64 individuals receiving elexacaftor-tezacaftor-ivacaftor (ETI; n=51 samples) or not receiving ETI (n=37 samples). Sputum protein and amino acid concentrations negatively correlated with lung function, whereas DNA content showed no association. The overall biochemical measurements showed little effect of ETI treatment status and machine learning identified ETI-related pharmaceuticals and unannotated features being the strongest discriminators. In contrast, sputum metabolomic profiles were strongly associated with lung function. Poorer lung function was associated with elevated amino acid concentrations, whereas better lung function was associated with phospholipids containing odd-chain fatty acids (OCFAs), commonly linked to dietary and microbial sources. To investigate their potential origins, we examined OCFA-containing lipids in human neutrophils, blood plasma, and diverse airway bacteria, detecting these lipids across all three. Stable isotope tracing with 13C-labeled glucose demonstrated incorporation into OCFA-containing lipids, but without clear evidence of labelling in the fatty acids, consistent with lipid remodeling rather than de novo OCFA synthesis. Together, these findings demonstrate that sputum biochemical composition is strongly associated with lung function, largely independent of ETI treatment status, and highlight a potentially important relationship between OCFAs and lung health that warrants further investigation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.771854",
    "title": "PIP3-mediated relief of autoinhibition licenses PDK1 autoactivation",
@@ -17,12 +84,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "This paper proposes a structural model in which the PH domain of PDK1 autoinhibits its kinase domain, and shows that PIP3 lipid binding relieves this inhibition via the PH-kinase linker, enabling dimerization, membrane engagement and autophosphorylation.",
-    "plain": "Cells use a signaling enzyme called PDK1 to pass messages that control growth and division, yet how PDK1 itself is switched on has been debated. The authors propose that PDK1 is normally folded so that one of its parts blocks its active site, and that a fat-like signaling molecule (PIP3) on the cell membrane releases this block. They report that single point mutations can disrupt the blocking contact, and that the active form binds membranes and switches itself on only when PIP3 is present.",
-    "why": "PDK1 is a central hub in the PI3K growth-signaling pathway, which is often altered in cancer, so a clearer picture of its switch could inform drug design. The text suggests the work may support more selective allosteric inhibitors, but this is a stated aim rather than a demonstrated result.",
+    "ai": true,
     "background": "- PDK1 is a protein kinase: an enzyme that adds phosphate groups to other proteins, switching them on or off.\n- PI3K pathway: a chain of signals inside cells that controls growth, survival and division; PIP3 is a lipid messenger produced in this pathway.\n- Autoinhibition: a protein blocking its own active site through a part of its own structure until a signal removes the block.\n- PH domain: a protein module that often binds lipids such as PIP3, anchoring proteins to membranes.\n- Autophosphorylation: a kinase adding phosphate to itself, a common step in activation.\n- Dimerization: two copies of a protein pairing up; the linker is the flexible segment joining the PH and kinase domains.\n- Nanodiscs: small lipid-bilayer disks used to study membrane proteins in a test tube.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper proposes a structural model in which the PH domain of PDK1 autoinhibits its kinase domain, and shows that PIP3 lipid binding relieves this inhibition via the PH-kinase linker, enabling dimerization, membrane engagement and autophosphorylation.",
+    "plain": "Cells use a signaling enzyme called PDK1 to pass messages that control growth and division, yet how PDK1 itself is switched on has been debated. The authors propose that PDK1 is normally folded so that one of its parts blocks its active site, and that a fat-like signaling molecule (PIP3) on the cell membrane releases this block. They report that single point mutations can disrupt the blocking contact, and that the active form binds membranes and switches itself on only when PIP3 is present.",
+    "why": "PDK1 is a central hub in the PI3K growth-signaling pathway, which is often altered in cancer, so a clearer picture of its switch could inform drug design. The text suggests the work may support more selective allosteric inhibitors, but this is a stated aim rather than a demonstrated result."
    },
    "abstract": "3-phosphoinositide-dependent kinase 1 (PDK1) is a key signal transducer in the PI3K pathway, which regulates cellular growth and proliferation. Despite its designation as a master kinase that regulates several downstream effector kinases, it remains controversial how PDK1 activity itself is regulated. In this study, we elucidate how phosphatidylinositol-3,4,5-trisphosphate (PIP3) drives kinase activation by relieving PDK1 autoinhibition. We present a structural model of the autoinhibited conformation in which the Pleckstrin homology (PH) domain inhibits the kinase domain and demonstrate that single point mutations are sufficient to disrupt the inhibitory interface. We establish a direct mechanistic link between relief of autoinhibition and activation of PDK1 via dual, but mutually exclusive roles of the PH-kinase interdomain linker. Relief of autoinhibition liberates the linker from its autoinhibitory conformation, thereby promoting dimerization and activation of PDK1. We demonstrate that the autoinhibited conformation is sterically incompatible with membrane engagement, establishing a direct link between PIP3 binding and PDK1 activation. In vitro reconstitution of PDK1 activation on lipid nanodiscs demonstrates that autophosphorylation is strictly dependent on PIP3. In cells, we show that autoinhibited PDK1 is primarily cytoplasmic, while a constitutively active point mutant is localized to the plasma membrane. Our findings establish a mechanistic framework for the activation of PDK1 by PIP3 and provide a structural foundation for the development of more specific allosteric inhibitors with both chemical biology and therapeutic potential.",
    "source": "biorxiv"
@@ -63,12 +130,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "Cryo-EM structures of apo, turnover and transition-state complexes (2.2–2.8 Å) plus kinetics and thermal stability show that four disease-linked variants at R324 and R341 of human glutamine synthetase raise substrate K_M through local, state-specific disorder rather than global destabilization.",
-    "plain": "Some inherited mutations in glutamine synthetase, an enzyme that helps the body make glutamine and clear ammonia, cause severe and often fatal disease. This study examined four such mutations and found that the enzyme still works at nearly normal speed once it is running, but it binds one of its target molecules less tightly. The damage appears to be confined to specific flexible parts of the enzyme that act at particular steps of its reaction, not to the whole protein falling apart.",
-    "why": "It offers a concrete, structure-based explanation for why a disease-linked enzyme loses function in a substrate-specific way, which may matter for understanding these disorders. The text does not describe treatments, so any link to therapy is speculative.",
+    "ai": true,
     "background": "- Enzymes are protein catalysts; K_M measures how tightly an enzyme grabs its substrate (higher means weaker binding), and k_cat measures how fast it converts substrate once bound.\n- Glutamine synthetase builds glutamine from glutamate and ammonia, and forms a ring-shaped decamer (ten subunits).\n- Cryo-electron microscopy (cryo-EM) freezes molecules and images them to reconstruct their 3D shape at near-atomic detail.\n- Transition state: the brief, high-energy intermediate step of a reaction.\n- Differential scanning fluorimetry measures how heat affects protein stability.\n- Pathogenic variants: gene changes (here, single amino acid substitutions) that cause disease.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Cryo-EM structures of apo, turnover and transition-state complexes (2.2–2.8 Å) plus kinetics and thermal stability show that four disease-linked variants at R324 and R341 of human glutamine synthetase raise substrate K_M through local, state-specific disorder rather than global destabilization.",
+    "plain": "Some inherited mutations in glutamine synthetase, an enzyme that helps the body make glutamine and clear ammonia, cause severe and often fatal disease. This study examined four such mutations and found that the enzyme still works at nearly normal speed once it is running, but it binds one of its target molecules less tightly. The damage appears to be confined to specific flexible parts of the enzyme that act at particular steps of its reaction, not to the whole protein falling apart.",
+    "why": "It offers a concrete, structure-based explanation for why a disease-linked enzyme loses function in a substrate-specific way, which may matter for understanding these disorders. The text does not describe treatments, so any link to therapy is speculative."
    },
    "abstract": "Disease-associated variants of essential enzymes diminish, but do not eliminate, activity, making them natural probes of how sequence shapes the conformational landscape that governs catalysis. Human glutamine synthetase (GS), the sole enzyme of de novo glutamine synthesis and a major route of ammonia detoxification, carries pathogenic variants that cause severe, often fatal, disease. Here, we combined steady-state kinetics, differential scanning fluorimetry, and matched cryo-electron microscopy (cryo-EM) structures of apo, turnover, and transition-state complexes between 2.2 - 2.8 [A] resolution to define how four variants at R324 and R341 impair GS. All variants assembled into decameric complexes with kcat values within 3.3-fold of wild-type and displayed only modest changes in thermal stability;yet, each mutation raised the KM for a specific substrate by up to 36-fold. The R341C variant led to disorder in Helix8, the substrate-gating E-flap, and adjacent regions, which form the glutamate binding site, in the apo and turnover states, but, adopted a wild-type-like transition state, accounting for its 28-fold increase in KM,Glu with unimpaired kcat. R324C instead largely preserved wild-type-like apo ground state but induced heterogeneity in the {beta}-grasp loop covering the ammonia binding site specifically in the transition state, consistent with its 36-fold increase in KM,NH4+. Additionally, R324C partially dissociated the decamer into constituent pentamers. These results show that these pathogenic GS variants act through local, state-specific structural disorder rather than global destabilization, and they illustrate how matched, multi-state cryo-EM datasets can resolve the local conformational changes that underlie disease in large enzymes.",
    "source": "biorxiv"

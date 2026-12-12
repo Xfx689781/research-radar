@@ -1,7 +1,66 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.09.772408",
+   "title": "MOLA and bl-toolkit: an integrated human-in-the-loop system for efficient labelling of multimodal animal bio-logging data",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772408v1",
+   "authors": [
+    "Otsuka, R.",
+    "Kuroiwa, T.",
+    "Katayama, K.",
+    "Katsu, N.",
+    "Yamada, K.",
+    "Okubo, M.",
+    "Yamamoto, T.",
+    "Yoda, K.",
+    "Maekawa, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.09.772408 v1",
+   "primary_category": "animal behavior and cognition",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "MOLA and bl-toolkit are an open-source labelling interface and backend for annotating synchronised video, sensor and GPS bio-logger recordings, with iterative human-in-the-loop support for prediction, rare-behaviour retrieval and label quality checks.",
+    "plain": "Scientists who track animals with small sensors often need someone to watch video and mark what the animal is doing at each moment, which is slow. This paper presents a software tool that lines up video, sensor readings and GPS on one timeline, and uses the labels already made to suggest labels for new footage. The authors tested the suggestion features on a Japanese macaque dataset using simulated sessions, and report that they helped for some behaviours but not all.</plain>\n<parameter name=\"why\">Good labelled data is the main bottleneck for training machine learning models that classify animal behaviour from sensor data, so tools that cut annotation time could matter for movement and behavioural ecology. The evidence so far comes from retrospective simulations on one primate dataset, and the text reports gains for only some behaviours, so the practical benefit in wider use is still unclear.</plain>\n<parameter name=\"background\">- Bio-logger: a small sensor attached to an animal that records motion, position or other signals.\n- Supervised machine learning: a model learns to predict categories (here, behaviours) from examples that people have labelled.\n- Labelling/annotation: marking time segments of a recording with the behaviour being shown.\n- Human-in-the-loop: the software repeatedly suggests results, a person checks them, and the corrected labels feed the next round.\n- Macro-F1: an accuracy score that averages performance across behaviour classes, so rare behaviours count as much as common ones.\n- Retrospective simulation: testing the tool on already-labelled data by replaying how labels would have accumulated, rather than in a live study.</arguments>\n<parameter name=\"difficulty\">intermediate",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Classifying animal behaviour from bio-logger data using supervised machine learning is increasingly common in movement and behavioural ecology, but its performance depends critically on the availability of high-quality labelled data. Manual annotation of synchronised video and sensor data is time-consuming, and rare but ecologically important behaviours may be poorly represented. Efficient production of reliable behavioural labels therefore remains a major bottleneck. We present MOLA (Multimodal Observation and Labelling Application) and bl-toolkit, an open-source system for annotating multimodal bio-logging data. MOLA provides a labeller-centred interface in which video, sensor data, behavioural labels, and GPS are synchronised on a shared timeline, with support for multiple cameras. It also supports efficient and flexible label editing and navigation of long recordings, reducing friction during extended annotation sessions. Example datasets from streaked shearwaters and a Hokkaido sika deer showcase MOLA's multimodal and multi-camera annotation capabilities. A key feature of the system is an iterative human-in-the-loop (HITL) workflow in which bl-toolkit acts as the computational backend and accumulated labels are repeatedly used to support subsequent annotation. Within this HITL workflow, three complementary annotation-support functions use existing labels to support the labeller. Prediction assist trains a behaviour classifier from the accumulated labels and returns its predictions that can be viewed, copied, or edited during subsequent annotation. Candidate retrieval uses labelled examples of a target behaviour to rank similar unlabelled segments, helping locate rare behaviours. Consistency alerts use patterns learned from the labelled data to prioritise potentially inconsistent labels for review. We evaluated these functions using retrospective simulations on a Japanese macaque dataset. Prediction assist achieved high accuracy for several common or easy behaviours even with a small initial set of labels. As additional labels accumulated, macro-F1 increased, indicating improved prediction for at least some rarer or more difficult behaviours. Candidate retrieval successfully prioritised several rare behaviours, while consistency alerts recovered many deliberately introduced label errors under favourable conditions. These results show how accumulated labels can be iteratively reused to support prediction, targeted retrieval, and quality control as annotation progresses, providing a practical framework for constructing high-quality behavioural datasets from complex bio-logging data.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.07.771920",
+   "title": "Sex-linked variability in mouse decision-making",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771920v1",
+   "authors": [
+    "Laurie, V.-J.",
+    "Magen, N.",
+    "Shaker, S.",
+    "Chen, C. S.",
+    "Glewwe, N.",
+    "Porod, M.",
+    "Paulson, A.",
+    "Herman, A. B.",
+    "Grissom, N.",
+    "Ebitz, R. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.07.771920 v1",
+   "primary_category": "animal behavior and cognition",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A large repeated-measures study of 104 mice (52 female) performing an uncertain sequential decision task, analysing how male and female behaviour varies within animals, across sessions, and during learning using manifold-based geometry.",
+    "plain": "Researchers asked whether male and female mice differ not just in their average decision-making but in how much their behaviour varies. They trained 104 mice on the same uncertain multi-step choice task many times and used a geometric method to map the patterns of variation. They report that males were more variable than females on all the axes they measured, which they suggest means female decision-making is more tightly constrained and more resistant to disruption.",
+    "why": "Most sex-difference studies compare averages, and the authors argue that this focus may explain why prior results have been mixed. Whether variability itself differs by sex could matter for understanding sex biases in behaviour and mental health, though the text alone does not show how far these findings generalise beyond this task and these mice.",
+    "background": "- Mice are common stand-ins for studying the brain and behaviour.\n- \"Sequential decision-making\" means making a series of choices where each one affects later options, often with uncertain outcomes.\n- \"Variability\" here means how much an animal's behaviour fluctuates: between animals, across sessions, and over time or learning.\n- \"Manifold-based analysis\" is a method that represents many behavioural measurements as points in a lower-dimensional shape (a manifold), so that differences in its geometry can be compared.\n- \"State\" variability is short-term fluctuation, \"trait\" is stable differences between individuals, and \"learning\" variability concerns how animals change over training.\n- The field is ecology and evolution, but the study is a neuroscience and behaviour study of lab mice.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Sex differences in decision-making could help explain broader sex differences in behaviour and/or biases in mental health conditions. Most sex differences research focuses on differences in kind or of degree, looking for first-order differences between the average male and female mouse. However, there are many reasons to suspect that sex could also shape variability, leading to differences in variability between animals, within animals between sessions or over time, or in how animals respond to a changing environment. To understand how decision-making variability differs between male and female mice, we collected and analyzed a large dataset of 104 animals (52 female) who repeatedly performed the same uncertain sequential-decision-making task. We used manifold-based analyses to characterize the geometry of state, trait, and learning variability within and between the sexes. Male mice were more variable across all axes. Together, these results suggest a model in which decision-making is more tightly constrained and robust to perturbation in females than in males, perhaps explaining the mixed results seen in prior studies that focused only on mean differences.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.08.772266",
    "title": "Contingency, parallelism, and polygenic adaptation underlie insecticide resistance in laboratory Drosophila populations",
@@ -18,12 +77,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "Experimental evolution in replicate Drosophila population pairs under insecticide or control conditions, tracked by whole-genome sequencing and expression, to test how population history shapes polygenic adaptation.",
-    "plain": "Researchers wanted to know whether fruit fly populations that start from the same place but split apart and diverge will adapt to the same poison in the same genetic ways. They kept 12 pairs of large fly populations under either insecticide pressure or no pressure for 60 generations, and sequenced their genomes at intermediate points. They found that most adaptation came from partial selective sweeps (where a beneficial version of a gene rises in frequency but does not take over completely), that many of these depended on each population's history, and that several related detoxification genes showed changed activity.",
-    "why": "The work speaks to a central question in evolution: how much a population's past determines its future adaptive path, even when the selective pressure is the same. The text does not say how far the findings extend beyond these laboratory flies, so its wider relevance to pest resistance in the field is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Experimental evolution: populations are kept in the lab under a chosen pressure and watched over many generations.\n- Selective sweep: a beneficial genetic variant spreads through a population, pulling nearby DNA along with it. A partial sweep means it has not yet reached fixation.\n- Polygenic adaptation: a trait changes through many genes, each with a small effect, rather than one gene.\n- Historical contingency: outcomes depend on the particular sequence of past events, not only on the current conditions.\n- Parallel evolution: independent populations arrive at the same genetic changes.\n- Paralogous genes: genes that arose by duplication within the same genome and may share related functions, such as detoxification.\n- Standing variation: genetic differences already present in a population before selection begins.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Experimental evolution in replicate Drosophila population pairs under insecticide or control conditions, tracked by whole-genome sequencing and expression, to test how population history shapes polygenic adaptation.",
+    "plain": "Researchers wanted to know whether fruit fly populations that start from the same place but split apart and diverge will adapt to the same poison in the same genetic ways. They kept 12 pairs of large fly populations under either insecticide pressure or no pressure for 60 generations, and sequenced their genomes at intermediate points. They found that most adaptation came from partial selective sweeps (where a beneficial version of a gene rises in frequency but does not take over completely), that many of these depended on each population's history, and that several related detoxification genes showed changed activity.",
+    "why": "The work speaks to a central question in evolution: how much a population's past determines its future adaptive path, even when the selective pressure is the same. The text does not say how far the findings extend beyond these laboratory flies, so its wider relevance to pest resistance in the field is unclear from this abstract alone."
    },
    "abstract": "Adaptive evolution fundamentally depends on the genetic architecture of the trait under selection and the genetic variation available within a population. Accordingly, our understanding of the genetic basis of adaptation now spans a wide spectrum, from selective sweeps at a few independent loci to coordinated polygenic shifts across many. How this process unfolds across recently diverged populations is complicated by their unique demographic histories that form the genetic landscape from which evolution proceeds. Here, we use experimental evolution of increasingly divergent replicate populations of Drosophila to characterize the role of historical contingency in polygenic adaptation. Twelve pairs of large experimental populations, which shared a defined history of population splitting, were exposed to either control or insecticide selection and whole-genome sequenced at intermediate time points over 60 generations of evolution. We show that partial selective sweeps were the dominant mode of evolution and were contingent on a population's history, though many additional sweeps were parallel across diverged populations. Additionally, associated changes in gene expression implicated several paralogous detoxification genes in the evolution of insecticide resistance. Our results highlight how functional redundancy among genes and differences in standing variation create opportunity for historical contingency. This work more broadly contributes to our understanding of the genetic response to directional selection across closely related, but divergent populations and the factors that contribute to differences in their adaptive outcome.",
    "source": "biorxiv"
@@ -40,12 +99,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper introduces SASQUATCH, a method that uses a branch-dependent correlated breakage neutral model of gene order evolution, fit to microsynteny block sizes, to flag gene blocks that may be constrained in therian (placental and marsupial) mammal genomes, using human and possum comparisons.",
-    "plain": "Genes sit in an order along chromosomes, and over millions of years that order gets shuffled by rearrangements. This paper asks which stretches of genes have been kept in order more than chance alone would predict, which would suggest natural selection is preserving them. The authors built a statistical model of how gene order should change if it were not under selection, then looked for blocks in human and possum genomes that deviate from it.",
-    "why": "The authors report that most gene order change in mammals looks neutral, while a set of candidate blocks may be under purifying selection, which would point to parts of the ancestral mammal genome worth studying. The text also says the constrained blocks have shorter gaps between genes, more conserved genes, and more co-expression, but it does not show how strong these links are or how the candidates were validated, so the significance remains to be judged.",
+    "ai": true,
     "background": "- Synteny: genes that lie in the same order on chromosomes in two species.\n- Microsynteny block: a short run of such conserved-order genes.\n- Gene order evolution: changes in gene arrangement caused by chromosome breaks and rearrangements.\n- Neutral model: a baseline prediction of change assuming natural selection plays no role.\n- Purifying selection: natural selection that removes changes harmful to function, keeping a feature conserved.\n- Therian mammals: placental and marsupial mammals (possum is a marsupial, human a placental).\n- Gene co-expression: genes switched on together in similar tissues or conditions.\n- Phylogenetics: reconstructing evolutionary relationships among species.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces SASQUATCH, a method that uses a branch-dependent correlated breakage neutral model of gene order evolution, fit to microsynteny block sizes, to flag gene blocks that may be constrained in therian (placental and marsupial) mammal genomes, using human and possum comparisons.",
+    "plain": "Genes sit in an order along chromosomes, and over millions of years that order gets shuffled by rearrangements. This paper asks which stretches of genes have been kept in order more than chance alone would predict, which would suggest natural selection is preserving them. The authors built a statistical model of how gene order should change if it were not under selection, then looked for blocks in human and possum genomes that deviate from it.",
+    "why": "The authors report that most gene order change in mammals looks neutral, while a set of candidate blocks may be under purifying selection, which would point to parts of the ancestral mammal genome worth studying. The text also says the constrained blocks have shorter gaps between genes, more conserved genes, and more co-expression, but it does not show how strong these links are or how the candidates were validated, so the significance remains to be judged."
    },
    "abstract": "We present a method, called SASQUATCH, which detects potential evolutionary constraints on gene order from comparative analyses of genomes. SASQUATCH relies on an analytical neutral model of gene order evolution, the branch-dependent correlated breakage model (CBM), which we develop here, fit to microsynteny block size distributions. SASQUATCH then detects deviations from the expected behavior under the neutral CBM to identify evolutionary constraints on gene order. Among microsynteny blocks between human and possum, we identify candidate blocks of genes that may be under evolutionary constraint throughout all therian mammals. As compared with unconstrained gene blocks, constrained gene blocks have shorter inter-gene distances, a higher degree of gene conservation, and a higher degree of gene co-expression. Our results are consistent with previous reports that gene order evolution in mammals is mostly neutral, while predicting regions of the ancestral mammalian genome that may be under purifying selection for their gene order. The branch-dependent CBM and SASQUATCH provide powerful tools to study many other aspects of genome evolution and gene-order based phylogenetics.",
    "source": "biorxiv"

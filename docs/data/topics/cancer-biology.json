@@ -1,7 +1,86 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.03.771174",
+   "title": "Tahoe Signatures: a validated gene-set resource for interpreting perturbation transcriptomics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771174v1",
+   "authors": [
+    "Sababi, A. M.",
+    "Thomas, N.",
+    "Chegini, A.",
+    "Zhang, J.",
+    "Gandhi, S.",
+    "Goodarzi, H.",
+    "Alidoust, N.",
+    "Yu, J.",
+    "Merico, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.03.771174 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "The paper releases Tahoe Signatures, a compact set of 37 curated gene-sets (drawn from MSigDB and other published sources) for interpreting transcriptomic responses to perturbations in cancer cell lines, with 34 of the 37 processes reported as having a validated readout.",
+    "plain": "Researchers often describe what a cell is doing by checking which groups of genes become more or less active, using pre-made lists called gene-sets. The authors found, while analysing large drug and perturbation datasets, that some widely used lists from the MSigDB database do not always behave as expected. They publish a smaller selection of 37 gene-sets that they say were checked against data and do better than randomly chosen lists.",
+    "why": "Gene-set lists shape how many biologists and increasingly AI tools read drug-response experiments, so a validated, compact list could make those interpretations more reliable. The text does not show how widely the set will be adopted or how it performs beyond the authors' own tests, so its practical impact is still uncertain.",
+    "background": "- Gene expression (transcriptomics): measuring how strongly each gene is switched on in a cell sample.\n- Gene-set: a named list of genes thought to work together, such as a pathway or biological process.\n- MSigDB: a widely used public library of gene-sets, including 50 \"hallmark\" and 189 \"oncogenic signature\" sets.\n- Perturbation experiment: testing what happens to cells after a drug or genetic change.\n- Cell line: a population of cancer cells grown in the lab as a model.\n- Validation here means the authors checked that each set gives a measurable, meaningful signal; the text does not detail the exact criteria.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "We present Tahoe Signatures, a compact panel of 37 gene-sets for interpreting cell-autonomous cancer processes. In cancer cell lines, 34 of the 37 tested processes had a validated readout. Gene-sets capturing various aspects of gene function and perturbation response are commonly used for genomics data analysis by biologists and, increasingly, AI agents. MSigDB is a popular and authoritative source. It includes a highly curated set of 50 hallmarks and 189 oncogenic signature gene-sets. While analyzing large-scale perturbation atlases, including non-public proprietary data, we discovered that MSigDB hallmark and oncogenic signatures do not always behave in the expected way. We are publishing Tahoe Signatures as a validated selection of MSigDB and other published gene-sets. We demonstrate that these gene-sets are better than randomly sampled ones, and capture more information than mere proliferation modulation. They constitute a compact and biologically grounded set of features to interpret transcriptomic drug response or other perturbation experiments relevant to oncology. The selected gene-sets and their validation evidence are listed in the supplementary tables.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.06.767341",
+   "title": "Targeting Aging-Associated GDF-15 Enhances Antitumor Immunity in Pancreatic Cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.767341v1",
+   "authors": [
+    "Kartalia, E.",
+    "Young, S. E.",
+    "DeBetta, J. D.",
+    "Okulate, I.",
+    "Barrett, B.",
+    "Gross, N. E.",
+    "Hernandez, A. G.",
+    "Sun, Y.",
+    "Lee, J. W.",
+    "Bendinelli, K. J.",
+    "Leatherman, J. M.",
+    "Charmsaz, S.",
+    "He, E. Y.",
+    "Li, K.",
+    "Armstrong, T. D.",
+    "Suresh Babu, J.",
+    "Maru, S. Y.",
+    "Medina-Echeverz, J.",
+    "Zimmerman, J. W.",
+    "Huff, A. L.",
+    "Yarchoan, M.",
+    "Fane, M. E.",
+    "Chhabra, Y.",
+    "Christenson, E. S.",
+    "Kagohara, L.",
+    "Ho, W. J.",
+    "Weeraratna, A. T.",
+    "Jaffee, E. M.",
+    "Zaidi, N.",
+    "Zabransky, D. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.06.767341 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "In mouse models, human datasets, and patient samples, the study links aging and the cytokine GDF-15 to weaker antitumor immunity in pancreatic cancer, and reports that blocking GDF-15 slowed tumors most in aged hosts, especially when combined with a mutant KRAS vaccine and checkpoint inhibitors.",
+    "plain": "Pancreatic cancer mostly strikes older people, but it is not well understood how aging changes the immune system's ability to fight it. This study looked at a signaling protein called GDF-15, which rises with age, and found that aging and GDF-15 were both tied to weaker immune attacks on tumors. In mice, blocking GDF-15 slowed tumor growth more in older animals, and adding this block to a cancer vaccine and immune checkpoint drugs further reduced tumor burden in aged mice.",
+    "why": "Pancreatic cancer responds poorly to immunotherapy, and most patients are older, so a way to remove an age-linked brake on the immune system could matter. The text does not establish clinical benefit: the patient evidence is limited to an association between higher baseline GDF-15, older age, and shorter survival in vaccine-treated patients, and the main efficacy data come from mice.</ref>\n<parameter name=\"background\">- Pancreatic ductal adenocarcinoma (PDAC): the most common form of pancreatic cancer, usually diagnosed in older adults.\n- Antitumor immunity: the immune system's ability to recognize and attack tumor cells, largely through T-cells (a type of white blood cell); CD8+ T-cells are the cytotoxic, killer subtype.\n- GDF-15: a secreted signaling protein (a cytokine) that rises with age and stress and can dampen immune responses.\n- Mutant KRAS vaccine: a vaccine that trains the immune system against a cancer-specific mutated form of the KRAS gene, which drives many pancreatic cancers.\n- Immune checkpoint inhibitors: drugs that release natural immune brakes so T-cells can keep attacking tumors.\n- Neutralization/blockade: using an antibody or similar agent to block a protein's activity.\n- Preclinical vs clinical: mouse experiments versus studies in human patients; mouse results do not guarantee human effects.",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Pancreatic ductal adenocarcinoma (PDAC) predominantly affects older adults, yet how aging shapes antitumor immunity in PDAC remains unclear. GDF-15 emerged as a therapeutic target linked to age-associated suppression of antitumor immunity. Across mouse models, human datasets, and clinical samples, aging and GDF-15 were linked to impaired antitumor immunity. GDF-15 neutralization preferentially suppressed tumor growth in aged hosts, with efficacy dependent on host-derived GDF-15 and the presence of T-cells. Improved tumor control was accompanied by enrichment of antigen-receptor and cytokine-response programs without consistent increases in intratumoral CD8+ T-cell abundance, suggesting enhanced responsiveness beyond T-cell recruitment alone. Among patients receiving vaccine-based immunotherapy, higher baseline GDF-15 was associated with older age and shorter overall survival. Adding GDF-15 blockade to the combination of mutant KRAS vaccination and dual checkpoint inhibition further reduced tumor burden in aged mice. These findings support targeting age-associated immune constraints alongside antigen-specific stimulation to enhance PDAC immunotherapy.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.772100",
    "title": "CD40 agonism and epigenetic reprogramming enhance immunotherapy response in high-risk neuroblastoma",
@@ -37,12 +116,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "In mouse models of high-risk neuroblastoma, adding CD40 agonism and two epigenetic drugs (guadecitabine and entinostat) to anti-GD2 immunotherapy improved tumor control and survival, with single-cell and imaging data describing tumor, stromal, and immune remodeling.",
-    "plain": "Neuroblastoma is a childhood cancer that is hard to treat, and some tumors hide from the immune system. This study tested whether a immune-stimulating drug (a CD40 agonist) plus two drugs that reset how genes are switched on and off could help the immune system attack these tumors alongside an existing antibody treatment. In mice, the combination improved tumor control and survival, and the tumors showed more immune-visible markers and a shifted surrounding environment.</plain>\n<parameter name=\"why\">Neuroblastoma survival remains poor even with anti-GD2 antibody therapy, so ways to make tumors more visible to the immune system are of clinical interest. The work is preclinical, so it is unclear whether these results will carry over to children; the text does not report human trial data.",
-    "why": "",
+    "ai": true,
     "background": "- Neuroblastoma: a cancer of immature nerve cells that mainly affects young children; high-risk cases often return despite treatment.\n- Immunotherapy: treatments that harness the body's immune system; anti-GD2 is an antibody that targets a sugar molecule on neuroblastoma cells.\n- CD40 agonist: a drug that activates immune cells (such as antigen-presenting cells) to help them alert T-cells.\n- Epigenetics: chemical marks on DNA and its packaging that control gene activity without changing the DNA sequence. DNA methyltransferase and histone deacetylase inhibitors are drugs that remove some of these marks.\n- MHC-I: molecules on cell surfaces that display fragments of proteins so T-cells can recognize and kill cells.\n- Syngeneic models: mice with immune systems matched to the implanted tumor, allowing study of immune responses.\n- Single-cell transcriptomics: measuring gene activity in individual cells to map cell types and states.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse models of high-risk neuroblastoma, adding CD40 agonism and two epigenetic drugs (guadecitabine and entinostat) to anti-GD2 immunotherapy improved tumor control and survival, with single-cell and imaging data describing tumor, stromal, and immune remodeling.",
+    "plain": "Neuroblastoma is a childhood cancer that is hard to treat, and some tumors hide from the immune system. This study tested whether a immune-stimulating drug (a CD40 agonist) plus two drugs that reset how genes are switched on and off could help the immune system attack these tumors alongside an existing antibody treatment. In mice, the combination improved tumor control and survival, and the tumors showed more immune-visible markers and a shifted surrounding environment.</plain>\n<parameter name=\"why\">Neuroblastoma survival remains poor even with anti-GD2 antibody therapy, so ways to make tumors more visible to the immune system are of clinical interest. The work is preclinical, so it is unclear whether these results will carry over to children; the text does not report human trial data.",
+    "why": ""
    },
    "abstract": "High-risk neuroblastoma remains a leading cause of pediatric cancer mortality despite anti-GD2 immunotherapy, owing in part to poor immunogenicity, defective antigen presentation, and an immunosuppressive tumor microenvironment. Here, we investigated whether CD40 agonism and epigenetic reprogramming could overcome mechanisms of immune resistance in high-risk neuroblastoma. In syngeneic flank and orthotopic high-risk neuroblastoma models, CD40 agonism augmented the antitumor activity of anti-GD2 therapy, while the addition of the DNA methyltransferase inhibitor guadecitabine and the histone deacetylase inhibitor entinostat further improved tumor control and survival. These epigenetic modifier inhibitors restored tumor expression of antigen-processing machinery and MHC-I in murine and human neuroblastoma models, consistent with reversal of immune-evasion programs. Single-cell transcriptomics, ex vivo live-tissue metabolic imaging, and flow cytometric analyses revealed extensive remodeling of tumor, stromal, and immune compartments, including shifts in tumor-cell states, fibroblast composition, extracellular matrix organization, and myeloid-cell activation programs. These changes were accompanied by broad metabolic reprogramming and preceded the delayed accumulation activated, cytotoxic CD8+ T-cells required for therapeutic efficacy. Collectively, these findings identify epigenetic reprogramming as a strategy that restores tumor immunogenicity and promotes coordinated remodeling of the tumor microenvironment, thereby enabling effective anti-GD2/CD40-based immunotherapy in high-risk neuroblastoma.",
    "source": "biorxiv"
@@ -75,12 +154,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "Patient-derived organoids from gastroenteropancreatic neuroendocrine tumours show intact apoptosis (programmed cell death) and respond to the BH3-mimetic Pelcitoclax, which works synergistically with Cabozantinib, with Cabozantinib shown to lower the apoptotic threshold via MAPK/ERK suppression and BIM upregulation.",
-    "plain": "Slow-growing hormone-producing tumours in the gut and pancreas are hard to shrink with current drugs, partly because there are few realistic laboratory models of them. The researchers grew small 3D tissue cultures (\"organoids\") from patient tumours and screened many drugs on them. They found the tumour cells can still be pushed into self-destruct mode, and that combining Cabozantinib with Pelcitoclax triggered strong cell death in these cultures.",
-    "why": "Low-grade neuroendocrine tumours are slow and often resist shrinking, so a new drug combination that exploits a cell-death weakness could matter if it holds up in patients. The paper itself frames the results as grounds for future clinical studies; it reports laboratory findings only, so clinical benefit is not yet shown.",
+    "ai": true,
     "background": "- Neuroendocrine tumours (NETs): slow-growing tumours arising from hormone-producing cells, here in the gut, pancreas and related sites.\n- Organoids: small 3D clusters of cells grown in the lab from a patient's own tumour, used as stand-ins for testing drugs.\n- Apoptosis: programmed self-destruction of a cell; cancers often evade it.\n- BH3-mimetics: drugs that block proteins that protect cells from apoptosis, nudging cancer cells to die.\n- BIM: a pro-apoptotic protein that promotes cell death.\n- MAPK/ERK: a growth-signalling pathway inside cells that, when active, tends to promote survival and proliferation.\n- Cabozantinib: an approved multi-target cancer drug; Pelcitoclax: a BH3-mimetic described as clinically well tolerated.\n- Synergy: the two drugs together work better than either alone.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Patient-derived organoids from gastroenteropancreatic neuroendocrine tumours show intact apoptosis (programmed cell death) and respond to the BH3-mimetic Pelcitoclax, which works synergistically with Cabozantinib, with Cabozantinib shown to lower the apoptotic threshold via MAPK/ERK suppression and BIM upregulation.",
+    "plain": "Slow-growing hormone-producing tumours in the gut and pancreas are hard to shrink with current drugs, partly because there are few realistic laboratory models of them. The researchers grew small 3D tissue cultures (\"organoids\") from patient tumours and screened many drugs on them. They found the tumour cells can still be pushed into self-destruct mode, and that combining Cabozantinib with Pelcitoclax triggered strong cell death in these cultures.",
+    "why": "Low-grade neuroendocrine tumours are slow and often resist shrinking, so a new drug combination that exploits a cell-death weakness could matter if it holds up in patients. The paper itself frames the results as grounds for future clinical studies; it reports laboratory findings only, so clinical benefit is not yet shown."
    },
    "abstract": "Regression of low-grade, well-differentiated gastroenteropancreatic neuroendocrine tumours (GEP-NETs) remains challenging with current therapies, and therapeutic advancements have been hindered by a lack of robust preclinical models. Here, we established a large-scale, reproducible platform for generating GEP-NET patient-derived organoids (PDOs) that faithfully retain neuroendocrine marker expression and low proliferation rate. Functional drug screening revealed that GEP-NET PDOs are apoptosis-competent and sensitive to BH3-mimetics. Pelcitoclax, a clinically well-tolerated BH3-mimetic, synergised with the standard-of-care agent Cabozantinib to induce robust apoptosis in GEP-NET PDOs. Mechanistically, we show that Cabozantinib lowers the apoptotic threshold of NETs by suppression of MAPK/ERK signalling and upregulation of the BH3-only, pro-apoptotic protein BIM. Together, our findings highlight a novel therapeutic vulnerability of low-grade, well-differentiated GEP-NETs, prompting future clinical studies of combination regimens involving BH3-mimetics.",
    "source": "biorxiv"

@@ -1,6 +1,6 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
   {
    "uid": "arxiv:2612.15984",
@@ -17,12 +17,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper proves the Füredi et al. girth conjecture for the Lazebnik-Ustimenko graphs D(k,q) in the case of characteristic 2 (fields of order a power of two).",
-    "plain": "The paper is about a family of highly symmetric networks, built from arithmetic over finite fields, whose key property is how short their shortest cycles can be (their \"girth\"). A conjecture from 1995 predicted the exact girth for these networks, and it was still open in general. The authors show the prediction holds in the special case where the underlying arithmetic is done in characteristic 2.",
-    "why": "Graphs with large girth and high symmetry matter in coding theory and extremal graph theory, so an exact answer for a known family is useful to those fields. The text does not say how far the result extends beyond characteristic 2, so its wider impact is uncertain.",
+    "ai": true,
     "background": "- Graph: dots (vertices) joined by lines (edges).\n- Girth: the length of the shortest cycle in a graph; larger girth means fewer short loops.\n- Bipartite graph: vertices split into two sides, with edges only between the sides.\n- Finite field F_q: a number system with a finite number of elements, q (a prime power).\n- Characteristic 2: a finite field where 1+1=0, arising when q is a power of two.\n- Lazebnik-Ustimenko graphs D(k,q): a family of bipartite graphs defined by polynomial equations over F_q, parameterized by k.\n- Füredi et al. conjecture (1995): a predicted formula for the exact girth of D(k,q).\n- Coding theory: studies how to send data reliably; graphs of large girth are used in constructing codes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves the Füredi et al. girth conjecture for the Lazebnik-Ustimenko graphs D(k,q) in the case of characteristic 2 (fields of order a power of two).",
+    "plain": "The paper is about a family of highly symmetric networks, built from arithmetic over finite fields, whose key property is how short their shortest cycles can be (their \"girth\"). A conjecture from 1995 predicted the exact girth for these networks, and it was still open in general. The authors show the prediction holds in the special case where the underlying arithmetic is done in characteristic 2.",
+    "why": "Graphs with large girth and high symmetry matter in coding theory and extremal graph theory, so an exact answer for a known family is useful to those fields. The text does not say how far the result extends beyond characteristic 2, so its wider impact is uncertain."
    },
    "abstract": "Lazebnik-Ustimenko graphs $D(k,q)$ are a well-known family of bipartite graphs with high symmetry and large girth, widely studied in algebraic graph theory and coding theory. In 1995 F\\\"{u}redi et al. put forward a celebrated conjecture concerning the exact girth of $D(k,q)$, which is still unresolved in full generality. In this paper we settle the conjecture in characteristic 2.",
    "source": "arxiv"
@@ -39,12 +39,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper defines dim_2({n_1,...,n_c}), the minimum dimension in which a graph with prescribed clique sizes and clique covering number admits a two-distance embedding, and gives bounds and constructions linking it to combinatorial designs.",
-    "plain": "This paper studies how to place the points of a certain kind of network in space so that only two different distances appear between connected and unconnected points. The question is: given how the network is built from overlapping groups of mutually linked points, what is the smallest number of dimensions needed for such a placement? The authors define a function that answers this, prove several bounds on it, and note connections to known problems about arranging objects in balanced patterns.",
-    "why": "Two-distance sets are a classic topic in discrete geometry, and the paper ties the geometric question to combinatorial designs, a well-studied area. The text given is only the abstract, so the strength of the bounds and the scope of the connections cannot be judged from it.",
+    "ai": true,
     "background": "- Graph: points joined by edges to show which pairs are linked.\n- Clique: a set of points that are all linked to each other; a clique covering number is the fewest such groups needed to cover every link.\n- Embedding in R^d: placing points in d-dimensional space, with d the number of coordinates.\n- Two-distance embedding: a placement where every pair of points is at one of only two distances.\n- Combinatorial designs: arrangements of objects into blocks with balance properties, such as block designs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper defines dim_2({n_1,...,n_c}), the minimum dimension in which a graph with prescribed clique sizes and clique covering number admits a two-distance embedding, and gives bounds and constructions linking it to combinatorial designs.",
+    "plain": "This paper studies how to place the points of a certain kind of network in space so that only two different distances appear between connected and unconnected points. The question is: given how the network is built from overlapping groups of mutually linked points, what is the smallest number of dimensions needed for such a placement? The authors define a function that answers this, prove several bounds on it, and note connections to known problems about arranging objects in balanced patterns.",
+    "why": "Two-distance sets are a classic topic in discrete geometry, and the paper ties the geometric question to combinatorial designs, a well-studied area. The text given is only the abstract, so the strength of the bounds and the scope of the connections cannot be judged from it."
    },
    "abstract": "We introduce the function $\\dim_2(\\{n_1, \\dots, n_c\\})$ that gives the minimum dimension of a two-distance embedding of a graph with prescribed clique sizes and clique covering number. We give several bounds on this function and observations on the corresponding constructions and relate it to known problems in combinatorial designs.",
    "source": "arxiv"

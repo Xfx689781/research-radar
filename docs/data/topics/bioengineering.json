@@ -1,7 +1,63 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.770166",
+   "title": "Synthetic 3' Untranslated Regions Derived from Endogenous Motifs Enhance Protein Expression in Mammalian Cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.770166v1",
+   "authors": [
+    "Fernholz, M.",
+    "Vandermeulen, C.",
+    "Thom, G.",
+    "Sou, S. N.",
+    "Gibson, S. J.",
+    "Hatton, D.",
+    "Wilson, S. A.",
+    "Sudbery, I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.770166 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "The paper builds synthetic mammalian 3' UTRs (non-coding tails on mRNA) from 49 endogenous sequence motifs linked to mRNA stability and translation, and screens a library of over 3 million such designs to boost transgene protein output in CHO cells.",
+    "plain": "Cells make proteins by reading messenger RNA copies of genes, and the untranslated tail at the end of each mRNA affects how long that message lasts and how much protein it yields. This study designs new artificial versions of these tails by combining short sequence pieces that were found to be linked to stable, well-translated messages in hamster cells. The authors screened a very large library of these designs and report that the best ones raised protein expression up to about twofold compared with controls.",
+    "why": "Hamster ovary (CHO) cells are widely used to manufacture therapeutic proteins, so a way to raise yields through the genetic design of the mRNA could be useful for biomanufacturing. The text reports gains across several coding sequences, transient and stable systems, and different CHO host lines, but the abstract alone does not show how these gains compare with other expression-boosting methods or whether they translate to commercial production.</why>\n<parameter name=\"background\">- mRNA: a temporary copy of a gene that the cell reads to build a protein.\n- 3' UTR: the untranslated region at the mRNA's end; it does not code for protein but controls stability and translation.\n- Motif: a short recurring sequence pattern that acts as a regulatory signal.\n- Translation efficiency: how effectively ribosomes turn an mRNA into protein.\n- Transgene: a gene deliberately introduced into cells, such as for making a drug protein.\n- CHO cells: Chinese hamster ovary cells, a standard workhorse for producing recombinant proteins.\n- High-throughput screening: testing very many designs at once and measuring which perform best.</why>\n<parameter name=\"difficulty\">research-level",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "Mammalian 3' untranslated regions (3' UTRs) encode post-transcriptional regulatory features that influence mRNA stability, translation efficiency, and protein output, yet they remain comparatively underexplored as engineering components for tuning transgene expression. Here, we develop a semi-synthetic framework for engineering mammalian 3' UTRs by integrating endogenous motif enrichment with transcriptome-wide profiling of RNA stability and translation efficiency to tune protein expression in Chinese hamster ovary (CHO) cells. This analysis identified 49 sequence motifs associated with enhanced mRNA stability and translational output. These were assembled combinatorially into a library of over 3 million synthetic 3' UTR sequences. High-throughput screening revealed distinct sequence-dependent effects on transcript stability, translation, and protein output. Prioritized synthetic 3' UTRs increased protein expression up to twofold relative to controls. Enhanced expression was observed across a variety of coding sequence contexts, transient and stable expression systems, and multiple CHO host backgrounds. Together, these findings establish a scalable strategy for engineering synthetic mammalian 3' UTRs from endogenous regulatory sequence features that enhance recombinant protein expression in CHO cells.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.08.772188",
+   "title": "EasyClone-Dh: Establishing Debaryomyces hansenii as a Chassis for Synthetic Biology and Industrial Bioproduction",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772188v1",
+   "authors": [
+    "Hoch-Schneider, E. E.",
+    "Larsen, U. L.",
+    "Saltepe, B.",
+    "Soni, A.",
+    "Jensen, M. K.",
+    "Mortensen, U. H.",
+    "Jensen, E. D.",
+    "Strucko, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.08.772188 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "The paper presents EasyClone-Dh, a set of USER-cloning-compatible plasmids for CRISPR/Cas9CUG-assisted, marker-free insertion of genes into defined sites in the yeast Debaryomyces hansenii, and characterises seven integration sites and a betaxanthin-producing strain.",
+    "plain": "Researchers built a genetic toolkit for a salt-tolerant yeast that could be used to make useful chemicals in industrial settings. The toolkit lets them insert new genes at specific, tested spots in the yeast's DNA without leaving behind selection markers. They tested seven insertion sites, showed five fluorescent proteins could be produced from them, and used the system to build a yeast that makes betaxanthin, a yellow pigment, from a multi-step pathway.",
+    "why": "Yeast that tolerates very salty conditions and can use many food sources could be a cheaper, more sustainable host for producing chemicals, but it has been hard to engineer. This work offers the kind of basic tools that make such engineering faster, though the text only reports lab demonstrations with fluorescent proteins and one pigment, not industrial-scale production.",
+    "background": "- Synthetic biology: redesigning living cells by adding genes so they make useful products.\n- Chassis: a host organism used as the base for engineered production.\n- Debaryomyces hansenii: a non-disease-causing yeast that grows in up to 25% salt.\n- Plasmid: a small circular piece of DNA used to carry new genes into cells.\n- CRISPR/Cas9: a gene-editing system that cuts DNA at a chosen location so new DNA can be inserted there.\n- Marker-free integration: inserting genes without leaving behind extra antibiotic or selection genes.\n- Fluorescent proteins: light-emitting proteins used as visible reporters of gene activity; flow cytometry and microscopy measure them.\n- Betaxanthin: a yellow pigment used here as a test product for a multi-enzyme pathway.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Debaryomyces hansenii is a halotolerant, non-pathogenic yeast with broad substrate utilization and the capacity to grow in media containing up to 25% NaCl, making it a promising chassis for sustainable industrial bioproduction. However, the development of D. hansenii as a microbial cell factory has been limited by a scarcity of reliable gene-engineering tools. Here, we present EasyClone-Dh, a USER-cloning friendly vector set for CRISPR/Cas9CUG -assisted marker-free integration of heterologous genes into defined genomic loci of D. hansenii. We identified and characterised seven integration sites (IS1 - IS7), one on each chromosome, that support stable fluorescent protein production without a measurable fitness cost to the host. We further validated the toolkit by expressing five spectrally distinct fluorescent proteins - mVenus, sYFP2, mKate2, mTurquoise, and yeGFP - and characterised their output by flow cytometry and microscopy. Finally, we have engineered a betaxanthin producing D. hansenii and thus demonstrated that EasyClone-Dh supports construction and integration of multi-enzymatic pathways. In conclusion, our plasmid set provides a robust tool for accelerated engineering of D. hansenii as a chassis for heterologous pathway expression and sustainable industrial bioproduction.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.08.772329",
    "title": "Inert decoy lipid nanoparticles for safer RNA therapies",
@@ -20,12 +76,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper proposes DIVERT, which co-administers empty (\"cargo-free\") lipid nanoparticles with mRNA-loaded LNPs to divert the mRNA particles from liver Kupffer cells toward hepatocytes, reporting higher protein production and gene editing without added liver toxicity in mouse-scale models described in the text.",
-    "plain": "Tiny fat-based particles that carry messenger RNA (the instructions cells use to make proteins) are a leading way to deliver gene therapies, but at effective doses they can strain the liver. This paper tests adding empty decoy particles alongside the loaded ones, so that liver immune cells called Kupffer cells take up the decoys instead of the active particles, which then reach the liver cells that actually make the protein. The authors report that this shift raised protein output and gene editing efficiency without extra liver damage.",
-    "why": "Liver side effects are a known limit on RNA-particle therapies, so a way to raise effectiveness without raising toxicity could matter if it holds up. The text reports only the authors' own findings; how well it works in other animals, people, or other organs is not addressed in the excerpt.",
+    "ai": true,
     "background": "- Lipid nanoparticles (LNPs): tiny oily spheres that package RNA and carry it into cells.\n- mRNA: a temporary genetic message that tells cells to build a specific protein.\n- Hepatocytes: the main functional cells of the liver, the intended target.\n- Kupffer cells: liver-resident immune cells that engulf foreign particles; their uptake reduces delivery and can trigger inflammation.\n- Transaminases: liver enzymes whose blood levels rise when liver cells are injured; used as a marker of liver toxicity.\n- Ionizable lipid: a fat component that helps the particle release its cargo inside cells; excess is linked to cell toxicity.\n- Protein corona: proteins that coat a particle in the bloodstream and influence where it goes.\n- Cas9: a gene-editing enzyme used to cut DNA at a targeted site.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes DIVERT, which co-administers empty (\"cargo-free\") lipid nanoparticles with mRNA-loaded LNPs to divert the mRNA particles from liver Kupffer cells toward hepatocytes, reporting higher protein production and gene editing without added liver toxicity in mouse-scale models described in the text.",
+    "plain": "Tiny fat-based particles that carry messenger RNA (the instructions cells use to make proteins) are a leading way to deliver gene therapies, but at effective doses they can strain the liver. This paper tests adding empty decoy particles alongside the loaded ones, so that liver immune cells called Kupffer cells take up the decoys instead of the active particles, which then reach the liver cells that actually make the protein. The authors report that this shift raised protein output and gene editing efficiency without extra liver damage.",
+    "why": "Liver side effects are a known limit on RNA-particle therapies, so a way to raise effectiveness without raising toxicity could matter if it holds up. The text reports only the authors' own findings; how well it works in other animals, people, or other organs is not addressed in the excerpt."
    },
    "abstract": "Given the central role the liver plays in several biological processes, gene therapies targeting the liver have emerged over the past decade as a promising modality to treat conditions ranging from cardiovascular disease to metabolic disorders. Several nanomedicine approaches have been developed to deliver these gene therapies to the liver parenchyma, hepatocytes, in vivo. Amongst those approaches, mRNA-loaded lipid nanoparticles (mRNA-LNPs) have seen the most clinical adoption in recent years. However, mRNA-LNPs are not without toxicity concerns. In several early-stage clinical studies, doses that achieve therapeutic efficacy are often associated with elevations in hepatic transaminases, sometimes resulting in dose-limiting toxicities and limiting clinical translation. This hepatotoxicity is caused, in part, by the rapid sequestration of mRNA-LNPs by Kupffer cells, liver-resident phagocytes that produce inflammatory responses and reduce the delivery of gene therapies to hepatocytes. While some approaches have been proposed to enable the evasion of these phagocytes and thereby improve on-target efficacy, they require high doses, act systemically, or produce modest improvements in hepatocyte delivery. Therefore, there exists a need for more effective strategies to shift mRNA-LNPs away from Kupffer cells and towards hepatocytes without eliciting additional toxicity. Here, we present Decoy Inert Vehicles for Enhanced RNA Translation (DIVERT), a strategy involving the co-administration of cargo-free lipid nanoparticles alongside mRNA-loaded LNPs to improve the efficacy of hepatocyte-directed gene therapies without additional toxicity. First, we identify an optimized decoy nanoparticle formulation (DIVERT-NP) with a reduced amount of ionizable lipid as compared to its mRNA-loaded counterpart. DIVERT-NP is designed to effectively compete with mRNA-LNPs for cellular uptake in vivo without driving endosomal escape, a precursor of LNP-associated cytotoxicity. Next, we demonstrate that co-administration of DIVERT-NP rapidly shifts mRNA-LNP from Kupffer cells to hepatocyte populations and improves hepatic protein production through near-quantitative competition for uptake. We further demonstrate that effective redistribution of mRNA-LNP by DIVERT correlates with the maintenance of a protein corona profile, specifically the presence of opsonins and apolipoproteins, comparable to its mRNA-LNP counterpart. Finally, we demonstrate that this approach can double the production of secreted protein in a model of protein replacement therapy and can increase the gene editing efficiency of a Cas9-based therapy by more than double without additional hepatotoxicity. We present DIVERT-NP co-administration as a safe and generalizable approach to improve the efficacy of mRNA-LNP for gene therapies without additional hepatotoxicity, thereby decoupling toxicity and efficacy of mRNA-LNPs.",
    "source": "biorxiv"
@@ -45,12 +101,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper engineers a machine-learning-guided variant of the Neisseria gonorrhoeae repressor MtrR into a genetically encoded biosensor (MtrR-FAT) that responds to a broad range of C7–C12 medium-chain fatty alcohols, C8–C11 diols, C8–C12 fatty acids, and several acyclic monoterpene alcohols in E. coli.",
-    "plain": "Industrially useful chemicals such as lubricants, fuels and cosmetic ingredients are often made by microbes, but it is hard to tell quickly which microbes produce the right chain length of molecule, because measuring each product is slow. The authors took a bacterial protein that normally switches genes on or off in response to certain drugs and tuned it, with machine-learning guidance, so that it reacts to these medium-chain molecules inside E. coli. The reported result is a sensor that gives a measurable signal to nonanoic acid at around 10 micromolar and responds to many related molecules.",
-    "why": "A cheap, fast, cell-based readout could let researchers screen many microbial strains for oleochemical production instead of relying on slow chromatography, which may speed up sustainable bio-based manufacturing. The text does not report how this performs in production strains or at industrial scale, so practical impact remains to be shown.",
+    "ai": true,
     "background": "- Oleochemicals: chemicals derived from fats and oils or made from similar building blocks, used in lubricants, fuels, and cosmetics.\n- Medium-chain: molecules with a carbon backbone of roughly 6 to 12 carbons; chain length affects how a molecule behaves.\n- Fatty acids, fatty alcohols, diols: families of carbon chains with a acid group, an alcohol group, or two alcohol groups, respectively.\n- Biosensor: a genetically engineered cell component that produces a readable signal (often light or fluorescence) when it detects a target molecule.\n- Transcriptional repressor: a protein that blocks gene expression until it binds a specific molecule, which then releases the block.\n- Dynamic range and limit of detection: how strongly the signal changes across concentrations, and the lowest concentration reliably detected.\n- Chromatography: a standard lab method for separating and measuring chemicals, accurate but slow.\n- Machine learning-guided design: using computational models trained on experimental data to choose which protein variants to build and test.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper engineers a machine-learning-guided variant of the Neisseria gonorrhoeae repressor MtrR into a genetically encoded biosensor (MtrR-FAT) that responds to a broad range of C7–C12 medium-chain fatty alcohols, C8–C11 diols, C8–C12 fatty acids, and several acyclic monoterpene alcohols in E. coli.",
+    "plain": "Industrially useful chemicals such as lubricants, fuels and cosmetic ingredients are often made by microbes, but it is hard to tell quickly which microbes produce the right chain length of molecule, because measuring each product is slow. The authors took a bacterial protein that normally switches genes on or off in response to certain drugs and tuned it, with machine-learning guidance, so that it reacts to these medium-chain molecules inside E. coli. The reported result is a sensor that gives a measurable signal to nonanoic acid at around 10 micromolar and responds to many related molecules.",
+    "why": "A cheap, fast, cell-based readout could let researchers screen many microbial strains for oleochemical production instead of relying on slow chromatography, which may speed up sustainable bio-based manufacturing. The text does not report how this performs in production strains or at industrial scale, so practical impact remains to be shown."
    },
    "abstract": "Medium-chain oleochemicals compose a multibillion-dollar industry of lubricants, fuels, and cosmetics among others, but their sustainable biosynthesis is limited by poor chain-length selectivity and the slow chromatographic measurements needed to quantify products. Genetically-encoded biosensors could relieve this bottleneck, yet none have been reported for medium-chain fatty alcohols or diols. Here, we identify that the multidrug repressor MtrR from Neisseria gonorrhoeae is responsive to medium-chain fatty acids in Escherichia coli. Using machine learning-guided design, we engineer a variant (MtrR-FAT) with a dynamic range over 40-fold and a limit of detection of ~10 uM for nonanoic acid. A systematic analysis of chemical selectivity reveals that MtrR-FAT is broadly responsive to C7-C12 fatty alcohols, C8-C11 diols, and C8-C12 fatty acids, as well as the acyclic monoterpene alcohols geraniol, citronellol, and nerol. MtrR represents a versatile scaffold for genetically-encoded measurement of diverse medium-chain oleochemicals.",
    "source": "biorxiv"

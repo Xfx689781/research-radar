@@ -1,6 +1,6 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
   {
    "uid": "arxiv:2612.15893",
@@ -13,12 +13,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper gives two proofs of a meromorphic version of Rouché's theorem (allowing poles inside the disk, with the zero-count conclusion stated on positive parts of divisors), reduces the case to the holomorphic one by clearing poles with a polynomial, and points out that a naive pointwise formulation fails without a normal-form hypothesis.",
-    "plain": "The paper is about a classic counting tool in complex analysis: Rouché's theorem says that if one function is small compared with another on the edge of a disk, the two have the same number of zeros inside. It extends this to functions that may blow up at some points (poles) inside the disk, and it gives two proofs of that extension. It also shows, with a simple example, that a naive version of the boundary condition stated pointwise can give the wrong answer unless an extra normalization assumption holds.",
-    "why": "The result is a careful, self-contained treatment of a standard theorem and a caveat about how its hypotheses are phrased, which may be useful to teachers and to anyone applying the theorem. The text does not indicate any wider impact or connection beyond this area, so its significance beyond clarification is unclear.",
+    "ai": true,
     "background": "- Holomorphic function: a function of a complex variable that is smooth (differentiable) everywhere in a region.\n- Meromorphic function: like holomorphic, but allowed to have isolated poles, points where it blows up.\n- Zero and pole: points where a function equals zero, or grows without bound; counted with multiplicity.\n- Divisor: a bookkeeping list recording zeros (positive) and poles (negative) with their multiplicities.\n- Argument principle: a result relating the number of zeros minus poles inside a contour to how the function winds around zero along that contour.\n- Contour integral: adding up values of a function along a closed path in the complex plane.\n- Germ: the behavior of a function near a single point, as opposed to its values on a whole set.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper gives two proofs of a meromorphic version of Rouché's theorem (allowing poles inside the disk, with the zero-count conclusion stated on positive parts of divisors), reduces the case to the holomorphic one by clearing poles with a polynomial, and points out that a naive pointwise formulation fails without a normal-form hypothesis.",
+    "plain": "The paper is about a classic counting tool in complex analysis: Rouché's theorem says that if one function is small compared with another on the edge of a disk, the two have the same number of zeros inside. It extends this to functions that may blow up at some points (poles) inside the disk, and it gives two proofs of that extension. It also shows, with a simple example, that a naive version of the boundary condition stated pointwise can give the wrong answer unless an extra normalization assumption holds.",
+    "why": "The result is a careful, self-contained treatment of a standard theorem and a caveat about how its hypotheses are phrased, which may be useful to teachers and to anyone applying the theorem. The text does not indicate any wider impact or connection beyond this area, so its significance beyond clarification is unclear."
    },
    "abstract": "Rouch\\'e's theorem is usually stated for holomorphic functions: if $|g| < |f|$ on the boundary of a disk, then $f$ and $f+g$ have the same number of zeros inside. We give two complete proofs of the meromorphic zero-count form, in which $f$ may have poles inside the disk and $g$ is analytic, and in which the conclusion is the equality of the positive parts of the divisors. The first proof uses a homotopy of contour integrals and a contour-divisor bridge; the second uses a principal logarithm and the argument principle. Both reduce the meromorphic case to the analytic one by clearing the poles with an explicit polynomial. We then explain a pointwise caveat: the boundary inequality is a statement about values, while the divisor is germ-determined, and the naive pointwise formulation is false without a normal-form hypothesis. An elementary counterexample isolates the mechanism. We close with a survey of the argument principle and related Rouch\\'e-type theorems.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper classifies, up to automorphism, all holomorphic retracts of the Lie ball L_n (a Cartan domain of type IV) and gives the associated holomorphic retractions, showing each such retract is biholomorphic to a smaller Lie ball L_k or to a complex unit ball B_k with k at most n/2.",
-    "plain": "This paper studies a specific shape in complex space, the Lie ball, which is a higher-dimensional relative of the round ball. It asks which smaller pieces sit inside this shape in a way that can be reached by a smooth, structure-preserving \"squashing\" map that leaves those pieces fixed. The author lists all such pieces, up to symmetry-preserving reshaping, and gives the squashing maps explicitly.",
-    "why": "A complete list of these sub-pieces and their retraction maps describes the internal structure of these domains, which matters for the broader study of holomorphic maps on bounded domains. The text itself does not state wider applications, so the wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Complex analysis: functions of complex variables that are holomorphic (complex-differentiable).\n- Bounded domain: an open region of complex space with finite size, here the Lie ball.\n- Cartan domains: a standard family of symmetric bounded domains; type IV is the Lie ball.\n- Holomorphic retract: a subset S of a domain D with a holomorphic map from D onto S that fixes every point of S.\n- Biholomorphic: two domains are biholomorphic if a holomorphic one-to-one map with holomorphic inverse links them.\n- Unit ball B_k: the set of complex k-vectors with Euclidean length less than 1.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies, up to automorphism, all holomorphic retracts of the Lie ball L_n (a Cartan domain of type IV) and gives the associated holomorphic retractions, showing each such retract is biholomorphic to a smaller Lie ball L_k or to a complex unit ball B_k with k at most n/2.",
+    "plain": "This paper studies a specific shape in complex space, the Lie ball, which is a higher-dimensional relative of the round ball. It asks which smaller pieces sit inside this shape in a way that can be reached by a smooth, structure-preserving \"squashing\" map that leaves those pieces fixed. The author lists all such pieces, up to symmetry-preserving reshaping, and gives the squashing maps explicitly.",
+    "why": "A complete list of these sub-pieces and their retraction maps describes the internal structure of these domains, which matters for the broader study of holomorphic maps on bounded domains. The text itself does not state wider applications, so the wider significance is unclear from the abstract alone."
    },
    "abstract": "Let $L_n$ denote the Cartan domain of type IV or Lie ball of dimension $n.$ In this article, we explicitly describe all holomorphic retracts (up to an automorphism) of $L_n$ and determine the associated holomorphic retractions. Any holomorphic retract $L_n$ is biholomorphic either to the lower dimensional Lie ball $L_k$ for $1\\leq k \\leq n$ or to the open unit ball $\\mb B_k$ (with respect to the Euclidean norm) in $\\mb C^k$ for $1\\leq k \\le \\frac{n}{2}.$",
    "source": "arxiv"

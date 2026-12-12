@@ -1,7 +1,66 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.772943",
+   "title": "Host-specific variation in the faecal culturome and microbiome of healthy cats and dogs.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772943v1",
+   "authors": [
+    "Chatterley, L.",
+    "Lonsdale, Z.",
+    "Croft, J.",
+    "Carvel-Miller, L.",
+    "Orsini, L.",
+    "Kissane, S.",
+    "Amos, G. C. A.",
+    "Hilton, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.772943 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A comparison of faecal culturomics and 16S rRNA amplicon sequencing in healthy cats and dogs, finding host-species differences in gut microbiome composition and diversity and showing that the choice of hypervariable region (V4 vs V1-V2) changes genus-level assignments and alpha diversity estimates.",
+    "plain": "Cats and dogs are often treated as if their gut bacteria are alike, but this study tested that assumption in healthy animals. The researchers grew bacteria from faeces in the lab and also read bacterial DNA from the same samples, and found clear differences between the two species. They also found that which section of the bacterial marker gene was read changed the results noticeably.</plain>\n<parameter name=\"why\">It challenges the common practice of giving cats and dogs similar gut-related veterinary care, and it suggests that DNA sequencing method choices can shape what researchers conclude. The text does not report clinical outcomes, so any link to treatment is a possibility rather than a demonstrated finding.</why>\n<parameter name=\"background\">- The gut microbiome is the community of bacteria and other microbes living in the intestines.\n- Culturomics means growing microbes on many different lab media to identify those that can be cultured, as opposed to only detecting their DNA.\n- 16S rRNA is a gene found in bacteria; its variable regions act like barcodes, and sequencing them is a common way to identify bacteria.\n- Alpha diversity measures how many different types of microbes are in one sample; beta diversity measures how much the communities differ between samples or groups.\n- Genus-level assignment means identifying bacteria down to their genus, a group above species.\n- The abstract gives no sample sizes, statistics or specific values, so the strength of the findings cannot be judged from this text alone.",
+    "why": "",
+    "background": "",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "The gut microbiome plays a critical role in host health, digestion and immunity amongst other things. Currently, cats and dogs are widely assumed to have similar gut microbiome compositions and therefore often receive similar veterinary care. This study, therefore, aimed at characterising the healthy canine and feline gut microbiome. This was achieved by implementing a combined approach of culturomics and microbiome analysis. Significant host-specific differences in the gut microbiome were found using both approaches. Notably, there was no overlap between the gut microbiome composition of either host species when assessing beta diversity measures. Feline faecal samples showed greater variation within alpha diversity measures, than canine faecal samples. This study also uncovered the influence of 16S rRNA hypervariable region selection for microbiome analysis of canine and feline faeces. Comparing hypervariable regions V4 and V1-V2 resulted in considerable differences in the number of genus-level assignments made and alpha diversity measures, with the V1-V2 reads identifying more taxa and elucidating more variation in diversity estimates. This study revealed substantial host-specific differences in the canine and feline gut microbiome. Through the amalgamation of findings resulting from culturomics and microbiome analysis, this study provides a comprehensive insight into the complexity of the companion animal gut microbiome and provides a better understanding of the requirements for host-specific veterinary care.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.10.773134",
+   "title": "Evolution-Informed De Novo Computation-Guided Design of RBD-Based Universal Mucosal Vaccine Strategy Against SARS-CoV-2 Variants",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773134v1",
+   "authors": [
+    "Varma, A.",
+    "Yadav, S.",
+    "Yadav, S.",
+    "Sangeet, S.",
+    "Bhakat, B.",
+    "Mondal, S.",
+    "Longet, S.",
+    "Paul, S.",
+    "Mazumder, A.",
+    "Roy, S.",
+    "Mallick, A. I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.10.773134 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A mouse-style vaccine study (as described in the abstract) that designs a computationally derived \"master\" SARS-CoV-2 receptor-binding domain (RBD) antigen and delivers it orally/nasally via engineered Lactococcus lactis bacteria, reporting mucosal IgA and systemic IgG responses and neutralization of the Wuhan and Omicron JN.1 strains.",
+    "plain": "Current COVID-19 vaccines are often less effective as the virus keeps mutating. This paper describes a new vaccine design that uses computer analysis of how the virus has evolved to build a single protein piece meant to cover many variants, and delivers it through the nose and mouth using a harmless food-grade bacterium. According to the abstract, this produced antibodies in the nose-and-mouth lining and in the blood that could neutralize both the original virus and the JN.1 Omicron variant.",
+    "why": "It addresses a real problem: vaccines matched to older strains lose effectiveness as variants arise, and the virus enters through the respiratory lining, where mucosal immunity may matter. The text is only an abstract, so the strength of the results, the animal details, and how well they would carry over to people are not something it can establish.",
+    "background": "- SARS-CoV-2 is the virus that causes COVID-19; its spike protein's receptor-binding domain (RBD) is the part that attaches to human cells and is a main target for neutralizing antibodies.\n- Omicron JN.1 is a later, highly mutated variant; \"neutralizing\" means antibodies block the virus from infecting cells.\n- Mucosal vaccination means delivery to nose or mouth linings, aiming to create secretory IgA (an antibody type that guards surfaces) as well as blood IgG.\n- Lactococcus lactis is a lactic-acid bacterium recognized as safe (GRAS) for food use, here used as a carrier that produces the antigen.\n- Evolution-informed design uses patterns of natural mutation to choose antigen sequences expected to stay relevant to future variants.\n- The abstract gives no sample sizes, animal model details, or comparison data, so the findings should be read as preliminary.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Highly transmissible respiratory viruses remain a major global health challenge, highlighting the need for effective and durable vaccine strategies. Rapid and convergent evolution of SARS-CoV-2 has reduced the effectiveness of strain-matched and ancestral vaccines against emerging variants. Here, we developed a next-generation SARS-CoV-2 receptor-binding domain (RBD)-based vaccine using the Evolutionary Pressure and Immune Constraint-Translational (EPIC-T) approach. This framework generated an evolutionarily plausible master RBD (mRBD) sequence by integrating natural mutation frequency and immune-escape propensity while preserving key B- and T-cell epitopes. Given the respiratory route of SARS-CoV-2 transmission, we employed the GRAS category lactic acid bacterium Lactococcus lactis as a mucosal delivery vehicle. Oronasal administration of recombinant L. lactis expressing mRBD induced robust local secretory IgA and systemic IgG responses. Importantly, antibodies generated against mRBD demonstrated neutralizing activity against both the ancestral Wuhan strain and the Omicron JN.1 variant. These findings highlight the potential of combining evolution-informed antigen design with mucosal vaccination to develop broadly protective, variant-resilient SARS-CoV-2 vaccines.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.07.771726",
    "title": "DHX36 binds abasic sites and prevents cGAS-mediated immune detection",
@@ -44,12 +103,12 @@
    "primary_category": "immunology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper reports that DNA containing 2'-deoxyuridine (dU) fails to activate cGAS, that the repair enzyme SMUG1 excises dU to create abasic sites, and that the helicase DHX36 recognizes these sites, unwinds the DNA and dampens cGAS-driven interferon signalling.",
-    "plain": "Cells constantly check for stray DNA in the wrong place, because that can signal infection or cancer and trigger an immune alarm. This paper looks at a rare \"odd\" DNA building block, 2'-deoxyuridine (dU), which can build up in tumour DNA after certain chemotherapy drugs or through normal enzyme activity. The authors found that dU-containing DNA does not set off the alarm, and that a helper protein, DHX36, is involved in keeping it quiet.",
-    "why": "If DHX36 is what keeps dU-containing DNA from triggering immunity, blocking it could make some chemotherapy or immunotherapy work better, which is the authors' suggestion. The text only shows these findings and the proposed link; any therapeutic effect would need separate testing that this abstract does not report.",
+    "ai": true,
     "background": "- DNA sits in the nucleus normally; DNA found in the cell's cytoplasm is a danger signal.\n- cGAS is a sensor protein that detects cytoplasmic DNA and switches on interferon-beta, an antiviral and anti-tumour signal.\n- 2'-deoxyuridine (dU) is a \"wrong\" version of a DNA letter; it can be incorporated during some antimetabolic chemotherapy and by cytidine deaminase enzymes.\n- SMUG1 is a repair enzyme that removes dU, leaving an \"abasic site\" (a gap with no base).\n- DHX36 is a helicase, an enzyme that unwinds double-stranded DNA or RNA.\n- The paper is laboratory work; the abstract does not describe animal or patient results.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports that DNA containing 2'-deoxyuridine (dU) fails to activate cGAS, that the repair enzyme SMUG1 excises dU to create abasic sites, and that the helicase DHX36 recognizes these sites, unwinds the DNA and dampens cGAS-driven interferon signalling.",
+    "plain": "Cells constantly check for stray DNA in the wrong place, because that can signal infection or cancer and trigger an immune alarm. This paper looks at a rare \"odd\" DNA building block, 2'-deoxyuridine (dU), which can build up in tumour DNA after certain chemotherapy drugs or through normal enzyme activity. The authors found that dU-containing DNA does not set off the alarm, and that a helper protein, DHX36, is involved in keeping it quiet.",
+    "why": "If DHX36 is what keeps dU-containing DNA from triggering immunity, blocking it could make some chemotherapy or immunotherapy work better, which is the authors' suggestion. The text only shows these findings and the proposed link; any therapeutic effect would need separate testing that this abstract does not report."
    },
    "abstract": "Cytosolic DNA activates cGAS-dependent innate immune responses, including interferon-{beta} (IFN-{beta}) production, essential for controlling infection and tumor growth. The noncanonical base 2'-deoxyuridine (dU) is prevalent in the cancer genome due to incorporation during antimetabolic chemotherapy and cytidine deaminase activity, yet its impact on immune activation remains unexplored. We show that dU-containing DNA fails to activate cGAS. Instead, dU is excised by SMUG1, generating abasic sites that are recognized by the DHX36 helicase, which unwinds the DNA and antagonizes cGAS activation. Disruption of DHX36 restores immune activation by dU-containing DNA. These findings identify DHX36 as a suppressor of DNA sensing and a potential target to enhance immunotherapy, particularly in the context of dU-inducing chemotherapeutics.",
    "source": "biorxiv"
@@ -85,12 +144,12 @@
    "primary_category": "immunology",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "Germ-free and humanized-microbiota mice were challenged with L. crispatus, group B Streptococcus, or Prevotella bivia to compare local vaginal/uterine and systemic splenic immune responses, and to test how well murine models mimic the human vaginal microbiota.",
-    "plain": "The vagina normally hosts bacteria, and a community dominated by Lactobacillus is linked to health, while other mixes can be linked to infection and symptoms. This study asked how the bacteria already living in the vagina shape local and whole-body immune defenses, and how they respond when harmful microbes arrive. The researchers gave mice that had no microbes, or a pre-colonized mouse line, a health-linked Lactobacillus or one of two potentially harmful bacteria, then tracked bacteria and immune cells over time.</plain>\n<parameter name=\"why\">It addresses how the vaginal microbiome might influence immunity beyond the vagina itself, including the spleen, which may matter for understanding infection risk. The text reports that the transplanted human communities did not persist in mice, so the work is also a caution about how far these mouse models can stand in for human biology.</parameter>\n<parameter name=\"background\">- Germ-free (GF) mice are raised without any microbes, so they show what immunity looks like with no microbial input.\n- Humanized mice are germ-free mice given human microbes, used to study how microbes affect the immune system.\n- Lactobacillus is a bacterial group usually dominant in a healthy human vagina.\n- Group B Streptococcus (GBS) and Prevotella bivia are bacteria that can be pathogens or pathobionts (normally present but capable of causing problems).\n- Neutrophils, Siglec-F+ myeloid cells, and splenic B cell subsets are types of immune cells measured in the tissues.\n- The abstract is brief, so specific numbers, methods details, and effect sizes are not available here.</parameter>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "Germ-free and humanized-microbiota mice were challenged with L. crispatus, group B Streptococcus, or Prevotella bivia to compare local vaginal/uterine and systemic splenic immune responses, and to test how well murine models mimic the human vaginal microbiota.",
+    "plain": "The vagina normally hosts bacteria, and a community dominated by Lactobacillus is linked to health, while other mixes can be linked to infection and symptoms. This study asked how the bacteria already living in the vagina shape local and whole-body immune defenses, and how they respond when harmful microbes arrive. The researchers gave mice that had no microbes, or a pre-colonized mouse line, a health-linked Lactobacillus or one of two potentially harmful bacteria, then tracked bacteria and immune cells over time.</plain>\n<parameter name=\"why\">It addresses how the vaginal microbiome might influence immunity beyond the vagina itself, including the spleen, which may matter for understanding infection risk. The text reports that the transplanted human communities did not persist in mice, so the work is also a caution about how far these mouse models can stand in for human biology.</parameter>\n<parameter name=\"background\">- Germ-free (GF) mice are raised without any microbes, so they show what immunity looks like with no microbial input.\n- Humanized mice are germ-free mice given human microbes, used to study how microbes affect the immune system.\n- Lactobacillus is a bacterial group usually dominant in a healthy human vagina.\n- Group B Streptococcus (GBS) and Prevotella bivia are bacteria that can be pathogens or pathobionts (normally present but capable of causing problems).\n- Neutrophils, Siglec-F+ myeloid cells, and splenic B cell subsets are types of immune cells measured in the tissues.\n- The abstract is brief, so specific numbers, methods details, and effect sizes are not available here.</parameter>\n<parameter name=\"difficulty\">research-level",
+    "why": ""
    },
    "abstract": "In the absence of health-associated Lactobacillus, the human vaginal microbiota may comprise diverse communities, often accompanied by pathobiont colonization and symptoms. Yet, how endogenous vaginal microbes shape mucosal immunity at baseline and following pathobiont exposure remains poorly understood. To investigate this, we generated humanized vaginal microbiota mice by colonizing germ-free (GF) mice with pooled human vaginal communities (HVM) or primarily human vaginal Lactobacillus isolates (HVML). Neither model established persistent communities resembling the human vaginal microbiota. We therefore examined how transient microbial exposure influences mucosal and systemic immunity by administering health-associated L. crispatus or the pathobionts group B Streptococcus (GBS) or Prevotella bivia to GF mice or an established humanized microbiota (HMb) mouse line. Bacterial burdens and immune cell populations in vaginal, uterine, and splenic tissues were assessed over time. Following microbial challenge, GF mice exhibited altered vaginal neutrophil dynamics and reduced uterine Siglec-F+ myeloid frequencies compared with HMb mice. Despite transient colonization, vaginal microbial exposure resolved differences in splenic B cell subsets between GF and HMb mice, supporting that mucosal microbial interactions can influence systemic immunity. These findings highlight the limitations of murine models in recapitulating the human vaginal microbiota while also demonstrating their utility for investigating microbiota-driven immune responses.",
    "source": "biorxiv"

@@ -1,7 +1,60 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.07.26369621",
+   "title": "seropredictor: an open-source tool for the joint estimation of antibody kinetics and time-since-infection from serological data",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369621v1",
+   "authors": [
+    "Bongiovanni, F.",
+    "Yman, V.",
+    "Smith, L.",
+    "McVernon, J.",
+    "White, M.",
+    "Flegg, J. A.",
+    "Mueller, I."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.07.26369621 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "The paper introduces seropredictor, an open-source R package that uses a hierarchical Bayesian model in Stan with a bi-phasic antibody decay model to jointly estimate antibody kinetics and time-since-infection from serological data, validated on Plasmodium falciparum and typhoidal Salmonella samples plus simulations.",
+    "plain": "Antibody levels in a blood sample can show whether someone was infected with a germ in the past, but not exactly when. This paper presents a free, open software tool that estimates how long ago an infection happened by modelling how antibody levels rise and fall over time across a group of people. The authors report that the tool recovered infection timing reasonably well on two real patient datasets and on simulated data, and they note that sample timing, the gap between samples, and the choice of prior assumptions can bias the results.",
+    "why": "Estimating when infections happened from antibody data could help public health teams work out past incidence and attack rates, and help plan vaccine timing. The text presents this mainly as a potential application; its real-world value depends on how well the tool performs on other datasets, which the text does not test.",
+    "background": "- Antibodies are immune proteins; their level in blood (titre) tends to rise after infection and then fall over time.\n- Time-since-infection (TSI): how long ago someone was infected, inferred from antibody levels.\n- Serological data: measurements from blood samples, here taken at two time points for each person.\n- Bayesian hierarchical model: a statistical method that estimates patterns for a group while allowing each individual to differ, and that combines prior assumptions with data.\n- Prior: an assumption set before looking at the data; the paper shows that the choice of prior can shift TSI estimates.\n- Bi-phasic decay: antibody levels fall quickly at first and then more slowly.\n- Stan: a widely used open software language for Bayesian statistics. R: a common programming language for statistics.\n- Plasmodium falciparum causes malaria; Salmonella Typhi causes typhoid fever.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Serological measures of antibody titres can provide information on immunity to disease and allow for inference of time-since-infection (TSI). Traditional serological methods for characterising infection history do not account for individual variation in antibody titres, while current, more advanced methods can be less accessible because of complex algorithms or designs tailored to specific datasets and diseases. To address these challenges, we created an open-source R package called seropredictor that uses a hierarchical Bayesian framework in Stan, built on a mechanistic bi-phasic decay model to both infer antibody kinetic dynamics and estimate TSI for a cohort of individuals. Using two serological samples from patients with Plasmodium falciparum and typhoidal Salmonella infections, together with simulated data, we show that seropredictor reliably recovers TSI across pathogen types and different types of antibody measurement. Additionally, we outline potential sources of bias in estimates, such as sample timing, intervals between samples, and the choice of prior when predicting TSI. Our analysis outlines key considerations for users of seropredictor to ensure reliable TSI estimation. Our study highlights seropredictor as a robust and flexible tool adaptable to different diseases for accurately inferring infections even with limited serological data. This open-source framework helps users extract information on immune responses and the relationship between antibody levels and infection time, with potential applications for calculating epidemiological measures such as incidence and attack rate. Author summaryAntibody levels in the blood indicate past exposure to a pathogen. By understanding the expected trajectory of antibodies over time, we can estimate, based on antibody measurements, how long ago an individual was infected. Several tools already exist to do this; however, most are tailored to specific diseases or use complex algorithms that make them less accessible. These features limit their widespread use and potential adoption in public health and infectious disease research. With this in mind, we developed an advanced statistical framework built using an industry-standard tool: Stan. Our open-source R package seropredictor includes this framework, along with detailed user guides, to improve access to tools that reliably estimate infection time based on antibody levels. We show that our tool is flexible and can be applied to different diseases to predict time since infection with limited data. Our framework can help researchers better understand antibody responses over time, potentially supporting vaccine scheduling, and can provide insight into disease prevalence in a population by estimating time-since-infection.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.09.26369901",
+   "title": "Carrageenan-enabled Dynamic Multiphase Reaction System for One-pot RPA-CRISPR Detection of Respiratory Co-infections at Point-of-need",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369901v1",
+   "authors": [
+    "Feng, T.",
+    "Yu, Z.",
+    "Wang, H.",
+    "Liu, C.",
+    "Luo, Z.",
+    "Yi, C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.09.26369901 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-12",
+   "summary": {
+    "one_liner": "A carrageenan-based multiphase reaction system that delays premature Cas12a activity in a one-pot RPA-CRISPR assay, enabling closed-tube detection of five pediatric respiratory pathogens in a 3D-printed microfluidic chip read by a smartphone device.",
+    "plain": "Doctors often need to know which germ is causing a child's breathing infection, and fast tests that can run outside a hospital lab are still hard to make reliable. This paper describes a test that uses a seaweed-derived thickener, carrageenan, to keep two chemical steps apart so that a gene-detecting enzyme does not switch on too early. The team reports that the test can check five common childhood respiratory germs in about 40 minutes in one sealed tube.",
+    "why": "Simple, low-cost tests that can be run at the bedside or in low-resource settings could help with diagnosis and outbreak tracking. The text reports 96.97% sensitivity and 100% specificity against qPCR on 124 clinical samples, but this is a single-study validation with a small sample size and does not show how the test performs across wider populations or real clinical workflows.",
+    "background": "- Nucleic acid tests detect a germ by copying (amplifying) its genetic material and then finding it.\n- RPA is an isothermal amplification method that copies DNA or RNA at one constant temperature, without a thermal cycler.\n- CRISPR-Cas12a is a gene-targeting enzyme that, once activated by a matching sequence, cuts reporter molecules to produce a readable signal.\n- \"One-pot\" means all steps happen in a single tube; the problem is that the enzyme can activate before amplification is complete.\n- qPCR is the standard laboratory reference method the new test was compared against.\n- Sensitivity is the share of true positives detected; specificity is the share of true negatives correctly cleared.\n- Microfluidic chips route tiny liquid volumes through channels; the summary does not detail the chip design beyond \"3D-printed multi-channel.\"",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Integrating isothermal amplification with CRISPR systems offers immense potential for point-of-care testing (POCT), yet one-pot assays are frequently compromised by premature Cas activation. Herein, this study reports a carrageenan-enabled dynamic multiphase reaction system (DMRS) that resolves this incompatibility through a spatiotemporal dual safeguard mechanism. Spatially, carrageenan-induced viscosity gradient establishes a flexible phase separation between amplification and CRISPR phases. Temporally, carrageenan's anionic polymer chains reversibly block the LbCas12a catalytic site, suppressing early cleavage until accumulating amplicons dynamically restore Cas12a activity. Integrating DMRS into a 3D-printed multi-channel microfluidic chip paired with a handheld smartphone-based device enables closed-tube, simultaneous detection of five pediatric respiratory pathogens within 40 min, namely, Respiratory Syncytial Virus (RSV), human rhinovirus (HRV), adenovirus (ADV), Mycoplasma pneumoniae (MP), and Streptococcus pneumoniae (SP). Clinical validation using 124 samples demonstrated a sensitivity of 96.97% and a specificity of 100% relative to standard qPCR. This simple, cost-effective, and sequence-independent platform provides a versatile solution for decentralized point-of-care diagnostics and epidemic surveillance in resource-limited settings.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.09.26370017",
    "title": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study",
@@ -27,12 +80,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "A test-negative case-control study estimating single-dose typhoid conjugate vaccine effectiveness against blood-culture-confirmed typhoid in children after national rollout in Blantyre, Malawi (2023–2025).",
-    "plain": "Typhoid is a serious fever caused by the bacterium Salmonella Typhi, and a newer vaccine has been rolled out in Malawi. This study asked whether children who had one dose were protected in real-world conditions, by comparing children with confirmed typhoid to children with fever who did not have it. One dose was linked to about 59% lower odds of typhoid in the main analysis.",
-    "why": "Most earlier vaccine evidence came from controlled trials, so real-world estimates from sub-Saharan Africa, where typhoid burden is high, help show whether the vaccine works once it is delivered through routine and campaign programmes. The estimate is wide (roughly 15% to 80%) and based on only 37 confirmed cases, so it should be read as useful but imprecise.",
+    "ai": true,
     "background": "- Typhoid: a bacterial infection spread through contaminated food and water; diagnosed by growing the bacteria from blood culture.\n- Typhoid conjugate vaccine (TCV): a vaccine that teaches the immune system to recognise the typhoid bacterium; a single dose is used here.\n- Vaccine effectiveness (VE): the percentage reduction in disease among vaccinated people in routine use, usually differing from trial efficacy.\n- Test-negative design: compares vaccination among people who test positive for a disease with those who have similar symptoms but test negative, which limits bias from people who seek care.\n- Odds ratio: a comparison of the chance of an outcome; VE is calculated as (1 minus the odds ratio) times 100.\n- Confidence interval (CI): the range of values consistent with the data.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A test-negative case-control study estimating single-dose typhoid conjugate vaccine effectiveness against blood-culture-confirmed typhoid in children after national rollout in Blantyre, Malawi (2023–2025).",
+    "plain": "Typhoid is a serious fever caused by the bacterium Salmonella Typhi, and a newer vaccine has been rolled out in Malawi. This study asked whether children who had one dose were protected in real-world conditions, by comparing children with confirmed typhoid to children with fever who did not have it. One dose was linked to about 59% lower odds of typhoid in the main analysis.",
+    "why": "Most earlier vaccine evidence came from controlled trials, so real-world estimates from sub-Saharan Africa, where typhoid burden is high, help show whether the vaccine works once it is delivered through routine and campaign programmes. The estimate is wide (roughly 15% to 80%) and based on only 37 confirmed cases, so it should be read as useful but imprecise."
    },
    "abstract": "Background While randomised trials demonstrate high typhoid conjugate vaccine (TCV) efficacy, post introduction effectiveness estimates remain limited, particularly in sub Saharan Africa. Malawi introduced TYPHIBEV TCV nationally in May 2023 through catch up and routine immunisation. We estimated the effectiveness of a single dose against blood culture confirmed typhoid. Methods We conducted a test negative case control study nested within a prospective facility based surveillance in Blantyre. Children aged 9 months to <15 years at campaign start who presented with fever between 22 June 2023 and 29 May 2025 were included. Cases were blood culture positive for Salmonella Typhi; controls were culture negative for S. Typhi. Vaccine effectiveness (VE) was estimated as (1- odds ratio) x100% using two participant-based samples (TND A and TND B) and one specimen-based sample (TND C). Primary analyses combined documented and caregiver reported vaccination; sensitivity analyses required documentation of vaccination. Findings Overall, 2998 children contributed 3067 specimens; 37 (1{middle dot}2%) were S{middle dot} Typhi positive. Vaccination coverage was lower among cases than controls (27{middle dot}0% vs 47{middle dot}3%). In the primary specimen based analysis, VE was 58{middle dot}8% (95% CI 14{middle dot}5-80{middle dot}1) and remained similar after adjustment (59{middle dot}3%, 95% CI 15{middle dot}5-80{middle dot}4). Estimates were consistent across primary participant based analyses (58{middle dot}5%, 95% CI 13{middle dot}9 - 80{middle dot}0 for TND A; 58{middle dot}5%, 95% CI 14{middle dot}0 - 80{middle dot} 0 for TND B). In sensitivity analyses restricted to documented vaccination, VE was 79{middle dot}5% (95% CI 32{middle dot}2 - 93{middle dot}8). TCV was not associated with bacteraemia caused by pathogens other than S{middle dot} Typhi. Interpretation A single TCV dose protected against culture confirmed typhoid under programmatic conditions, supporting continued TCV introduction and routine post introduction monitoring in high burden settings.",
    "source": "medrxiv"
@@ -48,12 +101,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "malariafwd is an R package that runs forward simulations of Plasmodium vivax transmission, tracking meiotic recombination in mosquitoes and the accumulation and reactivation of hypnozoite lineages in humans, while recording each parasite's origin and genealogy.",
-    "plain": "This paper describes a computer program that simulates how the malaria parasite Plasmodium vivax spreads between people and mosquitoes over time. Because the program keeps a record of where every parasite came from, researchers can trace family trees of parasites and see how dormant liver stages shape infections. The text presents the tool itself; it does not report real-world findings.",
-    "why": "Simulators with known answers let researchers test whether genomic surveillance methods (analyzing parasite DNA to track transmission) work before applying them to field data. The provided text does not say how well the tool performs or how it has been validated, so its practical value is still to be judged from the full paper.",
+    "ai": true,
     "background": "- Plasmodium vivax is a malaria parasite that can hide in the liver as dormant stages called hypnozoites, which can reactivate weeks or months later and cause new infections.\n- Forward simulation means building a virtual population and running it forward in time under set rules, so the true history is known.\n- Meiotic recombination is the shuffling of parental DNA that occurs when parasites reproduce in mosquitoes.\n- Parasite genealogy is the family tree linking parasites by descent; comparing these trees with DNA markers helps reveal transmission patterns.\n- Genomic surveillance uses parasite genetic data to monitor disease spread and control efforts.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "malariafwd is an R package that runs forward simulations of Plasmodium vivax transmission, tracking meiotic recombination in mosquitoes and the accumulation and reactivation of hypnozoite lineages in humans, while recording each parasite's origin and genealogy.",
+    "plain": "This paper describes a computer program that simulates how the malaria parasite Plasmodium vivax spreads between people and mosquitoes over time. Because the program keeps a record of where every parasite came from, researchers can trace family trees of parasites and see how dormant liver stages shape infections. The text presents the tool itself; it does not report real-world findings.",
+    "why": "Simulators with known answers let researchers test whether genomic surveillance methods (analyzing parasite DNA to track transmission) work before applying them to field data. The provided text does not say how well the tool performs or how it has been validated, so its practical value is still to be judged from the full paper."
    },
    "abstract": "malariafwd is an R package for forward simulation of Plasmodium vivax transmission and genome-wide parasite ancestry, linking meiotic recombination in mosquitoes with the accumulation and reactivation of genetically explicit hypnozoite lineages in humans. By recording the origin and genealogy of each parasite, malariafwd enables users to examine infection histories, trace parasite genealogies and generate marker genotypes to investigate how dormancy and transmission shape infection burden and parasite relatedness, or to evaluate genomic surveillance methods under known simulated conditions.",
    "source": "medrxiv"

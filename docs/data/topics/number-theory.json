@@ -1,6 +1,6 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
   {
    "uid": "arxiv:2612.16919",
@@ -14,12 +14,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper constructs minimal trilinear Rankin–Cohen-type operators on modular forms using vector-valued modular forms, and defines maps to be used in a follow-up paper on multilinear operators.",
-    "plain": "Modular forms are highly structured functions that appear throughout number theory. This paper builds new ways of combining three such functions at once to produce another modular form, using a tool from representation theory (a way of studying symmetry through linear algebra) that packages the functions into vector-valued ones. The authors describe the combinations they construct as minimal, and they set up maps that a companion paper will use to handle more than three functions.",
-    "why": "Operators that combine modular forms are a central tool for studying them, so extending the classical two-function constructions to three functions is a natural step. The text is short and does not state specific results or applications, so its wider significance is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Modular forms: special complex functions with strong symmetry under a group of transformations, central to number theory.\n- Rankin–Cohen brackets: known operators that combine two modular forms into a new one.\n- Trilinear / multilinear: operations that take three (or more) inputs and are linear in each input.\n- Vector-valued modular forms: modular forms whose outputs are vectors, used here to organize the constructions.\n- Representation theory: the study of symmetry groups through their actions on vector spaces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper constructs minimal trilinear Rankin–Cohen-type operators on modular forms using vector-valued modular forms, and defines maps to be used in a follow-up paper on multilinear operators.",
+    "plain": "Modular forms are highly structured functions that appear throughout number theory. This paper builds new ways of combining three such functions at once to produce another modular form, using a tool from representation theory (a way of studying symmetry through linear algebra) that packages the functions into vector-valued ones. The authors describe the combinations they construct as minimal, and they set up maps that a companion paper will use to handle more than three functions.",
+    "why": "Operators that combine modular forms are a central tool for studying them, so extending the classical two-function constructions to three functions is a natural step. The text is short and does not state specific results or applications, so its wider significance is unclear from this excerpt alone."
    },
    "abstract": "We construct minimal trilinear operators on modular forms using vector-valued modular forms, and define maps that will be used in a sequel paper for considering multilinear operators of more modular forms.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper evaluates real parts of integrals of meromorphic modular forms with poles at CM points, expressing them via real-analytic Eisenstein series and, for small class groups, via Dirichlet L-functions, using a two-variable kernel and a creative-telescoping identity.",
-    "plain": "The paper studies a specific kind of integral over special symmetric functions on the complex plane (modular forms that are allowed to blow up at certain points). The authors find closed-form values for the real parts of these integrals under a stated condition, namely that a certain space of cusp forms is trivial. When the blow-up points are at special \"CM\" points and the class group is small, the values can be written using Dirichlet L-functions, and the text says some of these examples are new to the literature.",
-    "why": "Explicit evaluations linking integrals of modular forms to L-values are a long-standing theme in number theory, so exact formulas of this kind are useful reference points. The abstract also mentions links to magnetic modular forms, non-critical L-values, Shintani L-functions and polylogarithms, but the text does not show how deep these connections go, so their significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Modular forms: highly symmetric complex functions on the upper half-plane, with a transformation rule under a group of matrices.\n- Meromorphic: allowed to have poles (points where the function blows up).\n- CM points: special points tied to imaginary quadratic fields, where the function has extra algebraic structure.\n- Class group: a finite group measuring how far a number field is from having unique factorization; \"small\" means it has few elements.\n- Cusp forms and Eisenstein series: two families of modular forms; cusp forms vanish at the boundary, Eisenstein series do not.\n- Dirichlet L-functions: infinite series attached to number-theoretic characters, central to analytic number theory.\n- Creative telescoping: a technique for proving identities by finding a simpler expression whose differences telescope to the target.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper evaluates real parts of integrals of meromorphic modular forms with poles at CM points, expressing them via real-analytic Eisenstein series and, for small class groups, via Dirichlet L-functions, using a two-variable kernel and a creative-telescoping identity.",
+    "plain": "The paper studies a specific kind of integral over special symmetric functions on the complex plane (modular forms that are allowed to blow up at certain points). The authors find closed-form values for the real parts of these integrals under a stated condition, namely that a certain space of cusp forms is trivial. When the blow-up points are at special \"CM\" points and the class group is small, the values can be written using Dirichlet L-functions, and the text says some of these examples are new to the literature.",
+    "why": "Explicit evaluations linking integrals of modular forms to L-values are a long-standing theme in number theory, so exact formulas of this kind are useful reference points. The abstract also mentions links to magnetic modular forms, non-critical L-values, Shintani L-functions and polylogarithms, but the text does not show how deep these connections go, so their significance is unclear from the abstract alone."
    },
    "abstract": "We evaluate the real parts of a class of integrals of meromorphic modular forms in terms of real-analytic Eisenstein series, provided the corresponding cusp space is trivial. When the poles lie at CM points and the class group is small, we obtain explicit evaluations in terms of Dirichlet $L$-functions, including examples that have not yet been recorded in the literature. Our method uses a two-variable integration kernel and a creative-telescoping style identity. We also discuss connections to magnetic modular forms, non-critical $L$-values of CM forms, Shintani $L$-functions, and the algebraic theory of polylogarithms.",
    "source": "arxiv"

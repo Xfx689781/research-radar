@@ -1,6 +1,6 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "papers": [
   {
    "uid": "arxiv:2612.16103",
@@ -14,12 +14,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper shows that minimal surfaces built as graphs over the range of stable harmonic convex mappings, and the minimal surfaces obtained from them by a convolution operation, are graphs over convex domains and hence globally area-minimizing, and it gives examples.",
-    "plain": "The paper studies \"soap-film\" shapes: surfaces that take up the least area for their boundary, described as graphs (height over a flat region). It asks what happens when you transform such a surface with a specific averaging-type operation called convolution. The authors report that, under the stated conditions, the resulting surfaces are still graphs over convex regions and therefore minimize area globally, and they give explicit examples.",
-    "why": "Showing that a family of minimal surfaces is globally area-minimizing is a precise, checkable statement about when a soap-film-like surface is truly the least-area option. The text does not indicate wider applications, so its broader significance is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Minimal surface: a surface with zero mean curvature, locally the least-area shape for its boundary (like a soap film).\n- Graph: a surface written as height z = f(x, y) over a flat planar domain.\n- Harmonic mapping: a map between planes whose coordinate functions satisfy Laplace's equation; a \"harmonic convex\" map has a convex image region.\n- Stable: a mapping that cannot be locally perturbed to reduce the relevant energy; a technical condition used here.\n- Convolution operation: a way of combining two functions by a weighted average, here used to produce new surfaces from old ones.\n- Globally area-minimizing: no other surface with the same boundary has less area, not just locally.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that minimal surfaces built as graphs over the range of stable harmonic convex mappings, and the minimal surfaces obtained from them by a convolution operation, are graphs over convex domains and hence globally area-minimizing, and it gives examples.",
+    "plain": "The paper studies \"soap-film\" shapes: surfaces that take up the least area for their boundary, described as graphs (height over a flat region). It asks what happens when you transform such a surface with a specific averaging-type operation called convolution. The authors report that, under the stated conditions, the resulting surfaces are still graphs over convex regions and therefore minimize area globally, and they give explicit examples.",
+    "why": "Showing that a family of minimal surfaces is globally area-minimizing is a precise, checkable statement about when a soap-film-like surface is truly the least-area option. The text does not indicate wider applications, so its broader significance is unclear from this abstract alone."
    },
    "abstract": "We prove that if a minimal surface $X$ is represented as a graph over the range of a stable harmonic convex mapping, then the minimal surfaces generated from $X$ by means of a certain convolution operation are graphs over convex domains, and therefore, are globally area-minimizing. We also derive that all associated minimal surfaces of a minimal graph over the range of stable harmonic convex mappings are globally area-minimizing. Furthermore, we generate examples of stable harmonic convex mappings and associated globally area-minimizing surfaces.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-11",
    "summary": {
-    "one_liner": "The paper gives necessary and sufficient conditions for simply-connected solvable Lie groups with an abelian codimension-two ideal and non-abelian quotient, equipped with a complex structure, to admit cocompact lattices, across the generic, half-generic, degenerate, and J-invariant cases.",
-    "plain": "The paper studies a particular family of smooth shapes with a built-in complex structure, which is a way of making each direction behave like a complex number. It asks when such a shape can be cut down to a compact quotient by a discrete symmetry group, much like a torus is obtained from a plane. For each of the known types of complex structure on these shapes, the authors state an exact condition for when this is possible.",
-    "why": "The text only gives the problem statement and the form of the results, so the specific conditions and their consequences are not visible here. It sits within the study of compact complex solvmanifolds, a niche area of complex geometry, and its wider impact is unclear from this excerpt alone.",
+    "ai": true,
     "background": "- Lie group: a smooth group whose elements vary continuously, such as rotations.\n- Lie algebra: the linear-algebra object that encodes the infinitesimal structure of a Lie group.\n- Complex structure: a rule that turns each tangent direction into a 'rotation by 90 degrees', making the space locally look like complex space.\n- Lattice (cocompact): a discrete subgroup whose quotient is compact, analogous to how integer translations cut the plane into a torus.\n- Solvable, nilpotent, step: ways of measuring how far a group is from being abelian (commuting); step 2 or 3 means a bounded number of layers of non-commutativity.\n- Codimension two ideal: a commuting subspace missing two dimensions, forming a normal subgroup.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives necessary and sufficient conditions for simply-connected solvable Lie groups with an abelian codimension-two ideal and non-abelian quotient, equipped with a complex structure, to admit cocompact lattices, across the generic, half-generic, degenerate, and J-invariant cases.",
+    "plain": "The paper studies a particular family of smooth shapes with a built-in complex structure, which is a way of making each direction behave like a complex number. It asks when such a shape can be cut down to a compact quotient by a discrete symmetry group, much like a torus is obtained from a plane. For each of the known types of complex structure on these shapes, the authors state an exact condition for when this is possible.",
+    "why": "The text only gives the problem statement and the form of the results, so the specific conditions and their consequences are not visible here. It sits within the study of compact complex solvmanifolds, a niche area of complex geometry, and its wider impact is unclear from this excerpt alone."
    },
    "abstract": "Let $G$ be a simply-connected Lie group of real dimension $2n$, whose Lie algebra $\\g$ contains an abelian ideal $\\aaa$ of codimension two and admits a complex structure $J$. We study the existence of cocompact lattices in $G$ when $\\g/\\aaa$ is non-abelian, in this case $\\g$ is not nilpotent but is solvable of step at most $3$. Cao and Zheng studied the complex structures $J$ on such $\\g$ and divided them into three cases when $J\\aaa \\neq \\aaa$: the generic, the half-generic, and the degenerate cases. When $J\\aaa = \\aaa$, the situation is simpler and was studied by Guo and Zheng earlier. For each type of $J$, we give in this paper the necessary and sufficient condition for $G$ to admit a cocompact lattice. We will discuss the biholomorpism type of $(G,J)$ and the topology of the compact quotients, and will also give a number of explicit examples. They form a special class of complex solvmanifolds of step $2$ or $3$.",
    "source": "arxiv"
